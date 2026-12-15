@@ -3,14 +3,22 @@
  * without a library: arcs are quantized and delta-encoded, and a negative arc index means "reversed".
  */
 export type Ring = [number, number][]; // [lon, lat]
-export interface Country { id: number; name: string; polygons: Ring[][]; box: [number, number, number, number] } // lon0, lat0, lon1, lat1
+export interface Country {
+  id: number;
+  name: string;      // in the page's language once the country codes have come (main.ts), English before
+  english: string;
+  iso?: string;      // ISO 3166 numeric, as the borders file names it ("752")
+  code?: string;     // ISO 3166 alpha-2 ("SE"), once data/country-codes.json has come
+  polygons: Ring[][];
+  box: [number, number, number, number]; // lon0, lat0, lon1, lat1
+}
 
 interface Topology {
   transform?: { scale: [number, number]; translate: [number, number] };
   arcs: [number, number][][];
   objects: Record<string, { type: string; geometries: Geometry[] }>;
 }
-interface Geometry { type: string; arcs?: number[][] | number[][][]; properties?: { name?: string } }
+interface Geometry { type: string; id?: string; arcs?: number[][] | number[][][]; properties?: { name?: string } }
 
 export function decodeArcs(topo: Topology): Ring[] {
   const t = topo.transform;
@@ -44,7 +52,8 @@ export function countriesOf(topo: Topology, object = 'countries'): Country[] {
     else return;
     let lon0 = 180, lat0 = 90, lon1 = -180, lat1 = -90;
     for (const p of polygons) for (const [x, y] of p[0]) { lon0 = Math.min(lon0, x); lon1 = Math.max(lon1, x); lat0 = Math.min(lat0, y); lat1 = Math.max(lat1, y); }
-    out.push({ id: out.length + 1, name: g.properties?.name ?? 'Unknown', polygons, box: [lon0, lat0, lon1, lat1] });
+    const name = g.properties?.name ?? 'Unknown';
+    out.push({ id: out.length + 1, name, english: name, iso: g.id, polygons, box: [lon0, lat0, lon1, lat1] });
   });
   return out;
 }

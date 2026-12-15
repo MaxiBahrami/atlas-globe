@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import io
+import json
 import math
 import re
 import sys
@@ -123,6 +124,19 @@ def read_countries(lines: Iterable[str]) -> dict[str, str]:
     return names
 
 
+def read_country_codes(lines: Iterable[str]) -> dict[str, str]:
+    """countryInfo.txt: the ISO numeric code (column 2, "752") to the two-letter one (column 0, "SE"). The borders
+    file names countries by number; the browser names them in the page's language from the two letters."""
+    codes: dict[str, str] = {}
+    for line in lines:
+        if line.startswith("#") or not line.strip():
+            continue
+        cols = line.rstrip("\n").split("\t")
+        if len(cols) > 2 and len(cols[0]) == 2 and cols[2].isdigit() and int(cols[2]) > 0:  # Kosovo has no number
+            codes[cols[2].zfill(3)] = cols[0]
+    return codes
+
+
 def read_towns(lines: Iterable[str], min_population: int = 0) -> list[Town]:
     """GeoNames cities file: 19 tab-separated columns (name 1, ascii name 2, other names 3, lat 4, lon 5,
     class 6, code 7, country 8, people 14)."""
@@ -197,11 +211,14 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--countries", type=Path, required=True)
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--names-out", type=Path, help="local names file (default: town-names.txt next to --out)")
+    ap.add_argument("--codes-out", type=Path, help="country codes file (default: country-codes.json next to --out)")
     ap.add_argument("--min-population", type=int, default=0)
     args = ap.parse_args(argv)
 
     with open_text(args.countries) as f:
-        countries = read_countries(f)
+        lines = f.readlines()
+    countries = read_countries(lines)
+    codes = read_country_codes(lines)
     with open_text(args.cities) as f:
         found = read_towns(f, args.min_population)
     towns = without_districts(without_doubles(found))
@@ -213,6 +230,8 @@ def main(argv: list[str] | None = None) -> int:
     assert len(decode_names(names)) == len(towns)
     names_out = args.names_out or args.out.with_name("town-names.txt")
     names_out.write_bytes(names)
+    codes_out = args.codes_out or args.out.with_name("country-codes.json")
+    codes_out.write_text(json.dumps(codes, sort_keys=True, separators=(",", ":")), encoding="utf-8")
 
     missing = sorted({t.country for t in towns} - countries.keys())
     print(f"{len(towns):,} towns ({len(found) - len(towns)} doubles and city districts left out) in "

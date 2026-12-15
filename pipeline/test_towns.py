@@ -12,7 +12,7 @@ import struct
 import unittest
 from pathlib import Path
 
-from build_towns import km_between, local_names, read_countries, read_towns, without_districts, without_doubles
+from build_towns import km_between, local_names, read_countries, read_country_codes, read_towns, without_districts, without_doubles
 from towns_format import HEADER, Town, decode, decode_names, encode, encode_names, simplify
 
 FIXTURE = Path(__file__).resolve().parent / "fixtures" / "sample.bin"
@@ -75,6 +75,11 @@ class Reading(unittest.TestCase):
 
     def test_a_population_floor(self):
         self.assertEqual({t.name for t in read_towns(CITIES, 1_000_000)}, {"Stockholm", "São Paulo", "Paris", "Kyoto"})
+
+    def test_country_codes_by_number(self):
+        codes = read_country_codes(COUNTRIES)
+        self.assertEqual(codes["752"], "SE")
+        self.assertEqual(codes["076"], "BR")  # kept with its leading zero, as the borders file writes it
 
     def test_country_names(self):
         self.assertEqual(read_countries(COUNTRIES)["SE"], "Sweden")

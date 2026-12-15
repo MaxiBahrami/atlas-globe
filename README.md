@@ -39,6 +39,8 @@ src/
   topo.ts      TopoJSON decoding, point-in-polygon, framing a country
   tiles.ts     NASA GIBS tile levels, the tile block around a place, stitching
   main.ts      the page: input, fly-to, pins, search, cards, the time slider
+  config.ts    what a host page can set: data address, tile relay, its cities
+  i18n.ts      texts and country names in the page's language
 ```
 
 ## The towns pipeline (Python)
@@ -78,6 +80,15 @@ npm run build
 ```
 
 Every push to `main` is type-checked, tested (TypeScript and Python) and deployed to GitHub Pages by `.github/workflows/pages.yml`.
+
+## In another site
+
+The same globe is the front page of Atlas on [EDUFY](https://biruni.pro/atlas), in English, Swedish and French. `npm run build:embed` writes one readable script and one stylesheet to `dist-embed/`; the host page provides:
+
+- `<script type="application/json" id="globe-config">`: where the data folder is, an address for the close-up NASA tiles (so a site can fetch them through itself), and its own cities with their place counts
+- `<script type="application/json" id="globe-i18n">`: translations keyed by the English text. Every text in the code goes through `tr('…')` with the English written out, so a host can list them from the built file
+- `<html lang>`: numbers and country names follow it (`Intl.NumberFormat`, `Intl.DisplayNames`), using `data/country-codes.json` to turn the border file's ISO numbers into two-letter codes
+- the font: `fonts/fonts.css` here, the host's own copy there
 
 ## Next
 

@@ -3,6 +3,7 @@
  * described in pipeline/towns_format.py). The columns are viewed in place, so reading the file is
  * instant: no JSON, no copying.
  */
+import { countryName, num, tr } from './i18n';
 
 export interface Towns {
   count: number;
@@ -74,7 +75,8 @@ export function readLocalNames(text: string, t: Towns): LocalNames {
 
 export const latOf = (t: Towns, i: number) => (t.lat[i] * 90) / SCALE;
 export const lonOf = (t: Towns, i: number) => (t.lon[i] * 180) / SCALE;
-export const countryOf = (t: Towns, i: number) => t.countries[t.country[i]].name;
+/** The town's country, named in the page's language. */
+export const countryOf = (t: Towns, i: number) => { const c = t.countries[t.country[i]]; return countryName(c.code, c.name); };
 
 /**
  * Towns for what someone typed, best first:
@@ -180,9 +182,9 @@ export class Typos {
   }
 }
 
-/** "1.5 million people", "572,000 people", "15,300 people". */
+/** "1.5 million people", "572,000 people", "15,300 people" (in the page's language). */
 export function peopleText(n: number): string {
-  if (n >= 1e6) return `${(n / 1e6).toFixed(n >= 1e7 ? 0 : 1)} million people`;
+  if (n >= 1e6) return tr('{0} million people', num(n / 1e6, n >= 1e7 ? 0 : 1));
   const r = n >= 1e5 ? Math.round(n / 1000) * 1000 : Math.round(n / 100) * 100;
-  return `${r.toLocaleString('en-US')} people`;
+  return tr('{0} people', num(r));
 }
