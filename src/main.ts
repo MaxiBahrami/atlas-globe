@@ -270,7 +270,19 @@ search.addEventListener('input', () => {
     li.append(b); results.append(li);
   }
   results.hidden = hits.length === 0;
+  fitResults();
 });
+
+/** The list opens downward if it fits, else upward, and is never taller than the room it has. */
+function fitResults() {
+  if (results.hidden) return;
+  const box = (search.closest('.search') ?? search).getBoundingClientRect();
+  const below = innerHeight - box.bottom - 16, above = box.top - 16;
+  const up = below < Math.min(results.scrollHeight, 260) && above > below;
+  results.classList.toggle('up', up);
+  results.style.maxHeight = `${Math.max(120, Math.min(430, (up ? above : below) - 6))}px`;
+}
+addEventListener('resize', fitResults);
 search.addEventListener('focus', loadLocalNames);
 search.addEventListener('keydown', (e) => { if (e.key === 'Enter') (results.querySelector('button') as HTMLButtonElement | null)?.click(); });
 
