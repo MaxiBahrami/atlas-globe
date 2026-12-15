@@ -1,4 +1,4 @@
-@font-face { font-family: 'Hanken Grotesk'; src: url(/fonts/hanken-grotesk.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+/* The font (Hanken Grotesk) is declared by the page: public/fonts/fonts.css here, EDUFY's own copy there. */
 
 :root { --ink: #eef1f6; --muted: #98a3b8; --soft: #cdd4e0; --accent: #ffb04a; --on-accent: #1a1206; --panel: rgba(10, 14, 22, .82); --line: rgba(255, 255, 255, .12); }
 * { box-sizing: border-box; }

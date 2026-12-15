@@ -37,8 +37,12 @@ export function blockAround(lat: number, lon: number, halfSpanDeg: number, z: nu
   return { z, col0, row0, cols: col1 - col0 + 1, rows: row1 - row0 + 1, box: [lon0, lat0, lon1, lat1] };
 }
 
+/** A host can fetch the tiles through itself (EDUFY does, so phones only ever talk to EDUFY): {layer} {z} {row} {col}. */
+let source: string | null = null;
+export function setTileSource(template: string | null) { source = template; }
+
 export const tileUrl = (layer: Layer, z: number, row: number, col: number) =>
-  LAYERS[layer].replace('{z}', String(z)).replace('{row}', String(row)).replace('{col}', String(col));
+  (source ? source.replace('{layer}', layer) : LAYERS[layer]).replace('{z}', String(z)).replace('{row}', String(row)).replace('{col}', String(col));
 
 const cache = new Map<string, Promise<HTMLImageElement | null>>();
 function image(url: string): Promise<HTMLImageElement | null> {

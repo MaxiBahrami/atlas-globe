@@ -3,22 +3,13 @@ import { Globe } from './globe';
 import { cameraOf, direction, hitSphere, latLonOf, project, rayOf, type View } from './geo';
 import { countriesOf, focusOf, type Country } from './topo';
 import { subsolarPoint, sunElevation } from './sun';
-import { blockAround, levelFor, stitch } from './tiles';
+import { blockAround, levelFor, setTileSource, stitch } from './tiles';
 import { countryOf, findTowns, latOf, lonOf, peopleText, readLocalNames, readTowns, type Towns } from './towns';
+import { BASE, PLACES, TILES, type Place } from './config';
+import { countryName, lang, list, num, tr } from './i18n';
 
-/** Where the site lives: '/' locally, '/atlas-globe/' on GitHub Pages. */
-const BASE = import.meta.env.BASE_URL;
+if (TILES) setTileSource(TILES);
 
-interface Place { id: string; name: string; country: string; lat: number; lon: number; live: boolean; places?: number; url?: string }
-
-const PLACES: Place[] = [
-  { id: 'stockholm', name: 'Stockholm', country: 'Sweden', lat: 59.3293, lon: 18.0686, live: true, places: 100, url: 'https://biruni.pro/atlas?city=stockholm' },
-  { id: 'luxembourg', name: 'Luxembourg', country: 'Luxembourg', lat: 49.6116, lon: 6.1319, live: true, places: 100, url: 'https://biruni.pro/atlas?city=luxembourg' },
-  { id: 'gothenburg', name: 'Gothenburg', country: 'Sweden', lat: 57.7089, lon: 11.9746, live: false },
-  { id: 'paris', name: 'Paris', country: 'France', lat: 48.8566, lon: 2.3522, live: false },
-  { id: 'berlin', name: 'Berlin', country: 'Germany', lat: 52.52, lon: 13.405, live: false },
-  { id: 'london', name: 'London', country: 'United Kingdom', lat: 51.5072, lon: -0.1276, live: false },
-];
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
 const canvas = $<HTMLCanvasElement>('#globe');
@@ -33,7 +24,7 @@ const status = $<HTMLParagraphElement>('#status');
 
 let globe: Globe;
 try { globe = new Globe(canvas); } catch (e) {
-  status.textContent = 'This browser cannot draw the globe (it needs WebGL2).';
+  status.textContent = tr('This browser cannot draw the globe (it needs WebGL2).');
   throw e;
 }
 
@@ -53,16 +44,20 @@ let countries: Country[] = [];
 // ---- loading ----
 const small = globe.maxTexture < 8192 || Math.min(screen.width, screen.height) < 700;
 const earth = (k: number) => globe.loadImages(`${BASE}textures/day-${k}k.jpg`, `${BASE}textures/night-${k}k.jpg`);
-status.textContent = 'Loading the Earth…';
+status.textContent = tr('Loading the Earth…');
 Promise.all([
   // The 4k Earth (2 MB) shows first; on big screens the sharp 8k one (9 MB) takes its place when it arrives.
   earth(4).then(() => { if (!small) earth(8).catch(() => { /* the 4k Earth stays */ }); }),
   fetch(`${BASE}data/countries-50m.json`).then((r) => r.json()).then((topo) => {
     countries = countriesOf(topo);
     globe.buildMask(countries, small ? 2048 : 4096, small ? 1024 : 2048);
+    // Country names in the page's language (Sverige, Suède): the browser knows them by their two-letter code.
+    fetch(`${BASE}data/country-codes.json`).then((r) => (r.ok ? r.json() : {})).then((codes: Record<string, string>) => {
+      for (const c of countries) { c.code = c.iso ? codes[c.iso] : undefined; c.name = countryName(c.code, c.english); }
+    }).catch(() => { /* English names stay */ });
   }),
 ]).then(() => { status.textContent = ''; document.body.classList.add('ready'); loadTowns(); })
-  .catch(() => { status.textContent = 'The Earth did not load. Check the connection and reload.'; });
+  .catch(() => { status.textContent = tr('The Earth did not load. Check the connection and reload.'); });
 
 // ---- every town on Earth (GeoNames, built by pipeline/build_towns.py), fetched once the globe shows ----
 let towns: Towns | null = null;
@@ -104,7 +99,7 @@ const pins = PLACES.map((p) => {
   b.className = `pin ${p.live ? 'live' : 'soon'}`;
   b.innerHTML = `<span class="dot"></span><span class="name"></span>`;
   (b.querySelector('.name') as HTMLElement).textContent = p.name;
-  b.setAttribute('aria-label', p.live ? `${p.name}: ${p.places} places with stories` : `${p.name}: coming soon`);
+  b.setAttribute('aria-label', p.live ? tr('{0}: {1} places with stories', p.name, num(p.places ?? 0)) : tr('{0}: coming soon', p.name));
   b.addEventListener('click', (e) => { e.stopPropagation(); openPlace(p); });
   labels.appendChild(b);
   return { p, el: b, at: direction(p.lat, p.lon) };
@@ -113,19 +108,27 @@ const pins = PLACES.map((p) => {
 /** The open city card's day-or-night line, kept true while the sun slider moves. */
 let cardSun: (() => void) | null = null;
 
+/** "Sweden · day there now", "France · night there then" (with the sun slider moved). */
+function sunLine(country: string, at: { lat: number; lon: number }) {
+  const day = sunElevation(at, now()) > 0, live = hourOffset === 0;
+  if (day) return live ? tr('{0} · day there now', country) : tr('{0} · day there then', country);
+  return live ? tr('{0} · night there now', country) : tr('{0} · night there then', country);
+}
+
 function openPlace(p: Place) {
   flyTo({ lat: p.lat, lon: p.lon, alt: 0.06 });
   selected = globe.countryAt(p.lat, p.lon);
   card.hidden = false;
   card.innerHTML = '';
   const kicker = el('p', 'kicker', '');
-  cardSun = () => { kicker.textContent = `${p.country} · ${sunElevation(p, now()) > 0 ? 'day' : 'night'} there ${hourOffset === 0 ? 'now' : 'then'}`; };
+  const country = countryName(p.code, p.country);
+  cardSun = () => { kicker.textContent = sunLine(country, p); };
   cardSun();
   const title = el('h2', '', p.name);
-  const body = el('p', 'body', p.live ? `${p.places} places with stories, waiting in the fog.` : 'Stories are coming here next.');
+  const body = el('p', 'body', p.live ? tr('{0} places with stories, waiting in the fog.', num(p.places ?? 0)) : tr('Stories are coming here next.'));
   card.append(kicker, title, body);
-  if (p.live && p.url) { const a = el('a', 'go', 'Open the map') as HTMLAnchorElement; a.href = p.url; card.append(a); }
-  const close = el('button', 'close', 'Close'); close.addEventListener('click', closeCard); card.append(close);
+  if (p.live && p.url) { const a = el('a', 'go', tr('Open the map')) as HTMLAnchorElement; a.href = p.url; card.append(a); }
+  const close = el('button', 'close', tr('Close')); close.addEventListener('click', closeCard); card.append(close);
 }
 
 function openTown(t: Towns, i: number) {
@@ -136,10 +139,10 @@ function openTown(t: Towns, i: number) {
   card.innerHTML = '';
   const kicker = el('p', 'kicker', '');
   const country = countryOf(t, i);
-  cardSun = () => { kicker.textContent = `${country} · ${sunElevation(at, now()) > 0 ? 'day' : 'night'} there ${hourOffset === 0 ? 'now' : 'then'}`; };
+  cardSun = () => { kicker.textContent = sunLine(country, at); };
   cardSun();
-  card.append(kicker, el('h2', '', t.names[i]), el('p', 'body', `${peopleText(t.population[i])}. No stories here yet: the fog is still whole.`));
-  const close = el('button', 'close', 'Close'); close.addEventListener('click', closeCard); card.append(close);
+  card.append(kicker, el('h2', '', t.names[i]), el('p', 'body', tr('{0}. No stories here yet: the fog is still whole.', peopleText(t.population[i]))));
+  const close = el('button', 'close', tr('Close')); close.addEventListener('click', closeCard); card.append(close);
 }
 
 function openCountry(c: Country) {
@@ -147,12 +150,13 @@ function openCountry(c: Country) {
   flyTo(f);
   selected = c.id;
   cardSun = null;
-  const inside = PLACES.filter((p) => p.country === c.name);
+  const inside = PLACES.filter((p) => (c.code ? p.code === c.code : p.country === c.english));
+  const live = inside.filter((p) => p.live);
   card.hidden = false; card.innerHTML = '';
-  card.append(el('p', 'kicker', 'Country'), el('h2', '', c.name),
-    el('p', 'body', inside.some((p) => p.live) ? `Stories in ${inside.filter((p) => p.live).map((p) => p.name).join(', ')}.` : inside.length ? `Coming: ${inside.map((p) => p.name).join(', ')}.` : 'No stories here yet. Walk it and clear your own fog.'));
-  for (const p of inside.filter((x) => x.live)) { const b = el('button', 'go', `Go to ${p.name}`); b.addEventListener('click', () => openPlace(p)); card.append(b); }
-  const close = el('button', 'close', 'Close'); close.addEventListener('click', closeCard); card.append(close);
+  card.append(el('p', 'kicker', tr('Country')), el('h2', '', c.name),
+    el('p', 'body', live.length ? tr('Stories in {0}.', list(live.map((p) => p.name))) : inside.length ? tr('Coming: {0}.', list(inside.map((p) => p.name))) : tr('No stories here yet. Walk it and clear your own fog.')));
+  for (const p of live) { const b = el('button', 'go', tr('Go to {0}', p.name)); b.addEventListener('click', () => openPlace(p)); card.append(b); }
+  const close = el('button', 'close', tr('Close')); close.addEventListener('click', closeCard); card.append(close);
 }
 
 /** Closes the card; the town names it covered come back. */
@@ -246,21 +250,24 @@ function clickAt(x: number, y: number) {
 }
 
 // ---- search: cities with stories first, then countries ----
+const placeSub = (p: Place) => (p.live ? tr('{0} places with stories', num(p.places ?? 0)) : tr('Coming soon'));
+/** A country found by its name in the page's language or in English ("sweden" on the Swedish page too). */
+const startsWith = (c: Country, q: string) => c.name.toLowerCase().startsWith(q) || c.english.toLowerCase().startsWith(q);
 search.addEventListener('input', () => {
   const q = search.value.trim().toLowerCase();
   results.innerHTML = '';
   if (!q) { results.hidden = true; return; }
   const hits: { label: string; sub: string; go: () => void }[] = [
-    ...PLACES.filter((p) => p.name.toLowerCase().includes(q)).map((p) => ({ label: p.name, sub: p.live ? `${p.places} places with stories` : 'Coming soon', go: () => openPlace(p) })),
-    ...countries.filter((c) => c.name.toLowerCase().startsWith(q)).slice(0, 3).map((c) => ({ label: c.name, sub: 'Country', go: () => openCountry(c) })),
+    ...PLACES.filter((p) => p.name.toLowerCase().includes(q)).map((p) => ({ label: p.name, sub: placeSub(p), go: () => openPlace(p) })),
+    ...countries.filter((c) => startsWith(c, q)).slice(0, 3).map((c) => ({ label: c.name, sub: tr('Country'), go: () => openCountry(c) })),
     ...(towns ? findTowns(towns, q, 8).flatMap(({ i, as }) => {
       const t = towns!, p = placeAt(t, i);
       if (p && p.name.toLowerCase().includes(q)) return []; // listed above already
       const label = as ?? t.names[i], aka = as ? `${t.names[i]} · ` : ''; // found by another name: say which town
-      if (p) return [{ label, sub: aka + (p.live ? `${p.places} places with stories` : 'Coming soon'), go: () => openPlace(p) }];
+      if (p) return [{ label, sub: aka + placeSub(p), go: () => openPlace(p) }];
       return [{ label, sub: `${aka}${countryOf(t, i)} · ${peopleText(t.population[i])}`, go: () => openTown(t, i) }];
     }) : []),
-    ...countries.filter((c) => !c.name.toLowerCase().startsWith(q) && c.name.toLowerCase().includes(q)).slice(0, 2).map((c) => ({ label: c.name, sub: 'Country', go: () => openCountry(c) })),
+    ...countries.filter((c) => !startsWith(c, q) && (c.name.toLowerCase().includes(q) || c.english.toLowerCase().includes(q))).slice(0, 2).map((c) => ({ label: c.name, sub: tr('Country'), go: () => openCountry(c) })),
   ].slice(0, 8);
   for (const h of hits) {
     const li = document.createElement('li');
@@ -415,7 +422,7 @@ function frame(t: number) {
   placeTownLabels(cam, tanX, tanY, w, h);
 
   const d = now();
-  clockText.textContent = hourOffset === 0 ? 'The sun right now' : `${hourOffset > 0 ? '+' : ''}${hourOffset} h: ${d.toUTCString().slice(17, 22)} UTC`;
+  clockText.textContent = hourOffset === 0 ? tr('The sun right now') : tr('{0} h: {1} UTC', `${hourOffset > 0 ? '+' : ''}${hourOffset.toLocaleString(lang)}`, d.toUTCString().slice(17, 22));
 
   if (key0 !== lastView) { lastView = key0; wantDetail(); }
   requestAnimationFrame(frame);
