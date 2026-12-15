@@ -77,7 +77,7 @@ Every push to `main` is type-checked, tested (TypeScript and Python) and deploye
 
 ## Next
 
-- Rust compiled to WebAssembly for instant search over every town on Earth
+- Rust compiled to WebAssembly for search with typo tolerance and local names ("Göteborg", "München"), over many more towns
 - Real daily clouds from NASA GIBS
 - The last zoom step flowing straight into Atlas's street map
 

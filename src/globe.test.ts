@@ -100,7 +100,8 @@ describe('the towns file', async () => {
 
   it('reads what Python wrote, largest first', () => {
     expect(towns.names[0]).toBe('São Paulo');
-    expect(towns.count).toBe(8);
+    expect(towns.count).toBe(10); // Paris 06 Luxembourg was left out as a district of Paris
+    expect(towns.names).not.toContain('Paris 06 Luxembourg');
     expect([...towns.population]).toEqual([...towns.population].sort((a, b) => b - a));
   });
   it('puts each town in the right place and country', () => {
@@ -114,6 +115,8 @@ describe('the towns file', async () => {
     expect(findTowns(towns, 'GOTE').map((i) => towns.names[i])).toEqual(['Göteborg']);
     expect(findTowns(towns, 'alzette').map((i) => towns.names[i])).toEqual(['Esch-sur-Alzette']);
     expect(findTowns(towns, 'spring').map((i) => towns.population[i])).toEqual([155929, 114394]);
+    expect(findTowns(towns, 'paris').map((i) => towns.names[i])).toEqual(['Paris']);
+    expect(findTowns(towns, 'marseille').map((i) => towns.names[i])).toEqual(['Marseille 01']);
     expect(findTowns(towns, '   ')).toEqual([]);
     expect(simplify('Esch-sur-Alzette')).toBe('esch sur alzette');
   });

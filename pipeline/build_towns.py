@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import io
 import math
+import re
 import sys
 import zipfile
 from pathlib import Path
@@ -78,6 +79,27 @@ def without_doubles(towns: list[Town]) -> list[Town]:
     return [t for group in kept.values() for t in group]
 
 
+DISTRICT = re.compile(r"^(.+?)\s+\d{1,2}(\s|$)")
+DISTRICT_KM = 30
+
+
+def without_districts(towns: list[Town]) -> list[Town]:
+    """Leaves out numbered districts listed as towns ("Paris 06 Luxembourg", "Marseille 01") when the
+    city they belong to is in the list too, nearby and bigger."""
+    by_name: dict[tuple[str, str], list[Town]] = {}
+    for t in towns:
+        by_name.setdefault((t.name.casefold(), t.country), []).append(t)
+
+    def is_district(t: Town) -> bool:
+        m = DISTRICT.match(t.name)
+        if not m:
+            return False
+        city = by_name.get((m.group(1).casefold(), t.country), [])
+        return any(c.population > t.population and km_between(c, t) < DISTRICT_KM for c in city)
+
+    return [t for t in towns if not is_district(t)]
+
+
 def open_text(path: Path) -> TextIO:
     """A .txt file, or the one .txt inside a .zip."""
     if path.suffix == ".zip":
@@ -101,14 +123,14 @@ def main(argv: list[str] | None = None) -> int:
         countries = read_countries(f)
     with open_text(args.cities) as f:
         found = read_towns(f, args.min_population)
-    towns = without_doubles(found)
+    towns = without_districts(without_doubles(found))
     data = encode(towns, countries)
     assert len(decode(data).towns) == len(towns)  # the file reads back
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_bytes(data)
 
     missing = sorted({t.country for t in towns} - countries.keys())
-    print(f"{len(towns):,} towns ({len(found) - len(towns)} doubles left out) in "
+    print(f"{len(towns):,} towns ({len(found) - len(towns)} doubles and city districts left out) in "
           f"{len({t.country for t in towns})} countries -> {args.out} ({len(data) / 1024:,.0f} KB)")
     if missing:
         print(f"no country name for: {', '.join(missing)} (the code is shown instead)")

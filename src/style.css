@@ -21,7 +21,7 @@ body.ready #globe { opacity: 1; }
 .pin.town { margin: -6px 0 0 -6px; gap: 6px; }
 .pin.town .dot { width: 12px; height: 12px; }
 .pin.town .dot::after { content: ''; width: 4px; height: 4px; border-radius: 50%; background: rgba(255, 255, 255, .85); box-shadow: 0 0 0 2px rgba(0, 0, 0, .35); }
-.pin.town .name { font-size: 12px; font-weight: 500; color: rgba(255, 255, 255, .86); }
+.pin.town .name { font-size: 12px; font-weight: 600; color: rgba(255, 255, 255, .9); text-shadow: 0 1px 2px #000, 0 0 6px rgba(0, 0, 0, .95), 0 0 14px rgba(0, 0, 0, .7); }
 .pin.town:hover .name { color: #fff; }
 .pin:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 12px; }
 @keyframes pulse { 50% { transform: scale(1.35); } }
@@ -70,6 +70,6 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); ou
   .bottom { z-index: 2; }
   .panel h1 { font-size: 30px; } .lead { display: none; }
   .chips { flex-wrap: nowrap; } .chips button { min-width: 0; flex: 1; }
-  #card { left: 16px; right: 16px; width: auto; bottom: 74px; z-index: 4; }
+  #card { left: 16px; right: 16px; width: auto; bottom: 74px; z-index: 4; background: rgba(10, 14, 22, .97); backdrop-filter: blur(12px); }
   .bottom { left: 16px; right: 16px; bottom: 14px; } .credit { display: none; } .clock input { width: 180px; }
 }

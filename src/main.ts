@@ -108,7 +108,7 @@ function openPlace(p: Place) {
   const body = el('p', 'body', p.live ? `${p.places} places with stories, waiting in the fog.` : 'Stories are coming here next.');
   card.append(kicker, title, body);
   if (p.live && p.url) { const a = el('a', 'go', 'Open the map') as HTMLAnchorElement; a.href = p.url; card.append(a); }
-  const close = el('button', 'close', 'Close'); close.addEventListener('click', () => { card.hidden = true; selected = 0; }); card.append(close);
+  const close = el('button', 'close', 'Close'); close.addEventListener('click', closeCard); card.append(close);
 }
 
 function openTown(t: Towns, i: number) {
@@ -122,7 +122,7 @@ function openTown(t: Towns, i: number) {
   cardSun = () => { kicker.textContent = `${country} · ${sunElevation(at, now()) > 0 ? 'day' : 'night'} there ${hourOffset === 0 ? 'now' : 'then'}`; };
   cardSun();
   card.append(kicker, el('h2', '', t.names[i]), el('p', 'body', `${peopleText(t.population[i])}. No stories here yet: the fog is still whole.`));
-  const close = el('button', 'close', 'Close'); close.addEventListener('click', () => { card.hidden = true; selected = 0; }); card.append(close);
+  const close = el('button', 'close', 'Close'); close.addEventListener('click', closeCard); card.append(close);
 }
 
 function openCountry(c: Country) {
@@ -135,8 +135,11 @@ function openCountry(c: Country) {
   card.append(el('p', 'kicker', 'Country'), el('h2', '', c.name),
     el('p', 'body', inside.some((p) => p.live) ? `Stories in ${inside.filter((p) => p.live).map((p) => p.name).join(', ')}.` : inside.length ? `Coming: ${inside.map((p) => p.name).join(', ')}.` : 'No stories here yet. Walk it and clear your own fog.'));
   for (const p of inside.filter((x) => x.live)) { const b = el('button', 'go', `Go to ${p.name}`); b.addEventListener('click', () => openPlace(p)); card.append(b); }
-  const close = el('button', 'close', 'Close'); close.addEventListener('click', () => { card.hidden = true; selected = 0; }); card.append(close);
+  const close = el('button', 'close', 'Close'); close.addEventListener('click', closeCard); card.append(close);
 }
+
+/** Closes the card; the town names it covered come back. */
+function closeCard() { card.hidden = true; selected = 0; lastView = ''; }
 
 function el(tag: string, cls: string, text: string) { const e = document.createElement(tag); if (cls) e.className = cls; e.textContent = text; return e; }
 
@@ -191,7 +194,10 @@ const release = (e: PointerEvent) => {
 canvas.addEventListener('pointerup', release);
 canvas.addEventListener('pointercancel', release);
 canvas.addEventListener('pointerleave', () => { hover = 0; tip.hidden = true; });
-canvas.addEventListener('wheel', (e) => { e.preventDefault(); flight = null; idle = false; zoomBy(Math.exp(e.deltaY * 0.0015)); }, { passive: false });
+// The wheel zooms over the globe and over the city and town names on it.
+const onWheel = (e: WheelEvent) => { e.preventDefault(); flight = null; idle = false; zoomBy(Math.exp(e.deltaY * 0.0015)); };
+canvas.addEventListener('wheel', onWheel, { passive: false });
+labels.addEventListener('wheel', onWheel, { passive: false });
 
 function zoomBy(f: number) { view.alt = Math.max(MIN_ALT, Math.min(MAX_ALT, view.alt * f)); }
 
@@ -301,19 +307,26 @@ function screenOf(cam: Cam, x: number, y: number, z: number, tanX: number, tanY:
 function pickTownLabels(cam: Cam, tanX: number, tanY: number, w: number, h: number) {
   shownTowns = [];
   const t = towns;
-  if (!t || view.alt > 0.6) return;
+  if (!t || view.alt > 1.6) return; // from a whole continent down: the biggest that fit, so capitals first
   const taken: { x: number; y: number }[] = [];
   for (const pin of pins) {
     const s = screenOf(cam, pin.at[0], pin.at[1], pin.at[2], tanX, tanY, w, h);
     if (s) taken.push(s);
   }
-  // Leave the text panel and the card alone.
-  const free = (p: { x: number; y: number }) => p.x > 24 && p.x < w - 24 && p.y > 64 && p.y < h - 56 && (phone() ? p.y < h * 0.55 : p.x > Math.min(420, w * 0.36));
+  // Leave the text panel and the open card alone (a label reaches about 130 px to the right of its dot).
+  const c = card.hidden ? null : card.getBoundingClientRect();
+  const free = (p: { x: number; y: number }) => p.x > 24 && p.x < w - 24 && p.y > 64 && p.y < h - 56 &&
+    (phone() ? p.y < h * 0.55 : p.x > Math.min(420, w * 0.36)) &&
+    !(c && p.x > c.left - 140 && p.x < c.right && p.y > c.top - 16 && p.y < c.bottom + 16);
+  // Each label as a box: the dot, then the name to its right (about 7 px a letter at 12 px).
+  const boxes: { l: number; r: number; t: number; b: number }[] = taken.map((p) => ({ l: p.x - 12, r: p.x + 110, t: p.y - 13, b: p.y + 13 }));
   for (let i = 0; i < t.count && shownTowns.length < MAX_TOWN_LABELS; i++) {
     const s = screenOf(cam, townAt[i * 3], townAt[i * 3 + 1], townAt[i * 3 + 2], tanX, tanY, w, h);
     if (!s || !free(s) || placeAt(t, i)) continue;
-    if (taken.some((o) => Math.abs(o.x - s.x) < 120 && Math.abs(o.y - s.y) < 26)) continue;
-    taken.push(s);
+    const box = { l: s.x - 10, r: s.x + 16 + t.names[i].length * 7, t: s.y - 12, b: s.y + 12 };
+    if (box.r > w - 8) continue; // the name would run off the screen
+    if (boxes.some((o) => box.l < o.r + 8 && box.r > o.l - 8 && box.t < o.b && box.b > o.t)) continue;
+    boxes.push(box);
     shownTowns.push(i);
   }
   townLabels.forEach((b, k) => {

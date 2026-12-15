@@ -50,19 +50,25 @@ export const countryOf = (t: Towns, i: number) => t.countries[t.country[i]].name
 
 /**
  * Towns whose name starts with the query, or has a word that does ("york" finds New York).
- * Whole-name starts come first; inside each group the larger town wins, which is the file's order.
+ * The exact name comes first ("york" is York); after that bigger towns win, and a name that starts
+ * with the query counts as four times the people of one that only has the word inside.
  */
 export function findTowns(t: Towns, query: string, limit = 6): number[] {
   const q = simplify(query);
   if (!q) return [];
-  const starts: number[] = [], inside: number[] = [];
+  const exact: number[] = [], found: { i: number; score: number }[] = [];
   const word = ' ' + q;
-  for (let i = 0; i < t.count && starts.length < limit; i++) {
+  // The file is largest first, so the first few of each kind are the ones that can win. The whole list is
+  // still read (about a millisecond), so a small town with exactly that name is never missed.
+  let starts = 0, inside = 0;
+  for (let i = 0; i < t.count; i++) {
     const k = t.keys[i];
-    if (k.startsWith(q)) starts.push(i);
-    else if (inside.length < limit && k.includes(word)) inside.push(i);
+    if (k === q) exact.push(i);
+    else if (k.startsWith(q)) { if (starts++ < limit) found.push({ i, score: t.population[i] * 4 }); }
+    else if (k.includes(word)) { if (inside++ < limit) found.push({ i, score: t.population[i] }); }
   }
-  return [...starts, ...inside].slice(0, limit);
+  found.sort((a, b) => b.score - a.score);
+  return [...exact, ...found.map((f) => f.i)].slice(0, limit);
 }
 
 /** "1.5 million people", "572,000 people", "15,300 people". */

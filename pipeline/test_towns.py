@@ -12,7 +12,7 @@ import struct
 import unittest
 from pathlib import Path
 
-from build_towns import km_between, read_countries, read_towns, without_doubles
+from build_towns import km_between, read_countries, read_towns, without_districts, without_doubles
 from towns_format import HEADER, Town, decode, encode
 
 FIXTURE = Path(__file__).resolve().parent / "fixtures" / "sample.bin"
@@ -36,6 +36,9 @@ CITIES = [
     row(9, "Springfield", 42.11, -72.60, "PPL", "US", 20000),           # 1 km away: the same town, left out
     row(10, "Suva", -18.14161, 178.44149, "PPLC", "FJ", 77366),
     row(11, "Old Town", 10, 10, "PPLQ", "XX", 50000),                    # abandoned: left out
+    row(12, "Paris", 48.85341, 2.3488, "PPLC", "FR", 2138551),
+    row(13, "Paris 06 Luxembourg", 48.84912, 2.33201, "PPL", "FR", 41100), # a district of Paris: left out
+    row(14, "Marseille 01", 43.29973, 5.38365, "PPLA5", "FR", 40919),      # its city is not in the list: kept
 ]
 COUNTRIES = [
     "#ISO\tISO3\tISO-Numeric\tfips\tCountry\n",
@@ -44,11 +47,12 @@ COUNTRIES = [
     "BR\tBRA\t076\tBR\tBrazil\tBrasilia\n",
     "US\tUSA\t840\tUS\tUnited States\tWashington\n",
     "FJ\tFJI\t242\tFJ\tFiji\tSuva\n",
+    "FR\tFRA\t250\tFR\tFrance\tParis\n",
 ]
 
 
 def sample() -> bytes:
-    return encode(without_doubles(read_towns(CITIES)), read_countries(COUNTRIES))
+    return encode(without_districts(without_doubles(read_towns(CITIES))), read_countries(COUNTRIES))
 
 
 class Reading(unittest.TestCase):
@@ -59,7 +63,7 @@ class Reading(unittest.TestCase):
         self.assertEqual(names.count("Springfield"), 3)
 
     def test_a_population_floor(self):
-        self.assertEqual({t.name for t in read_towns(CITIES, 1_000_000)}, {"Stockholm", "São Paulo"})
+        self.assertEqual({t.name for t in read_towns(CITIES, 1_000_000)}, {"Stockholm", "São Paulo", "Paris"})
 
     def test_country_names(self):
         self.assertEqual(read_countries(COUNTRIES)["SE"], "Sweden")
@@ -70,6 +74,12 @@ class Reading(unittest.TestCase):
         springs = sorted(t.population for t in towns if t.name == "Springfield")
         self.assertEqual(springs, [114394, 155929])
 
+    def test_numbered_districts_of_a_city_in_the_list_are_left_out(self):
+        names = {t.name for t in without_districts(read_towns(CITIES))}
+        self.assertIn("Paris", names)
+        self.assertNotIn("Paris 06 Luxembourg", names)
+        self.assertIn("Marseille 01", names)
+
     def test_distance(self):
         sthlm = Town("a", 59.3293, 18.0686, 0, "SE")
         lux = Town("b", 49.6116, 6.1319, 0, "LU")
@@ -78,7 +88,7 @@ class Reading(unittest.TestCase):
 
 class File(unittest.TestCase):
     def test_reads_back_what_was_written_within_a_few_hundred_metres(self):
-        towns = without_doubles(read_towns(CITIES))
+        towns = without_districts(without_doubles(read_towns(CITIES)))
         back = decode(sample())
         self.assertEqual(len(back.towns), len(towns))
         by_pop = {t.population: t for t in towns}
