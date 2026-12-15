@@ -5,6 +5,9 @@ import { countriesOf, focusOf, type Country } from './topo';
 import { subsolarPoint, sunElevation } from './sun';
 import { blockAround, levelFor, stitch } from './tiles';
 
+/** Where the site lives: '/' locally, '/atlas-globe/' on GitHub Pages. */
+const BASE = import.meta.env.BASE_URL;
+
 interface Place { id: string; name: string; country: string; lat: number; lon: number; live: boolean; places?: number; url?: string }
 
 const PLACES: Place[] = [
@@ -50,8 +53,8 @@ let countries: Country[] = [];
 const small = globe.maxTexture < 8192 || Math.min(screen.width, screen.height) < 700;
 status.textContent = 'Loading the Earth…';
 Promise.all([
-  globe.loadImages(small ? '/textures/day-4k.jpg' : '/textures/day-8k.jpg', small ? '/textures/night-4k.jpg' : '/textures/night-8k.jpg'),
-  fetch('/data/countries-50m.json').then((r) => r.json()).then((topo) => {
+  globe.loadImages(`${BASE}textures/day-${small ? 4 : 8}k.jpg`, `${BASE}textures/night-${small ? 4 : 8}k.jpg`),
+  fetch(`${BASE}data/countries-50m.json`).then((r) => r.json()).then((topo) => {
     countries = countriesOf(topo);
     globe.buildMask(countries, small ? 2048 : 4096, small ? 1024 : 2048);
   }),
