@@ -14,6 +14,7 @@ It is the front door of **Atlas**, a city exploration game on [biruni.pro](https
 - **City lights at night.** NASA's Black Marble lights fade in as the sun sets, place by place.
 - **An atmosphere that scatters light.** A ray march through the air with Rayleigh and Mie scattering gives the blue rim, the orange dusk band and the haze over the day side.
 - **Yesterday's real clouds.** NASA's two VIIRS satellites photograph the whole sunlit Earth every day. The globe fetches both pictures of yesterday, keeps the darker of the two pixel by pixel (the sun's glare on the sea is in only one of them), and calls white what is not white on the ordinary Earth (so ice stays ice). Where no satellite could see, in the polar night, drawn clouds take over, faded in so there is no edge. Close to the ground the clouds thin out.
+- **Into the streets.** On a site with a street map (EDUFY's Atlas), zooming on past the closest view fills a small bar; full, the globe dives in and the map opens right there. Only the area (about 5 km) goes to the server; the exact point rides after the `#`, which browsers never send.
 - **Sun glint on the oceans, cloud shadows and a star field**, all from the same shader.
 - **Deep zoom, by day and by night.** Close in, NASA GIBS tiles stream in and are stitched into a detail texture, down to about 500 m per pixel: Blue Marble land where the sun is up, Black Marble city lights where it is down, both at dusk. Auto-exposure keeps a low winter sun readable.
 - **Fast first look.** A 2 MB Earth appears first; on big screens the sharp 8k Earth replaces it when it arrives.
@@ -35,6 +36,7 @@ That design has some useful properties:
 src/
   shaders.ts   the GLSL: ray-sphere, atmosphere march, clouds, glint, lights, tone map (ACES)
   clouds.ts    yesterday's clouds from the two satellites' pictures
+  streets.ts   the address of the street map under the globe's closest view
   globe.ts     WebGL2 setup, textures and mipmaps, the country mask, the render call
   geo.ts       camera, rays, projection, great-circle distance
   sun.ts       Julian day and the subsolar point (NOAA)
@@ -87,7 +89,7 @@ Every push to `main` is type-checked, tested (TypeScript and Python) and deploye
 
 The same globe is the front page of Atlas on [EDUFY](https://biruni.pro/atlas), in English, Swedish and French. `npm run build:embed` writes one readable script and one stylesheet to `dist-embed/`; the host page provides:
 
-- `<script type="application/json" id="globe-config">`: where the data folder is, addresses for the close-up NASA tiles and yesterday's clouds (so a site can fetch them through itself), and its own cities with their place counts
+- `<script type="application/json" id="globe-config">`: where the data folder is, addresses for the close-up NASA tiles and yesterday's clouds (so a site can fetch them through itself), and a street map to dive into, and its own cities with their place counts
 - `<script type="application/json" id="globe-i18n">`: translations keyed by the English text. Every text in the code goes through `tr('…')` with the English written out, so a host can list them from the built file
 - `<html lang>`: numbers and country names follow it (`Intl.NumberFormat`, `Intl.DisplayNames`), using `data/country-codes.json` to turn the border file's ISO numbers into two-letter codes
 - the font: `fonts/fonts.css` here, the host's own copy there
@@ -95,7 +97,6 @@ The same globe is the front page of Atlas on [EDUFY](https://biruni.pro/atlas), 
 ## Next
 
 - Many more towns (GeoNames' 5,000- and 1,000-people lists), with a search index built ahead of time
-- The last zoom step flowing straight into Atlas's street map
 
 ## Credits
 

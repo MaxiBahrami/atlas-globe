@@ -5,7 +5,8 @@ import { countriesOf, focusOf, type Country } from './topo';
 import { subsolarPoint, sunElevation } from './sun';
 import { blockAround, levelFor, setTileSource, stitch } from './tiles';
 import { countryOf, findTowns, latOf, lonOf, peopleText, readLocalNames, readTowns, type Towns } from './towns';
-import { BASE, CLOUDS, PLACES, TILES, type Place } from './config';
+import { BASE, CLOUDS, PLACES, STREETS, TILES, type Place } from './config';
+import { overshoot, PUSH, streetsAddress } from './streets';
 import { loadClouds } from './clouds';
 import { countryName, lang, list, num, tr } from './i18n';
 
@@ -227,7 +228,47 @@ const onWheel = (e: WheelEvent) => { e.preventDefault(); flight = null; idle = f
 canvas.addEventListener('wheel', onWheel, { passive: false });
 labels.addEventListener('wheel', onWheel, { passive: false });
 
-function zoomBy(f: number) { view.alt = Math.max(MIN_ALT, Math.min(MAX_ALT, view.alt * f)); }
+function zoomBy(f: number) {
+  pushOn(overshoot(view.alt, f, MIN_ALT));
+  view.alt = Math.max(MIN_ALT, Math.min(MAX_ALT, view.alt * f));
+}
+
+// ---- into the streets (only on a host with a street map) ----
+// At the closest view, zooming on fills a small bar; full, the globe dives in and the map opens right there.
+const dive = document.createElement('button');
+dive.id = 'dive'; dive.type = 'button'; dive.hidden = true;
+dive.innerHTML = `<span></span><i></i>`;
+dive.querySelector('span')!.textContent = tr('Zoom in further to walk the streets');
+dive.addEventListener('click', () => enterStreets());
+document.body.append(dive);
+let push = 0, pushAt = 0, diving = false;
+function pushOn(over: number) {
+  if (!STREETS || diving || over <= 0) return;
+  push += over; pushAt = performance.now();
+  if (push >= PUSH) enterStreets();
+}
+function enterStreets() {
+  if (!STREETS || diving) return;
+  diving = true; flight = null; velocity = { lat: 0, lon: 0 };
+  const to = streetsAddress(STREETS, view.lat, view.lon);
+  const [sx, sy] = shift();
+  document.body.style.setProperty('--dive-origin', `${((sx + 1) / 2) * 100}% ${((1 - sy) / 2) * 100}%`);
+  document.body.classList.add('to-streets');
+  setTimeout(() => location.assign(to), matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 450);
+}
+// Back from the map (the page kept in memory): the globe as it was, not mid-dive.
+addEventListener('pageshow', () => { diving = false; push = 0; document.body.classList.remove('to-streets'); });
+function placeDive(w: number, h: number, dt: number) {
+  if (!STREETS) return;
+  if (push > 0 && performance.now() - pushAt > 600) push = Math.max(0, push - dt * 0.0008);
+  const show = !diving && !flight && view.alt <= MIN_ALT * 1.6;
+  dive.hidden = !show;
+  if (!show) return;
+  const [sx, sy] = shift();
+  dive.style.left = `${((sx + 1) / 2) * w}px`;
+  dive.style.top = `${((1 - sy) / 2) * h}px`;
+  dive.style.setProperty('--p', String(Math.min(1, push / PUSH)));
+}
 
 function surfaceAt(clientX: number, clientY: number) {
   const box = canvas.getBoundingClientRect();
@@ -425,6 +466,7 @@ function frame(t: number) {
     pin.el.style.transform = `translate(${((s.x + sx + 1) / 2) * w}px, ${((1 - s.y - sy) / 2) * h}px)`;
   }
 
+  placeDive(w, h, dt);
   if (towns && key0 !== lastView) pickTownLabels(cam, tanX, tanY, w, h);
   placeTownLabels(cam, tanX, tanY, w, h);
 
