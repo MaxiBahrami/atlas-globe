@@ -1,0 +1,140 @@
+"""
+Tests for the towns pipeline. Run: python3 -m unittest discover -s pipeline -v
+
+fixtures/sample.bin is written by this file (UPDATE_FIXTURE=1) and read by the TypeScript tests too,
+so the Python writer and the browser's reader are checked against the same bytes.
+"""
+
+from __future__ import annotations
+
+import os
+import struct
+import unittest
+from pathlib import Path
+
+from build_towns import km_between, read_countries, read_towns, without_districts, without_doubles
+from towns_format import HEADER, Town, decode, encode
+
+FIXTURE = Path(__file__).resolve().parent / "fixtures" / "sample.bin"
+
+
+def row(gid, name, lat, lon, code, cc, people):
+    """One line in GeoNames' 19-column layout."""
+    cols = [str(gid), name, name, "", str(lat), str(lon), "P", code, cc, "", "", "", "", "", str(people), "", "", "Europe/X", "2026-01-01"]
+    return "\t".join(cols) + "\n"
+
+
+CITIES = [
+    row(1, "Stockholm", 59.32938, 18.06871, "PPLC", "SE", 1515017),
+    row(2, "Göteborg", 57.70716, 11.96679, "PPLA", "SE", 572799),
+    row(3, "Södermalm", 59.31278, 18.07577, "PPLX", "SE", 99685),       # part of Stockholm: left out
+    row(4, "Luxembourg", 49.61167, 6.13, "PPLC", "LU", 76684),
+    row(5, "Esch-sur-Alzette", 49.49583, 5.98056, "PPLA", "LU", 36625),
+    row(6, "São Paulo", -23.5475, -46.63611, "PPLA", "BR", 10021295),
+    row(7, "Springfield", 39.80172, -89.64371, "PPLA", "US", 114394),
+    row(8, "Springfield", 42.10148, -72.58981, "PPL", "US", 155929),    # same name, other town: kept
+    row(9, "Springfield", 42.11, -72.60, "PPL", "US", 20000),           # 1 km away: the same town, left out
+    row(10, "Suva", -18.14161, 178.44149, "PPLC", "FJ", 77366),
+    row(11, "Old Town", 10, 10, "PPLQ", "XX", 50000),                    # abandoned: left out
+    row(12, "Paris", 48.85341, 2.3488, "PPLC", "FR", 2138551),
+    row(13, "Paris 06 Luxembourg", 48.84912, 2.33201, "PPL", "FR", 41100), # a district of Paris: left out
+    row(14, "Marseille 01", 43.29973, 5.38365, "PPLA5", "FR", 40919),      # its city is not in the list: kept
+]
+COUNTRIES = [
+    "#ISO\tISO3\tISO-Numeric\tfips\tCountry\n",
+    "SE\tSWE\t752\tSW\tSweden\tStockholm\n",
+    "LU\tLUX\t442\tLU\tLuxembourg\tLuxembourg\n",
+    "BR\tBRA\t076\tBR\tBrazil\tBrasilia\n",
+    "US\tUSA\t840\tUS\tUnited States\tWashington\n",
+    "FJ\tFJI\t242\tFJ\tFiji\tSuva\n",
+    "FR\tFRA\t250\tFR\tFrance\tParis\n",
+]
+
+
+def sample() -> bytes:
+    return encode(without_districts(without_doubles(read_towns(CITIES))), read_countries(COUNTRIES))
+
+
+class Reading(unittest.TestCase):
+    def test_keeps_towns_and_leaves_out_city_parts_and_lost_places(self):
+        names = [t.name for t in read_towns(CITIES)]
+        self.assertNotIn("Södermalm", names)
+        self.assertNotIn("Old Town", names)
+        self.assertEqual(names.count("Springfield"), 3)
+
+    def test_a_population_floor(self):
+        self.assertEqual({t.name for t in read_towns(CITIES, 1_000_000)}, {"Stockholm", "São Paulo", "Paris"})
+
+    def test_country_names(self):
+        self.assertEqual(read_countries(COUNTRIES)["SE"], "Sweden")
+        self.assertNotIn("#I", read_countries(COUNTRIES))
+
+    def test_one_town_listed_twice_becomes_one_but_two_springfields_stay_two(self):
+        towns = without_doubles(read_towns(CITIES))
+        springs = sorted(t.population for t in towns if t.name == "Springfield")
+        self.assertEqual(springs, [114394, 155929])
+
+    def test_numbered_districts_of_a_city_in_the_list_are_left_out(self):
+        names = {t.name for t in without_districts(read_towns(CITIES))}
+        self.assertIn("Paris", names)
+        self.assertNotIn("Paris 06 Luxembourg", names)
+        self.assertIn("Marseille 01", names)
+
+    def test_distance(self):
+        sthlm = Town("a", 59.3293, 18.0686, 0, "SE")
+        lux = Town("b", 49.6116, 6.1319, 0, "LU")
+        self.assertAlmostEqual(km_between(sthlm, lux), 1323, delta=10)
+
+
+class File(unittest.TestCase):
+    def test_reads_back_what_was_written_within_a_few_hundred_metres(self):
+        towns = without_districts(without_doubles(read_towns(CITIES)))
+        back = decode(sample())
+        self.assertEqual(len(back.towns), len(towns))
+        by_pop = {t.population: t for t in towns}
+        for t in back.towns:
+            src = by_pop[t.population]
+            self.assertEqual((t.name, t.country), (src.name, src.country))
+            self.assertLess(km_between(t, src), 0.7)
+        self.assertEqual(back.countries["FJ"], "Fiji")
+
+    def test_largest_first(self):
+        pops = [t.population for t in decode(sample()).towns]
+        self.assertEqual(pops, sorted(pops, reverse=True))
+        self.assertEqual(decode(sample()).towns[0].name, "São Paulo")
+
+    def test_every_column_can_be_viewed_in_place(self):
+        data = sample()
+        n = HEADER.unpack_from(data, 0)[3]
+        self.assertEqual((HEADER.size + 2 * n) % 2, 0)
+        self.assertEqual((HEADER.size + 4 * n) % 4, 0)
+
+    def test_the_edges_of_the_world(self):
+        edge = [Town("N", 90, 180, 1, "AQ"), Town("S", -90, -180, 1, "AQ")]
+        back = decode(encode(edge, {})).towns
+        self.assertEqual({(t.lat, t.lon) for t in back}, {(90.0, 180.0), (-90.0, -180.0)})
+        self.assertEqual(decode(encode(edge, {})).countries["AQ"], "AQ")  # no name: the code stands in
+
+    def test_refuses_what_it_cannot_store(self):
+        with self.assertRaises(ValueError):
+            encode([Town("Two\nlines", 0, 0, 1, "SE")], {})
+        with self.assertRaises(ValueError):
+            encode([Town(f"T{i}", 0, 0, 1, f"{chr(65 + i // 26 % 26)}{chr(65 + i % 26)}") for i in range(300)], {})
+
+    def test_refuses_a_broken_file(self):
+        data = sample()
+        with self.assertRaises(ValueError):
+            decode(b"NOPE" + data[4:])
+        with self.assertRaises(ValueError):
+            decode(data[:-3])
+        with self.assertRaises(ValueError):
+            decode(data[:4] + struct.pack("<H", 9) + data[6:])
+
+    def test_the_fixture_the_browser_tests_read_is_current(self):
+        if os.environ.get("UPDATE_FIXTURE"):
+            FIXTURE.write_bytes(sample())
+        self.assertEqual(FIXTURE.read_bytes(), sample(), "run UPDATE_FIXTURE=1 python3 -m unittest discover -s pipeline")
+
+
+if __name__ == "__main__":
+    unittest.main()

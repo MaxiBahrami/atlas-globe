@@ -17,7 +17,8 @@ It is the front door of **Atlas**, a city exploration game on [biruni.pro](https
 - **Deep zoom, by day and by night.** Close in, NASA GIBS tiles stream in and are stitched into a detail texture, down to about 500 m per pixel: Blue Marble land where the sun is up, Black Marble city lights where it is down, both at dusk. Auto-exposure keeps a low winter sun readable.
 - **Fast first look.** A 2 MB Earth appears first; on big screens the sharp 8k Earth replaces it when it arrives.
 - **Countries you can touch.** The borders are rasterised from TopoJSON into a mask (land, border, country id), so the shader can outline and tint the country under the cursor. A click flies there.
-- **Search** for any country or a city with stories, fly-to with eased camera paths, drag with inertia, pinch and wheel zoom, and a phone layout.
+- **Every town on Earth.** About 30,000 towns: search them in any spelling ("sao paulo" finds São Paulo), and as you zoom in the biggest towns in view get a name, never on top of each other.
+- **Search** for any country, town or city with stories, fly-to with eased camera paths, drag with inertia, pinch and wheel zoom, and a phone layout.
 
 ## How it works
 
@@ -40,21 +41,43 @@ src/
   main.ts      the page: input, fly-to, pins, search, cards, the time slider
 ```
 
+## The towns pipeline (Python)
+
+`pipeline/build_towns.py` turns the GeoNames town list into `public/data/towns.bin`, a column-wise binary file the browser views in place with typed arrays: no JSON, no parsing, no copying. The layout is written down in `pipeline/towns_format.py`.
+
+```
+header (24 bytes)  magic "ATWN", version, counts, block sizes
+lat     int16[n]   lat / 90 * 32767       about 300 m steps
+lon     int16[n]   lon / 180 * 32767
+people  uint32[n]
+country uint8[n]   index into the country block
+names   UTF-8, one per line, largest town first
+```
+
+Every column starts on a multiple of its own size, so `new Int16Array(buffer, 24, n)` just works. The pipeline leaves out parts of cities and places that no longer exist, and merges the same town listed twice. It uses the standard library only.
+
+```bash
+python3 pipeline/build_towns.py --cities downloads/cities15000.zip \
+  --countries downloads/countryInfo.txt --out public/data/towns.bin
+python3 -m unittest discover -s pipeline -v
+```
+
+The Python tests write `pipeline/fixtures/sample.bin`, and the TypeScript tests read the same bytes, so the writer and the browser's reader cannot drift apart.
+
 ## Run it
 
 ```bash
 npm install
 npm run dev      # http://localhost:5190
-npm test         # vitest: the sun, the geometry, the borders, the tiles
+npm test         # vitest: the sun, the geometry, the borders, the tiles, the towns file
 npm run build
 ```
 
-Every push to `main` is type-checked, tested and deployed to GitHub Pages by `.github/workflows/pages.yml`.
+Every push to `main` is type-checked, tested (TypeScript and Python) and deployed to GitHub Pages by `.github/workflows/pages.yml`.
 
 ## Next
 
-- A Python data pipeline that builds the country mask and a gazetteer of towns ahead of time
-- Rust compiled to WebAssembly for instant search over every town on Earth
+- Rust compiled to WebAssembly for search with typo tolerance and local names ("Göteborg", "München"), over many more towns
 - Real daily clouds from NASA GIBS
 - The last zoom step flowing straight into Atlas's street map
 
@@ -64,6 +87,7 @@ Every push to `main` is type-checked, tested and deployed to GitHub Pages by `.g
 - **Earth at night:** NASA Black Marble 2016 ([NASA Earth Observatory](https://earthobservatory.nasa.gov/features/NightLights)). Public domain.
 - **Close-up tiles:** [NASA GIBS](https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api), Blue Marble Next Generation by day and VIIRS Black Marble by night. Loaded live from NASA.
 - **Borders:** [Natural Earth](https://www.naturalearthdata.com/) (public domain), via [world-atlas](https://github.com/topojson/world-atlas) (ISC).
+- **Towns:** [GeoNames](https://www.geonames.org/) (CC BY 4.0), cities with 15,000 people or more.
 - **Font:** Hanken Grotesk, SIL Open Font License 1.1; see `public/fonts/OFL.txt`.
 
 The code is MIT licensed; see `LICENSE`.

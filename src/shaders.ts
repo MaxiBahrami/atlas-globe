@@ -157,7 +157,10 @@ void main() {
     // City lights only once the sun is down. Up close the 3 km picture would show its pixels, so it fades,
     // unless the sharp 500 m lights have arrived.
     float lightsOn = 1.0 - smoothstep(-0.06, 0.04, ndl);
-    vec3 city = lights * vec3(1.0, 0.72, 0.42) * 2.4 * lightsOn * mix(0.35 + 0.65 * uFar, 0.7, sharpLights) * (1.0 - 0.7 * cloud);
+    // The sharp lights are much brighter than the base picture in big cities (Osaka, Tokyo): a soft roll-off
+    // keeps their cores from burning out to white while small towns stay as bright as before.
+    vec3 glow = mix(lights * (0.35 + 0.65 * uFar), (1.0 - exp(-lights * 1.6)) * 0.55, sharpLights);
+    vec3 city = glow * vec3(1.0, 0.72, 0.42) * 2.4 * lightsOn * (1.0 - 0.7 * cloud);
 
     vec3 cloudCol = vec3(0.95) * (max(ndl, 0.0) * 1.2 + 0.02) + vec3(1.0, 0.5, 0.25) * twilight * 0.3;
     col = mix(diffuse + glint + city, cloudCol, cloud * 0.85);
