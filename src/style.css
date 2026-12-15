@@ -32,13 +32,15 @@ body.ready #globe { opacity: 1; }
 .mark { font-weight: 800; font-size: 18px; letter-spacing: -.01em; }
 .hint { font-size: 14px; color: var(--muted); }
 
-.panel { position: fixed; left: 40px; top: 50%; transform: translateY(-50%); width: min(460px, 38vw); display: flex; flex-direction: column; gap: 16px; }
+.panel { position: fixed; left: 40px; top: 50%; transform: translateY(-50%); width: min(460px, 38vw); display: flex; flex-direction: column; gap: 16px; z-index: 3; }
 .panel h1 { margin: 0; font-size: clamp(40px, 4.6vw, 68px); line-height: .98; letter-spacing: -.035em; font-weight: 800; text-shadow: 0 2px 30px rgba(0, 0, 0, .6); }
 .lead { margin: 0; color: var(--soft); font-size: 18px; max-width: 400px; }
 .search { position: relative; display: flex; align-items: center; gap: 10px; min-height: 54px; padding: 0 16px; border-radius: 16px; background: var(--panel); border: 1px solid var(--line); color: var(--muted); }
 .search input { flex: 1; min-width: 0; border: 0; background: transparent; outline: none; font-size: 17px; color: var(--ink); }
 .search:focus-within { border-color: rgba(255, 176, 74, .6); }
-#results { position: absolute; left: 0; right: 0; top: calc(100% + 6px); margin: 0; padding: 6px; list-style: none; background: #111725; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 18px 50px rgba(0, 0, 0, .55); z-index: 3; }
+#results { position: absolute; left: 0; right: 0; top: calc(100% + 6px); margin: 0; padding: 6px; list-style: none; background: #111725; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 18px 50px rgba(0, 0, 0, .55); z-index: 3; max-height: 430px; overflow-y: auto; overscroll-behavior: contain; }
+/* Opened upward when there is more room above the search box than below (phones, short windows): set in main.ts. */
+#results.up { top: auto; bottom: calc(100% + 6px); }
 #results button { width: 100%; display: flex; justify-content: space-between; gap: 12px; padding: 10px 12px; border: 0; border-radius: 10px; background: none; cursor: pointer; text-align: left; }
 #results button:hover, #results button:focus-visible { background: rgba(255, 255, 255, .07); outline: none; }
 .r-name { font-weight: 700; } .r-sub { color: var(--muted); font-size: 14px; }
@@ -66,7 +68,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); ou
 @media (max-width: 760px) {
   .top { padding: 14px 18px; } .hint { display: none; }
   body::after { content: ''; position: fixed; left: 0; right: 0; bottom: 0; height: 52%; background: linear-gradient(to top, #02040a 30%, rgba(2, 4, 10, .85) 60%, rgba(2, 4, 10, 0)); pointer-events: none; }
-  .panel { left: 16px; right: 16px; top: auto; bottom: 74px; transform: none; width: auto; gap: 12px; z-index: 2; }
+  .panel { left: 16px; right: 16px; top: auto; bottom: 74px; transform: none; width: auto; gap: 12px; z-index: 3; }
   .bottom { z-index: 2; }
   .panel h1 { font-size: 30px; } .lead { display: none; }
   .chips { flex-wrap: nowrap; } .chips button { min-width: 0; flex: 1; }
