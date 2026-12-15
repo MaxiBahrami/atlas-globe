@@ -4,6 +4,7 @@ import { cameraOf, direction, hitSphere, latLonOf, project, rayOf, type View } f
 import { countriesOf, focusOf, type Country } from './topo';
 import { subsolarPoint, sunElevation } from './sun';
 import { blockAround, levelFor, stitch } from './tiles';
+import { countryOf, findTowns, latOf, lonOf, peopleText, readTowns, type Towns } from './towns';
 
 /** Where the site lives: '/' locally, '/atlas-globe/' on GitHub Pages. */
 const BASE = import.meta.env.BASE_URL;
@@ -60,8 +61,25 @@ Promise.all([
     countries = countriesOf(topo);
     globe.buildMask(countries, small ? 2048 : 4096, small ? 1024 : 2048);
   }),
-]).then(() => { status.textContent = ''; document.body.classList.add('ready'); })
+]).then(() => { status.textContent = ''; document.body.classList.add('ready'); loadTowns(); })
   .catch(() => { status.textContent = 'The Earth did not load. Check the connection and reload.'; });
+
+// ---- every town on Earth (GeoNames, built by pipeline/build_towns.py), fetched once the globe shows ----
+let towns: Towns | null = null;
+let townAt = new Float32Array(0); // each town as a point on the unit sphere, x y z
+function loadTowns() {
+  fetch(`${BASE}data/towns.bin`).then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(r.status))).then((buf) => {
+    const t = readTowns(buf);
+    townAt = new Float32Array(t.count * 3);
+    for (let i = 0; i < t.count; i++) townAt.set(direction(latOf(t, i), lonOf(t, i)), i * 3);
+    towns = t;
+    lastView = ''; // pick labels now
+  }).catch(() => { /* search still finds countries and the cities with stories */ });
+}
+
+/** The pinned city (with stories, or coming soon) that this town is, if any: it already has its own pin and card. */
+const placeAt = (t: Towns, i: number) =>
+  PLACES.find((p) => Math.abs(p.lat - latOf(t, i)) < 0.2 && Math.abs(p.lon - lonOf(t, i)) < 0.3);
 
 // ---- city lights on top: HTML, so they are sharp, readable and can be tapped ----
 const pins = PLACES.map((p) => {
@@ -90,6 +108,20 @@ function openPlace(p: Place) {
   const body = el('p', 'body', p.live ? `${p.places} places with stories, waiting in the fog.` : 'Stories are coming here next.');
   card.append(kicker, title, body);
   if (p.live && p.url) { const a = el('a', 'go', 'Open the map') as HTMLAnchorElement; a.href = p.url; card.append(a); }
+  const close = el('button', 'close', 'Close'); close.addEventListener('click', () => { card.hidden = true; selected = 0; }); card.append(close);
+}
+
+function openTown(t: Towns, i: number) {
+  const at = { lat: latOf(t, i), lon: lonOf(t, i) };
+  flyTo({ ...at, alt: 0.05 });
+  selected = globe.countryAt(at.lat, at.lon);
+  card.hidden = false;
+  card.innerHTML = '';
+  const kicker = el('p', 'kicker', '');
+  const country = countryOf(t, i);
+  cardSun = () => { kicker.textContent = `${country} · ${sunElevation(at, now()) > 0 ? 'day' : 'night'} there ${hourOffset === 0 ? 'now' : 'then'}`; };
+  cardSun();
+  card.append(kicker, el('h2', '', t.names[i]), el('p', 'body', `${peopleText(t.population[i])}. No stories here yet: the fog is still whole.`));
   const close = el('button', 'close', 'Close'); close.addEventListener('click', () => { card.hidden = true; selected = 0; }); card.append(close);
 }
 
@@ -197,7 +229,14 @@ search.addEventListener('input', () => {
   if (!q) { results.hidden = true; return; }
   const hits: { label: string; sub: string; go: () => void }[] = [
     ...PLACES.filter((p) => p.name.toLowerCase().includes(q)).map((p) => ({ label: p.name, sub: p.live ? `${p.places} places with stories` : 'Coming soon', go: () => openPlace(p) })),
-    ...countries.filter((c) => c.name.toLowerCase().includes(q)).slice(0, 6).map((c) => ({ label: c.name, sub: 'Country', go: () => openCountry(c) })),
+    ...countries.filter((c) => c.name.toLowerCase().startsWith(q)).slice(0, 3).map((c) => ({ label: c.name, sub: 'Country', go: () => openCountry(c) })),
+    ...(towns ? findTowns(towns, q, 8).flatMap((i) => {
+      const t = towns!, p = placeAt(t, i);
+      if (p && p.name.toLowerCase().includes(q)) return []; // listed above already
+      if (p) return [{ label: t.names[i], sub: p.live ? `${p.places} places with stories` : 'Coming soon', go: () => openPlace(p) }];
+      return [{ label: t.names[i], sub: `${countryOf(t, i)} · ${peopleText(t.population[i])}`, go: () => openTown(t, i) }];
+    }) : []),
+    ...countries.filter((c) => !c.name.toLowerCase().startsWith(q) && c.name.toLowerCase().includes(q)).slice(0, 2).map((c) => ({ label: c.name, sub: 'Country', go: () => openCountry(c) })),
   ].slice(0, 8);
   for (const h of hits) {
     const li = document.createElement('li');
@@ -238,6 +277,64 @@ function wantDetail() {
   }, 180);
 }
 
+// ---- town names close up: the biggest towns that fit, never on top of each other ----
+const MAX_TOWN_LABELS = 16;
+const townLabels = Array.from({ length: MAX_TOWN_LABELS }, () => {
+  const b = document.createElement('button');
+  b.className = 'pin town';
+  b.hidden = true;
+  b.innerHTML = '<span class="dot"></span><span class="name"></span>';
+  b.addEventListener('click', (e) => { e.stopPropagation(); const i = Number(b.dataset.i); if (towns) openTown(towns, i); });
+  labels.prepend(b); // under the glowing story pins
+  return b;
+});
+let shownTowns: number[] = [];
+
+type Cam = ReturnType<typeof cameraOf>;
+function screenOf(cam: Cam, x: number, y: number, z: number, tanX: number, tanY: number, w: number, h: number) {
+  const s = project(cam, [x, y, z], tanX, tanY);
+  if (!s) return null;
+  const [sx, sy] = shift();
+  return { x: ((s.x + sx + 1) / 2) * w, y: ((1 - s.y - sy) / 2) * h };
+}
+
+function pickTownLabels(cam: Cam, tanX: number, tanY: number, w: number, h: number) {
+  shownTowns = [];
+  const t = towns;
+  if (!t || view.alt > 0.6) return;
+  const taken: { x: number; y: number }[] = [];
+  for (const pin of pins) {
+    const s = screenOf(cam, pin.at[0], pin.at[1], pin.at[2], tanX, tanY, w, h);
+    if (s) taken.push(s);
+  }
+  // Leave the text panel and the card alone.
+  const free = (p: { x: number; y: number }) => p.x > 24 && p.x < w - 24 && p.y > 64 && p.y < h - 56 && (phone() ? p.y < h * 0.55 : p.x > Math.min(420, w * 0.36));
+  for (let i = 0; i < t.count && shownTowns.length < MAX_TOWN_LABELS; i++) {
+    const s = screenOf(cam, townAt[i * 3], townAt[i * 3 + 1], townAt[i * 3 + 2], tanX, tanY, w, h);
+    if (!s || !free(s) || placeAt(t, i)) continue;
+    if (taken.some((o) => Math.abs(o.x - s.x) < 120 && Math.abs(o.y - s.y) < 26)) continue;
+    taken.push(s);
+    shownTowns.push(i);
+  }
+  townLabels.forEach((b, k) => {
+    const i = shownTowns[k];
+    if (i === undefined) { b.hidden = true; return; }
+    b.dataset.i = String(i);
+    (b.querySelector('.name') as HTMLElement).textContent = t.names[i];
+    b.setAttribute('aria-label', `${t.names[i]}, ${countryOf(t, i)}`);
+  });
+}
+
+function placeTownLabels(cam: Cam, tanX: number, tanY: number, w: number, h: number) {
+  townLabels.forEach((b, k) => {
+    const i = shownTowns[k];
+    if (i === undefined) { b.hidden = true; return; }
+    const s = screenOf(cam, townAt[i * 3], townAt[i * 3 + 1], townAt[i * 3 + 2], tanX, tanY, w, h);
+    b.hidden = !s;
+    if (s) b.style.transform = `translate(${s.x}px, ${s.y}px)`;
+  });
+}
+
 // ---- every frame ----
 let last = performance.now();
 let lastView = '';
@@ -261,6 +358,7 @@ function frame(t: number) {
   const { tanX, tanY, cam } = globe.render(view, sun, { time: t / 1000, hover, selected, clouds: 1, fovY: FOV, shift: shift() });
 
   const w = canvas.clientWidth, h = canvas.clientHeight;
+  const key0 = `${view.lat.toFixed(2)}/${view.lon.toFixed(2)}/${view.alt.toFixed(3)}`;
   for (const pin of pins) {
     const s = project(cam, pin.at, tanX, tanY);
     if (!s || Math.abs(s.x) > 1.2 || Math.abs(s.y) > 1.2) { pin.el.hidden = true; continue; }
@@ -269,11 +367,13 @@ function frame(t: number) {
     pin.el.style.transform = `translate(${((s.x + sx + 1) / 2) * w}px, ${((1 - s.y - sy) / 2) * h}px)`;
   }
 
+  if (towns && key0 !== lastView) pickTownLabels(cam, tanX, tanY, w, h);
+  placeTownLabels(cam, tanX, tanY, w, h);
+
   const d = now();
   clockText.textContent = hourOffset === 0 ? 'The sun right now' : `${hourOffset > 0 ? '+' : ''}${hourOffset} h: ${d.toUTCString().slice(17, 22)} UTC`;
 
-  const key = `${view.lat.toFixed(2)}/${view.lon.toFixed(2)}/${view.alt.toFixed(3)}`;
-  if (key !== lastView) { lastView = key; wantDetail(); }
+  if (key0 !== lastView) { lastView = key0; wantDetail(); }
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);

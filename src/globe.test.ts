@@ -90,3 +90,43 @@ describe('the close-up tiles', () => {
     expect(b.cols).toBeLessThanOrEqual(8);
   });
 });
+
+describe('the towns file', async () => {
+  const { readTowns, findTowns, latOf, lonOf, countryOf, peopleText, simplify } = await import('./towns');
+  // Written by the Python pipeline's tests: the same bytes are checked on both sides.
+  const bytes = readFileSync('pipeline/fixtures/sample.bin');
+  const towns = readTowns(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength));
+  const named = (n: string) => towns.names.indexOf(n);
+
+  it('reads what Python wrote, largest first', () => {
+    expect(towns.names[0]).toBe('São Paulo');
+    expect(towns.count).toBe(8);
+    expect([...towns.population]).toEqual([...towns.population].sort((a, b) => b - a));
+  });
+  it('puts each town in the right place and country', () => {
+    const i = named('Stockholm');
+    expect(kmBetween({ lat: latOf(towns, i), lon: lonOf(towns, i) }, { lat: 59.32938, lon: 18.06871 })).toBeLessThan(0.7);
+    expect(countryOf(towns, i)).toBe('Sweden');
+    expect(lonOf(towns, named('Suva'))).toBeCloseTo(178.44, 1);
+  });
+  it('finds towns without accents, by any word, largest first', () => {
+    expect(findTowns(towns, 'sao').map((i) => towns.names[i])).toEqual(['São Paulo']);
+    expect(findTowns(towns, 'GOTE').map((i) => towns.names[i])).toEqual(['Göteborg']);
+    expect(findTowns(towns, 'alzette').map((i) => towns.names[i])).toEqual(['Esch-sur-Alzette']);
+    expect(findTowns(towns, 'spring').map((i) => towns.population[i])).toEqual([155929, 114394]);
+    expect(findTowns(towns, '   ')).toEqual([]);
+    expect(simplify('Esch-sur-Alzette')).toBe('esch sur alzette');
+  });
+  it('refuses a broken file', () => {
+    const copy = bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength);
+    new Uint8Array(copy)[0] = 0;
+    expect(() => readTowns(copy)).toThrow('not a towns file');
+    expect(() => readTowns(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength - 2))).toThrow();
+  });
+  it('says how many people live there in plain words', () => {
+    expect(peopleText(1515017)).toBe('1.5 million people');
+    expect(peopleText(10021295)).toBe('10 million people');
+    expect(peopleText(572799)).toBe('573,000 people');
+    expect(peopleText(15321)).toBe('15,300 people');
+  });
+});
