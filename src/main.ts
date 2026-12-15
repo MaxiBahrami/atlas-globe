@@ -4,7 +4,7 @@ import { cameraOf, direction, hitSphere, latLonOf, project, rayOf, type View } f
 import { countriesOf, focusOf, type Country } from './topo';
 import { subsolarPoint, sunElevation } from './sun';
 import { blockAround, levelFor, stitch } from './tiles';
-import { countryOf, findTowns, latOf, lonOf, peopleText, readTowns, type Towns } from './towns';
+import { countryOf, findTowns, latOf, lonOf, peopleText, readLocalNames, readTowns, type Towns } from './towns';
 
 /** Where the site lives: '/' locally, '/atlas-globe/' on GitHub Pages. */
 const BASE = import.meta.env.BASE_URL;
@@ -67,14 +67,31 @@ Promise.all([
 // ---- every town on Earth (GeoNames, built by pipeline/build_towns.py), fetched once the globe shows ----
 let towns: Towns | null = null;
 let townAt = new Float32Array(0); // each town as a point on the unit sphere, x y z
+let townsLoaded: Promise<Towns> | null = null;
 function loadTowns() {
-  fetch(`${BASE}data/towns.bin`).then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(r.status))).then((buf) => {
+  townsLoaded ??= fetch(`${BASE}data/towns.bin`).then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(r.status))).then((buf) => {
     const t = readTowns(buf);
     townAt = new Float32Array(t.count * 3);
     for (let i = 0; i < t.count; i++) townAt.set(direction(latOf(t, i), lonOf(t, i)), i * 3);
     towns = t;
     lastView = ''; // pick labels now
-  }).catch(() => { /* search still finds countries and the cities with stories */ });
+    return t;
+  });
+  townsLoaded.catch(() => { /* search still finds countries and the cities with stories */ });
+}
+
+// Other names (Göteborg, München, Москва, 京都): about 480 KB, so only fetched once someone starts to search.
+let localNamesAsked = false;
+function loadLocalNames() {
+  if (localNamesAsked) return;
+  localNamesAsked = true;
+  loadTowns();
+  Promise.all([townsLoaded!, fetch(`${BASE}data/town-names.txt`).then((r) => (r.ok ? r.text() : Promise.reject(r.status)))])
+    .then(([t, text]) => {
+      t.local = readLocalNames(text, t);
+      if (search.value.trim()) search.dispatchEvent(new Event('input')); // the list may now find more
+    })
+    .catch(() => { localNamesAsked = false; /* English names still work; try again on the next search */ });
 }
 
 /** The pinned city (with stories, or coming soon) that this town is, if any: it already has its own pin and card. */
@@ -236,11 +253,12 @@ search.addEventListener('input', () => {
   const hits: { label: string; sub: string; go: () => void }[] = [
     ...PLACES.filter((p) => p.name.toLowerCase().includes(q)).map((p) => ({ label: p.name, sub: p.live ? `${p.places} places with stories` : 'Coming soon', go: () => openPlace(p) })),
     ...countries.filter((c) => c.name.toLowerCase().startsWith(q)).slice(0, 3).map((c) => ({ label: c.name, sub: 'Country', go: () => openCountry(c) })),
-    ...(towns ? findTowns(towns, q, 8).flatMap((i) => {
+    ...(towns ? findTowns(towns, q, 8).flatMap(({ i, as }) => {
       const t = towns!, p = placeAt(t, i);
       if (p && p.name.toLowerCase().includes(q)) return []; // listed above already
-      if (p) return [{ label: t.names[i], sub: p.live ? `${p.places} places with stories` : 'Coming soon', go: () => openPlace(p) }];
-      return [{ label: t.names[i], sub: `${countryOf(t, i)} · ${peopleText(t.population[i])}`, go: () => openTown(t, i) }];
+      const label = as ?? t.names[i], aka = as ? `${t.names[i]} · ` : ''; // found by another name: say which town
+      if (p) return [{ label, sub: aka + (p.live ? `${p.places} places with stories` : 'Coming soon'), go: () => openPlace(p) }];
+      return [{ label, sub: `${aka}${countryOf(t, i)} · ${peopleText(t.population[i])}`, go: () => openTown(t, i) }];
     }) : []),
     ...countries.filter((c) => !c.name.toLowerCase().startsWith(q) && c.name.toLowerCase().includes(q)).slice(0, 2).map((c) => ({ label: c.name, sub: 'Country', go: () => openCountry(c) })),
   ].slice(0, 8);
@@ -253,6 +271,7 @@ search.addEventListener('input', () => {
   }
   results.hidden = hits.length === 0;
 });
+search.addEventListener('focus', loadLocalNames);
 search.addEventListener('keydown', (e) => { if (e.key === 'Enter') (results.querySelector('button') as HTMLButtonElement | null)?.click(); });
 
 for (const b of document.querySelectorAll<HTMLButtonElement>('[data-go]')) b.addEventListener('click', () => openPlace(PLACES.find((p) => p.id === b.dataset.go)!));

@@ -1,8 +1,8 @@
 """
 Tests for the towns pipeline. Run: python3 -m unittest discover -s pipeline -v
 
-fixtures/sample.bin is written by this file (UPDATE_FIXTURE=1) and read by the TypeScript tests too,
-so the Python writer and the browser's reader are checked against the same bytes.
+fixtures/sample.bin and fixtures/sample-names.txt are written by this file (UPDATE_FIXTURE=1) and read by
+the TypeScript tests too, so the Python writer and the browser's reader are checked against the same bytes.
 """
 
 from __future__ import annotations
@@ -12,25 +12,26 @@ import struct
 import unittest
 from pathlib import Path
 
-from build_towns import km_between, read_countries, read_towns, without_districts, without_doubles
-from towns_format import HEADER, Town, decode, encode
+from build_towns import km_between, local_names, read_countries, read_towns, without_districts, without_doubles
+from towns_format import HEADER, Town, decode, decode_names, encode, encode_names, simplify
 
 FIXTURE = Path(__file__).resolve().parent / "fixtures" / "sample.bin"
+NAMES_FIXTURE = FIXTURE.with_name("sample-names.txt")
 
 
-def row(gid, name, lat, lon, code, cc, people):
-    """One line in GeoNames' 19-column layout."""
-    cols = [str(gid), name, name, "", str(lat), str(lon), "P", code, cc, "", "", "", "", "", str(people), "", "", "Europe/X", "2026-01-01"]
+def row(gid, name, lat, lon, code, cc, people, others=""):
+    """One line in GeoNames' 19-column layout; `others` is its comma-separated alternate names."""
+    cols = [str(gid), name, name, others, str(lat), str(lon), "P", code, cc, "", "", "", "", "", str(people), "", "", "Europe/X", "2026-01-01"]
     return "\t".join(cols) + "\n"
 
 
 CITIES = [
-    row(1, "Stockholm", 59.32938, 18.06871, "PPLC", "SE", 1515017),
-    row(2, "Göteborg", 57.70716, 11.96679, "PPLA", "SE", 572799),
+    row(1, "Stockholm", 59.32938, 18.06871, "PPLC", "SE", 1515017, "Estocolmo,Stokholm,Holmia,STO,Стокгольм"),
+    row(2, "Gothenburg", 57.70716, 11.96679, "PPLA", "SE", 572799, "GOT,Goteborg,Göteborg,Gothenburg,göteborg,Gotemburgo,Гётеборг"),
     row(3, "Södermalm", 59.31278, 18.07577, "PPLX", "SE", 99685),       # part of Stockholm: left out
     row(4, "Luxembourg", 49.61167, 6.13, "PPLC", "LU", 76684),
     row(5, "Esch-sur-Alzette", 49.49583, 5.98056, "PPLA", "LU", 36625),
-    row(6, "São Paulo", -23.5475, -46.63611, "PPLA", "BR", 10021295),
+    row(6, "São Paulo", -23.5475, -46.63611, "PPLA", "BR", 10021295, "Sao Paulo,San Paulo,Sampa,Сан-Паулу,圣保罗"),
     row(7, "Springfield", 39.80172, -89.64371, "PPLA", "US", 114394),
     row(8, "Springfield", 42.10148, -72.58981, "PPL", "US", 155929),    # same name, other town: kept
     row(9, "Springfield", 42.11, -72.60, "PPL", "US", 20000),           # 1 km away: the same town, left out
@@ -39,6 +40,7 @@ CITIES = [
     row(12, "Paris", 48.85341, 2.3488, "PPLC", "FR", 2138551),
     row(13, "Paris 06 Luxembourg", 48.84912, 2.33201, "PPL", "FR", 41100), # a district of Paris: left out
     row(14, "Marseille 01", 43.29973, 5.38365, "PPLA5", "FR", 40919),      # its city is not in the list: kept
+    row(15, "Kyoto", 35.02107, 135.75385, "PPLA", "JP", 1459640, "Kioto,Kyoto-shi,京都,京都市,kyoto shi,Quioto,UKY"),
 ]
 COUNTRIES = [
     "#ISO\tISO3\tISO-Numeric\tfips\tCountry\n",
@@ -48,11 +50,20 @@ COUNTRIES = [
     "US\tUSA\t840\tUS\tUnited States\tWashington\n",
     "FJ\tFJI\t242\tFJ\tFiji\tSuva\n",
     "FR\tFRA\t250\tFR\tFrance\tParis\n",
+    "JP\tJPN\t392\tJA\tJapan\tTokyo\n",
 ]
 
 
+def sample_towns() -> list[Town]:
+    return without_districts(without_doubles(read_towns(CITIES)))
+
+
 def sample() -> bytes:
-    return encode(without_districts(without_doubles(read_towns(CITIES))), read_countries(COUNTRIES))
+    return encode(sample_towns(), read_countries(COUNTRIES))
+
+
+def sample_names() -> bytes:
+    return encode_names(sample_towns())
 
 
 class Reading(unittest.TestCase):
@@ -63,7 +74,7 @@ class Reading(unittest.TestCase):
         self.assertEqual(names.count("Springfield"), 3)
 
     def test_a_population_floor(self):
-        self.assertEqual({t.name for t in read_towns(CITIES, 1_000_000)}, {"Stockholm", "São Paulo", "Paris"})
+        self.assertEqual({t.name for t in read_towns(CITIES, 1_000_000)}, {"Stockholm", "São Paulo", "Paris", "Kyoto"})
 
     def test_country_names(self):
         self.assertEqual(read_countries(COUNTRIES)["SE"], "Sweden")
@@ -84,6 +95,46 @@ class Reading(unittest.TestCase):
         sthlm = Town("a", 59.3293, 18.0686, 0, "SE")
         lux = Town("b", 49.6116, 6.1319, 0, "LU")
         self.assertAlmostEqual(km_between(sthlm, lux), 1323, delta=10)
+
+
+class LocalNames(unittest.TestCase):
+    def names_of(self, name):
+        return next(t.local_names for t in read_towns(CITIES) if t.name == name)
+
+    def test_a_countrys_own_script_stays_other_scripts_go(self):
+        self.assertEqual(self.names_of("Kyoto"), ("Kioto", "京都", "京都市", "Quioto"))
+        self.assertNotIn("Гётеборг", self.names_of("Gothenburg"))  # Cyrillic is not Sweden's
+        self.assertNotIn("圣保罗", self.names_of("São Paulo"))
+
+    def test_the_spelling_with_accents_stays(self):
+        self.assertEqual(self.names_of("Gothenburg"), ("Göteborg", "Gotemburgo"))
+
+    def test_codes_machine_spellings_and_wrappers_go(self):
+        self.assertEqual(self.names_of("Stockholm"), ("Estocolmo", "Stokholm", "Holmia"))  # STO is a code
+        self.assertEqual(local_names("Kyoto", "Kyoto", "kyoto shi,Kyoto-shi,UKY", "JP"), ())
+
+    def test_names_a_letter_off_stay(self):
+        self.assertEqual(local_names("Lisbon", "Lisbon", "Lisboa,LIS", "PT"), ("Lisboa",))
+        self.assertEqual(self.names_of("São Paulo"), ("San Paulo", "Sampa"))
+
+    def test_simplify_matches_the_browser(self):
+        self.assertEqual(simplify("Göteborg-Centrum"), "goteborg centrum")
+
+    def test_the_names_file_lines_up_with_the_towns_file(self):
+        towns = decode(sample()).towns
+        names = decode_names(sample_names())
+        self.assertEqual(len(names), len(towns))
+        self.assertEqual(names[[t.name for t in towns].index("Gothenburg")], ("Göteborg", "Gotemburgo"))
+        self.assertEqual(names[[t.name for t in towns].index("Suva")], ())
+
+    def test_refuses_a_broken_names_file(self):
+        data = sample_names()
+        with self.assertRaises(ValueError):
+            decode_names(b"NOPE" + data[4:])
+        with self.assertRaises(ValueError):
+            decode_names(data.rsplit(b"\n", 1)[0])
+        with self.assertRaises(ValueError):
+            encode_names([Town("A", 0, 0, 1, "SE", ("tab\there",))])
 
 
 class File(unittest.TestCase):
@@ -133,7 +184,10 @@ class File(unittest.TestCase):
     def test_the_fixture_the_browser_tests_read_is_current(self):
         if os.environ.get("UPDATE_FIXTURE"):
             FIXTURE.write_bytes(sample())
-        self.assertEqual(FIXTURE.read_bytes(), sample(), "run UPDATE_FIXTURE=1 python3 -m unittest discover -s pipeline")
+            NAMES_FIXTURE.write_bytes(sample_names())
+        hint = "run UPDATE_FIXTURE=1 python3 -m unittest discover -s pipeline"
+        self.assertEqual(FIXTURE.read_bytes(), sample(), hint)
+        self.assertEqual(NAMES_FIXTURE.read_bytes(), sample_names(), hint)
 
 
 if __name__ == "__main__":

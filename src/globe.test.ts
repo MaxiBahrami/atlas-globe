@@ -92,15 +92,18 @@ describe('the close-up tiles', () => {
 });
 
 describe('the towns file', async () => {
-  const { readTowns, findTowns, latOf, lonOf, countryOf, peopleText, simplify } = await import('./towns');
+  const { readTowns, readLocalNames, findTowns, Typos, latOf, lonOf, countryOf, peopleText, simplify } = await import('./towns');
   // Written by the Python pipeline's tests: the same bytes are checked on both sides.
   const bytes = readFileSync('pipeline/fixtures/sample.bin');
-  const towns = readTowns(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength));
+  const namesText = readFileSync('pipeline/fixtures/sample-names.txt', 'utf8');
+  const fresh = () => readTowns(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength));
+  const towns = fresh();
   const named = (n: string) => towns.names.indexOf(n);
+  const find = (q: string, t = towns) => findTowns(t, q).map((h) => (h.as ? `${t.names[h.i]} as ${h.as}` : t.names[h.i]));
 
   it('reads what Python wrote, largest first', () => {
     expect(towns.names[0]).toBe('São Paulo');
-    expect(towns.count).toBe(10); // Paris 06 Luxembourg was left out as a district of Paris
+    expect(towns.count).toBe(11); // Paris 06 Luxembourg was left out as a district of Paris
     expect(towns.names).not.toContain('Paris 06 Luxembourg');
     expect([...towns.population]).toEqual([...towns.population].sort((a, b) => b - a));
   });
@@ -111,14 +114,42 @@ describe('the towns file', async () => {
     expect(lonOf(towns, named('Suva'))).toBeCloseTo(178.44, 1);
   });
   it('finds towns without accents, by any word, largest first', () => {
-    expect(findTowns(towns, 'sao').map((i) => towns.names[i])).toEqual(['São Paulo']);
-    expect(findTowns(towns, 'GOTE').map((i) => towns.names[i])).toEqual(['Göteborg']);
-    expect(findTowns(towns, 'alzette').map((i) => towns.names[i])).toEqual(['Esch-sur-Alzette']);
-    expect(findTowns(towns, 'spring').map((i) => towns.population[i])).toEqual([155929, 114394]);
-    expect(findTowns(towns, 'paris').map((i) => towns.names[i])).toEqual(['Paris']);
-    expect(findTowns(towns, 'marseille').map((i) => towns.names[i])).toEqual(['Marseille 01']);
-    expect(findTowns(towns, '   ')).toEqual([]);
+    expect(find('sao')).toEqual(['São Paulo']);
+    expect(find('alzette')).toEqual(['Esch-sur-Alzette']);
+    expect(findTowns(towns, 'spring').map((h) => towns.population[h.i])).toEqual([155929, 114394]);
+    expect(find('paris')).toEqual(['Paris']);
+    expect(find('marseille')).toEqual(['Marseille 01']);
+    expect(find('   ')).toEqual([]);
     expect(simplify('Esch-sur-Alzette')).toBe('esch sur alzette');
+  });
+  it('finds towns by their other names once those have come, and says which name matched', () => {
+    const t = fresh();
+    expect(find('göteborg', t)).toEqual([]); // not loaded yet: too far from "gothenburg" for a typo
+    t.local = readLocalNames(namesText, t);
+    expect(find('GÖTEBORG', t)).toEqual(['Gothenburg as Göteborg']);
+    expect(find('gote', t)).toEqual(['Gothenburg as Göteborg']);
+    expect(find('京都', t)).toEqual(['Kyoto as 京都']);
+    expect(find('estocolmo', t)).toEqual(['Stockholm as Estocolmo']);
+    expect(find('goth', t)).toEqual(['Gothenburg']); // its own name beats an other name
+    expect(() => readLocalNames('ATWN-NAMES\t1\t3\n\n\n', t)).toThrow('another towns file');
+    expect(() => readLocalNames('hello', t)).toThrow('not a local names file');
+  });
+  it('forgives typos, also while still typing', () => {
+    const t = fresh();
+    t.local = readLocalNames(namesText, t);
+    expect(find('stokholm', t)).toEqual(['Stockholm']);
+    expect(find('gothenbrug', t)).toEqual(['Gothenburg']); // two letters swapped is one typo
+    expect(find('luxemborg', t)).toEqual(['Luxembourg']);
+    expect(find('stokh', t)).toEqual(['Stockholm']); // a typo in a name not finished yet
+    expect(find('stokholm', t)).toEqual(['Stockholm']); // an other name a letter off shows as the town's own
+    expect(find('goetborg', t)).toEqual(['Gothenburg as Göteborg']);
+    expect(find('xyzw', t)).toEqual([]);
+    expect(find('sto', t)).toEqual(['Stockholm']); // under 4 letters: no guessing
+    const near = new Typos('munchn', 1);
+    expect(near.to('munchen')).toBe(1);
+    expect(near.to('munchengladbach')).toBe(1);
+    expect(near.to('manchester')).toBe(2);
+    expect(new Typos('gothenbrug', 2).to('gothenburg')).toBe(1);
   });
   it('refuses a broken file', () => {
     const copy = bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength);

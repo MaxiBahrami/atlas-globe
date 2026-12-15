@@ -5,6 +5,8 @@ Builds public/data/towns.bin from GeoNames (https://www.geonames.org/, CC BY 4.0
         --cities downloads/cities15000.zip --countries downloads/countryInfo.txt \
         --out public/data/towns.bin
 
+It also writes the towns' local names (Göteborg, München, Москва, 京都) next to it, in town-names.txt.
+
 Inputs (from https://download.geonames.org/export/dump/):
     cities15000.zip   every town with at least 15,000 people, and every capital
     countryInfo.txt   country codes and names
@@ -19,17 +21,94 @@ import io
 import math
 import re
 import sys
+import unicodedata
 import zipfile
 from pathlib import Path
 from typing import Iterable, TextIO
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from towns_format import Town, decode, encode  # noqa: E402
+from towns_format import Town, decode, decode_names, encode, encode_names, simplify  # noqa: E402
 
 # GeoNames "P" (populated place) codes to leave out: parts of a city, and places that are gone.
 SKIP_CODES = {"PPLX", "PPLH", "PPLQ", "PPLW", "PPLCH"}
 # Two entries with the same name in the same country this close together are one town.
 SAME_TOWN_KM = 10
+
+
+# Which scripts count as a country's own. A town keeps its other names in Latin letters, plus names in
+# its own country's script: Москва for Moscow, 京都 for Kyoto, but not the Chinese or Arabic name of Paris.
+OWN_SCRIPTS = {
+    "CYRILLIC": "RU BY UA BG RS MK KZ KG TJ MN",
+    "GREEK": "GR CY",
+    "HEBREW": "IL",
+    "ARABIC": "AE BH DZ EG IQ JO KW LB LY MA OM PS QA SA SD SY TN YE IR AF PK MR EH",
+    "CJK": "CN TW HK MO JP",
+    "HIRAGANA": "JP",
+    "KATAKANA": "JP",
+    "HANGUL": "KR KP",
+    "THAI": "TH",
+    "DEVANAGARI": "IN NP",
+    "BENGALI": "BD IN",
+    "GEORGIAN": "GE",
+    "ARMENIAN": "AM",
+    "ETHIOPIC": "ET ER",
+    "KHMER": "KH",
+    "LAO": "LA",
+    "MYANMAR": "MM",
+    "SINHALA": "LK",
+    "TAMIL": "LK IN",
+    "TELUGU": "IN",
+    "KANNADA": "IN",
+    "MALAYALAM": "IN",
+    "GUJARATI": "IN",
+    "GURMUKHI": "IN",
+    "ORIYA": "IN",
+}
+SCRIPTS_OF: dict[str, set[str]] = {}
+for _script, _codes in OWN_SCRIPTS.items():
+    for _c in _codes.split():
+        SCRIPTS_OF.setdefault(_c, set()).add(_script)
+
+
+def script_of(name: str) -> str:
+    """The script of the first letter, as Unicode names it: LATIN, CYRILLIC, CJK, ..."""
+    for ch in name:
+        if ch.isalpha():
+            return unicodedata.name(ch, "?").split()[0]
+    return "?"
+
+
+def local_names(name: str, ascii_name: str, alternates: str, country: str) -> tuple[str, ...]:
+    """The names worth searching by, from GeoNames' comma-separated alternate names. Left out:
+    codes (MUC, NYC), names with digits, machine spellings (all lower case), names in other countries' scripts,
+    and names that only wrap the main one ("Kyoto-shi"). Names only a letter off stay: Lisboa, Roma and
+    Milano are what people there call them.
+    Of two spellings that read the same, the one with accents stays: Göteborg, not Goteborg."""
+    base = simplify(name)
+    seen = {base, simplify(ascii_name)}
+    wraps = re.compile(r"(^| )" + re.escape(base) + r"( |$)")
+    kept: dict[str, str] = {}
+    for a in alternates.split(","):
+        a = a.strip()
+        if not a or "\t" in a or re.search(r"\d", a) or (a.isupper() and len(a) <= 4):
+            continue
+        key = simplify(a)
+        if not key:
+            continue
+        if key in kept:
+            if kept[key].isascii() and not a.isascii():
+                kept[key] = a
+            continue
+        if key in seen or wraps.search(key):
+            continue
+        script = script_of(a)
+        if script == "LATIN":
+            if a[0].islower():
+                continue
+        elif script not in SCRIPTS_OF.get(country, ()):
+            continue
+        kept[key] = a
+    return tuple(kept.values())
 
 
 def read_countries(lines: Iterable[str]) -> dict[str, str]:
@@ -45,7 +124,8 @@ def read_countries(lines: Iterable[str]) -> dict[str, str]:
 
 
 def read_towns(lines: Iterable[str], min_population: int = 0) -> list[Town]:
-    """GeoNames cities file: 19 tab-separated columns (name 1, lat 4, lon 5, class 6, code 7, country 8, people 14)."""
+    """GeoNames cities file: 19 tab-separated columns (name 1, ascii name 2, other names 3, lat 4, lon 5,
+    class 6, code 7, country 8, people 14)."""
     towns: list[Town] = []
     for line in lines:
         cols = line.rstrip("\n").split("\t")
@@ -58,7 +138,7 @@ def read_towns(lines: Iterable[str], min_population: int = 0) -> list[Town]:
             continue
         if not name or len(country) != 2 or population < min_population:
             continue
-        towns.append(Town(name, lat, lon, population, country))
+        towns.append(Town(name, lat, lon, population, country, local_names(name, cols[2], cols[3], country)))
     return towns
 
 
@@ -116,6 +196,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--cities", type=Path, required=True)
     ap.add_argument("--countries", type=Path, required=True)
     ap.add_argument("--out", type=Path, required=True)
+    ap.add_argument("--names-out", type=Path, help="local names file (default: town-names.txt next to --out)")
     ap.add_argument("--min-population", type=int, default=0)
     args = ap.parse_args(argv)
 
@@ -128,10 +209,15 @@ def main(argv: list[str] | None = None) -> int:
     assert len(decode(data).towns) == len(towns)  # the file reads back
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_bytes(data)
+    names = encode_names(towns)
+    assert len(decode_names(names)) == len(towns)
+    names_out = args.names_out or args.out.with_name("town-names.txt")
+    names_out.write_bytes(names)
 
     missing = sorted({t.country for t in towns} - countries.keys())
     print(f"{len(towns):,} towns ({len(found) - len(towns)} doubles and city districts left out) in "
           f"{len({t.country for t in towns})} countries -> {args.out} ({len(data) / 1024:,.0f} KB)")
+    print(f"{sum(len(t.local_names) for t in towns):,} local names -> {names_out} ({len(names) / 1024:,.0f} KB)")
     if missing:
         print(f"no country name for: {', '.join(missing)} (the code is shown instead)")
     return 0

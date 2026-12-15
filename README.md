@@ -17,7 +17,7 @@ It is the front door of **Atlas**, a city exploration game on [biruni.pro](https
 - **Deep zoom, by day and by night.** Close in, NASA GIBS tiles stream in and are stitched into a detail texture, down to about 500 m per pixel: Blue Marble land where the sun is up, Black Marble city lights where it is down, both at dusk. Auto-exposure keeps a low winter sun readable.
 - **Fast first look.** A 2 MB Earth appears first; on big screens the sharp 8k Earth replaces it when it arrives.
 - **Countries you can touch.** The borders are rasterised from TopoJSON into a mask (land, border, country id), so the shader can outline and tint the country under the cursor. A click flies there.
-- **Every town on Earth.** About 30,000 towns: search them in any spelling ("sao paulo" finds São Paulo), and as you zoom in the biggest towns in view get a name, never on top of each other.
+- **Every town on Earth.** About 30,000 towns: search them without accents ("sao paulo" finds São Paulo), by their local names ("göteborg", "москва", "京都"), and with typos ("gothenbrug", "new yrok"); as you zoom in, the biggest towns in view get a name, never on top of each other.
 - **Search** for any country, town or city with stories, fly-to with eased camera paths, drag with inertia, pinch and wheel zoom, and a phone layout.
 
 ## How it works
@@ -56,13 +56,17 @@ names   UTF-8, one per line, largest town first
 
 Every column starts on a multiple of its own size, so `new Int16Array(buffer, 24, n)` just works. The pipeline leaves out parts of cities and places that no longer exist, and merges the same town listed twice. It uses the standard library only.
 
+Local names go in a second file, `public/data/town-names.txt` (one tab-separated line per town, about 600 KB as served), fetched only when someone starts to search, so the globe never waits for it. Of GeoNames' alternate names it keeps names in Latin letters plus names in the town's own country's script (Москва for Moscow, 京都 for Kyoto, but not the Chinese name of Paris), and leaves out codes, machine-made spellings and names that only wrap the main one ("Kyoto-shi").
+
+Search (`src/towns.ts`) ranks the exact name first, then an exact local name, then names that start with the query or have a word that does, bigger towns first. If that leaves room, it looks for names one typo away (two from 8 letters on), counting two swapped letters as one typo and matching names that are still being typed. Reading all 137,000 names takes a few milliseconds.
+
 ```bash
 python3 pipeline/build_towns.py --cities downloads/cities15000.zip \
   --countries downloads/countryInfo.txt --out public/data/towns.bin
 python3 -m unittest discover -s pipeline -v
 ```
 
-The Python tests write `pipeline/fixtures/sample.bin`, and the TypeScript tests read the same bytes, so the writer and the browser's reader cannot drift apart.
+The Python tests write `pipeline/fixtures/sample.bin` and `sample-names.txt`, and the TypeScript tests read the same bytes, so the writer and the browser's reader cannot drift apart.
 
 ## Run it
 
@@ -77,7 +81,7 @@ Every push to `main` is type-checked, tested (TypeScript and Python) and deploye
 
 ## Next
 
-- Rust compiled to WebAssembly for search with typo tolerance and local names ("Göteborg", "München"), over many more towns
+- Many more towns (GeoNames' 5,000- and 1,000-people lists), with a search index built ahead of time
 - Real daily clouds from NASA GIBS
 - The last zoom step flowing straight into Atlas's street map
 
