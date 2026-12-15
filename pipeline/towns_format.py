@@ -19,6 +19,12 @@ Layout, little-endian, columns rather than rows so each column is one typed arra
     24 + 9n         ...         names, UTF-8, one per line, in town order
     ...             ...         countries, UTF-8, "XX<TAB>Name" one per line
 
+Local names (Göteborg, München, Москва, 京都) go in a second file, public/data/town-names.txt, so the
+globe never waits for them: the browser fetches it only when someone starts to search.
+
+    ATWN-NAMES<TAB>1<TAB>n          first line: what it is, the version, the number of towns
+    name<TAB>name<TAB>...           then one line per town, in the same order as towns.bin (may be empty)
+
 Towns are sorted by population, largest first: a search can stop at the first hits, and the
 labels on the globe can take the first towns that fit.
 
@@ -28,8 +34,10 @@ so the browser can view them in place: new Int16Array(buffer, 24, n) and so on.
 
 from __future__ import annotations
 
+import re
 import struct
-from dataclasses import dataclass
+import unicodedata
+from dataclasses import dataclass, field
 
 MAGIC = b"ATWN"
 VERSION = 1
@@ -44,6 +52,22 @@ class Town:
     lon: float
     population: int
     country: str  # ISO 3166 alpha-2, e.g. "SE"
+    local_names: tuple[str, ...] = field(default=(), compare=False)
+
+
+NAMES_MAGIC = "ATWN-NAMES"
+NAMES_VERSION = 1
+
+
+def simplify(s: str) -> str:
+    """The same as simplify() in src/towns.ts: lower case, accents off, anything not a letter or digit is one space."""
+    s = "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.category(c).startswith("M"))
+    return re.sub(r"[\W_]+", " ", s.lower()).strip()
+
+
+def in_file_order(towns: list[Town]) -> list[Town]:
+    """Largest first; the order of both files."""
+    return sorted(towns, key=lambda t: (-t.population, t.name, t.country))
 
 
 def quantize(value: float, limit: float) -> int:
@@ -56,7 +80,7 @@ def unquantize(q: int, limit: float) -> float:
 
 def encode(towns: list[Town], country_names: dict[str, str]) -> bytes:
     """Packs towns, largest first, with the names of the countries they are in."""
-    ordered = sorted(towns, key=lambda t: (-t.population, t.name, t.country))
+    ordered = in_file_order(towns)
     codes = sorted({t.country for t in ordered})
     if len(codes) > 256:
         raise ValueError(f"{len(codes)} countries do not fit in one byte each")
@@ -105,3 +129,25 @@ def decode(data: bytes) -> Decoded:
     codes = [r[0] for r in rows]
     towns = [Town(names[i], unquantize(lats[i], 90), unquantize(lons[i], 180), pops[i], codes[ccs[i]]) for i in range(n)]
     return Decoded(towns, {r[0]: r[1] for r in rows})
+
+
+def encode_names(towns: list[Town]) -> bytes:
+    """The local names file, one line per town in the order of encode()."""
+    lines = [f"{NAMES_MAGIC}\t{NAMES_VERSION}\t{len(towns)}"]
+    for t in in_file_order(towns):
+        for n in t.local_names:
+            if not n.strip() or "\t" in n or "\n" in n:
+                raise ValueError(f"a local name cannot be empty or hold a tab or line break: {n!r}")
+        lines.append("\t".join(t.local_names))
+    return "\n".join(lines).encode("utf-8")
+
+
+def decode_names(data: bytes) -> list[tuple[str, ...]]:
+    """Reads the local names file back: one tuple per town."""
+    head, *rows = data.decode("utf-8").split("\n")
+    magic, version, n = head.split("\t")
+    if magic != NAMES_MAGIC or int(version) != NAMES_VERSION:
+        raise ValueError(f"not a local names file, or a version this reader does not know: {head!r}")
+    if len(rows) != int(n):
+        raise ValueError(f"{len(rows)} lines for {n} towns")
+    return [tuple(r.split("\t")) if r else () for r in rows]
