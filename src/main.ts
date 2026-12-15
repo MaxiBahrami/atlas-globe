@@ -5,7 +5,8 @@ import { countriesOf, focusOf, type Country } from './topo';
 import { subsolarPoint, sunElevation } from './sun';
 import { blockAround, levelFor, setTileSource, stitch } from './tiles';
 import { countryOf, findTowns, latOf, lonOf, peopleText, readLocalNames, readTowns, type Towns } from './towns';
-import { BASE, PLACES, TILES, type Place } from './config';
+import { BASE, CLOUDS, PLACES, TILES, type Place } from './config';
+import { loadClouds } from './clouds';
 import { countryName, lang, list, num, tr } from './i18n';
 
 if (TILES) setTileSource(TILES);
@@ -42,6 +43,12 @@ let hourOffset = 0;
 let countries: Country[] = [];
 
 // ---- loading ----
+// Yesterday's real clouds, once the Earth is showing (two pictures of 0.5–2 MB, read in about a tenth of a second).
+function loadSky() {
+  const go = () => loadClouds(CLOUDS, `${BASE}textures/day-4k.jpg`, small ? 2048 : 4096)
+    .then((map) => { if (map) globe.setClouds(map); }).catch(() => { /* the drawn clouds stay */ });
+  if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 2000 }); else setTimeout(go, 500);
+}
 const small = globe.maxTexture < 8192 || Math.min(screen.width, screen.height) < 700;
 const earth = (k: number) => globe.loadImages(`${BASE}textures/day-${k}k.jpg`, `${BASE}textures/night-${k}k.jpg`);
 status.textContent = tr('Loading the Earth…');
@@ -56,7 +63,7 @@ Promise.all([
       for (const c of countries) { c.code = c.iso ? codes[c.iso] : undefined; c.name = countryName(c.code, c.english); }
     }).catch(() => { /* English names stay */ });
   }),
-]).then(() => { status.textContent = ''; document.body.classList.add('ready'); loadTowns(); })
+]).then(() => { status.textContent = ''; document.body.classList.add('ready'); loadTowns(); loadSky(); })
   .catch(() => { status.textContent = tr('The Earth did not load. Check the connection and reload.'); });
 
 // ---- every town on Earth (GeoNames, built by pipeline/build_towns.py), fetched once the globe shows ----

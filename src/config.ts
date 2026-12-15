@@ -21,6 +21,8 @@ interface Config {
   base?: string;
   /** Close-up pictures: an address with {layer} (day, night), {z}, {row}, {col}. Default: NASA GIBS itself. */
   tiles?: string;
+  /** Yesterday's clouds: an address with {sat} (NOAA20, NOAA21), {date} and {width}. Default: NASA GIBS itself. */
+  clouds?: string;
   places?: Place[];
 }
 
@@ -28,6 +30,7 @@ const given: Config = pageJson('globe-config', {});
 
 export const BASE = given.base ?? import.meta.env.BASE_URL;
 export const TILES = given.tiles ?? null;
+export const CLOUDS = given.clouds ?? null;
 
 export const PLACES: Place[] = given.places ?? [
   { id: 'stockholm', name: 'Stockholm', code: 'SE', country: 'Sweden', lat: 59.3293, lon: 18.0686, live: true, places: 100, url: 'https://biruni.pro/atlas?city=stockholm' },
