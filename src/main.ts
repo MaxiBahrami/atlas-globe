@@ -51,9 +51,11 @@ let countries: Country[] = [];
 
 // ---- loading ----
 const small = globe.maxTexture < 8192 || Math.min(screen.width, screen.height) < 700;
+const earth = (k: number) => globe.loadImages(`${BASE}textures/day-${k}k.jpg`, `${BASE}textures/night-${k}k.jpg`);
 status.textContent = 'Loading the Earth…';
 Promise.all([
-  globe.loadImages(`${BASE}textures/day-${small ? 4 : 8}k.jpg`, `${BASE}textures/night-${small ? 4 : 8}k.jpg`),
+  // The 4k Earth (2 MB) shows first; on big screens the sharp 8k one (9 MB) takes its place when it arrives.
+  earth(4).then(() => { if (!small) earth(8).catch(() => { /* the 4k Earth stays */ }); }),
   fetch(`${BASE}data/countries-50m.json`).then((r) => r.json()).then((topo) => {
     countries = countriesOf(topo);
     globe.buildMask(countries, small ? 2048 : 4096, small ? 1024 : 2048);
@@ -73,13 +75,17 @@ const pins = PLACES.map((p) => {
   return { p, el: b, at: direction(p.lat, p.lon) };
 });
 
+/** The open city card's day-or-night line, kept true while the sun slider moves. */
+let cardSun: (() => void) | null = null;
+
 function openPlace(p: Place) {
   flyTo({ lat: p.lat, lon: p.lon, alt: 0.06 });
   selected = globe.countryAt(p.lat, p.lon);
-  const day = sunElevation(p, now()) > 0;
   card.hidden = false;
   card.innerHTML = '';
-  const kicker = el('p', 'kicker', `${p.country} · ${day ? 'day there now' : 'night there now'}`);
+  const kicker = el('p', 'kicker', '');
+  cardSun = () => { kicker.textContent = `${p.country} · ${sunElevation(p, now()) > 0 ? 'day' : 'night'} there ${hourOffset === 0 ? 'now' : 'then'}`; };
+  cardSun();
   const title = el('h2', '', p.name);
   const body = el('p', 'body', p.live ? `${p.places} places with stories, waiting in the fog.` : 'Stories are coming here next.');
   card.append(kicker, title, body);
@@ -91,6 +97,7 @@ function openCountry(c: Country) {
   const f = focusOf(c);
   flyTo(f);
   selected = c.id;
+  cardSun = null;
   const inside = PLACES.filter((p) => p.country === c.name);
   card.hidden = false; card.innerHTML = '';
   card.append(el('p', 'kicker', 'Country'), el('h2', '', c.name),
@@ -206,7 +213,7 @@ search.addEventListener('keydown', (e) => { if (e.key === 'Enter') (results.quer
 for (const b of document.querySelectorAll<HTMLButtonElement>('[data-go]')) b.addEventListener('click', () => openPlace(PLACES.find((p) => p.id === b.dataset.go)!));
 
 // ---- time: the real sun now, or scrubbed through the day ----
-clock.addEventListener('input', () => { hourOffset = Number(clock.value); });
+clock.addEventListener('input', () => { hourOffset = Number(clock.value); cardSun?.(); wantDetail(); });
 const now = () => new Date(Date.now() + hourOffset * 3_600_000);
 
 // ---- close-up detail from NASA tiles once the camera is low ----
@@ -220,11 +227,14 @@ function wantDetail() {
     const z = levelFor(degPerPx);
     const half = Math.min(25, (Math.tan(FOV / 2) * view.alt * (canvas.clientWidth / canvas.clientHeight)) * (180 / Math.PI) * 1.3);
     const block = blockAround(view.lat, ((view.lon + 540) % 360) - 180, half, z);
-    const key = `${block.z}/${block.row0}/${block.col0}/${block.rows}/${block.cols}`;
+    // Fetch only what can be seen: the land where the sun is up, the lights where it is down (both at dusk).
+    const sunUp = sunElevation({ lat: view.lat, lon: ((view.lon + 540) % 360) - 180 }, now());
+    const wantDay = sunUp > -8, wantNight = sunUp < 6;
+    const key = `${block.z}/${block.row0}/${block.col0}/${block.rows}/${block.cols}/${wantDay}/${wantNight}`;
     if (key === detailKey) return;
     detailKey = key;
-    const img = await stitch(block);
-    if (detailKey === key) globe.setDetail(img, block.box);
+    const [day, night] = await Promise.all([wantDay ? stitch(block, 'day') : null, wantNight ? stitch(block, 'night') : null]);
+    if (detailKey === key) globe.setDetail(day, night, block.box);
   }, 180);
 }
 

@@ -14,7 +14,8 @@ It is the front door of **Atlas**, a city exploration game on [biruni.pro](https
 - **City lights at night.** NASA's Black Marble lights fade in as the sun sets, place by place.
 - **An atmosphere that scatters light.** A ray march through the air with Rayleigh and Mie scattering gives the blue rim, the orange dusk band and the haze over the day side.
 - **Sun glint on the oceans, drifting clouds with their own shadows, and a star field**, all from the same shader.
-- **Deep zoom.** Close in, NASA GIBS satellite tiles stream in and are stitched into a detail texture, down to about 500 m per pixel. Auto-exposure keeps a low winter sun readable.
+- **Deep zoom, by day and by night.** Close in, NASA GIBS tiles stream in and are stitched into a detail texture, down to about 500 m per pixel: Blue Marble land where the sun is up, Black Marble city lights where it is down, both at dusk. Auto-exposure keeps a low winter sun readable.
+- **Fast first look.** A 2 MB Earth appears first; on big screens the sharp 8k Earth replaces it when it arrives.
 - **Countries you can touch.** The borders are rasterised from TopoJSON into a mask (land, border, country id), so the shader can outline and tint the country under the cursor. A click flies there.
 - **Search** for any country or a city with stories, fly-to with eased camera paths, drag with inertia, pinch and wheel zoom, and a phone layout.
 
@@ -61,7 +62,7 @@ Every push to `main` is type-checked, tested and deployed to GitHub Pages by `.g
 
 - **Earth by day:** NASA Blue Marble ([Visible Earth](https://visibleearth.nasa.gov/)). Public domain.
 - **Earth at night:** NASA Black Marble 2016 ([NASA Earth Observatory](https://earthobservatory.nasa.gov/features/NightLights)). Public domain.
-- **Close-up tiles:** [NASA GIBS](https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api), Blue Marble Next Generation. Loaded live from NASA.
+- **Close-up tiles:** [NASA GIBS](https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api), Blue Marble Next Generation by day and VIIRS Black Marble by night. Loaded live from NASA.
 - **Borders:** [Natural Earth](https://www.naturalearthdata.com/) (public domain), via [world-atlas](https://github.com/topojson/world-atlas) (ISC).
 - **Font:** Hanken Grotesk, SIL Open Font License 1.1; see `public/fonts/OFL.txt`.
 

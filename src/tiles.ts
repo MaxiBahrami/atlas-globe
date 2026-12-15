@@ -5,7 +5,13 @@
  *
  * Tile grid: level z tiles are 288 / 2^z degrees square, 512 px, counted from the top-left corner (-180°, 90°).
  */
-export const GIBS = 'https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/BlueMarble_NextGeneration/default/500m';
+const GIBS = 'https://gibs.earthdata.nasa.gov/wmts/epsg4326/best';
+/** The two NASA layers on the same 500 m grid: the land by day, and the lights at night (Black Marble 2016). */
+export type Layer = 'day' | 'night';
+const LAYERS: Record<Layer, string> = {
+  day: `${GIBS}/BlueMarble_NextGeneration/default/default/500m/{z}/{row}/{col}.jpeg`,
+  night: `${GIBS}/VIIRS_Black_Marble/default/default/500m/{z}/{row}/{col}.png`,
+};
 export const MAX_LEVEL = 7; // about 500 m a pixel
 export const TILE = 512;
 
@@ -31,7 +37,8 @@ export function blockAround(lat: number, lon: number, halfSpanDeg: number, z: nu
   return { z, col0, row0, cols: col1 - col0 + 1, rows: row1 - row0 + 1, box: [lon0, lat0, lon1, lat1] };
 }
 
-export const tileUrl = (z: number, row: number, col: number) => `${GIBS}/${z}/${row}/${col}.jpeg`;
+export const tileUrl = (layer: Layer, z: number, row: number, col: number) =>
+  LAYERS[layer].replace('{z}', String(z)).replace('{row}', String(row)).replace('{col}', String(col));
 
 const cache = new Map<string, Promise<HTMLImageElement | null>>();
 function image(url: string): Promise<HTMLImageElement | null> {
@@ -51,7 +58,7 @@ function image(url: string): Promise<HTMLImageElement | null> {
 }
 
 /** Stitches a block into one canvas. Tiles past the edge of the world are left dark. */
-export async function stitch(b: Block): Promise<HTMLCanvasElement> {
+export async function stitch(b: Block, layer: Layer = 'day'): Promise<HTMLCanvasElement> {
   const cv = document.createElement('canvas');
   const span = spanOf(b.z);
   // The last row/column can be cut by the world's edge: size the canvas to the real box.
@@ -60,7 +67,7 @@ export async function stitch(b: Block): Promise<HTMLCanvasElement> {
   const g = cv.getContext('2d')!;
   await Promise.all(Array.from({ length: b.rows * b.cols }, async (_, i) => {
     const row = b.row0 + Math.floor(i / b.cols), col = b.col0 + (i % b.cols);
-    const img = await image(tileUrl(b.z, row, col));
+    const img = await image(tileUrl(layer, b.z, row, col));
     if (img) g.drawImage(img, (col - b.col0) * TILE, (row - b.row0) * TILE, TILE, TILE);
   }));
   return cv;

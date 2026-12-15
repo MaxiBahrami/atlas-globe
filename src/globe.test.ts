@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { subsolarPoint, sunElevation } from './sun';
 import { cameraOf, direction, hitSphere, kmBetween, latLonOf, project, rayOf } from './geo';
 import { contains, countriesOf, decodeArcs, focusOf } from './topo';
-import { blockAround, levelFor, spanOf } from './tiles';
+import { blockAround, levelFor, spanOf, tileUrl } from './tiles';
 import { readFileSync } from 'node:fs';
 
 describe('the sun', () => {
@@ -73,6 +73,10 @@ describe('the borders', () => {
 });
 
 describe('the close-up tiles', () => {
+  it('asks NASA for the land by day as JPEG and the lights at night as PNG, on the same grid', () => {
+    expect(tileUrl('day', 7, 12, 87)).toBe('https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/BlueMarble_NextGeneration/default/default/500m/7/12/87.jpeg');
+    expect(tileUrl('night', 7, 12, 87)).toBe('https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/VIIRS_Black_Marble/default/default/500m/7/12/87.png');
+  });
   it('picks finer tiles as the view gets closer, never past 500 m', () => {
     expect(levelFor(1)).toBeLessThan(levelFor(0.01));
     expect(levelFor(0.000001)).toBe(7);

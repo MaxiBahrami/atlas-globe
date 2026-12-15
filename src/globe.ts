@@ -13,6 +13,7 @@ export class Globe {
   private tex: Record<string, WebGLTexture> = {};
   private detailBox: [number, number, number, number] = [0, 0, 0, 0];
   private detailOn = false;
+  private nightDetailOn = false;
   /** Country id at each pixel of the mask, for finding the country under the pointer on the CPU. */
   ids: Uint8Array | null = null;
   maskSize: [number, number] = [0, 0];
@@ -23,7 +24,7 @@ export class Globe {
     this.gl = gl;
     this.prog = this.link(vertex, fragment);
     gl.useProgram(this.prog);
-    for (const name of ['uCamPos', 'uCamF', 'uCamR', 'uCamU', 'uTan', 'uSun', 'uTime', 'uDay', 'uNight', 'uMask', 'uDetail', 'uDetailBox', 'uDetailOn', 'uHover', 'uSelected', 'uBorders', 'uClouds', 'uShift', 'uFar', 'uExposure'])
+    for (const name of ['uCamPos', 'uCamF', 'uCamR', 'uCamU', 'uTan', 'uSun', 'uTime', 'uDay', 'uNight', 'uMask', 'uDetail', 'uNightDetail', 'uDetailBox', 'uDetailOn', 'uNightDetailOn', 'uHover', 'uSelected', 'uBorders', 'uClouds', 'uShift', 'uFar', 'uExposure'])
       this.u[name] = gl.getUniformLocation(this.prog, name);
     // One triangle that covers the screen.
     const buf = gl.createBuffer();
@@ -32,7 +33,7 @@ export class Globe {
     const loc = gl.getAttribLocation(this.prog, 'aPos');
     gl.enableVertexAttribArray(loc);
     gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
-    for (const [name, unit] of [['uDay', 0], ['uNight', 1], ['uMask', 2], ['uDetail', 3]] as const) {
+    for (const [name, unit] of [['uDay', 0], ['uNight', 1], ['uMask', 2], ['uDetail', 3], ['uNightDetail', 4]] as const) {
       this.tex[name] = this.blank(unit);
       gl.uniform1i(this.u[name], unit);
     }
@@ -70,7 +71,7 @@ export class Globe {
     gl.bindTexture(gl.TEXTURE_2D, this.tex[name]);
     if (isRaw(source)) gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, source.w, source.h, 0, gl.RGBA, gl.UNSIGNED_BYTE, source.data);
     else gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, source);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, name === 'uDetail' ? gl.CLAMP_TO_EDGE : gl.REPEAT);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, name === 'uDetail' || name === 'uNightDetail' ? gl.CLAMP_TO_EDGE : gl.REPEAT);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, mips ? gl.LINEAR_MIPMAP_LINEAR : gl.LINEAR);
@@ -136,12 +137,15 @@ export class Globe {
     return this.ids[y * w + x];
   }
 
-  setDetail(source: TexImageSource | null, box?: [number, number, number, number]) {
-    if (!source || !box) { this.detailOn = false; return; }
-    this.upload('uDetail', 3, source, false);
+  /** The close-up window: the land by day and the lights at night, either may be missing. */
+  setDetail(day: TexImageSource | null, night: TexImageSource | null = null, box?: [number, number, number, number]) {
+    if ((!day && !night) || !box) { this.detailOn = this.nightDetailOn = false; return; }
+    if (day) this.upload('uDetail', 3, day, false);
+    if (night) this.upload('uNightDetail', 4, night, false);
     const r = Math.PI / 180;
     this.detailBox = [box[0] * r, box[1] * r, box[2] * r, box[3] * r];
-    this.detailOn = true;
+    this.detailOn = !!day;
+    this.nightDetailOn = !!night;
   }
 
   render(view: View, sun: { lat: number; lon: number }, opts: { time: number; hover: number; selected: number; clouds: number; fovY: number; shift: [number, number] }) {
@@ -161,6 +165,7 @@ export class Globe {
     gl.uniform1f(this.u.uTime, opts.time);
     gl.uniform4fv(this.u.uDetailBox, this.detailBox);
     gl.uniform1f(this.u.uDetailOn, this.detailOn ? 1 : 0);
+    gl.uniform1f(this.u.uNightDetailOn, this.nightDetailOn ? 1 : 0);
     gl.uniform1f(this.u.uHover, opts.hover);
     gl.uniform1f(this.u.uSelected, opts.selected);
     gl.uniform1f(this.u.uBorders, Math.max(0, Math.min(1, (1.6 - view.alt) / 1.2)));

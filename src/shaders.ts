@@ -20,9 +20,10 @@ uniform vec2 uTan;
 uniform vec2 uShift;     // the globe's centre moved from the screen's centre (-1..1 units)
 uniform vec3 uSun;
 uniform float uTime;
-uniform sampler2D uDay, uNight, uMask, uDetail;
+uniform sampler2D uDay, uNight, uMask, uDetail, uNightDetail;
 uniform vec4 uDetailBox;   // lon0, lat0, lon1, lat1 in radians
 uniform float uDetailOn;
+uniform float uNightDetailOn; // the 500 m night lights are in the same detail window
 uniform float uHover;      // country id under the pointer, 0 for none
 uniform float uSelected;   // country id picked
 uniform float uBorders;    // 0..1, stronger when zoomed in
@@ -115,13 +116,15 @@ void main() {
     vec2 uv = vec2(lon / (2.0 * PI) + 0.5, 0.5 - lat / PI);
 
     vec3 day = toLinear(sampleWorld(uDay, uv).rgb);
-    if (uDetailOn > 0.5 && lon > uDetailBox.x && lon < uDetailBox.z && lat > uDetailBox.y && lat < uDetailBox.w) {
+    vec3 lights = toLinear(sampleWorld(uNight, uv).rgb);
+    float sharpLights = 0.0; // 1 where the 500 m night lights replace the 3 km picture
+    if ((uDetailOn > 0.5 || uNightDetailOn > 0.5) && lon > uDetailBox.x && lon < uDetailBox.z && lat > uDetailBox.y && lat < uDetailBox.w) {
       vec2 duv = vec2((lon - uDetailBox.x) / (uDetailBox.z - uDetailBox.x), (uDetailBox.w - lat) / (uDetailBox.w - uDetailBox.y));
       vec2 edge = min(duv, 1.0 - duv);
       float fade = smoothstep(0.0, 0.04, min(edge.x, edge.y));
-      day = mix(day, toLinear(texture(uDetail, duv).rgb), fade);
+      if (uDetailOn > 0.5) day = mix(day, toLinear(texture(uDetail, duv).rgb), fade);
+      if (uNightDetailOn > 0.5) { lights = mix(lights, toLinear(texture(uNightDetail, duv).rgb), fade); sharpLights = fade; }
     }
-    vec3 lights = toLinear(sampleWorld(uNight, uv).rgb);
     vec4 mask = sampleWorld(uMask, uv);
     float land = mask.r;
     float water = 1.0 - smoothstep(0.35, 0.65, land);
@@ -151,9 +154,10 @@ void main() {
     float nh = max(dot(n, hv), 0.0);
     vec3 glint = vec3(1.0, 0.9, 0.75) * water * (pow(nh, 400.0) * 2.0 + pow(nh, 40.0) * 0.12) * dayAmt * (1.0 - cloud);
 
-    // City lights only once the sun is down; up close they fade, as the 3 km picture would show its pixels.
+    // City lights only once the sun is down. Up close the 3 km picture would show its pixels, so it fades,
+    // unless the sharp 500 m lights have arrived.
     float lightsOn = 1.0 - smoothstep(-0.06, 0.04, ndl);
-    vec3 city = lights * vec3(1.0, 0.72, 0.42) * 2.4 * lightsOn * (0.35 + 0.65 * uFar) * (1.0 - 0.7 * cloud);
+    vec3 city = lights * vec3(1.0, 0.72, 0.42) * 2.4 * lightsOn * mix(0.35 + 0.65 * uFar, 0.7, sharpLights) * (1.0 - 0.7 * cloud);
 
     vec3 cloudCol = vec3(0.95) * (max(ndl, 0.0) * 1.2 + 0.02) + vec3(1.0, 0.5, 0.25) * twilight * 0.3;
     col = mix(diffuse + glint + city, cloudCol, cloud * 0.85);
