@@ -1,0 +1,266 @@
+import './style.css';
+import { Globe } from './globe';
+import { cameraOf, direction, hitSphere, latLonOf, project, rayOf, type View } from './geo';
+import { countriesOf, focusOf, type Country } from './topo';
+import { subsolarPoint, sunElevation } from './sun';
+import { blockAround, levelFor, stitch } from './tiles';
+
+interface Place { id: string; name: string; country: string; lat: number; lon: number; live: boolean; places?: number; url?: string }
+
+const PLACES: Place[] = [
+  { id: 'stockholm', name: 'Stockholm', country: 'Sweden', lat: 59.3293, lon: 18.0686, live: true, places: 100, url: 'https://biruni.pro/atlas?city=stockholm' },
+  { id: 'luxembourg', name: 'Luxembourg', country: 'Luxembourg', lat: 49.6116, lon: 6.1319, live: true, places: 100, url: 'https://biruni.pro/atlas?city=luxembourg' },
+  { id: 'gothenburg', name: 'Gothenburg', country: 'Sweden', lat: 57.7089, lon: 11.9746, live: false },
+  { id: 'paris', name: 'Paris', country: 'France', lat: 48.8566, lon: 2.3522, live: false },
+  { id: 'berlin', name: 'Berlin', country: 'Germany', lat: 52.52, lon: 13.405, live: false },
+  { id: 'london', name: 'London', country: 'United Kingdom', lat: 51.5072, lon: -0.1276, live: false },
+];
+
+const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
+const canvas = $<HTMLCanvasElement>('#globe');
+const labels = $<HTMLDivElement>('#labels');
+const tip = $<HTMLDivElement>('#tip');
+const card = $<HTMLDivElement>('#card');
+const search = $<HTMLInputElement>('#search');
+const results = $<HTMLUListElement>('#results');
+const clock = $<HTMLInputElement>('#clock');
+const clockText = $<HTMLSpanElement>('#clock-text');
+const status = $<HTMLParagraphElement>('#status');
+
+let globe: Globe;
+try { globe = new Globe(canvas); } catch (e) {
+  status.textContent = 'This browser cannot draw the globe (it needs WebGL2).';
+  throw e;
+}
+
+const FOV = 32 * (Math.PI / 180);
+const MIN_ALT = 0.012, MAX_ALT = 5;
+const phone = () => innerWidth <= 760;
+const view: View = { lat: 30, lon: 10, alt: phone() ? 4.6 : 3.3 };
+/** On a wide screen the globe sits right of the text; on a phone it sits above it. */
+const shift = (): [number, number] => (phone() ? [0, 0.3] : [0.32, 0]);
+let velocity = { lat: 0, lon: 0 };
+let flight: { from: View; to: View; start: number; ms: number } | null = null;
+let idle = true;
+let hover = 0, selected = 0;
+let hourOffset = 0;
+let countries: Country[] = [];
+
+// ---- loading ----
+const small = globe.maxTexture < 8192 || Math.min(screen.width, screen.height) < 700;
+status.textContent = 'Loading the Earth…';
+Promise.all([
+  globe.loadImages(small ? '/textures/day-4k.jpg' : '/textures/day-8k.jpg', small ? '/textures/night-4k.jpg' : '/textures/night-8k.jpg'),
+  fetch('/data/countries-50m.json').then((r) => r.json()).then((topo) => {
+    countries = countriesOf(topo);
+    globe.buildMask(countries, small ? 2048 : 4096, small ? 1024 : 2048);
+  }),
+]).then(() => { status.textContent = ''; document.body.classList.add('ready'); })
+  .catch(() => { status.textContent = 'The Earth did not load. Check the connection and reload.'; });
+
+// ---- city lights on top: HTML, so they are sharp, readable and can be tapped ----
+const pins = PLACES.map((p) => {
+  const b = document.createElement('button');
+  b.className = `pin ${p.live ? 'live' : 'soon'}`;
+  b.innerHTML = `<span class="dot"></span><span class="name"></span>`;
+  (b.querySelector('.name') as HTMLElement).textContent = p.name;
+  b.setAttribute('aria-label', p.live ? `${p.name}: ${p.places} places with stories` : `${p.name}: coming soon`);
+  b.addEventListener('click', (e) => { e.stopPropagation(); openPlace(p); });
+  labels.appendChild(b);
+  return { p, el: b, at: direction(p.lat, p.lon) };
+});
+
+function openPlace(p: Place) {
+  flyTo({ lat: p.lat, lon: p.lon, alt: 0.06 });
+  selected = globe.countryAt(p.lat, p.lon);
+  const day = sunElevation(p, now()) > 0;
+  card.hidden = false;
+  card.innerHTML = '';
+  const kicker = el('p', 'kicker', `${p.country} · ${day ? 'day there now' : 'night there now'}`);
+  const title = el('h2', '', p.name);
+  const body = el('p', 'body', p.live ? `${p.places} places with stories, waiting in the fog.` : 'Stories are coming here next.');
+  card.append(kicker, title, body);
+  if (p.live && p.url) { const a = el('a', 'go', 'Open the map') as HTMLAnchorElement; a.href = p.url; card.append(a); }
+  const close = el('button', 'close', 'Close'); close.addEventListener('click', () => { card.hidden = true; selected = 0; }); card.append(close);
+}
+
+function openCountry(c: Country) {
+  const f = focusOf(c);
+  flyTo(f);
+  selected = c.id;
+  const inside = PLACES.filter((p) => p.country === c.name);
+  card.hidden = false; card.innerHTML = '';
+  card.append(el('p', 'kicker', 'Country'), el('h2', '', c.name),
+    el('p', 'body', inside.some((p) => p.live) ? `Stories in ${inside.filter((p) => p.live).map((p) => p.name).join(', ')}.` : inside.length ? `Coming: ${inside.map((p) => p.name).join(', ')}.` : 'No stories here yet. Walk it and clear your own fog.'));
+  for (const p of inside.filter((x) => x.live)) { const b = el('button', 'go', `Go to ${p.name}`); b.addEventListener('click', () => openPlace(p)); card.append(b); }
+  const close = el('button', 'close', 'Close'); close.addEventListener('click', () => { card.hidden = true; selected = 0; }); card.append(close);
+}
+
+function el(tag: string, cls: string, text: string) { const e = document.createElement(tag); if (cls) e.className = cls; e.textContent = text; return e; }
+
+// ---- moving the camera ----
+const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2);
+function flyTo(to: View) {
+  let dLon = to.lon - view.lon; dLon = ((dLon + 540) % 360) - 180;
+  const target = { ...to, lon: view.lon + dLon };
+  const distance = Math.hypot(target.lat - view.lat, dLon);
+  flight = { from: { ...view }, to: target, start: performance.now(), ms: 1400 + Math.min(1600, distance * 14) };
+  idle = false; velocity = { lat: 0, lon: 0 };
+}
+
+let drag: { x: number; y: number; t: number; moved: boolean } | null = null;
+const pointers = new Map<number, { x: number; y: number }>();
+let pinch = 0;
+
+canvas.addEventListener('pointerdown', (e) => {
+  canvas.setPointerCapture(e.pointerId);
+  pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (pointers.size === 2) { const [a, b] = [...pointers.values()]; pinch = Math.hypot(a.x - b.x, a.y - b.y); }
+  drag = { x: e.clientX, y: e.clientY, t: performance.now(), moved: false };
+  flight = null; idle = false; velocity = { lat: 0, lon: 0 };
+});
+canvas.addEventListener('pointermove', (e) => {
+  if (pointers.has(e.pointerId)) pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (pointers.size === 2) {
+    const [a, b] = [...pointers.values()];
+    const d = Math.hypot(a.x - b.x, a.y - b.y);
+    if (pinch > 0) zoomBy(pinch / d);
+    pinch = d;
+    return;
+  }
+  if (drag) {
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (Math.abs(dx) + Math.abs(dy) > 3) drag.moved = true;
+    // Degrees per screen pixel at the centre of the view.
+    const k = (2 * Math.tan(FOV / 2) * view.alt) / canvas.clientHeight * (180 / Math.PI) * 1.1;
+    const dLon = -dx * k / Math.max(0.2, Math.cos(view.lat * Math.PI / 180)), dLat = dy * k;
+    view.lon += dLon; view.lat = Math.max(-85, Math.min(85, view.lat + dLat));
+    const dt = Math.max(1, performance.now() - drag.t);
+    velocity = { lat: dLat / dt * 16, lon: dLon / dt * 16 };
+    drag.x = e.clientX; drag.y = e.clientY; drag.t = performance.now();
+  } else hoverAt(e.clientX, e.clientY);
+});
+const release = (e: PointerEvent) => {
+  pointers.delete(e.pointerId);
+  if (pointers.size < 2) pinch = 0;
+  if (drag && !drag.moved) clickAt(e.clientX, e.clientY);
+  drag = null;
+};
+canvas.addEventListener('pointerup', release);
+canvas.addEventListener('pointercancel', release);
+canvas.addEventListener('pointerleave', () => { hover = 0; tip.hidden = true; });
+canvas.addEventListener('wheel', (e) => { e.preventDefault(); flight = null; idle = false; zoomBy(Math.exp(e.deltaY * 0.0015)); }, { passive: false });
+
+function zoomBy(f: number) { view.alt = Math.max(MIN_ALT, Math.min(MAX_ALT, view.alt * f)); }
+
+function surfaceAt(clientX: number, clientY: number) {
+  const box = canvas.getBoundingClientRect();
+  const x = ((clientX - box.left) / box.width) * 2 - 1, y = 1 - ((clientY - box.top) / box.height) * 2;
+  const cam = cameraOf(view);
+  const tanY = Math.tan(FOV / 2), tanX = tanY * (box.width / box.height);
+  const [sx, sy] = shift();
+  const rd = rayOf(cam, x - sx, y - sy, tanX, tanY);
+  const t = hitSphere(cam.pos, rd);
+  if (t == null) return null;
+  return latLonOf([cam.pos[0] + rd[0] * t, cam.pos[1] + rd[1] * t, cam.pos[2] + rd[2] * t]);
+}
+
+function hoverAt(x: number, y: number) {
+  const at = surfaceAt(x, y);
+  hover = at ? globe.countryAt(at.lat, at.lon) : 0;
+  const c = countries[hover - 1];
+  if (c) { tip.hidden = false; tip.textContent = c.name; tip.style.transform = `translate(${x + 14}px, ${y + 14}px)`; }
+  else tip.hidden = true;
+}
+
+function clickAt(x: number, y: number) {
+  const at = surfaceAt(x, y);
+  if (!at) return;
+  const id = globe.countryAt(at.lat, at.lon);
+  if (id) openCountry(countries[id - 1]);
+}
+
+// ---- search: cities with stories first, then countries ----
+search.addEventListener('input', () => {
+  const q = search.value.trim().toLowerCase();
+  results.innerHTML = '';
+  if (!q) { results.hidden = true; return; }
+  const hits: { label: string; sub: string; go: () => void }[] = [
+    ...PLACES.filter((p) => p.name.toLowerCase().includes(q)).map((p) => ({ label: p.name, sub: p.live ? `${p.places} places with stories` : 'Coming soon', go: () => openPlace(p) })),
+    ...countries.filter((c) => c.name.toLowerCase().includes(q)).slice(0, 6).map((c) => ({ label: c.name, sub: 'Country', go: () => openCountry(c) })),
+  ].slice(0, 8);
+  for (const h of hits) {
+    const li = document.createElement('li');
+    const b = document.createElement('button');
+    b.append(el('span', 'r-name', h.label), el('span', 'r-sub', h.sub));
+    b.addEventListener('click', () => { h.go(); results.hidden = true; search.value = ''; search.blur(); });
+    li.append(b); results.append(li);
+  }
+  results.hidden = hits.length === 0;
+});
+search.addEventListener('keydown', (e) => { if (e.key === 'Enter') (results.querySelector('button') as HTMLButtonElement | null)?.click(); });
+
+for (const b of document.querySelectorAll<HTMLButtonElement>('[data-go]')) b.addEventListener('click', () => openPlace(PLACES.find((p) => p.id === b.dataset.go)!));
+
+// ---- time: the real sun now, or scrubbed through the day ----
+clock.addEventListener('input', () => { hourOffset = Number(clock.value); });
+const now = () => new Date(Date.now() + hourOffset * 3_600_000);
+
+// ---- close-up detail from NASA tiles once the camera is low ----
+let detailKey = '';
+let detailTimer = 0;
+function wantDetail() {
+  clearTimeout(detailTimer);
+  detailTimer = window.setTimeout(async () => {
+    if (view.alt > 0.35) { globe.setDetail(null); detailKey = ''; return; }
+    const degPerPx = ((2 * Math.tan(FOV / 2) * view.alt) / (canvas.clientHeight * Math.min(2, devicePixelRatio))) * (180 / Math.PI);
+    const z = levelFor(degPerPx);
+    const half = Math.min(25, (Math.tan(FOV / 2) * view.alt * (canvas.clientWidth / canvas.clientHeight)) * (180 / Math.PI) * 1.3);
+    const block = blockAround(view.lat, ((view.lon + 540) % 360) - 180, half, z);
+    const key = `${block.z}/${block.row0}/${block.col0}/${block.rows}/${block.cols}`;
+    if (key === detailKey) return;
+    detailKey = key;
+    const img = await stitch(block);
+    if (detailKey === key) globe.setDetail(img, block.box);
+  }, 180);
+}
+
+// ---- every frame ----
+let last = performance.now();
+let lastView = '';
+function frame(t: number) {
+  const dt = Math.min(64, t - last); last = t;
+  if (flight) {
+    const k = Math.min(1, (t - flight.start) / flight.ms), e = ease(k);
+    view.lat = flight.from.lat + (flight.to.lat - flight.from.lat) * e;
+    view.lon = flight.from.lon + (flight.to.lon - flight.from.lon) * e;
+    // Rise a little in the middle of a long flight, as a plane would.
+    const lift = Math.sin(Math.PI * k) * Math.min(1.2, Math.hypot(flight.to.lat - flight.from.lat, flight.to.lon - flight.from.lon) / 60);
+    view.alt = flight.from.alt * (1 - e) + flight.to.alt * e + lift;
+    if (k >= 1) flight = null;
+  } else if (!drag) {
+    view.lat = Math.max(-85, Math.min(85, view.lat + velocity.lat * (dt / 16)));
+    view.lon += velocity.lon * (dt / 16);
+    velocity.lat *= 0.92; velocity.lon *= 0.92;
+    if (idle) view.lon += dt * 0.0022;
+  }
+  const sun = subsolarPoint(now());
+  const { tanX, tanY, cam } = globe.render(view, sun, { time: t / 1000, hover, selected, clouds: 1, fovY: FOV, shift: shift() });
+
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  for (const pin of pins) {
+    const s = project(cam, pin.at, tanX, tanY);
+    if (!s || Math.abs(s.x) > 1.2 || Math.abs(s.y) > 1.2) { pin.el.hidden = true; continue; }
+    pin.el.hidden = !pin.p.live && view.alt > 1.4;
+    const [sx, sy] = shift();
+    pin.el.style.transform = `translate(${((s.x + sx + 1) / 2) * w}px, ${((1 - s.y - sy) / 2) * h}px)`;
+  }
+
+  const d = now();
+  clockText.textContent = hourOffset === 0 ? 'The sun right now' : `${hourOffset > 0 ? '+' : ''}${hourOffset} h: ${d.toUTCString().slice(17, 22)} UTC`;
+
+  const key = `${view.lat.toFixed(2)}/${view.lon.toFixed(2)}/${view.alt.toFixed(3)}`;
+  if (key !== lastView) { lastView = key; wantDetail(); }
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
