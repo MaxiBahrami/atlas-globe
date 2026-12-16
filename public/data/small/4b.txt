@@ -1,0 +1,505 @@
+ATWN-SMALL	1	75
+dongshi	Dongshi		23.457	120.150	14968	TW
+笃坪乡	Duping	笃坪乡	30.931	110.104	14965	CN
+donghe	Donghe		22.924	100.069	14771	CN
+dongargaon	Dongargaon		20.972	80.851	14693	IN
+hetton le hole	Hetton-Le-Hole		54.817	-1.450	14402	GB
+ottweiler	Ottweiler		49.401	7.164	14255	DE
+barsinghausen	Barsinghausen		52.300	9.450	14200	DE
+กนตง	Kantang	กันตัง	7.405	99.516	14156	TH
+ipanguacu	Ipanguaçu		-5.508	-36.859	14131	BR
+खरल	Kharela	खरेला	25.543	79.812	13798	IN
+san giljan	San Ġiljan		35.918	14.490	13792	MT
+gbliglo	Gbliglo		6.135	-7.026	13485	CI
+陡梯子	Jinfeng	陡梯子	31.194	108.561	13355	CN
+zlote lany	Zlote Lany		49.814	19.072	12865	PL
+finspang	Finspång		58.706	15.767	12807	SE
+ban dong phra ram	Ban Dong Phra Ram		14.067	101.400	12703	TH
+yongsan dong	Yongsan-dong		37.544	126.984	12612	KR
+wulflingen kreis 6	Wülflingen (Kreis 6)		47.510	8.683	12598	CH
+viota	Viotá		4.437	-74.522	12589	CO
+barsbuttel	Barsbüttel		53.569	10.168	12363	DE
+nakhon thai	Nakhon Thai		17.101	100.837	12345	TH
+悦崃镇	Yuelai	悦崃镇	30.205	108.267	12298	CN
+gohpur	Gohpur		26.882	93.616	12223	IN
+san pedro de los banos	San Pedro de los Baños		19.670	-99.836	12149	MX
+dongmazar	Dongmazar		43.831	81.851	11932	CN
+san pedro los banos	San Pedro Los Baños		19.625	-99.822	11886	MX
+rudersberg	Rudersberg		48.885	9.529	11726	DE
+زارج	Zārach	زارج	31.991	54.232	11691	IR
+zofingen	Zofingen		47.288	7.946	11655	CH
+ganxi	Ganxi		28.981	108.960	11643	CN
+泔溪	Ganxi	泔溪	28.981	108.960	11643	CN
+瀼渡镇	Rangdu	瀼渡镇	30.593	108.306	11613	CN
+theux	Theux		50.533	5.812	11587	BE
+holesov	Holešov		49.333	17.578	11544	CZ
+ককচ খন	Kakching Khunou	কাকচিং খুনৌ	24.405	93.900	11379	IN
+albox	Albox		37.389	-2.149	11178	ES
+el tejar	El Tejar		19.075	-96.161	11168	MX
+курман кемельчи	Kurman	Курма́н-Кемельчи́	45.503	34.301	11134	UA
+panghyon dong	Panghyŏn-dong		39.887	125.241	11026	KP
+miaoxi	Miaoxi		29.050	108.459	10955	CN
+ош	Krasnoslobodsk	Ош	54.425	43.786	10748	RU
+dongshan	Dongshan		33.761	104.434	10639	CN
+betul bazar	Betūl Bazār		21.856	77.929	10630	IN
+նոր հաճըն	Nor Hachn	Նոր Հաճըն	40.303	44.583	10460	AM
+նոր հաճն	Nor Hachn	Նոր Հաճն	40.303	44.583	10460	AM
+punitaqui	Punitaqui		-30.834	-71.259	10418	CL
+miaoba	Miaoba		31.936	108.518	10342	CN
+dongou	Dongou		2.048	18.055	10188	CG
+иоккха атагlа	Staryye Atagi	Йоккха-Атагlа	43.120	45.741	10183	RU
+gardone val trompia	Gardone Val Trompia		45.691	10.186	10113	IT
+rudesheim am rhein	Rüdesheim am Rhein		49.979	7.924	9921	DE
+heidelberg	Heidelberg		-34.091	20.957	9895	ZA
+adendorf	Adendorf		53.282	10.438	9865	DE
+barsana	Barsāna		27.648	77.376	9815	IN
+копыль	Kopyl’	Копыль	53.152	27.091	9767	BY
+neeroeteren	Neeroeteren		51.092	5.699	9759	BE
+dong khilek	Dong Khilek		14.084	101.427	9640	TH
+обливская	Oblivskaya	Обливская	48.536	42.501	9528	RU
+banos	Baños		-1.397	-78.423	9501	EC
+dongxi zhen	Dōngxī Zhèn		30.272	108.068	9339	CN
+мамонтово	Mamontovo	Мамонтово	52.709	81.624	9275	RU
+san juan de betulia	San Juan de Betulia		9.273	-75.241	9092	CO
+dhuusamarreeb	Dhuusamarreeb		5.536	46.387	9000	SO
+zaoxia	Zaoxia		22.688	113.801	8918	CN
+мамонтовка	Mamontovka	Мамонтовка	55.981	37.820	8817	RU
+miaoya	Miaoya		29.446	107.320	8752	CN
+pezenas	Pézenas		43.460	3.423	8647	FR
+dauphin	Dauphin		51.149	-100.050	8457	CA
+sentilj v slov goricah	Šentilj v Slov. Goricah		46.682	15.648	8452	SI
+anita garibaldi	Anita Garibaldi		-27.689	-51.130	8285	BR
+suksun	Suksun		57.145	57.395	8284	RU
+верхнии мамон	Verkhniy Mamon	Верхний Мамон	50.164	40.389	8278	RU
+lipki	Lipki		54.326	37.520	8277	RU
+dongdai	Dongdai		26.244	119.616	8240	CN
+کهويیراتا	Khuiratta	کهوئیراتا	33.357	74.028	8220	PK
+heiden	Heiden		51.828	6.933	8147	DE
+slov yanoserbsk	Slov`yanoserbsk		48.698	38.981	8065	UA
+خنداب	Khondāb	خنداب	34.393	49.184	7810	IR
+глуск	Glusk	Глуск	52.902	28.683	7800	BY
+глуск дубровіцкі	Glusk	Глуск Дубровіцкі	52.902	28.683	7800	BY
+золачыу	Zolochiv	Золачыў	50.273	35.978	7744	UA
+лысянка	Lysyanka	Лысянка	49.250	30.828	7737	UA
+buharkent	Buharkent		37.964	28.743	7723	TR
+wahn heide	Wahn-Heide		50.859	7.107	7692	DE
+heidberg	Heidberg		52.227	10.531	7661	DE
+jangalpur	Jangalpur		23.827	86.579	7603	IN
+welverdiend	Welverdiend		-24.580	31.326	7601	ZA
+coxen hole	Coxen Hole		16.316	-86.540	7514	HN
+slovenska bistrica	Slovenska Bistrica		46.393	15.573	7454	SI
+jangada	Jangada		-15.236	-56.489	7447	BR
+abtsgmund	Abtsgmünd		48.895	10.002	7381	DE
+vembadithalam	Vembadithalam		11.567	78.011	7331	IN
+trombudo central	Trombudo Central		-27.299	-49.790	7274	BR
+мамоново	Mamonovo	Мамоново	54.464	19.938	7271	RU
+slovenj gradec	Slovenj Gradec		46.511	15.084	7249	SI
+banovici	Banovići		44.406	18.526	7211	BA
+la concepcion de los banos	La Concepción de los Baños		19.683	-99.861	7207	MX
+santa anita huiloac	Santa Anita Huiloac		19.388	-98.144	7183	MX
+سلواد	Silwād	سلواد	31.976	35.261	7006	PS
+heidesheim	Heidesheim		49.582	8.195	6976	DE
+el diez	El Diez		24.724	-107.452	6939	MX
+эндиреи	Endirey	Эндирей	43.163	46.654	6927	RU
+miaoquan	Miaoquan		28.640	109.004	6874	CN
+dong an	Dong’an		31.778	109.086	6834	CN
+小林	Xiaolin	小林	29.788	105.852	6753	CN
+donges	Donges		47.318	-2.075	6749	FR
+cintruenigo	Cintruénigo		42.079	-1.805	6708	ES
+barsur	Barsur		19.136	81.384	6636	IN
+دوست محمد	Dūst Moḩammad Khān	دوست محمد	31.145	61.792	6621	IR
+دوست محمد خان	Dūst Moḩammad Khān	دوست محمد خان	31.145	61.792	6621	IR
+lomas de santa anita	Lomas de Santa Anita		32.543	-116.651	6604	MX
+копычинцы	Kopychyntsi	Копычинцы	49.103	25.912	6502	UA
+eldivan	Eldivan		40.530	33.499	6397	TR
+trompsburg	Trompsburg		-30.034	25.780	6395	ZA
+huehuetan estacion ffcc	Huehuetán Estación FFCC		15.011	-92.407	6314	MX
+slovensky grob	Slovenský Grob		48.258	17.274	6290	SK
+barsana	Bârsana		47.817	24.067	6266	RO
+草津町	Kusatsu	草津町	36.617	138.600	6255	JP
+bidiouan	Bidiouan		6.615	-6.237	6184	CI
+tafihan	Tafīhān		29.421	52.664	6170	IR
+rahud	Rāhud		21.813	82.506	6160	IN
+dongyuan	Dongyuan		24.917	118.752	6100	CN
+staporkow	Stąporków		51.138	20.572	5946	PL
+dongditou	Dongditou		39.266	117.373	5925	CN
+venta de banos	Venta de Baños		41.921	-4.491	5918	ES
+miao	Miāo		27.493	96.181	5841	IN
+宜野座村	Ginoza	宜野座村	26.483	127.978	5833	JP
+borivali tarf rahur	Borivali Tarf Rahur		19.375	73.179	5780	IN
+κατω αχαια	Káto Achaḯa	Κάτω Αχαΐα	38.150	21.550	5752	GR
+felahiye	Felahiye		39.091	35.567	5716	TR
+barsovo	Barsovo		61.253	73.188	5710	RU
+ovari paravarnattam	Ovari Paravarnattam		8.277	77.891	5694	IN
+葛巻町	Kuzumaki	葛巻町	40.041	141.440	5634	JP
+neersen	Neersen		51.254	6.477	5530	DE
+barsukovskaya	Barsukovskaya		44.763	41.819	5529	RU
+ابو حمیظه	Abū Ḩomeyz̧eh	ابو حمیظه	31.529	48.220	5506	IR
+梅窩	Mui Wo Kau Tsuen	梅窩	22.269	113.986	5485	HK
+ազիզբեկով	Vayk	Ազիզբեկով	39.690	45.469	5453	AM
+fuente obejuna	Fuente Obejuna		38.267	-5.417	5451	ES
+bar sur aube	Bar-sur-Aube		48.233	4.706	5387	FR
+akgonur	Akgoňur		38.091	58.061	5375	TM
+cizhu	Cizhu		30.660	108.505	5272	CN
+banoufla	Banoufla		7.120	-6.318	5264	CI
+ponggae dong	Ponggae-dong		33.491	126.594	5166	KR
+ali berdukovskiy	Ali-Berdukovskiy		43.990	41.742	5093	RU
+staplehurst	Staplehurst		51.161	0.552	5051	GB
+welver	Welver		51.617	7.967	5030	DE
+コシミス	Koshimizu	コシミズ	43.859	144.465	5029	JP
+heideck	Heideck		49.134	11.127	5011	DE
+guemene penfao	Guémené-Penfao		47.630	-1.833	4963	FR
+heideviertel	Heideviertel		52.379	9.816	4944	DE
+bidihe	Bidihé		6.193	-5.625	4894	CI
+puilboreau	Puilboreau		46.186	-1.118	4887	FR
+slovenske konjice	Slovenske Konjice		46.337	15.423	4869	SI
+opovo	Opovo		45.052	20.430	4769	RS
+jangiyeh	Jangīyeh		31.240	48.623	4644	IR
+bograd	Bograd		54.225	90.849	4623	RU
+heidstock	Heidstock		49.256	6.882	4550	DE
+dongnigu	Dongnigu		39.017	117.444	4447	CN
+alibago	Alibago		17.117	121.867	4446	PH
+کرد کندی	Kord Kandī	کرد کندی	37.957	46.956	4439	IR
+conceicao de ipanema	Conceição de Ipanema		-19.928	-41.694	4409	BR
+buhangin	Buhangin		6.491	125.547	4391	PH
+sijhua	Sijhua		23.769	86.169	4376	IN
+diattakounda	Diattakounda		12.570	-15.684	4356	SN
+diatokro	Diatokro		5.395	-3.344	4329	CI
+նոր հաչաջուր	Achajur	Նոր Հաչաջուր	40.988	45.150	4304	AM
+bouxieres aux dames	Bouxières-aux-Dames		48.754	6.163	4205	FR
+odzun	Odzun		41.053	44.613	4196	AM
+knebworth	Knebworth		51.867	-0.184	4155	GB
+отказное	Otkaznoye	Отказное	44.326	43.861	4090	RU
+santa barbara de nexe	Santa Bárbara de Nexe		37.106	-7.966	4087	PT
+finsing	Finsing		48.216	11.824	4068	DE
+aur	Aur		31.068	76.002	4063	IN
+tafi del valle	Tafí del Valle		-26.852	-65.711	4028	AR
+braco do trombudo	Braço do Trombudo		-27.358	-49.886	4026	BR
+novi banovci	Novi Banovci		44.957	20.281	4007	RS
+dongling	Dongling		24.983	118.898	4000	CN
+dongxi	Dongxi		32.066	106.248	4000	CN
+villa general guemes	Villa General Guemes		-24.755	-59.489	4000	AR
+heiden	Heiden		47.443	9.533	3999	CH
+bouxwiller	Bouxwiller		48.825	7.481	3994	FR
+banocboc	Banocboc		14.300	122.583	3963	PH
+le neubourg	Le Neubourg		49.150	0.910	3947	FR
+нижнии мамон	Nizhniy Mamon	Нижний Мамон	50.194	40.508	3914	RU
+spytkowice	Spytkowice		49.997	19.511	3898	PL
+albota de jos	Albota de Jos		44.767	24.833	3866	RO
+bar sur seine	Bar-sur-Seine		48.113	4.377	3838	FR
+nakhula grant	Nakhula Grant		26.122	92.210	3806	IN
+alibunar	Alibunar		45.081	20.966	3803	RS
+guemenedou	Guéménédou		6.214	-6.022	3798	CI
+freixo de espada a cinta	Freixo de Espada à Cinta		41.090	-6.806	3780	PT
+zhaishi miaozu dongzuxiang	Zhaishi Miaozu Dongzuxiang		26.501	110.044	3750	CN
+матрвіівка	Matviivka	Матрвіївка	47.074	35.145	3716	UA
+banog sur	Banog Sur		16.165	119.898	3699	PH
+banov	Bánov		48.047	18.188	3672	SK
+высшетарасовка	Vyshchetarasivka	Высшетарасовка	47.571	34.881	3651	UA
+bala deza	Bālā Dezā		36.511	53.074	3632	IR
+barsuki	Barsuki		54.265	37.487	3500	RU
+dongo	Dongo		46.130	9.282	3407	IT
+stari banovci	Stari Banovci		44.984	20.284	3393	RS
+tromello	Tromello		45.209	8.871	3393	IT
+spytkowice	Spytkowice		49.577	19.833	3390	PL
+donghu	Donghu		26.235	119.514	3360	CN
+lenart v slovenskih goricah	Lenart v Slovenskih Goricah		46.577	15.832	3285	SI
+anitapolis	Anitápolis		-27.902	-49.129	3267	BR
+slovenska lupca	Slovenská Ľupča		48.765	19.275	3260	SK
+welverdiend	Welverdiend		-26.388	27.278	3244	ZA
+cmielow	Ćmielów		50.890	21.514	3194	PL
+лососина	Lososina	Лососина	48.999	140.317	3151	RU
+czyzowice	Czyżowice		49.985	18.404	3128	PL
+trombas	Trombas		-13.509	-48.740	3120	BR
+rudelzhausen	Rudelzhausen		48.600	11.767	3114	DE
+piszczac	Piszczac		51.981	23.377	3087	PL
+ruderting	Ruderting		48.650	13.417	3074	DE
+les rousses	Les Rousses		46.484	6.063	3048	FR
+adenau	Adenau		50.382	6.933	2995	DE
+eksochi	Eksochí		39.687	20.822	2975	GR
+buhayivka	Buhayivka		48.418	38.859	2972	UA
+dongu	Dongu		19.844	-99.587	2961	MX
+dezak	Dezak		32.081	50.964	2942	IR
+borgofranco d ivrea	Borgofranco d'Ivrea		45.516	7.859	2918	IT
+tafissou	Tafissou		6.433	-5.107	2898	CI
+staples	Staples		46.356	-94.792	2885	US
+քևդարլի	Panik	Քևդարլի	40.664	43.971	2883	AM
+dongbo	Dongbo		5.408	-4.832	2870	CI
+saint vrain	Saint-Vrain		48.543	2.333	2816	FR
+alibunan	Alibunan		11.147	122.459	2798	PH
+les fins	Les Fins		47.078	6.630	2797	FR
+jalpa de los banos	Jalpa de los Baños		19.678	-99.874	2786	MX
+hurup	Hurup		56.749	8.420	2769	DK
+barslov	Bårslöv		56.009	12.806	2753	SE
+firovo	Firovo		57.481	33.702	2746	RU
+tejalpa	Tejalpa		19.250	-99.764	2729	MX
+lanycsok	Lánycsók		46.005	18.625	2707	HU
+vendeuvre sur barse	Vendeuvre-sur-Barse		48.238	4.469	2703	FR
+iwkowa	Iwkowa		49.817	20.590	2699	PL
+hinundayan	Hinundayan		10.352	125.251	2693	PH
+czyzew	Czyżew		52.798	22.312	2670	PL
+lanying	Lanying		31.431	109.799	2667	CN
+luis m cintron	Luis M. Cintron		18.300	-65.638	2634	PR
+banos de la encina	Baños de la Encina		38.174	-3.775	2611	ES
+cintolese	Cintolese		43.846	10.826	2611	IT
+andou mbatto	Andou Mbatto		5.405	-3.657	2596	CI
+heidenheim	Heidenheim		49.017	10.743	2589	DE
+dong erying	Dong’erying		39.958	117.279	2583	CN
+san jose tejamanil	San José Tejamanil		19.431	-99.359	2578	MX
+alibug	Alibug		12.229	121.228	2576	PH
+buhatan	Buhatan		12.976	124.048	2556	PH
+cintegabelle	Cintegabelle		43.314	1.531	2516	FR
+poreba spytkowska	Poręba Spytkowska		49.940	20.554	2500	PL
+orpund	Orpund		47.139	7.308	2488	CH
+neerbeek	Neerbeek		50.950	5.815	2480	NL
+wadgaon tejan	Wadgaon Tejan		20.052	76.511	2457	IN
+barsau de sus	Bârsău de Sus		47.600	23.217	2452	RO
+wiyumiririe	Wiyumiririe		-0.077	36.580	2449	KE
+cinto caomaggiore	Cinto Caomaggiore		45.828	12.781	2448	IT
+dongchongcun	Dongchongcun		26.540	119.833	2440	CN
+rudenkivka	Rudenkivka		49.325	34.405	2440	UA
+دوست ایران	Dūst-e Īrān	دوست ایران	29.785	51.784	2424	IR
+yunquera de henares	Yunquera de Henares		40.751	-3.163	2420	ES
+unter abtsteinach	Unter-Abtsteinach		49.527	8.787	2414	DE
+finstrom	Finström		60.267	19.933	2412	AX
+rudesheim	Rüdesheim		49.845	7.815	2408	DE
+el divisador	El Divisador		20.577	-101.158	2389	MX
+heidenreichstein	Heidenreichstein		48.867	15.117	2386	AT
+خان مير	Khān Amīr	خان مير	37.779	45.992	2381	IR
+خان میر	Khān Amīr	خان میر	37.779	45.992	2381	IR
+les rosiers sur loire	Les Rosiers-sur-Loire		47.352	-0.225	2365	FR
+diatar	Diatar		16.634	-14.917	2353	SN
+henagar	Henagar		34.635	-85.767	2346	US
+banos	Banos		12.646	120.910	2340	PH
+ruderswil	Rüderswil		46.984	7.722	2329	CH
+باشمن	Bashman	باشمن	37.490	49.380	2320	IR
+eldingen	Eldingen		52.684	10.344	2318	DE
+zurgena	Zurgena		37.342	-2.040	2317	ES
+san felipe tejalapam	San Felipe Tejalápam		17.111	-96.854	2308	MX
+slovyanka	Slovyanka		48.401	36.716	2304	UA
+ceauru	Ceauru		45.012	23.202	2295	RO
+lany	Lány		50.125	13.950	2262	CZ
+նաիրի	Hatsik	Նաիրի	40.171	43.950	2259	AM
+матроска	Matroska	Матроска	45.342	28.781	2259	UA
+матросская	Matroska	Матросская	45.342	28.781	2259	UA
+матроська	Matroska	Матроська	45.342	28.781	2259	UA
+czchow	Czchów		49.837	20.681	2256	PL
+sungai durian	Sungai Durian		4.317	101.050	2253	MY
+alor janggus	Alor Janggus		6.174	100.312	2243	MY
+henan	Henån		58.238	11.676	2243	SE
+heidgraben	Heidgraben		53.708	9.681	2241	DE
+karolino buhaz	Karolino-Buhaz		46.144	30.531	2241	UA
+quebrada bonita adentro	Quebrada Bonita Adentro		9.296	-79.706	2229	PA
+rotgesbuttel	Rötgesbüttel		52.417	10.533	2216	DE
+adendia	Adèndia		7.760	-3.010	2210	CI
+lipka	Lipka		53.496	17.251	2200	PL
+banov	Bánov		48.988	17.718	2178	CZ
+neerheylissem	Neerheylissem		50.758	4.988	2175	BE
+el diamante de echeverria	El Diamante de Echeverría		16.112	-92.879	2157	MX
+wulften	Wulften		51.660	10.174	2127	DE
+barsac	Barsac		44.608	-0.317	2123	FR
+anitrella chiaiamari	Anitrella-Chiaiamari		41.638	13.548	2108	IT
+pegram	Pegram		36.101	-87.051	2108	US
+nakhl e ebrahimi	Nakhl-e Ebrāhīmī		27.131	56.915	2094	IR
+cintsa mouth west	Cintsa Mouth West		-32.845	28.116	2084	ZA
+heidenau	Heidenau		53.314	9.652	2081	DE
+anito	Anito		12.450	125.289	2071	PH
+bozeat	Bozeat		52.223	-0.673	2052	GB
+san francisco banos de agua caliente	San Francisco (Baños de Agua Caliente)		21.074	-101.473	2044	MX
+krun	Krün		47.505	11.279	2032	DE
+bozel	Bozel		45.443	6.649	2028	FR
+slovenski javornik	Slovenski Javornik		46.426	14.087	2002	SI
+ഓറവൽ	Auroville	ഓറോവിൽ	12.005	79.809	2000	IN
+banos de molgas	Baños de Molgas		42.241	-7.672	1992	ES
+亀島	Kameshima	亀島	35.666	135.292	1986	JP
+les roches de condrieu	Les Roches-de-Condrieu		45.453	4.767	1968	FR
+жеребкове	Zherebkove	Жеребкове	47.840	29.875	1967	UA
+жеребково	Zherebkove	Жеребково	47.840	29.875	1967	UA
+pa in deza	Pā’īn Dezā		36.530	53.080	1945	IR
+ivora	Ivorá		-29.520	-53.581	1929	BR
+tromabo	Tromabo		6.721	-4.708	1926	CI
+guemez	Güémez		23.919	-99.006	1925	MX
+tuczno	Tuczno		53.194	16.154	1919	PL
+barsa	Bârsa		46.383	22.067	1901	RO
+san pedro tejalpa	San Pedro Tejalpa		19.256	-99.792	1892	MX
+adendro	Ádendro		40.671	22.605	1889	GR
+уурас	Vysotsk	Уурас	60.625	28.568	1873	RU
+mbattra	Mbattra		5.965	-4.132	1871	CI
+albota	Albota		44.783	24.850	1865	RO
+slovenska ves	Slovenská Ves		49.225	20.425	1859	SK
+ali beyglu	‘Alī Beyglū		38.176	45.514	1828	IR
+betulia	Betulia		21.759	-102.020	1801	MX
+santa maria de los banos	Santa María de los Baños		20.791	-100.313	1801	MX
+neerijse	Neerijse		50.817	4.624	1789	BE
+san pablo tejalpa	San Pablo Tejalpa		18.867	-99.591	1782	MX
+rudersdorf	Rudersdorf		47.051	16.120	1777	AT
+adenbuttel	Adenbüttel		52.380	10.451	1762	DE
+bidingen	Bidingen		47.830	10.726	1738	DE
+banovo polje	Banovo Polje		44.910	19.449	1732	RS
+heidelberg	Heidelberg		26.197	-97.880	1725	US
+slovechne	Slovechne		51.379	28.349	1725	UA
+neerharen	Neerharen		50.910	5.680	1720	BE
+betulia	Betulia		6.901	-73.283	1716	CO
+sebastian lerdo de tejada	Sebastián Lerdo de Tejada		23.954	-104.636	1712	MX
+ruderatshofen	Ruderatshofen		47.817	10.583	1709	DE
+liepvre	Lièpvre		48.272	7.282	1708	FR
+banos de rio tobia	Baños de Río Tobía		42.335	-2.761	1698	ES
+spytihnev	Spytihněv		49.141	17.498	1692	CZ
+buhalnita	Buhalnița		47.379	26.915	1686	RO
+ein vered	Ein Vered		32.267	34.933	1673	IL
+sebastian lerdo de tejada	Sebastián Lerdo de Tejada		19.390	-99.725	1673	MX
+bogrenyoa	Bogrényoa		6.090	-6.013	1651	CI
+خنداب	Khondāb	خنداب	36.264	48.493	1646	IR
+san diego de los banos	San Diego de Los Baños		22.647	-83.368	1643	CU
+santa anita	Santa Anita		21.018	-100.334	1620	MX
+سلوانا	Sīlvānā	سِلوانا	37.422	44.853	1614	IR
+سلوانق	Sīlvānā	سِلوانَق	37.422	44.853	1614	IR
+dongzhaogezhuang	Dongzhaogezhuang		39.949	117.370	1613	CN
+sluderno	Sluderno		46.665	10.583	1611	IT
+cintre	Cintré		48.106	-1.872	1601	FR
+neerim south	Neerim South		-38.017	145.954	1599	AU
+ity	Ity		6.884	-8.119	1595	CI
+stapelfeld	Stapelfeld		53.606	10.215	1586	DE
+wulfsen	Wulfsen		53.302	10.143	1582	DE
+neerlinter	Neerlinter		50.840	5.023	1574	BE
+cintalapa	Cintalapa		16.924	-91.362	1571	MX
+albiano d ivrea	Albiano d'Ivrea		45.434	7.948	1559	IT
+لسکو کلایه	Laskū Kalāyeh	لسکو کلایه	37.378	50.027	1555	IR
+guemou	Guémou		9.429	-6.560	1542	CI
+cublac	Cublac		45.145	1.306	1540	FR
+kampung dong	Kampung Dong		3.896	101.895	1530	MY
+аклеиз	Andriyivka	Аклеи́з	44.817	33.563	1498	UA
+wulfershausen	Wülfershausen		50.332	10.341	1469	DE
+lusigny sur barse	Lusigny-sur-Barse		48.255	4.269	1465	FR
+obejo	Obejo		38.133	-4.800	1464	ES
+cascinette d ivrea	Cascinette d'Ivrea		45.480	7.906	1460	IT
+abtsdorf	Abtsdorf		51.890	12.725	1457	DE
+oytier saint oblas	Oytier-Saint-Oblas		45.558	5.031	1453	FR
+buhayivka	Buhayivka		49.426	32.940	1448	UA
+buhas	Buhas		47.638	37.561	1446	UA
+dongtazhuang	Dongtazhuang		39.894	117.337	1440	CN
+neerach	Neerach		47.511	8.471	1435	CH
+vierset barse	Vierset-Barse		50.484	5.298	1434	BE
+finsterbergen	Finsterbergen		50.835	10.589	1426	DE
+passo ripe	Passo Ripe		43.656	13.122	1414	IT
+santa anita	Santa Anita		17.426	-98.719	1408	MX
+les riceys	Les Riceys		47.994	4.370	1401	FR
+dongjituo	Dongjituo		39.422	117.574	1400	CN
+матросы	Matrosy	Матросы	61.780	33.813	1400	RU
+dongara	Dongara		-29.238	114.927	1390	AU
+dongshan dongzuxiang	Dongshan Dongzuxiang		26.595	109.897	1390	CN
+stapelburg	Stapelburg		51.901	10.662	1386	DE
+nhagar	Nhagar		15.105	-23.673	1381	CV
+el diamante la retranca	El Diamante (La Retranca)		30.846	-112.640	1374	MX
+santa anita	Santa Anita		20.470	-100.815	1374	MX
+pezens	Pezens		43.254	2.269	1372	FR
+guemar	Guémar		48.189	7.397	1370	FR
+alborada	Alborada		19.450	-96.871	1362	MX
+henanbihen	Hénanbihen		48.561	-2.377	1354	FR
+holeby	Holeby		54.711	11.464	1352	DK
+holetown	Holetown		13.187	-59.638	1350	BB
+barranco adentro	Barranco Adentro		9.532	-82.729	1349	PA
+bouxieres aux chenes	Bouxières-aux-Chênes		48.772	6.262	1343	FR
+kouwovogo	Kouwovogo		9.629	-5.551	1336	CI
+neerkant	Neerkant		51.368	5.867	1325	NL
+kampung simpang durian	Kampung Simpang Durian		3.101	102.222	1319	MY
+يلمه خندان	Yolmeh Khandān	يلمه خندان	37.020	54.499	1313	IR
+يولمه خندان	Yolmeh Khandān	يولمه خندان	37.020	54.499	1313	IR
+zhuzhoujiang miaozuxiang	Zhuzhoujiang Miaozuxiang		26.675	110.072	1310	CN
+ripe	Ripe		43.669	13.106	1304	IT
+бии акаи кемельчи	Aleksandrovka	Бий-Ака́й-Кемельчи́	45.577	34.099	1301	UA
+dyadkovychi	Dyadkovychi		50.606	26.050	1298	UA
+lenesice	Lenešice		50.375	13.766	1298	CZ
+guemene sur scorff	Guémené-sur-Scorff		48.068	-3.205	1289	FR
+huis ter heide	Huis ter Heide		52.112	5.256	1285	NL
+santa anita	Santa Anita		32.101	-116.869	1284	MX
+ceauce	Ceaucé		48.494	-0.625	1279	FR
+santa anita	Santa Anita		-32.174	-58.785	1254	AR
+dauphin island	Dauphin Island		30.255	-88.110	1251	US
+smartno pri slovenj gradcu	Šmartno pri Slovenj Gradcu		46.489	15.107	1250	SI
+einville au jard	Einville-au-Jard		48.656	6.484	1241	FR
+cintei	Cintei		46.444	21.566	1239	RO
+albocasser	Albocàsser		40.350	0.033	1234	ES
+heidelberg	Heidelberg		40.392	-80.091	1231	US
+vemb	Vemb		56.342	8.337	1224	DK
+wulfen	Wulfen		51.819	11.931	1215	DE
+poturo	Poturo		18.826	-101.613	1203	MX
+rudeni	Rudeni		44.472	25.973	1203	RO
+hanmer springs	Hanmer Springs		-42.517	172.817	1180	NZ
+hurup	Hürup		54.750	9.533	1180	DE
+neerwinden	Neerwinden		50.768	5.040	1165	BE
+высшии булатец	Vyshchyi Bulatets	Высший Булатец	50.030	32.900	1144	UA
+la vraie croix	La Vraie-Croix		47.690	-2.544	1138	FR
+theuma	Theuma		50.470	12.222	1132	DE
+գոշ	Gosh	Գոշ	40.731	45.000	1123	AM
+rotgla y corbera	Rotglá y Corbera		39.005	-0.565	1114	ES
+dove holes	Dove Holes		53.298	-1.888	1113	GB
+cublize	Cublize		46.018	4.377	1112	FR
+donguikro	Donguikro		7.527	-4.003	1101	CI
+шульгин лог	Shul’gin Log	Шульгин Лог	52.170	85.856	1100	RU
+rude	Rude		45.767	15.667	1087	HR
+slovenske nove mesto	Slovenské Nové Mesto		48.401	21.667	1074	SK
+cintra	Cintra		-32.306	-62.652	1054	AR
+finschhafen	Finschhafen		-6.604	147.848	1054	PG
+hoya de cintora la hoya de arriba	Hoya de Cintora (La Hoya de Arriba)		20.364	-101.208	1050	MX
+heide	Heide		51.068	5.872	1040	NL
+heidelberg	Heidelberg		43.517	-80.616	1032	CA
+tejaluca	Tejaluca		18.637	-98.250	1030	MX
+san juan tejaluca	San Juan Tejaluca		18.899	-98.405	1027	MX
+adenstedt	Adenstedt		51.999	9.935	1020	DE
+colonia alborada	Colonia Alborada		16.882	-99.818	1018	MX
+oblarn	Öblarn		47.459	13.990	998	AT
+lugnano in teverina	Lugnano in Teverina		42.576	12.333	997	IT
+alborache	Alborache		39.383	-0.767	948	ES
+albondon	Albondón		36.828	-3.211	916	ES
+cimanes del tejar	Cimanes del Tejar		42.618	-5.805	872	ES
+ovaro	Ovaro		46.484	12.867	840	IT
+huruiesti	Huruiești		46.267	27.250	801	RO
+alborea	Alborea		39.283	-1.383	795	ES
+potuga	Potuga		8.066	-80.621	795	PA
+sv trojica v slov goricah	Sv. Trojica v Slov. Goricah		46.577	15.877	754	SI
+espinosa de henares	Espinosa de Henares		40.901	-3.070	668	ES
+banos de montemayor	Baños de Montemayor		40.317	-5.860	643	ES
+dezanovac	Dežanovac		45.571	17.087	608	HR
+tuczepy	Tuczępy		50.517	20.992	575	PL
+punitovci	Punitovci		45.433	18.416	566	HR
+norquinco	Ñorquincó		-41.850	-70.902	565	AR
+albonese	Albonese		45.293	8.706	558	IT
+albons	Albons		42.104	3.084	558	ES
+tortola de henares	Tórtola de Henares		40.704	-3.123	487	ES
+aur	Aur		8.150	171.169	438	MH
+banos de valdearados	Baños de Valdearados		41.770	-3.556	413	ES
+arahuay	Arahuay		-11.622	-76.669	356	PE
+banobarez	Bañobárez		40.848	-6.613	356	ES
+deza	Deza		41.464	-2.020	343	ES
+lajas adentro	Lajas Adentro		8.249	-81.880	342	PA
+cinte tesino	Cinte Tesino		46.057	11.614	332	IT
+erto	Erto		46.276	12.371	328	IT
+stapleton	Stapleton		41.480	-100.513	311	US
+poveda de las cintas	Poveda de las Cintas		41.046	-5.260	303	ES
+jircan	Jircan		-9.247	-76.718	282	PE
+el tejar	El Tejar		8.432	-82.569	267	PA
+lugnacco	Lugnacco		45.445	7.782	265	IT
+henarejos	Henarejos		39.867	-1.483	244	ES
+respenda de la pena	Respenda de la Peña		42.765	-4.685	219	ES
+ruden	Ruden		46.658	14.776	214	AT
+albornos	Albornos		40.838	-4.881	212	ES
+albosaggia	Albosaggia		46.147	9.854	191	IT
+tejado	Tejado		41.589	-2.267	184	ES
+banon	Bañón		40.838	-1.191	179	ES
+tejadillos	Tejadillos		40.133	-1.633	176	ES
+ripe san ginesio	Ripe San Ginesio		43.142	13.367	161	IT
+sv ana v slov goricah	Sv. Ana v Slov. Goricah		46.649	15.844	155	SI
+puebla de alborton	Puebla de Albortón		41.385	-0.856	150	ES
+alborge	Alborge		41.334	-0.357	128	ES
+cintano	Cintano		45.428	7.688	122	IT
+castejon de henares	Castejón de Henares		40.938	-2.787	108	ES
+banos de rioja	Baños de Rioja		42.512	-2.946	93	ES
+pont bozet	Pont-Bozet		45.607	7.686	89	IT
+arahuetes	Arahuetes		41.138	-3.857	58	ES
+ojos albos	Ojos-Albos		40.706	-4.516	58	ES
+villaseca de henares	Villaseca de Henares		40.961	-2.798	56	ES
+cubla	Cubla		40.210	-1.079	49	ES
+tejada	Tejada		41.952	-3.535	41	ES
+segura de los banos	Segura de los Baños		40.941	-0.951	36	ES
+banos de tajo	Baños de Tajo		40.717	-1.967	30	ES

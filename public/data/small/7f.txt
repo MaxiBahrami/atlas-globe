@@ -1,0 +1,970 @@
+ATWN-SMALL	1	127
+sanpetru	Sânpetru		45.711	25.637	15000	RO
+高坂	Takasaka	高坂	36.000	139.400	15000	JP
+san pedro sacatepequez	San Pedro Sacatepéquez		14.686	-90.643	14315	GT
+rio bonito do iguacu	Rio Bonito do Iguaçu		-25.491	-52.526	13929	BR
+верхнеднепровскии	Verkhnedneprovskiy	Верхнеднепровский	54.981	33.346	13903	RU
+верхнедняпроускі	Verkhnedneprovskiy	Верхнедняпроўскі	54.981	33.346	13903	RU
+верхньодніпровськии	Verkhnedneprovskiy	Верхньодніпровський	54.981	33.346	13903	RU
+верхњедњепровски	Verkhnedneprovskiy	Верхњедњепровски	54.981	33.346	13903	RU
+joaquim pires	Joaquim Pires		-3.508	-42.198	13886	BR
+iguatemi	Iguatemi		-23.680	-54.561	13808	BR
+san pedro pochutla	San Pedro Pochutla		15.746	-96.466	13685	MX
+san pablo	San Pablo		14.933	-92.004	13668	GT
+san pietro vernotico	San Pietro Vernotico		40.489	17.998	13667	IT
+san pedro tultepec	San Pedro Tultepec		19.266	-99.510	13634	MX
+нова адэса	Nova Odesa	Нова Адэса	47.313	31.770	13547	UA
+croxley green	Croxley Green		51.633	-0.450	13500	GB
+kranuan	Kranuan		16.707	103.079	13475	TH
+polazna	Polazna		58.292	56.416	12973	RU
+port neches	Port Neches		29.991	-93.959	12786	US
+stupava	Stupava		48.275	17.032	12744	SK
+nova prata do iguacu	Nova Prata do Iguaçu		-25.633	-53.347	12699	BR
+artondale	Artondale		47.300	-122.621	12653	US
+san pedro apatlaco	San Pedro Apatlaco		18.793	-98.960	12630	MX
+pola de siero	Pola de Siero		43.392	-5.663	12615	ES
+vaires sur marne	Vaires-sur-Marne		48.876	2.640	12547	FR
+makutano	Makutano		-1.412	37.471	12396	KE
+notodden	Notodden		59.559	9.259	12359	NO
+верх тагил	Verkhniy Tagil	Верх.Тагил	57.374	59.954	12358	RU
+верхнии тагил	Verkhniy Tagil	Верхний Тагил	57.374	59.954	12358	RU
+polaia kalan	Polāia Kalān		23.212	76.553	12268	IN
+南阳	Nanyang	南阳	33.957	104.643	12267	CN
+захаамин хот	Zakamensk	Захаамин хот	50.376	103.287	12250	RU
+aldeia de paio pires	Aldeia de Paio Pires		38.617	-9.083	12179	PT
+san pedro de los banos	San Pedro de los Baños		19.670	-99.836	12149	MX
+емецк	Yemetsk	Емецк	63.472	41.780	12000	RU
+san pedro cahro	San Pedro Cahro		20.115	-102.653	11987	MX
+san pedro los banos	San Pedro Los Baños		19.625	-99.822	11886	MX
+san prisco	San Prisco		41.086	14.277	11869	IT
+北谭庄	Beitanzhuang	北谭庄	38.513	114.288	11755	CN
+bela vista do maranhao	Bela Vista do Maranhão		-3.741	-45.251	11750	BR
+blandford forum	Blandford Forum		50.861	-2.162	11694	GB
+rio do pires	Rio do Pires		-13.128	-42.292	11663	BR
+belaya kholunitsa	Belaya Kholunitsa		58.840	50.839	11658	RU
+qugaona	Qugaona		33.433	104.627	11581	CN
+san pedro martir	San Pedro Mártir		20.618	-100.470	11552	MX
+san pedro de ycuamandyyu	San Pedro de Ycuamandyyú		-24.085	-57.087	11548	PY
+san pedro	San Pedro		9.396	-75.065	11489	CO
+san pedro tlaltizapan	San Pedro Tlaltizapan		19.199	-99.499	11472	MX
+shipunovo	Shipunovo		52.217	82.267	11431	RU
+struer	Struer		56.492	8.594	11317	DK
+jemeppe sur meuse	Jemeppe-sur-Meuse		50.617	5.498	11312	BE
+belaguntha	Belaguntha		19.882	84.638	11297	IN
+san pablo atlazalpan	San Pablo Atlazalpan		19.217	-98.908	11236	MX
+همدانک	Hamadānak	همدانک	35.543	51.140	11216	IR
+همدانگ	Hamadānak	همدانگ	35.543	51.140	11216	IR
+saint andre les vergers	Saint-André-les-Vergers		48.285	4.052	11203	FR
+તવગ	Tawang Town	તવાંગ	27.574	91.795	11202	IN
+vinohrady	Vinohrady		49.207	16.663	11202	CZ
+pola de lena	Pola de Lena		43.161	-5.829	11086	ES
+iguaraci	Iguaraci		-7.835	-37.515	11081	BR
+etropole	Etropole		42.833	23.996	11031	BG
+pires ferreira	Pires Ferreira		-4.247	-40.645	11001	BR
+hericourt	Héricourt		47.573	6.761	10985	FR
+kiamba	Kiamba		5.989	124.624	10979	PH
+верхняя синячиха	Verkhnyaya Sinyachikha	Верхняя Синячиха	57.976	61.667	10964	RU
+san pedro de atacama	San Pedro de Atacama		-22.911	-68.201	10960	CL
+an hoa	An Hòa		10.297	105.744	10700	VN
+bela crkva	Bela Crkva		44.898	21.417	10675	RS
+bela vista	Bela Vista		-7.812	13.799	10648	AO
+верхня тура	Verkhnyaya Tura	Верхня Тура	58.361	59.807	10608	RU
+верхняя тура	Verkhnyaya Tura	Верхняя Тура	58.361	59.807	10608	RU
+верхњаја тура	Verkhnyaya Tura	Верхњаја Тура	58.361	59.807	10608	RU
+jupille sur meuse	Jupille-sur-Meuse		50.646	5.633	10604	BE
+san pedro zacapa	San Pedro Zacapa		14.757	-88.114	10535	HN
+heris	Herīs		38.248	47.117	10515	IR
+struthers	Struthers		41.053	-80.608	10375	US
+makungu	Makungu		-8.733	35.283	10291	TZ
+byala slatina	Byala Slatina		43.467	23.933	10282	BG
+верхнеуральск	Verkhneural’sk	Верхнеуральск	53.879	59.217	10267	RU
+верховцево	Verkhivtseve	Верховцево	48.481	34.240	10262	UA
+верхівцеве	Verkhivtseve	Верхівцеве	48.481	34.240	10262	UA
+bel air	Bel Air		39.536	-76.348	10190	US
+san pancrazio salentino	San Pancrazio Salentino		40.418	17.834	10184	IT
+vinovo	Vinovo		44.947	7.633	10173	IT
+bela vista de minas	Bela Vista de Minas		-19.830	-43.091	10167	BR
+meuselwitz	Meuselwitz		51.043	12.299	10148	DE
+datca	Datça		36.738	27.684	10121	TR
+ormesson sur marne	Ormesson-sur-Marne		48.786	2.545	9922	FR
+thorigny sur marne	Thorigny-sur-Marne		48.887	2.718	9887	FR
+пучеж	Puchezh	Пучеж	56.976	43.167	9881	RU
+belalcazar	Belalcázar		4.995	-75.812	9690	CO
+makushino	Makushino		55.205	67.251	9682	RU
+san pedro la laguna	San Pedro La Laguna		14.693	-91.272	9681	GT
+vinogradovo	Vinogradovo		55.947	37.538	9600	RU
+верхние ачалуки	Verkhniye Achaluki	Верхние Ачалуки	43.347	44.697	9393	RU
+верхнеяркеево	Verkhneyarkeyevo	Верхнеяркеево	55.451	54.306	9357	RU
+オオワニ	Ōwani	オオワニ	40.520	140.569	9322	JP
+pola de laviana	Pola de Laviana		43.245	-5.563	9106	ES
+slatina	Slatina		49.176	16.688	9052	CZ
+مرکز حکومت درويشان	Markaz-e Ḩukūmat-e Darwēshān	مرکزِ حکومتِ درويشان	31.132	64.193	9012	AF
+meltham mills	Meltham Mills		53.594	-1.840	9000	GB
+orhaneli	Orhaneli		39.903	28.991	8959	TR
+san pedro cholula	San Pedro Cholula		19.264	-99.486	8941	MX
+san pedro	San Pedro		6.461	-75.558	8801	CO
+san pablo huixtepec	San Pablo Huixtepec		16.822	-96.781	8786	MX
+верх баскунчак	Verkhniy Baskunchak	Верх.Баскунчак	48.226	46.722	8745	RU
+верхни баскунчак	Verkhniy Baskunchak	Верхни Баскунчак	48.226	46.722	8745	RU
+верхнии баскунчак	Verkhniy Baskunchak	Верхний Баскунчак	48.226	46.722	8745	RU
+верхні баскунчак	Verkhniy Baskunchak	Верхні Баскунчак	48.226	46.722	8745	RU
+верхніи баскунчак	Verkhniy Baskunchak	Верхній Баскунчак	48.226	46.722	8745	RU
+slatina	Slatina		45.703	17.703	8722	HR
+ye su	Ye Su		17.056	96.129	8537	MM
+strugi krasnyye	Strugi-Krasnyye		58.271	29.112	8518	RU
+olvera	Olvera		36.934	-5.267	8515	ES
+верхотурье	Verkhotur’ye	Верхотурье	58.863	60.806	8500	RU
+belagua	Belágua		-3.155	-43.510	8460	BR
+sentilj v slov goricah	Šentilj v Slov. Goricah		46.682	15.648	8452	SI
+kalbajar	Kalbajar		40.110	46.044	8400	AZ
+san pedro buenavista	San Pedro Buenavista		16.083	-93.117	8390	MX
+san pedro piedra gorda	San Pedro Piedra Gorda		22.450	-102.346	8297	MX
+shiprock	Shiprock		36.786	-108.687	8295	US
+san pedro atocpan	San Pedro Atocpan		19.202	-99.050	8283	MX
+lerma	Lerma		19.804	-90.601	8281	MX
+верхнии мамон	Verkhniy Mamon	Верхний Мамон	50.164	40.389	8278	RU
+san pablo villa de mitla	San Pablo Villa de Mitla		16.922	-96.363	8167	MX
+верховье	Verkhov’ye	Верховье	52.810	37.242	8100	RU
+san pablo	San Pablo		10.912	123.142	8046	PH
+san pietro in casale	San Pietro in Casale		44.701	11.405	8022	IT
+nidanpur pt ii	Nidanpur Pt-II		26.023	90.304	7954	IN
+strullendorf	Strullendorf		49.844	10.972	7926	DE
+верхняя хава	Verkhnyaya Khava	Верхняя Хава	51.842	39.938	7870	RU
+sran belakro	Sran-Bélakro		7.351	-5.591	7847	CI
+meltham	Meltham		53.593	-1.849	7836	GB
+затеречныи	Zaterechnyy	Затеречный	44.793	45.210	7835	RU
+кыргыз миякә	Kirgiz-Miyaki	Кыргыз-Миякә	53.631	54.804	7673	RU
+sentmenat	Sentmenat		41.609	2.135	7633	ES
+sao jose da bela vista	São José da Bela Vista		-20.593	-47.640	7626	BR
+opatoro	Opatoro		14.083	-87.900	7572	HN
+san patricio	San Patricio		19.225	-104.704	7569	MX
+uvaly	Úvaly		50.074	14.731	7507	CZ
+დიღომი	Dighomi	დიღომი	41.773	44.732	7497	GE
+san pedro tapanatepec	San Pedro Tapanatepec		16.371	-94.193	7441	MX
+marnate	Marnate		45.629	8.909	7252	IT
+san pedro de tutule	San Pedro de Tutule		14.251	-87.854	7165	HN
+taipi duidam	Taipi Duidam		27.291	96.044	7151	IN
+heringen	Heringen		50.888	10.007	7146	DE
+san pedro arriba	San Pedro Arriba		19.484	-99.564	7040	MX
+ray	Rāy		23.684	85.055	6977	IN
+malpur	Mālpur		23.360	73.466	6971	IN
+polanica zdroj	Polanica-Zdrój		50.404	16.513	6966	PL
+boa hora	Boa Hora		-4.405	-42.123	6902	BR
+eno	Eno		62.805	30.154	6891	FI
+san pietro clarenza	San Pietro Clarenza		37.569	15.023	6886	IT
+верхние киги	Verkhniye Kigi	Верхние Киги	55.408	58.601	6885	RU
+toazeo	Toazéo		6.799	-7.330	6841	CI
+kiama	Kiama		-34.668	150.852	6836	AU
+malpica	Malpica		43.323	-8.811	6832	ES
+iguatama	Iguatama		-20.174	-45.711	6826	BR
+raudales malpaso	Raudales Malpaso		17.188	-93.606	6817	MX
+saint georges sur meuse	Saint-Georges-sur-Meuse		50.600	5.357	6803	BE
+opatow	Opatów		50.801	21.425	6799	PL
+avetrana	Avetrana		40.351	17.733	6797	IT
+верхнедвинск	Verkhnedvinsk	Верхнедвинск	55.777	27.937	6771	BY
+верхнядзвінск	Verkhnedvinsk	Верхнядзвінск	55.777	27.937	6771	BY
+ixtenco	Ixtenco		19.251	-97.894	6741	MX
+kranshoek	Kranshoek		-34.088	23.283	6705	ZA
+san pedro de coche	San Pedro de Coche		10.782	-63.996	6704	VE
+nidau	Nidau		47.125	7.240	6696	CH
+spisska bela	Spišská Belá		49.187	20.459	6663	SK
+шемышеика	Shemysheyka	Шемышейка	52.892	45.393	6619	RU
+pedra bela	Pedra Bela		-22.793	-46.443	6557	BR
+reserva do iguacu	Reserva do Iguaçu		-25.837	-52.027	6553	BR
+ayn ibn fuhayd	Ayn Ibn Fuhayd		26.772	44.207	6548	SA
+slatyne	Slatyne		50.210	36.154	6544	UA
+bela megh	Bela Megh		25.711	85.774	6540	IN
+шаркан	Sharkan	Шаркан	57.299	53.871	6523	RU
+san pablo	San Pablo		1.673	-77.014	6522	CO
+верхние серги	Verkhniye Sergi	Верхние Серги	56.647	59.556	6520	RU
+верхні серги	Verkhniye Sergi	Верхні Серги	56.647	59.556	6520	RU
+верхнія сяргі	Verkhniye Sergi	Верхнія Сяргі	56.647	59.556	6520	RU
+верхнее казанище	Verkhneye Kazanishche	Верхнее Казанище	42.735	47.138	6444	RU
+sao sebastiao da bela vista	São Sebastião da Bela Vista		-22.159	-45.754	6387	BR
+верхневилюиск	Verkhnevilyuysk	Верхневилюйск	63.446	120.308	6341	RU
+верхние татышлы	Verkhniye Tatyshly	Верхние Татышлы	56.289	55.860	6341	RU
+red lion	Red Lion		39.901	-76.606	6321	US
+клявлино	Klyavlino	Клявлино	54.265	52.027	6318	RU
+artova	Artova		40.116	36.300	6231	TR
+polanowice poswietne ligota	Polanowice-Poświętne-Ligota		51.160	17.039	6204	PL
+lionville	Lionville		40.054	-75.660	6189	US
+san pablo la laguna	San Pablo La Laguna		14.721	-91.272	6186	GT
+caldaro sulla strada del vino	Caldaro sulla Strada del Vino		46.413	11.246	6183	IT
+san pietro in cariano	San Pietro in Cariano		45.518	10.886	6119	IT
+saudade do iguacu	Saudade do Iguaçu		-25.694	-52.619	6108	BR
+zuera	Zuera		41.868	-0.790	6098	ES
+gournay sur marne	Gournay-sur-Marne		48.862	2.585	6073	FR
+slaton	Slaton		33.437	-101.643	6072	US
+red lion	Red Lion		40.481	-75.616	6055	US
+butig	Butig		7.724	124.301	6016	PH
+san pablo viejo abajo	San Pablo Viejo Abajo		8.455	-82.505	5992	PA
+шаркаушчына	Sharkovshchina	Шаркаўшчына	55.368	27.470	5945	BY
+шарковщина	Sharkovshchina	Шарковщина	55.368	27.470	5945	BY
+poladpur	Poladpur		17.984	73.464	5944	IN
+san pascual	San Pascual		13.129	122.977	5939	PH
+mcmasterville	McMasterville		45.550	-73.266	5936	CA
+ageyevo	Ageyevo		54.159	36.469	5934	RU
+bela	Bela		21.156	79.618	5914	IN
+san paolo di civitate	San Paolo di Civitate		41.739	15.261	5898	IT
+bela vista do toldo	Bela Vista do Toldo		-26.273	-50.464	5872	BR
+jutai	Jutaí		-5.183	-68.900	5862	BR
+san pablo de borbur	San Pablo de Borbur		5.651	-74.070	5839	CO
+верховина	Verkhovyna	Верховина	48.155	24.830	5829	UA
+vergiate	Vergiate		45.722	8.695	5814	IT
+sao pedro do iguacu	São Pedro do Iguaçu		-24.936	-53.855	5784	BR
+sanpetru mare	Sânpetru Mare		46.045	20.818	5782	RO
+san pedro de cajas	San Pedro de Cajas		-11.251	-75.861	5758	PE
+san pedro del parana	San Pedro del Paraná		-26.834	-56.207	5722	PY
+belaya berezka	Belaya Berëzka		52.385	33.482	5716	RU
+opatija	Opatija		45.337	14.308	5701	HR
+san pelayo	San Pelayo		8.958	-75.836	5637	CO
+lac brome	Lac-Brome		45.217	-72.516	5629	CA
+верх тула	Verkh-Tula	Верх-Тула	54.884	82.776	5625	RU
+san policarpio	San Policarpio		12.069	124.570	5616	PH
+saint martin le vinoux	Saint-Martin-le-Vinoux		45.203	5.716	5589	FR
+san pedro abajo	San Pedro Abajo		19.485	-99.581	5581	MX
+san pedro zictepec	San Pedro Zictepec		19.037	-99.578	5571	MX
+shippensburg	Shippensburg		40.051	-77.520	5559	US
+san pablo huitzo	San Pablo Huitzo		17.277	-96.885	5519	MX
+belagachhia	Belagachhia		20.423	85.852	5516	IN
+mecitozu	Mecitözü		40.520	35.295	5506	TR
+san pedro	San Pedro		3.994	-76.229	5473	CO
+ain leuh	Aïn Leuh		33.290	-5.339	5426	MA
+верхнии рогачик	Verkhniy Rohachyk	Верхний Рогачик	47.252	34.336	5404	UA
+верхніи рогачик	Verkhniy Rohachyk	Верхній Рогачик	47.252	34.336	5404	UA
+lionel town	Lionel Town		17.810	-77.241	5362	JM
+san pablo tecalco	San Pablo Tecalco		19.672	-98.958	5344	MX
+iguaracu	Iguaraçu		-23.197	-51.828	5338	BR
+鱼鳞	Yulin	鱼鳞	31.675	109.486	5336	CN
+poland	Poland		44.061	-70.394	5314	US
+eucalyptus hills	Eucalyptus Hills		32.880	-116.947	5313	US
+usogorsk	Usogorsk		63.411	48.687	5308	RU
+san pedro tlanixco	San Pedro Tlanixco		19.063	-99.652	5307	MX
+sentinela do sul	Sentinela do Sul		-30.612	-51.581	5306	BR
+struisbaai	Struisbaai		-34.804	20.055	5301	ZA
+san pablo	San Pablo		-40.413	-73.011	5279	CL
+верхнее водяное	Verkhnye Vodyane	Верхнее Водяное	48.004	23.960	5272	UA
+верхнє водяне	Verkhnye Vodyane	Верхнє Водяне	48.004	23.960	5272	UA
+مدینة الشمال	Madīnat ash Shamāl	مدینة الشمال	26.129	51.201	5267	QA
+مدینہ اش شمال	Madīnat ash Shamāl	مدینہ اش شمال	26.129	51.201	5267	QA
+خشكرود	Khoshkrūd	خشكرود	35.399	50.334	5246	IR
+верх чебула	Verkh-Chebula	Верх-Чебула	56.031	87.620	5224	RU
+верховажье	Verkhovazh’ye	Верховажье	60.747	42.047	5200	RU
+san pedro itzican	San Pedro Itzicán		20.317	-102.954	5199	MX
+bela vista	Bela Vista		41.160	-8.585	5198	PT
+slatina	Slatina		47.450	26.017	5196	RO
+boahia	Boahia		7.572	-3.515	5143	CI
+захаровка	Zakharivka	Захаровка	47.331	29.754	5142	UA
+захарыука	Zakharivka	Захарыўка	47.331	29.754	5142	UA
+захарьевка	Zakharivka	Захарьевка	47.331	29.754	5142	UA
+захарівка	Zakharivka	Захарівка	47.331	29.754	5142	UA
+мястковка	Horodkivka	Мястковка	48.379	28.693	5138	UA
+мястківка	Horodkivka	Мястківка	48.379	28.693	5138	UA
+rogaska slatina	Rogaška Slatina		46.237	15.639	5111	SI
+kranenburg	Kranenburg		51.783	6.017	5090	DE
+shipston on stour	Shipston on Stour		52.061	-1.628	5038	GB
+верхнии наур	Lakkha Nëvre	Верхний Наур	43.610	45.245	5036	RU
+san pedro	San Pedro		10.802	121.950	5026	PH
+serranopolis do iguacu	Serranópolis do Iguaçu		-25.380	-54.052	5007	BR
+san pedro	San Pedro		-16.237	-68.851	5002	BO
+makundapur	Makundapur		19.609	84.675	4983	IN
+sentjur	Šentjur		46.217	15.398	4940	SI
+san pedro amuzgos	San Pedro Amuzgos		16.654	-98.092	4925	MX
+datchet	Datchet		51.484	-0.579	4913	GB
+kiambur	Kiambur		0.408	36.295	4890	KE
+san pietro di feletto	San Pietro di Feletto		45.914	12.251	4890	IT
+marnaz	Marnaz		46.064	6.527	4882	FR
+san pedro martir	San Pedro Mártir		17.979	-94.609	4855	MX
+lioni	Lioni		40.881	15.183	4847	IT
+каныш кыя	Kanysh-Kyya	Каныш-Кыя	41.765	71.092	4805	KG
+bela pod bezdezem	Bělá pod Bezdězem		50.501	14.804	4804	CZ
+верхошижемье	Verkhoshizhem’ye	Верхошижемье	58.008	49.107	4800	RU
+espigao alto do iguacu	Espigão Alto do Iguaçu		-25.425	-52.840	4797	BR
+cravo norte	Cravo Norte		6.302	-70.204	4787	CO
+уни	Uni	Уни	57.755	51.489	4767	RU
+san paolo d argon	San Paolo d'Argon		45.688	9.802	4757	IT
+ruciane nida	Ruciane-Nida		53.642	21.540	4722	PL
+san pedro jicayan	San Pedro Jicayán		16.451	-98.014	4710	MX
+san pedro el alto	San Pedro el Alto		19.584	-99.880	4708	MX
+vergato	Vergato		44.282	11.110	4697	IT
+vitry en artois	Vitry-en-Artois		50.327	2.980	4692	FR
+goicea	Goicea		43.917	23.617	4676	RO
+reynella	Reynella		-35.094	138.531	4667	AU
+san pedro nexapa	San Pedro Nexapa		19.083	-98.736	4633	MX
+верхнее дуброво	Verkhneye Dubrovo	Верхнее Дуброво	56.757	61.053	4596	RU
+sanpara	Sanpara		26.039	91.513	4534	IN
+vergel	Vergel		38.847	0.010	4520	ES
+strunga	Strunga		47.167	26.983	4508	RO
+اجبارکلا	Ejbār Kolā	اجبارکلا	36.456	52.454	4499	IR
+san pedro de los naranjos	San Pedro de los Naranjos		20.226	-100.938	4494	MX
+lermontovka	Lermontovka		47.146	134.339	4479	RU
+san pedro huaquilpan	San Pedro Huaquilpan		19.991	-98.868	4459	MX
+きこない	Kikonai	きこない	41.683	140.430	4448	JP
+stupari	Stupari		44.314	18.684	4424	BA
+cravolandia	Cravolândia		-13.359	-39.815	4415	BR
+верх ломов	Verkhniy Lomov	Верх.Ломов	53.468	43.551	4390	RU
+верхнии ломов	Verkhniy Lomov	Верхний Ломов	53.468	43.551	4390	RU
+malpartida de caceres	Malpartida de Cáceres		39.447	-6.508	4369	ES
+kalbay	Kalbay		5.723	125.499	4339	PH
+krang pongro	Krang Pongro		11.447	104.803	4333	KH
+bievres	Bièvres		48.758	2.219	4310	FR
+san pablo guila	San Pablo Guilá		16.803	-96.440	4303	MX
+san pedro las playas	San Pedro las Playas		16.823	-99.731	4292	MX
+san pedro atlapulco	San Pedro Atlapulco		19.243	-99.394	4288	MX
+heric	Héric		47.413	-1.652	4286	FR
+san pedro del rosal	San Pedro del Rosal		19.778	-99.812	4277	MX
+slatington	Slatington		40.748	-75.612	4276	US
+αλιαρτος	Alíartos	Αλίαρτος	38.367	23.100	4275	GR
+malpartida de plasencia	Malpartida de Plasencia		39.980	-6.046	4275	ES
+верхнии улсон	Verkhniy Uslon	Верхний Улсон	55.768	48.978	4265	RU
+верхнии услон	Verkhniy Uslon	Верхний Услон	55.768	48.978	4265	RU
+bras pires	Brás Pires		-20.921	-43.242	4260	BR
+la pola de gordon	La Pola de Gordón		42.857	-5.668	4241	ES
+shipol	Shipol		42.864	20.849	4195	XK
+san pedro xalpa	San Pedro Xalpa		19.826	-99.185	4168	MX
+san polo d enza	San Polo d'Enza		44.627	10.427	4158	IT
+slatinany	Slatiňany		49.921	15.814	4134	CZ
+cruzeiro do iguacu	Cruzeiro do Iguaçu		-25.616	-53.128	4133	BR
+etroukro	Etroukro		7.259	-3.764	4113	CI
+herimoncourt	Hérimoncourt		47.443	6.882	4099	FR
+bela vista do piaui	Bela Vista do Piauí		-7.973	-41.872	4091	BR
+san pedro	San Pedro		7.342	126.517	4079	PH
+верхняя балкария	Verkhnyaya Balkariya	Верхняя Балкария	43.125	43.457	4076	RU
+shipyard	Shipyard		17.894	-88.655	4070	BZ
+سراب حمام	Sarāb Ḩammām	سراب حمام	33.115	47.693	4054	IR
+سراب حمام درويش ها	Sarāb Ḩammām	سَرابِ حَمّامِ دَرويش‌هَا	33.115	47.693	4054	IR
+سرای حمام	Sarāb Ḩammām	سَرای حَمّام	33.115	47.693	4054	IR
+钟屋	Zhongwu	钟屋	22.626	113.840	4042	CN
+bela vista da caroba	Bela Vista da Caroba		-25.881	-53.665	4031	BR
+herin	Hérin		50.356	3.453	4025	FR
+san pietro a maida	San Pietro a Maida		38.847	16.341	4019	IT
+san pedro one	San Pedro One		14.053	121.145	4010	PH
+kranidi	Kranídi		37.380	23.160	4006	GR
+heritage hills	Heritage Hills		41.340	-73.697	3975	US
+sanpaul	Sânpaul		46.450	24.350	3959	RO
+vergeze	Vergèze		43.744	4.220	3955	FR
+san pedro comitancillo	San Pedro Comitancillo		16.491	-95.158	3941	MX
+toufflers	Toufflers		50.660	3.234	3931	FR
+san pedro zacachimalpa	San Pedro Zacachimalpa		18.943	-98.156	3889	MX
+menzel m heri	Menzel M’heri		35.420	9.849	3870	TN
+zeebrugge	Zeebrugge		51.329	3.182	3865	BE
+san pellegrino terme	San Pellegrino Terme		45.834	9.668	3828	IT
+cayuga heights	Cayuga Heights		42.460	-76.488	3822	US
+san polo	San Polo		44.890	10.357	3820	IT
+polanco	Polanco		8.533	123.362	3817	PH
+san pedro mixtepec distrito veintiseis	San Pedro Mixtepec Distrito Veintiséis		16.272	-96.284	3816	MX
+vergara	Vergara		-32.944	-53.938	3810	UY
+opatowek	Opatówek		51.740	18.217	3800	PL
+polanka wielka	Polanka Wielka		49.985	19.326	3800	PL
+верхняя тоима	Verkhnyaya Toyma	Верхняя Тойма	62.237	45.004	3790	RU
+omealca	Omealca		18.747	-96.785	3780	MX
+shipitsyno	Shipitsyno		61.281	46.521	3780	RU
+kranichfeld	Kranichfeld		50.854	11.201	3779	DE
+san pedro lagunillas	San Pedro Lagunillas		21.222	-104.751	3753	MX
+شيشوان	Shīshavān	شيشَوان	37.464	45.889	3737	IR
+heritage village	Heritage Village		41.486	-73.238	3736	US
+belaya	Belaya		49.029	25.771	3728	UA
+rapanasu	Răpănaşu		47.383	24.183	3693	RO
+san pedro tenango	San Pedro Tenango		20.507	-100.633	3674	MX
+верх сыроватка	Verkhnya Syrovatka	Верх.Сыроватка	50.829	34.959	3669	UA
+верхня сироватка	Verkhnya Syrovatka	Верхня Сироватка	50.829	34.959	3669	UA
+san pablo toliman	San Pablo Tolimán		20.857	-99.900	3667	MX
+san pablo etla	San Pablo Etla		17.144	-96.748	3658	MX
+пелым	Pelym	Пелым	61.016	61.988	3647	RU
+san patricio	San Patricio		15.098	120.729	3647	PH
+fort defiance	Fort Defiance		35.744	-109.076	3624	US
+верхнячка	Verkhnyachka	Верхнячка	48.828	30.037	3609	UA
+san pedro	San Pedro		10.961	124.820	3603	PH
+верхняя тишанка	Verkhnyaya Tishanka	Верхняя Тишанка	51.325	40.530	3602	RU
+san pietro in lama	San Pietro in Lama		40.307	18.128	3600	IT
+san paolo	San Paolo		45.372	10.024	3593	IT
+san policarpo	San Policarpo		12.179	125.507	3581	PH
+belalcazar	Belalcázar		38.576	-5.167	3562	ES
+верхнее синевидное	Verkhnie Synevydne	Верхнее Синевидное	49.103	23.591	3555	UA
+верхнє синьовидне	Verkhnie Synevydne	Верхнє Синьовидне	49.103	23.591	3555	UA
+san pedro necta	San Pedro Necta		15.491	-91.766	3554	GT
+los olvera	Los Olvera		20.533	-100.409	3539	MX
+nida	Nida		55.309	20.997	3530	LT
+polan	Polán		39.788	-4.168	3527	ES
+thierville sur meuse	Thierville-sur-Meuse		49.170	5.353	3525	FR
+san pedro tlacotepec	San Pedro Tlacotepec		19.396	-98.046	3523	MX
+san pablo huantepec	San Pablo Huantepec		19.968	-99.492	3518	MX
+san pedro ixcatlan	San Pedro Ixcatlán		18.146	-96.510	3504	MX
+san pablo	San Pablo		-14.203	-71.316	3486	PE
+verguleasa	Verguleasa		44.650	24.317	3439	RO
+belaya rechka	Belaya Rechka		43.438	43.535	3424	RU
+san paolo bel sito	San Paolo Bel Sito		40.914	14.549	3422	IT
+slatino	Slatino		42.068	21.039	3422	MK
+strumien	Strumień		49.921	18.766	3419	PL
+san gregorio de polanco	San Gregorio de Polanco		-32.617	-55.833	3415	UY
+san pedro munoztla	San Pedro Muñoztla		19.282	-98.167	3411	MX
+velke opatovice	Velké Opatovice		49.612	16.679	3410	CZ
+bela nad cirochou	Belá nad Cirochou		48.975	22.108	3402	SK
+belapatfalva	Bélapátfalva		48.050	20.367	3401	HU
+သခတပင	Tha Khut Pin	သခွတ်ပင်	16.606	96.229	3384	MM
+спицевка	Spitsevka	Спицевка	45.123	42.513	3374	RU
+ailly sur somme	Ailly-sur-Somme		49.929	2.196	3360	FR
+san pascual	San Pascual		9.954	124.429	3351	PH
+olvega	Olvega		41.779	-1.984	3346	ES
+san pablo	San Pablo		7.656	123.461	3346	PH
+novi vinodolski	Novi Vinodolski		45.128	14.789	3336	HR
+san pedro apartado	San Pedro Apartado		15.837	120.565	3331	PH
+san pedro pinula	San Pedro Pinula		14.663	-89.846	3302	GT
+muldrow	Muldrow		35.406	-94.599	3282	US
+ixtepec	Ixtepec		20.025	-97.646	3276	MX
+vinon sur verdon	Vinon-sur-Verdon		43.725	5.812	3275	FR
+vinogradnyy	Vinogradnyy		45.056	37.321	3250	RU
+san pablo de tiquina	San Pablo de Tiquina		-16.218	-68.843	3245	BO
+gioseni	Gioseni		46.429	26.992	3243	RO
+la sentinelle	La Sentinelle		50.351	3.484	3238	FR
+kalbugan	Kalbugan		6.960	124.659	3226	PH
+san piero in bagno	San Piero in Bagno		43.858	11.977	3210	IT
+bievre	Bièvre		49.941	5.016	3207	BE
+malpaso	Malpaso		22.623	-102.763	3207	MX
+belleville sur meuse	Belleville-sur-Meuse		49.179	5.372	3202	FR
+ora	Ora		46.347	11.297	3198	IT
+besleney	Besleney		44.240	41.739	3189	RU
+san pablito	San Pablito		20.301	-98.162	3178	MX
+san pablo de las tunas	San Pablo de las Tunas		18.996	-97.710	3162	MX
+ниж баскунчак	Nizhniy Baskunchak	Ниж.Баскунчак	48.220	46.831	3153	RU
+нижнии баскунчак	Nizhniy Baskunchak	Нижний Баскунчак	48.220	46.831	3153	RU
+san pedro benito juarez	San Pedro Benito Juárez		18.947	-98.551	3153	MX
+sentyanivka	Sentyanivka		48.670	38.754	3140	UA
+san possidonio	San Possidonio		44.874	10.981	3129	IT
+верхнии куркужин	Verkhniy Kurkuzhin	Верхний Куркужин	43.696	43.275	3129	RU
+кипень	Kipen’	Кипень	59.674	29.850	3098	RU
+مشتان	Mashtān	مشتان	29.565	51.642	3093	IR
+tube	Tube		6.527	2.782	3088	NG
+sao pedro do butia	São Pedro do Butiá		-28.124	-54.887	3070	BR
+napenay	Napenay		-26.730	-60.617	3056	AR
+mommenheim	Mommenheim		49.880	8.265	3053	DE
+slatina timis	Slatina-Timiş		45.250	22.283	3037	RO
+san pablo tacachico	San Pablo Tacachico		13.976	-89.340	3033	SV
+san pedro	San Pedro		17.200	121.883	3027	PH
+nova iguacu de goias	Nova Iguaçu de Goiás		-14.288	-49.388	3010	BR
+bela vista	Bela Vista		-26.341	32.667	3006	MZ
+san pedro	San Pedro		-18.287	-59.817	2990	BO
+بایرام	Bāyrām	بایرام	37.935	46.072	2982	IR
+tipo	Tipo		21.068	85.133	2981	IN
+tipo tipo	Tipo-Tipo		6.581	122.179	2981	PH
+opatovice nad labem	Opatovice nad Labem		50.145	15.790	2968	CZ
+polanow	Polanów		54.119	16.685	2960	PL
+artogne	Artogne		45.854	10.166	2955	IT
+san piero a sieve	San Piero a Sieve		43.963	11.324	2951	IT
+نزهه	Nezeheh	نزهه	31.237	49.126	2947	IR
+san polo di piave	San Polo di Piave		45.790	12.393	2945	IT
+mulda	Mulda		50.808	13.415	2936	DE
+小笠原	Ogasawara	小笠原	27.097	142.204	2929	JP
+san pietro in gu	San Pietro in Gu		45.609	11.674	2927	IT
+san pietro	San Pietro		40.824	14.785	2898	IT
+shipton under wychwood	Shipton under Wychwood		51.860	-1.598	2892	GB
+kalbaskraal	Kalbaskraal		-33.573	18.649	2888	ZA
+σκοπελος	Skópelos	Σκόπελος	39.121	23.727	2886	GR
+захарово	Zakharovo	Захарово	54.368	39.277	2882	RU
+heritage lake	Heritage Lake		39.728	-86.710	2880	US
+san prospero	San Prospero		44.790	11.022	2874	IT
+igualapa	Igualapa		16.745	-98.477	2856	MX
+hericy	Héricy		48.448	2.764	2842	FR
+waldhausen im strudengau	Waldhausen im Strudengau		48.274	14.947	2828	AT
+san pedro huilotepec	San Pedro Huilotepec		16.245	-95.151	2827	MX
+kran	Kran		42.667	25.383	2826	BG
+belawai	Belawai		2.233	111.217	2823	MY
+kalbe	Kalbe		52.657	11.386	2821	DE
+верхнеторецкое	Verkhnotoretske	Верхнеторецкое	48.224	37.873	2819	UA
+верхньоторецьке	Verkhnotoretske	Верхньоторецьке	48.224	37.873	2819	UA
+belaya	Belaya		51.059	35.711	2810	RU
+san pedro tepetitlan	San Pedro Tepetitlán		19.628	-98.889	2805	MX
+پرده گوشه	Pardeh Gūsheh	پرده گوشه	37.709	48.892	2801	IR
+san pedro quiatoni	San Pedro Quiatoni		16.783	-96.031	2792	MX
+ash	Ash		51.279	1.280	2767	GB
+ntsaoueni	Ntsaouéni		-11.466	43.263	2760	KM
+annet sur marne	Annet-sur-Marne		48.927	2.720	2759	FR
+charly sur marne	Charly-sur-Marne		48.977	3.285	2754	FR
+san pedro ixtlahuaca	San Pedro Ixtlahuaca		17.064	-96.818	2751	MX
+struppen	Struppen		50.933	14.017	2749	DE
+san pedro tenango el nuevo	San Pedro Tenango el Nuevo		20.531	-100.672	2738	MX
+polahongon	Polahongon		10.529	124.969	2730	PH
+san pedro limon	San Pedro Limón		18.583	-100.306	2722	MX
+reynoldsville	Reynoldsville		41.097	-78.889	2710	US
+west melton	West Melton		-43.517	172.367	2710	NZ
+san pedro	San Pedro		12.461	121.010	2698	PH
+ده صحرا	Deh Şaḩrā	ده صحرا	31.510	51.111	2697	IR
+ulefoss	Ulefoss		59.282	9.265	2697	NO
+san pedro yancuitlalpan	San Pedro Yancuitlalpan		19.078	-98.483	2694	MX
+ailly sur noye	Ailly-sur-Noye		49.757	2.364	2691	FR
+san pietro	San Pietro		45.442	11.130	2667	IT
+马目	Mamu	马目	30.165	121.952	2666	CN
+san pedro huitzizilapan	San Pedro Huitzizilapan		19.402	-99.475	2659	MX
+san pedro masahuat	San Pedro Masahuat		13.544	-89.039	2654	SV
+lerma	Lerma		42.026	-3.760	2647	ES
+polange	Polañge		12.397	124.631	2647	PH
+san pedro chiautzingo	San Pedro Chiautzingo		19.571	-98.789	2636	MX
+vergennes	Vergennes		44.167	-73.254	2631	US
+strugari	Strugari		46.533	26.717	2629	RO
+san pablo ixayoc	San Pablo Ixayoc		19.473	-98.795	2608	MX
+belaya rechka	Belaya Rechka		56.285	39.407	2603	RU
+kalbarri	Kalbarri		-27.710	114.165	2602	AU
+sentispac	Sentispac		21.805	-105.346	2594	MX
+cayucos	Cayucos		35.443	-120.892	2592	US
+верхнии авзян	Verkhniy Avzyan	Верхний Авзян	53.529	57.537	2581	RU
+shippagan	Shippagan		47.744	-64.708	2580	CA
+верх суетка	Verkh-Suyetka	Верх-Суетка	53.304	80.048	2580	RU
+toufounde	Toufoundé		8.956	-5.812	2566	CI
+лаут	Maloye Isakovo	Лаут	54.733	20.584	2563	RU
+arzergrande	Arzergrande		45.273	12.048	2545	IT
+shipan	Shipan		29.139	108.204	2537	CN
+lion sur mer	Lion-sur-Mer		49.300	-0.322	2534	FR
+bieville beuville	Biéville-Beuville		49.243	-0.328	2533	FR
+slatioara	Slătioara		44.400	24.317	2528	RO
+san pedro atoyac	San Pedro Atoyac		16.490	-97.986	2527	MX
+sanpaul	Sânpaul		46.883	23.417	2523	RO
+belam	Bélam		6.291	-6.135	2490	CI
+bela	Bela		26.051	86.644	2487	IN
+poland	Poland		41.024	-80.615	2484	US
+essomes sur marne	Essômes-sur-Marne		49.029	3.376	2483	FR
+san pascual	San Pascual		15.502	120.667	2467	PH
+san pedro de la hortaliza ejido almoloyan	San Pedro de la Hortaliza (Ejido Almoloyán)		19.388	-99.818	2459	MX
+piano di mommio	Piano di Mommio		43.910	10.274	2457	IT
+boa esperanca do iguacu	Boa Esperança do Iguaçu		-25.636	-53.212	2455	BR
+верхнечусовские городки	Verkhnechusovskiye Gorodki	Верхнечусовские Городки	58.167	57.109	2427	RU
+san pedro xochiteotla	San Pedro Xochiteotla		19.308	-98.139	2421	MX
+heringen	Heringen		51.447	10.876	2411	DE
+herington	Herington		38.671	-96.943	2396	US
+belaya gora	Belaya Gora		68.538	146.185	2383	RU
+rocroi	Rocroi		49.926	4.522	2375	FR
+eucaliptus	Eucaliptus		-17.583	-67.517	2373	BO
+tipolo	Tipolo		10.020	124.514	2361	PH
+kaggevinne	Kaggevinne		50.980	5.019	2338	BE
+butimanu	Butimanu		44.683	25.900	2335	RO
+colonia rio lerma tic ti	Colonia Río Lerma (Tic Ti)		19.806	-99.897	2331	MX
+верхнесадовое	Verkhnosadove	Верхнесадовое	44.689	33.702	2331	UA
+верхньосадове	Verkhnosadove	Верхньосадове	44.689	33.702	2331	UA
+san pedro	San Pedro		12.017	124.000	2318	PH
+парычы	Parychy	Парычы	52.804	29.418	2300	BY
+besleti	Besleti		43.012	41.048	2290	GE
+craven arms	Craven Arms		52.443	-2.836	2289	GB
+luis rodriguez el vergel	Luis Rodríguez (El Vergel)		30.407	-115.887	2281	MX
+vergara	Vergara		5.118	-74.345	2267	CO
+xinias	Xiniás		39.042	22.314	2264	GR
+верхни ворота	Verkhni Vorota	Верхни Ворота	48.746	23.143	2258	UA
+верхні ворота	Verkhni Vorota	Верхні Ворота	48.746	23.143	2258	UA
+el vergel	El Vergel		25.638	-103.520	2257	MX
+nouvion sur meuse	Nouvion-sur-Meuse		49.699	4.796	2247	FR
+san pedro huamelula	San Pedro Huamelula		16.029	-95.668	2247	MX
+nechin	Néchin		50.667	3.266	2235	BE
+lowdham	Lowdham		53.012	-1.005	2234	GB
+belance	Belance		16.183	121.250	2233	PH
+pola de allande	Pola de Allande		43.273	-6.622	2223	ES
+butigui	Butigui		17.115	121.433	2219	PH
+vycapy opatovce	Výčapy-Opatovce		48.411	18.082	2200	SK
+muldenstein	Muldenstein		51.672	12.345	2197	DE
+nechanice	Nechanice		50.237	15.633	2183	CZ
+stare nechanice	Staré Nechanice		50.243	15.618	2180	CZ
+slater marietta	Slater-Marietta		35.035	-82.493	2176	US
+uvalde estates	Uvalde Estates		29.165	-99.832	2171	US
+val de meuse	Val-de-Meuse		48.000	5.500	2168	FR
+koroska bela	Koroška Bela		46.449	14.111	2160	SI
+morales del vino	Morales del Vino		41.447	-5.731	2160	ES
+ylane	Yläne		60.883	22.417	2148	FI
+iguatu	Iguatu		-24.717	-53.084	2144	BR
+heritage pines	Heritage Pines		28.425	-82.621	2136	US
+deitingen	Deitingen		47.215	7.619	2135	CH
+san pedro y san pablo ayutla	San Pedro y San Pablo Ayutla		17.027	-96.076	2134	MX
+san pedro tlaquilpan	San Pedro Tlaquilpan		19.944	-98.753	2126	MX
+zoccorino vergo	Zoccorino-Vergo		45.697	9.254	2115	IT
+ash	Ash		52.950	-2.650	2108	GB
+n drikro	N'Drikro		7.113	-3.466	2102	CI
+buti	Buti		43.729	10.585	2100	IT
+san pedro el alto	San Pedro el Alto		19.911	-99.964	2095	MX
+gornji stupnik	Gornji Stupnik		45.753	15.843	2087	HR
+sea isle city	Sea Isle City		39.153	-74.693	2087	US
+cayungnan	Cayungnan		16.133	119.838	2082	PH
+heritage pointe	Heritage Pointe		50.842	-114.005	2075	CA
+san pablo ahuatempa	San Pablo Ahuatempa		18.981	-98.359	2066	MX
+heriberto valdez romero el guayabo	Heriberto Valdez Romero (El Guayabo)		25.941	-109.137	2065	MX
+pire sur seiche	Piré-sur-Seiche		48.010	-1.431	2065	FR
+reynolds heights	Reynolds Heights		41.345	-80.394	2061	US
+san piero patti	San Piero Patti		38.052	14.968	2056	IT
+san pedro de los metates	San Pedro de los Metates		19.899	-99.858	2048	MX
+forud	Forūd		29.229	52.736	2043	IR
+vergina	Vergína		40.487	22.317	2034	GR
+san pedro xalcaltzinco	San Pedro Xalcaltzinco		19.228	-98.228	2025	MX
+верх ландех	Verkhniy Landekh	Верх.Ландех	56.840	42.597	2009	RU
+верхнии ландех	Verkhniy Landekh	Верхний Ландех	56.840	42.597	2009	RU
+ejido el vergel	Ejido el Vergel		26.476	-106.388	2008	MX
+polaveno	Polaveno		45.661	10.124	2007	IT
+лутовиновка	Lutovynivka	Лутовиновка	49.237	33.901	2000	UA
+лутовинівка	Lutovynivka	Лутовинівка	49.237	33.901	2000	UA
+тулюшка	Tulyushka	Тулюшка	54.459	101.171	2000	RU
+верх катунское	Verkh-Katunskoye	Верх-Катунское	52.450	85.432	2000	RU
+кернеуч	Donske	Кернеу́ч	45.045	34.214	1997	UA
+верхняя інта	Verkhnyaya Inta	Верхняя Інта	65.981	60.309	1975	RU
+верхняя инта	Verkhnyaya Inta	Верхняя Инта	65.981	60.309	1975	RU
+dineault	Dinéault		48.219	-4.165	1974	FR
+malpica	Malpica		39.897	-4.550	1971	ES
+paralia vergas	Paralía Vérgas		37.007	22.157	1966	GR
+san pedro de muinos	San Pedro de Muiños		41.954	-7.978	1962	ES
+колгоспівка	Ivanivka	Колгоспівка	48.725	34.577	1957	UA
+san polo dei cavalieri	San Polo dei Cavalieri		42.010	12.840	1953	IT
+sanpetru german	Sânpetru German		46.113	21.049	1952	RO
+cravanche	Cravanche		47.653	6.832	1947	FR
+νεος σκοπος	Néos Skopós	Νέος Σκοπός	41.024	23.609	1934	GR
+nicolau vergueiro	Nicolau Vergueiro		-28.536	-52.464	1932	BR
+san pablo ixquitlan	San Pablo Ixquitlán		19.709	-98.788	1928	MX
+san pedro de los sauces	San Pedro de los Sauces		19.786	-101.138	1925	MX
+san pancrazio	San Pancrazio		44.358	12.079	1909	IT
+san pedro jacuaro	San Pedro Jácuaro		19.715	-100.644	1896	MX
+san pedro tlachichilco	San Pedro Tlachichilco		20.161	-98.263	1896	MX
+konan n drikro	Konan n’drikro		7.231	-4.471	1893	CI
+san pedro tejalpa	San Pedro Tejalpa		19.256	-99.792	1892	MX
+верхнетуломскии	Verkhnetulomskiy	Верхнетуломский	68.607	31.796	1889	RU
+pieve vergonte	Pieve Vergonte		46.013	8.261	1888	IT
+strumok	Strumok		45.724	29.441	1883	UA
+san pedro nichtalucum	San Pedro Nichtalucum		17.034	-92.727	1881	MX
+san pierino	San Pierino		43.714	10.814	1881	IT
+nechayane	Nechayane		46.944	31.551	1874	UA
+saacy sur marne	Saâcy-sur-Marne		48.962	3.211	1866	FR
+san pablo anicano	San Pablo Anicano		18.124	-98.085	1865	MX
+中川	Nakagawa	中川	37.472	139.529	1862	JP
+shipdham	Shipdham		52.629	0.886	1860	GB
+alto bela vista	Alto Bela Vista		-27.457	-51.879	1856	BR
+mommenheim	Mommenheim		48.758	7.645	1847	FR
+cerro las iguanas	Cerro las Iguanas		18.411	-95.200	1844	MX
+san pedro sochiapam	San Pedro Sochiápam		17.825	-96.664	1843	MX
+slater	Slater		39.218	-93.069	1832	US
+kranskop	Kranskop		-28.967	30.867	1813	ZA
+bela nad radbuzou	Bělá nad Radbuzou		49.591	12.718	1812	CZ
+san pedro atmatla	San Pedro Atmatla		19.911	-97.968	1809	MX
+խաչ գյուղ	Khashtarak	Խաչ գյուղ	40.937	45.182	1806	AM
+san pedro tenayac	San Pedro Tenayac		19.047	-100.177	1802	MX
+belakro	Bélakro		7.668	-5.504	1799	CI
+san pedro ozumacin	San Pedro Ozumacín		17.679	-96.226	1783	MX
+san pablo tejalpa	San Pablo Tejalpa		18.867	-99.591	1782	MX
+vergongheon	Vergongheon		45.371	3.320	1774	FR
+san pedro arriba 3ra seccion	San Pedro Arriba 3ra. Sección		19.501	-99.557	1770	MX
+herinnes	Hérinnes		50.701	3.363	1759	BE
+верхозим	Verkhozim	Верхозим	52.712	45.418	1756	RU
+верхние становцы	Verkhni Stanivtsi	Верхние Становцы	48.288	25.590	1750	UA
+верхні станівці	Verkhni Stanivtsi	Верхні Станівці	48.288	25.590	1750	UA
+marriott slaterville	Marriott-Slaterville		41.252	-112.025	1744	US
+yesud hama ala	Yesud HaMa‘ala		33.059	35.608	1730	IL
+beladice	Beladice		48.344	18.290	1723	SK
+san pedro tulixtlahuaca	San Pedro Tulixtlahuaca		16.540	-98.035	1717	MX
+san pedro de guasayan	San Pedro de Guasayán		-27.954	-65.167	1715	AR
+san pedro la joya	San Pedro la Joya		19.065	-97.838	1708	MX
+san pietro capofiume	San Pietro Capofiume		44.650	11.648	1708	IT
+san pier niceto	San Pier Niceto		38.160	15.350	1703	IT
+bela pod pradedem	Bělá pod Pradědem		50.164	17.197	1701	CZ
+malpaso	Malpaso		21.860	-102.664	1697	MX
+san pedro guasave	San Pedro Guasave		25.537	-108.456	1679	MX
+san pedro martir	San Pedro Mártir		16.744	-96.711	1674	MX
+de kalb	De Kalb		33.509	-94.616	1657	US
+aillevillers et lyaumont	Aillevillers-et-Lyaumont		47.920	6.338	1651	FR
+lermontovo	Lermontovo		52.993	43.661	1649	RU
+vinosady	Vinosady		48.311	17.290	1645	SK
+marnheim	Marnheim		49.633	8.040	1642	DE
+san pablo	San Pablo		22.560	-102.100	1635	MX
+rath anhoven	Rath-Anhoven		51.111	6.334	1619	DE
+vergt	Vergt		45.027	0.718	1614	FR
+struda	Strudà		40.320	18.282	1610	IT
+верхние петровцы	Verkhni Petrivtsi	Верхние Петровцы	48.067	25.705	1610	UA
+верхні петрівці	Verkhni Petrivtsi	Верхні Петрівці	48.067	25.705	1610	UA
+san pietro in vincoli	San Pietro In Vincoli		44.301	12.146	1609	IT
+vergnasco	Vergnasco		45.488	8.086	1608	IT
+shipka	Shipka		42.712	25.335	1604	BG
+plan de iguala	Plan de Iguala		22.036	-98.465	1596	MX
+marnes la coquette	Marnes-la-Coquette		48.827	2.172	1595	FR
+中川	Nakagawa	中川	44.814	142.078	1585	JP
+san pedro totolapam	San Pedro Totolápam		16.667	-96.302	1585	MX
+slatinice	Slatinice		49.562	17.100	1578	CZ
+grolley	Grolley		46.834	7.071	1575	CH
+vergigny	Vergigny		47.971	3.719	1573	FR
+mlaka pri kranju	Mlaka pri Kranju		46.283	14.350	1566	SI
+san pablo de los remedios	San Pablo de los Remedios		19.641	-99.838	1555	MX
+san pier d isonzo	San Pier d'Isonzo		45.845	13.468	1552	IT
+ရတနရည	Ywar Tan Shey	ရွာတန်းရှည်	16.643	96.081	1547	MM
+zminjak	Zminjak		44.757	19.471	1536	RS
+верхня криниця	Verkhnia Krynytsia	Верхня Криниця	47.483	35.282	1534	UA
+aillant sur tholon	Aillant-sur-Tholon		47.874	3.350	1530	FR
+σκοπελος	Skópelos	Σκόπελος	39.029	26.448	1530	GR
+san patricio	San Patricio		-26.976	-56.827	1525	PY
+heritage lake	Heritage Lake		40.547	-89.326	1520	US
+opatovce nad nitrou	Opatovce nad Nitrou		48.764	18.572	1517	SK
+forutaqeh	Forūtaqeh		35.214	58.510	1515	IR
+isayeve	Isayeve		47.475	30.502	1513	UA
+pola de somiedo	Pola de Somiedo		43.093	-6.256	1512	ES
+верхня білка	Verkhnia Bilka	Верхня Білка	49.816	24.303	1508	UA
+верхняя белка	Verkhnia Bilka	Верхняя Белка	49.816	24.303	1508	UA
+گور ابجیر صحرا	Gūrābjīr-e Şaḩrā	گور ابجیر صحرا	37.446	49.631	1507	IR
+slater	Slater		41.878	-93.679	1506	US
+pirey	Pirey		47.261	5.965	1504	FR
+san pietro belvedere	San Pietro Belvedere		43.570	10.666	1504	IT
+muldersdriseloop	Muldersdriseloop		-26.037	27.838	1500	ZA
+san pablo pixtun	San Pablo Pixtún		19.134	-90.732	1498	MX
+marnhull	Marnhull		50.970	-2.313	1483	GB
+bayard sur marne	Bayard-sur-Marne		48.554	5.077	1480	FR
+san paolo	San Paolo		46.472	11.260	1472	IT
+san pedro nuevo	San Pedro Nuevo		27.021	-109.632	1466	MX
+san pietro apostolo	San Pietro Apostolo		39.004	16.468	1463	IT
+san pedro	San Pedro		16.272	-88.954	1454	BZ
+carsac aillac	Carsac-Aillac		44.840	1.275	1451	FR
+dieue sur meuse	Dieue-sur-Meuse		49.072	5.422	1449	FR
+donji stupnik	Donji Stupnik		45.740	15.860	1447	HR
+san pedro apostol	San Pedro Apóstol		16.737	-96.725	1447	MX
+san pietro al natisone	San Pietro al Natisone		46.114	13.483	1445	IT
+san pedro petlacotla	San Pedro Petlacotla		20.412	-97.914	1444	MX
+sentheim	Sentheim		47.756	7.053	1443	FR
+верхня визниця	Verkhnia Vyznytsia	Верхня Визниця	48.545	22.745	1440	UA
+kranjska gora	Kranjska Gora		46.457	13.778	1439	SI
+sentjernej	Šentjernej		45.842	15.334	1434	SI
+ora	Ora		31.755	35.156	1428	IL
+san pablo huacano	San Pablo Huacano		17.196	-93.207	1427	MX
+san pablo de los gallos	San Pablo de los Gallos		19.677	-99.246	1417	MX
+besleneyevskaya	Besleneyevskaya		44.231	40.725	1413	RU
+aubigny en artois	Aubigny-en-Artois		50.350	2.583	1412	FR
+спасское лутовиново	Spasskoye-Lutovinovo	Спасское-Лутовиново	53.370	36.623	1411	RU
+san pedro juchaltengo	San Pedro Juchaltengo		16.345	-97.090	1404	MX
+udy	Udy		50.391	36.055	1402	UA
+خلة حمامة	Khallat Ḩamāmah	خلة حمامة	31.722	35.192	1397	PS
+верхоянск	Verkhoyansk	Верхоянск	67.554	133.390	1388	RU
+sainte verge	Sainte-Verge		47.008	-0.211	1383	FR
+meuselbach	Meuselbach		50.572	11.091	1373	DE
+верхніи коропець	Verkhnii Koropets	Верхній Коропець	48.432	22.787	1362	UA
+chezy sur marne	Chézy-sur-Marne		48.989	3.368	1361	FR
+san pietro in guarano	San Pietro in Guarano		39.342	16.313	1355	IT
+san pedro cacahuatepec	San Pedro Cacahuatepec		16.815	-99.668	1353	MX
+san pedro tarimbaro	San Pedro Tarímbaro		19.805	-100.223	1353	MX
+zengjia	Zengjia		32.620	106.101	1350	CN
+krania elassonas	Kraniá Elassónas		39.951	21.971	1346	GR
+san pedro ecatepec	San Pedro Ecatepec		19.522	-98.155	1335	MX
+lions bay	Lions Bay		49.452	-123.238	1334	CA
+lake heritage	Lake Heritage		39.810	-77.184	1333	US
+knezevi vinogradi	Kneževi Vinogradi		45.750	18.733	1332	HR
+san pietro di morubio	San Pietro di Morubio		45.242	11.227	1332	IT
+moraleja del vino	Moraleja del Vino		41.464	-5.656	1330	ES
+valasska polanka	Valašská Polanka		49.262	17.997	1328	CZ
+etampes sur marne	Étampes-sur-Marne		49.035	3.419	1323	FR
+malpas	Malpas		53.017	-2.767	1321	GB
+dugny sur meuse	Dugny-sur-Meuse		49.110	5.386	1319	FR
+marnay	Marnay		47.291	5.773	1311	FR
+san pedro del rincon	San Pedro del Rincón		19.435	-100.014	1308	MX
+san pablo atotonilco	San Pablo Atotonilco		19.795	-99.822	1297	MX
+san pedro huitzapula norte huitzapula norte	San Pedro Huitzapula Norte (Huitzapula Norte)		17.426	-98.806	1297	MX
+oisy le verger	Oisy-le-Verger		50.250	3.123	1292	FR
+san pedro cuayuca	San Pedro Cuayuca		18.482	-98.183	1287	MX
+san pedro matamoros	San Pedro Matamoros		19.370	-98.555	1286	MX
+brodski stupnik	Brodski Stupnik		45.168	17.804	1285	HR
+cayuco	Cayuco		18.291	-66.739	1284	PR
+san pedro	San Pedro		38.825	-2.183	1277	ES
+orhanlı	Orhanlı		38.168	26.952	1273	TR
+reynes	Reynès		42.477	2.707	1271	FR
+առաջին բաշքենդ	Saralanj	Առաջին Բաշքենդ	40.621	44.020	1270	AM
+բաշքենդ	Saralanj	Բաշքենդ	40.621	44.020	1270	AM
+փոքր բաշքենդ	Saralanj	Փոքր Բաշքենդ	40.621	44.020	1270	AM
+mary sur marne	Mary-sur-Marne		49.016	3.028	1266	FR
+arzene	Arzene		46.000	12.850	1263	IT
+bel air	Bel Air		39.573	-78.850	1258	US
+san pablo atzompa	San Pablo Atzompa		17.247	-98.370	1252	MX
+san pedro temamatla	San Pedro Temamatla		18.926	-97.512	1252	MX
+san pedro cuitlapan	San Pedro Cuitlapan		16.973	-98.252	1249	MX
+верхніи бистрии	Verkhnii Bystryi	Верхній Бистрий	48.629	23.520	1249	UA
+san pietro val lemina	San Pietro Val Lemina		44.907	7.311	1247	IT
+san pedro tesistan	San Pedro Tesistán		20.228	-103.414	1242	MX
+san pedro chimay	San Pedro Chimay		20.866	-89.579	1241	MX
+san pablo	San Pablo		18.211	-88.566	1238	BZ
+strunkovice nad blanici	Strunkovice nad Blanicí		49.084	14.055	1230	CZ
+san pablo pejo	San Pablo Pejo		20.034	-100.937	1227	MX
+tours sur marne	Tours-sur-Marne		49.049	4.121	1225	FR
+san pedro ocotepec	San Pedro Ocotepec		16.956	-95.847	1224	MX
+herink	Herink		49.967	14.575	1215	CZ
+san pedro tetitlan	San Pedro Tetitlán		18.260	-97.323	1214	MX
+teviston	Teviston		35.929	-119.278	1214	US
+opatow	Opatów		50.956	18.819	1213	PL
+san jose de los reynoso	San José de los Reynoso		21.073	-102.285	1213	MX
+rapaura	Rapaura		-41.467	173.900	1212	NZ
+datchworth	Datchworth		51.851	-0.160	1210	GB
+верхнии ясенов	Verkhniy Yasenov	Верхний Ясенов	48.162	24.945	1205	UA
+montreuil aux lions	Montreuil-aux-Lions		49.021	3.195	1201	FR
+opatow	Opatów		51.215	18.146	1200	PL
+верх бехтемир	Verkhniy Bekhtemir	Верх-Бехтемир	52.766	85.910	1200	RU
+верхнии бехтемир	Verkhniy Bekhtemir	Верхний Бехтемир	52.766	85.910	1200	RU
+banska bela	Banská Belá		48.475	18.934	1194	SK
+پسکوهان	Paskūhān	پسکوهان	36.078	48.535	1184	IR
+san pablo de pillao	San Pablo de Pillao		-9.787	-75.999	1182	PE
+el vergel	El Vergel		16.580	-92.081	1177	MX
+բաշքենդ	Vernashen	Բաշքենդ	39.792	45.364	1171	AM
+drikouaifla	Drikouaïfla		7.427	-6.008	1166	CI
+verges	Verges		42.063	3.046	1166	ES
+san pedro de ibarra	San Pedro de Ibarra		21.484	-101.542	1164	MX
+san pietro viminario	San Pietro Viminario		45.245	11.820	1153	IT
+san pedro	San Pedro		20.321	-100.285	1152	MX
+kampung parit belahan tampok	Kampung Parit Belahan Tampok		1.661	103.194	1147	MY
+ognjaci	Ognjaci		41.922	21.583	1145	MK
+san pedro cajonos	San Pedro Cajonos		17.169	-96.262	1142	MX
+guadalupe de lerma	Guadalupe de Lerma		20.341	-102.361	1140	MX
+san pietro in volta	San Pietro in Volta		45.315	12.315	1140	IT
+san polo	San Polo		44.979	9.741	1137	IT
+san potito sannitico	San Potito Sannitico		41.337	14.392	1136	IT
+ship bottom	Ship Bottom		39.643	-74.180	1135	US
+верхня рожанка	Verchnia Rozhanka	Верхня Рожанка	48.781	23.515	1134	UA
+верхняя рожанка	Verchnia Rozhanka	Верхняя Рожанка	48.781	23.515	1134	UA
+fontaine au pire	Fontaine-au-Pire		50.133	3.377	1130	FR
+верхоречье	Verkhorechye	Верхоречье	44.697	33.987	1126	UA
+верхоріччя	Verkhorechye	Верхоріччя	44.697	33.987	1126	UA
+villanova tulo	Villanova Tulo		39.780	9.214	1126	IT
+strum	Strum		44.550	-91.393	1125	US
+youyupu	Youyupu		27.552	109.135	1124	CN
+san pedro coyutla	San Pedro Coyutla		21.223	-98.430	1123	MX
+mecin	Měčín		49.480	13.403	1120	CZ
+san pedro denxhi centro	San Pedro Denxhi Centro		20.250	-99.967	1119	MX
+cayuga	Cayuga		39.949	-87.460	1118	US
+мал хужир	Khuzhir	Мал.Хужир	53.194	107.340	1118	RU
+хужир	Khuzhir	Хужир	53.194	107.340	1118	RU
+san pietro al tanagro	San Pietro al Tanagro		40.455	15.487	1117	IT
+верхняя сысерть	Verkhnyaya Sysert’	Верхняя Сысерть	56.440	60.756	1115	RU
+sanpetru de campie	Sânpetru de Câmpie		46.716	24.262	1110	RO
+προκοπι	Prokópi	Προκόπι	38.734	23.491	1108	GR
+προκοπιον	Prokópi	Προκόπιον	38.734	23.491	1108	GR
+san pablo yaganiza	San Pablo Yaganiza		17.145	-96.230	1108	MX
+ban nape	Ban Napè		18.305	105.072	1107	LA
+heringsdorf	Heringsdorf		54.301	11.007	1103	DE
+opatov	Opatov		49.825	16.505	1103	CZ
+верхнии фиагдон	Verkhniy Fiagdon	Верхний Фиагдон	42.835	44.306	1102	RU
+san chirico raparo	San Chirico Raparo		40.192	16.076	1101	IT
+boofzheim	Boofzheim		48.332	7.681	1100	FR
+lermontovo	Lermontovo		44.304	38.757	1100	RU
+łabowa	Łabowa		49.528	20.855	1100	PL
+lumpkin	Lumpkin		32.051	-84.799	1093	US
+san pedro taviche	San Pedro Taviche		16.638	-96.537	1089	MX
+vergano villa	Vergano-Villa		45.794	9.375	1088	IT
+krani	Krani		40.939	21.109	1087	MK
+shipham	Shipham		51.314	-2.800	1087	GB
+san pedro itztla	San Pedro Itztla		20.275	-97.934	1081	MX
+grolsheim	Grolsheim		49.908	7.916	1080	DE
+heritage creek	Heritage Creek		38.124	-85.720	1076	US
+arzens	Arzens		43.199	2.210	1074	FR
+kalbar	Kalbar		-27.942	152.624	1071	AU
+riefensberg	Riefensberg		47.501	9.958	1067	AT
+lermoos	Lermoos		47.404	10.881	1065	AT
+el olvera	El Olvera		20.270	-99.026	1062	MX
+struvenhutten	Struvenhütten		53.865	10.056	1062	DE
+strumyani	Strumyani		41.633	23.200	1058	BG
+de kalb	De Kalb		32.768	-88.651	1057	US
+san pedro de la cueva	San Pedro de la Cueva		29.288	-109.742	1056	MX
+san potito ultra	San Potito Ultra		40.928	14.871	1055	IT
+san pablo el grande	San Pablo el Grande		20.360	-98.160	1053	MX
+igualeja	Igualeja		36.632	-5.122	1052	ES
+رازیانه	Rāzīāneh	رازیانه	30.027	51.557	1052	IR
+رازیانه کاری	Rāzīāneh	رازیانه کاری	30.027	51.557	1052	IR
+ручьи	Ruchyi	Ручьи	45.786	33.661	1047	UA
+သမငခ	Tha Min Chan	သမင်ခြံ	16.488	96.238	1045	MM
+belabre	Bélâbre		46.551	1.158	1042	FR
+san pedro jocopilas	San Pédro Jocopilas		15.095	-91.151	1040	GT
+changis sur marne	Changis-sur-Marne		48.958	3.022	1038	FR
+bubsheim	Bubsheim		48.117	8.833	1030	DE
+magre sulla strada del vino	Magrè sulla Strada del Vino		46.288	11.211	1026	IT
+reynolds	Reynolds		32.560	-84.096	1026	US
+podstrana zminjaca	Podstrana - Žminjača		43.509	16.539	1021	HR
+forua	Forua		43.333	-2.675	1017	ES
+olveston	Olveston		51.580	-2.578	1015	GB
+san pietro mussolino	San Pietro Mussolino		45.584	11.259	1014	IT
+chatillon sur marne	Châtillon-sur-Marne		49.100	3.760	1009	FR
+san prospero	San Prospero		44.776	10.401	1008	IT
+san pedro tlaolantongo	San Pedro Tlaolantongo		20.231	-97.802	1004	MX
+san pedro tlapacoyan	San Pedro Tlapacoyan		20.058	-97.098	1003	MX
+sentvid pri sticni	Šentvid pri Stični		45.950	14.843	1002	SI
+polanco	Polanco		43.385	-4.016	1000	ES
+polaca	Polača		44.018	15.518	993	HR
+san pablo	San Pablo		-6.808	-76.573	979	PE
+san cristobal de la polantera	San Cristóbal de la Polantera		42.390	-5.907	939	ES
+cortaccia sulla strada del vino	Cortaccia sulla Strada del Vino		46.314	11.224	917	IT
+lermontovo	Lermontovo		40.758	44.634	908	AM
+san pedro de coris	San Pedro de Coris		-12.579	-74.410	894	PE
+san pedro ocopetatillo	San Pedro Ocopetatillo		18.185	-96.913	884	MX
+lumpiaque	Lumpiaque		41.630	-1.302	871	ES
+velika polana	Velika Polana		46.572	16.347	870	SI
+san pietro di cadore	San Pietro di Cadore		46.572	12.587	853	IT
+polanczyk	Polańczyk		49.370	22.421	830	PL
+rapagnano	Rapagnano		43.160	13.589	828	IT
+san pedro tidaa	San Pedro Tidaá		17.340	-97.377	826	MX
+zminj	Žminj		45.143	13.909	826	HR
+san pietro infine	San Pietro Infine		41.446	13.960	823	IT
+san paolo solbrito	San Paolo Solbrito		44.951	7.971	811	IT
+rapayan	Rapayan		-9.205	-76.761	801	PE
+san pedro de merida	San Pedro de Mérida		38.950	-6.186	791	ES
+stupsk	Stupsk		53.023	20.437	783	PL
+san pietro mosezzo	San Pietro Mosezzo		45.455	8.544	776	IT
+san pedro yolox	San Pedro Yólox		17.589	-96.552	763	MX
+san pedro martir quiechapa	San Pedro Mártir Quiechapa		16.415	-96.246	753	MX
+san pablo coatlan	San Pablo Coatlán		16.224	-96.783	738	MX
+łeka opatowska	Łęka Opatowska		51.212	18.107	727	PL
+malpartida de la serena	Malpartida de la Serena		38.675	-5.641	724	ES
+crava	Crava		44.430	7.745	655	IT
+cortina sulla strada del vino	Cortina sulla Strada del Vino		46.269	11.222	640	IT
+san pedro de ceque	San Pedro de Ceque		42.043	-6.072	636	ES
+san pedro del gallo	San Pedro del Gallo		25.565	-104.293	634	MX
+lerma	Lerma		44.636	8.713	628	IT
+san pietro di carida	San Pietro di Caridà		38.524	16.135	622	IT
+san pietro	San Pietro		46.641	11.683	614	IT
+san pedro de latarce	San Pedro de Latarce		41.736	-5.326	611	ES
+libavske udoli	Libavské Údolí		50.129	12.552	590	CZ
+bee	Bee		45.963	8.575	585	IT
+san pedro del romeral	San Pedro del Romeral		43.115	-3.819	579	ES
+san pedro de chonta	San Pedro de Chonta		-8.656	-76.875	577	PE
+san pedro de chunan	San Pedro de Chunan		-11.726	-75.486	558	PE
+san pedro del espino	San Pedro del Espino		8.139	-81.082	554	PA
+san pedro de larcay	San Pedro de Larcay		-14.169	-73.573	553	PE
+san pedro manrique	San Pedro Manrique		42.029	-2.231	536	ES
+san pedro	San Pedro		-14.767	-74.098	517	PE
+san procopio	San Procopio		38.282	15.891	514	IT
+santo stefano d aveto	Santo Stefano d'Aveto		44.547	9.453	508	IT
+san pedro del arroyo	San Pedro del Arroyo		40.802	-4.871	499	ES
+san pietro valdastico	San Pietro Valdastico		45.887	11.362	494	IT
+san pietro avellana	San Pietro Avellana		41.789	14.183	488	IT
+craveggia	Craveggia		46.141	8.489	484	IT
+san pedro jaltepetongo	San Pedro Jaltepetongo		17.688	-97.035	458	MX
+san pedro y san pablo tequixtepec	San Pedro y San Pablo Tequixtepec		18.061	-97.718	458	MX
+san pablo nuevo	San Pablo Nuevo		8.428	-82.500	435	PA
+san paolo di jesi	San Paolo di Jesi		43.455	13.173	431	IT
+opatowiec	Opatowiec		50.243	20.723	410	PL
+san pablo macuiltianguis	San Pablo Macuiltianguis		17.534	-96.553	371	MX
+san pedro de gaillos	San Pedro de Gaíllos		41.227	-3.809	368	ES
+meltina	Meltina		46.587	11.255	365	IT
+etroubles	Etroubles		45.821	7.231	363	IT
+san pio delle camere	San Pio delle Camere		42.284	13.656	345	IT
+san pedro de rozados	San Pedro de Rozados		40.790	-5.737	343	ES
+san pedro bercianos	San Pedro Bercianos		42.391	-5.713	337	ES
+lumparland	Lumparland		60.117	20.258	335	AX
+sentrupert na dolenjskem	Šentrupert na Dolenjskem		45.978	15.093	329	SI
+san pancrazio	San Pancrazio		46.586	11.086	323	IT
+arıt	Arıt		41.687	32.624	310	TR
+san pablo cuatro venados	San Pablo Cuatro Venados		16.982	-96.891	295	MX
+san paolo albanese	San Paolo Albanese		40.036	16.335	285	IT
+san pedro martir yucuxaco	San Pedro Mártir Yucuxaco		17.432	-97.610	276	MX
+san panfilo d ocre	San Panfilo d'Ocre		42.286	13.475	254	IT
+san pietro in cerro	San Pietro in Cerro		45.021	9.950	254	IT
+rapariegos	Rapariegos		41.095	-4.653	245	ES
+san pedro	San Pedro		-12.130	-76.216	243	PE
+san ponso	San Ponso		45.351	7.671	240	IT
+cravanzana	Cravanzana		44.574	8.127	235	IT
+verghereto	Verghereto		43.794	12.005	220	IT
+san pedro coxcaltepec cantaros	San Pedro Coxcaltepec Cántaros		17.500	-97.138	207	MX
+san pietro d olba	San Pietro d'Olba		44.488	8.590	206	IT
+san pietro in amantea	San Pietro in Amantea		39.137	16.112	206	IT
+malpartida de corneja	Malpartida de Corneja		40.522	-5.350	177	ES
+san pedro topiltepec	San Pedro Topiltepec		17.437	-97.343	174	MX
+san pablo de la moraleja	San Pablo de la Moraleja		41.161	-4.778	167	ES
+san polo matese	San Polo Matese		41.459	14.493	160	IT
+san pelayo de guarena	San Pelayo de Guareña		41.116	-5.857	148	ES
+urones de castroponce	Urones de Castroponce		42.099	-5.282	145	ES
+malpartida	Malpartida		40.763	-5.231	140	ES
+san pedro de cachi	San Pedro de Cachi		-13.085	-74.393	138	PE
+olves	Olvés		41.240	-1.646	130	ES
+cayuela	Cayuela		42.272	-3.819	127	ES
+san pedro del valle	San Pedro del Valle		41.033	-5.860	125	ES
+belascoain	Belascoáin		42.756	-1.832	122	ES
+nuario	Nuario		7.527	-80.320	92	PA
+san pedro palmiches	San Pedro Palmiches		40.430	-2.406	92	ES
+cravagliana	Cravagliana		45.848	8.202	49	IT
+san pascual	San Pascual		40.881	-4.756	48	ES
+san pelayo	San Pelayo		41.680	-5.034	40	ES

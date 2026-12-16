@@ -1,0 +1,881 @@
+ATWN-SMALL	1	18
+kalas	Kalas		18.172	74.790	14858	IN
+kalagyisu	Kalagyisu		16.883	96.030	14818	MM
+sidi lmokhtar	Sidi Lmokhtar		31.577	-9.016	14803	MA
+suhagi	Suhāgi		23.221	79.957	14787	IN
+lago verde	Lago Verde		-4.042	-44.933	14769	BR
+kalasu	Kalasu		38.306	77.505	14756	CN
+senador la rocque	Senador La Rocque		-5.442	-47.291	14700	BR
+marmeleiro	Marmeleiro		-26.149	-53.026	14387	BR
+planalto	Planalto		-25.716	-53.766	14374	BR
+neckargemund	Neckargemünd		49.389	8.796	14335	DE
+raja sansi	Rāja Sānsi		31.720	74.801	14298	IN
+malsch	Malsch		48.883	8.333	14243	DE
+琵琶	Pipa	琵琶	33.166	105.313	14053	CN
+sidi zouine	Sidi Zouine		31.669	-8.345	14017	MA
+edingen neckarhausen	Edingen-Neckarhausen		49.457	8.606	14009	DE
+sidi bou lanouar	Sidi Bou Lanouar		32.860	-6.880	13929	MA
+san salvador cuauhtenco	San Salvador Cuauhtenco		19.193	-99.090	13856	MX
+करद	Kurud	कुरुद	20.831	81.722	13783	IN
+sienna plantation	Sienna Plantation		29.486	-95.508	13721	US
+malsisar	Malsīsar		28.354	75.297	13719	IN
+taguatinga	Taguatinga		-12.404	-46.436	13711	BR
+palos verdes estates	Palos Verdes Estates		33.801	-118.392	13682	US
+kalanaur	Kalanaur		32.012	75.151	13671	IN
+sanski most	Sanski Most		44.767	16.667	13551	BA
+kalardasht	Kalārdasht		36.511	51.173	13401	IR
+kalagarh project colony	Kālāgarh Project Colony		29.478	78.784	13298	IN
+ol kalau south settlement	Ol Kalau South Settlement		-0.274	36.340	13234	KE
+la carlota	La Carlota		37.674	-4.931	13182	ES
+bhamian kalan	Bhamiān Kalān		30.919	75.942	13174	IN
+coatesville	Coatesville		39.983	-75.824	13148	US
+payocpoc sur	Payocpoc Sur		16.494	120.328	13107	PH
+kian	Kīān		32.284	50.892	12948	IR
+neyyur	Neyyūr		8.198	77.304	12917	IN
+juan l lacaze	Juan L. Lacaze		-34.419	-57.453	12816	UY
+malsian	Malsiān		31.130	75.350	12780	IN
+sulz am neckar	Sulz am Neckar		48.362	8.633	12763	DE
+taguai	Taguaí		-23.452	-49.409	12669	BR
+laguna verde estate	Laguna Verde (Estate)		22.308	114.193	12664	HK
+phup kalan	Phūp Kalān		26.645	78.874	12657	IN
+石門區	Shimen	石門區	25.290	121.566	12645	TW
+kalaswala	Kalaswala		32.201	74.649	12576	PK
+conceicao do rio verde	Conceição do Rio Verde		-21.881	-45.085	12541	BR
+tulln	Tulln		48.328	16.059	12421	AT
+tati siding	Tati Siding		-21.273	27.490	12404	BW
+kala chay	Kalā Chāy		37.080	50.396	12379	IR
+sansepolcro	Sansepolcro		43.573	12.139	12364	IT
+называевск	Nazyvayevsk	Называевск	55.569	71.357	12284	RU
+называеуск	Nazyvayevsk	Называеўск	55.569	71.357	12284	RU
+polaia kalan	Polāia Kalān		23.212	76.553	12268	IN
+kalajoki	Kalajoki		64.250	23.950	12231	FI
+mato verde	Mato Verde		-15.397	-42.866	12038	BR
+satraud kalan	Sātraud Kalān		29.103	75.815	11932	IN
+अतरलय	Atraulia	अतरौलिया	26.333	82.947	11847	IN
+tibri	Tibri		32.003	75.451	11845	IN
+anacostia	Anacostia		38.867	-76.984	11789	US
+kalayagaqi	Kalayagaqi		44.058	81.476	11766	CN
+sidi ben adda	Sidi Ben Adda		35.306	-1.181	11695	DZ
+plan de ayala	Plan de Ayala		20.547	-97.475	11657	MX
+san salvador	San Salvador		-31.625	-58.505	11626	AR
+verde village	Verde Village		34.711	-112.012	11605	US
+san sebastian	San Sebastián		18.337	-66.990	11590	PR
+santa cruz da baixa verde	Santa Cruz da Baixa Verde		-7.821	-38.153	11567	BR
+saint martin de crau	Saint-Martin-de-Crau		43.640	4.813	11555	FR
+la carlota	La Carlota		-33.420	-63.297	11490	AR
+cabo verde	Cabo Verde		-21.472	-46.396	11410	BR
+sidi tabet	Sidi Tabet		36.910	10.042	11351	TN
+plano	Plano		41.663	-88.537	11282	US
+barkhera kalan	Barkhera Kalān		28.452	79.807	11209	IN
+camp verde	Camp Verde		34.564	-111.854	11155	US
+planura	Planura		-20.138	-48.702	11145	BR
+plan de cuques	Plan-de-Cuques		43.348	5.464	11125	FR
+lauffen am neckar	Lauffen am Neckar		49.073	9.146	11068	DE
+marmara ereglisi	Marmara Ereğlisi		40.969	27.955	10956	TR
+sidi yahya zaer	Sidi Yahya Zaer		33.830	-6.913	10926	MA
+gulf gate estates	Gulf Gate Estates		27.252	-82.515	10911	US
+san sebastian	San Sebastián		14.250	-88.500	10857	HN
+kalappanayakkanpatti	Kālappanāyakkanpatti		11.328	78.244	10831	IN
+csorna	Csorna		47.612	17.250	10825	HU
+sidi rahhal	Sidi Rahhal		31.650	-7.473	10817	MA
+echelon	Echelon		39.848	-74.996	10743	US
+кола	Kola	Кола	68.881	33.018	10600	RU
+plan les ouates	Plan-les-Ouates		46.168	6.117	10540	CH
+kothri kalan	Kothri Kalān		23.072	76.830	10526	IN
+planegg	Planegg		48.107	11.425	10510	DE
+la canada	La Cañada		20.606	-100.331	10506	MX
+marai kalan	Marāi Kalān		24.021	85.351	10447	IN
+planalto	Planalto		-27.329	-53.059	10406	BR
+green model town	Green Model Town		23.728	90.452	10337	BD
+бяла слатина	Byala Slatina	Бяла Слатина	43.467	23.933	10282	BG
+sidi bou ali	Sidi Bou Ali		35.957	10.473	10282	TN
+la calamine	La Calamine		50.718	6.011	10232	BE
+la calera	La Calera		4.721	-73.969	10175	CO
+alkhan kala	Alkhan-Kala		43.259	45.539	10168	RU
+徳和瀬	Tokuwase	徳和瀬	27.756	129.030	10147	JP
+great neck	Great Neck		40.801	-73.728	10143	US
+colts neck	Colts Neck		40.288	-74.172	10142	US
+khamanon kalan	Khamānon Kalān		30.817	76.355	10135	IN
+kalavai	Kalavai		12.770	79.420	10057	IN
+sidi bou othmane	Sidi Bou Othmane		31.902	-7.942	10025	MA
+далаково	Dalakovo	Далаково	43.238	44.590	9994	RU
+grootebroek	Grootebroek		52.697	5.217	9891	NL
+chikhli kalan	Chikhli Kalān		22.215	78.743	9840	IN
+sidi as sayd	Sīdī aş Şayd		32.335	13.479	9821	LY
+trets	Trets		43.448	5.683	9734	FR
+otis	Otis		41.599	-86.906	9726	US
+carmo do rio verde	Carmo do Rio Verde		-15.354	-49.708	9710	BR
+plantagenet	Plantagenet		45.533	-74.994	9680	CA
+modelu	Modelu		44.196	27.387	9672	RO
+sangonera la verde	Sangonera la Verde		37.929	-1.208	9648	ES
+kalaoa	Kalaoa		19.729	-155.982	9644	US
+色格孜库勒	Segezikule	色格孜库勒	37.466	79.910	9576	CN
+north gates	North Gates		43.176	-77.701	9512	US
+baua kalan	Baua Kalan		23.812	86.365	9489	IN
+sidi ali ben hamdouche	Sidi Ali Ben Hamdouche		33.287	-8.327	9463	MA
+nurpur kalan	Nūrpur Kalān		31.167	76.483	9437	IN
+anaconda	Anaconda		46.129	-112.942	9417	US
+nagri kalan	Nagri Kalan		23.816	86.344	9410	IN
+eklahare	Eklahare		19.980	73.882	9376	IN
+kalawa	Kalawa		51.744	13.953	9299	DE
+kalanchak	Kalanchak		46.255	33.291	9251	UA
+plankstadt	Plankstadt		49.394	8.596	9211	DE
+verdejante	Verdejante		-7.926	-38.972	9169	BR
+san sebastiano al vesuvio	San Sebastiano al Vesuvio		40.843	14.364	9167	IT
+mata verde	Mata Verde		-15.686	-40.741	9112	BR
+aguas verdes	Aguas Verdes		-3.481	-80.245	9106	PE
+coatetelco	Coatetelco		18.730	-99.326	9094	MX
+san sebastian de la gomera	San Sebastián de la Gomera		28.092	-17.113	8964	ES
+campo verde	Campo Verde		-8.476	-74.806	8945	PE
+مرات	Marāt	مرات	25.071	45.458	8885	SA
+besozzo	Besozzo		45.849	8.665	8883	IT
+coatepec	Coatepec		19.385	-98.848	8841	MX
+施家梁镇	Shijialiang	施家梁镇	29.788	106.472	8773	CN
+tullibody	Tullibody		56.134	-3.838	8710	GB
+apiacas	Apiacás		-9.544	-57.449	8692	BR
+san severino marche	San Severino Marche		43.230	13.180	8655	IT
+belbeji	Bélbéji		14.677	7.983	8540	NE
+kalawit	Kalawit		8.067	122.517	8499	PH
+sidi ameur	Sidi Ameur		35.750	10.700	8453	TN
+nova monte verde	Nova Monte Verde		-9.982	-57.535	8451	BR
+gateway	Gateway		26.578	-81.750	8401	US
+伊方越	Ikatagoshi	伊方越	33.502	132.342	8397	JP
+tibro	Tibro		58.425	14.162	8396	SE
+наровля	Narovlya	Наровля	51.797	29.498	8388	BY
+нароуля	Narovlya	Нароўля	51.797	29.498	8388	BY
+verdal	Verdal		63.793	11.482	8308	NO
+ديز جديز	Dīzaj Dīz	ديز جديز	38.462	45.024	8282	IR
+khera kalan	Khera Kalān		28.774	77.117	8252	IN
+kupyansk vuzlovyi	Kupyansk-Vuzlovyi		49.671	37.643	8212	UA
+groot bijgaarden	Groot-Bijgaarden		50.872	4.250	8145	BE
+kalaat es senam	Kalaat es Senam		35.768	8.342	8145	TN
+barmhan kalan	Barmhān Kalān		23.035	79.021	8143	IN
+kalampaka	Kalampáka		39.704	21.627	8138	GR
+pal	Pal		15.914	-16.260	8133	SN
+doctor alberto oviedo mota	Doctor Alberto Oviedo Mota		32.228	-115.168	8064	MX
+west gate	West Gate		38.783	-77.497	8046	US
+planaltino	Planaltino		-13.259	-40.369	8022	BR
+eklahra	Eklahra		22.204	78.689	7975	IN
+west gate	West Gate		26.703	-80.098	7975	US
+sans souci	Sans Souci		34.878	-82.424	7869	US
+sidi amor bou hajela	Sidi Amor Bou Hajela		35.397	10.048	7828	TN
+ipumirim	Ipumirim		-27.077	-52.136	7816	BR
+sidi ahmed	Sidi Ahmed		32.208	-8.491	7781	MA
+ouro verde	Ouro Verde		-21.489	-51.700	7779	BR
+brisee verdiere	Brisée Verdière		-20.164	57.647	7696	MU
+tullins	Tullins		45.302	5.491	7689	FR
+tarichar kalan	Tarīchar Kalān		25.412	78.890	7674	IN
+verdelandia	Verdelândia		-15.589	-43.603	7672	BR
+forte dei marmi	Forte dei Marmi		43.964	10.175	7656	IT
+slawharad	Slawharad		53.443	31.000	7647	BY
+marmolejo	Marmolejo		38.045	-4.170	7643	ES
+verdellino	Verdellino		45.601	9.608	7641	IT
+sidi alouane	Sidi Alouane		35.375	10.939	7610	TN
+villa de san nicolas coatepec de las bateas	Villa de San Nicolás Coatepec de las Bateas		19.136	-99.430	7604	MX
+bingtuan sanshiliu tuan	Bingtuan Sanshiliu Tuan		39.244	88.900	7600	CN
+sunari kalan	Sunāri Kalān		28.861	76.569	7506	IN
+sidi senoussi سيدي سنوسي	Sidi Senoussi سيدي سنوسي		34.997	-1.094	7500	DZ
+el plan	El Plan		37.650	-1.017	7497	ES
+rurka kalan	Rurka Kalān		31.123	75.700	7467	IN
+iqaluit	Iqaluit		63.747	-68.517	7429	CA
+verdello	Verdello		45.604	9.629	7405	IT
+capitol gateway	Capitol Gateway		38.891	-76.919	7374	US
+ogulin	Ogulin		45.266	15.229	7374	HR
+san sebastian	San Sebastián		13.733	-88.833	7333	SV
+kalayaan	Kalayaan		14.350	121.567	7306	PH
+coatepec harinas	Coatepec Harinas		18.895	-99.722	7243	MX
+apiaca	Apiacá		-21.154	-41.568	7223	BR
+kalamunda	Kalamunda		-31.974	116.058	7163	AU
+shamil kala	Shamil’kala		42.687	46.868	7163	RU
+san sperate	San Sperate		39.358	9.008	7158	IT
+san stino di livenza	San Stino di Livenza		45.726	12.690	7080	IT
+pal	Pāl		21.362	75.901	7041	IN
+coaticook	Coaticook		45.133	-71.799	7021	CA
+apia	Apía		5.107	-75.942	6940	CO
+great neck plaza	Great Neck Plaza		40.787	-73.727	6925	US
+سردشت زیدون	Sardasht	سردشت زیدون	30.328	50.219	6912	IR
+թոուզկալա	Berd	Թոուզկալա	40.881	45.389	6900	AM
+թոուս	Berd	Թոուս	40.881	45.389	6900	AM
+թոուս գալե	Berd	Թոուս գալե	40.881	45.389	6900	AM
+ask	Ask		60.071	11.036	6890	NO
+dhromolaxia	Dhromolaxia		34.876	33.587	6866	CY
+малая пурга	Malaya Purga	Малая Пурга	56.557	53.004	6803	RU
+пичи пурга	Malaya Purga	Пичи Пурга	56.557	53.004	6803	RU
+badhni kalan	Badhni Kalān		30.681	75.291	6786	IN
+ouro verde do oeste	Ouro Verde do Oeste		-24.773	-53.904	6785	BR
+simrishamn	Simrishamn		55.557	14.350	6779	SE
+kaladhungi	Kālādhūngi		29.284	79.351	6763	IN
+sidi bouzid	Sidi Bouzid		33.232	-8.551	6741	MA
+sidi bibi	Sidi Bibi		30.238	-9.529	6728	MA
+kpouebo	Kpouébo		6.334	-4.856	6709	CI
+san sebastian de aparicio	San Sebastián de Aparicio		19.103	-98.161	6644	MX
+yla malmi	Ylä-Malmi		60.254	25.009	6623	FI
+butjadingen	Butjadingen		53.547	8.335	6597	DE
+a dos cunhados	A dos Cunhados		39.152	-9.297	6594	PT
+lomas verdes	Lomas Verdes		19.504	-96.889	6583	MX
+kramfors	Kramfors		62.932	17.776	6582	SE
+jafarpur kalan	Jāfarpur Kalān		28.590	76.920	6573	IN
+la cabecera	La Cabecera		19.356	-99.748	6559	MX
+grootvlei	Grootvlei		-26.762	28.484	6487	ZA
+sakiet sidi youssef	Sakiet Sidi Youssef		36.223	8.355	6442	TN
+anacapri	Anacapri		40.552	14.212	6403	IT
+posoltega	Posoltega		12.544	-86.980	6403	NI
+daryapur kalan	Daryāpur Kalān		28.814	77.011	6310	IN
+neckartenzlingen	Neckartenzlingen		48.590	9.235	6308	DE
+клишковцы	Klishkivtsi	Клишковцы	48.423	26.252	6279	UA
+івана франковэ	Ivano-Frankove	Івана-Франковэ	49.922	23.725	6223	UA
+івано франкове	Ivano-Frankove	Івано-Франкове	49.922	23.725	6223	UA
+ивано франково	Ivano-Frankove	Ивано-Франково	49.922	23.725	6223	UA
+otis orchards east farms	Otis Orchards-East Farms		47.710	-117.080	6220	US
+marmaracık	Marmaracık		41.207	27.754	6182	TR
+gedangsa	Gedangsa		3.733	101.400	6150	MY
+sidi smai il	Sidi Smai’il		32.825	-8.511	6076	MA
+khori kalan	Khori Kalān		28.215	76.881	6007	IN
+klucze	Klucze		50.336	19.562	5926	PL
+san sebastian	San Sebastián		19.783	-99.055	5904	MX
+la canonja	La Canonja		41.121	1.181	5842	ES
+sansari	Sansari		19.906	73.840	5780	IN
+coatepeque	Coatepeque		13.929	-89.504	5773	SV
+ouro verde de minas	Ouro Verde de Minas		-18.071	-41.270	5757	BR
+piggs peak	Piggs Peak		-25.961	31.247	5750	SZ
+south gate ridge	South Gate Ridge		27.286	-82.497	5688	US
+west modesto	West Modesto		37.618	-121.039	5682	US
+novi di modena	Novi di Modena		44.890	10.900	5679	IT
+csorvas	Csorvás		46.633	20.833	5643	HU
+gateway	Gateway		61.573	-149.241	5552	US
+santa maria coatepec	Santa Maria Coatepec		19.109	-97.593	5524	MX
+la candelaria tlapala	La Candelaria Tlapala		19.240	-98.847	5506	MX
+benningen am neckar	Benningen am Neckar		48.947	9.242	5481	DE
+plana	Planá		49.868	12.744	5450	CZ
+沿河乡	Yanhe	沿河乡	32.059	108.396	5444	CN
+san sebastian xolalpa	San Sebastián Xolalpa		19.683	-98.837	5383	MX
+南田	Minamida	南田	40.215	141.418	5378	JP
+suharau	Suharău		48.133	26.417	5356	RO
+senwamokgope	Senwamokgope		-23.409	30.160	5328	ZA
+sidi allal tazi	Sidi Allal Tazi		34.523	-6.322	5317	MA
+усогорск	Usogorsk	Усогорск	63.411	48.687	5308	RU
+chyst	Chyst’		54.270	27.107	5300	BY
+pecan plantation	Pecan Plantation		32.360	-97.676	5294	US
+la campana	La Campana		37.569	-5.427	5281	ES
+marmirolo	Marmirolo		45.219	10.756	5276	IT
+cana verde	Cana Verde		-21.021	-45.182	5272	BR
+kalabulegen	Kalabulegen		46.414	88.685	5261	CN
+saraura kalan	Saraura Kalān		27.419	80.841	5194	IN
+kirchheim am neckar	Kirchheim am Neckar		49.045	9.142	5193	DE
+αλιβερι	Alivéri	Αλιβέρι	38.417	24.033	5184	GR
+αλιβεριον	Alivéri	Αλιβέριον	38.417	24.033	5184	GR
+sidirokastro	Sidirókastro		41.235	23.389	5177	GR
+chinna kalaiyamputtur	Chinna Kalaiyamputtūr		10.471	77.466	5162	IN
+anacleto canabal 2da seccion	Anacleto Canabal 2da. Sección		17.976	-93.024	5153	MX
+plan de ayala	Plan de Ayala		21.071	-101.723	5134	MX
+kalaigaon	Kālāigaon		26.574	91.976	5112	IN
+la casualidad	La Casualidad		23.000	-82.217	5110	CU
+sidi jaber	Sidi Jaber		32.390	-6.421	5100	MA
+nemencine	Nemenčinė		54.848	25.470	5054	LT
+kianabad	Kīānābād		29.545	52.465	5039	IR
+kalaxilike	Kalaxilike		47.729	87.459	5035	CN
+kalashnikovo	Kalashnikovo		57.284	35.229	5032	RU
+san bartolome coatepec	San Bartolomé Coatepec		19.398	-99.311	5021	MX
+dhrosia	Dhrosiá		38.484	23.548	5020	GR
+san simon de la laguna	San Simón de la Laguna		19.290	-100.084	4996	MX
+sidi bou said	Sidi Bou Said		36.869	10.342	4988	TN
+san simon	San Simón		18.967	-97.712	4980	MX
+kalamos	Kálamos		38.284	23.863	4941	GR
+wairoa	Wairoa		-39.038	177.420	4940	NZ
+plantation	Plantation		27.068	-82.373	4919	US
+ديزج	Dīzaj	ديزَج	37.214	44.928	4907	IR
+schweighouse sur moder	Schweighouse-sur-Moder		48.820	7.728	4884	FR
+sansom park	Sansom Park		32.806	-97.403	4858	US
+castro verde	Castro Verde		37.698	-8.086	4857	PT
+gateacre	Gateacre		53.383	-2.861	4834	GB
+otisheim	Ötisheim		48.967	8.800	4827	DE
+colle verde	Colle Verde		41.977	12.619	4777	IT
+onda verde	Onda Verde		-20.608	-49.295	4771	BR
+saive	Saive		50.653	5.685	4771	BE
+urom	Üröm		47.597	19.016	4753	HU
+suhaia	Suhaia		43.733	25.250	4744	RO
+bezhanitsy	Bezhanitsy		56.975	29.885	4711	RU
+tullow	Tullow		52.800	-6.737	4673	IE
+la calera	La Calera		20.801	-101.332	4665	MX
+sansarpur	Sansarpur		31.269	75.620	4657	IN
+marma	Marma		23.765	86.734	4640	IN
+la calzada de calatrava	La Calzada de Calatrava		38.703	-3.776	4633	ES
+sidi addi	Sidi ’Addi		33.396	-5.333	4604	MA
+imouzzer des marmoucha	Imouzzer des Marmoucha		33.470	-4.296	4600	MA
+kalaheo	Kalāheo		21.924	-159.527	4595	US
+planada	Planada		37.291	-120.319	4584	US
+sansikhara	Sansikhara		23.746	86.344	4570	IN
+зюкаика	Zyukayka	Зюкайка	58.204	54.708	4556	RU
+san sebastian tutla	San Sebastián Tutla		17.058	-96.676	4534	MX
+ciolpani	Ciolpani		44.733	26.083	4523	RO
+sidi ben nour	Sidi Ben Nour		35.533	10.917	4520	TN
+san sebastian de yali	San Sebastián de Yalí		13.305	-86.186	4514	NI
+chhuria kalan	Chhuria Kalān		21.005	80.630	4509	IN
+mandholi kalan	Mandholi Kalān		28.709	75.683	4500	IN
+lac alouette	Lac-Alouette		45.817	-73.959	4473	CA
+кыра	Kyra	Кыра	49.580	111.977	4452	RU
+lahden	Lähden		52.745	7.570	4429	DE
+planalto	Planalto		-21.034	-49.929	4389	BR
+vila verde	Vila Verde		41.647	-8.437	4389	PT
+verdigris	Verdigris		36.235	-95.691	4351	US
+наровчат	Narovchat	Наровчат	53.877	43.695	4340	RU
+pal	Pāl		20.138	75.455	4339	IN
+su planu	Su Planu		39.255	9.107	4318	IT
+malsfeld	Malsfeld		51.091	9.539	4301	DE
+оризари	Orizari	Оризари	41.923	22.446	4292	MK
+kalama valley	Kalama Valley		21.297	-157.672	4254	US
+isla verde	Isla Verde		-33.239	-62.403	4245	AR
+san secondo parmense	San Secondo Parmense		44.922	10.230	4238	IT
+yauhquemehcan	Yauhquemehcan		19.407	-98.182	4204	MX
+شقبا	Shuqbā	شقبا	31.987	35.040	4188	PS
+san salvatore	San Salvatore		44.331	9.355	4172	IT
+аулы	Auly	Аулы	48.555	34.458	4167	UA
+baqah ash sharqiyah	Bāqah ash Sharqīyah		32.410	35.071	4165	PS
+monte verde	Monte Verde		-22.864	-46.035	4132	BR
+plandiste	Plandište		45.227	21.122	4122	RS
+mojkovac	Mojkovac		42.960	19.583	4120	ME
+neckarbischofsheim	Neckarbischofsheim		49.296	8.964	4091	DE
+modelo	Modelo		-26.777	-53.054	4080	BR
+джигинка	Dzhiginka	Джигинка	45.133	37.338	4079	RU
+planaltina do parana	Planaltina do Paraná		-23.023	-52.916	4070	BR
+ديزج حسين بيگ	Dīzaj Ḩoseyn Beyg	ديزَج حُسِين بِيگ	38.467	45.618	4060	IR
+ديزج حسی بيك	Dīzaj Ḩoseyn Beyg	ديزَج حُسِی بِيك	38.467	45.618	4060	IR
+ديزج حسين بيك	Dīzaj Ḩoseyn Beyg	ديزَجِ حُسِين بِيك	38.467	45.618	4060	IR
+ouro verde de goias	Ouro Verde de Goiás		-16.220	-49.193	4057	BR
+groot marico	Groot-Marico		-25.597	26.417	4054	ZA
+agua verde	Agua Verde		22.892	-105.974	4053	MX
+la canela	La Canela		19.473	-70.816	4026	DO
+la cantera	La Cantera		19.864	-102.408	4024	MX
+senador modestino goncalves	Senador Modestino Gonçalves		-17.948	-43.223	4008	BR
+campos verdes	Campos Verdes		-14.258	-49.657	4005	BR
+ферапонтово	Ferapontovo	Ферапонтово	59.954	38.567	4000	RU
+bezhta	Bezhta		42.134	46.128	3994	RU
+san sebastian	San Sebastián		19.855	-97.371	3942	MX
+neckarsteinach	Neckarsteinach		49.407	8.843	3923	DE
+shishkin les	Shishkin Les		55.413	37.189	3913	RU
+dosanjh kalan	Dosanjh Kalān		31.173	75.842	3883	IN
+pena flores palo verde	Peña Flores (Palo Verde)		18.867	-98.968	3867	MX
+neckartailfingen	Neckartailfingen		48.612	9.264	3862	DE
+nemea	Neméa		37.821	22.661	3853	GR
+leuken	Leuken		51.253	5.735	3805	NL
+malschwitz	Malschwitz		51.238	14.522	3800	DE
+sansare	Sansare		14.746	-90.116	3792	GT
+shishavan	Shīshavān		37.464	45.889	3737	IR
+tierra verde	Tierra Verde		27.692	-82.723	3721	US
+novo planalto	Novo Planalto		-13.244	-49.504	3716	BR
+marmarashen	Marmarashen		40.058	44.472	3689	AM
+pozhva	Pozhva		59.091	56.090	3677	RU
+douar sidi bouafif	Douar Sidi Bouafif		35.172	-3.867	3658	MA
+castelvetro di modena	Castelvetro di Modena		44.504	10.947	3648	IT
+зирјанка	Zyryanka	Зирјанка	65.735	150.894	3627	RU
+mar mac	Mar-Mac		35.335	-78.056	3615	US
+rio verde arriba	Río Verde Arriba		19.316	-70.566	3613	DO
+san vicente coatlan	San Vicente Coatlán		16.389	-96.844	3606	MX
+cerro verde	Cerro Verde		-16.450	-71.616	3602	PE
+dortdivan	Dörtdivan		40.721	32.063	3595	TR
+ударныи	Udarnyy	Ударный	54.341	42.861	3581	RU
+la caldera	La Caldera		-24.605	-65.382	3572	AR
+neckarwestheim	Neckarwestheim		49.047	9.190	3568	DE
+veyar	Veyar		36.351	48.843	3548	IR
+خویس	Khovīs	خویس	32.029	48.274	3520	IR
+kalampaki	Kalampáki		41.050	24.183	3514	GR
+taguitic	Taguitic		7.939	123.631	3508	PH
+planovskoye	Planovskoye		43.398	44.195	3482	RU
+groot aub	Groot Aub		-22.939	17.195	3452	NA
+хамит ерғалиев ауылы	Xamït Erğalïyev awılı	Хамит Ерғалиев ауылы	47.353	51.201	3451	KZ
+lacanau	Lacanau		44.979	-1.080	3410	FR
+yuzhna lomuvatka	Yuzhna Lomuvatka		48.438	38.531	3408	UA
+sainte tulle	Sainte-Tulle		43.786	5.765	3404	FR
+san simon atzitzintla	San Simón Atzitzintla		19.263	-98.476	3404	MX
+нарочь	Narach	Нарочь	54.910	26.708	3400	BY
+нарочь	Narach	Нарочь	54.565	26.731	3400	BY
+sansimion	Sânsimion		46.250	25.883	3397	RO
+rocquencourt	Rocquencourt		48.838	2.102	3389	FR
+leuk	Leuk		46.317	7.634	3386	CH
+malsch	Malsch		49.247	8.683	3378	DE
+vails gate	Vails Gate		41.454	-74.058	3369	US
+grootegast	Grootegast		53.212	6.274	3355	NL
+groot ammers	Groot-Ammers		51.923	4.824	3305	NL
+payopa	Payopa		6.195	-5.757	3300	CI
+урэчча	Urechcha	Урэчча	52.948	27.893	3300	BY
+planalto da serra	Planalto da Serra		-14.663	-54.776	3287	BR
+бухово	Buhovo	Бухово	42.767	23.567	3283	BG
+vinon sur verdon	Vinon-sur-Verdon		43.725	5.812	3275	FR
+verdun sur garonne	Verdun-sur-Garonne		43.854	1.234	3269	FR
+san salvatore monferrato	San Salvatore Monferrato		44.995	8.566	3266	IT
+sidi bou rouis	Sidi Bou Rouis		36.177	9.123	3265	TN
+kalaikunda	Kalaīkunda		22.339	87.226	3232	IN
+marmelopolis	Marmelópolis		-22.449	-45.165	3200	BR
+grootdrink	Grootdrink		-28.564	21.747	3169	ZA
+plan de ayala	Plan de Ayala		16.472	-92.027	3164	MX
+vale verde	Vale Verde		-29.784	-52.184	3150	BR
+ta gun daing	Ta Gun Daing		16.745	95.880	3149	MM
+taguisa	Taguisa		6.698	124.036	3147	PH
+plana nad luznici	Planá nad Lužnicí		49.354	14.701	3128	CZ
+oberhoffen sur moder	Oberhoffen-sur-Moder		48.784	7.863	3119	FR
+santa barbara do monte verde	Santa Bárbara do Monte Verde		-21.959	-43.702	3095	BR
+presidente echeverria laja tendida	Presidente Echeverría (Laja Tendida)		16.336	-92.669	3084	MX
+tagudin	Tagudin		16.081	119.954	3052	PH
+neos marmaras	Néos Marmarás		40.096	23.783	3038	GR
+lernanist	Lernanist		40.467	44.792	3037	AM
+san saba	San Saba		31.196	-98.718	3030	US
+saint anaclet de lessard	Saint-Anaclet-de-Lessard		48.466	-68.416	3019	CA
+bordei verde	Bordei Verde		45.083	27.567	3016	RO
+бяла черква	Byala Cherkva	Бяла Черква	43.200	25.300	3010	BG
+la verde	La Verde		-27.129	-59.375	2995	AR
+bieutouo	Bieutouo		6.902	-8.214	2994	CI
+kianyaga	Kianyaga		-0.495	37.350	2974	KE
+kalaeloa campbell industrial park	Kalaeloa-Campbell Industrial Park		21.314	-158.088	2971	US
+eleu dit leauwette	Éleu-dit-Leauwette		50.421	2.811	2962	FR
+tagusao	Tagusao		9.192	117.814	2961	PH
+kalamangog	Kalamangog		6.726	124.069	2956	PH
+planalto alegre	Planalto Alegre		-27.070	-52.866	2946	BR
+kalakala	Kalakala		9.466	-4.928	2941	CI
+ديزج	Dīzaj-e ‘Olyā	ديزَج	38.400	45.779	2925	IR
+ديزج علي	Dīzaj-e ‘Olyā	ديزَج عُليَ	38.400	45.779	2925	IR
+ديزج اليا	Dīzaj-e ‘Olyā	ديزَجِ اُليا	38.400	45.779	2925	IR
+ديزج بالا	Dīzaj-e ‘Olyā	ديزَجِ بالا	38.400	45.779	2925	IR
+plan de arroyos	Plan de Arroyos		19.893	-97.110	2915	MX
+san sebastian buenos aires	San Sebastián Buenos Aires		19.727	-99.604	2908	MX
+народичи	Narodychi	Народичи	51.203	29.083	2907	UA
+народичі	Narodychi	Народичі	51.203	29.083	2907	UA
+народычы	Narodychi	Народычы	51.203	29.083	2907	UA
+posof	Posof		41.511	42.729	2900	TR
+santo stefano belbo	Santo Stefano Belbo		44.710	8.233	2899	IT
+san simeon xipetzingo	San Simeón Xipetzingo		19.480	-98.293	2898	MX
+apiadji	Apiadji		5.946	-3.839	2866	CI
+coatecas altas	Coatecas Altas		16.538	-96.668	2851	MX
+newbold verdon	Newbold Verdon		52.630	-1.342	2850	GB
+lacaune	Lacaune		43.709	2.692	2832	FR
+satırhuyuk	Şatırhüyük		37.217	36.975	2828	TR
+great neck estates	Great Neck Estates		40.787	-73.737	2827	US
+kalagi	Kalagi		13.249	-15.836	2825	GM
+castel rozzone	Castel Rozzone		45.552	9.620	2824	IT
+echenoz la meline	Échenoz-la-Méline		47.601	6.135	2823	FR
+sidi el hani	Sidi el Hani		35.671	10.316	2820	TN
+tikiw	Tikiw		15.312	120.861	2820	PH
+san simon tlatlahuquitepec	San Simón Tlatlahuquitepec		19.398	-98.224	2817	MX
+upper hell s gate	Upper Hell's Gate		17.643	-63.226	2810	BQ
+san salvador	San Salvador		11.003	122.835	2807	PH
+southern gateway	Southern Gateway		38.345	-77.504	2805	US
+san sebastian	San Sebastian		17.623	120.364	2795	PH
+san salvador el verde	San Salvador el Verde		19.270	-98.516	2768	MX
+rancho verde	Rancho Verde		31.916	-116.588	2758	MX
+lacaron	Lacaron		6.449	125.579	2751	PH
+sangat kalan	Sangat Kalān		30.083	74.841	2744	IN
+taguilalett	Taguilalett		17.040	-15.520	2726	MR
+plancoet	Plancoët		48.523	-2.234	2703	FR
+verderio inferiore	Verderio Inferiore		45.666	9.433	2691	IT
+kalanguy	Kalanguy		51.011	116.519	2679	RU
+el plan	El Plan		20.418	-103.607	2673	MX
+lavernose lacasse	Lavernose-Lacasse		43.397	1.262	2673	FR
+oviedo	Oviedo		17.801	-71.401	2671	DO
+examilia	Examília		37.897	22.928	2670	GR
+san simon el alto	San Simón el Alto		18.995	-99.504	2643	MX
+kalajarvi	Kalajärvi		60.305	24.737	2615	FI
+la cabrera	La Cabrera		40.864	-3.613	2613	ES
+abu ol verdi	Abū ol Verdī		30.216	53.158	2601	IR
+el ambar el ambar de echeverria	El Ámbar (El Ámbar de Echeverría)		16.096	-92.833	2592	MX
+anacleto canabal 3ra seccion	Anacleto Canabal 3ra. Sección		18.018	-92.990	2589	MX
+gatersleben	Gatersleben		51.822	11.287	2589	DE
+marmoutier	Marmoutier		48.690	7.382	2584	FR
+alu kalateh	Ālū Kalāteh		36.894	54.488	2572	IR
+modeste	Modeste		5.224	-3.826	2567	CI
+tagum norte	Tagum Norte		10.075	124.389	2559	PH
+kalaat khasba	Kalaat Khasba		35.663	8.586	2558	TN
+le plan de la tour	Le Plan-de-la-Tour		43.333	6.550	2558	FR
+la planada	La Planada		19.781	-99.183	2554	MX
+киінка	Kyinka	Киїнка	51.453	31.194	2552	UA
+oro verde	Oro Verde		-31.825	-60.516	2548	AR
+verderio superiore	Verderio Superiore		45.668	9.440	2545	IT
+clio	Clio		43.178	-83.734	2536	US
+kalamon	Kalamon		9.823	-3.165	2520	CI
+nemesvamos	Nemesvámos		47.055	17.875	2508	HU
+kalaisan	Kalaisan		7.010	125.045	2494	PH
+val verde	Val Verde		34.445	-118.658	2468	US
+kalameh	Kalameh		28.943	51.460	2463	IR
+kpoussoussou	Kpoussoussou		6.751	-5.237	2462	CI
+alvdal	Alvdal		62.108	10.631	2445	NO
+presidio plan de libres	Presidio (Plan de Libres)		18.681	-96.772	2443	MX
+tully	Tully		-17.933	145.923	2431	AU
+chyshky	Chyshky		49.991	24.946	2426	UA
+neckargerach	Neckargerach		49.400	9.067	2419	DE
+coats	Coats		35.408	-78.672	2408	US
+dortan	Dortan		46.320	5.660	2398	FR
+kalama	Kalama		46.008	-122.844	2398	US
+val verde park	Val Verde Park		29.375	-100.832	2384	US
+san salvador naranjillo	San Salvador (Naranjillo)		19.831	-97.315	2371	MX
+san sebastian teteles	San Sebastián Teteles		19.032	-97.790	2366	MX
+lernagog	Lernagog		40.240	43.871	2359	AM
+neumagen dhron	Neumagen-Dhron		49.856	6.898	2355	DE
+lacasse	Lacasse		43.399	1.270	2351	FR
+polbeth	Polbeth		55.861	-3.549	2350	GB
+kalamare	Kalamare		-22.934	26.570	2339	BW
+kalanganan	Kalanganan		8.083	124.247	2331	PH
+бяла	Byala	Бяла	42.874	27.889	2327	BG
+kalang	Kalang		5.920	121.363	2323	PH
+ghukasavan	Ghukasavan		40.124	44.416	2312	AM
+lacaron	Lacaron		11.422	122.742	2302	PH
+pysely	Pyšely		49.877	14.677	2301	CZ
+sao sebastiao do rio verde	São Sebastião do Rio Verde		-22.218	-44.976	2300	BR
+la calera	La Calera		20.451	-103.253	2287	MX
+citilcum	Citilcum		20.952	-89.118	2247	MX
+coatzingo	Coatzingo		18.612	-98.173	2243	MX
+nemezis	Nemėžis		54.636	25.355	2241	LT
+la planche	La Planche		47.017	-1.435	2239	FR
+gates mills	Gates Mills		41.518	-81.403	2235	US
+wairau valley	Wairau Valley		-41.567	173.533	2230	NZ
+taman dusun setia	Taman Dusun Setia		2.714	101.964	2215	MY
+verdun	Verdun		-20.234	57.555	2208	MU
+lacag	Lacag		13.155	123.681	2207	PH
+plan de las hayas	Plan de las Hayas		19.761	-96.676	2199	MX
+دير الحطب	Dayr al Ḩaţab	دير الحطب	32.217	35.321	2194	PS
+marmelade	Marmelade		19.517	-72.361	2184	HT
+san salvatore telesino	San Salvatore Telesino		41.235	14.498	2184	IT
+ouro verde	Ouro Verde		-26.694	-52.312	2181	BR
+san sebastian	San Sebastián		19.572	-102.481	2177	MX
+el plan	El Plan		15.326	-87.950	2176	HN
+pal	Pāl		22.212	70.759	2170	IN
+la concepcion coatipac la conchita	La Concepción Coatipac (La Conchita)		19.182	-99.568	2163	MX
+el diamante de echeverria	El Diamante de Echeverría		16.112	-92.879	2157	MX
+san sebastian tenochtitlan	San Sebastián Tenochtitlán		20.280	-99.688	2155	MX
+la camelia	La Camelia		20.897	-97.773	2153	MX
+coates	Coates		51.708	-2.034	2148	GB
+kalandagan	Kalandagan		6.678	124.725	2137	PH
+marmara	Marmara		40.586	27.555	2137	TR
+plan guanajuato la sandia	Plan Guanajuato (La Sandía)		20.922	-101.697	2136	MX
+莲河	Lianhecun	莲河	24.589	118.339	2130	CN
+tretiy severnyy	Tretiy Severnyy		60.209	59.961	2128	RU
+tlet sidi bouguedra	Tlet Sidi Bouguedra		32.255	-8.981	2127	MA
+la canourgue	La Canourgue		44.433	3.214	2126	FR
+laguna naick neck	Laguna Naick-Neck		-25.222	-58.121	2115	AR
+la capelle	La Capelle		49.978	3.918	2107	FR
+san sebastian	San Sebastian		13.728	123.594	2101	PH
+santo antonio do planalto	Santo Antônio do Planalto		-28.396	-52.691	2089	BR
+san simon	San Simón		8.350	-71.851	2085	VE
+taguing	Taguing		17.946	121.755	2081	PH
+belbeuf	Belbeuf		49.388	1.142	2077	FR
+borgo sabotino foce verde	Borgo Sabotino-Foce Verde		41.417	12.833	2045	IT
+nemesnadudvar	Nemesnádudvar		46.341	19.051	2041	HU
+coatlan del rio	Coatlán del Río		18.744	-99.434	2028	MX
+san simonito	San Simonito		18.991	-99.540	2028	MX
+san sebastian	San Sebastian		11.710	125.018	2018	PH
+san sebastian	San Sebastián		19.232	-99.540	2017	MX
+ocean gate	Ocean Gate		39.927	-74.134	2010	US
+no 1 ward	No (1) Ward		18.467	94.361	2004	MM
+горно оризари	Gorno Orizari	Горно Оризари	41.686	21.735	1999	MK
+هرچگان	Harchegān	هرچگان	32.459	50.714	1996	IR
+lernapat	Lernapat		40.815	44.393	1994	AM
+black notley	Black Notley		51.853	0.568	1988	GB
+san sebastian etla	San Sebastián Etla		17.164	-96.783	1984	MX
+long neck	Long Neck		38.620	-75.151	1980	US
+plancarte	Plancarte		20.588	-100.797	1980	MX
+marmarion	Marmárion		38.048	24.320	1972	GR
+scotland neck	Scotland Neck		36.130	-77.420	1965	US
+csor	Csór		47.206	18.257	1959	HU
+suha	Sūhā		38.258	48.649	1958	IR
+gate city	Gate City		36.638	-82.581	1955	US
+la candelaria	La Candelaria		16.743	-92.522	1955	MX
+marmat	Marmat		36.512	53.120	1954	IR
+marmagne	Marmagne		47.100	2.283	1953	FR
+planany	Plaňany		50.050	15.029	1947	CZ
+lauwin planque	Lauwin-Planque		50.390	3.045	1944	FR
+horni plana	Horní Planá		48.767	14.033	1943	CZ
+guilford siding	Guilford Siding		39.865	-77.612	1939	US
+san miguel coatlan	San Miguel Coatlán		16.196	-96.694	1938	MX
+san sebastian	San Sebastián		19.750	-99.213	1928	MX
+nemetker	Németkér		46.716	18.763	1901	HU
+afega	Afega		-13.797	-171.853	1895	WS
+verd	Verd		45.957	14.306	1891	SI
+plantation	Plantation		24.976	-80.552	1885	US
+san sebastian del salitre	San Sebastián del Salitre		21.100	-100.481	1863	MX
+alvdalen	Älvdalen		61.228	14.039	1863	SE
+san sebastian fraccionamiento	San Sebastián [Fraccionamiento]		21.821	-102.271	1862	MX
+tullytown	Tullytown		40.139	-74.815	1859	US
+la calera	La Calera		20.157	-101.339	1849	MX
+miribel les echelles	Miribel-les-Échelles		45.432	5.708	1849	FR
+lumsden	Lumsden		50.650	-104.868	1824	CA
+la campanilla	La Campanilla		19.510	-99.942	1815	MX
+rio verde	Rio Verde		33.723	-111.676	1811	US
+la calmette	La Calmette		43.924	4.263	1808	FR
+францфельд	Nadlymanske	Францфельд	46.374	30.333	1806	UA
+les planes d hostoles	les Planes d'Hostoles		42.057	2.541	1800	ES
+chodova plana	Chodová Planá		49.893	12.730	1793	CZ
+zendeh jan	Zendeh Jān		35.253	58.406	1786	IR
+plankenau	Plankenau		47.327	13.193	1772	AT
+plan de agua prieta	Plan de Agua Prieta		16.131	-92.791	1752	MX
+kramerhof	Kramerhof		54.354	13.054	1747	DE
+san sebastian teitipac	San Sebastián Teitipac		16.951	-96.614	1735	MX
+nemecka	Nemecká		48.813	19.415	1730	SK
+xhendelesse	Xhendelesse		50.605	5.778	1729	BE
+san salvo marina	San Salvo Marina		42.070	14.766	1725	IT
+سردشت	Sardasht	سردشت	26.456	57.903	1725	IR
+سردشت بشاکرد	Sardasht	سردشت بشاکرد	26.456	57.903	1725	IR
+san sebastian alcomunga	San Sebastián Alcomunga		18.437	-97.027	1720	MX
+xiawuqi	Xiawuqi		39.614	117.053	1718	CN
+san siro	San Siro		46.066	9.269	1712	IT
+malsice	Malšice		49.364	14.579	1702	CZ
+a dos francos	A dos Francos		39.323	-9.047	1701	PT
+kramsk	Kramsk		52.265	18.424	1700	PL
+коларово	Kolarovo	Коларово	41.364	23.107	1697	BG
+tullnerbach lawies	Tullnerbach-Lawies		48.189	16.091	1682	AT
+plancher bas	Plancher-Bas		47.720	6.730	1680	FR
+la cabecera concepcion	La Cabecera Concepción		19.704	-99.941	1678	MX
+casette verdini	Casette Verdini		43.251	13.402	1666	IT
+tikinmul	Tikinmul		19.766	-90.223	1663	MX
+xhendremael	Xhendremael		50.705	5.480	1663	BE
+oviedo	Oviedo		22.045	-98.401	1662	MX
+ejido plan de ayala	Ejido Plan de Ayala		32.220	-115.032	1654	MX
+kalahliia	Kalahliia		46.285	30.368	1650	UA
+la candelaria	La Candelaria		17.218	-95.933	1641	MX
+artlenburg	Artlenburg		53.372	10.488	1640	DE
+le fousseret	Le Fousseret		43.282	1.066	1640	FR
+crauthem	Crauthem		49.536	6.147	1632	LU
+kalavryta	Kalávryta		38.032	22.113	1629	GR
+neckarzimmern	Neckarzimmern		49.319	9.133	1629	DE
+planice	Plánice		49.390	13.471	1627	CZ
+baqat al hatab	Bāqat al Ḩaţab		32.204	35.114	1624	PS
+باقة الحطب	Bāqat al Ḩaţab	باقة الحطب	32.204	35.114	1624	PS
+valle verde	Valle Verde		19.473	-100.355	1617	MX
+planguenoual	Planguenoual		48.533	-2.576	1614	FR
+plancenoit	Plancenoit		50.662	4.428	1603	BE
+marmashen	Marmashen		40.835	43.778	1598	AM
+lernavan	Lernavan		40.788	44.160	1597	AM
+plan de iguala	Plan de Iguala		22.036	-98.465	1596	MX
+kalajah	Kalajāh		37.933	46.087	1593	IR
+la capelle les boulogne	La Capelle-lès-Boulogne		50.733	1.701	1591	FR
+zaaydarivka	Zaaydarivka		49.565	39.101	1586	UA
+la candelaria teotlalpan	La Candelaria Teotlalpan		19.333	-98.226	1585	MX
+la calle	La Calle		20.286	-101.637	1580	MX
+plan de ayala	Plan de Ayala		22.540	-98.767	1578	MX
+san francisco coatlan	San Francisco Coatlán		16.182	-96.761	1569	MX
+wingen sur moder	Wingen-sur-Moder		48.919	7.380	1563	FR
+lasku kalayeh	Laskū Kalāyeh		37.378	50.027	1555	IR
+la caja	La Caja		20.711	-101.437	1554	MX
+la capilla	La Capilla		22.686	-102.237	1552	MX
+tullyallen	Tullyallen		53.736	-6.423	1547	IE
+la capilla	La Capilla		20.557	-101.300	1541	MX
+fontenay le marmion	Fontenay-le-Marmion		49.093	-0.353	1530	FR
+clio	Clio		31.709	-85.611	1529	US
+san sebastian del monte	San Sebastián del Monte		17.678	-98.022	1526	MX
+neckenmarkt	Neckenmarkt		47.600	16.547	1521	AT
+gura suhasului	Gura Suhașului		45.088	24.299	1513	RO
+la canada	La Cañada		19.486	-99.599	1512	MX
+shotley gate	Shotley Gate		51.958	1.269	1511	GB
+kramarzowka	Kramarzówka		49.860	22.501	1500	PL
+swinice warckie	Świnice Warckie		52.041	18.918	1500	PL
+marmora	Marmora		44.483	-77.683	1499	CA
+palmito del verde	Palmito del Verde		22.659	-105.771	1499	MX
+lac au saumon	Lac-au-Saumon		48.421	-67.348	1488	CA
+bajuha kalan	Bajuha Kalān		31.199	75.587	1480	IN
+san sebastian	San Sebastián		14.246	-87.640	1471	HN
+san sebastian abasolo	San Sebastián Abasolo		16.994	-96.587	1471	MX
+plan de ayala	Plan de Ayala		17.474	-93.488	1463	MX
+laguna verde	Laguna Verde		15.200	-88.167	1460	HN
+թոուզ	Tavush	Թոուզ	40.918	45.405	1458	AM
+թոուզքենդ	Tavush	Թոուզքենդ	40.918	45.405	1458	AM
+թոուս	Tavush	Թոուս	40.918	45.405	1458	AM
+warchin	Warchin		50.609	3.424	1458	BE
+marmato	Marmato		5.475	-75.600	1456	CO
+bieupleu	Bieupleu		7.431	-8.168	1453	CI
+warcq	Warcq		49.775	4.682	1451	FR
+marmet	Marmet		38.245	-81.567	1450	US
+kalateh ye arab	Kalāteh-ye ‘Arab		36.617	57.620	1449	IR
+san secondo di pinerolo	San Secondo di Pinerolo		44.866	7.298	1447	IT
+la capilla	La Capilla		18.894	-96.242	1446	MX
+plan de ayala	Plan de Ayala		14.984	-92.477	1443	MX
+sansha	Sansha		16.839	112.341	1443	CN
+lernantsk	Lernantsk		40.795	44.274	1442	AM
+adosso	Adosso		5.355	-3.525	1440	CI
+south coatesville	South Coatesville		39.974	-75.820	1435	US
+tullingen	Tüllingen		47.602	7.644	1430	DE
+leukerbad	Leukerbad		46.379	7.627	1427	CH
+pozharskoye	Pozharskoye		44.936	33.871	1426	UA
+мижлисне	Mizhlisne	Мижлисне	48.175	22.859	1421	UA
+balta verde	Balta Verde		44.344	22.599	1420	RO
+բազում	Bazum	Բազում	40.868	44.440	1417	AM
+verdi	Verdi		39.518	-119.989	1415	US
+ylamaa	Ylämaa		60.800	28.000	1415	FI
+eatons neck	Eatons Neck		40.931	-73.402	1406	US
+plandome	Plandome		40.807	-73.703	1405	US
+sun peaks	Sun Peaks		50.876	-119.911	1400	CA
+la canada	La Cañada		19.996	-99.241	1397	MX
+coatepec	Coatepec		18.668	-98.560	1393	MX
+lernakert	Lernakert		40.562	43.939	1389	AM
+otis	Otis		42.193	-73.092	1389	US
+marzan kalateh	Marzan Kalāteh		36.876	54.597	1384	IR
+ta gu pon	Ta Gu Pon		16.571	95.967	1381	MM
+palos verdes	Palos Verdes		25.379	-108.458	1377	MX
+la capilla	La Capilla		5.705	-73.475	1375	CO
+forville	Forville		50.574	4.999	1374	BE
+san salvador torrecillas	San Salvador Torrecillas		20.559	-100.958	1371	MX
+lacapelle marival	Lacapelle-Marival		44.729	1.925	1360	FR
+ansiao	Ansião		39.912	-8.436	1357	PT
+la caletta	La Caletta		40.610	9.751	1357	IT
+groß nemerow	Groß Nemerow		53.473	13.225	1355	DE
+mals	Mäls		47.061	9.496	1350	LI
+verdikoussa	Verdikoússa		39.782	21.977	1350	GR
+san sebastian nicananduta	San Sebastián Nicananduta		17.518	-97.683	1346	MX
+les echelles	Les Échelles		45.441	5.749	1345	FR
+marmagne	Marmagne		46.837	4.359	1344	FR
+قلعه ولیعصر	Valī‘aşr	قلعه ولیعصر	29.259	52.669	1344	IR
+ولیعصر	Valī‘aşr	ولیعصر	29.259	52.669	1344	IR
+la caridad	La Caridad		19.948	-99.837	1340	MX
+kalashan	Kalashān		38.144	44.795	1337	IR
+le verdon sur mer	Le Verdon-sur-Mer		45.546	-1.062	1334	FR
+kiantone	Kiantone		42.022	-79.198	1332	US
+plan del rio	Plan del Río		19.402	-96.653	1331	MX
+plan de ayala campo cinco	Plan de Ayala (Campo Cinco)		25.769	-109.041	1323	MX
+echenevex	Échenevex		46.309	6.040	1321	FR
+los planes	Los Planes		14.050	-88.017	1320	HN
+banus vallarta verde vallarta	Banus Vallarta (Verde Vallarta)		20.716	-105.223	1315	MX
+satırlı	Şatırlı		36.984	30.946	1313	TR
+la cassa	La Cassa		45.180	7.516	1312	IT
+san sebastian huehuetenango	San Sebastián Huehuetenango		15.388	-91.615	1311	GT
+la calera nacimientos	La Calera (Nacimientos)		20.275	-101.576	1302	MX
+foussais payre	Foussais-Payré		46.533	-0.683	1283	FR
+la carbonera	La Carbonera		20.806	-100.173	1277	MX
+arzfeld	Arzfeld		50.090	6.271	1276	DE
+belbroughton	Belbroughton		52.392	-2.119	1272	GB
+belberaud	Belberaud		43.508	1.569	1271	FR
+san simon almolongas	San Simón Almolongas		16.407	-96.719	1269	MX
+san sosti	San Sosti		39.659	16.030	1269	IT
+седларево	Sedlarevo	Седларево	41.883	21.128	1269	MK
+mimosa poggio verde nuova comunita	Mimosa-Poggio Verde-Nuova Comunità		41.539	14.669	1268	IT
+el verde	El Verde		23.364	-106.135	1263	MX
+san sebastian coatlan	San Sebastián Coatlán		16.202	-96.827	1258	MX
+san sebastian	San Sebastián		21.217	-98.132	1256	MX
+francisco primo de verdad cienega de mata	Francisco Primo de Verdad (Ciénega de Mata)		21.745	-101.826	1251	MX
+homyen	Homyen		20.253	100.138	1250	LA
+изки	Izky	Изки	48.650	23.365	1250	UA
+долно оризари	Dolno Orizari	Долно Оризари	41.050	21.379	1236	MK
+kalamakion	Kalamákion		37.742	20.903	1226	GR
+castets en dorthe	Castets-en-Dorthe		44.562	-0.153	1219	FR
+saivres	Saivres		46.433	-0.237	1218	FR
+седлище	Sedlyshche	Седлище	51.666	25.373	1217	UA
+marmaduke	Marmaduke		36.187	-90.383	1216	US
+san juan coatzospam	San Juan Coatzospam		18.050	-96.763	1212	MX
+kalanchak	Kalanchak		45.541	28.794	1208	UA
+verdun sur le doubs	Verdun-sur-le-Doubs		46.897	5.021	1208	FR
+rincon verde	Rincón Verde		19.496	-99.291	1204	MX
+lipce reymontowskie	Lipce Reymontowskie		51.899	19.942	1200	PL
+san secondo	San Secondo		43.405	12.234	1199	IT
+saint martin lacaussade	Saint-Martin-Lacaussade		45.147	-0.643	1196	FR
+oeynhausen	Oeynhausen		47.985	16.292	1190	AT
+great neck gardens	Great Neck Gardens		40.797	-73.724	1186	US
+plan d aups sainte baume	Plan-d'Aups-Sainte-Baume		43.333	5.717	1176	FR
+la cantera	La Cantera		21.502	-104.821	1174	MX
+san sebastian de las barrancas sur	San Sebastián de las Barrancas Sur		20.266	-99.936	1173	MX
+plantersville	Plantersville		34.213	-88.665	1163	US
+vila verde dos francos	Vila Verde dos Francos		39.155	-9.115	1162	PT
+ansihuacuaro	Ansihuacuaro		20.201	-101.806	1160	MX
+pigi	Pigí		39.511	21.701	1158	GR
+πηγη	Pigí	Πηγή	39.511	21.701	1158	GR
+saint planchers	Saint-Planchers		48.823	-1.526	1158	FR
+reforma y planada	Reforma y Planada		17.387	-92.866	1156	MX
+clion	Clion		46.941	1.232	1155	FR
+tnine sidi lyamani	Tnine Sidi Lyamani		35.369	-5.972	1155	MA
+дуба ивано франковская область	Duba	Дуба (Ивано-Франковская Область)	48.847	24.156	1150	UA
+santa ana coatepec	Santa Ana Coatepec		18.837	-98.435	1147	MX
+ударныи	Udarnyy	Ударный	44.349	42.505	1142	RU
+kala dendra	Kalá Déndra		41.099	23.424	1131	GR
+san simon	San Simón		18.237	-93.034	1131	MX
+coatepec costales	Coatepec Costales		18.340	-99.722	1130	MX
+коларовка	Sofiyivka	Коларовка	46.906	36.326	1128	UA
+коларівка	Sofiyivka	Коларівка	46.906	36.326	1128	UA
+rio verde	Río Verde		24.901	-99.544	1125	MX
+warcoing	Warcoing		50.704	3.346	1124	BE
+groombridge	Groombridge		51.115	0.183	1120	GB
+lacapan camallagne	Lacapan Camallagne		20.129	-97.653	1120	MX
+la planada el arenal	La Planada (El Arenal)		19.333	-99.677	1117	MX
+plano	Plano		36.880	-86.418	1117	US
+ponta verde	Ponta Verde		15.199	-23.600	1117	CV
+sansac de marmiesse	Sansac-de-Marmiesse		44.884	2.348	1114	FR
+san luis de planes	San Luis de Planes		14.976	-88.125	1111	HN
+ogulbey	Oğulbey		39.687	32.826	1104	TR
+nin	Nin		44.241	15.178	1101	HR
+toueho	Touého		7.344	-7.270	1095	CI
+ahaq	Āhaq		37.437	46.156	1095	IR
+chystyliv	Chystyliv		49.609	25.566	1091	UA
+la california	La California		43.269	10.543	1090	IT
+plancher les mines	Plancher-les-Mines		47.761	6.743	1090	FR
+marmelete	Marmelete		37.310	-8.668	1087	PT
+monte verde	Monte Verde		30.913	-108.714	1087	MX
+el plan	El Plan		19.375	-99.800	1083	MX
+la canada	La Cañada		19.499	-97.734	1073	MX
+monte verde chiveria	Monte Verde Chivería		19.703	-96.696	1072	MX
+ponta verde	Ponta Verde		14.982	-24.460	1072	CV
+san salvador	San Salvador		20.285	-99.015	1070	MX
+chysky	Chyšky		49.523	14.428	1066	CZ
+cordobilla de lacara	Cordobilla de Lácara		39.148	-6.436	1062	ES
+lacandon	Lacandón		17.021	-91.595	1062	MX
+kalafat	Kalafat		39.947	26.233	1061	TR
+la calera	La Calera		20.302	-100.846	1058	MX
+ghoy	Ghoy		50.728	3.810	1057	BE
+verdu	Verdú		41.611	1.143	1057	ES
+lernahovit	Lernahovit		41.162	44.370	1049	AM
+la cavalerie	La Cavalerie		44.010	3.158	1048	FR
+san juan de planes	San Juan de Planes		14.933	-88.783	1048	HN
+otisville	Otisville		41.473	-74.538	1046	US
+la canada	La Cañada		17.070	-96.778	1033	MX
+plandome heights	Plandome Heights		40.803	-73.704	1026	US
+tiki island	Tiki Island		29.297	-94.917	1026	US
+mesa verde	Mesa Verde		33.606	-114.731	1023	US
+haihua park southwest gate	Haihua Park (Southwest gate)		22.564	113.887	1022	CN
+san simon de guerrero	San Simón de Guerrero		19.023	-100.008	1022	MX
+echem	Echem		53.337	10.536	1021	DE
+kalamia	Kalamiá		39.165	20.932	1018	GR
+kalaidyntsi	Kalaidyntsi		50.102	32.964	1016	UA
+mill neck	Mill Neck		40.887	-73.555	1015	US
+planos	Plános		37.816	20.864	1011	GR
+ejido doctor alberto oviedo mota el indiviso	Ejido Doctor Alberto Oviedo Mota (El Indiviso)		32.024	-114.984	1009	MX
+cruz verde	Cruz Verde		19.137	-97.109	1005	MX
+la caya	La Caya		19.700	-71.121	1005	DO
+san sebastian rio hondo	San Sebastián Río Hondo		16.184	-96.465	1002	MX
+san jeronimo coatlan	San Jerónimo Coatlán		16.232	-96.869	961	MX
+san sossio baronia	San Sossio Baronia		41.071	15.201	938	IT
+san sebastian	San Sebastián		1.839	-76.772	931	CO
+san sebastian de los ballesteros	San Sebastián de los Ballesteros		37.654	-4.824	869	ES
+tretten	Tretten		61.314	10.301	859	NO
+san sebastian coatan	San Sebastián Coatán		15.736	-91.563	801	GT
+planes	Planes		38.785	-0.343	798	ES
+акчора	Hvardiiske	Акчора́	45.587	33.977	772	UA
+sankt oswald bei plankenwarth	Sankt Oswald bei Plankenwarth		47.087	15.277	754	AT
+san pablo coatlan	San Pablo Coatlán		16.224	-96.783	738	MX
+san severino lucano	San Severino Lucano		40.020	16.139	730	IT
+plankinton	Plankinton		43.716	-98.485	714	US
+marmentino	Marmentino		45.755	10.285	712	IT
+san salvatore di fitalia	San Salvatore di Fitalia		38.068	14.778	694	IT
+castelnuovo belbo	Castelnuovo Belbo		44.801	8.412	681	IT
+san sebastian del oeste	San Sebastián del Oeste		20.762	-104.853	672	MX
+suhayl shibam	Suḩayl Shibām		15.914	48.639	645	YE
+san silvestre de guzman	San Silvestre de Guzmán		37.388	-7.349	624	ES
+san sebastiano da po	San Sebastiano da Po		45.168	7.957	549	IT
+plan de chorcha	Plan de Chorcha		8.465	-82.164	490	PA
+planken	Planken		47.185	9.544	478	LI
+san sostene	San Sostene		38.637	16.488	470	IT
+san sebastiano curone	San Sebastiano Curone		44.786	9.064	468	IT
+coata	Coata		-15.571	-69.949	460	PE
+passerano marmorito	Passerano Marmorito		45.056	8.019	450	IT
+plan d introd	Plan d'Introd		45.692	7.183	443	IT
+verduno	Verduno		44.666	7.931	393	IT
+lacabamba	Lacabamba		-8.260	-77.898	378	PE
+san salvador de quije	San Salvador de Quije		-13.968	-73.735	355	PE
+ayrampuni	Ayrampuni		-15.063	-69.881	338	PE
+villa verde	Villa Verde		39.796	8.821	335	IT
+prata d ansidonia	Prata d'Ansidonia		42.278	13.608	330	IT
+cossano belbo	Cossano Belbo		44.669	8.199	323	IT
+plan	Plan		42.581	0.337	311	ES
+gatesville	Gatesville		36.403	-76.753	302	US
+niella belbo	Niella Belbo		44.513	8.080	289	IT
+la capilla	La Capilla		-16.757	-71.179	214	PE
+alcocer de planes	Alcocer de Planes		38.795	-0.402	189	ES
+rocchetta belbo	Rocchetta Belbo		44.636	8.175	115	IT
+dobje pri planini	Dobje pri Planini		46.137	15.394	114	SI
+san benedetto belbo	San Benedetto Belbo		44.490	8.058	104	IT
+payo de ojeda	Payo de Ojeda		42.719	-4.478	84	ES
+belbimbre	Belbimbre		42.169	-4.013	80	ES
+embid de ariza	Embid de Ariza		41.378	-1.974	75	ES
+ailoche	Ailoche		45.698	8.221	69	IT
+embid	Embid		40.973	-1.712	59	ES
+marmora	Marmora		44.458	7.094	26	IT

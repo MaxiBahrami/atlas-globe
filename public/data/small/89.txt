@@ -1,0 +1,681 @@
+ATWN-SMALL	1	137
+pingqiao	Pingqiao		29.374	107.338	14926	CN
+xiabao	Xiabao		31.575	109.521	14458	CN
+bilkha	Bilkha		21.442	70.601	14421	IN
+paracuellos de jarama	Paracuellos de Jarama		40.504	-3.528	14329	ES
+kyaka	Kyaka		-1.252	31.420	13810	TZ
+san ferdinando di puglia	San Ferdinando di Puglia		41.303	16.070	13734	IT
+bagan datuk	Bagan Datuk		3.990	100.782	13700	MY
+cayce	Cayce		33.966	-81.074	13619	US
+mount dora	Mount Dora		28.802	-81.645	13519	US
+baojia	Baojia		30.077	107.284	13452	CN
+mayuan	Mayuan		34.054	105.523	13336	CN
+ping an	Ping’an		31.350	109.156	13161	CN
+dorado	Dorado		18.459	-66.268	13117	PR
+kampong datuk keramat	Kampong Datuk Keramat		3.167	101.733	13061	MY
+el dorado	El Dorado		37.817	-96.862	12931	US
+pingawan	Pingawān		27.896	77.102	12612	IN
+kaltungo	Kaltungo		9.820	11.309	12357	NG
+станица луганская	Stanytsya-Luhanska	Станица Луганская	48.662	39.484	12258	UA
+станиця луганська	Stanytsya-Luhanska	Станиця Луганська	48.662	39.484	12258	UA
+станично луганське	Stanytsya-Luhanska	Станично-Луганське	48.662	39.484	12258	UA
+hadamar	Hadamar		50.446	8.043	12131	DE
+san francisco de mostazal	San Francisco de Mostazal		-33.982	-70.710	12010	CL
+мездра	Mezdra	Мездра	43.145	23.714	11975	BG
+san fernando de atabapo	San Fernando de Atabapo		4.046	-67.699	11929	VE
+fagnano olona bergoro	Fagnano Olona-Bergoro		45.670	8.860	11906	IT
+шаидон	Shaydon	Шайдон	40.670	70.350	11705	TJ
+san francisco ocotlan	San Francisco Ocotlán		19.134	-98.283	11636	MX
+san francisco tecoxpa	San Francisco Tecoxpa		19.192	-99.006	11456	MX
+oxford	Oxford		41.434	-73.117	11345	US
+johin	Johin		5.805	-6.784	11281	CI
+蔡家坝	Lianhe	蔡家坝	29.593	108.427	11254	CN
+webb city	Webb City		37.146	-94.463	11165	US
+ငပလမ	Ngapali	ငပလမြ	18.437	94.322	11000	MM
+doraville	Doraville		33.898	-84.283	10896	US
+dahiri	Dahiri		5.262	-5.529	10885	CI
+汉林	Hanlin	汉林	33.475	104.902	10798	CN
+inn taing	Inn Taing		17.115	96.323	10675	MM
+san francisco telixtlahuaca	San Francisco Telixtlahuaca		17.296	-96.905	10618	MX
+loc ninh	Lộc Ninh		11.845	106.591	10504	VN
+زندہ جان	Zindah Jān	زندہ جان	34.343	61.747	10418	AF
+pingba	Pingba		31.998	108.517	10342	CN
+ветерник	Veternik	Ветерник	45.254	19.759	10226	RS
+tankara	Tankāra		22.656	70.749	10175	IN
+олевск	Olevsk	Олевск	51.225	27.652	10032	UA
+олевськ	Olevsk	Олевськ	51.225	27.652	10032	UA
+გუდაური	Gudauri	გუდაური	42.478	44.476	10000	GE
+pinghe	Pinghe		31.260	109.948	9990	CN
+valle dorado inn	Valle Dorado Inn		20.524	-103.362	9966	MX
+san francisco tetlanohcan	San Francisco Tetlanohcan		19.260	-98.164	9858	MX
+san francisco del valle	San Francisco del Valle		14.435	-88.956	9839	HN
+socorro	Socorro		9.618	125.966	9743	PH
+san francisco de coray	San Francisco de Coray		13.661	-87.533	9742	HN
+нью ерк	Nyu-York	Нью-Ёрк	48.330	37.841	9735	UA
+akom ii	Akom II		2.783	10.567	9709	CM
+dahira	Dahira		6.541	-6.321	9699	CI
+pingluo	Pingluo		33.549	105.410	9658	CN
+san fernando	San Fernando		16.871	-93.207	9651	MX
+bu ayna nujaydat	Bu'ayna-Nujaydat		32.810	35.370	9645	IL
+shifang	Shifang		33.003	104.571	9572	CN
+san felipe tlalmimilolpan	San Felipe Tlalmimilolpan		19.238	-99.644	9512	MX
+villa jaragua	Villa Jaragua		18.491	-71.484	9248	DO
+san francisco	San Francisco		14.117	-88.367	9146	HN
+борское	Borskoye	Борское	53.025	51.699	9119	RU
+chełmek	Chełmek		50.102	19.248	9059	PL
+san francisco	San Francisco		10.646	124.382	8989	PH
+ping an	Ping’an		29.467	108.144	8986	CN
+san francisco chimalpa	San Francisco Chimalpa		19.443	-99.343	8953	MX
+ezanville	Ézanville		49.028	2.368	8950	FR
+جلفا	Julfa	جلفا	38.938	45.633	8810	IR
+გუდაუთა	Gudauta	გუდაუთა	43.102	40.622	8752	GE
+oxford	Oxford		36.311	-78.591	8742	US
+socorro	Socorro		34.058	-106.891	8722	US
+concordia sagittaria	Concordia Sagittaria		45.761	12.824	8677	IT
+roha	Roha		23.196	69.271	8664	IN
+cliza	Cliza		-17.588	-65.933	8654	BO
+kpandae	Kpandae		8.469	-0.011	8652	GH
+afere	Aféré		6.903	-4.084	8590	CI
+hørning	Hørning		56.087	10.037	8572	DK
+dahi	Dahi		22.112	74.588	8509	IN
+hørning	Hørning		56.412	10.200	8395	DK
+cosolapa	Cosolapa		18.601	-96.684	8320	MX
+xiabaishi	Xiabaishi		26.815	119.679	8320	CN
+старая станица	Staraya Stanitsa	Старая Станица	48.346	40.294	8284	RU
+datu piang	Datu Piang		7.028	124.502	8178	PH
+pingzhai	Pingzhai		26.417	108.817	8165	CN
+duzkoy	Düzköy		40.875	39.415	8090	TR
+bilky	Bilky		48.314	23.133	8064	UA
+ludington	Ludington		43.955	-86.453	8058	US
+ellsworth air force base	Ellsworth Air Force Base		44.144	-103.075	8000	US
+قشلاق جيتو	Qeshlāq-e Jītū	قشلاق جيتو	35.448	51.607	7909	IR
+rohatyn	Rohatyn		49.410	24.611	7797	UA
+yugo kamskiy	Yugo-Kamskiy		57.703	55.590	7779	RU
+pope air force base historical	Pope Air Force Base (historical)		35.171	-79.010	7680	US
+ruelle sur touvre	Ruelle-sur-Touvre		45.680	0.229	7597	FR
+青光镇	Qingguang	青光镇	39.199	117.033	7448	CN
+san francisco zacacalco	San Francisco Zacacalco		19.929	-98.982	7420	MX
+al jaradiyah	Al Jarādīyah		16.579	42.912	7396	SA
+hedemora	Hedemora		60.280	15.989	7371	SE
+wauseon	Wauseon		41.549	-84.142	7316	US
+чагада	Chagoda	Чагада	59.164	35.328	7288	RU
+leola	Leola		40.088	-76.185	7214	US
+la dorada	La Dorada		0.343	-76.911	7185	CO
+san felice sul panaro	San Felice sul Panaro		44.837	11.138	7156	IT
+ping an	Ping'an		35.021	106.325	7146	CN
+старая станция	Staraya Stanitsa	Старая Станция	45.010	41.151	7145	RU
+jaraguari	Jaraguari		-20.142	-54.399	7139	BR
+san francisco pujiltic	San Francisco Pujiltic		16.279	-92.453	7137	MX
+ถำพรรณรา	Tham Phannara	ถ้ำพรรณรา	8.420	99.395	7119	TH
+полтавка	Poltavka	Полтавка	54.363	71.762	7103	RU
+ان قزام	In Guezzam	إن قزام	19.574	5.768	7045	DZ
+عين قزام	In Guezzam	عين قزام	19.574	5.768	7045	DZ
+san francisco de ojuera	San Francisco de Ojuera		14.750	-88.183	7000	HN
+tankessi	Tankéssi		7.349	-3.203	6983	CI
+шортанды	Shortandy	Шортанды	51.699	70.991	6980	KZ
+san francisco tepeolulco	San Francisco Tepeolulco		19.833	-99.988	6954	MX
+treasure island	Treasure Island		27.769	-82.769	6887	US
+al hada	Al Hadā		21.359	40.280	6885	SA
+san felipe orizatlan	San Felipe Orizatlán		21.171	-98.608	6686	MX
+air force academy	Air Force Academy		38.994	-104.864	6680	US
+jaraiz de la vera	Jaraíz de la Vera		40.060	-5.754	6672	ES
+pingree grove	Pingree Grove		42.069	-88.413	6648	US
+zermatt	Zermatt		46.020	7.749	6629	CH
+elmendorf air force base	Elmendorf Air Force Base		61.257	-149.631	6621	US
+dahili	Dahili		5.503	-6.784	6580	CI
+pinglin	Pinglin		24.935	121.710	6503	TW
+san felice circeo	San Felice Circeo		41.237	13.094	6497	IT
+san fernando	San Fernando		13.566	123.145	6345	PH
+mayo belwa	Mayo-Belwa		9.054	12.058	6304	NG
+mayumba	Mayumba		-3.432	10.655	6274	GA
+amqui	Amqui		48.464	-67.431	6261	CA
+shifnal	Shifnal		52.670	-2.372	6240	GB
+san fernando	San Fernando		12.483	123.762	6211	PH
+anavyssos	Anávyssos		37.734	23.944	6180	GR
+san felipe jalapa de diaz	San Felipe Jalapa de Díaz		18.071	-96.536	6174	MX
+oxford	Oxford		42.117	-71.865	6103	US
+pingzhou	Pingzhou		22.566	113.847	6012	CN
+іжівці	Yizhivtsi	Їжівці	48.025	25.646	5987	UA
+иживцы	Yizhivtsi	Иживцы	48.025	25.646	5987	UA
+tain l hermitage	Tain-l'Hermitage		45.067	4.856	5923	FR
+گلزار	Golzār	گلزار	35.452	51.711	5897	IR
+soconusco	Soconusco		17.963	-94.881	5825	MX
+野沢	Nozawa	野沢	37.587	139.647	5770	JP
+bir hadaj	Bir Hadaj		31.024	34.709	5735	IL
+kyakhulay	Kyakhulay		42.968	47.483	5731	RU
+eaton socon	Eaton Socon		52.218	-0.289	5704	GB
+полски тръмбеш	Polski Trambesh	Полски Тръмбеш	43.372	25.635	5663	BG
+武坪	Wuping	武坪	33.629	104.336	5656	CN
+forchies la marche	Forchies-la-Marche		50.437	4.321	5649	BE
+chełm slaski	Chełm Śląski		50.108	19.196	5646	PL
+chlumec nad cidlinou	Chlumec nad Cidlinou		50.154	15.460	5606	CZ
+socorro	Socorro		13.067	121.399	5543	PH
+grissom air force base	Grissom Air Force Base		40.658	-86.148	5537	US
+issa	Issa		53.870	44.858	5532	RU
+jaydasht	Jāydasht		28.805	52.634	5524	IR
+minot air force base	Minot Air Force Base		48.421	-101.339	5521	US
+stetten am kalten markt	Stetten am Kalten Markt		48.124	9.078	5471	DE
+kpangban	Kpangban		5.582	-6.754	5443	CI
+san francisco de la paz	San Francisco de la Paz		14.900	-86.200	5411	HN
+san francisco ixhuatan	San Francisco Ixhuatan		16.351	-94.484	5408	MX
+verkhniy rohachyk	Verkhniy Rohachyk		47.252	34.336	5404	UA
+oxford	Oxford		39.785	-75.979	5385	US
+puan	Puán		-37.548	-62.768	5383	AR
+toupah	Toupah		5.319	-4.566	5330	CI
+san francisco de asis	San Francisco de Asís		20.597	-102.564	5291	MX
+долни дъбник	Dolni Dabnik	Долни Дъбник	43.400	24.433	5259	BG
+поселок лугомелиоративнои станции	LMS	Поселок ЛугоМелиоративной станции	55.314	37.185	5238	RU
+օշական	Oshakan	Օշական	40.264	44.317	5237	AM
+теплыи стан	Mosrentgen	Тёплый Стан	55.618	37.466	5214	RU
+становое	Stanovoye	Становое	52.761	38.344	5211	RU
+κατσικας	Katsikás	Κατσικάς	39.623	20.888	5180	GR
+lixianghu	Lixianghu		29.359	106.974	5149	CN
+aarle rixtel	Aarle-Rixtel		51.510	5.638	5125	NL
+forchtenberg	Forchtenberg		49.289	9.560	5105	DE
+pingding	Pingding		33.825	104.311	5091	CN
+san gines de la jara	San Ginés de la Jara		37.641	-0.823	5081	ES
+jaramataia	Jaramataia		-9.659	-37.002	5075	BR
+سگزی	Sagzī	سگزی	32.691	52.124	5063	IR
+старочеркасская станицаһы	Starocherkasskaya	Старочеркасская станицаһы	47.241	40.042	5060	RU
+san francisco	San Francisco		10.160	124.311	5047	PH
+cosoveni	Coşoveni		44.250	23.933	5024	RO
+ngong ping	Ngong Ping		22.256	113.904	5001	HK
+valdetorres de jarama	Valdetorres de Jarama		40.694	-3.512	5001	ES
+san francisco magu	San Francisco Magú		19.689	-99.356	4962	MX
+san francisco pichataro	San Francisco Pichátaro		19.573	-101.807	4952	MX
+tankerton	Tankerton		51.364	1.049	4900	GB
+socoltenango	Socoltenango		16.245	-92.350	4863	MX
+san felipe usila	San Felipe Usila		17.885	-96.527	4838	MX
+pingya	Pingya		33.509	104.669	4808	CN
+fagnieres	Fagnières		48.964	4.317	4783	FR
+كوزه كنان	Kūzeh Kanān	كوزِه كَنان	38.191	45.580	4730	IR
+forcalquier	Forcalquier		43.959	5.779	4729	FR
+станислав	Stanislav	Станислав	46.573	32.148	4726	UA
+станіслав	Stanislav	Станіслав	46.573	32.148	4726	UA
+san francisco del mar	San Francisco del Mar		16.340	-94.515	4724	MX
+pingo d agua	Pingo-d’Água		-19.728	-42.411	4706	BR
+chyrvonaya slabada	Chyrvonaya Slabada		52.852	27.170	4700	BY
+tsur hadassa	Tsur Hadassa		31.719	35.097	4700	IL
+melbourn	Melbourn		52.081	0.015	4689	GB
+станционно ояшинскии	Stantsionno-Oyashinskiy	Станционно-Ояшинский	55.466	83.825	4689	RU
+guardia sanframondi	Guardia Sanframondi		41.256	14.599	4671	IT
+tankaman	Tankamān		35.891	50.615	4654	IR
+offutt air force base	Offutt Air Force Base		41.120	-95.921	4644	US
+san felipe coamango	San Felipe Coamango		19.859	-99.607	4638	MX
+bzou	Bzou		32.092	-7.048	4588	MA
+san felipe	San Felipe		25.693	-103.382	4552	MX
+san felipe aztatan	San Felipe Aztatán		22.384	-105.419	4546	MX
+bubendorf	Bubendorf		47.446	7.738	4543	CH
+واجارگاه	Vājārgāh	واجارگاه	37.039	50.406	4537	IR
+south sanford	South Sanford		43.411	-70.743	4536	US
+bubenreuth	Bubenreuth		49.627	11.017	4516	DE
+kaltasy	Kaltasy		55.969	54.800	4454	RU
+youoredoula	Youorédoula		7.318	-6.713	4441	CI
+melbourne	Melbourne		52.822	-1.425	4404	GB
+san francisco de laishi	San Francisco de Laishi		-26.244	-58.630	4384	AR
+san francesco al campo	San Francesco al Campo		45.227	7.655	4363	IT
+hedel	Hedel		51.748	5.261	4350	NL
+san felipe del progreso	San Felipe del Progreso		19.713	-99.953	4350	MX
+san francisco	San Francisco		1.176	-76.878	4350	CO
+aielo de malferit	Aielo de Malferit		38.883	-0.583	4320	ES
+san francisco soyaniquilpan	San Francisco Soyaniquilpan		20.013	-99.527	4287	MX
+san francisco del oro	San Francisco del Oro		26.863	-105.848	4249	MX
+san fermo della battaglia	San Fermo della Battaglia		45.809	9.047	4176	IT
+chlumec	Chlumec		50.700	13.940	4170	CZ
+socorro do piaui	Socorro do Piauí		-7.863	-42.503	4141	BR
+тинне	Tynne	Тинне	50.601	26.185	4123	UA
+san francisco tepeyecac	San Francisco Tepeyecac		19.249	-98.438	4072	MX
+urduna orduna	Urduña / Orduña		42.994	-3.010	4072	ES
+стар полтавка	Staraya Poltavka	Стар.Полтавка	50.477	46.483	4068	RU
+старая полтавка	Staraya Poltavka	Старая Полтавка	50.477	46.483	4068	RU
+obfelden	Obfelden		47.264	8.421	4039	CH
+puro pinget	Puro Pinget		17.680	120.359	4034	PH
+san francisco del mar viejo	San Francisco del Mar Viejo		16.232	-94.633	4033	MX
+زمان اباد	Zamānābād	زمان آباد	35.548	51.516	4000	IR
+san felipe teotitlan	San Felipe Teotitlán		19.803	-98.702	3974	MX
+jazireh ye shif	Jazīreh-ye Shīf		29.071	50.876	3969	IR
+san francisco	San Francisco		14.962	120.545	3960	PH
+san francisco	San Francisco		16.798	-89.935	3954	GT
+san fratello	San Fratello		38.016	14.598	3942	IT
+san ferdinando	San Ferdinando		38.484	15.919	3908	IT
+san fernando	San Fernando		13.678	-86.315	3899	NI
+treasure lake	Treasure Lake		41.173	-78.716	3861	US
+datu paglas	Datu Paglas		6.767	124.850	3851	PH
+kaltbrunn	Kaltbrunn		47.214	9.026	3803	CH
+san floriano olmi	San Floriano-Olmi		45.673	12.330	3720	IT
+neyland	Neyland		51.710	-4.952	3708	GB
+san felipe old	San Felipe Old		15.501	120.908	3707	PH
+taino	Taino		45.762	8.617	3706	IT
+pay	Pāy		24.900	79.888	3698	IN
+immanu el	‘Immanu‘el		32.161	35.136	3693	PS
+tain	Tain		57.812	-4.055	3690	GB
+fraccionamiento costa dorada	Fraccionamiento Costa Dorada		19.208	-96.216	3660	MX
+san francisco xochicuautla	San Francisco Xochicuautla		19.373	-99.445	3613	MX
+scott air force base	Scott Air Force Base		38.543	-89.850	3612	US
+桐楼	Tonglou	桐楼	29.290	108.552	3576	CN
+el dorado springs	El Dorado Springs		37.877	-94.021	3564	US
+oxford	Oxford		42.825	-83.265	3534	US
+рикове	Rykove	Рикове	46.331	34.749	3524	UA
+риково	Rykove	Риково	46.331	34.749	3524	UA
+ex vinedos guadalupe	Ex-Viñedos Guadalupe		21.959	-102.274	3499	MX
+ниж сыроватка	Nyzhnya Syrovatka	Ниж.Сыроватка	50.775	34.829	3477	UA
+malmstrom air force base	Malmstrom Air Force Base		47.505	-111.183	3472	US
+hill air force base	Hill Air Force Base		41.111	-111.977	3462	US
+san francisco ayotuzco	San Francisco Ayotuzco		19.366	-99.357	3459	MX
+rybarzowice	Rybarzowice		49.730	19.102	3448	PL
+rohatec	Rohatec		48.880	17.183	3446	CZ
+san francisco tenopalco	San Francisco Tenopalco		19.713	-99.117	3442	MX
+fagnano castello	Fagnano Castello		39.572	16.063	3439	IT
+toalmas	Tóalmás		47.508	19.667	3434	HU
+san francisco putla	San Francisco Putla		19.128	-99.636	3433	MX
+ջանֆիդա	Janfida	Ջանֆիդա	40.044	44.028	3430	AM
+montalto dora	Montalto Dora		45.490	7.863	3391	IT
+san francisco mazapa	San Francisco Mazapa		19.691	-98.834	3365	MX
+melbeck	Melbeck		53.177	10.409	3358	DE
+san francisco	San Francisco		20.552	-98.002	3353	MX
+тур і ремети	Tur'i Remety	Тур’ ї Ремети	48.715	22.591	3340	UA
+san francisco lachigolo	San Francisco Lachigoló		17.015	-96.599	3338	MX
+vandenberg space force base	Vandenberg Space Force Base		34.748	-120.518	3338	US
+san francisco tutla	San Francisco Tutla		17.071	-96.668	3333	MX
+san felipe santiago	San Felipe Santiago		19.389	-100.107	3332	MX
+kaltenleutgeben	Kaltenleutgeben		48.116	16.200	3304	AT
+san francisco del monte de oro	San Francisco del Monte de Oro		-32.600	-66.127	3295	AR
+rohan	Rohan		49.903	36.483	3262	UA
+fraccionamiento valle dorado	Fraccionamiento Valle Dorado		18.869	-97.122	3245	MX
+melbourne beach	Melbourne Beach		28.068	-80.560	3219	US
+nellis air force base	Nellis Air Force Base		36.246	-115.057	3187	US
+verquin	Verquin		50.502	2.639	3185	FR
+damrei slab	Damrei Slab		12.902	104.693	3181	KH
+san francisco tepexoxuca	San Francisco Tepexoxuca		19.060	-99.548	3175	MX
+san fernando	San Fernando		10.709	123.070	3165	PH
+san francisco	San Francisco		18.947	-99.648	3165	MX
+qrendi	Qrendi		35.834	14.458	3148	MT
+kpangouen	Kpangouen		7.429	-7.519	3146	CI
+gnahouahue	Gnahouahué		5.678	-5.869	3120	CI
+寿都町	Suttsu	寿都町	42.788	140.226	3113	JP
+jarandilla de la vera	Jarandilla de la Vera		40.129	-5.661	3104	ES
+artyshta	Artyshta		54.122	86.291	3090	RU
+san felipe	San Felipe		14.018	122.930	3090	PH
+san felice del benaco	San Felice del Benaco		45.583	10.554	3081	IT
+gouine	Gouiné		7.716	-7.414	3054	CI
+holloman air force base	Holloman Air Force Base		32.848	-106.100	3054	US
+san francisco	San Francisco		19.777	-97.328	3054	MX
+san francisco	San Francisco		13.791	122.288	3016	PH
+tyndall air force base	Tyndall Air Force Base		30.085	-85.607	2994	US
+andrews air force base	Andrews Air Force Base		38.805	-76.875	2973	US
+ременов	Remeniv	Ременов	49.952	24.209	2953	UA
+ременів	Remeniv	Ременів	49.952	24.209	2953	UA
+ta man gyi ta khun taing	Ta Man Gyi Ta Khun Taing		16.805	96.024	2948	MM
+waigolshausen	Waigolshausen		49.964	10.120	2931	DE
+san francisco	San Francisco		13.037	123.783	2903	PH
+san francisco	San Francisco		11.320	122.051	2901	PH
+san fior di sopra	San Fior di Sopra		45.922	12.361	2898	IT
+становцы	Stanivtsi	Становцы	48.083	26.067	2897	UA
+станівці	Stanivtsi	Станівці	48.083	26.067	2897	UA
+ujhartyan	Újhartyán		47.220	19.386	2852	HU
+станиславчик	Stanislavchyk	Станиславчик	48.969	28.105	2831	UA
+станіславчик	Stanislavchyk	Станіславчик	48.969	28.105	2831	UA
+san francesco	San Francesco		43.775	11.448	2823	IT
+jaracuaro	Jarácuaro		19.561	-101.678	2817	MX
+san francisco	San Francisco		15.650	-87.050	2806	HN
+forchtenstein	Forchtenstein		47.712	16.345	2797	AT
+ruelisheim	Ruelisheim		47.824	7.357	2786	FR
+san francisco	San Francisco		4.979	-74.293	2785	CO
+martin de la jara	Martín de la Jara		37.109	-4.963	2783	ES
+san francisco	San Francisco		6.117	-75.983	2779	CO
+fairchild air force base	Fairchild Air Force Base		47.619	-117.648	2776	US
+lahou kpanda	Lahou-Kpanda		5.136	-5.017	2757	CI
+frontenay rohan rohan	Frontenay-Rohan-Rohan		46.253	-0.538	2753	FR
+san felipe los alzati colonia nueva	San Felipe los Alzati (Colonia Nueva)		19.490	-100.374	2747	MX
+san francisco cuautlancingo	San Francisco Cuautlancingo		18.997	-97.415	2703	MX
+issaguen	Issaguen		34.919	-4.569	2701	MA
+san francisco	San Francisco		10.060	125.161	2676	PH
+chełmiec	Chełmiec		49.631	20.664	2657	PL
+san francisco curungueo	San Francisco Curungueo		19.464	-100.344	2657	MX
+eielson air force base	Eielson Air Force Base		64.663	-147.054	2647	US
+san francisco cuapa	San Francisco Cuapa		19.068	-98.366	2637	MX
+taintignies	Taintignies		50.553	3.342	2635	BE
+san francisco independencia santa maria aserradero	San Francisco Independencia (Santa María Aserradero)		19.069	-97.430	2627	MX
+k i sawyer air force base	K. I. Sawyer Air Force Base		46.332	-87.366	2624	US
+mala rohan	Mala Rohan		49.938	36.489	2603	UA
+marxheim	Marxheim		48.742	10.945	2574	DE
+san felipe	San Felipe		15.826	120.598	2570	PH
+whiteman air force base	Whiteman Air Force Base		38.730	-93.559	2556	US
+san francisco	San Francisco		12.725	123.906	2541	PH
+sanfre	Sanfrè		44.752	7.803	2538	IT
+san francisco	San Francisco		13.898	121.248	2535	PH
+socond	Socond		47.567	22.950	2535	RO
+mcchord air force base	McChord Air Force Base		47.134	-122.492	2507	US
+soconusco	Soconusco		15.316	-92.726	2502	MX
+la force	La Force		44.869	0.375	2500	FR
+borgo santa maria immacolata	Borgo Santa Maria Immacolata		42.612	14.046	2491	IT
+cosoba	Cosoba		44.523	25.819	2490	RO
+webbekom	Webbekom		50.974	5.040	2482	BE
+jarales	Jarales		34.613	-106.764	2475	US
+dahiepa kehi	Dahiépa-Kéhi		6.213	-5.846	2437	CI
+san francisco de becerra	San Francisco de Becerra		14.633	-86.100	2411	HN
+san francisco el calvito	San Francisco (El Calvito)		16.322	-92.562	2409	MX
+colonia dora	Colonia Dora		-28.600	-62.952	2406	AR
+san felipe pueblo	San Felipe Pueblo		35.434	-106.447	2404	US
+apitong	Apitong		13.239	121.207	2402	PH
+san francisco de cuapa	San Francisco de Cuapa		12.269	-85.382	2400	NI
+коритне	Korytne	Коритне	48.335	25.389	2396	UA
+chlumcany	Chlumčany		49.633	13.313	2383	CZ
+immatin	Immātīn		32.192	35.158	2368	PS
+grand forks air force base	Grand Forks Air Force Base		47.955	-97.387	2367	US
+san francisco mihualtepec	San Francisco Mihualtepec		19.244	-100.097	2354	MX
+kya khat kone gyi	Kya Khat Kone Gyi		16.390	96.177	2348	MM
+ნარაზენი	Narazeni	ნარაზენი	42.372	41.911	2345	GE
+san fabian	San Fabian		15.596	120.907	2335	PH
+san francisco de duran	San Francisco de Durán		21.004	-101.621	2311	MX
+san felipe tejalapam	San Felipe Tejalápam		17.111	-96.854	2308	MX
+villar dora	Villar Dora		45.115	7.384	2305	IT
+манзя	Manzya	Манзя	58.492	96.262	2298	RU
+san francisco	San Francisco		9.528	125.486	2279	PH
+طورقوز اباد	Ţūrqūzābād	طورقوز آباد	35.504	51.291	2278	IR
+san francisco tetetla	San Francisco Tetetla		19.116	-99.600	2275	MX
+eglin air force base	Eglin Air Force Base		30.459	-86.550	2274	US
+kpanzaopleu	Kpanzaopleu		7.415	-7.854	2272	CI
+san francisco temetzontla	San Francisco Temetzontla		19.350	-98.289	2260	MX
+melbu	Melbu		68.502	14.800	2257	NO
+socodor	Socodor		46.517	21.433	2248	RO
+cannon air force base	Cannon Air Force Base		34.397	-103.324	2245	US
+tainter lake	Tainter Lake		44.989	-91.848	2242	US
+oxford	Oxford		-43.300	172.183	2240	NZ
+socol	Socol		44.861	21.370	2226	RO
+پاريان	Fāryāb	پاريان	28.901	51.464	2221	IR
+grozesti	Grozeşti		44.650	23.317	2219	RO
+san francisco chalchihuapan	San Francisco Chalchihuapan		19.770	-99.822	2201	MX
+oxford	Oxford		33.619	-83.867	2197	US
+socota	Socotá		6.040	-72.635	2193	CO
+kpanpleu sin houye	Kpanpleu-Sin-Houyé		7.329	-8.312	2186	CI
+возсіятське	Vozsiyatske	Возсіятське	47.660	32.113	2185	UA
+chlum u trebone	Chlum u Třeboně		48.962	14.928	2183	CZ
+san francisco	San Francisco		15.629	120.436	2180	PH
+villanueva de la jara	Villanueva de la Jara		39.433	-1.933	2166	ES
+san francisco	San Francisco		13.317	123.750	2154	PH
+san francisco	San Francisco		27.645	-113.419	2152	MX
+san fernando	San Fernando		11.459	123.250	2136	PH
+le dorat	Le Dorat		46.215	1.082	2134	FR
+san francisco mata clara	San Francisco (Mata Clara)		18.814	-96.746	2131	MX
+san francisco cozoaltepec	San Francisco Cozoaltepec		15.815	-96.724	2121	MX
+san felipe cihualtepec	San Felipe Cihualtepec		17.478	-95.368	2096	MX
+san francisco tlaltica	San Francisco Tlaltica		19.658	-98.775	2095	MX
+san francisco zacapexpan	San Francisco Zacapexpan		19.880	-97.596	2095	MX
+jarak	Jarak		44.918	19.755	2092	RS
+san fernando	San Fernando		16.389	121.132	2084	PH
+hede bazouges	Hédé-Bazouges		48.300	-1.800	2076	FR
+san francisco del chanar	San Francisco del Chañar		-29.788	-63.944	2067	AR
+గగవడ	Ganguvāda	గంగువాడ	18.667	84.117	2065	IN
+edwards air force base	Edwards Air Force Base		34.916	-117.935	2063	US
+san francisco periban	San Francisco Peribán		19.556	-102.399	2054	MX
+הושעיה	Hosha‘ya	הושעיה	32.759	35.294	2051	IL
+san francisco banos de agua caliente	San Francisco (Baños de Agua Caliente)		21.074	-101.473	2044	MX
+san filippo del mela	San Filippo del Mela		38.170	15.273	2002	IT
+kaltenhouse	Kaltenhouse		48.791	7.832	2000	FR
+san floriano	San Floriano		45.518	10.908	2000	IT
+tulyushka	Tulyushka		54.459	101.171	2000	RU
+san francisco tlacuilohcan	San Francisco Tlacuilohcan		19.402	-98.193	1992	MX
+нижние становцы	Nyzhni Stanivtsi	Нижние Становцы	48.321	25.569	1990	UA
+нижні станівці	Nyzhni Stanivtsi	Нижні Станівці	48.321	25.569	1990	UA
+talamanca de jarama	Talamanca de Jarama		40.743	-3.509	1984	ES
+sanfins	Sanfins		40.930	-8.526	1970	PT
+dora	Dora		33.729	-87.090	1960	US
+lixiqiao	Lixiqiao		26.795	110.418	1960	CN
+oxford house	Oxford House		54.949	-95.266	1950	CA
+полтавка	Poltavka	Полтавка	45.351	34.184	1937	UA
+radzyn chełminski	Radzyń Chełmiński		53.385	18.937	1934	PL
+kaltenengers	Kaltenengers		50.417	7.550	1932	DE
+san francisco cheje	San Francisco Cheje		19.683	-99.752	1909	MX
+socovos	Socovos		38.332	-1.985	1909	ES
+san felipe otlaltepec	San Felipe Otlaltepec		18.402	-97.908	1899	MX
+san felipe	San Felipe		17.873	-88.773	1898	BZ
+san felipe de los herreros	San Felipe de los Herreros		19.617	-102.181	1898	MX
+san francisco	San Francisco		8.058	-81.374	1898	PA
+kaltennordheim	Kaltennordheim		50.626	10.159	1896	DE
+grozavesti	Grozăvești		44.569	25.454	1891	RO
+pir saqqa	Pīr Saqqā		36.332	49.015	1878	IR
+iznoski	Iznoski		54.988	35.309	1877	RU
+goli kpangbassou	Goli-Kpangbassou		7.961	-5.507	1871	CI
+grozesti	Grozeşti		46.991	28.051	1866	RO
+had abdallah rhiat	Had Abdallah Rhiat		31.519	-7.837	1857	MA
+станькава	Stan’kava	Станькава	53.629	27.229	1850	BY
+taineste	Taïneste		34.554	-4.136	1850	MA
+san francisco uricho	San Francisco Uricho		19.571	-101.716	1832	MX
+san francisco	San Francisco		21.019	-98.486	1831	MX
+san francisco de la palma	San Francisco de la Palma		20.660	-100.515	1825	MX
+san francisco	San Francisco		20.902	-105.413	1823	MX
+el jaral	El Jaral		20.408	-100.456	1820	MX
+slabada	Slabada		54.009	27.887	1819	BY
+چم باغ ويسيان	Vasīān	چَم باغِ وِيسيان	33.491	48.049	1817	IR
+san felipe pueblo nuevo	San Felipe Pueblo Nuevo		19.768	-99.758	1816	MX
+forcalqueiret	Forcalqueiret		43.336	6.083	1800	FR
+new oxford	New Oxford		39.864	-77.056	1796	US
+san francisco zentlalpan	San Francisco Zentlalpan		19.149	-98.786	1792	MX
+san felipe	San Felipe		21.563	-88.233	1789	MX
+san francisco	San Francisco		8.245	-80.974	1785	PA
+forcoli	Forcoli		43.604	10.705	1780	IT
+lowry crossing	Lowry Crossing		33.155	-96.547	1780	US
+melbourne	Melbourne		36.060	-91.908	1779	US
+belvis de la jara	Belvis de la Jara		39.758	-4.949	1774	ES
+hedersleben	Hedersleben		51.859	11.250	1757	DE
+верхние становцы	Verkhni Stanivtsi	Верхние Становцы	48.288	25.590	1750	UA
+верхні станівці	Verkhni Stanivtsi	Верхні Станівці	48.288	25.590	1750	UA
+san francisco del mezquital	San Francisco del Mezquital		23.473	-104.396	1742	MX
+san francisco	San Francisco		21.287	-97.953	1735	MX
+ciasna	Ciasna		50.754	18.608	1722	PL
+халтурине	Martynivka	Халтурине	49.516	35.290	1722	UA
+халтурино	Martynivka	Халтурино	49.516	35.290	1722	UA
+ده پیش سفلی	Deh Pīsh-e Soflá	ده پیش سفلی	28.558	57.764	1719	IR
+san felix	San Félix		-32.346	-58.101	1718	UY
+san francisco cuayalab	San Francisco Cuayalab		21.733	-98.718	1706	MX
+san francisco	San Francisco		20.474	-99.736	1697	MX
+მესტია	Mestia	მესტია	43.044	42.724	1689	GE
+san francisco	San Francisco		17.006	-99.283	1674	MX
+san fedele intelvi	San Fedele Intelvi		45.968	9.081	1672	IT
+san francisco javier	San Francisco Javier		23.726	-104.034	1669	MX
+karjalohja	Karjalohja		60.240	23.718	1657	FI
+san francisco de horizonte horizonte	San Francisco de Horizonte (Horizonte)		25.937	-103.417	1657	MX
+коритняни	Korytniany	Коритняни	48.552	22.299	1656	UA
+barrio san miguel dorami	Barrio San Miguel Dorami		19.446	-99.343	1649	MX
+san fedele superiore	San Fedele Superiore		45.967	9.067	1642	IT
+rybakivka	Rybakivka		46.623	31.365	1640	UA
+rohan	Rohan		48.069	-2.753	1639	FR
+tankovoye	Tankovoye		44.658	33.809	1639	UA
+san felix hidalgo	San Félix Hidalgo		18.899	-98.399	1628	MX
+kpantouopleu	Kpantouopleu		6.886	-8.314	1626	CI
+san fiorano	San Fiorano		45.138	9.721	1626	IT
+اور زمان تپه قيلی	Āvarzamān	آوَر زَمان تَپِّه قَيِلی	34.266	48.512	1621	IR
+san fernando	San Fernando		9.280	-74.534	1615	CO
+san francisco grande	San Francisco Grande		20.701	-88.473	1603	MX
+ким	Kim	Ким	40.208	70.469	1600	TJ
+жигули	Zhiguli	Жигули	53.358	49.301	1588	RU
+san fedele lusignano	San Fedele-Lusignano		44.046	8.181	1585	IT
+san francisco	San Francisco		22.075	-99.860	1583	MX
+san francisco atotonilco	San Francisco Atotonilco		20.195	-98.152	1573	MX
+laughlin air force base	Laughlin Air Force Base		29.357	-100.784	1569	US
+san francisco coatlan	San Francisco Coatlán		16.182	-96.761	1569	MX
+san francisco de guzman	San Francisco de Guzmán		19.620	-99.775	1562	MX
+san felipe hidalgo	San Felipe Hidalgo		19.468	-98.559	1549	MX
+станционное	Stantsiyne	Станционное	47.686	32.573	1532	UA
+станціине	Stantsiyne	Станційне	47.686	32.573	1532	UA
+teacalco de dorantes san jose teacalco	Teacalco de Dorantes (San José Teacalco)		18.804	-98.507	1520	MX
+verkhnia bilka	Verkhnia Bilka		49.816	24.303	1508	UA
+crone	Crone		45.737	10.475	1498	IT
+kpana ouelasso	Kpana-Ouélasso		8.203	-4.337	1488	CI
+صدر اباد	Şadrābād	صدر آباد	32.067	54.104	1475	IR
+velke ludince	Veľké Ludince		47.963	18.511	1470	SK
+кустолово суходилка	Kustolovo-Sukhodilka	Кустолово-Суходилка	49.381	34.733	1467	UA
+кустолово суходілка	Kustolovo-Sukhodilka	Кустолово-Суходілка	49.381	34.733	1467	UA
+kaltenbach	Kaltenbach		47.708	13.611	1461	AT
+reningelst	Reningelst		50.815	2.771	1453	BE
+xishan	Xishan		25.685	108.964	1452	CN
+san fernando	San Fernando		18.270	-94.884	1448	MX
+san francisco tlaloc	San Francisco Tláloc		19.370	-98.477	1445	MX
+san francisco oxtotilpan	San Francisco Oxtotilpan		19.168	-99.902	1435	MX
+dinsheim sur bruche	Dinsheim-sur-Bruche		48.543	7.427	1426	FR
+san francisco de paula	San Francisco de Paula		23.063	-82.296	1425	CU
+rozogi	Rozogi		53.485	21.362	1418	PL
+bubesheim	Bubesheim		48.433	10.250	1414	DE
+rybach e	Rybach'e		44.773	34.596	1414	UA
+webb	Webb		31.260	-85.273	1413	US
+oxford	Oxford		42.442	-75.598	1411	US
+san francisco ozomatlan	San Francisco Ozomatlán		17.925	-99.339	1410	MX
+dabrowa chełminska	Dąbrowa Chełmińska		53.175	18.305	1400	PL
+taintrux	Taintrux		48.249	6.900	1398	FR
+san francisco oztutla	San Francisco Oztutla		17.961	-98.985	1393	MX
+jaraczewo	Jaraczewo		51.969	17.297	1392	PL
+san francisco de rivas	San Francisco de Rivas		20.341	-102.572	1387	MX
+pinggau	Pinggau		47.442	16.067	1380	AT
+columbus air force base	Columbus Air Force Base		33.632	-88.452	1373	US
+san francisco	San Francisco		21.999	-101.159	1353	MX
+ban lixingxo	Ban Lixingxô		21.368	102.200	1341	LA
+станиславка	Stanislavka	Станиславка	47.728	29.253	1333	UA
+станіславка	Stanislavka	Станіславка	47.728	29.253	1333	UA
+ביצרון	Biẕẕaron	ביצרון	31.794	34.728	1330	IL
+forche	Forche		44.636	10.573	1330	IT
+користь	Koryst	Користь	50.596	26.999	1326	UA
+dafchah	Dāfchāh		37.356	49.701	1325	IR
+san francisco jacona	San Francisco Jaconá		17.263	-93.032	1323	MX
+beale air force base	Beale Air Force Base		39.109	-121.354	1319	US
+манзир	Lisne	Манзир	46.468	29.350	1318	UA
+gro	Gro		6.039	-5.312	1309	CI
+luhavaya slabada	Luhavaya Slabada		53.782	27.843	1306	BY
+kaltenbach	Kaltenbach		47.283	11.867	1298	AT
+little rock air force base	Little Rock Air Force Base		34.891	-92.160	1291	US
+yogana	Yogana		16.462	-96.788	1284	MX
+san fili	San Fili		39.340	16.144	1275	IT
+webberville	Webberville		42.667	-84.174	1274	US
+ауз кирк	Medvedevka	Ау́з-Кирк	45.884	34.556	1270	UA
+forchheim	Forchheim		48.167	7.700	1268	DE
+san francisco menendez	San Francisco Menéndez		13.843	-90.016	1264	SV
+oxford	Oxford		44.132	-70.493	1263	US
+san francisco	San Francisco		-8.276	-74.641	1263	PE
+שגב	‘Atsmon Segev	שגב	32.866	35.252	1259	IL
+gouimpleu i	Gouimpleu I		7.464	-7.632	1258	CI
+marxen	Marxen		53.312	10.004	1251	DE
+melbach	Melbach		50.379	8.809	1250	DE
+zermeghedo	Zermeghedo		45.476	11.374	1245	IT
+crondall	Crondall		51.233	-0.863	1239	GB
+san felice	San Felice		45.143	10.074	1229	IT
+kpangouine	Kpangouiné		7.186	-7.878	1223	CI
+sar taing hmut	Sar Taing Hmut		16.537	96.250	1222	MM
+san felipe de hijar	San Felipe de Híjar		20.901	-104.722	1221	MX
+чага	Vesela Dolyna	Чага	46.232	29.324	1207	UA
+artybash	Artybash		51.793	87.276	1200	RU
+fyresdal	Fyresdal		59.183	8.092	1198	NO
+deutsch kaltenbrunn	Deutsch Kaltenbrunn		47.089	16.107	1194	AT
+sanfront	Sanfront		44.647	7.322	1190	IT
+treasure cay	Treasure Cay		26.677	-77.286	1187	BS
+oxford	Oxford		45.733	-63.865	1170	CA
+robins air force base	Robins Air Force Base		32.609	-83.584	1170	US
+san francisco la union	San Francisco la Unión		14.924	-91.542	1170	GT
+san francisco javier	San Francisco Javier		17.029	-96.778	1162	MX
+march air force base	March Air Force Base		33.892	-117.263	1159	US
+san francisco de arriba	San Francisco de Arriba		25.750	-103.157	1157	MX
+san francisco de borja	San Francisco de Borja		27.901	-106.683	1157	MX
+شورک ملکی	Shūrak-e Malekī	شورک ملکی	36.070	60.224	1151	IR
+anavra	Anávra		39.190	22.093	1145	GR
+oxford	Oxford		40.520	-87.248	1141	US
+san fele	San Fele		40.816	15.540	1137	IT
+cerrito de jaral	Cerrito de Jaral		22.224	-101.062	1131	MX
+hedervar	Hédervár		47.829	17.453	1127	HU
+san francisco de tacuichamona	San Francisco de Tacuichamona		24.361	-107.077	1125	MX
+san felipe tilpam	San Felipe Tílpam		18.189	-96.586	1118	MX
+san felix rijo	San Félix Rijo		18.620	-98.550	1118	MX
+san felipe sultepec	San Felipe Sultepec		19.591	-98.615	1117	MX
+полтавка	Poltavka	Полтавка	47.718	36.483	1113	UA
+rozoy sur serre	Rozoy-sur-Serre		49.710	4.129	1101	FR
+issad	Issad		60.067	32.343	1100	RU
+payzac	Payzac		45.401	1.217	1100	FR
+san francisco solis	San Francisco Solís		19.929	-100.046	1100	MX
+el socorro	El Socorro		14.627	-87.905	1092	HN
+oxford	Oxford		40.803	-74.990	1090	US
+san felipe tizapa	San Felipe Tizapa		15.277	-92.613	1087	MX
+pir sohrab	Pīr Sohrāb		25.734	60.877	1081	IR
+kaltay	Kaltay		56.279	84.879	1077	RU
+san francisco logueche	San Francisco Logueche		16.354	-96.378	1077	MX
+gholson	Gholson		31.701	-97.216	1076	US
+pingjiang	Pingjiang		25.971	108.395	1076	CN
+pingjiang	Pingjiang		25.811	108.662	1076	CN
+san francisco sola	San Francisco Sola		16.516	-96.974	1069	MX
+hedesunda	Hedesunda		60.400	17.000	1067	SE
+san francisco nacaxtle	San Francisco Nacaxtle		19.111	-96.596	1067	MX
+san francisco de cones	San Francisco de Cones		14.517	-88.900	1066	HN
+el jaralito	El Jaralito		22.039	-100.821	1065	MX
+san francisco	San Francisco		21.634	-101.060	1065	MX
+reninge	Reninge		50.948	2.789	1064	BE
+riepsdorf	Riepsdorf		54.226	10.972	1054	DE
+станция старица	Stantsia Staritsa	Станция Старица	56.532	34.773	1053	RU
+san felix	San Félix		8.293	-81.869	1051	PA
+san francisco	San Francisco		21.280	-98.891	1045	MX
+san francisco koben	San Francisco Kobén		19.915	-90.415	1045	MX
+ჭიაური	Ch’iauri	ჭიაური	41.703	46.150	1044	GE
+san francisco loxicha	San Francisco Loxicha		15.907	-96.613	1041	MX
+королев стан	Korolëv Stan	Королёв Стан	53.986	27.798	1033	BY
+san felipe quiriceo	San Felipe Quiriceo		20.443	-101.289	1033	MX
+tankhoy	Tankhoy		51.557	105.126	1028	RU
+san fernando	San Fernando		14.683	-89.117	1026	HN
+el dorado	El Dorado		17.883	-93.368	1025	MX
+san francisco cuexcontzi	San Francisco Cuexcontzi		19.320	-97.711	1025	MX
+oxford	Oxford		37.274	-97.169	1024	US
+kpan houye	Kpan Houyé		7.454	-8.349	1021	CI
+el dorado	El Dorado		2.774	-72.868	1011	CO
+tankuche	Tankuché		20.508	-90.243	1006	MX
+манзурка	Manzurka	Манзурка	53.486	106.054	1004	RU
+hedersleben	Hedersleben		51.549	11.650	1003	DE
+ðelekovec	Ðelekovec		46.249	16.867	990	HR
+sevilleja de la jara	Sevilleja de la Jara		39.575	-4.964	953	ES
+kohfidisch	Kohfidisch		47.175	16.357	884	AT
+forcola	Forcola		46.159	9.660	874	IT
+san francisco ozolotepec	San Francisco Ozolotepec		16.100	-96.221	871	MX
+jarafuel	Jarafuel		39.140	-1.073	861	ES
+malfa	Malfa		38.577	14.836	797	IT
+melbourne	Melbourne		53.888	-0.859	793	GB
+socos	Socos		-13.215	-74.289	758	PE
+san francisco chindua	San Francisco Chindúa		17.429	-97.312	756	MX
+force	Force		42.961	13.488	722	IT
+velika ludina	Velika Ludina		45.607	16.589	697	HR
+palmas del socorro	Palmas del Socorro		6.408	-73.288	657	CO
+san francisco de conchos	San Francisco de Conchos		27.588	-105.334	644	MX
+рози люксембург	Hrechani Pody	Рози Люксембург	47.785	33.462	643	UA
+jaraicejo	Jaraicejo		39.666	-5.813	621	ES
+forchia	Forchia		41.031	14.536	615	IT
+san fidenzio	San Fidenzio		45.216	11.518	599	IT
+san felice del molise	San Felice del Molise		41.890	14.701	579	IT
+san felices de los gallegos	San Felices de los Gallegos		40.850	-6.708	579	ES
+mohedas de la jara	Mohedas de la Jara		39.604	-5.142	565	ES
+santa eulalia de oscos	Santa Eulalia de Oscos		43.260	-7.019	565	ES
+torremocha de jarama	Torremocha de Jarama		40.841	-3.497	538	ES
+la yesca	La Yesca		21.319	-104.010	534	MX
+forcall	Forcall		40.645	-0.200	532	ES
+san martin de oscos	San Martín de Oscos		43.266	-6.962	471	ES
+san floro	San Floro		38.838	16.519	444	IT
+leola	Leola		45.723	-98.941	440	US
+villanueva de oscos	Villanueva de Oscos		43.311	-6.986	411	ES
+ქვედა მახუნცეთი	Kveda Makhuntseti	ქვედა მახუნცეთი	41.566	41.834	406	GE
+cosoleto	Cosoleto		38.275	15.928	399	IT
+san felipe de jesus	San Felipe de Jesús		29.863	-110.239	392	MX
+san felipe	San Felipe		-5.770	-79.314	382	PE
+cosoltepec	Cosoltepec		18.142	-97.791	379	MX
+san francisco nuxano	San Francisco Nuxaño		17.381	-97.344	362	MX
+oepping	Oepping		48.603	13.946	361	AT
+vacri	Vacri		42.298	14.229	327	IT
+torrecilla de la jara	Torrecilla de la Jara		39.704	-4.772	317	ES
+jaraba	Jaraba		41.191	-1.884	311	ES
+san floriano del collio	San Floriano del Collio		45.981	13.589	297	IT
+san francisco cajonos	San Francisco Cajonos		17.171	-96.250	268	MX
+san francisco jaltepetongo	San Francisco Jaltepetongo		17.386	-97.263	263	MX
+forchach	Forchach		47.417	10.583	260	AT
+san felice	San Felice		46.494	11.130	244	IT
+san francisco huehuetlan	San Francisco Huehuetlán		18.197	-96.948	235	MX
+sant eusanio forconese	Sant'Eusanio Forconese		42.290	13.524	220	IT
+ludiente	Ludiente		40.083	-0.367	201	ES
+san francisco de ravacayco	San Francisco de Ravacayco		-14.997	-73.351	174	PE
+acciano	Acciano		42.177	13.718	143	IT
+groznjan	Grožnjan		45.379	13.724	142	HR
+renieblas	Renieblas		41.820	-2.372	121	ES
+robledillo de la jara	Robledillo de la Jara		40.951	-3.522	102	ES
+jaramillo de la fuente	Jaramillo de la Fuente		42.115	-3.312	52	ES
+buberos	Buberos		41.647	-2.194	43	ES
+jaramillo quemado	Jaramillo Quemado		42.086	-3.359	15	ES

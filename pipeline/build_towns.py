@@ -28,7 +28,7 @@ from pathlib import Path
 from typing import Iterable, TextIO
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from towns_format import Town, decode, decode_names, encode, encode_names, simplify  # noqa: E402
+from towns_format import SMALL_BUCKETS, Town, decode, decode_names, decode_near, decode_small, encode, encode_names, encode_near, encode_small, near_areas, simplify  # noqa: E402
 
 # GeoNames "P" (populated place) codes to leave out: parts of a city, and places that are gone.
 SKIP_CODES = {"PPLX", "PPLH", "PPLQ", "PPLW", "PPLCH"}
@@ -194,6 +194,14 @@ def without_districts(towns: list[Town]) -> list[Town]:
     return [t for t in towns if not is_district(t)]
 
 
+def only_small(small: list[Town], big: list[Town]) -> list[Town]:
+    """The towns of the larger list that are not already among the big ones (same name, country, within 10 km)."""
+    by_name: dict[tuple[str, str], list[Town]] = {}
+    for t in big:
+        by_name.setdefault((t.name.casefold(), t.country), []).append(t)
+    return [t for t in small if not any(km_between(t, b) < SAME_TOWN_KM for b in by_name.get((t.name.casefold(), t.country), []))]
+
+
 def open_text(path: Path) -> TextIO:
     """A .txt file, or the one .txt inside a .zip."""
     if path.suffix == ".zip":
@@ -213,6 +221,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--names-out", type=Path, help="local names file (default: town-names.txt next to --out)")
     ap.add_argument("--codes-out", type=Path, help="country codes file (default: country-codes.json next to --out)")
     ap.add_argument("--min-population", type=int, default=0)
+    ap.add_argument("--small", type=Path, help="a larger list (cities1000.zip): its other towns are written for search only")
+    ap.add_argument("--small-out", type=Path, help="folder for the small towns' files (default: small/ next to --out)")
+    ap.add_argument("--near-out", type=Path, help="folder for the small towns by area (default: near/ next to --out)")
     args = ap.parse_args(argv)
 
     with open_text(args.countries) as f:
@@ -232,6 +243,35 @@ def main(argv: list[str] | None = None) -> int:
     names_out.write_bytes(names)
     codes_out = args.codes_out or args.out.with_name("country-codes.json")
     codes_out.write_text(json.dumps(codes, sort_keys=True, separators=(",", ":")), encoding="utf-8")
+
+    if args.small:
+        with open_text(args.small) as f:
+            small_found = read_towns(f, 1)  # a seat with no count of people would say "0 people"
+        # A small town keeps its other names only in another script (Москва, 京都): its Latin spellings tripled the files.
+        small = [Town(t.name, t.lat, t.lon, t.population, t.country, tuple(n for n in t.local_names if script_of(n) != "LATIN"))
+                 for t in only_small(without_districts(without_doubles(small_found)), towns)]
+        files = encode_small(small)
+        small_out = args.small_out or args.out.with_name("small")
+        small_out.mkdir(parents=True, exist_ok=True)
+        for old_file in small_out.glob("*.txt"):
+            old_file.unlink()
+        for b, data_b in files.items():
+            assert decode_small(data_b)[0] == b
+            (small_out / f"{b:02x}.txt").write_bytes(data_b)
+        index, near = encode_near(near_areas(small))
+        near_out = args.near_out or args.out.with_name("near")
+        near_out.mkdir(parents=True, exist_ok=True)
+        for old_file in near_out.glob("*.txt"):
+            old_file.unlink()
+        (near_out / "index.txt").write_bytes(index)
+        for area, data_a in near.items():
+            assert decode_near(data_a)[0] == area
+            (near_out / f"{area or 'all'}.txt").write_bytes(data_a)
+        print(f"{len(near):,} areas of smaller towns -> {near_out}/ ({sum(len(d) for d in near.values()) / 1024:,.0f} KB, "
+              f"largest {max(len(d) for d in near.values()) / 1024:,.0f} KB)")
+        size = sum(len(d) for d in files.values())
+        print(f"{len(small):,} smaller towns for search -> {small_out}/ ({SMALL_BUCKETS} files, {size / 1024:,.0f} KB, "
+              f"largest {max(len(d) for d in files.values()) / 1024:,.0f} KB)")
 
     missing = sorted({t.country for t in towns} - countries.keys())
     print(f"{len(towns):,} towns ({len(found) - len(towns)} doubles and city districts left out) in "

@@ -1,0 +1,731 @@
+ATWN-SMALL	1	57
+panorama	Panorama		-21.356	-51.860	14964	BR
+new river	New River		33.916	-112.136	14952	US
+马鞍山	Ma’anshan	马鞍山	22.721	113.811	14924	CN
+rive de gier	Rive-de-Gier		45.528	4.616	14852	FR
+bom jesus do galho	Bom Jesus do Galho		-19.829	-42.316	14536	BR
+south farmingdale	South Farmingdale		40.721	-73.440	14486	US
+jomboy shahri	Jomboy Shahri		39.699	67.093	14429	UZ
+chubbuck	Chubbuck		42.921	-112.466	14428	US
+high river	High River		50.583	-113.869	14324	CA
+nilo pecanha	Nilo Peçanha		-13.599	-39.107	14079	BR
+o carballino	O Carballiño		42.432	-8.079	13939	ES
+ain lechiakh	Aïn Lechiakh		36.158	2.405	13745	DZ
+podoli	Podolí		50.055	14.420	13611	CZ
+chopan	Chopan		24.520	83.023	13585	IN
+ichtegem	Ichtegem		51.096	3.015	13582	BE
+әртә	Arti	Әртә	56.420	58.539	13564	RU
+riverdale	Riverdale		41.633	-87.633	13536	US
+river ridge	River Ridge		29.960	-90.216	13494	US
+le chambon feugerolles	Le Chambon-Feugerolles		45.391	4.321	13371	FR
+bras panon	Bras-Panon		-20.997	55.678	13344	RE
+riverhead	Riverhead		40.917	-72.662	13299	US
+сільце	Berezne	Сільце	51.003	26.746	13280	UA
+powell river	Powell River		49.833	-124.524	13157	CA
+balchik	Balchik		43.422	28.158	13000	BG
+glen carbon	Glen Carbon		38.748	-89.983	12966	US
+nelson	Nelson		51.653	-3.284	12857	GB
+spittal an der drau	Spittal an der Drau		46.800	13.500	12729	AT
+走马	Zouma	走马	29.425	108.463	12699	CN
+pokrovskoye	Pokrovskoye		47.414	38.899	12576	RU
+green river	Green River		41.529	-109.466	12465	US
+riverview	Riverview		42.174	-83.179	12181	US
+zevio	Zevio		45.372	11.129	12035	IT
+banza damba	Banza Damba		-6.888	15.015	12000	AO
+damba	Damba		-6.679	15.131	12000	AO
+mezdra	Mezdra		43.145	23.714	11975	BG
+menzel ennour	Menzel Ennour		35.669	10.781	11772	TN
+river edge	River Edge		40.929	-74.040	11668	US
+الدبة	Ad Dabbah	الدبة	18.050	30.950	11626	SD
+الدبه	Ad Dabbah	الدبه	18.050	30.950	11626	SD
+الدبه سودان	Ad Dabbah	الدبه، سودان	18.050	30.950	11626	SD
+podor	Podor		16.649	-14.961	11608	SN
+fall river	Fall River		44.817	-63.615	11526	CA
+neuhausen auf den fildern	Neuhausen auf den Fildern		48.683	9.283	11462	DE
+neuhof	Neuhof		50.453	9.617	11422	DE
+ulverston	Ulverston		54.196	-3.096	11356	GB
+two rivers	Two Rivers		44.154	-87.569	11331	US
+river forest	River Forest		41.898	-87.814	11199	US
+obidos	Óbidos		39.361	-9.157	11187	PT
+солдато александровское	Soldato-Aleksandrovskoye	Солдато-Александровское	44.266	43.753	11059	RU
+riverton	Riverton		43.025	-108.380	10873	US
+farmersville	Farmersville		36.298	-119.207	10774	US
+yadrin	Yadrin		55.941	46.206	10735	RU
+nelson	Nelson		49.500	-117.286	10664	CA
+鹤峰	Hefeng	鹤峰	30.929	109.541	10614	CN
+pokrovka	Pokrovka		43.951	131.638	10614	RU
+nilo	Nilo		4.306	-74.621	10555	CO
+farmington	Farmington		42.464	-83.376	10523	US
+letychiv	Letychiv		49.380	27.619	10335	UA
+wood river	Wood River		38.861	-90.098	10294	US
+ах борзе	Assinovskaya	Ах-Борзе	43.242	45.182	10270	RU
+river grove	River Grove		41.926	-87.836	10219	US
+gages lake	Gages Lake		42.352	-87.983	10198	US
+nicolae balcescu	Nicolae Bălcescu		46.467	26.917	10140	RO
+river valley	River Valley		1.296	103.836	10070	SG
+neuhausen	Neuhausen		47.686	8.615	10019	CH
+pokrovske	Pokrovske		47.981	36.234	9868	UA
+pokrovsk	Pokrovsk		61.479	129.139	9763	RU
+belle river	Belle River		42.293	-82.712	9650	CA
+шаян	Shayan	Шаян	43.034	69.380	9536	KZ
+river vale	River Vale		40.995	-74.012	9497	US
+manaure balcon del cesar	Manaure Balcón del Cesar		10.393	-73.032	9313	CO
+beruas	Beruas		4.500	100.783	9268	MY
+grosse pointe farms	Grosse Pointe Farms		42.409	-82.892	9232	US
+abdi	Abdi		12.800	21.300	9190	TD
+ozato	Ōzato		34.969	135.411	9079	JP
+micco	Micco		27.881	-80.500	9052	US
+little river	Little River		33.873	-78.614	8960	US
+бачко петрово село	Bačko Petrovo Selo	Бачко Петрово Село	45.707	20.079	8959	RS
+dambatta	Dambatta		12.435	8.515	8940	NG
+lapinlahti	Lapinlahti		63.367	27.400	8856	FI
+rivesaltes	Rivesaltes		42.769	2.874	8836	FR
+riverside	Riverside		41.835	-87.823	8835	US
+villa del carbon	Villa del Carbón		19.728	-99.464	8778	MX
+thief river falls	Thief River Falls		48.119	-96.181	8752	US
+medziphema	Medziphema		25.758	93.865	8738	IN
+meßkirch	Meßkirch		47.995	9.115	8736	DE
+farmingdale	Farmingdale		40.733	-73.445	8688	US
+riverdale	Riverdale		41.177	-112.004	8666	US
+targu carbunesti	Târgu Cărbuneşti		44.950	23.517	8646	RO
+chop	Chop		48.432	22.204	8626	UA
+carbondale	Carbondale		41.574	-75.502	8566	US
+pokrovka	Pokrovka		42.736	71.610	8522	KG
+carbonita	Carbonita		-17.527	-43.016	8512	BR
+рава руська	Rava-Ruska	Рава-Руська	50.232	23.622	8494	UA
+akkistau	Akkistau		47.221	51.006	8486	KZ
+riverside	Riverside		41.034	-73.578	8416	US
+upper saddle river	Upper Saddle River		41.058	-74.098	8379	US
+kulpsville	Kulpsville		40.243	-75.337	8194	US
+pensilvania	Pensilvania		5.383	-75.161	8173	CO
+farmville	Farmville		37.302	-78.392	8169	US
+chubin dar	Chūbīn Dar		36.228	49.950	8083	IR
+vorona teodoru	Vorona Teodoru		47.550	26.600	7992	RO
+balcani	Balcani		46.633	26.550	7958	RO
+gold river	Gold River		38.626	-121.247	7912	US
+barika chuburi	Barika Chuburi		26.636	92.809	7911	IN
+three rivers	Three Rivers		46.184	-62.568	7883	CA
+dairy farm	Dairy Farm		1.366	103.774	7860	SG
+sheboygan falls	Sheboygan Falls		43.732	-87.822	7840	US
+שעב	Sha‘ab	שַׁעַבּ	32.890	35.239	7789	IL
+руська поляна	Ruska Poliana	Руська Поляна	49.417	31.920	7780	UA
+three rivers	Three Rivers		41.944	-85.632	7752	US
+river oaks	River Oaks		32.777	-97.394	7724	US
+wading river	Wading River		40.950	-72.843	7719	US
+kampung pondok upih	Kampung Pondok Upih		5.337	100.232	7679	MY
+hood river	Hood River		45.705	-121.521	7624	US
+nilombot	Nilombot		16.031	120.437	7605	PH
+margaret river	Margaret River		-33.955	115.076	7571	AU
+river rouge	River Rouge		42.273	-83.134	7546	US
+kripenskyi	Kripenskyi		48.077	39.058	7487	UA
+twin rivers	Twin Rivers		40.264	-74.491	7443	US
+小国町	Ogunimachi	小国町	38.062	139.748	7376	JP
+ukwa	Ukwā		21.971	80.466	7369	IN
+panotla	Panotla		19.316	-98.270	7356	MX
+neuhofen	Neuhofen		49.428	8.425	7326	DE
+river gbeh	River Gbeh		5.212	-7.668	7313	LR
+aougrout	Aougrout		28.703	0.335	7310	DZ
+riverdale park	Riverdale Park		38.963	-76.932	7305	US
+бачки петровац	Bački Petrovac	Бачки Петровац	45.361	19.592	7229	RS
+carboneras	Carboneras		36.997	-1.897	7199	ES
+mills river	Mills River		35.388	-82.567	7162	US
+totskoye	Totskoye		52.528	52.746	7161	RU
+teodoro sampaio	Teodoro Sampaio		-12.304	-38.641	7110	BR
+luabo	Luabo		-18.393	36.105	7099	MZ
+apetatitlan antonio carbajal	Apetatitlán Antonio Carbajal		19.336	-98.179	7026	MX
+hickam field	Hickam Field		21.340	-157.960	6920	US
+neuhofen an der krems	Neuhofen an der Krems		48.139	14.228	6915	AT
+peace river	Peace River		56.237	-117.292	6842	CA
+carbon blanc	Carbon-Blanc		44.895	-0.502	6760	FR
+la pila	La Pila		22.034	-100.868	6722	MX
+دلبران	Delbarān	دلبران	35.246	47.986	6713	IR
+farmington	Farmington		36.042	-94.247	6701	US
+carbondale	Carbondale		39.402	-107.211	6670	US
+north riverside	North Riverside		41.843	-87.823	6665	US
+mimizan	Mimizan		44.201	-1.229	6565	FR
+brook farm	Brook Farm		42.289	-71.163	6551	US
+лезна	Liozno	Лёзна	55.020	30.797	6515	BY
+riverside	Riverside		39.173	-76.885	6507	US
+кшенскии	Kshenskiy	Кшенский	51.841	37.714	6504	RU
+neuhaus am rennweg	Neuhaus am Rennweg		50.510	11.138	6485	DE
+east farmingdale	East Farmingdale		40.729	-73.417	6484	US
+ابو مدين	Al Mughrāqah	ابو مدين	31.466	34.412	6448	PS
+riverside	Riverside		39.474	-76.241	6425	US
+riverton	Riverton		47.484	-122.295	6407	US
+ciprian porumbescu	Ciprian Porumbescu		47.567	26.067	6405	RO
+slim river	Slim River		3.833	101.400	6297	MY
+deta	Deta		45.389	21.224	6252	RO
+indian river estates	Indian River Estates		27.364	-80.310	6220	US
+otis orchards east farms	Otis Orchards-East Farms		47.710	-117.080	6220	US
+ulverstone	Ulverstone		-41.160	146.182	6189	AU
+cao thuong	Cao Thượng		21.387	106.129	6115	VN
+руське поле	Ruske Pole	Руське Поле	48.057	23.535	6112	UA
+rives	Rives		45.353	5.501	6067	FR
+neuhaus	Neuhaus		50.683	10.933	6052	DE
+surfside	Surfside		25.878	-80.126	6024	US
+yakoruda	Yakoruda		42.025	23.684	6008	BG
+lechinta	Lechinţa		47.017	24.350	5939	RO
+porus	Porus		18.035	-77.412	5923	JM
+trial farm	Trial Farm		18.101	-88.566	5850	BZ
+lignano sabbiadoro	Lignano Sabbiadoro		45.676	13.117	5837	IT
+دیشمک	Dīshmūk	دیشمک	31.298	50.401	5791	IR
+medzilaborce	Medzilaborce		49.272	21.901	5776	SK
+farmahin	Farmahīn		34.504	49.684	5756	IR
+шацк	Shatsk	Шацк	54.024	41.717	5686	RU
+balcesti	Bălceşti		44.617	23.950	5683	RO
+rubelita	Rubelita		-16.407	-42.263	5679	BR
+mtito andei	Mtito Andei		-2.690	38.167	5626	KE
+riversul	Riversul		-23.829	-49.433	5599	BR
+chubar	Chūbar		38.180	48.893	5554	IR
+podoleni	Podoleni		46.800	26.617	5520	RO
+dzierzgon	Dzierzgoń		53.922	19.347	5518	PL
+neuhausen	Neuhausen		48.793	8.776	5475	DE
+qarah chopoq	Qarah Chopoq		37.315	46.021	5456	IR
+preesall	Preesall		53.918	-2.966	5367	GB
+la pintada	La Pintada		5.749	-75.606	5342	CO
+paterna de rivera	Paterna de Rivera		36.522	-5.866	5306	ES
+forked river	Forked River		39.840	-74.190	5244	US
+midfield	Midfield		33.462	-86.909	5222	US
+river park	River Park		27.314	-80.347	5222	US
+lapithos	Lápithos		35.338	33.174	5215	CY
+nelsonville	Nelsonville		39.459	-82.232	5197	US
+alnif	Alnif		31.114	-5.172	5162	MA
+flat river	Flat River		37.850	-90.517	5157	US
+deschutes river woods	Deschutes River Woods		43.992	-121.358	5077	US
+uryv pokrovka	Uryv-Pokrovka		51.116	39.164	5074	RU
+руська лозова	Ruska Lozova	Руська Лозова	50.142	36.286	5018	UA
+pokrovo prigorodnoye	Pokrovo-Prigorodnoye		52.683	41.423	5012	RU
+babien	Babien		7.953	-6.871	5011	CI
+almese rivera	Almese-Rivera		45.119	7.401	5009	IT
+babirwa	Babirwa		-23.430	28.609	5006	ZA
+усть ишим	Ust’-Ishim	Усть-Ишим	57.693	71.166	4999	RU
+thuong loc	Thượng Lộc		18.391	105.700	4997	VN
+yakovlevka	Yakovlevka		44.427	133.476	4996	RU
+olympia fields	Olympia Fields		41.513	-87.674	4988	US
+le chatelet en brie	Le Châtelet-en-Brie		48.507	2.792	4968	FR
+左岚	Zuolan	左岚	32.148	108.451	4968	CN
+san miguel mimiapan	San Miguel Mimiapan		19.440	-99.472	4949	MX
+roquefort la bedoule	Roquefort-la-Bédoule		43.249	5.590	4946	FR
+shebalino	Shebalino		51.295	85.678	4939	RU
+gageldonk	Gageldonk		51.602	4.739	4865	NL
+farmers loop	Farmers Loop		64.908	-147.699	4853	US
+carbonear	Carbonear		47.739	-53.227	4838	CA
+san teodoro	San Teodoro		13.438	121.020	4827	PH
+thuong nga	Thường Nga		18.450	105.667	4814	VN
+nicolae balcescu	Nicolae Bălcescu		44.383	28.383	4813	RO
+laklar	Laklār		37.107	46.084	4767	IR
+farmville	Farmville		35.595	-77.585	4758	US
+kinvere	Kinvere		52.450	-2.233	4723	GB
+ทางาม	Ban Tha Ngam	ท่างาม	14.034	101.414	4720	TH
+fox river grove	Fox River Grove		42.201	-88.215	4686	US
+pleasant run farm	Pleasant Run Farm		39.303	-84.548	4654	US
+تنكمان	Tankamān	تنكمان	35.891	50.615	4654	IR
+солдатская	Soldatskaya	Солдатская	43.818	43.816	4651	RU
+sdach kong khang lech	Sdach Kong Khang Lech		10.630	104.536	4634	KH
+farmville	Farmville		35.571	-79.220	4613	US
+руськии керестур	Ruski Krstur	Руський Керестур	45.564	19.420	4585	RS
+nowthen	Nowthen		45.328	-93.470	4582	US
+pokrovskoye	Pokrovskoye		52.607	36.868	4566	RU
+裕河	Yuhe	裕河	32.999	105.486	4539	CN
+ulvenhout	Ulvenhout		51.549	4.799	4520	NL
+carbo	Carbó		29.683	-110.958	4516	MX
+balclutha	Balclutha		-46.234	169.750	4441	NZ
+la piedad	La Piedad		20.579	-100.255	4441	MX
+bons en chablais	Bons-en-Chablais		46.265	6.371	4408	FR
+river road	River Road		35.507	-76.991	4394	US
+lechinkay	Lechinkay		43.565	43.433	4334	RU
+အလဂပ	Ah Lan Ga Po	အလံဂပို	17.123	96.344	4330	MM
+yakovlevskoye	Yakovlevskoye		55.442	37.948	4330	RU
+lapinigan	Lapinigan		8.421	125.983	4328	PH
+deep river	Deep River		46.100	-77.499	4296	CA
+trapeang sala khang lech	Trapeang Sala Khang Lech		10.717	104.600	4294	KH
+san martino in pensilis	San Martino in Pensilis		41.878	15.018	4293	IT
+lech	Lech		12.416	104.752	4292	KH
+farmington	Farmington		44.671	-70.151	4288	US
+surfside beach	Surfside Beach		33.606	-78.973	4280	US
+carbonera	Carbonera		45.692	12.283	4276	IT
+riverdale	Riverdale		40.994	-74.303	4273	US
+english river	English River		-4.614	55.455	4236	SC
+black river	Black River		18.026	-77.849	4229	JM
+carbonne	Carbonne		43.297	1.219	4215	FR
+ابو موسی	Abū Mūsá	ابو موسیٰ	25.867	55.024	4213	AE
+swan river	Swan River		52.106	-101.268	4198	CA
+babimost	Babimost		52.165	15.828	4182	PL
+ozatlan	Ozatlán		13.383	-88.500	4171	SV
+bel ombre	Bel Ombre		-4.617	55.417	4163	SC
+indian river shores	Indian River Shores		27.717	-80.384	4156	US
+barry farms	Barry Farms		38.860	-76.999	4129	US
+出雲崎町	Izumozaki	出雲崎町	37.533	138.683	4113	JP
+medzev	Medzev		48.700	20.894	4111	SK
+podosinovets	Podosinovets		60.276	47.072	4106	RU
+riversdale	Riversdale		18.166	-76.964	4085	JM
+le chenit	Le Chenit		46.607	6.231	4062	CH
+nicolae balcescu	Nicolae Bălcescu		47.567	26.896	4020	RO
+north great river	North Great River		40.759	-73.172	4001	US
+three rivers	Three Rivers		45.912	-65.152	3990	CA
+bonsall	Bonsall		33.289	-117.226	3982	US
+大任庄	Darenzhuang	大任庄	39.039	117.252	3950	CN
+zhan erxiang	Zhan’erxiang		33.780	106.300	3947	CN
+irirum	Irirum		12.616	120.931	3926	PH
+farmington	Farmington		43.390	-71.065	3885	US
+bonson	Bonson		45.523	4.213	3881	FR
+farmerville	Farmerville		32.773	-92.406	3862	US
+bosque farms	Bosque Farms		34.855	-106.705	3838	US
+pokrovskoye	Pokrovskoye		43.289	46.665	3827	RU
+farmos	Farmos		47.361	19.846	3793	HU
+pano polemidia	Páno Polemídia		34.706	32.993	3781	CY
+le cheylard	Le Cheylard		44.906	4.424	3774	FR
+rivergaro	Rivergaro		44.915	9.604	3762	IT
+աղաւնատուն	Aghavnatun	Աղաւնատուն	40.233	44.253	3750	AM
+gau odernheim	Gau-Odernheim		49.785	8.194	3740	DE
+south toms river	South Toms River		39.942	-74.204	3736	US
+lechaina	Lechainá		37.933	21.267	3714	GR
+riverhead	Riverhead		-36.750	174.600	3700	NZ
+shark river hills	Shark River Hills		40.194	-74.049	3697	US
+brittany farms highlands	Brittany Farms-Highlands		40.269	-75.214	3695	US
+lapinig	Lapinig		12.315	125.303	3685	PH
+yakoucun	Yakoucun		24.672	118.637	3660	CN
+fox farm college	Fox Farm-College		41.112	-104.785	3647	US
+riverwoods	Riverwoods		42.168	-87.897	3643	US
+ახალდაბა	Akhaldaba	ახალდაბა	41.654	42.152	3640	GE
+λεπτοκαρυα	Leptokaryá	Λεπτοκαρυά	40.060	22.561	3612	GR
+river cess	River Cess		5.457	-9.582	3606	LR
+pearl river	Pearl River		32.783	-89.228	3601	US
+pokrovskoye	Pokrovskoye		56.470	61.609	3573	RU
+black river falls	Black River Falls		44.295	-90.852	3564	US
+ranua	Ranua		65.917	26.533	3563	FI
+hoa hop	Hòa Hợp		18.311	105.910	3560	VN
+baylo	Baylo		7.855	126.056	3552	PH
+hay river	Hay River		60.816	-115.800	3528	CA
+pokr vedi	Pokr Vedi		39.903	44.603	3519	AM
+balc	Balc		47.283	22.533	3512	RO
+khezerlu	Kheẕerlū		37.431	45.959	3505	IR
+jersey farm	Jersey Farm		51.770	-0.296	3500	GB
+lapining	Lapining		7.923	123.688	3473	PH
+carbajosa de la sagrada	Carbajosa de la Sagrada		40.933	-5.650	3467	ES
+riverton	Riverton		39.844	-89.540	3462	US
+neuhaus schierschnitz	Neuhaus-Schierschnitz		50.312	11.240	3460	DE
+rivery	Rivery		49.903	2.322	3454	FR
+farmersville	Farmersville		33.163	-96.360	3447	US
+blind river	Blind River		46.183	-82.958	3422	CA
+five rivers	Five Rivers		46.557	-64.905	3400	CA
+neuhaus am inn	Neuhaus am Inn		48.461	13.421	3398	DE
+balcauti	Bălcăuţi		47.891	26.073	3384	RO
+river view park	River View Park		40.393	-75.959	3380	US
+chubu	Chubu		34.618	103.292	3377	CN
+horna poruba	Horná Poruba		48.941	18.305	3361	SK
+porto fuori	Porto Fuori		44.406	12.252	3353	IT
+neuhausen	Neuhausen		50.676	13.467	3325	DE
+nebyliv	Nebyliv		48.815	24.219	3282	UA
+شیرامین	Shīrāmīn	شیرامین	37.640	45.869	3282	IR
+hemlock farms	Hemlock Farms		41.327	-75.037	3271	US
+saddle river	Saddle River		41.032	-74.102	3255	US
+sabbio chiese	Sabbio Chiese		45.656	10.422	3231	IT
+kulpin	Kulpin		45.402	19.588	3207	RS
+بيت ايبا	Bayt Ībā	بيت إيبا	32.237	35.210	3175	PS
+porumbacu de jos	Porumbacu de Jos		45.750	24.450	3166	RO
+oxoboxo river	Oxoboxo River		41.444	-72.125	3165	US
+ниж баскунчак	Nizhniy Baskunchak	Ниж.Баскунчак	48.220	46.831	3153	RU
+riverdale	Riverdale		36.431	-119.860	3153	US
+riverside	Riverside		39.178	-94.613	3150	US
+river bend	River Bend		35.069	-77.147	3149	US
+pryyutivka	Pryyutivka		48.729	33.066	3148	UA
+хамби ирзе	Khambi-Irze	Хамби-Ирзе	43.235	45.453	3130	RU
+хаьмбин ирзе	Khambi-Irze	Хаьмбин-Ирзе	43.235	45.453	3130	RU
+олым	Olym	Олым	51.682	38.177	3128	RU
+олымскии	Olym	Олымский	51.682	38.177	3128	RU
+podgorodnyaya pokrovka	Podgorodnyaya Pokrovka		51.828	54.987	3123	RU
+zemlyansk	Zemlyansk		51.904	38.733	3111	RU
+chopwell	Chopwell		54.918	-1.820	3096	GB
+crystal river	Crystal River		28.902	-82.593	3089	US
+north river shores	North River Shores		27.218	-80.270	3079	US
+podolinec	Podolínec		49.259	20.536	3053	SK
+shenandoah farms	Shenandoah Farms		38.982	-78.076	3033	US
+bedoin	Bédoin		44.124	5.180	3016	FR
+riverview	Riverview		38.276	-93.070	3014	US
+three rivers	Three Rivers		43.820	-121.469	3014	US
+choppington	Choppington		55.150	-1.603	3001	GB
+morkovice slizany	Morkovice-Slížany		49.247	17.211	2998	CZ
+neuhaus an der pegnitz	Neuhaus an der Pegnitz		49.628	11.551	2974	DE
+il insko podomskoye	Il’insko-Podomskoye		61.120	47.976	2973	RU
+neuhardenberg	Neuhardenberg		52.596	14.238	2957	DE
+riverside	Riverside		38.287	-90.380	2946	US
+lapinjarvi	Lapinjärvi		60.624	26.197	2937	FI
+сільце	Siltse	Сільце	48.291	22.991	2934	UA
+paarp	Påarp		56.033	12.817	2932	SE
+le chambon sur lignon	Le Chambon-sur-Lignon		45.061	4.302	2923	FR
+riverside	Riverside		40.911	-72.655	2911	US
+iron river	Iron River		46.093	-88.642	2904	US
+three rivers	Three Rivers		42.181	-72.361	2890	US
+ko ʻolina honokai hale	Ko ʻOlina-Honokai Hale		21.337	-158.117	2871	US
+kulpmont	Kulpmont		40.793	-76.472	2851	US
+lapi	Lapi		17.716	121.898	2849	PH
+seven fields	Seven Fields		40.692	-80.063	2846	US
+riverview	Riverview		38.748	-90.212	2835	US
+դարակերտ	Darakert	Դարակերտ	40.106	44.414	2825	AM
+carbonate	Carbonate		45.685	8.938	2822	IT
+myauk chaung	Myauk Chaung		16.547	96.039	2784	MM
+pokrovske	Pokrovske		47.552	34.152	2774	UA
+babina greda	Babina Greda		45.117	18.537	2762	HR
+riverton	Riverton		40.011	-75.015	2748	US
+いちかや	Ichigaya-honmurachō	いちがや	35.694	139.729	2705	JP
+carboneras	Carboneras		24.627	-97.717	2693	MX
+большое солдатское	Bol’shoye Soldatskoye	Большое Солдатское	51.336	35.510	2681	RU
+gagelow	Gägelow		53.686	11.896	2676	DE
+gellik	Gellik		50.885	5.610	2636	BE
+κριτσα	Kritsá	Κριτσά	35.158	25.645	2630	GR
+yakovlevo	Yakovlevo		50.855	36.446	2629	RU
+fort nelson	Fort Nelson		58.805	-122.700	2611	CA
+таучик	Taūshyq	Таучик	44.347	51.349	2600	KZ
+abdipasa	Abdipaşa		41.517	32.561	2593	TR
+aitrach	Aitrach		47.933	10.083	2580	DE
+berumbur	Berumbur		53.592	7.314	2559	DE
+dziergowice	Dziergowice		50.242	18.286	2556	PL
+oderberg	Oderberg		52.866	14.045	2546	DE
+pearl river	Pearl River		30.376	-89.748	2530	US
+lapid	Lapid		31.918	35.032	2497	IL
+carbonero el mayor	Carbonero el Mayor		41.123	-4.265	2495	ES
+deep river center	Deep River Center		41.382	-72.439	2484	US
+lac lapierre	Lac-Lapierre		45.898	-73.773	2480	CA
+lechlade	Lechlade		51.694	-1.691	2469	GB
+farmington	Farmington		41.945	-88.316	2460	US
+mimia	Mimia		6.650	-6.513	2460	CI
+babino	Babino		56.211	43.603	2456	RU
+riverview	Riverview		39.026	-75.511	2456	US
+lechbruck	Lechbruck		47.702	10.795	2442	DE
+valeni dambovita	Văleni-Dâmbovița		45.167	25.183	2435	RO
+bel ombre	Bel Ombre		-20.502	57.406	2417	MU
+haw river	Haw River		36.092	-79.364	2402	US
+river john	River John		45.750	-63.049	2399	CA
+h rivera colon	H. Rivera Colon		18.348	-66.274	2379	PR
+podoly	Podoly		49.691	37.678	2376	UA
+pokrovske	Pokrovske		49.644	34.133	2363	UA
+babiciu	Băbiciu		44.033	24.567	2337	RO
+craigburn farm	Craigburn Farm		-35.040	138.605	2336	AU
+farmington	Farmington		40.698	-90.006	2328	US
+river springs	River Springs		49.283	-122.767	2325	CA
+la bonneville sur iton	La Bonneville-sur-Iton		49.000	1.033	2311	FR
+riverside	Riverside		33.606	-86.204	2300	US
+panorama village	Panorama Village		30.381	-95.494	2293	US
+white river junction	White River Junction		43.649	-72.319	2286	US
+white river junction va medical center	White River Junction VA Medical Center		42.830	-72.568	2286	US
+apalachicola	Apalachicola		29.726	-84.986	2281	US
+le cheylas	Le Cheylas		45.371	5.993	2276	FR
+bonstetten	Bonstetten		47.315	8.468	2260	CH
+gagesti	Găgeşti		46.333	27.967	2252	RO
+rogue river	Rogue River		42.436	-123.172	2227	US
+farmington	Farmington		34.930	-88.452	2194	US
+surf city	Surf City		34.427	-77.546	2193	US
+farmsum	Farmsum		53.322	6.926	2185	NL
+three rivers	Three Rivers		36.439	-118.905	2182	US
+նոյակերտ	Noyakert	Նոյակերտ	39.831	44.669	2173	AM
+panognawan	Panognawan		11.162	124.005	2154	PH
+tofeso	Toféso		7.770	-6.060	2140	CI
+bedonia	Bedonia		44.504	9.635	2136	IT
+riverbend	Riverbend		47.466	-121.750	2132	US
+pre en pail	Pré-en-Pail		48.460	-0.198	2129	FR
+כוכב השחר	Kokhav HaShaẖar	כּוֹכַב הַשַּׁחַר	31.960	35.349	2122	IL
+gageni	Găgeni		45.022	25.946	2114	RO
+lehesten	Lehesten		50.983	11.583	2103	DE
+neuhof an der zenn	Neuhof an der Zenn		49.457	10.645	2091	DE
+dambach la ville	Dambach-la-Ville		48.324	7.425	2087	FR
+neuhausel	Neuhäusel		50.384	7.710	2081	DE
+lechaschau	Lechaschau		47.488	10.707	2073	AT
+panormos	Pánormos		36.972	26.937	2069	GR
+pokr mantash	Pokr Mantash		40.640	44.047	2068	AM
+carbon cliff	Carbon Cliff		41.495	-90.391	2037	US
+nelspoort	Nelspoort		-32.093	23.007	2035	ZA
+jujutla	Jujutla		13.787	-89.857	2022	SV
+باد خوره	Bād Khowreh	باد خوره	34.743	48.080	2019	IR
+aitrang	Aitrang		47.817	10.533	2012	DE
+farmer city	Farmer City		40.243	-88.643	2004	US
+شهرک اصلاح و تهی نهال و بذر	Shahrak-e Nahāl Va Baz̄r	شهرک اصلاح و تهی نهال و بذر	35.790	50.950	2001	IR
+شهرک نهال و بذر	Shahrak-e Nahāl Va Baz̄r	شهرک نهال و بذر	35.790	50.950	2001	IR
+miramichi river valley	Miramichi River Valley		46.615	-65.902	1996	CA
+شیراز	Shīrāz	شیراز	37.434	45.910	1995	IR
+pano deftera	Páno Defterá		35.078	33.266	1983	CY
+myaundzha	Myaundzha		63.044	147.182	1977	RU
+carbon hill	Carbon Hill		33.892	-87.526	1975	US
+three rivers	Three Rivers		28.460	-98.183	1971	US
+farmingdale	Farmingdale		44.245	-69.771	1970	US
+gello	Gello		43.754	10.424	1969	IT
+pokrovske	Pokrovske		49.738	38.225	1968	UA
+carbonara di nola	Carbonara di Nola		40.874	14.579	1960	IT
+indian river	Indian River		45.413	-84.613	1959	US
+little river academy	Little River-Academy		30.986	-97.359	1959	US
+river heights	River Heights		41.722	-111.821	1941	US
+อมกอย	Om Koi	อมก๋อย	17.801	98.359	1937	TH
+carbognano	Carbognano		42.330	12.265	1932	IT
+chuburna	Chuburná		21.257	-89.798	1929	MX
+la pintada	La Pintada		8.596	-80.447	1917	PA
+kripayo	Kripayo		6.110	-6.106	1913	CI
+riverside	Riverside		40.955	-76.629	1912	US
+san teodoro	San Teodoro		40.774	9.669	1895	IT
+carbunesti	Cărbuneşti		45.233	26.200	1889	RO
+κιρτζιλαρ	Ádendro	Κιρτζιλάρ	40.671	22.605	1889	GR
+rivedoux plage	Rivedoux-Plage		46.159	-1.271	1885	FR
+jujurieux	Jujurieux		46.041	5.409	1871	FR
+curry rivel	Curry Rivel		51.023	-2.868	1844	GB
+eel river crossing	Eel River Crossing		48.016	-66.422	1844	CA
+pokrovske	Pokrovske		47.050	37.467	1838	UA
+rubelles	Rubelles		48.553	2.676	1837	FR
+port carbon	Port Carbon		40.696	-76.169	1817	US
+qareh khezer	Qareh Kheẕer		37.026	46.164	1813	IR
+yakovlevo	Yakovlevo		60.294	29.488	1800	RU
+la pine	La Pine		43.670	-121.504	1777	US
+odernheim	Odernheim		49.765	7.704	1776	DE
+chopovychi	Chopovychi		50.830	28.955	1770	UA
+ახალდაბა	Akhaldaba	ახალდაბა	41.929	43.488	1763	GE
+dziemiany	Dziemiany		54.006	17.768	1762	PL
+priest river	Priest River		48.181	-116.912	1758	US
+la pimienta	La Pimienta		17.141	-92.762	1755	MX
+babice	Babice		49.122	17.481	1754	CZ
+moweaqua	Moweaqua		39.625	-89.019	1751	US
+kampung bukit beruang	Kampung Bukit Beruang		2.241	102.279	1746	MY
+colle di fuori	Colle di Fuori		41.801	12.807	1740	IT
+carberry	Carberry		49.869	-99.360	1738	CA
+rubesi	Rubeši		45.367	14.348	1730	HR
+zemlianky	Zemlianky		48.130	37.913	1712	UA
+lety	Lety		49.921	14.255	1701	CZ
+nicolae balcescu	Nicolae Bălcescu		44.450	26.767	1692	RO
+podorozhnie	Podorozhnie		49.049	33.067	1691	UA
+fall river	Fall River		43.384	-89.045	1682	US
+riverton	Riverton		-46.350	168.017	1680	NZ
+podoue	Podoué		4.823	-7.551	1678	CI
+carboneras	Carboneras		20.090	-98.705	1670	MX
+santana da ponte pensa	Santana da Ponte Pensa		-20.253	-50.797	1670	BR
+hong thuong	Hồng Thượng		16.186	107.261	1669	VN
+bonner west riverside	Bonner-West Riverside		46.877	-113.887	1663	US
+pensilva	Pensilva		50.503	-4.415	1663	GB
+feistritz an der drau	Feistritz an der Drau		46.702	13.665	1639	AT
+sabbioneta	Sabbioneta		44.998	10.488	1624	IT
+руськоіванівка	Ruskoivanivka	Руськоіванівка	46.369	29.766	1613	UA
+横板桥	Hengbanqiao	横板桥	27.172	110.865	1610	CN
+arnieres sur iton	Arnières-sur-Iton		48.997	1.104	1607	FR
+river hills	River Hills		43.174	-87.924	1607	US
+bon secours	Bon-Secours		50.498	3.608	1599	BE
+pokrowka	Pokrówka		51.095	23.463	1594	PL
+babice	Babice		50.056	19.200	1582	PL
+руськи комаривци	Ruski Komarivtsi	Руськи Комаривци	48.521	22.438	1576	UA
+руські комарівці	Ruski Komarivtsi	Руські Комарівці	48.521	22.438	1576	UA
+چرخ فلک	Bāghān	چرخ فلک	28.210	51.882	1574	IR
+carbonville	Carbonville		39.620	-110.834	1567	US
+podosinki	Podosinki		56.208	37.547	1564	RU
+porumbesti	Porumbești		47.983	22.981	1560	RO
+lech	Lech		47.208	10.142	1553	AT
+ault field	Ault Field		48.338	-122.674	1541	US
+łeczyce	Łęczyce		54.594	17.859	1524	PL
+ახალი ათონი	Akhali Atoni	ახალი ათონი	43.084	40.819	1518	GE
+izena	Izena		26.917	127.931	1518	JP
+tylertown	Tylertown		31.116	-90.142	1515	US
+babiak	Babiak		52.345	18.667	1500	PL
+баюново	Bayunovskiye Klyuchi	Баюново	53.328	84.182	1500	RU
+баюновские ключи	Bayunovskiye Klyuchi	Баюновские Ключи	53.328	84.182	1500	RU
+east sooke	East Sooke		48.366	-123.684	1500	CA
+oyster river	Oyster River		49.867	-125.133	1500	CA
+sheberta	Sheberta		54.642	99.892	1500	RU
+gagesti	Găgești		45.856	27.055	1492	RO
+руська мокра	Ruska Mokra	Руська Мокра	48.351	23.899	1490	UA
+great river	Great River		40.721	-73.158	1489	US
+ζδραβικ	Dravískos	Ζδράβικ	40.924	23.871	1488	GR
+istia d ombrone le stiacciole	Istia D'Ombrone-Le Stiacciole		42.782	11.188	1486	IT
+river heads	River Heads		-25.416	152.913	1486	AU
+damborice	Dambořice		49.038	16.918	1485	CZ
+seabrook farms	Seabrook Farms		39.501	-75.218	1484	US
+lehesten	Lehesten		50.474	11.452	1467	DE
+dziekanow lesny	Dziekanów Leśny		52.352	20.851	1466	PL
+shebutyntsi	Shebutyntsi		48.519	27.171	1463	UA
+babice nad svitavou	Babice nad Svitavou		49.283	16.696	1462	CZ
+saint laurent de la pree	Saint-Laurent-de-la-Prée		45.982	-1.041	1455	FR
+sagliano micca	Sagliano Micca		45.626	8.043	1453	IT
+mtititi	Mtititi		-23.093	30.899	1450	ZA
+lechee	LeChee		35.032	-110.753	1443	US
+lechee	LeChee		36.862	-111.441	1443	US
+nicolae balcescu	Nicolae Bălcescu		44.286	27.079	1440	RO
+tistrup	Tistrup		55.724	8.610	1437	DK
+auckley	Auckley		53.504	-1.022	1434	GB
+dolno srpci	Dolno Srpci		41.175	21.365	1433	MK
+dambu	Dâmbu		45.045	25.889	1429	RO
+garvan	Garvăn		45.347	28.162	1429	RO
+balcombe	Balcombe		51.057	-0.135	1424	GB
+san teodoro	San Teodoro		37.848	14.699	1421	IT
+ახალგორი	Akhalgori	ახალგორი	42.124	44.483	1420	GE
+podoli	Podolí		49.190	16.721	1418	CZ
+las varas estacion babicora	Las Varas (Estación Babícora)		29.481	-108.026	1417	MX
+le champ saint pere	Le Champ-Saint-Père		46.508	-1.346	1404	FR
+carbondale	Carbondale		38.819	-95.689	1396	US
+четвертиновка	Chetvertynivka	Четвертиновка	48.590	29.286	1394	UA
+четвертинівка	Chetvertynivka	Четвертинівка	48.590	29.286	1394	UA
+شیر اوند	Shīrāvand	شیر آوند	33.760	47.089	1391	IR
+شیراوند	Shīrāvand	شیراوند	33.760	47.089	1391	IR
+abdioglu	Abdioğlu		36.909	35.569	1389	TR
+medzibrod	Medzibrod		48.794	19.354	1388	SK
+lapinkyla	Lapinkylä		60.222	24.455	1383	FI
+oderen	Oderen		47.910	6.975	1378	FR
+sabbionara	Sabbionara		45.742	10.957	1376	IT
+guadalupe de rivera	Guadalupe de Rivera		20.606	-101.468	1375	MX
+park river	Park River		48.399	-97.741	1375	US
+garvagh	Garvagh		54.983	-6.667	1372	GB
+apalani	Apalani		16.854	-99.589	1371	MX
+poruba	Poruba		48.832	18.591	1370	SK
+babice	Babice		50.069	19.449	1369	PL
+pokrovska bahachka	Pokrovska Bahachka		49.861	33.149	1369	UA
+wood river	Wood River		40.821	-98.600	1367	US
+eagle river	Eagle River		45.917	-89.244	1363	US
+many farms	Many Farms		36.353	-109.618	1348	US
+nelson	Nelson		34.382	-84.371	1347	US
+medzhybizh	Medzhybizh		49.437	27.409	1339	UA
+pokrovske	Pokrovske		48.624	38.143	1333	UA
+black river	Black River		44.013	-75.794	1332	US
+dziegielow	Dzięgielów		49.723	18.705	1332	PL
+yakovlivka	Yakovlivka		48.712	38.146	1330	UA
+big river	Big River		34.140	-114.361	1327	US
+carbonara al ticino	Carbonara al Ticino		45.164	9.065	1326	IT
+carballeda de avia	Carballeda de Avia		42.321	-8.165	1317	ES
+lake panorama	Lake Panorama		41.711	-94.391	1309	US
+babinda	Babinda		-17.344	145.923	1308	AU
+farmingdale	Farmingdale		40.197	-74.168	1306	US
+keeler farm	Keeler Farm		32.316	-107.760	1305	US
+balcıkhisar	Balçıkhisar		38.440	30.519	1304	TR
+իմիրխան	Saratak	Իմիրխան	40.671	43.872	1298	AM
+old river winfree	Old River-Winfree		29.868	-94.833	1288	US
+dambovicioara	Dâmbovicioara		44.676	25.554	1286	RO
+farmland	Farmland		40.188	-85.127	1284	US
+neuhaus an der oste	Neuhaus an der Oste		53.799	9.032	1281	DE
+la carbonera	La Carbonera		20.806	-100.173	1277	MX
+green valley farms	Green Valley Farms		26.122	-97.561	1272	US
+taujica	Taujica		15.700	-85.917	1271	HN
+east carbon city	East Carbon City		39.548	-110.415	1270	US
+stare babice	Stare Babice		52.260	20.834	1268	PL
+yen thuong	Yên Thượng		18.883	105.283	1264	VN
+pliska	Pliska		43.367	27.117	1263	BG
+carboneras	Carboneras		22.182	-102.246	1261	MX
+jalkovec	Jalkovec		46.281	16.320	1259	HR
+rivers	Rivers		50.031	-100.240	1257	CA
+neuhutten	Neuhütten		50.000	9.417	1252	DE
+gold river	Gold River		49.781	-126.050	1246	CA
+yad rambam	Yad Rambam		31.900	34.900	1246	IL
+el panorama	El Panorama		20.289	-97.635	1244	MX
+fuorni	Fuorni		40.641	14.849	1244	IT
+castelnuovo dei sabbioni	Castelnuovo dei Sabbioni		43.541	11.452	1242	IT
+le champ pres froges	Le Champ-près-Froges		45.280	5.940	1242	FR
+ceguaca	Ceguaca		14.802	-88.204	1239	HN
+carbunari	Cărbunari		44.834	21.744	1236	RO
+weissenbach am lech	Weissenbach am Lech		47.442	10.641	1230	AT
+dambau	Dâmbău		46.320	24.234	1229	RO
+carboneras	Carboneras		20.214	-98.697	1226	MX
+bonstetten	Bonstetten		48.440	10.705	1225	DE
+saint didier sous riverie	Saint-Didier-sous-Riverie		45.596	4.606	1214	FR
+surf city	Surf City		39.662	-74.165	1204	US
+porumbenii mari	Porumbenii Mari		46.275	25.136	1203	RO
+dambroca	Dâmbroca		45.123	26.956	1201	RO
+rubeland	Rübeland		51.756	10.847	1201	DE
+babica	Babica		49.935	21.870	1200	PL
+neuhofen an der ybbs	Neuhofen an der Ybbs		48.058	14.855	1195	AT
+haali kolie nzikro	Haali Kolie Nzikro		7.035	-4.390	1187	CI
+boquilla de babisas la boquilla de conchos	Boquilla de Babisas (La Boquilla de Conchos)		27.549	-105.404	1185	MX
+podoleni	Podoleni		45.748	27.447	1184	RO
+latchingdon and snoreham	Latchingdon and Snoreham		51.672	0.726	1182	GB
+clyde river	Clyde River		70.472	-68.590	1181	CA
+ne byaw	Ne Byaw		17.028	95.874	1181	MM
+beruges	Béruges		46.567	0.207	1177	FR
+shebunino	Shebunino		46.428	141.858	1177	RU
+shediac bridge shediac river	Shediac Bridge-Shediac River		46.269	-64.600	1177	CA
+les bons	Les Bons		42.539	1.586	1171	AD
+la pinta	La Pinta		25.903	-103.264	1165	MX
+nelson miramichi	Nelson-Miramichi		46.979	-65.541	1164	CA
+dziecmorowice	Dziećmorowice		50.769	16.352	1162	PL
+panormos	Pánormos		35.418	24.691	1157	GR
+spirit river	Spirit River		55.783	-118.836	1157	CA
+lehe	Lehe		54.341	9.024	1155	DE
+le chatelet	Le Châtelet		46.642	2.282	1147	FR
+манченки	Manchenky	Манченки	49.980	35.858	1147	UA
+манчэнкы	Manchenky	Манчэнкы	49.980	35.858	1147	UA
+colonia morelos de guadalupe de rivera	Colonia Morelos de Guadalupe de Rivera		20.596	-101.448	1144	MX
+nicolae balcescu	Nicolae Bălcescu		44.997	28.588	1144	RO
+obid	Obid		47.778	18.647	1141	SK
+bingham farms	Bingham Farms		42.516	-83.273	1133	US
+apalachin	Apalachin		42.070	-76.155	1131	US
+riverdale park	Riverdale Park		37.610	-121.041	1128	US
+դարաչիչակ	Tsaghkadzor	Դարաչիչակ	40.532	44.723	1127	AM
+lapio	Lapio		40.983	14.947	1124	IT
+south river	South River		45.833	-79.383	1114	CA
+tyler	Tyler		44.278	-96.135	1110	US
+bufalo	Bufalo		18.418	-66.573	1108	PR
+אילת השחר	Ayyelet HaShaẖar	אילת השחר	33.023	35.577	1105	IL
+balcaciu	Bălcaciu		46.191	24.061	1103	RO
+funny river	Funny River		60.502	-150.762	1103	US
+balcık	Balçık		40.873	29.428	1102	TR
+carbajales	Carbajales		15.517	-86.350	1102	HN
+draut	Drauț		46.260	21.809	1100	RO
+j jesus gonzalez ortega san mateo	J. Jesús González Ortega (San Mateo)		22.887	-103.485	1100	MX
+farmersburg	Farmersburg		39.249	-87.382	1094	US
+el nilo	El Nilo		25.733	-102.943	1091	MX
+רשפים	Reshafim	רְשָׁפִים	32.481	35.476	1089	IL
+panora	Panora		41.692	-94.363	1085	US
+zigrigbi	Zigrigbi		5.612	-5.423	1083	CI
+pasteria lapide	Pasteria-Lapide		37.810	15.228	1081	IT
+svyato pokrovske	Svyato-Pokrovske		47.165	37.170	1077	UA
+стара сіль	Stara Sil	Стара Сіль	49.489	22.966	1074	UA
+chubar	Chūbar		37.090	49.419	1069	IR
+black river hardwicke	Black River-Hardwicke		47.021	-65.208	1067	CA
+nicolae balcescu	Nicolae Bălcescu		44.374	22.858	1066	RO
+alvaro obregon 2da seccion el lechugal	Álvaro Obregón 2da. Sección (El Lechugal)		18.393	-92.791	1059	MX
+hojeypil	Hojeýpil		37.947	66.643	1047	TM
+riverside	Riverside		41.480	-91.581	1045	US
+dziewin	Dziewin		50.076	20.455	1044	PL
+dambovicioara	Dâmbovicioara		45.450	25.233	1043	RO
+podolenii de sus	Podolenii de Sus		46.857	28.015	1035	RO
+gelles	Gelles		45.769	2.763	1032	FR
+farm loop	Farm Loop		61.639	-149.142	1028	US
+pokrovka	Pokrovka		47.353	31.524	1027	UA
+chalk river	Chalk River		46.017	-77.449	1025	CA
+preetz	Preetz		54.350	12.989	1021	DE
+balcesti	Bălcești		45.105	23.633	1014	RO
+san ignacio de rivera ojo de agua	San Ignacio de Rivera (Ojo de Agua)		20.559	-101.461	1012	MX
+goli nzikro	Goli-Nzikro		7.340	-4.360	1009	CI
+farmersville	Farmersville		39.679	-84.429	1006	US
+preeceville	Preeceville		51.950	-102.668	1003	CA
+puerto lapice	Puerto Lápice		39.324	-3.481	1001	ES
+babilafuente	Babilafuente		40.977	-5.426	998	ES
+llusco	Llusco		-14.339	-72.115	967	PE
+prees	Prees		52.897	-2.664	939	GB
+carbonara di po	Carbonara di Po		45.035	11.229	937	IT
+provaglio val sabbia	Provaglio Val Sabbia		45.689	10.434	919	IT
+carboneras de guadazaon	Carboneras de Guadazaón		39.883	-1.800	918	ES
+rivello	Rivello		40.078	15.758	738	IT
+carboneros	Carboneros		38.230	-3.631	704	ES
+carbajales de alba	Carbajales de Alba		41.653	-5.997	690	ES
+carbone	Carbone		40.142	16.088	683	IT
+dellach im drautal	Dellach im Drautal		46.737	13.078	677	AT
+dzierzgowo	Dzierzgowo		53.153	20.663	660	PL
+zemlyanichnoye	Zemlyanichnoye		44.974	34.836	660	UA
+rive d arcano	Rive d'Arcano		46.127	13.032	638	IT
+квітневе	Kvitneve	Квітневе	49.992	29.517	609	UA
+white river	White River		43.568	-100.745	575	US
+carbonara scrivia	Carbonara Scrivia		44.849	8.870	542	IT
+markt neuhodis	Markt Neuhodis		47.296	16.396	510	AT
+pokrzywnica	Pokrzywnica		52.621	21.019	510	PL
+neuhaus am klausenbach	Neuhaus am Klausenbach		46.867	16.033	467	AT
+rive	Rive		45.214	8.417	467	IT
+nelson	Nelson		40.202	-98.068	466	US
+dzierzaznia	Dzierzążnia		52.628	20.234	442	PL
+dambel	Dambel		46.405	11.093	412	IT
+badia tedalda	Badia Tedalda		43.709	12.184	378	IT
+santa maria dei sabbioni	Santa Maria dei Sabbioni		45.244	9.839	350	IT
+babino polje	Babino Polje		42.735	17.551	262	HR
+carbajo	Carbajo		39.603	-7.196	248	ES
+carbellino	Carbellino		41.230	-6.149	243	ES
+sesa	Sesa		41.995	-0.245	238	ES
+la pieve molino	La Pieve-Molino		43.737	11.620	207	IT
+bufali	Bufali		38.868	-0.516	199	ES
+rubena	Rubena		42.387	-3.575	176	ES
+ane	Añe		41.037	-4.295	124	ES
+neuhaus	Neuhaus		46.633	14.883	113	AT
+garvin	Garvín		39.720	-5.347	104	ES
+port nelson	Port Nelson		23.650	-74.842	91	BS
+molezuelas de la carballeda	Molezuelas de la Carballeda		42.082	-6.187	81	ES
+eagle river	Eagle River		47.414	-88.296	71	US
+sabbia	Sabbia		45.857	8.236	63	IT
+lechon	Lechón		41.086	-1.285	57	ES
+balconchan	Balconchán		41.087	-1.460	15	ES

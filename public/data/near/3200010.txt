@@ -1,0 +1,1031 @@
+ATWN-NEAR	1	3200010
+Omegna	45.880	8.407	14868	IT
+Volpiano	45.199	7.775	14371	IT
+Cossato	45.570	8.185	13931	IT
+Leini	45.183	7.714	13644	IT
+La Motte-Servolex	45.597	5.867	13499	FR
+Seyssinet-Pariset	45.177	5.694	13473	FR
+Pianezza	45.104	7.550	13242	IT
+Rumilly	45.861	5.945	13077	FR
+Thônex	46.188	6.199	13057	CH
+Saint-Claude	46.387	5.865	12418	FR
+Le Pont-de-Claix	45.123	5.698	11963	FR
+Caselle Torinese	45.175	7.643	11817	IT
+Bonneville	46.080	6.407	11722	FR
+Bellegarde-sur-Valserine	46.108	5.824	11699	FR
+Gaillard	46.185	6.207	11660	FR
+Passy	45.923	6.696	11613	FR
+Giaveno	45.044	7.347	11540	IT
+Versoix	46.284	6.162	11467	CH
+Borgaro Torinese	45.151	7.655	11291	IT
+Rivarolo Canavese	45.328	7.721	10978	IT
+Borgosesia	45.720	8.275	10967	IT
+Sassenage	45.213	5.663	10641	FR
+Chamonix-Mont-Blanc	45.924	6.869	10614	FR
+Plan-les-Ouates	46.168	6.117	10540	CH
+Chêne-Bougeries	46.198	6.186	10487	CH
+Rivalta di Torino	45.033	7.520	10411	IT
+Crans-Montana	46.313	7.479	10218	CH
+Voreppe	45.295	5.632	10214	FR
+Eybens	45.148	5.750	10195	FR
+Aigle	46.318	6.965	10134	CH
+Saint-Julien-en-Genevois	46.144	6.083	10108	FR
+La Roche-sur-Foron	46.071	6.304	10026	FR
+Veyrier	46.167	6.184	9800	CH
+Le Grand-Saconnex	46.232	6.121	9781	CH
+Bernex	46.176	6.075	9759	CH
+Saint-Jean-de-Maurienne	45.275	6.353	9536	FR
+Gex	46.333	6.058	9177	FR
+Belley	45.759	5.688	9145	FR
+Avigliana	45.080	7.396	9099	IT
+Crolles	45.277	5.878	9026	FR
+Conthey	46.224	7.303	8792	CH
+San Maurizio	45.217	7.631	8676	IT
+Cuorgnè	45.393	7.650	8581	IT
+Meythet	45.918	6.094	8538	FR
+Brandizzo	45.177	7.836	8373	IT
+Druento	45.133	7.575	8232	IT
+Gassino Torinese	45.129	7.829	8211	IT
+Évian-les-Bains	46.401	6.588	8207	FR
+Claix	45.120	5.673	8127	FR
+Bourg-Saint-Maurice	45.615	6.768	8114	FR
+Santhià	45.368	8.170	8079	IT
+Bruino	45.015	7.478	8070	IT
+Gattinara	45.613	8.365	8001	IT
+Vizille	45.078	5.771	7962	FR
+Chêne-Bourg	46.195	6.194	7959	CH
+Visp	46.294	7.881	7948	CH
+Vigliano Biellese	45.563	8.105	7898	IT
+Candelo	45.541	8.107	7750	IT
+Ferney-Voltaire	46.259	6.111	7742	FR
+Ugine	45.756	6.415	7703	FR
+Naters	46.325	7.989	7552	CH
+Saint-Genis-Pouilly	46.244	6.021	7428	FR
+Seyssins	45.162	5.687	7408	FR
+Villard-Bonnot	45.235	5.883	7400	FR
+Mappano	45.148	7.708	7292	IT
+Castellamonte	45.383	7.709	7215	IT
+La Tronche	45.205	5.746	7125	FR
+Gravellona Toce	45.929	8.432	7077	IT
+Ville-la-Grand	46.203	6.250	7033	FR
+Trino	45.195	8.296	6953	IT
+Pontcharra	45.436	6.018	6948	FR
+Vif	45.057	5.672	6942	FR
+Pino Torinese	45.040	7.777	6930	IT
+Domène	45.203	5.833	6882	FR
+Allières-et-Risset	45.099	5.679	6815	FR
+Divonne-les-Bains	46.357	6.135	6775	FR
+La Ravoire	45.563	5.958	6768	FR
+Scionzier	46.060	6.553	6766	FR
+Ollon	46.295	6.993	6665	CH
+Villadossola	46.071	8.267	6633	IT
+Saint-Ismier	45.252	5.831	6630	FR
+Zermatt	46.020	7.749	6629	CH
+Bagnes	46.083	7.217	6626	CH
+Cologny	46.217	6.180	6617	CH
+Faverges	45.751	6.292	6580	FR
+Cognin	45.560	5.891	6577	FR
+Beinasco	45.025	7.586	6469	IT
+Poisy	45.921	6.064	6399	FR
+Gières	45.180	5.789	6299	FR
+Thônes	45.881	6.326	6032	FR
+Crescentino	45.199	8.086	6003	IT
+Vétraz-Monthoux	46.174	6.259	5991	FR
+Bex	46.250	7.010	5956	CH
+Collombey	46.274	6.948	5926	CH
+Fully	46.139	7.115	5922	CH
+Reignier-Ésery	46.133	6.267	5892	FR
+Marignier	46.090	6.500	5883	FR
+Saint-Gervais-les-Bains	45.891	6.717	5882	FR
+Gerbole	45.001	7.507	5868	IT
+Les Avanchets	46.222	6.108	5730	CH
+Susa	45.137	7.058	5596	IT
+Saint-Martin-le-Vinoux	45.203	5.716	5589	FR
+Savièse	46.251	7.346	5575	CH
+Saint-Jorioz	45.831	6.158	5571	FR
+Publier	46.388	6.544	5525	FR
+Saint-Alban-Leysse	45.583	5.950	5452	FR
+Varallo	45.814	8.258	5427	IT
+Basse-Nendaz	46.190	7.312	5410	CH
+Bussoleno	45.140	7.144	5396	IT
+Thyez	46.082	6.538	5383	FR
+Nole	45.242	7.570	5298	IT
+Montanaro	45.233	7.855	5244	IT
+San Benigno Canavese	45.226	7.784	5214	IT
+Caluso	45.305	7.891	5203	IT
+Castiglione Torinese	45.119	7.807	5131	IT
+Megève	45.857	6.618	5129	FR
+Barberaz	45.562	5.943	5059	FR
+Almese-Rivera	45.119	7.401	5009	IT
+Brig	46.317	7.983	5000	CH
+Moûtiers	45.485	6.531	4936	FR
+Lanzo Torinese	45.277	7.482	4900	IT
+Sciez	46.333	6.384	4898	FR
+Marnaz	46.064	6.527	4882	FR
+Cranves-Sales	46.188	6.299	4876	FR
+Sant'Ambrogio di Torino	45.096	7.366	4688	IT
+Strambino	45.380	7.890	4673	IT
+Serravalle Sesia	45.685	8.309	4656	IT
+Montbonnot-Saint-Martin	45.225	5.802	4632	FR
+Favria	45.331	7.688	4630	IT
+Gozzano	45.743	8.437	4596	IT
+Saint-Laurent-du-Pont	45.392	5.733	4585	FR
+Challes-les-Eaux	45.547	5.981	4436	FR
+Thoiry	46.238	5.981	4433	FR
+Bons-en-Chablais	46.265	6.371	4408	FR
+Rosta	45.068	7.465	4391	IT
+San Francesco al Campo	45.227	7.655	4363	IT
+Villeneuve	46.399	6.927	4349	CH
+Chatillon	45.750	7.617	4334	IT
+Montmélian	45.505	6.056	4291	FR
+Douvaine	46.305	6.304	4278	FR
+Le Bourget-du-Lac	45.654	5.855	4263	FR
+Corenc	45.219	5.765	4217	FR
+Crevoladossola	46.149	8.297	4216	IT
+La Balme-de-Sillingy	45.969	6.042	4205	FR
+Sant'Antonino di Susa	45.108	7.273	4156	IT
+Vétroz	46.222	7.279	4137	CH
+Bellignat	46.242	5.628	4128	FR
+Le Versoud	45.220	5.865	4092	FR
+Modane	45.200	6.669	4086	FR
+Condove	45.116	7.309	4057	IT
+Mongrando	45.528	8.007	4022	IT
+Sevrier	45.864	6.140	4014	FR
+Bassens	45.576	5.939	4012	FR
+Arbent	46.292	5.679	3986	FR
+Trivero-Prativero-Ponzone	45.660	8.174	3970	IT
+Saint-Vincent	45.751	7.648	3969	IT
+Grignasco	45.680	8.344	3967	IT
+Livorno Ferraris	45.283	8.078	3919	IT
+Jarrie	45.117	5.760	3904	FR
+Occhieppo Inferiore	45.550	8.021	3893	IT
+Cigliano	45.308	8.023	3881	IT
+Troistorrents	46.229	6.916	3873	CH
+Jacob-Bellecombette	45.558	5.915	3861	FR
+Pont-Saint-Martin	45.595	7.795	3828	IT
+Allevard	45.394	6.075	3783	FR
+Cruseilles	46.030	6.108	3757	FR
+Viuz-en-Sallaz	46.147	6.408	3749	FR
+Saint-Maurice	46.218	7.003	3701	CH
+Bellevue	46.257	6.155	3674	CH
+Mathi	45.255	7.542	3653	IT
+Ponderano	45.538	8.056	3622	IT
+Romagnano Sesia	45.633	8.387	3596	IT
+Épagny	45.936	6.083	3581	FR
+Quarona	45.760	8.267	3558	IT
+Givoletto	45.162	7.496	3557	IT
+Gaglianico	45.537	8.078	3549	IT
+Val della Torre	45.155	7.445	3529	IT
+Froges	45.274	5.921	3522	FR
+Champ-sur-Drac	45.069	5.732	3511	FR
+Aime	45.556	6.650	3507	FR
+Ghemme	45.599	8.420	3499	IT
+Lens	46.283	7.450	3497	CH
+Collonges-sous-Salève	46.142	6.154	3493	FR
+Saxon	46.149	7.175	3477	CH
+Taninges	46.109	6.592	3471	FR
+Sangano	45.025	7.450	3459	IT
+Buttigliera Alta	45.068	7.433	3443	IT
+Forno Canavese	45.343	7.590	3438	IT
+Confignon	46.173	6.084	3425	CH
+La Rochette	45.458	6.114	3405	FR
+Montalto Dora	45.490	7.863	3391	IT
+Leuk	46.317	7.634	3386	CH
+Grésy-sur-Aix	45.723	5.925	3380	FR
+San Giusto Canavese	45.315	7.810	3379	IT
+Viry	46.113	6.038	3365	FR
+Pavone Canavese	45.442	7.853	3361	IT
+Barby	45.568	5.980	3360	FR
+Allinges	46.335	6.463	3355	FR
+Le Bourg-d'Oisans	45.055	6.034	3352	FR
+Vaulnaveys-le-Haut	45.125	5.817	3328	FR
+Tresserve	45.676	5.899	3303	FR
+Vouvry	46.337	6.889	3296	CH
+Morzine	46.181	6.707	3281	FR
+Banchette	45.454	7.856	3273	IT
+Pont Canavese	45.421	7.600	3264	IT
+Ayent	46.282	7.410	3243	CH
+Saint-Martin-de-Belleville	45.382	6.505	3203	FR
+Sillingy	45.948	6.044	3196	FR
+Saint-Michel-de-Maurienne	45.220	6.469	3174	FR
+Prangins	46.395	6.250	3172	CH
+Groisy	46.010	6.170	3171	FR
+Randogne	46.310	7.501	3157	CH
+Bernin	45.268	5.865	3129	FR
+Quart	45.741	7.415	3103	IT
+Saint-Baldoph	45.531	5.952	3093	FR
+Doussard	45.775	6.226	3076	FR
+Leysin	46.342	7.012	3066	CH
+Ornavasso	45.968	8.416	3056	IT
+Satigny	46.215	6.036	3055	CH
+Metz-Tessy	45.933	6.110	3051	FR
+Andorno Cacciorna	45.611	8.056	3024	IT
+Ceresane-Curanuova	45.524	8.007	3023	IT
+San Carlo Canavese	45.245	7.606	3011	IT
+Saint-Jeoire	46.137	6.462	3006	FR
+Veigy	46.268	6.263	3002	FR
+Tronzano Vercellese	45.342	8.174	2997	IT
+Saluggia	45.237	8.015	2989	IT
+Les Houches	45.893	6.806	2985	FR
+Saint-Christophe	45.754	7.347	2982	IT
+Bardonecchia	45.075	6.699	2962	IT
+Magland	46.021	6.621	2961	FR
+Le Touvet	45.359	5.953	2955	FR
+Ornex	46.273	6.100	2946	FR
+Pringy	45.946	6.126	2944	FR
+Aigueblanche	45.505	6.502	2919	FR
+Borgofranco d'Ivrea	45.516	7.859	2918	IT
+Culoz	45.849	5.785	2893	FR
+Châtillon	45.801	5.844	2880	FR
+Caselette	45.110	7.486	2875	IT
+Balangero	45.270	7.519	2868	IT
+Gressan	45.721	7.293	2867	IT
+Ferriera	45.084	7.430	2860	IT
+Albens	45.788	5.945	2854	FR
+Saint-Pierre	45.712	7.227	2830	IT
+Le Pont-de-Beauvoisin	45.537	5.673	2829	FR
+Thorens-Glières	45.995	6.246	2829	FR
+Chef-Lieu	45.751	7.354	2827	IT
+Vandœuvres	46.222	6.203	2826	CH
+Yenne	45.704	5.758	2816	FR
+San Raffaele Cimena	45.147	7.849	2815	IT
+Courmayeur	45.797	6.969	2794	IT
+Romano Canavese	45.399	7.869	2792	IT
+Coazze	45.052	7.301	2785	IT
+Bosconero	45.266	7.766	2784	IT
+Saint-Cergues	46.230	6.319	2783	FR
+Chermignon-d'en Haut	46.288	7.475	2773	CH
+Cavaglià	45.406	8.092	2741	IT
+Torrazza Piemonte	45.215	7.977	2741	IT
+Gilly-sur-Isère	45.659	6.351	2736	FR
+Orsières	46.029	7.144	2725	CH
+Anières	46.277	6.222	2706	CH
+Fillinges	46.159	6.342	2702	FR
+Saint-Étienne-de-Crossey	45.380	5.644	2699	FR
+Châtillon-en-Michaille	46.143	5.800	2668	FR
+Chalais	46.268	7.511	2665	CH
+San Maurizio D'Opaglio	45.773	8.396	2663	IT
+Fontanil-Cornillon	45.253	5.663	2642	FR
+San Gillio	45.141	7.533	2631	IT
+Chamoson	46.203	7.223	2628	CH
+Méribel	45.415	6.565	2626	FR
+Biviers	45.233	5.800	2622	FR
+Samoëns	46.083	6.726	2581	FR
+Verolengo	45.190	7.971	2575	IT
+Carpignano Sesia	45.533	8.417	2562	IT
+Mercury	45.675	6.337	2562	FR
+Valperga	45.370	7.661	2548	IT
+Saint-Nazaire-les-Eymes	45.249	5.853	2531	FR
+Cessy	46.320	6.075	2513	FR
+Fornaci	45.028	7.599	2503	IT
+Val Thorens	45.298	6.584	2500	FR
+Villars-sur-Ollon	46.298	7.056	2500	CH
+Verres	45.667	7.689	2488	IT
+Bonne	46.172	6.324	2481	FR
+Tollegno	45.591	8.051	2467	IT
+Roasio	45.605	8.285	2462	IT
+Neuvecelle	46.395	6.613	2456	FR
+Occhieppo Superiore	45.564	8.006	2450	IT
+Valleiry	46.111	5.970	2421	FR
+Dortan	46.320	5.660	2398	FR
+Pers-Jussy	46.106	6.270	2386	FR
+Tignes	45.496	6.925	2385	FR
+Noyarey	45.244	5.634	2365	FR
+Sankt Niklaus	46.177	7.803	2352	CH
+Grimisuat	46.259	7.384	2332	CH
+Le Grand-Bornand	45.942	6.431	2331	FR
+Gerbido	45.044	7.614	2330	IT
+Chapareillan	45.465	5.992	2329	FR
+Cafasse	45.249	7.519	2328	IT
+Pecetto	45.018	7.751	2323	IT
+Ardon	46.210	7.260	2305	CH
+Veyrier-du-Lac	45.882	6.177	2305	FR
+Villar Dora	45.115	7.384	2305	IT
+Les Marches	45.500	6.004	2304	FR
+Montana	46.313	7.488	2301	CH
+Robassomero	45.198	7.568	2298	IT
+Borgo d'Ale	45.350	8.052	2297	IT
+Montan-Angelin-Arensod	45.728	7.276	2293	IT
+Combloux	45.898	6.644	2285	FR
+Cavagnolo	45.152	8.049	2281	IT
+Foglizzo	45.274	7.821	2278	IT
+Le Cheylas	45.371	5.993	2276	FR
+Revigliasco	45.016	7.733	2265	IT
+Villaz	45.951	6.194	2259	FR
+Oulx	45.036	6.834	2256	IT
+Founex	46.333	6.192	2254	CH
+La Clusaz	45.907	6.434	2241	FR
+Chavanod	45.890	6.039	2226	FR
+La Bâthie	45.628	6.449	2215	FR
+San Giorgio Canavese	45.336	7.798	2214	IT
+Riddes	46.173	7.224	2213	CH
+Valtournenche	45.876	7.624	2198	IT
+Leytron	46.187	7.208	2194	CH
+Alice Castello	45.369	8.073	2192	IT
+Troinex	46.163	6.147	2192	CH
+Saint Maurice	45.718	7.255	2181	IT
+Feletto	45.303	7.745	2171	IT
+Beaufort	45.719	6.573	2170	FR
+Saint-Lupicin	46.400	5.792	2170	FR
+Lugrin	46.402	6.653	2164	FR
+Puplinge	46.210	6.231	2163	CH
+La Terrasse	45.321	5.928	2159	FR
+Saint-Geoire-en-Valdaine	45.457	5.635	2153	FR
+Drumettaz	45.661	5.922	2141	FR
+Séez	45.624	6.801	2139	FR
+Villarbasse	45.045	7.468	2128	IT
+Coppet	46.317	6.191	2124	CH
+Rivara	45.330	7.649	2115	IT
+Donnas	45.603	7.775	2109	IT
+Goncelin	45.344	5.979	2084	FR
+Aymavilles	45.701	7.247	2083	IT
+Moncalvo	45.051	8.263	2082	IT
+Valle Mosso	45.631	8.148	2079	IT
+Poisat	45.159	5.761	2066	FR
+Pomaretto	45.152	8.047	2050	IT
+Grône	46.253	7.459	2039	CH
+Villar Focchiardo	45.112	7.238	2037	IT
+Bozel	45.443	6.649	2028	FR
+Ayse	46.081	6.446	2024	FR
+Brison-Saint-Innocent	45.724	5.889	2023	FR
+Castelnuovo Don Bosco	45.041	7.964	2018	IT
+Les Allues	45.433	6.556	2015	FR
+Verbier	46.100	7.227	2000	CH
+Saint-Georges-de-Commiers	45.045	5.706	1996	FR
+Saint-Bon-Tarentaise	45.434	6.637	1992	FR
+Versonnex	45.929	5.926	1992	FR
+Tonengo-Casale	45.286	7.940	1991	IT
+Lavans-lès-Saint-Claude	46.385	5.782	1990	FR
+Pasta	45.011	7.552	1986	IT
+Valdengo	45.567	8.138	1986	IT
+Monnetier-Mornex	46.160	6.207	1981	FR
+Saint-Paul-de-Varces	45.072	5.642	1978	FR
+Brusnengo	45.590	8.252	1971	IT
+Piana San Raffaele	45.153	7.850	1971	IT
+Montelera	45.154	7.443	1969	IT
+Drubiaglio-Grangia	45.096	7.419	1966	IT
+Brié-et-Angonnes	45.124	5.784	1965	FR
+Saint-Genix-sur-Guiers	45.599	5.636	1958	FR
+Grignon	45.651	6.378	1957	FR
+Amancy	46.073	6.329	1949	FR
+Raron	46.312	7.800	1944	CH
+Saint-Martin-Bellevue	45.963	6.158	1938	FR
+Saint-Léonard	46.252	7.417	1937	CH
+Gabbio-Cereda-Ramate	45.910	8.421	1929	IT
+Alby-sur-Chéran	45.817	6.017	1924	FR
+Baratte	45.112	7.236	1918	IT
+Mieussy	46.134	6.524	1916	FR
+Domancy	45.912	6.653	1904	FR
+Savonera	45.114	7.615	1899	IT
+La Biolle	45.758	5.929	1896	FR
+Fiano	45.216	7.526	1894	IT
+Pieve Vergonte	46.013	8.261	1888	IT
+Baldissero Torinese	45.068	7.813	1881	IT
+Anthy-sur-Léman	46.355	6.427	1879	FR
+Arâches-la-Frasse	46.043	6.631	1879	FR
+Saint-Paul-en-Chablais	46.380	6.625	1876	FR
+Gargallo	45.729	8.425	1869	IT
+Pralungo	45.590	8.040	1866	IT
+Menthon-Saint-Bernard	45.860	6.196	1864	FR
+Borgone Susa	45.123	7.236	1857	IT
+Miribel-les-Échelles	45.432	5.708	1849	FR
+Varzo	46.207	8.253	1839	IT
+Rubiana	45.136	7.384	1838	IT
+Saint-Hilaire	45.300	5.883	1836	FR
+Nus	45.740	7.467	1826	IT
+Villair-Amerique	45.748	7.390	1820	IT
+Meinier	46.247	6.234	1811	CH
+Mosso	45.650	8.138	1802	IT
+Borgo Melano	45.016	7.577	1797	IT
+Huez	45.082	6.059	1795	FR
+Saint-Félix	45.803	5.977	1782	FR
+Frangy	46.020	5.932	1779	FR
+Bianzè	45.308	8.122	1777	IT
+Salassa	45.362	7.683	1763	IT
+Avully	46.170	6.005	1755	CH
+Andezeno	45.034	7.866	1744	IT
+Montjovet	45.708	7.674	1742	IT
+Morgex	45.757	7.041	1741	IT
+Frontenex	45.633	6.312	1732	FR
+Martigny-Combe	46.078	7.051	1731	CH
+Theys	45.301	5.998	1730	FR
+Péron	46.191	5.925	1729	FR
+Vionnaz	46.311	6.901	1719	CH
+Lumbin	45.310	5.915	1705	FR
+Trana	45.039	7.421	1701	IT
+Courchevel	45.415	6.636	1700	FR
+Corsier	46.263	6.225	1699	CH
+Sales	45.874	5.960	1698	FR
+Mâcot-la-Plagne	45.550	6.667	1696	FR
+Margencel	46.341	6.414	1682	FR
+Buttigliera d'Asti	45.022	7.951	1677	IT
+Rondissone	45.246	7.964	1669	IT
+Fénis	45.735	7.495	1667	IT
+Pollone	45.580	8.006	1663	IT
+Maggiora	45.689	8.422	1655	IT
+Chancy	46.150	5.972	1653	CH
+Sandigliano	45.522	8.077	1645	IT
+Contamine-sur-Arve	46.142	6.332	1634	FR
+Val-d'Isère	45.451	6.975	1632	FR
+Chiusa di San Michele	45.104	7.327	1631	IT
+Viviers-du-Lac	45.650	5.900	1622	FR
+Samone	45.449	7.842	1614	IT
+Entre-Deux-Guiers	45.431	5.752	1612	FR
+Vernayaz	46.137	7.039	1612	CH
+Coggiola	45.686	8.183	1611	IT
+Saas-Fee	46.108	7.927	1611	CH
+Vimines	45.546	5.865	1611	FR
+Vergnasco	45.488	8.086	1608	IT
+Agliè	45.368	7.768	1607	IT
+Talloires	45.841	6.214	1604	FR
+San Germano Vercellese	45.351	8.247	1600	IT
+Pettinengo	45.613	8.104	1599	IT
+Reano	45.052	7.428	1598	IT
+Saillon	46.170	7.188	1598	CH
+Messery	46.350	6.291	1593	FR
+Villata	45.386	8.433	1590	IT
+Barraux	45.432	5.980	1585	FR
+Prato Sesia	45.651	8.373	1578	IT
+Boëge	46.207	6.404	1574	FR
+Étrembières	46.179	6.227	1573	FR
+Marcellaz-Albanais	45.875	5.999	1561	FR
+Albiano d'Ivrea	45.434	7.948	1559	IT
+Evolène	46.114	7.494	1557	CH
+Chippis	46.280	7.540	1556	CH
+Voglans	45.619	5.888	1555	FR
+Novalaise	45.595	5.778	1554	FR
+Masserano	45.595	8.222	1527	IT
+Les Deux Alpes	45.012	6.125	1520	FR
+Choisy	45.994	6.059	1509	FR
+Perrignier	46.306	6.439	1504	FR
+Abondance	46.279	6.721	1498	FR
+Ségny	46.296	6.073	1493	FR
+Bruzolo	45.141	7.195	1483	IT
+Corio	45.312	7.534	1482	IT
+Domessin	45.547	5.705	1479	FR
+Livet-et-Gavet	45.108	5.933	1478	FR
+Verrua Savoia	45.157	8.092	1477	IT
+Coassolo Torinese	45.298	7.460	1470	IT
+Busano	45.331	7.657	1467	IT
+Crevacuore	45.685	8.244	1467	IT
+Saint-Vincent-de-Mercuze	45.372	5.954	1466	FR
+Cascinette d'Ivrea	45.480	7.906	1460	IT
+Sagliano Micca	45.626	8.043	1453	IT
+Vaie	45.102	7.289	1450	IT
+Lessolo	45.478	7.816	1443	IT
+Marin	46.379	6.526	1440	FR
+Visperterminen	46.259	7.902	1440	CH
+Vogogna	46.010	8.291	1434	IT
+Pogno	45.758	8.386	1433	IT
+Beaumont	46.104	6.121	1432	FR
+Sciolze	45.095	7.878	1432	IT
+Leukerbad	46.379	7.627	1427	CH
+Vex	46.212	7.398	1418	CH
+Chens-sur-Léman	46.325	6.271	1408	FR
+Pray	45.675	8.210	1408	IT
+Cusy	45.766	6.028	1402	FR
+Chiaverano	45.499	7.903	1396	IT
+Marthod	45.727	6.403	1393	FR
+Lessona	45.587	8.194	1392	IT
+Gampel	46.316	7.742	1386	CH
+Vallières	45.900	5.939	1378	FR
+Archamps	46.132	6.126	1368	FR
+Sergy	46.251	6.002	1366	FR
+Gruffy	45.789	6.056	1365	FR
+Balzola	45.184	8.403	1363	IT
+Grächen	46.195	7.837	1362	CH
+Feigères	46.112	6.079	1360	FR
+Tetti Neirotti	45.053	7.541	1359	IT
+Jussy	46.236	6.267	1356	CH
+Asigliano Vercellese	45.261	8.409	1355	IT
+Lucinges	46.192	6.315	1352	FR
+Masera	46.139	8.325	1349	IT
+Romagnieu	45.571	5.641	1348	FR
+Issogne	45.655	7.686	1346	IT
+Valloire	45.165	6.430	1346	FR
+Les Échelles	45.441	5.749	1345	FR
+Saint-Béron	45.503	5.728	1345	FR
+Hérémence	46.180	7.405	1331	CH
+Les Gets	46.155	6.665	1331	FR
+Dardagny	46.196	5.995	1329	CH
+Mazze	45.300	7.933	1324	IT
+Sonnaz	45.618	5.915	1323	FR
+Échenevex	46.309	6.040	1321	FR
+La Cassa	45.180	7.516	1312	IT
+Saint-Etienne-de-Cuines	45.350	6.283	1311	FR
+Châtel	46.265	6.840	1309	FR
+Lombardore	45.236	7.737	1308	IT
+Sizzano	45.577	8.436	1308	IT
+Évires	46.038	6.225	1304	FR
+Saint-Jean-de-Gonville	46.213	5.950	1297	FR
+Mont-Saxonnex	46.051	6.474	1296	FR
+Arthaz-Pont-Notre-Dame	46.159	6.266	1294	FR
+Notre-Dame-de-Mésage	45.062	5.759	1294	FR
+Palazzolo Vercellese	45.186	8.233	1285	IT
+Bollengo	45.472	7.941	1280	IT
+San Giorgio Monferrato	45.107	8.416	1279	IT
+Méry	45.641	5.936	1276	FR
+Quaregna	45.581	8.164	1276	IT
+Bellevaux	46.259	6.534	1273	FR
+Massongy	46.318	6.331	1273	FR
+Arenthon	46.107	6.333	1271	FR
+Premosello-Chiovenda	46.004	8.330	1270	IT
+Valstrona	45.908	8.343	1270	IT
+Féternes	46.356	6.548	1269	FR
+Ayas	45.815	7.689	1268	IT
+Aiton	45.561	6.260	1260	FR
+Loisin	46.292	6.310	1259	FR
+Vaulnaveys-le-Bas	45.100	5.825	1258	FR
+Valduggia	45.727	8.327	1257	IT
+Revel	45.186	5.872	1251	FR
+Sordevolo	45.573	7.973	1245	IT
+Le Champ-près-Froges	45.280	5.940	1242	FR
+Morano sul Po	45.166	8.367	1242	IT
+Salgesch	46.312	7.571	1240	CH
+Herbeys	45.140	5.793	1239	FR
+Stalden	46.233	7.873	1232	CH
+Piedimulera	46.024	8.259	1229	IT
+Neydens	46.122	6.104	1220	FR
+La Tour	46.133	6.431	1215	FR
+Etaux	46.068	6.295	1212	FR
+Viuz-la-Chiésaz	45.812	6.066	1208	FR
+Ballaison	46.298	6.328	1207	FR
+La Chambre	45.359	6.300	1205	FR
+Varen	46.319	7.607	1203	CH
+Peillonnex	46.129	6.377	1202	FR
+Praz-sur-Arly	45.837	6.573	1197	FR
+Casale Corte Cerro	45.915	8.414	1191	IT
+Champéry	46.175	6.869	1191	CH
+Chindrieux	45.819	5.850	1190	FR
+Allonzier-la-Caille	46.001	6.119	1188	FR
+Choulex	46.225	6.228	1182	CH
+Mont-de-Lans	45.036	6.131	1182	FR
+Fontanetto Po	45.194	8.192	1181	IT
+Ronco Biellese	45.578	8.091	1181	IT
+Saint-Jean-d'Aulps	46.234	6.653	1177	FR
+Pallanzeno	46.042	8.259	1176	IT
+La Bridoire	45.525	5.741	1170	FR
+Montechiaro d'Asti	45.007	8.113	1170	IT
+Pollein	45.728	7.351	1167	IT
+Verrone	45.508	8.115	1167	IT
+Candia Canavese	45.327	7.884	1165	IT
+Tencin	45.311	5.958	1165	FR
+Lyaud	46.340	6.526	1163	FR
+Brusasco	45.155	8.061	1161	IT
+Baltschieder	46.309	7.866	1158	CH
+Challex	46.185	5.976	1158	FR
+Benna	45.515	8.124	1156	IT
+Charrat	46.125	7.131	1156	CH
+Milanere	45.104	7.434	1136	IT
+Pettenasco	45.817	8.407	1133	IT
+Maxilly-sur-Léman	46.398	6.631	1130	FR
+Ozzano Monferrato	45.106	8.372	1129	IT
+Grésy-sur-Isère	45.599	6.254	1128	FR
+Les Contamines-Montjoie	45.822	6.729	1127	FR
+Salvan	46.119	7.021	1127	CH
+Chevry	46.281	6.039	1126	FR
+Collonges	46.138	5.905	1124	FR
+Tanay	46.345	6.830	1124	CH
+Gryon	46.274	7.060	1122	CH
+Saas-Grund	46.123	7.937	1116	CH
+Caresanablot	45.357	8.392	1115	IT
+Cavallirio	45.662	8.397	1115	IT
+Hone	45.614	7.739	1115	IT
+Viverone	45.427	8.049	1110	IT
+Saint-Joseph-de-Rivière	45.376	5.696	1109	FR
+Saint-Jean-de-Sixt	45.923	6.412	1106	FR
+Châtillon-sur-Cluses	46.088	6.580	1105	FR
+Ozegna	45.348	7.745	1105	IT
+Sauverny	46.315	6.118	1105	FR
+Aire-la-Ville	46.191	6.043	1100	CH
+Belle-Plagne	45.509	6.707	1100	FR
+Sauze d'Oulx	45.027	6.861	1096	IT
+Artemare	45.874	5.694	1081	FR
+Larringes	46.369	6.571	1077	FR
+Sainte-Hélène-sur-Isère	45.614	6.321	1074	FR
+Cartigny	46.174	6.020	1063	CH
+Vougy	46.068	6.472	1060	FR
+Saint-Aupre	45.403	5.667	1059	FR
+Cruet	45.529	6.092	1057	FR
+Vische	45.336	7.945	1057	IT
+Armoy	46.351	6.517	1049	FR
+Monasterolo	45.235	7.508	1048	IT
+Saint-Rémy-de-Maurienne	45.400	6.267	1047	FR
+Virieu-le-Grand	45.848	5.651	1044	FR
+Champagnier	45.112	5.727	1039	FR
+Cornier	46.093	6.299	1039	FR
+Quincinetto	45.562	7.808	1036	IT
+Chilly	45.992	5.955	1035	FR
+San Maurizio	45.603	8.287	1032	IT
+Salins-les-Thermes	45.472	6.531	1031	FR
+Villargondran	45.264	6.377	1030	FR
+Azeglio	45.423	7.992	1029	IT
+La Place	45.654	7.684	1026	IT
+Turtmann	46.300	7.702	1025	CH
+Moye	45.876	5.913	1022	FR
+Laval-en-Belledonne	45.253	5.933	1021	FR
+Desana	45.269	8.358	1019	IT
+Lancrans	46.127	5.833	1019	FR
+Coise	45.528	6.144	1018	FR
+Mosso Santa Maria	45.650	8.137	1016	IT
+Dingy-Saint-Clair	45.907	6.226	1014	FR
+Moncrivello	45.332	7.996	1013	IT
+Lovagny	45.904	6.033	1011	FR
+Le Sappey-en-Chartreuse	45.262	5.775	1007	FR
+Cordon	45.921	6.605	1006	FR
+Caprie	45.119	7.333	1005	IT
+Fiesch	46.400	8.135	1003	CH
+Evionnaz	46.181	7.022	1001	CH
+Villanova Canavese	45.244	7.552	1001	IT
+Paquier	45.879	7.626	995	IT
+Montalenghe	45.337	7.838	983	IT
+Arnad	45.647	7.717	975	IT
+Oglianico	45.342	7.692	973	IT
+Cuceglio	45.359	7.816	959	IT
+Castagneto Po	45.159	7.886	944	IT
+Livera	45.612	8.106	942	IT
+Saint Marcel	45.731	7.448	930	IT
+Casalborgone	45.130	7.940	921	IT
+Rivarossa	45.250	7.720	919	IT
+Caravino	45.400	7.960	914	IT
+Germagnano	45.263	7.469	913	IT
+Piverone	45.446	8.007	908	IT
+Venaus	45.157	7.011	905	IT
+Vauda Canavese Superiore	45.279	7.619	899	IT
+Roure	45.002	7.132	897	IT
+Cocconato	45.086	8.040	895	IT
+Lauriano	45.160	7.995	888	IT
+Barbania	45.291	7.635	875	IT
+Burolo	45.481	7.934	871	IT
+Crodo	46.217	8.322	871	IT
+Mercenasco	45.360	7.880	862	IT
+La Salle	45.745	7.073	849	IT
+Sparone	45.414	7.545	847	IT
+Recetto	45.460	8.435	838	IT
+Soprana	45.639	8.199	835	IT
+Pontestura	45.142	8.333	832	IT
+Arborio	45.496	8.388	830	IT
+Fiorano Canavese	45.468	7.834	828	IT
+Calliano	45.008	8.257	825	IT
+San Giorio	45.128	7.177	824	IT
+Valgioie	45.064	7.349	824	IT
+Grosso	45.256	7.557	818	IT
+Lenta	45.557	8.384	816	IT
+Settimo Vittone	45.549	7.833	815	IT
+Villareggia	45.309	7.977	814	IT
+Loranzè	45.443	7.813	810	IT
+Tavigliano	45.622	8.052	806	IT
+Orio Canavese	45.329	7.860	800	IT
+Costanzana	45.237	8.369	798	IT
+Tavagnasco	45.544	7.823	795	IT
+Chiomonte	45.119	6.984	784	IT
+Ghislarengo	45.529	8.385	781	IT
+Boca	45.679	8.409	776	IT
+Tonco	45.023	8.189	769	IT
+Cogne	45.607	7.358	767	IT
+Calasca-Castiglione	46.021	8.215	765	IT
+La Thuile	45.714	6.951	762	IT
+Borriana	45.508	8.039	755	IT
+Marentino	45.054	7.876	754	IT
+Murisengo	45.082	8.136	753	IT
+Buronzo	45.480	8.266	749	IT
+Lozzolo	45.619	8.323	748	IT
+Vallo Torinese	45.224	7.496	748	IT
+Beura	46.080	8.298	745	IT
+Locana	45.414	7.457	740	IT
+Arvier	45.702	7.163	738	IT
+Borgomasino	45.362	7.988	738	IT
+Charvensod	45.720	7.324	738	IT
+La Cretaz-Roisan	45.784	7.313	731	IT
+Rovasenda	45.539	8.316	721	IT
+Graglia	45.558	7.979	717	IT
+Varisella	45.208	7.484	713	IT
+Front	45.279	7.664	709	IT
+Palazzo Canavese	45.460	7.978	709	IT
+Pontey	45.739	7.588	708	IT
+Soriso	45.740	8.410	704	IT
+Olcenengo	45.363	8.310	701	IT
+Carema	45.584	7.809	698	IT
+Tricerro	45.236	8.327	691	IT
+Zumaglia	45.594	8.089	690	IT
+Challand-Saint-Anselme	45.715	7.735	686	IT
+Orta San Giulio	45.797	8.414	677	IT
+Arignano	45.040	7.902	668	IT
+Mompantero	45.147	7.043	668	IT
+San Nazzaro Sesia	45.438	8.425	667	IT
+Meana di Susa	45.122	7.065	666	IT
+Pavarolo	45.067	7.839	666	IT
+Veglio	45.641	8.114	660	IT
+Macugnaga	45.969	7.968	651	IT
+Mezzana Mortigliengo	45.627	8.190	647	IT
+Vignale Monferrato	45.010	8.397	639	IT
+Miagliano	45.613	8.045	628	IT
+Mattie	45.118	7.115	627	IT
+Salussola	45.447	8.111	620	IT
+Casorzo	45.022	8.338	617	IT
+Jovencan	45.715	7.273	614	IT
+Sostegno	45.653	8.270	614	IT
+Mezzenile	45.295	7.396	610	IT
+Gravere	45.125	7.018	608	IT
+Monteu da Po	45.150	8.014	605	IT
+Rocca Canavese	45.309	7.579	605	IT
+Portula	45.675	8.172	600	IT
+Lassolaz	45.739	7.589	596	IT
+San Giorgio	45.108	8.414	594	IT
+Villefranche	45.741	7.416	593	IT
+Challand-Saint-Victor	45.690	7.705	586	IT
+Berriat	45.707	7.676	582	IT
+Landiona	45.497	8.422	575	IT
+Bairo	45.386	7.755	569	IT
+Cerreto Castello	45.564	8.161	568	IT
+Druogno	46.134	8.433	568	IT
+Giaglione	45.139	7.015	563	IT
+Rueglio	45.468	7.755	557	IT
+Introd	45.693	7.182	550	IT
+San Sebastiano da Po	45.168	7.957	549	IT
+Barone Canavese	45.326	7.873	547	IT
+Carisio	45.410	8.200	547	IT
+Traves	45.268	7.431	545	IT
+Antrona Schieranco	46.060	8.115	544	IT
+Colleretto Giacosa	45.433	7.799	541	IT
+Vestignè	45.387	7.953	531	IT
+Roppolo	45.421	8.070	530	IT
+San Didero	45.135	7.213	529	IT
+Lusigliè	45.318	7.765	527	IT
+Pertusio	45.356	7.642	526	IT
+Lamporo	45.231	8.098	524	IT
+Lignana	45.286	8.344	519	IT
+Cantoira	45.340	7.385	511	IT
+Netro	45.540	7.947	511	IT
+Torre Canavese	45.392	7.760	510	IT
+Pella	45.797	8.384	508	IT
+Mottalciata	45.500	8.211	505	IT
+Bioglio-Portula-Andrè	45.615	8.136	504	IT
+Ronsecco	45.253	8.277	503	IT
+Torgnon	45.806	7.570	497	IT
+Camburzano	45.544	8.002	489	IT
+Moriondo Torinese	45.039	7.941	484	IT
+Perosa Canavese	45.397	7.831	484	IT
+San Martino Canavese	45.395	7.816	481	IT
+Viù	45.238	7.373	476	IT
+Curino	45.627	8.236	475	IT
+Settimo Rottaro	45.408	7.994	473	IT
+Muzzano	45.561	7.989	472	IT
+Castelletto Merli	45.074	8.240	470	IT
+Rive	45.214	8.417	467	IT
+Salbertrand	45.074	6.887	467	IT
+Trontano	46.122	8.333	465	IT
+Montiglio	45.065	8.099	459	IT
+Grazzano Badoglio	45.040	8.311	458	IT
+Pessinetto	45.287	7.415	456	IT
+Passerano Marmorito	45.056	8.019	450	IT
+Ottiglio	45.054	8.340	449	IT
+Formazza	46.377	8.426	448	IT
+Madonna del Sasso	45.792	8.370	446	IT
+Salerano Canavese	45.458	7.851	446	IT
+Cesara	45.834	8.368	445	IT
+Frassinello Monferrato	45.033	8.387	445	IT
+Fontanella-Ozino	45.620	8.169	444	IT
+Plan d'Introd	45.692	7.183	443	IT
+Vistrorio	45.441	7.768	442	IT
+Montescheno	46.067	8.232	441	IT
+Nonio	45.846	8.378	439	IT
+Anzola d'Ossola	45.989	8.345	438	IT
+Brozolo	45.117	8.072	435	IT
+Vico Canavese	45.493	7.779	430	IT
+Maglione	45.347	8.013	429	IT
+Piovà Massaia	45.055	8.050	426	IT
+Zimone	45.449	8.037	424	IT
+Champorcher	45.624	7.622	423	IT
+Baceno	46.261	8.319	420	IT
+Dorzano	45.426	8.099	420	IT
+Quarna Sotto	45.869	8.363	420	IT
+Brusson	45.759	7.729	418	IT
+Casapinta	45.616	8.196	415	IT
+Levone	45.317	7.606	415	IT
+Postua	45.714	8.229	415	IT
+Gignod	45.780	7.296	412	IT
+Brosso	45.492	7.802	410	IT
+Parella	45.430	7.791	410	IT
+Cerrione	45.469	8.068	409	IT
+Montaldo Torinese	45.065	7.850	408	IT
+Camagna Monferrato	45.018	8.430	405	IT
+Ceres	45.313	7.390	405	IT
+Piatto	45.590	8.135	402	IT
+Pragelato-Ruà	45.014	6.942	402	IT
+Camandona	45.644	8.100	401	IT
+Gressoney-Saint-Jean	45.773	7.828	400	IT
+La Villa	45.267	7.431	400	IT
+Rosignano Monferrato	45.081	8.400	400	IT
+Sala Biellese	45.509	7.958	399	IT
+Miasino	45.802	8.430	398	IT
+Novalesa	45.191	7.014	396	IT
+Antronapiana	46.061	8.115	392	IT
+Chambave	45.744	7.549	389	IT
+Andrate	45.526	7.881	388	IT
+Donato	45.526	7.910	387	IT
+Valpelline	45.825	7.325	385	IT
+Scarmagno	45.385	7.841	380	IT
+Gaby	45.713	7.882	377	IT
+Premia	46.268	8.338	376	IT
+Villeneuve	45.702	7.207	372	IT
+Formigliana	45.429	8.292	371	IT
+Crova	45.331	8.211	370	IT
+Lillianes	45.629	7.841	370	IT
+Quinto Vercellese	45.379	8.362	367	IT
+Cunico	45.041	8.096	363	IT
+Etroubles	45.821	7.231	363	IT
+San Giuseppe	45.147	7.043	359	IT
+Cella Monte	45.074	8.392	358	IT
+Ciconio	45.330	7.759	355	IT
+Coassolo	45.298	7.461	353	IT
+Alice Superiore	45.461	7.779	352	IT
+Quassolo	45.523	7.833	350	IT
+Zubiena	45.493	7.996	345	IT
+Sala Monferrato	45.075	8.361	339	IT
+Gabiano	45.157	8.195	337	IT
+Issiglio	45.446	7.753	337	IT
+Cossano Canavese	45.388	7.992	336	IT
+Rivalba	45.117	7.888	334	IT
+Camino	45.157	8.294	333	IT
+Ala di Stura	45.315	7.303	328	IT
+Lanvario	45.640	8.199	323	IT
+Pratiglione	45.353	7.596	323	IT
+Vidracco	45.431	7.757	321	IT
+Fenestrelle	45.036	7.049	317	IT
+Greggio	45.451	8.385	317	IT
+Cerrina	45.121	8.214	314	IT
+Coniolo Bricco	45.148	8.371	314	IT
+Saint-Nicolas	45.717	7.167	313	IT
+Scopello	45.774	8.094	309	IT
+Guardabosone	45.702	8.249	307	IT
+Pertengo	45.236	8.417	305	IT
+Cellio	45.755	8.312	302	IT
+Villa del Bosco	45.617	8.278	302	IT
+Alagna Valsesia	45.852	7.938	301	IT
+Villarboit	45.438	8.337	295	IT
+Piea	45.027	8.071	294	IT
+Nomaglio	45.536	7.860	290	IT
+Quarna Sopra	45.873	8.374	289	IT
+Albano Vercellese	45.426	8.381	281	IT
+Villa-Nabian	45.690	7.705	280	IT
+Cereseto	45.087	8.318	279	IT
+Mombello di Torino	45.046	7.921	278	IT
+Quincod	45.715	7.735	278	IT
+Canischio	45.375	7.596	274	IT
+Odalengo Piccolo	45.072	8.206	274	IT
+Moncucco Torinese	45.067	7.932	272	IT
+Colleretto Castelnuovo	45.422	7.680	269	IT
+Lugnacco	45.445	7.782	265	IT
+Berzano di San Pietro	45.094	7.954	263	IT
+Prascorsano	45.367	7.617	259	IT
+Prè Saint Didier	45.764	6.986	258	IT
+San Giacomo Vercellese	45.498	8.327	258	IT
+Cortanze	45.014	8.089	257	IT
+Scopa	45.793	8.114	256	IT
+Staffa	45.969	7.967	253	IT
+Ternengo	45.589	8.114	251	IT
+Ceppo Morelli	45.971	8.067	250	IT
+Vallanzengo	45.603	8.150	250	IT
+Antey-Saint-Andrè	45.806	7.587	247	IT
+Bannio	45.984	8.146	247	IT
+Quagliuzzo	45.427	7.781	244	IT
+Antagnod	45.815	7.689	242	IT
+Vanzone	45.978	8.108	241	IT
+San Ponso	45.351	7.671	240	IT
+Alpette	45.409	7.578	239	IT
+Massazza	45.492	8.165	238	IT
+Villa San Secondo	45.005	8.135	234	IT
+Alfiano Natta	45.049	8.207	232	IT
+Arola	45.809	8.358	232	IT
+Casanova Elvo	45.400	8.294	232	IT
+Maglione-Crosa	45.603	8.149	232	IT
+Civiasco	45.808	8.294	231	IT
+Borgiallo	45.418	7.670	230	IT
+Viale	45.000	8.050	225	IT
+Albugnano	45.078	7.971	224	IT
+Chianocco	45.149	7.170	224	IT
+Valentino	45.156	8.094	224	IT
+Vialfrè	45.381	7.818	224	IT
+Oldenico	45.403	8.381	221	IT
+Saint-Oyen	45.824	7.214	217	IT
+Castelletto Cervo	45.521	8.225	216	IT
+Strambinello	45.423	7.770	214	IT
+Traversella	45.509	7.749	212	IT
+Borgo	45.639	8.115	211	IT
+Pino d'Asti	45.057	7.986	211	IT
+Mongnod	45.805	7.568	208	IT
+Pecco	45.452	7.777	202	IT
+Baldissero Canavese	45.410	7.744	200	IT
+Chialamberto	45.363	7.344	200	IT
+Rhemes-Saint-Georges	45.652	7.154	195	IT
+Germagno	45.893	8.388	191	IT
+Villadeati	45.072	8.168	188	IT
+Frinco	45.004	8.172	183	IT
+Penango	45.033	8.252	182	IT
+Mombello Monferrato	45.133	8.250	181	IT
+Treville	45.097	8.360	180	IT
+Valsavarenche	45.592	7.210	180	IT
+Ronco Canavese	45.501	7.547	177	IT
+Salasco	45.326	8.264	174	IT
+Ponzano Monferrato	45.085	8.266	165	IT
+Gressoney-La-Trinitè	45.830	7.823	164	IT
+Torrazzo	45.499	7.954	161	IT
+Cerreto d'Asti	45.052	8.035	158	IT
+Verrayes	45.763	7.535	158	IT
+San Leonardo	45.824	7.181	157	IT
+Cinzano	45.095	7.924	149	IT
+Trasquera	46.213	8.213	149	IT
+Riva Valdobbia	45.831	7.957	146	IT
+Seppiana	46.058	8.217	145	IT
+Issime	45.685	7.854	143	IT
+Usseglio	45.233	7.220	142	IT
+Frassinetto	45.438	7.609	141	IT
+Magnano	45.463	8.003	140	IT
+Exilles	45.098	6.929	139	IT
+San Colombano Belmonte	45.382	7.621	139	IT
+Bard	45.609	7.745	135	IT
+Loreglia	45.907	8.371	130	IT
+Campertogno	45.799	8.032	129	IT
+Corsione	45.001	8.145	128	IT
+Castelnuovo Nigra	45.438	7.695	125	IT
+Piedicavallo	45.690	7.955	124	IT
+Cintano	45.428	7.688	122	IT
+Fontainemore	45.647	7.860	121	IT
+Massiola	45.912	8.320	119	IT
+Rossa	45.833	8.124	117	IT
+Doues	45.819	7.306	114	IT
+Rhemes-Notre-Dame	45.570	7.119	112	IT
+Serralunga di Crea	45.101	8.281	112	IT
+Aramengo	45.101	8.000	109	IT
+Sali Vercellese	45.310	8.329	107	IT
+Robella	45.102	8.102	105	IT
+Selve Marcone	45.620	8.087	103	IT
+Viganella	46.052	8.194	103	IT
+Capriglio	45.004	8.009	102	IT
+Campiglia Cervo	45.663	8.000	101	IT
+Valle San Nicolao	45.607	8.141	101	IT
+Champdepraz	45.685	7.657	100	IT
+Boccioleto	45.830	8.113	99	IT
+Balmuccia	45.819	8.141	98	IT
+Balocco	45.456	8.281	97	IT
+Collobiano	45.397	8.348	96	IT
+Grand Brissogne	45.726	7.393	95	IT
+Saint-Denis	45.753	7.555	94	IT
+Chamois	45.839	7.619	93	IT
+Olivola	45.037	8.368	92	IT
+La Magdeleine	45.810	7.619	91	IT
+Lemie	45.229	7.292	91	IT
+Piode	45.771	8.053	91	IT
+Pont-Bozet	45.607	7.686	89	IT
+Solonghello	45.129	8.283	88	IT
+Balme	45.302	7.219	87	IT
+Rosazza	45.676	7.977	87	IT
+Trausella	45.490	7.763	86	IT
+Rimasco	45.860	8.064	85	IT
+San Lorenzo	46.127	8.201	85	IT
+Perloz	45.614	7.808	82	IT
+Oyace	45.851	7.383	81	IT
+Villanova Biellese	45.482	8.194	81	IT
+Breia	45.765	8.306	76	IT
+Noasca	45.453	7.315	75	IT
+Carcoforo	45.909	8.050	73	IT
+Moransengo	45.115	8.025	70	IT
+Ailoche	45.698	8.221	69	IT
+Tonengo	45.118	8.002	69	IT
+Allein	45.807	7.273	65	IT
+Avise	45.709	7.140	63	IT
+Moncestino	45.155	8.161	63	IT
+Sabbia	45.857	8.236	63	IT
+Ollomont	45.850	7.311	62	IT
+Meugliano	45.490	7.779	61	IT
+Chiesanuova	45.417	7.656	60	IT
+Fobello	45.890	8.158	60	IT
+Petit Fenis	45.751	7.464	59	IT
+Rassa	45.768	8.012	59	IT
+Usseaux	45.049	7.029	56	IT
+Vocca	45.833	8.196	52	IT
+Pila	45.770	8.081	51	IT
+Cravagliana	45.848	8.202	49	IT
+Mollia	45.817	8.030	49	IT
+Valgrisenche	45.630	7.064	49	IT
+Villamiroglio	45.135	8.171	47	IT
+Ceresole Reale	45.432	7.235	46	IT
+Moncenisio	45.204	6.985	46	IT
+Montecrestese	46.164	8.326	46	IT
+Odalengo Grande	45.109	8.167	45	IT
+Callabiana - Chiesa	45.631	8.097	43	IT
+Frazione Chiesa	45.694	8.212	43	IT
+Valprato Soana	45.522	7.549	42	IT
+Emarese	45.725	7.690	39	IT
+Monastero di Lanzo	45.302	7.440	36	IT
+Rima	45.885	7.999	33	IT
+Ville Sur Sarre	45.733	7.259	28	IT
+Bionaz	45.874	7.423	27	IT
+Cervatto	45.883	8.162	22	IT
+Gifflenga	45.493	8.232	22	IT
+Ribordone	45.433	7.502	15	IT
+Rimella	45.908	8.182	15	IT
+Groscavallo	45.368	7.258	12	IT
+Ingria	45.467	7.571	11	IT
+Saint-Rhémy	45.836	7.184	8	IT

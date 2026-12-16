@@ -1,0 +1,778 @@
+ATWN-SMALL	1	98
+пересвет балһсн	Peresvet	Пересвет балһсн	56.423	38.176	15000	RU
+bayt sahur	Bayt Sāḩūr		31.701	35.226	14921	PS
+петров вал балһсн	Petrov Val	Петров Вал балһсн	50.143	45.210	14853	RU
+джалиль	Dzhalil’	Джалиль	55.024	52.736	14797	RU
+neqab	Neqāb		36.708	57.421	14783	IR
+үch korgon	Uch-Korgon	Үch-Korgon	40.229	72.059	14708	KG
+дрогичин	Drogichin	Дрогичин	52.187	25.160	14659	BY
+кораблино балһсн	Korablino	Кораблино балһсн	53.927	40.024	14469	RU
+аркадак балһсн	Arkadak	Аркадак балһсн	51.938	43.504	14392	RU
+краснослободск балһсн	Krasnoslobodsk	Краснослободск балһсн	48.707	44.577	14334	RU
+星桥镇	Chengbei	星桥镇	30.721	107.785	14306	CN
+seiro	Seirō		37.983	139.255	14259	JP
+джалагаш	Zhalagash	Джалагаш	45.080	64.682	14226	KZ
+santa maria a vico	Santa Maria A Vico		41.026	14.465	14095	IT
+vicovu de sus	Vicovu de Sus		47.933	25.683	14077	RO
+srimushnam	Srīmushnam		11.401	79.404	13971	IN
+groß zimmern	Groß-Zimmern		49.874	8.829	13870	DE
+val de reuil	Val-de-Reuil		49.274	1.210	13824	FR
+großenkneten	Großenkneten		52.944	8.253	13698	DE
+вуктыл балһсн	Vuktyl	Вуктыл балһсн	63.848	57.310	13693	RU
+土桥镇	Tuqiao	土桥镇	29.770	106.013	13496	CN
+руза балһсн	Ruza	Руза балһсн	55.702	36.193	13480	RU
+хвалынск балһсн	Khvalynsk	Хвалынск балһсн	52.491	48.106	13437	RU
+broxbourne	Broxbourne		51.747	-0.019	13298	GB
+california city	California City		35.126	-117.986	13277	US
+талдом балһсн	Taldom	Талдом балһсн	56.731	37.528	13112	RU
+antonio prado	Antônio Prado		-28.858	-51.283	13045	BR
+key biscayne	Key Biscayne		25.694	-80.163	12990	US
+vico equense	Vico Equense		40.660	14.434	12820	IT
+sylacauga	Sylacauga		33.173	-86.252	12657	US
+鹤游镇	Heyou	鹤游镇	30.083	107.352	12374	CN
+le pradet	Le Pradet		43.105	6.024	12343	FR
+dagua	Dagua		3.657	-76.689	12320	CO
+bischwiller	Bischwiller		48.768	7.854	12308	FR
+закаменск балһсн	Zakamensk	Закаменск балһсн	50.376	103.287	12250	RU
+bischofsheim	Bischofsheim		49.994	8.367	12075	DE
+clawson	Clawson		42.533	-83.146	12015	US
+lagoa do ouro	Lagoa do Ouro		-9.127	-36.458	11933	BR
+нариманов балһсн	Narimanov	Нариманов балһсн	46.693	47.851	11905	RU
+болхов балһсн	Bolkhov	Болхов балһсн	53.443	36.005	11904	RU
+california	California		38.300	-76.507	11857	US
+licinio de almeida	Licínio de Almeida		-14.682	-42.508	11834	BR
+краснозаводск балһсн	Krasnozavodsk	Краснозаводск балһсн	56.448	38.215	11694	RU
+桑折町	Koori	桑折町	37.833	140.517	11679	JP
+goniri	Goniri		11.485	12.313	11673	NG
+dossenheim	Dossenheim		49.450	8.675	11612	DE
+сунжа	Sunzha	Сунжа	43.059	44.823	11548	RU
+ouro branco	Ouro Branco		-9.167	-37.357	11535	BR
+großraschen	Großräschen		51.588	14.011	11523	DE
+zmeinogorsk	Zmeinogorsk		51.158	82.194	11514	RU
+calintaan	Calintaan		12.567	120.933	11476	PH
+дрезна балһсн	Drezna	Дрезна балһсн	55.742	38.848	11386	RU
+gentio do ouro	Gentio do Ouro		-11.429	-42.503	11259	BR
+bhatgaon	Bhatgaon		23.360	82.997	11204	IN
+calimaya de diaz gonzalez	Calimaya de Díaz González		19.163	-99.618	11165	MX
+ワカス	Wakasu	ワカス	32.603	130.643	11094	JP
+bhattian	Bhattiān		30.961	75.829	11066	IN
+куршава	Kursavka	Куршава	44.462	42.504	11043	RU
+каргополь	Kargopol’	Каргополь	61.504	38.949	10966	RU
+kitangari	Kitangari		-10.650	39.333	10956	TZ
+пангоды	Pangody	Пангоды	65.850	74.486	10898	RU
+каргат	Kargat	Каргат	55.193	80.283	10881	RU
+conceicao dos ouros	Conceição dos Ouros		-22.413	-45.798	10880	BR
+суоярви	Suoyarvi	Суоярви	62.088	32.373	10833	RU
+высоковск балһсн	Vysokovsk	Высоковск балһсн	56.317	36.550	10772	RU
+daguan	Daguan		30.555	107.806	10767	CN
+краснослободск балһсн	Krasnoslobodsk	Краснослободск балһсн	54.425	43.786	10748	RU
+biscarrosse	Biscarrosse		44.395	-1.167	10716	FR
+южно сухокумск балһсн	Yuzhno-Sukhokumsk	Южно-Сухокумск балһсн	44.660	45.648	10665	RU
+bischofswerda	Bischofswerda		51.128	14.180	10576	DE
+γρεβενα	Grevená	Γρεβενά	40.085	21.427	10563	GR
+calinesti	Călineşti		44.817	25.050	10419	RO
+hirnyk	Hirnyk		48.057	37.372	10357	UA
+задонск балһсн	Zadonsk	Задонск балһсн	52.390	38.926	10326	RU
+ouroeste	Ouroeste		-20.001	-50.372	10294	BR
+иоккха атагlа	Staryye Atagi	Йоккха-Атагlа	43.120	45.741	10183	RU
+сехьа атагіа	Staryye Atagi	Сехьа АтагІа	43.120	45.741	10183	RU
+старые атаги	Staryye Atagi	Старые Атаги	43.120	45.741	10183	RU
+la pradera	La Pradera		-6.779	-79.886	10072	PE
+серафимович балһсн	Serafimovich	Серафимович балһсн	49.576	42.732	9847	RU
+zvezdnyy	Zvëzdnyy		57.733	56.315	9800	RU
+ratne	Ratne		51.669	24.526	9657	UA
+wiener neudorf	Wiener Neudorf		48.083	16.314	9647	AT
+dossor	Dossor		47.532	52.971	9526	KZ
+pulpi	Pulpí		37.412	-1.745	9502	ES
+gerasdorf bei wien	Gerasdorf bei Wien		48.294	16.468	9442	AT
+siroki brijeg	Široki Brijeg		43.383	17.594	9370	BA
+ершово	Yershovo	Ершово	55.769	36.859	9367	RU
+lake hiawatha	Lake Hiawatha		40.883	-74.382	9360	US
+dasiripuram	Dāsiripuram		13.124	80.030	9251	IN
+großrosseln	Großrosseln		49.203	6.841	9215	DE
+ul yanovka	Ul’yanovka		59.639	30.765	9197	RU
+hondo	Hondo		29.347	-99.141	9119	US
+ambulong	Ambulong		14.088	121.061	9074	PH
+sigtuna	Sigtuna		59.617	17.724	9074	SE
+prados	Prados		-21.058	-44.080	9048	BR
+fitzgerald	Fitzgerald		31.715	-83.253	9013	US
+großhansdorf	Großhansdorf		53.665	10.286	9009	DE
+calixtlahuaca	Calixtlahuaca		19.334	-99.686	8993	MX
+koziayo ii	Koziayo II		5.924	-6.344	8871	CI
+mirpur bhtoro	Mirpur Bhtoro		24.729	68.260	8866	PK
+ruma	Ruma		12.863	7.235	8857	NG
+инсар балһсн	Insar	Инсар балһсн	53.867	44.369	8837	RU
+белинскии балһсн	Belinskiy	Белинский балһсн	52.965	43.416	8800	RU
+магас балһсн	Magas	Магас балһсн	43.223	44.773	8771	RU
+großenluder	Großenlüder		50.593	9.542	8768	DE
+дехьа атагіа	Novyye Atagi	Дехьа АтагІа	43.135	45.773	8760	RU
+жима атагіа	Novyye Atagi	Жима АтагІа	43.135	45.773	8760	RU
+новые атаги	Novyye Atagi	Новые Атаги	43.135	45.773	8760	RU
+california	Califórnia		-23.667	-51.356	8710	BR
+yutsa	Yutsa		43.956	43.013	8702	RU
+两罾乡	Liangzeng	两罾乡	28.884	108.392	8673	CN
+naftalan	Naftalan		40.508	46.820	8600	AZ
+ардатов балһсн	Ardatov	Ардатов балһсн	54.845	46.244	8584	RU
+каргасок	Kargasok	Каргасок	59.056	80.857	8572	RU
+αρκαλαχωριον	Arkalochóri	Αρκαλαχώριον	35.146	25.265	8547	GR
+αρκαλοχωρι	Arkalochóri	Αρκαλοχώρι	35.146	25.265	8547	GR
+αρκαλοχωριον	Arkalochóri	Αρκαλοχώριον	35.146	25.265	8547	GR
+calimesa	Calimesa		34.004	-117.062	8542	US
+calimanesti	Călimăneşti		45.233	24.333	8485	RO
+boh	Boh		30.381	76.880	8482	IN
+groß kreutz	Groß Kreutz		52.403	12.782	8453	DE
+ban nong pradu	Ban Nong Pradu		14.491	99.707	8375	TH
+мглин балһсн	Mglin	Мглин балһсн	53.060	32.848	8368	RU
+gonie tahouake	Gonié-Tahouaké		7.132	-7.300	8333	CI
+vila vicosa	Vila Viçosa		38.778	-7.418	8319	PT
+gonikoppal	Gonikoppal		12.183	75.929	8306	IN
+großbottwar	Großbottwar		49.001	9.293	8294	DE
+ras kebdana	Ras Kebdana		35.141	-2.425	8277	MA
+темников балһсн	Temnikov	Темников балһсн	54.631	43.219	8252	RU
+каргаполье	Kargapol’ye	Каргаполье	55.955	64.433	8169	RU
+bhatgaon	Bhatgaon		21.150	81.700	8044	IN
+qaryat umar al mukhtar	Qaryat ‘Umar al Mukhtār		32.630	21.677	8031	LY
+bosa	Bosa		40.299	8.498	7874	IT
+bischofshofen	Bischofshofen		47.417	13.217	7864	AT
+старая сунжа	Staraya Sunzha	Старая Сунжа	43.335	45.744	7860	RU
+las praderas	Las Praderas		13.348	-85.944	7836	NI
+konuklu	Konuklu		37.126	38.849	7813	TR
+san antonio aguas calientes	San Antonio Aguas Calientes		14.547	-90.781	7811	GT
+ouro verde	Ouro Verde		-21.489	-51.700	7779	BR
+qaryat manarat shabak	Qaryat Manārat Shabak		36.317	43.331	7745	IQ
+prado	Prado		3.751	-74.930	7607	CO
+lazzate	Lazzate		45.672	9.084	7560	IT
+osby	Osby		56.382	13.994	7554	SE
+bischofswiesen	Bischofswiesen		47.631	12.983	7535	DE
+sironcha	Sironchā		18.848	79.964	7427	IN
+леніна	Yedy-Kuyu	Леніна	45.299	35.777	7426	UA
+леніне	Yedy-Kuyu	Леніне	45.299	35.777	7426	UA
+calipatria	Calipatria		33.126	-115.514	7424	US
+großalmerode	Großalmerode		51.259	9.784	7393	DE
+елин пелин	Elin Pelin	Елин Пелин	42.667	23.600	7373	BG
+ransbach baumbach	Ransbach-Baumbach		50.465	7.728	7327	DE
+laughlin	Laughlin		35.168	-114.573	7323	US
+großrohrsdorf	Großröhrsdorf		51.145	14.019	7306	DE
+vico del gargano	Vico del Gargano		41.897	15.957	7284	IT
+villa del prado	Villa del Prado		40.279	-4.305	7253	ES
+calimera	Calimera		40.249	18.280	7207	IT
+hiawatha	Hiawatha		42.036	-91.682	7199	US
+großkrotzenburg	Großkrotzenburg		50.083	8.983	7196	DE
+enkenbach alsenborn	Enkenbach-Alsenborn		49.483	7.900	7189	DE
+groß enzersdorf	Groß-Enzersdorf		48.203	16.551	7171	AT
+tavarnelle val di pesa	Tavarnelle Val di Pesa		43.562	11.172	7153	IT
+видяево	Vidyayevo	Видяево	69.319	32.805	7062	RU
+ouro	Ouro		-27.341	-51.618	7032	BR
+großkarolinenfeld	Großkarolinenfeld		47.891	12.081	6865	DE
+prades	Prades		42.618	2.422	6836	FR
+großbeeren	Großbeeren		52.359	13.310	6835	DE
+sao jose do ouro	São José do Ouro		-27.769	-51.594	6834	BR
+bhat	Bhat		23.103	72.636	6823	IN
+ciboure	Ciboure		43.385	-1.668	6814	FR
+tuttle	Tuttle		35.291	-97.812	6805	US
+sahuye	Sahuyé		5.733	-4.527	6796	CI
+ouro verde do oeste	Ouro Verde do Oeste		-24.773	-53.904	6785	BR
+bol shoye kozino	Bol’shoye Kozino		56.404	43.714	6723	RU
+dagumba an	Dagumba-an		8.153	124.591	6635	PH
+la pradera	La Pradera		20.659	-100.342	6619	MX
+california	California		40.066	-79.892	6608	US
+pan de azucar	Pan de Azúcar		-34.779	-55.236	6597	UY
+großschonau	Großschönau		50.900	14.683	6571	DE
+abagur	Abagur		53.731	87.253	6530	RU
+kitasugama	Kitasugama		37.220	140.453	6392	JP
+shouqiao	Shouqiao		29.900	105.894	6388	CN
+джалка	Dzhalka	Джалка	43.319	45.988	6306	RU
+джалкх	Dzhalka	Джалкх	43.319	45.988	6306	RU
+हसल	Hesla	हेसला	24.063	85.879	6286	IN
+bosanci	Bosanci		47.583	26.317	6270	RO
+dullstroom	Dullstroom		-25.417	30.106	6256	ZA
+kila ambur	Kila Ambur		8.761	77.401	6233	IN
+san casciano in val di pesa	San Casciano in Val di Pesa		43.660	11.185	6216	IT
+großschirma	Großschirma		50.966	13.286	6179	DE
+dossobuono	Dossobuono		45.393	10.911	6087	IT
+rio hondo	Río Hondo		15.045	-89.585	5997	GT
+dhin	Dhin		31.266	75.609	5961	IN
+breitenfurt bei wien	Breitenfurt bei Wien		48.133	16.150	5956	AT
+vicovu de jos	Vicovu de Jos		47.900	25.733	5956	RO
+хонгор	Hongor	Хонгор	49.230	105.897	5874	MN
+dasinayakkanpatti	Dāsināyakkanpatti		11.609	78.144	5857	IN
+prado del rey	Prado del Rey		36.788	-5.556	5851	ES
+jassans riottier	Jassans-Riottier		45.981	4.761	5839	FR
+大山東町	Ōyama-higashichō	大山東町	35.750	139.706	5832	JP
+kitakata	Kitakata		37.190	140.585	5826	JP
+bischberg	Bischberg		49.911	10.832	5819	DE
+asentamiento humano nicolas de pierola	Asentamiento Humano Nicolas de Pierola		-11.936	-76.706	5800	PE
+dosson	Dosson		45.636	12.254	5783	IT
+baume les dames	Baume-les-Dames		47.353	6.361	5759	FR
+ouro verde de minas	Ouro Verde de Minas		-18.071	-41.270	5757	BR
+bosansko grahovo	Bosansko Grahovo		44.179	16.364	5643	BA
+kehychivka	Kehychivka		49.287	35.762	5628	UA
+zvezdnyy gorodok	Zvëzdnyy Gorodok		55.878	38.113	5622	RU
+großposna	Großpösna		51.267	12.500	5608	DE
+салым	Salym	Салым	60.062	71.479	5605	RU
+vicopisano	Vicopisano		43.693	10.584	5593	IT
+calinog	Calinog		11.117	122.567	5552	PH
+qaryat al bayyadah	Qaryat al Bayyāḑah		32.565	21.254	5538	LY
+bhattarai danda	Bhattarai Danda		27.883	83.933	5510	NP
+fulnek	Fulnek		49.712	17.903	5472	CZ
+ourouta	Ourouta		7.142	-6.314	5469	CI
+каргалинская	Kargalinskaya	Каргалинская	43.744	46.478	5371	RU
+каргалински	Kargalinskaya	Каргалински	43.744	46.478	5371	RU
+каргинская	Kargalinskaya	Каргинская	43.744	46.478	5371	RU
+юмагузино	Yumaguzino	Юмагузино	52.904	56.393	5353	RU
+calistoga	Calistoga		38.579	-122.580	5330	US
+宋农	Songnong	宋农	28.676	109.105	5327	CN
+dasing	Dasing		48.385	11.047	5321	DE
+calibutbut	Calibutbut		15.115	120.598	5282	PH
+دارب قلعه	Dārāb Kolā	دارَب قَلعِه	36.561	53.252	5262	IR
+злынка балһсн	Zlynka	Злынка балһсн	52.427	31.739	5260	RU
+gahai	Gahai		34.259	102.368	5257	CN
+odakra	Ödåkra		56.104	12.748	5231	SE
+ratnu chak	Ratnu Chak		32.667	74.927	5228	IN
+доргели	Dorgeli	Доргели	42.667	47.294	5185	RU
+bischofsheim in der rhon	Bischofsheim in der Rhön		50.402	10.008	5181	DE
+calilegua	Calilegua		-23.774	-64.770	5174	AR
+curcani	Curcani		44.200	26.583	5167	RO
+calitzdorp	Calitzdorp		-33.528	21.676	5133	ZA
+großheubach	Großheubach		49.728	9.223	5126	DE
+gergebil	Gergebil’		42.505	47.066	5107	RU
+ոսկետափ	Vosketap	Ոսկետափ	39.881	44.649	5065	AM
+majur	Majur		44.771	19.655	5000	RS
+bruck an der großglocknerstraße	Bruck an der Großglocknerstraße		47.285	12.823	4927	AT
+ouro branco	Ouro Branco		-6.701	-36.946	4913	BR
+dhinde	Dhīnde		32.627	74.783	4887	IN
+prades le lez	Prades-le-Lez		43.699	3.865	4883	FR
+bhatli	Bhatli		21.458	83.536	4865	IN
+prado sevilla	Prado-Sevilla		10.763	-74.139	4830	CO
+großdubrau	Großdubrau		51.254	14.459	4793	DE
+großaitingen	Großaitingen		48.228	10.779	4747	DE
+бояни	Boiany	Бояни	48.265	26.126	4742	UA
+бояны	Boiany	Бояны	48.265	26.126	4742	UA
+paseo del prado	Paseo del Prado		20.564	-103.389	4706	MX
+ոսկեվազ	Voskevaz	Ոսկեվազ	40.275	44.300	4701	AM
+nyzhni sirohozy	Nyzhni Sirohozy		46.846	34.375	4700	UA
+wadi ratnagiri	Wadi Ratnagiri		16.801	74.180	4693	IN
+hugelsheim	Hügelsheim		48.800	8.117	4688	DE
+groß pankow	Groß Pankow		53.120	12.051	4661	DE
+calinesti oas	Călineşti-Oaş		47.900	23.300	4654	RO
+barra do ouro	Barra do Ouro		-7.689	-47.683	4641	BR
+rio do prado	Rio do Prado		-16.608	-40.570	4639	BR
+vrbno pod pradedem	Vrbno pod Pradědem		50.121	17.383	4627	CZ
+dulles town center	Dulles Town Center		39.038	-77.416	4601	US
+groß bieberau	Groß-Bieberau		49.801	8.824	4593	DE
+hondagua	Hondagua		13.945	122.242	4587	PH
+бабушкин балһсн	Babushkin	Бабушкин балһсн	51.712	105.865	4578	RU
+pradalunga	Pradalunga		45.746	9.782	4548	IT
+abaga	Abaga		7.938	123.772	4540	PH
+kwadela	KwaDela		-26.464	29.666	4530	ZA
+prado	Prado		41.602	-8.463	4518	PT
+california	California		38.628	-92.567	4396	US
+cazzago san martino calino	Cazzago San Martino-Calino		45.584	10.023	4390	IT
+calitri	Calitri		40.926	15.404	4348	IT
+asbach baumenheim	Asbach-Bäumenheim		48.683	10.817	4346	DE
+leme do prado	Leme do Prado		-17.083	-42.693	4341	BR
+wienhausen	Wienhausen		52.580	10.189	4278	DE
+τραγανο	Tragano	Τραγανό	37.672	21.415	4276	GR
+τραγανον	Tragano	Τραγανόν	37.672	21.415	4276	GR
+τραγανο	Traganón	Τραγανό	37.898	21.312	4276	GR
+τραγανον	Traganón	Τραγανόν	37.898	21.312	4276	GR
+großhabersdorf	Großhabersdorf		49.400	10.783	4274	DE
+fitzwilliam	Fitzwilliam		53.633	-1.377	4259	GB
+gunskirchen	Gunskirchen		48.133	13.950	4208	AT
+bhata	Bhata		33.420	73.301	4202	PK
+groß glienicke	Groß Glienicke		52.463	13.103	4201	DE
+großrinderfeld	Großrinderfeld		49.665	9.734	4179	DE
+fetters hot springs agua caliente	Fetters Hot Springs-Agua Caliente		38.321	-122.487	4144	US
+baumholder	Baumholder		49.617	7.334	4106	DE
+calipan	Calipan		18.295	-97.164	4099	MX
+bosany	Bošany		48.579	18.249	4094	SK
+воинка	Voinka	Воинка	45.870	33.991	4089	UA
+großwallstadt	Großwallstadt		49.879	9.153	4081	DE
+ouro verde de goias	Ouro Verde de Goiás		-16.220	-49.193	4057	BR
+großbettlingen	Großbettlingen		48.591	9.308	4047	DE
+sahur	Sāhur		21.308	78.215	4043	IN
+sahuaripa	Sahuaripa		29.054	-109.234	4041	MX
+großruckerswalde	Großrückerswalde		50.633	13.117	4005	DE
+нива трудова	Nyva Trudova	Нива Трудова	47.731	33.622	4004	UA
+ленінське	Hrushivka	Ленінське	47.584	34.015	3998	UA
+гніздичів	Hnizdychiv	Гніздичів	49.338	24.107	3983	UA
+liciada	Liciada		14.915	120.932	3982	PH
+calinesti	Călineşti		44.083	25.233	3964	RO
+calituban	Calituban		10.240	124.292	3950	PH
+legana	Legana		-41.366	147.046	3926	AU
+kitaotao	Kitaotao		7.640	125.009	3893	PH
+valverde de leganes	Valverde de Leganés		38.671	-6.980	3876	ES
+仁木町	Niki	仁木町	43.150	140.767	3874	JP
+tuao	Tuao		16.588	121.258	3845	PH
+groß rohrheim	Groß-Rohrheim		49.721	8.483	3822	DE
+hunnerberg	Hunnerberg		51.842	5.879	3800	NL
+qaryat al qi an	Qaryat al Qī‘ān		32.056	11.543	3797	LY
+daguma	Daguma		6.603	124.570	3785	PH
+san bartolome aguas calientes	San Bartolomé Aguas Calientes		20.496	-100.548	3781	MX
+gerga	Gerga		42.346	47.963	3778	RU
+hondschoote	Hondschoote		50.978	2.584	3742	FR
+hondelage	Hondelage		52.314	10.606	3719	DE
+hondo valle	Hondo Valle		18.716	-71.695	3713	DO
+prado ferreira	Prado Ferreira		-23.039	-51.442	3709	BR
+paso hondo	Paso Hondo		15.684	-92.019	3654	MX
+fitzroy	Fitzroy		-39.050	174.100	3650	NZ
+yefimovskiy	Yefimovskiy		59.496	34.672	3622	RU
+vicovaro	Vicovaro		42.019	12.900	3617	IT
+bosau	Bosau		54.098	10.436	3611	DE
+großbothen	Großbothen		51.188	12.751	3602	DE
+josipovac	Josipovac		45.583	18.581	3602	HR
+prado siongco	Prado Siongco		14.879	120.513	3590	PH
+pradejon	Pradejón		42.334	-2.069	3546	ES
+calizo	Calizo		11.582	122.386	3527	PH
+kryukivschina	Kryukivschina		50.372	30.369	3509	UA
+groß gronau	Groß Grönau		53.800	10.754	3502	DE
+sviyazhsk	Sviyazhsk		55.773	48.661	3500	RU
+bischoffen	Bischoffen		50.700	8.450	3478	DE
+каргала	Tatarskaya Kargala	Каргала	51.950	55.173	3478	RU
+татарская каргала	Tatarskaya Kargala	Татарская Каргала	51.950	55.173	3478	RU
+calidngan	Calidñgan		10.100	123.633	3476	PH
+zesgehuchten	Zesgehuchten		51.417	5.550	3460	NL
+шчэбэтоука	Shchebetovka	Шчэбэтоўка	44.938	35.158	3442	UA
+großharthau	Großharthau		51.107	14.099	3415	DE
+großweitzschen	Großweitzschen		51.158	13.045	3405	DE
+daguit	Daguit		14.190	122.727	3391	PH
+exminster	Exminster		50.681	-3.497	3368	GB
+calinesti	Călineşti		47.784	23.970	3354	RO
+ленінське	Valyanivske	Ленінське	48.071	39.553	3333	UA
+colonia gustavo baz prada	Colonia Gustavo Baz Prada		19.421	-99.014	3291	MX
+bischofsmais	Bischofsmais		48.918	13.082	3240	DE
+großolbersdorf	Großolbersdorf		50.700	13.083	3234	DE
+ոսկեհատ	Voskehat	Ոսկեհատ	40.142	44.331	3223	AM
+biscayne park	Biscayne Park		25.883	-80.181	3216	US
+legau	Legau		47.856	10.130	3215	DE
+calingcuan	Calingcuan		15.333	120.583	3208	PH
+riđica	Riđica		45.991	19.106	3186	RS
+bischweier	Bischweier		48.838	8.284	3167	DE
+pradines	Pradines		44.479	1.404	3167	FR
+laug	Laug		15.047	120.751	3157	PH
+ratnapuram	Ratnāpuram		18.628	79.552	3154	IN
+corydon	Corydon		38.212	-86.122	3144	US
+bischoffsheim	Bischoffsheim		48.487	7.490	3131	FR
+großpostwitz	Großpostwitz		51.121	14.441	3116	DE
+pradamano	Pradamano		46.034	13.302	3115	IT
+gura calitei	Gura Caliţei		45.583	27.017	3111	RO
+asendorf	Asendorf		52.772	9.005	3108	DE
+dom vicoso	Dom Viçoso		-22.254	-45.161	3095	BR
+hiawatha	Hiawatha		39.852	-95.536	3095	US
+prados de san juan	Prados de San Juan		19.640	-98.975	3081	MX
+wienersdorf	Wienersdorf		48.008	16.292	3054	AT
+lazzaro	Lazzaro		37.973	15.665	3041	IT
+california	California		10.409	-61.473	3012	TT
+kita	Kita		40.029	139.960	3011	JP
+großbreitenbach	Großbreitenbach		50.583	11.010	2965	DE
+တမကတခနတင	Ta Man Gyi Ta Khun Taing	တမံကြီးတံခွန်တိုင်	16.805	96.024	2948	MM
+kitapak	Kitapak		6.953	124.426	2924	PH
+großhartmannsdorf	Großhartmannsdorf		50.800	13.333	2921	DE
+ouro velho	Ouro Velho		-7.623	-37.149	2918	BR
+daguikoi	Daguikoi		6.285	-3.980	2868	CI
+ленінське	Myrne	Ленінське	46.718	35.264	2859	UA
+la chaize le vicomte	La Chaize-le-Vicomte		46.673	-1.292	2858	FR
+weerde	Weerde		50.973	4.475	2857	BE
+großenaspe	Großenaspe		53.975	9.969	2849	DE
+due carrare	Due Carrare		45.292	11.824	2829	IT
+großenwiehe	Großenwiehe		54.700	9.250	2829	DE
+sulmierzyce	Sulmierzyce		51.606	17.531	2829	PL
+nulvi	Nulvi		40.784	8.744	2827	IT
+ambuclao	Ambuclao		16.483	120.750	2822	PH
+hirnyk	Hirnyk		50.331	24.195	2820	UA
+белциста	Belčišta	Белциста	41.303	20.830	2804	MK
+gerger	Gerger		38.028	39.034	2800	TR
+kato tithorea	Káto Tithoréa		38.608	22.713	2753	GR
+ponta d ouro	Ponta d'Ouro		-26.848	32.888	2738	MZ
+groß twulpstedt	Groß Twülpstedt		52.374	10.919	2729	DE
+sahuaral	Sahuaral		26.926	-109.666	2726	MX
+calingasta	Calingasta		-31.334	-69.421	2722	AR
+caxuxi	Caxuxi		20.302	-98.994	2715	MX
+calilayan	Calilayan		13.850	121.930	2709	PH
+licinella torre di paestum	Licinella-Torre di Paestum		40.407	14.998	2704	IT
+πλαακα δηλεσι	Pláka Dílesi	Πλαάκα Δήλεσι	38.349	23.651	2696	GR
+fraccionamiento los prados	Fraccionamiento los Prados		17.978	-94.639	2652	MX
+roissy en france	Roissy-en-France		49.004	2.517	2651	FR
+großheirath	Großheirath		50.176	10.950	2640	DE
+großerlach	Großerlach		49.054	9.514	2636	DE
+kita aoyama	Kita-aoyama		35.673	139.720	2633	JP
+воинилов	Voinyliv	Войнилов	49.129	24.492	2619	UA
+воинилів	Voinyliv	Войнилів	49.129	24.492	2619	UA
+kitango	Kitango		6.948	124.441	2608	PH
+prados san francisco	Prados San Francisco		19.722	-99.084	2600	MX
+a tieng	A Tiêng		15.906	107.491	2587	VN
+weerberg	Weerberg		47.298	11.666	2573	AT
+mbasso atie	Mbasso-Atié		6.295	-3.483	2555	CI
+sirolo	Sirolo		43.522	13.615	2545	IT
+norias del paso hondo	Norias del Paso Hondo		21.862	-102.207	2539	MX
+fitz james	Fitz-James		49.391	2.431	2533	FR
+baggiovara	Baggiovara		44.604	10.863	2513	IT
+ouroux sur saone	Ouroux-sur-Saône		46.721	4.953	2510	FR
+großmaischeid	Großmaischeid		50.500	7.633	2503	DE
+mstikhino	Mstikhino		54.559	36.128	2500	RU
+großlehna	Großlehna		51.307	12.172	2487	DE
+großenehrich	Großenehrich		51.248	10.835	2482	DE
+koziegłowy	Koziegłowy		50.600	19.163	2481	PL
+hondon de las nieves	Hondón de las Nieves		38.308	-0.853	2474	ES
+leganes	Leganes		10.787	122.589	2464	PH
+gergy	Gergy		46.876	4.945	2462	FR
+corrego do ouro	Córrego do Ouro		-16.294	-50.548	2454	BR
+rio hondo	Rio Hondo		26.235	-97.582	2445	US
+一勝地	Isshōchi	一勝地	32.242	130.645	2433	JP
+kaindorf an der sulm	Kaindorf an der Sulm		46.792	15.539	2432	AT
+долни милановац	Donji Milanovac	Долни Милановац	44.466	22.152	2410	RS
+доньи милановац	Donji Milanovac	Доньи-Милановац	44.466	22.152	2410	RS
+доњи милановац	Donji Milanovac	Доњи Милановац	44.466	22.152	2410	RS
+qaryut	Qaryūt		32.070	35.294	2399	PS
+kitaogawara	Kitaōgawara		34.774	135.998	2391	JP
+großenseebach	Großenseebach		49.633	10.875	2378	DE
+ixworth	Ixworth		52.299	0.834	2365	GB
+門前仲町	Monzen-nakachō	門前仲町	35.674	139.794	2359	JP
+großengottern	Großengottern		51.148	10.562	2344	DE
+koziyivka	Koziyivka		50.147	35.222	2338	UA
+dagupan	Dagupan		17.700	121.504	2305	PH
+ag ambulong	Ag-ambulong		11.368	122.509	2300	PH
+fitzwilliam	Fitzwilliam		42.781	-72.142	2280	US
+großkugel	Großkugel		51.417	12.146	2272	DE
+saint sauveur le vicomte	Saint-Sauveur-le-Vicomte		49.385	-1.533	2259	FR
+kuhi kheyl	Kūhī Kheyl		36.689	52.913	2242	IR
+завіт ленінськии	Zavet-Leninskiy	Завіт-Ленінський	45.863	34.392	2222	UA
+general calixto contreras	General Calixto Contreras		24.430	-104.046	2213	MX
+bosarkany	Bősárkány		47.688	17.250	2208	HU
+groß koris	Groß Köris		52.166	13.659	2205	DE
+tuao	Tuao		17.736	121.456	2200	PH
+下後藤	Shimogotō	下後藤	40.492	141.176	2197	JP
+ambulong	Ambulong		11.579	122.499	2195	PH
+ouro verde	Ouro Verde		-26.694	-52.312	2181	BR
+arroyo hondo	Arroyo Hondo		20.023	-96.875	2178	MX
+ouroutara	Ouroutara		7.835	-3.520	2168	CI
+puplinge	Puplinge		46.210	6.231	2163	CH
+calibungan	Calibungan		15.598	120.724	2153	PH
+vicoforte	Vicoforte		44.364	7.863	2130	IT
+sirone	Sirone		45.773	9.322	2129	IT
+עין קיניא	‘Ein Qunīya	עין קיניא	33.238	35.731	2098	IL
+עין קניה	‘Ein Qunīya	עין קניה	33.238	35.731	2098	IL
+gahabli	Gahabli		5.939	-7.475	2092	CI
+großorner	Großörner		51.615	11.490	2092	DE
+dagup	Dagup		16.637	120.446	2090	PH
+großrudestedt	Großrudestedt		51.093	11.100	2089	DE
+myre	Myre		68.914	15.078	2086	NO
+bischofferode	Bischofferode		51.497	10.444	2085	DE
+rafael yanez sosa el mezquite	Rafael Yáñez Sosa (El Mezquite)		23.328	-102.610	2085	MX
+calinaoan malasin	Calinaoan Malasin		17.352	121.741	2083	PH
+großkorbetha	Großkorbetha		51.260	12.030	2083	DE
+san calixto	San Calixto		8.403	-73.208	2080	CO
+ambunti	Ambunti		-4.217	142.818	2073	PG
+bischofsgrun	Bischofsgrün		50.051	11.800	2072	DE
+sirok	Sirok		47.933	20.200	2068	HU
+raskovice	Raškovice		49.620	18.473	2062	CZ
+hunnebostrand	Hunnebostrand		58.441	11.303	2053	SE
+rumat al hayb	Rumat al-Hayb		32.777	35.305	2047	IL
+san francisco banos de agua caliente	San Francisco (Baños de Agua Caliente)		21.074	-101.473	2044	MX
+cseteny	Csetény		47.318	17.992	2039	HU
+roisel	Roisel		49.948	3.100	2022	FR
+daguioman	Daguioman		17.451	120.915	2019	PH
+groß oesingen	Groß Oesingen		52.648	10.464	2017	DE
+myre	Myre		69.106	15.963	1995	NO
+pesac	Pesac		45.996	20.835	1983	RO
+афини	Afiny	Афини	47.296	37.611	1979	UA
+gau bischofsheim	Gau-Bischofsheim		49.916	8.273	1977	DE
+воиновка	Voinivka	Войновка	48.709	33.058	1972	UA
+воинівка	Voinivka	Войнівка	48.709	33.058	1972	UA
+গলমৰগ	Gulmarg	গুলমাৰ্গ	34.054	74.382	1965	IN
+reuilly	Reuilly		47.085	2.043	1962	FR
+شبه	Ma‘şūmīyeh	شَبِه	34.089	49.906	1959	IR
+groß kummerfeld	Groß Kummerfeld		54.049	10.076	1958	DE
+goniadz	Goniądz		53.490	22.736	1954	PL
+pen clawdd	Pen-clawdd		51.640	-4.099	1935	GB
+großweikersdorf	Großweikersdorf		48.471	15.983	1930	AT
+san antonio calichar	San Antonio Calichar		20.497	-100.517	1914	MX
+sint joris weert	Sint-Joris-Weert		50.802	4.653	1907	BE
+pesagot	Pesagot		31.899	35.224	1903	PS
+qaryat al lakk	Qaryat al Lakk		36.302	43.263	1889	IQ
+bischbrunn	Bischbrunn		49.870	9.489	1880	DE
+großsolt	Großsolt		54.700	9.517	1870	DE
+groß siegharts	Groß-Siegharts		48.792	15.404	1842	AT
+groß lindow	Groß Lindow		52.233	14.533	1841	DE
+ոսկեհասկ	Voskehask	Ոսկեհասկ	40.764	43.775	1832	AM
+weer	Weer		47.304	11.645	1826	AT
+шчомысліца	Schomyslitsa	Шчомысліца	53.821	27.452	1822	BY
+vicosa	Viçosa		-5.994	-37.944	1822	BR
+groß rosenburg	Groß Rosenburg		51.917	11.892	1811	DE
+pommerit le vicomte	Pommerit-le-Vicomte		48.620	-3.089	1810	FR
+asendorf	Asendorf		53.293	9.979	1809	DE
+אבן שמואל	Even Shemu’el	אבן שמואל	31.576	34.763	1807	IL
+атагаи	Atagay	Атагай	55.103	99.388	1805	RU
+dasice	Dašice		50.028	15.912	1797	CZ
+кизомис	Kizomys	Кизомис	46.563	32.348	1797	UA
+rorbas	Rorbas		47.531	8.576	1797	CH
+großbardau	Großbardau		51.204	12.698	1787	DE
+fitzroy crossing	Fitzroy Crossing		-18.197	125.567	1783	AU
+groß bornecke	Groß Börnecke		51.885	11.470	1763	DE
+calina	Călina		44.702	24.254	1757	RO
+asenjan	Asenjān		37.953	46.231	1745	IR
+gunselsdorf	Günselsdorf		47.944	16.261	1744	AT
+shouson hill	Shouson Hill		22.248	114.180	1737	HK
+calico rock	Calico Rock		36.120	-92.136	1734	US
+paekakariki	Paekakariki		-40.985	174.954	1730	NZ
+ленінське	Leninskoye	Ленінське	45.268	34.050	1725	UA
+san siro	San Siro		46.066	9.269	1712	IT
+дере салын	Chistopolye	Дере́-Салы́н	45.365	36.183	1706	UA
+bela pod pradedem	Bělá pod Pradědem		50.164	17.197	1701	CZ
+biscoe	Biscoe		35.360	-79.780	1690	US
+calichar palma sola	Calichar Palma Sola		20.442	-97.551	1689	MX
+großensee	Großensee		53.613	10.340	1684	DE
+ленінське	Leninskoye	Ленінське	45.254	35.920	1671	UA
+calig	Càlig		40.463	0.355	1663	ES
+aguas calientes	Aguas Calientes		16.843	-99.641	1660	MX
+vicofertile	Vicofertile		44.786	10.262	1654	IT
+estero hondo	Estero Hondo		19.827	-71.174	1649	DO
+arroyo hondo abejonal	Arroyo Hondo Abejonal		17.977	-93.410	1643	MX
+pradoluengo	Pradoluengo		42.325	-3.203	1643	ES
+ras karkar	Rās Karkar		31.942	35.108	1641	PS
+пирава	Pirava	Пирава	41.320	22.530	1633	MK
+east sahuarita	East Sahuarita		31.943	-110.928	1622	US
+cadegliano viconago	Cadegliano-Viconago		45.959	8.843	1611	IT
+ourone	Ouroné		7.580	-7.430	1608	CI
+corydon	Corydon		40.757	-93.319	1589	US
+groß kiesow	Groß Kiesow		54.013	13.479	1585	DE
+laugna	Laugna		48.533	10.700	1583	DE
+duppigheim	Duppigheim		48.529	7.594	1575	FR
+μουνουχι	Mavrothálassa	Μουνούχι	40.894	23.750	1572	GR
+laughlin air force base	Laughlin Air Force Base		29.357	-100.784	1569	US
+ourouta	Ourouta		7.215	-6.180	1564	CI
+bischleben stedten	Bischleben-Stedten		50.930	10.979	1554	DE
+puerto yerua	Puerto Yeruá		-31.533	-58.015	1541	AR
+agua caliente grande de gastelum	Agua Caliente Grande (De Gastélum)		26.538	-108.348	1540	MX
+großhennersdorf	Großhennersdorf		50.986	14.788	1539	DE
+antonio prado de minas	Antônio Prado de Minas		-21.018	-42.110	1538	BR
+großlangheim	Großlangheim		49.756	10.241	1536	DE
+zar	Zar		40.258	44.733	1517	AM
+playa honda	Playa Honda		37.628	-0.730	1515	ES
+großbodungen	Großbodungen		51.476	10.481	1514	DE
+daguao	Daguao		18.226	-65.683	1488	PR
+mcintosh	McIntosh		34.865	-106.052	1484	US
+զովաբեր	Zovaber	Զովաբեր	40.567	44.790	1482	AM
+groß engersdorf	Groß-Engersdorf		48.359	16.566	1478	AT
+shoushan	Shoushan		26.964	119.162	1470	CN
+neukirchen am großvenediger	Neukirchen am Großvenediger		47.250	12.276	1468	AT
+dimovo	Dimovo		43.742	22.727	1461	BG
+großenstein	Großenstein		50.900	12.200	1441	DE
+емца	Yemtsa	Емца	63.073	40.333	1441	RU
+dosso	Dosso		44.768	11.339	1436	IT
+calinesti	Călinești		44.077	24.688	1432	RO
+biscoitos	Biscoitos		38.783	-27.250	1425	PT
+fraccionamiento praderas de la venta	Fraccionamiento Praderas de la Venta		20.536	-101.000	1420	MX
+ubachsberg	Ubachsberg		50.853	5.949	1420	NL
+ouroveni	Ourovéni		-11.914	43.498	1419	KM
+orciano di pesaro	Orciano di Pesaro		43.689	12.972	1413	IT
+kuhin	Kūhīn		36.371	49.663	1411	IR
+new california	New California		40.156	-83.237	1411	US
+großweil	Großweil		47.676	11.301	1409	DE
+hirne	Hirne		48.060	38.199	1409	UA
+ленінське	Pivdenne	Ленінське	48.356	37.926	1404	UA
+groß ammensleben	Groß Ammensleben		52.233	11.522	1400	DE
+sulmierzyce	Sulmierzyce		51.185	19.196	1400	PL
+ακρολιμνη	Akrolímni	Ακρολίμνη	40.680	22.265	1398	GR
+urcice	Určice		49.430	17.073	1397	CZ
+großniedesheim	Großniedesheim		49.575	8.312	1392	DE
+rib	Rib		22.121	70.746	1392	IN
+groß schweinbarth	Groß-Schweinbarth		48.415	16.632	1389	AT
+manshiyet zabda	Manshīyet Zabda		32.707	35.193	1389	IL
+dimoule	Dimoulé		4.759	-6.717	1384	CI
+sankt andra am zicksee	Sankt Andrä am Zicksee		47.784	16.942	1378	AT
+großschweidnitz	Großschweidnitz		51.069	14.643	1377	DE
+jasseron	Jasseron		46.213	5.326	1374	FR
+groß nemerow	Groß Nemerow		53.473	13.225	1355	DE
+جهاداباد	Jahādābād	جهادآباد	32.867	51.371	1347	IR
+sneedville	Sneedville		36.530	-83.217	1346	US
+gergeri	Gérgeri		35.133	24.950	1345	GR
+ոսկեվան	Voskevan	Ոսկեվան	41.121	45.064	1336	AM
+kozinscak	Kozinščak		45.812	16.258	1330	HR
+ourol	Ourol		42.870	-7.614	1328	ES
+großgoltern	Großgoltern		52.333	9.501	1317	DE
+миладиновци	Miladinovci	Миладиновци	41.980	21.650	1315	MK
+groß duben	Groß Düben		51.567	14.567	1310	DE
+la dagueniere	La Daguenière		47.419	-0.431	1310	FR
+campofiorenzo california	Campofiorenzo-California		45.668	9.317	1306	IT
+ojo caliente	Ojo Caliente		21.847	-100.754	1305	MX
+bosaca	Bošáca		48.829	17.840	1299	SK
+gergei	Gergei		39.699	9.100	1298	IT
+großkmehlen	Großkmehlen		51.379	13.725	1298	DE
+hirnytske	Hirnytske		48.006	38.831	1290	UA
+groß miltzow	Groß Miltzow		53.536	13.594	1285	DE
+großthiemig	Großthiemig		51.383	13.667	1282	DE
+san asensio	San Asensio		42.497	-2.751	1281	ES
+hugenote	Hugenote		-33.907	19.118	1277	ZA
+vicomoscano	Vicomoscano		44.975	10.450	1275	IT
+großlobming	Großlobming		47.183	14.800	1269	AT
+baumkirchen	Baumkirchen		47.300	11.567	1253	AT
+piedra pesada	Piedra Pesada		19.550	-104.477	1251	MX
+roisin	Roisin		50.332	3.696	1251	BE
+bhatpal	Bhatpal		19.666	81.460	1249	IN
+dimondale	Dimondale		42.646	-84.649	1245	US
+calinesti	Călinești		47.803	26.153	1234	RO
+леніна	Mariia	Леніна	48.429	39.146	1228	UA
+cumbre de barranca honda	Cumbre de Barranca Honda		16.732	-98.337	1219	MX
+praderas de san francisco	Praderas de San Francisco		25.818	-100.403	1215	MX
+prados del rosario	Prados del Rosario		21.022	-100.392	1207	MX
+zvezdnyy	Zvëzdnyy		56.749	106.480	1200	RU
+großeibstadt	Großeibstadt		50.301	10.410	1199	DE
+tuttendorf	Tüttendorf		54.391	9.995	1197	DE
+broxton	Broxton		31.625	-82.887	1190	US
+calido	Cálido		17.099	-92.787	1189	MX
+le garric	Le Garric		44.010	2.162	1188	FR
+ulyap	Ulyap		45.054	39.947	1186	RU
+plan d aups sainte baume	Plan-d'Aups-Sainte-Baume		43.333	5.717	1176	FR
+леніне	Stavky	Леніне	50.416	29.223	1170	UA
+dasi	Dasi		39.018	117.238	1167	CN
+groß wokern	Groß Wokern		53.751	12.492	1163	DE
+groß munzel	Groß Munzel		52.366	9.478	1162	DE
+جهاد اباد	Jahādābād	جهاد آباد	28.870	52.477	1159	IR
+جهاداباد	Jahādābād	جهاداباد	28.870	52.477	1159	IR
+ոսկեհատ	Voskehat	Ոսկեհատ	40.278	44.275	1159	AM
+mohammad qoli akhund	Moḩammad Qolī Ākhūnd		37.284	55.248	1158	IR
+groß gerungs	Groß-Gerungs		48.574	14.958	1157	AT
+großkarlbach	Großkarlbach		49.538	8.225	1157	DE
+dossenheim sur zinsel	Dossenheim-sur-Zinsel		48.806	7.403	1146	FR
+гніздичне	Hnizdychne	Гніздичне	49.807	25.645	1146	UA
+гніздично	Hnizdychne	Гніздично	49.807	25.645	1146	UA
+kitagawa	Kitagawa		33.448	134.042	1146	JP
+groß ippener	Groß Ippener		52.959	8.619	1143	DE
+großdorf	Großdorf		47.434	9.915	1143	AT
+pradelle	Pradelle		45.283	10.871	1143	IT
+sahurs	Sahurs		49.359	0.943	1142	FR
+calizzano	Calizzano		44.236	8.118	1138	IT
+san jose del caliche el caliche	San José del Caliche (El Caliche)		21.125	-101.930	1138	MX
+paseos de la pradera	Paseos de la Pradera		19.891	-99.238	1131	MX
+baggoze	Bağgöze		37.713	41.915	1130	TR
+prade	Prade		45.540	13.776	1129	SI
+groß santersleben	Groß Santersleben		52.191	11.455	1126	DE
+großebersdorf	Großebersdorf		48.364	16.471	1125	AT
+caliente	Caliente		37.615	-114.512	1109	US
+san luis del agua caliente	San Luis del Agua Caliente		20.382	-102.824	1106	MX
+weerestein	Weerestein		52.304	4.589	1105	NL
+großnaundorf	Großnaundorf		51.200	13.933	1103	DE
+nuille sur vicoin	Nuillé-sur-Vicoin		47.985	-0.783	1103	FR
+kozinka	Kozinka		50.461	35.603	1097	RU
+groß laasch	Groß Laasch		53.346	11.549	1096	DE
+großkayna	Großkayna		51.291	11.933	1091	DE
+la california	La California		43.269	10.543	1090	IT
+calice ligure	Calice Ligure		44.205	8.295	1089	IT
+groß rodensleben	Groß Rodensleben		52.121	11.384	1089	DE
+san cristobal honduras	San Cristóbal Honduras		16.325	-97.041	1086	MX
+agua caliente	Agua Caliente		19.900	-100.171	1081	MX
+califon	Califon		40.720	-74.836	1080	US
+gergal	Gérgal		37.119	-2.540	1080	ES
+agua caliente	Agua Caliente		14.883	-88.817	1075	HN
+laval pradel	Laval-Pradel		44.207	4.066	1075	FR
+bosaro	Bosaro		44.999	11.765	1067	IT
+long clawson	Long Clawson		52.837	-0.929	1066	GB
+praderas del potrero	Praderas del Potrero		19.885	-99.230	1066	MX
+groß quenstedt	Groß Quenstedt		51.933	11.117	1064	DE
+la sala la caliente	La Sala (La Caliente)		20.207	-98.873	1059	MX
+hondon de los frailes	Hondón de los Frailes		38.274	-0.929	1058	ES
+groß rheide	Groß Rheide		54.442	9.435	1056	DE
+sahuaral de otero	Sahuaral de Otero		26.884	-109.733	1055	MX
+naso	Naso		38.122	14.787	1051	IT
+شوميا	Shūmīā	شوميا	36.559	52.256	1049	IR
+zemplinska siroka	Zemplínska Široká		48.693	21.977	1043	SK
+agua caliente	Agua Caliente		20.066	-101.735	1042	MX
+juan a pradere	Juan A. Pradere		-39.602	-62.652	1042	AR
+боянчук	Boianchuk	Боянчук	48.490	25.954	1033	UA
+großlittgen	Großlittgen		50.028	6.799	1033	DE
+california	California		25.761	-103.377	1032	MX
+воиниха	Voinykha	Войниха	49.961	33.065	1030	UA
+bauma	Bauma		47.367	8.879	1029	CH
+le gavre	Le Gâvre		47.521	-1.748	1026	FR
+wiley ford	Wiley Ford		39.615	-78.775	1026	US
+δοιρανη	Doïráni	Δοϊράνη	41.178	22.761	1022	GR
+großbartloff	Großbartloff		51.250	10.217	1021	DE
+großkrut	Großkrut		48.644	16.724	1021	AT
+calibishie	Calibishie		15.593	-61.349	1020	DM
+josipdol	Josipdol		45.194	15.289	1015	HR
+lazzeretto	Lazzeretto		43.783	10.861	1010	IT
+großholbach	Großholbach		50.450	7.883	1008	DE
+groß wittensee	Groß Wittensee		54.406	9.768	1007	DE
+großbardorf	Großbardorf		50.267	10.367	1006	DE
+großrußbach	Großrußbach		48.474	16.416	1005	AT
+großwoltersdorf	Großwoltersdorf		53.070	13.096	1003	DE
+san sebastian rio hondo	San Sebastián Río Hondo		16.184	-96.465	1002	MX
+laugar	Laugar		65.722	-17.374	1001	IS
+groß sankt florian	Groß Sankt Florian		46.824	15.319	988	AT
+hiawassee	Hiawassee		34.949	-83.757	906	US
+kłoczew	Kłoczew		51.721	21.965	886	PL
+san giovanni del dosso	San Giovanni del Dosso		44.966	11.081	864	IT
+santa magdalena de pulpis	Santa Magdalena de Pulpis		40.356	0.303	836	ES
+vico nel lazio	Vico nel Lazio		41.778	13.343	809	IT
+san giorgio di pesaro	San Giorgio di Pesaro		43.722	12.980	790	IT
+vicolungo	Vicolungo		45.475	8.461	789	IT
+la cretaz roisan	La Cretaz-Roisan		45.784	7.313	731	IT
+borgo san siro	Borgo San Siro		45.235	8.913	714	IT
+siror	Siror		46.188	11.831	713	IT
+bischofstetten	Bischofstetten		48.122	15.469	691	AT
+wieniawa	Wieniawa		51.362	20.795	687	PL
+puyca	Puyca		-15.059	-72.692	676	PE
+großklein	Großklein		46.737	15.442	651	AT
+hirnsdorf	Hirnsdorf		47.192	15.829	649	AT
+pradilla de ebro	Pradilla de Ebro		41.861	-1.263	644	ES
+calihuala	Calihualá		17.532	-98.278	643	MX
+escalona del prado	Escalona del Prado		41.167	-4.123	628	ES
+california	California		7.348	-72.946	573	CO
+großmugl	Großmugl		48.499	16.231	565	AT
+calicasas	Calicasas		37.271	-3.613	553	ES
+sankt peter im sulmtal	Sankt Peter im Sulmtal		46.756	15.252	544	AT
+pradena	Prádena		41.139	-3.688	542	ES
+dosso ville	Dosso-Ville		45.753	10.274	513	IT
+großriedenthal	Großriedenthal		48.483	15.867	509	AT
+honduras de la sierra	Honduras de la Sierra		15.589	-92.476	507	MX
+dossena	Dossena		45.880	9.697	505	IT
+goni	Goni		39.579	9.285	488	IT
+großsolk	Großsölk		47.417	13.967	457	AT
+großharras	Großharras		48.664	16.246	445	AT
+atienza	Atienza		41.197	-2.871	433	ES
+pabneukirchen	Pabneukirchen		48.324	14.817	431	AT
+vico canavese	Vico Canavese		45.493	7.779	430	IT
+fossato di vico	Fossato di Vico		43.296	12.761	421	IT
+rincon hondo	Rincón Hondo		7.842	-80.603	359	PA
+sahun	Sahún		42.576	0.465	323	ES
+curcuris	Curcuris		39.746	8.832	313	IT
+upton scudamore	Upton Scudamore		51.230	-2.193	295	GB
+dosso del liro	Dosso del Liro		46.164	9.273	275	IT
+majur	Majur		45.255	16.532	272	HR
+el prado	El Prado		-7.034	-79.011	259	PE
+sitio prado	Sitio Prado		8.373	-81.580	248	PA
+leganiel	Leganiel		40.166	-2.950	244	ES
+pradleves	Pradleves		44.418	7.281	236	IT
+biscarrues	Biscarrués		42.229	-0.750	233	ES
+pradosegar	Pradosegar		40.550	-5.070	230	ES
+calidonia	Calidonia		7.958	-81.386	228	PA
+pradanos de ojeda	Prádanos de Ojeda		42.682	-4.347	204	ES
+goni	Goñi		42.852	-1.904	202	ES
+bastida de dossi	Bastida de' Dossi		45.040	8.922	199	IT
+baumgarten bei gnas	Baumgarten bei Gnas		46.917	15.767	191	AT
+mcintosh	McIntosh		45.921	-101.350	175	US
+seira	Seira		42.477	0.431	167	ES
+vilanova de prades	Vilanova de Prades		41.349	0.957	167	ES
+prados redondos	Prados Redondos		40.785	-1.793	149	ES
+vicoli	Vicoli		42.341	13.897	148	IT
+fuentes calientes	Fuentes Calientes		40.700	-0.967	132	ES
+bahia honda	Bahía Honda		7.709	-80.451	131	PA
+prado de la guzpena	Prado de la Guzpeña		42.783	-5.026	131	ES
+legarda	Legarda		42.712	-1.768	125	ES
+legaria	Legaria		42.649	-2.174	123	ES
+pradena del rincon	Prádena del Rincón		41.044	-3.541	115	ES
+großhofen	Großhofen		48.258	16.619	114	AT
+miedes de atienza	Miedes de Atienza		41.267	-2.964	103	ES
+calice al cornoviglio	Calice al Cornoviglio		44.243	9.837	84	IT
+rio hondo	Río Hondo		7.714	-80.357	76	PA
+villa biscossi	Villa Biscossi		45.091	8.787	73	IT
+pradillo	Pradillo		42.177	-2.642	63	ES
+pradanos de bureba	Prádanos de Bureba		42.503	-3.348	61	ES
+pradales	Pradales		41.456	-3.708	59	ES
+romanillos de atienza	Romanillos de Atienza		41.267	-2.900	59	ES
+daguas	Daguas		-6.227	-77.741	50	PE
+pradena de atienza	Prádena de Atienza		41.172	-3.007	48	ES
+bosanski petrovac	Bosanski Petrovac		44.555	16.369	4	BA
+omanjska	Omanjska		44.698	17.958	4	BA
+raska	Raška		43.287	20.615	4	RS

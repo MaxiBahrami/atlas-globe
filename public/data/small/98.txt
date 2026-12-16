@@ -1,0 +1,1708 @@
+ATWN-SMALL	1	152
+san jose village	San Jose Village		14.968	145.620	15000	MP
+villa rica	Villa Rica		33.732	-84.919	14904	US
+天和	Tianhe	天和	31.288	108.193	14818	CN
+new visayas	New Visayas		7.523	125.623	14758	PH
+la quiaca	La Quiaca		-22.104	-65.596	14751	AR
+villa alegre	Villa Alegre		-35.673	-71.744	14695	CL
+பவ	Pawai	பாவை	24.266	80.162	14465	IN
+villaviciosa	Villaviciosa		43.481	-5.436	14430	ES
+villeneuve loubet	Villeneuve-Loubet		43.658	7.122	14354	FR
+villa de el carmen tequexquitla	Villa de El Carmen Tequexquitla		19.324	-97.653	14249	MX
+bishops cleeve	Bishops Cleeve		51.947	-2.063	14231	GB
+kajikazawa	Kajikazawa		35.550	138.450	14219	JP
+柏家	Baijia	柏家	30.593	107.904	14163	CN
+villefranche de rouergue	Villefranche-de-Rouergue		44.352	2.037	14030	FR
+dianra village	Dianra-Village		8.764	-6.244	14028	CI
+canmore	Canmore		51.083	-115.352	13992	CA
+villa de zaachila	Villa de Zaachila		16.950	-96.749	13959	MX
+ramkola	Rāmkola		26.902	83.838	13949	IN
+nacaome	Nacaome		13.539	-87.489	13929	HN
+villa del campo	Villa del Campo		32.508	-116.738	13906	MX
+olean	Olean		42.078	-78.430	13870	US
+mixin	Mixin		30.380	105.768	13854	CN
+sungai pelek new village	Sungai Pelek New Village		2.650	101.700	13829	MY
+manggahan	Manggahan		14.292	120.901	13825	PH
+villa juarez	Villa Juárez		27.130	-109.837	13770	MX
+金刀峡镇	Jindaoxia	金刀峡镇	30.005	106.652	13752	CN
+villa san giovanni	Villa San Giovanni		38.220	15.637	13747	IT
+mangawan	Mangawān		24.668	81.546	13700	IN
+chima	Chimá		9.149	-75.628	13492	CO
+village of campton hills	Village of Campton Hills		41.937	-88.397	13483	US
+villeneuve les avignon	Villeneuve-lès-Avignon		43.968	4.793	13451	FR
+villasanta	Villasanta		45.606	9.308	13424	IT
+villa union	Villa Unión		23.190	-106.219	13404	MX
+villafranca de los barros	Villafranca de los Barros		38.561	-6.338	13356	ES
+wayland	Wayland		42.363	-71.361	13155	US
+bacup	Bacup		53.703	-2.201	13047	GB
+لوشان	Lowshān	لوشان	36.630	49.513	13032	IR
+suzu	Suzu		37.435	137.260	12929	JP
+golmarmara	Gölmarmara		38.714	27.914	12857	TR
+hot springs village	Hot Springs Village		34.672	-92.999	12807	US
+вильпашия	Gornozavodsk	Вильпашия	58.373	58.326	12796	RU
+villanueva	Villanueva		10.444	-75.273	12791	CO
+mangalapadi	Mangalapādi		12.669	74.910	12790	IN
+villacidro	Villacidro		39.457	8.741	12768	IT
+valtierrilla	Valtierrilla		20.532	-101.129	12713	MX
+villamartin	Villamartín		36.860	-5.645	12526	ES
+betio village	Betio Village		1.358	172.921	12509	KI
+burnham	Burnham		51.535	-0.666	12500	GB
+mangatarem	Mangatarem		15.787	120.292	12392	PH
+villa tulumaya	Villa Tulumaya		-32.721	-68.596	12373	AR
+villa santiago cuautlalpan	Villa Santiago Cuautlalpan		19.432	-98.903	12336	MX
+villanueva	Villanueva		22.355	-102.884	12269	MX
+станица луганская	Stanytsya-Luhanska	Станица Луганская	48.662	39.484	12258	UA
+станиця луганська	Stanytsya-Luhanska	Станиця Луганська	48.662	39.484	12258	UA
+станично луганське	Stanytsya-Luhanska	Станично-Луганське	48.662	39.484	12258	UA
+villa lazaro cardenas	Villa Lázaro Cárdenas		20.462	-97.700	12253	MX
+son servera	Son Servera		39.621	3.360	12215	ES
+aghstafa	Aghstafa		41.119	45.454	12200	AZ
+salgado de sao felix	Salgado de São Félix		-7.357	-35.441	12131	BR
+鞍子	Anzi	鞍子	29.128	108.470	12114	CN
+فاروج	Fārūj	فاروج	37.231	58.219	12061	IR
+villa berthet	Villa Berthet		-27.286	-60.416	12029	AR
+villetaneuse	Villetaneuse		48.958	2.342	12025	FR
+villa adriana	Villa Adriana		41.955	12.772	12008	IT
+villiersdorp	Villiersdorp		-33.991	19.292	11986	ZA
+heroica villa de san blas atempa	Heroica Villa de San Blas Atempa		16.326	-95.227	11959	MX
+brunn am gebirge	Brunn am Gebirge		48.107	16.285	11864	AT
+zriba village	Zriba-Village		36.343	10.249	11849	TN
+la queue en brie	La Queue-en-Brie		48.785	2.581	11826	FR
+baculongan	Baculongan		16.800	120.833	11742	PH
+villa vasquez	Villa Vásquez		19.741	-71.446	11642	DO
+chiman	Chiman		30.094	75.688	11615	IN
+verde village	Verde Village		34.711	-112.012	11605	US
+villas	Villas		26.550	-81.869	11569	US
+sun village	Sun Village		34.560	-117.957	11565	US
+lakeland village	Lakeland Village		33.639	-117.344	11541	US
+melchor de mencos	Melchor de Mencos		17.066	-89.152	11457	GT
+ville d avray	Ville-d'Avray		48.824	2.193	11431	FR
+mangalam	Mangalam		9.765	78.640	11379	IN
+brentwood village	Brentwood Village		38.921	-76.984	11359	US
+mango	Mango		27.980	-82.306	11313	US
+villacarrillo	Villacarrillo		38.116	-3.085	11294	ES
+nacajuca	Nacajuca		18.170	-93.018	11289	MX
+spearfish	Spearfish		44.491	-103.859	11283	US
+sonseca	Sonseca		39.677	-3.974	11265	ES
+villa cuauhtemoc	Villa Cuauhtémoc		19.417	-99.559	11241	MX
+villarrubia de los ojos	Villarrubia de los Ojos		39.221	-3.608	11191	ES
+villa media agua	Villa Media Agua		-31.983	-68.425	11187	AR
+village park	Village Park		21.398	-158.030	11099	US
+villas de la hacienda fraccionamiento	Villas de la Hacienda [Fraccionamiento]		20.531	-103.383	11078	MX
+coite do noia	Coité do Nóia		-9.632	-36.579	11036	BR
+conjunto habitacional villas del pedregal	Conjunto Habitacional Villas del Pedregal		19.684	-101.304	10934	MX
+putla villa de guerrero	Putla Villa de Guerrero		17.026	-97.928	10925	MX
+villa corzo	Villa Corzo		16.185	-93.268	10841	MX
+villa de san francisco	Villa de San Francisco		14.167	-86.967	10816	HN
+villa union	Villa Unión		23.975	-104.045	10753	MX
+villa carcina	Villa Carcina		45.633	10.196	10695	IT
+villacanas	Villacañas		39.624	-3.338	10645	ES
+timau	Timau		0.084	37.239	10571	KE
+sauk village	Sauk Village		41.488	-87.568	10493	US
+manglya	Mānglya		22.815	75.926	10393	IN
+villa de reyes	Villa de Reyes		21.803	-100.934	10383	MX
+авзикент	Avzikent	Авзикент	37.803	69.277	10373	TJ
+general salgado	General Salgado		-20.648	-50.361	10312	BR
+raceland	Raceland		29.727	-90.599	10193	US
+villa gonzalez	Villa González		19.541	-70.789	10177	DO
+villers cotterets	Villers-Cotterêts		49.253	3.090	10068	FR
+villanueva de cordoba	Villanueva de Córdoba		38.323	-4.629	10057	ES
+villa literno	Villa Literno		41.009	14.076	10027	IT
+villars sur glane	Villars-sur-Glâne		46.791	7.117	10021	CH
+la manga del mar menor	La Manga del Mar Menor		37.641	-0.717	10000	ES
+tra que vegetable village	Tra Que Vegetable Village		15.902	108.339	10000	VN
+driftwood village	Driftwood Village		19.353	-81.246	9987	KY
+villebon sur yvette	Villebon-sur-Yvette		48.706	2.240	9983	FR
+sodesucre village	Sodesucre Village		9.507	-5.278	9933	CI
+villa zaragoza	Villa Zaragoza		22.037	-100.731	9915	MX
+villa hidalgo	Villa Hidalgo		21.741	-105.231	9908	MX
+villepreux	Villepreux		48.828	1.998	9895	FR
+chima	Chīma		30.685	76.086	9894	IN
+jamsing	Jāmsing		23.865	90.260	9855	BD
+ahus	Åhus		55.917	14.283	9840	SE
+ariano irpino martiri	Ariano Irpino-Martiri		41.160	15.106	9779	IT
+villerupt	Villerupt		49.467	5.932	9763	FR
+chimay	Chimay		50.049	4.317	9720	BE
+гехи	Gekhi	Гехи	43.164	45.472	9714	RU
+park forest village	Park Forest Village		40.807	-77.917	9660	US
+villers la ville	Villers-la-Ville		50.580	4.534	9592	BE
+pecos	Pecos		31.423	-103.493	9517	US
+villa guerrero	Villa Guerrero		18.961	-99.641	9509	MX
+villas	Villas		39.029	-74.939	9483	US
+agudos do sul	Agudos do Sul		-25.992	-49.335	9470	BR
+marlboro village	Marlboro Village		38.831	-76.770	9438	US
+the village	The Village		35.561	-97.551	9400	US
+villa elisa	Villa Elisa		-32.163	-58.401	9334	AR
+villa canas	Villa Cañás		-34.004	-61.607	9328	AR
+mangalam	Mangalam		11.637	79.281	9278	IN
+villeneuve tolosane	Villeneuve-Tolosane		43.523	1.341	9258	FR
+villa zempoala	Villa Zempoala		19.444	-96.408	9249	MX
+villa jaragua	Villa Jaragua		18.491	-71.484	9248	DO
+mangodara	Mangodara		9.902	-4.358	9126	BF
+タラキ	Taragi	タラギ	32.267	130.933	9076	JP
+fosses la ville	Fosses-la-Ville		50.395	4.696	9062	BE
+lincoln village	Lincoln Village		39.955	-83.131	9032	US
+villecresnes	Villecresnes		48.720	2.539	8978	FR
+san francisco chimalpa	San Francisco Chimalpa		19.443	-99.343	8953	MX
+villablino	Villablino		42.939	-6.319	8919	ES
+mangualde	Mangualde		40.604	-7.761	8895	PT
+barrigada village	Barrigada Village		13.469	144.799	8875	GU
+villalba	Villalba		41.954	12.729	8831	IT
+lake villa	Lake Villa		42.417	-88.074	8821	US
+villa avila camacho	Villa Avila Camacho		20.386	-97.880	8780	MX
+villa del carbon	Villa del Carbón		19.728	-99.464	8778	MX
+incline village	Incline Village		39.251	-119.973	8777	US
+gleize	Gleizé		45.989	4.697	8749	FR
+villanueva del arzobispo	Villanueva del Arzobispo		38.168	-3.007	8716	ES
+villars	Villars		45.468	4.355	8709	FR
+stembert	Stembert		50.591	5.894	8696	BE
+krompachy	Krompachy		48.914	20.875	8615	SK
+westlake village	Westlake Village		34.146	-118.806	8507	US
+sawbridgeworth	Sawbridgeworth		51.817	0.150	8400	GB
+golmakan	Golmakān		36.481	59.159	8373	IR
+villeneuve les maguelone	Villeneuve-lès-Maguelone		43.532	3.860	8343	FR
+lagoa salgada	Lagoa Salgada		-6.121	-35.477	8319	BR
+north bay village	North Bay Village		25.846	-80.154	8302	US
+ararat village	Ararat village		39.832	44.705	8287	AM
+mango hill	Mango Hill		-27.243	153.024	8271	AU
+charles village	Charles Village		39.323	-76.613	8267	US
+villanova	Villanova		40.037	-75.349	8213	US
+timana	Timaná		1.971	-75.931	8203	CO
+san pablo villa de mitla	San Pablo Villa de Mitla		16.922	-96.363	8167	MX
+sibassor	Sibassor		14.186	-16.159	8141	SN
+villafranca tirrena	Villafranca Tirrena		38.240	15.439	8124	IT
+mangasamudram	Mangasamudram		13.229	79.091	8113	IN
+villalbilla	Villalbilla		40.430	-3.299	8055	ES
+crestwood village	Crestwood Village		39.948	-74.361	7907	US
+jersey village	Jersey Village		29.888	-95.563	7900	US
+village green green ridge	Village Green-Green Ridge		39.864	-75.425	7822	US
+villa sandino	Villa Sandino		12.048	-84.994	7799	NI
+piattoni villa sant antonio	Piattoni-Villa Sant'Antonio		42.866	13.711	7733	IT
+貞光	Sadamitsu	貞光	34.032	134.071	7715	JP
+mangvadi	Māngvādi		18.431	73.860	7685	IN
+sidi alouane	Sidi Alouane		35.375	10.939	7610	TN
+villa de san nicolas coatepec de las bateas	Villa de San Nicolás Coatepec de las Bateas		19.136	-99.430	7604	MX
+villa corona	Villa Corona		20.416	-103.664	7603	MX
+villa de arista	Villa de Arista		22.643	-100.848	7575	MX
+burnham on crouch	Burnham-on-Crouch		51.633	0.815	7561	GB
+villa luvianos	Villa Luvianos		18.920	-100.298	7546	MX
+villa la angostura	Villa La Angostura		-40.762	-71.646	7526	AR
+bacuyangan	Bacuyangan		9.637	122.472	7506	PH
+burnside	Burnside		44.702	-63.601	7506	CA
+santa rita village	Santa Rita Village		13.386	144.672	7500	GU
+villa guardia	Villa Guardia		45.775	9.023	7483	IT
+villa hills	Villa Hills		39.063	-84.593	7468	US
+yechagam	Yechagām		33.987	74.752	7461	IN
+villa rica	Villa Rica		-10.739	-75.270	7448	PE
+jamsankoski	Jämsänkoski		61.919	25.170	7442	FI
+villongo	Villongo		45.669	9.931	7436	IT
+vrutky	Vrútky		49.113	18.917	7424	SK
+villanueva	Villanueva		8.589	124.776	7415	PH
+villa del rio	Villa del Río		37.981	-4.290	7407	ES
+villard bonnot	Villard-Bonnot		45.235	5.883	7400	FR
+villmar	Villmar		50.393	8.193	7334	DE
+jegunovce	Jegunovce		42.072	21.123	7313	MK
+villa de soto	Villa de Soto		-30.855	-64.985	7303	AR
+sibalom	Sibalom		10.790	122.018	7295	PH
+villarejo de salvanes	Villarejo de Salvanés		40.167	-3.273	7291	ES
+villa de etla	Villa de Etla		17.206	-96.799	7285	MX
+ville platte	Ville Platte		30.688	-92.272	7264	US
+villa del prado	Villa del Prado		40.279	-4.305	7253	ES
+sucaf ci village	Sucaf Ci Village		9.298	-5.293	7252	CI
+villemoisson sur orge	Villemoisson-sur-Orge		48.666	2.337	7250	FR
+villa comaltitlan	Villa Comaltitlán		15.213	-92.576	7201	MX
+мураши	Murashi	Мураши	59.398	48.964	7190	RU
+toyosato	Toyosato		35.200	136.230	7132	JP
+villa del totoral	Villa del Totoral		-30.817	-63.717	7110	AR
+villefranche sur mer	Villefranche-sur-Mer		43.704	7.311	7105	FR
+village saint george	Village Saint George		30.362	-91.067	7104	US
+kromy	Kromy		52.688	35.767	7098	RU
+villanueva de castellon	Villanueva de Castellón		39.077	-0.512	7095	ES
+villa juarez	Villa Juárez		25.492	-103.594	7069	MX
+ville la grand	Ville-la-Grand		46.203	6.250	7033	FR
+villagarzon	Villagarzón		1.038	-76.627	7015	CO
+большое мурашкино	Bol’shoye Murashkino	Большое Мурашкино	55.783	44.775	7000	RU
+eglin village	Eglin Village		30.463	-86.539	7000	US
+villa castelli	Villa Castelli		40.583	17.475	6982	IT
+arias	Arias		-33.640	-62.403	6928	AR
+mang đen	Măng Đen		14.601	108.291	6913	VN
+villa alberto andres alvarado aramburo	Villa Alberto Andrés Alvarado Arámburo		27.644	-113.385	6902	MX
+głuszyca	Głuszyca		50.687	16.372	6897	PL
+阿子滩乡	Azitan	阿子滩乡	34.709	103.313	6881	CN
+west coast village	West Coast Village		1.317	103.750	6870	SG
+jam sahib	Jām Sāhib		26.296	68.629	6869	PK
+villanueva	Villanueva		19.061	-97.719	6866	MX
+villa borjas	Villa Borjas		-31.812	-68.328	6850	AR
+gleisdorf	Gleisdorf		47.106	15.710	6830	AT
+mongmong toto maite village	Mongmong-Toto-Maite Village		13.469	144.782	6825	GU
+chalan pago ordot village	Chalan Pago-Ordot Village		13.447	144.759	6822	GU
+selcetta	Selcetta		41.765	12.475	6772	IT
+ipigua	Ipiguá		-20.657	-49.387	6761	BR
+villa azueta	Villa Azueta		18.074	-95.712	6754	MX
+segni	Segni		41.689	13.019	6713	IT
+villaverde del rio	Villaverde del Río		37.589	-5.874	6703	ES
+villadossola	Villadossola		46.071	8.267	6633	IT
+villasor	Villasor		39.381	8.943	6598	IT
+middlebury village	Middlebury (village)		44.016	-73.169	6588	US
+villa madero	Villa Madero		19.392	-101.279	6577	MX
+龙胜	Longsheng	龙胜	30.775	107.550	6576	CN
+villa verucchio	Villa Verucchio		44.005	12.436	6576	IT
+saint julien les villas	Saint-Julien-les-Villas		48.271	4.099	6542	FR
+cherry hills village	Cherry Hills Village		39.642	-104.959	6539	US
+villa garcia	Villa García		22.162	-101.955	6535	MX
+villa mariano matamoros	Villa Mariano Matamoros		19.327	-98.378	6527	MX
+мураново	Muranovo	Мураново	56.183	37.900	6500	RU
+villemandeur	Villemandeur		47.987	2.718	6498	FR
+vandenberg village	Vandenberg Village		34.708	-120.468	6497	US
+fanzhuang	Fanzhuang		39.194	117.335	6493	CN
+yona village	Yona Village		13.410	144.777	6484	GU
+करदचर	Koradacheri	कोरादाचेरी	10.770	79.492	6450	IN
+villa di serio	Villa di Serio		45.723	9.735	6404	IT
+дабратвір	Dobrotvir	Дабратвір	50.205	24.384	6381	UA
+burntisland	Burntisland		56.059	-3.237	6370	GB
+villa santa rosa	Villa Santa Rosa		-31.745	-68.314	6332	AR
+腴地乡	Yudi	腴地乡	29.003	108.915	6303	CN
+chastre villeroux blanmont	Chastre-Villeroux-Blanmont		50.609	4.642	6243	BE
+vill albese	Vill'Albese		45.797	9.189	6242	IT
+burnet	Burnet		30.758	-98.228	6239	US
+la ville du bois	La Ville-du-Bois		48.655	2.268	6224	FR
+villers saint paul	Villers-Saint-Paul		49.289	2.490	6216	FR
+villa d alme	Villa d'Almè		45.748	9.617	6208	IT
+campestre villas del alamo	Campestre Villas del Álamo		20.102	-98.707	6192	MX
+villaseta	Villaseta		37.299	13.559	6192	IT
+svesa	Svesa		51.951	33.934	6186	UA
+villa gonzalez ortega	Villa González Ortega		22.513	-101.914	6181	MX
+bikenibeu village	Bikenibeu Village		1.367	173.124	6170	KI
+villatora	Villatora		45.388	11.967	6154	IT
+village of oak creek big park	Village of Oak Creek (Big Park)		34.781	-111.762	6147	US
+villa cortese	Villa Cortese		45.567	8.887	6145	IT
+forest village lakhipathar	Forest Village Lakhipathar		27.453	95.581	6129	IN
+veggia villalunga	Veggia-Villalunga		44.561	10.756	6110	IT
+ewa villages	‘Ewa Villages		21.341	-158.040	6108	US
+enrique villanueva	Enrique Villanueva		9.276	123.647	6104	PH
+villa el salvador	Villa El Salvador		-31.453	-68.404	6103	AR
+villers le bouillet	Villers-le-Bouillet		50.577	5.259	6059	BE
+villa de maria	Villa de María		-29.907	-63.723	6035	AR
+marly la ville	Marly-la-Ville		49.082	2.503	6034	FR
+villa minetti	Villa Minetti		-28.622	-61.627	6022	AR
+artist village	Artist Village		19.032	73.043	6000	IN
+榕樹灣	Yung Shue Wan	榕樹灣	22.226	114.112	6000	HK
+vrutok	Vrutok		41.769	20.839	5999	MK
+villalonga	Villalonga		-39.917	-62.619	5987	AR
+villa alta	Villa Alta		19.293	-98.401	5974	MX
+villa park	Villa Park		33.814	-117.813	5964	US
+domsod	Dömsöd		47.090	19.011	5942	HU
+haiyang	Haiyang		39.059	123.170	5906	CN
+villa general belgrano	Villa General Belgrano		-31.978	-64.556	5888	AR
+villapinzon	Villapinzón		5.216	-73.595	5874	CO
+فاروق	Fārūq	فاروق	29.964	53.045	5860	IR
+villa ojo de agua	Villa Ojo de Agua		-29.503	-63.695	5832	AR
+villa di briano	Villa di Briano		41.000	14.161	5824	IT
+villabona	Villabona		43.185	-2.053	5822	ES
+villa de acambay de ruiz castaneda	Villa de Acambay de Ruíz Castañeda		19.956	-99.844	5807	MX
+the village of indian hill	The Village of Indian Hill		39.179	-84.335	5798	US
+tellico village	Tellico Village		35.683	-84.255	5791	US
+cheshire village	Cheshire Village		41.503	-72.900	5786	US
+borgonovo valtidone	Borgonovo Valtidone		45.014	9.443	5777	IT
+villa de cos	Villa de Cos		23.294	-102.347	5759	MX
+tirlyanskiy	Tirlyanskiy		54.211	58.581	5758	RU
+salgadinho	Salgadinho		-7.936	-35.633	5727	BR
+villa emilio carranza	Villa Emilio Carranza		19.970	-96.612	5727	MX
+villa riva	Villa Riva		19.181	-69.913	5700	DO
+villa san agustin	Villa San Agustín		-30.635	-67.468	5682	AR
+puerto palomas de villa	Puerto Palomas de Villa		31.778	-107.635	5659	MX
+villeneuve sur yonne	Villeneuve-sur-Yonne		48.082	3.297	5627	FR
+villa progreso	Villa Progreso		20.642	-99.836	5604	MX
+villemur sur tarn	Villemur-sur-Tarn		43.867	1.503	5580	FR
+chenar village	Chenar Village		27.202	73.760	5579	IN
+salgareda	Salgareda		45.705	12.488	5574	IT
+jan phyl village	Jan-Phyl Village		28.018	-81.770	5573	US
+авангард	Avanhard	Авангард	46.469	30.616	5554	UA
+manguzi	Manguzi		-26.991	32.751	5534	ZA
+nueva villa de padilla	Nueva Villa de Padilla		24.048	-98.901	5517	MX
+mayflower village	Mayflower Village		34.115	-118.010	5515	US
+ဝငတနဉတယ	Tanintharyi	ဝေင်ꩻတနိဉ်းတာယီ	12.090	99.012	5514	MM
+santa caterina villarmosa	Santa Caterina Villarmosa		37.590	14.036	5507	IT
+villmergen	Villmergen		47.350	8.248	5489	CH
+villanueva del ariscal	Villanueva del Ariscal		37.396	-6.141	5471	ES
+wake village	Wake Village		33.427	-94.106	5471	US
+villamuriel de cerrato	Villamuriel de Cerrato		41.949	-4.516	5437	ES
+sonsbeck	Sonsbeck		51.607	6.379	5430	DE
+glasgow village	Glasgow Village		38.754	-90.198	5429	US
+villa de arriaga	Villa de Arriaga		21.909	-101.382	5426	MX
+bacuag	Bacuag		9.608	125.639	5419	PH
+villas de alcala	Villas de Alcalá		25.915	-100.185	5405	MX
+progress village	Progress Village		27.900	-82.365	5392	US
+villa hernandarias	Villa Hernandarias		-31.231	-59.985	5375	AR
+ain karma	Ain Karma		34.007	-5.616	5372	MA
+haiyang	Haiyang		28.736	109.124	5352	CN
+villa union	Villa Unión		28.222	-100.726	5350	MX
+baguio villa	Baguio Villa		22.262	114.134	5339	HK
+nassau village ratliff	Nassau Village-Ratliff		30.511	-81.809	5337	US
+los villares	Los Villares		37.691	-3.819	5289	ES
+healthy village	Healthy Village		22.291	114.206	5278	HK
+bacurituba	Bacurituba		-2.706	-44.738	5252	BR
+tartaro	Tartaro		15.167	121.017	5231	PH
+dom silverio	Dom Silvério		-20.160	-42.968	5228	BR
+porto do mangue	Porto do Mangue		-5.068	-36.782	5228	BR
+villa el carmen	Villa El Carmen		11.980	-86.506	5219	NI
+villanueva del rio y minas	Villanueva del Río y Minas		37.655	-5.714	5213	ES
+гривенская	Grivenskaya	Гривенская	45.647	38.176	5208	RU
+万足镇	Wanzu	万足镇	29.214	108.214	5200	CN
+villas de irapuato	Villas de Irapuato		20.687	-101.405	5199	MX
+edwinstowe	Edwinstowe		53.195	-1.064	5188	GB
+villafranca de los caballeros	Villafranca de los Caballeros		39.428	-3.361	5181	ES
+mangampeta	Mangampeta		14.016	79.314	5175	IN
+villa huidobro	Villa Huidobro		-34.838	-64.587	5155	AR
+chimore	Chimoré		-16.994	-65.153	5147	BO
+villa union	Villa Union		28.217	-100.717	5147	MX
+cosio valtellino	Cosio Valtellino		46.135	9.552	5135	IT
+milton village	Milton Village		42.267	-71.072	5123	US
+villa de leyva	Villa de Leyva		5.634	-73.524	5103	CO
+san andres villa seca	San Andrés Villa Seca		14.578	-91.585	5102	GT
+villabe	Villabé		48.589	2.451	5090	FR
+villadose	Villadose		45.072	11.899	5086	IT
+villa pigna	Villa Pigna		42.833	13.634	5077	IT
+villennes sur seine	Villennes-sur-Seine		48.941	1.991	5070	FR
+villanueva del trabuco	Villanueva del Trabuco		37.028	-4.339	5067	ES
+villanuova sul clisi	Villanuova sul Clisi		45.599	10.453	5067	IT
+tartasesti	Tărtăşeşti		44.577	25.813	5066	RO
+villa raspa	Villa Raspa		42.455	14.185	5059	IT
+eagleton village	Eagleton Village		35.795	-83.932	5052	US
+tamazulapam villa del progreso	Tamazulapam Villa del Progreso		17.677	-97.573	5028	MX
+dona mencia	Doña Mencía		37.553	-4.356	5019	ES
+santana de mangueira	Santana de Mangueira		-7.555	-38.332	5010	BR
+mangrove bay	Mangrove Bay		22.528	113.964	5000	CN
+villa berna	Villa Berna		-31.914	-64.732	5000	AR
+manuk mangkaw	Manuk Mangkaw		4.800	119.850	4981	PH
+blingkong	Blingkong		6.588	124.890	4954	PH
+la ville aux dames	La Ville-aux-Dames		47.396	0.768	4925	FR
+mangas	Mangas		14.118	120.867	4911	PH
+peppermill village	Peppermill Village		38.895	-76.887	4895	US
+villanueva de la torre	Villanueva de la Torre		40.582	-3.298	4892	ES
+villa juarez	Villa Juárez		22.094	-102.070	4888	MX
+terranova da sibari	Terranova da Sibari		39.655	16.340	4887	IT
+independence and mango creek	Independence and Mango Creek		16.534	-88.419	4878	BZ
+huyen tung	Huyền Tụng		20.950	106.550	4876	VN
+mahaica village	Mahaica Village		6.682	-57.922	4867	GY
+sibagat	Sibagat		8.822	125.698	4865	PH
+mount hood village	Mount Hood Village		45.355	-121.981	4864	US
+luzhany	Luzhany		48.359	25.783	4837	UA
+selci lama	Selci-Lama		43.517	12.213	4837	IT
+domselaar	Domselaar		-35.072	-58.288	4814	AR
+kumhausen	Kumhausen		48.509	12.156	4812	DE
+villa aglipay	Villa Aglipay		15.466	120.453	4800	PH
+friendship village	Friendship Village		38.963	-77.089	4791	US
+providence village	Providence Village		33.233	-96.962	4786	US
+villages of oriole	Villages of Oriole		26.462	-80.153	4755	US
+burnt forest	Burnt Forest		0.217	35.432	4739	KE
+villa cura brochero	Villa Cura Brochero		-31.706	-65.019	4707	AR
+villa giardino	Villa Giardino		-31.050	-64.497	4679	AR
+sibabli	Sibabli		6.937	-7.164	4656	CI
+mangan	Mangan		27.510	88.522	4644	IN
+l etang la ville	L'Étang-la-Ville		48.870	2.057	4641	FR
+grandyle village	Grandyle Village		42.996	-78.955	4629	US
+villastellone	Villastellone		44.922	7.744	4629	IT
+شهردراز	Shahr Derāz	شهردراز	27.183	60.726	4618	IR
+villa hidalgo	Villa Hidalgo		22.354	-101.713	4617	MX
+meyreuil	Meyreuil		43.488	5.496	4611	FR
+cherokee village	Cherokee Village		36.298	-91.516	4603	US
+villars les dombes	Villars-les-Dombes		46.002	5.032	4587	FR
+villa magna	Villa Magna		19.684	-101.327	4577	MX
+villalba	Villalba		18.127	-66.492	4555	PR
+villamayor	Villamayor		40.999	-5.696	4538	ES
+villa d adda	Villa d'Adda		45.714	9.462	4530	IT
+velpke	Velpke		52.408	10.936	4506	DE
+cours la ville	Cours-la-Ville		46.100	4.317	4501	FR
+village of alamrah	Village of ALAMRAH		13.743	43.730	4500	YE
+whitmore village	Whitmore Village		21.514	-158.025	4499	US
+villa licenciado jesus teran calvillito	Villa Licenciado Jesús Terán (Calvillito)		21.825	-102.188	4481	MX
+lac alouette	Lac-Alouette		45.817	-73.959	4473	CA
+ramkan	Ramkān		26.865	56.037	4473	IR
+villa emiliano zapata	Villa Emiliano Zapata		19.364	-96.658	4469	MX
+villanova	Villanova		45.489	11.975	4467	IT
+σωτηρα	Sotíra	Σωτήρα	34.712	32.863	4444	CY
+villers le lac	Villers-le-Lac		47.063	6.667	4423	FR
+villanueva de algaidas	Villanueva de Algaidas		37.184	-4.450	4421	ES
+carmel valley village	Carmel Valley Village		36.506	-121.766	4407	US
+leisure village	Leisure Village		40.043	-74.185	4400	US
+villerest	Villerest		45.995	4.035	4397	FR
+villaverla	Villaverla		45.649	11.492	4391	IT
+villa rosa	Villa Rosa		42.851	13.920	4349	IT
+villeneuve	Villeneuve		46.399	6.927	4349	CH
+villas de la loma	Villas de la Loma		19.690	-101.299	4336	MX
+nova iorque	Nova Iorque		-6.734	-44.044	4320	BR
+san jose de bacum	San José de Bácum		27.515	-110.144	4318	MX
+villard de lans	Villard-de-Lans		45.072	5.556	4287	FR
+villa jimenez	Villa Jiménez		19.923	-101.747	4249	MX
+greene village	Greene Village		44.190	-70.140	4238	US
+bacum	Bácum		27.551	-110.083	4227	MX
+leisure village east	Leisure Village East		40.030	-74.164	4217	US
+burnham	Burnham		41.639	-87.557	4210	US
+toyoura	Toyoura		42.573	140.708	4205	JP
+villa de don fadrique	Villa de Don Fadrique		39.615	-3.219	4200	ES
+wayland	Wayland		42.674	-85.645	4166	US
+villarosa	Villarosa		37.588	14.171	4164	IT
+villahermosa	Villahermosa		5.031	-75.116	4155	CO
+blinsung	Blinsung		7.018	124.181	4151	PH
+lathrup village	Lathrup Village		42.496	-83.223	4135	US
+villanova mondovi	Villanova Mondovì		44.348	7.768	4101	IT
+villares de la reina	Villares de la Reina		41.008	-5.649	4079	ES
+salgado filho	Salgado Filho		-26.170	-53.361	4075	BR
+toyotomi	Toyotomi		45.102	141.775	4054	JP
+villa basilio nievas	Villa Basilio Nievas		-31.550	-68.733	4038	AR
+saint meen le grand	Saint-Méen-le-Grand		48.190	-2.192	4028	FR
+villas de la laguna	Villas de la Laguna		19.836	-99.090	4024	MX
+wood village	Wood Village		45.534	-122.419	4017	US
+gyalshing	Gyalshing		27.290	88.258	4013	IN
+villa general guemes	Villa General Guemes		-24.755	-59.489	4000	AR
+villalonga	Villalonga		38.886	-0.208	3996	ES
+villers bretonneux	Villers-Bretonneux		49.868	2.517	3996	FR
+villa paranacito	Villa Paranacito		-33.714	-58.658	3988	AR
+villachuato	Villachuato		20.148	-101.634	3986	MX
+bacungan	Bacungan		9.911	118.702	3975	PH
+villeneuve de la raho	Villeneuve-de-la-Raho		42.637	2.917	3973	FR
+villiers sur orge	Villiers-sur-Orge		48.660	2.300	3956	FR
+villamalea	Villamalea		39.367	-1.583	3955	ES
+villa madero	Villa Madero		19.528	-90.699	3954	MX
+village shires	Village Shires		40.203	-74.970	3949	US
+loxton	Loxton		-34.450	140.569	3947	AU
+yembayevo	Yembayevo		57.151	65.773	3944	RU
+agana heights village	Agana Heights Village		13.466	144.748	3940	GU
+佐盖多玛	Zuogaiduoma	佐盖多玛	35.056	103.126	3940	CN
+佐盖多玛乡	Zuogaiduoma	佐盖多玛乡	35.056	103.126	3940	CN
+teaoraereke village	Teaoraereke Village		1.333	173.012	3939	KI
+ermioni	Ermióni		37.385	23.247	3936	GR
+villar perosa	Villar Perosa		44.918	7.248	3930	IT
+zortea	Zortéa		-27.451	-51.555	3930	BR
+villedieu les poeles	Villedieu-les-Poêles		48.833	-1.217	3927	FR
+pu ohala village	Pū‘ōhala Village		21.408	-157.796	3921	US
+chimpay	Chimpay		-39.165	-66.146	3905	AR
+timahdit	Timahdit		33.237	-5.060	3895	MA
+village green	Village Green		43.133	-76.313	3891	US
+tarpey village	Tarpey Village		36.793	-119.701	3888	US
+villa isabela	Villa Isabela		19.816	-71.061	3887	DO
+villenoy	Villenoy		48.941	2.860	3887	FR
+mangero	Mangero		13.271	122.677	3874	PH
+villa guerrero	Villa Guerrero		21.983	-103.595	3869	MX
+cagbang	Cagbang		10.700	122.499	3856	PH
+villa rosario	Villa Rosario		8.780	-79.874	3843	PA
+villa victoria	Villa Victoria		19.440	-99.996	3827	MX
+villanueva de gallego	Villanueva de Gállego		41.769	-0.824	3809	ES
+villamediana de iregua	Villamediana de Iregua		42.427	-2.419	3807	ES
+villafranca de cordoba	Villafranca de Córdoba		37.963	-4.545	3799	ES
+villanova d asti	Villanova d'Asti		44.943	7.937	3798	IT
+villamanrique de la condesa	Villamanrique de la Condesa		37.245	-6.307	3779	ES
+mangas	Mangas		20.186	-99.249	3776	MX
+villareal	Villareal		11.566	124.928	3765	PH
+villaputzu	Villaputzu		39.441	9.576	3737	IT
+heritage village	Heritage Village		41.486	-73.238	3736	US
+burnopfield	Burnopfield		54.906	-1.725	3735	GB
+villa de la paz	Villa de la Paz		23.676	-100.712	3734	MX
+villafranca del bierzo	Villafranca del Bierzo		42.606	-6.811	3733	ES
+santiago chimalpa chimalpa	Santiago Chimalpa (Chimalpa)		19.569	-98.892	3727	MX
+mangusu	Mangusu		7.326	122.278	3710	PH
+villanueva	Villanueva		6.672	-73.174	3707	CO
+villefranche de lauragais	Villefranche-de-Lauragais		43.400	1.717	3701	FR
+manga	Manga		6.291	125.308	3681	PH
+xagħra	Xagħra		36.050	14.264	3680	MT
+villanueva de alcardete	Villanueva de Alcardete		39.673	-3.014	3658	ES
+taylor lake village	Taylor Lake Village		29.575	-95.050	3656	US
+spean thma	Spean Thma		11.467	104.891	3649	KH
+edmondson village	Edmondson Village		39.295	-76.682	3642	US
+villar del arzobispo	Villar del Arzobispo		39.733	-0.817	3626	ES
+villa urbi del rey	Villa URBI del Rey		19.841	-99.257	3616	MX
+villeneuve les beziers	Villeneuve-lès-Béziers		43.315	3.280	3607	FR
+villa general mitre	Villa General Mitre		-29.142	-62.655	3605	AR
+villa d agri	Villa d'Agri		40.354	15.828	3595	IT
+villanueva del fresno	Villanueva del Fresno		38.376	-7.168	3582	ES
+zepperen	Zepperen		50.821	5.248	3577	BE
+villa don bosco	Villa Don Bosco		-31.553	-68.339	3571	AR
+valtice	Valtice		48.741	16.755	3568	CZ
+tysovets	Tysovets		48.173	25.899	3556	UA
+villers semeuse	Villers-Semeuse		49.742	4.747	3547	FR
+ကနပင	Kan Pyaung	ကန်ပြောင်	16.683	96.411	3531	MM
+villa atuel	Villa Atuel		-34.830	-67.923	3531	AR
+aria	Aría		37.620	22.552	3529	GR
+leisure village west pine lake park	Leisure Village West-Pine Lake Park		40.004	-74.266	3493	US
+klaaswaal	Klaaswaal		51.770	4.446	3490	NL
+villa del rosario	Villa del Rosario		-30.796	-57.912	3488	AR
+orry la ville	Orry-la-Ville		49.133	2.511	3486	FR
+villa juarez	Villa Juárez		22.326	-100.267	3474	MX
+bawison	Bawison		5.938	120.874	3461	PH
+villafranca padovana	Villafranca Padovana		45.492	11.793	3452	IT
+ma ngay su	Ma Ngay Su		16.934	95.902	3448	MM
+villeneuve	Villeneuve		44.945	6.565	3444	FR
+villaescusa	Villaescusa		42.963	-4.167	3434	ES
+villasana de mena	Villasana de Mena		43.100	-3.283	3427	ES
+meyrargues	Meyrargues		43.637	5.527	3426	FR
+blind river	Blind River		46.183	-82.958	3422	CA
+villa santiago	Villa Santiago		18.980	-99.185	3408	MX
+villalba del alcor	Villalba del Alcor		37.397	-6.475	3406	ES
+valthermond	Valthermond		52.882	6.963	3385	NL
+spearman	Spearman		36.198	-101.192	3375	US
+villanueva de la reina	Villanueva de la Reina		38.004	-3.916	3373	ES
+berbenno di valtellina	Berbenno di Valtellina		46.166	9.747	3358	IT
+villanueva del rosario	Villanueva del Rosario		36.997	-4.365	3356	ES
+salgadinho	Salgadinho		-7.103	-36.845	3355	BR
+villavieja	Villavieja		39.850	-0.183	3352	ES
+mange	Mange		8.923	-12.857	3339	SL
+бехтеевка	Bekhteyevka	Бехтеевка	50.807	37.218	3332	RU
+puget ville	Puget-Ville		43.290	6.136	3330	FR
+bois de villers	Bois-de-Villers		50.390	4.824	3325	BE
+villaines la juhel	Villaines-la-Juhel		48.345	-0.280	3320	FR
+villeneuve	Villeneuve		43.894	5.863	3309	FR
+лугавчина	Lugavčina	Лугавчина	44.523	21.071	3300	RS
+villaviciosa de cordoba	Villaviciosa de Córdoba		38.083	-5.017	3298	ES
+agat village	Agat Village		13.383	144.660	3292	GU
+villa aldama	Villa Aldama		19.649	-97.223	3291	MX
+villarejo de orbigo	Villarejo de Órbigo		42.446	-5.905	3280	ES
+toyosato	Toyosato		36.921	138.446	3279	JP
+lam san village	Lam San Village		1.377	103.731	3270	SG
+village neuf	Village-Neuf		47.607	7.570	3267	FR
+villaba	Villaba		11.213	124.392	3266	PH
+toyokoro	Toyokoro		42.826	143.552	3262	JP
+torre del mangano	Torre del Mangano		45.252	9.130	3255	IT
+дабранка	Dobrianka	Дабранка	52.062	31.183	3250	UA
+villafranca piemonte	Villafranca Piemonte		44.788	7.508	3247	IT
+mangarine	Mangarine		12.351	121.098	3246	PH
+villingendorf	Villingendorf		48.200	8.583	3226	DE
+villa bartolomea	Villa Bartolomea		45.155	11.354	3221	IT
+village sodesucre	Village Sodesucre		9.606	-5.279	3221	CI
+talofofo village	Talofofo Village		13.355	144.758	3215	GU
+chimayo	Chimayo		36.004	-105.947	3177	US
+manguito	Manguito		22.587	-80.914	3155	CU
+burney	Burney		40.882	-121.661	3154	US
+villelaure	Villelaure		43.711	5.434	3132	FR
+лазурне	Lazurne	Лазурне	46.083	32.526	3119	UA
+лазурное	Lazurne	Лазурное	46.083	32.526	3119	UA
+лазурнэ	Lazurne	Лазурнэ	46.083	32.526	3119	UA
+villamassargia	Villamassargia		39.275	8.641	3119	IT
+shangqi village	Shangqi Village		24.411	118.216	3113	TW
+villa tapia	Villa Tapia		19.301	-70.422	3113	DO
+tartas	Tartas		43.832	-0.809	3105	FR
+villamar	Villamar		20.020	-102.596	3095	MX
+villa de almoloya de juarez	Villa de Almoloya de Juárez		19.370	-99.759	3091	MX
+villarrica	Villarrica		3.935	-74.600	3081	CO
+francisco villa	Francisco Villa		19.586	-98.462	3078	MX
+villafrati	Villafrati		37.906	13.485	3076	IT
+villarta de san juan	Villarta de San Juan		39.238	-3.423	3073	ES
+villafranca in lunigiana	Villafranca in Lunigiana		44.298	9.953	3070	IT
+toyoda	Toyoda		35.650	139.383	3068	JP
+մաղմուջուղ	Pemzashen	Մաղմուջուղ	40.586	43.943	3055	AM
+inarajan village	Inarajan Village		13.274	144.748	3052	GU
+villers bocage	Villers-Bocage		49.080	-0.654	3025	FR
+mangili	Mangili		6.003	125.684	3020	PH
+santiago chimaltenango	Santiago Chimaltenango		15.477	-91.697	3020	GT
+villarpando	Villarpando		18.659	-71.039	3016	DO
+villaconejos	Villaconejos		40.101	-3.483	3010	ES
+villasmundo	Villasmundo		37.251	15.091	3008	IT
+bad peterstal griesbach	Bad Peterstal-Griesbach		48.433	8.217	3006	DE
+villa juarez	Villa Juárez		21.689	-105.390	3000	MX
+villasimius	Villasimius		39.145	9.518	2999	IT
+gleichamberg	Gleichamberg		50.371	10.598	2997	DE
+mangouin	Mangouin		7.643	-7.607	2997	CI
+boyard ville	Boyard-Ville		45.967	-1.243	2991	FR
+kajiaman	Kajiaman		35.089	102.914	2986	CN
+race course	Race Course		17.836	-77.285	2974	JM
+baculin	Baculin		7.452	126.584	2971	PH
+edgecliff village	Edgecliff Village		32.658	-97.343	2970	US
+villa trinidad	Villa Trinidad		-30.215	-61.876	2945	AR
+ou bak roteh	Ou Bak Roteh		11.150	103.983	2943	KH
+villemoustaussou	Villemoustaussou		43.253	2.364	2943	FR
+villanterio	Villanterio		45.218	9.361	2932	IT
+snowmass village	Snowmass Village		39.213	-106.938	2916	US
+ciudad de villaldama	Ciudad de Villaldama		26.501	-100.427	2912	MX
+mangum	Mangum		34.872	-99.504	2910	US
+бехтери	Bekhtery	Бехтери	46.249	32.290	2909	UA
+мурафа	Murafa	Мурафа	50.047	35.329	2903	UA
+trinity ville	Trinity Ville		17.961	-76.514	2895	JM
+villarrubia	Villarrubia		37.850	-4.900	2893	ES
+villa emiliano zapata	Villa Emiliano Zapata		20.166	-102.992	2869	MX
+sinajana village	Sinajana Village		13.463	144.754	2853	GU
+villarrubia de santiago	Villarrubia de Santiago		39.986	-3.369	2852	ES
+mangawhai heads	Mangawhai Heads		-36.088	174.570	2850	NZ
+villa constitucion	Villa Constitución		-31.069	-57.849	2846	UY
+pioneer village	Pioneer Village		38.061	-85.678	2840	US
+ville marie	Ville-Marie		47.333	-79.433	2831	CA
+villa del dique	Villa del Dique		-32.176	-64.457	2829	AR
+venetian village	Venetian Village		42.399	-88.053	2826	US
+visani	Vişani		45.150	27.283	2819	RO
+miluvatka	Miluvatka		49.340	38.168	2818	UA
+villa ygatimi	Villa Ygatimí		-24.124	-55.644	2809	PY
+villa hidalgo	Villa Hidalgo		22.450	-100.678	2800	MX
+villamayor de gallego	Villamayor de Gállego		41.686	-0.772	2800	ES
+villa mugueta	Villa Mugueta		-33.311	-61.055	2789	AR
+villamar	Villamar		39.619	8.959	2788	IT
+villafranca	Villafranca		42.279	-1.746	2780	ES
+bairiki village	Bairiki Village		1.329	172.975	2766	KI
+villamayor de santiago	Villamayor de Santiago		39.731	-2.924	2766	ES
+cleebronn	Cleebronn		49.045	9.037	2762	DE
+villarosa	Villarosa		15.550	120.750	2759	PH
+burns	Burns		43.586	-119.054	2757	US
+chimanimani	Chimanimani		-19.800	32.867	2752	ZW
+villeveque	Villevêque		47.561	-0.424	2751	FR
+golm	Golm		52.406	12.967	2750	DE
+כפר מצר	Kafr Miṣr	כפר מצר	32.645	35.421	2750	IL
+villa diaz ordaz	Villa Díaz Ordaz		16.996	-96.433	2747	MX
+man ga leik	Man Ga leik		16.482	95.965	2739	MM
+мурафа	Murafa	Мурафа	48.770	28.214	2739	UA
+villany	Villány		45.869	18.454	2738	HU
+villavieja	Villavieja		3.221	-75.219	2730	CO
+villa del carmen	Villa del Carmen		-33.239	-56.009	2703	UY
+los mangos	Los Mangos		18.244	-95.122	2699	MX
+huyeh	Hūyeh		32.584	51.523	2698	IR
+villenauxe la grande	Villenauxe-la-Grande		48.583	3.550	2695	FR
+race	Rače		46.452	15.681	2693	SI
+villeneuve de berg	Villeneuve-de-Berg		44.557	4.502	2693	FR
+villelongue de la salanque	Villelongue-de-la-Salanque		42.727	2.982	2690	FR
+villeneuve la guyard	Villeneuve-la-Guyard		48.341	3.062	2684	FR
+villa atamisqui	Villa Atamisqui		-28.496	-63.817	2683	AR
+villano beach	Villano Beach		29.939	-81.302	2678	US
+burnettown	Burnettown		33.511	-81.852	2673	US
+chateau chinon ville	Château-Chinon(Ville)		47.067	3.933	2673	FR
+senador salgado filho	Senador Salgado Filho		-28.027	-54.544	2673	BR
+colyton	Colyton		50.740	-3.070	2668	GB
+burnett heads	Burnett Heads		-24.765	152.413	2667	AU
+tuxford	Tuxford		53.230	-0.893	2649	GB
+ازادی سرسنک	Taxe Cheya Azadiye	آزادی سرسنک	37.048	43.360	2643	IQ
+villa ridge	Villa Ridge		38.473	-90.887	2636	US
+kachina village	Kachina Village		35.097	-111.693	2622	US
+villers sur mer	Villers-sur-Mer		49.323	0.000	2622	FR
+san antonio villalongin	San Antonio Villalongín		19.533	-100.753	2621	MX
+san vicente chimalhuacan	San Vicente Chimalhuacán		19.025	-98.802	2616	MX
+canmaya diot	Canmaya Diot		9.938	124.094	2610	PH
+луганскае	Luhanske	Луганскае	48.445	38.255	2604	UA
+лугански	Luhanske	Лугански	48.445	38.255	2604	UA
+луганское	Luhanske	Луганское	48.445	38.255	2604	UA
+луганське	Luhanske	Луганське	48.445	38.255	2604	UA
+наково	Nakovo	Наково	45.875	20.567	2604	RS
+villanueva de la fuente	Villanueva de la Fuente		38.695	-2.696	2602	ES
+villa nicolas bravo	Villa Nicolás Bravo		18.215	-100.549	2601	MX
+la villa	La Villa		26.299	-97.929	2600	US
+villiers saint frederic	Villiers-Saint-Fréderic		48.817	1.883	2587	FR
+bage la ville	Bâgé-la-Ville		46.316	4.941	2581	FR
+villagrande strisaili	Villagrande Strisaili		39.959	9.509	2579	IT
+lake village	Lake Village		33.329	-91.282	2575	US
+xikou village	Xikou Village		24.443	118.236	2570	TW
+awahikro	Awahikro		8.300	-3.952	2562	CI
+mauboh	Mauboh		5.990	121.094	2561	PH
+plainfield village	Plainfield Village		41.677	-71.925	2557	US
+bocos	Bocos		16.926	121.057	2556	PH
+villefranche sur cher	Villefranche-sur-Cher		47.300	1.767	2553	FR
+arial	Arial		34.846	-82.642	2543	US
+santa maria chimalapa	Santa María Chimalapa		16.906	-94.683	2540	MX
+san hipolito chimalpa	San Hipólito Chimalpa		19.320	-98.250	2538	MX
+villa de las rosas	Villa de las Rosas		-31.947	-65.052	2535	AR
+la ermita nueva jerusalen	La Ermita (Nueva Jerusalén)		19.074	-101.507	2533	MX
+toyos	Toyós		15.550	-87.650	2530	HN
+villa valeria	Villa Valeria		-34.341	-64.921	2525	AR
+indian springs village	Indian Springs Village		33.355	-86.754	2523	US
+villa hidalgo	Villa Hidalgo		16.305	-93.155	2502	MX
+val thorens	Val Thorens		45.298	6.584	2500	FR
+villars sur ollon	Villars-sur-Ollon		46.298	7.056	2500	CH
+stitna nad vlari popov	Štítná nad Vláří-Popov		49.069	17.983	2500	CZ
+villeveyrac	Villeveyrac		43.501	3.606	2499	FR
+villasequilla de yepes	Villasequilla de Yepes		39.876	-3.731	2496	ES
+essex village	Essex Village		41.355	-72.391	2495	US
+la ermita	La Ermita		14.467	-87.067	2495	HN
+villa grove	Villa Grove		39.863	-88.162	2495	US
+villa de ramos	Villa de Ramos		22.830	-101.911	2494	MX
+maubourguet	Maubourguet		43.468	0.035	2492	FR
+mangoso	Mangoso		11.418	122.638	2466	PH
+blindenmarkt	Blindenmarkt		48.127	14.986	2465	AT
+morro agudo de goias	Morro Agudo de Goiás		-15.321	-50.057	2456	BR
+uus lavola	Uus-Lavola		61.043	28.102	2453	FI
+wild peach village	Wild Peach Village		29.084	-95.634	2452	US
+country club village	Country Club Village		39.832	-94.822	2449	US
+villa chalcatongo de hidalgo	Villa Chalcatongo de Hidalgo		17.032	-97.571	2447	MX
+kombara mangorasso	Kombara Mangorasso		7.998	-4.563	2446	CI
+villa morelos	Villa Morelos		20.004	-101.413	2446	MX
+valtierra	Valtierra		42.197	-1.635	2435	ES
+olea	Olea		15.862	120.494	2434	PH
+manga	Manga		13.272	123.462	2433	PH
+villahermosa	Villahermosa		13.046	123.713	2428	PH
+kajiadao	Kajiadao		35.117	102.994	2427	CN
+villahermosa	Villahermosa		38.750	-2.871	2422	ES
+villa pedergnano	Villa Pedergnano		45.585	9.994	2418	IT
+villamor	Villamor		6.704	124.520	2409	PH
+villedieu sur indre	Villedieu-sur-Indre		46.846	1.540	2400	FR
+raceland	Raceland		38.540	-82.728	2387	US
+funes villnoess	Funes - Villnoess		46.643	11.678	2379	IT
+كفيرت	Kufayrit	كفيرت	32.444	35.202	2376	PS
+villa de guadalupe	Villa de Guadalupe		25.514	-103.489	2376	MX
+blind bay	Blind Bay		50.883	-119.386	2369	CA
+villahermosa yaluma	Villahermosa Yaluma		16.334	-92.078	2368	MX
+chimalpa tlalayote	Chimalpa Tlalayote		19.665	-98.512	2363	MX
+villanova monteleone	Villanova Monteleone		40.503	8.471	2363	IT
+villatobas	Villatobas		39.902	-3.324	2356	ES
+ermita de guadalupe	Ermita de Guadalupe		22.587	-103.032	2351	MX
+porto valtravaglia	Porto Valtravaglia		45.961	8.681	2347	IT
+bawinkel	Bawinkel		52.601	7.410	2343	DE
+tartiki	Tartiki		37.582	68.133	2342	TJ
+villebarou	Villebarou		47.623	1.323	2341	FR
+fearrington village	Fearrington Village		35.804	-79.090	2339	US
+villeneuve saint germain	Villeneuve-Saint-Germain		49.380	3.360	2331	FR
+bacundao weste	Bacundao Weste		15.915	120.477	2323	PH
+red bank village	Red Bank Village		16.616	-88.559	2323	BZ
+villa del conte	Villa del Conte		45.585	11.859	2320	IT
+mangorei	Mangorei		-39.150	174.083	2310	NZ
+villa florida	Villa Florida		-26.411	-57.121	2305	PY
+villar dora	Villar Dora		45.115	7.384	2305	IT
+ermita	Ermita		10.900	122.717	2304	PH
+villeneuve de marsan	Villeneuve-de-Marsan		43.893	-0.307	2301	FR
+eita village	Eita Village		1.362	173.081	2299	KI
+villa nueva	Villa Nueva		14.032	-87.141	2295	HN
+panorama village	Panorama Village		30.381	-95.494	2293	US
+uramita	Uramita		6.899	-76.174	2292	CO
+villafranca d asti	Villafranca d'Asti		44.915	8.027	2289	IT
+villablanca	Villablanca		37.302	-7.344	2286	ES
+north spearfish	North Spearfish		44.507	-103.892	2285	US
+villar del rey	Villar del Rey		39.133	-6.848	2279	ES
+villanova	Villanova		44.500	11.431	2276	IT
+villaspeciosa	Villaspeciosa		39.311	8.926	2269	IT
+villers outreaux	Villers-Outréaux		50.036	3.299	2261	FR
+villaz	Villaz		45.951	6.194	2259	FR
+villa isla	Villa Isla		15.770	120.867	2256	PH
+mangga	Mangga		15.250	120.909	2247	PH
+jit	Jīt		32.214	35.171	2243	PS
+villedieu la blouere	Villedieu-la-Blouère		47.147	-1.063	2236	FR
+villafranca del cid	Villafranca del Cid		40.429	-0.258	2227	ES
+sollies ville	Solliès-Ville		43.183	6.038	2222	FR
+santa catarina villanueva	Santa Catarina Villanueva		18.999	-97.615	2220	MX
+ဝက	Wea Gyi	ဝဲကြီး	16.639	96.461	2214	MM
+manga	Manga		17.701	121.860	2211	PH
+puerto villamil	Puerto Villamil		-0.955	-90.967	2200	EC
+коса	Kosa	Коса	59.945	54.992	2199	RU
+villa de garcia marquez	Villa de García Márquez		20.431	-102.495	2199	MX
+valtournenche	Valtournenche		45.876	7.624	2198	IT
+san roman village	San Roman Village		16.653	-88.474	2195	BZ
+villa	Villa		46.204	10.134	2194	IT
+villa raverio	Villa Raverio		45.692	9.262	2194	IT
+bertha shaft village	Bertha Shaft Village		-26.755	27.939	2193	ZA
+sibaguan	Sibaguan		11.558	122.714	2174	PH
+krombach	Krombach		50.083	9.206	2172	DE
+villanova d albenga	Villanova d'Albenga		44.047	8.143	2171	IT
+mangbara	Mangbara		8.108	-6.706	2170	CI
+puia villanova	Puia-Villanova		45.862	12.571	2167	IT
+villanueva de la jara	Villanueva de la Jara		39.433	-1.933	2166	ES
+villa bustos	Villa Bustos		-29.286	-67.021	2165	AR
+merizo village	Merizo Village		13.266	144.669	2152	GU
+villa manzano	Villa Manzano		-38.681	-68.216	2150	AR
+villa musone	Villa Musone		43.446	13.603	2150	IT
+villa santina	Villa Santina		46.414	12.924	2145	IT
+villarrasa	Villarrasa		37.388	-6.606	2142	ES
+selce	Selce		48.763	19.203	2140	SK
+valtimo	Valtimo		63.667	28.800	2140	FI
+asan maina village	Asan-Maina Village		13.472	144.717	2137	GU
+mahaicony village	Mahaicony Village		6.572	-57.806	2130	GY
+villarbasse	Villarbasse		45.045	7.468	2128	IT
+шкільне	Shkilne	Шкільне	45.058	33.897	2127	UA
+villadecanes	Villadecanes		42.580	-6.760	2124	ES
+yapeyu	Yapeyú		-29.469	-56.818	2124	AR
+bukit mandai village	Bukit Mandai Village		1.412	103.757	2120	SG
+bonriki village	Bonriki Village		1.381	173.139	2119	KI
+santiago yeche	Santiago Yeche		19.707	-99.708	2111	MX
+villefranque	Villefranque		43.437	-1.453	2104	FR
+villeneuve	Villeneuve		44.437	2.031	2098	FR
+dambach la ville	Dambach-la-Ville		48.324	7.425	2087	FR
+villa potenza	Villa Potenza		43.321	13.426	2086	IT
+kromberk	Kromberk		45.961	13.666	2081	SI
+villa ascasubi	Villa Ascasubi		-32.163	-63.892	2081	AR
+aria	Aria		37.574	22.835	2080	GR
+villapiana lido	Villapiana Lido		39.812	16.488	2076	IT
+villanova	Villanova		44.448	12.050	2069	IT
+sant angelo in villa giglio	Sant'Angelo in Villa-Giglio		41.662	13.429	2063	IT
+chevy chase village	Chevy Chase Village		38.969	-77.079	2060	US
+villalon de campos	Villalón de Campos		42.100	-5.034	2051	ES
+villa san giuseppe	Villa San Giuseppe		42.869	13.745	2050	IT
+burns flat	Burns Flat		35.349	-99.170	2049	US
+villa lagarina	Villa Lagarina		45.918	11.033	2048	IT
+villanueva de la vera	Villanueva de la Vera		40.130	-5.463	2046	ES
+فرود کوار	Forūd	فرود کوار	29.229	52.736	2043	IR
+villa burruyacu	Villa Burruyacú		-26.500	-64.744	2037	AR
+villar focchiardo	Villar Focchiardo		45.112	7.238	2037	IT
+sibari	Sibari		39.747	16.455	2027	IT
+bethlehem village	Bethlehem Village		41.640	-73.203	2021	US
+ermidas	Ermidas		38.000	-8.380	2020	PT
+villers sous saint leu	Villers-sous-Saint-Leu		49.212	2.395	2020	FR
+burnham	Burnham		40.639	-77.569	2018	US
+mohoro	Mohoro		-11.827	43.454	2014	KM
+temaiku village	Temaiku Village		1.363	173.162	2011	KI
+chimalapa	Chimalapa		20.188	-98.160	2008	MX
+marcilly en villette	Marcilly-en-Villette		47.765	2.023	2005	FR
+selcikler	Selçikler		38.498	29.655	2002	TR
+al medy village قرية المدي	Al-Medy Village, قرية المدي		14.402	43.792	2000	YE
+san mango piemonte	San Mango Piemonte		40.700	14.839	2000	IT
+southchurch village	Southchurch Village		51.540	0.729	2000	GB
+усть луга	Ust’-Luga	Усть-Луга	59.668	28.287	2000	RU
+teakettle village	Teakettle Village		17.230	-88.855	1999	BZ
+հաջիգարը	Lernapat	Հաջիգարը	40.815	44.393	1994	AM
+հաջիկարա	Lernapat	Հաջիկարա	40.815	44.393	1994	AM
+հաջիղարա	Lernapat	Հաջիղարա	40.815	44.393	1994	AM
+north fork village	North Fork Village		39.336	-83.029	1991	US
+selce	Selce		42.035	20.940	1991	MK
+villa ceccolini	Villa Ceccolini		43.865	12.836	1989	IT
+villaggio del pino le ginestre	Villaggio del Pino-Le Ginestre		37.583	15.004	1980	IT
+el mango	El Mangó		18.234	-65.880	1979	PR
+mangonia park	Mangonia Park		26.760	-80.074	1979	US
+montagna in valtellina	Montagna in Valtellina		46.178	9.903	1973	IT
+santa rosa village	Santa Rosa Village		16.666	-88.454	1958	BZ
+villas fundadores fraccionamiento	Villas Fundadores [Fraccionamiento]		20.378	-99.909	1956	MX
+la queue les yvelines	La Queue-les-Yvelines		48.800	1.767	1939	FR
+villa independencia	Villa Independencia		-31.625	-68.314	1938	AR
+villa d ogna	Villa d'Ogna		45.905	9.931	1935	IT
+villa dominguez	Villa Domínguez		-31.986	-58.962	1925	AR
+villa rumipal	Villa Rumipal		-32.189	-64.479	1922	AR
+اكتابة	Iktābah	إكتابة	32.327	35.053	1919	PS
+villa ciambra	Villa Ciambra		38.061	13.320	1919	IT
+villa de santiago chazumba	Villa de Santiago Chazumba		18.189	-97.680	1918	MX
+villadiego	Villadiego		42.516	-4.010	1907	ES
+manuel villalongin	Manuel Villalongín		20.238	-101.527	1906	MX
+cle elum	Cle Elum		47.195	-120.939	1901	US
+villamanta	Villamanta		40.299	-4.109	1901	ES
+seine bight village	Seine Bight Village		16.569	-88.365	1895	BZ
+ville sur haine	Ville-sur-Haine		50.477	4.064	1888	BE
+hardwick village	Hardwick Village		53.274	-1.043	1881	GB
+tabwakea village	Tabwakea Village		2.016	-157.488	1881	KI
+champlitte la ville	Champlitte-la-Ville		47.613	5.532	1880	FR
+ashwell	Ashwell		52.039	-0.154	1870	GB
+villers l eveque	Villers-l'Évêque		50.705	5.440	1861	BE
+changi village	Changi Village		1.390	103.987	1850	SG
+ditfurt	Ditfurt		51.833	11.200	1846	DE
+villa sola de vega	Villa Sola de Vega		16.518	-96.978	1846	MX
+san atenogenes la villita	San Atenógenes (La Villita)		23.991	-104.017	1844	MX
+villa hidalgo yalalag	Villa Hidalgo Yalálag		17.185	-96.179	1844	MX
+cernay la ville	Cernay-la-Ville		48.673	1.974	1841	FR
+limetz villez	Limetz-Villez		49.067	1.550	1838	FR
+villar del olmo	Villar del Olmo		40.335	-3.234	1835	ES
+makin village	Makin Village		3.364	172.984	1834	KI
+villandro villanders	Villandro - Villanders		46.631	11.537	1830	IT
+london village	London Village		1.985	-157.475	1829	KI
+villa iris	Villa Iris		-38.172	-63.236	1824	AR
+villair amerique	Villair-Amerique		45.748	7.390	1820	IT
+villers ecalles	Villers-Écalles		49.541	0.919	1817	FR
+wayland	Wayland		42.568	-77.590	1813	US
+village of the branch	Village of the Branch		40.856	-73.187	1811	US
+la mohonera	La Mohonera		17.638	-99.202	1808	MX
+sosdala	Sösdala		56.040	13.678	1808	SE
+dom shahr	Dom Shahr		27.270	57.013	1806	IR
+burnt store marina	Burnt Store Marina		26.765	-82.051	1793	US
+banraeaba village	Banraeaba Village		1.345	173.035	1789	KI
+sathonay village	Sathonay-Village		45.833	4.878	1786	FR
+nawerewere village	Nawerewere Village		1.364	173.139	1780	KI
+burns lake	Burns Lake		54.230	-125.761	1779	CA
+puerto villarroel	Puerto Villarroel		-16.843	-64.800	1778	BO
+mohoneras	Mohoneras		17.235	-99.516	1777	MX
+шуьита	Shatoy	Шуьйта	42.872	45.691	1775	RU
+шуьита гіала	Shatoy	Шуьйта-ГІала	42.872	45.691	1775	RU
+uis	Uis		-21.218	14.866	1771	NA
+косава	Kosava	Косава	52.758	25.155	1770	BY
+villeneuve le comte	Villeneuve-le-Comte		48.814	2.830	1764	FR
+ariano	Ariano		44.946	12.124	1762	IT
+villevaude	Villevaudé		48.918	2.652	1760	FR
+ramkrishnapur	Rāmkrishnapur		23.222	89.257	1756	BD
+villa san pietro	Villa San Pietro		39.036	8.997	1756	IT
+el sauz el sauz de villasenor	El Sauz (El Sauz de Villaseñor)		20.411	-100.797	1751	MX
+villaturiel	Villaturiel		42.518	-5.486	1748	ES
+villie morgon	Villié-Morgon		46.162	4.681	1748	FR
+concepcion chimalpa	Concepción Chimalpa		19.216	-98.198	1747	MX
+visano	Visano		45.317	10.371	1744	IT
+villejust	Villejust		48.683	2.236	1742	FR
+stoßdorf	Stoßdorf		50.782	7.251	1739	DE
+ponte in valtellina	Ponte in Valtellina		46.175	9.978	1730	IT
+son sardina	Son Sardina		39.620	2.657	1729	ES
+visan	Visan		44.315	4.950	1727	FR
+trio village	Trio Village		16.515	-88.636	1726	BZ
+villanova monferrato	Villanova Monferrato		45.181	8.478	1717	IT
+burnt church	Burnt Church		47.199	-65.140	1715	CA
+villacarriedo	Villacarriedo		43.229	-3.811	1711	ES
+zepponami	Zepponami		42.525	12.054	1707	IT
+ariano	Ariano		40.657	15.025	1704	IT
+villaurbana	Villaurbana		39.885	8.778	1701	IT
+puerta de mangos	Puerta de Mangos		21.718	-105.336	1697	MX
+سارلی مختوم	Sārlī Makhtūm	سارلی مختوم	37.283	55.217	1695	IR
+villanueva de tapia	Villanueva de Tapia		37.183	-4.334	1695	ES
+mussy la ville	Mussy-la-Ville		49.570	5.662	1694	BE
+blindheim	Blindheim		48.631	10.620	1693	DE
+villalba de los barros	Villalba de los Barros		38.613	-6.509	1691	ES
+villalba	Villalba		37.655	13.845	1689	IT
+ambo village	Ambo Village		1.353	173.043	1688	KI
+villa de las flores	Villa de las Flores		20.576	-97.434	1687	MX
+villas del campo	Villas del Campo		19.180	-99.612	1685	MX
+ville	Villé		48.343	7.303	1685	FR
+totontepec villa de morelos	Totontepec Villa de Morelos		17.257	-96.028	1684	MX
+maubec	Maubec		43.844	5.139	1682	FR
+луганск	Lugansk	Луганск	52.643	77.334	1677	KZ
+луганськ	Lugansk	Луганськ	52.643	77.334	1677	KZ
+villamorelos	Villamorelos		16.480	-93.928	1677	MX
+bacu abis	Bacu Abis		39.243	8.465	1673	IT
+jugenheim	Jugenheim		49.894	8.085	1673	DE
+manglisi	Manglisi		41.697	44.385	1673	GE
+villa talea de castro	Villa Talea de Castro		17.360	-96.250	1673	MX
+village sodefel	Village-Sodefel		9.622	-5.315	1673	CI
+villiers sur morin	Villiers-sur-Morin		48.861	2.878	1673	FR
+villaralbo	Villaralbo		41.492	-5.684	1672	ES
+villanueva del duque	Villanueva del Duque		38.383	-5.000	1669	ES
+piti village	Piti Village		13.463	144.693	1666	GU
+burnsville	Burnsville		35.917	-82.301	1660	US
+villafames	Villafamés		40.117	-0.050	1660	ES
+villesse	Villesse		45.865	13.444	1659	IT
+вильча	Vilcha	Вильча	50.246	36.942	1658	UA
+villa guerrero	Villa Guerrero		20.697	-99.761	1651	MX
+burnsville	Burnsville		35.112	-80.245	1641	US
+villeblevin	Villeblevin		48.324	3.080	1636	FR
+san juan ermita	San Juan Ermita		14.765	-89.430	1623	GT
+villa poma	Villa Poma		45.002	11.114	1621	IT
+patton village	Patton Village		30.193	-95.169	1620	US
+villacastin	Villacastín		40.780	-4.414	1619	ES
+wood street village	Wood Street Village		51.251	-0.637	1619	GB
+saint germain village	Saint-Germain-Village		49.349	0.503	1617	FR
+villa montemorelos	Villa Montemorelos		23.991	-104.480	1617	MX
+ckyne	Čkyně		49.115	13.829	1616	CZ
+سلونغ	Sīlvānā	سَلوَنَغ	37.422	44.853	1614	IR
+jamshog	Jämshög		56.233	14.517	1612	SE
+villalpando	Villalpando		41.865	-5.412	1611	ES
+burns harbor	Burns Harbor		41.626	-87.133	1609	US
+villanova del ghebbo canton	Villanova del Ghebbo Canton		45.059	11.643	1604	IT
+coal run village	Coal Run Village		37.513	-82.558	1602	US
+villaseca de la sagra	Villaseca de la Sagra		39.962	-3.883	1602	ES
+villersexel	Villersexel		47.551	6.433	1601	FR
+villemoirieu	Villemoirieu		45.719	5.226	1600	FR
+bad gleichenberg	Bad Gleichenberg		46.876	15.909	1593	AT
+sun village	Sun Village		-25.359	27.103	1592	ZA
+villata	Villata		45.386	8.433	1590	IT
+cantera de villagran	Cantera de Villagrán		19.841	-99.309	1588	MX
+mangajou	Mangajou		-12.844	45.117	1588	YT
+villemeux sur eure	Villemeux-sur-Eure		48.673	1.465	1586	FR
+villa concepcion del tio	Villa Concepción del Tío		-31.322	-62.814	1585	AR
+villa mercedes	Villa Mercedes		-30.108	-68.703	1580	AR
+kromsdorf	Kromsdorf		51.000	11.367	1577	DE
+brookside village	Brookside Village		29.587	-95.325	1570	US
+villa urquiza	Villa Urquiza		-31.648	-60.375	1566	AR
+burnhaupt le haut	Burnhaupt-le-Haut		47.732	7.144	1562	FR
+fanzolo	Fanzolo		45.712	11.990	1562	IT
+villeneuve de riviere	Villeneuve-de-Rivière		43.121	0.666	1552	FR
+grand canyon village	Grand Canyon Village		36.046	-112.154	1550	US
+villaguattera	Villaguattera		45.444	11.818	1550	IT
+cabanac et villagrains	Cabanac-et-Villagrains		44.600	-0.550	1548	FR
+villar de rena	Villar de Rena		39.077	-5.811	1540	ES
+ներքին հաջիղալա	Nerkin Bazmaberd	Ներքին Հաջիղալա	40.339	44.014	1537	AM
+κυργια	Kýria	Κύργια	41.099	24.289	1535	GR
+villar saint pancrace	Villar-Saint-Pancrace		44.873	6.627	1528	FR
+menchykury	Menchykury		47.073	34.803	1527	UA
+villa mantero	Villa Mantero		-32.398	-58.746	1526	AR
+burniston	Burniston		54.324	-0.448	1523	GB
+villanova	Villanova		43.739	12.935	1521	IT
+villa hermosa las pozas	Villa Hermosa (Las Pozas)		17.634	-101.466	1519	MX
+villegailhenc	Villegailhenc		43.269	2.355	1517	FR
+agudzera	Agudzera		42.920	41.100	1516	GE
+villamanrique	Villamanrique		38.546	-2.997	1506	ES
+loma de bacum	Loma de Bácum		27.588	-110.086	1503	MX
+maubec	Maubec		45.567	5.264	1497	FR
+segny	Ségny		46.296	6.073	1493	FR
+villanova	Villanova		42.383	14.123	1493	IT
+villa de los ninos	Villa de los Niños		20.407	-103.542	1490	MX
+rodney village	Rodney Village		39.132	-75.532	1487	US
+villapiana	Villapiana		39.846	16.455	1480	IT
+villaggio del sole	Villaggio del Sole		45.614	9.107	1477	IT
+burns	Burns		36.053	-87.313	1473	US
+villa san justo	Villa San Justo		-32.446	-58.435	1473	AR
+villnachern	Villnachern		47.471	8.160	1473	CH
+chimeneas	Chimeneas		37.131	-3.821	1472	ES
+el sibal	El Sibal		16.980	-91.491	1472	MX
+villa reduccion	Villa Reducción		-33.201	-63.862	1467	AR
+menestreau en villette	Ménestreau-en-Villette		47.700	2.023	1466	FR
+հաջի նազար	Kamo	Հաջի Նազար	40.826	43.951	1465	AM
+հաջի նազար կուլի	Kamo	Հաջի Նազար Կուլի	40.826	43.951	1465	AM
+հաջի նազար ղուլի	Kamo	Հաջի Նազար Ղուլի	40.826	43.951	1465	AM
+salgen	Salgen		48.131	10.479	1459	DE
+villers bocage	Villers-Bocage		49.998	2.317	1457	FR
+golmes	Golmés		41.634	0.931	1456	ES
+villanova	Villanova		45.640	9.392	1455	IT
+schutzen am gebirge	Schützen am Gebirge		47.852	16.623	1453	AT
+villa fontana	Villa Fontana		44.495	11.609	1453	IT
+villanueva de san juan	Villanueva de San Juan		37.050	-5.175	1450	ES
+villiers en lieu	Villiers-en-Lieu		48.668	4.898	1448	FR
+san mango d aquino	San Mango d'Aquino		39.060	16.192	1447	IT
+blinkpan	Blinkpan		-26.083	29.433	1446	ZA
+villa gregorio garcia	Villa Gregorio García		25.753	-103.352	1446	MX
+san jose villarreal	San José Villarreal		19.533	-97.897	1444	MX
+san miguel chimalapa	San Miguel Chimalapa		16.714	-94.748	1444	MX
+alounamouenou	Alounamouénou		7.524	-3.801	1438	CI
+potters village	Potters Village		17.113	-61.820	1433	AG
+villers le temple	Villers-le-Temple		50.509	5.371	1431	BE
+villimpenta	Villimpenta		45.141	11.032	1426	IT
+ye chaung	Ye Chaung		16.715	96.153	1424	MM
+velda village	Velda Village		38.690	-90.294	1420	US
+sibanilja pocolum	Sibaniljá Pocolum		16.876	-92.461	1419	MX
+villa d asolo	Villa d'Asolo		45.772	11.900	1419	IT
+villanovafranca	Villanovafranca		39.644	9.002	1416	IT
+գարգառ	Gargar	Գարգառ	40.958	44.442	1414	AM
+գարգար	Gargar	Գարգար	40.958	44.442	1414	AM
+la villedieu du clain	La Villedieu-du-Clain		46.455	0.370	1414	FR
+cunettone villa	Cunettone-Villa		45.588	10.518	1412	IT
+selci ðakovacki	Selci Ðakovački		45.309	18.350	1412	HR
+villebernier	Villebernier		47.254	-0.031	1407	FR
+villa rotaria	Villa Rotaria		17.194	-100.669	1404	MX
+وادي رحال	Wādī Raḩḩāl	وادي رحال	31.665	35.167	1401	PS
+zarjan	Zarjān		28.938	53.215	1400	IR
+villaralto	Villaralto		38.450	-4.983	1398	ES
+villotta	Villotta		45.863	12.754	1397	IT
+mountain village	Mountain Village		37.931	-107.856	1395	US
+villabassa	Villabassa		46.738	12.173	1390	IT
+villoria	Villoría		40.994	-5.374	1390	ES
+benalua de las villas	Benalúa de las Villas		37.427	-3.683	1386	ES
+bacu	Bâcu		44.483	25.889	1386	RO
+villafranca sicula	Villafranca Sicula		37.588	13.290	1383	IT
+villigen	Villigen		47.527	8.215	1381	CH
+villers sur coudun	Villers-sur-Coudun		49.483	2.805	1377	FR
+buota village	Buota Village		1.391	173.131	1373	KI
+villers la montagne	Villers-la-Montagne		49.472	5.825	1373	FR
+villa hidalgo	Villa Hidalgo		30.162	-109.321	1372	MX
+villarotta	Villarotta		44.925	10.744	1372	IT
+villapinta	Villapinta		46.175	9.680	1371	IT
+mangawhai	Mangawhai		-36.117	174.567	1370	NZ
+villa estense	Villa Estense		45.175	11.670	1369	IT
+כפר מנחם	Kfar Menaẖem	כְּפַר מְנַחֵם	31.731	34.835	1366	IL
+beechwood village	Beechwood Village		38.255	-85.631	1365	US
+byera village	Byera Village		13.256	-61.120	1365	VC
+villanubla	Villanubla		41.699	-4.842	1365	ES
+villafalletto	Villafalletto		44.546	7.541	1364	IT
+francisco villa	Francisco Villa		16.214	-93.337	1360	MX
+sibaca	Sibacá		16.931	-92.140	1359	MX
+golmayo	Golmayo		41.766	-2.523	1358	ES
+villa hermosa	Villa Hermosa		16.939	-99.330	1358	MX
+villa insurgentes el calabazal	Villa Insurgentes (El Calabazal)		23.743	-103.843	1355	MX
+san jose villa de allende	San José Villa de Allende		19.375	-100.149	1354	MX
+феневичи	Fenevychi	Феневичи	50.853	30.071	1350	UA
+феневичі	Fenevychi	Феневичі	50.853	30.071	1350	UA
+zeppelinheim	Zeppelinheim		50.035	8.613	1350	DE
+rosendale village	Rosendale Village		41.850	-74.074	1349	US
+salguero	Salguero		18.410	-100.627	1347	MX
+villers perwin	Villers-Perwin		50.528	4.480	1347	BE
+villagonzalo	Villagonzalo		38.863	-6.197	1344	ES
+villagran	Villagrán		24.473	-99.491	1343	MX
+villiers en plaine	Villiers-en-Plaine		46.409	-0.537	1343	FR
+chalan piao village	Chalan Piao village		15.141	145.700	1338	MP
+fraccionamiento villas de la llave	Fraccionamiento Villas de la Llave		18.916	-96.991	1334	MX
+villanova	Villanova		44.689	10.917	1331	IT
+fraccionamiento villa jardin	Fraccionamiento Villa Jardín		20.992	-101.852	1330	MX
+villa madero	Villa Madero		18.410	-100.449	1325	MX
+pecos	Pecos		35.574	-105.675	1324	US
+vercel villedieu le camp	Vercel-Villedieu-le-Camp		47.183	6.401	1321	FR
+villaggio residenziale	Villaggio Residenziale		45.528	9.467	1319	IT
+villefranche d allier	Villefranche-d'Allier		46.397	2.857	1319	FR
+grcec	Grčec		41.988	21.330	1315	MK
+julian villagran	Julián Villagrán		20.397	-99.104	1314	MX
+bad pirawarth	Bad Pirawarth		48.452	16.598	1310	AT
+san ildefonso villa alta	San Ildefonso Villa Alta		17.338	-96.153	1309	MX
+лугавая слабада	Luhavaya Slabada	Лугавая Слабада	53.782	27.843	1306	BY
+villereversure	Villereversure		46.185	5.383	1306	FR
+villevieille	Villevieille		43.788	4.098	1304	FR
+villa	Villa		45.718	10.279	1301	IT
+villedomer	Villedômer		47.547	0.888	1301	FR
+hikkaduwa	Hikkaduwa		6.141	80.101	1300	LK
+burnhaupt le bas	Burnhaupt-le-Bas		47.718	7.161	1298	FR
+general francisco villa	General Francisco Villa		18.744	-102.250	1298	MX
+selce	Selce		45.156	14.721	1298	HR
+今井	Imai	今井	34.513	136.124	1295	JP
+ville sous la ferte	Ville-sous-la-Ferté		48.121	4.790	1293	FR
+la manga 2da seccion el jobal	La Manga 2da. Sección (El Jobal)		18.019	-92.869	1292	MX
+villa caldari	Villa Caldari		42.296	14.362	1289	IT
+chimilin	Chimilin		45.575	5.596	1287	FR
+przodkowo	Przodkowo		54.380	18.288	1286	PL
+mangesh	Mangêsh		37.036	43.096	1285	IQ
+villereal	Villeréal		44.637	0.743	1285	FR
+villers pol	Villers-Pol		50.285	3.614	1284	FR
+луганка	Luhanka	Луганка	48.190	33.287	1283	UA
+villenbach	Villenbach		48.509	10.615	1283	DE
+villers poterie	Villers-Poterie		50.354	4.549	1283	BE
+głuszyca gorna	Głuszyca Górna		50.666	16.376	1278	PL
+villa hidalgo el cubo	Villa Hidalgo (El Cubo)		18.162	-100.315	1278	MX
+luogosanto	Luogosanto		41.047	9.206	1277	IT
+la quemada	La Quemada		28.846	-107.021	1272	MX
+maubray	Maubray		50.551	3.504	1272	BE
+villiers le morhier	Villiers-le-Morhier		48.620	1.563	1271	FR
+villa vicentina	Villa Vicentina		45.814	13.393	1270	IT
+san giacomo delle segnate	San Giacomo delle Segnate		44.974	11.034	1264	IT
+mangulile	Mangulile		15.067	-86.800	1263	HN
+villette de vienne	Villette-de-Vienne		45.590	4.915	1263	FR
+villa escolar	Villa Escolar		-26.623	-58.670	1261	AR
+טירת יהידה	Tirat Yehuda	טירת יהידה	32.014	34.934	1256	IL
+villamanan	Villamañán		42.322	-5.582	1252	ES
+villa san giovanni in tuscia	Villa San Giovanni in Tuscia		42.279	12.053	1251	IT
+villaudric	Villaudric		43.830	1.432	1250	FR
+mango	Mango		8.788	-3.179	1248	CI
+blinleu	Blinleu		7.050	-8.108	1247	CI
+小島	Koshima	小島	30.235	130.535	1245	JP
+san pedro chimay	San Pedro Chimay		20.866	-89.579	1241	MX
+salgesch	Salgesch		46.312	7.571	1240	CH
+burnham	Burnham		-43.617	172.317	1239	NZ
+la quemada	La Quemada		20.972	-104.048	1238	MX
+sergio villasenor	Sergio Villaseñor		20.645	-100.421	1238	MX
+la ville aux clercs	La Ville-aux-Clercs		47.918	1.085	1237	FR
+aloussou	Aloussou		7.608	-3.798	1234	CI
+villa santa maria	Villa Santa Maria		41.951	14.351	1229	IT
+timan	Timan		8.175	-6.739	1227	CI
+villiers sur loir	Villiers-sur-Loir		47.805	0.998	1215	FR
+guinglo ville	Guinglo-Ville		7.188	-7.409	1214	CI
+villepinte	Villepinte		43.282	2.087	1214	FR
+муравльовка	Muravlivka	Муравльовка	45.563	29.157	1213	UA
+муравлівка	Muravlivka	Муравлівка	45.563	29.157	1213	UA
+villa union	Villa Unión		18.854	-96.981	1213	MX
+la gleize	La Gleize		50.411	5.847	1212	BE
+san vicente de la sonsierra	San Vicente de la Sonsierra		42.563	-2.761	1212	ES
+villa	Villa		44.746	7.901	1208	IT
+villers en cauchies	Villers-en-Cauchies		50.226	3.404	1208	FR
+villa minozzo	Villa Minozzo		44.365	10.465	1206	IT
+верх бехтемир	Verkhniy Bekhtemir	Верх-Бехтемир	52.766	85.910	1200	RU
+верхнии бехтемир	Verkhniy Bekhtemir	Верхний Бехтемир	52.766	85.910	1200	RU
+villa sara	Villa Sara		-33.253	-54.419	1199	UY
+oron la ville	Oron-la-Ville		46.571	6.826	1198	CH
+domsuhl	Domsühl		53.487	11.771	1194	DE
+villisca	Villisca		40.930	-94.976	1194	US
+la trinidad chimalpa	La Trinidad Chimalpa		19.329	-98.245	1193	MX
+villa cuauhtemoc	Villa Cuauhtémoc		19.778	-98.097	1193	MX
+stoßen	Stößen		51.114	11.924	1191	DE
+uzein	Uzein		43.400	-0.433	1189	FR
+burnham	Burnham		44.693	-69.428	1187	US
+meensel kiezegem	Meensel-Kiezegem		50.896	4.925	1186	BE
+villeneuve sur bellot	Villeneuve-sur-Bellot		48.862	3.341	1183	FR
+villecroze	Villecroze		43.582	6.276	1180	FR
+villa las pirquitas	Villa Las Pirquitas		-28.280	-65.732	1179	AR
+villabragima	Villabrágima		41.822	-5.115	1176	ES
+villegouge	Villegouge		44.967	-0.308	1173	FR
+bacubirito	Bacubirito		25.809	-107.915	1172	MX
+banana village	Banana Village		1.983	-157.365	1170	KI
+villafranca	Villafranca		44.033	8.105	1168	IT
+villada	Villada		42.251	-4.967	1165	ES
+villa tulumba	Villa Tulumba		-30.395	-64.122	1161	AR
+saint georges haute ville	Saint-Georges-Haute-Ville		45.557	4.098	1159	FR
+villeneuve d olmes	Villeneuve-d'Olmes		42.908	1.821	1159	FR
+кобринское	Kobrinskoye	Кобринское	59.422	30.124	1158	RU
+villardompardo	Villardompardo		37.837	-4.001	1157	ES
+cambewarra village	Cambewarra Village		-34.823	150.559	1155	AU
+villeneuve la riviere	Villeneuve-la-Rivière		42.694	2.801	1154	FR
+villiers le bacle	Villiers-le-Bâcle		48.728	2.119	1154	FR
+maubert	Maubert		5.485	-3.250	1153	CI
+villa morelos	Villa Morelos		24.930	-111.628	1153	MX
+villalpardo	Villalpardo		39.467	-1.633	1153	ES
+haliburton village	Haliburton Village		45.049	-78.509	1149	CA
+coudekerque village	Coudekerque-Village		51.000	2.417	1147	FR
+el chimbo	El Chimbo		14.136	-87.119	1145	HN
+chimhucum	Chimhucum		16.890	-92.531	1143	MX
+villa elisa	Villa Elisa		19.686	-71.270	1143	DO
+el mango	El Mango		17.162	-92.060	1141	MX
+chimalpa viejo	Chimalpa Viejo		19.450	-99.344	1140	MX
+villasabariego	Villasabariego		42.533	-5.413	1139	ES
+colonia rincon villa del valle	Colonia Rincón Villa del Valle		19.210	-100.119	1138	MX
+aurora ermita	Aurora Ermita		17.236	-92.874	1136	MX
+gray la ville	Gray-la-Ville		47.439	5.573	1133	FR
+καλενδρα	Kalá Déndra	Καλένδρα	41.099	23.424	1131	GR
+καλεντρα	Kalá Déndra	Καλέντρα	41.099	23.424	1131	GR
+villeneuve les sablons	Villeneuve-les-Sablons		49.238	2.078	1130	FR
+fananganan village	Fananganan village		15.205	145.728	1129	MP
+луганское	Luhanske	Луганское	45.802	34.238	1129	UA
+луганське	Luhanske	Луганське	45.802	34.238	1129	UA
+villamanin	Villamanín		42.939	-5.657	1129	ES
+villiers saint georges	Villiers-Saint-Georges		48.650	3.408	1128	FR
+saint hilaire de villefranche	Saint-Hilaire-de-Villefranche		45.851	-0.530	1127	FR
+villanova tulo	Villanova Tulo		39.780	9.214	1126	IT
+villagordo del jucar	Villagordo del Júcar		39.300	-2.067	1125	ES
+вильшани	Vilshany	Вильшани	48.339	23.614	1125	UA
+villa soriano	Villa Soriano		-33.398	-58.322	1124	UY
+blindley heath	Blindley Heath		51.193	-0.051	1123	GB
+villeneuve la comptal	Villeneuve-la-Comptal		43.287	1.921	1122	FR
+logan elm village	Logan Elm Village		39.570	-82.952	1118	US
+luogosano	Luogosano		40.986	14.992	1118	IT
+villandry	Villandry		47.340	0.510	1118	FR
+villevocance	Villevocance		45.225	4.588	1117	FR
+villa di chiavenna	Villa di Chiavenna		46.331	9.481	1116	IT
+fraccionamiento villas de guanajuato	Fraccionamiento Villas de Guanajuato		20.960	-101.298	1114	MX
+suni	Suni		40.281	8.549	1114	IT
+joux la ville	Joux-la-Ville		47.622	3.862	1112	FR
+villagonzalo pedernales	Villagonzalo-Pedernales		42.301	-3.735	1110	ES
+villafufre	Villafufre		43.266	-3.894	1109	ES
+villasalto	Villasalto		39.492	9.390	1108	IT
+villamagna	Villamagna		42.330	14.237	1107	IT
+ville sous anjou	Ville-sous-Anjou		45.373	4.851	1106	FR
+mora villalobos	Mora Villalobos		27.512	-110.056	1105	MX
+villanueva de duero	Villanueva de Duero		41.519	-4.867	1103	ES
+valtero	Valteró		41.179	23.320	1102	GR
+villanova del battista	Villanova del Battista		41.119	15.158	1102	IT
+villassio	Villassio		45.863	9.845	1102	IT
+aire la ville	Aire-la-Ville		46.191	6.043	1100	CH
+villes sur auzon	Villes-sur-Auzon		44.057	5.234	1100	FR
+fiki	Fíki		39.516	21.656	1098	GR
+villefranche d albigeois	Villefranche-d'Albigeois		43.896	2.330	1098	FR
+valthe	Valthe		52.846	6.894	1095	NL
+francisco villa	Francisco Villa		19.875	-100.936	1094	MX
+villaz saint pierre	Villaz-Saint-Pierre		46.721	6.956	1093	CH
+aloukro diekro	Aloukro Diékro		7.347	-5.258	1091	CI
+villa lempa	Villa Lempa		42.793	13.644	1090	IT
+villa hidalgo	Villa Hidalgo		15.107	-92.375	1089	MX
+vergano villa	Vergano-Villa		45.794	9.375	1088	IT
+chalan laulau village	Chalan Laulau Village		15.181	145.714	1087	MP
+meyrueis	Meyrueis		44.179	3.429	1084	FR
+villey saint etienne	Villey-Saint-Étienne		48.733	5.979	1084	FR
+villeneuve les bouloc	Villeneuve-lès-Bouloc		43.769	1.426	1083	FR
+villaganzerla	Villaganzerla		45.436	11.619	1081	IT
+villanueva de valdegovia	Villanueva de Valdegovía		42.848	-3.099	1080	ES
+villarino de los aires	Villarino de los Aires		41.271	-6.468	1078	ES
+villebois	Villebois		45.848	5.433	1078	FR
+villefagnan	Villefagnan		46.013	0.079	1077	FR
+villa ocampo	Villa Ocampo		26.441	-105.506	1076	MX
+rawannawi village	Rawannawi Village		2.054	173.264	1075	KI
+friendly village	Friendly Village		13.228	-61.128	1074	VC
+tr hy	Tr'Hy		15.796	107.366	1074	VN
+villachiara	Villachiara		45.354	9.931	1068	IT
+san francisco nacaxtle	San Francisco Nacaxtle		19.111	-96.596	1067	MX
+nopala de villagran	Nopala de Villagrán		20.252	-99.645	1065	MX
+villanueva del campo	Villanueva del Campo		41.985	-5.407	1065	ES
+villa roulet	Villa Roulet		-26.443	-54.639	1064	AR
+jegun	Jegun		43.757	0.459	1063	FR
+mangrove bight	Mangrove Bight		16.467	-85.883	1060	HN
+velda village hills	Velda Village Hills		38.691	-90.287	1055	US
+mouliets et villemartin	Mouliets-et-Villemartin		44.833	-0.017	1054	FR
+gometz la ville	Gometz-la-Ville		48.672	2.129	1053	FR
+hagatna village	Hagåtña Village		13.473	144.758	1051	GU
+villa san filippo	Villa San Filippo		43.260	13.593	1050	IT
+villenouvelle	Villenouvelle		43.436	1.663	1050	FR
+augusto gomez villanueva	Augusto Gómez Villanueva		19.021	-104.003	1048	MX
+canton villaflor	Cantón Villaflor		15.114	-92.353	1046	MX
+villebret	Villebret		46.267	2.639	1044	FR
+villa carmen	Villa Carmen		8.803	-79.868	1043	PA
+villaggio montegrappa	Villaggio Montegrappa		45.546	11.614	1043	IT
+villavieja de yeltes	Villavieja de Yeltes		40.876	-6.468	1043	ES
+golmbach	Golmbach		51.900	9.550	1042	DE
+villabruna umin	Villabruna-Umin		46.057	11.927	1040	IT
+villadangos del paramo	Villadangos del Páramo		42.517	-5.767	1035	ES
+francisco villa	Francisco Villa		18.844	-97.763	1033	MX
+villetelle	Villetelle		43.732	4.137	1033	FR
+борисова грива	Borisova Griva	Борисова Грива	60.089	30.977	1032	RU
+toyone	Toyone		35.171	137.740	1031	JP
+villargondran	Villargondran		45.264	6.377	1030	FR
+villar de olalla	Villar de Olalla		40.015	-2.196	1028	ES
+saint amans valtoret	Saint-Amans-Valtoret		43.482	2.491	1027	FR
+villatuerta	Villatuerta		42.660	-1.992	1026	ES
+جبجات	Jibjāt	جبجات	17.248	54.498	1025	OM
+villeneuve	Villeneuve		46.021	4.836	1024	FR
+le malzieu ville	Le Malzieu-Ville		44.856	3.330	1023	FR
+gleixhe	Gleixhe		50.614	5.390	1021	BE
+villa tejupam de la union	Villa Tejúpam de la Unión		17.663	-97.471	1020	MX
+villammare	Villammare		40.077	15.594	1019	IT
+villaquejida	Villaquejida		42.145	-5.597	1019	ES
+burneside	Burneside		54.353	-2.762	1017	GB
+красна коса	Krasna Kosa	Красна Коса	46.333	30.100	1013	UA
+красная коса	Krasna Kosa	Красная Коса	46.333	30.100	1013	UA
+gleinstatten	Gleinstätten		46.754	15.370	1012	AT
+villagarcia de la torre	Villagarcía de la Torre		38.300	-6.083	1011	ES
+villa victoria	Villa Victoria		18.758	-103.369	1010	MX
+villemolaque	Villemolaque		42.589	2.838	1008	FR
+villanova	Villanova		46.132	12.971	1005	IT
+cerro agudo	Cerro Agudo		25.597	-107.963	1003	MX
+el tarter	El Tarter		42.580	1.654	1003	AD
+abli aloukro	Abli Aloukro		6.594	-4.995	1002	CI
+villanova canavese	Villanova Canavese		45.244	7.552	1001	IT
+villanova	Villanova		45.026	9.999	1000	IT
+villa santa lucia	Villa Santa Lucia		41.512	13.769	994	IT
+villarramiel	Villarramiel		42.043	-4.912	991	ES
+villoruela	Villoruela		41.009	-5.394	983	ES
+mazatlan villa de flores	Mazatlán Villa de Flores		18.032	-96.914	976	MX
+villa de guadalupe	Villa de Guadalupe		23.374	-100.757	971	MX
+villamontan de la valduerna	Villamontán de la Valduerna		42.310	-5.997	962	ES
+villanueva de perales	Villanueva de Perales		40.345	-4.099	960	ES
+villalvernia	Villalvernia		44.814	8.855	953	IT
+villarquemado	Villarquemado		40.517	-1.265	943	ES
+blowing point village	Blowing Point Village		18.176	-63.094	942	AI
+villagarcia del llano	Villagarcía del Llano		39.317	-1.833	939	ES
+villavallelonga	Villavallelonga		41.871	13.621	936	IT
+villazala	Villazala		42.361	-5.856	928	ES
+villaviciosa	Villaviciosa		17.438	120.626	914	PH
+villaperuccio	Villaperuccio		39.112	8.670	911	IT
+villa latina	Villa Latina		41.615	13.836	909	IT
+umatac village	Umatac Village		13.298	144.663	903	GU
+sonsk	Sońsk		52.782	20.699	881	PL
+villabuena del puente	Villabuena del Puente		41.381	-5.408	874	ES
+villalbilla de burgos	Villalbilla de Burgos		42.348	-3.781	866	ES
+villamejil	Villamejil		42.562	-6.025	862	ES
+villares de orbigo	Villares de Órbigo		42.470	-5.910	843	ES
+villa agnedo	Villa-Agnedo		46.054	11.528	832	IT
+villarta	Villarta		39.450	-1.650	831	ES
+villanueva de los castillejos	Villanueva de los Castillejos		37.499	-7.291	827	ES
+villanueva de bogas	Villanueva de Bogas		39.723	-3.657	816	ES
+manger	Manger		60.641	5.041	814	NO
+villareggia	Villareggia		45.309	7.977	814	IT
+villar pellice	Villar Pellice		44.809	7.160	809	IT
+manganeses de la polvorosa	Manganeses de la Polvorosa		42.036	-5.747	799	ES
+bocoyna	Bocoyna		27.841	-107.589	796	MX
+villaumbrales	Villaumbrales		42.089	-4.614	796	ES
+villar del buey	Villar del Buey		41.330	-6.189	790	ES
+chima	Chima		6.344	-73.374	786	CO
+chiman	Chimán		8.716	-78.633	786	PA
+villagomez	Villagómez		5.274	-74.196	779	CO
+villandro	Villandro		46.631	11.538	773	IT
+villa	Villa		46.331	9.484	772	IT
+villapalacios	Villapalacios		38.575	-2.634	770	ES
+villanueva de las torres	Villanueva de las Torres		37.557	-3.089	752	ES
+ariany	Ariany		39.650	3.111	750	ES
+villar del pedroso	Villar del Pedroso		39.706	-5.196	747	ES
+villa borgo	Villa-Borgo		44.699	7.935	743	IT
+sos del rey catolico	Sos del Rey Católico		42.497	-1.215	737	ES
+villarejo de fuentes	Villarejo de Fuentes		39.788	-2.697	736	ES
+villagrande	Villagrande		42.295	13.300	734	IT
+villalobon	Villalobón		42.030	-4.503	734	ES
+villamaina	Villamaina		40.971	15.089	733	IT
+mazzo di valtellina	Mazzo di Valtellina		46.257	10.255	729	IT
+villamuelas	Villamuelas		39.818	-3.735	729	ES
+villamarzana	Villamarzana		45.015	11.692	728	IT
+chimban	Chimbán		-6.252	-78.478	727	PE
+villamiel de toledo	Villamiel de Toledo		39.965	-4.126	725	ES
+villargordo del cabriel	Villargordo del Cabriel		39.533	-1.433	719	ES
+villanova d ardenghi	Villanova d'Ardenghi		45.170	9.041	716	IT
+valtopina	Valtopina		43.057	12.753	714	IT
+villagaton	Villagatón		42.634	-6.162	701	ES
+selca	Selca		43.297	16.851	692	HR
+villafranca de ebro	Villafranca de Ebro		41.575	-0.650	692	ES
+manganeses de la lampreana	Manganeses de la Lampreana		41.751	-5.710	679	ES
+villanovaforru	Villanovaforru		39.632	8.870	674	IT
+east end village	East End Village		18.233	-63.000	671	AI
+villaluenga de la vega	Villaluenga de la Vega		42.524	-4.765	671	ES
+villamanrique de tajo	Villamanrique de Tajo		40.066	-3.237	664	ES
+villalba de la sierra	Villalba de la Sierra		40.234	-2.089	659	ES
+villalba del rey	Villalba del Rey		40.347	-2.639	658	ES
+villazanzo de valderaduey	Villazanzo de Valderaduey		42.536	-4.965	657	ES
+villetta barrea	Villetta Barrea		41.776	13.939	652	IT
+villaobispo de otero	Villaobispo de Otero		42.501	-6.058	649	ES
+san mango sul calore	San Mango sul Calore		40.959	14.973	644	IT
+villares del saz	Villares del Saz		39.841	-2.504	630	ES
+villa pesqueira	Villa Pesqueira		29.118	-109.967	629	MX
+villafafila	Villafáfila		41.847	-5.615	629	ES
+selci	Selci		42.303	12.621	623	IT
+villamayor de calatrava	Villamayor de Calatrava		38.788	-4.138	618	ES
+villa del campo	Villa del Campo		40.142	-6.427	615	ES
+villa hidalgo	Villa Hidalgo		26.251	-104.914	614	MX
+villalcampo	Villalcampo		41.522	-6.048	612	ES
+villarroya de la sierra	Villarroya de la Sierra		41.463	-1.784	612	ES
+villamiel	Villamiel		40.186	-6.784	611	ES
+villaharta	Villaharta		38.133	-4.900	606	ES
+villaromagnano	Villaromagnano		44.850	8.888	604	IT
+villalba de duero	Villalba de Duero		41.682	-3.744	603	ES
+villaverde de medina	Villaverde de Medina		41.307	-5.026	598	ES
+villefranche	Villefranche		45.741	7.416	593	IT
+villaminaya	Villaminaya		39.712	-3.871	589	ES
+savave village	Savave Village		-8.027	178.314	586	TV
+villalago	Villalago		41.935	13.839	581	IT
+mangone	Mangone		39.204	16.333	580	IT
+castellanos de villiquera	Castellanos de Villiquera		41.051	-5.695	575	ES
+villamantilla	Villamantilla		40.338	-4.130	567	ES
+villanueva de la sierra	Villanueva de la Sierra		40.202	-6.406	563	ES
+villarrin de campos	Villarrín de Campos		41.795	-5.639	563	ES
+villamor de los escuderos	Villamor de los Escuderos		41.252	-5.575	557	ES
+villanueva de las manzanas	Villanueva de las Manzanas		42.473	-5.480	556	ES
+andalo valtellino	Andalo Valtellino		46.136	9.474	552	IT
+villanova solaro	Villanova Solaro		44.730	7.574	552	IT
+villa	Villa		46.780	11.690	542	IT
+faedo valtellino	Faedo Valtellino		46.153	9.906	539	IT
+mango	Mango		44.688	8.149	537	IT
+villanueva de sigena	Villanueva de Sigena		41.716	-0.009	533	ES
+villalba de los alcores	Villalba de los Alcores		41.864	-4.861	530	ES
+sibayo	Sibayo		-15.487	-71.457	527	PE
+atafu village	Atafu Village		-8.542	-172.516	524	TK
+villafrechos	Villafrechós		41.893	-5.219	520	ES
+villardeciervos	Villardeciervos		41.942	-6.286	514	ES
+dosso ville	Dosso-Ville		45.753	10.274	513	IT
+villarejo periesteban	Villarejo-Periesteban		39.872	-2.441	511	ES
+villagrande	Villagrande		43.841	12.360	510	IT
+villastar	Villastar		40.281	-1.151	503	ES
+villalfonsina	Villalfonsina		42.160	14.569	498	IT
+villaluenga del rosario	Villaluenga del Rosario		36.696	-5.386	495	ES
+villanuova	Villanuova		45.442	9.867	495	IT
+villasbuenas de gata	Villasbuenas de Gata		40.179	-6.626	491	ES
+villar san costanzo	Villar San Costanzo		44.485	7.382	490	IT
+villaconejos de trabaque	Villaconejos de Trabaque		40.401	-2.320	486	ES
+villabanez	Villabáñez		41.631	-4.522	485	ES
+villar de canas	Villar de Cañas		39.779	-2.564	481	ES
+villa basilica	Villa Basilica		43.926	10.645	477	IT
+villamayor de campos	Villamayor de Campos		41.899	-5.360	477	ES
+villarejo del valle	Villarejo del Valle		40.286	-4.997	476	ES
+cirauqui	Cirauqui		42.676	-1.891	474	ES
+villalmanzo	Villalmanzo		42.048	-3.742	464	ES
+villanova del sillaro	Villanova del Sillaro		45.238	9.482	459	IT
+villademor de la vega	Villademor de la Vega		42.270	-5.568	458	ES
+mangas	Mangas		-10.369	-77.103	454	PE
+villa santo stefano	Villa Santo Stefano		41.517	13.310	451	IT
+villalar de los comuneros	Villalar de los Comuneros		41.550	-5.138	436	ES
+villahermosa del rio	Villahermosa del Río		40.203	-0.420	432	ES
+villoldo	Villoldo		42.248	-4.596	432	ES
+san paolo di jesi	San Paolo di Jesi		43.455	13.173	431	IT
+la ermita	La Ermita		8.461	-80.071	426	PA
+cabezas del villar	Cabezas del Villar		40.716	-5.210	419	ES
+rohr im gebirge	Rohr im Gebirge		47.895	15.736	418	AT
+villanueva de las cruces	Villanueva de las Cruces		37.628	-7.024	417	ES
+villaseco de los reyes	Villaseco de los Reyes		41.163	-6.184	415	ES
+villagarcia de campos	Villagarcía de Campos		41.780	-5.192	414	ES
+villanueva de san carlos	Villanueva de San Carlos		38.622	-3.909	414	ES
+villariezo	Villariezo		42.270	-3.733	414	ES
+villaverde y pasaconsol	Villaverde y Pasaconsol		39.771	-2.266	413	ES
+villanueva de oscos	Villanueva de Oscos		43.311	-6.986	411	ES
+villanua	Villanúa		42.680	-0.538	411	ES
+villa lourdes	Villa Lourdes		7.810	-80.472	410	PA
+tanrake village	Tanrake Village		-7.246	177.145	408	TV
+villaverde de guadalimar	Villaverde de Guadalimar		38.455	-2.518	408	ES
+villaviudas	Villaviudas		41.962	-4.342	406	ES
+villota del paramo	Villota del Páramo		42.552	-4.849	402	ES
+la villa	La Villa		45.267	7.431	400	IT
+villoslada de cameros	Villoslada de Cameros		42.114	-2.674	398	ES
+villa rendena	Villa Rendena		46.063	10.713	397	IT
+villafranca de duero	Villafranca de Duero		41.433	-5.302	394	ES
+villaflores	Villaflores		41.084	-5.234	390	ES
+villalengua	Villalengua		41.435	-1.841	388	ES
+nueva villa de las torres	Nueva Villa de las Torres		41.268	-5.057	386	ES
+villa mainero	Villa Mainero		24.560	-99.616	386	MX
+villabrazaro	Villabrázaro		42.054	-5.727	376	ES
+villanova marchesana	Villanova Marchesana		44.992	11.967	373	IT
+villa sant angelo	Villa Sant'Angelo		42.270	13.537	372	IT
+villeneuve	Villeneuve		45.702	7.207	372	IT
+villalazan	Villalazán		41.494	-5.589	368	ES
+villafranca del campo	Villafranca del Campo		40.695	-1.347	365	ES
+villa sant antonio	Villa Sant'Antonio		39.859	8.902	364	IT
+villel	Villel		40.235	-1.186	361	ES
+ell	Ell		49.764	5.857	359	LU
+villamandos	Villamandos		42.181	-5.594	356	ES
+villanazar	Villanázar		41.974	-5.780	355	ES
+villar del humo	Villar del Humo		39.867	-1.633	354	ES
+villaescusa	Villaescusa		41.206	-5.464	353	ES
+villar de ciervo	Villar de Ciervo		40.738	-6.739	349	ES
+villamesias	Villamesías		39.246	-5.873	348	ES
+brissago valtravaglia	Brissago-Valtravaglia		45.949	8.746	346	IT
+montegrino valtravaglia	Montegrino Valtravaglia		45.974	8.767	340	IT
+villahoz	Villahoz		42.076	-3.913	340	ES
+villa verde	Villa Verde		39.796	8.821	335	IT
+villanova truschedu	Villanova Truschedu		39.988	8.752	323	IT
+villar de peralonso	Villar de Peralonso		41.032	-6.223	318	ES
+villangomez	Villangómez		42.180	-3.774	315	ES
+villamoronta	Villamoronta		42.403	-4.699	313	ES
+eskuernaga villabuena de alava	Eskuernaga / Villabuena de Álava		42.548	-2.666	311	ES
+chimillas	Chimillas		42.170	-0.452	310	ES
+villanueva de azoague	Villanueva de Azoague		41.976	-5.664	310	ES
+cirat	Cirat		40.050	-0.450	304	ES
+villa d oneta	Villa d'Oneta		45.871	9.819	302	IT
+villa del bosco	Villa del Bosco		45.617	8.278	302	IT
+villanueva de alcoron	Villanueva de Alcorón		40.680	-2.251	296	ES
+villarboit	Villarboit		45.438	8.337	295	IT
+villavicencio de los caballeros	Villavicencio de los Caballeros		42.059	-5.236	294	ES
+villalba de la lampreana	Villalba de la Lampreana		41.743	-5.641	292	ES
+villalobos	Villalobos		41.946	-5.475	288	ES
+villanueva de gumiel	Villanueva de Gumiel		41.738	-3.627	285	ES
+villasrubias	Villasrubias		40.338	-6.639	281	ES
+villa nabian	Villa-Nabian		45.690	7.705	280	IT
+campo de villavidel	Campo de Villavidel		42.439	-5.528	275	ES
+sandy ground village	Sandy Ground Village		18.201	-63.090	274	AI
+fanzara	Fanzara		40.017	-0.317	273	ES
+villar de domingo garcia	Villar de Domingo García		40.237	-2.291	272	ES
+melekeok village	Melekeok Village		7.496	134.637	271	PW
+villadepera	Villadepera		41.547	-6.133	269	ES
+villar de la yegua	Villar de la Yegua		40.726	-6.704	269	ES
+villasbuenas	Villasbuenas		41.063	-6.597	269	ES
+villavaliente	Villavaliente		39.126	-1.457	264	ES
+villette	Villette		46.132	8.534	264	IT
+villaveza del agua	Villaveza del Agua		41.919	-5.679	262	ES
+villar de torre	Villar de Torre		42.371	-2.864	259	ES
+toga village	Toga Village		-6.288	176.315	258	TV
+villaherreros	Villaherreros		42.390	-4.463	254	ES
+villarrubio	Villarrubio		39.945	-2.894	254	ES
+asau village	Asau Village		-7.490	178.680	250	TV
+villalube	Villalube		41.610	-5.545	250	ES
+villafruela	Villafruela		41.916	-3.914	248	ES
+villatoro	Villatoro		40.556	-5.113	247	ES
+castrillo de villavega	Castrillo de Villavega		42.455	-4.481	245	ES
+villanueva de los caballeros	Villanueva de los Caballeros		41.759	-5.248	244	ES
+villar de plasencia	Villar de Plasencia		40.138	-6.028	242	ES
+villarrabe	Villarrabé		42.421	-4.784	242	ES
+villasandino	Villasandino		42.371	-4.110	235	ES
+villa san secondo	Villa San Secondo		45.005	8.135	234	IT
+villagonzalo de tormes	Villagonzalo de Tormes		40.892	-5.497	233	ES
+villalba de guardo	Villalba de Guardo		42.722	-4.823	232	ES
+villa celiera	Villa Celiera		42.382	13.859	231	IT
+villamediana	Villamediana		42.050	-4.361	228	ES
+kulia village	Kulia Village		-6.108	177.334	224	TV
+villar del cobo	Villar del Cobo		40.395	-1.673	224	ES
+villanueva del conde	Villanueva del Conde		40.510	-6.012	222	ES
+espinosa de villagonzalo	Espinosa de Villagonzalo		42.479	-4.372	221	ES
+villel de mesa	Villel de Mesa		41.126	-1.991	221	ES
+villaturde	Villaturde		42.378	-4.671	220	ES
+villafeliche	Villafeliche		41.195	-1.510	219	ES
+villamayor de los montes	Villamayor de los Montes		42.106	-3.765	218	ES
+villasarracino	Villasarracino		42.412	-4.496	218	ES
+villar de la encina	Villar de la Encina		39.637	-2.522	217	ES
+villamol	Villamol		42.428	-5.048	216	ES
+villardefrades	Villardefrades		41.724	-5.255	212	ES
+villarluengo	Villarluengo		40.648	-0.531	212	ES
+villarmayor	Villarmayor		41.015	-5.972	212	ES
+villavaquerin	Villavaquerín		41.664	-4.463	211	ES
+villalcazar de sirga	Villalcázar de Sirga		42.317	-4.543	209	ES
+villaseco de los gamitos	Villaseco de los Gamitos		41.036	-6.113	203	ES
+villaverde de guarena	Villaverde de Guareña		41.064	-5.525	203	ES
+villarreal de huerva	Villarreal de Huerva		41.190	-1.290	197	ES
+villatoya	Villatoya		39.333	-1.300	197	ES
+villavendimio	Villavendimio		41.578	-5.343	197	ES
+villavieja del lozoya	Villavieja del Lozoya		41.004	-3.669	197	ES
+villa general roca	Villa General Roca		-32.666	-66.451	196	AR
+napari village	Napari Village		3.908	-159.388	194	KI
+villadeati	Villadeati		45.072	8.168	188	IT
+villarroya de los pinares	Villarroya de los Pinares		40.529	-0.669	187	ES
+villar de gallimazo	Villar de Gallimazo		40.954	-5.288	186	ES
+schwarzau im gebirge	Schwarzau im Gebirge		47.812	15.706	182	AT
+villalba de los llanos	Villalba de los Llanos		40.800	-5.976	182	ES
+villamartin de don sancho	Villamartín de Don Sancho		42.569	-5.061	180	ES
+villarta quintana	Villarta-Quintana		42.430	-3.048	179	ES
+villaquiran de los infantes	Villaquirán de los Infantes		42.227	-4.009	175	ES
+villar del rio	Villar del Río		42.076	-2.351	175	ES
+villalba de rioja	Villalba de Rioja		42.610	-2.887	174	ES
+villan de tordesillas	Villán de Tordesillas		41.593	-4.922	174	ES
+tartanedo	Tartanedo		40.993	-1.925	172	ES
+villafranca de la sierra	Villafranca de la Sierra		40.498	-5.230	172	ES
+villamoratiel de las matas	Villamoratiel de las Matas		42.398	-5.301	172	ES
+ανω καλεντινη	Áno Kalentíni	Άνω Καλεντίνη	39.250	21.185	172	GR
+yape	Yape		8.098	-77.598	170	PA
+villanueva de campean	Villanueva de Campeán		41.354	-5.770	167	ES
+villanueva del campillo	Villanueva del Campillo		40.576	-5.180	165	ES
+villanueva del aceral	Villanueva del Aceral		41.041	-4.854	164	ES
+villares de yeltes	Villares de Yeltes		40.866	-6.413	162	ES
+villanueva de las peras	Villanueva de las Peras		41.935	-5.979	161	ES
+villaverde del monte	Villaverde del Monte		42.161	-3.814	160	ES
+villa santa lucia degli abruzzi	Villa Santa Lucia degli Abruzzi		42.333	13.778	159	IT
+villardiegua de la ribera	Villardiegua de la Ribera		41.535	-6.183	158	ES
+valtiendas	Valtiendas		41.479	-3.918	157	ES
+villaferruena	Villaferrueña		42.098	-5.858	154	ES
+villalbarba	Villalbarba		41.604	-5.213	152	ES
+villaga	Villaga		45.403	11.535	151	IT
+vega de villalobos	Vega de Villalobos		41.971	-5.463	150	ES
+villodrigo	Villodrigo		42.144	-4.095	146	ES
+villafuerte	Villafuerte		41.734	-4.324	145	ES
+villar de los navarros	Villar de los Navarros		41.159	-1.042	145	ES
+villamayor de monjardin	Villamayor de Monjardín		42.629	-2.105	144	ES
+villaflor	Villaflor		40.759	-4.874	143	ES
+villanueva de gomez	Villanueva de Gómez		40.883	-4.716	142	ES
+pecorara	Pecorara		44.876	9.384	141	IT
+villabraz	Villabraz		42.247	-5.446	141	ES
+villa collemandina	Villa Collemandina		44.159	10.398	139	IT
+villa del rey	Villa del Rey		39.660	-6.821	139	ES
+villameriel	Villameriel		42.528	-4.476	137	ES
+villeguillo	Villeguillo		41.253	-4.580	137	ES
+villalba de perejil	Villalba de Perejil		41.327	-1.548	130	ES
+villaescusa de roa	Villaescusa de Roa		41.727	-4.017	129	ES
+villamartin de campos	Villamartín de Campos		42.016	-4.664	129	ES
+villaveza de valverde	Villaveza de Valverde		41.945	-5.848	129	ES
+villarmentero de esgueva	Villarmentero de Esgueva		41.685	-4.546	127	ES
+villanueva de san mancio	Villanueva de San Mancio		41.928	-5.012	125	ES
+villanueva de argano	Villanueva de Argaño		42.380	-3.934	124	ES
+munomer del peco	Muñomer del Peco		40.859	-4.880	121	ES
+villar del pozo	Villar del Pozo		38.850	-3.964	121	ES
+villalbilla de gumiel	Villalbilla de Gumiel		41.806	-3.626	120	ES
+villardondiego	Villardondiego		41.585	-5.377	120	ES
+valtorres	Valtorres		41.299	-1.741	117	ES
+valtorta	Valtorta		45.977	9.535	117	IT
+villahan	Villahán		42.050	-4.131	117	ES
+villaciervos	Villaciervos		41.762	-2.627	116	ES
+villa faraldi	Villa Faraldi		43.968	8.090	115	IT
+villalgordo del marquesado	Villalgordo del Marquesado		39.682	-2.509	114	ES
+villar de samaniego	Villar de Samaniego		41.117	-6.433	114	ES
+villaco	Villaco		41.740	-4.268	113	ES
+villegas	Villegas		42.469	-4.018	112	ES
+castillo de villamalefa	Castillo de Villamalefa		40.133	-0.383	111	ES
+villalonso	Villalonso		41.598	-5.298	111	ES
+villanuno de valdavia	Villanuño de Valdavia		42.508	-4.519	108	ES
+villasexmir	Villasexmir		41.639	-5.065	108	ES
+villahermosa del campo	Villahermosa del Campo		41.109	-1.247	107	ES
+villamalur	Villamalur		39.967	-0.400	105	ES
+villanueva del rebollar	Villanueva del Rebollar		42.241	-4.743	105	ES
+villovieco	Villovieco		42.295	-4.481	105	ES
+villanueva de cameros	Villanueva de Cameros		42.167	-2.650	104	ES
+villaverde mogina	Villaverde-Mogina		42.160	-4.050	104	ES
+villacid de campos	Villacid de Campos		42.083	-5.125	102	ES
+villar del salz	Villar del Salz		40.682	-1.500	102	ES
+villafrades de campos	Villafrades de Campos		42.079	-4.971	101	ES
+villardiga	Villárdiga		41.819	-5.464	100	ES
+villadoz	Villadoz		41.162	-1.288	95	ES
+villar de fallaves	Villar de Fallaves		41.925	-5.340	94	ES
+villasayas	Villasayas		41.353	-2.610	94	ES
+eauripik village	Eauripik Village		6.684	143.078	92	FM
+villalobar de rioja	Villalobar de Rioja		42.491	-2.964	91	ES
+villamayor de trevino	Villamayor de Treviño		42.460	-4.119	91	ES
+villasila de valdavia	Villasila de Valdavia		42.532	-4.559	91	ES
+villacarralon	Villacarralón		42.190	-5.043	85	ES
+villagalijo	Villagalijo		42.349	-3.192	85	ES
+villagomez la nueva	Villagómez la Nueva		42.156	-5.142	85	ES
+villaconancio	Villaconancio		41.872	-4.224	84	ES
+villalcon	Villalcón		42.293	-4.855	84	ES
+villamuriel de campos	Villamuriel de Campos		41.947	-5.207	83	ES
+villaprovedo	Villaprovedo		42.517	-4.396	82	ES
+villarroya del campo	Villarroya del Campo		41.143	-1.324	82	ES
+villanova biellese	Villanova Biellese		45.482	8.194	81	IT
+villavellid	Villavellid		41.692	-5.276	81	ES
+villanueva de jiloca	Villanueva de Jiloca		41.076	-1.390	80	ES
+villavelayo	Villavelayo		42.131	-2.986	80	ES
+villa de ves	Villa de Ves		39.200	-1.233	78	ES
+villaverde de rioja	Villaverde de Rioja		42.321	-2.814	78	ES
+villaseca de uceda	Villaseca de Uceda		40.818	-3.349	77	ES
+villazopeque	Villazopeque		42.198	-4.017	77	ES
+villarejo de montalban	Villarejo de Montalbán		39.769	-4.573	76	ES
+villalaco	Villalaco		42.156	-4.259	74	ES
+villa biscossi	Villa Biscossi		45.091	8.787	73	IT
+bocos de duero	Bocos de Duero		41.623	-4.070	72	ES
+villacidaler	Villacidaler		42.222	-4.977	72	ES
+villar de corneja	Villar de Corneja		40.475	-5.433	72	ES
+villaeles de valdavia	Villaeles de Valdavia		42.566	-4.583	71	ES
+veliko selce	Veliko Selce		45.429	14.914	70	HR
+villoruebo	Villoruebo		42.169	-3.442	70	ES
+aria	Aria		42.953	-1.266	68	ES
+villaldemiro	Villaldemiro		42.247	-3.985	68	ES
+villanueva de viver	Villanueva de Viver		40.050	-0.650	68	ES
+villaescusa la sombria	Villaescusa la Sombría		42.415	-3.418	65	ES
+villatuelda	Villatuelda		41.815	-3.881	63	ES
+villamuera de la cueza	Villamuera de la Cueza		42.258	-4.689	61	ES
+menconico	Menconico		44.797	9.279	58	IT
+villageriz	Villageriz		42.119	-5.956	56	ES
+villanueva de teba	Villanueva de Teba		42.649	-3.163	56	ES
+villaseca de henares	Villaseca de Henares		40.961	-2.798	56	ES
+villaverde de montejo	Villaverde de Montejo		41.522	-3.655	56	ES
+garganta del villar	Garganta del Villar		40.450	-5.104	55	ES
+villaquiran de la puebla	Villaquirán de la Puebla		42.283	-4.100	54	ES
+villar del ala	Villar del Ala		41.916	-2.567	54	ES
+villores	Villores		40.675	-0.200	52	ES
+villalan de campos	Villalán de Campos		42.015	-5.236	51	ES
+villanueva del rebollar de la sierra	Villanueva del Rebollar de la Sierra		40.891	-1.008	51	ES
+villares de jadraque	Villares de Jadraque		41.102	-3.026	51	ES
+villarmuerto	Villarmuerto		41.056	-6.363	51	ES
+villabaruz de campos	Villabaruz de Campos		42.011	-4.996	50	ES
+villar del infantado	Villar del Infantado		40.455	-2.479	50	ES
+villanueva de argecilla	Villanueva de Argecilla		40.903	-2.914	48	ES
+villamiroglio	Villamiroglio		45.135	8.171	47	IT
+pozo de urama	Pozo de Urama		42.254	-4.894	45	ES
+villalba de la loma	Villalba de la Loma		42.175	-5.190	45	ES
+villanueva de la condesa	Villanueva de la Condesa		42.149	-5.096	45	ES
+tobi village	Tobi Village		3.005	131.122	44	PW
+ahigal de villarino	Ahigal de Villarino		41.158	-6.380	42	ES
+olea de boedo	Olea de Boedo		42.610	-4.450	42	ES
+villarejo	Villarejo		42.374	-2.887	41	ES
+villamiel de la sierra	Villamiel de la Sierra		42.191	-3.418	39	ES
+villaseca de arciel	Villaseca de Arciel		41.624	-2.162	39	ES
+villar del campo	Villar del Campo		41.789	-2.150	36	ES
+villarejo de la penuela	Villarejo de la Peñuela		40.087	-2.410	34	ES
+villodre	Villodre		42.212	-4.245	34	ES
+sonsorol village	Sonsorol Village		5.326	132.219	30	PW
+valtajeros	Valtajeros		41.938	-2.223	28	ES
+ville sur sarre	Ville Sur Sarre		45.733	7.259	28	IT
+tartano	Tartano		46.106	9.679	27	IT
+villanueva de carazo	Villanueva de Carazo		41.983	-3.324	24	ES
+villamedianilla	Villamedianilla		42.161	-4.146	23	ES
+villanueva de gormaz	Villanueva de Gormaz		41.467	-3.062	22	ES
+villaespasa	Villaespasa		42.100	-3.404	21	ES
+valtablado del rio	Valtablado del Río		40.714	-2.402	20	ES
+villa fornace	Villa Fornace		44.972	9.252	19	IT
+villasdardo	Villasdardo		41.004	-6.163	18	ES
+villarmentero de campos	Villarmentero de Campos		42.298	-4.500	16	ES
+villarroya	Villarroya		42.131	-2.069	9	ES

@@ -1,0 +1,792 @@
+ATWN-SMALL	1	175
+udi	Udi		6.316	7.421	14998	NG
+ammon	Ammon		43.470	-111.967	14960	US
+腰栈子	Guanyang	腰栈子	31.342	109.905	14762	CN
+baolong	Baolong		30.355	105.920	14600	CN
+بندر درگهان	Dargahān	بندر درگهان	26.963	56.063	14525	IR
+karlivka	Karlivka		49.455	35.135	14470	UA
+sendarappatti	Sendārappatti		11.437	78.521	14308	IN
+hadgood	Hadgood		22.528	72.979	14262	IN
+forest park	Forest Park		41.879	-87.814	14123	US
+simaria	Simaria		24.795	81.152	14045	IN
+بندر کیاشهر	Kīāshahr	بندر کیاشهر	37.420	49.947	14022	IR
+veglie	Veglie		40.335	17.962	13970	IT
+anapskaya	Anapskaya		44.897	37.386	13965	RU
+forest city	Forest City		28.667	-81.443	13854	US
+leicester forest east	Leicester Forest East		52.625	-1.218	13846	GB
+трјавна	Tryavna	Трјавна	42.867	25.500	13818	BG
+anapurus	Anapurus		-3.672	-43.116	13793	BR
+навля	Navlya	Навля	52.825	34.500	13735	RU
+saint brice sous foret	Saint-Brice-sous-Forêt		49.001	2.354	13606	FR
+بندر عسلویه	Bandar-e ‘Asalūyah	بندر عسلویه	27.474	52.608	13557	IR
+بندر عسلو	Bandar-e ‘Asalūyah	بَندَرِ عَسَلو	27.474	52.608	13557	IR
+sao simao	São Simão		-21.479	-47.551	13442	BR
+verwood	Verwood		50.876	-1.870	13360	GB
+sendenhorst	Sendenhorst		51.843	7.830	13316	DE
+streetly	Streetly		52.583	-1.883	13251	GB
+lake forest park	Lake Forest Park		47.757	-122.281	13243	US
+北正	Beizheng	北正	38.060	114.078	13189	CN
+streator	Streator		41.121	-88.835	13182	US
+waianae	Waianae		21.438	-158.186	13177	US
+black forest	Black Forest		39.013	-104.701	13116	US
+centro de readaptacion social	Centro de Readaptación Social		20.554	-103.194	13071	MX
+street	Street		51.125	-2.740	12911	GB
+forest hill	Forest Hill		32.672	-97.269	12881	US
+epinay sous senart	Épinay-sous-Sénart		48.690	2.512	12826	FR
+strel na	Strel'na		59.852	30.036	12800	RU
+volokonovka	Volokonovka		50.485	37.861	12413	RU
+lochem	Lochem		52.159	6.411	12360	NL
+forestville	Forestville		38.845	-76.875	12353	US
+karlin	Karlín		50.093	14.447	12261	CZ
+mayskiy	Mayskiy		47.696	40.103	12136	RU
+volosovo	Volosovo		59.445	29.489	12096	RU
+havixbeck	Havixbeck		51.983	7.417	12034	DE
+sagopshi	Sagopshi		43.485	44.591	11848	RU
+бярозаука	Byarozawka	Бярозаўка	53.724	25.497	11800	BY
+кавказская	Kavkazskaya	Кавказская	45.444	40.667	11680	RU
+strehaia	Strehaia		44.617	23.200	11607	RO
+змяінагорск	Zmeinogorsk	Змяінагорск	51.158	82.194	11514	RU
+tai hang	Tai Hang		22.279	114.192	11425	HK
+mays chapel	Mays Chapel		39.433	-76.649	11420	US
+venkidanga	Venkidanga		10.519	76.086	11335	IN
+river forest	River Forest		41.898	-87.814	11199	US
+ince in makerfield	Ince-in-Makerfield		53.533	-2.617	11185	GB
+central 14th street wmata northern bus barn	Central 14th Street / WMATA Northern Bus Barn		38.945	-77.033	11147	US
+umm kaddadah	Umm Kaddadah		13.602	26.688	10979	SD
+од спассонь веле	Novospasskoye	Од Спассонь веле	53.151	47.748	10941	RU
+volodarsk	Volodarsk		56.225	43.176	10862	RU
+east liverpool	East Liverpool		40.619	-80.577	10846	US
+nalagarh	Nālāgarh		31.042	76.723	10708	IN
+старыe дароги	Staryye Dorogi	Старыe Дароги	53.040	28.267	10683	BY
+старыя дарогі	Staryye Dorogi	Старыя Дарогі	53.040	28.267	10683	BY
+озерныи	Bologoye-4	Озёрный	57.900	33.650	10661	RU
+forest acres	Forest Acres		34.019	-80.990	10615	US
+accokeek	Accokeek		38.668	-77.028	10573	US
+forestville	Forestville		39.075	-84.345	10532	US
+mulheim karlich	Mülheim-Kärlich		50.385	7.499	10451	DE
+oumache	Oumache		34.693	5.681	10424	DZ
+هچیرود	Hachīrūd	هچیرود	36.685	51.344	10398	IR
+یامچی	Yāmchī	یامچی	38.523	45.638	10392	IR
+королево	Korolevo	Королево	48.157	23.138	10385	UA
+siquijor	Siquijor		9.214	123.515	10259	PH
+neon karlovasion	Néon Karlovásion		37.792	26.705	10220	GR
+বকসওযহ	Buxwaha	বাক্সওয়াহা	24.251	79.286	10216	IN
+forestdale	Forestdale		33.570	-86.896	10162	US
+بندر شیرینو	Bandar-e Shīrīnū	بندر شیرینو	27.626	52.476	9976	IR
+озерныи	Ozerniy	Озерный	57.867	33.664	9951	RU
+elkhorn	Elkhorn		42.673	-88.545	9895	US
+bu in va miandasht	Bū’īn va Mīāndasht		33.076	50.164	9889	IR
+volozhin	Volozhin		54.089	26.527	9840	BY
+veyrier	Veyrier		46.167	6.184	9800	CH
+taihe	Taihe		30.642	109.262	9784	CN
+sago	Sago		5.267	-5.916	9775	CI
+park forest village	Park Forest Village		40.807	-77.917	9660	US
+venkatachalapuram	Venkatachalapuram		9.375	77.910	9540	IN
+volodarskiy	Volodarskiy		46.404	48.539	9509	RU
+epinay sur orge	Épinay-sur-Orge		48.673	2.311	9507	FR
+suhr	Suhr		47.372	8.080	9374	CH
+karlsdorf neuthard	Karlsdorf-Neuthard		49.135	8.530	9329	DE
+volodymyrets	Volodymyrets		51.419	26.144	9315	UA
+forest	Forest		37.364	-79.290	9106	US
+勒秀	Lexiu	勒秀	34.741	103.090	9057	CN
+чани	Chany	Чани	55.312	76.760	8923	RU
+strepy bracquegnies	Strépy-Bracquegnies		50.473	4.120	8880	BE
+sremski karlovci	Sremski Karlovci		45.203	19.934	8839	RS
+maysville	Maysville		38.641	-83.744	8819	US
+fastovetskaya	Fastovetskaya		45.919	40.159	8806	RU
+karlıova	Karlıova		39.290	41.006	8801	TR
+la cruz	La Cruz		1.602	-76.971	8751	CO
+sima	Sima		-12.196	44.277	8737	KM
+eleftheres	Eleftherés		40.847	24.254	8647	GR
+انجرتي	Anjartī	أنجرتي	17.095	54.196	8620	OM
+la cruz	La Cruz		-29.176	-56.643	8591	AR
+live oak	Live Oak		39.276	-121.660	8531	US
+simaluguri	Simaluguri		26.919	94.757	8286	IN
+elkhorn	Elkhorn		41.345	-96.256	8251	US
+گدم اباد	Gadamābād	گدم آباد	37.259	55.146	8250	IR
+tuburan	Tuburan		6.644	122.274	8204	PH
+makedonska kamenica	Makedonska Kamenica		42.021	22.590	8114	MK
+соьлже	Staraya Sunzha	Соьлже	43.335	45.744	7860	RU
+tibanbang	Tibanbang		6.632	126.105	7838	PH
+сталінка	Zavodske	Сталінка	50.401	33.401	7832	UA
+осиново	Osinovo	Осиново	55.881	48.881	7827	RU
+isaias coelho	Isaías Coelho		-7.738	-41.676	7774	BR
+imeni karla libknekhta	Imeni Karla Libknekhta		51.620	35.476	7773	RU
+меры	Miory	Мёры	55.622	27.628	7756	BY
+meldorf	Meldorf		54.092	9.069	7719	DE
+tibanesti	Ţibăneşti		46.917	27.333	7662	RO
+涌洞	Yongdong	涌洞	28.611	109.122	7643	CN
+ruelle sur touvre	Ruelle-sur-Touvre		45.680	0.229	7597	FR
+криве озеро	Kryve Ozero	Криве Озеро	47.948	30.347	7583	UA
+кривое озеро	Kryve Ozero	Кривое Озеро	47.948	30.347	7583	UA
+willow street	Willow Street		39.979	-76.276	7578	US
+mayskiy	Mayskiy		50.522	36.467	7537	RU
+venkatapuram	Venkatāpuram		12.534	78.202	7430	IN
+volodarka	Volodarka		49.525	29.910	7355	UA
+forest city	Forest City		35.334	-81.865	7282	US
+nalang	Nalang		34.515	103.701	7275	CN
+tai hang estate east west	Tai Hang Estate (East & West)		22.332	114.171	7263	HK
+даровскои	Darovskoy	Даровской	58.770	47.958	7261	RU
+motta di livenza	Motta di Livenza		45.776	12.604	7242	IT
+chak one hundred twenty nine nine left	Chak One Hundred Twenty-nine -Nine Left		30.568	73.013	7180	PK
+loches	Loches		47.129	0.995	7132	FR
+tibana	Ţibana		46.983	27.333	7098	RO
+san stino di livenza	San Stino di Livenza		45.726	12.690	7080	IT
+meldola	Meldola		44.128	12.063	7011	IT
+коротчаево	Korotchaevo	Коротча́ево	65.910	78.209	6998	RU
+renon	Renon		46.542	11.457	6993	IT
+بندر طاهری	Bandar-e Sīraf	بندر طاهری	27.666	52.346	6992	IR
+بندر سيرف	Bandar-e Sīraf	بَندَرِ سيرَف	27.666	52.346	6992	IR
+volovat	Volovăţ		47.817	25.900	6990	RO
+lixouri	Lixoúri		38.201	20.437	6989	GR
+live oak	Live Oak		30.295	-82.984	6931	US
+venkatapura	Venkatapura		14.032	74.533	6928	IN
+merry pebble stream	Merry Pebble Stream		-24.766	31.219	6905	ZA
+bilmak	Bilmak		47.359	36.653	6802	UA
+tregunc	Trégunc		47.856	-3.853	6775	FR
+lochau	Lochau		47.533	9.750	6711	AT
+arzua	Arzúa		42.933	-8.150	6597	ES
+send	Send		51.289	-0.527	6597	GB
+stresovice	Střešovice		50.095	14.383	6592	CZ
+lochgelly	Lochgelly		56.128	-3.310	6586	GB
+forest glen	Forest Glen		39.015	-77.055	6582	US
+abilene	Abilene		38.917	-97.214	6558	US
+rosh pinah	Rosh Pinah		-27.966	16.761	6540	NA
+liverdun	Liverdun		48.750	6.064	6500	FR
+dorgali	Dorgali		40.292	9.587	6498	IT
+forest hills	Forest Hills		40.420	-79.850	6443	US
+дароот коргон	Daroot-Korgon	Дароот-Коргон	39.553	72.205	6421	KG
+kafr abil	Kafr Abīl		32.418	35.663	6333	JO
+banatski karlovac	Banatski Karlovac		45.050	21.018	6319	RS
+calderara di reno	Calderara di Reno		44.563	11.271	6287	IT
+بندر ريگ	Bandar-e Rīg	بندر ريگ	29.488	50.627	6252	IR
+chak one hundred twenty fifteen left	Chak One Hundred Twenty -Fifteen Left		30.370	72.404	6236	PK
+دير يوسف	Dayr Yūsuf	دير يوسف	32.487	35.796	6223	JO
+green knoll	Green Knoll		40.600	-74.612	6200	US
+forest village lakhipathar	Forest Village Lakhipathar		27.453	95.581	6129	IN
+gnanke	Gnanké		5.299	-6.529	6126	CI
+strellc i eperm	Strellc i Epërm		42.578	20.294	6100	XK
+strensall	Strensall		54.040	-1.035	6047	GB
+volodymyrivka	Volodymyrivka		47.734	37.388	6047	UA
+south valley stream	South Valley Stream		40.656	-73.718	5962	US
+locharbriggs	Locharbriggs		55.103	-3.584	5960	GB
+озерныи	Ozërnyy	Озёрный	55.580	32.413	5921	RU
+короча	Korocha	Короча	50.811	37.196	5890	RU
+crafton	Crafton		40.435	-80.066	5876	US
+сосново озерское	Sosnovo-Ozërskoye	Сосново-Озёрское	52.523	111.538	5840	RU
+karlino	Karlino		54.035	15.877	5832	PL
+معز اباد جابری	Mo‘ezzābād-e Jāberī	معز آباد جابری	29.482	53.368	5785	IR
+озерне	Ozerne	Озерне	50.178	28.734	5777	UA
+озерни	Ozerne	Озерни	50.178	28.734	5777	UA
+озерное	Ozerne	Озёрное	50.178	28.734	5777	UA
+cumming	Cumming		34.207	-84.140	5718	US
+بندر سوزا	Sūzā	بندر سوزا	26.781	56.063	5707	IR
+озерск	Ozërsk	Озерск	54.411	22.012	5705	RU
+forest	Forest		32.365	-89.474	5695	US
+шацьк	Shatsk	Шацьк	54.024	41.717	5686	RU
+strelka	Strelka		58.073	93.034	5677	RU
+wailea makena	Wailea-Makena		20.663	-156.427	5671	US
+si ma cai	Si Ma Cai		22.695	104.279	5652	VN
+озерное	Benoy-Yurt	Озёрное	43.693	45.050	5642	RU
+lively	Lively		46.433	-81.150	5608	CA
+makedonski brod	Makedonski Brod		41.513	21.216	5607	MK
+kenosha streetcar	Kenosha Streetcar		42.587	-87.810	5555	US
+степное озеро	Stepnoye Ozero	Степное Озеро	52.779	79.856	5542	RU
+west loch estates	West Loch Estates		21.372	-158.024	5523	US
+ハマナカサクラミナミ	Hamanaka-sakuraminami	ハマナカサクラミナミ	43.153	145.103	5507	JP
+bilma	Bilma		18.685	12.916	5435	NE
+strelka	Strelka		45.206	37.286	5433	RU
+sladkovicovo	Sládkovičovo		48.201	17.639	5415	SK
+مير باچاه كوت	Mīr Bachah Kōṯ	مير باچاه كوت	34.750	69.119	5405	AF
+مير بچا کوٹ	Mīr Bachah Kōṯ	مير بچا کوٹ	34.750	69.119	5405	AF
+مير بچه كوت	Mīr Bachah Kōṯ	مير بچه كوت	34.750	69.119	5405	AF
+yolbası	Yolbaşı		37.387	41.317	5400	TR
+lochbuie	Lochbuie		40.007	-104.716	5390	US
+chak one hundred twenty one nine left	Chak One Hundred Twenty-one Nine Left		30.429	73.008	5383	PK
+tibau	Tibau		-4.837	-37.252	5382	BR
+озерне	Ozerne	Озерне	45.406	28.669	5370	UA
+озерное	Ozerne	Озерное	45.406	28.669	5370	UA
+lochgau	Löchgau		49.004	9.106	5352	DE
+يوسف اباد	Yūsefābād	يوسف آباد	35.581	51.052	5308	IR
+يوسف اباد صيرفی	Yūsefābād	يوسف آباد صيرفی	35.581	51.052	5308	IR
+يوسفاباد صيرفی	Yūsefābād	يوسِفابادِ صِيرَفی	35.581	51.052	5308	IR
+santa maria ixtulco	Santa María Ixtulco		19.325	-98.208	5293	MX
+шацьк	Shatsk	Шацьк	51.499	23.936	5266	UA
+foret	Forêt		50.584	5.700	5240	BE
+سردار اباد	Sardārān	سردار آباد	32.021	48.791	5240	IR
+dorgeli	Dorgeli		42.667	47.294	5185	RU
+大間町	Ōma	大間町	41.527	140.911	5155	JP
+jargalant	Jargalant		46.927	91.088	5137	MN
+بندر سیریک	Sīrīk	بندر سیریک	26.514	57.103	5137	IR
+cosio valtellino	Cosio Valtellino		46.135	9.552	5135	IT
+volovets	Volovets		48.711	23.185	5128	UA
+урыв	Uryv-Pokrovka	Урыв	51.116	39.164	5074	RU
+урыв покровка	Uryv-Pokrovka	Урыв-Покровка	51.116	39.164	5074	RU
+короп	Korop	Короп	51.567	32.952	5071	UA
+mount forest	Mount Forest		43.979	-80.722	5040	CA
+forest hills	Forest Hills		36.068	-86.844	5039	US
+faifley	Faifley		55.929	-4.385	5030	GB
+petite foret	Petite-Forêt		50.367	3.483	5017	FR
+bukit pinang	Bukit Pinang		5.933	100.450	5012	MY
+karlshuld	Karlshuld		48.682	11.285	5012	DE
+ابو سمبل	Abu Simbel	أبو سمبل	22.346	31.616	5000	EG
+dahoua	Dahoua		6.683	-7.348	4999	CI
+twen te wa	Twen Te Wa		16.666	95.859	4975	MM
+strejnicu	Strejnicu		44.917	25.951	4960	RO
+anapoima	Anapoima		4.551	-74.535	4953	CO
+κοσκινου	Koskinoù	Κοσκινού	36.388	28.215	4948	GR
+uithuizen	Uithuizen		53.407	6.671	4935	NL
+cosio	Cosío		22.366	-102.301	4898	MX
+يوسف اباد	Yūsefābād-e Qavām	يوسف آباد	35.679	50.903	4895	IR
+يوسف اباد قوام	Yūsefābād-e Qavām	يوسف آباد قوام	35.679	50.903	4895	IR
+коротич	Korotych	Коротич	49.947	36.037	4889	UA
+коротыч	Korotych	Коротыч	49.947	36.037	4889	UA
+la creche	La Crèche		46.367	-0.300	4883	FR
+milly la foret	Milly-la-Forêt		48.404	2.470	4860	FR
+la crescent	La Crescent		43.828	-91.304	4826	US
+بندرك	Band-e Zarak	بندرك	27.067	56.976	4796	IR
+pinardville	Pinardville		42.994	-71.507	4780	US
+ниж чир	Nizhniy Chir	Ниж.Чир	48.360	43.087	4765	RU
+рассвет	Rassvet	Рассвет	46.833	40.750	4765	RU
+pinarella	Pinarella		44.242	12.371	4762	IT
+strelitsa	Strelitsa		51.605	38.906	4761	RU
+burnt forest	Burnt Forest		0.217	35.432	4739	KE
+hoyvik	Hoyvík		62.034	-6.781	4712	FO
+nieuw buinen	Nieuw-Buinen		52.962	6.950	4705	NL
+بندر لافت	Bandar-e Lāft	بندرِ لافت	26.896	55.758	4668	IR
+karlskron	Karlskron		48.683	11.417	4661	DE
+lacroix saint ouen	Lacroix-Saint-Ouen		49.357	2.788	4649	FR
+forestbrook	Forestbrook		33.722	-78.958	4612	US
+simancas	Simancas		41.591	-4.828	4611	ES
+雄武	Ōmu	雄武	44.578	142.961	4596	JP
+король міхаи i	Katlabuh	Король Міхай I	45.582	28.982	4586	UA
+pinagsabangan	Pinagsabangan		13.266	121.268	4586	PH
+руски керестур	Ruski Krstur	Руски Керестур	45.564	19.420	4585	RS
+руски крстур	Ruski Krstur	Руски Крстур	45.564	19.420	4585	RS
+strelcha	Strelcha		42.500	24.317	4545	BG
+del monte forest	Del Monte Forest		36.586	-121.947	4514	US
+pinayagan norte	Pinayagan Norte		9.933	123.950	4498	PH
+بندر دلوار	Delvār	بندر دلوار	28.763	51.070	4442	IR
+venkatraipur	Venkatraipur		19.259	84.888	4401	IN
+new forest b	New Forest B		-24.725	31.154	4386	ZA
+social circle	Social Circle		33.656	-83.718	4383	US
+karle	Karle		16.977	73.308	4382	IN
+eleftheroupolis	Eleftheroúpolis		40.914	24.251	4360	GR
+தஓக	Theog	திஓக்	31.122	77.358	4353	IN
+strengelbach	Strengelbach		47.279	7.929	4349	CH
+san cayetano	San Cayetano		21.449	-104.815	4345	MX
+la cruz	La Cruz		11.074	-85.633	4319	CR
+sladna	Sladna		44.729	18.426	4304	BA
+סג ור	Sājūr	סָג'וּר	32.943	35.342	4303	IL
+haviq	Ḩavīq		38.148	48.891	4261	IR
+livezile	Livezile		47.183	24.567	4248	RO
+بندر شرفخانه	Sharafkhāneh	بندر شرفخانه	38.177	45.488	4244	IR
+jargeau	Jargeau		47.863	2.126	4237	FR
+strehla	Strehla		51.352	13.227	4231	DE
+umm al qittayn	Umm al Qiţţayn		32.314	36.628	4225	JO
+lochmoor waterway estates	Lochmoor Waterway Estates		26.644	-81.910	4204	US
+sendriceni	Şendriceni		47.952	26.328	4200	RO
+volo	Volo		42.326	-88.168	4164	US
+livenka	Livenka		50.449	38.296	4154	RU
+малинове озеро	Malinovoye Ozero	Малинове Озеро	51.675	79.782	4101	RU
+малиновое озеро	Malinovoye Ozero	Малиновое Озеро	51.675	79.782	4101	RU
+forestdale	Forestdale		41.692	-70.499	4099	US
+bad karlshafen	Bad Karlshafen		51.643	9.455	4097	DE
+volovo	Volovo		53.558	38.004	4089	RU
+پير يوسفيان	Pīr Yūsefīān	پير يوسِفيّان	36.159	50.025	4071	IR
+بندر چارک	Bandar-e Chārak	بندر چارک	26.730	54.275	4066	IR
+simand	Şimand		46.433	21.450	4064	RO
+volovo	Volovo		52.027	37.882	4036	RU
+forest city	Forest City		43.262	-93.637	4018	US
+буртунаи	Burtunay	Буртунай	42.989	46.630	4014	RU
+cedar knolls	Cedar Knolls		40.822	-74.449	4000	US
+forest city	Forest City		1.339	103.589	4000	MY
+stresa	Stresa		45.882	8.538	3985	IT
+иваиловград	Ivaylovgrad	Ивайловград	41.527	26.125	3969	BG
+campina do simao	Campina do Simão		-25.108	-51.808	3936	BR
+edolo	Edolo		46.178	10.333	3926	IT
+coye la foret	Coye-la-Forêt		49.142	2.470	3914	FR
+tibagon	Tibagon		7.233	125.863	3905	PH
+forest oaks	Forest Oaks		35.988	-79.706	3890	US
+waialua	Waialua		21.577	-158.132	3860	US
+acme	Acme		40.127	-79.429	3833	US
+society hill	Society Hill		40.534	-74.458	3829	US
+deidesheim	Deidesheim		49.408	8.184	3779	DE
+pinalejo	Pinalejo		15.387	-88.392	3767	HN
+дарогіна	Dorogino	Дарогіна	54.360	83.320	3762	RU
+waialua	Waialua		21.100	-156.761	3751	US
+dirang	Dirāng		27.333	92.267	3750	IN
+viuz en sallaz	Viuz-en-Sallaz		46.147	6.408	3749	FR
+soci	Soci		43.728	11.811	3733	IT
+forest row	Forest Row		51.096	0.033	3704	GB
+livezeni	Livezeni		46.550	24.633	3704	RO
+loch lomond	Loch Lomond		38.786	-77.478	3701	US
+church stretton	Church Stretton		52.538	-2.801	3698	GB
+c 41 licenciado carlos a madrazo	C-41 (Licenciado Carlos A. Madrazo)		17.923	-93.448	3680	MX
+haviland	Haviland		41.767	-73.902	3634	US
+karlsborg	Karlsborg		58.537	14.505	3624	SE
+veyre monton	Veyre-Monton		45.669	3.171	3608	FR
+ludon medoc	Ludon-Médoc		44.982	-0.604	3607	FR
+tregnago	Tregnago		45.514	11.164	3601	IT
+gnanmangui	Gnanmangui		5.814	-6.724	3584	CI
+озерныи	Ozernyy	Озерный	46.807	75.036	3563	KZ
+tibasosa	Tibasosa		5.750	-73.000	3535	CO
+юровка	Yurovka	Юровка	45.115	37.419	3510	RU
+volodarskogo	Volodarskogo		55.503	37.942	3500	RU
+saint gervais la foret	Saint-Gervais-la-Forêt		47.567	1.355	3489	FR
+sladkovo	Sladkovo		55.528	70.339	3455	RU
+рассвет	Rassvet	Рассвет	56.999	91.472	3454	RU
+озерна	Ozerna	Озерна	49.628	25.331	3451	UA
+озерная	Ozerna	Озерная	49.628	25.331	3451	UA
+မငစ	Ma Ngay Su	မငေးစု	16.934	95.902	3448	MM
+saint marcellin en forez	Saint-Marcellin-en-Forez		45.497	4.172	3440	FR
+jargalant	Jargalant		49.057	104.402	3417	MN
+ban nalaotay	Ban Nalaotay		16.573	104.767	3405	LA
+strejesti	Strejeşti		44.533	24.267	3404	RO
+pinambaran	Pinambaran		15.202	120.978	3378	PH
+undory	Undory		54.608	48.393	3376	RU
+ундоры	Undory	Ундоры	54.608	48.393	3376	RU
+forestville	Forestville		38.474	-122.890	3293	US
+simat de la valldigna	Simat de la Valldigna		39.033	-0.317	3291	ES
+strelice	Střelice		49.152	16.504	3283	CZ
+reno	Reno		33.663	-95.462	3281	US
+jish	Jīsh		33.022	35.447	3243	IL
+rocbaron	Rocbaron		43.309	6.079	3218	FR
+гусиное озеро	Gusinoye Ozero	Гусиное Озеро	51.114	106.261	3208	RU
+коропец	Koropets	Коропец	48.932	25.178	3206	UA
+коропець	Koropets	Коропець	48.932	25.178	3206	UA
+owak	Owak		10.550	123.700	3202	PH
+sidzina	Sidzina		49.591	19.711	3200	PL
+rozivka	Rozivka		47.395	37.071	3140	UA
+pina	Piña		12.191	124.401	3137	PH
+sendreni	Şendreni		45.412	27.927	3126	RO
+sendou	Séndou		14.672	-17.205	3125	SN
+солтон	Solton	Солтон	52.843	86.480	3122	RU
+cosina	Cosina		8.106	124.620	3117	PH
+осинки	Osinki	Осинки	52.843	49.513	3103	RU
+forest hills	Forest Hills		45.312	-66.012	3084	CA
+karlshagen	Karlshagen		54.111	13.832	3066	DE
+кавказскии	Kavkazskiy	Кавказский	44.267	42.232	3052	RU
+la croix valmer	La Croix-Valmer		43.208	6.568	3050	FR
+novi karlovci	Novi Karlovci		45.076	20.179	3050	RS
+voloka	Voloka		48.197	25.937	3035	UA
+anza	Anza		33.555	-116.674	3014	US
+treguier	Tréguier		48.785	-3.232	3011	FR
+pinahan	Piñahan		15.627	121.062	3005	PH
+рускеала	Ruskeala	Рускеала	61.932	30.589	3000	RU
+بندر شناس	Bandar-e Shenās	بندر شناس	26.525	54.797	2998	IR
+коровия	Koroviia	Коровия	48.224	25.972	2992	UA
+коровія	Koroviia	Коровія	48.224	25.972	2992	UA
+лиг	Ljig	Лиг	44.230	20.238	2979	RS
+meldert	Meldert		50.934	4.135	2972	BE
+ellmau	Ellmau		47.514	12.299	2956	AT
+la foret fouesnant	La Forêt-Fouesnant		47.909	-3.979	2955	FR
+le touvet	Le Touvet		45.359	5.953	2955	FR
+сенча	Sencha	Сенча	50.255	33.349	2953	UA
+simao pereira	Simão Pereira		-21.964	-43.312	2947	BR
+magnac sur touvre	Magnac-sur-Touvre		45.666	0.237	2939	FR
+کیٹی بندر	Keti Bandar	کیٹی بندر	24.144	67.451	2934	PK
+ڪيٽي بندر	Keti Bandar	ڪيٽي بندر	24.144	67.451	2934	PK
+la crete	La Crête		58.183	-116.403	2911	CA
+σταματα	Stamáta	Σταμάτα	38.125	23.880	2901	GR
+lochwinnoch	Lochwinnoch		55.795	-4.630	2900	GB
+park street	Park Street		51.717	-0.333	2900	GB
+mayskiy	Mayskiy		48.999	140.206	2883	RU
+strellc i ulet	Strellc i Ulët		42.581	20.316	2850	XK
+foresto sparso	Foresto Sparso		45.691	9.920	2847	IT
+cayeux sur mer	Cayeux-sur-Mer		50.182	1.494	2820	FR
+nizhniy ufaley	Nizhniy Ufaley		55.915	59.984	2818	RU
+volodymyrivka	Volodymyrivka		47.523	32.926	2793	UA
+uithuizermeeden	Uithuizermeeden		53.414	6.724	2775	NL
+green forest	Green Forest		36.335	-93.436	2769	US
+pinamopoan	Pinamopoan		11.315	124.574	2769	PH
+криве озеро друге	Kryve Ozero Druhe	Криве Озеро Друге	47.930	30.349	2766	UA
+кривое озеро второе	Kryve Ozero Druhe	Кривое Озеро Второе	47.930	30.349	2766	UA
+stremt	Stremţ		46.217	23.633	2761	RO
+caye caulker	Caye Caulker		17.737	-88.028	2729	BZ
+makey	Makey		5.211	-5.148	2726	CI
+strettoia	Strettoia		43.990	10.194	2722	IT
+reno	Reno		32.944	-97.577	2720	US
+puerto pinares	Puerto Pinares		-26.427	-54.683	2714	AR
+shorewood forest	Shorewood Forest		41.463	-87.145	2708	US
+نی	Ney	نی	35.488	46.127	2691	IR
+купка	Kupka	Купка	48.048	25.782	2671	UA
+pinagsibaan	Pinagsibaan		13.835	121.321	2671	PH
+la salute di livenza	La Salute di Livenza		45.654	12.801	2663	IT
+soultz sous forets	Soultz-sous-Forêts		48.937	7.881	2662	FR
+simanu sur	Simanu Sur		17.485	121.834	2617	PH
+озерновскии	Ozernovskiy	Озерновский	51.496	156.501	2615	RU
+livezi	Livezi		44.840	23.825	2586	RO
+بندر عامری	‘Āmerī	بندر عامری	28.508	51.100	2581	IR
+wemyss bay	Wemyss Bay		55.876	-4.889	2580	GB
+forest heights	Forest Heights		38.810	-76.998	2573	US
+simala	Simala		9.973	123.616	2569	PH
+karligan	Karligan		14.976	122.043	2562	PH
+gnandi bomeneda	Gnandi-Boménéda		6.239	-5.586	2561	CI
+meldert	Meldert		51.000	5.142	2557	BE
+liverpool	Liverpool		44.036	-64.720	2546	CA
+m brago i	M’Brago I		5.533	-4.219	2540	CI
+lochsloy	Lochsloy		48.051	-122.032	2533	US
+epinac	Épinac		46.983	4.517	2531	FR
+cayetano germosen	Cayetano Germosén		19.344	-70.483	2526	DO
+старые лезы	Skvortsovo	Ста́рые Ле́зы	45.075	33.821	2517	UA
+napuro	Napuro		12.027	124.708	2507	PH
+granges sur vologne	Granges-sur-Vologne		48.145	6.791	2492	FR
+leisure knoll	Leisure Knoll		40.019	-74.292	2490	US
+ninguno centro de readaptacion social de atlacholoaya	Ninguno [Centro de Readaptación Social de Atlacholoaya]		18.758	-99.229	2487	MX
+fifth street	Fifth Street		29.598	-95.551	2486	US
+урало кавказ	Uralo-Kavkaz	Урало-Кавказ	48.321	39.801	2472	UA
+plounevez lochrist	Plounévez-Lochrist		48.617	-4.212	2463	FR
+el hoyo de pinares	El Hoyo de Pinares		40.501	-4.424	2429	ES
+forest	Forest		43.100	-82.000	2429	CA
+centro de readaptacion social	Centro de Readaptación Social		19.625	-97.220	2424	MX
+simantra	Símantra		40.346	23.310	2421	GR
+lochgilphead	Lochgilphead		56.038	-5.432	2390	GB
+niederkirchen bei deidesheim	Niederkirchen bei Deidesheim		49.415	8.210	2378	DE
+simanovci	Šimanovci		44.874	20.092	2376	RS
+pina de ebro	Pina de Ebro		41.488	-0.531	2373	ES
+waiatarua	Waiatarua		-36.933	174.583	2360	NZ
+mire de tibaes	Mire de Tibães		41.556	-8.479	2344	PT
+velke karlovice	Velké Karlovice		49.361	18.284	2342	CZ
+tregastel	Trégastel		48.817	-3.500	2341	FR
+forestville	Forestville		48.738	-69.085	2333	CA
+la foret sur sevre	La Forêt-sur-Sèvre		46.770	-0.649	2333	FR
+veyrier du lac	Veyrier-du-Lac		45.882	6.177	2305	FR
+liverpool	Liverpool		43.106	-76.218	2294	US
+демир хисор	Demir Hisar	Демир Хисор	41.220	21.204	2283	MK
+медвежьи озера	Medvezh’i Ozëra	Медвежьи Озёра	55.869	37.986	2278	RU
+volot	Volot		57.928	30.703	2276	RU
+pinaring	Pinaring		7.229	124.311	2247	PH
+meduna di livenza	Meduna di Livenza		45.817	12.628	2226	IT
+country knolls	Country Knolls		42.915	-73.805	2224	US
+centro de readaptacion social nuevo	Centro de Readaptación Social Nuevo		31.184	-110.968	2203	MX
+west forest park	West Forest Park		39.320	-76.692	2196	US
+abilay	Abilay		10.733	122.500	2195	PH
+livermore	Livermore		44.384	-70.249	2190	US
+gois	Góis		40.157	-8.110	2171	PT
+simacota	Simacota		6.443	-73.337	2156	CO
+велики коровинци	Velyki Korovyntsi	Велики Коровинци	49.982	28.295	2152	UA
+великі коровинці	Velyki Korovyntsi	Великі Коровинці	49.982	28.295	2152	UA
+пиило	Piylo	Пийло	49.003	24.310	2150	UA
+mays landing	Mays Landing		39.452	-74.728	2135	US
+nof ayalon	Nof Ayalon		31.871	34.991	2128	IL
+zerkow	Żerków		52.069	17.563	2127	PL
+bad goisern	Bad Goisern		47.643	13.616	2114	AT
+стальновцы	Stalnivtsi	Стальновцы	48.304	26.553	2104	UA
+стальнівці	Stalnivtsi	Стальнівці	48.304	26.553	2104	UA
+lochmaben	Lochmaben		55.130	-3.443	2100	GB
+la croix en touraine	La Croix-en-Touraine		47.340	0.990	2094	FR
+ludowici	Ludowici		31.708	-81.742	2081	US
+simaxis	Simaxis		39.930	8.690	2074	IT
+pinasca dubbione	Pinasca-Dubbione		44.943	7.229	2068	IT
+piru	Piru		34.415	-118.794	2063	US
+mayskiy	Mayskiy		53.962	38.212	2055	RU
+pina	Piña		10.640	122.638	2054	PH
+dahopa	Dahopa		6.157	-5.849	2046	CI
+elkhart	Elkhart		37.008	-101.890	2042	US
+mayskoye	Mayskoye		45.596	34.552	2016	UA
+seneca knolls	Seneca Knolls		43.120	-76.286	2011	US
+neuse forest	Neuse Forest		34.964	-76.945	2005	US
+অরভল	Auroville	অরোভিল	12.005	79.809	2000	IN
+pinal de amoles	Pinal de Amoles		21.135	-99.627	2000	MX
+جوی	Khalaf-e Mosallam	جوی	32.117	48.242	1999	IR
+cantenay epinard	Cantenay-Épinard		47.533	-0.569	1986	FR
+livezile	Livezile		44.512	22.863	1985	RO
+volochayevka vtoraya	Volochayevka Vtoraya		48.569	134.580	1971	RU
+east wemyss	East Wemyss		56.160	-3.064	1970	GB
+tregasio	Tregasio		45.678	9.288	1935	IT
+strekov	Strekov		47.904	18.417	1926	SK
+la cruz de loreto	La Cruz de Loreto		20.008	-105.455	1908	MX
+acconia	Acconia		38.836	16.265	1906	IT
+crafers	Crafers		-34.989	138.716	1905	AU
+gnankan gnankanso	Gnankan-Gnankanso		6.013	-4.970	1905	CI
+коротояк	Korotoyak	Коротояк	50.988	39.184	1904	RU
+strejestii de sus	Strejeștii de Sus		44.544	24.228	1901	RO
+veyrac	Veyrac		45.897	1.106	1900	FR
+maysville	Maysville		34.253	-83.562	1866	US
+la criolla	La Criolla		-31.269	-58.109	1852	AR
+anzah	‘Anzah		32.359	35.220	1851	PS
+roman forest	Roman Forest		30.179	-95.162	1847	US
+ιθακη	Itháki	Ιθάκη	38.364	20.718	1843	GR
+san cayetano	San Cayetano		16.961	-92.760	1833	MX
+forenza	Forenza		40.860	15.855	1831	IT
+stretham	Stretham		52.347	0.219	1831	GB
+saint jean de liversay	Saint-Jean-de-Liversay		46.269	-0.875	1827	FR
+beaulieu les loches	Beaulieu-lès-Loches		47.125	1.016	1824	FR
+lagunitas forest knolls	Lagunitas-Forest Knolls		38.018	-122.691	1819	US
+озерицкая слобода	Slabada	Озерицкая Слобода	54.009	27.887	1819	BY
+lacrouzette	Lacrouzette		43.663	2.348	1814	FR
+hery	Héry		47.901	3.629	1813	FR
+bagnols en foret	Bagnols-en-Forêt		43.538	6.698	1810	FR
+taihape	Taihape		-39.678	175.798	1810	NZ
+forest city	Forest City		41.651	-75.467	1809	US
+tibana	Tibaná		5.317	-73.397	1802	CO
+karlshus	Karlshus		59.352	10.872	1801	NO
+may sur orne	May-sur-Orne		49.101	-0.375	1795	FR
+zerkegem	Zerkegem		51.166	3.070	1791	BE
+rai	Rai		48.751	0.582	1790	FR
+meldreth	Meldreth		52.094	0.008	1783	GB
+sociedad	Sociedad		13.700	-88.017	1770	SV
+chiassa tregozzano	Chiassa-Tregozzano		43.513	11.891	1767	IT
+la cruz	La Cruz		20.457	-100.796	1756	MX
+knollwood	Knollwood		42.286	-87.886	1747	US
+zungri	Zungri		38.657	15.984	1741	IT
+oggau	Oggau		47.833	16.667	1739	AT
+new forest a	New Forest A		-24.745	31.119	1731	ZA
+la cruz	La Cruz		20.176	-99.242	1718	MX
+epinois	Épinois		50.406	4.207	1704	BE
+gnanzombly	Gnanzombly		5.930	-4.980	1698	CI
+la forest landerneau	La Forest-Landerneau		48.428	-4.316	1686	FR
+centro de readaptacion social	Centro de Readaptación Social		18.137	-94.519	1684	MX
+liveri	Liveri		40.904	14.565	1679	IT
+lacroix falgarde	Lacroix-Falgarde		43.500	1.410	1678	FR
+la cruz	La Cruz		26.993	-101.497	1672	MX
+بندر رستمی	Bandar-e Rostamī	بندر رستمی	28.573	51.085	1671	IR
+chateauneuf la foret	Châteauneuf-la-Forêt		45.713	1.605	1671	FR
+la cruz	La Cruz		27.863	-105.197	1671	MX
+la cruz de rio grande	La Cruz de Río Grande		13.113	-84.186	1669	NI
+κοντοκαλι	Kontokáli	Κοντοκάλι	39.644	19.852	1660	GR
+κοντοκαλιον	Kontokáli	Κοντοκάλιον	39.644	19.852	1660	GR
+forest lake	Forest Lake		42.208	-88.056	1659	US
+le bourgneuf la foret	Le Bourgneuf-la-Forêt		48.164	-0.971	1650	FR
+saint claude de diray	Saint-Claude-de-Diray		47.617	1.418	1637	FR
+forest parish	Forest Parish		49.430	-2.602	1624	GG
+wood street village	Wood Street Village		51.251	-0.637	1619	GB
+anzano del parco	Anzano del Parco		45.770	9.198	1616	IT
+volonne	Volonne		44.110	6.014	1612	FR
+cayes jacmel	Cayes-Jacmel		18.231	-72.395	1609	HT
+buinsk	Buinsk		55.195	47.061	1606	RU
+windsor forest	Windsor Forest		6.846	-58.235	1602	GY
+forest sur marque	Forest-sur-Marque		50.633	3.189	1594	FR
+livermore falls	Livermore Falls		44.475	-70.188	1594	US
+veyras	Veyras		44.735	4.563	1589	FR
+volochayevskoye	Volochayevskoye		54.700	20.220	1582	RU
+voloder	Voloder		45.548	16.679	1574	HR
+bow street	Bow Street		52.442	-4.028	1572	GB
+elkhorn	Elkhorn		36.824	-121.740	1565	US
+strelci	Strelci		41.540	21.006	1563	MK
+multe	Multé		17.688	-91.379	1562	MX
+voloshka	Voloshka		61.331	40.086	1562	RU
+stree	Strée		50.281	4.294	1548	BE
+bon accord	Bon Accord		53.833	-113.419	1529	CA
+mbrati	Mbrati		5.156	-3.145	1527	CI
+بندر علی اباد	Zībā Kenār	بندر علی آباد	37.434	49.875	1522	IR
+рассвет	Rassvet	Рассвет	44.894	37.457	1516	RU
+falmouth foreside	Falmouth Foreside		43.735	-70.208	1511	US
+strevi	Strevi		44.700	8.525	1495	IT
+corpo reno	Corpo Reno		44.756	11.308	1494	IT
+livezile	Livezile		46.350	23.633	1491	RO
+bellegarde en forez	Bellegarde-en-Forez		45.645	4.297	1490	FR
+руская мокра	Ruska Mokra	Руская Мокра	48.351	23.899	1490	UA
+κονταριωτισσα	Kontariótissa	Κονταριώτισσα	40.228	22.461	1489	GR
+sendim	Sendim		41.387	-6.426	1487	PT
+foresthill	Foresthill		39.020	-120.818	1483	US
+livet et gavet	Livet-et-Gavet		45.108	5.933	1478	FR
+karlstetten	Karlstetten		48.259	15.565	1460	AT
+بندر دولاب	Dūlāb	بَندَرِ دولاب	26.678	55.461	1453	IR
+cosili west	Cosili West		17.583	120.643	1451	PH
+streaky bay	Streaky Bay		-32.796	134.209	1449	AU
+biltmore forest	Biltmore Forest		35.534	-82.528	1441	US
+forest	Forest		40.802	-83.510	1441	US
+san cayetano	San Cayetano		7.877	-72.624	1430	CO
+saint sulpice la foret	Saint-Sulpice-la-Forêt		48.218	-1.580	1423	FR
+stree lez huy	Strée-lez-Huy		50.490	5.323	1421	BE
+trevou treguignec	Trévou-Tréguignec		48.814	-3.359	1421	FR
+dolna streda	Dolná Streda		48.269	17.750	1410	SK
+maketu	Maketu		-37.767	176.450	1410	NZ
+cawood	Cawood		53.833	-1.130	1409	GB
+touvois	Touvois		46.903	-1.684	1407	FR
+soci	Soci		47.186	26.644	1405	RO
+step soci	Step-Soci		47.453	28.791	1398	MD
+dirac	Dirac		45.604	0.248	1389	FR
+מנשייה זבדה	Manshīyet Zabda	מנשייה זבדה‎	32.707	35.193	1389	IL
+מנשית זבדה	Manshīyet Zabda	מנשית זבדה	32.707	35.193	1389	IL
+multia	Multia		62.417	24.783	1384	FI
+livezeni	Livezeni		45.038	24.977	1370	RO
+dorgos	Dorgoş		46.050	21.833	1368	RO
+pine knoll shores	Pine Knoll Shores		34.697	-76.813	1364	US
+pinarolo po	Pinarolo Po		45.070	9.167	1362	IT
+верхніи коропець	Verkhnii Koropets	Верхній Коропець	48.432	22.787	1362	UA
+voloske	Voloske		48.310	35.139	1362	UA
+meucon	Meucon		47.718	-2.766	1361	FR
+bodle street	Bodle Street		50.913	0.343	1359	GB
+bu in	Bū’īn		36.515	48.903	1358	IR
+livermore	Livermore		37.493	-87.132	1354	US
+basca rozilei	Bâsca Rozilei		45.454	26.337	1352	RO
+colonia ecologica asociacion de lucha social lucha social	Colonia Ecológica Asociación de Lucha Social (Lucha Social)		19.688	-100.609	1349	MX
+rozivka	Rozivka		48.577	22.280	1348	UA
+rozier en donzy	Rozier-en-Donzy		45.801	4.277	1335	FR
+sagoura dougoula	Sagoura-Dougoula		7.827	-7.021	1333	CI
+simandres	Simandres		45.620	4.873	1323	FR
+lochovice	Lochovice		49.853	13.981	1322	CZ
+солтановка	Soltanivka	Солтановка	47.861	30.115	1319	UA
+солтанівка	Soltanivka	Солтанівка	47.861	30.115	1319	UA
+elkhart	Elkhart		31.625	-95.579	1317	US
+tregarth	Tregarth		53.190	-4.088	1307	GB
+ամրխան	Saratak	Ամրխան	40.671	43.872	1298	AM
+wymeswold	Wymeswold		52.805	-1.113	1296	GB
+reno	Reno		39.373	-81.396	1293	US
+stredokluky	Středokluky		50.132	14.234	1292	CZ
+arfara	Arfará		37.156	22.045	1285	GR
+simandre	Simandre		46.624	4.988	1285	FR
+озера	Ozera	Озера	48.992	33.951	1280	UA
+bir anzarane	Bir Anzarane		23.890	-14.536	1273	EH
+brent knoll	Brent Knoll		51.252	-2.957	1271	GB
+la crosse	La Crosse		38.531	-99.309	1262	US
+usson en forez	Usson-en-Forez		45.392	3.941	1262	FR
+forest park	Forest Park		39.326	-76.682	1255	US
+havinnes	Havinnes		50.617	3.463	1250	BE
+forest meadows	Forest Meadows		38.169	-120.407	1249	US
+озерцо	Azyartso	Озерцо	53.840	27.392	1247	BY
+борча	Borča	Борча	44.870	20.454	1246	RS
+karlı	Karlı		37.491	44.243	1239	TR
+loche	Loché		21.389	-88.146	1237	MX
+saint paul en foret	Saint-Paul-en-Forêt		43.567	6.692	1232	FR
+maysville	Maysville		34.817	-97.406	1231	US
+renovo	Renovo		41.326	-77.751	1229	US
+ayllon	Ayllón		41.419	-3.375	1227	ES
+kadja gnanzoukro	Kadja-Gnanzoukro		5.166	-2.746	1219	CI
+foresta	Foresta		39.099	16.813	1218	IT
+ανω λεχωνια	Áno Lekhónia	Άνω Λεχώνια	39.328	23.054	1214	GR
+tregaron	Tregaron		52.219	-3.933	1213	GB
+բազիրխանա	Dzithankov	Բազիրխանա	40.508	43.821	1210	AM
+saint eustache la foret	Saint-Eustache-la-Forêt		49.551	0.456	1210	FR
+sandia knolls	Sandia Knolls		35.164	-106.311	1208	US
+viuz la chiesaz	Viuz-la-Chiésaz		45.812	6.066	1208	FR
+oriente 2da seccion san cayetano	Oriente 2da. Sección (San Cayetano)		18.187	-93.229	1205	MX
+коробицыно	Korobitsyno	Коробицыно	60.515	29.724	1200	RU
+коробіцино	Korobitsyno	Коробіцино	60.515	29.724	1200	RU
+nowe warpno	Nowe Warpno		53.723	14.290	1200	PL
+strengen	Strengen		47.126	10.462	1198	AT
+karlholmsbruk	Karlholmsbruk		60.521	17.632	1193	SE
+mayskoye	Mayskoye		52.272	50.034	1190	RU
+paso de pirules	Paso de Pirules		20.950	-101.300	1189	MX
+forest ranch	Forest Ranch		39.882	-121.673	1184	US
+nuxis	Nuxis		39.155	8.740	1180	IT
+melderslo	Melderslo		51.462	6.086	1175	NL
+navalperal de pinares	Navalperal de Pinares		40.594	-4.411	1174	ES
+epinouze	Épinouze		45.310	4.929	1173	FR
+бихов	Bykhiv	Бихов	51.754	25.282	1172	UA
+san giorgio di livenza	San Giorgio di Livenza		45.653	12.797	1171	IT
+la garde adhemar	La Garde-Adhémar		44.397	4.758	1169	FR
+欧阳	Ouyang	欧阳	26.419	109.216	1164	CN
+abilly	Abilly		46.933	0.733	1158	FR
+onslow	Onslow		-21.638	115.112	1157	AU
+коробовка	Korobivka	Коробовка	49.616	31.957	1155	UA
+коробівка	Korobivka	Коробівка	49.616	31.957	1155	UA
+озеряновка	Ozeryanivka	Озеряновка	48.274	37.973	1154	UA
+озерянівка	Ozeryanivka	Озерянівка	48.274	37.973	1154	UA
+fern forest	Fern Forest		19.466	-155.136	1150	US
+acheres la foret	Achères-la-Forêt		48.355	2.570	1149	FR
+gnansohmun	Gnansohmun		5.436	-3.923	1149	CI
+liverdy en brie	Liverdy-en-Brie		48.700	2.776	1145	FR
+la croft	La Croft		40.646	-80.598	1144	US
+fastaci	Fâstâci		46.731	27.449	1139	RO
+epiniac	Epiniac		48.510	-1.698	1133	FR
+livezile	Livezile		45.390	21.058	1128	RO
+minihy treguier	Minihy-Tréguier		48.775	-3.229	1128	FR
+بندر مغویه	Moghūyeh	بندر مغویه	26.605	54.509	1125	IR
+стальне	Stal’noye	Стальне	45.708	34.562	1125	UA
+стальное	Stal’noye	Стальное	45.708	34.562	1125	UA
+lochau	Lochau		51.397	12.053	1124	DE
+ejido la pina maromilla	Ejido la Piña (Maromilla)		19.029	-96.784	1123	MX
+pinar	Piñar		37.445	-3.439	1120	ES
+meldert	Meldert		50.788	4.838	1113	BE
+maysville	Maysville		39.889	-94.362	1094	US
+light street	Light Street		41.036	-76.424	1093	US
+پسا بندر	Pasābandar	پسا بندر	25.067	61.412	1093	IR
+بندر بند معلم	Bandar-e Mo‘allem	بندر بند معلم	26.658	55.050	1086	IR
+بندر معلم	Bandar-e Mo‘allem	بندر معلم	26.658	55.050	1086	IR
+qasigiannguit	Qasigiannguit		68.819	-51.192	1081	GL
+volodymyrivka	Volodymyrivka		48.288	33.439	1080	UA
+ammochori	Ammochóri		40.782	21.485	1077	GR
+strezenice	Streženice		49.108	18.306	1075	SK
+forest park	Forest Park		35.504	-97.446	1074	US
+touvre	Touvre		45.661	0.259	1073	FR
+santiago el pinar	Santiago el Pinar		16.941	-92.715	1072	MX
+kusocha	Kusocha		50.703	115.640	1069	RU
+forette	Forette		45.342	10.945	1065	IT
+хороше озеро	Khoroshe Ozero	Хороше Озеро	51.098	32.242	1061	UA
+хорошее озеро	Khoroshe Ozero	Хорошее озеро	51.098	32.242	1061	UA
+tubuala	Tubualá		9.510	-79.045	1061	PA
+streatley	Streatley		51.523	-1.149	1060	GB
+bouzy la foret	Bouzy-la-Forêt		47.851	2.378	1059	FR
+cognac la foret	Cognac-la-Forêt		45.833	1.010	1055	FR
+guayabal de siquima	Guayabal de Síquima		4.877	-74.467	1051	CO
+san cayetano	San Cayetano		20.603	-100.821	1049	MX
+ka anapali	Kā‘anapali		20.929	-156.694	1045	US
+centro de readaptacion social	Centro de Readaptación Social		18.838	-96.939	1041	MX
+siqueros	Siqueros		23.341	-106.241	1038	MX
+arbonne la foret	Arbonne-la-Forêt		48.414	2.567	1036	FR
+коробчине	Korobchyne	Коробчине	48.765	31.493	1034	UA
+коробчино	Korobchyne	Коробчино	48.765	31.493	1034	UA
+treggiaia	Treggiaia		43.623	10.673	1034	IT
+королев стан	Korolëv Stan	Королёв Стан	53.986	27.798	1033	BY
+volodymyrivka	Volodymyrivka		46.661	35.158	1033	UA
+tibacuy	Tibacuy		4.351	-72.456	1028	CO
+rincon de los pirules	Rincón de los Pirules		19.736	-100.033	1026	MX
+fastivets	Fastivets		50.060	30.040	1024	UA
+sidzina	Sidzina		50.574	17.449	1022	PL
+lahavot haviva	Lahavot H̱aviva		32.395	35.009	1021	IL
+la cruz y carrizal	La Cruz y Carrizal		19.827	-99.418	1015	MX
+lake mack forest hills	Lake Mack-Forest Hills		29.001	-81.424	1010	US
+rozivka	Rozivka		46.044	29.899	1010	UA
+la cruz del palmar	La Cruz del Palmar		20.968	-100.844	1009	MX
+maysville	Maysville		34.905	-77.231	1004	US
+forestiere	Forestière		13.959	-60.963	1003	LC
+san vicente pinas	San Vicente Piñas		16.785	-98.060	1003	MX
+la criba	La Criba		13.454	-87.413	1001	HN
+łapanow	Łapanów		49.865	20.291	1000	PL
+strenci	Strenči		57.626	25.685	973	LV
+чоты	Zhemchuzhina	Чоты́	45.275	34.658	971	UA
+apiro	Apiro		43.393	13.130	954	IT
+livera	Livera		45.612	8.106	942	IT
+anzano di puglia	Anzano di Puglia		41.122	15.287	919	IT
+агибель	Lugovoye	Агибель	45.235	35.722	906	UA
+livezi	Livezi		46.406	26.736	905	RO
+figline vegliaturo	Figline Vegliaturo		39.225	16.330	895	IT
+hontoria del pinar	Hontoria del Pinar		41.848	-3.162	786	ES
+ludos	Ludoş		45.917	23.900	786	RO
+zungoli	Zungoli		41.128	15.203	757	IT
+inverso pinasca	Inverso Pinasca		44.946	7.218	743	IT
+vilviestre del pinar	Vilviestre del Pinar		41.950	-3.078	742	ES
+la cretaz roisan	La Cretaz-Roisan		45.784	7.313	731	IT
+veglio	Veglio		45.641	8.114	660	IT
+strem	Strem		47.045	16.414	653	AT
+treglio	Treglio		42.262	14.423	642	IT
+accomarca	Accomarca		-13.801	-73.904	639	PE
+strengberg	Strengberg		48.143	14.652	637	AT
+streatley	Streatley		51.946	-0.444	559	GB
+zarzuela del pinar	Zarzuela del Pinar		41.260	-4.185	553	ES
+volongo	Volongo		45.212	10.302	537	IT
+strembo	Strembo		46.120	10.751	523	IT
+almodovar del pinar	Almodóvar del Pinar		39.717	-1.883	512	ES
+cabrejas del pinar	Cabrejas del Pinar		41.796	-2.849	511	ES
+erula	Erula		40.792	8.944	507	IT
+accomac	Accomac		37.720	-75.665	496	US
+voloiac	Voloiac		44.617	23.100	472	RO
+alcolea del pinar	Alcolea del Pinar		41.036	-2.466	424	ES
+karlobag	Karlobag		44.528	15.074	368	HR
+simala	Simala		39.721	8.828	353	IT
+pinarejo	Pinarejo		39.616	-2.426	352	ES
+pina de esgueva	Piña de Esgueva		41.728	-4.428	349	ES
+tubutama	Tubutama		30.885	-111.464	348	MX
+treglwang	Treglwang		47.475	14.591	324	AT
+san mateo pinas	San Mateo Piñas		16.000	-96.335	297	MX
+torrecilla del pinar	Torrecilla del Pinar		41.374	-4.038	285	ES
+pina de campos	Piña de Campos		42.213	-4.437	281	ES
+accocunca	Accocunca		-14.778	-71.251	247	PE
+cosio di arroscia	Cosio di Arroscia		44.077	7.832	236	IT
+santa clara de avedillo	Santa Clara de Avedillo		41.339	-5.677	232	ES
+santa cruz de pinares	Santa Cruz de Pinares		40.543	-4.580	196	ES
+villarroya de los pinares	Villarroya de los Pinares		40.529	-0.669	187	ES
+pinarejos	Pinarejos		41.260	-4.294	167	ES
+pinarnegrillo	Pinarnegrillo		41.191	-4.210	158	ES
+pina de montalgrao	Pina de Montalgrao		40.017	-0.650	146	ES
+rabanera del pinar	Rabanera del Pinar		41.894	-3.197	144	ES
+tweng	Tweng		47.183	13.600	111	AT
+corral de ayllon	Corral de Ayllón		41.391	-3.459	96	ES
+yesero	Yésero		42.619	-0.250	76	ES
+torralba del pinar	Torralba del Pinar		39.983	-0.433	62	ES
+stregna	Stregna		46.127	13.578	58	IT
+torremocha del pinar	Torremocha del Pinar		40.890	-2.045	56	ES

@@ -1,0 +1,450 @@
+ATWN-NEAR	1	213312
+Póvoa de Santo Adrião	38.800	-9.167	14897	PT
+Campolide	38.729	-9.165	14787	PT
+Punta Umbría	37.182	-6.966	14708	ES
+Costa de Caparica	38.645	-9.236	14231	PT
+Cadaval	39.243	-9.103	14228	PT
+Samora Correia	38.937	-8.872	14154	PT
+Bollullos par del Condado	37.341	-6.540	14114	ES
+Costa da Caparica	38.641	-9.232	13968	PT
+Graça	38.718	-9.129	13956	PT
+Porto Salvo	38.723	-9.305	13867	PT
+Gines	37.386	-6.077	13471	ES
+Pilas	37.303	-6.301	13386	ES
+Alhos Vedros	38.655	-9.024	13384	PT
+Villafranca de los Barros	38.561	-6.338	13356	ES
+Olhos de Água	37.090	-8.192	13221	PT
+Montemor-o-Novo	38.648	-8.215	12854	PT
+Sines	37.956	-8.870	12791	PT
+Valverde del Camino	37.575	-6.754	12780	ES
+Baixa	38.711	-9.137	12765	PT
+Sanlúcar la Mayor	37.388	-6.203	12749	ES
+Beato António	38.733	-9.103	12737	PT
+Espartinas	37.382	-6.126	12648	ES
+Villamartín	36.860	-5.645	12526	ES
+Brenes	37.549	-5.871	12460	ES
+Mafra	38.938	-9.328	12259	PT
+Gibraleón	37.376	-6.969	12258	ES
+Aldeia de Paio Pires	38.617	-9.083	12179	PT
+Rio Maior	39.337	-8.939	12064	PT
+Olivenza	38.683	-7.100	11977	ES
+Barcarena	38.732	-9.280	11968	PT
+La Puebla del Río	37.268	-6.063	11879	ES
+Vila Real de Santo António	37.195	-7.418	11560	PT
+Almeirim	39.208	-8.626	11557	PT
+Almancil	37.087	-8.031	11291	PT
+Vendas Novas	38.677	-8.458	11248	PT
+Santo André	39.055	-8.244	11213	PT
+Óbidos	39.361	-9.157	11187	PT
+São Brás de Alportel	37.153	-7.888	11153	PT
+Sobreda	38.650	-9.190	11146	PT
+Santo António da Charneca	38.626	-9.030	11143	PT
+Palos de la Frontera	37.235	-6.895	11112	ES
+Guillena	37.543	-6.056	11109	ES
+Ponte de Sôr	39.250	-8.010	11062	PT
+Caneças	38.813	-9.227	10978	PT
+Silves	37.189	-8.438	10917	PT
+Alcalá del Río	37.518	-5.982	10869	ES
+Vale da Amoreira	39.070	-7.698	10828	PT
+La Palma del Condado	37.386	-6.552	10762	ES
+Grândola	38.177	-8.567	10737	PT
+Unhos	38.820	-9.120	10712	PT
+Cantillana	37.610	-5.825	10627	ES
+Santo André	38.061	-8.782	10601	PT
+Charneca	38.784	-9.143	10509	PT
+Cartaxo	39.160	-8.787	10502	PT
+São João das Lampas	38.874	-9.398	10484	PT
+Carregado	39.024	-8.977	10474	PT
+Miajadas	39.151	-5.908	10338	ES
+Jerez de los Caballeros	38.321	-6.773	10237	ES
+Carvoeiro	37.097	-8.468	10141	PT
+El Casar	38.531	-5.925	10031	ES
+Venda do Pinheiro	38.924	-9.232	10000	PT
+Elvas	38.882	-7.163	9904	PT
+Alcochete	38.755	-8.961	9705	PT
+Bairro Alto	38.712	-9.144	9658	PT
+Malveira	38.932	-9.258	9647	PT
+Alenquer	39.053	-9.009	9626	PT
+Famões	38.788	-9.210	9435	PT
+Moura	38.140	-7.449	9360	PT
+Estremoz	38.844	-7.586	9350	PT
+Fuzeta	37.054	-7.747	9267	PT
+Alcácer do Sal	38.373	-8.514	9198	PT
+Lourinhã	39.242	-9.313	9196	PT
+Quinta do Anjo	38.568	-8.942	9124	PT
+Tocina	37.609	-5.734	9067	ES
+Caxias	38.703	-9.277	9007	PT
+Campo Pequeno	38.743	-9.144	9000	PT
+Mem Martins	38.794	-9.343	9000	PT
+Benavente	38.979	-8.808	8932	PT
+Queijas	38.719	-9.263	8828	PT
+Coruche	38.960	-8.525	8776	PT
+Olivares	37.418	-6.156	8759	ES
+Estômbar	37.146	-8.485	8590	PT
+Moncarapacho	37.084	-7.788	8545	PT
+Bobadela	38.808	-9.099	8399	PT
+São Bartolomeu de Messines	37.256	-8.287	8381	PT
+Estói	37.095	-7.894	8331	PT
+Vila Viçosa	38.778	-7.418	8319	PT
+Atouguia da Baleia	39.338	-9.326	8313	PT
+Almargem	38.845	-9.273	8271	PT
+Azuaga	38.267	-5.683	8242	ES
+Campo Maior	39.018	-7.065	8235	PT
+Los Santos de Maimona	38.450	-6.383	8126	ES
+Chelas	38.741	-9.120	7960	PT
+Alpiarça	39.257	-8.582	7946	PT
+Colares	38.799	-9.447	7905	PT
+Gelves	37.335	-6.026	7897	ES
+Santiago do Cacém	38.017	-8.695	7797	PT
+Bornos	36.817	-5.744	7750	ES
+El Cuervo	36.853	-6.038	7745	ES
+Pragal	38.675	-9.170	7701	PT
+Castanheira do Ribatejo	38.993	-8.973	7651	PT
+Santiponce	37.436	-6.041	7561	ES
+Ericeira	38.963	-9.416	7538	PT
+Almodôvar	37.513	-8.060	7449	PT
+Aracena	37.894	-6.561	7351	ES
+Valencina de la Concepción	37.416	-6.074	7343	ES
+Mértola	37.643	-7.661	7274	PT
+Ferreiras	37.129	-8.238	7267	PT
+Alhandra	38.927	-9.009	7226	PT
+Trigueros	37.386	-6.827	7221	ES
+Reguengos de Monsaraz	38.425	-7.535	7217	PT
+Apelação	38.814	-9.132	7182	PT
+Guareña	38.860	-6.100	7006	ES
+Silveira	39.111	-9.364	6942	PT
+Tunes	37.166	-8.259	6837	PT
+San Juan del Puerto	37.317	-6.841	6834	ES
+Trebujena	36.871	-6.176	6806	ES
+Fuente del Maestre	38.527	-6.448	6748	ES
+Villaverde del Río	37.589	-5.874	6703	ES
+Fazendas de Almeirim	39.176	-8.569	6635	PT
+A dos Cunhados	39.152	-9.297	6594	PT
+Serpa	37.946	-7.598	6586	PT
+Prior Velho	38.792	-9.121	6500	PT
+Cacilhas	38.686	-9.149	6494	PT
+Lagoa	37.135	-8.453	6301	PT
+Arruda dos Vinhos	38.984	-9.077	6170	PT
+Calamonte	38.889	-6.388	6117	ES
+Nerva	37.696	-6.550	6009	ES
+Armação de Pêra	37.103	-8.357	6003	PT
+Fontanelas	38.848	-9.439	6001	PT
+Cova da Moura	39.056	-9.348	6000	PT
+Olival Basto	38.791	-9.166	5959	PT
+Milharado	38.947	-9.199	5935	PT
+Vidigueira	38.210	-7.801	5932	PT
+Aljezur	37.317	-8.801	5884	PT
+Bombarral	39.267	-9.158	5852	PT
+Redondo	38.649	-7.547	5845	PT
+Aznalcóllar	37.519	-6.270	5839	ES
+Odemira	37.598	-8.640	5830	PT
+Gerena	37.530	-6.155	5803	ES
+Marinhais	39.047	-8.702	5788	PT
+Vila do Bispo	37.083	-8.911	5717	PT
+Llerena	38.233	-6.017	5716	ES
+Benacazón	37.353	-6.197	5698	ES
+Oliva de la Frontera	38.276	-6.919	5682	ES
+Alburquerque	39.221	-7.002	5619	ES
+Puebla de la Calzada	38.894	-6.626	5604	ES
+Trafaria	38.672	-9.233	5603	PT
+Umbrete	37.369	-6.158	5527	ES
+Villanueva del Ariscal	37.396	-6.141	5471	ES
+Monchique	37.318	-8.555	5421	PT
+Aceuchal	38.646	-6.486	5408	ES
+Talavera La Real	38.878	-6.769	5376	ES
+Aljustrel	37.878	-8.165	5334	PT
+Cabo Ruivo	38.756	-9.097	5302	PT
+Alvor	37.130	-8.592	5272	PT
+Bonares	37.324	-6.681	5257	ES
+Quintana de la Serena	38.746	-5.672	5242	ES
+Ventosa	39.127	-9.084	5215	PT
+Villanueva del Río y Minas	37.655	-5.714	5213	ES
+Salvaterra de Magos	39.028	-8.793	5165	PT
+Quinta de Santo António	38.653	-9.235	5154	PT
+Castro Marim	37.221	-7.444	5089	PT
+Parchal	37.138	-8.517	5019	PT
+El Coronil	37.080	-5.634	5011	ES
+Azinhaga	39.050	-9.350	5001	PT
+Alcantarilha	37.130	-8.346	4972	PT
+Fuente de Cantos	38.250	-6.300	4952	ES
+São Teotónio	37.513	-8.707	4936	PT
+Fregenal de la Sierra	38.169	-6.654	4918	ES
+Almensilla	37.311	-6.110	4883	ES
+Cuba	38.165	-7.892	4878	PT
+Castro Verde	37.698	-8.086	4857	PT
+Pero Pinheiro	38.858	-9.324	4792	PT
+Palomares del Río	37.322	-6.059	4782	ES
+São João dos Montes	38.939	-9.019	4772	PT
+Castilblanco de los Arroyos	37.676	-5.989	4709	ES
+Terrugem	38.706	-9.287	4693	PT
+Ferreira do Alentejo	38.060	-8.114	4689	PT
+Aveiras de Cima	39.138	-8.899	4615	PT
+Bucelas	38.902	-9.119	4614	PT
+Borba	38.806	-7.455	4586	PT
+Avis	39.054	-7.892	4571	PT
+Calañas	37.656	-6.880	4506	ES
+Boliqueime	37.137	-8.158	4470	PT
+Sobralinho	38.917	-9.027	4453	PT
+São Pedro da Cadeira	39.070	-9.372	4452	PT
+Pontével	39.149	-8.839	4435	PT
+Azueira	39.007	-9.289	4434	PT
+Vila Nova de Milfontes	37.724	-8.783	4393	PT
+Monesterio	38.083	-6.267	4378	ES
+Santa Amalia	39.011	-6.012	4361	ES
+Alosno	37.549	-7.115	4341	ES
+Monte Gordo	37.182	-7.452	4282	PT
+Zalamea de la Serena	38.651	-5.661	4273	ES
+Poceirão	38.831	-8.794	4225	PT
+Beas	37.426	-6.793	4207	ES
+Alvide	38.715	-9.424	4204	PT
+Santa Marta	38.614	-6.628	4177	ES
+Guia	37.130	-8.300	4173	PT
+Santo Antão do Tojal	38.852	-9.140	4156	PT
+Burguillos	37.584	-5.967	4116	ES
+Santa Bárbara de Nexe	37.106	-7.966	4087	PT
+Arroyo de San Serván	38.854	-6.454	4048	ES
+Aldeia Nova	37.926	-7.408	4040	PT
+Mexilhoeira Grande	37.159	-8.615	4029	PT
+Mazagón	37.137	-6.827	4000	ES
+Niebla	37.362	-6.679	3962	ES
+Alcoentre	39.209	-8.960	3923	PT
+Hinojos	37.292	-6.379	3909	ES
+Vila Nova De Cacela	37.174	-7.532	3902	PT
+Valverde de Leganés	38.671	-6.980	3876	ES
+São Julião do Tojal	38.860	-9.128	3837	PT
+Salteras	37.421	-6.110	3814	ES
+Santo Isidoro	38.996	-9.399	3814	PT
+Espera	36.874	-5.806	3810	ES
+Hornachos	38.554	-6.068	3799	ES
+Villamanrique de la Condesa	37.245	-6.307	3779	ES
+Cercal	37.801	-8.674	3772	PT
+Campelos	39.197	-9.235	3667	PT
+Aznalcázar	37.304	-6.250	3647	ES
+Barcarrota	38.515	-6.849	3643	ES
+Luz	37.092	-7.704	3627	PT
+Paterna del Campo	37.419	-6.402	3625	ES
+Villanueva del Fresno	38.376	-7.168	3582	ES
+Zarza de Alange	38.818	-6.218	3580	ES
+Senhora da Luz	37.088	-8.726	3545	PT
+Zalamea la Real	37.680	-6.660	3506	ES
+La Antilla	37.207	-7.209	3500	ES
+Abrigada	39.144	-9.019	3416	PT
+Fronteira	39.056	-7.649	3410	PT
+Huévar del Aljarafe	37.355	-6.277	3406	ES
+Sobral de Monte Agraço	39.020	-9.151	3406	PT
+Villalba del Alcor	37.397	-6.475	3406	ES
+Lucena del Puerto	37.304	-6.729	3395	ES
+Alcolea del Río	37.615	-5.667	3339	ES
+Monforte	39.053	-7.437	3329	PT
+Paderne	37.179	-8.201	3304	PT
+Ribera del Fresno	38.552	-6.238	3291	ES
+Burguillos del Cerro	38.380	-6.590	3170	ES
+Arronches	39.122	-7.286	3165	PT
+Samouco	38.720	-9.005	3143	PT
+Puebla de Guzmán	37.614	-7.249	3142	ES
+Bemfica	39.143	-8.687	3067	PT
+Alcuéscar	39.181	-6.229	3057	ES
+Valdezorras	37.429	-5.926	3000	ES
+Aroche	37.942	-6.958	2991	ES
+San Bartolomé de la Torre	37.445	-7.106	2981	ES
+Algoz	37.163	-8.304	2946	PT
+Vale de Santarém	39.191	-8.727	2920	PT
+São Vicente do Paul	39.349	-8.622	2917	PT
+Puebla de Sancho Pérez	38.400	-6.400	2861	ES
+Los Molares	37.157	-5.718	2838	ES
+Vilamoura	37.087	-8.117	2819	PT
+Zahinos	38.331	-6.955	2805	ES
+Seixal	38.640	-9.101	2776	PT
+Vila Chã de Ourique	39.172	-8.767	2771	PT
+Valdelacalzada	38.889	-6.700	2700	ES
+Fuentes de León	38.069	-6.539	2652	ES
+Ferrel	39.364	-9.315	2649	PT
+El Cerro de Andévalo	37.735	-6.937	2639	ES
+Fanhões	38.882	-9.153	2639	PT
+Berlanga	38.283	-5.817	2627	ES
+Lobón	38.849	-6.624	2611	ES
+Solana de los Barros	38.725	-6.539	2608	ES
+Alter do Chão	39.197	-7.659	2600	PT
+Alcoitão	38.734	-9.392	2563	PT
+Arranhó	38.954	-9.135	2531	PT
+Conceição	37.148	-7.604	2519	PT
+Alvito	38.256	-7.992	2504	PT
+Minas de São Domingos	37.673	-7.498	2500	PT
+Higuera la Real	38.141	-6.689	2496	ES
+Manzanilla	37.390	-6.433	2408	ES
+Castilleja de Guzmán	37.410	-6.055	2405	ES
+La Garrovilla	38.920	-6.477	2401	ES
+Rosairinho	38.677	-9.008	2377	PT
+Bienvenida	38.300	-6.200	2368	ES
+Gaeiras	39.374	-9.129	2363	PT
+Medellín	38.963	-5.958	2357	ES
+Montargil	39.078	-8.170	2316	PT
+Villablanca	37.302	-7.344	2286	ES
+Carrión de los Céspedes	37.370	-6.329	2285	ES
+Villar del Rey	39.133	-6.848	2279	ES
+Azoia	38.776	-9.477	2276	PT
+Albaida del Aljarafe	37.424	-6.167	2268	ES
+Valencia del Ventoso	38.267	-6.467	2235	ES
+Altura	37.176	-7.501	2195	PT
+Segura de León	38.117	-6.517	2189	ES
+Torremegía	38.790	-6.377	2184	ES
+Jabugo	37.916	-6.730	2183	ES
+La Coronada	38.920	-5.670	2182	ES
+Salvaleón	38.510	-6.786	2172	ES
+Higuera de Vargas	38.447	-6.975	2168	ES
+Escacena del Campo	37.408	-6.389	2156	ES
+Villarrasa	37.388	-6.606	2142	ES
+La Codosera	39.209	-7.173	2119	ES
+Madrigalejo	39.139	-5.627	2093	ES
+Sarilhos Pequenos	38.682	-8.982	2049	PT
+Almoharín	39.177	-6.043	2040	ES
+La Albuera	38.718	-6.823	2029	ES
+Ermidas	38.000	-8.380	2020	PT
+Alange	38.785	-6.246	2018	ES
+Montánchez	39.225	-6.149	2017	ES
+Puebla de Obando	39.176	-6.628	2017	ES
+Porches	37.127	-8.402	2011	PT
+Zambujeira do Mar	37.528	-8.785	2011	PT
+Bensafrim	37.156	-8.735	2004	PT
+Vale de Figueira	39.306	-8.629	2000	PT
+Usagre	38.350	-6.167	1992	ES
+Chucena	37.363	-6.393	1988	ES
+Alconchel	38.516	-7.072	1980	ES
+Ferragudo	37.125	-8.519	1973	PT
+Pêra	37.123	-8.341	1951	PT
+Sagres	37.009	-8.943	1939	PT
+Salvatierra de los Barros	38.491	-6.684	1889	ES
+Oliva de Mérida	38.791	-6.124	1888	ES
+Rosal de la Frontera	37.968	-7.219	1846	ES
+Olhalvo	39.099	-9.065	1806	PT
+Zorita	39.285	-5.700	1779	ES
+Neves	38.023	-7.813	1747	PT
+Moita dos Ferreiros	39.248	-9.224	1734	PT
+El Rompido	37.218	-7.122	1729	ES
+Meca	39.082	-9.035	1719	PT
+A dos Francos	39.323	-9.047	1701	PT
+Villalba de los Barros	38.613	-6.509	1691	ES
+Cadafais	39.005	-9.004	1687	PT
+Algar	36.657	-5.656	1637	ES
+Boavista dos Pinheiros	37.581	-8.664	1633	PT
+El Castillo de las Guardas	37.693	-6.315	1633	ES
+Campillo de Llerena	38.502	-5.831	1631	ES
+Azinhaga	39.349	-8.530	1620	PT
+Valdefuentes	39.274	-6.122	1572	ES
+Cabeza la Vaca	38.083	-6.417	1553	ES
+Villar de Rena	39.077	-5.811	1540	ES
+Esparragalejo	38.943	-6.435	1524	ES
+Nueva Jarilla	36.758	-6.031	1496	ES
+Linhó	38.766	-9.383	1487	PT
+La Roca de la Sierra	39.110	-6.689	1473	ES
+Valle de la Serena	38.710	-5.798	1472	ES
+Vimeiro	39.178	-9.317	1470	PT
+Alcanhões	39.296	-8.658	1469	PT
+Santa Luzia	37.102	-7.662	1455	PT
+La Parra	38.521	-6.623	1432	ES
+Serra de El-Rei	39.333	-9.268	1401	PT
+Ulgueira	38.786	-9.476	1401	PT
+Porto Covo	37.853	-8.790	1400	PT
+Medina de las Torres	38.333	-6.400	1398	ES
+Cabeça Gorda	37.924	-7.793	1386	PT
+Feria	38.512	-6.564	1383	ES
+El Ronquillo	37.726	-6.176	1378	ES
+Montemolín	38.150	-6.200	1367	ES
+Mirandilla	39.002	-6.289	1363	ES
+Almograve	37.657	-8.792	1356	PT
+Salvada	37.938	-7.774	1352	PT
+São Marcos da Serra	37.361	-8.378	1352	PT
+Trujillanos	38.952	-6.258	1347	ES
+Cobre	38.713	-9.435	1344	PT
+Villagonzalo	38.863	-6.197	1344	ES
+Almendral	38.614	-6.821	1327	ES
+Cheles	38.512	-7.282	1313	ES
+Paymogo	37.740	-7.345	1310	ES
+Beringel	38.057	-7.984	1301	PT
+Valdetorres	38.915	-6.068	1301	ES
+Ota	39.112	-8.991	1289	PT
+Comporta	38.381	-8.786	1268	PT
+Islantilla	37.206	-7.237	1261	ES
+Corte de Peleas	38.726	-6.670	1255	ES
+La Haba	38.919	-5.800	1247	ES
+Manta Rota	37.168	-7.518	1200	PT
+Valle de Santa Ana	38.366	-6.789	1200	ES
+Torre de Miguel Sesmero	38.619	-6.796	1197	ES
+Cabanas de Tavira	37.135	-7.600	1181	PT
+Penedo Gordo	37.985	-7.917	1167	PT
+Vila Verde dos Francos	39.155	-9.115	1162	PT
+Olho Marinho	39.328	-9.232	1158	PT
+Vidais	39.369	-9.049	1155	PT
+Torremocha	39.346	-6.173	1135	ES
+Valverde de Mérida	38.911	-6.220	1123	ES
+Higuera de la Serena	38.646	-5.741	1112	ES
+Maguilla	38.367	-5.833	1112	ES
+Ahillones	38.267	-5.850	1101	ES
+Marmelete	37.310	-8.668	1087	PT
+Cordobilla de Lácara	39.148	-6.436	1062	ES
+Cano	38.962	-7.759	1057	PT
+Bodonal de la Sierra	38.148	-6.559	1052	ES
+Calera de León	38.100	-6.333	1051	ES
+São Bartolomeu	39.275	-9.279	1041	PT
+Cabanas de Torres	39.156	-9.066	1018	PT
+Villagarcía de la Torre	38.300	-6.083	1011	ES
+São Luis	37.716	-8.665	1006	PT
+Torremayor	38.901	-6.539	992	ES
+Llera	38.450	-6.050	943	ES
+Puebla de la Reina	38.665	-6.102	928	ES
+Albalá	39.256	-6.185	899	ES
+Escurial	39.169	-5.885	883	ES
+Cabezas Rubias	37.727	-7.087	873	ES
+Villanueva de los Castillejos	37.499	-7.291	827	ES
+Valencia del Mombuey	38.242	-7.120	808	ES
+Puebla del Maestre	38.083	-6.083	799	ES
+San Pedro de Mérida	38.950	-6.186	791	ES
+Valverde de Llerena	38.217	-5.817	770	ES
+Alconera	38.400	-6.467	767	ES
+Manchita	38.814	-6.020	748	ES
+Aldea del Cano	39.289	-6.318	746	ES
+Palomas	38.693	-6.135	731	ES
+Malpartida de la Serena	38.675	-5.641	724	ES
+Valencia de las Torres	38.405	-6.004	711	ES
+Táliga	38.529	-7.017	705	ES
+Nogales	38.586	-6.749	689	ES
+Magacela	38.896	-5.734	670	ES
+Torre de Santa María	39.254	-6.116	666	ES
+Rena	39.053	-5.809	646	ES
+Castilleja del Campo	37.386	-6.334	640	ES
+Don Álvaro	38.848	-6.275	625	ES
+San Silvestre de Guzmán	37.388	-7.349	624	ES
+Carmonita	39.155	-6.339	622	ES
+Torrequemada	39.367	-6.221	611	ES
+Zarza de Montánchez	39.258	-6.032	608	ES
+Entrín Bajo	38.719	-6.713	591	ES
+Ibahernando	39.325	-5.918	587	ES
+Cristina	38.837	-6.099	568	ES
+Hinojosa del Valle	38.483	-6.183	561	ES
+Puebla del Prior	38.570	-6.196	557	ES
+Abertura	39.244	-5.814	509	ES
+Malcocinado	38.117	-5.683	484	ES
+Robledillo de Trujillo	39.270	-5.980	462	ES
+Mengabril	38.936	-5.933	457	ES
+Valle de Matamoros	38.379	-6.804	446	ES
+Villanueva de las Cruces	37.628	-7.024	417	ES
+Puerto de Santa Cruz	39.316	-5.859	409	ES
+Berrocal	37.609	-6.541	369	ES
+Salvatierra de Santiago	39.304	-6.032	369	ES
+Herguijuela	39.375	-5.760	368	ES
+Sanlúcar de Guadiana	37.473	-7.465	363	ES
+Villamesías	39.246	-5.873	348	ES
+Atalaya	38.333	-6.467	338	ES
+Santa Ana	39.308	-5.990	333	ES
+Valverde de Burguillos	38.327	-6.536	325	ES
+Santa Cruz de la Sierra	39.336	-5.846	311	ES
+Alcollarín	39.245	-5.739	300	ES
+Aljucén	39.044	-6.331	246	ES
+Valdemorales	39.206	-6.066	239	ES
+Conquista de la Sierra	39.351	-5.735	238	ES
+Casas de Don Antonio	39.236	-6.291	209	ES
+Casas de Reina	38.200	-5.967	192	ES
+Reina	38.183	-5.950	189	ES
+Botija	39.345	-6.073	150	ES
+Benquerencia	39.310	-6.085	100	ES
+Ruanes	39.328	-6.013	80	ES

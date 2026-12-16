@@ -1,0 +1,320 @@
+ATWN-NEAR	1	212231
+Tolland	41.871	-72.369	14891	US
+Mastic Beach	40.767	-72.852	14841	US
+Mashpee	41.648	-70.481	14834	US
+Head of Westport	41.621	-71.062	14809	US
+Ellington	41.904	-72.470	14693	US
+Whitman	42.081	-70.936	14495	US
+North Branford	41.328	-72.767	14454	US
+Manorville	40.874	-72.808	14314	US
+Hyannis	41.653	-70.283	14120	US
+Northbridge	42.151	-71.650	14061	US
+East Bridgewater	42.033	-70.959	14021	US
+Rocky Point	40.953	-72.925	14014	US
+Seekonk	41.808	-71.337	13966	US
+Orange	41.278	-73.026	13956	US
+Cromwell	41.595	-72.645	13750	US
+East Greenwich	41.660	-71.456	13682	US
+Hampton Bays	40.869	-72.518	13603	US
+Ridge	40.894	-72.896	13336	US
+Riverhead	40.917	-72.662	13299	US
+Raynham	41.949	-71.073	13153	US
+Harwich	41.686	-70.076	13059	US
+Medway	42.142	-71.397	13042	US
+Charlton	42.136	-71.970	12764	US
+Derby	41.321	-73.089	12700	US
+Uxbridge	42.077	-71.630	12614	US
+Windsor Locks	41.929	-72.627	12498	US
+Patchogue	40.766	-73.015	12463	US
+Miller Place	40.960	-72.996	12339	US
+Plymouth	41.672	-73.053	12284	US
+Kingston	41.995	-70.724	12208	US
+Mount Sinai	40.947	-73.030	12118	US
+Stafford	41.985	-72.289	12029	US
+Terryville	40.909	-73.065	11849	US
+Newport East	41.516	-71.288	11769	US
+Carver	41.883	-70.763	11718	US
+Valley Falls	41.907	-71.391	11547	US
+North Bellport	40.774	-72.943	11545	US
+Rehoboth	41.840	-71.249	11486	US
+Webster	42.050	-71.880	11412	US
+Oxford	41.434	-73.117	11345	US
+Warren	41.730	-71.283	11280	US
+Wrentham	42.067	-71.328	11251	US
+Lake Grove	40.853	-73.115	11235	US
+North Smithfield	41.967	-71.550	11212	US
+North Scituate	41.832	-71.587	11171	US
+Dudley	42.045	-71.930	11165	US
+South Yarmouth	41.667	-70.185	11092	US
+Acushnet	41.681	-70.908	10850	US
+Holbrook	42.155	-71.009	10791	US
+Old Saybrook	41.292	-72.376	10627	US
+Norwell	42.162	-70.794	10581	US
+Middle Island	40.884	-72.937	10483	US
+Norfolk	42.120	-71.325	10386	US
+Hanson	42.075	-70.880	10209	US
+Bohemia	40.769	-73.115	10180	US
+Prospect	41.502	-72.979	9476	US
+Southwick	42.055	-72.770	9444	US
+Thompson	41.959	-71.863	9358	US
+Woodbridge	41.353	-73.008	9355	US
+Hebron	41.658	-72.366	9298	US
+Groton	41.350	-72.078	9221	US
+Sutton	42.150	-71.763	9215	US
+Centerville	41.649	-70.348	9190	US
+Blackstone	42.018	-71.541	9163	US
+Oakville	41.593	-73.085	9047	US
+East Haddam	41.453	-72.461	9042	US
+Bayport	40.738	-73.051	8896	US
+Conning Towers-Nautilus Park	41.385	-72.069	8834	US
+Greenville	41.871	-71.552	8658	US
+Thompsonville	41.997	-72.599	8577	US
+Monson	42.104	-72.319	8505	US
+Wakefield-Peacedale	41.446	-71.500	8487	US
+Freetown	41.767	-71.033	8472	US
+Kensington	41.635	-72.769	8459	US
+Charlestown	41.383	-71.642	8421	US
+Hopkinton	41.461	-71.778	8261	US
+Millis	42.168	-71.358	8040	US
+Marstons Mills	41.656	-70.416	8017	US
+Cumberland Hill	41.975	-71.467	7934	US
+Port Jefferson	40.946	-73.069	7842	US
+Bridgewater	41.990	-70.975	7841	US
+Port Jefferson Station	40.925	-73.047	7838	US
+Plainville	42.004	-71.333	7817	US
+Wading River	40.950	-72.843	7719	US
+Winsted	41.921	-73.060	7712	US
+Southwood Acres	41.963	-72.571	7657	US
+Halifax	41.991	-70.862	7631	US
+Sound Beach	40.956	-72.968	7612	US
+Center Moriches	40.800	-72.790	7580	US
+Tiverton	41.626	-71.213	7557	US
+Plymouth	41.958	-70.667	7494	US
+Rockville	41.867	-72.450	7474	US
+Nantucket	41.283	-70.099	7446	US
+Glastonbury Center	41.701	-72.600	7387	US
+Mansfield Center	42.023	-71.218	7360	US
+Middleborough Center	41.895	-70.926	7319	US
+North Patchogue	40.787	-73.009	7246	US
+Putnam	41.915	-71.909	7214	US
+Douglas	42.054	-71.740	7168	US
+Kingston	41.480	-71.523	6974	US
+West Bridgewater	42.019	-71.008	6750	US
+Whitinsville	42.111	-71.666	6704	US
+East Shoreham	40.945	-72.880	6666	US
+Springs	41.016	-72.159	6592	US
+Calverton	40.906	-72.743	6510	US
+Exeter	41.578	-71.538	6426	US
+Mattapoisett	41.658	-70.816	6378	US
+Dighton	41.814	-71.120	6283	US
+Killingworth	41.358	-72.564	6174	US
+West Greenwich	41.637	-71.660	6135	US
+Oxford	42.117	-71.865	6103	US
+East Falmouth	41.578	-70.559	6038	US
+West Yarmouth	41.650	-70.241	6012	US
+Yaphank	40.837	-72.917	5945	US
+Walpole	42.142	-71.249	5918	US
+Portland	41.573	-72.641	5862	US
+Berkley	41.846	-71.083	5849	US
+Simsbury Center	41.881	-72.811	5836	US
+Branford Center	41.277	-72.815	5819	US
+Cheshire Village	41.503	-72.900	5786	US
+Jamestown	41.497	-71.367	5755	US
+Southold	41.065	-72.426	5748	US
+Sharon	42.124	-71.179	5658	US
+Foxborough	42.065	-71.248	5625	US
+Pawcatuck	41.377	-71.834	5624	US
+Eastham	41.830	-69.974	5548	US
+Sherwood Manor	42.013	-72.564	5410	US
+Terryville	41.678	-73.011	5387	US
+Mendon	42.106	-71.552	5378	US
+Yarmouth Port	41.702	-70.249	5320	US
+Bliss Corner	41.612	-70.938	5280	US
+Hampden	42.064	-72.413	5261	US
+East Moriches	40.805	-72.761	5249	US
+Marion	41.700	-70.763	5213	US
+West Sayville	40.728	-73.098	5011	US
+Preston City	41.529	-71.974	5000	US
+Stafford Springs	41.954	-72.302	4988	US
+Ocean Bluff-Brant Rock	42.102	-70.657	4970	US
+East Harwich	41.700	-70.027	4872	US
+Bellingham	42.087	-71.475	4854	US
+Colchester	41.576	-72.332	4781	US
+Blue Point	40.744	-73.035	4773	US
+Smith Mills	41.639	-70.991	4760	US
+East Quogue	40.841	-72.581	4757	US
+Rochester	41.732	-70.820	4661	US
+Hazardville	41.987	-72.545	4599	US
+Foster	41.854	-71.758	4598	US
+Pascoag	41.956	-71.702	4577	US
+North Westport	41.660	-71.088	4571	US
+Avon	42.131	-71.041	4521	US
+Flanders	40.903	-72.618	4472	US
+North Sea	40.933	-72.414	4458	US
+Millis-Clicquot	42.165	-71.354	4403	US
+Marshfield	42.092	-70.706	4335	US
+Edgartown	41.389	-70.513	4306	US
+Lisbon	41.604	-72.012	4234	US
+Mattituck	40.991	-72.534	4219	US
+Long Hill	41.354	-72.052	4205	US
+Mystic	41.354	-71.966	4205	US
+Salem	41.490	-72.275	4183	US
+East Hampton North	40.973	-72.189	4142	US
+Raynham Center	41.924	-71.052	4100	US
+Forestdale	41.692	-70.499	4099	US
+Assonet	41.796	-71.068	4084	US
+East Windsor	41.912	-72.545	4069	US
+Gordon Heights	40.859	-72.971	4042	US
+Danielson	41.803	-71.886	3987	US
+East Sandwich	41.742	-70.452	3940	US
+Northwest Harwich	41.690	-70.103	3929	US
+Wilbraham	42.124	-72.431	3915	US
+Buzzards Bay	41.745	-70.618	3859	US
+Falmouth	41.551	-70.615	3799	US
+Oak Bluffs	41.456	-70.568	3778	US
+Hopedale	42.131	-71.541	3753	US
+Collinsville	41.813	-72.920	3746	US
+Barkhamsted	41.929	-72.914	3647	US
+South Dennis	41.690	-70.156	3643	US
+Sagamore	41.770	-70.528	3623	US
+North Plymouth	41.971	-70.683	3600	US
+Watertown	41.606	-73.118	3574	US
+Noyack	40.996	-72.341	3568	US
+Old Mystic	41.391	-71.962	3554	US
+Brookhaven	40.779	-72.915	3451	US
+Jewett City	41.607	-71.981	3441	US
+Lake Pocotopaug	41.598	-72.510	3436	US
+Narragansett Pier	41.432	-71.456	3409	US
+Brimfield	42.123	-72.201	3397	US
+Clinton	41.279	-72.528	3368	US
+South Duxbury	42.023	-70.683	3360	US
+Cutchogue	41.011	-72.485	3349	US
+Montauk	41.036	-71.955	3326	US
+Northwest Harbor	41.010	-72.221	3317	US
+North Pembroke	42.093	-70.793	3292	US
+Southampton	40.884	-72.390	3265	US
+Northwest Harwinton	41.777	-73.079	3252	US
+Moosup	41.713	-71.881	3231	US
+Oxoboxo River	41.444	-72.125	3165	US
+Dennis Port	41.658	-70.129	3162	US
+Niantic	41.325	-72.193	3114	US
+North Falmouth	41.646	-70.618	3084	US
+Westhampton	40.825	-72.666	3079	US
+Acushnet Center	41.685	-70.906	3073	US
+Upton	42.175	-71.602	3013	US
+Coventry Lake	41.772	-72.333	2990	US
+Sandwich	41.759	-70.494	2962	US
+Durham	41.482	-72.681	2933	US
+Mattapoisett Center	41.666	-70.807	2915	US
+Osterville	41.628	-70.387	2911	US
+Riverside	40.911	-72.655	2911	US
+Blue Hills	41.813	-72.698	2901	US
+Wareham Center	41.767	-70.726	2896	US
+Three Rivers	42.181	-72.361	2890	US
+Central Waterford	41.345	-72.129	2887	US
+Pocasset	41.686	-70.616	2851	US
+Moriches	40.807	-72.821	2838	US
+Ocean Grove	41.729	-71.209	2811	US
+Wellfleet	41.938	-70.033	2797	US
+Monument Beach	41.720	-70.612	2790	US
+Weatogue	41.844	-72.828	2776	US
+Millville	42.028	-71.581	2772	US
+East Dennis	41.743	-70.162	2753	US
+East Hampton	41.576	-72.503	2691	US
+Plympton	41.953	-70.814	2683	US
+Norton Center	41.973	-71.185	2671	US
+North Seekonk	41.889	-71.330	2643	US
+Provincetown	42.053	-70.186	2642	US
+Remsenburg-Speonk	40.826	-72.697	2642	US
+North Lakeville	41.858	-70.942	2630	US
+Green Harbor-Cedar Crest	42.075	-70.658	2609	US
+Guilford Center	41.282	-72.676	2597	US
+Fiskdale	42.116	-72.113	2583	US
+East Douglas	42.072	-71.713	2557	US
+Plainfield Village	41.677	-71.925	2557	US
+West Tisbury	41.381	-70.674	2510	US
+Essex Village	41.355	-72.391	2495	US
+Deep River Center	41.382	-72.439	2484	US
+West Simsbury	41.873	-72.858	2447	US
+Aquebogue	40.945	-72.627	2438	US
+Westbrook Center	41.280	-72.443	2413	US
+Cotuit	41.617	-70.437	2364	US
+Marshfield Hills	42.146	-70.740	2356	US
+Salmon Brook	41.956	-72.795	2324	US
+Madison Center	41.279	-72.600	2290	US
+Sag Harbor	40.998	-72.293	2282	US
+Sturbridge	42.108	-72.079	2253	US
+West Dennis	41.665	-70.173	2242	US
+Greenport	41.103	-72.359	2212	US
+Shinnecock Hills	40.891	-72.464	2188	US
+Greenport West	41.102	-72.372	2124	US
+Truro	41.993	-70.050	2123	US
+Vineyard Haven	41.454	-70.601	2114	US
+Monson Center	42.099	-72.305	2107	US
+White Island Shores	41.800	-70.635	2106	US
+Weweantic	41.735	-70.732	2105	US
+Bellport	40.757	-72.939	2078	US
+West Wareham	41.790	-70.760	2064	US
+Old Saybrook Center	41.291	-72.372	2039	US
+Brewster	41.760	-70.083	2000	US
+Crystal Lake	41.932	-72.378	1945	US
+North Granby	41.996	-72.830	1944	US
+Thomaston	41.674	-73.073	1910	US
+Eastport	40.826	-72.732	1831	US
+North Eastham	41.865	-69.991	1806	US
+Harwich Center	41.692	-70.069	1798	US
+Noank	41.328	-71.991	1796	US
+Somers	41.985	-72.446	1789	US
+Wales	42.070	-72.222	1767	US
+Bridgehampton	40.938	-72.301	1756	US
+West Falmouth	41.604	-70.634	1738	US
+Poquonock Bridge	41.345	-72.025	1727	US
+Westhampton Beach	40.803	-72.615	1721	US
+Jamesport	40.950	-72.581	1710	US
+Higganum	41.497	-72.557	1698	US
+Teaticket	41.565	-70.596	1692	US
+Chepachet	41.915	-71.671	1675	US
+Harwich Port	41.667	-70.079	1644	US
+Baiting Hollow	40.956	-72.744	1642	US
+East Brooklyn	41.797	-71.897	1638	US
+Orleans	41.790	-69.990	1621	US
+Hope Valley	41.508	-71.716	1612	US
+Harrisville	41.966	-71.675	1605	US
+Canton Valley	41.834	-72.892	1580	US
+Onset	41.742	-70.658	1573	US
+Water Mill	40.920	-72.343	1559	US
+Chester Center	41.401	-72.453	1558	US
+Granville	42.067	-72.861	1548	US
+North Grosvenor Dale	41.986	-71.899	1530	US
+West Barnstable	41.706	-70.374	1508	US
+Woodmont	41.228	-72.991	1505	US
+Uncasville	41.435	-72.110	1500	US
+Ashaway	41.423	-71.786	1485	US
+South Coventry	41.770	-72.305	1483	US
+Holland	42.064	-72.157	1464	US
+Chatham	41.682	-69.960	1421	US
+South Windham	41.680	-72.170	1421	US
+Bourne	41.741	-70.599	1418	US
+Moodus	41.503	-72.450	1413	US
+West Chatham	41.681	-69.991	1410	US
+Bradford	41.399	-71.737	1406	US
+Laurel	40.970	-72.562	1394	US
+New Hartford Center	41.880	-72.975	1385	US
+Tuckahoe	40.899	-72.411	1373	US
+Northville	40.970	-72.619	1340	US
+Shelter Island	41.068	-72.339	1333	US
+Suffield Depot	41.981	-72.650	1325	US
+Tariffville	41.909	-72.760	1324	US
+Melville	41.587	-71.283	1320	US
+South Woodstock	41.939	-71.960	1291	US
+Baltic	41.617	-72.085	1250	US
+Wauregan	41.744	-71.909	1205	US
+Amagansett	40.974	-72.144	1165	US
+Gales Ferry	41.430	-72.082	1162	US
+Quinebaug	42.024	-71.950	1133	US
+East Hampton	40.963	-72.185	1122	US
+Marion Center	41.704	-70.763	1111	US
+Saybrook Manor	41.285	-72.399	1052	US
+Shelter Island Heights	41.084	-72.356	1048	US
+New Shoreham	41.172	-71.558	1047	US
+Terramuggus	41.635	-72.470	1025	US

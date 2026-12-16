@@ -1,0 +1,1003 @@
+ATWN-SMALL	1	106
+bo ness	Bo’ness		56.017	-3.617	14840	GB
+bruntal	Bruntál		49.988	17.465	14791	CZ
+белокуриха	Belokurikha	Белокуриха	51.997	84.997	14733	RU
+белозерское	Bilozerske	Белозёрское	48.534	37.063	14634	UA
+naama	Naama		33.267	-0.317	14624	DZ
+ternat	Ternat		50.867	4.167	14569	BE
+druid hills	Druid Hills		33.780	-84.336	14568	US
+тетиев	Tetiiv	Тетиев	49.370	29.669	14388	UA
+dewa	Dewā		27.036	81.167	14375	IN
+cherry hill mall	Cherry Hill Mall		39.936	-75.009	14171	US
+hickory hills	Hickory Hills		41.726	-87.825	14122	US
+курагино	Kuragino	Курагино	53.888	92.682	14076	RU
+курагіна	Kuragino	Курагіна	53.888	92.682	14076	RU
+курагіно	Kuragino	Курагіно	53.888	92.682	14076	RU
+nahf	Naḥf		32.933	35.318	13995	IL
+brunsbuttel	Brunsbüttel		53.896	9.105	13950	DE
+debno	Dębno		52.739	14.698	13804	PL
+ほんこう	Hongō	ほんごう	35.418	140.353	13803	JP
+provadia	Provadia		43.179	27.442	13755	BG
+зміів	Zmiyiv	Зміїв	49.697	36.362	13737	UA
+village of campton hills	Village of Campton Hills		41.937	-88.397	13483	US
+กระนวน	Kranuan	กระนวน	16.707	103.079	13475	TH
+grain valley	Grain Valley		39.015	-94.199	13379	US
+schoningen	Schöningen		52.138	10.967	13265	DE
+red hill	Red Hill		34.000	-79.258	13223	US
+red hill	Red Hill		33.821	-79.019	13223	US
+lea hill	Lea Hill		47.326	-122.182	13182	US
+short hills	Short Hills		40.748	-74.325	13165	US
+құлан	Kulan	Құлан	42.910	72.716	13128	KZ
+monoko zohi deux	Monoko Zohi Deux		7.070	-6.845	13112	CI
+奥野	Okuno	奥野	34.122	134.493	13042	JP
+merate	Merate		45.689	9.421	13024	IT
+okondja	Okondja		-0.655	13.675	12962	GA
+forest hill	Forest Hill		32.672	-97.269	12881	US
+udaiyarpalaiyam	Udaiyārpālaiyam		11.187	79.293	12688	IN
+provins	Provins		48.559	3.299	12685	FR
+lees	Lees		53.538	-2.073	12630	GB
+winter hill	Winter Hill		42.396	-71.099	12613	US
+rogers	Rogers		45.189	-93.553	12562	US
+puerto suarez	Puerto Suárez		-18.967	-57.801	12546	BO
+sandy hill	Sandy Hill		45.425	-75.679	12490	CA
+长坝镇	Changba	长坝镇	33.428	105.435	12488	CN
+new providence	New Providence		40.698	-74.402	12469	US
+brixton hill	Brixton Hill		51.452	-0.123	12458	GB
+schongau	Schongau		47.812	10.897	12442	DE
+белоярская слобода	Beloyarskiy	Белоярская Слобода	56.757	61.416	12438	RU
+белоярскии	Beloyarskiy	Белоярский	56.757	61.416	12438	RU
+hillingdon	Hillingdon		51.533	-0.453	12403	GB
+schoonhoven	Schoonhoven		51.947	4.849	12352	NL
+brunico	Brunico		46.799	11.934	12282	IT
+tower hill	Tower Hill		18.013	-76.651	12184	JM
+monovar	Monóvar		38.438	-0.841	12175	ES
+беломорск	Belomorsk	Беломорск	64.530	34.763	12165	RU
+yaripur	Yāripur		33.722	75.018	12123	IN
+mossley hill	Mossley Hill		53.377	-2.913	12041	GB
+schonefeld	Schönefeld		52.389	13.504	12015	DE
+holly hill	Holly Hill		29.244	-81.038	11943	US
+richmond hill	Richmond Hill		31.938	-81.303	11935	US
+schoneiche	Schöneiche		52.473	13.692	11907	DE
+карымскае	Karymskoye	Карымскае	51.627	114.337	11901	RU
+карымски	Karymskoye	Карымски	51.627	114.337	11901	RU
+карымское	Karymskoye	Карымское	51.627	114.337	11901	RU
+ほんまち	Honmachi	ほんまち	43.911	144.667	11897	JP
+ホンマチ	Honmachi	ホンマチ	43.911	144.667	11897	JP
+ojuelos de jalisco	Ojuelos de Jalisco		21.864	-101.593	11881	MX
+brunn am gebirge	Brunn am Gebirge		48.107	16.285	11864	AT
+weinsberg	Weinsberg		49.151	9.288	11855	DE
+buckhurst hill	Buckhurst Hill		51.624	0.033	11755	GB
+cross hills	Cross Hills		53.906	-1.985	11731	GB
+seven hills	Seven Hills		41.395	-81.676	11690	US
+schotten	Schotten		50.503	9.125	11566	DE
+signal hill	Signal Hill		33.804	-118.168	11565	US
+кугеси	Kugesi	Кугеси	56.029	47.293	11547	RU
+shady hills	Shady Hills		28.410	-82.543	11523	US
+swan hill	Swan Hill		-35.338	143.554	11508	AU
+ekero	Ekerö		59.291	17.812	11505	SE
+hillsborough	Hillsborough		37.574	-122.379	11451	US
+jefferson hills	Jefferson Hills		40.291	-79.932	11360	US
+oak hills	Oak Hills		45.541	-122.841	11333	US
+滩坪	Tanping	滩坪	33.811	104.975	11199	CN
+aurelino leal	Aurelino Leal		-14.317	-39.327	11179	BR
+белозерск	Belozërsk	Белозерск	60.029	37.808	11049	RU
+белозјорск	Belozërsk	Белозјорск	60.029	37.808	11049	RU
+kete krachi	Kete Krachi		7.794	-0.050	11000	GH
+белоозерск	Byelaazyorsk	Белоозерск	52.473	25.178	10984	BY
+моиынкум	Moyynkum	Мойынкум	44.283	72.944	10923	KZ
+моиынқұм	Moyynkum	Мойынқұм	44.283	72.944	10923	KZ
+quartz hill	Quartz Hill		34.645	-118.218	10912	US
+维新镇	Weixin	维新镇	30.047	105.891	10872	CN
+biggin hill	Biggin Hill		51.313	0.034	10817	GB
+van ness	Van Ness		38.943	-77.063	10745	US
+белоярск	Beloyarsk	Белоярск	53.446	83.905	10733	RU
+ketesso	Kétésso		5.878	-3.174	10711	CI
+harrow on the hill	Harrow on the Hill		51.571	-0.334	10632	GB
+ustyuzhna	Ustyuzhna		58.839	36.432	10566	RU
+saint remy de provence	Saint-Rémy-de-Provence		43.788	4.832	10562	FR
+hillsdale	Hillsdale		41.003	-74.040	10559	US
+pine hill	Pine Hill		39.784	-74.992	10510	US
+weinbohla	Weinböhla		51.167	13.567	10456	DE
+grange hill	Grange Hill		18.311	-78.184	10429	JM
+trahe	Trahé		4.716	-7.176	10426	CI
+ka erqin	Ka'erqin		34.609	103.353	10297	CN
+аьхкинчу борзе	Assinovskaya	Аьхкинчу-Борзе	43.242	45.182	10270	RU
+beverly hills	Beverly Hills		42.524	-83.223	10267	US
+cedar hills	Cedar Hills		40.414	-111.759	10265	US
+入野	Irino	入野	33.017	133.000	10262	JP
+ka erdun	Ka'erdun		43.908	81.343	10232	CN
+hillcrest	Hillcrest		38.862	-76.958	10205	US
+белокаменск	Inkerman	Белока́менск	44.614	33.610	10204	UA
+schonaich	Schönaich		48.659	9.060	10190	DE
+weil im schonbuch	Weil im Schönbuch		48.623	9.064	10037	DE
+gajsinghpur	Gajsinghpur		29.660	73.440	9995	IN
+ketengah jaya	Ketengah Jaya		4.572	103.319	9993	MY
+arden hills	Arden Hills		45.050	-93.157	9951	US
+белоусовка	Belousovka	Белоусовка	50.133	82.525	9948	KZ
+επανομη	Epanomí	Επανομή	40.426	22.928	9910	GR
+coral hills	Coral Hills		38.870	-76.921	9895	US
+preaek khsay kha	Preaek Khsay Kha		11.262	105.286	9668	KH
+tega cay	Tega Cay		35.024	-81.028	9608	US
+高炉	Tianba	高炉	31.401	108.863	9568	CN
+белозерка	Bilozerka	Белозёрка	46.627	32.444	9565	UA
+weingarten	Weingarten		49.055	8.527	9556	DE
+maple hills	Maple Hills		46.213	-64.869	9547	CA
+الخضراء	Al Khaḑrā’	الخضراء	32.444	13.767	9521	LY
+weinfelden	Weinfelden		47.567	9.100	9414	CH
+willoughby hills	Willoughby Hills		41.598	-81.418	9382	US
+甘泉	Ganquan	甘泉	33.442	105.160	9372	CN
+north college hill	North College Hill		39.218	-84.551	9332	US
+pleasant hill	Pleasant Hill		41.584	-93.520	9314	US
+beacon hill	Beacon Hill		42.359	-71.068	9305	US
+kampong meragang	Kampong Meragang		4.933	114.917	9190	BN
+mununga	Mununga		-9.049	29.043	9135	ZM
+زلاق	Az Zallāq	زلاق	26.047	50.486	9095	BH
+brizeboua	Brizéboua		7.010	-6.469	9070	CI
+الخضر	Al Khaḑir	الخضر	31.694	35.167	9003	PS
+clarendon hills	Clarendon Hills		42.275	-71.124	8971	US
+jinxi	Jinxi		29.392	108.687	8940	CN
+oak hills	Oak Hills		34.383	-117.381	8879	US
+pfedelbach	Pfedelbach		49.178	9.505	8879	DE
+xaltepec	Xaltepec		18.882	-97.608	8865	MX
+schomberg	Schömberg		48.787	8.645	8725	DE
+park hills	Park Hills		37.854	-90.518	8692	US
+clarendon hills	Clarendon Hills		41.798	-87.955	8676	US
+golden hills	Golden Hills		35.142	-118.490	8656	US
+беловодск	Bilovods'k	Беловодск	49.208	39.590	8626	UA
+stony hill	Stony Hill		18.077	-76.790	8551	JM
+sunset hills	Sunset Hills		38.539	-90.407	8539	US
+conel	Conel		6.202	125.187	8519	PH
+белозорье	Bilozirya	Белозорье	49.301	31.894	8506	UA
+fairless hills	Fairless Hills		40.180	-74.855	8466	US
+beverly hills	Beverly Hills		28.917	-82.458	8445	US
+белоусово	Belousovo	Белоусово	55.095	36.673	8421	RU
+los altos hills	Los Altos Hills		37.380	-122.137	8419	US
+min yar	Min’yar		55.073	57.555	8364	RU
+hillsboro	Hillsboro		32.011	-97.130	8321	US
+yayladagı	Yayladağı		35.903	36.063	8308	TR
+cedar hills	Cedar Hills		45.505	-122.798	8300	US
+pleasant hill	Pleasant Hill		38.788	-94.269	8289	US
+mango hill	Mango Hill		-27.243	153.024	8271	AU
+rolling hills estates	Rolling Hills Estates		33.788	-118.358	8258	US
+pleasant hills	Pleasant Hills		40.336	-79.961	8252	US
+spicchio sovigliana	Spicchio-Sovigliana		43.730	10.939	8249	IT
+schonungen	Schonungen		50.050	10.308	8230	DE
+oak hills place	Oak Hills Place		30.360	-91.088	8195	US
+schoppingen	Schöppingen		52.100	7.233	8165	DE
+monona	Monona		43.062	-89.334	8164	US
+hillsdale	Hillsdale		41.920	-84.631	8163	US
+hillside	Hillside		41.878	-87.903	8155	US
+oak hill	Oak Hill		37.972	-81.149	8140	US
+zhatay	Zhatay		62.163	129.834	8131	RU
+boulder hill	Boulder Hill		41.713	-88.336	8108	US
+richland hills	Richland Hills		32.816	-97.228	8098	US
+saint hippolyte	Saint-Hippolyte		45.933	-74.016	8083	CA
+hillview	Hillview		38.070	-85.686	8080	US
+nandi hills	Nandi Hills		0.104	35.184	8032	KE
+imbert	Imbert		19.754	-70.829	8024	DO
+duku	Duku		11.236	4.907	8014	NG
+sinchu balla	Sinchu Balla		13.600	-15.033	8008	GM
+damac hills	DAMAC Hills		25.029	55.253	8000	AE
+белослав	Beloslav	Белослав	43.187	27.704	7989	BG
+almyros	Almyrós		39.182	22.759	7955	GR
+sen monorom	Sen Monorom		12.456	107.188	7944	KH
+cumberland hill	Cumberland Hill		41.975	-71.467	7934	US
+camp hill	Camp Hill		40.240	-76.920	7923	US
+bocana de paiwas	Bocana de Paiwas		12.786	-85.123	7872	NI
+aureilhan	Aureilhan		43.244	0.096	7859	FR
+vyyezdnoye	Vyyezdnoye		55.382	43.786	7857	RU
+temple hills	Temple Hills		38.814	-76.946	7852	US
+altrip	Altrip		49.436	8.495	7802	DE
+brunete	Brunete		40.405	-3.998	7799	ES
+белокуракино	Bilokurakyne	Белокуракино	49.533	38.728	7712	UA
+sinchu sorry	Sinchu Sorry		13.388	-16.686	7687	GM
+киргиз мияки	Kirgiz-Miyaki	Киргиз-Мияки	53.631	54.804	7673	RU
+киргиз міяки	Kirgiz-Miyaki	Киргиз-Міяки	53.631	54.804	7673	RU
+dykanka	Dykanka		49.826	34.522	7662	UA
+cherry hill	Cherry Hill		39.255	-76.634	7647	US
+grange hill	Grange Hill		51.612	0.086	7602	GB
+terno d isola	Terno d'Isola		45.685	9.531	7596	IT
+brunehault	Brunehault		50.505	4.432	7592	BE
+pasadena hills	Pasadena Hills		28.280	-82.224	7570	US
+белореченскии	Belorechenskiy	Белореченский	52.812	103.524	7558	RU
+hillcrest	Hillcrest		41.128	-74.041	7558	US
+citrus hills	Citrus Hills		28.888	-82.433	7470	US
+villa hills	Villa Hills		39.063	-84.593	7468	US
+independent hill	Independent Hill		38.636	-77.438	7419	US
+la hulpe	La Hulpe		50.731	4.486	7415	BE
+ternitz	Ternitz		47.716	16.036	7357	AT
+нироб	Nyrob	Нироб	60.733	56.720	7314	RU
+hillsborough	Hillsborough		41.300	-96.129	7290	US
+alor merah	Alor Merah		6.167	100.383	7273	MY
+pinon hills	Piñon Hills		34.433	-117.647	7272	US
+orland hills	Orland Hills		41.585	-87.843	7249	US
+conego marinho	Cônego Marinho		-15.294	-44.418	7237	BR
+kypuche	Kypuche		48.441	38.732	7203	UA
+acs	Ács		47.712	18.011	7180	HU
+suardi	Suardi		-30.534	-61.960	7172	AR
+xocotla	Xocotla		19.015	-97.101	7168	MX
+east hills	East Hills		40.794	-73.627	7155	US
+gulf hills	Gulf Hills		30.430	-88.842	7144	US
+providence	Providence		41.706	-111.817	7124	US
+ten hills	Ten Hills		42.397	-71.087	7062	US
+kill devil hills	Kill Devil Hills		36.031	-75.676	7058	US
+mera	Mera		23.756	86.794	7051	IN
+carnoux en provence	Carnoux-en-Provence		43.256	5.564	7042	FR
+lancon provence	Lançon-Provence		43.593	5.128	7031	FR
+oak hill park	Oak Hill Park		42.295	-71.186	7008	US
+san francisco de ojuera	San Francisco de Ojuera		14.750	-88.183	7000	HN
+imbe de minas	Imbé de Minas		-19.598	-41.970	6986	BR
+белоомут	Beloomut	Белоомут	54.945	39.339	6971	RU
+xaltianguis	Xaltianguis		17.099	-99.713	6965	MX
+delden	Delden		52.260	6.711	6920	NL
+laurel hill	Laurel Hill		38.717	-77.237	6855	US
+нижнии куранах	Nizhniy Kuranakh	Нижний Куранах	58.824	125.523	6798	RU
+белое	Bile	Белое	48.495	39.051	6775	UA
+чынадзіева	Chynadiyovo	Чынадзіева	48.487	22.834	6762	UA
+چالشتر	Chāleshtar	چالشتر	32.379	50.787	6720	IR
+church hill	Church Hill		36.522	-82.713	6719	US
+south hill	South Hill		42.406	-76.485	6673	US
+ternevskaya	Ternevskaya		45.851	40.413	6643	RU
+khadan khak	Khadan Khak		30.752	67.711	6622	PK
+green hill	Green Hill		36.223	-86.549	6618	US
+bledi dieya	Blédi Diéya		6.586	-8.067	6580	CI
+joaquin suarez	Joaquín Suárez		-34.735	-56.035	6570	UY
+hillsboro	Hillsboro		39.202	-83.612	6557	US
+عين ابن فهيد	Ayn Ibn Fuhayd	عَين ابن فهيد	26.772	44.207	6548	SA
+dovhe	Dovhe		48.367	23.281	6541	UA
+cherry hills village	Cherry Hills Village		39.642	-104.959	6539	US
+теофиполь	Teofipol	Теофиполь	49.839	26.420	6509	UA
+теофіполь	Teofipol	Теофіполь	49.839	26.420	6509	UA
+leval trahegnies	Leval-Trahegnies		50.421	4.226	6473	BE
+forest hills	Forest Hills		40.420	-79.850	6443	US
+general conesa	General Conesa		-40.104	-64.456	6432	AR
+hillsborough	Hillsborough		36.075	-79.100	6415	US
+schonkirchen	Schönkirchen		54.333	10.233	6375	DE
+walnut hills	Walnut Hills		39.127	-84.484	6344	US
+leesville	Leesville		31.144	-93.261	6333	US
+schoffengrund	Schöffengrund		50.493	8.472	6316	DE
+back of the hill	Back of the Hill		42.329	-71.111	6272	US
+serra san bruno	Serra San Bruno		38.575	16.326	6202	IT
+великая белозерка	Velyka Bilozerka	Великая Белозерка	47.276	34.685	6200	UA
+schoorl	Schoorl		52.702	4.697	6195	NL
+keolu hills	Keolu Hills		21.376	-157.725	6143	US
+brunswick	Brunswick		39.314	-77.628	6116	US
+pimmit hills	Pimmit Hills		38.913	-77.201	6094	US
+hillandale	Hillandale		39.026	-76.974	6043	US
+spring hill	Spring Hill		38.743	-94.826	5981	US
+schoppenstedt	Schöppenstedt		52.143	10.774	5961	DE
+schonenberg kubelberg	Schönenberg-Kübelberg		49.407	7.372	5957	DE
+silver hill	Silver Hill		38.842	-76.946	5950	US
+wesley hills	Wesley Hills		41.159	-74.070	5935	US
+brundall	Brundall		52.624	1.435	5927	GB
+raleigh hills	Raleigh Hills		45.481	-122.762	5896	US
+provaglio d iseo	Provaglio d'Iseo		45.635	10.045	5885	IT
+kariat arkmane	Kariat Arkmane		35.107	-2.747	5882	MA
+flin flon	Flin Flon		54.767	-101.874	5865	CA
+toksovo	Toksovo		60.153	30.516	5863	RU
+brunstatt	Brunstatt		47.721	7.320	5816	FR
+meraux	Meraux		29.930	-89.916	5816	US
+saujon	Saujon		45.672	-0.926	5803	FR
+the village of indian hill	The Village of Indian Hill		39.179	-84.335	5798	US
+hillsboro	Hillsboro		39.161	-89.495	5726	US
+sharon hill	Sharon Hill		39.907	-75.272	5702	US
+rzhaksa	Rzhaksa		52.139	42.028	5692	RU
+белоградчик	Belogradchik	Белоградчик	43.627	22.684	5688	BG
+douglass hills	Douglass Hills		38.238	-85.553	5669	US
+fountainhead orchard hills	Fountainhead-Orchard Hills		39.686	-77.719	5666	US
+indian hills	Indian Hills		39.086	-119.784	5627	US
+moreira de conegos	Moreira de Conegos		41.387	-8.339	5607	PT
+saint pol sur ternoise	Saint-Pol-sur-Ternoise		50.381	2.334	5603	FR
+west hills	West Hills		40.816	-73.432	5592	US
+глибокии потик	Hlybokyi Potik	Глибокий Потик	48.058	23.896	5531	UA
+sincik	Sincik		38.036	38.613	5531	TR
+harris hill	Harris Hill		42.965	-78.678	5508	US
+ka abiyya tabbash hajajra	Ka‘abiyya-Tabbash-H̱ajajra		32.750	35.184	5504	IL
+okoneshnikovo	Okoneshnikovo		54.840	75.077	5501	RU
+atemajac de brizuela	Atemajac de Brizuela		20.141	-103.728	5457	MX
+north hills	North Hills		40.781	-73.677	5444	US
+batesburg leesville	Batesburg-Leesville		33.910	-81.537	5441	US
+red hill	Red Hill		-20.317	148.500	5406	AU
+san benito xaltocan	San Benito Xaltocan		19.406	-98.167	5367	MX
+大寨	Haiyang	大寨	28.736	109.124	5352	CN
+carpenter hill	Carpenter Hill		6.444	124.881	5344	PH
+point hill	Point Hill		18.090	-77.108	5344	JM
+savin hill	Savin Hill		42.313	-71.058	5318	US
+schonau am konigssee	Schönau am Königssee		47.601	12.987	5315	DE
+eucalyptus hills	Eucalyptus Hills		32.880	-116.947	5313	US
+schonheide	Schönheide		50.505	12.522	5310	DE
+ровно	Rivne	Ровно	48.243	31.758	5296	UA
+rzhanitsa	Rzhanitsa		53.428	33.923	5281	RU
+delhi hills	Delhi Hills		39.093	-84.613	5259	US
+белогорье	Bilohirya	Белогорье	49.999	26.414	5244	UA
+салгир єні сала	Velyka Novosilka	Салгир Єні Сала	47.843	36.836	5235	UA
+салгір єнісал	Velyka Novosilka	Салгір-Єнісал	47.843	36.836	5235	UA
+ровное	Rovnoye	Ровное	50.776	46.049	5228	RU
+aurec sur loire	Aurec-sur-Loire		45.369	4.202	5226	FR
+trans en provence	Trans-en-Provence		43.503	6.486	5209	FR
+bled	Bled		46.369	14.117	5181	SI
+charles hill	Charles Hill		-22.276	20.093	5164	BW
+white hill	White Hill		13.214	-59.581	5139	BB
+hippolytushoef	Hippolytushoef		52.907	4.963	5135	NL
+tara hills	Tara Hills		37.994	-122.316	5126	US
+schollnach	Schöllnach		48.754	13.178	5120	DE
+turpin hills	Turpin Hills		39.110	-84.380	5099	US
+xocotlan	Xocotlán		19.518	-98.846	5082	MX
+bayston hill	Bayston Hill		52.675	-2.762	5079	GB
+bible hill	Bible Hill		45.375	-63.238	5076	CA
+benjamin hill	Benjamín Hill		30.169	-111.114	5071	MX
+forest hills	Forest Hills		36.068	-86.844	5039	US
+schonau	Schönau		49.437	8.809	4918	DE
+la providencia	La Providencia		28.723	-111.587	4916	MX
+bay hill	Bay Hill		28.468	-81.516	4884	US
+большие вяземы	Bol'shiye Vyazëmy	Большие Вязёмы	55.621	36.976	4876	RU
+provident centre	Provident Centre		22.292	114.196	4873	HK
+ternay	Ternay		45.602	4.811	4868	FR
+bledouagui	Blédouagui		5.656	-6.767	4855	CI
+flower hill	Flower Hill		40.807	-73.681	4838	US
+providence village	Providence Village		33.233	-96.962	4786	US
+weinbach	Weinbach		50.438	8.291	4763	DE
+schonenwerd	Schönenwerd		47.369	8.002	4732	CH
+breckenridge hills	Breckenridge Hills		38.715	-90.367	4715	US
+ternovka	Ternovka		51.678	41.600	4703	RU
+oak hill	Oak Hill		36.088	-86.783	4700	US
+ingeniero luiggi	Ingeniero Luiggi		-35.388	-64.467	4671	AR
+rock hill	Rock Hill		38.608	-90.378	4646	US
+schomberg	Schömberg		48.210	8.759	4633	DE
+fountain hill	Fountain Hill		40.601	-75.395	4629	US
+brunnthal	Brunnthal		48.007	11.684	4628	DE
+oensingen	Oensingen		47.288	7.716	4609	CH
+incisa in val d arno	Incisa in Val d'Arno		43.655	11.449	4566	IT
+wolkersdorf im weinviertel	Wolkersdorf im Weinviertel		48.383	16.517	4555	AT
+زاوشت	Zāvosht	زاوشت	37.367	46.075	4539	IR
+south hill	South Hill		36.727	-78.129	4527	US
+providencia	Providencia		27.512	-109.989	4501	MX
+белореченское	Ilaskhan-Yurt	Белореченское	43.279	46.102	4496	RU
+белоречье	Ilaskhan-Yurt	Белоречье	43.279	46.102	4496	RU
+horni briza	Horní Bříza		49.840	13.356	4463	CZ
+ساغرون	Sāghravan	ساغرون	36.525	59.324	4455	IR
+ottawa hills	Ottawa Hills		41.664	-83.643	4443	US
+rogersville	Rogersville		36.407	-83.005	4383	US
+белозерское	Belozerskoye	Белозерское	55.824	65.588	4364	RU
+מרכז חנוכי	Yad Binyamin	מרכז חנוכי	31.797	34.821	4338	IL
+contendas do sincora	Contendas do Sincorá		-13.763	-41.041	4333	BR
+ketegyhaza	Kétegyháza		46.533	21.183	4331	HU
+vieques	Vieques		18.425	-65.833	4325	PR
+белозерныи	Belozërnyy	Белозерный	45.067	38.725	4315	RU
+ternovo	Ternovo		48.076	23.739	4302	UA
+conejos	Conejos		19.975	-99.242	4284	MX
+emerald lake hills	Emerald Lake Hills		37.465	-122.268	4278	US
+schonach im schwarzwald	Schonach im Schwarzwald		48.142	8.203	4259	DE
+paradise hills	Paradise Hills		35.201	-106.701	4256	US
+barrington hills	Barrington Hills		42.145	-88.156	4251	US
+long hill	Long Hill		41.354	-72.052	4205	US
+օձնա գյուղ	Odzun	Օձնա գյուղ	41.053	44.613	4196	AM
+monongahela	Monongahela		40.203	-79.926	4192	US
+белово	Belovo	Белово	42.214	24.017	4155	BG
+ust ye	Ust’ye		59.630	39.736	4151	RU
+пашия	Pashiya	Пашия	58.432	58.256	4140	RU
+peyrolles en provence	Peyrolles-en-Provence		43.645	5.585	4084	FR
+rzhavki	Rzhavki		56.016	37.227	4084	RU
+brunninghausen	Brünninghausen		51.476	7.458	4075	DE
+柳瀬	Yanase	柳瀬	32.219	130.794	4070	JP
+bar hill	Bar Hill		52.249	0.029	4032	GB
+bloomfield hills	Bloomfield Hills		42.584	-83.245	4004	US
+rose hill	Rose Hill		37.558	-97.135	3995	US
+ondres	Ondres		43.562	-1.449	3983	FR
+mullica hill	Mullica Hill		39.739	-75.224	3982	US
+heritage hills	Heritage Hills		41.340	-73.697	3975	US
+ekerem	Ekerem		38.066	53.841	3972	TM
+brunna	Brunna		59.517	17.750	3948	SE
+hillion	Hillion		48.514	-2.668	3943	FR
+mera	Mera		45.767	26.950	3938	RO
+yayladere	Yayladere		39.226	40.069	3925	TR
+birch tree hill	Birch Tree Hill		19.385	-81.400	3920	KY
+brunflo	Brunflo		63.076	14.832	3916	SE
+επανω αρχαναι	Ano Arhanes	Επάνω Αρχάναι	35.233	25.167	3913	GR
+park hill	Park Hill		35.861	-94.959	3909	US
+taman sepang putra	Taman Sepang Putra		2.623	101.703	3900	MY
+nichols hills	Nichols Hills		35.551	-97.549	3887	US
+schondorf am ammersee	Schondorf am Ammersee		48.053	11.091	3877	DE
+terney	Terney		45.050	136.612	3876	RU
+edge hill	Edge Hill		-16.900	145.750	3874	AU
+hillsborough	Hillsborough		54.463	-6.077	3872	GB
+schollkrippen	Schöllkrippen		50.085	9.247	3868	DE
+brunna	Brunna		60.263	16.010	3861	SE
+schoonebeek	Schoonebeek		52.663	6.885	3845	NL
+upgant schott	Upgant-Schott		53.514	7.265	3836	DE
+okonek	Okonek		53.536	16.852	3833	PL
+society hill	Society Hill		40.534	-74.458	3829	US
+agotnes	Ågotnes		60.403	5.019	3821	NO
+la providencia	La Providencia		19.758	-99.147	3806	MX
+shannon hills	Shannon Hills		34.620	-92.395	3786	US
+vine hill	Vine Hill		38.009	-122.096	3761	US
+xaltepuxtla	Xaltepuxtla		20.175	-97.972	3761	MX
+fruit hill	Fruit Hill		39.076	-84.364	3755	US
+provin	Provin		50.514	2.908	3745	FR
+schonwald	Schönwald		50.200	12.085	3741	DE
+schonewalde	Schönewalde		51.679	13.602	3740	DE
+құла	Kula	Құла	43.888	22.522	3738	BG
+schoneck	Schöneck		50.391	12.327	3728	DE
+saint hippolyte du fort	Saint-Hippolyte-du-Fort		43.966	3.856	3717	FR
+lake providence	Lake Providence		32.805	-91.171	3715	US
+shark river hills	Shark River Hills		40.194	-74.049	3697	US
+белолуцк	Bilolutsk	Белолуцк	49.695	39.024	3695	UA
+grainau	Grainau		47.476	11.024	3674	DE
+terny	Terny		50.989	33.971	3661	UA
+melody hill	Melody Hill		38.026	-87.516	3628	US
+xocoyucan	Xocoyucan		19.309	-98.375	3628	MX
+monongo	Monongo		9.833	-6.600	3620	CI
+белогорье	Koktobe	Белогорье	51.530	77.471	3610	KZ
+proville	Proville		50.161	3.206	3607	FR
+mission hills	Mission Hills		39.018	-94.617	3601	US
+manhasset hills	Manhasset Hills		40.759	-73.680	3592	US
+mission hills	Mission Hills		34.686	-120.437	3576	US
+clover hill	Clover Hill		39.456	-77.429	3542	US
+germantown hills	Germantown Hills		40.766	-89.468	3508	US
+nesselwang	Nesselwang		47.623	10.502	3498	DE
+providence	Providence		38.575	-85.221	3492	US
+hill air force base	Hill Air Force Base		41.111	-111.977	3462	US
+белогорск	Belogorsk	Белогорск	55.018	88.490	3452	RU
+sinca veche	Şinca Veche		45.767	25.167	3445	RO
+ternberg	Ternberg		47.945	14.359	3437	AT
+ustynivka	Ustynivka		47.956	32.539	3424	UA
+humboldt hill	Humboldt Hill		40.726	-124.190	3414	US
+la providencia	La Providencia		18.753	-96.771	3401	MX
+aurea	Áurea		-27.697	-52.049	3396	BR
+spicheren	Spicheren		49.193	6.966	3393	FR
+خرسا	Khursā	خرسا	31.482	35.017	3388	PS
+aure	Aure		63.268	8.529	3384	NO
+كياسر	Kīāsar	كياسر	36.238	53.541	3384	IR
+pleasant hills	Pleasant Hills		39.480	-76.394	3379	US
+rogersville	Rogersville		37.117	-93.056	3374	US
+курах	Kurakh	Курах	41.585	47.782	3364	RU
+tolve	Tolve		40.694	16.016	3361	IT
+crestview hills	Crestview Hills		39.027	-84.585	3340	US
+providencia	Providencia		1.570	-77.464	3326	CO
+west lake hills	West Lake Hills		30.298	-97.802	3317	US
+pawing	Pawing		11.180	125.003	3316	PH
+schoftland	Schöftland		47.306	8.051	3310	CH
+khsach andaet	Khsach Andaet		12.252	105.867	3309	KH
+moreland hills	Moreland Hills		41.448	-81.428	3307	US
+magnetic hill	Magnetic Hill		46.135	-64.889	3300	CA
+seengen	Seengen		47.325	8.207	3288	CH
+hillegem	Hillegem		50.896	3.853	3258	BE
+новые белокоровичи	Novi Bilokorovychi	Новые Белокоровичи	51.115	28.055	3251	UA
+herdwangen schonach	Herdwangen-Schönach		47.850	9.200	3240	DE
+schotz	Schötz		47.169	7.989	3231	CH
+clyde hill	Clyde Hill		47.632	-122.218	3230	US
+debnica kaszubska	Dębnica Kaszubska		54.378	17.161	3220	PL
+hillesheim	Hillesheim		50.292	6.670	3210	DE
+pawican	Pawican		12.074	123.971	3158	PH
+sedco hills	Sedco Hills		33.642	-117.291	3158	US
+hilliard	Hilliard		30.691	-81.917	3154	US
+le bosc roger en roumois	Le Bosc-Roger-en-Roumois		49.283	0.933	3151	FR
+manhattan hill	Manhattan Hill		22.335	114.142	3140	HK
+белогорье	Belogor’ye	Белогорье	50.485	127.660	3136	RU
+pine hills	Pine Hills		40.733	-124.152	3131	US
+mono vista	Mono Vista		37.998	-120.270	3127	US
+providence	Providence		-20.245	57.612	3126	MU
+hickory hills	Hickory Hills		30.457	-88.639	3107	US
+ternova	Ternova		50.192	36.675	3091	UA
+forest hills	Forest Hills		45.312	-66.012	3084	CA
+rzhavyntsi	Rzhavyntsi		48.507	26.077	3079	UA
+hillsboro	Hillsboro		38.232	-90.563	3076	US
+hillshaven	Hillshaven		-26.364	27.658	3068	ZA
+белое	Beloye	Белое	45.048	39.651	3067	RU
+providence	Providence		37.398	-87.763	3065	US
+three hills	Three Hills		51.700	-113.269	3051	CA
+baay	Baay		18.119	120.575	3045	PH
+braemar hill mansions	Braemar Hill Mansions		22.285	114.201	3045	HK
+granite hills	Granite Hills		32.803	-116.905	3035	US
+загнитков	Zahnitkiv	Загнитков	48.047	28.887	3024	UA
+загнітків	Zahnitkiv	Загнітків	48.047	28.887	3024	UA
+san juan xoconusco	San Juan Xoconusco		19.312	-100.258	3022	MX
+imbery	Imbery		18.437	-66.552	3021	PR
+bonny hills	Bonny Hills		-31.591	152.839	3017	AU
+نهضت اباد	Nehẕatābād	نهضت آباد	32.666	51.197	3016	IR
+home hill	Home Hill		-19.659	147.412	3013	AU
+park hills	Park Hills		39.071	-84.532	3007	US
+bedford hills	Bedford Hills		41.237	-73.695	3001	US
+stara ves nad ondrejnici	Stará Ves nad Ondřejnicí		49.728	18.189	2990	CZ
+leesburg	Leesburg		31.732	-84.171	2983	US
+beaumont le roger	Beaumont-le-Roger		49.078	0.781	2981	FR
+indian hills	Indian Hills		38.273	-85.663	2959	US
+summit hill	Summit Hill		40.825	-75.871	2952	US
+saujil	Saujil		-28.175	-66.216	2946	AR
+vepryk	Vepryk		50.370	34.176	2916	UA
+blue hills	Blue Hills		41.813	-72.698	2901	US
+schopfloch	Schopfloch		49.119	10.308	2884	DE
+hillsmere shores	Hillsmere Shores		38.940	-76.495	2872	US
+hillsboro	Hillsboro		38.352	-97.204	2869	US
+ternavka	Ternavka		48.121	26.225	2852	UA
+leest	Leest		51.610	5.543	2840	NL
+курахівка	Hirnyk	Курахівка	50.331	24.195	2820	UA
+aspich	Āspīch		27.316	62.397	2819	IR
+colonia nueva coneta	Colonia Nueva Coneta		-28.579	-65.836	2797	AR
+rogeno	Rogeno		45.782	9.274	2796	IT
+hinlayagan ilaud	Hinlayagan Ilaud		10.031	124.335	2788	PH
+aspinwall	Aspinwall		40.491	-79.905	2763	US
+leest	Leest		51.033	4.415	2758	BE
+kibonsod	Kibonsod		9.007	125.209	2755	PH
+drnis	Drniš		43.862	16.156	2752	HR
+schonsee	Schönsee		49.510	12.548	2720	DE
+rogers city	Rogers City		45.421	-83.818	2712	US
+kiboko	Kiboko		-2.211	37.720	2708	KE
+hillscheid	Hillscheid		50.406	7.699	2691	DE
+chattahoochee hills	Chattahoochee Hills		33.551	-84.760	2690	US
+wein nawng	Wein Nawng		21.836	98.587	2690	MM
+цветочное	Tsvetochnoye	Цветочное	45.087	34.385	2681	UA
+hillsville	Hillsville		36.763	-80.735	2677	US
+el provencio	El Provencio		39.377	-2.574	2668	ES
+hillerse	Hillerse		51.686	9.950	2663	DE
+tiffin	Tiffin		41.706	-91.663	2657	US
+pleasant hill	Pleasant Hill		40.336	-76.442	2643	US
+provincetown	Provincetown		42.053	-70.186	2642	US
+kings hill	Kings Hill		51.274	0.402	2638	GB
+saint bruno	Saint-Bruno		48.467	-71.649	2636	CA
+hill top	Hill Top		-34.348	150.495	2635	AU
+botha s hill	Botha’s Hill		-29.718	30.733	2623	ZA
+wegdraai	Wegdraai		-28.841	21.875	2622	ZA
+flonheim	Flonheim		49.785	8.040	2618	DE
+erbray	Erbray		47.656	-1.318	2609	FR
+wyomissing hills	Wyomissing Hills		40.338	-75.980	2606	US
+кураховка	Kurakhivka	Кураховка	48.031	37.372	2600	UA
+курахівка	Kurakhivka	Курахівка	48.031	37.372	2600	UA
+пивовариха	Pivovarikha	Пивовариха	52.271	104.446	2600	RU
+fox lake hills	Fox Lake Hills		42.408	-88.132	2591	US
+indian hills	Indian Hills		26.213	-97.916	2591	US
+ရတငကန	Yae Twin Kone	ရေတွင်းကုန်း	16.818	95.960	2587	MM
+xaltepec	Xaltepec		20.165	-98.001	2583	MX
+the hills	The Hills		30.348	-97.985	2573	US
+schopfloch	Schopfloch		48.455	8.551	2569	DE
+flying hills	Flying Hills		40.277	-75.914	2568	US
+jose maria pino suarez nuevo nahuapa	José María Pino Suárez (Nuevo Nahuapa)		19.949	-105.328	2554	MX
+schorndorf	Schorndorf		49.160	12.593	2554	DE
+schonwald	Schönwald		48.105	8.204	2548	DE
+elizabeth hills	Elizabeth Hills		-33.899	150.848	2544	AU
+provideniya	Provideniya		64.423	-173.226	2536	RU
+schonwalde am bungsberg	Schönwalde am Bungsberg		54.190	10.755	2527	DE
+schonau im schwarzwald	Schönau im Schwarzwald		47.786	7.894	2525	DE
+белокоровичи	Bilokorovychi	Белокоровичи	51.107	28.016	2520	UA
+provita de jos	Proviţa de Jos		45.117	25.650	2513	RO
+zbiroh	Zbiroh		49.860	13.773	2500	CZ
+sand hill	Sand Hill		40.360	-76.432	2496	US
+colonial pine hills	Colonial Pine Hills		44.008	-103.315	2493	US
+leeston	Leeston		-43.767	172.300	2490	NZ
+brunopolis	Brunópolis		-27.311	-50.839	2489	BR
+winwick	Winwick		53.433	-2.600	2435	GB
+windy hills	Windy Hills		38.274	-85.634	2428	US
+aspindza	Aspindza		41.573	43.248	2425	GE
+grainet	Grainet		48.800	13.650	2425	DE
+schoonaarde	Schoonaarde		51.004	4.015	2423	BE
+lexington hills	Lexington Hills		37.165	-121.973	2421	US
+fobes hill	Fobes Hill		47.949	-122.120	2418	US
+lost hills	Lost Hills		35.616	-119.694	2412	US
+frei rogerio	Frei Rogério		-27.175	-50.805	2411	BR
+el recuerdo de ancon xoconoxtle de arriba	El Recuerdo de Ancón (Xoconoxtle de Arriba)		20.638	-101.127	2405	MX
+walnut hill	Walnut Hill		36.570	-82.257	2394	US
+red hill	Red Hill		40.373	-75.481	2383	US
+aptos hills larkin valley	Aptos Hills-Larkin Valley		36.961	-121.834	2381	US
+كفر ناسج	Kafr Nāsij	كفر ناسج	33.151	36.039	2381	SY
+tegallinggah	Tegallinggah		-8.655	115.208	2361	ID
+lark hill	Lark Hill		51.200	-1.817	2358	GB
+marshfield hills	Marshfield Hills		42.146	-70.740	2356	US
+bulz	Bulz		46.917	22.683	2352	RO
+negoi	Negoi		43.914	23.373	2351	RO
+fladungen	Fladungen		50.521	10.146	2337	DE
+белолесье	Bilolissya	Белолесье	45.892	29.699	2335	UA
+oak hills	Oak Hills		40.825	-79.913	2333	US
+provita de sus	Proviţa de Sus		45.133	25.633	2333	RO
+o incio	O Incio		42.633	-7.350	2317	ES
+ternate	Ternate		45.787	8.699	2295	IT
+hill town	Hill Town		24.340	93.691	2293	IN
+leeswood	Leeswood		53.133	-3.095	2282	GB
+suarez	Suárez		18.430	-65.853	2276	PR
+west hill	West Hill		41.233	-80.519	2273	US
+scholes	Scholes		53.823	-1.428	2266	GB
+mars hill	Mars Hill		35.827	-82.549	2256	US
+pawili	Pawili		13.517	123.283	2247	PH
+aurelio manrique	Aurelio Manrique		22.288	-98.651	2245	MX
+desert hills	Desert Hills		34.554	-114.372	2245	US
+walton hills	Walton Hills		41.366	-81.561	2245	US
+leesville	Leesville		33.917	-81.513	2235	US
+imbersago	Imbersago		45.706	9.444	2224	IT
+monostorpalyi	Monostorpályi		47.400	21.783	2221	HU
+schofield	Schofield		44.910	-89.605	2203	US
+general conesa	General Conesa		-36.521	-57.325	2190	AR
+shinnecock hills	Shinnecock Hills		40.891	-72.464	2188	US
+aurelliana	Aurelliana		10.885	121.977	2172	PH
+белогорье	Belogor’ye	Белогорье	50.490	40.010	2171	RU
+shawnee hills	Shawnee Hills		39.653	-83.787	2171	US
+sand hill	Sand Hill		17.640	-88.368	2168	BZ
+lohberg	Lohberg		49.176	13.105	2151	DE
+چاه کبکان	Chāh Kabkān	چاه کبکان	27.709	52.617	2150	IR
+lafayette hill	Lafayette Hill		40.092	-75.253	2150	US
+ustyvytsia	Ustyvytsia		49.861	33.803	2150	UA
+khakhea	Khakhea		-24.690	23.494	2133	BW
+hanley hills	Hanley Hills		38.686	-90.324	2126	US
+دستک	Dastak	دستک	37.386	50.143	2122	IR
+sinceny	Sinceny		49.596	3.247	2113	FR
+schonhausen	Schönhausen		52.581	12.039	2100	DE
+aberdeen proving ground	Aberdeen Proving Ground		39.467	-76.131	2093	US
+jose maria pino suarez	José María Pino Suárez		16.506	-93.739	2091	MX
+nowra hill	Nowra Hill		-34.928	150.572	2091	AU
+brewster hill	Brewster Hill		41.424	-73.604	2089	US
+snow hill	Snow Hill		38.177	-75.393	2086	US
+митяево	Mityayevo	Митяево	45.234	33.702	2085	UA
+митяєве	Mityayevo	Митяєве	45.234	33.702	2085	UA
+provost	Provost		52.350	-110.268	2082	CA
+белоостров	Beloostrov	Белоостров	60.151	30.002	2080	RU
+ceclavin	Ceclavín		39.822	-6.773	2076	ES
+valley hill	Valley Hill		35.298	-82.483	2070	US
+oakwood hills	Oakwood Hills		42.246	-88.243	2063	US
+yayladuzu	Yayladüzü		39.823	42.304	2061	TR
+ustyluh	Ustyluh		50.861	24.153	2060	UA
+schonau	Schönau		48.483	12.850	2058	DE
+делень	Delen	Делень	45.915	29.197	2056	UA
+моиынты	Moyynty	Мойынты	47.220	73.354	2049	KZ
+orient hills	Orient Hills		-26.031	27.603	2043	ZA
+schonthal	Schönthal		49.350	12.600	2037	DE
+shorewood hills	Shorewood Hills		43.078	-89.446	2037	US
+beverly hills	Beverly Hills		31.522	-97.154	2033	US
+schonkirchen reyersdorf	Schönkirchen-Reyersdorf		48.355	16.691	2033	AT
+brunswick heads	Brunswick Heads		-28.540	153.546	2032	AU
+incisa scapaccino	Incisa Scapaccino		44.808	8.376	2031	IT
+schoonoord	Schoonoord		52.846	6.756	2030	NL
+saint hippolyte	Saint-Hippolyte		42.785	2.967	2024	FR
+yaylacık	Yaylacık		40.173	28.902	2022	TR
+schonfeld	Schönfeld		51.300	13.700	2021	DE
+մեծ պարնի	Mets Parni	Մեծ Պարնի	40.835	44.111	2015	AM
+jose maria pino suarez	José María Pino Suárez		23.877	-104.491	2014	MX
+rural hill	Rural Hill		36.114	-86.520	2007	US
+hillsboro beach	Hillsboro Beach		26.294	-80.079	2004	US
+大寨	Dazhaicun	大寨	25.808	110.152	2000	CN
+kuncice pod ondrejnikem	Kunčice pod Ondřejníkem		49.551	18.261	1995	CZ
+белоглинка	Beloglinka	Белоглинка	44.995	34.042	1989	UA
+brundidge	Brundidge		31.720	-85.816	1989	US
+hillsborough	Hillsborough		43.114	-71.899	1976	US
+carbon hill	Carbon Hill		33.892	-87.526	1975	US
+butcher s hill	Butcher's Hill		39.290	-76.588	1970	US
+kato scholari	Káto Scholári		40.429	23.030	1963	GR
+orchard hills	Orchard Hills		40.586	-79.531	1952	US
+bulzesti	Bulzeşti		44.533	23.883	1944	RO
+ostrowy nad oksza	Ostrowy nad Okszą		50.978	19.054	1935	PL
+hill n dale	Hill 'n Dale		28.520	-82.299	1934	US
+hidden hills	Hidden Hills		34.160	-118.652	1924	US
+hogsby	Högsby		57.166	16.026	1923	SE
+swan hills	Swan Hills		54.717	-115.402	1900	CA
+rolling hills	Rolling Hills		33.757	-118.358	1893	US
+weinsheim	Weinsheim		49.833	7.767	1893	DE
+kibouo	Kibouo		6.829	-6.515	1884	CI
+leesport	Leesport		40.447	-75.966	1883	US
+schonborn	Schönborn		51.600	13.490	1881	DE
+mukim tioman	Mukim Tioman		2.783	104.170	1874	MY
+paseos de la providencia fraccionamiento	Paseos de la Providencia [Fraccionamiento]		22.024	-102.277	1867	MX
+braddock hills	Braddock Hills		40.417	-79.865	1861	US
+budel schoot	Budel-Schoot		51.248	5.565	1860	NL
+negoiesti	Negoiești		44.874	25.982	1858	RO
+schondra	Schondra		50.268	9.863	1855	DE
+bledos	Bledos		21.841	-101.117	1852	MX
+μαλακασα	Malakása	Μαλακάσα	38.238	23.801	1851	GR
+kuskan yaylası	Kuskan Yaylası		36.505	33.225	1846	TR
+oak hill	Oak Hill		28.864	-80.855	1846	US
+ternivka	Ternivka		44.579	33.751	1843	UA
+schomyslitsa	Schomyslitsa		53.821	27.452	1822	BY
+белогородка	Bilohorodka	Белогородка	50.004	26.642	1816	UA
+ebersbach musbach	Ebersbach-Musbach		47.967	9.583	1815	DE
+landover hills	Landover Hills		38.943	-76.892	1811	US
+dewake	Déwaké		4.800	-7.458	1808	CI
+schongeising	Schöngeising		48.141	11.204	1806	DE
+белотич	Belotić	Белотич	44.818	19.548	1801	RS
+schonau berzdorf	Schönau-Berzdorf		51.064	14.884	1796	DE
+monok	Monok		48.211	21.151	1786	HU
+claypool hill	Claypool Hill		37.063	-81.752	1776	US
+schonwies	Schönwies		47.197	10.657	1771	AT
+երասխահուն	Yeraskhahun	Երասխահուն	40.072	44.219	1765	AM
+белозерка	Bilozirka	Белозёрка	47.088	32.451	1757	UA
+weiningen	Weiningen		47.420	8.436	1753	CH
+leese	Leese		52.505	9.115	1749	DE
+deldoul	Deldoul		28.768	0.053	1748	DZ
+hillerstorp	Hillerstorp		57.313	13.884	1746	SE
+monon	Monon		40.868	-86.879	1746	US
+rock hill	Rock Hill		41.626	-74.598	1742	US
+blediemene	Blédiéméné		9.769	-6.584	1738	CI
+negovan	Negovan		42.770	23.404	1737	BG
+shouson hill	Shouson Hill		22.248	114.180	1737	HK
+yaylakonak	Yaylakonak		37.824	38.082	1736	TR
+kirchheim an der weinstraße	Kirchheim an der Weinstraße		49.537	8.181	1734	DE
+man wein	Man Wein		21.941	98.982	1725	MM
+cedar hill	Cedar Hill		38.353	-90.641	1721	US
+bunker hill	Bunker Hill		39.043	-89.952	1716	US
+سراب دوره	Sarāb-e Dūreh	سراب دوره	33.564	48.022	1713	IR
+orchard grass hills	Orchard Grass Hills		38.324	-85.521	1711	US
+meridian hills	Meridian Hills		39.890	-86.157	1682	US
+brunate	Brunate		45.821	9.099	1679	IT
+schorfling	Schörfling		47.945	13.604	1678	AT
+xocotepec	Xocotepéc		19.368	-97.171	1677	MX
+navia de suarna	Navia de Suarna		42.967	-7.000	1669	ES
+blanca espuma	Blanca Espuma		19.581	-96.688	1668	MX
+rose hill	Rose Hill		34.828	-78.023	1665	US
+ရတငကန	Yae Twin Kone	​ရေတွင်းကုန်း	17.117	95.913	1664	MM
+schobull	Schobüll		54.510	9.006	1658	DE
+erbree	Erbrée		48.098	-1.125	1655	FR
+белоусовка	Bilousivka	Белоусовка	49.941	32.377	1650	UA
+grain	Grain		51.456	0.711	1648	GB
+minyaylivka	Minyaylivka		46.378	29.520	1645	UA
+oak hill	Oak Hill		40.414	-82.241	1642	US
+church hill	Church Hill		40.682	-77.599	1627	US
+schonecken	Schönecken		50.159	6.468	1625	DE
+saint jouin bruneval	Saint-Jouin-Bruneval		49.643	0.164	1617	FR
+sincai	Şincai		46.650	24.383	1614	RO
+همت اباد	Hemmatābād	همت آباد	36.353	59.667	1612	IR
+schouweiler	Schouweiler		49.583	5.956	1610	LU
+brunnen	Brunnen		48.230	10.973	1609	DE
+тамак киргиз	Svetloye	Тама́к-Кирги́з	45.633	34.663	1608	UA
+river hills	River Hills		43.174	-87.924	1607	US
+schorisse	Schorisse		50.803	3.676	1602	BE
+debno	Dębno		49.967	20.720	1601	PL
+olive hill	Olive Hill		38.300	-83.174	1599	US
+horndon on the hill	Horndon on the Hill		51.524	0.405	1596	GB
+schoonrewoerd	Schoonrewoerd		51.921	5.117	1595	NL
+schornsheim	Schornsheim		49.846	8.175	1590	DE
+monor	Monor		46.967	24.700	1581	RO
+yaylı	Yaylı		37.202	40.754	1581	TR
+hillsboro	Hillsboro		47.404	-97.062	1580	US
+altrich	Altrich		49.957	6.912	1579	DE
+snow hill	Snow Hill		35.452	-77.681	1574	US
+schoolcraft	Schoolcraft		42.114	-85.638	1566	US
+xocoyolzintla	Xocoyolzintla		17.713	-98.982	1566	MX
+მეორე ბიღაჟიაშთა	Meore Bighazhiashta	მეორე ბიღაჟიაშთა	42.914	41.132	1564	GE
+tiachivka	Tiachivka		48.039	23.587	1555	UA
+видзы	Vidzy	Видзы	55.396	26.632	1546	BY
+monument hills	Monument Hills		38.664	-121.876	1542	US
+santa cruz xaltetela	Santa Cruz Xaltetela		19.874	-97.581	1535	MX
+weingarten	Weingarten		49.259	8.286	1532	DE
+белогорскии	Belogorskiy	Белогорский	49.479	83.141	1530	KZ
+houghton on the hill	Houghton on the Hill		52.627	-0.995	1524	GB
+زیبا کنار	Zībā Kenār	زیبا کنار	37.434	49.875	1522	IR
+schopp	Schopp		49.350	7.683	1520	DE
+hillsdale	Hillsdale		38.683	-90.284	1513	US
+harbor hills	Harbor Hills		39.937	-82.435	1509	US
+schonau an der triesting	Schönau an der Triesting		47.935	16.254	1506	AT
+ровное	Rivne	Ровное	46.018	29.140	1505	UA
+debno	Dębno		50.198	22.518	1500	PL
+monona	Monona		43.052	-91.389	1500	US
+oak hill	Oak Hill		38.894	-82.573	1500	US
+banner hill	Banner Hill		36.131	-82.425	1497	US
+белояровка	Biloiarivka	Белояровка	47.796	38.602	1497	UA
+worthington hills	Worthington Hills		38.309	-85.527	1496	US
+grove hill	Grove Hill		31.709	-87.777	1494	US
+negoiesti	Negoiești		44.536	23.727	1483	RO
+marble hill	Marble Hill		37.306	-89.970	1482	US
+woodland hills	Woodland Hills		40.015	-111.649	1482	US
+schonstedt	Schönstedt		51.120	10.577	1479	DE
+graiguenamanagh	Graiguenamanagh		52.540	-6.955	1475	IE
+negostina	Negostina		47.923	26.082	1474	RO
+белореченск	Belorechensk	Белореченск	58.773	52.294	1473	RU
+dewart	Dewart		41.109	-76.877	1471	US
+suarlee	Suarlée		50.481	4.779	1469	BE
+chapel hill	Chapel Hill		35.626	-86.693	1467	US
+hill city	Hill City		39.365	-99.842	1467	US
+sinca noua	Șinca Nouă		45.695	25.243	1466	RO
+ano mera	Áno Merá		37.449	25.391	1459	GR
+hillston	Hillston		-33.483	145.535	1448	AU
+bunker hill	Bunker Hill		43.356	-124.205	1444	US
+tiffauges	Tiffauges		47.013	-1.112	1437	FR
+el porvenir de velasco suarez	El Porvenir de Velasco Suárez		15.458	-92.281	1436	MX
+aureille	Aureille		43.708	4.947	1435	FR
+hillsboro	Hillsboro		43.652	-90.344	1420	US
+providencia de napoles	Providencia de Nápoles		21.023	-101.458	1417	MX
+ness city	Ness City		38.453	-99.907	1407	US
+igdir	İğdir		41.838	33.617	1404	TR
+general higinio morinigo	General Higinio Morínigo		-25.950	-55.917	1399	PY
+ровное	Rovnoye	Ровное	45.351	34.352	1399	UA
+graigieburn	Graigieburn		-24.670	30.996	1394	ZA
+liberty hill	Liberty Hill		30.665	-97.923	1389	US
+okondjatu	Okondjatu		-20.982	18.224	1386	NA
+terre hill	Terre Hill		40.157	-76.050	1382	US
+el refugio de providencia providencia	El Refugio de Providencia (Providencia)		22.347	-102.258	1377	MX
+hakendover	Hakendover		50.796	4.982	1377	BE
+hippach	Hippach		47.204	11.865	1371	AT
+min yan aung	Min Yan Aung		21.824	98.642	1370	MM
+mera	Mera		46.815	23.454	1368	RO
+schonbach	Schönbach		51.067	14.567	1368	DE
+schonau	Schönau		50.076	9.722	1365	DE
+bne re em	Bne Re’em		31.770	34.791	1359	IL
+two hills	Two Hills		53.710	-111.746	1352	CA
+conemaugh	Conemaugh		40.326	-78.897	1350	US
+hillsborough	Hillsborough		45.920	-64.655	1348	CA
+shorewood tower hills harbert	Shorewood-Tower Hills-Harbert		41.882	-86.614	1344	US
+conehatta	Conehatta		32.451	-89.285	1342	US
+rich hill	Rich Hill		38.096	-94.361	1336	US
+ternaard	Ternaard		53.382	5.965	1335	NL
+поселок опытно показательного хозяиства ермолино	Yermolino	Посёлок Опытно-Показательного Хозяйства Ермолино	56.149	37.491	1334	RU
+monospitovo	Monospitovo		41.416	22.753	1324	MK
+тунгор	Tungor	Тунгор	53.389	142.955	1322	RU
+schofweg	Schöfweg		48.839	13.229	1314	DE
+schonenbuch	Schönenbuch		47.539	7.506	1313	CH
+tenza	Tenza		5.077	-73.421	1312	CO
+aspiran	Aspiran		43.566	3.450	1311	FR
+brunn	Brunn		49.236	12.192	1311	DE
+ternuvate	Ternuvate		47.830	36.130	1306	UA
+schonberg	Schönberg		53.683	10.427	1304	DE
+bledzew	Bledzew		52.517	15.414	1300	PL
+drelsdorf	Drelsdorf		54.605	9.044	1295	DE
+schochwitz	Schochwitz		51.532	11.755	1295	DE
+leesburg	Leesburg		39.345	-83.553	1294	US
+rogerville	Rogerville		49.503	0.265	1282	FR
+hillcrest	Hillcrest		41.951	-89.065	1280	US
+indian hills	Indian Hills		39.617	-105.237	1280	US
+schoondijke	Schoondijke		51.354	3.556	1280	NL
+ten hills	Ten Hills		39.284	-76.701	1280	US
+белоусовка	Bilousivka	Белоусовка	47.422	31.533	1274	UA
+همت اباد	Hemmatābād	همت آباد	36.298	58.463	1274	IR
+همت اباد شهر کهنه	Hemmatābād	همت آباد شهر کهنه	36.298	58.463	1274	IR
+country club hills	Country Club Hills		38.721	-90.275	1272	US
+yaylalı	Yaylalı		36.514	32.106	1272	TR
+gold hill	Gold Hill		42.432	-123.051	1266	US
+bruna	Bruna		42.821	12.689	1265	IT
+puerto de providencia	Puerto de Providencia		22.365	-101.066	1265	MX
+graikochori	Graikochóri		39.498	20.276	1263	GR
+west hills	West Hills		40.824	-79.543	1263	US
+brunn	Brunn		53.671	13.370	1261	DE
+brunn an der schneebergbahn	Brunn an der Schneebergbahn		47.824	16.159	1260	AT
+conestoga	Conestoga		39.941	-76.346	1258	US
+schonering	Schönering		48.298	14.161	1255	AT
+laurel hill	Laurel Hill		34.809	-79.548	1254	US
+khakriz	Khākrīz		34.782	48.084	1253	IR
+la providencia	La Providencia		30.969	-116.159	1253	MX
+aurelia	Aurelia		42.139	11.787	1248	IT
+hilldale	Hilldale		41.289	-75.836	1246	US
+suarez	Suárez		4.049	-74.832	1243	CO
+saint hippolyte	Saint-Hippolyte		45.919	-0.893	1239	FR
+holly hill	Holly Hill		33.323	-80.414	1237	US
+hogsback	Hogsback		-32.595	26.940	1232	ZA
+rogersville	Rogersville		34.826	-87.297	1231	US
+dovhopillya	Dovhopillya		48.072	24.980	1227	UA
+provodov sonov	Provodov-Šonov		50.387	16.108	1225	CZ
+yarivka	Yarivka		48.359	26.530	1223	UA
+pleasant hill	Pleasant Hill		40.052	-84.344	1219	US
+barrio de arriba de san juan xoconusco	Barrio de Arriba de San Juan Xoconusco		19.320	-100.270	1216	MX
+igdir	İğdir		36.907	34.643	1216	TR
+schonstett	Schonstett		47.983	12.250	1214	DE
+xalticpac	Xalticpac		19.843	-97.596	1214	MX
+proven	Proven		50.890	2.657	1212	BE
+rogers	Rogers		30.932	-97.227	1211	US
+duck hill	Duck Hill		33.633	-89.711	1210	US
+ruoshui	Ruoshui		27.002	109.967	1210	CN
+terminal de providencia	Terminal de Providencia		24.691	-101.464	1210	MX
+higinio olivo	Higinio Olivo		21.980	-99.579	1203	MX
+sherburn hill	Sherburn Hill		54.773	-1.480	1202	GB
+las yerbitas aserradero	Las Yerbitas [Aserradero]		26.080	-106.780	1200	MX
+spicer	Spicer		45.233	-94.940	1196	US
+center hill	Center Hill		28.650	-81.993	1194	US
+rogersville	Rogersville		46.735	-65.427	1193	CA
+chantenay saint imbert	Chantenay-Saint-Imbert		46.733	3.183	1190	FR
+салгани	Salhany	Салгани	46.153	30.343	1186	UA
+brunn	Brunn		59.280	18.430	1180	SE
+چاه کور	Chāh Kūr	چاه کور	27.575	53.090	1180	IR
+providencia	Providencia		20.355	-101.019	1173	MX
+hillside	Hillside		56.745	-2.474	1170	GB
+provezze	Provezze		45.631	10.073	1165	IT
+east conemaugh	East Conemaugh		40.349	-78.884	1159	US
+цветково	Tsvitkove	Цветково	49.155	31.532	1157	UA
+blue hills settlements	Blue Hills Settlements		21.807	-72.277	1156	TC
+hiller	Hiller		40.010	-79.901	1155	US
+jacks hill	Jacks Hill		17.109	-61.863	1151	AG
+el ojuelo	El Ojuelo		21.402	-101.838	1147	MX
+белогоровка	Bilohorivka	Белогоровка	48.926	38.247	1142	UA
+цветная	Tsvitne	Цветная	48.956	32.499	1137	UA
+цветное	Tsvitne	Цветное	48.956	32.499	1137	UA
+schonburg	Schönburg		51.167	11.867	1133	DE
+brunswick	Brunswick		34.287	-78.701	1131	US
+hillsboro	Hillsboro		32.459	-89.511	1130	US
+αστυπαλαια	Astypálaia	Αστυπάλαια	36.550	26.350	1129	GR
+marigny brizay	Marigny-Brizay		46.747	0.377	1125	FR
+bakers hill	Bakers Hill		-31.747	116.459	1114	AU
+беловцы	Bilivtsi	Беловцы	48.350	26.483	1114	UA
+okonsk	Okonsk		51.252	25.550	1113	UA
+bıyıklı	Bıyıklı		37.759	27.585	1111	TR
+schonberg im stubaital	Schönberg im Stubaital		47.183	11.417	1108	AT
+saint hippolyte	Saint-Hippolyte		48.232	7.371	1107	FR
+xococapa	Xococapa		20.809	-98.351	1105	MX
+hilltop lakes	Hilltop Lakes		31.079	-96.204	1101	US
+saint bruno de guigues	Saint-Bruno-de-Guigues		47.467	-79.433	1100	CA
+howey in the hills	Howey-in-the-Hills		28.717	-81.773	1098	US
+μαλακωντα	Malakónta	Μαλακώντα	38.400	23.767	1097	GR
+eel ground	Eel Ground		46.965	-65.629	1094	CA
+زعفران	Zaafrane	زعفران	33.443	8.921	1094	TN
+زعفران تیونس	Zaafrane	زعفران، تیونس	33.443	8.921	1094	TN
+nesso	Nesso		45.912	9.157	1092	IT
+saint hippolyte	Saint-Hippolyte		47.319	6.816	1092	FR
+monongah	Monongah		39.463	-80.218	1091	US
+pleasant hill	Pleasant Hill		35.873	-79.482	1087	US
+ondrejov	Ondřejov		49.905	14.784	1086	CZ
+ust yanka	Ust’yanka		53.453	78.743	1086	RU
+hillside lake	Hillside Lake		41.615	-73.798	1084	US
+чорнии потик	Chornyi Potik	Чорний Потик	48.183	22.902	1074	UA
+jose maria pino suarez	José María Pino Suárez		20.247	-99.421	1073	MX
+pino suarez	Pino Suárez		20.247	-99.421	1073	MX
+gedney hill	Gedney Hill		52.684	-0.020	1072	GB
+la mesa de los conejos	La Mesa de los Conejos		22.103	-101.053	1071	MX
+bledi	Blédi		7.499	-5.095	1069	CI
+grainville la teinturiere	Grainville-la-Teinturière		49.748	0.640	1068	FR
+كورك	Gūrak Sādāt	كورَك	28.946	51.053	1066	IR
+san francisco de cones	San Francisco de Cones		14.517	-88.900	1066	HN
+woodford hill	Woodford Hill		15.581	-61.331	1063	DM
+negoesti	Negoești		44.231	26.502	1060	RO
+netvorice	Netvořice		49.816	14.518	1060	CZ
+hill	Hill		43.524	-71.701	1057	US
+schoeneck	Schoeneck		40.241	-76.174	1056	US
+velda village hills	Velda Village Hills		38.691	-90.287	1055	US
+general luis felipe dominguez suarez	General Luis Felipe Domínguez Suárez		17.656	-91.537	1049	MX
+neudorf im weinviertel	Neudorf im Weinviertel		48.721	16.491	1046	AT
+weinsheim	Weinsheim		50.233	6.467	1046	DE
+el conejo	El Conejo		19.531	-97.154	1044	MX
+brunn	Brunn		47.890	13.135	1043	AT
+schongrabern	Schöngrabern		48.600	16.050	1034	AT
+brunn	Brunn		46.729	15.300	1030	AT
+conejeras	Conejeras		20.013	-99.962	1028	MX
+coal hill	Coal Hill		35.437	-93.673	1025	US
+nessa	Nessa		51.146	12.009	1016	DE
+easton on the hill	Easton on the Hill		52.627	-0.506	1015	GB
+leesburg	Leesburg		34.180	-85.761	1014	US
+xoconoxtle el grande	Xoconoxtle el Grande		20.939	-100.981	1014	MX
+schonberg	Schönberg		50.868	12.491	1013	DE
+san lorenzo xaltelulco	San Lorenzo Xaltelulco		19.341	-98.106	1012	MX
+беловод	Bilovod	Беловод	50.670	33.465	1011	UA
+indian hills cherokee section	Indian Hills Cherokee Section		38.280	-85.650	1011	US
+grainville sur odon	Grainville-sur-Odon		49.139	-0.530	1010	FR
+lake mack forest hills	Lake Mack-Forest Hills		29.001	-81.424	1010	US
+veprinac	Veprinac		45.336	14.276	1008	HR
+minyininba	Minyininba		8.807	-6.814	1004	CI
+tribes hill	Tribes Hill		42.955	-74.285	1003	US
+hillsborough	Hillsborough		12.483	-61.456	1000	GD
+negoslavci	Negoslavci		45.279	18.997	983	HR
+meraker	Meråker		63.414	11.743	961	NO
+schoppernau	Schoppernau		47.312	10.016	943	AT
+provaglio val sabbia	Provaglio Val Sabbia		45.689	10.434	919	IT
+drelow	Drelów		51.912	22.872	900	PL
+brunello	Brunello		45.765	8.795	862	IT
+coneto de comonfort	Coneto de Comonfort		24.979	-104.769	858	MX
+schoharie	Schoharie		42.666	-74.310	838	US
+weinburg	Weinburg		48.114	15.533	783	AT
+fladnitz im raabtal	Fladnitz im Raabtal		46.992	15.785	778	AT
+terny	Terny		49.092	37.961	764	UA
+xaltocan	Xaltocan		19.424	-98.210	705	MX
+белоцерковка	Bilotserkivka	Белоцерковка	49.675	33.787	699	UA
+spiczyn	Spiczyn		51.341	22.754	697	PL
+schottwien	Schottwien		47.657	15.873	677	AT
+povljana	Povljana		44.347	15.116	669	HR
+suardi	Suardi		45.032	8.741	651	IT
+sandy hill	Sandy Hill		18.221	-63.013	636	AI
+monkey hill	Monkey Hill		17.323	-62.729	592	KN
+las yaras	Las Yaras		-17.864	-70.561	585	PE
+negomir	Negomir		44.833	23.167	580	RO
+bulzi	Bulzi		40.847	8.830	529	IT
+bad schonau	Bad Schönau		47.495	16.234	498	AT
+wald am schoberpaß	Wald am Schoberpaß		47.449	14.676	495	AT
+cista provo	Cista Provo		43.513	16.943	404	HR
+schoder	Schöder		47.183	14.100	403	AT
+nesselwangle	Nesselwängle		47.483	10.617	391	AT
+monobamba	Monobamba		-11.361	-75.327	344	PE
+brunn an der wild	Brunn an der Wild		48.694	15.520	343	AT
+weingraben	Weingraben		47.514	16.364	343	AT
+weinburg am saßbach	Weinburg am Saßbach		46.754	15.721	326	AT
+ratsch an der weinstraße	Ratsch an der Weinstraße		46.689	15.571	308	AT
+bruno	Bruno		44.793	8.440	296	IT
+proves proveis	Proves - Proveis		46.477	11.022	288	IT
+seend	Seend		51.348	-2.085	267	GB
+providencia	Providencia		-6.298	-78.240	265	PE
+ternengo	Ternengo		45.589	8.114	251	IT
+schonbach	Schönbach		48.450	15.033	248	AT
+colonel hill	Colonel Hill		22.755	-74.204	240	BS
+weinzierl am walde	Weinzierl am Walde		48.432	15.432	236	AT
+saint oyen	Saint-Oyen		45.824	7.214	217	IT
+trahutten	Trahütten		46.825	15.157	182	AT
+cuevas de provanco	Cuevas de Provanco		41.542	-3.962	174	ES
+provvidenti	Provvidenti		41.718	14.823	147	IT
+sulztal an der weinstraße	Sulztal an der Weinstraße		46.676	15.549	114	AT
+merana	Merana		44.519	8.298	73	IT
+conejos	Conejos		37.088	-106.020	58	US
+bulzestii de sus	Bulzeștii de Sus		46.301	22.761	47	RO

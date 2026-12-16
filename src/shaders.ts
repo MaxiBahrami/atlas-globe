@@ -28,6 +28,8 @@ uniform float uHover;      // country id under the pointer, 0 for none
 uniform float uSelected;   // country id picked
 uniform float uBorders;    // 0..1, stronger when zoomed in
 uniform float uClouds;     // 0..1
+uniform sampler2D uSky;    // yesterday's real clouds: red cloud, green where a satellite saw anything
+uniform float uSkyOn;
 uniform float uExposure;   // brighter close to the ground where the sun is low, as an eye adapts
 uniform float uFar;        // 1 when the whole Earth is in view, 0 close to the ground
 
@@ -141,6 +143,17 @@ void main() {
     vec3 cp = rot * n * 3.2;
     float cloud = smoothstep(0.56, 0.82, fbm(cp + fbm(cp * 1.7) * 0.6)) * uClouds;
     float shadow = smoothstep(0.52, 0.78, fbm(rot * (n - uSun * 0.01) * 3.2 + fbm(rot * (n - uSun * 0.01) * 5.44) * 0.6)) * uClouds;
+    // Yesterday's real clouds wherever a satellite saw the Earth; the drawn ones only in the polar night.
+    if (uSkyOn > 0.5) {
+      vec4 sky = sampleWorld(uSky, uv);
+      float seen = smoothstep(0.0, 1.0, sky.g); // fades in from the edge of what the satellites saw (clouds.ts feather)
+      vec3 sn = normalize(n - uSun * 0.01);
+      vec2 suv = vec2(atan(sn.x, sn.z) / (2.0 * PI) + 0.5, 0.5 - asin(clamp(sn.y, -1.0, 1.0)) / PI);
+      // Close to the ground the 10 km picture would be a white blur over the town: you come down under them.
+      float over = (0.15 + 0.85 * uFar) * uClouds;
+      cloud = mix(cloud, sky.r * over, seen);
+      shadow = mix(shadow, sampleWorld(uSky, suv).r * over, seen);
+    }
 
     vec3 albedo = day * (1.0 - 0.45 * shadow);
     // A low winter sun still lights the ground: a gentle curve instead of a straight line.

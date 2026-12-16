@@ -1,0 +1,719 @@
+ATWN-SMALL	1	172
+涂市乡	Tushi	涂市乡	28.917	108.867	14817	CN
+свірск	Svirsk	Свірск	53.091	103.343	14717	RU
+めんたひかし	Mendahigashi	めんだひがし	32.242	130.897	14676	JP
+wadgaon	Wadgaon		18.739	73.639	14595	IN
+hartselle	Hartselle		34.443	-86.935	14493	US
+jacqueville	Jacqueville		5.205	-4.415	14383	CI
+hartford	Hartford		43.318	-88.379	14355	US
+永荣	Yongrong	永荣	29.339	105.658	14305	CN
+ахта	Akhty	Ахта	41.459	47.732	14080	RU
+graca	Graça		38.718	-9.129	13956	PT
+graca	Graça		-4.046	-40.753	13801	BR
+nova aurora	Nova Aurora		-24.526	-53.257	13765	BR
+schermbeck	Schermbeck		51.683	6.867	13682	DE
+east wenatchee	East Wenatchee		47.416	-120.293	13659	US
+hoseynabad e qorqi	Ḩoseynābād-e Qorqī		36.400	59.677	13644	IR
+swansea	Swansea		38.534	-89.989	13543	US
+havre de grace	Havre de Grace		39.549	-76.092	13504	US
+атасу	Zhangaarqa	Атасу	48.687	71.645	13184	KZ
+اورمارا	Ormara	اورمارا	25.210	64.636	13026	PK
+اورماره	Ormara	اورماره	25.210	64.636	13026	PK
+اورماڑا	Ormara	اورماڑا	25.210	64.636	13026	PK
+اورماڑہ	Ormara	اورماڑہ	25.210	64.636	13026	PK
+scheeßel	Scheeßel		53.169	9.483	12907	DE
+hartshill	Hartshill		52.548	-1.522	12479	GB
+agate beach	Agate Beach		44.677	-124.062	12351	US
+αραφην	Rafína	Αράφην	38.018	24.006	12168	GR
+түбән сырга	Nizhniye Sergi	Түбән Сырга	56.661	59.300	12077	RU
+gracemere	Gracemere		-23.438	150.457	12023	AU
+pulau sebang	Pulau Sebang		2.455	102.233	11879	MY
+sao sebastiao do uatuma	São Sebastião do Uatumã		-2.565	-57.873	11670	BR
+san sebastian	San Sebastián		18.337	-66.990	11590	PR
+sant agata de goti	Sant'Agata de'Goti		41.089	14.497	11558	IT
+zakynthos	Zakynthos		37.780	20.896	11541	GR
+swan hill	Swan Hill		-35.338	143.554	11508	AU
+terra de areia	Terra de Areia		-29.585	-50.071	11315	BR
+hakone	Hakone		35.189	139.026	11293	JP
+龙台	Longtai	龙台	34.599	104.896	11063	CN
+vicente noble	Vicente Noble		18.384	-71.180	11060	DO
+sao sebastiao de lagoa de roca	São Sebastião de Lagoa de Roça		-7.106	-35.869	11040	BR
+sebayeng	Sebayeng		-23.758	29.667	10917	ZA
+rogozno	Rogoźno		52.752	16.990	10859	PL
+san sebastian	San Sebastián		14.250	-88.500	10857	HN
+τυρναβος	Týrnavos	Τύρναβος	39.738	22.289	10796	GR
+grace berleur	Grâce-Berleur		50.640	5.503	10758	BE
+сарибулат	Novotroyitske	Сарибулат	46.351	34.332	10647	UA
+түбән мактама	Nizhnyaya Maktama	Түбән Мактама	54.864	52.428	10600	RU
+түбән маҡтама	Nizhnyaya Maktama	Түбән Маҡтама	54.864	52.428	10600	RU
+swanage	Swanage		50.608	-1.957	10454	GB
+sao sebastiao da grama	São Sebastião da Grama		-21.711	-46.821	10441	BR
+oost souburg	Oost-Souburg		51.463	3.604	10370	NL
+areiopolis	Areiópolis		-22.668	-48.665	10257	BR
+шурагат	Alleroy	Шурагат	43.217	46.282	10247	RU
+lassodyameri	Lassodyāmeri		22.783	75.913	10225	IN
+sainte agathe des monts	Sainte-Agathe-des-Monts		46.050	-74.283	10223	CA
+el ouatia	El Ouatia		28.496	-11.333	10149	MA
+sao sebastiao do maranhao	São Sebastião do Maranhão		-18.084	-42.571	10079	BR
+ounianga kebir	Ounianga Kébir		19.053	20.489	10000	TD
+sant agata di militello	Sant'Agata di Militello		38.068	14.636	9916	IT
+tuzluca	Tuzluca		40.039	43.652	9876	TR
+sant agata li battiati	Sant'Agata Li Battiati		37.557	15.080	9828	IT
+hartford	Hartford		43.661	-72.338	9779	US
+san jose de gracia	San José de Gracia		19.990	-103.021	9537	MX
+شهرک جعفریه	Shahrak-e Ja‘farīyeh	شهرک جعفریه	35.663	50.997	9452	IR
+mu er	Mu’er		34.566	103.585	9430	CN
+木耳	Mu’er	木耳	34.566	103.585	9430	CN
+جعفریه	Ja‘farīyeh	جعفریه	34.775	50.517	9387	IR
+sebastiao laranjeiras	Sebastião Laranjeiras		-14.573	-42.940	9360	BR
+trabia	Trabia		38.004	13.634	9276	IT
+hartland	Hartland		43.105	-88.342	9219	US
+brejo de areia	Brejo de Areia		-4.331	-45.585	9218	BR
+san sebastiano al vesuvio	San Sebastiano al Vesuvio		40.843	14.364	9167	IT
+entre ijuis	Entre-Ijuís		-28.359	-54.268	9158	BR
+aurora	Aurora		7.951	123.583	9157	PH
+monett	Monett		36.929	-93.928	8988	US
+san sebastian de la gomera	San Sebastián de la Gomera		28.092	-17.113	8964	ES
+east wenatchee bench	East Wenatchee Bench		47.426	-120.281	8856	US
+tamulte de las sabanas	Tamulté de las Sabanas		18.160	-92.784	8824	MX
+scherpenzeel	Scherpenzeel		52.080	5.489	8820	NL
+sao sebastiao do oeste	São Sebastião do Oeste		-20.276	-45.005	8815	BR
+pimienta vieja	Pimienta Vieja		15.233	-87.967	8761	HN
+schellerten	Schellerten		52.185	10.102	8694	DE
+sinimbu	Sinimbu		-29.539	-52.522	8578	BR
+weida	Weida		50.774	12.060	8528	DE
+urumita	Urumita		10.561	-73.013	8509	CO
+saint jacques de la lande	Saint-Jacques-de-la-Lande		48.065	-1.721	8505	FR
+джурчи	Pervomayske	Джурчи́	45.717	33.856	8470	UA
+rogovskaya	Rogovskaya		45.731	38.740	8435	RU
+colonia aurora	Colonia Aurora		-27.474	-54.524	8407	AR
+meinersen	Meinersen		52.474	10.352	8322	DE
+tamugan	Tamugan		7.231	125.376	8291	PH
+суксо	Suksun	Суксо	57.145	57.395	8284	RU
+суксун	Suksun	Суксун	57.145	57.395	8284	RU
+kampong trabaek	Kampong Trabaek		11.144	105.483	8255	KH
+conover	Conover		35.707	-81.219	8248	US
+aviano	Aviano		46.071	12.595	8225	IT
+куп янськ вузловии	Kupyansk-Vuzlovyi	Куп’янськ-Вузловий	49.671	37.643	8212	UA
+карсун	Karsun	Карсун	54.198	46.977	8128	RU
+siniscola	Siniscola		40.573	9.697	8119	IT
+sao sebastiao da amoreira	São Sebastião da Amoreira		-23.465	-50.761	8063	BR
+sao sebastiao do alto	São Sebastião do Alto		-21.957	-42.135	7999	BR
+pa du mone	Pa Du Mone		26.007	95.865	7996	MM
+merksplas	Merksplas		51.359	4.865	7963	BE
+мол	Mol	Мол	45.765	20.133	7950	RS
+okhansk	Okhansk		57.715	55.391	7920	RU
+gracias	Gracias		14.591	-88.586	7909	HN
+los muermos	Los Muermos		-41.396	-73.462	7876	CL
+hartsville	Hartsville		34.374	-80.073	7826	US
+qidu	Qidu		26.765	119.547	7770	CN
+san ignacio rio muerto	San Ignacio Río Muerto		27.416	-110.245	7718	MX
+agatti	Agatti		10.835	72.182	7700	IN
+sebastopol	Sebastopol		38.402	-122.824	7678	US
+schelle	Schelle		51.126	4.341	7675	BE
+scheia	Scheia		47.650	26.233	7533	RO
+monessen	Monessen		40.148	-79.888	7483	US
+aurora	Aurora		36.971	-93.718	7477	US
+san sebastian	San Sebastián		13.733	-88.833	7333	SV
+пивденное	Pivdenne	Пивденное	49.881	36.068	7319	UA
+докучаєвське	Dokuchayevske	Докучаєвське	49.892	36.452	7251	UA
+hartha	Hartha		51.099	12.974	7227	DE
+جعفر اباد	Ja‘farābād	جَعفَر آباد	39.435	48.094	7226	IR
+swanzey	Swanzey		42.870	-72.282	7224	US
+scheßlitz	Scheßlitz		49.976	11.033	7195	DE
+isetskoye	Isetskoye		56.483	65.316	7170	RU
+акцябрскі	Aktsyabrski	Акцябрскі	52.648	28.880	7167	BY
+scherpenheuvel	Scherpenheuvel		50.981	4.976	7162	BE
+schelklingen	Schelklingen		48.376	9.733	7130	DE
+areial	Areial		-7.061	-35.926	7128	BR
+lassance	Lassance		-17.887	-44.578	7124	BR
+trstena	Trstená		49.361	19.612	7019	SK
+ketovo	Ketovo		55.348	65.331	6966	RU
+negenmanneke	Negenmanneke		50.805	4.285	6915	BE
+десна	Desna	Десна	50.927	30.767	6906	UA
+mahmudabad	Maḩmūdābād		36.720	46.514	6866	IR
+jettingen scheppach	Jettingen-Scheppach		48.390	10.438	6865	DE
+avia terai	Avia Terai		-26.687	-60.728	6821	AR
+maria aurora	Maria Aurora		15.797	121.474	6807	PH
+aurora	Aurora		-27.315	-49.638	6780	BR
+noble	Noble		35.139	-97.395	6666	US
+san sebastian de aparicio	San Sebastián de Aparicio		19.103	-98.161	6644	MX
+кичменгскии городок	Kichmengskiy Gorodok	Кичменгский Городок	59.982	45.785	6623	RU
+sao sebastiao da bela vista	São Sebastião da Bela Vista		-22.159	-45.754	6387	BR
+sini	Sini		22.793	85.945	6382	IN
+baasrode	Baasrode		51.038	4.155	6352	BE
+monero	Moneró		-22.797	-43.199	6304	BR
+tuzla	Tuzla		44.000	28.633	6292	RO
+east aurora	East Aurora		42.768	-78.613	6236	US
+вaратин	Vorotynets	Вăратин	56.061	45.865	6151	RU
+ղոշքիլիսա	Metsavan	Ղոշքիլիսա	41.202	44.229	6020	AM
+traben trarbach	Traben-Trarbach		49.951	7.116	6018	DE
+tuzlukcu	Tuzlukçu		38.478	31.626	6008	TR
+schepdaal	Schepdaal		50.838	4.196	6004	BE
+hartford city	Hartford City		40.451	-85.370	5992	US
+куркино	Kurkino	Куркино	53.426	38.656	5944	RU
+andoung trabaek	Andoung Trabaek		11.580	105.765	5907	KH
+san sebastian	San Sebastián		19.783	-99.055	5904	MX
+сарикхосор	Sarikhosor	Сарикхосор	38.539	69.831	5894	TJ
+сарихосор	Sarikhosor	Сарихосор	38.539	69.831	5894	TJ
+hartstown	Hartstown		53.393	-6.427	5882	IE
+eilabun	‘Eilabun		32.837	35.401	5849	IL
+gracho cardoso	Gracho Cardoso		-10.227	-37.198	5834	BR
+hart	Hart		48.265	14.257	5784	AT
+sebastopol	Sebastopol		-20.291	57.688	5745	MU
+mu er	Mu’er		34.257	104.342	5713	CN
+aheoua	Ahéoua		6.361	-3.861	5680	CI
+uetendorf	Uetendorf		46.774	7.573	5654	CH
+pawcatuck	Pawcatuck		41.377	-71.834	5624	US
+sant agata bolognese	Sant'Agata Bolognese		44.660	11.133	5591	IT
+hart bei graz	Hart bei Graz		47.043	15.515	5570	AT
+monetnyy	Monetnyy		57.047	60.879	5540	RU
+rogongon	Rogongon		8.233	124.333	5530	PH
+aviano castello	Aviano-Castello		46.068	12.583	5465	IT
+kouk trab	Kouk Trab		11.405	104.846	5464	KH
+rio espera	Rio Espera		-20.855	-43.474	5429	BR
+debdou	Debdou		33.982	-3.043	5416	MA
+san sebastian xolalpa	San Sebastián Xolalpa		19.683	-98.837	5383	MX
+blendecques	Blendecques		50.718	2.286	5331	FR
+stara synyava	Stara Synyava		49.597	27.615	5311	UA
+чысць	Chyst’	Чысць	54.270	27.107	5300	BY
+hartsdale	Hartsdale		41.019	-73.798	5293	US
+чудеи	Chudei	Чудей	48.051	25.622	5265	UA
+moneteau	Monéteau		47.849	3.582	5225	FR
+schengen	Schengen		49.470	6.362	5196	LU
+san jose de gracia	San José de Gracia		20.675	-102.570	5190	MX
+高楠乡	Gaonan	高楠乡	32.133	108.515	5099	CN
+monee	Monee		41.420	-87.742	5082	US
+villanueva del trabuco	Villanueva del Trabuco		37.028	-4.339	5067	ES
+hartenstein	Hartenstein		50.662	12.670	5043	DE
+sinilian first	Sinilian First		15.693	120.459	5040	PH
+sainte catherine de la jacques cartier	Sainte Catherine de la Jacques Cartier		46.852	-71.621	5021	CA
+blenod les pont a mousson	Blénod-lès-Pont-à-Mousson		48.885	6.048	5014	FR
+たっこ	Takko	たっこ	40.334	141.150	4968	JP
+سالم	Sālim	سالم	32.210	35.330	4940	PS
+san jose de gracia	San José de Gracia		22.147	-102.415	4927	MX
+hartiesti	Hârtieşti		45.117	25.100	4913	RO
+soubalo mbouba	Soubalo Mbouba		16.201	-14.011	4896	SN
+mahmudia	Mahmudia		45.083	29.083	4876	RO
+تيرور	Tīrūr	تيرور	27.340	56.956	4871	IR
+hosenfeld	Hosenfeld		50.505	9.480	4831	DE
+schenklengsfeld	Schenklengsfeld		50.817	9.850	4806	DE
+بير نبالا	Bīr Nabālā	بير نبالا	31.851	35.204	4776	PS
+scheinfeld	Scheinfeld		49.669	10.466	4770	DE
+scheia	Şcheia		46.933	27.517	4742	RO
+hartmannsdorf	Hartmannsdorf		50.886	12.799	4732	DE
+клавдиево тарасово	Klavdiievo-Tarasove	Клавдиево-Тарасово	50.584	30.011	4685	UA
+клавдіэво тарасове	Klavdiievo-Tarasove	Клавдіэво-Тарасове	50.584	30.011	4685	UA
+клавдієво тарасове	Klavdiievo-Tarasove	Клавдієво-Тарасове	50.584	30.011	4685	UA
+saint leonard de noblat	Saint-Léonard-de-Noblat		45.837	1.490	4655	FR
+swannanoa	Swannanoa		35.598	-82.400	4576	US
+hartheim	Hartheim		47.933	7.633	4538	DE
+قره قوزی پايین	Tamer-e Qarah Qūzī	قره قوزی پائین	37.498	55.500	4535	IR
+san sebastian tutla	San Sebastián Tutla		17.058	-96.676	4534	MX
+hartwell	Hartwell		34.353	-82.932	4514	US
+san sebastian de yali	San Sebastián de Yalí		13.305	-86.186	4514	NI
+las salinas	Las Salinas		18.275	-71.316	4513	DO
+monein	Monein		43.320	-0.580	4510	FR
+aurora	Aurora		16.991	121.637	4500	PH
+aurora	Aurora		40.867	-98.004	4496	US
+بریس پايین	Berīs	بریس پائین	25.170	61.161	4488	IR
+hartley wintney	Hartley Wintney		51.304	-0.900	4488	GB
+flanders	Flanders		40.903	-72.618	4472	US
+schenkendobern	Schenkendöbern		51.957	14.635	4455	DE
+მატანი	Mat’ani	მატანი	42.078	45.196	4451	GE
+scheyern	Scheyern		48.500	11.467	4450	DE
+schechen	Schechen		47.929	12.124	4430	DE
+graciano sanchez	Graciano Sánchez		22.654	-98.555	4426	MX
+meinedo	Meinedo		41.248	-8.258	4416	PT
+monesterio	Monesterio		38.083	-6.267	4378	ES
+саришаган	Saryshaghan	Саришаган	46.118	73.613	4365	KZ
+саришагхан	Saryshaghan	Сарйшагхан	46.118	73.613	4365	KZ
+rogoredo valaperta rimoldo	Rogoredo-Valaperta-Rimoldo		45.677	9.333	4322	IT
+saint sebastien de morsent	Saint-Sébastien-de-Morsent		49.011	1.087	4297	FR
+hartberg	Hartberg		47.283	15.967	4247	AT
+scheidegg	Scheidegg		47.581	9.848	4198	DE
+swan river	Swan River		52.106	-101.268	4198	CA
+scheibbs	Scheibbs		48.005	15.168	4197	AT
+sao sebastiao do tocantins	São Sebastião do Tocantins		-5.257	-48.200	4189	BR
+ភម ករគរ	Phum Krâkôr	ភូមិ ក្រគរ	12.495	106.022	4182	KH
+dovbysh	Dovbysh		50.371	27.988	4147	UA
+blenfla	Blenfla		6.856	-5.764	4140	CI
+dizaj hoseyn beyg	Dīzaj Ḩoseyn Beyg		38.467	45.618	4060	IR
+hecklingen	Hecklingen		51.847	11.534	3969	DE
+san sebastian	San Sebastián		19.855	-97.371	3942	MX
+swanton	Swanton		41.589	-83.891	3886	US
+trstice	Trstice		48.014	17.808	3876	SK
+gracanica	Gračanica		43.733	18.283	3871	BA
+delnice	Delnice		45.401	14.800	3861	HR
+dun sur auron	Dun-sur-Auron		46.885	2.573	3829	FR
+heckington	Heckington		52.982	-0.299	3823	GB
+vysoke tatry	Vysoké Tatry		49.136	20.244	3810	SK
+schellebelle	Schellebelle		51.011	3.928	3782	BE
+san bartolome cuahuixmatlac	San Bartolomé Cuahuixmatlac		19.293	-98.148	3774	MX
+harta	Harta		46.698	19.031	3716	HU
+sebaste	Sebaste		11.590	122.094	3711	PH
+harthill	Harthill		55.861	-3.752	3710	GB
+elouges	Élouges		50.402	3.752	3704	BE
+sinisian	Sinisian		13.916	120.844	3703	PH
+aurora	Aurora		39.057	-84.901	3701	US
+wajiki	Wajiki		33.522	133.811	3694	JP
+grand jacques	Grand-Jacques		5.197	-4.468	3686	CI
+scheldewindeke	Scheldewindeke		50.934	3.787	3685	BE
+нижнии куркужин	Nizhniy Kurkuzhin	Нижний Куркужин	43.748	43.350	3674	RU
+nossa senhora das gracas	Nossa Senhora das Graças		-22.914	-51.794	3669	BR
+ne tha mein	Ne Tha Mein		17.037	95.821	3628	MM
+areias	Areias		-22.580	-44.697	3625	BR
+meiners oaks	Meiners Oaks		34.447	-119.279	3571	US
+børkop	Børkop		55.642	9.650	3561	DK
+schela	Schela		45.500	27.837	3548	RO
+下條村	Shimojō	下條村	35.397	137.786	3545	JP
+duyure	Duyure		13.633	-86.817	3519	HN
+jardines de san sebastian	Jardines de San Sebastián		20.519	-103.422	3513	MX
+депутатскаи	Deputatsky	Депутатскай	69.310	139.976	3484	RU
+депутатски	Deputatsky	Депутатски	69.310	139.976	3484	RU
+депутатскии	Deputatsky	Депутатский	69.310	139.976	3484	RU
+депутатськии	Deputatsky	Депутатський	69.310	139.976	3484	RU
+aurora	Aurora		13.232	121.120	3481	PH
+schernberg	Schernberg		51.328	10.769	3427	DE
+wegnez	Wegnez		50.579	5.817	3393	BE
+auronzo	Auronzo		46.559	12.425	3347	IT
+ахтанизовская	Akhtanizovskaya	Ахтанизовская	45.321	37.101	3342	RU
+weidhausen bei coburg	Weidhausen bei Coburg		50.204	11.140	3331	DE
+noblejas	Noblejas		39.981	-3.440	3322	ES
+moneague	Moneague		18.276	-77.112	3319	JM
+agat village	Agat Village		13.383	144.660	3292	GU
+cacimba de areia	Cacimba de Areia		-7.129	-37.157	3291	BR
+łasin	Łasin		53.518	19.088	3285	PL
+weidling	Weidling		48.291	16.309	3280	AT
+sao sebastiao do umbuzeiro	São Sebastião do Umbuzeiro		-8.152	-37.010	3279	BR
+sredniy ikorets	Sredniy Ikorets		51.067	39.758	3273	RU
+mahmudlu	Mahmudlu		40.853	46.160	3252	AZ
+north hartsville	North Hartsville		34.394	-80.070	3251	US
+куркент	Kurkent	Куркент	41.712	48.115	3224	RU
+sebastiao barros	Sebastião Barros		-10.817	-44.834	3202	BR
+iset	Iset’		56.978	60.372	3191	RU
+fraile muerto	Fraile Muerto		-32.517	-54.533	3168	UY
+swansboro	Swansboro		34.688	-77.119	3149	US
+sebastianopolis do sul	Sebastianópolis do Sul		-20.655	-49.921	3130	BR
+верхнии куркужин	Verkhniy Kurkuzhin	Верхний Куркужин	43.696	43.275	3129	RU
+куркужин	Verkhniy Kurkuzhin	Куркужин	43.696	43.275	3129	RU
+شهر طوس پايین	Tūs-e Soflá	شهر طوس پائین	36.484	59.519	3114	IR
+землянск	Zemlyansk	Землянск	51.904	38.733	3111	RU
+онок	Onok	Онок	48.225	23.004	3094	UA
+blennerhassett	Blennerhassett		39.264	-81.629	3089	US
+soubise	Soubise		45.924	-1.009	3068	FR
+rogovatoye	Rogovatoye		51.230	38.382	3062	RU
+harthausen	Harthausen		49.294	8.345	3061	DE
+bay khaak	Bay-Khaak		51.161	94.464	3058	RU
+hogyesz	Hőgyész		46.497	18.418	3029	HU
+hartford	Hartford		43.623	-96.943	3025	US
+μολαοι	Moláoi	Μολάοι	36.808	22.851	3018	GR
+gornja tuzla	Gornja Tuzla		44.557	18.762	3017	BA
+sant agata sui due golfi	Sant'Agata sui Due Golfi		40.606	14.374	3000	IT
+trabuco canyon	Trabuco Canyon		33.663	-117.590	3000	US
+hartville	Hartville		40.964	-81.331	2968	US
+rogow	Rogów		49.991	18.351	2961	PL
+blender	Blender		52.925	9.132	2954	DE
+okany	Okány		46.900	21.350	2930	HU
+seedorf	Seedorf		47.034	7.312	2920	CH
+پزم تیاب	Pozm-e Tīāb	پزم تیاب	25.357	60.316	2912	IR
+hoseynabad	Ḩoseynābād		37.402	57.827	2909	IR
+san sebastian buenos aires	San Sebastián Buenos Aires		19.727	-99.604	2908	MX
+merkendorf	Merkendorf		49.204	10.704	2898	DE
+lassnitzhohe	Lassnitzhöhe		47.067	15.583	2890	AT
+sebazac concoures	Sébazac-Concourès		44.405	2.603	2881	FR
+dalj	Dalj		45.484	18.986	2877	HR
+خلق اباد پايین	Kholqābād	خلق آباد پائین	36.393	59.635	2857	IR
+قاسم اباد پايین	Qāsemābād-e Soflá	قاسم آباد پائین	36.999	50.489	2850	IR
+minster	Minster		40.393	-84.376	2845	US
+frillesas	Frillesås		57.317	12.167	2832	SE
+harbour grace	Harbour Grace		47.686	-53.233	2796	CA
+san sebastian	San Sebastian		17.623	120.364	2795	PH
+gheyzaniyeh	Gheyzānīyeh		31.222	49.177	2794	IR
+naagas	Naagas		13.436	123.678	2785	PH
+scherwiller	Scherwiller		48.287	7.421	2773	FR
+rogoznik	Rogoźnik		50.391	19.038	2753	PL
+hartford	Hartford		37.451	-86.909	2750	US
+кам янське	Kamyanske	Кам’янське	45.819	29.259	2739	UA
+bukowina tatrzanska	Bukowina Tatrzańska		49.343	20.108	2700	PL
+san cono	San Cono		37.290	14.367	2690	IT
+swanmore	Swanmore		50.944	-1.180	2683	GB
+aurora	Aurora		8.593	125.838	2681	PH
+el varal san sebastian numero uno	El Varal (San Sebastián Número Uno)		25.643	-108.425	2677	MX
+scena schenna	Scena - Schenna		46.690	11.186	2677	IT
+افزر	Efzar	افزر	28.347	52.967	2657	IR
+sinigo	Sinigo		46.635	11.179	2657	IT
+lassay les chateaux	Lassay-les-Châteaux		48.438	-0.498	2650	FR
+hartford	Hartford		31.102	-85.697	2647	US
+scheer	Scheer		48.073	9.295	2622	DE
+hartford	Hartford		42.207	-86.167	2617	US
+schenkon	Schenkon		47.178	8.132	2616	CH
+merkel	Merkel		32.471	-100.013	2615	US
+la aurora	La Aurora		20.627	-100.757	2605	MX
+lassee	Lassee		48.225	16.822	2605	AT
+сноу	Snow	Сноў	53.221	26.401	2600	BY
+muereasca	Muereasca		45.187	24.316	2591	RO
+okanogan	Okanogan		48.361	-119.583	2569	US
+bukit ibam	Bukit Ibam		3.164	102.978	2568	MY
+aviatorske	Aviatorske		48.368	35.080	2567	UA
+кам янське	Kamyanske	Кам’янське	47.618	34.428	2563	UA
+weiden am see	Weiden am See		47.925	16.869	2560	AT
+graces	Grâces		48.556	-3.185	2549	FR
+meiningen	Meiningen		47.299	9.579	2546	AT
+saint jacques sur darnetal	Saint-Jacques-sur-Darnétal		49.440	1.204	2546	FR
+qal eh ye hoseyniyeh	Qal‘eh-ye Ḩoseynīyeh		36.247	49.170	2534	IR
+schenefeld	Schenefeld		54.046	9.481	2524	DE
+hartley	Hartley		38.417	-121.947	2510	US
+sankt sebastian	Sankt Sebastian		50.411	7.562	2508	DE
+ciry le noble	Ciry-le-Noble		46.606	4.299	2504	FR
+килифарево	Kilifarevo	Килифарево	42.983	25.633	2497	BG
+schechingen	Schechingen		48.873	9.917	2484	DE
+weiding	Weiding		49.263	12.763	2472	DE
+hartola	Hartola		61.583	26.017	2463	FI
+wadgaon tejan	Wadgaon Tejan		20.052	76.511	2457	IN
+hartsville	Hartsville		36.391	-86.167	2435	US
+cazma	Čazma		45.748	16.614	2417	HR
+xocen	Xocen		20.598	-88.164	2407	MX
+sant agata sul santerno	Sant'Agata sul Santerno		44.444	11.861	2404	IT
+scheemda	Scheemda		53.173	6.972	2395	NL
+gracefield	Gracefield		46.100	-76.049	2376	CA
+swanton	Swanton		44.918	-73.124	2370	US
+san sebastian teteles	San Sebastián Teteles		19.032	-97.790	2366	MX
+scheibenberg	Scheibenberg		50.540	12.912	2358	DE
+merk	Mérk		47.788	22.380	2335	HU
+isidoro noblia	Isidoro Noblía		-31.962	-54.123	2331	UY
+worofla	Worofla		8.273	-6.906	2321	CI
+flandreau	Flandreau		44.049	-96.595	2303	US
+sao sebastiao do rio verde	São Sebastião do Rio Verde		-22.218	-44.976	2300	BR
+seedorf	Seedorf		54.051	10.409	2297	DE
+conop	Conop		46.102	21.880	2296	RO
+wilson conococheague	Wilson-Conococheague		39.654	-77.832	2282	US
+weidenbach	Weidenbach		49.198	10.645	2276	DE
+yoho	Yoho		6.923	-5.580	2272	CI
+bioul	Bioul		50.331	4.796	2266	BE
+okanagan falls	Okanagan Falls		49.350	-119.567	2266	CA
+hoseynabad	Ḩoseynābād		37.072	46.150	2258	IR
+ust shonosha	Ust’-Shonosha		61.153	41.343	2252	RU
+hartford	Hartford		43.364	-73.394	2240	US
+merkem	Merkem		50.953	2.852	2236	BE
+түбән неивкино	Nizhneivkino	Түбән Неивкино	58.194	49.521	2234	RU
+twain harte	Twain Harte		38.040	-120.233	2226	US
+graceville	Graceville		30.957	-85.517	2222	US
+جانقور	Jānqūr	جانقور	38.150	46.900	2221	IR
+merkaz shapira	Merkaz Shapira		31.699	34.709	2210	IL
+białka tatrzanska	Białka Tatrzańska		49.390	20.105	2200	PL
+elounda	Eloúnda		35.265	25.721	2193	GR
+оноковцы	Onokivtsi	Оноковцы	48.657	22.342	2187	UA
+оноківці	Onokivtsi	Оноківці	48.657	22.342	2187	UA
+kvicksund	Kvicksund		59.451	16.321	2179	SE
+san sebastian	San Sebastián		19.572	-102.481	2177	MX
+scheuerfeld	Scheuerfeld		50.787	7.841	2166	DE
+san sebastian tenochtitlan	San Sebastián Tenochtitlán		20.280	-99.688	2155	MX
+trabki	Trąbki		51.948	21.599	2141	PL
+scheden	Scheden		51.450	9.733	2132	DE
+rogowo	Rogowo		52.724	17.651	2127	PL
+seba	Séba		7.069	-7.473	2122	CI
+قبچاق	Qebchāq	قبچاق	35.658	50.916	2117	IR
+sebaste	Sebaste		10.496	122.657	2106	PH
+nova aurora	Nova Aurora		-18.058	-48.254	2101	BR
+san sebastian	San Sebastian		13.728	123.594	2101	PH
+hart	Hart		43.698	-86.364	2098	US
+sao sebastiao	São Sebastião		38.666	-27.090	2096	PT
+gracht	Gracht		50.852	6.028	2080	NL
+gracac	Gračac		44.299	15.848	2060	HR
+petegem aan de schelde	Petegem-aan-de-Schelde		50.833	3.556	2060	BE
+sant agata martesana	Sant'Agata Martesana		45.522	9.384	2060	IT
+gyulahaza	Gyulaháza		48.133	22.117	2059	HU
+кам янське	Kamyanske	Кам’янське	47.539	35.374	2054	UA
+aurora esquipulas	Aurora Esquipulas		17.117	-92.476	2046	MX
+hartop	Hârtop		47.490	26.372	2044	RO
+sebastian elcano	Sebastián Elcano		-30.160	-63.592	2042	AR
+san sebastian	San Sebastian		11.710	125.018	2018	PH
+weidenthal	Weidenthal		49.417	8.000	2018	DE
+hartshorne	Hartshorne		34.845	-95.557	2017	US
+san sebastian	San Sebastián		19.232	-99.540	2017	MX
+اسپاس	Āsopās	آسپاس	30.643	52.400	2016	IR
+kpeungarikaha	Kpeungarikaha		9.375	-5.498	2011	CI
+areia de baraunas	Areia de Baraúnas		-7.123	-36.941	2005	BR
+auroville	Auroville		12.005	79.809	2000	IN
+coeburn	Coeburn		36.944	-82.464	1999	US
+san sebastian etla	San Sebastián Etla		17.164	-96.783	1984	MX
+tiogo	Tiogo		10.168	-6.305	1972	CI
+pueu	Pueu		-17.738	-149.224	1968	PF
+bas vully	Bas-Vully		46.962	7.113	1963	CH
+усть карск	Ust’-Karsk	Усть-Карск	52.700	118.800	1947	RU
+νεα φωκαια	Néa Fókaia	Νέα Φώκαια	40.133	23.398	1944	GR
+sao joao de areias	São João de Areias		40.387	-8.068	1939	PT
+san sebastian	San Sebastián		19.750	-99.213	1928	MX
+moneglia	Moneglia		44.239	9.491	1920	IT
+mahmudabad	Maḩmūdābād		35.551	51.547	1917	IR
+sebastian	Sebastian		26.343	-97.790	1917	US
+avia	Avía		36.966	22.143	1915	GR
+tuzly	Tuzly		45.865	30.098	1914	UA
+swan hills	Swan Hills		54.717	-115.402	1900	CA
+saint agathon	Saint-Agathon		48.559	-3.105	1876	FR
+hartwell	Hartwell		52.146	-0.854	1875	GB
+tuzla	Tuzla		36.701	35.087	1874	TR
+merklingen	Merklingen		48.511	9.755	1871	DE
+schendelbeke	Schendelbeke		50.799	3.899	1870	BE
+san sebastian del salitre	San Sebastián del Salitre		21.100	-100.481	1863	MX
+san sebastian fraccionamiento	San Sebastián [Fraccionamiento]		21.821	-102.271	1862	MX
+guyton	Guyton		32.336	-81.391	1856	US
+new hartford	New Hartford		43.073	-75.288	1844	US
+schenkenzell	Schenkenzell		48.312	8.372	1822	DE
+צנדלה	Ṣandala	צַנְדַלָה	32.522	35.324	1817	IL
+meinier	Meinier		46.247	6.234	1811	CH
+flandapleu	Flandapleu		7.112	-8.036	1810	CI
+hartenholm	Hartenholm		53.899	10.060	1808	DE
+mahmut sevket pasa	Mahmut Şevket Paşa		41.153	29.190	1807	TR
+scheuring	Scheuring		48.168	10.896	1794	DE
+west souburg	West-Souburg		51.464	3.592	1790	NL
+minsin	Minsin		25.530	95.379	1789	MM
+جعفر اباد اخوان	Ja‘farābād-e Akhavān	جعفر آباد اخوان	35.370	51.638	1786	IR
+santa cruz da graciosa	Santa Cruz da Graciosa		39.086	-28.006	1776	PT
+sant agata di puglia	Sant'Agata di Puglia		41.151	15.380	1769	IT
+la pimienta	La Pimienta		17.141	-92.762	1755	MX
+hoseynabad	Ḩoseynābād		33.778	51.499	1743	IR
+san sebastian teitipac	San Sebastián Teitipac		16.951	-96.614	1735	MX
+schisma eloundas	Schísma Eloúndas		35.258	25.728	1730	GR
+merkelbeek	Merkelbeek		50.954	5.941	1720	NL
+san sebastian alcomunga	San Sebastián Alcomunga		18.437	-97.027	1720	MX
+schellhorn	Schellhorn		54.230	10.294	1714	DE
+sebastian lerdo de tejada	Sebastián Lerdo de Tejada		23.954	-104.636	1712	MX
+землянки	Zemlianky	Землянки	48.130	37.913	1712	UA
+conon bridge	Conon Bridge		57.566	-4.437	1710	GB
+сари	Sary	Сари	50.313	33.930	1699	UA
+udachne	Udachne		48.241	36.992	1699	UA
+nobleboro	Nobleboro		44.080	-69.485	1691	US
+harthill	Harthill		53.317	-1.267	1684	GB
+izsofalva	Izsófalva		48.300	20.667	1682	HU
+trabiju	Trabiju		-22.042	-48.336	1682	BR
+هیدوج پايین	Hīdūj	هیدوج پائین	27.000	62.118	1674	IR
+sebastian lerdo de tejada	Sebastián Lerdo de Tejada		19.390	-99.725	1673	MX
+saint jacques le mineur	Saint-Jacques-le-Mineur		45.283	-73.416	1672	CA
+карсакпаи	Qarsaqbay	Карсакпай	47.837	66.726	1668	KZ
+aurora	Aurora		47.530	-92.237	1666	US
+پايین ده	Pā’īn Deh	پائین ده	36.523	59.364	1664	IR
+veisiejai	Veisiejai		54.101	23.696	1654	LT
+sinikosson	Sinikosson		6.891	-3.208	1651	CI
+موخت پايین	Mokht	موخت پائین	26.150	60.104	1647	IR
+sint agatha rode	Sint-Agatha-Rode		50.786	4.631	1647	BE
+tioga	Tioga		48.397	-102.938	1643	US
+上生坂	Kamiikusaka	上生坂	36.417	137.933	1639	JP
+lasseube	Lasseube		43.222	-0.479	1635	FR
+brudzew	Brudzew		52.099	18.604	1620	PL
+rogoz	Rogoz		47.467	23.932	1620	RO
+hartley	Hartley		43.180	-95.477	1616	US
+gyulagarak	Gyulagarak		40.965	44.471	1614	AM
+scherpenisse	Scherpenisse		51.547	4.106	1605	NL
+del norte	Del Norte		37.679	-106.353	1604	US
+meina	Meina		45.791	8.538	1604	IT
+mahmutkoy	Mahmutköy		38.498	30.543	1601	TR
+ميدان شهر	Maydanshakhr	ميدان شهر	34.396	68.866	1600	AF
+merkenbach	Merkenbach		50.656	8.295	1600	DE
+νεα φλογητα	Néa Flogitá	Νέα Φλογητά	40.261	23.221	1595	GR
+сизыи бугор	Sizyy Bugor	Сизый Бугор	46.213	48.505	1582	RU
+schermen	Schermen		52.232	11.814	1575	DE
+west wenatchee	West Wenatchee		47.444	-120.353	1565	US
+chapada de areia	Chapada de Areia		-10.142	-49.180	1563	BR
+hrdejovice	Hrdějovice		49.019	14.479	1560	CZ
+gracay	Graçay		47.144	1.847	1556	FR
+furfeld	Fürfeld		49.777	7.893	1553	DE
+south wenatchee	South Wenatchee		47.390	-120.290	1553	US
+پايین محله علی اباد	Pā’īn Maḩalleh-ye ‘Alīābād	پائین محله علی آباد	36.678	52.644	1539	IR
+scheffau am wilden kaiser	Scheffau am Wilden Kaiser		47.529	12.251	1536	AT
+hartenstein	Hartenstein		49.600	11.517	1534	DE
+minsterley	Minsterley		52.640	-2.928	1532	GB
+schelderode	Schelderode		50.969	3.713	1530	BE
+кам янське	Kamyanske	Кам’янське	48.280	22.944	1528	UA
+trabada	Trabada		43.445	-7.195	1528	ES
+monette	Monette		35.891	-90.344	1527	US
+san sebastian del monte	San Sebastián del Monte		17.678	-98.022	1526	MX
+hartlebury	Hartlebury		52.333	-2.233	1525	GB
+seedorf	Seedorf		46.882	8.616	1522	CH
+пансионат клязьминское водохранилище	Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"	Пансионат «Клязьминское водохранилище»	55.995	37.672	1520	RU
+поселок пансионат клязьминское водохранилище	Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"	Поселок Пансионат «Клязьминское водохранилище»	55.995	37.672	1520	RU
+поселок туристического пансионата клязьминское водохранилище	Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"	Посёлок Туристического пансионата «Клязьминское водохранилище»	55.995	37.672	1520	RU
+hartmannsdorf	Hartmannsdorf		47.055	15.839	1519	AT
+hart	Hart		48.153	15.616	1518	AT
+hartington	Hartington		42.623	-97.264	1506	US
+bleneau	Bléneau		47.700	2.950	1500	FR
+rogow	Rogów		51.818	19.887	1500	PL
+san sebastian	San Sebastián		14.246	-87.640	1471	HN
+san sebastian abasolo	San Sebastián Abasolo		16.994	-96.587	1471	MX
+kuz minskiye otverzhki	Kuz’minskiye Otverzhki		52.696	39.470	1464	RU
+rogova	Rogova		44.472	22.807	1464	RO
+hartmannsdorf	Hartmannsdorf		50.758	12.427	1462	DE
+lassan	Lassan		53.948	13.850	1462	DE
+blentarp	Blentarp		55.583	13.600	1452	SE
+dreffeac	Drefféac		47.476	-2.058	1452	FR
+trablice	Trablice		51.352	21.129	1447	PL
+colonia aviacion autopan	Colonia Aviación Autopan		19.379	-99.693	1444	MX
+monesties	Monestiés		44.071	2.097	1433	FR
+las sabanetas	Las Sabanetas		18.126	-95.823	1427	MX
+moneymore	Moneymore		54.692	-6.670	1426	GB
+حسن اباد پايین	Ḩasanābād-e Vosţá	حسن آباد پائین	32.789	50.955	1421	IR
+scheubengrobsdorf	Scheubengrobsdorf		50.869	12.030	1413	DE
+swanville	Swanville		44.521	-68.998	1411	US
+trabki wielkie	Trąbki Wielkie		54.171	18.540	1407	PL
+trabitz	Trabitz		49.800	11.900	1406	DE
+trstin	Trstín		48.527	17.466	1395	SK
+rogoza	Rogoza		46.500	15.683	1390	SI
+new hartford center	New Hartford Center		41.880	-72.975	1385	US
+γραμματικο	Grammatikó	Γραμματικό	38.203	23.965	1383	GR
+γραμματικον	Grammatikó	Γραμματικόν	38.203	23.965	1383	GR
+hartford	Hartford		38.833	-90.096	1382	US
+almsta	Älmsta		59.967	18.800	1376	SE
+sebazon	Sébazon		7.211	-7.264	1367	CI
+grachen	Grächen		46.195	7.837	1362	CH
+چوان پايین	Chavān-e Soflá	چوان پائین	37.489	46.171	1354	IR
+mahmudabad e do dang	Maḩmūdābād-e Do Dāng		29.253	52.732	1353	IR
+λαρδος	Lárdos	Λάρδος	36.094	28.016	1348	GR
+san sebastian nicananduta	San Sebastián Nicananduta		17.518	-97.683	1346	MX
+les gets	Les Gets		46.155	6.665	1331	FR
+tlixco	Tlixco		18.274	-97.000	1329	MX
+hartoape	Hârtoape		47.322	26.725	1319	RO
+carballeda de avia	Carballeda de Avia		42.321	-8.165	1317	ES
+lassigny	Lassigny		49.588	2.843	1317	FR
+hellenhahn schellenberg	Hellenhahn-Schellenberg		50.613	8.026	1315	DE
+poiana blenchii	Poiana Blenchii		47.300	23.750	1311	RO
+san sebastian huehuetenango	San Sebastián Huehuetenango		15.388	-91.615	1311	GT
+наидьонівка	Naydenovka	Найдьонівка	45.271	34.449	1310	UA
+наиденовка	Naydenovka	Найдёновка	45.271	34.449	1310	UA
+west swanzey	West Swanzey		42.870	-72.322	1308	US
+aurora	Aurora		33.061	-97.503	1307	US
+scheia	Scheia		47.117	26.882	1306	RO
+jolja	Joljá		17.205	-92.499	1303	MX
+десна	Desna	Десна	49.282	28.540	1300	UA
+rogow	Rogów		51.204	20.435	1300	PL
+lassy	Lassy		47.979	-1.871	1297	FR
+schermerhorn	Schermerhorn		52.601	4.892	1275	NL
+джургун	Mirnovka	Джургу́н	45.691	34.310	1259	UA
+sao sebastiao do rio preto	São Sebastião do Rio Preto		-19.292	-43.174	1259	BR
+γραμμενιτσα	Grammenítsa	Γραμμενίτσα	39.184	20.979	1258	GR
+san sebastian coatlan	San Sebastián Coatlán		16.202	-96.827	1258	MX
+las sabanas	Las Sabanas		13.343	-86.622	1257	NI
+san jose de gracia	San José de Gracia		24.475	-104.741	1256	MX
+san sebastian	San Sebastián		21.217	-98.132	1256	MX
+schelluinen	Schelluinen		51.843	4.926	1255	NL
+weidenstetten	Weidenstetten		48.553	9.996	1249	DE
+ramat hakovesh	Ramat HaKovesh		32.217	34.938	1246	IL
+scheffau am tennengebirge	Scheffau am Tennengebirge		47.588	13.220	1246	AT
+worosantyakaha	Worosantyakaha		9.707	-5.088	1239	CI
+minster lovell	Minster Lovell		51.793	-1.548	1236	GB
+san jose de gracia	San José de Gracia		18.643	-97.847	1225	MX
+scheiu de jos	Scheiu de Jos		44.935	25.200	1222	RO
+san lorenzo di sebato	San Lorenzo di Sebato		46.785	11.908	1221	IT
+maclovio herrera colonia aviacion	Maclovio Herrera (Colonia Aviación)		32.542	-116.636	1219	MX
+tequila 1ra seccion la aurora	Tequila 1ra. Sección (La Aurora)		17.880	-92.723	1211	MX
+rio esteban	Río Esteban		15.833	-86.300	1208	HN
+hartagyugh	Hartagyugh		40.835	44.046	1207	AM
+aurolzmunster	Aurolzmünster		48.248	13.455	1202	AT
+rogozno	Rogóźno		50.074	22.375	1200	PL
+trabki	Trąbki		49.962	20.142	1200	PL
+meinisberg	Meinisberg		47.160	7.348	1198	CH
+schenkenfelden	Schenkenfelden		48.503	14.362	1194	AT
+слов янське	Slavyanskoye	Слов’янське	45.728	33.322	1194	UA
+la aurora	La Aurora		19.257	-98.223	1192	MX
+докучаеве	Dokuchayeve	Докучаеве	47.830	32.630	1185	UA
+докучаєве	Dokuchayeve	Докучаєве	47.830	32.630	1185	UA
+grafendorf bei hartberg	Grafendorf bei Hartberg		47.340	15.991	1178	AT
+куивози	Kuyvozi	Куйвози	60.319	30.436	1175	RU
+san sebastian de las barrancas sur	San Sebastián de las Barrancas Sur		20.266	-99.936	1173	MX
+barrio nuevo de los muertos	Barrio Nuevo de los Muertos		16.893	-99.544	1171	MX
+las sabinas	Las Sabinas		21.318	-97.881	1167	MX
+hoseynabad	Ḩoseynābād		27.174	60.460	1166	IR
+базир ямка	Bazaryanka	Базир'ямка	45.887	30.146	1153	UA
+rogozno	Rogóźno		50.464	23.390	1153	PL
+zotro darra	Zotro Darra		6.929	-8.285	1143	CI
+sinitsyno	Sinitsyno		45.239	35.247	1142	UA
+uhwiesen	Uhwiesen		47.671	8.635	1140	CH
+aurora ermita	Aurora Ermita		17.236	-92.874	1136	MX
+wadgaon sarhad	Wadgaon Sarhad		19.904	76.482	1136	IN
+hosen	H̱osen		32.999	35.298	1135	IL
+estacion tamuin	Estación Tamuín		22.078	-98.811	1130	MX
+agathenburg	Agathenburg		53.561	9.532	1120	DE
+sant agata di esaro	Sant'Agata di Esaro		39.622	15.983	1120	IT
+merklin	Merklín		50.328	12.864	1117	CZ
+los conos	Los Conos		21.897	-101.996	1108	MX
+uda clocociov	Uda-Clocociov		43.888	24.714	1102	RO
+hartagani	Hărțăgani		46.050	22.922	1101	RO
+le monetier les bains	Le Monêtier-les-Bains		44.976	6.509	1101	FR
+schellenberg	Schellenberg		47.231	9.547	1091	LI
+south harting	South Harting		50.969	-0.884	1087	GB
+flanagan	Flanagan		40.878	-88.861	1082	US
+san francisco logueche	San Francisco Logueche		16.354	-96.378	1077	MX
+боиове	Svyato-Pokrovske	Бойове	47.165	37.170	1077	UA
+hartheim	Hartheim		48.281	14.114	1071	AT
+funzi	Funzi		-4.579	39.438	1066	KE
+scheiu de sus	Scheiu de Sus		44.956	25.193	1060	RO
+swannanoa	Swannanoa		-43.383	172.467	1050	NZ
+sainte agathe de lotbiniere	Sainte-Agathe-de-Lotbinière		46.384	-71.409	1049	CA
+hart	Hart		34.385	-102.116	1044	US
+san jose de gracia	San José de Gracia		22.481	-105.378	1037	MX
+moneasa	Moneasa		46.450	22.250	1035	RO
+merklin	Merklín		49.560	13.198	1034	CZ
+blenod les toul	Blénod-lès-Toul		48.599	5.837	1033	FR
+bulphan	Bulphan		51.546	0.361	1032	GB
+negernbotel	Negernbötel		53.983	10.249	1032	DE
+aurora	Aurora		38.922	-111.934	1029	US
+hartkirchen	Hartkirchen		48.363	14.004	1027	AT
+pont d ouilly	Pont-d'Ouilly		48.876	-0.402	1019	FR
+synya	Synya		65.372	58.039	1011	RU
+scherstetten	Scherstetten		48.180	10.640	1008	DE
+hartavan	Hartavan		40.478	44.400	1004	AM
+san sebastian rio hondo	San Sebastián Río Hondo		16.184	-96.465	1002	MX
+falher	Falher		55.733	-117.203	1001	CA
+hartford	Hartford		44.373	-70.347	1001	US
+pflach	Pflach		47.517	10.717	997	AT
+scheifling	Scheifling		47.150	14.413	977	AT
+rogoznica	Rogoznica		43.534	15.968	960	HR
+rogozno	Rogóźno		53.536	18.929	960	PL
+brudzen duzy	Brudzeń Duży		52.669	19.504	939	PL
+san sebastian	San Sebastián		1.839	-76.772	931	CO
+sant agata feltria	Sant'Agata Feltria		43.863	12.207	909	IT
+hart im zillertal	Hart im Zillertal		47.351	11.865	871	AT
+san sebastian de los ballesteros	San Sebastián de los Ballesteros		37.654	-4.824	869	ES
+сари баш	Sary-Bash	Сари-Баш	45.571	33.787	835	UA
+san sebastian coatan	San Sebastián Coatán		15.736	-91.563	801	GT
+hartl	Hartl		47.183	15.917	770	AT
+scheggia	Scheggia		43.404	12.666	740	IT
+castejon de monegros	Castejón de Monegros		41.618	-0.240	675	ES
+san sebastian del oeste	San Sebastián del Oeste		20.762	-104.853	672	MX
+земляничне	Zemlyanichnoye	Земляничне	44.974	34.836	660	UA
+земляничное	Zemlyanichnoye	Земляничное	44.974	34.836	660	UA
+sant agata del bianco	Sant'Agata del Bianco		38.092	16.083	630	IT
+tovo di sant agata	Tovo di Sant'Agata		46.245	10.247	620	IT
+hartville	Hartville		37.251	-92.510	596	US
+lassolaz	Lassolaz		45.739	7.589	596	IT
+gizałki	Gizałki		52.043	17.769	583	PL
+rogolo	Rogolo		46.137	9.485	555	IT
+san sebastiano da po	San Sebastiano da Po		45.168	7.957	549	IT
+siete iglesias de trabancos	Siete Iglesias de Trabancos		41.352	-5.185	548	ES
+sankt peter am hart	Sankt Peter am Hart		48.253	13.096	546	AT
+monesiglio	Monesiglio		44.465	8.119	542	IT
+rogowo	Rogowo		52.977	19.385	540	PL
+monegrillo	Monegrillo		41.639	-0.416	516	ES
+sini	Sini		39.754	8.905	510	IT
+traboch	Traboch		47.377	14.986	501	AT
+villaconejos de trabaque	Villaconejos de Trabaque		40.401	-2.320	486	ES
+terdobbiate	Terdobbiate		45.376	8.695	480	IT
+san sebastiano curone	San Sebastiano Curone		44.786	9.064	468	IT
+gracisce	Gračišće		45.219	14.011	418	HR
+merkendorf	Merkendorf		46.857	15.904	367	AT
+swanquarter	Swanquarter		35.406	-76.329	324	US
+sankt lorenzen bei scheifling	Sankt Lorenzen bei Scheifling		47.146	14.406	322	AT
+aviatico	Aviatico		45.798	9.771	289	IT
+татар осман	Zelene	Тата́р-Осма́н	44.596	34.009	280	UA
+scheggino	Scheggino		42.713	12.830	273	IT
+trabanca	Trabanca		41.233	-6.385	267	ES
+tamurejo	Tamurejo		38.983	-4.933	266	ES
+sant agata fossili	Sant'Agata Fossili		44.785	8.921	264	IT
+aurogna	Aurogna		46.171	9.355	220	IT
+raach am hochgebirge	Raach am Hochgebirge		47.642	15.930	173	AT
+sinio	Sinio		44.600	8.020	149	IT
+rocca sinibalda	Rocca Sinibalda		42.272	12.925	136	IT
+lib	Lib		8.312	167.377	115	MH
+moneva	Moneva		41.128	-0.836	115	ES
+weiden bei rechnitz	Weiden bei Rechnitz		47.300	16.350	113	AT
+las sabanas	Las Sabanas		8.583	-80.680	88	PA

@@ -63,6 +63,14 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); ou
 .clock input { width: 240px; accent-color: var(--accent); }
 .credit { margin: 0; font-size: 12px; color: #6f7a90; }
 .credit a { color: inherit; }
+/* Into the streets: at the closest view, under the point the globe looks at. */
+#dive { position: fixed; z-index: 2; transform: translate(-50%, 28px); display: flex; flex-direction: column; gap: 7px; padding: 10px 16px 11px; border-radius: 14px; background: var(--panel); border: 1px solid var(--line); color: var(--ink); font: inherit; font-size: 13px; font-weight: 600; white-space: nowrap; cursor: pointer; backdrop-filter: blur(8px); }
+#dive i { display: block; height: 3px; border-radius: 3px; background: var(--line); overflow: hidden; }
+#dive i::after { content: ''; display: block; height: 100%; width: calc(var(--p, 0) * 100%); background: var(--accent); transition: width .15s linear; }
+#globe { transition: transform .45s cubic-bezier(.5, 0, .9, .5), opacity .45s ease-in; transform-origin: var(--dive-origin, 50% 50%); }
+body.to-streets #globe { transform: scale(2.4); opacity: 0; }
+body.to-streets #labels, body.to-streets #dive, body.to-streets .panel, body.to-streets #card { opacity: 0; transition: opacity .2s; }
+@media (prefers-reduced-motion: reduce) { #globe { transition: none; } }
 #status { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); margin: 0; color: var(--muted); }
 
 @media (max-width: 760px) {

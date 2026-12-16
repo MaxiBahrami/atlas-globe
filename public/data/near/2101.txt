@@ -1,0 +1,90 @@
+ATWN-NEAR	1	2101
+Valle de Guanape	9.910	-65.674	14983	VE
+Brokopondo	5.056	-54.980	14662	SR
+Normandia	3.881	-59.623	13986	BR
+Amajari	3.652	-61.371	13927	BR
+Bonfim	3.360	-59.833	13923	BR
+Uiramutã	4.596	-60.168	13751	BR
+Yaguaraparo	10.568	-62.826	13610	VE
+Nieuw Nickerie	5.926	-56.973	12818	SR
+San Antonio	10.119	-63.725	12522	VE
+Anna Regina	7.266	-58.483	12448	GY
+Meerzorg	5.808	-55.141	12405	SR
+Peñal	10.167	-61.467	12281	TT
+Arouca	10.629	-61.335	12054	TT
+San Mateo	9.740	-64.549	11670	VE
+Corriverton	5.933	-57.149	11488	GY
+Bartica	6.405	-58.623	11486	GY
+Calçoene	2.498	-50.949	11306	BR
+Boca de Uchire	10.132	-65.422	10904	VE
+Moengo	5.614	-54.401	10834	SR
+Caroebe	0.884	-59.696	10656	BR
+Apatou	5.155	-54.343	10059	GF
+Iracema	2.182	-61.041	10023	BR
+Princes Town	10.272	-61.371	10000	TT
+Gasparillo	10.317	-61.426	9925	TT
+Grand-Santi	4.273	-54.381	9668	GF
+Aricagua	10.239	-63.898	9272	VE
+São João da Baliza	0.950	-59.912	8858	BR
+Macouria	4.912	-52.374	8773	GF
+Siparia	10.145	-61.507	8568	TT
+Maripasoula	3.642	-54.032	8423	GF
+San Lorenzo	10.223	-63.925	8343	VE
+Tuschen	6.877	-58.343	8286	GY
+Petit Valley	10.700	-61.547	8140	TT
+Rose Hall	6.256	-57.355	8000	GY
+Amapá	2.045	-50.788	7943	BR
+São Luiz	1.010	-60.043	7315	BR
+Ferreira Gomes	0.858	-51.180	7145	BR
+San Pedro de Coche	10.782	-63.996	6704	VE
+Tamanredjo	5.786	-55.025	6601	SR
+Mabaruma	8.204	-59.781	6366	GY
+Arenas	10.279	-63.937	6312	VE
+Jarikaba	5.808	-55.327	5963	SR
+Mana	5.669	-53.779	5885	GF
+Skeldon	5.870	-57.147	5859	GY
+Rosignol	6.271	-57.537	5782	GY
+Claxton Bay	10.366	-61.460	5679	TT
+Itaubal	0.712	-50.800	5599	BR
+Alkmaar	5.849	-55.018	5561	SR
+Portuário do Igarapé da Fortaleza	0.051	-51.126	5547	BR
+Couva	10.422	-61.467	5178	TT
+Serra do Navio	0.896	-52.002	4986	BR
+Nieuw Amsterdam	5.886	-55.089	4935	SR
+Mahaica Village	6.682	-57.922	4867	GY
+Brownsweg	5.004	-55.153	4793	SR
+Urica	9.714	-64.008	4517	VE
+Aragüita	9.913	-65.192	4463	VE
+Cutias	0.986	-50.802	4461	BR
+Mariënburg	5.877	-55.043	4427	SR
+Mucurapo	10.663	-61.537	4342	TT
+Mahdia	5.285	-59.150	4200	GY
+Parika	6.837	-58.429	4081	GY
+Albina	5.498	-54.055	3985	SR
+Lethem	3.373	-59.800	3893	GY
+Pracuúba	1.743	-50.791	3803	BR
+Tabaquite	10.388	-61.297	3314	TT
+Groningen	5.800	-55.467	3216	SR
+Sinnamary	5.377	-52.957	3180	GF
+Debe	10.208	-61.453	3127	TT
+Vreed-en-Hoop	6.811	-58.194	3073	GY
+California	10.409	-61.473	3012	TT
+Wageningen	5.760	-56.665	2937	SR
+Saint-Georges	3.889	-51.802	2742	GF
+Résidence Cogneau-Larivot	4.894	-52.341	2730	GF
+Kampong Baroe	5.750	-55.400	2248	SR
+Roura	4.729	-52.325	2229	GF
+Totness	5.876	-56.326	2150	SR
+Mahaicony Village	6.572	-57.806	2130	GY
+Onverwacht	5.590	-55.195	2105	SR
+Powakka	5.445	-55.080	1920	SR
+Talparo	10.500	-61.267	1661	TT
+Régina	4.313	-52.131	1657	GF
+Calcutta	5.839	-55.674	1647	SR
+Windsor Forest	6.846	-58.235	1602	GY
+Charvein	5.576	-53.896	1600	GF
+Helena Number One	6.673	-57.925	1568	GY
+Awala-Yalimapo	5.736	-53.909	1549	GF
+Iracoubo	5.480	-53.205	1536	GF
+Kanavayén	5.633	-61.800	1500	VE
+Fort Wellington	6.392	-57.596	118	GY

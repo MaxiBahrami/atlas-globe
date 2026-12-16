@@ -1,0 +1,538 @@
+ATWN-NEAR	1	21002
+Nuevo Arraiján	8.926	-79.720	14920	PA
+Desamparados	9.947	-84.506	14448	CR
+Concepción	9.927	-84.001	14000	CR
+Alajuelita	9.903	-84.100	13845	CR
+San Carlos	11.127	-84.778	13451	NI
+Sabanilla	9.947	-84.034	13251	CR
+Chepo	9.170	-79.101	12912	PA
+Puerto Escondido	9.194	-80.096	12371	PA
+Pocrí	8.256	-80.546	12304	PA
+Santa Cruz	10.261	-85.585	12281	CR
+San Josecito	10.013	-84.108	12195	CR
+Escazú	9.919	-84.140	12071	CR
+El Coco	8.877	-79.808	11935	PA
+Naranjo	10.099	-84.378	11853	CR
+San Juan Bautista	7.965	-80.416	11798	PA
+Puerto Armuelles	8.278	-82.862	11743	PA
+Las Lomas	8.429	-82.389	11726	PA
+Buenos Aires	9.173	-83.333	11680	CR
+El Empalme	9.415	-82.522	11035	PA
+San Antonio	9.982	-84.186	10938	CR
+Monagrillo	7.983	-80.433	10821	PA
+San Ramón	10.088	-84.470	10765	CR
+Tres Ríos	9.907	-83.988	10430	CR
+Volcán	8.780	-82.639	10286	PA
+Río Segundo	10.240	-84.317	9853	CR
+Llano Bonito	7.974	-80.421	9716	PA
+Colón	9.915	-84.242	9687	CR
+Chitré	7.960	-80.429	8969	PA
+Las Tablas	7.766	-80.278	8939	PA
+San Rafael	10.018	-84.095	8887	CR
+Puerto Pilón	9.363	-79.793	8754	PA
+Almirante	9.301	-82.402	8744	PA
+Vista Alegre	8.929	-79.700	8673	PA
+Aguadulce	8.241	-80.540	8501	PA
+Santiago	9.846	-84.314	8292	CR
+Santa Ana	9.933	-84.183	8029	CR
+Canto del Llano	8.123	-80.964	7854	PA
+Quepos	9.431	-84.162	7810	CR
+San Juan	10.102	-84.317	7729	CR
+Soná	8.009	-81.317	7669	PA
+Tilarán	10.467	-84.968	7301	CR
+La Arena	7.969	-80.462	7175	PA
+Guácimo	10.213	-83.688	7022	CR
+Atenas	9.975	-84.379	7014	CR
+Pacora	9.083	-79.290	6856	PA
+Antón	8.397	-80.265	6851	PA
+Cot	9.895	-83.874	6784	CR
+Golfito	8.603	-83.113	6777	CR
+Guadalupe	8.861	-79.812	6561	PA
+Miramar	10.092	-84.730	6540	CR
+Tamarindo	10.299	-85.841	6375	CR
+Orotina	9.912	-84.523	6135	CR
+Boquete	8.780	-82.441	6123	PA
+San Pablo Viejo Abajo	8.455	-82.505	5992	PA
+Los Santos	7.934	-80.412	5970	PA
+Santo Domingo	10.064	-84.155	5745	CR
+La Mitra	8.843	-79.784	5699	PA
+Río Hato	8.379	-80.166	5615	PA
+Natá	8.336	-80.521	5470	PA
+Mercedes	9.274	-83.580	5467	CR
+Bocas del Toro	9.340	-82.242	5380	PA
+Pocora	10.172	-83.603	5248	CR
+Alto Boquete	8.736	-82.433	4746	PA
+Juntas	10.281	-84.959	4737	CR
+Gatuncillo	9.245	-79.646	4605	PA
+Batán	10.084	-83.334	4584	CR
+Canoas	8.533	-82.838	4573	CR
+El Palmar	8.306	-82.851	4536	PA
+Orosi	9.796	-83.854	4350	CR
+La Cruz	11.074	-85.633	4319	CR
+El Progreso	9.257	-79.115	4292	PA
+Carrillos	10.029	-84.274	4258	CR
+San Marcos	9.660	-84.020	4255	CR
+Lídice	8.749	-79.910	4245	PA
+Upala	10.899	-85.014	4185	CR
+Puerto Caimito	8.874	-79.716	4174	PA
+Las Margaritas	9.192	-79.087	4165	PA
+Los Algarrobos	8.497	-82.424	4160	PA
+Bagaces	10.525	-85.255	4108	CR
+Jacó	9.615	-84.630	4085	CR
+Buena Vista	9.274	-79.696	4077	PA
+Tobosi	9.838	-83.984	4060	CR
+San Vito	8.821	-82.971	3981	CR
+Ocú	7.945	-80.777	3939	PA
+Bejuco	8.605	-79.887	3897	PA
+Puerto Cortés	8.962	-83.525	3850	CR
+Villa Rosario	8.780	-79.874	3843	PA
+Parrita	9.522	-84.323	3734	CR
+Los Algarrobos Arriba	8.520	-82.425	3727	PA
+San Rafael	10.064	-84.474	3624	CR
+Zarcero	10.185	-84.392	3559	CR
+Nueva Gorgona	8.555	-79.874	3530	PA
+Gualaca	8.530	-82.300	3453	PA
+Capira	8.758	-79.878	3432	PA
+Los Chiles	11.033	-84.715	3342	CR
+Margarita	9.326	-79.890	3302	PA
+Las Lajas	8.553	-79.933	3291	PA
+Sardinal	10.517	-85.647	3267	CR
+Bugaba	8.486	-82.620	3263	PA
+Guararé	7.820	-80.281	3243	PA
+Cañazas	8.320	-81.212	3219	PA
+San Ignacio	9.799	-84.162	3072	CR
+Vista Hermosa	8.527	-80.375	3063	PA
+Canoa	8.439	-81.779	3061	PA
+La Fortuna	10.471	-84.645	3010	CR
+Uvita	9.170	-83.740	3000	CR
+Poco Sol	10.355	-84.653	2947	CR
+Chigoré	8.530	-80.351	2899	PA
+Parita	7.996	-80.520	2864	PA
+Salitral	9.912	-84.178	2833	CR
+Tolé	8.243	-81.670	2794	PA
+Belén	10.408	-85.588	2715	CR
+Tucurrique	9.853	-83.723	2697	CR
+Atalaya	8.044	-80.925	2686	PA
+Sioguí Abajo	8.481	-82.663	2675	PA
+Pesé	7.909	-80.614	2565	PA
+Divalá	8.413	-82.714	2506	PA
+La Suiza	9.851	-83.617	2434	CR
+Chiriquí	8.397	-82.322	2429	PA
+El Espino	8.839	-79.847	2422	PA
+Cristóbal	9.352	-79.904	2366	PA
+Chame	8.581	-79.884	2362	PA
+Roxana	10.267	-83.751	2351	CR
+Matina	10.084	-83.284	2315	CR
+Bajo Boquete	8.771	-82.433	2257	PA
+Capellanía	8.302	-80.553	2252	PA
+Quebrada Bonita Adentro	9.296	-79.706	2229	PA
+Macaracas	7.732	-80.554	2224	PA
+La Peña	8.134	-81.028	2223	PA
+Progreso	8.447	-82.839	2211	PA
+Nuevo Vigía	9.244	-79.609	2163	PA
+Santiago	10.023	-84.444	2107	CR
+La Mesa	8.149	-81.184	2090	PA
+Pital	10.451	-84.274	2046	CR
+El Silencio	9.386	-82.534	2017	PA
+Nuevo Emperador	9.003	-79.730	2003	PA
+Guabito	9.494	-82.612	1978	PA
+Los Algarrobos	8.113	-81.015	1977	PA
+Farallón	8.357	-80.137	1967	PA
+Santa Rita Arriba	9.333	-79.792	1960	PA
+Santa Marta	8.523	-82.701	1952	PA
+Juan Díaz	8.461	-80.285	1935	PA
+Montijo	7.992	-81.055	1932	PA
+Pedasí	7.530	-80.027	1920	PA
+La Pintada	8.596	-80.447	1917	PA
+San Francisco	8.058	-81.374	1898	PA
+La Esperanza	8.406	-82.790	1890	PA
+Hojancha	10.058	-85.418	1823	CR
+Sixaola	9.504	-82.612	1823	CR
+Aserrío de Gariché	8.486	-82.789	1804	PA
+Escobal	9.148	-79.964	1790	PA
+San Francisco	8.245	-80.974	1785	PA
+La Fortuna	10.674	-85.200	1774	CR
+Santo Domingo	7.749	-80.241	1772	PA
+Llano Marín	8.488	-80.329	1757	PA
+Nuevo San Carlitos	8.462	-82.442	1724	PA
+Sortová	8.551	-82.651	1706	PA
+Santa María	8.114	-80.665	1679	PA
+Boquerón	8.508	-82.571	1658	PA
+Calzada Larga	9.174	-79.563	1656	PA
+Dolega District	8.567	-82.414	1653	PA
+Nandayure	10.033	-85.200	1649	CR
+El Roble	8.169	-80.660	1648	PA
+San Isidro	8.534	-82.831	1648	PA
+Pejivalle	9.813	-83.704	1630	CR
+Guarumal	8.348	-82.530	1575	PA
+Cerro Punta	8.852	-82.574	1568	PA
+Pacayas	9.807	-84.048	1556	CR
+Gatún	9.289	-79.768	1553	PA
+Palmichal	9.838	-84.204	1545	CR
+La Loma	8.166	-80.636	1542	PA
+Chiriquí Grande	8.949	-82.117	1525	PA
+El Giral	9.245	-79.693	1522	PA
+Churuquita Grande	8.599	-80.271	1518	PA
+Esquipulas	10.057	-84.423	1512	CR
+Paquera	9.820	-84.935	1510	CR
+Isla Bastimentos	9.300	-82.133	1500	PA
+Nuevo San Juan	9.226	-79.666	1494	PA
+Tonosí	7.407	-80.439	1478	PA
+La Mesa	9.176	-79.272	1448	PA
+Las Colinas	8.550	-80.083	1447	PA
+San José	8.535	-79.924	1444	PA
+San Antonio	9.173	-79.547	1435	PA
+Los Pollos	8.407	-80.157	1419	PA
+Santa Clara	9.034	-79.753	1410	PA
+Kusapín	9.182	-81.888	1408	PA
+Barranco	9.520	-82.704	1398	PA
+Portobelo	9.553	-79.657	1393	PA
+Bisira	8.901	-81.864	1383	PA
+Boca de Parita	8.011	-80.451	1381	PA
+Río Duque	9.261	-79.679	1374	PA
+Alanje	8.400	-82.559	1373	PA
+Río Sereno	8.820	-82.860	1368	PA
+Plaza de Caisán	8.743	-82.821	1363	PA
+Burica	8.034	-82.869	1360	PA
+Santa Clara	8.835	-82.782	1360	PA
+Ángeles	9.989	-84.059	1355	CR
+Barranco Adentro	9.532	-82.729	1349	PA
+El Rincón	8.120	-80.615	1341	PA
+Palmas Bellas	9.228	-80.085	1337	PA
+El Quiteño	8.470	-82.394	1324	PA
+Los Lotes	9.125	-79.291	1323	PA
+Coclé	8.465	-80.415	1298	PA
+Manaca Norte	8.340	-82.809	1294	PA
+Las Palmas	8.136	-81.454	1291	PA
+Cerro Azul	9.157	-79.421	1287	PA
+La Palma	7.729	-80.382	1283	PA
+Cerro Cama	9.028	-79.907	1274	PA
+Gómez	8.565	-82.740	1257	PA
+Hato Montaña	8.919	-79.739	1239	PA
+Espavé	8.663	-79.873	1236	PA
+La Mesa	9.496	-82.675	1235	PA
+Howard	8.939	-79.591	1222	PA
+Río Rita	9.309	-79.791	1222	PA
+Manaca Civil	8.325	-82.818	1220	PA
+Kankintú	8.846	-81.813	1218	PA
+Santo Domingo	8.510	-82.714	1216	PA
+La Colorada	8.015	-80.984	1214	PA
+Cárdenas	11.196	-85.509	1204	NI
+Punta Peña	8.917	-82.185	1187	PA
+Potrerillos Abajo	8.645	-82.486	1182	PA
+El Copé	8.620	-80.584	1176	PA
+La Espigadilla	7.888	-80.389	1172	PA
+Valle de Riscó	9.231	-82.430	1171	PA
+El Cortezo	8.346	-80.587	1157	PA
+San Andrés	8.602	-82.724	1152	PA
+La Tiza	7.753	-80.288	1150	PA
+Tijeras	8.469	-82.548	1148	PA
+María Chiquita	9.443	-79.753	1146	PA
+La Palma	7.692	-80.192	1144	PA
+Palmira	8.734	-82.459	1144	PA
+Churuquita Chiquita	8.573	-80.277	1142	PA
+El Caño	8.408	-80.517	1129	PA
+El Ejido	7.917	-80.382	1120	PA
+El Espino de Santa Rosa	8.093	-80.824	1113	PA
+Sioguí Arriba	8.539	-82.684	1112	PA
+Los Anastacios	8.530	-82.423	1110	PA
+Pueblo Nuevo	8.881	-82.224	1109	PA
+La Enea	7.832	-80.273	1105	PA
+Bella Vista	7.743	-80.234	1104	PA
+Bijagua	10.732	-85.057	1090	CR
+Paso Canoas Arriba	8.565	-82.822	1090	PA
+Celmira	8.545	-82.802	1087	PA
+Alto de La Estancia	8.592	-80.176	1081	PA
+El Valle de La Unión	9.238	-79.660	1081	PA
+Potrerillos Arriba	8.688	-82.492	1074	PA
+Sámara	9.881	-85.528	1071	CR
+Río Grande	8.432	-80.487	1070	PA
+Caimito	8.547	-82.421	1066	PA
+Finca Blanco	8.383	-82.874	1063	PA
+Tubualá	9.510	-79.045	1061	PA
+Río de Jesús	7.984	-81.161	1060	PA
+Llano de Piedra	7.666	-80.563	1054	PA
+Aguas Blancas	8.507	-80.308	1053	PA
+Mata del Nance	8.452	-82.400	1051	PA
+San Félix	8.293	-81.869	1051	PA
+Cartí Sugtupu	9.471	-78.961	1050	PA
+Entradero	8.567	-80.213	1049	PA
+Villa Carmen	8.803	-79.868	1043	PA
+Pueblo Viejo	8.251	-81.663	1042	PA
+Caimito	8.625	-80.239	1032	PA
+Chichica	8.364	-81.667	1026	PA
+San Lorenzo	8.309	-82.103	1025	PA
+Santa Ana Arriba	7.935	-80.364	1025	PA
+Barrio Guadalupe	8.870	-82.562	1019	PA
+El Coco	8.396	-80.354	1017	PA
+Sabanilla	10.074	-84.216	1015	CR
+Llano Largo	7.909	-80.424	1013	PA
+Agua Buena	7.837	-80.400	1012	PA
+Las Lajas	8.245	-81.870	1012	PA
+Unión de Azuero	9.158	-79.168	1004	PA
+El Cristo	8.254	-80.620	989	PA
+Santa Rita	8.860	-79.880	987	PA
+Santa Fe	8.512	-81.078	968	PA
+San Miguel	8.457	-78.937	967	PA
+Los Canelos	8.122	-80.705	965	PA
+Cermeño	8.742	-79.844	928	PA
+El Cocal	7.738	-80.279	926	PA
+Palmira Centro	8.742	-82.451	920	PA
+Bágala	8.467	-82.527	910	PA
+Tinajas	8.559	-82.462	905	PA
+Río Congo	8.967	-79.760	898	PA
+París	8.053	-80.554	894	PA
+Las Minas	7.799	-80.746	889	PA
+La Estrella	8.518	-82.670	885	PA
+Veladero	8.235	-81.652	885	PA
+Querévalo	8.372	-82.520	882	PA
+Horconcitos	8.315	-82.153	877	PA
+Nombre de Dios	9.582	-79.468	872	PA
+San Carlos	8.473	-79.956	857	PA
+Caimito	8.816	-79.947	836	PA
+Guacá Arriba	8.540	-82.494	834	PA
+Remedios	8.225	-81.829	829	PA
+Cañaveral	8.517	-80.430	827	PA
+Las Cruces	7.827	-80.430	823	PA
+Las Palmitas	7.767	-80.290	821	PA
+Peña Blanca	7.720	-80.284	804	PA
+Calobre	8.321	-80.841	795	PA
+Potuga	8.066	-80.621	795	PA
+El Sesteadero	7.746	-80.251	771	PA
+La Raya de Santa María	8.166	-80.816	757	PA
+Bastimentos	9.349	-82.211	738	PA
+Mendoza	9.016	-79.849	729	PA
+Monte Lirio	8.793	-82.825	715	PA
+Tres Quebradas	7.840	-80.407	715	PA
+Cabuya	8.577	-79.923	699	PA
+Rincón	8.466	-82.281	692	PA
+El Porvenir	8.232	-81.834	659	PA
+Santo Tomás	8.397	-82.648	653	PA
+Grey Town	10.947	-83.735	642	NI
+Hato Chamí	8.449	-81.770	641	PA
+Chupampa	8.077	-80.778	637	PA
+Cacao	8.760	-80.013	636	PA
+Cañita	9.222	-78.895	629	PA
+Los Olivos	7.919	-80.488	618	PA
+Lajero	8.290	-81.770	617	PA
+Paritilla	7.629	-80.174	608	PA
+Tobobe	9.121	-81.828	607	PA
+Toabré	8.651	-80.321	603	PA
+Sorá	8.635	-80.009	598	PA
+Sabana Grande	7.881	-80.638	574	PA
+El Higo	8.450	-80.037	566	PA
+La Pasera	7.798	-80.304	563	PA
+Playa Leona	8.789	-79.772	556	PA
+San Pedro del Espino	8.139	-81.082	554	PA
+El Potrero	8.522	-80.521	550	PA
+Las Minas	8.642	-80.400	548	PA
+Oma	8.346	-81.798	535	PA
+El Chirú	8.403	-80.190	531	PA
+Los Cerritos	7.800	-80.606	531	PA
+La Esmeralda	8.268	-78.925	524	PA
+San José	7.677	-80.243	523	PA
+Sabana Grande	7.839	-80.366	521	PA
+Camarón Arriba	8.388	-81.996	515	PA
+Los Castillos	8.025	-81.117	510	PA
+Piedras Gordas	8.639	-80.511	510	PA
+Chiguirí Arriba	8.675	-80.189	509	PA
+Ponuga	7.883	-80.977	509	PA
+Los Pozos	7.788	-80.646	508	PA
+Puerto Vidal	8.049	-81.605	506	PA
+Portobelillo	8.017	-80.598	497	PA
+Buenos Aires	8.631	-79.948	496	PA
+Pocrí	7.660	-80.119	494	PA
+Plan de Chorcha	8.465	-82.164	490	PA
+Cerro Banco	8.460	-82.032	487	PA
+Las Uvas	8.461	-79.996	482	PA
+Guarumal	7.799	-81.258	477	PA
+Quebrada de Piedra	8.095	-81.683	455	PA
+El Pedregoso	7.940	-80.638	452	PA
+Los Naranjos	8.794	-82.446	452	PA
+Las Huacas del Quije	8.467	-80.751	451	PA
+El Retiro	8.477	-80.157	450	PA
+Cordillera	8.709	-82.601	444	PA
+Flores	7.487	-80.406	440	PA
+Llano Grande	8.635	-80.440	438	PA
+Cochea Abajo	8.507	-82.360	435	PA
+San Pablo Nuevo	8.428	-82.500	435	PA
+Chumical	7.846	-80.737	433	PA
+Los Asientos	7.518	-80.133	430	PA
+La Ermita	8.461	-80.071	426	PA
+Guayabito	8.540	-81.482	420	PA
+Cabuya	8.031	-80.631	417	PA
+Las Guías Abajo	8.198	-80.757	416	PA
+Nuevo Chagres	9.240	-80.083	410	PA
+Villa Lourdes	7.810	-80.472	410	PA
+Rovira Arriba	8.639	-82.503	403	PA
+Buenos Aires	8.415	-81.480	400	PA
+Los Castillos	7.987	-80.619	400	PA
+San Juan de Dios	8.551	-80.226	400	PA
+La Mesa	7.662	-80.619	392	PA
+San Carlos	8.521	-82.505	392	PA
+Coclé del Norte	9.075	-80.572	388	PA
+Viento Frío	9.583	-79.407	387	PA
+Santa Cruz	8.235	-81.913	386	PA
+Olá	8.420	-80.651	384	PA
+La Laja	7.734	-80.251	383	PA
+Bahía Azul	9.142	-81.894	379	PA
+Zapotillo	8.007	-81.509	375	PA
+Cañas Gordas	8.747	-82.917	374	PA
+Cambutal	7.266	-80.487	370	PA
+Lolá	8.093	-81.467	364	PA
+El Manantial	7.784	-80.242	363	PA
+Alto de Jesús	8.262	-81.484	361	PA
+El Guabo	9.085	-80.084	359	PA
+Rincón Hondo	7.842	-80.603	359	PA
+Peñas Chatas	8.018	-80.802	358	PA
+Boca del Monte	8.356	-82.117	355	PA
+Caldera	8.654	-82.380	355	PA
+Palenque	9.574	-79.358	355	PA
+Guararé Arriba	7.808	-80.359	350	PA
+Miramar	8.998	-82.243	346	PA
+El Carate	7.732	-80.295	345	PA
+Lajas Adentro	8.249	-81.880	342	PA
+Los Ángeles	7.885	-80.355	342	PA
+Lajamina	7.590	-80.132	330	PA
+Llano Grande	8.076	-81.135	328	PA
+Boró	8.172	-81.301	326	PA
+Cerro Caña	8.349	-81.615	319	PA
+La Arenosa	9.042	-79.950	319	PA
+Cañas	7.448	-80.263	318	PA
+Limones	8.101	-82.866	315	PA
+La Laguna	9.044	-79.839	312	PA
+Utirá	7.975	-81.217	312	PA
+Boca de Balsa	8.530	-82.031	304	PA
+Llano Abajo	7.794	-80.408	304	PA
+Hato Corotú	8.335	-81.970	303	PA
+El Rincón	8.184	-81.432	300	PA
+Llano Ñopo	8.424	-81.616	289	PA
+El Nancito	8.241	-81.732	288	PA
+Nueva Arenosa	8.870	-79.997	283	PA
+Quebrada Tula	8.840	-81.997	283	PA
+El Pedregoso	7.695	-80.327	279	PA
+Santa Cruz	8.646	-82.761	274	PA
+El Tejar	8.432	-82.569	267	PA
+El Cacao	7.449	-80.404	261	PA
+Bijagual	8.515	-82.334	257	PA
+Santa Isabel	9.539	-79.196	256	PA
+Chepillo	8.954	-79.129	255	PA
+El Peñón	8.351	-80.974	254	PA
+Palmira	9.547	-79.215	254	PA
+Cerro Viejo	8.254	-81.575	253	PA
+Contadora	8.625	-79.037	253	PA
+La Laguna	8.606	-80.047	253	PA
+Toza	8.345	-80.641	253	PA
+La Montañuela	8.024	-80.857	251	PA
+Ciricito de Los Sotos	8.976	-80.093	250	PA
+Los Ángeles	8.526	-82.203	250	PA
+Sitio Prado	8.373	-81.580	248	PA
+Paraíso	8.663	-82.591	242	PA
+El Cortezo	7.429	-80.633	239	PA
+Lajas de Tolé	8.170	-81.697	235	PA
+Nuestro Amo	8.448	-80.594	235	PA
+Paraíso	7.687	-80.159	234	PA
+La Raya de Calobre	8.221	-80.826	233	PA
+Breñón	8.626	-82.813	230	PA
+Perales	7.777	-80.321	230	PA
+Calidonia	7.958	-81.386	228	PA
+Guzmán	8.523	-80.586	228	PA
+Bayano	7.638	-80.385	224	PA
+Guayabal	8.618	-82.579	220	PA
+Boca Chica	8.220	-82.219	215	PA
+El Barrito	7.959	-80.948	212	PA
+Paredón Arriba	8.455	-81.194	207	PA
+Santa Rosa	8.603	-82.685	207	PA
+El Marañón	8.036	-81.215	205	PA
+El Hato	7.796	-80.383	204	PA
+Llano Grande	7.974	-80.709	203	PA
+Vallerriquito	7.622	-80.317	196	PA
+La Arena	7.751	-80.592	194	PA
+San Juan	8.303	-81.013	193	PA
+Bajo Corral	7.606	-80.259	192	PA
+Las Guabas	7.815	-80.502	192	PA
+El Copé	8.439	-80.680	190	PA
+Tebario	7.719	-80.975	190	PA
+Corozal	8.081	-81.435	189	PA
+Llano de La Cruz	7.956	-80.641	188	PA
+Pitaloza Arriba	7.642	-80.669	188	PA
+Líbano	8.619	-79.832	183	PA
+Las Huacas	7.903	-81.140	180	PA
+El Guásimo	7.809	-80.527	179	PA
+Valle Rico	7.620	-80.351	178	PA
+El Toro	7.753	-80.869	176	PA
+Cerro Largo	7.839	-80.831	170	PA
+El Cedro	7.687	-80.658	170	PA
+El Potrero	8.385	-80.801	168	PA
+Las Guabas	7.911	-80.805	165	PA
+El Picador	8.380	-81.255	163	PA
+Cerro Plata	8.477	-81.546	162	PA
+El Muñoz	7.676	-80.321	161	PA
+La Colorada	7.828	-80.557	158	PA
+San Bartolo	8.213	-81.276	158	PA
+Paja de Sombrero	8.686	-82.322	157	PA
+Miramar	9.575	-79.336	154	PA
+Las Trancas	7.736	-80.373	153	PA
+Punta Róbalo	9.038	-82.248	149	PA
+Guabal	8.575	-82.537	147	PA
+Los Llanitos	8.599	-80.093	146	PA
+Monjarás	8.372	-80.866	146	PA
+Bisvalles	8.185	-81.221	141	PA
+El Cañafístulo	7.621	-80.232	141	PA
+Rodeo Viejo	8.115	-81.316	140	PA
+El Calabacito	7.721	-80.597	134	PA
+Bahía Honda	7.709	-80.451	131	PA
+Arosemena	8.973	-79.965	127	PA
+Los Higos	8.206	-80.860	127	PA
+El Capurí	7.726	-80.644	124	PA
+La Trinidad	7.916	-80.704	123	PA
+Quebrada del Rosario	7.712	-80.742	123	PA
+La Yeguada	8.432	-80.857	122	PA
+Ave María	7.325	-80.454	120	PA
+Oria Arriba	7.507	-80.206	118	PA
+Calovébora	8.787	-81.211	117	PA
+Caballero	8.545	-80.197	114	PA
+El Pájaro	7.957	-81.118	112	PA
+Quebro	7.439	-80.886	111	PA
+Viguí	8.340	-81.498	110	PA
+Playa Chiquita	9.566	-79.292	105	PA
+La Miel	7.560	-80.327	102	PA
+Calabacito	8.245	-81.080	100	PA
+Arenas	7.370	-80.859	97	PA
+La Ensenada	8.366	-78.846	94	PA
+Piedras Gordas	8.526	-80.910	94	PA
+Cabuya	8.547	-80.168	93	PA
+Cedro Arriba	7.781	-80.531	93	PA
+Palmira	7.663	-80.357	93	PA
+El Pantano	8.535	-81.069	92	PA
+Nuario	7.527	-80.320	92	PA
+Guayabito	8.550	-80.013	89	PA
+Las Sabanas	8.583	-80.680	88	PA
+El María	8.029	-81.444	87	PA
+El Alto	8.512	-81.036	85	PA
+La Garceana	7.941	-81.015	85	PA
+San José	8.466	-80.804	84	PA
+La Guinea	8.343	-78.930	83	PA
+La Tronosa	7.436	-80.590	79	PA
+Mogollón	7.649	-80.457	79	PA
+Pásiga	8.941	-78.909	77	PA
+Río Hondo	7.714	-80.357	76	PA
+Barnizal	8.405	-80.778	74	PA
+Quebrada de Oro	8.035	-81.387	73	PA
+Las Marias	8.890	-80.220	71	PA
+Leones Arriba	7.770	-80.851	71	PA
+Río Grande	7.719	-81.334	71	PA
+Leones Arriba	7.754	-81.116	69	PA
+Punta Laurel	9.141	-82.127	69	PA
+San Marcelo	8.272	-81.146	66	PA
+Los Cerros de Paja	7.721	-80.671	61	PA
+Limón de Tijeras	7.823	-80.916	56	PA
+Barranco Colorado	8.388	-80.637	52	PA
+La Laguna	8.341	-80.729	52	PA
+Cauchero	9.152	-82.264	40	PA
+Boquerón	8.244	-80.858	38	PA
+El Macano	7.688	-80.405	34	PA
+El Cocla	8.322	-80.918	32	PA
+Loma Yuca	8.722	-81.402	17	PA
+Las Palmas	7.683	-80.497	13	PA
+El Porvenir	9.553	-78.952	10	PA

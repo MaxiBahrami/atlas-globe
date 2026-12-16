@@ -1,0 +1,831 @@
+ATWN-SMALL	1	184
+sao joao do triunfo	São João do Triunfo		-25.683	-50.297	14996	BR
+dogansehir	Doğanşehir		38.086	37.871	14794	TR
+sao jose do rio claro	São José do Rio Claro		-13.447	-56.721	14662	BR
+barroquinha	Barroquinha		-3.019	-41.136	14567	BR
+porto barra do ivinheima	Pôrto Barra do Ivinheima		-22.967	-53.667	14527	BR
+barro alto	Barro Alto		-11.761	-41.912	14172	BR
+sao jose do cedro	São José do Cedro		-26.455	-53.494	14167	BR
+sao joao d alianca	São João d'Aliança		-14.706	-47.525	14085	BR
+barracks row	Barracks Row		38.881	-76.995	14080	US
+sao joao do araguaia	São João do Araguaia		-5.358	-48.791	14051	BR
+lugones	Lugones		43.403	-5.812	14000	ES
+governador eugenio barros	Governador Eugênio Barros		-5.323	-44.247	13930	BR
+පළනනර යගය	Polonnaruwa	පොළොන්නරු යුගය	7.940	81.003	13900	LK
+barra do mendes	Barra do Mendes		-11.810	-42.059	13833	BR
+pottsville	Pottsville		40.686	-76.195	13802	US
+bettola zeloforomagno	Bettola-Zeloforomagno		45.431	9.309	13761	IT
+ヤマタ	Yamada	ヤマダ	32.697	130.965	13503	JP
+barrafranca	Barrafranca		37.379	14.203	13397	IT
+villafranca de los barros	Villafranca de los Barros		38.561	-6.338	13356	ES
+եղուարդ	Yeghvard	Եղուարդ	40.323	44.484	13238	AM
+sete barras	Sete Barras		-24.388	-47.926	12730	BR
+barra de guabiraba	Barra de Guabiraba		-8.416	-35.663	12616	BR
+سنگر	Sangar	سنگر	37.179	49.694	12583	IR
+gua	Gua		22.214	85.388	12554	IN
+barra	Barra		8.510	124.604	12442	PH
+ban nam yuen	Ban Nam Yuen		9.877	98.866	12335	TH
+sao joao do caru	São João do Carú		-3.554	-46.256	12251	BR
+barra do ribeiro	Barra do Ribeiro		-30.291	-51.301	12225	BR
+lessiri	Lessiri		5.910	-6.489	11993	CI
+oliveira de azemeis	Oliveira de Azemeis		40.841	-8.476	11771	PT
+barro	Barro		-6.717	-38.867	11519	BR
+xumingsi	Xumingsi		30.162	107.582	11429	CN
+strømmen	Strømmen		59.951	11.010	11410	NO
+ककचग खनउ	Kakching Khunou	ककचिंग खुनोउ	24.405	93.900	11379	IN
+duas barras	Duas Barras		-22.051	-42.522	11354	BR
+sao joao do manhuacu	São João do Manhuaçu		-20.394	-42.151	11246	BR
+yalıkavak	Yalıkavak		37.105	27.297	11227	TR
+arvand kenar	Arvand Kenār		29.978	48.518	11173	IR
+tres barras do parana	Três Barras do Paraná		-25.422	-53.183	11165	BR
+sao jose do campestre	São José do Campestre		-6.316	-35.714	11121	BR
+bettie	Béttié		6.076	-3.408	10960	CI
+al ghayzah	Al Ghayz̧ah		16.208	52.176	10948	YE
+sao jose do calcado	São José do Calçado		-21.025	-41.654	10878	BR
+bannewitz	Bannewitz		50.993	13.717	10851	DE
+sao jeronimo da serra	São Jerônimo da Serra		-23.716	-50.741	10830	BR
+hanlin	Hanlin		33.475	104.902	10798	CN
+ban na saton	Ban Na Saton		8.099	100.306	10795	TH
+sao joao do ivai	São João do Ivaí		-23.994	-51.819	10667	BR
+sao joao das lampas	São João das Lampas		38.874	-9.398	10484	PT
+lugovoy	Lugovoy		42.942	72.761	10422	KZ
+agbaou	Agbaou		6.341	-3.854	10386	CI
+barrington	Barrington		42.154	-88.136	10353	US
+durham	Durham		43.134	-70.926	10345	US
+通桥	Tongqiao	通桥	29.522	105.767	10276	CN
+sao jose de areal	São José de Areal		15.255	74.015	10229	IN
+ras el barr	Râs el-Barr		31.510	31.829	10213	EG
+sao jose do jacuipe	São José do Jacuípe		-11.504	-40.022	10187	BR
+sao joao	São João		-25.828	-52.725	10181	BR
+екатеринославка	Yekaterinoslavka	Екатеринославка	50.374	129.111	10178	RU
+mianrud	Mīānrūd		32.154	48.440	10110	IR
+بندر شیرینو	Bandar-e Shīrīnū	بندر شیرینو	27.626	52.476	9976	IR
+شیرینو	Bandar-e Shīrīnū	شیرینو	27.626	52.476	9976	IR
+محله شیرینو	Bandar-e Shīrīnū	محله شیرینو	27.626	52.476	9976	IR
+molsheim	Molsheim		48.540	7.492	9953	FR
+вілюиск	Vilyuysk	Вілюйск	63.751	121.633	9948	RU
+sao joao do paraiso	São João do Paraíso		-6.461	-47.057	9904	BR
+bu in va miandasht	Bū’īn va Mīāndasht		33.076	50.164	9889	IR
+hinton	Hinton		53.400	-117.586	9889	CA
+doganhisar	Doğanhisar		38.146	31.676	9857	TR
+barracao	Barracão		-26.254	-53.633	9759	BR
+weilheim an der teck	Weilheim an der Teck		48.616	9.538	9634	DE
+sao joao de ver	São João de Ver		40.955	-8.551	9568	PT
+tecklenburg	Tecklenburg		52.219	7.815	9552	DE
+润溪乡	Runxi	润溪乡	29.080	107.918	9441	CN
+sao jorge d oeste	São Jorge d'Oeste		-25.706	-52.918	9378	BR
+betton	Betton		48.183	-1.645	9343	FR
+ban noen hom	Ban Noen Hom		14.182	101.349	9304	TH
+barros cassal	Barros Cassal		-29.093	-52.583	9296	BR
+bozdar wada	Bozdar Wada		27.183	68.636	9175	PK
+druzhny	Druzhny		53.624	27.898	8978	BY
+lomas de barrillas	Lomas de Barrillas		18.148	-94.526	8915	MX
+nakijin	Nakijin		26.676	127.972	8894	JP
+barrigada village	Barrigada Village		13.469	144.799	8875	GU
+sao joao da baliza	São João da Baliza		0.950	-59.912	8858	BR
+كارزين	Kārzīn	كارزين	28.409	53.108	8841	IR
+桥梓乡	Qiaozi	桥梓乡	29.412	108.391	8773	CN
+aricestii rahtivani	Ariceştii-Rahtivani		44.950	25.833	8764	RO
+barre	Barre		44.197	-72.502	8746	US
+了子口	Liaozi	了子口	31.814	108.642	8744	CN
+sao jose do cerrito	São José do Cerrito		-27.663	-50.580	8708	BR
+san jose ixtapa barrio viejo	San José Ixtapa (Barrio Viejo)		17.702	-101.619	8698	MX
+lok man sun chuen	Lok Man Sun Chuen		22.316	114.186	8696	HK
+sao joao do sul	São João do Sul		-29.223	-49.810	8668	BR
+agbabu	Agbabu		6.589	4.834	8611	NG
+alicante	Alicante		10.897	123.019	8607	PH
+ciudad barrios	Ciudad Barrios		13.767	-88.267	8491	SV
+barrington	Barrington		43.223	-71.047	8417	US
+bozdogan	Bozdoğan		37.671	28.314	8378	TR
+ban nong pradu	Ban Nong Pradu		14.491	99.707	8375	TH
+буськ	Busk	Буськ	49.965	24.612	8355	UA
+remolino	Remolino		10.702	-74.716	8308	CO
+sadova	Sadova		43.900	23.950	8277	RO
+cotacachi	Cotacachi		0.299	-78.266	8238	EC
+sao joao do arraial	São João do Arraial		-3.815	-42.452	8186	BR
+tie ine	Tié-Iné		6.901	-7.598	8169	CI
+俵口乡	Biaokou	俵口乡	39.325	117.554	8120	CN
+barra de sao miguel	Barra de São Miguel		-9.840	-35.908	8118	BR
+sodankyla	Sodankylä		67.417	26.600	8067	FI
+barra de santana	Barra de Santana		-7.523	-35.998	8059	BR
+skurup	Skurup		55.478	13.502	8040	SE
+oleksiyevo druzhkivka	Oleksiyevo-Druzhkivka		48.579	37.609	7959	UA
+красна яруга	Krasnaya Yaruga	Красна Яруга	50.802	35.658	7924	RU
+красная яруга	Krasnaya Yaruga	Красная Яруга	50.802	35.658	7924	RU
+красни яруга	Krasnaya Yaruga	Красни Яруга	50.802	35.658	7924	RU
+sao joao da pesqueira	São João da Pesqueira		41.148	-7.405	7874	PT
+pottor	Pottōr		10.579	76.203	7848	IN
+hintonburg	Hintonburg		45.404	-75.728	7844	CA
+minas de barroteran	Minas de Barroterán		27.652	-101.284	7842	MX
+sao jose da barra	São José da Barra		-20.718	-46.311	7793	BR
+kenai	Kenai		60.554	-151.258	7661	US
+sao joao batista do gloria	São João Batista do Glória		-20.641	-46.506	7652	BR
+barro alto	Barro Alto		-14.971	-48.916	7633	BR
+sao jose da bela vista	São José da Bela Vista		-20.593	-47.640	7626	BR
+eiterfeld	Eiterfeld		50.767	9.800	7613	DE
+lendinara	Lendinara		45.083	11.603	7475	IT
+نصراباد	Naşrābād	نصرآباد	35.418	60.316	7460	IR
+cotati	Cotati		38.327	-122.707	7445	US
+bettembourg	Bettembourg		49.519	6.103	7437	LU
+lugoff	Lugoff		34.227	-80.689	7434	US
+barrio de mexico	Barrio de México		19.282	-99.828	7414	MX
+سدق اباد	Sidqābād	سدق آباد	35.023	69.351	7407	AF
+remontnoye	Remontnoye		46.561	43.649	7374	RU
+sao jose de uba	São José de Ubá		-21.358	-41.943	7315	BR
+jagannathpur	Jagannāthpur		22.221	85.639	7310	IN
+qatanah	Qaţanah		31.834	35.119	7274	PS
+hinte	Hinte		53.407	7.199	7264	DE
+el ghayra	El Ghayra		17.198	-12.240	7240	MR
+great barrington	Great Barrington		42.196	-73.362	7172	US
+catoosa	Catoosa		36.189	-95.746	7146	US
+los barreros	Los Barreros		37.628	-0.998	7127	ES
+sao jose da lagoa tapada	São José da Lagoa Tapada		-6.941	-38.162	7126	BR
+jagatballabhpur	Jagatballabhpur		22.680	88.111	7113	IN
+sao joao do oriente	São João do Oriente		-19.339	-42.158	7070	BR
+bannockburn	Bannockburn		56.090	-3.911	7040	GB
+dogana	Dogana		43.980	12.491	7000	SM
+تیر پل	Tīr Pul	تیر پل	34.594	61.269	6979	AF
+sao jose dos basilios	São José dos Basílios		-5.051	-44.584	6957	BR
+barra do turvo	Barra do Turvo		-24.756	-48.505	6876	BR
+默勒镇	Mole	默勒镇	37.690	100.726	6843	CN
+sao jose do ouro	São José do Ouro		-27.769	-51.594	6834	BR
+monte porzio catone	Monte Porzio Catone		41.816	12.714	6821	IT
+emlichheim	Emlichheim		52.611	6.851	6820	DE
+barrington	Barrington		39.865	-75.055	6817	US
+μεσσηνη	Messíni	Μεσσήνη	37.051	22.008	6773	GR
+sao joao	São João		40.868	-8.607	6762	PT
+gueltat zemmour	Gueltat Zemmour		25.143	-12.372	6740	MA
+casano dogana isola	Casano-Dogana-Isola		44.076	10.034	6704	IT
+les sorinieres	Les Sorinières		47.147	-1.530	6698	FR
+pottsville	Pottsville		-28.387	153.559	6692	AU
+barro duro	Barro Duro		-5.817	-42.513	6640	BR
+sao jose do piaui	São José do Piauí		-6.872	-41.475	6597	BR
+holdorf	Holdorf		52.581	8.127	6557	DE
+искателеи	Iskateley	Искателей	67.680	53.151	6545	RU
+ширяево	Shyryayeve	Ширяево	47.385	30.191	6537	UA
+ширяэве	Shyryayeve	Ширяэве	47.385	30.191	6537	UA
+خان لق	Khān Laq	خان لق	37.427	57.939	6518	IR
+los barriales	Los Barriales		-33.100	-68.569	6517	AR
+sao jorge do patrocinio	São Jorge do Patrocínio		-23.762	-53.879	6504	BR
+barrio de san miguel	Barrio de San Miguel		18.885	-98.690	6478	MX
+екатериновка	Yekaterinovka	Екатериновка	52.049	44.346	6435	RU
+نصر اباد	Naşrābād	نصر آباد	32.279	52.063	6425	IR
+ruddington	Ruddington		52.893	-1.150	6404	GB
+barr	Barr		48.408	7.449	6343	FR
+sadovoye	Sadovoye		47.774	44.511	6333	RU
+doganyol	Doğanyol		38.307	39.034	6332	TR
+pottmes	Pöttmes		48.584	11.088	6315	DE
+sao joao do oeste	São João do Oeste		-27.099	-53.592	6295	BR
+krasnyye barrikady	Krasnyye Barrikady		46.205	47.853	6275	RU
+jagadapatnam	Jagadāpatnam		9.968	79.190	6274	IN
+bhagal jagana	Bhāgal Jagāna		24.126	72.386	6250	IN
+hjo	Hjo		58.301	14.288	6203	SE
+sao jose do jacuri	São José do Jacuri		-18.275	-42.670	6197	BR
+yalıntas	Yalıntaş		40.018	28.398	6193	TR
+烏來區	Wulai	烏來區	24.864	121.551	6182	TW
+sao jose do xingu	São José do Xingu		-10.804	-52.744	6168	BR
+tumut	Tumut		-35.306	148.218	6167	AU
+yalıhuyuk	Yalıhüyük		37.301	32.085	6116	TR
+sao joao da serra	São João da Serra		-5.514	-41.899	6114	BR
+sao jose da boa vista	São José da Boa Vista		-23.916	-49.652	6040	BR
+sao juliao	São Julião		-7.085	-40.826	6025	BR
+barra	Barra		13.483	-16.546	6020	GM
+榆树	Yushu	榆树	33.960	106.006	6012	CN
+gun barrel city	Gun Barrel City		32.335	-96.151	5985	US
+sao joao do sabugi	São João do Sabugi		-6.718	-37.201	5956	BR
+barranco de loba	Barranco de Loba		8.946	-74.106	5933	CO
+barra de sao miguel	Barra de São Miguel		-7.751	-36.318	5906	BR
+sao jose dos ramos	São José dos Ramos		-7.249	-35.379	5891	BR
+rhenok	Rhenok		27.178	88.647	5883	IN
+sao joao do jaguaribe	São João do Jaguaribe		-5.271	-38.274	5855	BR
+barrack heights	Barrack Heights		-34.565	150.857	5834	AU
+barro preto	Barro Preto		-14.810	-39.471	5833	BR
+ruddervoorde	Ruddervoorde		51.096	3.207	5832	BE
+banneu	Banneu		7.073	-8.253	5830	CI
+colinas del roble	Colinas del Roble		20.504	-103.398	5830	MX
+dakoutun	Dakoutun		39.583	117.229	5814	CN
+եղուբլի	Gugark	Եղուբլի	40.805	44.540	5809	AM
+եղուբլու	Gugark	Եղուբլու	40.805	44.540	5809	AM
+نصر اباد	Sefidshahr	نصر آباد	34.127	51.352	5804	IR
+quinto barrio ejido cahuacan	Quinto Barrio (Ejido Cahuacán)		19.622	-99.418	5795	MX
+ban non hom	Ban Non Hom		14.085	101.441	5794	TH
+barranca	Barranca		-4.833	-76.676	5779	PE
+barra do rocha	Barra do Rocha		-14.206	-39.605	5775	BR
+holdenville	Holdenville		35.080	-96.399	5750	US
+lendak	Lendak		49.234	20.356	5689	SK
+barra longa	Barra Longa		-20.283	-43.041	5666	BR
+goa velha	Goa Velha		15.444	73.886	5656	IN
+zraluo	Zraluo		7.572	-5.889	5628	CI
+ngema tribal trust	Ngema Tribal Trust		-27.073	30.542	5590	ZA
+sao joao do caiua	São João do Caiuá		-22.852	-52.337	5586	BR
+barrosas	Barrosas		41.355	-8.299	5573	PT
+dettingen unter teck	Dettingen unter Teck		48.617	9.450	5567	DE
+holdrege	Holdrege		40.440	-99.370	5561	US
+sao joao da fronteira	São João da Fronteira		-3.956	-41.258	5522	BR
+durham	Durham		39.646	-121.800	5518	US
+pottenstein	Pottenstein		49.771	11.408	5501	DE
+гофитское	Gofitskoye	Гофитское	45.079	43.046	5493	RU
+гофицкое	Gofitskoye	Гофицкое	45.079	43.046	5493	RU
+سنگر اباد	Saggez Ābād	سنگر آباد	35.773	49.937	5492	IR
+lobbes	Lobbes		50.353	4.267	5467	BE
+barra de carrasco	Barra de Carrasco		-34.877	-56.030	5410	UY
+sao jose do goiabal	São José do Goiabal		-19.929	-42.705	5396	BR
+lendelede	Lendelede		50.886	3.237	5393	BE
+barrowford	Barrowford		53.846	-2.218	5378	GB
+agba mbayassou	Agba-Mbayassou		7.115	-4.268	5366	CI
+sao joao do manteninha	São João do Manteninha		-18.721	-41.160	5331	BR
+sao jose da vitoria	São José da Vitória		-15.081	-39.338	5315	BR
+barro	Barro		40.625	-8.623	5273	PT
+ligny en barrois	Ligny-en-Barrois		48.689	5.325	5247	FR
+bannockburn	Bannockburn		-38.049	144.169	5203	AU
+barrow upon soar	Barrow upon Soar		52.752	-1.146	5196	GB
+barra do chapeu	Barra do Chapéu		-24.473	-49.024	5179	BR
+cato ridge	Cato Ridge		-29.733	30.583	5168	ZA
+sao jorge do ivai	São Jorge do Ivaí		-23.433	-52.293	5168	BR
+lagoa do barro do piaui	Lagoa do Barro do Piauí		-8.485	-41.533	5146	BR
+dogankent	Doğankent		36.844	35.344	5130	TR
+pottendorf	Pottendorf		47.900	16.383	5126	AT
+الذيبية	Adh Dhibiyah	الذيبية	26.027	43.157	5068	SA
+الذيبية القصيم	Adh Dhibiyah	الذيبية القصيم	26.027	43.157	5068	SA
+الذيبية بالقصيم	Adh Dhibiyah	الذيبية بالقصيم	26.027	43.157	5068	SA
+الذيبية في القصيم	Adh Dhibiyah	الذيبية في القصيم	26.027	43.157	5068	SA
+الذيبيه	Adh Dhibiyah	الذيبيه	26.027	43.157	5068	SA
+الذيبيه القصيم	Adh Dhibiyah	الذيبيه القصيم	26.027	43.157	5068	SA
+الذيبيه بالقصيم	Adh Dhibiyah	الذيبيه بالقصيم	26.027	43.157	5068	SA
+الذيبيه في القصيم	Adh Dhibiyah	الذيبيه في القصيم	26.027	43.157	5068	SA
+bannalec	Bannalec		47.932	-3.698	5068	FR
+rezvan	Reẕvān		27.574	56.075	5066	IR
+barreal	Barreal		-31.650	-69.472	5062	AR
+sao jose de caiana	São José de Caiana		-7.249	-38.301	5034	BR
+sadovoye	Sadovoye		51.531	40.502	5011	RU
+nao mian sahib	Nao Mian Sahib		28.154	68.637	5000	PK
+wos	WÖS		48.166	14.037	5000	AT
+barrydale	Barrydale		-33.905	20.724	4979	ZA
+lake barrington	Lake Barrington		42.213	-88.153	4973	US
+barrio de la concepcion	Barrio de la Concepción		37.600	-1.000	4947	ES
+dogansu	Doğansu		39.132	42.732	4935	TR
+barrolandia	Barrolândia		-9.836	-48.725	4915	BR
+potton	Potton		52.129	-0.216	4870	GB
+vaxholm	Vaxholm		59.402	18.353	4849	SE
+pottschach	Pottschach		47.699	16.007	4838	AT
+bettlach	Bettlach		47.201	7.424	4834	CH
+barracao	Barracão		-27.672	-51.461	4831	BR
+sao joao da lagoa	São João da Lagoa		-16.853	-44.352	4822	BR
+giberville	Giberville		49.182	-0.284	4802	FR
+sao joao dos montes	São João dos Montes		38.939	-9.019	4772	PT
+gabino barreda	Gabino Barreda		18.178	-96.092	4726	MX
+la robla	La Robla		42.803	-5.629	4656	ES
+barra do ouro	Barra do Ouro		-7.689	-47.683	4641	BR
+alicedale	Alicedale		-33.319	26.091	4639	ZA
+el barril	El Barril		23.075	-102.154	4620	MX
+юргинское	Yurginskoye	Юргинское	56.819	67.393	4606	RU
+temeke	Temeke		47.222	89.743	4600	CN
+feke	Feke		37.814	35.912	4592	TR
+barrhead	Barrhead		54.133	-114.402	4579	CA
+south barrington	South Barrington		42.091	-88.122	4565	US
+sao jose do serido	São José do Seridó		-6.449	-36.878	4558	BR
+sao jose da varginha	São José da Varginha		-19.710	-44.557	4536	BR
+cato	Cato		15.836	119.915	4529	PH
+kemajuan tanah tementi	Kemajuan Tanah Tementi		3.271	102.608	4524	MY
+sao joao do itaperiu	São João do Itaperiú		-26.618	-48.768	4463	BR
+sao joao da urtiga	São João da Urtiga		-27.820	-51.828	4461	BR
+sao jose do hortencio	São José do Hortêncio		-29.531	-51.248	4447	BR
+sougne remouchamps	Sougné-Remouchamps		50.482	5.708	4437	BE
+sao joao da ponta	São João da Ponta		-0.850	-47.920	4430	BR
+alicia	Alicia		9.895	124.442	4415	PH
+sezemice	Sezemice		50.067	15.853	4393	CZ
+sao joao da varjota	São João da Varjota		-6.915	-41.864	4383	BR
+rezveh	Rezveh		32.836	50.570	4332	IR
+barra de navidad	Barra de Navidad		19.208	-104.681	4324	MX
+castro barros	Castro Barros		-30.580	-65.726	4322	AR
+novo barreiro	Novo Barreiro		-27.908	-53.112	4272	BR
+santo antonio da barra	Santo Antônio da Barra		-17.561	-50.634	4267	BR
+sao joao do tigre	São João do Tigre		-8.079	-36.848	4263	BR
+nuova gibellina	Nuova Gibellina		37.807	12.870	4260	IT
+barrington hills	Barrington Hills		42.145	-88.156	4251	US
+barra do quarai	Barra do Quaraí		-30.207	-57.555	4241	BR
+sao joao do cariri	São João do Cariri		-7.391	-36.533	4226	BR
+owingen	Owingen		47.810	9.172	4207	DE
+bagong barrio	Bagong Barrio		14.890	120.941	4205	PH
+որնակ	Odzun	Որնակ	41.053	44.613	4196	AM
+dakouepleu	Dakouépleu		7.185	-7.573	4174	CI
+sao jose dos ausentes	São José dos Ausentes		-28.748	-50.064	4172	BR
+sao jose do sabugi	São José do Sabugi		-6.776	-36.799	4138	BR
+sao jose do alegre	São José do Alegre		-22.329	-45.526	4133	BR
+barry farms	Barry Farms		38.860	-76.999	4129	US
+իսդիսու	Jermuk	Իսդիսու	39.839	45.671	4095	AM
+sao jose de espinharas	São José de Espinharas		-6.847	-37.326	4083	BR
+bet trang	Bet Trang		10.607	103.622	4065	KH
+druzhba	Druzhba		55.886	37.743	4058	RU
+ajyyap	Ajyýap		37.420	54.158	4042	TM
+bannach	Bannach		-7.348	-50.396	4031	BR
+kirya	Kirya		-3.917	37.483	3998	TZ
+barra dalcantara	Barra dAlcântara		-6.517	-42.114	3995	BR
+feketic	Feketić		45.664	19.700	3980	RS
+sao joao do pacui	São João do Pacuí		-16.542	-44.516	3972	BR
+sao jose das palmeiras	São José das Palmeiras		-24.837	-54.064	3957	BR
+sado	Sado		38.798	140.220	3902	JP
+barrington	Barrington		43.563	-65.562	3856	CA
+deskati	Deskáti		39.924	21.810	3856	GR
+sas van gent	Sas van Gent		51.227	3.799	3856	NL
+sao jose do barreiro	São José do Barreiro		-22.645	-44.578	3853	BR
+sao juliao do tojal	São Julião do Tojal		38.860	-9.128	3837	PT
+sao jose da safira	São José da Safira		-18.324	-42.143	3806	BR
+agbannawag	Agbannawag		15.679	121.083	3782	PH
+dogansar	Doğanşar		40.208	37.531	3781	TR
+barrio santa cruz	Barrio Santa Cruz		19.351	-99.663	3757	MX
+hlipiceni	Hlipiceni		47.600	27.150	3756	RO
+ovsyanka	Ovsyanka		55.958	92.572	3722	RU
+san floriano olmi	San Floriano-Olmi		45.673	12.330	3720	IT
+dogankent	Doğankent		40.807	38.917	3718	TR
+扎油	Zhayou	扎油	34.990	102.776	3695	CN
+bissingen an der teck	Bissingen an der Teck		48.599	9.491	3687	DE
+holden heights	Holden Heights		28.497	-81.388	3679	US
+druzhnaya gorka	Druzhnaya Gorka		59.280	30.127	3677	RU
+barrio chacra monte	Barrio Chacra Monte		-39.051	-67.636	3657	AR
+druzhkivka	Druzhkivka		48.620	37.525	3630	UA
+druzhba	Druzhba		42.242	48.001	3621	RU
+rezvanshahr	Reẕvānshahr		32.021	54.197	3606	IR
+rezvanshahr	Reẕvānshahr		32.706	51.104	3606	IR
+barrio cuarto la loma	Barrio Cuarto (La Loma)		19.769	-99.677	3601	MX
+ovsyanka	Ovsyanka		53.580	126.901	3588	RU
+ban nambak	Ban Nambak		20.627	102.453	3571	LA
+conceicao da barra de minas	Conceição da Barra de Minas		-21.129	-44.473	3560	BR
+екатериновка	Yekaterinovka	Екатериновка	42.923	133.049	3555	RU
+hinton	Hinton		51.490	-2.385	3533	GB
+catoira	Catoira		42.667	-8.723	3519	ES
+jouques	Jouques		43.637	5.637	3500	FR
+hinton	Hinton		52.168	-1.218	3493	GB
+rimsting	Rimsting		47.881	12.337	3476	DE
+pottsgrove	Pottsgrove		40.265	-75.612	3469	US
+ban nahin	Ban Nahin		18.243	104.213	3466	LA
+sao jose do divino	São José do Divino		-18.479	-41.389	3464	BR
+catolandia	Catolândia		-12.318	-44.861	3434	BR
+janfida	Janfida		40.044	44.028	3430	AM
+sao jose de princesa	São José de Princesa		-7.742	-38.099	3416	BR
+sao jose dos cordeiros	São José dos Cordeiros		-7.391	-36.808	3411	BR
+ban nalaotay	Ban Nalaotay		16.573	104.767	3405	LA
+barretal	Barretal		24.083	-99.126	3400	MX
+san baltazar guelavila	San Baltazar Guelavila		16.797	-96.303	3385	MX
+vrahovice	Vrahovice		49.485	17.151	3372	CZ
+kiryao	Kiryao		7.387	-7.342	3370	CI
+velzeke ruddershove	Velzeke-Ruddershove		50.883	3.783	3359	BE
+el roble	El Roble		9.102	-75.195	3324	CO
+barron	Barron		45.401	-91.849	3322	US
+new york mills	New York Mills		43.105	-75.291	3308	US
+alicia	Alicia		-31.939	-62.464	3307	AR
+alicia	Alicia		7.514	122.930	3306	PH
+barrio tlatenco	Barrio Tlatenco		19.739	-99.192	3305	MX
+hinterbruhl	Hinterbrühl		48.086	16.248	3299	AT
+sao jose do peixe	São José do Peixe		-7.494	-42.564	3297	BR
+pegswood	Pegswood		55.179	-1.645	3280	GB
+vigliano bettolino	Vigliano-Bettolino		45.433	9.344	3266	IT
+barreiras do piaui	Barreiras do Piauí		-9.923	-45.477	3264	BR
+welwyn	Welwyn		51.833	-0.214	3254	GB
+san pablo de tiquina	San Pablo de Tiquina		-16.218	-68.843	3245	BO
+hinton	Hinton		35.471	-98.356	3244	US
+sao jose do bonfim	São José do Bonfim		-7.162	-37.309	3242	BR
+robledo de chavela	Robledo de Chavela		40.501	-4.236	3239	ES
+tiquicheo	Tiquicheo		18.902	-100.737	3210	MX
+sebastiao barros	Sebastião Barros		-10.817	-44.834	3202	BR
+guzanli	Guzanli		40.159	47.165	3200	AZ
+barrett	Barrett		29.880	-95.063	3199	US
+стодолище	Stodolishche	Стодолище	54.186	32.649	3198	RU
+bettola	Bettola		44.778	9.609	3187	IT
+agbannawag	Agbannawag		17.376	121.548	3186	PH
+barra do guarita	Barra do Guarita		-27.192	-53.710	3161	BR
+corral de barrancos	Corral de Barrancos		21.950	-102.332	3158	MX
+druzhba	Druzhba		44.195	42.017	3153	RU
+lendava	Lendava		46.565	16.451	3129	SI
+los robles	Los Robles		18.974	-96.117	3119	MX
+gibeon	Gibeon		-25.122	17.769	3118	NA
+lesslie	Lesslie		34.891	-80.956	3112	US
+porto barreiro	Porto Barreiro		-25.547	-52.408	3110	BR
+roblingen am see	Röblingen am See		51.460	11.670	3092	DE
+lugovaya	Lugovaya		56.050	37.483	3086	RU
+pottsville	Pottsville		35.248	-93.049	3082	US
+mianay	Mianay		11.472	122.701	3042	PH
+pottsching	Pöttsching		47.804	16.371	3036	AT
+north barrington	North Barrington		42.208	-88.141	3022	US
+barranquitas	Barranquitas		18.187	-66.306	3021	PR
+saint anaclet de lessard	Saint-Anaclet-de-Lessard		48.466	-68.416	3019	CA
+rhens	Rhens		50.281	7.617	3016	DE
+san juan guelavia	San Juan Guelavía		16.955	-96.544	3002	MX
+lugovskoy	Lugovskoy		56.958	64.529	2969	RU
+barrio san joaquin el junco	Barrio San Joaquín el Junco		19.564	-99.773	2952	MX
+lendekro	Lendékro		7.774	-4.017	2950	CI
+теләче	Tyulyachi	Теләче	55.889	50.234	2949	RU
+soda springs	Soda Springs		42.654	-111.605	2944	US
+holden	Holden		44.753	-68.679	2939	US
+stallavena lugo	Stallavena-Lugo		45.563	10.997	2936	IT
+durham	Durham		41.482	-72.681	2933	US
+druzhba	Druzhba		45.253	82.480	2930	KZ
+koboro	Koboro		9.735	-3.797	2916	CI
+sao joao da mata	São João da Mata		-21.930	-45.929	2914	BR
+wazu	Wazu		16.788	96.191	2913	MM
+sao jorge	São Jorge		-28.501	-51.704	2912	BR
+druzstevna pri hornade	Družstevná pri Hornáde		48.792	21.241	2902	SK
+druzhinino	Druzhinino		56.789	59.514	2897	RU
+ban nongdeun	Ban Nongdeun		16.618	104.777	2880	LA
+barrio de san pedro la cabecera	Barrio de San Pedro la Cabecera		19.565	-99.750	2874	MX
+sadovoye	Sadovoye		45.310	34.653	2874	UA
+baile govora	Băile Govora		45.083	24.183	2862	RO
+lessebo	Lessebo		56.752	15.270	2857	SE
+agbaille	Agbaillé		5.301	-4.516	2845	CI
+غازیان	Qāẕīān Bālā Maḩalleh	غازیان	37.085	49.684	2836	IR
+ixtlahuaca barrio	Ixtlahuaca Barrio		19.839	-98.014	2835	MX
+coronel barros	Coronel Barros		-28.383	-54.066	2822	BR
+barrow upon humber	Barrow upon Humber		53.675	-0.381	2820	GB
+barra do jacare	Barra do Jacaré		-23.115	-50.181	2814	BR
+бабчинци	Babchyntsi	Бабчинци	48.417	28.157	2796	UA
+бабчинці	Babchyntsi	Бабчинці	48.417	28.157	2796	UA
+noailles	Noailles		49.329	2.200	2790	FR
+les salles du gardon	Les Salles-du-Gardon		44.207	4.035	2789	FR
+sao jose do povo	São José do Povo		-16.465	-54.255	2780	BR
+barra patuca	Barra Patuca		15.800	-84.283	2758	HN
+sao jose do mantimento	São José do Mantimento		-20.005	-41.745	2753	BR
+strøby egede	Strøby Egede		55.414	12.245	2700	DK
+durham	Durham		42.400	-74.172	2670	US
+sadovo	Sadovo		42.132	24.940	2656	BG
+sao joao do polesine	São João do Polêsine		-29.614	-53.446	2649	BR
+hinterzarten	Hinterzarten		47.903	8.107	2631	DE
+медвин	Medvyn	Медвин	49.386	30.780	2628	UA
+el roble	El Roble		23.246	-106.206	2627	MX
+potterville	Potterville		42.629	-84.739	2618	US
+bettolle	Bettolle		43.207	11.804	2612	IT
+solana de los barros	Solana de los Barros		38.725	-6.539	2608	ES
+pottenstein	Pottenstein		47.958	16.095	2605	AT
+طلوزة	Ţallūzah	طلوزة	32.271	35.295	2604	PS
+sao joao das duas pontes	São João das Duas Pontes		-20.389	-50.378	2580	BR
+hinterschmiding	Hinterschmiding		48.823	13.604	2578	DE
+eitelborn	Eitelborn		50.378	7.723	2558	DE
+dakota dunes	Dakota Dunes		42.487	-96.486	2540	US
+hinton	Hinton		37.674	-80.889	2528	US
+castel guelfo di bologna	Castel Guelfo di Bologna		44.432	11.676	2520	IT
+barra funda	Barra Funda		-27.923	-53.039	2498	BR
+yalıkoy	Yalıköy		37.416	27.223	2485	TR
+sadova	Sadova		47.533	25.500	2474	RO
+barrancas	Barrancas		18.069	-94.586	2465	MX
+el barrio de la soledad	El Barrio de la Soledad		16.803	-95.112	2422	MX
+робітниче селище імені степана разіна	Imeni Stepana Razina	Робітниче селище імені Степана Разіна	54.893	44.296	2415	RU
+імя сцяпана разіна	Imeni Stepana Razina	імя Сцяпана Разіна	54.893	44.296	2415	RU
+sao jose do inhacora	São José do Inhacorá		-27.725	-54.129	2406	BR
+kirya	Kirya		55.081	46.861	2402	RU
+գեամրիս	Kamaris	Գեամրիս	40.237	44.692	2401	AM
+lugo di vicenza	Lugo di Vicenza		45.745	11.529	2397	IT
+bann	Bann		49.383	7.617	2390	DE
+caton	Caton		54.076	-2.719	2387	GB
+skinnskatteberg	Skinnskatteberg		59.830	15.693	2383	SE
+aliceville	Aliceville		33.130	-88.151	2381	US
+sao jose do sul	São José do Sul		-29.539	-51.485	2380	BR
+lugo	Lugo		10.817	123.986	2372	PH
+new durham	New Durham		43.437	-71.172	2364	US
+sao jose das missoes	São José das Missões		-27.777	-53.117	2362	BR
+kobolchyn	Kobolchyn		48.502	27.369	2355	UA
+lobbach	Lobbach		49.375	8.889	2344	DE
+كرج اباد	Karajābād	كرج اباد	37.370	46.407	2325	IR
+سنگرچین	Sangāchīn	سنگرچین	37.517	49.311	2305	IR
+медвежьи озера	Medvezh’i Ozëra	Медвежьи Озёра	55.869	37.986	2278	RU
+holden	Holden		38.714	-93.991	2263	US
+san francisco temetzontla	San Francisco Temetzontla		19.350	-98.289	2260	MX
+pottsboro	Pottsboro		33.759	-96.669	2250	US
+sao joao do pau d alho	São João do Pau d'Alho		-21.268	-51.666	2242	BR
+temextla	Temextla		19.609	-97.667	2239	MX
+barrio de centro del cerrillo	Barrio de Centro del Cerrillo		19.537	-99.954	2203	MX
+vycapy opatovce	Výčapy-Opatovce		48.411	18.082	2200	SK
+sadovyy	Sadovyy		55.136	82.966	2199	RU
+loma larga barrio de loma larga	Loma Larga (Barrio de Loma Larga)		19.867	-99.116	2196	MX
+alice castello	Alice Castello		45.369	8.073	2192	IT
+نصر اباد	Naşrābād	نصر آباد	35.250	58.266	2182	IR
+yılanlı	Yılanlı		39.527	43.996	2182	TR
+barrio de jesus fraccion primera	Barrio de Jesús Fracción Primera		19.368	-99.687	2174	MX
+ganyangan	Ganyangan		7.679	122.909	2169	PH
+remoulins	Remoulins		43.940	4.566	2164	FR
+owings	Owings		38.718	-76.601	2149	US
+达拉	Dala	达拉	33.883	103.333	2142	CN
+արմուտլու	Tandzut	Արմուտլու	40.070	44.078	2142	AM
+barrio de guadalupe	Barrio de Guadalupe		19.231	-98.931	2136	MX
+dogankavak	Doğankavak		37.963	41.227	2132	TR
+hanley hills	Hanley Hills		38.686	-90.324	2126	US
+dakougoume	Dakougoume		7.104	-7.981	2123	CI
+port barre	Port Barre		30.560	-91.954	2119	US
+barraco	Barraco		40.476	-4.643	2111	ES
+doganlı	Doğanlı		40.801	31.237	2102	TR
+barra	Barra		12.072	123.639	2084	PH
+south pottstown	South Pottstown		40.240	-75.651	2081	US
+crugnola	Crugnola		45.730	8.745	2069	IT
+barrio de nuevo leon	Barrio de Nuevo León		19.089	-98.290	2067	MX
+џебарики хаја	Dzhebariki-Khaya	Џебарики Хаја	62.211	135.849	2056	RU
+holderness	Holderness		43.732	-71.588	2056	US
+медведок	Medvedok	Медведок	57.389	50.035	2041	RU
+bettancourt la ferree	Bettancourt-la-Ferrée		48.649	4.970	2033	FR
+szomod	Szomód		47.685	18.341	2020	HU
+barrio san luis	Barrio San Luis		4.668	-74.022	2000	CO
+kheyr rud kenar	Kheyr Rūd Kenār		36.613	51.560	1996	IR
+barrio de espana	Barrio de España		19.861	-99.082	1995	MX
+barrax	Barrax		39.046	-2.202	1993	ES
+miane	Miane		45.943	12.092	1985	IT
+doganca	Doğanca		37.800	42.331	1969	TR
+dogankoy	Doğanköy		37.762	42.790	1969	TR
+خسرو شیرین	Khosrow Shīrīn	خسرو شیرین	30.900	52.005	1969	IR
+barron	Barrón		20.677	-101.085	1964	MX
+barrowby	Barrowby		52.916	-0.691	1952	GB
+bouyouni	Bouyouni		-12.735	45.139	1948	YT
+jevremovac	Jevremovac		44.722	19.664	1940	RS
+sao joao de areias	São João de Areias		40.387	-8.068	1939	PT
+durham	Durham		45.402	-122.753	1938	US
+kouvaras	Kouvarás		37.827	23.967	1932	GR
+rimschweiler	Rimschweiler		49.219	7.376	1930	DE
+buffalora bettole	Buffalora-Bettole		45.497	10.275	1928	IT
+la barre de monts	La Barre-de-Monts		46.884	-2.119	1922	FR
+mafa mafou	Mafa Mafou		5.847	-4.069	1915	CI
+agios kirykos	Agios Kirykos		37.615	26.294	1908	GR
+dakota city	Dakota City		42.416	-96.418	1906	US
+druzhba	Druzhba		49.370	25.638	1906	UA
+santiago de cotagaita	Santiago de Cotagaita		-20.817	-65.661	1904	BO
+sao jose do herval	São José do Herval		-29.044	-52.295	1902	BR
+barrio la rotonda	Barrio La Rotonda		-25.083	-65.538	1899	AR
+salvatierra de los barros	Salvatierra de los Barros		38.491	-6.684	1889	ES
+yate barrage	Yaté-Barrage		-22.150	166.883	1871	NC
+sala al barro	Sala al Barro		45.821	9.362	1850	IT
+sao joao de iracema	São João de Iracema		-20.513	-50.352	1846	BR
+griesheim pres molsheim	Griesheim-près-Molsheim		48.503	7.530	1822	FR
+lessay	Lessay		49.217	-1.531	1800	FR
+agbakro	Agbakro		7.731	-5.184	1796	CI
+barron	Barrón		23.123	-106.276	1792	MX
+la soledad barrio	La Soledad Barrio		20.092	-99.823	1787	MX
+betty s goed	Betty's Goed		-26.254	30.912	1784	ZA
+sao joao da parauna	São João da Paraúna		-16.815	-50.410	1774	BR
+barriere	Barrière		51.183	-120.119	1765	CA
+bozdogan	Bozdoğan		36.695	33.223	1761	TR
+zefreh	Zefreh		32.904	52.287	1750	IR
+نصر اباد	Naşrābād	نصر آباد	34.817	59.825	1739	IR
+roblada grande	Roblada Grande		16.489	-93.195	1729	MX
+hinterweidenthal	Hinterweidenthal		49.200	7.750	1727	DE
+barrio nuevo	Barrio Nuevo		17.720	-101.636	1726	MX
+barrio bordo nuevo	Barrio Bordo Nuevo		19.379	-99.673	1718	MX
+tronville en barrois	Tronville-en-Barrois		48.720	5.278	1712	FR
+медведеве	Medvedevo	Медведеве	45.386	33.004	1707	UA
+медведево	Medvedevo	Медведево	45.386	33.004	1707	UA
+teckomatorp	Teckomatorp		55.867	13.083	1703	SE
+sao jose do brejo do cruz	São José do Brejo do Cruz		-6.213	-37.352	1699	BR
+barra do rio azul	Barra do Rio Azul		-27.409	-52.410	1696	BR
+villalba de los barros	Villalba de los Barros		38.613	-6.509	1691	ES
+barry	Barry		50.588	3.543	1670	BE
+barra bonita	Barra Bonita		-26.654	-53.440	1668	BR
+barretos	Barretos		20.939	-101.642	1658	MX
+betty s bay	Betty’s Bay		-34.353	18.913	1653	ZA
+barrio san miguel dorami	Barrio San Miguel Dorami		19.446	-99.343	1649	MX
+el roble	El Roble		8.169	-80.660	1648	PA
+موخت پايین	Mokht	موخت پائین	26.150	60.104	1647	IR
+bois de lessines	Bois-de-Lessines		50.697	3.896	1645	BE
+doganyurt	Doğanyurt		42.005	33.460	1634	TR
+nahr e mian	Nahr-e Mīān		33.999	49.208	1634	IR
+potterne	Potterne		51.329	-2.005	1622	GB
+loyga	Loyga		61.078	44.608	1618	RU
+roblin	Roblin		51.230	-101.356	1614	CA
+gaaden	Gaaden		48.054	16.200	1606	AT
+skinningrove	Skinningrove		54.569	-0.899	1606	GB
+duggendorf	Duggendorf		49.117	11.917	1605	DE
+νεα φλογητα	Néa Flogitá	Νέα Φλογητά	40.261	23.221	1595	GR
+φλογητα	Néa Flogitá	Φλογητά	40.261	23.221	1595	GR
+agbao	Agbao		7.746	-5.778	1591	CI
+barraux	Barraux		45.432	5.980	1585	FR
+araia	Araia		42.893	-2.313	1583	ES
+owingsville	Owingsville		38.145	-83.764	1581	US
+un goofaaru	Un’goofaaru		5.668	73.030	1575	MV
+barruelo de santullan	Barruelo de Santullán		42.906	-4.286	1574	ES
+bannockburn	Bannockburn		42.193	-87.866	1571	US
+koboko	Koboko		7.969	-2.944	1571	CI
+remouille	Remouillé		47.056	-1.377	1558	FR
+barrio de la barranca	Barrio de la Barranca		19.436	-99.558	1547	MX
+cato	Cato		44.143	-87.861	1546	US
+ban nakay tai	Ban Nakay-Tai		17.751	105.127	1544	LA
+akouai agban	Akouai-Agban		5.311	-3.855	1534	CI
+crugers	Crugers		41.233	-73.923	1534	US
+ziba kenar	Zībā Kenār		37.434	49.875	1522	IR
+barrio de san juan	Barrio de San Juan		19.414	-99.537	1520	MX
+barrio de canales	Barrio de Canales		19.373	-99.376	1505	MX
+port barrington	Port Barrington		42.243	-88.202	1504	US
+banner hill	Banner Hill		36.131	-82.425	1497	US
+cotatcu	Coțatcu		45.466	27.015	1489	RO
+yalıkoy	Yalıköy		41.481	28.298	1484	TR
+waniasso	Waniasso		10.452	-6.461	1476	CI
+медведитскии	Medveditskiy	Медведитский	50.785	44.713	1475	RU
+медведицкии	Medveditskiy	Медведицкий	50.785	44.713	1475	RU
+sao jorge	São Jorge		32.817	-16.900	1473	PT
+جدول ترکی	Jadval-e Torkī	جدول ترکی	29.270	51.908	1471	IR
+potterspury	Potterspury		52.083	-0.897	1453	GB
+barrio los tules	Barrio los Tules		19.429	-100.075	1451	MX
+lessolo	Lessolo		45.478	7.816	1443	IT
+sezela	Sezela		-30.406	30.681	1441	ZA
+temelec	Temelec		38.267	-122.493	1441	US
+vignole olmi	Vignole-Olmi		43.867	10.990	1440	IT
+saint sauveur lendelin	Saint-Sauveur-Lendelin		49.130	-1.414	1438	FR
+potters village	Potters Village		17.113	-61.820	1433	AG
+dakoulitrohoin	Dakoulitrohoin		5.971	-5.597	1428	CI
+گيو شاييكی	Shūrekī	گيو شائيكی	28.834	51.201	1415	IR
+گيو شوييكی	Shūrekī	گيو شوئيكی	28.834	51.201	1415	IR
+گيو شوركی	Shūrekī	گيو شورَكی	28.834	51.201	1415	IR
+agbanou	Agbanou		7.811	-5.413	1412	CI
+paso de la mina 2da seccion barrial	Paso de la Mina 2da. Sección (Barrial)		17.953	-93.691	1407	MX
+bouyabo	Bouyabo		7.444	-4.212	1403	CI
+barranco	Barranco		9.520	-82.704	1398	PA
+lessona	Lessona		45.587	8.194	1392	IT
+real de catorce	Real de Catorce		23.690	-100.887	1392	MX
+bettange sur mess	Bettange-sur-Mess		49.576	5.984	1385	LU
+بدرس	Budrus	بدرس	31.967	34.994	1380	PS
+barrio el vivero	Barrio el Vivero		19.453	-100.035	1371	MX
+kenar sar e bozorg	Kenār Sar-e Bozorg		37.309	49.791	1369	IR
+hinterleiten	Hinterleiten		48.165	15.967	1365	AT
+barraba	Barraba		-30.385	150.609	1362	AU
+barranco adentro	Barranco Adentro		9.532	-82.729	1349	PA
+puimayen	Puimayen		-33.774	-53.409	1346	UY
+piscu sadovei	Piscu Sadovei		43.877	23.937	1344	RO
+barrio de ensido	Barrio de Ensido		19.494	-99.374	1333	MX
+иогач	Iogach	Иогач	51.782	87.263	1324	RU
+barrio de san miguel	Barrio de San Miguel		19.643	-97.124	1323	MX
+barrio chiquichuca	Barrio Chiquichuca		19.321	-100.213	1322	MX
+auhagen	Auhagen		52.398	9.292	1321	DE
+barrackville	Barrackville		39.504	-80.167	1321	US
+barrio san diego	Barrio San Diego		17.279	-97.674	1317	MX
+boneh kenar	Boneh Kenār		36.653	52.505	1305	IR
+בסתן הגליל	Bustan HaGalil	בֻּסְתַּן הַגָּלִיל	32.951	35.083	1305	IL
+sadov	Sadov		50.267	12.897	1304	CZ
+pottes	Pottes		50.733	3.407	1297	BE
+barryville	Barryville		41.478	-74.911	1289	US
+ניר צבי	Nir Tsvi	ניר צבי	31.953	34.863	1286	IL
+san remo	San Remo		-38.525	145.376	1286	AU
+longeville en barrois	Longeville-en-Barrois		48.742	5.209	1285	FR
+deskle	Deskle		46.053	13.614	1279	SI
+barrio la teneria	Barrio la Tenería		19.694	-99.792	1275	MX
+barry	Barry		39.694	-91.039	1274	US
+hurt	Hurt		37.093	-79.296	1274	US
+медведевка	Medvedevka	Медведевка	45.884	34.556	1270	UA
+медведівка	Medvedevka	Медведівка	45.884	34.556	1270	UA
+palzem	Palzem		49.567	6.367	1269	DE
+agbangnassou	Agbangnassou		7.616	-5.011	1267	CI
+aus	Aus		-26.666	16.261	1263	NA
+barrio la joya	Barrio la Joya		19.420	-100.100	1252	MX
+barrio del cajon	Barrio del Cajón		19.391	-99.658	1242	MX
+baghu kenareh	Bāghū Kenāreh		36.793	54.031	1242	IR
+barrio sadop	Barrio Sadop		-31.534	-68.398	1239	AR
+багна	Bahna	Багна	48.224	25.232	1237	UA
+el remolino	El Remolino		20.389	-97.212	1225	MX
+new york mills	New York Mills		46.518	-95.376	1225	US
+la barra de colotepec	La Barra de Colotepec		15.824	-97.028	1224	MX
+la barreta	La Barreta		20.828	-100.506	1223	MX
+cumbre de barranca honda	Cumbre de Barranca Honda		16.732	-98.337	1219	MX
+south barre	South Barre		44.177	-72.506	1219	US
+barrio de arriba de san juan xoconusco	Barrio de Arriba de San Juan Xoconusco		19.320	-100.270	1216	MX
+temeni	Témeni		38.237	22.125	1213	GR
+bannivka	Bannivka		45.689	28.923	1211	UA
+olmito	Olmito		26.022	-97.534	1210	US
+dakota	Dakota		43.990	-89.357	1207	US
+bol shoye skuratovo	Bol’shoye Skuratovo		53.439	36.841	1200	RU
+port bannatyne	Port Bannatyne		55.857	-5.065	1200	GB
+sadowne	Sadowne		52.641	21.846	1200	PL
+bettingen	Bettingen		47.570	7.664	1189	CH
+remolinos	Remolinos		41.839	-1.178	1188	ES
+αλλη μερια	Álli Meriá	Άλλη Μεριά	39.370	22.983	1188	GR
+santiago mexquititlan barrio 4to	Santiago Mexquititlán Barrio 4to.		20.063	-100.068	1186	MX
+barraute	Barraute		48.433	-77.633	1180	CA
+camelia barrio la camelia	Camelia (Barrio la Camelia)		20.149	-98.722	1178	MX
+barranca de upia	Barranca de Upía		4.570	-72.967	1177	CO
+barrio de san isidro	Barrio de San Isidro		19.521	-99.959	1176	MX
+los barriles	Los Barriles		23.683	-109.700	1174	MX
+profesor roberto barrios	Profesor Roberto Barrios		17.326	-91.926	1173	MX
+san sebastian de las barrancas sur	San Sebastián de las Barrancas Sur		20.266	-99.936	1173	MX
+barrio nuevo de los muertos	Barrio Nuevo de los Muertos		16.893	-99.544	1171	MX
+cotaxtla	Cotaxtla		18.836	-96.396	1167	MX
+aliabad e kenar shahr	‘Alīābād-e Kenār Shahr		36.898	54.521	1163	IR
+barra de tecoanapa	Barra de Tecoanapa		16.509	-98.732	1162	MX
+molschleben	Molschleben		51.000	10.783	1162	DE
+kouta bouyya	Koûta Boûyya		11.016	41.962	1161	DJ
+barrio de san miguel	Barrio de San Miguel		18.931	-97.125	1145	MX
+el barrido	El Barrido		20.450	-99.191	1145	MX
+ohkay owingeh	Ohkay Owingeh		36.051	-106.069	1143	US
+cours les barres	Cours-les-Barres		47.025	3.032	1142	FR
+barrio costa oeste	Barrio Costa Oeste		-39.028	-67.841	1141	AR
+banner elk	Banner Elk		36.163	-81.871	1138	US
+עין יעקב	‘En Ya‘aqov	עֵין יַעֲקֹב	33.010	35.231	1137	IL
+ban nasang	Ban Nasang		16.904	104.767	1131	LA
+barrio de boyecha	Barrio de Boyecha		19.708	-99.684	1130	MX
+agbakro	Agbakro		7.762	-3.970	1121	CI
+barranca de otates barranca de otatan	Barranca de Otates (Barranca de Otatán)		20.268	-103.665	1117	MX
+barrio el boncho	Barrio el Boncho		19.426	-100.106	1114	MX
+barra de cazones	Barra de Cazones		20.723	-97.203	1111	MX
+rincon de barrabas	Rincón de Barrabás		19.006	-96.536	1110	MX
+auhausen	Auhausen		49.008	10.622	1107	DE
+ban nape	Ban Napè		18.305	105.072	1107	LA
+potter lake	Potter Lake		42.822	-88.349	1107	US
+noaillan	Noaillan		44.480	-0.366	1105	FR
+خانلوک	Khānkūk	خانلوک	34.031	58.110	1099	IR
+barrancas	Barrancas		-36.823	-69.916	1098	AR
+loza de barrera	Loza de Barrera		20.984	-101.530	1096	MX
+barrancas y amate 3ra seccion	Barrancas y Amate 3ra. Sección		17.971	-92.762	1095	MX
+barrio de guadalupe del mezquitillo	Barrio de Guadalupe del Mezquitillo		20.944	-101.801	1084	MX
+el roble	El Roble		20.058	-98.758	1080	MX
+barra	Barra		56.980	-7.457	1078	GB
+san marco la catola	San Marco la Catola		41.525	15.006	1077	IT
+barrali	Barrali		39.475	9.102	1074	IT
+barrio de san miguel	Barrio de San Miguel		19.513	-99.955	1074	MX
+el robledo	El Robledo		39.219	-4.281	1074	ES
+bettendorf	Bettendorf		49.877	6.218	1072	LU
+dogancı	Doğancı		40.771	32.059	1067	TR
+trollenhagen	Trollenhagen		53.607	13.291	1064	DE
+han sur lesse	Han-sur-Lesse		50.127	5.186	1061	BE
+lugon et l ile du carnay	Lugon-et-l'Île-du-Carnay		44.956	-0.336	1060	FR
+bettola	Bettola		45.332	9.021	1052	IT
+el barrancon del tio blas el barrancon	El Barrancón del Tío Blas (El Barrancón)		25.016	-97.717	1050	MX
+hinterglemm	Hinterglemm		47.377	12.596	1047	AT
+doctor belisario dominguez la barra	Doctor Belisario Domínguez (La Barra)		15.889	-93.704	1043	MX
+llano de las flores barrio del hueso	Llano de las Flores (Barrio del Hueso)		19.436	-99.323	1039	MX
+ղռան	Shirak	Ղռան	40.840	43.916	1038	AM
+чалгары	Krasne	Чалгары́	45.140	34.095	1034	UA
+hinterberg	Hinterberg		47.361	15.070	1033	AT
+pottum	Pottum		50.600	8.000	1033	DE
+barrio tepetitlan emilio portes gil	Barrio Tepetitlán Emilio Portes Gil		19.653	-99.887	1032	MX
+barrio de san ramon	Barrio de San Ramón		19.374	-99.331	1031	MX
+las barrillas	Las Barrillas		18.185	-94.595	1031	MX
+barrio de puentecillas	Barrio de Puentecillas		19.536	-99.985	1027	MX
+cova barro	Cova Barro		0.315	6.738	1026	ST
+doxteje barrio primero	Doxteje Barrio Primero		19.960	-99.959	1020	MX
+sadove	Sadove		46.020	29.276	1020	UA
+barrio guadalupe	Barrio Guadalupe		8.870	-82.562	1019	PA
+soda bay	Soda Bay		39.001	-122.789	1016	US
+concepcion de la barranca	Concepción de la Barranca		15.167	-88.717	1014	HN
+bettingen	Bettingen		49.942	6.402	1013	DE
+barrio aztlan	Barrio Aztlán		20.466	-98.086	1010	MX
+don francisco	Don Francisco		20.904	-100.919	1010	MX
+barre	Barre		42.423	-72.105	1009	US
+barrouallie	Barrouallie		13.237	-61.273	1000	VC
+lendorf	Lendorf		46.835	13.430	987	AT
+alice town	Alice Town		25.728	-79.297	949	BS
+pieve d olmi	Pieve d'Olmi		45.090	10.124	914	IT
+doganpınar	Doğanpınar		36.843	37.618	908	TR
+lugovoye	Lugovoye		45.235	35.722	906	UA
+dogantepe	Doğantepe		40.598	35.604	880	TR
+kenansville	Kenansville		34.962	-77.962	870	US
+san cristobal de la barranca	San Cristóbal de la Barranca		21.045	-103.429	859	MX
+dakota city	Dakota City		42.722	-94.197	813	US
+govone	Govone		44.804	8.094	813	IT
+pottelsdorf	Pöttelsdorf		47.754	16.439	760	AT
+ceatalchioi	Ceatalchioi		45.283	28.783	744	RO
+sos del rey catolico	Sos del Rey Católico		42.497	-1.215	737	ES
+santa maria guelace	Santa María Guelacé		17.001	-96.603	735	MX
+fiumalbo dogana	Fiumalbo-Dogana		44.179	10.647	732	IT
+barrea	Barrea		41.755	13.991	722	IT
+villetta barrea	Villetta Barrea		41.776	13.939	652	IT
+bettona	Bettona		43.011	12.487	615	IT
+sadowie	Sadowie		50.853	21.369	600	PL
+trpanj	Trpanj		43.008	17.275	594	HR
+llado	Lladó		42.248	2.814	580	ES
+carrascal de barregas	Carrascal de Barregas		40.979	-5.762	567	ES
+alicun de ortega	Alicún de Ortega		37.609	-3.136	566	ES
+cotaruse	Cotaruse		-14.416	-73.205	539	PE
+robleda	Robleda		40.385	-6.607	533	ES
+druzbice	Drużbice		51.464	19.394	530	PL
+lend	Lend		47.299	13.052	526	AT
+barruecopardo	Barruecopardo		41.072	-6.664	519	ES
+barrado	Barrado		40.085	-5.881	515	ES
+robleda cervantes	Robleda-Cervantes		42.082	-6.594	475	ES
+robledillo de trujillo	Robledillo de Trujillo		39.270	-5.980	462	ES
+robledo	Robledo		38.758	-2.450	420	ES
+cotaparaco	Cotaparaco		-9.994	-77.588	395	PE
+robledollano	Robledollano		39.610	-5.509	380	ES
+olmillos de castro	Olmillos de Castro		41.732	-5.968	368	ES
+alice superiore	Alice Superiore		45.461	7.779	352	IT
+remondo	Remondo		41.341	-4.484	329	ES
+robledillo de la vera	Robledillo de la Vera		40.101	-5.589	314	ES
+cotai	Cotai		22.141	113.563	300	MO
+hintersee	Hintersee		47.700	13.283	284	AT
+monte giberto	Monte Giberto		43.091	13.631	273	IT
+potting	Pötting		48.283	13.771	266	AT
+alice bel colle	Alice Bel Colle		44.726	8.451	263	IT
+tiquillaca	Tiquillaca		-15.797	-70.187	261	PE
+alicun	Alicún		36.966	-2.602	251	ES
+bannio	Bannio		45.984	8.146	247	IT
+bettborn	Bettborn		49.795	5.941	231	LU
+բառոժ	Arevut	Բառոժ	40.364	43.810	226	AM
+barroman	Barromán		41.065	-4.931	221	ES
+robliza de cojos	Robliza de Cojos		40.868	-5.978	221	ES
+el barrito	El Barrito		7.959	-80.948	212	PA
+barracas	Barracas		40.017	-0.683	183	ES
+barrachina	Barrachina		40.897	-1.139	170	ES
+robledillo de gata	Robledillo de Gata		40.322	-6.471	150	ES
+castillejo de robledo	Castillejo de Robledo		41.559	-3.497	148	ES
+pinilla de los barruecos	Pinilla de los Barruecos		41.918	-3.304	134	ES
+robledillo de mohernando	Robledillo de Mohernando		40.851	-3.232	122	ES
+robledo de corpes	Robledo de Corpes		41.118	-2.950	107	ES
+robladillo	Robladillo		41.608	-4.910	106	ES
+hurtumpascual	Hurtumpascual		40.692	-5.114	102	ES
+robledillo de la jara	Robledillo de la Jara		40.951	-3.522	102	ES
+barrios de colina	Barrios de Colina		42.396	-3.460	75	ES
+hinterrhein	Hinterrhein		46.533	9.200	61	CH
+barranco colorado	Barranco Colorado		8.388	-80.637	52	PA
+gejuelo del barro	Gejuelo del Barro		41.076	-6.123	50	ES
+mianos	Mianos		42.585	-0.955	45	ES
+olmillos de muno	Olmillos de Muñó		42.203	-3.939	39	ES
+barriopedro	Barriopedro		40.790	-2.752	33	ES
+barrio de muno	Barrio de Muñó		42.176	-4.007	32	ES

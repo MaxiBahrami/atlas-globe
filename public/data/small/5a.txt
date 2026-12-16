@@ -1,0 +1,437 @@
+ATWN-SMALL	1	90
+περγαμος	Pérgamos	Πέργαμος	35.042	33.708	15000	CY
+pallini	Pallíni		38.005	23.883	14808	GR
+西環	Sai Wan	西環	22.281	114.126	14650	HK
+bemidji	Bemidji		47.474	-94.880	14594	US
+pallikere	Pallikere		12.406	75.040	14334	IN
+gibsonton	Gibsonton		27.854	-82.383	14234	US
+الماية	Al Māyah	الماية	32.802	12.879	14203	LY
+石鱼	Shiyu	石鱼	29.772	106.093	14050	CN
+lys lez lannoy	Lys-lez-Lannoy		50.667	3.217	13803	FR
+mebane	Mebane		36.096	-79.267	13698	US
+the boldons	The Boldons		54.943	-1.453	13567	GB
+青龙场	Gaoping	青龙场	29.841	105.667	13523	CN
+usingen	Usingen		50.336	8.537	13511	DE
+ongkharak	Ongkharak		14.120	101.001	13338	TH
+kirodimalnagar	Kirodimalnagar		21.927	83.332	13102	IN
+bardstown	Bardstown		37.809	-85.467	13091	US
+heist	Heist		51.339	3.239	12951	BE
+龙溪	Longxi	龙溪	29.470	108.516	12692	CN
+pelham	Pelham		42.735	-71.325	12676	US
+befla	Bèfla		7.212	-6.140	12604	CI
+razlog	Razlog		41.886	23.467	12486	BG
+سنگان	Sangān	سنگان	34.399	60.258	12443	IR
+pallappalaiyam	Pallappālaiyam		10.995	77.084	11910	IN
+ново село	Novo Selo	Ново Село	41.415	22.883	11818	MK
+guspini	Guspini		39.540	8.635	11704	IT
+ஓரசச	Orchha	ஓர்ச்சா	25.352	78.640	11511	IN
+قبة	Qibah	قبة	27.403	44.328	11506	SA
+guezon tahouake	Guézon-Tahouaké		7.076	-7.187	11438	CI
+smyrna	Smyrna		39.300	-75.605	11319	US
+banxi	Banxi		28.734	108.817	11164	CN
+palleja	Pallejà		41.424	1.995	11134	ES
+waku kungo	Waku Kungo		-11.357	15.117	10970	AO
+庙溪	Miaoxi	庙溪	29.050	108.459	10955	CN
+ayer molek	Ayer Molek		2.203	102.317	10792	MY
+janpur	Jānpur		25.296	84.879	10614	IN
+saint remy de provence	Saint-Rémy-de-Provence		43.788	4.832	10562	FR
+ام الارانب	Umm al Arānib	أم الأرانب	26.134	14.737	10493	LY
+annfield plain	Annfield Plain		54.857	-1.738	10406	GB
+norfolk	Norfolk		42.120	-71.325	10386	US
+bogen	Bogen		48.911	12.690	10259	DE
+ying airike	Ying'airike		37.255	79.900	10253	CN
+yak airike	Yak'airike		38.196	76.965	10204	CN
+kungsangen	Kungsängen		59.479	17.748	10151	SE
+aniche	Aniche		50.330	3.253	10108	FR
+san juan de opoa	San Juan de Opoa		14.779	-88.696	9709	HN
+pallattur	Pallattūr		10.146	78.803	9580	IN
+kirovskiy	Kirovskiy		45.092	133.501	9467	RU
+deganwy	Deganwy		53.304	-3.827	9429	GB
+the blue mountains	The Blue Mountains		44.558	-80.458	9390	CA
+al bardiyah	Al Bardīyah		31.756	25.085	9149	LY
+διον	Díon	Δίον	40.172	22.485	9067	GR
+бачко петрово село	Bačko Petrovo Selo	Бачко Петрово Село	45.707	20.079	8959	RS
+pallipattu	Pallipattu		13.339	79.445	8912	IN
+pomichna	Pomichna		48.240	31.409	8750	UA
+ام الرزم	Umm ar Rizam	أم الرزم	32.533	23.009	8742	LY
+heishan	Heishan		28.917	107.001	8612	CN
+kißlegg	Kißlegg		47.789	9.884	8604	DE
+زنگی اباد	Zangīābād	زنگی آباد	30.410	56.917	8568	IR
+barda	Barda		56.927	55.592	8279	RU
+kupyansk vuzlovyi	Kupyansk-Vuzlovyi		49.671	37.643	8212	UA
+pismo beach	Pismo Beach		35.143	-120.641	8162	US
+degache	Degache		33.976	8.208	8134	TN
+saint remy les chevreuse	Saint-Rémy-lès-Chevreuse		48.707	2.077	8072	FR
+bouoissue	Bouoissué		6.963	-3.232	8044	CI
+laikit laikit ii dimembe	Laikit, Laikit II (Dimembe)		1.488	124.974	8000	ID
+барвенково	Barvinkove	Барвенково	48.905	37.023	7840	UA
+барвинкове	Barvinkove	Барвинкове	48.905	37.023	7840	UA
+барвінкове	Barvinkove	Барвінкове	48.905	37.023	7840	UA
+kirovsk	Kirovsk		53.270	29.471	7806	BY
+вилкове	Vylkove	Вилкове	45.403	29.587	7712	UA
+вилково	Vylkove	Вилково	45.403	29.587	7712	UA
+вилків	Vylkove	Вилків	45.403	29.587	7712	UA
+kirov	Kirov		37.819	68.859	7696	TJ
+minas do leao	Minas do Leão		-30.140	-52.045	7505	BR
+bemis	Bemis		42.369	-71.204	7472	US
+hurbanovo	Hurbanovo		47.870	18.192	7472	SK
+υψωνας	Ýpsonas	Ύψωνας	34.688	32.962	7348	CY
+красное село	Krasnosel’skiy	Красное Село	53.265	24.424	7300	BY
+the belcher s	The Belcher's		22.285	114.133	7265	HK
+थनजल	Thenzawl	थेनज़ौल	23.317	92.750	7259	IN
+ಥನ ಜಲ	Thenzawl	ಥೆನ್‍ಜ಼ಾಲ್	23.317	92.750	7259	IN
+moletai	Molėtai		55.225	25.417	7243	LT
+natun pallanpara	Natun Pallānpāra		20.865	92.292	7142	BD
+яр	Yar	Яр	58.246	52.105	7122	RU
+bardestan	Bardestān		27.873	51.961	7112	IR
+pelham	Pelham		40.910	-73.808	7048	US
+ulmeni	Ulmeni		47.467	23.300	7047	RO
+in guezzam	In Guezzam		19.574	5.768	7045	DZ
+جوزدان	Jowzdān	جوزدان	32.556	51.373	6998	IR
+kenwood	Kenwood		39.211	-84.367	6981	US
+tasqala	Tasqala		51.111	50.295	6980	KZ
+diacohou sud	Diacohou-Sud		6.788	-5.871	6900	CI
+mole	Mole		37.690	100.726	6843	CN
+gibsons	Gibsons		49.395	-123.506	6821	CA
+rudravati	Rudrāvati		10.874	77.410	6807	IN
+gibsonville	Gibsonville		36.106	-79.542	6773	US
+ekangar sarai	Ekangar Sarai		25.223	85.230	6672	IN
+lannemezan	Lannemezan		43.125	0.384	6606	FR
+pallippadai	Pallippadai		11.410	79.707	6369	IN
+松前町	Matsumae	松前町	41.427	140.103	6260	JP
+boqueirao do leao	Boqueirão do Leão		-29.304	-52.429	6247	BR
+ban xamtai	Ban Xamtai		19.990	104.635	6244	LA
+les essarts le roi	Les Essarts-le-Roi		48.717	1.901	6213	FR
+lai kok estate	Lai Kok Estate		22.332	114.157	6200	HK
+saint remy	Saint-Rémy		46.763	4.839	6046	FR
+palle	Palle		15.467	74.083	6043	IN
+bardowick	Bardowick		53.294	10.388	6026	DE
+ecroignard	Ecroignard		-20.229	57.743	5952	MU
+kirovskaya	Kirovskaya		46.975	40.040	5918	RU
+kungsor	Kungsör		59.422	16.097	5885	SE
+тирлянскии	Tirlyanskiy	Тирлянский	54.211	58.581	5758	RU
+pal lahara	Pāl Laharā		21.434	85.192	5749	IN
+engis	Engis		50.582	5.399	5737	BE
+subkhankulovo	Subkhankulovo		54.557	53.812	5674	RU
+زيرين اباد	Zarrīn Rūd	زيرين آباد	35.759	48.478	5664	IR
+διονυσος	Diónysos	Διόνυσος	38.105	23.879	5651	GR
+東日本橋	Higashi-nihombashi	東日本橋	35.693	139.786	5628	JP
+ciudad coahuila kilometro cincuenta y siete	Ciudad Coahuila (Kilómetro Cincuenta y Siete)		32.196	-115.002	5617	MX
+finderne	Finderne		40.563	-74.578	5600	US
+pelham manor	Pelham Manor		40.895	-73.807	5594	US
+jan phyl village	Jan-Phyl Village		28.018	-81.770	5573	US
+bardol	Bardol		21.382	83.594	5441	IN
+new norfolk	New Norfolk		-42.783	147.059	5366	AU
+engineer	Engineer		-0.605	36.576	5324	KE
+differdange	Differdange		49.524	5.891	5296	LU
+ulmeni	Ulmeni		44.150	26.717	5285	RO
+جبا	Jabā	جبا	33.163	35.926	5281	SY
+alpnach	Alpnach		46.942	8.272	5218	CH
+moghanjuq	Moghānjūq		38.233	44.768	5209	IR
+findimanou	Findimanou		6.832	-4.083	5194	CI
+辛庄	Xinzhuang	辛庄	39.025	117.344	5191	CN
+hesabettu	Hēsabettu		12.719	74.887	5179	IN
+قوشه قشلاق	Qeshlāq-e Malārd	قوشِه قِشلاق	35.642	50.978	5110	IR
+tumcon ilawod	Tumcon Ilawod		10.917	122.667	5067	PH
+ام الطمیر	Ām Ālṭamīr	ام الطمیر	31.250	48.555	5004	IR
+بحمدون	Bhamdoûn el Mhatta	بحمدون	33.809	35.660	5000	LB
+pallippattu	Pallippattu		12.479	78.546	4998	IN
+mons lez liege	Mons-lez-Liège		50.623	5.456	4936	BE
+στυλιδα	Stylída	Στυλίδα	38.917	22.617	4892	GR
+στυλις	Stylída	Στυλίς	38.917	22.617	4892	GR
+bardolino	Bardolino		45.541	10.733	4873	IT
+пятницкое	Pyatnitskoye	Пятницкое	50.423	37.827	4855	RU
+казталовка село	Kaztalovka	Казталовка Село	49.767	48.689	4825	KZ
+κοκκινοτριμιθια	Kokkinotrimithiá	Κοκκινοτριμιθιά	35.153	33.200	4817	CY
+dzoragyugh	Dzoragyugh		40.168	45.194	4789	AM
+опово	Opovo	Опово	45.052	20.430	4769	RS
+станционно ояшинскии	Stantsionno-Oyashinskiy	Станционно-Ояшинский	55.466	83.825	4689	RU
+lannilis	Lannilis		48.570	-4.522	4686	FR
+赤名	Akana	赤名	35.000	132.717	4577	JP
+gibsonia	Gibsonia		28.115	-81.974	4571	US
+kobylnica	Kobylnica		54.440	16.998	4500	PL
+les essarts	Les Essarts		46.774	-1.230	4483	FR
+la pobla llarga	La Pobla Llarga		39.083	-0.467	4482	ES
+geinsheim	Geinsheim		49.882	8.396	4460	DE
+ecrouves	Écrouves		48.680	5.843	4410	FR
+kobyzhcha	Kobyzhcha		50.829	31.504	4332	UA
+bayt ur at tahta	Bayt ‘Ūr at Taḩtā		31.896	35.082	4313	PS
+زنگی اباد	Zangīābād	زنگی آباد	29.976	52.854	4273	IR
+jiawa airikecun	Jiawa Airikecun		38.168	85.510	4235	CN
+ام القطين	Umm al Qiţţayn	أم القطين	32.314	36.628	4225	JO
+барвиха	Barvikha	Барвиха	55.742	37.279	4193	RU
+usini	Usini		40.664	8.539	4186	IT
+bardubhi	Bardubhi		23.732	86.347	4185	IN
+زنگیان	Zangīyān	زنگیان	27.335	62.378	4159	IR
+bardonia	Bardonia		41.110	-73.996	4108	US
+fort gibson	Fort Gibson		35.798	-95.251	4083	US
+bardai	Bardaï		21.355	17.002	4078	TD
+bogense	Bogense		55.567	10.089	4059	DK
+лазещина	Lazeshchyna	Лазещина	48.274	24.416	4008	UA
+els pallaresos	els Pallaresos		41.175	1.271	3991	ES
+hozhuly	Hozhuly		49.609	34.452	3951	UA
+hesar kharvan	Ḩeşār Kharvān		36.208	50.221	3949	IR
+большое село	Bol’shoye Selo	Большое Село	57.718	38.933	3885	RU
+molenhoek	Molenhoek		51.711	5.368	3745	NL
+tasquillo	Tasquillo		20.548	-99.312	3744	MX
+کارچان	Kārchān	کارچان	34.100	49.933	3743	IR
+akunk	Akunk		40.157	45.726	3712	AM
+pelham	Pelham		31.128	-84.153	3708	US
+saint remy sur avre	Saint-Rémy-sur-Avre		48.761	1.245	3695	FR
+neuville saint remy	Neuville-Saint-Rémy		50.186	3.224	3667	FR
+kungshamn	Kungshamn		58.363	11.259	3657	SE
+ولتان	Owltān	ولتان	39.607	47.770	3622	IR
+sompolno	Sompolno		52.388	18.503	3610	PL
+sloan	Sloan		42.893	-78.794	3601	US
+равно село	Ravno Selo	Равно-Село	45.450	19.621	3574	RS
+рівне село	Ravno Selo	Рівне Село	45.450	19.621	3574	RS
+molenbeersel	Molenbeersel		51.170	5.738	3551	BE
+gibson	Gibson		34.884	-92.236	3543	US
+kobyletska polyana	Kobyletska Polyana		48.061	24.072	3483	UA
+lanna	Lanna		17.696	121.700	3439	PH
+palling	Palling		48.002	12.637	3416	DE
+gibson city	Gibson City		40.458	-88.385	3409	US
+σερβια	Sérvia	Σέρβια	40.180	21.994	3390	GR
+molenstede	Molenstede		51.004	5.013	3374	BE
+skudeneshavn	Skudeneshavn		59.149	5.259	3334	NO
+လကပဂ	Let Pan Gwa	လက်ပံဂွ	16.762	96.067	3309	MM
+ulmeni	Ulmeni		45.067	26.650	3283	RO
+ulmen	Ulmen		50.209	6.979	3265	DE
+σιταγροι	Sitagroí	Σιταγροί	41.111	24.028	3240	GR
+mole saint nicolas	Môle Saint-Nicolas		19.808	-73.378	3224	HT
+чента	Čenta	Чента	45.108	20.389	3192	RS
+bolheim	Bolheim		48.631	10.150	3180	DE
+sloatsburg	Sloatsburg		41.155	-74.193	3135	US
+kobylin	Kobylin		51.716	17.227	3130	PL
+enginalan	Enginalan		39.961	44.031	3096	TR
+كهستك	Kūhestak	كُّهَستَك	26.802	57.027	3060	IR
+kirovskiy	Kirovskiy		51.417	36.667	3043	RU
+کتیج	Kotīj	کتیج	26.723	59.135	3016	IR
+trypillia	Trypillia		50.118	30.781	3000	UA
+bardonecchia	Bardonecchia		45.075	6.699	2962	IT
+pallevada	Pallevāda		16.578	81.295	2955	IN
+dzoraghbyur	Dzoraghbyur		40.200	44.634	2948	AM
+slusovice	Slušovice		49.248	17.802	2929	CZ
+коинаре	Koynare	Койнаре	43.350	24.133	2926	BG
+старе село	Stare Selo	Старе Село	51.613	27.131	2880	UA
+старое село	Stare Selo	Старое Село	51.613	27.131	2880	UA
+bardsey	Bardsey		53.885	-1.445	2876	GB
+don pedro	Don Pedro		15.885	120.430	2854	PH
+pruhonice	Průhonice		50.000	14.550	2846	CZ
+løding	Løding		67.301	14.739	2835	NO
+pedra mole	Pedra Mole		-10.617	-37.687	2778	BR
+bardo	Bardo		50.506	16.740	2763	PL
+ام النصر	Umm an Naşr	أم النصر	31.561	34.519	2763	PS
+اقداش	Āqdāsh	آقداش	34.250	49.171	2763	IR
+gibsonia	Gibsonia		40.630	-79.969	2733	US
+темкино	Tëmkino	Тёмкино	55.109	35.014	2692	RU
+heist	Heist		53.654	9.660	2675	DE
+insiza	Insiza		-19.783	29.200	2645	ZW
+diomandougou	Diomandougou		8.838	-6.859	2644	CI
+cuauhtemoc campo cinco	Cuauhtémoc (Campo Cinco)		27.433	-110.017	2629	MX
+ha ateiho	Ha'ateiho		-21.178	-175.233	2627	TO
+ganoufla	Ganoufla		6.757	-6.104	2587	CI
+le pallet	Le Pallet		47.138	-1.336	2574	FR
+rudraprayag	Rudraprayāg		30.285	78.984	2571	IN
+gibsonburg	Gibsonburg		41.385	-83.320	2564	US
+staggia	Staggia		43.422	11.184	2548	IT
+bouobly	Bouobly		7.132	-7.270	2485	CI
+ekangen	Ekängen		58.467	15.633	2485	SE
+kungtad	Kungtad		5.557	120.847	2464	PH
+pegeia	Pégeia		34.884	32.382	2462	CY
+cruquius	Cruquius		52.336	4.635	2455	NL
+kobylanka	Kobylanka		49.669	21.223	2443	PL
+akunk	Akunk		40.267	44.686	2396	AM
+guezem	Guézem		6.265	-6.191	2360	CI
+bardeh	Bārdeh		32.569	50.524	2356	IR
+julbach	Julbach		48.254	12.958	2317	DE
+pomi	Pomi		47.700	23.317	2312	RO
+سنگاچین	Sangāchīn	سنگاچین	37.517	49.311	2305	IR
+the bight settlements	The Bight Settlements		21.780	-72.204	2288	TC
+喜茂別	Kimobetsu	喜茂別	42.790	140.935	2286	JP
+chianchitta pallio	Chianchitta-Pallio		37.821	15.253	2267	IT
+les irois	Les Irois		18.405	-74.453	2265	HT
+opusztaszer	Ópusztaszer		46.486	20.087	2260	HU
+les epesses	Les Epesses		46.883	-0.900	2255	FR
+cinco de mayo	Cinco de Mayo		24.101	-104.573	2249	MX
+kirovskiy	Kirovskiy		45.846	48.125	2249	RU
+gievres	Gièvres		47.278	1.669	2214	FR
+cinco de mayo	Cinco de Mayo		25.850	-108.959	2185	MX
+osi	Ősi		47.147	18.188	2146	HU
+စခမက	Sa Khan Gyi	စခမ်းကြီး	17.123	96.220	2140	MM
+оксовскии	Oksovskiy	Оксовский	62.606	39.898	2123	RU
+старе село	Stare Selo	Старе Село	49.708	24.193	2119	UA
+старое село	Stare Selo	Старое Село	49.708	24.193	2119	UA
+старе село	Stare Selo	Старе Село	50.826	34.809	2079	UA
+стари село	Stare Selo	Стари Село	50.826	34.809	2079	UA
+les eglisottes et chalaures	Les Églisottes-et-Chalaures		45.098	-0.039	2073	FR
+hesamabad	Ḩesāmābād		34.738	48.007	2045	IR
+guezon gbean	Guézon-Gbéan		7.293	-7.306	2044	CI
+yabian	Yabian		22.742	113.812	2002	CN
+kobyla gora	Kobyla Góra		51.379	17.838	2000	PL
+kobyli	Kobylí		48.933	16.892	1983	CZ
+lanna	Lanna		49.350	35.259	1981	UA
+lødingen	Lødingen		68.414	15.996	1976	NO
+remy	Remy		49.433	2.717	1964	FR
+kaanapali landing	Kaanapali Landing		20.931	-156.688	1943	US
+subkowy	Subkowy		54.002	18.769	1941	PL
+heisterbacherrott	Heisterbacherrott		50.696	7.234	1925	DE
+gutenzell hurbel	Gutenzell-Hürbel		48.117	9.983	1922	DE
+cinco de mayo	Cinco de Mayo		20.132	-97.630	1893	MX
+findon	Findon		50.868	-0.407	1886	GB
+stagecoach	Stagecoach		39.374	-119.374	1874	US
+san pablo anicano	San Pablo Anicano		18.124	-98.085	1865	MX
+دير العسل الفوقا	Dayr al ‘Asal al Fawqā	دير العسل الفوقا	31.468	34.938	1859	PS
+tahtakopru	Tahtaköprü		41.101	35.001	1848	TR
+kungurtug	Kungurtug		50.598	97.525	1820	RU
+zrazkove	Zrazkove		48.560	39.221	1820	UA
+saint remy sur durolle	Saint-Rémy-sur-Durolle		45.888	3.593	1805	FR
+sailly lez lannoy	Sailly-lez-Lannoy		50.650	3.217	1804	FR
+new oxford	New Oxford		39.864	-77.056	1796	US
+nenady kirou	Nénady-Kirou		7.208	-7.415	1785	CI
+cincu	Cincu		45.917	24.800	1762	RO
+κοκκινη χανι	Kokkíni Cháni	Κοκκίνη Χάνι	35.328	25.258	1755	GR
+χανι του κοκκινη	Kokkíni Cháni	Χάνι του Κοκκίνη	35.328	25.258	1755	GR
+χανιον του κοκκινη	Kokkíni Cháni	Χάνιον του Κοκκίνη	35.328	25.258	1755	GR
+нове село	Nove Selo	Нове Село	48.118	22.886	1741	UA
+новое село	Nove Selo	Новое Село	48.118	22.886	1741	UA
+byrlivka	Byrlivka		50.084	32.075	1730	UA
+lannoy	Lannoy		50.667	3.210	1706	FR
+gensac la pallue	Gensac-la-Pallue		45.651	-0.253	1687	FR
+findern	Findern		52.870	-1.544	1669	GB
+bardney	Bardney		53.210	-0.324	1655	GB
+moghan	Moghān		36.376	54.957	1631	IR
+barda del medio	Barda del Medio		-38.726	-68.154	1627	AR
+bardalah	Bardalah		32.386	35.481	1612	PS
+横板桥镇	Hengbanqiao	横板桥镇	27.172	110.865	1610	CN
+kirove	Kirove		50.369	31.121	1605	UA
+bardia	Bardia		-33.978	150.863	1604	AU
+viamonte	Viamonte		-33.746	-63.097	1598	AR
+heisdorf	Heisdorf		49.672	6.142	1586	LU
+moulins engilbert	Moulins-Engilbert		46.988	3.811	1579	FR
+tahtakopru	Tahtaköprü		39.950	29.650	1575	TR
+ново село	Novo Selo	Ново Село	44.162	22.784	1574	BG
+drulingen	Drulingen		48.868	7.190	1571	FR
+саи утес	Say-Otes	Сай-Утес	44.328	53.532	1571	KZ
+элекмонар	Elekmonar	Элекмонар	51.459	85.988	1567	RU
+pont remy	Pont-Remy		50.050	1.917	1535	FR
+pont rhyd y cyff	Pont Rhyd-y-cyff		51.587	-3.636	1505	GB
+saint remy en rollat	Saint-Rémy-en-Rollat		46.183	3.391	1483	FR
+kobylnica	Kobylnica		52.446	17.076	1480	PL
+κοκκινοχωμα	Kokkinóchoma	Κοκκινόχωμα	40.927	24.308	1472	GR
+lannach	Lannach		46.946	15.337	1458	AT
+bardos	Bardos		43.475	-1.204	1453	FR
+hanza	Hanzā		29.301	57.190	1452	IR
+port gibson	Port Gibson		31.961	-90.984	1436	US
+πυλα	Pýla	Πύλα	35.005	33.689	1434	CY
+pelham	Pelham		42.393	-72.404	1428	US
+guezanenoufla	Guézanénoufla		6.821	-5.777	1416	CI
+ganovce	Gánovce		49.030	20.328	1416	SK
+thebarton	Thebarton		-34.915	138.572	1409	AU
+اق بلاغ اقداغ	Āq Bolāgh-e Āqdāgh	آق بلاغ آقداغ	35.612	48.442	1400	IR
+اق بلاغ اقداق	Āq Bolāgh-e Āqdāgh	آق بلاغ آقداق	35.612	48.442	1400	IR
+belver de cinca	Belver de Cinca		41.693	0.178	1381	ES
+bardello	Bardello		45.836	8.697	1377	IT
+lathus saint remy	Lathus-Saint-Rémy		46.334	0.958	1358	FR
+spycker	Spycker		50.969	2.322	1350	FR
+les echelles	Les Échelles		45.441	5.749	1345	FR
+les escoumins	Les Escoumins		48.352	-69.407	1339	CA
+le sequestre	Le Sequestre		43.911	2.118	1336	FR
+poblado cinco	Poblado Cinco		17.273	-94.551	1329	MX
+norfolk	Norfolk		44.801	-74.991	1327	US
+pallagorio	Pallagorio		39.308	16.908	1326	IT
+plan de ayala campo cinco	Plan de Ayala (Campo Cinco)		25.769	-109.041	1323	MX
+المازم	Al Māzim	المازم	23.402	56.283	1318	OM
+miguel leao	Miguel Leão		-5.681	-42.739	1318	BR
+bardzrashen	Bardzrashen		40.085	44.580	1309	AM
+asagı kungut	Aşağı Küngüt		41.065	47.255	1298	AZ
+saint remy en mauges	Saint-Rémy-en-Mauges		47.272	-1.075	1298	FR
+smyrnove	Smyrnove		47.220	36.541	1291	UA
+bogei	Bogei		47.266	22.361	1288	RO
+aruch	Aruch		40.287	44.078	1284	AM
+daugai	Daugai		54.367	24.333	1279	LT
+tahtalıkaradut	Tahtalıkaradut		36.941	36.918	1272	TR
+degana	Degaña		42.940	-6.569	1270	ES
+nove sady	Nové Sady		48.417	17.982	1263	SK
+open stage	Open Stage		5.105	73.071	1258	MV
+alcolea de cinca	Alcolea de Cinca		41.719	0.117	1254	ES
+jougne	Jougne		46.763	6.388	1249	FR
+bardaklı	Bardaklı		39.688	44.068	1247	TR
+henvic	Henvic		48.632	-3.927	1247	FR
+great bardfield	Great Bardfield		51.948	0.436	1227	GB
+აჭანდარა	Ach’andara	აჭანდარა	43.189	40.719	1226	GE
+kenwood	Kenwood		36.315	-94.986	1224	US
+moledet	Moledet		32.587	35.440	1211	IL
+lens saint remy	Lens-Saint-Remy		50.651	5.132	1204	BE
+zequentic	Zequentic		16.717	-92.827	1201	MX
+سنگان	Sengān	سنگان	37.014	45.064	1198	IR
+rimetea	Rimetea		46.450	23.567	1191	RO
+dzorakap	Dzorakap		40.568	43.881	1187	AM
+albalate de cinca	Albalate de Cinca		41.725	0.152	1183	ES
+findochty	Findochty		57.697	-2.901	1180	GB
+pallanzeno	Pallanzeno		46.042	8.259	1176	IT
+molenbeek wersbeek	Molenbeek-Wersbeek		50.919	4.948	1162	BE
+pouru saint remy	Pouru-Saint-Remy		49.683	5.083	1153	FR
+saint julien molin molette	Saint-Julien-Molin-Molette		45.321	4.617	1152	FR
+heistenbach	Heistenbach		50.379	7.986	1145	DE
+smiłowo	Śmiłowo		53.136	16.921	1145	PL
+insingen	Insingen		49.300	10.167	1144	DE
+cinco de febrero	Cinco de Febrero		24.076	-104.504	1131	MX
+moghuyeh	Moghūyeh		26.605	54.509	1125	IR
+rud bardeh	Rūd Bardeh		37.188	49.697	1120	IR
+jodłowka wałki	Jodłówka-Wałki		50.050	21.133	1119	PL
+saint remy	Saint-Remy		50.696	5.704	1118	BE
+fublaines	Fublaines		48.938	2.937	1117	FR
+روش تزوريم	Rosh Ẕurim	روش تزوريم	31.668	35.126	1115	PS
+روش تزوریم	Rosh Ẕurim	روش تزوریم	31.668	35.126	1115	PS
+دهملا	Dehmollā	دهملا	36.275	54.762	1090	IR
+ده ملا	Dehmollā	دِهِ مُلّا	36.275	54.762	1090	IR
+molella	Molella		41.260	13.062	1090	IT
+արճիս	Archis	Արճիս	41.164	44.876	1088	AM
+lannon	Lannon		43.146	-88.166	1086	US
+bolhan	Bolhan		48.144	28.731	1082	UA
+quemper guezennec	Quemper-Guézennec		48.704	-3.106	1074	FR
+گرك	Gūrak Sādāt	گُّرَك	28.946	51.053	1066	IR
+saint remy	Saint-Rémy		48.940	-0.503	1065	FR
+torre pallavicina	Torre Pallavicina		45.446	9.877	1063	IT
+cincinnatus	Cincinnatus		42.542	-75.896	1056	US
+κοκκωνι	Kokkónion	Κοκκώνι	37.971	22.780	1056	GR
+κοκκωνιον	Kokkónion	Κοκκώνιον	37.971	22.780	1056	GR
+hanzinelle	Hanzinelle		50.296	4.556	1049	BE
+pallerone	Pallerone		44.205	10.003	1049	IT
+saint remy de maurienne	Saint-Rémy-de-Maurienne		45.400	6.267	1047	FR
+ka anapali	Kā‘anapali		20.929	-156.694	1045	US
+kenwood	Kenwood		38.414	-122.546	1028	US
+ban xepon	Ban Xèpôn		16.681	106.239	1019	LA
+dioman	Dioman		8.133	-7.545	1018	CI
+تقر تپه	Toqor Tappeh	تقر تپّه	36.861	54.647	1009	IR
+evionnaz	Evionnaz		46.181	7.022	1001	CH
+cortes de pallas	Cortes de Pallás		39.250	-0.933	999	ES
+stagno lombardo	Stagno Lombardo		45.075	10.089	997	IT
+pomiechowek	Pomiechówek		52.471	20.729	936	PL
+bardi	Bardi		44.631	9.729	923	IT
+lu	Lu		45.002	8.486	915	IT
+wielkie oczy	Wielkie Oczy		50.024	23.164	880	PL
+kirovo	Kirovo		45.221	35.842	807	UA
+cinco pinos	Cinco Pinos		13.230	-86.868	784	NI
+nur	Nur		52.668	22.322	760	PL
+kobylanka	Kobylanka		53.345	14.871	710	PL
+bardwell	Bardwell		36.871	-89.010	694	US
+pallare	Pallare		44.328	8.279	693	IT
+gibson	Gibson		33.233	-82.595	657	US
+vezdemarban	Vezdemarbán		41.655	-5.366	629	ES
+bardineto	Bardineto		44.190	8.135	577	IT
+zgornja kungota	Zgornja Kungota		46.639	15.615	535	SI
+cinctorres	Cinctorres		40.583	-0.217	512	ES
+the bottom	The Bottom		17.627	-63.250	488	BQ
+lesegno	Lesegno		44.401	7.969	450	IT
+bogen	Bogen		68.526	16.993	395	NO
+stagsden	Stagsden		52.130	-0.567	363	GB
+bardallur	Bardallur		41.684	-1.212	270	ES
+bard	Bard		45.609	7.745	135	IT
+cinco olivas	Cinco Olivas		41.340	-0.371	122	ES
+molino del pallone	Molino del Pallone		44.100	10.961	119	IT
+molezuelas de la carballeda	Molezuelas de la Carballeda		42.082	-6.187	81	ES
+cincovillas	Cincovillas		41.205	-2.818	39	ES
+aliud	Aliud		41.654	-2.253	31	ES
+rimella	Rimella		45.908	8.182	15	IT

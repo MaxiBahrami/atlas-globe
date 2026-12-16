@@ -1,0 +1,760 @@
+ATWN-NEAR	1	3022233
+Agliana	43.902	11.005	14561	IT
+Fucecchio	43.733	10.797	14479	IT
+Ponsacco	43.623	10.627	13683	IT
+Solaro	44.880	9.173	13409	IT
+Fiorenzuola d'Arda	44.924	9.913	13207	IT
+Monsummano Terme	43.867	10.813	12935	IT
+Castelfiorentino	43.610	10.968	12656	IT
+Calenzano	43.854	11.166	12623	IT
+Signa	43.794	11.104	12602	IT
+Rubiera	44.652	10.779	12001	IT
+Santa Croce sull'Arno	43.717	10.772	11685	IT
+Guastalla	44.912	10.662	11682	IT
+Pescia	43.887	10.688	11567	IT
+Varazze	44.364	8.596	11534	IT
+Lastra a Signa	43.770	11.113	11504	IT
+Lavagna	44.306	9.354	11455	IT
+Torre del Lago Puccini	43.829	10.289	11230	IT
+Arenzano	44.405	8.683	11226	IT
+Montelupo Fiorentino	43.730	11.010	11177	IT
+Nonantola	44.678	11.038	10867	IT
+Nervi	44.383	9.033	10484	IT
+Casalmaggiore	44.990	10.421	10438	IT
+Novellara	44.845	10.727	10393	IT
+Castelnovo ne'Monti	44.436	10.403	10046	IT
+Montignoso	44.024	10.173	10023	IT
+Ripa-Pozzi-Querceta-Ponterosso	43.978	10.204	9859	IT
+Quarrata	43.848	10.979	9805	IT
+Recco	44.362	9.144	9680	IT
+Albisola Superiore	44.339	8.510	9635	IT
+Ovada	44.637	8.642	9542	IT
+Altopascio	43.816	10.677	9413	IT
+Castellarano	44.518	10.737	9251	IT
+Maranello	44.531	10.869	9228	IT
+Pavullo nel Frignano	44.334	10.835	9063	IT
+Crevalcore	44.720	11.148	9017	IT
+Anzola dell'Emilia	44.542	11.205	8927	IT
+Cavriago	44.695	10.526	8912	IT
+Lerici	44.076	9.911	8793	IT
+Spilamberto	44.533	11.017	8770	IT
+Pieve a Nievole	43.881	10.800	8704	IT
+Gonzaga	44.952	10.819	8584	IT
+Montecchio Emilia	44.699	10.452	8482	IT
+Santa Margherita Ligure	44.335	9.212	8428	IT
+Castelfranco di Sotto	43.704	10.746	8291	IT
+Capanne-Prato-Cinquale	43.997	10.156	8270	IT
+Soliera	44.734	10.922	8251	IT
+Spicchio-Sovigliana	43.730	10.939	8249	IT
+Vaiano	43.968	11.124	8243	IT
+Santo Stefano di Magra	44.149	9.922	8153	IT
+Sant'Ilario d'Enza	44.759	10.447	8140	IT
+Noceto	44.810	10.177	8076	IT
+Castelnuovo Rangone	44.549	10.934	8064	IT
+Collecchio	44.752	10.215	7988	IT
+Serra Riccò	44.511	8.938	7879	IT
+Poggio A Caiano	43.814	11.052	7863	IT
+Bagnolo in Piano	44.764	10.674	7663	IT
+Forte dei Marmi	43.964	10.175	7656	IT
+Casalgrande	44.585	10.736	7451	IT
+Castelnovo di Sotto	44.813	10.567	7401	IT
+Borgo a Buggiano	43.875	10.735	7302	IT
+San Felice sul Panaro	44.837	11.138	7156	IT
+Sorbolo	44.846	10.444	7137	IT
+Colorno	44.926	10.374	7106	IT
+Colombiera-Molicciara	44.087	10.010	6945	IT
+Tirrenia	43.627	10.292	6790	IT
+Reggiolo	44.918	10.810	6753	IT
+Porcari	43.842	10.616	6732	IT
+Casano-Dogana-Isola	44.076	10.034	6704	IT
+Margine Coperta-Traversagna	43.880	10.757	6690	IT
+Cantagrillo-Casalguidi	43.869	10.914	6532	IT
+Santa Maria a Monte	43.708	10.692	6438	IT
+Spinetta Marengo	44.886	8.678	6392	IT
+Vecchiano-Nodica	43.783	10.384	6324	IT
+Montale	43.935	11.017	6316	IT
+Campogalliano	44.689	10.847	6234	IT
+San Casciano in Val di Pesa	43.660	11.185	6216	IT
+Cadelbosco di Sopra	44.766	10.599	6162	IT
+Fabbrico	44.872	10.809	6149	IT
+Pontasserchio	43.780	10.417	6132	IT
+Bazzano	44.502	11.087	6131	IT
+Veggia-Villalunga	44.561	10.756	6110	IT
+San Martino in Rio	44.734	10.785	6093	IT
+Cogoleto	44.390	8.647	5955	IT
+Ceparana-Carpena	44.167	9.883	5951	IT
+Seano	43.830	11.021	5944	IT
+Arcola	44.118	9.912	5941	IT
+Capraia e Limite	43.745	10.983	5920	IT
+Podenzano	44.955	9.683	5901	IT
+Langhirano	44.619	10.267	5894	IT
+Fornacette	43.670	10.585	5868	IT
+Pedemonte	44.503	8.926	5824	IT
+San Donnino	43.795	11.147	5772	IT
+Poggio Rusco	44.967	11.104	5769	IT
+Barberino di Mugello	43.999	11.237	5680	IT
+Novi di Modena	44.890	10.900	5679	IT
+Serravalle Scrivia	44.723	8.856	5672	IT
+Vicopisano	43.693	10.584	5593	IT
+Sant'Agata Bolognese	44.660	11.133	5591	IT
+Bibbiano	44.663	10.474	5571	IT
+Vernio	44.048	11.151	5535	IT
+Borgo Val di Taro	44.489	9.769	5466	IT
+Cavezzo	44.835	11.029	5464	IT
+Casarza Ligure	44.272	9.447	5439	IT
+Traversetolo	44.642	10.380	5406	IT
+Pontenure	44.998	9.791	5385	IT
+Albissola Marina	44.329	8.503	5314	IT
+Busalla	44.571	8.945	5216	IT
+Pontremoli	44.375	9.879	5208	IT
+Decima	44.710	11.230	5181	IT
+Lamporecchio	43.807	10.877	5179	IT
+Rio Saliceto	44.811	10.804	5167	IT
+Bientina	43.708	10.621	5121	IT
+Boretto	44.902	10.551	5106	IT
+Arquata Scrivia	44.688	8.887	4992	IT
+Castelnuovo di Garfagnana	44.113	10.405	4983	IT
+Camogli	44.349	9.155	4934	IT
+Medolla	44.847	11.068	4850	IT
+Ponte Buggianese	43.846	10.748	4850	IT
+Concordia sulla Secchia	44.913	10.988	4832	IT
+Carpaneto Piacentino	44.914	9.787	4802	IT
+Roveleto	44.963	9.854	4782	IT
+Castelnuovo Scrivia	44.979	8.882	4768	IT
+Poviglio	44.842	10.539	4726	IT
+Busseto	44.979	10.043	4711	IT
+Vergato	44.282	11.110	4697	IT
+Pegognaga	44.995	10.860	4676	IT
+Rivanazzano	44.929	9.014	4671	IT
+Campomorone	44.510	8.885	4669	IT
+Albinea	44.629	10.610	4540	IT
+Limite	43.745	10.980	4530	IT
+Calci	43.726	10.518	4529	IT
+Sala Baganza	44.716	10.226	4517	IT
+Celle Ligure	44.345	8.547	4510	IT
+Campagnola Emilia	44.839	10.765	4483	IT
+Crespellano	44.512	11.132	4438	IT
+Luzzara	44.959	10.690	4383	IT
+San Giorgio Piacentino	44.952	9.738	4353	IT
+San Rocco	43.823	10.861	4353	IT
+Monticelli Terme	44.729	10.394	4345	IT
+Aulla	44.206	9.979	4321	IT
+Ravarino	44.725	11.096	4291	IT
+Arceto	44.618	10.725	4285	IT
+San Secondo Parmense	44.922	10.230	4238	IT
+Tavarnuzze	43.710	11.217	4228	IT
+Felino	44.699	10.238	4226	IT
+Calderino	44.458	11.199	4214	IT
+Montespertoli	43.643	11.073	4196	IT
+Massa Finalese	44.852	11.214	4185	IT
+San Salvatore	44.331	9.355	4172	IT
+San Polo d'Enza	44.627	10.427	4158	IT
+Levanto	44.174	9.617	4135	IT
+Pozzolo Formigaro	44.799	8.784	4110	IT
+Castellazzo Bormida	44.844	8.579	4073	IT
+Montale	44.569	10.908	4066	IT
+Montecavolo	44.633	10.543	4051	IT
+Montopoli	43.674	10.750	4019	IT
+Marina di Pisa	43.673	10.273	4000	IT
+Santa Lucia	43.883	10.703	3985	IT
+Ponte dell'Olio	44.868	9.644	3984	IT
+Piumazzo	44.546	11.067	3940	IT
+Moglia	44.936	10.915	3918	IT
+Mercatale-San Quirico	44.044	11.152	3910	IT
+Fontanellato	44.882	10.176	3897	IT
+Pontecurone	44.959	8.933	3839	IT
+Lesignano de'Bagni	44.643	10.300	3825	IT
+San Polo	44.890	10.357	3820	IT
+Ceranesi	44.506	8.893	3762	IT
+Rivergaro	44.915	9.604	3762	IT
+Grizzana Morandi	44.258	11.153	3694	IT
+Cortemaggiore	44.992	9.928	3659	IT
+Bogliasco	44.381	9.069	3656	IT
+Rolo	44.885	10.860	3650	IT
+Castelvetro di Modena	44.504	10.947	3648	IT
+Salvaterra	44.599	10.769	3643	IT
+Porretta Terme	44.163	10.974	3632	IT
+Bastiglia	44.727	10.999	3606	IT
+Barbaricina	43.714	10.377	3600	IT
+Fossoli	44.822	10.890	3578	IT
+Prignano sulla Secchia	44.438	10.692	3551	IT
+Bomporto	44.734	11.037	3540	IT
+Sorbara	44.748	11.007	3505	IT
+Gualtieri	44.897	10.629	3461	IT
+Medesano	44.758	10.138	3456	IT
+Piano di Coreglia-Ghivizzano	44.033	10.517	3447	IT
+Magreta	44.600	10.800	3344	IT
+Masone	44.502	8.719	3316	IT
+Rovereto	44.834	10.952	3316	IT
+Soragna	44.927	10.120	3308	IT
+Cascine-La Croce	43.729	10.615	3304	IT
+Marano sul Panaro	44.459	10.969	3301	IT
+San Salvatore Monferrato	44.995	8.566	3266	IT
+Le Casine-Perignano-Spinelli	43.600	10.583	3263	IT
+Barga	44.073	10.478	3255	IT
+Serramazzoni	44.427	10.791	3232	IT
+San Cesario sul Panaro	44.564	11.035	3193	IT
+Bettola	44.778	9.609	3187	IT
+Montecalvoli	43.686	10.665	3171	IT
+Roteglia	44.484	10.688	3171	IT
+Calcinaia	43.684	10.617	3157	IT
+San Possidonio	44.874	10.981	3129	IT
+Corcagnano	44.721	10.303	3115	IT
+Stiava	43.897	10.318	3109	IT
+Vicarello	43.612	10.465	3106	IT
+San Mauro	43.794	11.125	3091	IT
+Bagni di Lucca	44.005	10.553	3090	IT
+Sale	44.979	8.810	3080	IT
+Villafranca in Lunigiana	44.298	9.953	3070	IT
+Fornovo di Taro	44.695	10.102	3029	IT
+Limidi	44.764	10.920	3009	IT
+Lugagnano Val d'Arda	44.823	9.828	2994	IT
+Stazione-Fornola	44.130	9.892	2990	IT
+Mantignano-Ugnano	43.782	11.170	2893	IT
+Viguzzolo	44.906	8.920	2892	IT
+Sori	44.373	9.105	2888	IT
+Pozza	44.526	10.892	2882	IT
+San Prospero	44.790	11.022	2874	IT
+Riale	44.483	11.233	2869	IT
+Ronco Scrivia	44.614	8.950	2853	IT
+Brescello	44.895	10.513	2839	IT
+San Damaso	44.601	10.974	2834	IT
+Migliarino	43.766	10.340	2807	IT
+Quattro Castella	44.635	10.474	2800	IT
+Campo Ligure	44.537	8.699	2783	IT
+Piano di Follo	44.164	9.862	2783	IT
+Castiglione dei Pepoli	44.143	11.160	2761	IT
+Strettoia	43.990	10.194	2722	IT
+Praticello	44.804	10.473	2704	IT
+Felegara	44.722	10.113	2702	IT
+Comeana	43.793	11.058	2683	IT
+Barco	44.688	10.496	2665	IT
+Casella	44.535	9.001	2662	IT
+Savignano sul Panaro	44.480	11.035	2658	IT
+Campo Tizzoro	44.040	10.852	2655	IT
+Ameglia	44.071	9.966	2617	IT
+Cintolese	43.846	10.826	2611	IT
+Fogliano	44.648	10.645	2607	IT
+Cerreto Guidi	43.759	10.882	2602	IT
+Moconesi	44.421	9.210	2561	IT
+Romito Magra	44.098	9.932	2558	IT
+Gallicano	44.058	10.442	2556	IT
+Rossiglione	44.564	8.670	2556	IT
+Pieve Ligure	44.375	9.094	2542	IT
+Campegine	44.781	10.528	2527	IT
+Baggiovara	44.604	10.863	2513	IT
+Camposanto	44.790	11.140	2503	IT
+Piano di Mommio	43.910	10.274	2457	IT
+Massenzatico	44.735	10.697	2411	IT
+Ponte Taro	44.829	10.210	2408	IT
+San Giuliano Terme	43.764	10.439	2394	IT
+Castell'Arquato	44.855	9.873	2392	IT
+Manesseno	44.478	8.928	2383	IT
+Calcara	44.547	11.134	2370	IT
+Vezzano sul Crostolo	44.602	10.545	2370	IT
+Asciano	43.752	10.465	2363	IT
+Fornaci di Barga	44.049	10.471	2357	IT
+Ciano d'Enza	44.600	10.410	2349	IT
+Osteria Nuova	44.585	11.237	2338	IT
+Basilicanova	44.698	10.352	2325	IT
+Gavi	44.686	8.807	2317	IT
+Varzi	44.823	9.198	2306	IT
+Bobbio	44.768	9.384	2260	IT
+Leivi	44.353	9.311	2218	IT
+Lentigione-Sorbolo a Mane	44.867	10.483	2218	IT
+Formica	44.468	11.013	2209	IT
+Baganzola	44.855	10.307	2205	IT
+Chiesina Uzzanese	43.839	10.720	2186	IT
+Mercatale	43.637	11.228	2167	IT
+Uscio	44.412	9.162	2163	IT
+Avegno	44.383	9.158	2151	IT
+Bedonia	44.504	9.635	2136	IT
+Zoagli	44.337	9.267	2126	IT
+Castelletto	44.440	11.065	2125	IT
+Buti	43.729	10.585	2100	IT
+Calerno	44.749	10.486	2093	IT
+Mulino	44.493	11.047	2089	IT
+Cenaia	43.606	10.536	2086	IT
+Cicagna	44.407	9.239	2057	IT
+Cadè-Gaida	44.739	10.516	2049	IT
+Ponte Ronca	44.502	11.190	2026	IT
+Stazzano	44.727	8.868	2021	IT
+Santa Vittoria	44.855	10.633	2003	IT
+Vignole Borbera	44.708	8.890	1979	IT
+Piano di Conca	43.894	10.295	1970	IT
+San Michele Tiorre	44.685	10.263	1970	IT
+Gello	43.754	10.424	1969	IT
+Cassine	44.752	8.529	1963	IT
+Stazione	43.915	11.014	1960	IT
+Vigolzone	44.914	9.669	1958	IT
+Alseno	44.898	9.964	1951	IT
+Moneglia	44.239	9.491	1920	IT
+Trecasali	44.937	10.273	1917	IT
+Metato	43.774	10.371	1911	IT
+Albiano Magra	44.176	9.916	1907	IT
+Valenzatico	43.867	10.965	1901	IT
+Basaluzzo	44.769	8.705	1891	IT
+Casina	44.510	10.500	1883	IT
+San Pierino	43.714	10.814	1881	IT
+Borghetto-Melara	44.099	9.991	1868	IT
+Carmignano	43.810	11.015	1865	IT
+Pianello Val Tidone	44.947	9.405	1856	IT
+Ventoso	44.586	10.688	1844	IT
+Litta Parodi-Cascinagrossa	44.873	8.712	1839	IT
+San Donato	43.703	10.788	1827	IT
+Podenzana	44.206	9.942	1819	IT
+Sissa	44.959	10.261	1805	IT
+Albareto	44.690	10.967	1791	IT
+San Giovanni-San Bernardino	44.793	9.609	1788	IT
+Pieve Fosciana	44.131	10.410	1785	IT
+Bargagli	44.447	9.094	1781	IT
+Forcoli	43.604	10.705	1780	IT
+Zocca	44.346	10.993	1773	IT
+Stabbia	43.783	10.835	1755	IT
+La Rotta	43.658	10.678	1754	IT
+Sciarborasca	44.402	8.615	1732	IT
+Cavallina	43.984	11.231	1729	IT
+Bagno	44.655	10.759	1714	IT
+Marzabotto	44.343	11.206	1698	IT
+Molare	44.618	8.600	1676	IT
+Orentano	43.779	10.659	1676	IT
+Dosolo	44.953	10.636	1667	IT
+Pozzale-Case Nuove	43.696	10.957	1665	IT
+Fanano	44.212	10.797	1664	IT
+Salice Terme	44.915	9.026	1663	IT
+Roncocesi	44.738	10.578	1662	IT
+Frugarolo	44.839	8.682	1658	IT
+Vicofertile	44.786	10.262	1654	IT
+San Michele dei Mucchietti	44.508	10.747	1649	IT
+Cassano Spinola	44.766	8.862	1648	IT
+Guiglia	44.424	10.961	1635	IT
+Solignano Nuovo	44.527	10.926	1632	IT
+Le Grazie	44.067	9.834	1628	IT
+Mele	44.446	8.749	1628	IT
+Sabbioneta	44.998	10.488	1624	IT
+Castelceriolo	44.917	8.694	1617	IT
+San Marcello Pistoiese	44.056	10.794	1610	IT
+Cerbaia	43.685	11.129	1606	IT
+Sambuca Pistoiese	44.104	11.000	1604	IT
+Bosco Marengo	44.824	8.680	1603	IT
+Mignanego	44.527	8.914	1603	IT
+Corsanico-Bargecchia	43.908	10.306	1595	IT
+Madonna dell'Acqua	43.743	10.375	1595	IT
+Poggetto	43.828	11.038	1588	IT
+Pratissolo	44.604	10.674	1586	IT
+Manzolino	44.596	11.100	1569	IT
+Niviano	44.940	9.629	1547	IT
+Mandrogne	44.863	8.747	1545	IT
+Catena	43.843	11.017	1542	IT
+Santa Maria della Versa	44.988	9.300	1534	IT
+Silvano d'Orba	44.686	8.672	1524	IT
+Cavazzona	44.573	11.119	1522	IT
+Vinci	43.781	10.924	1519	IT
+Borgo a Mozzano	43.979	10.545	1508	IT
+Cadelbosco di Sotto	44.801	10.616	1505	IT
+Ramiola	44.701	10.091	1496	IT
+Strevi	44.700	8.525	1495	IT
+Ginestra Fiorentina	43.709	11.074	1489	IT
+Felina	44.455	10.461	1478	IT
+San Marino	44.807	10.914	1456	IT
+Gorzano	44.516	10.880	1455	IT
+Agazzano	44.947	9.519	1452	IT
+Ponte della Venturina	44.130	10.991	1450	IT
+Puianello	44.626	10.564	1443	IT
+Vignole-Olmi	43.867	10.990	1440	IT
+Carasco	44.350	9.346	1439	IT
+Taneto	44.772	10.456	1437	IT
+San Romano in Garfagnana	44.169	10.347	1432	IT
+Solero	44.918	8.508	1426	IT
+La Scala	43.692	10.867	1420	IT
+Retorbido	44.950	9.037	1419	IT
+Pomponesco	44.931	10.594	1415	IT
+Varano De' Melegari	44.688	10.011	1408	IT
+Gaggio Montano	44.196	10.935	1407	IT
+Valmadonna	44.974	8.611	1394	IT
+Vezzano Ligure	44.141	9.887	1392	IT
+Filettole	43.813	10.402	1382	IT
+Monte San Giovanni	44.420	11.172	1382	IT
+Zeri	44.354	9.763	1382	IT
+Colombaro	44.552	10.896	1380	IT
+Riccò	44.700	10.121	1375	IT
+Uggia-Pazzera-Bizzarrino	43.834	10.832	1375	IT
+Monterosso al Mare	44.147	9.655	1372	IT
+Villarotta	44.925	10.744	1372	IT
+Monti	44.249	10.009	1369	IT
+Torriglia	44.518	9.158	1369	IT
+Montoggio	44.517	9.049	1359	IT
+Montese	44.270	10.945	1357	IT
+Caprara	44.775	10.512	1347	IT
+Fossa	44.923	11.024	1344	IT
+Quattro Strade	43.709	10.658	1338	IT
+Uliveto Terme	43.696	10.517	1337	IT
+Terrarossa	44.234	9.961	1334	IT
+Villanova	44.689	10.917	1331	IT
+Forche	44.636	10.573	1330	IT
+Malmantile	43.747	11.073	1327	IT
+Fivizzano	44.238	10.127	1323	IT
+Guasticce	43.598	10.409	1320	IT
+Berzantina	44.158	10.981	1315	IT
+Vigatto	44.720	10.330	1313	IT
+Carpineti	44.456	10.518	1311	IT
+San Vito-Cerreto	44.023	10.172	1311	IT
+Mezzanego	44.383	9.377	1303	IT
+Borzano	44.604	10.637	1289	IT
+Valle San Bartolomeo	44.950	8.640	1288	IT
+Mezzano Inferiore	44.913	10.458	1285	IT
+Gaggio	44.635	11.013	1280	IT
+Vicomoscano	44.975	10.450	1275	IT
+Piana Battolla	44.193	9.853	1269	IT
+San Giacomo delle Segnate	44.974	11.034	1264	IT
+Codisotto	44.983	10.727	1262	IT
+Fontevivo	44.859	10.173	1254	IT
+Castelletto d'Orba	44.685	8.704	1252	IT
+Valdottavo	43.942	10.481	1248	IT
+Codemondo-Quaresimo	44.691	10.551	1244	IT
+Sant'Antonio	44.366	10.836	1243	IT
+Predosa	44.750	8.656	1241	IT
+Savignone	44.564	8.987	1234	IT
+Quattro Strade	43.741	11.081	1233	IT
+Capriata d'Orba	44.728	8.691	1231	IT
+Migliarina	44.810	10.836	1229	IT
+Sestola	44.230	10.773	1229	IT
+Anchione	43.826	10.758	1223	IT
+Chiesino-Collodi	43.680	10.611	1222	IT
+Barba	43.883	10.976	1218	IT
+Prato	44.716	10.748	1218	IT
+San Romano	43.689	10.769	1215	IT
+Solara	44.772	11.093	1210	IT
+Villa Minozzo	44.365	10.465	1206	IT
+Carraia	43.895	11.182	1201	IT
+San Terenzo	44.085	9.897	1200	IT
+Il Romito	43.649	10.645	1197	IT
+Gabella	43.724	10.497	1196	IT
+Seravezza	43.995	10.227	1194	IT
+Marcignana	43.718	10.884	1191	IT
+Savigno	44.392	11.075	1184	IT
+Borgo Fornari-Pieve	44.589	8.937	1182	IT
+San Martino in Freddana-Monsagrati	43.909	10.438	1182	IT
+Marti	43.655	10.741	1173	IT
+Brugnato	44.237	9.725	1172	IT
+Campo	43.708	10.477	1168	IT
+Bondeno	44.936	10.860	1167	IT
+Avane	43.790	10.410	1157	IT
+Rivalta Bormida	44.710	8.552	1152	IT
+Argine	44.775	10.634	1146	IT
+Ponte A Elsa	43.689	10.893	1146	IT
+Val di Cava	43.638	10.649	1146	IT
+San Giuliano Vecchio	44.889	8.761	1145	IT
+San Polo	44.979	9.741	1137	IT
+Ozzano Taro	44.710	10.141	1130	IT
+Stazione Masotti	43.910	10.854	1128	IT
+Bergeggi	44.248	8.444	1120	IT
+Viano	44.545	10.624	1117	IT
+San Bartolomeo	44.674	10.539	1116	IT
+Sassello	44.480	8.494	1115	IT
+Alberi	44.748	10.330	1110	IT
+Basilicagoiano	44.705	10.405	1110	IT
+Sezzadio	44.785	8.573	1107	IT
+Porporano	44.753	10.351	1104	IT
+Isoverde	44.529	8.860	1097	IT
+Lama	44.307	10.731	1094	IT
+Pilastro	44.683	10.289	1091	IT
+San Vito	44.558	10.974	1091	IT
+Schivenoglia	44.995	11.073	1091	IT
+Spianate	43.811	10.715	1089	IT
+Montebello	45.000	9.103	1076	IT
+Gaiano	44.724	10.173	1074	IT
+Riccò del Golfo	44.154	9.764	1072	IT
+Piazza al Serchio-San Michele	44.185	10.297	1071	IT
+Riomaggiore	44.100	9.739	1067	IT
+Santa Croce Scuole	44.763	10.849	1066	IT
+Ca' di Sola	44.530	10.954	1061	IT
+Quarantoli	44.920	11.103	1059	IT
+Pallerone	44.205	10.003	1049	IT
+Berceto	44.509	9.991	1048	IT
+Godiasco Salice Terme	44.896	9.057	1043	IT
+Quargnento	44.946	8.488	1042	IT
+Treggiaia	43.623	10.673	1034	IT
+Palidano	44.972	10.779	1032	IT
+Volpedo	44.889	8.986	1027	IT
+Portovenere	44.051	9.834	1025	IT
+Orzignano	43.774	10.424	1020	IT
+Fellegara	44.611	10.697	1017	IT
+Lazzeretto	43.783	10.861	1010	IT
+Pitelli	44.095	9.885	1008	IT
+San Prospero	44.776	10.401	1008	IT
+Torrazza Coste	44.978	9.076	995	IT
+Casale	44.917	10.432	965	IT
+Villalvernia	44.814	8.855	953	IT
+Isola del Cantone	44.648	8.957	943	IT
+Pievepelago	44.205	10.617	939	IT
+Baiso	44.497	10.601	934	IT
+Barbarasco	44.242	9.946	930	IT
+Tagliolo Monferrato	44.638	8.666	926	IT
+Bosio	44.650	8.793	925	IT
+Bardi	44.631	9.729	923	IT
+Oviglio	44.861	8.488	920	IT
+Pasturana	44.751	8.749	903	IT
+Urbe	44.487	8.586	869	IT
+Borghetto di Borbera	44.729	8.943	866	IT
+San Giovanni del Dosso	44.966	11.081	864	IT
+Calestano	44.602	10.124	858	IT
+Castelletto Monferrato	44.981	8.565	852	IT
+Borzonasca	44.420	9.389	833	IT
+Filattiera	44.330	9.933	830	IT
+Visone	44.662	8.501	826	IT
+Pietra Marazzi	44.943	8.669	783	IT
+Torrile	44.925	10.324	779	IT
+Casalnoceto	44.913	8.984	777	IT
+Codevilla	44.964	9.058	769	IT
+Coreglia Antelminelli	44.063	10.524	769	IT
+Gropparello	44.834	9.728	769	IT
+Piovera	44.958	8.736	767	IT
+Framura	44.209	9.554	744	IT
+Solignano	44.613	9.975	744	IT
+Conscenti	44.345	9.395	742	IT
+Fiumalbo-Dogana	44.179	10.647	732	IT
+Sesta Godano	44.294	9.675	728	IT
+Palaia	43.606	10.770	727	IT
+Casal Cermelli	44.835	8.625	715	IT
+Bolano	44.188	9.895	712	IT
+Travo	44.863	9.544	708	IT
+Deiva Marina	44.219	9.521	700	IT
+Toano	44.376	10.563	695	IT
+Vetto	44.484	10.339	683	IT
+Palagano	44.322	10.647	682	IT
+Cogorno	44.321	9.371	665	IT
+Licciana Nardi	44.265	10.037	664	IT
+San Benedetto Val di Sambro	44.214	11.236	655	IT
+Bagnone	44.315	9.995	648	IT
+Lerma	44.636	8.713	628	IT
+Ferrada	44.420	9.210	621	IT
+Santa Margherita di Staffora	44.772	9.240	617	IT
+Tiglieto	44.523	8.619	613	IT
+Borghetto di Vara	44.224	9.721	611	IT
+Prignano	44.438	10.691	604	IT
+Villaromagnano	44.850	8.888	604	IT
+Bergamasco	44.827	8.455	603	IT
+Frassinoro	44.295	10.571	598	IT
+Bonassola	44.183	9.584	597	IT
+San Cristoforo	44.693	8.749	588	IT
+Castel d'Aiano	44.278	11.001	581	IT
+Borgoratto Alessandrino	44.836	8.539	577	IT
+Lizzano in Belvedere	44.161	10.894	575	IT
+Ziano Piacentino	45.000	9.395	574	IT
+Voltaggio	44.621	8.843	571	IT
+Castelnuovo Bormida	44.742	8.551	564	IT
+Polinago	44.345	10.726	560	IT
+Montecalvo Versiggia	44.972	9.285	555	IT
+Sarezzano	44.869	8.912	554	IT
+Camporgiano	44.159	10.333	545	IT
+Carrodano	44.242	9.656	545	IT
+Carbonara Scrivia	44.849	8.870	542	IT
+Prati	44.383	9.376	540	IT
+Albareto	44.447	9.702	539	IT
+Tribogna	44.417	9.196	538	IT
+Varese Ligure	44.377	9.594	525	IT
+Montale	44.206	9.945	524	IT
+Mombaruzzo	44.771	8.448	522	IT
+Mornese	44.639	8.756	520	IT
+Pieve di Zignago	44.278	9.746	515	IT
+Vernasca	44.799	9.831	513	IT
+Santo Stefano d'Aveto	44.547	9.453	508	IT
+Vernazza	44.135	9.683	506	IT
+Tassarolo	44.728	8.772	504	IT
+Zavattarello	44.868	9.267	500	IT
+Varsi	44.663	9.849	492	IT
+Castiglione di Garfagnana	44.152	10.412	477	IT
+Villa Basilica	43.926	10.645	477	IT
+San Sebastiano Curone	44.786	9.064	468	IT
+Castiglione	44.275	9.517	466	IT
+Francavilla Bisio	44.735	8.731	466	IT
+Castelnuovo Magra	44.100	10.017	463	IT
+Morbello	44.605	8.511	459	IT
+Pecetto di Valenza	44.989	8.670	459	IT
+Crocefieschi	44.581	9.024	458	IT
+Camugnano	44.171	11.088	446	IT
+Morsasco	44.665	8.551	435	IT
+Belforte Monferrato	44.625	8.661	433	IT
+Gamalero	44.809	8.541	432	IT
+Carrosio	44.658	8.831	431	IT
+Carpeneto	44.678	8.606	428	IT
+Garbagna	44.780	8.998	428	IT
+Cassinelle-Concentrico	44.602	8.563	425	IT
+Pellegrino Parmense	44.730	9.932	420	IT
+Nibbiano	44.905	9.328	418	IT
+Montaldo Bormida	44.683	8.588	413	IT
+Montecarlo	43.852	10.667	407	IT
+Portofino	44.303	9.209	406	IT
+Fosdinovo	44.133	10.018	403	IT
+Montefiorino	44.354	10.624	403	IT
+Collagna	44.347	10.274	399	IT
+Cutigliano	44.101	10.756	399	IT
+Pozzol Groppo	44.878	9.030	397	IT
+Ricaldone	44.732	8.468	395	IT
+Castellar Guidobono	44.905	8.948	393	IT
+Riolunato	44.231	10.653	385	IT
+Tizzano Val Parma	44.519	10.198	367	IT
+Frascaro	44.826	8.531	365	IT
+Castelspina	44.806	8.583	363	IT
+Cabella Ligure	44.675	9.096	356	IT
+Marsaglia	44.712	9.384	355	IT
+Ramiseto	44.413	10.277	352	IT
+Sillano	44.223	10.302	352	IT
+Rivarone	44.977	8.716	351	IT
+Massa	43.909	10.744	350	IT
+Gazzola	44.960	9.549	349	IT
+Montechiarugolo	44.693	10.421	342	IT
+Montecreto	44.246	10.718	339	IT
+Montalto Pavese	44.978	9.212	335	IT
+Piccarello	44.484	8.966	335	IT
+Rocca Grimalda	44.671	8.648	330	IT
+Pignone	44.178	9.723	328	IT
+Bore	44.719	9.792	326	IT
+Besenzone	44.987	9.956	325	IT
+Fresonara	44.783	8.686	325	IT
+Cuccaro Monferrato	44.994	8.458	324	IT
+San Giovanni	44.394	8.497	316	IT
+Ferriere	44.644	9.497	314	IT
+Chiesa Nuova	44.370	9.312	302	IT
+Bruno	44.793	8.440	296	IT
+Careggine	44.120	10.325	294	IT
+Palanzano	44.436	10.194	289	IT
+Carentino	44.829	8.471	285	IT
+Grizzana	44.258	11.156	284	IT
+San Romano	44.170	10.346	284	IT
+Piozzano	44.925	9.496	281	IT
+Casavecchia	44.528	8.622	280	IT
+Trisobbio	44.661	8.586	280	IT
+Comano	44.293	10.131	277	IT
+Santa Marta	44.504	8.893	272	IT
+Spineto Scrivia	44.837	8.874	272	IT
+Pometo	44.928	9.273	270	IT
+Fontana delle Monache	44.114	10.279	266	IT
+Montecastello	44.949	8.686	264	IT
+Sant'Agata Fossili	44.785	8.921	264	IT
+Alice Bel Colle	44.726	8.451	263	IT
+Bocco	44.351	9.303	261	IT
+Romagnese	44.841	9.328	259	IT
+Serravalle Pistoiese	43.906	10.833	258	IT
+Ligonchio	44.316	10.342	257	IT
+Ponte Nizza	44.852	9.097	256	IT
+Farini	44.713	9.569	254	IT
+Carro	44.272	9.609	249	IT
+Bagnaria	44.827	9.123	247	IT
+Maranzana	44.760	8.478	245	IT
+Busana	44.369	10.323	240	IT
+Monchio delle Corti	44.412	10.124	230	IT
+Orsara Bormida	44.690	8.563	228	IT
+Paderna	44.821	8.891	228	IT
+Montaldeo	44.667	8.730	223	IT
+Brignano	44.815	9.040	220	IT
+Davagna	44.466	9.087	218	IT
+Corniglio	44.474	10.090	217	IT
+Padivarma	44.196	9.768	217	IT
+Piteglio	44.028	10.766	216	IT
+Caminata	44.910	9.308	212	IT
+Ottone	44.623	9.333	211	IT
+Fabbriche di Vallico	43.998	10.428	208	IT
+Patigno	44.353	9.763	207	IT
+Pescaglia	43.965	10.413	207	IT
+Casola in Lunigiana	44.200	10.177	206	IT
+San Pietro d'Olba	44.488	8.590	206	IT
+Borgo Priolo	44.966	9.148	205	IT
+Cremolino	44.637	8.586	202	IT
+Sardigliano	44.752	8.896	202	IT
+Cerreto Grue	44.843	8.930	201	IT
+Favale di Malvaro	44.452	9.260	201	IT
+Morfasso	44.723	9.702	200	IT
+Mulazzo	44.316	9.891	200	IT
+Castel di Casio	44.163	11.035	198	IT
+Montebruno	44.526	9.248	197	IT
+Tornolo	44.485	9.627	197	IT
+Casa Ponte	44.878	9.165	193	IT
+Grondona	44.696	8.965	189	IT
+Cantalupo Ligure	44.718	9.046	184	IT
+Fontanigorda	44.545	9.305	182	IT
+Pontestazzemese	43.997	10.294	177	IT
+Carezzano Maggiore	44.807	8.901	173	IT
+Lorsica	44.434	9.277	167	IT
+Neviano degli Arduini	44.583	10.316	163	IT
+Fosciandora	44.115	10.459	161	IT
+Mombelli	44.869	9.234	154	IT
+Neirone	44.455	9.191	154	IT
+Uzzano	43.897	10.704	152	IT
+Abetone	44.146	10.664	151	IT
+Ponzone	44.588	8.459	150	IT
+Rocchetta di Vara	44.251	9.758	149	IT
+Vobbia	44.601	9.039	146	IT
+Casaleggio Boiro	44.634	8.730	143	IT
+Pecorara	44.876	9.384	141	IT
+Borgoratto Mormorolo	44.929	9.194	140	IT
+Villa Collemandina	44.159	10.398	139	IT
+Quaranti	44.751	8.449	138	IT
+Parodi Ligure	44.670	8.759	136	IT
+Marliana	43.934	10.770	134	IT
+Compiano	44.496	9.662	125	IT
+Minucciano	44.170	10.208	123	IT
+Osteria dei Cacciatori-Stella	44.430	8.471	122	IT
+Grognardo	44.630	8.493	121	IT
+Molino del Pallone	44.100	10.961	119	IT
+Monleale	44.884	8.974	118	IT
+Gremiasco	44.796	9.107	111	IT
+Molazzana	44.072	10.418	110	IT
+Montariolo	44.996	8.775	108	IT
+Rocchetta Ligure	44.707	9.050	107	IT
+Coreglia Ligure	44.388	9.261	99	IT
+Tresana	44.254	9.913	99	IT
+Coli	44.746	9.415	98	IT
+Rovegno	44.577	9.279	98	IT
+Orero	44.408	9.267	97	IT
+Cecima	44.851	9.080	96	IT
+Lirio	44.994	9.257	95	IT
+Cerignale	44.678	9.351	92	IT
+Giuncugnano	44.211	10.247	91	IT
+Costa Vescovato	44.816	8.927	90	IT
+Gavazzana	44.776	8.886	86	IT
+Calice al Cornoviglio	44.243	9.837	84	IT
+Volpara	44.954	9.297	82	IT
+Prasco	44.639	8.552	78	IT
+Terenzo	44.610	10.090	74	IT
+Volpeglino	44.893	8.959	74	IT
+Ferriere	44.443	9.137	73	IT
+Golferenzo	44.961	9.306	71	IT
+Montemarzino	44.848	8.994	69	IT
+Avolasca	44.803	8.965	66	IT
+Dernice	44.767	9.050	66	IT
+Albera Ligure	44.702	9.067	65	IT
+Rezzoaglio	44.526	9.388	64	IT
+Molino Vecchio-Scapitola-Baio	44.556	9.068	61	IT
+Cantagallo	44.022	11.080	60	IT
+Zerba	44.666	9.288	60	IT
+Cavatore	44.631	8.453	58	IT
+Menconico	44.797	9.279	58	IT
+Stazione Valmozzola	44.579	9.943	58	IT
+Gorreto	44.605	9.291	52	IT
+Casasco	44.827	9.006	51	IT
+Fortunago	44.922	9.185	51	IT
+Beverino	44.198	9.785	50	IT
+Maissana	44.337	9.536	45	IT
+Propata	44.565	9.186	45	IT
+Castellania	44.798	8.930	44	IT
+Momperone	44.838	9.034	41	IT
+Rondanina	44.563	9.218	41	IT
+Caseo	44.944	9.275	33	IT
+Larciano	43.834	10.890	30	IT
+Garadassi	44.754	9.154	29	IT
+Pregola	44.751	9.282	28	IT
+Berzano di Tortona	44.877	8.951	27	IT
+Roccaforte Ligure	44.678	9.028	26	IT
+Ruino	44.911	9.276	24	IT
+Carrega Ligure	44.619	9.176	22	IT
+Mongiardino Ligure	44.634	9.065	22	IT
+Calvignano	44.983	9.169	21	IT
+Fascia	44.583	9.221	21	IT
+Montegioco	44.842	8.963	21	IT
+Montesegale	44.907	9.126	21	IT
+Villa Fornace	44.972	9.252	19	IT
+Montacuto	44.766	9.105	15	IT
+Fraconalto	44.591	8.878	10	IT
+Susella	44.913	9.097	2	IT

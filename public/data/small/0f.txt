@@ -1,0 +1,691 @@
+ATWN-SMALL	1	15
+bachi yurt	Bachi-Yurt		43.224	46.194	14788	RU
+ad dali	Aḑ Ḑāli‘		13.696	44.731	14760	YE
+burshtyn	Burshtyn		49.252	24.633	14737	UA
+bachatskiy	Bachatskiy		54.293	86.129	14618	RU
+magadi	Magadi		-1.901	36.287	14529	KE
+bree	Bree		51.142	5.597	14363	BE
+bad salzdetfurth	Bad Salzdetfurth		52.058	10.006	14349	DE
+telo	Telo		23.818	86.121	14274	IN
+estella lizarra	Estella-Lizarra		42.672	-2.032	14238	ES
+milha	Milhã		-5.675	-39.194	14123	BR
+chippewa falls	Chippewa Falls		44.937	-91.393	14047	US
+stepnoye	Stepnoye		51.380	46.849	14035	RU
+sayula de aleman	Sayula de Alemán		17.882	-94.960	13980	MX
+magalhaes de almeida	Magalhães de Almeida		-3.396	-42.204	13807	BR
+rønne	Rønne		55.101	14.707	13807	DK
+federacion	Federación		-30.991	-57.918	13789	AR
+itinga	Itinga		-16.613	-41.765	13745	BR
+اروزگان	Uruzgān	اروزگان	32.928	66.633	13388	AF
+overpelt	Overpelt		51.210	5.416	13344	BE
+manzanoua	Manzanoua		6.843	-3.286	13224	CI
+ଉଦଳ	Udala	ଉଦଳା	21.578	86.567	13152	IN
+ba chuc	Ba Chúc		10.494	104.907	13122	VN
+illizi	Illizi		26.483	8.467	13029	DZ
+bachra	Bachrā		23.688	85.086	12969	IN
+bachhrawan	Bachhrāwān		26.471	81.116	12809	IN
+federal heights	Federal Heights		39.851	-104.999	12381	US
+voru	Võru		57.834	27.019	12367	EE
+fangda town	Fangda Town		22.556	113.973	12300	CN
+overlea	Overlea		39.363	-76.521	12275	US
+连五	Lianwu	连五	35.097	106.111	12261	CN
+南三陸町	Minamisanriku	南三陸町	38.678	141.443	12225	JP
+tarimoro	Tarimoro		20.287	-100.756	12188	MX
+ban bachiang	Ban Bachiang		15.253	105.932	12116	LA
+stepanavan	Stepanavan		41.010	44.385	11982	AM
+kiskunmajsa	Kiskunmajsa		46.490	19.740	11955	HU
+trezzo sull adda	Trezzo sull'Adda		45.605	9.514	11782	IT
+sidi ben adda	Sidi Ben Adda		35.306	-1.181	11695	DZ
+gzira	Gżira		35.906	14.488	11669	MT
+ad dabbah	Ad Dabbah		18.050	30.950	11626	SD
+gokunda	Gokunda		19.607	78.201	11600	IN
+cold lake	Cold Lake		54.465	-110.182	11595	CA
+新场	Sanhe	新场	29.348	106.100	11336	CN
+magalia	Magalia		39.812	-121.578	11310	US
+illintsi	Illintsi		49.105	29.206	11284	UA
+magapit	Magapit		18.137	121.669	11235	PH
+coldstream	Coldstream		50.216	-119.202	11171	CA
+adda doueni	Adda-Douéni		-12.293	44.497	10858	KM
+coldwater	Coldwater		41.940	-85.001	10844	US
+maxhutte haidhof	Maxhütte-Haidhof		49.200	12.092	10674	DE
+hefeng	Hefeng		30.929	109.541	10614	CN
+salzhemmendorf	Salzhemmendorf		52.067	9.587	10603	DE
+chipeni	Chipeni		-13.402	33.909	10553	MW
+gbabo	Gbabo		7.121	-6.764	10436	CI
+dnestrovsc	Dnestrovsc		46.624	29.906	10426	MD
+oak grove	Oak Grove		33.981	-81.143	10291	US
+キノエニシ	Kinoenishi	キノエニシ	32.223	130.822	10288	JP
+chipindo	Chipindo		-13.814	15.790	10000	AO
+tarinkot	Tarinkot		32.630	65.878	10000	AF
+overbrook	Overbrook		45.427	-75.652	9650	CA
+ad dawhah	Ad Dawḩah		31.699	35.180	9631	PS
+stephanskirchen	Stephanskirchen		47.854	12.186	9554	DE
+bunol	Buñol		39.417	-0.783	9517	ES
+davutlar	Davutlar		37.734	27.293	9484	TR
+さまた	Samata	さまた	32.621	130.821	9392	JP
+derecske	Derecske		47.350	21.567	9207	HU
+گلباف	Golbāf	گلباف	29.885	57.730	9205	IR
+kiskunlachaza	Kiskunlacháza		47.188	19.009	8980	HU
+cornate d adda	Cornate d'Adda		45.628	9.474	8905	IT
+tlumach	Tlumach		48.865	25.004	8886	UA
+cauayan	Cauayan		9.972	122.625	8855	PH
+burscough	Burscough		53.596	-2.840	8799	GB
+magas	Magas		43.223	44.773	8771	RU
+saint stephens	Saint Stephens		35.765	-81.273	8759	US
+suntar	Suntar		62.161	117.655	8639	RU
+gokul shirgaon	Gokul Shirgaon		16.643	74.274	8623	IN
+kocarlı	Koçarlı		37.761	27.706	8594	TR
+fort bliss	Fort Bliss		31.814	-106.412	8591	US
+cold springs	Cold Springs		39.680	-119.977	8544	US
+kizlyar	Kizlyar		43.704	44.594	8544	RU
+haid	Haid		48.205	14.251	8542	AT
+dereli	Dereli		40.739	38.443	8473	TR
+oak grove	Oak Grove		45.341	-93.327	8439	US
+ראמה	Rama	ראמה	32.939	35.366	8405	IL
+el pino	El Pino		19.351	-98.948	8332	MX
+puzi	Puzi		30.571	108.818	8295	CN
+colditz	Colditz		51.128	12.803	8249	DE
+tari	Tari		-5.845	142.947	8186	PG
+oak grove	Oak Grove		33.778	-80.967	8183	US
+calusco d adda	Calusco d'Adda		45.688	9.471	8157	IT
+magalhaes barata	Magalhães Barata		-0.794	-47.599	8115	BR
+svenstrup	Svenstrup		56.972	9.848	8002	DK
+svenstrup	Svenstrup		56.603	9.944	8002	DK
+gubden	Gubden		42.568	47.566	7997	RU
+oak grove	Oak Grove		37.344	-86.755	7989	US
+tonk khurd	Tonk Khurd		23.098	76.216	7979	IN
+sonnenberg	Sonnenberg		50.098	8.262	7960	DE
+oak grove	Oak Grove		39.005	-94.129	7937	US
+چویبده	Chū’ebdeh-ye Yek	چویبده	30.203	48.554	7906	IR
+vaprio d adda	Vaprio d'Adda		45.576	9.524	7901	IT
+سی سخت	Sīsakht	سی سخت	30.864	51.456	7855	IR
+mohr	Mohr		27.552	52.882	7784	IR
+tarichar kalan	Tarīchar Kalān		25.412	78.890	7674	IN
+fang	Fang		19.917	99.215	7635	TH
+magaliesburg	Magaliesburg		-25.994	27.556	7623	ZA
+salzbergen	Salzbergen		52.322	7.346	7602	DE
+新町	Shinmachi	新町	35.187	140.358	7523	JP
+el pinon	El Piñón		10.403	-74.824	7481	CO
+salzano	Salzano		45.522	12.102	7450	IT
+oak grove	Oak Grove		36.665	-87.443	7444	US
+golpazarı	Gölpazarı		40.285	30.317	7406	TR
+багратионовск	Bagrationovsk	Багратионовск	54.387	20.644	7306	RU
+багратіонівськ	Bagrationovsk	Багратіонівськ	54.387	20.644	7306	RU
+баграціенауск	Bagrationovsk	Баграціёнаўск	54.387	20.644	7306	RU
+can picafort	Can Picafort		39.766	3.155	7257	ES
+chipoka	Chipoka		-13.993	34.516	7212	MW
+illingen	Illingen		48.956	8.925	7205	DE
+manze	Manzë		41.429	19.593	7185	AL
+manzariyeh	Manz̧arīyeh		31.945	51.872	7164	IR
+بصيرا	Buşayrā	بصيرا	30.733	35.609	7154	JO
+rivolta d adda	Rivolta d'Adda		45.470	9.513	7154	IT
+hoyo de manzanares	Hoyo de Manzanares		40.623	-3.907	7093	ES
+jesteburg	Jesteburg		53.310	9.953	7066	DE
+bursledon	Bursledon		50.887	-1.316	6894	GB
+salzweg	Salzweg		48.617	13.483	6805	DE
+breezy castle	Breezy Castle		19.296	-81.361	6763	KY
+stepps	Stepps		55.889	-4.152	6730	GB
+alohungari	Alohungari		13.317	-14.233	6726	GM
+magaramkent	Magaramkent		41.615	48.346	6708	RU
+шаля	Shalya	Шаля	57.247	58.730	6689	RU
+folha fede	Folha Fede		0.284	6.684	6685	ST
+新场	Xiaonanhai	新场	29.661	108.763	6662	CN
+magallanes	Magallanes		9.020	125.517	6636	PH
+spino d adda	Spino d'Adda		45.401	9.487	6584	IT
+domna	Domna		51.894	113.152	6576	RU
+fara gera d adda	Fara Gera d'Adda		45.557	9.537	6575	IT
+stephenville	Stephenville		48.550	-58.582	6540	CA
+kocakoy	Kocaköy		38.289	40.498	6485	TR
+cauayan	Cauayan		15.151	120.672	6436	PH
+davudabad	Dāvūdābād		35.399	51.561	6399	IR
+kocakaymaz	Kocakaymaz		40.953	30.102	6377	TR
+gulf breeze	Gulf Breeze		30.357	-87.164	6323	US
+kropp	Kropp		54.412	9.508	6320	DE
+magarlor	Magarlor		20.749	81.852	6280	IN
+manzanares el real	Manzanares el Real		40.726	-3.863	6231	ES
+rincon de nicolas romero cedros tercera manzana	Rincón de Nicolás Romero (Cedros Tercera Manzana)		19.414	-100.297	6213	MX
+cold spring	Cold Spring		39.022	-84.440	6170	US
+manziana	Manziana		42.130	12.125	6125	IT
+oberndorf bei salzburg	Oberndorf bei Salzburg		47.939	12.951	6102	AT
+derendingen	Derendingen		47.199	7.588	6093	CH
+chippawa	Chippawa		43.057	-79.047	6077	CA
+chrastava	Chrastava		50.817	14.969	6051	CZ
+tarimbaro	Tarímbaro		19.796	-101.178	6049	MX
+anton lizardo	Antón Lizardo		19.060	-95.993	6003	MX
+榕樹湾	Yung Shue Wan	榕樹湾	22.226	114.112	6000	HK
+fraccionamiento galaxia tarimbaro	Fraccionamiento Galaxia Tarímbaro		19.762	-101.194	5989	MX
+milharado	Milharado		38.947	-9.199	5935	PT
+brignano gera d adda	Brignano Gera d'Adda		45.543	9.644	5920	IT
+magabeni	Magabeni		-30.172	30.766	5904	ZA
+bad marienberg	Bad Marienberg		50.649	7.950	5838	DE
+magatos	Magatos		7.556	125.727	5770	PH
+kocahasanlı	Kocahasanlı		36.584	34.274	5738	TR
+chipping norton	Chipping Norton		51.941	-1.545	5719	GB
+stepnoye	Stepnoye		44.270	44.582	5600	RU
+sao joao do caiua	São João do Caiuá		-22.852	-52.337	5586	BR
+stepnoye ozero	Stepnoye Ozero		52.779	79.856	5542	RU
+svencionys	Švenčionys		55.135	26.159	5538	LT
+couto magalhaes	Couto Magalhães		-8.361	-49.178	5515	BR
+oakglen	Oakglen		-31.051	24.433	5504	ZA
+chipping sodbury	Chipping Sodbury		51.538	-2.394	5500	GB
+davudabad	Dāvūdābād		34.294	49.856	5491	IR
+линда	Linda	Линда	56.616	44.095	5489	RU
+magam	Māgām		34.093	74.590	5470	IN
+caiua	Caiuá		-21.832	-51.998	5466	BR
+badmal	Badmal		20.380	83.286	5431	IN
+domnesti	Domnești		44.399	25.916	5423	RO
+tebengau	Tebengau		6.046	100.331	5415	MY
+tonkino	Tonkino		57.371	46.458	5406	RU
+mir bachah kot	Mīr Bachah Kōṯ		34.750	69.119	5405	AF
+can pastilla	Can Pastilla		39.536	2.718	5390	ES
+ad darb	Ad Darb		17.723	42.253	5378	SA
+sant elpidio a mare	Sant'Elpidio a Mare		43.230	13.688	5365	IT
+sonnefeld	Sonnefeld		50.217	11.133	5345	DE
+magaluf	Magaluf		39.511	2.535	5339	ES
+milhaud	Milhaud		43.790	4.307	5321	FR
+bat hefer	Bat H̱efer		32.334	35.013	5301	IL
+bliss corner	Bliss Corner		41.612	-70.938	5280	US
+kropachevo	Kropachëvo		55.011	57.990	5252	RU
+jestetten	Jestetten		47.650	8.567	5171	DE
+manzano	Manzano		45.988	13.377	5168	IT
+bad munstereifel	Bad Münstereifel		50.557	6.764	5130	DE
+لیقوان	Līqvān	لیقوان	37.834	46.430	5122	IR
+cold spring harbor	Cold Spring Harbor		40.871	-73.457	5070	US
+bachajon	Bachajón		17.040	-92.190	5063	MX
+河图乡	Hetu	河图乡	29.309	107.029	5059	CN
+derebucak	Derebucak		37.392	31.509	5035	TR
+小清水	Koshimizu	小清水	43.859	144.465	5029	JP
+stepanivka	Stepanivka		50.948	34.613	5000	UA
+جاورسيان	Jāvarsīān	جاوَرسيان	34.249	49.333	4993	IR
+جاورسیان	Jāverseyān	جاورسیان	34.257	49.323	4993	IR
+جاورسيان	Jāverseyān	جاوَرسِيان	34.257	49.323	4993	IR
+overcombe	Overcombe		50.635	-2.432	4971	GB
+stepnyak	Stepnyak		52.835	70.789	4928	KZ
+ярке поле	Yarkoye Pole	Ярке Поле	45.206	35.198	4914	UA
+جواد اباد	Javādīyeh	جواد آباد	35.213	51.670	4844	IR
+جوادیه	Javādīyeh	جوادیه	35.213	51.670	4844	IR
+sonning common	Sonning Common		51.519	-0.978	4821	GB
+grange over sands	Grange-over-Sands		54.185	-2.925	4788	GB
+liberato salzano	Liberato Salzano		-27.600	-53.073	4781	BR
+svencioneliai	Švenčionėliai		55.162	26.002	4726	LT
+teloes	Telões		41.311	-8.111	4675	PT
+tarigrad	Ţarigrad		48.046	27.765	4655	MD
+overmere	Overmere		51.047	3.947	4626	BE
+castiglione d adda	Castiglione d'Adda		45.217	9.693	4598	IT
+قره قوزي دو	Tamer-e Qarah Qūzī	قَرِه قوزيِ دُو	37.498	55.500	4535	IR
+villa d adda	Villa d'Adda		45.714	9.462	4530	IT
+overyata	Overyata		58.084	55.867	4507	RU
+breese	Breese		38.611	-89.527	4506	US
+coldwater	Coldwater		40.480	-84.628	4487	US
+kaymakcı	Kaymakçı		38.168	28.115	4478	TR
+ghilarza	Ghilarza		40.121	8.836	4467	IT
+overveen	Overveen		52.392	4.614	4465	NL
+oak grove	Oak Grove		36.412	-82.425	4425	US
+stepnohirsk	Stepnohirsk		47.590	35.364	4420	UA
+st stephen	St. Stephen		45.180	-67.295	4415	CA
+salzhausen	Salzhausen		53.223	10.170	4406	DE
+gokul	Gokul		27.439	77.720	4351	IN
+mohrendorf	Möhrendorf		49.633	11.000	4349	DE
+milheiros	Milheirós		41.215	-8.588	4342	PT
+milheiros de poiares	Milheirós de Poiares		40.922	-8.468	4339	PT
+изоплит	Izoplit	Изоплит	56.626	36.222	4299	RU
+pyala	Pyāla		28.266	77.312	4291	IN
+kafyr kumukh	Kafyr-Kumukh		42.838	47.154	4274	RU
+couto de magalhaes de minas	Couto de Magalhães de Minas		-18.074	-43.473	4245	BR
+gbablasso	Gbablasso		7.763	-7.694	4229	CI
+2da seccion de medio monte	2da. Sección de Medio Monte		14.882	-92.184	4182	MX
+overboelare	Overboelare		50.764	3.864	4140	BE
+bawtry	Bawtry		53.431	-1.019	4109	GB
+cold spring	Cold Spring		45.456	-94.429	4094	US
+canonica d adda	Canonica d'Adda		45.576	9.542	4089	IT
+stepan	Stepan		51.133	26.306	4081	UA
+bursera	Bursera		23.735	86.145	4070	IN
+nea raidestos	Néa Raidestós		40.524	23.054	4061	GR
+kropelin	Kröpelin		54.071	11.795	4044	DE
+kou loab	Kou Loab		12.541	106.062	4037	KH
+bad muskau	Bad Muskau		51.551	14.712	4027	DE
+chipping ongar	Chipping Ongar		51.704	0.245	3967	GB
+breezand	Breezand		52.890	4.804	3940	NL
+san juan de las manzanas	San Juan de las Manzanas		19.551	-99.838	3887	MX
+vorukh	Vorukh		39.851	70.580	3836	TJ
+san pedro mixtepec distrito veintiseis	San Pedro Mixtepec Distrito Veintiséis		16.272	-96.284	3816	MX
+paderno d adda	Paderno d'Adda		45.679	9.445	3791	IT
+manzana tercera de santa cruz tepexpan	Manzana Tercera de Santa Cruz Tepexpan		19.569	-99.704	3753	MX
+rajec jestrebi	Rájec-Jestřebí		49.411	16.639	3736	CZ
+دير استيا	Dayr Istiyā	دير إستيا	32.131	35.140	3730	PS
+haidershofen	Haidershofen		48.076	14.461	3706	AT
+valiabad	Valīābād		35.573	51.341	3694	IR
+sonnewalde	Sonnewalde		51.692	13.647	3692	DE
+hof bei salzburg	Hof bei Salzburg		47.819	13.215	3655	AT
+santa maria mixtequilla	Santa María Mixtequilla		16.376	-95.260	3638	MX
+overloon	Overloon		51.572	5.947	3626	NL
+magallon cadre	Magallon Cadre		10.289	123.092	3622	PH
+svenljunga	Svenljunga		57.496	13.111	3592	SE
+chipley	Chipley		30.782	-85.539	3565	US
+stepanov	Štěpánov		49.684	17.220	3555	CZ
+valiabad	Valīābād		36.783	50.940	3548	IR
+casirate d adda	Casirate d'Adda		45.495	9.569	3543	IT
+san gabriel mixtepec	San Gabriel Mixtepec		16.096	-97.082	3518	MX
+suntikoppa	Suntikoppa		12.456	75.830	3500	IN
+chipilo de francisco javier mina	Chipilo de Francisco Javier Mina		19.006	-98.331	3493	MX
+sven	Sven’		53.182	34.551	3491	RU
+bayt dajan	Bayt Dajan		32.193	35.371	3487	PS
+hourtin	Hourtin		45.186	-1.058	3485	FR
+muhlheim am bach	Mühlheim am Bach		48.379	8.697	3476	DE
+novyye zori	Novyye Zori		53.248	83.425	3469	RU
+haidra	Haïdra		35.566	8.444	3451	TN
+wewoka	Wewoka		35.159	-96.493	3445	US
+alohore	Alohoré		5.266	-3.439	3439	CI
+osecina	Osečina		44.373	19.601	3422	RS
+colden common	Colden Common		50.995	-1.311	3419	GB
+burs	Bürs		47.150	9.800	3414	AT
+magallanes	Magallanes		14.188	120.757	3396	PH
+overton	Overton		51.244	-1.262	3392	GB
+sonnino	Sonnino		41.417	13.246	3350	IT
+stepanov	Štěpánov		50.162	16.917	3306	CZ
+blissfield	Blissfield		41.833	-83.862	3255	US
+bachoco	Bachoco		25.696	-108.813	3226	MX
+bad salzschlirf	Bad Salzschlirf		50.624	9.508	3204	DE
+svensson heights	Svensson Heights		-24.886	152.332	3192	AU
+chrast	Chrast		49.902	15.934	3186	CZ
+domnesti	Domneşti		45.200	24.833	3182	RO
+shypyntsi	Shypyntsi		48.376	25.750	3160	UA
+墨脱镇	Motuo	墨脱镇	29.313	95.307	3157	CN
+stepankovice	Štěpánkovice		49.957	18.037	3154	CZ
+ام ادريكة	Oum Dreyga	أم ادريكة‎	24.101	-13.296	3146	EH
+chipstead	Chipstead		51.315	-0.167	3136	GB
+les mees	Les Mées		44.030	5.976	3126	FR
+tonkawa	Tonkawa		36.678	-97.310	3126	US
+weyer	Weyer		47.857	14.664	3125	AT
+кінські роздори	Kinski Rozdory	Кінські Роздори	47.412	36.423	3113	UA
+weyersheim	Weyersheim		48.716	7.801	3095	FR
+santa catarina loxicha	Santa Catarina Loxicha		16.069	-96.755	3081	MX
+stephansposching	Stephansposching		48.817	12.800	3080	DE
+yecuatla	Yecuatla		19.866	-96.778	3048	MX
+kiskore	Kisköre		47.500	20.500	3038	HU
+bunol	Bunol		15.667	120.834	3021	PH
+el pino	El Pino		15.700	-86.933	3004	HN
+вари	Vary	Вари	48.123	22.709	2998	UA
+manzana de san luis	Manzana de San Luis		19.562	-100.277	2996	MX
+lizarda	Lizarda		-9.594	-46.673	2991	BR
+burst	Burst		50.915	3.916	2987	BE
+bachenbulach	Bachenbülach		47.503	8.546	2985	CH
+kyogoku	Kyōgoku		42.863	140.906	2941	JP
+breendonk	Breendonk		51.043	4.324	2912	BE
+黄庄街道	Huangzhuang	黄庄街道	39.343	117.055	2908	CN
+жаворонки	Zhavoronki	Жаворонки	55.649	37.101	2899	RU
+عوريف	‘Ūrīf	عوريف	32.159	35.222	2890	PS
+over	Over		52.317	0.017	2862	GB
+kapfenberg	Kapfenberg		47.445	15.293	2844	AT
+utabi	Utabi		12.642	123.909	2833	PH
+heber overgaard	Heber-Overgaard		34.414	-110.570	2822	US
+pozzo d adda	Pozzo d'Adda		45.573	9.503	2810	IT
+misano di gera d adda	Misano di Gera d'Adda		45.469	9.621	2806	IT
+over	Over		53.183	-2.550	2804	GB
+teloche	Teloché		47.888	0.271	2786	FR
+burswood	Burswood		-31.962	115.896	2780	AU
+ардонь	Ardon’	Ардонь	52.735	32.309	2775	RU
+campestre tarimbaro	Campestre Tarímbaro		19.775	-101.129	2774	MX
+stepojevac	Stepojevac		44.513	20.295	2773	RS
+sankt wolfgang im salzkammergut	Sankt Wolfgang im Salzkammergut		47.739	13.447	2770	AT
+emam qeys	Emām Qeys		31.750	51.305	2758	IR
+rønnede	Rønnede		55.257	12.021	2746	DK
+stepantsevo	Stepantsevo		56.131	41.703	2744	RU
+magallanes	Magallanes		12.829	123.836	2740	PH
+алабушево	Alabushevo	Алабушево	56.017	37.150	2733	RU
+derenburg	Derenburg		51.871	10.910	2716	DE
+chipaque	Chipaque		4.442	-74.044	2707	CO
+алабаш конрат	Amurskoye	Алаба́ш-Конра́т	45.278	34.128	2687	UA
+fangjiazhuang	Fangjiazhuang		39.730	117.421	2679	CN
+bachauan	Bachauan		11.207	123.963	2661	PH
+federalsburg	Federalsburg		38.694	-75.772	2661	US
+kumukh	Kumukh		42.170	47.116	2658	RU
+gowanda	Gowanda		42.463	-78.936	2636	US
+magalalag	Magalalag		17.577	121.735	2625	PH
+arzago d adda	Arzago d'Adda		45.481	9.564	2613	IT
+las manzanas	Las Manzanas		19.951	-99.561	2593	MX
+velm	Velm		50.779	5.131	2580	BE
+addah	Addah		5.175	-4.651	2557	CI
+la manzanilla de la paz	La Manzanilla de la Paz		20.005	-103.154	2549	MX
+overton	Overton		32.275	-94.979	2536	US
+salzmunde	Salzmünde		51.527	11.826	2536	DE
+cauas	Căuaş		47.567	22.550	2497	RO
+santo antonio do caiua	Santo Antônio do Caiuá		-22.735	-52.342	2493	BR
+magallanes	Magallanes		16.020	120.739	2487	PH
+weyers cave	Weyers Cave		38.288	-78.913	2473	US
+salzert	Salzert		47.604	7.682	2469	DE
+tlumacov	Tlumačov		49.254	17.496	2468	CZ
+tariric	Tariric		13.572	123.224	2462	PH
+bachhagel	Bachhagel		48.632	10.320	2459	DE
+kampung relau	Kampung Relau		5.231	100.556	2425	MY
+bachant	Bachant		50.215	3.868	2415	FR
+imeni stepana razina	Imeni Stepana Razina		54.893	44.296	2415	RU
+egtved	Egtved		55.616	9.308	2408	DK
+manzanilla	Manzanilla		37.390	-6.433	2408	ES
+tlacotepec de jose manzo	Tlacotepec de José Manzo		19.272	-98.485	2403	MX
+manzana quinta la canada	Manzana Quinta (La Cañada)		19.542	-99.603	2393	MX
+breezy point	Breezy Point		46.590	-94.220	2350	US
+ojen	Ojén		36.565	-4.856	2347	ES
+el pital	El Pital		20.157	-96.898	2346	MX
+tariji	Tariji		15.521	120.614	2332	PH
+chippubetsu	Chippubetsu		43.767	141.967	2329	JP
+salz	Salz		50.308	10.212	2311	DE
+san lorenzo sayula	San Lorenzo Sayula		19.989	-98.297	2300	MX
+bet yitshaq sha ar hefer	Bet Yitsẖaq Sha’ar H̱efer		32.334	34.890	2299	IL
+manzya	Manzya		58.492	96.262	2298	RU
+chipping campden	Chipping Campden		52.050	-1.777	2288	GB
+magay	Magay		10.472	124.013	2281	PH
+ညငကန	Nyaung Gon	ညောင်ကုန်း	16.542	95.904	2281	MM
+sayulilla	Sayulilla		22.439	-105.391	2277	MX
+tariceni	Tăriceni		44.796	25.970	2269	RO
+san agustin loxicha	San Agustín Loxicha		16.017	-96.616	2266	MX
+sayulita	Sayulita		20.867	-105.439	2262	MX
+saint stephen	Saint Stephen		50.345	-4.900	2252	GB
+bachowice	Bachowice		49.958	19.494	2234	PL
+bunog	Bunog		9.140	117.782	2228	PH
+cold ash	Cold Ash		51.424	-1.265	2224	GB
+petkovci	Petkovci		44.468	19.075	2212	BA
+san baltazar loxicha	San Baltazar Loxicha		16.074	-96.790	2175	MX
+баграмово	Bagramovo	Баграмово	54.723	39.452	2174	RU
+kocaaliler	Kocaaliler		37.317	30.740	2170	TR
+kyogle	Kyogle		-28.623	152.997	2156	AU
+villa manzano	Villa Manzano		-38.681	-68.216	2150	AR
+golling an der salzach	Golling an der Salzach		47.600	13.167	2149	AT
+overtown	Overtown		55.757	-3.916	2110	GB
+bachiniva	Bachíniva		28.765	-107.254	2109	MX
+bacharach	Bacharach		50.057	7.769	2105	DE
+nyda	Nyda		66.625	72.923	2078	RU
+candelaria loxicha	Candelaria Loxicha		15.927	-96.492	2072	MX
+cervignano d adda	Cervignano d'Adda		45.374	9.424	2069	IT
+stepnica	Stepnica		53.652	14.626	2067	PL
+magalas	Magalas		43.472	3.222	2063	FR
+ma galim	Ma‘galim		31.397	34.599	2061	IL
+altos de chipion	Altos de Chipión		-30.957	-62.338	2032	AR
+vojvoda stepa	Vojvoda Stepa		45.685	20.655	2032	RS
+fangale ounga	Fangale’ounga		-19.753	-174.323	2016	TO
+bachte maria leerne	Bachte-Maria-Leerne		51.011	3.581	2006	BE
+stepantsi	Stepantsi		49.704	31.297	2005	UA
+sventoji	Šventoji		56.026	21.084	2000	LT
+stepanovicevo	Stepanovićevo		45.414	19.700	1999	RS
+stepekolk	Stepekolk		51.455	5.613	1995	NL
+relani	Relani		-24.775	31.060	1989	ZA
+coldstream	Coldstream		-33.965	23.715	1985	ZA
+sonnhalde	Sonnhalde		47.453	8.461	1984	CH
+sea breeze	Sea Breeze		34.063	-77.891	1969	US
+cold spring	Cold Spring		41.420	-73.955	1964	US
+kisko	Kisko		60.233	23.483	1958	FI
+el rincon de san felipe tercera manzana san felipe	El Rincón de San Felipe (Tercera Manzana San Felipe)		19.506	-100.373	1945	MX
+chiprovtsi	Chiprovtsi		43.384	22.881	1941	BG
+stephens city	Stephens City		39.083	-78.218	1940	US
+stepne	Stepne		49.566	34.807	1934	UA
+chipispaya	Chipispaya		-17.498	-70.217	1932	PE
+chrast	Chrást		49.793	13.494	1925	CZ
+burstwick	Burstwick		53.732	-0.140	1924	GB
+lake kiowa	Lake Kiowa		33.577	-97.013	1906	US
+overtornea	Övertorneå		66.388	23.654	1906	SE
+stepanhorod	Stepanhorod		51.632	26.177	1905	UA
+coldstream	Coldstream		55.651	-2.253	1870	GB
+stepove	Stepove		47.189	31.517	1869	UA
+san jose rio manzo	San José Río Manzo		17.670	-95.879	1862	MX
+stepanivka	Stepanivka		46.795	29.987	1844	UA
+א טיבה	Taiyiba	א טיבה	32.604	35.444	1843	IL
+ghilad	Ghilad		45.465	21.138	1842	RO
+mikro dereio	Mikró Déreio		41.316	26.100	1836	GR
+velm	Velm		48.033	16.433	1814	AT
+ярке	Yarkoye	Ярке	45.691	34.263	1807	UA
+zorita	Zorita		39.285	-5.700	1779	ES
+oak grove	Oak Grove		38.984	-77.404	1777	US
+kropotkin	Kropotkin		58.509	115.322	1765	RU
+bach	Bach		49.400	12.383	1759	DE
+manzana sexta parte centro	Manzana Sexta Parte Centro		19.527	-99.605	1759	MX
+manziat	Manziat		46.361	4.906	1759	FR
+itingen	Itingen		47.467	7.785	1750	CH
+la fundicion quinta manzana	La Fundición (Quinta Manzana)		19.455	-100.304	1731	MX
+liszki	Liszki		50.039	19.768	1716	PL
+overasselt	Overasselt		51.760	5.789	1715	NL
+san bernardo mixtepec	San Bernardo Mixtepec		16.825	-96.899	1707	MX
+uzeta	Uzeta		21.115	-104.601	1704	MX
+breese	Breese		53.001	11.788	1703	DE
+manzherok	Manzherok		51.830	85.775	1700	RU
+saint stephen	Saint Stephen		33.404	-79.922	1697	US
+magan	Magan		62.107	129.532	1686	RU
+boffalora d adda	Boffalora d'Adda		45.359	9.496	1683	IT
+cavenago d adda	Cavenago d'Adda		45.283	9.599	1681	IT
+kroppenstedt	Kroppenstedt		51.942	11.308	1681	DE
+san fedele intelvi	San Fedele Intelvi		45.968	9.081	1672	IT
+magan	Magán		39.961	-3.932	1668	ES
+oak grove	Oak Grove		32.861	-91.388	1662	US
+motsa illit	Motsa ‘Illit		31.794	35.158	1661	IL
+cascade chipita park	Cascade-Chipita Park		38.944	-105.002	1655	US
+dereseki	Dereseki		41.152	29.129	1646	TR
+san fedele superiore	San Fedele Superiore		45.967	9.067	1642	IT
+repuzhyntsi	Repuzhyntsi		48.656	25.791	1636	UA
+يتسهار	Yiẕhar	يتسهار	32.167	35.239	1635	PS
+stephenville crossing	Stephenville Crossing		48.504	-58.437	1634	CA
+sonning	Sonning		51.474	-0.912	1631	GB
+rhome	Rhome		33.053	-97.472	1630	US
+اروزمان	Āvarzamān	اَروزَمان	34.266	48.512	1621	IR
+el pitahayo	El Pitahayo		16.532	-98.527	1617	MX
+зольное	Zol’noye	Зольное	53.442	49.798	1614	RU
+kocakoy	Kocaköy		40.289	43.461	1609	TR
+coldwater	Coldwater		32.715	-89.214	1608	US
+haiden	Haiden		47.718	13.569	1605	AT
+coldwater	Coldwater		34.692	-89.977	1603	US
+مارکده	Mārkdeh	مارکده	32.656	50.835	1601	IR
+թափադալիկ	Arevik	Թափադալիկ	40.742	43.904	1600	AM
+թափադոլակ	Arevik	Թափադոլակ	40.742	43.904	1600	AM
+թափադոլլակ	Arevik	Թափադոլլակ	40.742	43.904	1600	AM
+blisworth	Blisworth		52.175	-0.941	1591	GB
+san fedele lusignano	San Fedele-Lusignano		44.046	8.181	1585	IT
+ahun	Ahun		46.086	2.045	1583	FR
+manzolino	Manzolino		44.596	11.100	1569	IT
+badme	Badme		14.727	37.803	1563	ER
+leilani estates	Leilani Estates		19.470	-154.918	1560	US
+tha bawt chaung	Tha Bawt Chaung		17.085	95.932	1559	MM
+chippis	Chippis		46.280	7.540	1556	CH
+repusnica	Repušnica		45.493	16.731	1552	HR
+stepantsminda	Stepantsminda		42.657	44.643	1552	GE
+stepove	Stepove		46.704	30.079	1549	UA
+magadino	Magadino		46.149	8.856	1538	CH
+mixtlan	Mixtlán		20.440	-104.409	1538	MX
+tonka bay	Tonka Bay		44.909	-93.593	1537	US
+caiuti	Căiuți		46.181	26.926	1533	RO
+asagı kocayatak	Aşağı Kocayatak		36.910	30.959	1530	TR
+el pino	El Pino		19.435	-71.475	1529	DO
+sonnen	Sonnen		48.683	13.717	1528	DE
+kirkby stephen	Kirkby Stephen		54.472	-2.349	1522	GB
+eythorne	Eythorne		51.197	1.266	1520	GB
+salvador rosas magallon	Salvador Rosas Magallón		31.901	-116.548	1520	MX
+tercera manzana de zaragoza	Tercera Manzana de Zaragoza		19.896	-99.753	1519	MX
+over holluf	Over Holluf		55.358	10.470	1502	DK
+brgy bachaw norte kalibo	Brgy. Bachaw Norte, Kalibo		11.718	122.378	1500	PH
+mees	Mées		43.704	-1.110	1496	FR
+تربر لای بیشه	Tarbor-e Lāy Bīsheh	تربر لای بیشه	29.610	52.900	1491	IR
+bursuceni	Bursuceni		47.651	26.475	1489	RO
+haidmuhle	Haidmühle		48.826	13.776	1488	DE
+bach	Bäch		47.204	8.732	1479	CH
+el pintor	El Pintor		21.159	-98.413	1474	MX
+federd	Federd		35.268	59.261	1470	IR
+stepnoye	Stepnoye		45.652	33.774	1461	UA
+gildardo magana los angeles	Gildardo Magaña (Los Ángeles)		19.549	-102.459	1460	MX
+багриновка	Bahrynivka	Багриновка	47.983	25.946	1456	UA
+багринівка	Bahrynivka	Багринівка	47.983	25.946	1456	UA
+weyerbusch	Weyerbusch		50.717	7.550	1456	DE
+gimel	Gimel		46.509	6.307	1454	CH
+puzi	Puzi		26.986	109.776	1450	CN
+mixtla	Mixtla		18.905	-97.896	1444	MX
+بصير	Başīr	بصير	33.063	36.232	1442	SY
+poria illit	Poria Illit		32.732	35.546	1441	IL
+castelnuovo bocca d adda	Castelnuovo Bocca d'Adda		45.111	9.864	1433	IT
+وچ تپە كرد	Ūch Tappeh-ye Kord	وچ تَپِّۀ كُرد	37.035	46.050	1433	IR
+couches	Couches		46.867	4.567	1420	FR
+հայոց գյառգյառ	Gargar	Հայոց Գյառգյառ	40.958	44.442	1414	AM
+san bartolome loxicha	San Bartolomé Loxicha		15.970	-96.709	1408	MX
+chiperceni	Chiperceni		47.522	28.838	1401	MD
+gowarczow	Gowarczów		51.278	20.438	1400	PL
+milheeze	Milheeze		51.502	5.779	1400	NL
+cedro de la manzana	Cedro de la Manzana		19.697	-100.115	1399	MX
+uxheim	Üxheim		50.350	6.750	1399	DE
+step soci	Step-Soci		47.453	28.791	1398	MD
+berndorf bei salzburg	Berndorf bei Salzburg		47.995	13.061	1387	AT
+las grullas margen derecha	Las Grullas Margen Derecha		25.878	-109.338	1383	MX
+overberg	Overberg		52.040	5.494	1379	NL
+manzat	Manzat		45.962	2.941	1377	FR
+шумеика	Shumeyka	Шумейка	51.564	46.248	1370	RU
+valisoara	Vălişoara		46.045	22.821	1369	RO
+bachomobampo numero dos	Bachomobampo Número Dos		25.739	-109.146	1365	MX
+kropstadt	Kropstädt		51.963	12.745	1364	DE
+bachy	Bachy		50.551	3.260	1363	FR
+san pedro tarimbaro	San Pedro Tarímbaro		19.805	-100.223	1353	MX
+sankt stephan	Sankt Stephan		46.508	7.396	1352	CH
+illinka	Illinka		46.681	30.638	1350	UA
+dug	Dug		31.786	74.574	1345	IN
+vali asr	Valī‘aşr		29.259	52.669	1344	IR
+santa cruz mixtepec	Santa Cruz Mixtepec		16.792	-96.882	1338	MX
+گگ تپ	Gūk Tappeh	گُگ تَپِ	39.335	48.229	1335	IR
+گگ تپه	Gūk Tappeh	گُگ تَپِّه	39.335	48.229	1335	IR
+hruzko zorianske	Hruzko-Zorianske		47.944	38.087	1333	UA
+tariffville	Tariffville		41.909	-72.760	1324	US
+sonnaz	Sonnaz		45.618	5.915	1323	FR
+bachingen an der brenz	Bächingen an der Brenz		48.546	10.313	1320	DE
+teloxtoc	Teloxtoc		18.379	-97.580	1307	MX
+la manzanilla	La Manzanilla		19.281	-104.788	1305	MX
+ehanian tanoe	Ehanian-Tanoé		5.242	-2.766	1292	CI
+holzhausen an der haide	Holzhausen an der Haide		50.219	7.910	1291	DE
+sonneborn	Sonneborn		50.993	10.592	1283	DE
+达里雅布依	Darya Boyi	达里雅布依	38.383	82.000	1281	CN
+达里雅布依乡	Darya Boyi	达里雅布依乡	38.383	82.000	1281	CN
+illies	Illies		50.561	2.830	1281	FR
+magaralı	Mağaralı		36.969	38.074	1276	TR
+takht e qeysar	Takht-e Qeyşar		32.059	48.868	1266	IR
+kropyvna	Kropyvna		49.636	32.165	1261	UA
+trhovy stepanov	Trhový Štěpánov		49.711	15.014	1260	CZ
+врубовскии	Vrubivskyi	Врубовский	48.436	39.106	1258	UA
+врубівськии	Vrubivskyi	Врубівський	48.436	39.106	1258	UA
+chrastany	Chrášťany		50.046	14.261	1257	CZ
+mixtlalcingo	Mixtlalcingo		18.803	-98.900	1257	MX
+kidricevo	Kidričevo		46.403	15.799	1253	SI
+el pitahayal	El Pitahayal		25.470	-108.367	1248	MX
+moara domneasca	Moara Domnească		46.714	27.759	1247	RO
+petkovica	Petkovica		44.666	19.439	1227	RS
+stepanivka persha	Stepanivka Persha		46.476	35.548	1227	UA
+ճանկի թափա	Geghanist	Ճանկի թափա	40.685	44.023	1225	AM
+couchey	Couchey		47.260	4.983	1224	FR
+kocatepe	Kocatepe		37.042	37.692	1216	TR
+coldbrook	Coldbrook		45.067	-64.582	1206	CA
+chipman	Chipman		46.169	-65.884	1201	CA
+san vicente calpulalpan tercera manzana	San Vicente (Calpulalpan Tercera Manzana)		20.037	-99.642	1201	MX
+osecna	Osečná		50.695	14.921	1199	CZ
+nea roda	Néa Róda		40.381	23.924	1192	GR
+sainte lizaigne	Sainte-Lizaigne		47.007	2.023	1173	FR
+domnesti targ	Domnești-Târg		46.017	27.183	1169	RO
+magazinka	Magazinka		45.863	34.050	1168	UA
+overum	Överum		57.989	16.314	1166	SE
+rosenau am sonntagberg	Rosenau am Sonntagberg		48.008	14.739	1159	AT
+botkins	Botkins		40.468	-84.180	1152	US
+tariverde	Tariverde		44.563	28.602	1152	RO
+chrak khley	Chrak Khley		10.685	104.526	1150	KH
+chipahuatlan	Chipahuatlán		20.061	-97.689	1148	MX
+magallon	Magallón		41.832	-1.460	1142	ES
+illinka	Illinka		45.818	33.795	1140	UA
+manzaneda	Manzaneda		42.310	-7.232	1139	ES
+coldstream	Coldstream		38.315	-85.524	1137	US
+kocadere	Kocadere		40.630	29.030	1137	TR
+پیام	Payām	پیام	38.356	45.813	1135	IR
+stepkivka	Stepkivka		47.891	30.906	1130	UA
+san antonio tariacuri	San Antonio Tariácuri		19.880	-101.749	1129	MX
+kroppelshagen fahrendorf	Kröppelshagen-Fahrendorf		53.490	10.317	1128	DE
+illinivka	Illinivka		48.494	37.663	1124	UA
+dereyanı	Dereyanı		37.425	40.862	1111	TR
+port republic	Port Republic		39.521	-74.486	1100	US
+cold norton	Cold Norton		51.672	0.670	1099	GB
+republic	Republic		39.963	-79.877	1096	US
+bełsznica	Bełsznica		49.978	18.363	1095	PL
+zorile	Zorile		44.379	25.807	1092	RO
+san jose manzanitos	San José Manzanitos		19.261	-97.215	1088	MX
+valia	Vālia		21.571	73.160	1084	IN
+coucy le chateau auffrique	Coucy-le-Château-Auffrique		49.521	3.324	1082	FR
+stephanshart	Stephanshart		48.150	14.817	1079	AT
+republic	Republic		48.648	-118.738	1072	US
+psevdas	Psevdás		34.945	33.461	1070	CY
+overton	Overton		54.015	-2.861	1069	GB
+manzana segunda	Manzana Segunda		19.567	-99.594	1064	MX
+magas arriba	Magas Arriba		18.017	-66.769	1063	PR
+el pilar	El Pilar		20.241	-101.402	1061	MX
+porto d adda	Porto d'Adda		45.662	9.476	1052	IT
+mitterndorf im steirischen salzkammergut	Mitterndorf im Steirischen Salzkammergut		47.556	13.932	1043	AT
+petkum	Petkum		53.334	7.276	1043	DE
+san francisco loxicha	San Francisco Loxicha		15.907	-96.613	1041	MX
+manzana la cofradia	Manzana la Cofradía		19.549	-100.356	1040	MX
+mohrkirch	Mohrkirch		54.674	9.711	1037	DE
+overkalix	Överkalix		66.328	22.844	1036	SE
+sonnay	Sonnay		45.358	4.905	1035	FR
+bachigualatito	Bachigualatito		24.713	-107.470	1032	MX
+puentecillas tercera manzana de zirahuato	Puentecillas (Tercera Manzana de Zirahuato)		19.505	-100.405	1032	MX
+vytylivka	Vytylivka		48.405	25.805	1032	UA
+overstrand	Overstrand		52.916	1.339	1030	GB
+el tigre segunda manzana de crescencio morales	El Tigre (Segunda Manzana de Crescencio Morales)		19.474	-100.244	1029	MX
+overbrook	Overbrook		38.781	-95.557	1024	US
+colonia palo prieto chipitongo	Colonia Palo Prieto (Chipitongo)		18.704	-99.113	1012	MX
+agios dimitrios kropias	Agios Dimítrios Kropiás		37.806	23.858	1011	GR
+kiowa	Kiowa		37.017	-98.485	1011	US
+manzurka	Manzurka		53.486	106.054	1004	RU
+urszulin	Urszulin		51.394	23.195	1003	PL
+zanka	Zánka		46.871	17.685	1003	HU
+domnita	Domnița		47.021	27.335	1002	RO
+sankt johann in der haide	Sankt Johann in der Haide		47.281	16.026	978	AT
+overton	Overton		52.967	-2.933	965	GB
+valiug	Văliug		45.233	22.033	953	RO
+ярке поле	Yarkoye Pole	Ярке Поле	45.613	34.318	948	UA
+coldspring	Coldspring		30.592	-95.129	899	US
+chipata	Chipatá		6.062	-73.637	868	CO
+zorivka	Zorivka		49.820	32.240	851	UA
+almonacid de zorita	Almonacid de Zorita		40.329	-2.850	825	ES
+coldwater	Coldwater		37.269	-99.327	806	US
+albalate de zorita	Albalate de Zorita		40.308	-2.843	780	ES
+gaflenz	Gaflenz		47.895	14.725	764	AT
+san miguel mixtepec	San Miguel Mixtepec		16.778	-96.957	758	MX
+kiowa	Kiowa		39.347	-104.464	748	US
+vilque	Vilque		-15.767	-70.259	731	PE
+magacela	Magacela		38.896	-5.734	670	ES
+salza irpina	Salza Irpina		40.919	14.890	651	IT
+mucientes	Mucientes		41.743	-4.762	639	ES
+burserberg	Bürserberg		47.146	9.777	605	AT
+magdalena mixtepec	Magdalena Mixtepec		16.897	-96.906	584	MX
+market overton	Market Overton		52.738	-0.686	584	GB
+davulga	Davulga		38.979	31.371	557	TR
+villanueva de las manzanas	Villanueva de las Manzanas		42.473	-5.480	556	ES
+crotta d adda	Crotta d'Adda		45.159	9.857	545	IT
+coldragone	Coldragone		41.555	13.604	544	IT
+sonntagberg	Sonntagberg		47.996	14.761	537	AT
+bachmanning	Bachmanning		48.131	13.794	524	AT
+manzaneque	Manzaneque		39.635	-3.792	523	ES
+vilque chico	Vilque Chico		-15.215	-69.689	511	PE
+san juan sayultepec	San Juan Sayultepec		17.453	-97.285	501	MX
+kocali	Koçali		37.923	38.258	463	TR
+manzanera	Manzanera		40.050	-0.833	460	ES
+magaz de cepeda	Magaz de Cepeda		42.540	-6.072	448	ES
+mixtla de altamirano	Mixtla de Altamirano		18.596	-96.993	446	MX
+manzanal de arriba	Manzanal de Arriba		41.992	-6.440	429	ES
+kapfenstein	Kapfenstein		46.886	15.972	403	AT
+chiprana	Chiprana		41.263	-0.127	355	ES
+zorita de la frontera	Zorita de la Frontera		41.015	-5.197	256	ES
+santa marta de magasca	Santa Marta de Magasca		39.511	-6.099	248	ES
+manzanal del barco	Manzanal del Barco		41.635	-5.947	194	ES
+golpejas	Golpejas		41.000	-5.907	182	ES
+manzanal de los infantes	Manzanal de los Infantes		42.054	-6.383	178	ES
+magasa	Magasa		45.781	10.616	176	IT
+el picador	El Picador		8.380	-81.255	163	PA
+unzue	Unzué		42.653	-1.626	143	ES
+zorita del maestrazgo	Zorita del Maestrazgo		40.728	-0.167	132	ES
+samper del salz	Samper del Salz		41.235	-0.825	126	ES
+urzainqui	Urzainqui		42.830	-0.946	111	ES
+salinas del manzano	Salinas del Manzano		40.083	-1.550	107	ES
+magana	Magaña		41.901	-2.163	104	ES
+villar del salz	Villar del Salz		40.682	-1.500	102	ES
+manzanares de rioja	Manzanares de Rioja		42.396	-2.896	99	ES
+zorita de los canes	Zorita de los Canes		40.331	-2.888	99	ES
+magadenovac	Magadenovac		45.662	18.187	96	HR
+fuentes de magana	Fuentes de Magaña		41.935	-2.179	80	ES
+salza di pinerolo	Salza di Pinerolo		44.940	7.052	79	IT
+manzanillo	Manzanillo		41.586	-4.188	46	ES

@@ -1,0 +1,1020 @@
+ATWN-SMALL	1	8
+قادر اباد	Qāderābād	قادر آباد	30.278	53.266	14973	IR
+笃坪	Duping	笃坪	30.931	110.104	14965	CN
+birzai	Birzai		56.200	24.750	14911	LT
+pavlovsk	Pavlovsk		53.320	82.990	14827	RU
+uch korgon	Uch-Korgon		40.229	72.059	14708	KG
+villa alegre	Villa Alegre		-35.673	-71.744	14695	CL
+παιανια	Paianía	Παιανία	37.955	23.854	14595	GR
+bigaa	Bigaa		13.199	123.757	14510	PH
+isny	Isny		47.693	10.039	14424	DE
+monte alegre de sergipe	Monte Alegre de Sergipe		-10.027	-37.562	14336	BR
+knightdale	Knightdale		35.788	-78.481	14256	US
+bradley gardens	Bradley Gardens		40.563	-74.655	14206	US
+میر اباد	Mīrābād	میر آباد	30.436	61.838	14160	AF
+شهرک احمد اباد مستوفی	Aḥmad Ābād Mostūfī	شهرک احمد آباد مستوفی	35.640	51.213	14077	IR
+mainburg	Mainburg		48.642	11.781	13959	DE
+uruobo okija	Uruobo-Okija		5.900	6.843	13898	NG
+amanganj	Amānganj		24.427	80.036	13886	IN
+basugaon	Bāsugaon		26.467	90.420	13849	IN
+hatcho muta	Hatchō-muta		33.211	130.434	13820	JP
+رستم اباد	Rostamābād	رستم آباد	36.902	49.497	13746	IR
+ipecaeta	Ipecaetá		-12.316	-39.307	13709	BR
+حسین اباد قرقی	Ḩoseynābād-e Qorqī	حسین آباد قرقی	36.400	59.677	13644	IR
+บานคลองบางพรม	Ban Khlong Bang Phrom	บ้านคลองบางพรม	13.758	100.411	13553	TH
+tin hau	Tin Hau		22.281	114.192	13521	HK
+عباس اباد	'Abās Ābād	عباس آباد	36.728	51.106	13482	IR
+cha de alegria	Chã de Alegria		-8.001	-35.213	13461	BR
+балеи	Baley	Балей	51.582	116.634	13404	RU
+نصرت اباد	Noşratābād	نصرت آباد	36.163	50.101	13090	IR
+shuiyang	Shuiyang		33.748	106.103	13029	CN
+birzebbuga	Birżebbuġa		35.825	14.527	12915	MT
+مراد اباد	Komb-e Morādābād	مراد آباد	25.284	60.698	12906	IR
+کمب مراد اباد	Komb-e Morādābād	کمب مراد آباد	25.284	60.698	12906	IR
+kot isa khan	Kot Īsa Khān		30.947	75.138	12800	IN
+خلیل اباد	Khalīlābād	خلیل آباد	35.254	58.286	12751	IR
+mutata	Mutatá		7.244	-76.436	12607	CO
+porto alegre do norte	Porto Alegre do Norte		-10.877	-51.633	12524	BR
+campo alegre	Campo Alegre		-26.192	-49.266	12501	BR
+maindargi	Maindargi		17.457	76.293	12363	IN
+drolshagen	Drolshagen		51.024	7.774	12310	DE
+querencia do norte	Querência do Norte		-23.084	-53.484	12232	BR
+mirwah gorchani	Mirwah Gorchani		25.310	69.050	12139	PK
+saint amand montrond	Saint-Amand-Montrond		46.723	2.505	11976	FR
+hung shui kiu	Hung Shui Kiu		22.432	113.988	11851	HK
+نوش اباد	Nūshābād	نوش آباد	34.080	51.437	11838	IR
+منسور اباد	Mehrān	مَنسور آباد	33.122	46.165	11831	IR
+nossa senhora do livramento	Nossa Senhora do Livramento		-15.775	-56.346	11658	BR
+capela do alto alegre	Capela do Alto Alegre		-11.668	-39.838	11616	BR
+خرم اباد	Khorramābād	خرم آباد	36.783	50.872	11542	IR
+alto alegre dos parecis	Alto Alegre dos Parecis		-12.128	-61.851	11479	BR
+gur yevsk	Gur’yevsk		54.773	20.605	11474	RU
+gemunden am main	Gemünden am Main		50.049	9.706	11375	DE
+jardim alegre	Jardim Alegre		-24.179	-51.692	11196	BR
+pavlikeni	Pavlikeni		43.243	25.322	11151	BG
+شمس اباد	Shamsābād	شمس آباد	32.298	48.429	10858	IR
+cabinuangan	Cabinuangan		7.683	126.033	10776	PH
+monte alegre do piaui	Monte Alegre do Piauí		-9.754	-45.304	10660	BR
+صخرة	Şakhrah	صخرة	32.371	35.843	10616	JO
+رحیم اباد	Raḩīmābād	رحیم آباد	37.032	50.326	10571	IR
+attleborough	Attleborough		52.518	1.016	10549	GB
+гребенка	Hrebinka	Гребёнка	50.120	32.430	10541	UA
+гребінка	Hrebinka	Гребінка	50.120	32.430	10541	UA
+limin mesoyaias	Limín Mesoyaías		37.891	24.003	10526	GR
+mainvilliers	Mainvilliers		48.450	1.456	10505	FR
+خليل اباد	Khalīlābād	خليل آباد	36.809	49.415	10504	IR
+buriti alegre	Buriti Alegre		-18.140	-49.040	10495	BR
+архара	Arkhara	Архара	49.424	130.084	10430	RU
+совєтськии	Ichki	Совєтський	45.343	34.925	10410	UA
+φαρσαλα	Fársala	Φάρσαλα	39.295	22.385	10380	GR
+φαρσαλος	Fársala	Φάρσαλος	39.295	22.385	10380	GR
+amanpur	Amānpur		27.712	78.738	10362	IN
+caldogno rettorgole cresole	Caldogno-Rettorgole-Cresole		45.608	11.503	10361	IT
+hameenkyro	Hämeenkyrö		61.639	23.195	10351	FI
+محمد اباد	Mohammadān	محمّد آباد	27.200	60.560	10302	IR
+木上西	Kinoenishi	木上西	32.223	130.822	10288	JP
+moldava nad bodvou	Moldava nad Bodvou		48.614	21.000	10266	SK
+زيباشهر	Zibashahr	زيباشهر	32.382	51.568	10200	IR
+liminka	Liminka		64.810	25.415	10166	FI
+xinzo de limia	Xinzo de Limia		42.063	-7.725	10161	ES
+cabinteely	Cabinteely		53.270	-6.161	10038	IE
+شیخ اباد	Anār Darah	شیخ آباد	32.759	61.654	10023	AF
+bradwell	Bradwell		52.574	1.700	10000	GB
+اسلام اباد	Eslāmābād	اسلام آباد	35.560	51.519	9999	IR
+اشرف اباد	Eslāmābād	اَشرَف آباد	35.560	51.519	9999	IR
+дзэлыкъуэ къуажэ	Zalukokoazhe	Дзэлыкъуэ къуажэ	43.901	43.214	9997	RU
+บานคลองชกพระ	Ban Khlong Chak Phra	บ้านคลองชักพระ	13.771	100.447	9982	TH
+kerepes	Kerepes		47.560	19.283	9960	HU
+эна хишка	Sernovodsk	Эна-Хишка	43.313	45.160	9882	RU
+صفی اباد	Şafīābād	صفی آباد	32.263	48.419	9879	IR
+ripa pozzi querceta ponterosso	Ripa-Pozzi-Querceta-Ponterosso		43.978	10.204	9859	IT
+اختیار اباد	Ekhtīārābād	اختیار آباد	30.327	56.920	9840	IR
+烂坝子	Shuanghe	烂坝子	29.549	107.718	9826	CN
+attleborough	Attleborough		52.513	-1.455	9817	GB
+بوانات	Bavanat	بوانات	30.487	53.593	9776	IR
+erlenbach am main	Erlenbach am Main		49.803	9.163	9717	DE
+башмакова	Bashmakovo	Башмакова	53.213	43.034	9654	RU
+башмаково	Bashmakovo	Башмаково	53.213	43.034	9654	RU
+hackettstown	Hackettstown		40.854	-74.829	9579	US
+حبیب اباد	Ḩabībābād	حبیب آباد	32.831	51.776	9491	IR
+gufeng	Gufeng		26.908	118.982	9390	CN
+fiuggi	Fiuggi		41.798	13.224	9325	IT
+大鰐町	Ōwani	大鰐町	40.520	140.569	9322	JP
+bradford on avon	Bradford on Avon		51.348	-2.251	9274	GB
+بدل اباد	Badalābād	بدل آباد	38.573	44.925	9256	IR
+solymar	Solymár		47.592	18.932	9242	HU
+بوه اباد	Bahābād	بوه آباد	31.873	56.023	9232	IR
+nossa senhora aparecida	Nossa Senhora Aparecida		-10.443	-37.489	9232	BR
+magny les hameaux	Magny-les-Hameaux		48.743	2.062	9203	FR
+حر ریاحی	Ḩorr	حر ریاحی	32.145	48.391	9177	IR
+shuishi	Shuishi		29.243	108.698	9170	CN
+زید اباد	Zeydābād	زید آباد	29.600	55.537	9112	IR
+querendaro	Queréndaro		19.810	-100.885	9105	MX
+souq al had bradya	Souq Al Had Bradya		32.449	-6.537	9080	MA
+padron	Padrón		42.739	-8.661	9039	ES
+reichelsheim	Reichelsheim		49.712	8.839	9036	DE
+querfurt	Querfurt		51.381	11.600	9019	DE
+budd lake	Budd Lake		40.871	-74.734	8968	US
+amantea	Amantea		39.127	16.075	8917	IT
+شريف اباد	Sharīfābād	شريف آباد	35.427	51.785	8870	IR
+obernburg am main	Obernburg am Main		49.836	9.131	8853	DE
+شهرك فتح اباد	Kārzīn	شهرك فتح آباد	28.409	53.108	8841	IR
+فتح اباد	Kārzīn	فتح آباد	28.409	53.108	8841	IR
+فيروز اباد	Fīrūzābād	فيروز آباد	35.545	51.484	8756	IR
+ziplignan	Ziplignan		6.449	-5.840	8750	CI
+سلطان اباد	Solţānābād	سلطان آباد	29.529	52.544	8734	IR
+vista alegre	Vista Alegre		8.929	-79.700	8673	PA
+ٱلمدام	Al Madam	ٱلْمَدَام	24.974	55.778	8652	AE
+monte alegre do sul	Monte Alegre do Sul		-22.682	-46.681	8627	BR
+kaiping	Kaiping		22.572	113.886	8612	CN
+زنگی اباد	Zangīābād	زنگی آباد	30.410	56.917	8568	IR
+nossa senhora dos remedios	Nossa Senhora dos Remédios		-3.979	-42.621	8525	BR
+olamze	Olamzé		2.217	11.083	8518	CM
+bradford	Bradford		41.956	-78.644	8507	US
+شند اباد	Shendābād	شند آباد	38.144	45.630	8489	IR
+padre las casas	Padre Las Casas		18.732	-70.939	8485	DO
+rancho alegre fraccionamiento	Rancho Alegre [Fraccionamiento]		20.474	-103.258	8441	MX
+hameenkyla	Hämeenkylä		60.271	24.800	8437	FI
+mainaschaff	Mainaschaff		49.982	9.090	8382	DE
+el galpon	El Galpón		-25.381	-64.652	8357	AR
+ضیا اباد	Ẕīā’ābād	ضیا آباد	35.993	49.446	8262	IR
+ضیاء اباد	Ẕīā’ābād	ضیاء آباد	35.993	49.446	8262	IR
+lagoa alegre	Lagoa Alegre		-4.516	-42.625	8256	BR
+گدم اباد	Gadamābād	گدم آباد	37.259	55.146	8250	IR
+سعد اباد	Sa‘dābād	سعد آباد	29.384	51.115	8248	IR
+yaslyk	Ýaşlyk		37.780	58.889	8172	TM
+نظام اباد	Negīnshahr	نظام آباد	37.139	55.164	8138	IR
+vista alegre do alto	Vista Alegre do Alto		-21.171	-48.629	8109	BR
+خیر اباد	Chūbīn Dar	خیر آباد	36.228	49.950	8083	IR
+reichenbach an der fils	Reichenbach an der Fils		48.710	9.464	8046	DE
+sarimpur	Sarimpur		25.588	83.993	8020	IN
+sarila	Sarīla		25.776	79.675	8012	IN
+北仓镇	Beicang	北仓镇	39.236	117.123	7955	CN
+loffingen	Löffingen		47.884	8.344	7939	DE
+ساليه اباد	Şāleḩābād	ساليه آباد	34.924	48.343	7899	IR
+صالح اباد	Şāleḩābād	صالح آباد	34.924	48.343	7899	IR
+goynuk	Göynük		36.660	30.550	7868	TR
+kerend e gharb	Kerend-e Gharb		34.284	46.242	7798	IR
+neunkirchen am main	Neunkirchen am Main		49.923	11.648	7784	DE
+彼杵宿郷	Sonogishukugō	彼杵宿郷	33.037	129.920	7721	JP
+stockstadt am main	Stockstadt am Main		49.970	9.072	7663	DE
+sint amands	Sint-Amands		51.056	4.210	7653	BE
+てしかか	Teshikaga	てしかが	43.480	144.496	7631	JP
+テシカカ	Teshikaga	テシカガ	43.480	144.496	7631	JP
+clowne	Clowne		53.274	-1.264	7590	GB
+nossen	Nossen		51.058	13.297	7588	DE
+padri	Padri		26.164	85.912	7566	IN
+biganos	Biganos		44.644	-0.978	7521	FR
+sarichioi	Sarichioi		44.950	28.850	7483	RO
+قطب اباد	Qoţbābād	قطب آباد	28.641	53.638	7476	IR
+nossa senhora do monte	Nossa Senhora do Monte		32.667	-16.900	7444	PT
+campo alegre de goias	Campo Alegre de Goiás		-17.633	-47.778	7422	BR
+سدق اباد	Sidqābād	سدق آباد	35.023	69.351	7407	AF
+سدگ اباد	Sidqābād	سدگ آباد	35.023	69.351	7407	AF
+sumpong	Sumpong		8.163	125.118	7399	PH
+cabiate	Cabiate		45.674	9.174	7395	IT
+ابادة تشك	Ābādeh Ţashk	آبادة تشك	29.811	53.727	7379	IR
+اباده طشک	Ābādeh Ţashk	آباده طشک	29.811	53.727	7379	IR
+ابادہ طشک	Ābādeh Ţashk	آبادہ طشک	29.811	53.727	7379	IR
+auterive	Auterive		43.351	1.475	7369	FR
+سيد اباد	Markaz-e Sayyidābād	سيد آباد	34.000	68.713	7301	AF
+مرکز سيد اباد	Markaz-e Sayyidābād	مرکز سيد آباد	34.000	68.713	7301	AF
+reichertshofen	Reichertshofen		48.658	11.466	7298	DE
+vanzago	Vanzago		45.526	8.991	7262	IT
+جعفر اباد	Ja‘farābād	جَعفَر آباد	39.435	48.094	7226	IR
+شاه اباد	Ja‘farābād	شاه آباد	39.435	48.094	7226	IR
+артемовск	Kypuche	Артемовск	48.441	38.732	7203	UA
+артемівськ	Kypuche	Артемівськ	48.441	38.732	7203	UA
+سعيد اباد	Sa‘īdābād	سعيد آباد	35.734	51.701	7200	IR
+kahl am main	Kahl am Main		50.070	9.006	7198	DE
+لشگر اباد	Lashkarābād	لشگر آباد	35.855	50.746	7198	IR
+لشكر اباد	Lashkarābād	لَشكَر آباد	35.855	50.746	7198	IR
+kaiparamba	Kaiparamba		10.608	76.139	7179	IN
+عمرو اباد	Manz̧arīyeh	عمرو آباد	31.945	51.872	7164	IR
+sulzbach am main	Sulzbach am Main		49.911	9.153	7057	DE
+nyack	Nyack		41.091	-73.918	7004	US
+velky saris	Veľký Šariš		49.041	21.199	6976	SK
+tinhou	Tinhou		6.438	-8.156	6961	CI
+amani	Amani		5.698	-4.723	6957	CI
+saria	Saria		21.640	83.363	6927	IN
+رحیم اباد	Parandak	رحیم آباد	35.362	50.682	6886	IR
+رحیم اباد پرندک	Parandak	رحیم آباد پرندک	35.362	50.682	6886	IR
+اصغر اباد	Aşgharābād	اصغر آباد	32.652	51.480	6876	IR
+محمود اباد جیق	Maḩmūdābād	محمود آباد جیق	36.720	46.514	6866	IR
+mainleus	Mainleus		50.100	11.377	6836	DE
+امير اباد زهکلوت	Zehkalūt	امير آباد زهکلوت	27.792	58.588	6835	IR
+reichelsheim	Reichelsheim		50.356	8.874	6814	DE
+santo antonio da alegria	Santo Antônio da Alegria		-21.087	-47.151	6775	BR
+مرزن اباد	Marzanābād	مرزن آباد	36.452	51.300	6698	IR
+مرزون اباد	Marzanābād	مَرزون آباد	36.452	51.300	6698	IR
+monte alegre de goias	Monte Alegre de Goiás		-13.260	-46.888	6692	BR
+monte alegre	Monte Alegre		-5.890	-36.301	6643	BR
+san jeronimo amanalco	San Jerónimo Amanalco		19.518	-98.762	6519	MX
+dhorimanna	Dhorīmanna		25.204	71.437	6513	IN
+vida mejor i	Vida Mejor I		14.870	-92.308	6460	MX
+klemskerke	Klemskerke		51.242	3.024	6447	BE
+ناصر اباد	Naşrābād	ناصِر آباد	32.279	52.063	6425	IR
+نصر اباد	Naşrābād	نصر آباد	32.279	52.063	6425	IR
+نسير اباد	Naşrābād	نَسير آباد	32.279	52.063	6425	IR
+داود اباد	Dāvūdābād	داود آباد	35.399	51.561	6399	IR
+bir zayt	Bīr Zayt		31.970	35.194	6398	PS
+padre marcos	Padre Marcos		-7.355	-40.904	6382	BR
+divisa alegre	Divisa Alegre		-15.722	-41.344	6321	BR
+klingenberg am main	Klingenberg am Main		49.785	9.180	6294	DE
+اسمان اباد	Āsmānābād	آسمان آباد	33.853	46.461	6280	IR
+nossa senhora de lourdes	Nossa Senhora de Lourdes		-10.079	-37.058	6268	BR
+کلار اباد	Kelārābād	کلار آباد	36.700	51.256	6267	IR
+قشلاق داود اباد	Qeshlāq-e Pā’īn	قشلاق داود آباد	35.397	51.579	6177	IR
+pavlogradka	Pavlogradka		54.201	73.564	6148	RU
+архангелогород	Novoarkhanhelsk	Архангелогород	48.662	30.807	6121	UA
+hirapur hamesha	Hīrāpur Hamesha		21.555	79.786	6069	IN
+mapiripan	Mapiripán		2.891	-72.133	6036	CO
+лоеу	Loyev	Лоеў	51.941	30.793	6028	BY
+klemzig	Klemzig		-34.879	138.636	6018	AU
+گوگد	Gūged	گوگد	33.476	50.352	6012	IR
+میر اباد	Mīrābād	میر آباد	36.405	45.372	6000	IR
+amanalco de becerra	Amanalco de Becerra		19.317	-100.017	5990	MX
+shuitian	Shuitian		29.401	108.736	5984	CN
+kerekegyhaza	Kerekegyháza		46.937	19.478	5983	HU
+al mutayrifi	Al Muţayrifī		25.479	49.558	5962	SA
+campina do monte alegre	Campina do Monte Alegre		-23.592	-48.477	5954	BR
+pavlovka	Pavlovka		52.690	47.141	5944	RU
+kløfta	Kløfta		60.074	11.138	5942	NO
+pavlovskaya sloboda	Pavlovskaya Sloboda		55.815	37.082	5937	RU
+capraia e limite	Capraia e Limite		43.745	10.983	5920	IT
+شاهپور اباد	Shāhpūrābād	شاهپور آباد	32.843	51.743	5915	IR
+اسلام اباد	Miyanshahr	اسلام آباد	28.718	53.858	5912	IR
+юрты	Yurty	Юрты	56.050	97.635	5902	RU
+sarikhosor	Sarikhosor		38.539	69.831	5894	TJ
+alegria	Alegria		9.467	125.577	5891	PH
+pavlovka	Pavlovka		53.596	46.766	5878	RU
+thi tran tinh tuc	Thị Trấn Tĩnh Túc		22.654	105.885	5850	VN
+ميمون اباد	Meymanatābād	ميمون آباد	35.499	51.162	5821	IR
+میمنت اباد	Meymanatābād	میمنت اباد	35.499	51.162	5821	IR
+اکبر اباد	Akbarābād	اکبر آباد	29.246	52.781	5817	IR
+alegria	Alegria		12.398	124.326	5811	PH
+نصر اباد	Sefidshahr	نصر آباد	34.127	51.352	5804	IR
+viisoara	Viişoara		46.550	23.917	5786	RO
+معز اباد جابری	Mo‘ezzābād-e Jāberī	معز آباد جابری	29.482	53.368	5785	IR
+vargem alegre	Vargem Alegre		-19.608	-42.298	5780	BR
+bigastro	Bigastro		38.062	-0.898	5770	ES
+tsagan aman	Tsagan Aman		47.563	46.720	5769	RU
+pavlodol skaya	Pavlodol’skaya		43.719	44.478	5731	RU
+shuikou	Shuikou		29.930	106.113	5729	CN
+گاومیش اباد	Gāvmīshābād	گاومیش آباد	32.014	48.848	5722	IR
+روح اباد	Rūḩābād	روح آباد	30.806	56.521	5708	IR
+شاه جهان اباد	Rūḩābād	شاه جهان اباد	30.806	56.521	5708	IR
+mainhardt	Mainhardt		49.076	9.556	5680	DE
+querqueville	Querqueville		49.663	-1.691	5670	FR
+обшаровка	Obsharovka	Обшаровка	53.125	48.853	5668	RU
+زرین اباد	Zarrīn Rūd	زرین آباد	35.759	48.478	5664	IR
+زيرين اباد	Zarrīn Rūd	زيرين آباد	35.759	48.478	5664	IR
+زرين اباد بينرينه رد	Zarrīn Rūd	زَرّين آباد بينرينِه رُّد	35.759	48.478	5664	IR
+kerema	Kerema		-7.960	145.773	5646	PG
+mapimi	Mapimí		25.834	-103.848	5623	MX
+اسلام اباد	Eslāmābād	اسلام آباد	27.384	57.162	5618	IR
+عبدل اباد	‘Abdolābād	عبدل آباد	35.068	58.796	5618	IR
+dartmouth	Dartmouth		50.352	-3.579	5610	GB
+amangbo	Amangbo		6.021	-4.371	5602	CI
+goynuk	Göynük		40.400	30.788	5600	TR
+jan phyl village	Jan-Phyl Village		28.018	-81.770	5573	US
+brady	Brady		31.135	-99.335	5549	US
+reichshoffen	Reichshoffen		48.933	7.666	5539	FR
+sarina	Sarina		-21.419	149.217	5534	AU
+اق اباد	Āqābād	آق آباد	37.300	55.242	5534	IR
+mainit	Mainit		9.535	125.523	5520	PH
+سنگر اباد	Saggez Ābād	سنگر آباد	35.773	49.937	5492	IR
+سگز اباد	Saggez Ābād	سگز آباد	35.773	49.937	5492	IR
+داود اباد	Dāvūdābād	داود آباد	34.294	49.856	5491	IR
+داوود اباد	Dāvūdābād	داوود آباد	34.294	49.856	5491	IR
+kerewan	Kerewan		13.490	-16.089	5485	GM
+خاتون اباد	Khātūnābād	خاتون آباد	30.008	55.421	5471	IR
+موسی اباد	Mūsáābād	موسی آباد	31.934	51.752	5437	IR
+chamaz koti	Chamāz Kotī		36.488	52.871	5436	IR
+yerofey pavlovich	Yerofey Pavlovich		53.961	121.958	5409	RU
+فرخ اباد	Farrokhābād	فرخ آباد	35.715	50.913	5407	IR
+غرق اباد	Gharqābād	غرق آباد	35.109	49.832	5375	IR
+φιλιατρα	Filiatrá	Φιλιατρά	37.156	21.585	5359	GR
+cabixi	Cabixi		-13.498	-60.554	5351	BR
+عطا اباد	‘Aţāābād	عطا آباد	36.981	54.621	5333	IR
+سید اباد	Seyyedābād	سید آباد	36.748	58.956	5312	IR
+يوسف اباد	Yūsefābād	يوسف آباد	35.581	51.052	5308	IR
+يوسف اباد صيرفی	Yūsefābād	يوسف آباد صيرفی	35.581	51.052	5308	IR
+محمد اباد	Moḩammadābād-e A‘lā	محمّد آباد	35.431	51.554	5306	IR
+محمد اباد اعلا	Moḩammadābād-e A‘lā	محمّد آباد اعلا	35.431	51.554	5306	IR
+vanzaghello	Vanzaghello		45.580	8.782	5303	IT
+اسلام اباد	Eslāmābād	اسلام آباد	32.303	48.516	5298	IR
+مهر اباد	Mehrābād	مهر آباد	35.705	51.913	5278	IR
+نوک اباد	Nūkābād	نوک آباد	28.540	60.760	5261	IR
+giporlos	Giporlos		11.120	125.449	5258	PH
+سردار اباد	Sardārān	سردار آباد	32.021	48.791	5240	IR
+نصرت اباد	Noşratābād	نصرت آباد	29.859	59.981	5238	IR
+basud	Basud		14.065	122.964	5232	PH
+nossa senhora de nazare	Nossa Senhora de Nazaré		-4.633	-42.172	5228	BR
+رستم اباد	Narmāshīr	رستم آباد	28.952	58.698	5222	IR
+امير اباد	Amīrābād	امير آباد	35.682	50.795	5221	IR
+شهرك امير اباد	Amīrābād	شَهرَكِ اَمير آباد	35.682	50.795	5221	IR
+raiwala bara	Rāīwāla Bara		30.019	78.229	5198	IN
+محمد اباد	Moḩammadābād	محمد آباد	36.896	54.432	5192	IR
+فیروز اباد بالا	Fīrūzān	فیروز آباد بالا	34.361	48.115	5173	IR
+فیروز اباد علیا	Fīrūzān	فیروز آباد علیا	34.361	48.115	5173	IR
+reichenau	Reichenau		47.689	9.064	5144	DE
+reichstett	Reichstett		48.649	7.755	5135	FR
+awjilah	Awjilah		29.108	21.287	5125	LY
+عباس اباد	‘Abbāsābād-e Sardār	عباس آباد	28.683	59.079	5125	IR
+سرو اباد	Sarvābād	سرو آباد	35.313	46.367	5121	IR
+ars sur moselle	Ars-sur-Moselle		49.078	6.074	5116	FR
+رضی اباد	Raẕīābād-e Bālā	رضی آباد	35.684	51.072	5111	IR
+رضی اباد بالا	Raẕīābād-e Bālā	رضی آباد بالا	35.684	51.072	5111	IR
+bradu	Bradu		44.783	24.900	5091	RO
+гребенская	Grebenskaya	Гребенская	43.531	46.372	5066	RU
+гребенски	Grebenskaya	Гребенски	43.531	46.372	5066	RU
+slobozia bradului	Slobozia Bradului		45.500	27.050	5060	RO
+padre carvalho	Padre Carvalho		-16.364	-42.515	5058	BR
+رحمت اباد	Raḩmatābād	رحمت آباد	28.645	59.060	5055	IR
+کیان اباد	Kīānābād	کیان آباد	29.545	52.465	5039	IR
+تازه اباد	Tāzehābād	تازه آباد	36.632	51.485	5029	IR
+viisoara	Viişoara		46.933	26.233	5014	RO
+nanbonkaha	Nanbonkaha		9.741	-5.159	5006	CI
+stift quernheim	Stift Quernheim		52.243	8.627	5000	DE
+uchkulan	Uchkulan		43.457	42.096	5000	RU
+reichertshausen	Reichertshausen		47.899	11.558	4986	DE
+worth am main	Wörth am Main		49.797	9.154	4983	DE
+دولت اباد اسفندقه	Dowlatābād-e Esfandaqeh	دولت آباد اسفندقه	28.716	57.142	4930	IR
+артемове	Zalizne	Артемове	48.371	37.886	4928	UA
+артемово	Zalizne	Артемово	48.371	37.886	4928	UA
+yehiapur	Yehiapur		26.149	85.396	4919	IN
+хворостянка	Khvorostyanka	Хворостянка	52.611	48.960	4899	RU
+يوسف اباد	Yūsefābād-e Qavām	يوسف آباد	35.679	50.903	4895	IR
+يوسف اباد قوام	Yūsefābād-e Qavām	يوسف آباد قوام	35.679	50.903	4895	IR
+te kuiti	Te Kuiti		-38.336	175.170	4890	NZ
+عصمت اباد	Shahrak-e Bābā Salmān	عِصمَت آباد	35.664	51.115	4859	IR
+طالب اباد	Ţāleb ābād	طالب آباد	35.501	51.531	4850	IR
+جواد اباد	Javādīyeh	جواد آباد	35.213	51.670	4844	IR
+اسلام اباد	Eslāmābād	اسلام آباد	35.626	51.299	4820	IR
+kerencun	Kerencun		24.582	118.660	4810	CN
+north braddock	North Braddock		40.399	-79.841	4787	US
+اسلام اباد	Nīmbelūk	اسلام آباد	33.914	58.931	4762	IR
+bayt idis	Bayt Īdis		32.438	35.698	4723	JO
+nikolo pavlovskoye	Nikolo-Pavlovskoye		57.783	60.058	4721	RU
+pavlovce nad uhom	Pavlovce nad Uhom		48.611	22.069	4701	SK
+فيل اباد	Fīlābād	فيل آباد	32.303	50.497	4656	IR
+alegrete do piaui	Alegrete do Piauí		-7.243	-40.860	4634	BR
+brezova pod bradlom	Brezová pod Bradlom		48.663	17.539	4632	SK
+pavlysh	Pavlysh		48.923	33.361	4632	UA
+bradesti	Brădeşti		44.483	23.633	4625	RO
+φιλιππιαδα	Filippiáda	Φιλιππιάδα	39.205	20.882	4619	GR
+φιλιππιας	Filippiáda	Φιλιππιάς	39.205	20.882	4619	GR
+bradut	Brăduţ		46.133	25.617	4616	RO
+campo alegre do fidalgo	Campo Alegre do Fidalgo		-8.377	-41.837	4616	BR
+lam đot	Lâm Đớt		16.076	107.356	4611	VN
+aman salekro	Aman Salékro		7.252	-5.580	4585	CI
+alegria	Alegria		8.507	126.012	4578	PH
+limite	Limite		43.745	10.980	4530	IT
+kaipadar	Kāipadar		20.135	85.553	4512	IN
+maintenon	Maintenon		48.587	1.578	4486	FR
+doukouyo	Doukouyo		5.842	-5.971	4472	CI
+مبارک اباد	Mobārak Shahr	مبارک آباد	37.182	46.058	4456	IR
+ريحان اباد	Reyḩānābād	ريحان آباد	35.379	51.639	4439	IR
+reichenbach	Reichenbach		51.141	14.803	4422	DE
+nucet	Nucet		44.783	25.550	4348	RO
+keretsky	Keretsky		48.479	23.221	4324	UA
+padre garcia	Padre Garcia		13.879	121.214	4304	PH
+pavlovka	Pavlovka		55.421	56.554	4277	RU
+زنگی اباد	Zangīābād	زنگی آباد	29.976	52.854	4273	IR
+bradley beach	Bradley Beach		40.202	-74.012	4268	US
+ابراهیم اباد اجيرلو	Ajīrlū	ابراهیم آباد اجيرلو	39.621	47.918	4259	IR
+kotiari	Kotiari		13.900	-13.450	4243	SN
+hebden bridge	Hebden Bridge		53.741	-2.013	4235	GB
+biga	Biga		14.258	120.972	4232	PH
+داقداق اباد	Dāqdāqābād	داقداق آباد	35.183	48.788	4208	IR
+دولت اباد	Dowlatābād	دولت آباد	28.601	57.808	4196	IR
+west bradenton	West Bradenton		27.503	-82.614	4192	US
+دیزج اباد	Dīzajābād	دیزج آباد	36.629	48.595	4157	IR
+sao jose do alegre	São José do Alegre		-22.329	-45.526	4133	BR
+воінка	Voinka	Воїнка	45.870	33.991	4089	UA
+کاظم اباد	Kāz̧emābād	کاظم آباد	30.567	56.845	4060	IR
+юрла	Yurla	Юрла	59.324	54.322	4058	RU
+جلال اباد	Jalālābād	جلال آباد	32.606	51.317	4056	IR
+sarinena	Sariñena		41.791	-0.158	4056	ES
+شيخ حسين اباد	Sarāb Ḩammām	شِيخ حُسِين آباد	33.115	47.693	4054	IR
+rettenberg	Rettenberg		47.574	10.292	4043	DE
+zell am main	Zell am Main		49.812	9.870	4035	DE
+اسلام اباد	Eslāmābād	اسلام آباد	34.299	48.854	4031	IR
+хeрлe уcланкa	Krasnaya Polyana	Хĕрлĕ Уçланкă	43.680	40.204	4020	RU
+real del padre	Real del Padre		-34.840	-67.763	4004	AR
+reichenberg	Reichenberg		49.732	9.915	4004	DE
+زمان اباد	Zamānābād	زمان آباد	35.548	51.516	4000	IR
+maing	Maing		50.308	3.484	3940	FR
+محی اباد	Moḩīābād	محی آباد	30.084	57.169	3930	IR
+budduso	Buddusò		40.577	9.258	3928	IT
+باسفر	Bāsfar	باسفر	35.092	59.419	3917	IR
+sovkhoznyy	Sovkhoznyy		45.295	38.114	3916	RU
+vigarano mainarda	Vigarano Mainarda		44.841	11.494	3910	IT
+წალკა	Tsalka	წალკა	41.598	44.091	3900	GE
+viisoara	Viişoara		46.383	27.883	3894	RO
+alto alegre	Alto Alegre		-21.581	-50.164	3883	BR
+زرین اباد	Pahleh	زرّین آباد	33.010	46.884	3870	IR
+زرین اباد بالا	Pahleh	زرّین آباد بالا	33.010	46.884	3870	IR
+دولت اباد	Dowlatābād	دولت آباد	38.454	45.828	3868	IR
+نظام اباد	Nez̧āmābād	نظام آباد	36.292	49.859	3857	IR
+حکم اباد	Ḩokmābād	حکم آباد	36.631	57.601	3824	IR
+فتح اباد	Fatḩābād	فتح آباد	29.273	52.652	3804	IR
+اباد	Shahrabad	آباد	29.025	51.253	3787	IR
+kotimpo	Kotimpo		6.178	-4.244	3772	CI
+يل اباد	Yalābād	يل آباد	34.954	50.307	3761	IR
+shuikou	Shuikou		26.384	118.730	3760	CN
+jemgum	Jemgum		53.269	7.385	3735	DE
+knighton	Knighton		52.343	-3.047	3719	GB
+ترك اباد	Torkābād	ترك آباد	32.341	53.968	3714	IR
+lucciana	Lucciana		42.546	9.419	3713	FR
+ولی اباد	Valīābād	ولی آباد	35.573	51.341	3694	IR
+klembivka	Klembivka		48.387	28.410	3692	UA
+markt rettenbach	Markt Rettenbach		47.947	10.396	3688	DE
+turna nad bodvou	Turňa nad Bodvou		48.600	20.881	3682	SK
+nossa senhora das gracas	Nossa Senhora das Graças		-22.914	-51.794	3669	BR
+alegria	Alegria		-27.833	-54.061	3651	BR
+ده شاد اباد بالا	Deh Shādābād-e Bālā	ده شاد آباد بالا	35.610	51.134	3651	IR
+محمود اباد	Līsār	محمود آباد	37.956	48.908	3647	IR
+adacao	Adacao		13.492	144.845	3638	GU
+pavlivka	Pavlivka		49.443	28.465	3635	UA
+архангельское	Arkhangel’skoye	Архангельское	55.855	35.329	3600	RU
+архангельское	Arkhangel’skoye	Архангельское	55.788	37.300	3600	RU
+mapingcun	Mapingcun		24.688	118.556	3590	CN
+sariegos	Sariegos		42.650	-5.633	3589	ES
+امير اباد	Amīrīyeh	امير آباد	36.028	54.140	3561	IR
+עזיר	‘Uzayr	עֻזֵיר	32.791	35.325	3557	IL
+shuiche	Shuiche		27.687	111.000	3550	CN
+ولی اباد	Valīābād	ولی آباد	36.783	50.940	3548	IR
+sovkhoznyy	Sovkhoznyy		56.560	61.426	3546	RU
+limington	Limington		43.732	-70.711	3538	US
+south nyack	South Nyack		41.083	-73.920	3535	US
+خوشمهر	Khūsheh Mehr-e Khūjeh Mīr	خوشمِهر	37.310	46.140	3528	IR
+rancho alegre	Rancho Alegre		-23.070	-50.913	3512	BR
+bradesti	Brădeşti		46.350	25.350	3510	RO
+خضرلو	Kheẕerlū	خضرلو	37.431	45.959	3505	IR
+queromarca	Queromarca		-14.184	-71.383	3496	PE
+حسن اباد یاسوکند	Yāsūkand	حسن آباد یاسوکند	36.284	47.746	3490	IR
+urmitz	Urmitz		50.417	7.517	3480	DE
+cabitan	Cabitan		12.294	123.341	3468	PH
+حاجی اباد	Ḩājjīābād	حاجی آباد	32.652	51.252	3448	IR
+west nyack	West Nyack		41.096	-73.973	3439	US
+گل سليمان اباد	Gol Soleymānābād	گل سليمان آباد	36.950	46.253	3436	IR
+sarih	Sarih		31.142	75.562	3417	IN
+kereguhe	Kéréguhé		6.429	-6.672	3413	CI
+علی اباد	‘Alīābād	علی آباد	36.367	59.668	3404	IR
+uchkent	Uchkent		43.114	47.083	3380	RU
+رحیم اباد	Raḩīmābād	رحیم آباد	30.593	56.802	3365	IR
+paw maing	Paw Maing		25.997	95.651	3358	MM
+pavlovo	Pavlovo		59.809	30.897	3348	RU
+pavlovskiy	Pavlovskiy		57.842	54.844	3323	RU
+اسفند اباد	Esfandābād	اسفند آباد	35.638	50.938	3311	IR
+حسن اباد	‘Alīābād Gūneh	حسن آباد	35.757	50.879	3256	IR
+علی اباد گونه	‘Alīābād Gūneh	علی آباد گونه	35.757	50.879	3256	IR
+سعید اباد	Sa‘īdābād	سعید آباد	38.565	45.023	3255	IR
+villafranca piemonte	Villafranca Piemonte		44.788	7.508	3247	IT
+varfurile	Vârfurile		46.317	22.517	3247	RO
+port glaud	Port Glaud		-4.663	55.418	3243	SC
+san diego los padres cuexcontitlan seccion 5 b	San Diego los Padres Cuexcontitlán Sección 5 B		19.376	-99.612	3242	MX
+чунояр	Chunoyar	Чунояр	57.448	97.329	3240	RU
+артемовка	Skorokhodove	Артемовка	49.774	35.074	3238	UA
+артемівка	Skorokhodove	Артемівка	49.774	35.074	3238	UA
+لم اباد	Lomābād	لم آباد	35.643	50.958	3227	IR
+ale gyaung	Ale Gyaung		16.589	95.868	3226	MM
+bradner	Bradner		49.100	-122.417	3213	CA
+maindang	Maindang		6.590	124.847	3202	PH
+monte alegre dos campos	Monte Alegre dos Campos		-28.683	-50.783	3180	BR
+solyanka	Solyanka		46.389	48.018	3173	RU
+nossegem	Nossegem		50.882	4.508	3165	BE
+glauburg	Glauburg		50.317	9.000	3147	DE
+دولت اباد	Dowlatābād	دولت آباد	28.319	56.640	3111	IR
+کاظم اباد	Kāz̧emābād	کاظم آباد	36.373	59.639	3102	IR
+کاظم اباد پنجشنبه	Kāz̧emābād	کاظم آباد پنجشنبه	36.373	59.639	3102	IR
+biga	Biga		13.904	120.649	3096	PH
+bagni di lucca	Bagni di Lucca		44.005	10.553	3090	IT
+bicaz chei	Bicaz-Chei		46.817	25.883	3082	RO
+padre burgos	Padre Burgos		13.923	121.812	3080	PH
+velke pavlovice	Velké Pavlovice		48.905	16.816	3078	CZ
+اسلام اباد	Eslāmābād	اسلام آباد	39.583	47.715	3068	IR
+اسلام اباد قدیم	Eslāmābād	اسلام اباد قدیم	39.583	47.715	3068	IR
+олика	Olyka	Олика	50.723	25.812	3060	UA
+buddenstedt	Büddenstedt		52.170	11.019	3051	DE
+жидовская гребля	Kalynove	Жидовская Гребля	49.380	30.441	3042	UA
+жидівська гребля	Kalynove	Жидівська Гребля	49.380	30.441	3042	UA
+خالد اباد	Khāledābād	خالد آباد	33.701	51.988	3023	IR
+kotij	Kotīj		26.723	59.135	3016	IR
+نهضت اباد	Nehẕatābād	نهضت آباد	32.666	51.197	3016	IR
+limidi	Limidi		44.764	10.920	3009	IT
+تفاريتي	Tifariti	تفاريتي	26.158	-10.559	3000	EH
+عصمت اباد	‘Eşmatābād	عصمت آباد	35.848	50.065	2986	IR
+basud	Basud		11.366	124.363	2980	PH
+وزیر اباد	Vazīrābād	وزیر آباد	29.537	52.622	2977	IR
+limin khersonisou	Limín Khersonísou		35.323	25.393	2968	GR
+sovkhoznyy	Sovkhoznyy		56.764	60.549	2968	RU
+عباس اباد فراموشان	‘Abbāsābād-e Farāmūshān	عباس آباد فراموشان	35.056	59.470	2965	IR
+porto alegre do tocantins	Porto Alegre do Tocantins		-11.609	-47.049	2953	BR
+planalto alegre	Planalto Alegre		-27.070	-52.866	2946	BR
+cabiraoan	Cabiraoan		18.324	122.086	2932	PH
+kotiessou	Kotiéssou		6.178	-5.061	2932	CI
+احمد اباد	Aḩmadābād	احمد آباد	35.143	59.307	2929	IR
+glaucilandia	Glaucilândia		-16.850	-43.697	2928	BR
+sarisap	Sárisáp		47.677	18.679	2911	HU
+حسین اباد	Ḩoseynābād	حسین آباد	37.402	57.827	2909	IR
+talfit	Talfīt		32.087	35.291	2906	PS
+adacs	Adács		47.692	19.977	2890	HU
+yurkivka	Yurkivka		49.011	31.088	2887	UA
+south padre island	South Padre Island		26.104	-97.165	2884	US
+reichenburg	Reichenburg		47.171	8.977	2876	CH
+loza de los padres	Loza de los Padres		21.071	-101.546	2875	MX
+bradeanu	Brădeanu		44.933	26.850	2864	RO
+خلق اباد	Kholqābād	خلق آباد	36.393	59.635	2857	IR
+خلق اباد سفلی	Kholqābād	خلق آباد سفلی	36.393	59.635	2857	IR
+خلق اباد پايین	Kholqābād	خلق آباد پائین	36.393	59.635	2857	IR
+vista alegre norte	Vista Alegre Norte		-38.734	-68.171	2857	AR
+قاسم اباد سفلی	Qāsemābād-e Soflá	قاسم آباد سفلی	36.999	50.489	2850	IR
+قاسم اباد پايین	Qāsemābād-e Soflá	قاسم آباد پائین	36.999	50.489	2850	IR
+glaudina	Glaudina		-27.037	25.630	2837	ZA
+biga	Biga		8.358	124.260	2830	PH
+دولت اباد انصاری	Dowlatābād-e Anşārī	دولت آباد انصاری	28.931	58.458	2820	IR
+كمال اباد	Kamālābād	كمال آباد	36.141	50.058	2802	IR
+goynucek	Göynücek		40.399	35.525	2796	TR
+alegria	Alegria		10.643	123.084	2780	PH
+south hackensack	South Hackensack		40.863	-74.048	2771	US
+ابادان	Ābādān	آبادان	27.328	60.750	2763	IR
+aqdash	Āqdāsh		34.250	49.171	2763	IR
+میر اباد	Mīrābād	میر آباد	32.863	51.046	2758	IR
+limido comasco	Limido Comasco		45.689	8.980	2756	IT
+bigaan	Bigaan		8.317	126.281	2744	PH
+torrazza piemonte	Torrazza Piemonte		45.215	7.977	2741	IT
+rettikhovka	Rettikhovka		44.170	132.770	2712	RU
+vista alegre	Vista Alegre		9.998	122.766	2709	PH
+bagnolo piemonte	Bagnolo Piemonte		44.760	7.314	2704	IT
+loffenau	Loffenau		48.772	8.385	2695	DE
+meslay du maine	Meslay-du-Maine		47.951	-0.556	2685	FR
+ابراهيم اباد	Ebrāhīmābād	ابراهيم آباد	35.972	46.833	2682	IR
+طاهر اباد	Ţāherābād	طاهر آباد	34.045	51.350	2674	IR
+cabilao	Cabilao		11.540	123.144	2668	PH
+vista alegre	Vista Alegre		-27.367	-53.490	2660	BR
+mainque	Mainqué		-39.064	-67.306	2658	AR
+منجيل اباد	Manjīlābād	منجيل آباد	35.544	51.060	2648	IR
+rancho alegre d oeste	Rancho Alegre d'Oeste		-24.307	-52.954	2618	BR
+علی اباد	‘Alīābād	علی آباد	27.200	60.722	2616	IR
+marœuil	Marœuil		50.325	2.705	2611	FR
+شمس اباد	Shamsābād	شمس آباد	32.166	50.853	2609	IR
+braddock heights	Braddock Heights		39.419	-77.504	2608	US
+la aurora	La Aurora		20.627	-100.757	2605	MX
+arroio do padre	Arroio do Padre		-31.441	-52.424	2599	BR
+mapiri	Mapiri		-15.250	-68.167	2597	BO
+نعمت اباد	Ne‘matābād	نعمت آباد	36.747	50.929	2597	IR
+گاومیش اباد شرقی	Gāvmīshābād-e Sharqī	گاومیش آباد شرقی	32.365	48.371	2569	IR
+bradash	Bradash		42.940	21.138	2567	XK
+brejo alegre	Brejo Alegre		-21.166	-50.185	2565	BR
+cabilauan	Cabilauan		10.892	122.659	2564	PH
+pavlivka	Pavlivka		45.961	29.489	2556	UA
+sehoun guiglo	Séhoun-Guiglo		6.896	-7.537	2547	CI
+alegria	Alegria		9.729	123.340	2539	PH
+san lorenzo querendaro	San Lorenzo Queréndaro		19.668	-100.489	2537	MX
+مالک اباد	Mālekābād	مالک آباد	34.087	49.877	2536	IR
+ملك اباد	Mālekābād	ملك آباد	34.087	49.877	2536	IR
+autelbas	Autelbas		49.648	5.868	2530	BE
+amangouakro	Amangouakro		6.867	-3.770	2490	CI
+caramagna piemonte	Caramagna Piemonte		44.782	7.739	2464	IT
+cabittaogan	Cabittaogan		17.578	120.359	2455	PH
+dedjan	Dédjan		6.384	-8.215	2447	CI
+ouahiere	Ouahieré		8.971	-6.456	2444	CI
+mainit norte	Mainit Norte		14.165	121.985	2442	PH
+dudzele	Dudzele		51.274	3.225	2433	BE
+padrenda	Padrenda		42.133	-8.150	2433	ES
+keresley	Keresley		52.452	-1.533	2432	GB
+منصور اباد	Manşūrābād	منصور آباد	28.255	54.035	2412	IR
+o c l industrial township	O.C.L. Industrial Township		22.206	84.592	2397	IN
+مصطفى اباد	Moşţafáābād	مصطفى آباد	32.288	50.656	2379	IR
+زرین اباد	Zarrīnābād	زرین آباد	36.426	48.282	2374	IR
+biga	Biga		13.311	121.161	2365	PH
+maine	Maine		45.027	-89.690	2364	US
+porto alegre do piaui	Porto Alegre do Piauí		-6.971	-44.198	2364	BR
+طالب اباد	Ţālebābād	طالب آباد	37.457	49.569	2362	IR
+aigrefeuille sur maine	Aigrefeuille-sur-Maine		47.080	-1.404	2355	FR
+amanikro	Amanikro		6.179	-4.636	2345	CI
+zeguetiela	Zeguetiela		9.812	-7.209	2345	CI
+كرج اباد	Karajābād	كرج اباد	37.370	46.407	2325	IR
+کرج اباد	Karajābād	کرج آباد	37.370	46.407	2325	IR
+رکن اباد	Roknābād	رکن آباد	32.196	54.055	2324	IR
+mainit	Mainit		9.434	123.359	2323	PH
+limit	Limit		18.153	-77.471	2321	JM
+gura foii	Gura Foii		44.750	25.283	2319	RO
+mainit	Mainit		8.844	117.818	2304	PH
+دندر اباد	Dīnārābād	دَندَر آباد	34.957	48.463	2300	IR
+دینار اباد	Dīnārābād	دینار آباد	34.957	48.463	2300	IR
+muta	Muta		46.612	15.166	2300	SI
+viisoara	Viişoara		48.167	26.733	2298	RO
+reichenschwand	Reichenschwand		49.514	11.373	2295	DE
+mainbernheim	Mainbernheim		49.708	10.219	2294	DE
+cabin john	Cabin John		38.975	-77.158	2280	US
+خير اباد	Kheyrābād	خير آباد	34.140	50.010	2280	IR
+طورقوز اباد	Ţūrqūzābād	طورقوز آباد	35.504	51.291	2278	IR
+padre zamora	Padre Zamora		10.067	123.250	2271	PH
+cabiguan	Cabiguan		12.906	123.731	2270	PH
+حسین اباد	Ḩoseynābād	حسین آباد	37.072	46.150	2258	IR
+نجم اباد	Najmābād	نجم آباد	35.500	51.459	2249	IR
+viisoara	Viişoara		43.783	25.167	2242	RO
+บานคลองสะแก	Ban Khlong Sakae	บ้านคลองสะแก	13.731	100.622	2236	TH
+sehonghong	Sehonghong		-29.778	28.797	2234	LS
+امیر اباد	Amīrābād	امیر آباد	36.793	53.349	2222	IR
+شيلات فرح اباد	Faraḩābād	شيلاتِ فَرَح آباد	36.791	53.111	2217	IR
+فرح اباد	Faraḩābād	فرح آباد	36.791	53.111	2217	IR
+kerecsend	Kerecsend		47.800	20.350	2217	HU
+queretaro	Querétaro		15.838	-92.759	2203	MX
+gorcy	Gorcy		49.535	5.685	2187	FR
+نصر اباد	Naşrābād	نصر آباد	35.250	58.266	2182	IR
+артемовск	Artemovsk	Артемовск	54.348	93.436	2179	RU
+basud	Basud		12.989	123.950	2178	PH
+upper nyack	Upper Nyack		41.107	-73.920	2176	US
+گرجی اباد	Gorjīābād	گرجی آباد	36.522	52.723	2174	IR
+hameenkoski	Hämeenkoski		61.022	25.154	2149	FI
+reichersbeuern	Reichersbeuern		47.767	11.633	2142	DE
+asan maina village	Asan-Maina Village		13.472	144.717	2137	GU
+pavlis	Pavliš		45.106	21.240	2137	RS
+amanabad	Amānābād		34.008	49.915	2135	IR
+امان اباد	Amānābād	امان آباد	34.008	49.915	2135	IR
+bradulet	Brăduleţ		45.283	24.767	2130	RO
+φιλιατες	Filiátes	Φιλιάτες	39.601	20.312	2129	GR
+braddock	Braddock		40.403	-79.868	2128	US
+محمد اباد	Moḩammadābād	محمد آباد	34.102	51.382	2125	IR
+lunca bradului	Lunca Bradului		46.956	25.111	2123	RO
+knightstown	Knightstown		39.796	-85.526	2120	US
+varfu campului	Vârfu Câmpului		47.846	26.331	2115	RO
+بهمن اباد	Bahmanābād	بهمن آباد	30.339	52.190	2112	IR
+محجن اباد	Bahmanābād	محجن آباد	30.339	52.190	2112	IR
+مهجن اباد	Bahmanābād	مهجن آباد	30.339	52.190	2112	IR
+mapili	Mapili		11.108	122.739	2104	PH
+duxford	Duxford		52.094	0.159	2099	GB
+siahe	Siahé		4.879	-7.485	2097	CI
+varfuri	Vârfuri		45.100	25.517	2086	RO
+عزت اباد	‘Ezzatābād	عزت آباد	29.375	55.784	2085	IR
+سلطان اباد	Solţānābād	سلطان آباد	35.639	59.194	2078	IR
+lozzo atestino	Lozzo Atestino		45.294	11.605	2072	IT
+ايران اباد	Īrānābād	ايران آباد	39.584	47.959	2051	IR
+dios padre	Dios Padre		20.464	-99.200	2049	MX
+sarilhos pequenos	Sarilhos Pequenos		38.682	-8.982	2049	PT
+saint amand	Saint-Amand		49.043	-0.965	2045	FR
+siah baz	Sīah Bāz		38.777	45.142	2045	IR
+حسام اباد	Ḩesāmābād	حسام آباد	34.738	48.007	2045	IR
+هيسام اباد	Ḩesāmābād	هيسام آباد	34.738	48.007	2045	IR
+bradley	Bradley		37.865	-81.194	2040	US
+خاتون اباد	Khātūnābād	خاتون آباد	32.661	51.789	2039	IR
+hackenheim	Hackenheim		49.825	7.899	2037	DE
+igel	Igel		49.710	6.555	2003	DE
+pavlivka	Pavlivka		48.989	33.269	2000	UA
+san mango piemonte	San Mango Piemonte		40.700	14.839	2000	IT
+مظفر اباد	Moz̧affarābād	مظفّر آباد	37.035	46.079	1994	IR
+querobabi	Querobabi		30.051	-111.028	1988	MX
+amanvillers	Amanvillers		49.168	6.044	1981	FR
+محمد اباد پيغمبر	Peyghambar	محمّد آباد پيغمبر	35.541	51.044	1980	IR
+محمد اباد	Peyghambar	مُحَمَّد آباد	35.541	51.044	1980	IR
+афіни	Afiny	Афіни	47.296	37.611	1979	UA
+glaubitz	Glaubitz		51.325	13.378	1962	DE
+قرن اباد	Qarnābād	قرن آباد	36.822	54.592	1961	IR
+vista alegre sur	Vista Alegre Sur		-38.773	-68.135	1958	AR
+amancy	Amancy		46.073	6.329	1949	FR
+زور اباد	Zūrābād	زور آباد	36.735	57.342	1946	IR
+el gastor	El Gastor		36.855	-5.323	1945	ES
+خور اباد	Khowrābād	خور آباد	34.511	50.958	1929	IR
+قاسم اباد گرجی	Qāsemābād-e Gorjī	قاسم آباد گرجی	35.831	50.742	1928	IR
+reichartshausen	Reichartshausen		49.355	8.945	1926	DE
+koti	Koti		41.132	45.130	1922	AM
+klemekro	Klémékro		7.759	-5.296	1921	CI
+lucca sicula	Lucca Sicula		37.578	13.306	1917	IT
+محمود اباد	Maḩmūdābād	محمود آباد	35.551	51.547	1917	IR
+محمد اباد	Maḩmūdābād	محمّد آباد	35.551	51.547	1917	IR
+ایزد اباد	‘Ezzatābād	ایزد آباد	38.585	44.969	1912	IR
+maincy	Maincy		48.550	2.700	1908	FR
+amanvi	Amanvi		7.970	-3.139	1906	CI
+شهید اباد	Jīān	شهید آباد	30.017	52.283	1905	IR
+ponte nossa	Ponte Nossa		45.866	9.884	1901	IT
+قاسم اباد کوچک	Qāsemābād-e Kūchak	قاسم آباد کوچک	35.912	50.672	1901	IR
+تاج اباد پاين	Rasūlābād-e Soflá	تاج آباد پاين	34.879	48.219	1901	IR
+تاجی اباد سفلی	Rasūlābād-e Soflá	تاجی آباد سفلی	34.879	48.219	1901	IR
+رسول اباد سفلی	Rasūlābād-e Soflá	رسول آباد سفلی	34.879	48.219	1901	IR
+نوذر اباد	Nowz̄arābād	نوذر آباد	36.809	53.248	1892	IR
+بهرام اباد	Bahrāmābād	بهرام آباد	35.572	51.260	1889	IR
+اکبر اباد	Akbarābād	اکبر آباد	30.105	53.108	1886	IR
+nossebro	Nossebro		58.188	12.716	1884	SE
+bradninch	Bradninch		50.825	-3.425	1881	GB
+kerebadougou	Kérébadougou		9.950	-7.621	1880	CI
+احمد اباد	Aḩmadābād	احمد آباد	34.771	59.904	1876	IR
+عباس اباد عرب	‘Abbāsābād-e ‘Arab	عباس آباد عرب	36.673	57.486	1876	IR
+amandola	Amandola		42.978	13.355	1871	IT
+لطف اباد	Loţfābād	لطف آباد	37.518	59.341	1865	IR
+فخر اباد	Fakhrābād	فخر آباد	32.416	51.576	1862	IR
+braddock hills	Braddock Hills		40.417	-79.865	1861	US
+bradford	Bradford		40.132	-84.431	1847	US
+castagnole piemonte	Castagnole Piemonte		44.898	7.566	1847	IT
+yurkivtsi	Yurkivtsi		48.502	25.933	1846	UA
+novo alegre	Novo Alegre		-12.931	-46.574	1841	BR
+rettenbach	Rettenbach		49.067	12.450	1841	DE
+soly	Soly		54.513	26.194	1840	BY
+saint amans soult	Saint-Amans-Soult		43.477	2.487	1839	FR
+mainstockheim	Mainstockheim		49.772	10.148	1834	DE
+موسى اباد	Mūsáābād	موسى آباد	36.635	51.517	1817	IR
+сизiвка	Sizovka	Сизiвка	45.349	33.877	1814	UA
+velyka pavlivka	Velyka Pavlivka		50.239	34.269	1813	UA
+архангельское	Arkhanhelske	Архангельское	47.433	33.405	1810	UA
+архангельське	Arkhanhelske	Архангельське	47.433	33.405	1810	UA
+quero	Quero		45.921	11.932	1807	IT
+sioba	Sioba		7.397	-8.149	1807	CI
+تازه اباد کولا	Tāzehābād Kolā	تازه آباد کولا	36.773	53.272	1807	IR
+تازه اباد کلا	Tāzehābād Kolā	تازه‌آباد کلا	36.773	53.272	1807	IR
+تازه اباد كلا	Tāzehābād Kolā	تازِه آباد كُلا	36.773	53.272	1807	IR
+چمن اباد	Chamanābād	چمن آباد	34.829	59.802	1804	IR
+zolfo springs	Zolfo Springs		27.493	-81.796	1803	US
+alto alegre	Alto Alegre		-28.774	-52.991	1800	BR
+brading	Brading		50.680	-1.146	1800	GB
+keremeos	Keremeos		49.200	-119.836	1791	CA
+جعفر اباد اخوان	Ja‘farābād-e Akhavān	جعفر آباد اخوان	35.370	51.638	1786	IR
+saint amant tallende	Saint-Amant-Tallende		45.669	3.108	1781	FR
+سنقر اباد	Sonqorābād	سنقر آباد	35.859	50.786	1777	IR
+حاجی اباد	Ḩājjīābād	حاجی آباد	29.991	52.922	1777	IR
+شمس اباد	Shamsābād	شمس آباد	27.186	60.365	1774	IR
+دولت اباد	Dowlatābād	دولت آباد	32.915	50.756	1772	IR
+امیر اباد	Amīrābād	امیر آباد	35.737	49.994	1766	IR
+امیر اباد نو	Amīrābād	امیر آباد نو	35.737	49.994	1766	IR
+امین اباد نو	Amīrābād	امین آباد نو	35.737	49.994	1766	IR
+aqda	Aqda		32.441	53.630	1754	IR
+صالح اباد	Şāleḩābād	صالح آباد	33.470	46.188	1751	IR
+حسین اباد	Ḩoseynābād	حسین آباد	33.778	51.499	1743	IR
+aconchi	Aconchi		29.826	-110.225	1741	MX
+نصر اباد	Naşrābād	نصر آباد	34.817	59.825	1739	IR
+vrbatky	Vrbátky		49.508	17.200	1729	CZ
+تپه اسماعیل اباد	Tappeh-ye Esmā‘īlābād	تپّه اسماعیل آباد	37.091	46.118	1720	IR
+hamevaara	Hämevaara		60.248	24.808	1713	FI
+rancho alegre	Rancho Alegre		27.742	-98.095	1704	US
+hochstadt am main	Hochstadt am Main		50.150	11.171	1702	DE
+عباس اباد	‘Abbāsābād	عبّاس آباد	33.115	47.359	1695	IR
+acontitla	Acontitla		20.682	-97.385	1691	MX
+querrien	Querrien		47.959	-3.537	1689	FR
+el gallo	El Gallo		20.670	-100.046	1688	MX
+kilingi nomme	Kilingi-Nõmme		58.150	24.964	1671	EE
+reichertsheim	Reichertsheim		48.200	12.283	1662	DE
+reichling	Reichling		47.923	10.928	1662	DE
+bas goynuk	Baş Göynük		41.326	47.114	1658	AZ
+gornja vrba	Gornja Vrba		45.155	18.066	1654	HR
+kofcaz	Kofçaz		41.945	27.158	1647	TR
+saint etienne de baigorry	Saint-Étienne-de-Baïgorry		43.175	-1.347	1646	FR
+اباده ابگرم	Ābādeh Ābgarm	آباده آبگرم	29.136	52.857	1643	IR
+احمد اباد	Aḩmadābād	اَحمَد آباد	36.780	46.439	1639	IR
+viisoara	Viişoara		46.283	24.600	1635	RO
+همت اباد	Hemmatābād	همت آباد	36.353	59.667	1612	IR
+rettenbach	Rettenbach		48.459	10.352	1606	DE
+ابراهيم اباد	Ebrāhīmābād	ابراهيم آباد	34.203	50.046	1593	IR
+saint laurent des autels	Saint-Laurent-des-Autels		47.285	-1.189	1590	FR
+vista alegre do prata	Vista Alegre do Prata		-28.808	-51.787	1590	BR
+خیر اباد	Kheyrābād	خیر آباد	29.666	52.181	1589	IR
+vrbanja	Vrbanja		44.981	18.927	1583	HR
+viisoara	Viișoara		44.078	28.194	1575	RO
+حيدر اباد	Bāghān	حيدر آباد	28.210	51.882	1574	IR
+kerens	Kerens		32.133	-96.228	1572	US
+ملک اباد	Malekābād	ملک آباد	35.140	59.393	1569	IR
+amanlis	Amanlis		48.006	-1.476	1568	FR
+knightsen	Knightsen		37.969	-121.668	1568	US
+nommay	Nommay		47.538	6.842	1561	FR
+نرج اباد	Narjābād	نرج آباد	37.324	46.179	1553	IR
+montaigu de quercy	Montaigu-de-Quercy		44.340	1.018	1539	FR
+پايین محله علی اباد	Pā’īn Maḩalleh-ye ‘Alīābād	پائین محله علی آباد	36.678	52.644	1539	IR
+querendas	Querendas		18.343	-100.634	1537	MX
+روشت كوتشك	Ravesht-e Kūchak	روشت كوتشك	37.381	46.070	1524	IR
+بندر علی اباد	Zībā Kenār	بندر علی آباد	37.434	49.875	1522	IR
+علی اباد	Zībā Kenār	علی آباد	37.434	49.875	1522	IR
+monte alegre	Monte Alegre		19.983	-99.341	1521	MX
+otztal bahnhof	Ötztal-Bahnhof		47.233	10.850	1518	AT
+amani n guessankro	Amani-N'Guessankro		6.174	-4.417	1511	CI
+ابراهيم اباد	Ebrāhīmābād	ابراهيم آباد	32.102	54.095	1509	IR
+ein sarid	Ein Sarid		32.274	34.934	1504	IL
+کاظم اباد	Kāz̧emābād	کاظم آباد	36.430	59.475	1501	IR
+kotik	Kotik		54.651	100.454	1500	RU
+nucet	Nucet		46.487	22.558	1500	RO
+bruille saint amand	Bruille-Saint-Amand		50.466	3.500	1499	FR
+مهدی اباد	Mehdīābād	مهدی آباد	36.171	49.880	1494	IR
+مهدی اباد بزرگ	Mehdīābād	مهدی آباد بزرگ	36.171	49.880	1494	IR
+kerestinec	Kerestinec		45.770	15.809	1489	HR
+hackleburg	Hackleburg		34.277	-87.829	1486	US
+خرم اباد	Khorramābād	خرم آباد	36.652	57.564	1482	IR
+horvati	Horvati		45.700	15.817	1477	HR
+صدر اباد	Şadrābād	صدر آباد	32.067	54.104	1475	IR
+reichenbach steegen	Reichenbach-Steegen		49.500	7.550	1474	DE
+bradeni	Brădeni		46.083	24.833	1470	RO
+قدیم اباد	Qadīmābād	قدیم آباد	36.181	49.974	1469	IR
+красныи профинтерн	Krasnyy Profintern	Красный Профинтерн	57.745	40.435	1468	RU
+cap chat	Cap-Chat		49.097	-66.685	1466	CA
+lozzo di cadore	Lozzo di Cadore		46.486	12.445	1463	IT
+montpezat de quercy	Montpezat-de-Quercy		44.239	1.477	1461	FR
+كريم اباد	Karīmābād	كَريم آباد	34.963	48.357	1452	IR
+کریم اباد	Karīmābād	کریم آباد	34.963	48.357	1452	IR
+basuchil	Basúchil		28.522	-107.401	1451	MX
+djinbala	Djinbala		9.496	-4.969	1450	CI
+excideuil	Excideuil		45.337	1.049	1444	FR
+rettifilo vannullo	Rettifilo-Vannullo		40.451	15.028	1425	IT
+تازه اباد	Tāzehābād	تازه آباد	36.711	51.172	1425	IR
+حسن اباد وسطی	Ḩasanābād-e Vosţá	حسن آباد وسطی	32.789	50.955	1421	IR
+حسن اباد پايین	Ḩasanābād-e Vosţá	حسن آباد پائین	32.789	50.955	1421	IR
+hackleton	Hackleton		52.188	-0.823	1408	GB
+نظام اباد	Nez̧āmābād	نظام آباد	35.342	49.086	1408	IR
+bradford	Bradford		41.399	-71.737	1406	US
+aq bolagh e aqdagh	Āq Bolāgh-e Āqdāgh		35.612	48.442	1400	IR
+שורש	Shoresh	שורש	31.797	35.065	1399	IL
+saint amand en puisaye	Saint-Amand-en-Puisaye		47.529	3.074	1398	FR
+mainvault	Mainvault		50.649	3.718	1397	BE
+علی اباد	‘Alīābād	علی آباد	34.099	51.385	1375	IR
+علی اباد کویر	‘Alīābād	علی آباد کویر	34.099	51.385	1375	IR
+خاص اباد	Khāşābād	خاص اباد	37.907	45.937	1370	IR
+امیر اباد کافتر	Kāftar	امیر آباد کافتر	30.535	52.733	1368	IR
+sariego	Sariego		43.400	-5.533	1367	ES
+عبدالله اباد	‘Abdollāhābād	عبدالله آباد	36.502	52.127	1365	IR
+cheille	Cheillé		47.261	0.406	1350	FR
+quern	Quern		54.759	9.721	1344	DE
+viisoara	Viişoara		47.383	22.450	1344	RO
+امین اباد	Amīnābād	امین آباد	36.425	59.489	1342	IR
+monclar de quercy	Monclar-de-Quercy		43.966	1.585	1338	FR
+coronel baigorria	Coronel Baigorria		-32.849	-64.360	1334	AR
+sovkhoznoye	Sovkhoznoye		45.960	33.772	1330	UA
+neustadt am main	Neustadt am Main		49.930	9.568	1327	DE
+احمد اباد	Aḩmadābād	احمد آباد	32.431	51.587	1325	IR
+гребля	Hreblia	Гребля	48.284	23.054	1312	UA
+کمالی	Kamālī	کمالی	27.565	53.129	1312	IR
+زكی اباد	Zakīābād	زكی آباد	35.832	50.675	1306	IR
+артемовка	Artemivka	Артемовка	49.930	37.082	1304	UA
+артемівка	Artemivka	Артемівка	49.930	37.082	1304	UA
+gara hitrino	Gara Hitrino		43.433	26.917	1302	BG
+reichardtswerben	Reichardtswerben		51.249	11.953	1298	DE
+saint amand sur sevre	Saint-Amand-sur-Sèvre		46.869	-0.796	1298	FR
+sulzfeld am main	Sulzfeld am Main		49.707	10.132	1293	DE
+bradley	Bradley		44.921	-68.628	1291	US
+برزش اباد	Borzeshābād	برزش آباد	36.372	59.768	1288	IR
+ابراهیم اباد	Ebrāhīmābād-e ‘Olyā	ابراهیم آباد	36.415	55.724	1284	IR
+ابراهیم اباد علیا	Ebrāhīmābād-e ‘Olyā	ابراهیم آباد علیا	36.415	55.724	1284	IR
+giv at hayyim ihud	Giv‘at H̱ayyim Iẖud		32.400	34.933	1283	IL
+شمس اباد برزو	Shamsābād-e Borzū	شمس آباد برزو	29.966	52.853	1281	IR
+baignes sainte radegonde	Baignes-Sainte-Radegonde		45.385	-0.236	1279	FR
+le vigan en quercy	Le Vigan-en-Quercy		44.741	1.439	1276	FR
+sarigyugh	Sarigyugh		41.035	45.145	1276	AM
+نظام اباد	Nez̧āmābād	نظام آباد	30.708	52.591	1275	IR
+همت اباد	Hemmatābād	همت آباد	36.298	58.463	1274	IR
+همت اباد شهر کهنه	Hemmatābād	همت آباد شهر کهنه	36.298	58.463	1274	IR
+lieu saint amand	Lieu-Saint-Amand		50.273	3.346	1272	FR
+mejorada	Mejorada		40.010	-4.885	1272	ES
+شمس اباد	Shamsī	شمس آباد	32.099	54.110	1267	IR
+hackberry	Hackberry		29.996	-93.342	1261	US
+krupa na vrbasu	Krupa na Vrbasu		44.619	17.144	1257	BA
+reichenau an der rax	Reichenau an der Rax		47.695	15.846	1250	AT
+low bradley	Low Bradley		53.932	-1.996	1244	GB
+nanbekaha	Nanbékaha		9.290	-5.687	1240	CI
+quero	Quero		39.511	-3.247	1240	ES
+lozza	Lozza		45.776	8.858	1234	IT
+bradford	Bradford		45.067	-68.938	1233	US
+rancho alegre	Rancho Alegre		19.625	-99.684	1232	MX
+colle mainello	Colle Mainello		41.870	12.788	1228	IT
+rancho alegre	Rancho Alegre		25.503	-103.328	1228	MX
+mutaflar	Mutaflar		37.611	28.088	1224	TR
+hames boucres	Hames-Boucres		50.882	1.843	1221	FR
+rancho del padre	Rancho del Padre		19.058	-96.177	1215	MX
+mapina	Mapina		9.427	-4.388	1214	CI
+ars sur formans	Ars-sur-Formans		45.995	4.820	1209	FR
+مبارک اباد	Mobārakābād	مبارک آباد	30.195	53.155	1204	IR
+بابل اباد	Bābelābād	بابل آباد	38.877	45.096	1200	IR
+соузга	Souzga	Соузга	51.887	85.849	1200	RU
+والش اباد	Vāleshābād	والش آباد	36.862	54.626	1199	IR
+viisoara	Viișoara		44.881	25.427	1196	RO
+كهن اباد	Kohanābād	كهن آباد	35.222	52.521	1192	IR
+la aurora	La Aurora		19.257	-98.223	1192	MX
+نور اباد	Nūrābād	نور آباد	27.409	53.006	1187	IR
+ne byaw	Ne Byaw		17.028	95.874	1181	MM
+reichenbach	Reichenbach		49.183	12.350	1178	DE
+bradenton beach	Bradenton Beach		27.468	-82.698	1171	US
+bradford woods	Bradford Woods		40.638	-80.082	1171	US
+viisoara	Viișoara		46.283	26.662	1171	RO
+cabiche	Cabiche		14.004	-60.948	1169	LC
+حسین اباد	Ḩoseynābād	حسین آباد	27.174	60.460	1166	IR
+saint amant de boixe	Saint-Amant-de-Boixe		45.798	0.134	1164	FR
+علی اباد	‘Alīābād-e Kenār Shahr	علی آباد	36.898	54.521	1163	IR
+علی اباد کنار شهر	‘Alīābād-e Kenār Shahr	علی آباد کنار شهر	36.898	54.521	1163	IR
+bradfield	Bradfield		51.449	-1.131	1161	GB
+bradicesti	Brădicești		46.848	27.903	1161	RO
+гребнево	Grebnevo	Гребнево	55.951	38.080	1161	RU
+جهاد اباد	Jahādābād	جهاد آباد	28.870	52.477	1159	IR
+شمس اباد	Shamsābād	شمس آباد	27.439	57.903	1151	IR
+sari solenzara	Sari-Solenzara		41.835	9.375	1150	FR
+مين اباد	Mīnābād	مين آباد	38.466	48.518	1139	IR
+مینا اباد	Mīnābād	مینا آباد	38.466	48.518	1139	IR
+ano syros	Áno Sýros		37.450	24.936	1138	GR
+архангельська слобода	Arkhanhelska Sloboda	Архангельська Слобода	46.636	33.705	1136	UA
+архангельськая слобода	Arkhanhelska Sloboda	Архангельськая Слобода	46.636	33.705	1136	UA
+pavlivka	Pavlivka		49.610	38.701	1135	UA
+endrefalva	Endrefalva		48.127	19.577	1134	HU
+chudleigh knighton	Chudleigh Knighton		50.585	-3.632	1125	GB
+reichenwalde	Reichenwalde		52.267	14.000	1123	DE
+حاجی اباد	Ḩājjīābād	حاجی آباد	30.361	52.217	1121	IR
+pavlivka	Pavlivka		47.064	32.851	1119	UA
+colonia padre hidalgo	Colonia Padre Hidalgo		21.171	-100.936	1118	MX
+علی اباد قشلاق	‘Alīābād-e Qeshlāq	علی آباد قشلاق	37.232	46.069	1118	IR
+zeguere	Zéguéré		9.845	-6.014	1112	CI
+فقیه اباد	Faqīhābād	فقیه آباد	36.722	51.031	1110	IR
+sovkhoznoye	Sovkhoznoye		45.031	34.011	1109	UA
+bradu	Bradu		45.722	24.332	1108	RO
+amankro	Amankro		7.416	-3.995	1105	CI
+mainzweiler	Mainzweiler		49.417	7.118	1105	DE
+aguas del padre	Aguas del Padre		14.581	-87.879	1104	HN
+dios padre	Dios Padre		19.615	-100.065	1104	MX
+virle piemonte	Virle Piemonte		44.864	7.570	1099	IT
+مظفر اباد	Moz̧affarābād	مظفر آباد	30.429	53.322	1097	IR
+nanbanakaha	Nanbanakaha		8.910	-5.162	1094	CI
+el cabi	El Cabi		19.190	-98.854	1093	MX
+el gallinero	El Gallinero		21.181	-100.960	1092	MX
+bradbury	Bradbury		34.147	-117.971	1089	US
+x cabil	X Cabil		20.165	-88.464	1087	MX
+احمد اباد	Aḩmadābād	احمد آباد	27.250	60.871	1084	IR
+خسرو اباد	Khosrowābād	خسرو آباد	35.751	51.700	1083	IR
+padru	Padru		40.766	9.521	1083	IT
+saint amand longpre	Saint-Amand-Longpré		47.683	1.017	1083	FR
+خلیل اباد	Khalīlābād	خلیل آباد	34.791	59.851	1080	IR
+shuidatian	Shuidatian		27.852	109.605	1080	CN
+ediger eller	Ediger-Eller		50.117	7.150	1079	DE
+فخر اباد	Fakhrābād	فخر آباد	37.395	49.873	1077	IR
+kohtla nomme	Kohtla-Nõmme		59.352	27.175	1075	EE
+saint fiacre sur maine	Saint-Fiacre-sur-Maine		47.142	-1.417	1071	FR
+frahier et chatebier	Frahier-et-Chatebier		47.667	6.750	1070	FR
+كفر زيباد	Kafr Zībād	كفر زيباد	32.226	35.072	1068	PS
+harbour main chapel s cove lakeview	Harbour Main-Chapel's Cove-Lakeview		47.417	-53.165	1065	CA
+rancho alegre	Rancho Alegre		20.207	-97.639	1065	MX
+thun saint amand	Thun-Saint-Amand		50.473	3.451	1059	FR
+el galaneno	El Galaneño		25.761	-97.544	1057	MX
+saint amand	Saint-Amand		50.506	4.550	1056	BE
+артемовское	Khromove	Артемовское	48.601	37.949	1054	UA
+артемівське	Khromove	Артемівське	48.601	37.949	1054	UA
+limone piemonte	Limone Piemonte		44.201	7.579	1054	IT
+campo alegre	Campo Alegre		3.189	-75.704	1052	CO
+quercianella	Quercianella		43.460	10.368	1039	IT
+gaibanella sant edigio	Gaibanella-Sant'Edigio		44.767	11.650	1038	IT
+hackberry	Hackberry		33.152	-96.918	1037	US
+رستم اباد	Rostamābād	رستم آباد	32.089	50.547	1037	IR
+جهان اباد	Jahānābād	جهان آباد	35.774	50.124	1032	IR
+tolleshunt knights	Tolleshunt Knights		51.799	0.777	1030	GB
+هاشم اباد	Hāshemābād	هاشم آباد	32.670	52.975	1029	IR
+مهدی اباد	Mehdīābād	مهدی آباد	32.809	50.993	1028	IR
+بوبوک اباد	Būbūkābād	بوبوک آباد	35.060	48.842	1027	IR
+بويوک اباد	Būbūkābād	بويوک آباد	35.060	48.842	1027	IR
+بيوک اباد	Būbūkābād	بيوک آباد	35.060	48.842	1027	IR
+saint amans valtoret	Saint-Amans-Valtoret		43.482	2.491	1027	FR
+reichenfels	Reichenfels		47.007	14.744	1022	AT
+alto alegre	Alto Alegre		-32.345	-62.883	1021	AR
+pavlivka	Pavlivka		47.242	29.569	1021	UA
+bradner	Bradner		41.324	-83.439	1019	US
+six shooter canyon	Six Shooter Canyon		33.367	-110.775	1019	US
+pavlikov	Pavlíkov		50.056	13.736	1013	CZ
+قليچ اباد	Palangābād	قِليچ آباد	35.734	50.621	1012	IR
+پلنگ اباد	Palangābād	پلنگ آباد	35.734	50.621	1012	IR
+bradford	Bradford		36.076	-88.810	1011	US
+viisoara	Viișoara		46.052	27.096	1010	RO
+quer	Quer		40.605	-3.275	1008	ES
+giv at hayyim me uhad	Giv‘at H̱ayyim Me’uẖad		32.392	34.930	1006	IL
+гребеники	Hrebenyky	Гребеники	46.890	29.809	1004	UA
+reichraming	Reichraming		47.883	14.450	990	AT
+reichenthal	Reichenthal		48.543	14.385	984	AT
+ærøskøbing	Ærøskøbing		54.888	10.411	935	DK
+klembow	Klembów		52.407	21.332	920	PL
+querocotillo	Querocotillo		-6.274	-79.038	901	PE
+limina	Limina		37.941	15.271	900	IT
+saric	Sáric		31.103	-111.379	892	MX
+querevalo	Querévalo		8.372	-82.520	882	PA
+queropalca	Queropalca		-10.182	-76.803	863	PE
+reichenau im muhlkreis	Reichenau im Mühlkreis		48.457	14.349	860	AT
+pavlivka	Pavlivka		50.626	24.459	827	UA
+wedowee	Wedowee		33.309	-85.485	809	US
+lozzolo	Lozzolo		45.619	8.323	748	IT
+limiti di greccio	Limiti di Greccio		42.453	12.770	726	IT
+padria	Padria		40.396	8.630	692	IT
+zibreira	Zibreira		39.483	-8.610	592	PT
+reichendorf	Reichendorf		47.189	15.762	586	AT
+rettenschoss	Rettenschöss		47.657	12.269	562	AT
+valea sarii	Valea Sării		45.877	26.799	545	RO
+rettenegg	Rettenegg		47.527	15.781	528	AT
+castello cabiaglio	Castello Cabiaglio		45.894	8.758	517	IT
+querco	Querco		-13.980	-74.977	505	PE
+maino	Maino		-6.337	-77.880	473	PE
+ujae	Ujae		8.932	165.764	448	MH
+querocoto	Querocoto		-6.359	-79.035	417	PE
+guardia piemontese	Guardia Piemontese		39.466	16.000	410	IT
+villa mainero	Villa Mainero		24.560	-99.616	386	MX
+hackerberg	Hackerberg		47.198	16.106	383	AT
+san jose de quero	San José de Quero		-12.085	-75.536	383	PE
+querol	Querol		41.423	1.397	327	ES
+endrinal	Endrinal		40.591	-5.804	291	ES
+vista alegre	Vista Alegre		-6.151	-77.301	291	PE
+nommern	Nommern		49.787	6.175	272	LU
+nucetto	Nucetto		44.340	8.060	268	IT
+vanzone	Vanzone		45.978	8.108	241	IT
+sarita	Sarita		27.222	-97.789	238	US
+san pietro in amantea	San Pietro in Amantea		39.137	16.112	206	IT
+mainar	Mainar		41.193	-1.303	164	ES
+ascrea	Ascrea		42.198	12.995	142	IT
+cabizuela	Cabizuela		40.901	-4.802	122	ES
+padrones de bureba	Padrones de Bureba		42.706	-3.533	58	ES

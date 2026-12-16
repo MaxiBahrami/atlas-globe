@@ -1,0 +1,584 @@
+ATWN-SMALL	1	220
+cieplice slaskie zdroj	Cieplice Śląskie Zdrój		50.865	15.684	15000	PL
+tolland	Tolland		41.871	-72.369	14891	US
+jacaraci	Jacaraci		-14.850	-42.433	14850	BR
+royal kunia	Royal Kunia		21.394	-158.027	14525	US
+jacarau	Jacaraú		-6.612	-35.293	14450	BR
+鰍沢町	Kajikazawa	(鰍沢町	35.550	138.450	14219	JP
+bayou boeuf	Bayou Boeuf		29.869	-90.597	14195	US
+zhangzi	Zhangzi		39.030	122.729	13808	CN
+hard	Hard		47.483	9.683	13800	AT
+гульча	Gul’cha	Гульча	40.314	73.444	13755	KG
+кызыл адыр	Kyzyl-Adyr	Кызыл-Адыр	42.620	71.589	13612	KG
+есіл	Esil	Есіл	51.955	66.408	13504	KZ
+jaca	Jaca		42.569	-0.550	13396	ES
+zhangaarqa	Zhangaarqa		48.687	71.645	13184	KZ
+rabka zdroj	Rabka-Zdrój		49.609	19.967	13071	PL
+grass valley	Grass Valley		39.219	-121.061	12944	US
+градска општина сурчин	Surčin	Градска општина Сурчин	44.793	20.280	12575	RS
+harduaganj	Harduāganj		27.944	78.158	12328	IN
+krynica zdroj	Krynica-Zdrój		49.422	20.959	12270	PL
+ilsede	Ilsede		52.263	10.199	12241	DE
+port royal	Port Royal		32.379	-80.693	12122	US
+cowdenbeath	Cowdenbeath		56.112	-3.344	12030	GB
+sam	Sam		11.033	2.733	12006	BJ
+中庙镇	Zhongmiao	中庙镇	32.767	105.355	11851	CN
+三成	Minari	三成	35.200	133.000	11849	JP
+ош холунице	Belaya Kholunitsa	Ош Холунице	58.840	50.839	11658	RU
+view royal	View Royal		48.458	-123.453	11575	CA
+schuttorf	Schüttorf		52.322	7.225	11465	DE
+harding	Harding		-30.576	29.884	11434	ZA
+otdam souriya	Otdam Souriya		11.064	104.706	11295	KH
+royal wootton bassett	Royal Wootton Bassett		51.542	-1.905	11265	GB
+paimio	Paimio		60.457	22.687	11241	FI
+kivisto	Kivistö		60.326	24.838	11125	FI
+verkhnyaya sinyachikha	Verkhnyaya Sinyachikha		57.976	61.667	10964	RU
+од спассонь веле	Novospasskoye	Од Спассонь веле	53.151	47.748	10941	RU
+porto tolle	Porto Tolle		44.950	12.325	10666	IT
+yayva	Yayva		59.335	57.259	10615	RU
+zaki biam	Zaki Biam		7.507	9.610	10470	NG
+永平	Yongping	永平	30.151	107.435	10315	CN
+врнячка баня	Vrnjačka Banja	Врнячка-Баня	43.627	20.896	10207	RS
+върнячка баня	Vrnjačka Banja	Върнячка баня	43.627	20.896	10207	RS
+kudowa zdroj	Kudowa-Zdrój		50.443	16.244	10176	PL
+jadder cemetery	Jadder Cemetery		15.467	44.178	10000	YE
+tameslouht	Tameslouht		31.495	-8.098	9929	MA
+awu	Awu		34.287	104.149	9677	CN
+ypacarai	Ypacarai		-25.408	-57.289	9655	PY
+دانسفهان	Dānesfahān	دانسفهان	35.812	49.743	9434	IR
+zall herr	Zall-Herr		41.389	19.828	9389	AL
+zhangmianyi	Zhangmianyi		35.147	106.231	9379	CN
+wad az zaki	Wad az Zāki		14.462	32.206	9271	SD
+علاقه داري ديشو	‘Alāqahdārī Dīshū	علاقه داري ديشو	30.432	63.298	9196	AF
+az zallaq	Az Zallāq		26.047	50.486	9095	BH
+石耶	Shiye	石耶	28.382	109.057	9069	CN
+nhlangano	Nhlangano		-27.112	31.198	9016	SZ
+stary sacz	Stary Sącz		49.564	20.635	8959	PL
+sitka	Sitka		57.053	-135.331	8863	US
+proletarskiy	Proletarskiy		50.791	35.773	8786	RU
+kvissleby	Kvissleby		62.294	17.375	8785	SE
+połczyn zdroj	Połczyn-Zdrój		53.764	16.096	8682	PL
+велешта	Velesta	Велешта	41.241	20.644	8646	MK
+valeggio sul mincio	Valeggio sul Mincio		45.353	10.736	8641	IT
+hardegsen	Hardegsen		51.652	9.831	8621	DE
+paimpol	Paimpol		48.778	-3.047	8603	FR
+norten hardenberg	Nörten-Hardenberg		51.629	9.936	8514	DE
+wola	Wola		50.017	19.123	8508	PL
+orrville	Orrville		40.844	-81.764	8491	US
+soure	Soure		40.060	-8.626	8416	PT
+cunen	Cunén		15.336	-91.028	8400	GT
+zalla	Zalla		43.233	-3.133	8379	ES
+las cabras	Las Cabras		-34.290	-71.306	8374	CL
+jacarandas	Jacarandas		19.496	-96.853	8351	MX
+bad schussenried	Bad Schussenried		48.005	9.657	8319	DE
+zhanpu	Zhanpu		29.844	107.637	8249	CN
+купјанск вузлови	Kupyansk-Vuzlovyi	Купјанск-Вузлови	49.671	37.643	8212	UA
+куп янськ вузловии	Kupyansk-Vuzlovyi	Куп’янськ-Вузловий	49.671	37.643	8212	UA
+zhanibek	Zhanibek		49.423	46.846	8212	KZ
+althengstett	Althengstett		48.723	8.794	8201	DE
+kwolla	Kwolla		8.904	9.291	8200	NG
+iramaia	Iramaia		-13.286	-40.951	8197	BR
+zomergem	Zomergem		51.120	3.565	8158	BE
+lequile	Lequile		40.306	18.140	8137	IT
+kibungan	Kibungan		16.695	120.655	7912	PH
+hardingstone	Hardingstone		52.214	-0.886	7897	GB
+boeung trakoun	Boeung Trakoun		13.987	102.857	7873	KH
+hilvarenbeek	Hilvarenbeek		51.486	5.138	7855	NL
+קרית יערים מוסד	Qiryat Ye‘arim	קרית יערים-מוסד	31.803	35.102	7839	IL
+jacana	Jaçanã		-6.426	-36.205	7834	BR
+osinovo	Osinovo		55.881	48.881	7827	RU
+seethanagaram	Seethanagaram		17.177	81.692	7816	IN
+pedro munoz	Pedro Muñoz		39.403	-2.947	7789	ES
+schubelbach	Schübelbach		47.173	8.928	7745	CH
+axtla de terrazas	Axtla de Terrazas		21.439	-98.875	7714	MX
+grasberg	Grasberg		53.183	8.983	7697	DE
+harduli	Harduli		22.928	79.903	7682	IN
+велекии дальник	Velykyi Dalnyk	Велекий Дальник	46.472	30.563	7655	UA
+lascahobas	Lascahobas		18.830	-71.936	7574	HT
+hardheim	Hardheim		49.612	9.472	7513	DE
+кызыл бел	Kyzyl-Bel’	Кызыл-Бел	40.100	70.741	7481	KG
+кызыл бель	Kyzyl-Bel’	Кызыл-Бель	40.100	70.741	7481	KG
+schulzendorf	Schulzendorf		52.358	13.598	7452	DE
+суронь веле	Surskoye	Суронь веле	54.480	46.721	7324	RU
+tsiolkovskiy	Tsiolkovskiy		51.769	128.120	7194	RU
+united townships of dysart dudley harcourt guilford harburn bruton havelock eyre and clyde	United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde		45.200	-78.417	7182	CA
+schutterwald	Schutterwald		48.450	7.883	7105	DE
+sedziszow małopolski	Sędziszów Małopolski		50.071	21.701	7096	PL
+val des sources	Val-des-Sources		45.767	-71.932	7088	CA
+copalau	Copălău		47.617	26.833	7086	RO
+trinidad de copan	Trinidad de Copán		14.946	-88.742	7031	HN
+le blanc	Le Blanc		46.634	1.063	7026	FR
+tolleson	Tolleson		33.450	-112.259	7008	US
+ковернино	Kovernino	Ковернино	57.128	43.815	6988	RU
+lascano	Lascano		-33.672	-54.206	6976	UY
+polanica zdroj	Polanica-Zdrój		50.404	16.513	6966	PL
+copalillo	Copalillo		18.033	-99.042	6910	MX
+ruhla	Ruhla		50.893	10.366	6757	DE
+تولم شهر	Marjaghal	تولم شهر	37.280	49.373	6735	IR
+t harde	t Harde		52.416	5.879	6685	NL
+copala	Copala		16.608	-98.978	6619	MX
+zhangwan	Zhangwan		26.711	119.592	6590	CN
+copainala	Copainalá		17.093	-93.211	6550	MX
+monument	Monument		39.092	-104.873	6420	US
+tamesis	Támesis		5.665	-75.713	6406	CO
+кызыл джол	Kyzyl-Jol	Кызыл-Джол	40.042	70.812	6378	KG
+кызыл жол	Kyzyl-Jol	Кызыл-Жол	40.042	70.812	6378	KG
+mincivan	Mincivan		39.030	46.723	6353	AZ
+netley	Netley		50.875	-1.355	6338	GB
+copan ruinas	Copán Ruinas		14.839	-89.156	6336	HN
+অছৰগঞজ	Asarganj	অছৰগঞ্জ	25.150	86.686	6327	IN
+ilsenburg	Ilsenburg		51.867	10.678	6326	DE
+grassau	Grassau		47.781	12.454	6323	DE
+goczałkowice zdroj	Goczałkowice Zdrój		49.945	18.969	6321	PL
+ادياكيلي	Diaguily	ادياكيلي	14.848	-12.393	6278	MR
+लईसह	Loisinga	लोईसिंहा	20.867	83.517	6220	IN
+ukata	Ukata		10.831	5.825	6188	NG
+farnham royal	Farnham Royal		51.542	-0.616	6187	GB
+mawpat	Mawpat		25.599	91.925	6184	IN
+schuyler	Schuyler		41.447	-97.059	6171	US
+ladek zdroj	Lądek-Zdrój		50.344	16.879	6140	PL
+chatenoy le royal	Châtenoy-le-Royal		46.798	4.812	6058	FR
+palavas les flots	Palavas-les-Flots		43.530	3.930	6055	FR
+грушківськии висілок	Blahovishchenske	Грушківський висілок	48.328	30.236	6051	UA
+traben trarbach	Traben-Trarbach		49.951	7.116	6018	DE
+copacabana	Copacabana		-16.170	-69.079	6000	BO
+iramuco	Irámuco		19.962	-100.924	5954	MX
+zhangaqala	Zhangaqala		49.215	50.290	5954	KZ
+grassobbio	Grassobbio		45.657	9.726	5922	IT
+дивноморское	Divnomorskoye	Дивноморское	44.502	38.134	5880	RU
+piwniczna zdroj	Piwniczna-Zdrój		49.441	20.714	5793	PL
+zelhem	Zelhem		52.007	6.349	5760	NL
+copalnic manastur	Copalnic Mănăştur		47.500	23.683	5747	RO
+grasbrunn	Grasbrunn		48.079	11.744	5737	DE
+negur	Negūr		25.389	61.138	5670	IR
+sao raimundo do doca bezerra	São Raimundo do Doca Bezerra		-5.105	-45.077	5650	BR
+ust charyshskaya pristan	Ust’-Charyshskaya Pristan’		52.395	83.663	5647	RU
+cunewalde	Cunewalde		51.100	14.517	5601	DE
+szczawno zdroj	Szczawno-Zdrój		50.804	16.257	5586	PL
+sources chaudes	Sources Chaudes		18.484	-74.287	5544	HT
+valle aurina ahrntal	Valle Aurina - Ahrntal		46.996	11.980	5517	IT
+wurenlos	Würenlos		47.442	8.363	5497	CH
+głogow małopolski	Głogów Małopolski		50.151	21.963	5451	PL
+grassano	Grassano		40.635	16.278	5363	IT
+hardeeville	Hardeeville		32.287	-81.081	5301	US
+proletariy	Proletariy		58.434	31.705	5240	RU
+schuylkill haven	Schuylkill Haven		40.631	-76.171	5228	US
+αθηενου	Athíenou	Αθηένου	35.062	33.542	5202	CY
+munoz east	Muñoz East		17.158	121.614	5198	PH
+weitramsdorf	Weitramsdorf		50.256	10.880	5183	DE
+jacare dos homens	Jacaré dos Homens		-9.636	-37.205	5182	BR
+raasiku	Raasiku		59.366	25.183	5161	EE
+weitnau	Weitnau		47.642	10.127	5143	DE
+neguepie	Néguépié		10.348	-6.517	5116	CI
+усть цильма	Ust-Tsilma	Усть-Цильма	65.441	52.150	5100	RU
+แมใจ	Mae Chai	แม่ใจ	19.346	99.814	5094	TH
+jedlina zdroj	Jedlina-Zdrój		50.720	16.346	5062	PL
+кызыл мажалык	Kyzyl-Mazhalyk	Кызыл-Мажалык	51.147	90.583	5004	RU
+долна баня	Dolna Banya	Долна Баня	42.311	23.765	4990	BG
+le quesnoy	Le Quesnoy		50.248	3.637	4897	FR
+duszniki zdroj	Duszniki-Zdrój		50.403	16.391	4888	PL
+yar sale	Yar-Sale		66.865	70.838	4885	RU
+ириг	Irig	Ириг	45.052	19.844	4848	RS
+tamentit	Tamentit		27.761	-0.260	4835	DZ
+royat	Royat		45.765	3.050	4831	FR
+cormelles le royal	Cormelles-le-Royal		49.154	-0.331	4808	FR
+tertre	Tertre		50.469	3.812	4792	BE
+graskop	Graskop		-24.931	30.842	4788	ZA
+kibureau	Kibureau		7.697	125.233	4781	PH
+kivioli	Kiviõli		59.353	26.971	4725	EE
+las charcas	Las Charcas		18.450	-70.617	4720	DO
+အနနကန	Ohn Hne Kone	အုန်းနှဲကုန်း	17.107	96.256	4620	MM
+сапарева баня	Sapareva Banya	Сапарева Баня	42.289	23.263	4610	BG
+туньшонь веле	Tonshayevo	Туньшонь веле	57.736	47.012	4574	RU
+tamer e qarah quzi	Tamer-e Qarah Qūzī		37.498	55.500	4535	IR
+βαγια	Vágia	Βάγια	38.317	23.178	4535	GR
+louogba	Louogba		5.551	-6.724	4520	CI
+boven hardinxveld	Boven-Hardinxveld		51.823	4.882	4500	NL
+swieradow zdroj	Świeradów-Zdrój		50.909	15.343	4492	PL
+esporles	Esporles		39.668	2.579	4457	ES
+jacala	Jacala		21.008	-99.192	4415	MX
+altheim	Altheim		48.252	13.234	4408	AT
+royal peninsula	Royal Peninsula		22.305	114.185	4396	HK
+小海原	Koumibara	小海原	36.056	138.478	4353	JP
+grasten	Gråsten		54.919	9.595	4291	DK
+royal pines	Royal Pines		35.475	-82.516	4272	US
+althutte	Althütte		48.916	9.570	4263	DE
+притомскии	Pritomskiy	Притомский	53.772	87.608	4261	RU
+santana do jacare	Santana do Jacaré		-20.898	-45.131	4214	BR
+louoboua	Louoboua		6.578	-6.371	4168	CI
+fetters hot springs agua caliente	Fetters Hot Springs-Agua Caliente		38.321	-122.487	4144	US
+داريان	Daryān	داريّان	38.216	45.628	4138	IR
+цильна	Tsil’na	Цильна	54.595	48.141	4122	RU
+ruhland	Ruhland		51.458	13.866	4083	DE
+izmalkovo	Izmalkovo		52.688	37.966	4072	RU
+измалково	Izmalkovo	Измалково	52.688	37.966	4072	RU
+proletarskiy	Proletarskiy		55.022	37.390	4069	RU
+кызыл хая	Kyzyl-Khaya	Кызыл-Хая	50.050	89.878	4046	RU
+σχηματαρι	Schimatári	Σχηματάρι	38.350	23.583	4035	GR
+σχηματαριον	Schimatári	Σχηματάριον	38.350	23.583	4035	GR
+sokołow małopolski	Sokołów Małopolski		50.229	22.120	3975	PL
+zhan erxiang	Zhan’erxiang		33.780	106.300	3947	CN
+hardwick	Hardwick		33.068	-83.223	3930	US
+port hardy	Port Hardy		50.721	-127.492	3902	CA
+małogoszcz	Małogoszcz		50.812	20.264	3890	PL
+guinea grass	Guinea Grass		17.967	-88.598	3821	BZ
+anse royale	Anse Royale		-4.733	55.517	3818	SC
+hardin	Hardin		45.732	-107.612	3800	US
+wola zarczycka	Wola Żarczycka		50.291	22.250	3793	PL
+wurenlingen	Würenlingen		47.534	8.257	3741	CH
+schupfheim	Schüpfheim		46.952	8.017	3723	CH
+sinyavskoye	Sinyavskoye		47.277	39.278	3715	RU
+bruttisellen	Brüttisellen		47.422	8.633	3697	CH
+和食	Wajiki	和食	33.522	133.811	3694	JP
+neufchatel hardelot	Neufchâtel-Hardelot		50.620	1.642	3693	FR
+althofen	Althofen		46.873	14.474	3679	AT
+prolisne	Prolisne		49.716	36.930	3664	UA
+naawan	Naawan		8.434	124.289	3643	PH
+кызыл октябрь	Kyzyl-Oktyabr’	Кызыл-Октябрь	41.102	72.793	3641	KG
+paim filho	Paim Filho		-27.711	-51.761	3629	BR
+małomice	Małomice		51.556	15.450	3617	PL
+bala jaddeh	Bālā Jāddeh		36.759	54.177	3604	IR
+кызыл октябрьскии	Kyzyl-Oktyabr’skiy	Кызыл-Октябрьский	43.826	41.786	3603	RU
+sinyavino	Sinyavino		59.908	31.071	3593	RU
+шашубаи	Ozernyy	Шашубай	46.807	75.036	3563	KZ
+nowa wola	Nowa Wola		52.093	20.972	3552	PL
+schutsboom	Schutsboom		51.462	5.623	3490	NL
+copa	Copa		6.243	-4.118	3472	CI
+grasonville	Grasonville		38.958	-76.210	3425	US
+adunatii copaceni	Adunații-Copăceni		44.254	26.049	3424	RO
+san pedro munoztla	San Pedro Muñoztla		19.282	-98.167	3411	MX
+tollarp	Tollarp		55.933	13.983	3404	SE
+zall bastar	Zall-Bastar		41.430	19.930	3380	AL
+tertnes	Tertnes		60.458	5.288	3376	NO
+raaswater	Raaswater		-28.593	21.191	3352	ZA
+schuttertal	Schuttertal		48.267	7.950	3343	DE
+port royal	Port Royal		17.937	-76.841	3327	JM
+schupfen	Schüpfen		47.037	7.377	3248	CH
+gamlingay	Gamlingay		52.156	-0.193	3247	GB
+las colonias de hidalgo	Las Colonias de Hidalgo		20.196	-97.977	3243	MX
+doddington	Doddington		52.497	0.060	3235	GB
+павел баня	Pavel Banya	Павел Баня	42.600	25.200	3212	BG
+kanda jinbocho	Kanda-jinbōchō		35.696	139.756	3205	JP
+tollarp1	Tollarp1		56.167	14.283	3170	SE
+tollembeek	Tollembeek		50.741	4.007	3152	BE
+chateauneuf grasse	Châteauneuf-Grasse		43.667	6.983	3134	FR
+sourdeval	Sourdeval		48.723	-0.922	3127	FR
+copandaro de galeana	Copándaro de Galeana		19.893	-101.214	3112	MX
+osinki	Osinki		52.843	49.513	3103	RU
+saint jean en royans	Saint-Jean-en-Royans		45.020	5.292	3101	FR
+tollo	Tollo		42.345	14.324	3093	IT
+fay aux loges	Fay-aux-Loges		47.927	2.140	3082	FR
+izmaylovo	Izmaylovo		53.721	47.246	3075	RU
+измаилово	Izmaylovo	Измайлово	53.721	47.246	3075	RU
+dalzell	Dalzell		34.017	-80.430	3059	US
+tertenia	Tertenia		39.695	9.579	3045	IT
+βελεστινο	Velestíno	Βελεστίνο	39.382	22.746	3044	GR
+βελεστινον	Velestíno	Βελεστίνον	39.382	22.746	3044	GR
+zhana omir	Zhana-Omir		51.060	51.567	3044	KZ
+copaceni	Copăceni		44.263	26.094	3043	RO
+royal palm estates	Royal Palm Estates		26.681	-80.133	3025	US
+paimboeuf	Paimboeuf		47.287	-2.030	3015	FR
+copaceni	Copăceni		45.000	23.983	3013	RO
+bruton	Bruton		51.112	-2.453	2984	GB
+општина љиг	Ljig	Општина Љиг	44.230	20.238	2979	RS
+osina	Osina		53.605	15.012	2952	PL
+grastorp	Grästorp		58.332	12.681	2946	SE
+la flotte	La Flotte		46.186	-1.327	2933	FR
+schulen	Schulen		50.960	5.190	2930	BE
+κρηνιδες	Krinídes	Κρηνίδες	41.014	24.296	2925	GR
+schulenburg	Schulenburg		29.682	-96.903	2925	US
+copanatoyac	Copanatoyac		17.462	-98.713	2924	MX
+کاریزک ناگهانی	Kārīzak-e Nāgahānī	کاریزک ناگهانی	35.307	59.393	2920	IR
+lascari	Lascari		38.001	13.941	2857	IT
+agon coutainville	Agon-Coutainville		49.042	-1.575	2826	FR
+barra do jacare	Barra do Jacaré		-23.115	-50.181	2814	BR
+cerca la source	Cerca la Source		19.167	-71.790	2792	HT
+monument beach	Monument Beach		41.720	-70.612	2790	US
+gamleby	Gamleby		57.895	16.405	2758	SE
+cuaxomulco	Cuaxomulco		19.353	-98.097	2755	MX
+wola filipowska	Wola Filipowska		50.134	19.580	2751	PL
+општина љубовија	Ljubovija	Општина Љубовија	44.189	19.377	2717	RS
+copala	Copala		19.611	-103.769	2709	MX
+pogorska wola	Pogórska Wola		50.019	21.158	2707	PL
+santa rita copan	Santa Rita, Copan		14.867	-89.100	2704	HN
+horyniec zdroj	Horyniec-Zdrój		50.192	23.363	2700	PL
+hardwick	Hardwick		42.350	-72.200	2668	US
+grasleben	Grasleben		52.306	11.015	2667	DE
+saint parres aux tertres	Saint-Parres-aux-Tertres		48.298	4.118	2663	FR
+sinyeale	Sinyéale		7.373	-3.066	2653	CI
+silk grass	Silk Grass		16.883	-88.333	2627	BZ
+tollesbury	Tollesbury		51.759	0.835	2621	GB
+weitbruch	Weitbruch		48.755	7.779	2609	FR
+hardt	Hardt		48.183	8.417	2598	DE
+jacaleapa	Jacaleapa		14.017	-86.667	2578	HN
+schuby	Schuby		54.516	9.475	2530	DE
+wola batorska	Wola Batorska		50.053	20.266	2520	PL
+minchinhampton	Minchinhampton		51.707	-2.185	2500	GB
+becmen	Bečmen		44.780	20.206	2494	RS
+saint martin du tertre	Saint-Martin-du-Tertre		49.107	2.345	2493	FR
+sourpi	Soúrpi		39.103	22.898	2485	GR
+tollegno	Tollegno		45.591	8.051	2467	IT
+saint sulpice de royan	Saint-Sulpice-de-Royan		45.672	-1.012	2466	FR
+trzcinsko zdroj	Trzcińsko Zdrój		52.965	14.607	2466	PL
+tollebeek	Tollebeek		52.678	5.675	2455	NL
+weitefeld	Weitefeld		50.725	7.928	2451	DE
+copacel	Copăcel		46.983	22.167	2427	RO
+央隆乡	Yanglong	央隆乡	38.808	98.434	2404	CN
+општина новаци	Novaci	Општина Новаци	41.042	21.459	2357	MK
+hardinsburg	Hardinsburg		37.780	-86.461	2333	US
+dikkelvenne	Dikkelvenne		50.919	3.695	2302	BE
+wola radziszowska	Wola Radziszowska		49.906	19.788	2300	PL
+yuzhnyy kospashskiy	Yuzhnyy-Kospashskiy		58.972	57.759	2275	RU
+кызыл булак	Kyzyl-Bulak	Кызыл-Булак	40.052	71.737	2272	KG
+وزن دره	Ozūndarreh	وزُن دَرِّه	35.540	48.345	2245	IR
+општина пећинци	Pećinci	Општина Пећинци	44.909	19.966	2232	RS
+las canadas	Las Cañadas		20.297	-101.978	2223	MX
+royal city	Royal City		46.901	-119.631	2220	US
+severnyy kospashskiy	Severnyy-Kospashskiy		59.090	57.804	2212	RU
+jerzmanowo jarnołtow strachowice osiniec	Jerzmanowo-Jarnołtów-Strachowice-Osiniec		51.123	16.863	2202	PL
+schulenburg	Schulenburg		52.195	9.777	2178	DE
+weitersburg	Weitersburg		50.417	7.600	2152	DE
+breil sur roya	Breil-sur-Roya		43.938	7.515	2138	FR
+althen des paluds	Althen-des-Paluds		44.004	4.959	2125	FR
+wola krzysztoporska	Wola Krzysztoporska		51.344	19.581	2100	PL
+sours	Sours		48.410	1.599	2071	FR
+mozirje	Mozirje		46.338	14.965	2052	SI
+el copalar	El Copalar		16.877	-93.214	2039	MX
+munoz	Muñoz		19.475	-98.210	2034	MX
+այլաբեր	Alapars	Այլաբեր	40.422	44.633	2021	AM
+այլաբերք	Alapars	Այլաբերք	40.422	44.633	2021	AM
+le sourn	Le Sourn		48.043	-2.989	2008	FR
+ольвія	Parutyne	Ольвія	46.705	31.897	1996	UA
+agfalva	Ágfalva		47.690	16.517	1971	HU
+hardricourt	Hardricourt		49.008	1.894	1941	FR
+vieksniai	Viekšniai		56.236	22.517	1938	LT
+salles la source	Salles-la-Source		44.436	2.515	1935	FR
+el jacal	El Jacal		19.405	-100.089	1928	MX
+les cotes d arey	Les Côtes-d'Arey		45.456	4.867	1927	FR
+lequeitio	Lequeitio		25.846	-103.279	1914	MX
+فشتکه زادگاه مهندس حسین نوروزی	Fashtakeh	فشتکه - زادگاه مهندس حسین نوروزی	37.428	49.661	1901	IR
+lydbrook	Lydbrook		51.838	-2.578	1894	GB
+yo creek	Yo Creek		18.091	-88.646	1885	BZ
+hardwick village	Hardwick Village		53.274	-1.043	1881	GB
+souris	Souris		49.617	-100.261	1876	CA
+sourcieux les mines	Sourcieux-les-Mines		45.806	4.623	1866	FR
+iwonicz zdroj	Iwonicz-Zdrój		49.563	21.790	1860	PL
+zelechovice nad drevnici	Želechovice nad Dřevnicí		49.217	17.745	1859	CZ
+prolisky	Prolisky		50.391	30.780	1852	UA
+althegnenberg	Althegnenberg		48.233	11.067	1843	DE
+гърмен	Garmen	Гърмен	41.600	23.817	1838	BG
+auenou	Auénou		7.160	-3.225	1836	CI
+vitry aux loges	Vitry-aux-Loges		47.933	2.267	1819	FR
+yayvantepe	Yayvantepe		37.300	41.520	1813	TR
+soini	Soini		62.867	24.217	1793	FI
+grassington	Grassington		54.071	-1.998	1792	GB
+saint hilaire des loges	Saint-Hilaire-des-Loges		46.471	-0.664	1781	FR
+sour lake	Sour Lake		30.140	-94.411	1773	US
+cuaxuxpa	Cuaxuxpa		18.462	-97.036	1772	MX
+осельки	Osel’ki	Осельки	60.205	30.497	1740	RU
+jacarilla	Jacarilla		38.062	-0.868	1723	ES
+el copalillo	El Copalillo		20.728	-101.345	1720	MX
+orchard grass hills	Orchard Grass Hills		38.324	-85.521	1711	US
+esporoes	Esporões		41.510	-8.417	1709	PT
+tollakro	Tollakro		6.367	-5.174	1709	CI
+syniukhyn brid	Syniukhyn Brid		48.145	30.819	1708	UA
+кызыл туу	Kyzyl-Tuu	Кызыл-Туу	42.185	76.674	1703	KG
+кызылту	Kyzyl-Tuu	Кызылту	42.185	76.674	1703	KG
+kvishkheti	Kvishkheti		41.968	43.502	1699	GE
+clymer	Clymer		42.021	-79.630	1698	US
+las cruces	Las Cruces		16.972	-99.446	1696	MX
+neguac	Neguac		47.249	-65.074	1692	CA
+copacelu	Copăcelu		45.068	24.312	1677	RO
+blue grass	Blue Grass		41.509	-90.766	1676	US
+minco	Minco		35.313	-97.944	1656	US
+izmaylovo	Izmaylovo		55.564	37.643	1639	RU
+измаилово	Izmaylovo	Измайлово	55.564	37.643	1639	RU
+wola uhruska	Wola Uhruska		51.321	23.626	1639	PL
+نهر میان	Nahr-e Mīān	نهر میان	33.999	49.208	1634	IR
+red	Red		16.999	74.152	1634	IN
+smulti	Smulţi		45.933	27.750	1611	RO
+weitenhagen	Weitenhagen		54.054	13.410	1604	DE
+wola debinska	Wola Dębińska		49.982	20.688	1602	PL
+leblebitası	Leblebitaşı		37.627	39.980	1586	TR
+agonac	Agonac		45.293	0.750	1575	FR
+souroti	Sourotí		40.473	23.092	1560	GR
+brutten	Brütten		47.473	8.676	1556	CH
+igoville	Igoville		49.320	1.148	1549	FR
+paimpont	Paimpont		48.018	-2.170	1549	FR
+weitra	Weitra		48.700	14.883	1548	AT
+ust chorna	Ust-Chorna		48.325	23.934	1547	UA
+soyatlan de afuera	Soyatlán de Afuera		19.691	-103.283	1543	MX
+ziombli	Ziombli		6.546	-8.375	1543	CI
+monument hills	Monument Hills		38.664	-121.876	1542	US
+les loges en josas	Les Loges-en-Josas		48.764	2.140	1539	FR
+las catarinas	Las Catarinas		23.091	-102.616	1535	MX
+sourdun	Sourdun		48.537	3.352	1525	FR
+gamlitz	Gamlitz		46.720	15.553	1523	AT
+кызылжар	Kyzylzhar	Кызылжар	49.982	72.608	1514	KZ
+leblanc	Leblanc		48.267	-74.349	1513	CA
+weiteveen	Weiteveen		52.672	6.987	1510	NL
+saint aulaye	Saint-Aulaye		45.203	0.135	1492	FR
+saint martin du tertre	Saint-Martin-du-Tertre		48.217	3.262	1492	FR
+dikkebus	Dikkebus		50.821	2.829	1489	BE
+copandaro copandaro del cuatro	Copándaro (Copándaro del Cuatro)		19.901	-101.659	1479	MX
+kılcak	Kılçak		41.169	31.379	1469	TR
+hardwick	Hardwick		41.055	-74.932	1464	US
+javron les chapelles	Javron-les-Chapelles		48.418	-0.337	1456	FR
+قية باشى بزرج	Qayah Bāshī	قية باشى بزرج	39.110	47.218	1456	IR
+قية باشي بزرغ	Qayah Bāshī	قية باشي بزرغ	39.110	47.218	1456	IR
+schutzen am gebirge	Schützen am Gebirge		47.852	16.623	1453	AT
+las colinas	Las Colinas		8.550	-80.083	1447	PA
+bosc le hard	Bosc-le-Hard		49.627	1.175	1445	FR
+တငခင	Taung Chaung	​တောင်ချောင်	16.553	96.036	1437	MM
+corme royal	Corme-Royal		45.745	-0.814	1434	FR
+ex hacienda del copal	Ex-Hacienda del Copal		20.741	-101.335	1431	MX
+soinaste	Soinaste		58.339	26.690	1430	EE
+drevohostice	Dřevohostice		49.426	17.592	1427	CZ
+cuaxoxpan	Cuaxoxpan		19.808	-97.346	1421	MX
+la scala	La Scala		43.692	10.867	1420	IT
+cunettone villa	Cunettone-Villa		45.588	10.518	1412	IT
+mtakoudja	Mtakoudja		-12.261	43.704	1410	KM
+saczow	Sączów		50.435	19.030	1406	PL
+wola rebkowska	Wola Rębkowska		51.902	21.558	1400	PL
+camps la source	Camps-la-Source		43.386	6.096	1390	FR
+weitendorf	Weitendorf		46.896	15.467	1382	AT
+schuylerville	Schuylerville		43.100	-73.582	1374	US
+soings en sologne	Soings-en-Sologne		47.413	1.525	1357	FR
+grashoek	Grashoek		51.361	5.943	1355	NL
+hardwick	Hardwick		44.505	-72.368	1345	US
+saint laurent en royans	Saint-Laurent-en-Royans		45.027	5.327	1344	FR
+woensdrecht	Woensdrecht		51.429	4.304	1340	NL
+жамбыл	Dzhambul	Жамбыл	47.206	71.395	1336	KZ
+las cieneguitas	Las Cieneguitas		20.247	-102.244	1335	MX
+erpfendorf	Erpfendorf		47.583	12.467	1332	AT
+las chicharras	Las Chicharras		15.671	-92.211	1324	MX
+zhankhoteko	Zhankhoteko		43.564	43.211	1324	RU
+clymer	Clymer		40.668	-79.012	1315	US
+copacele	Copăcele		45.500	22.100	1309	RO
+kadieoule sourdian	Kadiéoulé-Sourdian		8.410	-4.544	1307	CI
+zakiabad	Zakīābād		35.832	50.675	1306	IR
+dukora	Dukora		53.679	27.940	1300	BY
+fettahlı	Fettahlı		36.992	30.812	1300	TR
+wola jachowa	Wola Jachowa		50.845	20.858	1300	PL
+donji prolozac	Donji Proložac		43.470	17.156	1288	HR
+santa maria jacatepec	Santa María Jacatepec		17.861	-96.212	1286	MX
+גבעת חיים אחוד	Giv‘at H̱ayyim Iẖud	גבעת חיים אחוד	32.400	34.933	1283	IL
+royalston	Royalston		42.678	-72.188	1276	US
+osinja	Osinja		44.848	17.874	1264	BA
+плиска	Pliska	Плиска	43.367	27.117	1263	BG
+copaciu	Copaciu		44.182	25.769	1261	RO
+zabia wola	Żabia Wola		52.032	20.691	1256	PL
+sam	Sam		12.081	-2.004	1255	BF
+tollwitz	Tollwitz		51.286	12.097	1252	DE
+prollo	Prollo		4.434	-7.534	1243	CI
+flothe	Flöthe		52.083	10.483	1236	DE
+kvistgard	Kvistgård		55.993	12.504	1235	DK
+љубин	Ljubin	Љубин	42.001	21.309	1230	MK
+ponti sul mincio	Ponti sul Mincio		45.412	10.685	1219	IT
+royalton	Royalton		45.830	-94.294	1215	US
+sourkoudougou	Sourkoudougou		8.409	-4.697	1214	CI
+асбестовскии	Asbestovskiy	Асбестовский	57.756	61.397	1209	RU
+weiten	Weiten		49.530	6.541	1209	DE
+bruttig fankel	Bruttig-Fankel		50.133	7.233	1208	DE
+huemetla	Huemetla		19.715	-99.736	1205	MX
+schulp bei rendsburg	Schülp bei Rendsburg		54.259	9.631	1202	DE
+tollevast	Tollevast		49.574	-1.627	1196	FR
+רנתיה	Rinnatya	רִנַּתְיָה	32.044	34.928	1195	IL
+حيق	Ḩīq	حيق	38.383	47.581	1188	IR
+wola zabierzowska	Wola Zabierzowska		50.073	20.332	1177	PL
+grass lake	Grass Lake		42.251	-84.213	1166	US
+ulugoz	Ulugöz		36.355	33.939	1165	TR
+souraide	Souraïde		43.342	-1.475	1161	FR
+las coloradas	Las Coloradas		21.607	-87.990	1151	MX
+royalton	Royalton		37.877	-89.115	1138	US
+wadworth	Wadworth		53.467	-1.143	1137	GB
+l ascension de notre seigneur	L'Ascension-de-Notre-Seigneur		48.683	-71.666	1134	CA
+el copal	El Copal		16.967	-92.926	1133	MX
+tamest	Tamest		27.426	-0.243	1133	DZ
+les loges	Les Loges		49.699	0.284	1131	FR
+schuiferskapelle	Schuiferskapelle		51.032	3.338	1129	BE
+deutsch schutzen eisenberg	Deutsch Schützen-Eisenberg		47.167	16.450	1126	AT
+las cuevas	Las Cuevas		25.497	-103.549	1125	MX
+copaceni	Copăceni		46.597	23.739	1120	RO
+wola sernicka	Wola Sernicka		51.450	22.684	1118	PL
+trarivi	Trarivi		43.937	12.544	1116	IT
+las compuertas	Las Compuertas		17.196	-100.008	1101	MX
+кызыл эшме	Kyzyl-Eshme	Кызыл-Эшме	39.566	72.272	1100	KG
+harduf	Harduf		32.763	35.175	1095	IL
+las canas	Las Cañas		20.295	-101.418	1093	MX
+job	Job		21.003	80.527	1088	IN
+sourzac	Sourzac		45.050	0.396	1082	FR
+souris	Souris		46.350	-62.249	1079	CA
+las canas	Las Cañas		18.566	-101.976	1076	MX
+black river hardwicke	Black River-Hardwicke		47.021	-65.208	1067	CA
+job	Job		45.616	3.745	1058	FR
+proleb	Proleb		47.400	15.133	1056	AT
+uenglingen	Uenglingen		52.618	11.812	1053	DE
+رازیانه کاری	Rāzīāneh	رازیانه کاری	30.027	51.557	1052	IR
+zall dardhe	Zall-Dardhë		41.807	20.336	1051	AL
+ភម កទរង	Phum Kaôh Trŭng	ភូមិ កោះទ្រង់	12.496	105.992	1039	KH
+althorne	Althorne		51.657	0.761	1031	GB
+hardinghen	Hardinghen		50.804	1.821	1030	FR
+tolleshunt knights	Tolleshunt Knights		51.799	0.777	1030	GB
+royalton	Royalton		40.187	-76.730	1023	US
+pont en royans	Pont-en-Royans		45.062	5.341	1016	FR
+poiana copaceni	Poiana Copăceni		45.164	26.069	1015	RO
+beaumetz les loges	Beaumetz-lès-Loges		50.239	2.658	1010	FR
+kivijarvi	Kivijärvi		63.120	25.078	1010	FI
+eulmont	Eulmont		48.750	6.227	1004	FR
+les loges marchis	Les Loges-Marchis		48.541	-1.088	1004	FR
+nuevo refugio de afuera nuevo refugio	Nuevo Refugio de Afuera (Nuevo Refugio)		20.549	-102.707	1003	MX
+agoncillo	Agoncillo		42.447	-2.290	964	ES
+hardin	Hardin		39.157	-90.618	934	US
+solec zdroj	Solec-Zdrój		50.366	20.890	900	PL
+schuttrange	Schuttrange		49.621	6.269	841	LU
+las cruces	Las Cruces		7.827	-80.430	823	PA
+paime	Paime		5.371	-74.152	799	CO
+osini	Osini		39.823	9.496	781	IT
+velike lasce	Velike Lašče		45.834	14.636	729	SI
+wolanow	Wolanów		51.380	20.977	701	PL
+raasdorf	Raasdorf		48.247	16.565	694	AT
+zall rec	Zall-Reç		41.876	20.320	681	AL
+san cristobal de jacas chico	San Cristobal de Jacas Chico		-9.886	-76.503	667	PE
+weitersfeld	Weitersfeld		48.781	15.813	640	AT
+cunevo	Cunevo		46.286	11.035	568	IT
+weitensfeld	Weitensfeld		46.847	14.192	520	AT
+copa	Copa		-10.372	-77.487	491	PE
+copa	Copa		-10.388	-77.080	481	PE
+jacas grande	Jacas Grande		-9.540	-76.736	478	PE
+dovre	Dovre		61.987	9.256	439	NO
+munogalindo	Muñogalindo		40.603	-4.899	435	ES
+esponella	Esponellà		42.167	2.800	434	ES
+martin munoz de las posadas	Martín Muñoz de las Posadas		40.995	-4.597	420	ES
+lequio tanaro	Lequio Tanaro		44.560	7.882	418	IT
+esporlatu	Esporlatu		40.385	8.990	408	IT
+weiten	Weiten		48.291	15.265	405	AT
+espot	Espot		42.578	1.087	388	ES
+espolla	Espolla		42.391	3.001	385	ES
+munopedro	Muñopedro		40.888	-4.472	381	ES
+weitersfelden	Weitersfelden		48.477	14.725	363	AT
+hardbakke	Hardbakke		61.076	4.841	334	NO
+san munoz	San Muñoz		40.783	-6.128	316	ES
+puente la reina de jaca	Puente la Reina de Jaca		42.559	-0.788	263	ES
+castiello de jaca	Castiello de Jaca		42.630	-0.550	212	ES
+trarego	Trarego		46.034	8.670	197	IT
+munoveros	Muñoveros		41.172	-3.952	196	ES
+agon	Agón		41.856	-1.452	191	ES
+martin munoz de la dehesa	Martín Muñoz de la Dehesa		41.067	-4.687	186	ES
+el munoz	El Muñoz		7.676	-80.321	161	PA
+lequio berria	Lequio Berria		44.606	8.098	158	IT
+lascuarre	Lascuarre		42.196	0.520	143	ES
+avellanosa de muno	Avellanosa de Muñó		41.983	-3.826	142	ES
+munosancho	Muñosancho		40.921	-5.036	140	ES
+munomer del peco	Muñomer del Peco		40.859	-4.880	121	ES
+gutierre munoz	Gutierre-Muñoz		40.983	-4.638	119	ES
+munotello	Muñotello		40.542	-5.042	106	ES
+munopepe	Muñopepe		40.634	-4.819	102	ES
+munogrande	Muñogrande		40.822	-4.922	93	ES
+hardegg	Hardegg		48.850	15.850	82	AT
+hoz de jaca	Hoz de Jaca		42.690	-0.306	75	ES
+hoyos de miguel munoz	Hoyos de Miguel Muñoz		40.392	-5.067	50	ES
+olmillos de muno	Olmillos de Muñó		42.203	-3.939	39	ES
+montemale di cuneo	Montemale di Cuneo		44.437	7.375	34	IT
+barrio de muno	Barrio de Muñó		42.176	-4.007	32	ES
+tollos	Tollos		38.756	-0.275	31	ES

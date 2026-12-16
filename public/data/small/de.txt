@@ -1,0 +1,608 @@
+ATWN-SMALL	1	222
+west norriton	West Norriton		40.130	-75.379	14702	US
+norridge	Norridge		41.963	-87.827	14621	US
+jandli	Jāndli		30.357	76.796	14397	IN
+kouto	Kouto		9.890	-6.409	14245	CI
+berkeley heights	Berkeley Heights		40.683	-74.443	14179	US
+hannut	Hannut		50.671	5.079	14129	BE
+ban lak xao	Ban Lak Xao		18.194	104.971	14117	LA
+sao joao d alianca	São João d'Aliança		-14.706	-47.525	14085	BR
+西馬音内	Nishimonai	西馬音内	39.195	140.405	13825	JP
+east norriton	East Norriton		40.150	-75.336	13590	US
+warrensville heights	Warrensville Heights		41.435	-81.536	13542	US
+olympia heights	Olympia Heights		25.727	-80.355	13488	US
+halawa heights	Hālawa Heights		21.378	-157.914	13408	US
+vadnais heights	Vadnais Heights		45.057	-93.074	13266	US
+university heights	University Heights		41.498	-81.537	13202	US
+大石包	Sanhuikou	大石包	31.255	108.100	13190	CN
+liestal	Liestal		47.485	7.734	12832	CH
+krumbach	Krumbach		48.242	10.363	12805	DE
+el colorado	El Colorado		-26.309	-59.372	12780	AR
+cesky krumlov	Český Krumlov		48.811	14.315	12658	CZ
+palos heights	Palos Heights		41.668	-87.796	12545	US
+federal heights	Federal Heights		39.851	-104.999	12381	US
+hasbrouck heights	Hasbrouck Heights		40.858	-74.081	12227	US
+کوهسان	Kuhsān	کوهسان	34.654	61.198	12087	AF
+کوهستان	Kuhsān	کوهستان	34.654	61.198	12087	AF
+glenn heights	Glenn Heights		32.549	-96.857	12042	US
+queenswood heights	Queenswood Heights		45.471	-75.506	12000	CA
+monfort heights	Monfort Heights		39.188	-84.595	11948	US
+el coco	El Coco		8.877	-79.808	11935	PA
+lokot	Lokot’		52.575	34.577	11853	RU
+ரகத	Rehti	ரெகிதி	22.738	77.434	11611	IN
+kew	Kew		51.482	-0.287	11436	GB
+madison heights	Madison Heights		37.431	-79.123	11285	US
+mendota heights	Mendota Heights		44.884	-93.138	11223	US
+jandiala sher khan	Jandiala Sher Khan		31.821	73.918	10985	PK
+liesti	Lieşti		45.617	27.517	10956	RO
+natrona heights	Natrona Heights		40.623	-79.730	10927	US
+muskegon heights	Muskegon Heights		43.201	-86.239	10796	US
+deir hanna	Deir Ḥannā		32.862	35.364	10762	IL
+lokomotivnyy	Lokomotivnyy		53.045	60.616	10663	RU
+bedford heights	Bedford Heights		41.417	-81.527	10625	US
+richmond heights	Richmond Heights		41.553	-81.510	10469	US
+المسيفرة	Al Musayfirah	المسيفرة	32.633	36.340	10466	SY
+hannie	Hannié		5.194	-7.353	10356	CI
+aliade	Aliade		7.296	8.483	10292	NG
+茶店子	Tongqiao	茶店子	29.522	105.767	10276	CN
+kouta	Kouta		5.488	-5.232	10266	CI
+el colomo	El Colomo		19.060	-104.257	10255	MX
+زلة	Zillah	زلة	28.551	17.544	10030	LY
+al kiremit al arakiyyin	Al Kiremit al ‘Arakiyyīn		14.348	32.944	9775	SD
+liesveld	Liesveld		51.932	4.832	9767	NL
+ħamrun	Ħamrun		35.885	14.485	9743	MT
+λυκοβρυση	Lykóvrysi	Λυκόβρυση	38.069	23.782	9705	GR
+kunszentmarton	Kunszentmárton		46.839	20.289	9606	HU
+бакалы	Bakaly	Бакалы	55.179	53.796	9532	RU
+donduseni	Donduşeni		48.243	27.610	9435	MD
+the village	The Village		35.561	-97.551	9400	US
+jandaira	Jandaíra		-11.564	-37.784	9285	BR
+aliabad	Aliabad		41.483	46.635	9103	AZ
+lawan	Lawan		21.641	82.341	8984	IN
+kunszentmiklos	Kunszentmiklós		47.027	19.126	8976	HU
+el congo	El Congo		13.909	-89.496	8905	SV
+lincoln heights	Lincoln Heights		38.895	-76.929	8858	US
+fuller heights	Fuller Heights		27.909	-81.998	8758	US
+harwood heights	Harwood Heights		41.967	-87.808	8635	US
+thevur	Thevūr		11.524	77.754	8548	IN
+richmond heights	Richmond Heights		25.631	-80.369	8541	US
+richmond heights	Richmond Heights		38.629	-90.320	8481	US
+taseyevo	Taseyevo		57.217	94.894	8479	RU
+perry heights	Perry Heights		40.795	-81.473	8441	US
+highland heights	Highland Heights		41.552	-81.478	8396	US
+tiekou carrefour	Tiékou-Carrefour		6.359	-4.286	8265	CI
+جزيرە خارك	Khārk	جَزيرِۀ خارك	29.261	50.331	8193	IR
+خارك	Khārk	خارك	29.261	50.331	8193	IR
+congress heights	Congress Heights		38.843	-77.000	8180	US
+dondi	Dondi		20.488	81.087	8042	IN
+fort lupton	Fort Lupton		40.085	-104.813	7822	US
+catmon	Catmon		10.717	124.000	7812	PH
+barpathar	Barpathār		26.287	93.888	7657	IN
+nakkapalle	Nakkāpalle		17.408	82.717	7603	IN
+diawara	Diawara		15.022	-12.544	7541	SN
+haddon heights	Haddon Heights		39.877	-75.065	7514	US
+guenange	Guénange		49.299	6.205	7409	FR
+مهاجران	Mohājerān	مهاجران	35.076	48.616	7331	IR
+grandview heights	Grandview Heights		39.980	-83.041	7328	US
+highland heights	Highland Heights		39.033	-84.452	7183	US
+la tronche	La Tronche		45.205	5.746	7125	FR
+баканас	Bakanas	Баканас	44.806	76.275	6965	KZ
+terrace heights	Terrace Heights		46.606	-120.440	6937	US
+colonial heights	Colonial Heights		36.485	-82.503	6934	US
+la alianza	La Alianza		13.512	-87.724	6923	HN
+ojocaliente	Ojocaliente		21.877	-102.675	6914	MX
+el coacoyul	El Coacoyul		17.640	-101.478	6850	MX
+sastobe	Sastobe		42.553	69.998	6827	KZ
+koutouba	Koutouba		32.940	104.942	6808	CN
+nova alianca	Nova Aliança		-21.016	-49.496	6693	BR
+clifton heights	Clifton Heights		39.929	-75.296	6684	US
+ettrick	Ettrick		37.240	-77.430	6682	US
+вільшани	Vilshany	Вільшани	50.054	35.882	6682	UA
+guenes	Güeñes		43.213	-3.095	6681	ES
+uspantan	Uspantán		15.347	-90.871	6664	GT
+airway heights	Airway Heights		47.645	-117.593	6639	US
+unsworth heights	Unsworth Heights		-36.754	174.721	6620	NZ
+dondukovskaya	Dondukovskaya		44.882	40.363	6609	RU
+lawa sardargarh	Lāwa Sardārgarh		25.239	73.989	6600	IN
+staroye arakchino	Staroye Arakchino		55.804	48.971	6587	RU
+roslyn heights	Roslyn Heights		40.789	-73.647	6577	US
+jandaira	Jandaíra		-5.356	-36.128	6562	BR
+piikkio	Piikkiö		60.425	22.516	6553	FI
+champion heights	Champion Heights		41.290	-80.846	6498	US
+liphook	Liphook		51.077	-0.803	6480	GB
+古龙	Gulong	古龙	29.705	106.004	6442	CN
+lesquin	Lesquin		50.582	3.119	6424	FR
+heighington	Heighington		53.212	-0.459	6414	GB
+arlington heights	Arlington Heights		40.990	-75.216	6333	US
+clarkston heights vineland	Clarkston Heights-Vineland		46.387	-117.083	6326	US
+jandaia	Jandaia		-17.049	-50.146	6272	BR
+vuokatti	Vuokatti		64.145	28.282	6183	FI
+arak	Arak		25.612	84.222	6147	IN
+district heights	District Heights		38.858	-76.889	6144	US
+fruit heights	Fruit Heights		41.032	-111.902	6072	US
+el coporo	El Cóporo		19.283	-99.835	6068	MX
+loyev	Loyev		51.941	30.793	6028	BY
+peoria heights	Peoria Heights		40.747	-89.574	5979	US
+barrack heights	Barrack Heights		-34.565	150.857	5834	AU
+the village of indian hill	The Village of Indian Hill		39.179	-84.335	5798	US
+琯头	Guantou	琯头	26.136	119.562	5790	CN
+la wantzenau	La Wantzenau		48.658	7.831	5765	FR
+arakandanallur	Arakandanallūr		11.972	79.223	5713	IN
+lanzara	Lanzara		40.775	14.676	5673	IT
+moravsky krumlov	Moravský Krumlov		49.049	16.312	5667	CZ
+lokossou	Lokossou		6.601	-7.379	5645	CI
+marlow heights	Marlow Heights		38.833	-76.952	5618	US
+брод	Makedonski Brod	Брод	41.513	21.216	5607	MK
+македонски брод	Makedonski Brod	Македонски Брод	41.513	21.216	5607	MK
+македонськи брод	Makedonski Brod	Македонськи-Брод	41.513	21.216	5607	MK
+макєдоньскъ бродъ	Makedonski Brod	Макєдоньскъ Бродъ	41.513	21.216	5607	MK
+falcon heights	Falcon Heights		44.992	-93.166	5571	US
+sastre	Sastre		-31.767	-61.829	5521	AR
+aiea heights	‘Aiea Heights		21.391	-157.921	5487	US
+la habra heights	La Habra Heights		33.961	-117.951	5454	US
+вільне	Vilne	Вільне	47.638	34.817	5432	UA
+西堤头	Xiditou	西堤头	39.254	117.348	5407	CN
+шалажа	Shalazhi	Шалажа	43.095	45.359	5319	RU
+шалажи	Shalazhi	Шалажи	43.095	45.359	5319	RU
+cahaba heights	Cahaba Heights		33.464	-86.732	5287	US
+krumovgrad	Krumovgrad		41.471	25.655	5271	BG
+sdach kong khang cheung	Sdach Kong Khang Cheung		10.606	104.553	5228	KH
+alianca do tocantins	Aliança do Tocantins		-11.306	-48.936	5222	BR
+कसल	Kasauli	कसौली	30.899	76.966	5215	IN
+ਕਸਲ	Kasauli	ਕਸੌਲੀ	30.899	76.966	5215	IN
+କସଲ	Kasauli	କସୌଲି	30.899	76.966	5215	IN
+కసల	Kasauli	కసౌలి	30.899	76.966	5215	IN
+wheatley heights	Wheatley Heights		40.764	-73.370	5130	US
+dondon	Dondon		19.527	-72.243	5029	HT
+el coronil	El Coronil		37.080	-5.634	5011	ES
+pui o	Pui O		22.246	113.978	5001	HK
+krum	Krum		33.262	-97.238	4990	US
+车田乡	Chetian	车田乡	29.142	109.046	4946	CN
+hanna	Ḩannā		31.199	51.723	4922	IR
+nakkila	Nakkila		61.367	22.000	4905	FI
+lanzo torinese	Lanzo Torinese		45.277	7.482	4900	IT
+windsor heights	Windsor Heights		41.598	-93.708	4889	US
+sastin straze	Šaštín-Stráže		48.637	17.145	4851	SK
+oak park heights	Oak Park Heights		45.031	-92.793	4831	US
+krume	Krumë		42.197	20.413	4814	AL
+ridge wood heights	Ridge Wood Heights		27.287	-82.513	4795	US
+el cobre	El Cobre		20.050	-75.947	4768	CU
+janduis	Janduís		-6.016	-37.409	4746	BR
+miami heights	Miami Heights		39.165	-84.721	4731	US
+spring lake heights	Spring Lake Heights		40.152	-74.039	4713	US
+ကမကလပ	Ka Mar Ka Loke	ကမာကလုပ်	16.550	96.414	4693	MM
+モトマチ	Motomachi	モトマチ	43.728	143.740	4677	JP
+koutoukro	Koutoukro		5.617	-3.583	4636	CI
+sdach kong khang lech	Sdach Kong Khang Lech		10.630	104.536	4634	KH
+abadjin koute	Abadjin-Kouté		5.330	-4.152	4600	CI
+вільшанка	Vilshanka	Вільшанка	48.234	30.873	4596	UA
+singleton heights	Singleton Heights		-32.542	151.161	4584	AU
+capitol heights	Capitol Heights		38.885	-76.916	4574	US
+ressaquinha	Ressaquinha		-21.062	-43.763	4548	BR
+banloc	Banloc		45.387	21.136	4497	RO
+илсхан юрт	Ilaskhan-Yurt	Илсхан-Юрт	43.279	46.102	4496	RU
+prairie heights	Prairie Heights		47.149	-122.105	4405	US
+giebelstadt	Giebelstadt		49.653	9.944	4379	DE
+урух	Urukh	Урух	43.293	44.026	4360	RU
+sasti	Sāsti		19.818	79.330	4320	IN
+utkonosivka	Utkonosivka		45.495	28.960	4318	UA
+aliartos	Alíartos		38.367	23.100	4275	GR
+le barp	Le Barp		44.608	-0.773	4230	FR
+eyragues	Eyragues		43.841	4.842	4146	FR
+south chicago heights	South Chicago Heights		41.481	-87.638	4138	US
+st louis heights	St. Louis Heights		21.298	-157.804	4131	US
+warminster heights	Warminster Heights		40.187	-75.082	4124	US
+gieboldehausen	Gieboldehausen		51.610	10.216	4120	DE
+benton heights	Benton Heights		42.131	-86.407	4084	US
+ressaix	Ressaix		50.423	4.194	4079	BE
+gordon heights	Gordon Heights		40.859	-72.971	4042	US
+rosewood heights	Rosewood Heights		38.888	-90.085	4038	US
+alianza real	Alianza Real		25.851	-100.383	4022	MX
+berry mills heights	Berry Mills Heights		46.100	-64.850	4021	CA
+edealina	Edealina		-17.424	-49.663	4001	BR
+elmira heights	Elmira Heights		42.130	-76.821	3982	US
+skillingaryd	Skillingaryd		57.430	14.094	3965	SE
+bicos	Bicos		15.660	121.041	3962	PH
+agana heights village	Agana Heights Village		13.466	144.748	3940	GU
+morin heights	Morin-Heights		45.900	-74.249	3925	CA
+lokosovo	Lokosovo		61.133	74.817	3915	RU
+ures municipality	Ures municipality		29.427	-110.388	3894	MX
+longview heights	Longview Heights		46.180	-122.957	3851	US
+старыи урух	Staryy Urukh	Старый Урух	43.340	44.019	3848	RU
+salem heights	Salem Heights		39.072	-84.378	3839	US
+оржев	Orzhiv	Оржев	50.752	26.119	3835	UA
+lincoln heights	Lincoln Heights		40.771	-82.484	3831	US
+cayuga heights	Cayuga Heights		42.460	-76.488	3822	US
+berkshire heights	Berkshire Heights		42.189	-73.369	3781	US
+شهرک مهاجران	Shahrak-e Mohājerīn	شهرک مهاجران	32.350	48.461	3774	IR
+شهرک مهاجرین	Shahrak-e Mohājerīn	شهرک مهاجرین	32.350	48.461	3774	IR
+palmer heights	Palmer Heights		40.687	-75.262	3762	US
+las norias de ojocaliente	Las Norias de Ojocaliente		21.889	-102.217	3741	MX
+الی	Ālanī	الی	38.440	47.728	3739	IR
+the vale	The Vale		-20.030	57.602	3707	MU
+ali adde	‘Ali ‘Addé		11.133	42.886	3700	DJ
+holden heights	Holden Heights		28.497	-81.388	3679	US
+cupello	Cupello		42.069	14.671	3670	IT
+sukpak	Sukpak		51.646	94.267	3648	RU
+quart d onyar	Quart d'Onyar		41.940	2.841	3640	ES
+lanzhot	Lanžhot		48.724	16.967	3625	CZ
+hinvi	Hinvi		6.767	2.167	3604	BJ
+ampsin	Ampsin		50.542	5.278	3576	BE
+lieshout	Lieshout		51.520	5.595	3530	NL
+alia	Alia		37.779	13.714	3504	IT
+laguna heights	Laguna Heights		26.080	-97.254	3488	US
+dondar quscu	Dondar Quşçu		40.954	45.619	3482	AZ
+ugchelen	Ugchelen		52.185	5.932	3475	NL
+бродокалмак	Brodokalmak	Бродокалмак	55.575	62.082	3466	RU
+野尻	Nojiri	野尻	35.673	137.635	3439	JP
+تویسیت	Touissite	تویسیت	34.479	-1.768	3425	MA
+dondi	Dondi		6.315	-5.665	3418	CI
+jandelsbrunn	Jandelsbrunn		48.733	13.700	3408	DE
+aliabad	‘Alīābād		36.367	59.668	3404	IR
+krumpendorf	Krumpendorf		46.625	14.217	3395	AT
+вільхівці	Vilkhivtsi	Вільхівці	48.107	23.748	3374	UA
+ettringen	Ettringen		48.100	10.650	3372	DE
+san antonio heights	San Antonio Heights		34.156	-117.656	3371	US
+lincoln heights	Lincoln Heights		39.239	-84.456	3357	US
+hannahs mill	Hannahs Mill		32.933	-84.349	3298	US
+berwyn heights	Berwyn Heights		38.994	-76.911	3280	US
+east richmond heights	East Richmond Heights		37.945	-122.314	3280	US
+celestial heights	Celestial Heights		22.319	114.186	3265	HK
+mount healthy heights	Mount Healthy Heights		39.270	-84.568	3264	US
+aliabad guneh	‘Alīābād Gūneh		35.757	50.879	3256	IR
+koutsopodi	Koutsopódi		37.684	22.714	3254	GR
+вільхівці лази	Vilkhivtsi-Lazy	Вільхівці-Лази	48.128	23.692	3215	UA
+tiekuang	Tiekuang		29.240	107.438	3210	CN
+лопухів	Lopukhiv	Лопухів	48.370	23.971	3199	UA
+cactus	Cactus		36.052	-102.002	3197	US
+sandia heights	Sandia Heights		35.177	-106.491	3193	US
+svensson heights	Svensson Heights		-24.886	152.332	3192	AU
+mantin heights	Mantin Heights		22.319	114.182	3189	HK
+cotu vames	Cotu Vameș		46.906	26.955	3168	RO
+maple heights lake desire	Maple Heights-Lake Desire		47.444	-122.097	3152	US
+шаланки	Shalanky	Шаланки	48.228	22.882	3152	UA
+တခနတင	Ta Gun Daing	တံခွန်တိုင်	16.745	95.880	3149	MM
+hanna	Hanna		51.633	-111.902	3140	CA
+el control	El Control		25.961	-97.812	3136	MX
+setiya	Setiya		22.217	78.845	3113	IN
+笈川	Oikawa	笈川	37.572	139.888	3081	JP
+kamehameha heights	Kamehameha Heights		21.334	-157.863	3079	US
+вільховець	Vilkhovets	Вільховець	49.036	30.888	3048	UA
+indian heights	Indian Heights		40.427	-86.126	3011	US
+woodbury heights	Woodbury Heights		39.817	-75.155	3010	US
+liesek	Liesek		49.361	19.675	3002	SK
+tronzano vercellese	Tronzano Vercellese		45.342	8.174	2997	IT
+ryn	Ryn		53.938	21.546	2992	PL
+harbour heights	Harbour Heights		26.991	-82.002	2987	US
+вільшана	Vilshana	Вільшана	49.217	31.218	2956	UA
+algodao de jandaira	Algodão de Jandaíra		-6.904	-36.008	2953	BR
+wankendorf	Wankendorf		54.112	10.205	2914	DE
+seaside heights	Seaside Heights		39.944	-74.073	2892	US
+kunstat	Kunštát		49.506	16.517	2891	CZ
+el colorado	El Colorado		25.759	-109.315	2889	MX
+catmondaan	Catmondaan		10.687	124.015	2861	PH
+ettringen	Ettringen		50.350	7.217	2851	DE
+کوه سفید	Kūh Sefīd	کوه سفید	29.276	56.801	2850	IR
+crown heights	Crown Heights		41.642	-73.929	2840	US
+trongsa	Trongsa		27.503	90.507	2805	BT
+lokolo	Lokolo		8.919	-6.475	2783	CI
+ford heights	Ford Heights		41.506	-87.592	2773	US
+القرية البدوية المسلخ	Umm an Naşr	القرية البدوية المسلخ	31.561	34.519	2763	PS
+staskov	Staškov		49.421	18.687	2748	SK
+saint medard d eyrans	Saint-Médard-d'Eyrans		44.717	-0.517	2743	FR
+marquette heights	Marquette Heights		40.618	-89.600	2742	US
+cactus	Cactus		27.907	-99.394	2722	US
+mija	Mija		44.914	25.676	2719	RO
+round lake heights	Round Lake Heights		42.380	-88.104	2718	US
+lieskau	Lieskau		51.504	11.862	2711	DE
+el cocuy	El Cocuy		6.412	-72.449	2706	CO
+sisco heights	Sisco Heights		48.115	-122.097	2696	US
+hanapepe heights	Hanapēpē Heights		21.916	-159.590	2692	US
+шалакуша	Shalakusha	Шалакуша	62.225	40.254	2684	RU
+aliang	Aliang		14.283	120.883	2642	PH
+westmorland heights	Westmorland Heights		45.292	-66.042	2635	CA
+chester heights	Chester Heights		39.890	-75.475	2626	US
+day heights	Day Heights		39.174	-84.226	2620	US
+lawang kupang	Lawang Kupang		15.348	120.858	2616	PH
+aliabad	‘Alīābād		27.200	60.722	2616	IR
+braddock heights	Braddock Heights		39.419	-77.504	2608	US
+guenrouet	Guenrouet		47.519	-1.957	2601	FR
+hooverson heights	Hooverson Heights		40.325	-80.578	2590	US
+preston heights	Preston Heights		41.492	-88.082	2575	US
+forest heights	Forest Heights		38.810	-76.998	2573	US
+wayne heights	Wayne Heights		39.744	-77.554	2545	US
+loyettes	Loyettes		45.777	5.207	2541	FR
+central heights midland city	Central Heights-Midland City		33.404	-110.815	2534	US
+օրթաքենդ	Gladzor	Օրթաքենդ	39.781	45.347	2524	AM
+moravske lieskove	Moravské Lieskové		48.819	17.795	2520	SK
+pedda nakkalapalem	pedda nakkalapalem		15.867	80.162	2500	IN
+wilkinson heights	Wilkinson Heights		33.490	-80.832	2493	US
+bethel heights	Bethel Heights		36.214	-94.129	2490	US
+gibgos	Gibgos		13.859	123.767	2477	PH
+catmon	Catmon		11.535	124.431	2475	PH
+pemberton heights	Pemberton Heights		39.963	-74.679	2423	US
+heigenbrucken	Heigenbrücken		50.028	9.371	2417	DE
+castagnole delle lanze	Castagnole delle Lanze		44.750	8.150	2410	IT
+liessel	Liessel		51.413	5.821	2395	NL
+брод	Brid	Брод	48.348	23.005	2384	UA
+lawai	Lawai		21.922	-159.504	2363	US
+kysucky lieskovec	Kysucký Lieskovec		49.339	18.816	2361	SK
+جایزان	Jāyezān	جایزان	30.875	49.853	2357	IR
+каменныи брод	Kamyanyi Brid	Каменный Брод	50.416	27.840	2355	UA
+fundy heights	Fundy Heights		45.252	-66.072	2331	CA
+krumbach markt	Krumbach Markt		47.522	16.194	2316	AT
+alewa heights	‘Ālewa Heights		21.341	-157.848	2305	US
+arlington heights	Arlington Heights		48.202	-122.062	2284	US
+maria lanzendorf	Maria Lanzendorf		48.099	16.420	2270	AT
+mboyo	Mboyo		16.636	-14.803	2266	SN
+rosenthal heights	Rosenthal Heights		-28.240	152.013	2237	AU
+taman dusun setia	Taman Dusun Setia		2.714	101.964	2215	MY
+el coyul	El Coyul		15.915	-95.810	2204	MX
+iazu	Iazu		44.718	25.831	2201	RO
+သရကကန	Tha Yet Kone	သရက်ကုန်း	24.828	96.365	2201	MM
+wofford heights	Wofford Heights		35.707	-118.456	2200	US
+lawson heights	Lawson Heights		40.292	-79.389	2194	US
+vemars	Vémars		49.069	2.566	2177	FR
+l esquirol	L'Esquirol		42.033	2.367	2165	ES
+tryduby	Tryduby		48.076	30.413	2157	UA
+бродецкое	Brodetske	Бродецкое	49.760	28.618	2147	UA
+бродецьке	Brodetske	Бродецьке	49.760	28.618	2147	UA
+la alianza	La Alianza		18.397	-66.602	2139	PR
+fife heights	Fife Heights		47.259	-122.346	2137	US
+lawalde	Lawalde		51.083	14.600	2131	DE
+مست سفلى	Mast-e Soflá	مست سفلى	34.278	49.288	2128	IR
+el corte	El Corte		18.457	-95.735	2126	MX
+stasi	Stasi		49.746	34.570	2124	UA
+araks	Araks		40.055	44.303	2115	AM
+lismore heights	Lismore Heights		-28.801	153.300	2105	AU
+holiday heights	Holiday Heights		39.946	-74.254	2099	US
+禾木哈纳斯蒙古民族乡	Hom	禾木哈纳斯蒙古民族乡	48.565	87.421	2099	CN
+newburgh heights	Newburgh Heights		41.450	-81.663	2096	US
+pemberton heights	Pemberton Heights		49.331	-123.108	2090	CA
+el contadero de matamoros	El Contadero de Matamoros		19.236	-99.810	2082	MX
+reynolds heights	Reynolds Heights		41.345	-80.394	2061	US
+el copalar	El Copalar		16.877	-93.214	2039	MX
+el corte	El Corte		21.720	-105.244	2025	MX
+lokoshaza	Lőkösháza		46.433	21.233	2017	HU
+lanzendorf	Lanzendorf		48.111	16.445	1987	AT
+вільне	Vol’noye	Вільне	45.566	34.304	1982	UA
+el cortijo	El Cortijo		16.990	-99.149	1979	MX
+harlem heights	Harlem Heights		26.516	-81.928	1975	US
+верхняя інта	Verkhnyaya Inta	Верхняя Інта	65.981	60.309	1975	RU
+kouts	Kouts		41.317	-87.026	1967	US
+guennde	Guenndé		7.855	-3.092	1952	CI
+taft heights	Taft Heights		35.135	-119.473	1949	US
+river heights	River Heights		41.722	-111.821	1941	US
+вільхівка	Vilkhivka	Вільхівка	48.265	23.067	1857	UA
+sloupnice	Sloupnice		49.920	16.322	1845	CZ
+whakarongo	Whakarongo		-40.333	175.667	1810	NZ
+gili air	Gili Air		-8.358	116.082	1800	ID
+koutiourou	Koutiourou		7.433	-7.350	1790	CI
+چوزک	Chūzūk	چوزک	36.302	48.434	1787	IR
+yorktown heights	Yorktown Heights		41.271	-73.778	1781	US
+liesingtal	Liesingtal		47.346	15.014	1772	AT
+βαρναβας	Varnávas	Βαρνάβας	38.224	23.923	1771	GR
+вільбівне	Velbivno	Вільбівне	50.356	26.570	1771	UA
+saint desir	Saint-Désir		49.141	0.214	1768	FR
+horni sloupnice	Horní Sloupnice		49.921	16.339	1742	CZ
+melcice lieskove	Melčice-Lieskové		48.841	17.911	1730	SK
+dolni sloupnice	Dolní Sloupnice		49.927	16.294	1729	CZ
+thorembais saint trond	Thorembais-Saint-Trond		50.635	4.784	1725	BE
+el copalillo	El Copalillo		20.728	-101.345	1720	MX
+ဇပငဝ	Zee Pin Wea	ဇီးပင်ဝဲ	17.084	96.220	1719	MM
+tronville en barrois	Tronville-en-Barrois		48.720	5.278	1712	FR
+tronca	Tronca		39.246	17.106	1711	IT
+синюхин брод	Syniukhyn Brid	Синюхин Брод	48.145	30.819	1708	UA
+kunszallas	Kunszállás		46.763	19.754	1691	HU
+washington heights	Washington Heights		41.470	-74.416	1689	US
+guengat	Guengat		48.042	-4.205	1686	FR
+billington heights	Billington Heights		42.784	-78.626	1685	US
+вільне	Vilne	Вільне	45.983	29.049	1685	UA
+el cocuite	El Cocuite		18.718	-96.087	1683	MX
+el congo	El Congo		17.826	-92.439	1676	MX
+krummennaab	Krummennaab		49.833	12.100	1675	DE
+island heights	Island Heights		39.942	-74.150	1668	US
+вільча	Vilcha	Вільча	50.246	36.942	1658	UA
+hannivka	Hannivka		48.242	33.464	1655	UA
+porter heights	Porter Heights		30.152	-95.322	1653	US
+norris	Norris		36.196	-84.068	1651	US
+вільна терешківка	Vilna Tereshkivka	Вільна Терешківка	49.181	33.401	1648	UA
+araks	Araks		40.097	43.956	1633	AM
+fairmount heights	Fairmount Heights		38.901	-76.916	1570	US
+tronninge	Trönninge		56.617	12.933	1569	SE
+ressons sur matz	Ressons-sur-Matz		49.539	2.744	1568	FR
+norrfjarden	Norrfjärden		65.418	21.502	1562	SE
+သဘခင	Tha Bawt Chaung	သဘော့ချောင်း	17.085	95.932	1559	MM
+brooklyn heights	Brooklyn Heights		41.425	-81.688	1543	US
+pa in mahalleh ye aliabad	Pā’īn Maḩalleh-ye ‘Alīābād		36.678	52.644	1539	IR
+rognel heights	Rognel Heights		39.294	-76.686	1535	US
+krummesse	Krummesse		53.781	10.642	1532	DE
+liesse notre dame	Liesse-Notre-Dame		49.617	3.800	1530	FR
+cactus flat	Cactus Flat		32.758	-109.716	1518	US
+chevy chase heights	Chevy Chase Heights		40.637	-79.144	1502	US
+gili trawangan	Gili Trawangan		-8.349	116.037	1500	ID
+quinton heights	Quinton Heights		45.252	-66.120	1493	CA
+arak	Ārak		20.302	77.276	1490	IN
+santa maria guenagati	Santa María Guenagati		16.739	-95.354	1487	MX
+norrent fontes	Norrent-Fontes		50.583	2.400	1479	FR
+saint epain	Saint-Épain		47.145	0.537	1478	FR
+ban lin thin	Ban Lin Thin		14.568	98.805	1477	TH
+kew	Kew		21.913	-71.993	1477	TC
+el colomo	El Colomo		20.870	-105.156	1476	MX
+purisima de cubos la purisima	Purísima de Cubos (La Purísima)		20.600	-100.118	1476	MX
+ညငခင	Nyaung Chaung	ညောင်ချောင်း	16.633	96.222	1474	MM
+klikuszowa	Klikuszowa		49.519	19.985	1470	PL
+krummenau	Krummenau		47.248	9.171	1453	CH
+oytier saint oblas	Oytier-Saint-Oblas		45.558	5.031	1453	FR
+вільхівчик	Vilkhivchyk	Вільхівчик	48.128	23.736	1448	UA
+norridgewock	Norridgewock		44.713	-69.791	1438	US
+keystone heights	Keystone Heights		29.786	-82.031	1433	US
+el conchero	El Conchero		16.943	-99.963	1429	MX
+san bartolo lanzados	San Bartolo Lanzados		19.866	-99.894	1424	MX
+tronconal	Tronconal		18.805	-98.484	1424	MX
+kingsford heights	Kingsford Heights		41.481	-86.692	1421	US
+բեզոբդալ	Bazum	Բեզոբդալ	40.868	44.440	1417	AM
+բեզովդալ	Bazum	Բեզովդալ	40.868	44.440	1417	AM
+saint manvieu norrey	Saint-Manvieu-Norrey		49.181	-0.500	1417	FR
+հերհեր	Gargar	Հերհեր	40.958	44.442	1414	AM
+koutoukounou	Koutoukounou		7.146	-4.018	1411	CI
+دونچال	Dūnchāl	دونچال	36.684	52.862	1393	IR
+cornwells heights	Cornwells Heights		40.077	-74.949	1391	US
+heighington	Heighington		54.596	-1.618	1383	GB
+el coto	El Coto		20.395	-100.134	1379	MX
+port norris	Port Norris		39.246	-75.035	1377	US
+aliabad	‘Alīābād		34.099	51.385	1375	IR
+el copetillo	El Copetillo		22.143	-102.001	1373	MX
+loyers	Loyers		50.463	4.951	1373	BE
+lanzada	Lanzada		46.269	9.869	1365	IT
+вільховатии	Vilkhovatyi	Вільховатий	48.012	24.170	1365	UA
+dausenau	Dausenau		50.333	7.767	1353	DE
+hasson heights	Hasson Heights		41.449	-79.677	1351	US
+ban lixingxo	Ban Lixingxô		21.368	102.200	1341	LA
+lanzo d intelvi	Lanzo d'Intelvi		45.979	9.022	1340	IT
+el coyote	El Coyote		30.829	-112.615	1337	MX
+kurrajong heights	Kurrajong Heights		-33.528	150.629	1327	AU
+waterview heights	Waterview Heights		-29.698	152.839	1327	AU
+el coloso	El Coloso		19.098	-99.598	1324	MX
+nova alianca do ivai	Nova Aliança do Ivaí		-23.177	-52.602	1323	BR
+cizkovice	Čížkovice		50.484	14.028	1323	CZ
+օրթաքիլիսա	Mayisyan	Օրթաքիլիսա	40.847	43.839	1322	AM
+iazu	Iazu		44.731	27.421	1315	RO
+kaslıca	Kaşlıca		37.814	37.956	1315	TR
+molusca heights	Molusca Heights		19.732	-79.787	1306	KY
+ojo caliente	Ojo Caliente		21.847	-100.754	1305	MX
+guenin	Guénin		47.907	-2.980	1304	FR
+پهلوان کشی	Pahlavān Koshī	پهلوان کشی	28.911	51.038	1296	IR
+پهلوان كشي بزرگ	Pahlavān Koshī	پَهلِوان كُشئ بُزُرگ	28.911	51.038	1296	IR
+cuejdiu	Cuejdiu		46.990	26.295	1295	RO
+el corcovado	El Corcovado		19.846	-104.285	1295	MX
+вільхуватка	Vilkhuvatka	Вільхуватка	50.187	37.515	1294	UA
+boston heights	Boston Heights		41.265	-81.513	1292	US
+sastago	Sástago		41.322	-0.351	1287	ES
+el cubolero	El Cubolero		13.467	-87.667	1286	HN
+lockport heights	Lockport Heights		29.650	-90.546	1286	US
+gilita	Gilita		25.394	-103.200	1285	MX
+ressegem	Ressegem		50.891	3.911	1280	BE
+krumvir	Krumvíř		48.989	16.910	1279	CZ
+villa hidalgo el cubo	Villa Hidalgo (El Cubo)		18.162	-100.315	1278	MX
+colli del tronto	Colli del Tronto		42.877	13.747	1274	IT
+همت اباد شهر کهنه	Hemmatābād	همت آباد شهر کهنه	36.298	58.463	1274	IR
+woodland heights	Woodland Heights		41.410	-79.712	1261	US
+barker heights	Barker Heights		35.311	-82.444	1254	US
+ertl	Ertl		47.977	14.631	1250	AT
+norra asum	Norra Åsum		55.983	14.150	1248	SE
+ali arab	‘Alī ‘Arab		32.859	50.656	1248	IR
+norris city	Norris City		37.981	-88.329	1247	US
+вільхівка	Vilkhivka	Вільхівка	49.988	36.514	1244	UA
+el cortes	El Cortés		16.778	-99.501	1242	MX
+east hanney	East Hanney		51.634	-1.395	1238	GB
+shenandoah heights	Shenandoah Heights		40.828	-76.207	1233	US
+hanna city	Hanna City		40.692	-89.795	1232	US
+slout	Slout		51.758	33.793	1231	UA
+angy	Angy		49.330	2.329	1229	FR
+epaignes	Épaignes		49.279	0.440	1228	FR
+давыдов брод	Davydiv Brid	Давыдов Брод	47.239	33.191	1223	UA
+paradise heights	Paradise Heights		28.624	-81.544	1215	US
+liesberg	Liesberg		47.404	7.428	1210	CH
+dugenta	Dugenta		41.135	14.454	1201	IT
+el corpus	El Corpús		14.698	-88.909	1193	HN
+banle	Banlé		7.168	-7.553	1190	CI
+el cotillo	El Cotillo		28.683	-14.006	1190	ES
+iazu nou	Iazu Nou		47.483	27.209	1190	RO
+jandrain jandrenouille	Jandrain-Jandrenouille		50.672	4.978	1188	BE
+san jose de duran los troncoso	San José de Durán (Los Troncoso)		21.063	-101.674	1188	MX
+lieser	Lieser		49.917	7.017	1185	DE
+el colegio	El Colegio		19.773	-101.177	1182	MX
+el cope	El Copé		8.620	-80.584	1176	PA
+alia	Alía		39.448	-5.218	1169	ES
+guenzou	Guenzou		10.107	-7.838	1167	CI
+lenape heights	Lenape Heights		40.764	-79.521	1167	US
+aliabad e kenar shahr	‘Alīābād-e Kenār Shahr		36.898	54.521	1163	IR
+kouta bouyya	Koûta Boûyya		11.016	41.962	1161	DJ
+maxsain	Maxsain		50.543	7.785	1158	DE
+el cortezo	El Cortezo		8.346	-80.587	1157	PA
+island view heights	Island View Heights		45.234	-66.127	1148	CA
+el consuelo	El Consuelo		25.571	-103.276	1142	MX
+ademuz	Ademuz		40.061	-1.287	1140	ES
+kout na sumave	Kout na Šumavě		49.403	13.002	1140	CZ
+krumpa	Krumpa		51.297	11.844	1139	DE
+krumnussbaum	Krumnussbaum		48.209	15.162	1135	AT
+elk run heights	Elk Run Heights		42.467	-92.257	1134	US
+el copal	El Copal		16.967	-92.926	1133	MX
+iazurile	Iazurile		45.022	28.943	1125	RO
+viile tecii	Viile Tecii		46.933	24.483	1125	RO
+вільшани	Vilshany	Вільшани	48.339	23.614	1125	UA
+krumegg	Krumegg		47.021	15.631	1119	AT
+university heights	University Heights		41.655	-91.557	1119	US
+koutselio	Koutselió		39.588	20.912	1118	GR
+aliabad e qeshlaq	‘Alīābād-e Qeshlāq		37.232	46.069	1118	IR
+potomac heights	Potomac Heights		38.609	-77.141	1117	US
+krumbach	Krumbach		47.483	9.936	1108	AT
+jefferson heights	Jefferson Heights		42.234	-73.882	1094	US
+el cortijo	El Cortijo		20.469	-103.422	1082	MX
+שדה יעקב	Sde Ya‘aqov	שְׂדֵה יַעֲקֹב	32.698	35.142	1082	IL
+el colorado	El Colorado		20.215	-99.002	1074	MX
+norroy les pont a mousson	Norroy-lès-Pont-à-Mousson		48.935	6.031	1068	FR
+mckinley heights	McKinley Heights		41.184	-80.717	1060	US
+tiekpoloupleu	Tièkpoloupleu		7.236	-8.164	1060	CI
+cruet	Cruet		45.529	6.092	1057	FR
+kynopiastes	Kynopiástes		39.568	19.884	1054	GR
+appignano del tronto	Appignano del Tronto		42.898	13.662	1049	IT
+kaslo	Kaslo		49.917	-116.919	1049	CA
+shelter island heights	Shelter Island Heights		41.084	-72.356	1048	US
+el conejo	El Conejo		19.531	-97.154	1044	MX
+kew	Kew		-31.636	152.727	1043	AU
+hannawa falls	Hannawa Falls		44.612	-74.971	1042	US
+ryland heights	Ryland Heights		38.958	-84.463	1042	US
+don diego	Don Diego		20.698	-100.902	1040	MX
+el corozal	El Corozal		15.067	-88.617	1039	HN
+aliaj	Aliaj		42.257	19.427	1033	AL
+el carmen el desierto del carmen	El Carmen (El Desierto del Carmen)		18.920	-99.557	1032	MX
+giebułtow	Giebułtów		50.146	19.879	1032	PL
+plandome heights	Plandome Heights		40.803	-73.704	1026	US
+dondoni	Dondoni		7.663	-4.208	1025	CI
+el colorado	El Colorado		20.770	-105.156	1023	MX
+каменныи брод	Kamyanyi Brid	Каменный Брод	49.263	30.683	1021	UA
+ttujur	Ttujur		40.646	45.316	1020	AM
+βοχαικο	Vokhaïkó	Βοχαϊκό	37.948	22.792	1020	GR
+donduran	Donduran		37.834	28.243	1019	TR
+thiers sur theve	Thiers-sur-Thève		49.153	2.571	1019	FR
+el coco	El Coco		8.396	-80.354	1017	PA
+tronconal	Tronconal		19.565	-96.863	1014	MX
+el colorado	El Colorado		20.096	-99.763	1001	MX
+jandowae	Jandowae		-26.784	151.112	1001	AU
+firlej	Firlej		51.559	22.508	1000	PL
+kammern im liesingtal	Kammern im Liesingtal		47.392	14.904	955	AT
+eisbach	Eisbach		47.117	15.267	946	AT
+el cocal	El Cocal		7.738	-80.279	926	PA
+бакал татарскии	Slavnoye	Бака́л Тата́рский	45.722	33.237	914	UA
+mijares	Mijares		40.297	-4.837	906	ES
+boca de cupe	Boca de Cupe		8.035	-77.586	877	PA
+lanzenkirchen	Lanzenkirchen		47.742	16.241	864	AT
+hannopil	Hannopil		50.453	26.898	859	UA
+aliaguilla	Aliaguilla		39.741	-1.326	828	ES
+aliano	Aliano		40.314	16.230	761	IT
+civitella del tronto	Civitella del Tronto		42.773	13.676	691	IT
+bicorp	Bicorp		39.132	-0.787	645	ES
+monsampolo del tronto	Monsampolo del Tronto		42.897	13.793	519	IT
+alianza cristiana	Alianza Cristiana		-3.475	-76.434	471	PE
+trontano	Trontano		46.122	8.333	465	IT
+hannersdorf	Hannersdorf		47.229	16.383	412	AT
+aliaga	Aliaga		40.674	-0.703	388	ES
+desinic	Desinić		46.149	15.669	330	HR
+el cortezo	El Cortezo		7.429	-80.633	239	PA
+krumau am kamp	Krumau am Kamp		48.589	15.449	239	AT
+cubo de la solana	Cubo de la Solana		41.602	-2.422	225	ES
+el cope	El Copé		8.439	-80.680	190	PA
+tronzano lago maggiore	Tronzano Lago Maggiore		46.089	8.733	171	IT
+cubo de benavente	Cubo de Benavente		42.125	-6.163	153	ES
+setiles	Setiles		40.734	-1.617	149	ES
+cubo de bureba	Cubo de Bureba		42.640	-3.206	119	ES
+tronchon	Tronchón		40.621	-0.398	108	ES
+arquata del tronto	Arquata del Tronto		42.772	13.294	97	IT
+la tronosa	La Tronosa		7.436	-80.590	79	PA
+monastero di lanzo	Monastero di Lanzo		45.302	7.440	36	IT
+el cocla	El Cocla		8.322	-80.918	32	PA
+aldehuela de liestos	Aldehuela de Liestos		41.064	-1.701	31	ES
+lanzuela	Lanzuela		41.099	-1.206	29	ES
+المسيمير	Al Musaymīr	المسيمير	13.444	44.615	3	YE

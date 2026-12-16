@@ -1,0 +1,644 @@
+ATWN-NEAR	1	3022303
+Palese	41.150	16.767	14655	IT
+Lusciano	40.970	14.190	14107	IT
+Santa Maria A Vico	41.026	14.465	14095	IT
+Trinitapoli	41.357	16.089	13885	IT
+San Ferdinando di Puglia	41.303	16.070	13734	IT
+Casagiove	41.071	14.312	13654	IT
+San Cipriano d'Aversa	40.999	14.132	13416	IT
+San Marco in Lamis	41.712	15.638	13388	IT
+Apricena	41.786	15.444	13195	IT
+Casandrino	40.928	14.247	13179	IT
+Saviano	40.905	14.505	13110	IT
+Lavello	41.048	15.789	13086	IT
+Melfi	40.996	15.656	13079	IT
+Palma Campania	40.866	14.552	12689	IT
+Rionero in Vulture	40.923	15.671	12670	IT
+Cicciano	40.964	14.535	12639	IT
+Grumo Appula	41.011	16.708	12618	IT
+San Marcellino	40.990	14.176	12558	IT
+Monte Sant'Angelo	41.705	15.961	12482	IT
+Cassano delle Murge	40.891	16.765	12321	IT
+Teverola	40.996	14.208	12175	IT
+Sant'Arpino	40.957	14.251	12028	IT
+Solofra	40.833	14.837	11886	IT
+Pollena Trocchia	40.851	14.379	11880	IT
+San Prisco	41.086	14.277	11869	IT
+Crispano	40.953	14.286	11579	IT
+Sant'Agata de'Goti	41.089	14.497	11558	IT
+Margherita di Savoia	41.372	16.153	11488	IT
+Mercato San Severino	40.785	14.754	11473	IT
+Bitetto	41.041	16.748	11374	IT
+Venosa	40.963	15.813	11328	IT
+Vieste	41.882	16.171	11227	IT
+Piedimonte Matese	41.351	14.368	11220	IT
+Calvizzano	40.908	14.186	11194	IT
+Parete	40.959	14.162	10989	IT
+Bitritto	41.043	16.827	10773	IT
+San Gennaro Vesuviano	40.862	14.524	10684	IT
+Gricignano di Aversa	40.980	14.231	10559	IT
+Macerata Campania	41.063	14.277	10558	IT
+Montesarchio	41.062	14.641	10516	IT
+Cervinara	41.020	14.614	10150	IT
+Villa Literno	41.009	14.076	10027	IT
+Casaluce	40.998	14.197	9969	IT
+Siano	40.802	14.693	9855	IT
+Ariano Irpino-Martiri	41.160	15.106	9779	IT
+Capodrise	41.043	14.306	9654	IT
+Trescine	41.023	14.620	9509	IT
+San Valentino Torio	40.791	14.603	9300	IT
+Sannicandro di Bari	41.000	16.797	9261	IT
+Minervino Murge	41.083	16.079	9242	IT
+Monteforte Irpino	40.902	14.744	9189	IT
+San Sebastiano al Vesuvio	40.843	14.364	9167	IT
+Atripalda	40.919	14.827	8974	IT
+San Giorgio del Sannio	41.068	14.853	8579	IT
+Cesa	40.963	14.231	8496	IT
+Frignano	40.998	14.179	8487	IT
+Toritto	40.998	16.679	8475	IT
+Succivo	40.968	14.256	8148	IT
+Casapulla	41.077	14.289	8113	IT
+Montoro Superiore	40.817	14.798	8054	IT
+Striano	40.815	14.575	7639	IT
+Recale	41.057	14.303	7553	IT
+Mercogliano	40.922	14.745	7392	IT
+Portico di Caserta	41.056	14.280	7381	IT
+Avella	40.960	14.601	7372	IT
+Cagnano Varano	41.828	15.772	7309	IT
+Airola	41.059	14.559	7305	IT
+Vico del Gargano	41.897	15.957	7284	IT
+Montella	40.844	15.018	7199	IT
+Castello di Cisterna	40.916	14.411	7187	IT
+Sparanise	41.188	14.096	7175	IT
+Cimitile	40.942	14.526	7084	IT
+Curti	41.076	14.280	7073	IT
+Serino	40.855	14.872	7041	IT
+Castel San Giorgio	40.782	14.701	7038	IT
+Carinaro	40.983	14.220	6875	IT
+Roccarainola	40.972	14.543	6821	IT
+Troia	41.364	15.317	6614	IT
+Spinazzola	40.964	16.091	6613	IT
+Vitulazio	41.163	14.213	6550	IT
+Carapelle	41.364	15.694	6524	IT
+Mariglianella	40.930	14.437	6509	IT
+San Marco Evangelista	41.037	14.340	6296	IT
+Casapesenna	40.992	14.136	6295	IT
+Sala	40.855	14.873	6237	IT
+San Vitaliano	40.924	14.475	6072	IT
+Bojano	41.485	14.471	6014	IT
+Lesina	41.861	15.353	5954	IT
+San Paolo di Civitate	41.739	15.261	5898	IT
+Castel di Sangro	41.784	14.107	5891	IT
+Zuni	41.217	14.131	5856	IT
+Villa di Briano	41.000	14.161	5824	IT
+Pignataro Maggiore	41.190	14.170	5783	IT
+Genzano di Lucania	40.846	16.031	5736	IT
+Mattinata	41.711	16.051	5727	IT
+Massa di Somma	40.846	14.375	5573	IT
+Ascoli Satriano	41.204	15.566	5518	IT
+Montenero di Bisaccia	41.964	14.781	5508	IT
+Calvi Risorta	41.216	14.131	5499	IT
+Grazzanise	41.090	14.099	5378	IT
+Bracigliano	40.819	14.708	5375	IT
+Grottaminarda	41.070	15.059	5355	IT
+Arienzo	41.027	14.498	5333	IT
+Mugnano del Cardinale	40.942	14.636	5312	IT
+Camposano	40.952	14.530	5309	IT
+Larino	41.804	14.918	5164	IT
+Teano	41.251	14.067	5154	IT
+Stornara	41.287	15.770	5144	IT
+Telese Terme	41.218	14.527	5120	IT
+Casalbordino-Miracoli	42.154	14.599	5028	IT
+Ceglie del Campo	41.050	16.867	5018	IT
+Stornarella	41.256	15.730	4992	IT
+San Tammaro	41.076	14.231	4925	IT
+Palazzo San Gervasio	40.932	15.981	4917	IT
+Lioni	40.881	15.183	4847	IT
+Guglionesi	41.921	14.916	4844	IT
+Piazzola	40.873	14.500	4834	IT
+Piano	40.821	14.760	4745	IT
+Bellona	41.161	14.233	4727	IT
+Baiano	40.951	14.617	4726	IT
+Santa Croce di Magliano	41.712	14.987	4683	IT
+Guardia Sanframondi	41.256	14.599	4671	IT
+Visciano	40.924	14.582	4550	IT
+Campomarino	41.957	15.035	4538	IT
+San Bartolomeo in Galdo	41.416	15.017	4465	IT
+Atessa	42.070	14.450	4410	IT
+Torretta-Scalzapecora	40.910	14.135	4383	IT
+Torelli-Torrette	40.908	14.752	4380	IT
+Calitri	40.926	15.404	4348	IT
+San Martino in Pensilis	41.878	15.018	4293	IT
+Loseto	41.042	16.849	4279	IT
+Scisciano	40.907	14.475	4209	IT
+Rapolla	40.975	15.672	3989	IT
+Castel Morrone	41.121	14.355	3988	IT
+Agnone	41.810	14.375	3978	IT
+Pietramelara	41.271	14.187	3894	IT
+Carpino	41.844	15.857	3802	IT
+Riccia	41.483	14.832	3784	IT
+Cupello	42.069	14.671	3670	IT
+Deliceto	41.223	15.384	3660	IT
+Serracapriola	41.809	15.161	3652	IT
+Sperone	40.953	14.605	3599	IT
+Annunziata	41.121	14.365	3596	IT
+Torre Caracciolo	40.876	14.179	3570	IT
+Ischitella	41.904	15.899	3531	IT
+Alife	41.326	14.334	3477	IT
+San Paolo Bel Sito	40.914	14.549	3422	IT
+Forino	40.858	14.733	3401	IT
+Peschici	41.945	16.016	3396	IT
+Bovino	41.249	15.339	3335	IT
+Altavilla Irpina	41.006	14.781	3302	IT
+Zapponeta	41.457	15.956	3206	IT
+Starza Vecchia	40.890	14.401	3135	IT
+Volturara Irpina	40.883	14.918	3135	IT
+Alvignano	41.244	14.337	3067	IT
+Rodi Garganico	41.927	15.882	3055	IT
+Marzanello	41.314	14.116	3012	IT
+Rotondi	41.033	14.595	3009	IT
+Casamarciano	40.932	14.553	2998	IT
+Solopaca	41.195	14.548	2993	IT
+Vairano-Patenora	41.337	14.131	2963	IT
+Bagnoli Irpino	40.831	15.072	2953	IT
+San Pietro	40.824	14.785	2898	IT
+Atella	40.879	15.652	2896	IT
+Sirignano	40.950	14.629	2878	IT
+Pascarola	40.976	14.305	2866	IT
+Petacciato	42.008	14.860	2858	IT
+Lauro	40.880	14.630	2830	IT
+Torchiati	40.818	14.802	2762	IT
+Paglieta	42.161	14.503	2758	IT
+Poggio Imperiale	41.825	15.367	2750	IT
+Caiazzo	41.184	14.359	2669	IT
+Limatola	41.140	14.394	2668	IT
+Barile	40.943	15.672	2665	IT
+Ordona	41.315	15.628	2654	IT
+San Martino Valle Caudina	41.028	14.664	2650	IT
+Sant'Angelo in Formis	41.117	14.250	2616	IT
+Pietramontecorvino	41.542	15.129	2615	IT
+Scerni	42.104	14.574	2608	IT
+Pastorano	41.181	14.198	2586	IT
+Foglianise	41.161	14.671	2573	IT
+Ururi	41.815	15.016	2565	IT
+Portocannone	41.914	15.008	2549	IT
+Casarea	40.888	14.363	2548	IT
+Venticano	41.047	14.912	2547	IT
+Orsara di Puglia	41.282	15.268	2522	IT
+Tufino	40.956	14.566	2514	IT
+Montemiletto	41.012	14.900	2495	IT
+Marina di Vasto	42.094	14.727	2489	IT
+Zona 179	41.003	15.619	2476	IT
+Casoli	42.114	14.290	2466	IT
+Biccari	41.397	15.196	2443	IT
+Santa Maria la Fossa	41.092	14.128	2397	IT
+Moiano	41.080	14.544	2387	IT
+Palombaio	41.070	16.610	2386	IT
+Mirabella Eclano	41.045	15.000	2375	IT
+Capriglia Irpina	40.960	14.777	2281	IT
+Montedecoro	41.028	14.418	2273	IT
+Prata di Principato Ultra	40.986	14.838	2273	IT
+Accadia	41.158	15.331	2262	IT
+Passo di Mirabella-Pianopantano	41.055	15.016	2260	IT
+Amorosi	41.203	14.466	2218	IT
+Acerenza	40.794	15.938	2214	IT
+Pietravairano	41.325	14.166	2201	IT
+Frasso Telesino	41.157	14.528	2199	IT
+Candela	41.136	15.515	2197	IT
+Valle di Maddaloni	41.079	14.418	2188	IT
+Montecalvo Irpino	41.196	15.034	2187	IT
+San Salvatore Telesino	41.235	14.498	2184	IT
+Pratola Serra	40.987	14.851	2146	IT
+Dragoni	41.276	14.304	2108	IT
+Sant'Angelo dei Lombardi	40.929	15.175	2104	IT
+Banzano	40.843	14.802	2102	IT
+Colletorto	41.662	14.968	2087	IT
+Binetto	41.023	16.710	2080	IT
+Casacalenda	41.738	14.847	2041	IT
+Contrada	40.868	14.777	2041	IT
+San Marco dei Cavoti	41.309	14.879	2025	IT
+Amodio-Massariola	40.889	14.091	2024	IT
+Fontanarosa	41.018	15.021	2008	IT
+Gesualdo	41.006	15.073	2004	IT
+Cerreto Sannita	41.283	14.561	1998	IT
+Baselice	41.393	14.974	1982	IT
+Rignano Garganico	41.679	15.588	1972	IT
+Vitulano	41.174	14.648	1970	IT
+Carbonara di Nola	40.874	14.579	1960	IT
+Cervino	41.040	14.424	1942	IT
+Capirro	41.254	16.422	1934	IT
+Taurasi	41.011	14.960	1913	IT
+Quadrelle	40.949	14.639	1893	IT
+Castelluccio dei Sauri	41.305	15.476	1890	IT
+Arpaia	41.037	14.552	1886	IT
+Aiello del Sabato	40.888	14.821	1881	IT
+Gissi	42.018	14.545	1881	IT
+Montefalcione	40.962	14.883	1876	IT
+Caianello	41.305	14.085	1871	IT
+Paduli	41.168	14.887	1870	IT
+Rocchetta Sant'Antonio	41.103	15.460	1870	IT
+Lacedonia	41.050	15.422	1862	IT
+Pescopagano	40.835	15.399	1851	IT
+Bisaccia Nuova	41.010	15.355	1836	IT
+San Lorenzo Maggiore	41.249	14.624	1834	IT
+Sturno	41.022	15.112	1834	IT
+Forenza	40.860	15.855	1831	IT
+Trivento	41.770	14.546	1804	IT
+Nusco	40.888	15.092	1783	IT
+Pozzilli	41.511	14.063	1778	IT
+Durazzano	41.063	14.449	1772	IT
+Sant'Agata di Puglia	41.151	15.380	1769	IT
+Vallata	41.040	15.254	1760	IT
+Camigliano	41.181	14.210	1752	IT
+Quindici	40.865	14.647	1731	IT
+Ripalimosani	41.611	14.663	1731	IT
+San Salvo Marina	42.070	14.766	1725	IT
+Paternopoli	40.973	15.032	1724	IT
+Ponte	41.216	14.698	1717	IT
+Riardo	41.262	14.150	1717	IT
+Beltiglio-San Giovanni	41.062	14.753	1712	IT
+Vinchiaturo	41.493	14.592	1705	IT
+Aquilonia	40.987	15.475	1695	IT
+Celenza Valfortore	41.560	14.979	1691	IT
+Calabritto	40.783	15.223	1688	IT
+Montemilone	41.027	15.967	1685	IT
+Liveri	40.904	14.565	1679	IT
+Castelvetere sul Calore	40.930	14.986	1671	IT
+Pannarano	41.011	14.703	1671	IT
+Cesinali	40.897	14.828	1657	IT
+Castiglione Messer Marino	41.868	14.450	1650	IT
+Montefalcone di Val Fortore	41.324	15.009	1650	IT
+Casola	41.095	14.382	1649	IT
+Marzano di Nola	40.901	14.584	1647	IT
+Volturino	41.477	15.124	1645	IT
+Monteodorisio	42.085	14.654	1632	IT
+Moschiano	40.873	14.656	1627	IT
+Casalvecchio di Puglia	41.595	15.110	1625	IT
+Sant'Elia a Pianisi	41.620	14.875	1623	IT
+Morcone	41.343	14.669	1619	IT
+Maschito	40.909	15.829	1611	IT
+Sant'Andrea di Conza	40.845	15.370	1608	IT
+San Leucio del Sannio-Cavuoti	41.074	14.757	1606	IT
+Castelmauro	41.828	14.711	1605	IT
+Taurano	40.884	14.634	1600	IT
+Selva	42.114	14.344	1597	IT
+Pietrelcina	41.199	14.844	1566	IT
+Cautano	41.150	14.644	1552	IT
+Palata	41.888	14.788	1552	IT
+Carifi-Torello-Priscoli	40.791	14.732	1538	IT
+Mirabello Sannitico	41.516	14.673	1538	IT
+Pago del Vallo di Lauro	40.897	14.608	1525	IT
+Paolisi	41.037	14.579	1519	IT
+Campanarello	41.047	14.914	1513	IT
+Ripacandida	40.913	15.726	1508	IT
+Fara San Martino	42.092	14.209	1506	IT
+Chieuti	41.845	15.167	1504	IT
+Bucciano	41.078	14.569	1503	IT
+San Giorgio	41.271	14.313	1496	IT
+Montefalcone nel Sannio	41.867	14.638	1480	IT
+Piazza di Pandola	40.807	14.772	1476	IT
+Mariotto	41.050	16.561	1473	IT
+Country Park	40.882	14.078	1469	IT
+Frosolone	41.600	14.446	1451	IT
+Andretta-Mattinella	40.937	15.325	1435	IT
+Chiusano di San Domenico	40.933	14.916	1434	IT
+Castelvenere	41.234	14.547	1429	IT
+Montecilfone	41.902	14.837	1423	IT
+Musci	40.879	14.366	1415	IT
+Castelnuovo della Daunia	41.581	15.118	1412	IT
+Casalnuovo Monterotaro	41.619	15.104	1407	IT
+Bonefro	41.705	14.934	1404	IT
+Santa Lucia di Serino	40.870	14.876	1399	IT
+Piana di Monte Verna	41.167	14.334	1386	IT
+Banzi	40.861	16.010	1381	IT
+Poggiorsini	40.914	16.256	1367	IT
+Castello del Matese	41.367	14.378	1363	IT
+Pesche	41.606	14.276	1363	IT
+Flumeri	41.076	15.151	1354	IT
+Borgo	40.840	14.784	1353	IT
+Buonalbergo	41.222	14.978	1332	IT
+Tornareccio	42.038	14.415	1317	IT
+Jelsi	41.517	14.798	1310	IT
+Palena	41.984	14.137	1308	IT
+San Michele di Serino	40.876	14.855	1305	IT
+Ospedaletto d'Alpinolo	40.939	14.747	1300	IT
+Castelluccio Valmaggiore	41.343	15.199	1284	IT
+Molinara	41.297	14.909	1284	IT
+Mimosa-Poggio Verde-Nuova Comunità	41.539	14.669	1268	IT
+Pietracatella	41.581	14.873	1261	IT
+Casalbore	41.234	15.008	1247	IT
+Bonito	41.099	15.001	1245	IT
+Gambatesa	41.509	14.912	1241	IT
+Masseria Vecchia Ovest	40.890	14.066	1233	IT
+Pago Veiano	41.242	14.865	1231	IT
+Villa Santa Maria	41.951	14.351	1229	IT
+Roccaraso	41.849	14.078	1218	IT
+Carife	41.027	15.210	1214	IT
+Manocalzati	40.942	14.848	1211	IT
+Piazzolla	40.890	14.516	1208	IT
+Colle Sannita	41.364	14.835	1204	IT
+Dugenta	41.135	14.454	1201	IT
+Castel di Sasso	41.192	14.279	1199	IT
+Laviano	40.786	15.308	1199	IT
+San Giorgio la Molara	41.277	14.931	1199	IT
+Capriati A Volturno	41.468	14.146	1195	IT
+Luzzano	41.068	14.536	1174	IT
+Spartimento	40.891	14.472	1172	IT
+Lama dei Peligni	42.042	14.187	1163	IT
+Baia	41.304	14.250	1145	IT
+Roseto Valfortore	41.375	15.098	1145	IT
+Caposele	40.816	15.223	1139	IT
+San Fele	40.816	15.540	1137	IT
+San Potito Sannitico	41.337	14.392	1136	IT
+Carpinone	41.590	14.324	1131	IT
+Pesco Sannita	41.233	14.811	1125	IT
+Taverna Ravindola	41.523	14.126	1125	IT
+Lapio	40.983	14.947	1124	IT
+Torrecuso	41.186	14.681	1121	IT
+Formicola	41.211	14.235	1119	IT
+Luogosano	40.986	14.992	1118	IT
+Guardialfiera	41.804	14.793	1115	IT
+Apollosa	41.092	14.696	1114	IT
+Bonea	41.073	14.617	1114	IT
+Castelfranci	40.931	15.043	1102	IT
+Villanova del Battista	41.119	15.158	1102	IT
+Petrella Tifernina	41.691	14.698	1097	IT
+Fragneto Monforte	41.246	14.763	1083	IT
+Rocchetta a Volturno	41.626	14.089	1083	IT
+Montagano	41.645	14.674	1081	IT
+San Marco la Catola	41.525	15.006	1077	IT
+Rotello	41.748	15.006	1072	IT
+Toro	41.573	14.762	1072	IT
+Teora	40.853	15.253	1067	IT
+Busso	41.554	14.561	1066	IT
+Campodipietra	41.557	14.744	1062	IT
+Montemarano	40.914	14.998	1060	IT
+Pescocostanzo	41.887	14.066	1055	IT
+San Potito Ultra	40.928	14.871	1055	IT
+Pietradefusi	41.043	14.884	1054	IT
+Monteroduni	41.522	14.176	1049	IT
+Pontelandolfo	41.292	14.690	1046	IT
+Brezza	41.111	14.112	1041	IT
+Domicella	40.880	14.587	1032	IT
+Candida	40.941	14.872	1026	IT
+Carlantino	41.594	14.977	1020	IT
+Castelpoto	41.141	14.701	1016	IT
+Gessopalena	42.055	14.274	1013	IT
+San Giuliano di Puglia	41.688	14.962	1011	IT
+Cusano Mutri	41.336	14.510	1010	IT
+Foiano di Val Fortore	41.353	14.976	1010	IT
+Maccoli-Perrillo	41.088	14.806	1004	IT
+Mafalda	41.943	14.716	981	IT
+Scampitella	41.093	15.300	977	IT
+Grottolella	40.971	14.789	971	IT
+Valle Agricola	41.425	14.256	971	IT
+Cercemaggiore	41.461	14.724	968	IT
+Castelnuovo di Conza	40.821	15.319	966	IT
+Miranda	41.644	14.246	961	IT
+Torricella Peligna	42.024	14.259	961	IT
+Montefredane	40.960	14.814	948	IT
+Carovilli	41.713	14.294	947	IT
+San Giacomo degli Schiavoni	41.962	14.945	944	IT
+San Sossio Baronia	41.071	15.201	938	IT
+Prata Sannita Centro	41.433	14.203	937	IT
+Circello	41.355	14.809	935	IT
+Oratino	41.586	14.595	931	IT
+Sepino	41.408	14.619	925	IT
+Celenza sul Trigno	41.872	14.579	924	IT
+Ruvo del Monte	40.850	15.542	920	IT
+Anzano di Puglia	41.122	15.287	919	IT
+Bisaccia	41.009	15.377	918	IT
+Furci	42.007	14.588	916	IT
+Melito Irpino	41.103	15.052	915	IT
+Roccamandolfi	41.496	14.352	913	IT
+Monteleone di Puglia	41.167	15.258	903	IT
+San Gregorio Matese	41.386	14.372	899	IT
+Castelvetere in Val Fortore	41.443	14.941	885	IT
+Rionero Sannitico	41.712	14.139	879	IT
+Sant'Angelo d'Alife	41.361	14.261	874	IT
+Capracotta	41.833	14.266	872	IT
+Alberona	41.432	15.123	871	IT
+Castel Baronia	41.048	15.189	861	IT
+Panni	41.221	15.276	858	IT
+Campoli del Monte Taburno	41.131	14.646	857	IT
+Pescolanciano	41.680	14.337	857	IT
+Torella dei Lombardi	40.937	15.108	852	IT
+Tufara	41.482	14.947	845	IT
+Melizzano	41.162	14.506	843	IT
+Macchia d'Isernia	41.561	14.170	841	IT
+Quadri	41.924	14.288	839	IT
+Savignano Irpino	41.227	15.179	829	IT
+Calvi	41.072	14.865	827	IT
+Pollutri	42.138	14.592	823	IT
+Gioia Sannitica	41.300	14.444	814	IT
+Pietrastornina	40.995	14.718	807	IT
+Montazzoli	41.949	14.431	800	IT
+Presenzano	41.378	14.092	799	IT
+San Nazzaro	41.052	14.857	791	IT
+Monteverde	40.999	15.534	790	IT
+San Buono	41.981	14.568	783	IT
+Sant'Eusanio del Sangro	42.169	14.328	775	IT
+Sant'Elena Irpina	41.037	14.889	770	IT
+Fragneto L'Abate	41.256	14.784	769	IT
+Motta Montecorvino	41.507	15.114	768	IT
+Comiziano	40.952	14.551	765	IT
+Ailano	41.390	14.205	763	IT
+Fresagrandinaria	41.979	14.662	763	IT
+Summonte	40.949	14.745	763	IT
+Gallo Matese	41.465	14.225	761	IT
+San Lorenzello	41.276	14.542	759	IT
+Zungoli	41.128	15.203	757	IT
+Colli a Volturno	41.600	14.103	751	IT
+Castelgrande	40.786	15.431	741	IT
+Roccavivara	41.833	14.600	739	IT
+San Nicola Manfredi	41.075	14.824	735	IT
+Faicchio	41.278	14.477	733	IT
+Villamaina	40.971	15.089	733	IT
+Roccaspinalveti-Santa Giusta	41.942	14.471	732	IT
+Castelfranco in Miscano	41.301	15.086	731	IT
+Tavenna	41.909	14.762	731	IT
+Filiano	40.810	15.710	730	IT
+Sant'Angelo All'Esca	41.007	14.993	721	IT
+Sessano del Molise	41.639	14.328	711	IT
+San Lupo	41.261	14.635	709	IT
+Fontegreca	41.457	14.184	707	IT
+Ginestra	40.931	15.735	707	IT
+Montaquila	41.565	14.113	702	IT
+Liscia	41.955	14.555	697	IT
+Nuova Conza della Campania	40.859	15.336	695	IT
+Fornelli	41.607	14.140	694	IT
+Lucito	41.732	14.687	693	IT
+Tufo	41.013	14.818	691	IT
+Baranello	41.527	14.558	684	IT
+Frigento	41.011	15.100	684	IT
+Bomba	42.033	14.367	682	IT
+Paupisi	41.197	14.665	682	IT
+Tocco Caudio	41.126	14.634	677	IT
+Palmoli	41.939	14.581	676	IT
+Reino	41.292	14.823	672	IT
+Limosano	41.676	14.622	669	IT
+San Nicola Baronia	41.058	15.200	668	IT
+Rapone	40.847	15.498	663	IT
+Montefusco	41.037	14.855	659	IT
+Torrebruna	41.867	14.541	658	IT
+Giano Vetusto	41.203	14.193	653	IT
+Salza Irpina	40.919	14.890	651	IT
+Civitanova del Sannio	41.668	14.403	650	IT
+Vallesaccarda	41.063	15.252	650	IT
+Rivisondoli	41.870	14.067	647	IT
+San Mango sul Calore	40.959	14.973	644	IT
+Capriglia	40.960	14.778	642	IT
+Torella del Sannio	41.639	14.520	642	IT
+Ferrazzano	41.530	14.672	638	IT
+Faeto	41.325	15.160	636	IT
+Campolieto	41.633	14.767	629	IT
+Raviscanina	41.371	14.243	629	IT
+Campochiaro	41.448	14.508	625	IT
+Carunchio	41.918	14.527	622	IT
+Forchia	41.031	14.536	615	IT
+San Giuliano del Sannio	41.458	14.642	610	IT
+Rocchetta Nuova	41.624	14.086	608	IT
+Santa Paolina	41.022	14.846	608	IT
+Ateleta	41.854	14.198	606	IT
+Castel Campagnano	41.182	14.453	604	IT
+Puglianello	41.222	14.450	603	IT
+Santa Croce del Sannio	41.388	14.732	599	IT
+Matrice	41.619	14.710	597	IT
+Acquaviva Collecroce	41.866	14.747	594	IT
+Bagnoli del Trigno	41.702	14.459	590	IT
+Pozzillo	41.203	14.195	587	IT
+Archi	42.091	14.383	580	IT
+Lentella	41.996	14.677	580	IT
+San Felice del Molise	41.890	14.701	579	IT
+Sant'Angelo A Cupolo	41.069	14.804	577	IT
+Castellino del Biferno	41.702	14.732	576	IT
+Santa Lucia	41.304	14.079	575	IT
+Morra de Sanctis	40.929	15.243	573	IT
+Sant'Angelo A Scala	40.975	14.740	566	IT
+Macchia Valfortore	41.595	14.912	557	IT
+Montenero Val Cocchiara	41.717	14.069	554	IT
+Greci	41.252	15.169	549	IT
+Palombaro	42.123	14.230	549	IT
+Pratella	41.406	14.179	547	IT
+Santo Stefano del Sole	40.894	14.867	547	IT
+Casalanguida	42.038	14.496	543	IT
+Pietrabbondante	41.745	14.385	542	IT
+Letino	41.453	14.255	538	IT
+Parolise	40.930	14.882	538	IT
+Poggio Sannita	41.779	14.415	534	IT
+Roccabascerana	41.018	14.717	534	IT
+Roccasicura	41.697	14.231	531	IT
+Sesto Campano	41.420	14.078	528	IT
+Carpineto Sinello	42.010	14.504	526	IT
+Forlì del Sannio	41.696	14.180	525	IT
+Sant'Agapito	41.544	14.222	523	IT
+Centro Urbano	40.820	15.320	522	IT
+Campolattaro	41.287	14.730	517	IT
+Casalduni	41.261	14.695	512	IT
+Colledimezzo	41.986	14.387	512	IT
+Torre le Nocelle	41.023	14.909	511	IT
+Colle d'Anchise	41.510	14.519	508	IT
+Lupara	41.761	14.734	503	IT
+Ceppaloni	41.045	14.761	500	IT
+Villalfonsina	42.160	14.569	498	IT
+Belmonte del Sannio	41.824	14.423	491	IT
+San Pietro Avellana	41.789	14.183	488	IT
+Vastogirardi	41.775	14.258	488	IT
+Cassano Irpino	40.870	15.026	483	IT
+Arpaise	41.030	14.744	474	IT
+Santomenna	40.807	15.326	473	IT
+Morrone del Sannio	41.711	14.781	471	IT
+Ginestra degli Schiavoni	41.280	15.044	468	IT
+Macchiagodena	41.559	14.410	464	IT
+Tufillo	41.917	14.626	462	IT
+Liberi	41.226	14.290	460	IT
+Castropignano	41.618	14.559	457	IT
+Altino	42.100	14.333	456	IT
+Acquaviva d'Isernia	41.671	14.148	455	IT
+Montemitro	41.888	14.647	454	IT
+Guardiaregia	41.434	14.543	453	IT
+Perano	42.105	14.396	451	IT
+Civitacampomarano	41.780	14.689	443	IT
+Castelpagano	41.402	14.807	440	IT
+Monacilioni	41.611	14.810	437	IT
+Sorbo Serpico	40.917	14.887	435	IT
+Guilmi	41.997	14.479	432	IT
+San Giovanni in Galdo	41.591	14.752	429	IT
+Ripabottoni	41.690	14.809	427	IT
+Montenerodomo	41.977	14.252	424	IT
+Volturara Appula	41.496	15.052	421	IT
+Fossalto	41.673	14.546	419	IT
+Pizzoferrato	41.922	14.236	415	IT
+Sassinoro	41.375	14.665	414	IT
+Montorio Nei Frentani	41.759	14.933	413	IT
+Gildone	41.509	14.740	400	IT
+Taranta Peligna	42.021	14.171	399	IT
+Fraine	41.906	14.488	396	IT
+Longano	41.522	14.247	390	IT
+Montaguto	41.249	15.248	380	IT
+Dogliola	41.942	14.635	378	IT
+Roccascalegna	42.062	14.308	378	IT
+Guardia Lombardi	40.952	15.209	370	IT
+Sant'Angelo del Pesco	41.882	14.254	368	IT
+Isole Tremiti	42.121	15.504	367	IT
+Lettopalena	42.003	14.157	362	IT
+Casalciprano	41.580	14.528	360	IT
+Montelongo	41.737	14.950	360	IT
+Rocca San Felice	40.950	15.167	358	IT
+Trevico	41.048	15.233	356	IT
+Borrello	41.917	14.305	355	IT
+Pettoranello del Molise	41.573	14.278	351	IT
+Pennapiedimonte	42.156	14.194	350	IT
+Castelbottaccio	41.753	14.706	349	IT
+Castelguidone	41.823	14.523	349	IT
+Pietraroja	41.348	14.550	335	IT
+Salcito	41.746	14.511	332	IT
+Cercepiccola	41.460	14.665	328	IT
+San Massimo	41.493	14.410	328	IT
+Sant'Arcangelo Trimonte	41.169	14.939	319	IT
+Ruviano	41.211	14.410	317	IT
+Gallo	41.465	14.225	314	IT
+Castel del Giudice	41.855	14.232	308	IT
+Sant'Angelo Limosano	41.693	14.603	307	IT
+Cairano	40.896	15.371	305	IT
+Quasano	40.967	16.574	305	IT
+Civitaluparella	41.945	14.301	302	IT
+Roccaromana	41.274	14.222	302	IT
+San Martino Sannita	41.065	14.835	298	IT
+Cerro al Volturno	41.654	14.103	297	IT
+Torrioni	41.034	14.814	294	IT
+Spinete	41.544	14.487	288	IT
+Duronia	41.658	14.460	284	IT
+Pescopennataro	41.878	14.294	281	IT
+Chiauci	41.678	14.384	263	IT
+Pennadomo	42.004	14.323	263	IT
+Pontelatone	41.195	14.248	263	IT
+Schiavi di Abruzzo	41.813	14.487	259	IT
+Civitella Messer Raimondo	42.089	14.217	257	IT
+Rocchetta	41.237	14.158	255	IT
+Petruro Irpino	41.032	14.798	247	IT
+San Biase	41.715	14.590	247	IT
+Chianche	41.046	14.789	246	IT
+Santa Maria del Molise	41.553	14.368	245	IT
+Colledimacine	42.004	14.201	237	IT
+Sant'Elena Sannita	41.575	14.471	236	IT
+Ciorlano	41.450	14.158	229	IT
+Rosello	41.901	14.349	212	IT
+San Giovanni Lipioni	41.844	14.563	210	IT
+Cantalupo nel Sannio	41.522	14.393	208	IT
+Monteferrante	41.954	14.389	190	IT
+Celle di San Vito	41.326	15.181	176	IT
+Pietracupa	41.683	14.519	170	IT
+Molise	41.631	14.493	167	IT
+Fallo	41.938	14.324	162	IT
+San Polo Matese	41.459	14.493	160	IT
+Roio del Sangro	41.912	14.374	158	IT
+Pietraferrazzana	41.969	14.375	152	IT
+Provvidenti	41.718	14.823	147	IT
+Castelpizzuto	41.521	14.292	128	IT
+Castelpetroso	41.560	14.346	118	IT
+Montebello sul Sangro	41.987	14.324	118	IT
+Gamberale	41.905	14.208	112	IT
+Castelverrino	41.767	14.398	111	IT
+Montelapiano	41.963	14.342	107	IT
+Apice Vecchio	41.120	14.931	37	IT

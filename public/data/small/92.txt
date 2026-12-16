@@ -1,0 +1,619 @@
+ATWN-SMALL	1	146
+wangoi	Wangoi		24.675	93.900	14878	IN
+coto de caza	Coto De Caza		33.604	-117.587	14866	US
+santa catarina ixtahuacan	Santa Catarina Ixtahuacán		14.798	-91.359	14734	GT
+sada	Sada		43.356	-8.258	14487	ES
+掃管笏	So Kwun Wat	掃管笏	22.376	114.007	14475	HK
+robbinsdale	Robbinsdale		45.032	-93.339	14418	US
+sao felix do araguaia	São Félix do Araguaia		-11.617	-50.669	14332	BR
+hennebont	Hennebont		47.805	-3.278	14288	FR
+бөкөнбаи	Bokombayevskoye	Бөкөнбай	42.118	76.993	14267	KG
+anguillara sabazia	Anguillara Sabazia		42.079	12.284	14121	IT
+sao joao do araguaia	São João do Araguaia		-5.358	-48.791	14051	BR
+santa catalina	Santa Catalina		10.604	-75.288	14039	CO
+san andres de giles	San Andrés de Giles		-34.447	-59.444	13941	AR
+করদ	Kurud	কুরুদ	20.831	81.722	13783	IN
+تلودى	Talodi	تلودى	10.632	30.380	13188	SD
+تلودي	Talodi	تلودي	10.632	30.380	13188	SD
+تلودی	Talodi	تلودی	10.632	30.380	13188	SD
+tucuran	Tucuran		7.852	123.574	13148	PH
+kobakma	Kobakma		-3.664	139.065	13062	ID
+бустон	Bŭston	Бустон	40.523	69.333	13043	TJ
+хрещатии яр	Khreshchatyi Yar	Хрещатий Яр	50.455	30.529	13000	UA
+хрещатик	Khreshchatyi Yar	Хрещатик	50.455	30.529	13000	UA
+хрещатицьке урочище	Khreshchatyi Yar	Хрещатицьке урочище	50.455	30.529	13000	UA
+sete barras	Sete Barras		-24.388	-47.926	12730	BR
+guebwiller	Guebwiller		47.917	7.200	12548	FR
+gushu	Gushu		22.594	113.839	12495	CN
+راميان	Rāmīān	راميان	37.016	55.141	12426	IR
+bom lugar	Bom Lugar		-4.372	-45.034	12414	BR
+wanghe	Wanghe		34.901	105.948	12410	CN
+rothenbach an der pegnitz	Röthenbach an der Pegnitz		49.483	11.241	12224	DE
+qiziltepa	Qiziltepa		40.033	64.850	12200	UZ
+hipolito yrigoyen	Hipólito Yrigoyen		-23.246	-64.276	12134	AR
+rothesay	Rothesay		45.380	-65.967	11977	CA
+wangqi	Wangqi		34.685	103.846	11941	CN
+گاوگان	Gūgān	گاوگان	37.783	45.904	11742	IR
+kobang	Kobang		4.442	118.693	11682	MY
+ककचङ खनउ	Kakching Khunou	काकचिङ खुनोउ	24.405	93.900	11379	IN
+anguera	Anguera		-12.151	-39.246	11297	BR
+tiegba	Tiégba		6.233	-5.653	11252	CI
+sadat	Sādāt		25.671	83.303	11211	IN
+araguana	Araguanã		-2.946	-45.661	11181	BR
+rothenburg ob der tauber	Rothenburg ob der Tauber		49.379	10.187	11106	DE
+kupavna	Kupavna		55.746	38.131	11000	RU
+sete quedas	Sete Quedas		-23.970	-55.036	10994	BR
+catacocha	Catacocha		-4.050	-79.650	10872	EC
+石家场	Shi’an	石家场	30.590	107.977	10857	CN
+santa catarina mita	Santa Catarina Mita		14.451	-89.743	10817	GT
+santa catarina ayotzingo	Santa Catarina Ayotzingo		19.209	-98.930	10702	MX
+catanduvas	Catanduvas		-27.071	-51.662	10566	BR
+betzdorf	Betzdorf		50.791	7.872	10560	DE
+aragoiania	Aragoiânia		-16.912	-49.451	10496	BR
+hanbin	Hanbin		43.938	81.261	10407	CN
+oftringen	Oftringen		47.314	7.925	10390	CH
+sao domingos	São Domingos		-10.791	-37.568	10327	BR
+wangchang	Wangchang		30.324	108.182	10297	CN
+angus	Angus		44.317	-79.883	10269	CA
+wangba	Wangba		33.743	105.010	10216	CN
+catanduvas	Catanduvas		-25.203	-53.157	10167	BR
+イワシタ	Iwashita	イワシタ	32.653	130.812	10132	JP
+riviere des anguilles	Rivière des Anguilles		-20.493	57.563	9927	MU
+sada	Sada		-12.851	45.102	9832	YT
+catarama	Catarama		-1.571	-79.473	9723	EC
+sao domingos	São Domingos		-13.398	-46.318	9711	BR
+santa catarina yecahuizotl	Santa Catarina Yecahuizotl		19.312	-98.965	9563	MX
+taffuh	Taffūḩ		31.539	35.050	9480	PS
+jagodno	Jagodno		51.052	17.059	9355	PL
+joka	Joka		22.453	88.302	9302	IN
+sao domingos	São Domingos		-26.558	-52.532	9226	BR
+wangdue phodrang	Wangdue Phodrang		27.486	89.899	8954	BT
+hurzuf	Hurzuf		44.551	34.291	8933	UA
+new windsor	New Windsor		41.477	-74.024	8922	US
+wang sai phun	Wang Sai Phun		16.389	100.538	8899	TH
+כסרא סומיע	Kisra - Sume'a	כסרא סומיע	32.973	35.299	8818	IL
+aragona	Aragona		37.399	13.620	8779	IT
+sao domingos do norte	São Domingos do Norte		-19.145	-40.622	8589	BR
+wangmo	Wangmo		33.851	105.676	8503	CN
+sao domingos	São Domingos		-11.466	-39.526	8426	BR
+mrakovo	Mrakovo		52.716	56.621	8394	RU
+lugagnano	Lugagnano		45.433	10.884	8383	IT
+pelplin	Pelplin		53.928	18.698	8320	PL
+araguacu	Araguaçu		-12.931	-49.826	8273	BR
+kobatake	Kobatake		34.706	133.250	8250	JP
+sa dabad	Sa‘dābād		29.384	51.115	8248	IR
+dioundiou	Dioundiou		12.617	3.544	8193	NE
+heikendorf	Heikendorf		54.367	10.200	8056	DE
+wangjing	Wāngjing		24.589	94.064	8055	IN
+wuli	Wuli		29.359	108.875	8010	CN
+santa catarina ayometla	Santa Catarina Ayometla		19.198	-98.214	7992	MX
+sao domingos do azeitao	São Domingos do Azeitão		-6.813	-44.644	7992	BR
+chalfont st giles	Chalfont St Giles		51.632	-0.570	7957	GB
+lugau	Lugau		50.738	12.749	7907	DE
+cataingan	Cataingan		12.003	123.992	7809	PH
+плешчаніцы	Plyeshchanitsy	Плешчаніцы	54.423	27.830	7800	BY
+militello in val di catania	Militello in Val di Catania		37.276	14.793	7798	IT
+wangba	Wangba		33.343	105.695	7752	CN
+laishevo	Laishevo		55.406	49.552	7744	RU
+bom jesus do araguaia	Bom Jesus do Araguaia		-12.174	-51.508	7731	BR
+sadamitsu	Sadamitsu		34.032	134.071	7715	JP
+rothwell	Rothwell		52.417	-0.800	7694	GB
+wangan	Wañgan		7.160	125.445	7621	PH
+catalina	Catalina		32.506	-110.921	7569	US
+dan sadau	Dan Sadau		11.296	6.495	7568	NG
+santa fe do araguaia	Santa Fé do Araguaia		-7.156	-48.703	7489	BR
+agbossou	Agbossou		6.861	-4.082	7488	CI
+rothrist	Rothrist		47.305	7.892	7423	CH
+lugait	Lugait		8.341	124.259	7370	PH
+sadakhlo	Sadakhlo		41.240	44.789	7337	GE
+alimodian	Alimodian		10.821	122.431	7302	PH
+bad rothenfelde	Bad Rothenfelde		52.117	8.167	7299	DE
+pontal do araguaia	Pontal do Araguaia		-15.907	-52.257	7299	BR
+jar	Jar		59.917	10.617	7271	NO
+gniewkowo	Gniewkowo		52.895	18.408	7224	PL
+pfaffenhofen an der roth	Pfaffenhofen an der Roth		48.355	10.162	7158	DE
+araguapaz	Araguapaz		-15.091	-50.632	7153	BR
+წყალტუბო	Tsqaltubo	წყალტუბო	42.329	42.598	7104	GE
+new paltz	New Paltz		41.748	-74.087	7070	US
+tucume	Túcume		-6.506	-79.857	7043	PE
+ouanderama dioulasso	Ouandérama-Dioulasso		8.650	-4.400	7042	CI
+scappoose	Scappoose		45.754	-122.878	6954	US
+coyuca de catalan	Coyuca de Catalán		18.325	-100.699	6857	MX
+wangzang	Wangzang		33.951	103.600	6851	CN
+tiegang	Tiegang		22.604	113.882	6800	CN
+brejo grande do araguaia	Brejo Grande do Araguaia		-5.699	-48.413	6783	BR
+co to	Cô Tô		20.973	107.766	6778	VN
+gniew	Gniew		53.836	18.823	6759	PL
+mboutt	Mboutt		16.023	-12.579	6733	MR
+new waterford	New Waterford		46.250	-60.082	6723	CA
+kyurdakhany	Kyurdakhany		40.548	49.922	6600	AZ
+aragatsavan	Aragatsavan		40.321	43.662	6580	AM
+catasauqua	Catasauqua		40.655	-75.475	6525	US
+atequiza	Atequiza		20.395	-103.139	6498	MX
+داود اباد	Dāvūdābād	داود آباد	35.399	51.561	6399	IR
+北須釜	Kitasugama	北須釜	37.220	140.453	6392	JP
+wulingshan	Wulingshan		29.530	107.560	6360	CN
+تيس	Ţīs	تيس	25.357	60.621	6348	IR
+naque	Naque		-19.230	-42.328	6303	BR
+remada	Remada		32.317	10.396	6289	TN
+druten	Druten		51.888	5.606	6270	NL
+santa catarina juquila	Santa Catarina Juquila		16.238	-97.292	6220	MX
+шыңғырлау	Shyngyrlau	Шыңғырлау	51.100	54.084	6218	KZ
+santa catalina sur	Santa Catalina Sur		13.874	121.431	6195	PH
+قشلاق داود اباد	Qeshlāq-e Pā’īn	قشلاق داود آباد	35.397	51.579	6177	IR
+wangguan	Wangguan		33.459	105.362	6100	CN
+bondo dioula	Bondo-Dioula		8.219	-3.200	6058	CI
+araguacema	Araguacema		-8.804	-49.556	6039	BR
+жаңа бұқтырма	Novaya Bukhtarma	Жаңа Бұқтырма	49.629	83.521	6026	KZ
+sao domingos	São Domingos		12.402	-16.201	6004	GW
+вруток	Vrutok	Вруток	41.769	20.839	5999	MK
+yorodougou	Yorodougou		7.784	-7.880	5996	CI
+robbio	Robbio		45.289	8.593	5995	IT
+robbiate	Robbiate		45.688	9.437	5969	IT
+santa rita do araguaia	Santa Rita do Araguaia		-17.326	-53.205	5924	BR
+diouloulou	Diouloulou		13.050	-16.600	5920	SN
+new whiteland	New Whiteland		39.558	-86.095	5906	US
+rothenburg	Rothenburg		51.334	14.969	5841	DE
+yorobodi	Yorobodi		8.119	-3.682	5841	CI
+ilminster	Ilminster		50.927	-2.910	5808	GB
+wangyao	Wangyao		22.906	115.699	5800	CN
+cestepe	Çeştepe		37.825	27.852	5787	TR
+вэсэлынавэ	Veselynove	Вэсэлынавэ	47.357	31.232	5785	UA
+new washington	New Washington		11.651	122.432	5731	PH
+sluknov	Šluknov		51.004	14.453	5701	CZ
+paltinoasa	Păltinoasa		47.550	25.950	5635	RO
+sao domingos das dores	São Domingos das Dores		-19.527	-42.011	5626	BR
+santa catarina del monte	Santa Catarina del Monte		19.488	-98.776	5599	MX
+kenosha streetcar	Kenosha Streetcar		42.587	-87.810	5555	US
+tucunduva	Tucunduva		-27.657	-54.440	5542	BR
+ابر حمیطه	Abū Ḩomeyz̧eh	ابر حمیطه	31.529	48.220	5506	IR
+wangjia	Wangjia		30.346	108.312	5503	CN
+داود اباد	Dāvūdābād	داود آباد	34.294	49.856	5491	IR
+robbins	Robbins		41.644	-87.704	5480	US
+catas altas	Catas Altas		-20.075	-43.407	5473	BR
+santa catalina norte	Santa Catalina Norte		13.871	121.358	5448	PH
+aragominas	Aragominas		-7.160	-48.528	5360	BR
+海洋乡	Haiyang	海洋乡	28.736	109.124	5352	CN
+rothschild	Rothschild		44.887	-89.620	5329	US
+рівне	Rivne	Рівне	48.243	31.758	5296	UA
+mborla dioulasso	Mborla-Dioulasso		8.469	-4.481	5272	CI
+henndorf am wallersee	Henndorf am Wallersee		47.900	13.183	5182	AT
+tieganlike	Tieganlike		39.029	88.190	5156	CN
+santa catarina	Santa Catarina		19.635	-98.925	5116	MX
+dioulabougou boleko	Dioulabougou-Boléko		5.354	-5.170	5102	CI
+san gregorio di catania	San Gregorio di Catania		37.568	15.111	5100	IT
+felnac	Felnac		46.117	21.150	5097	RO
+catablan	Catablan		15.976	120.495	5091	PH
+lake norman of catawba	Lake Norman of Catawba		35.587	-80.960	5075	US
+bidford on avon	Bidford-on-Avon		52.170	-1.860	5047	GB
+laisamis	Laisamis		1.593	37.806	5047	KE
+ploneour lanvern	Plonéour-Lanvern		47.903	-4.283	5038	FR
+tucumcari	Tucumcari		35.172	-103.727	5025	US
+hanban	Hanban		33.873	104.184	4907	CN
+бустонқала	Bŭstonqal’a	Бӯстонқала	37.848	68.831	4900	TJ
+бустонқалъа	Bŭstonqal’a	Бӯстонқалъа	37.848	68.831	4900	TJ
+mbouba	Mbouba		16.190	-14.016	4896	SN
+soubalo mbouba	Soubalo Mbouba		16.201	-14.011	4896	SN
+piombino dese	Piombino Dese		45.610	11.994	4879	IT
+rothe	Rothe		-29.572	27.460	4879	LS
+rothlein	Röthlein		49.983	10.217	4875	DE
+ko bae	Ko-bae		32.467	131.383	4826	JP
+mitsamiouli	Mitsamiouli		-11.385	43.284	4811	KM
+міханавічы	Michanovichi	Міханавічы	53.739	27.693	4800	BY
+гельмязов	Helmiaziv	Гельмязов	49.822	31.836	4779	UA
+гельмязів	Helmiaziv	Гельмязів	49.822	31.836	4779	UA
+tucuru	Tucurú		15.294	-90.119	4772	GT
+santa catarina de tepehuanes	Santa Catarina de Tepehuanes		25.338	-105.723	4761	MX
+desertines	Désertines		46.355	2.619	4760	FR
+dogozo	Dogozo		5.693	-5.052	4758	CI
+wangen	Wangen		47.344	7.870	4686	CH
+король міхаи i	Katlabuh	Король Міхай I	45.582	28.982	4586	UA
+iroquois point	Iroquois Point		21.328	-157.983	4553	US
+hennchir ksar rhaleb	Hennchir Ksar Rhaleb		36.983	11.050	4547	TN
+santa catarina	Santa Catarina		18.970	-99.140	4521	MX
+santa catarina mechoacan	Santa Catarina Mechoacán		16.335	-97.836	4500	MX
+louvigne du desert	Louvigné-du-Désert		48.482	-1.124	4467	FR
+araguita	Aragüita		9.913	-65.192	4463	VE
+للا تاكركوست	Lake Lalla Takerkoust	للا تاكركوست	31.362	-8.134	4455	MA
+santa catarina da serra	Santa Catarina da Serra		39.680	-8.687	4405	PT
+san francisco de laishi	San Francisco de Laishi		-26.244	-58.630	4384	AR
+ξηροχωρι	Istiaía	Ξηροχώρι	38.955	23.152	4339	GR
+araguana	Araguanã		-6.581	-48.644	4338	BR
+מרכז חנוכי	Yad Binyamin	מרכז חנוכי	31.797	34.821	4338	IL
+rothesay	Rothesay		55.836	-5.055	4310	GB
+oespel	Oespel		51.486	7.383	4275	DE
+guzolandia	Guzolândia		-20.650	-50.662	4246	BR
+iroquois falls	Iroquois Falls		48.767	-80.683	4232	CA
+ten gushevo	Ten’gushevo		54.769	42.720	4231	RU
+rotha	Rötha		51.198	12.414	4199	DE
+фосфоритныи	Fosforitnyy	Фосфоритный	55.329	38.895	4158	RU
+mliiv	Mliiv		49.337	31.517	4158	UA
+joka	Joka		22.487	87.969	4137	IN
+santiago yaitepec	Santiago Yaitepec		16.226	-97.270	4120	MX
+wangi	Wängi		47.497	8.953	4051	CH
+santa efigenia de minas	Santa Efigênia de Minas		-18.825	-42.438	4039	BR
+feliz deserto	Feliz Deserto		-10.292	-36.306	4038	BR
+saint mars du desert	Saint-Mars-du-Désert		47.364	-1.410	4002	FR
+ta hlaing hmi	Ta Hlaing Hmi		17.127	95.798	4002	MM
+passa sete	Passa Sete		-29.453	-52.961	3983	BR
+rothenbergen	Rothenbergen		50.199	9.112	3979	DE
+wangqinzhuang	Wangqinzhuang		39.229	117.090	3934	CN
+rothley	Rothley		52.709	-1.137	3897	GB
+ein naquba	‘Ein Naqūbā		31.794	35.121	3849	IL
+catayauan	Catayauan		18.161	121.653	3843	PH
+desert edge	Desert Edge		33.924	-116.441	3822	US
+gilena	Gilena		37.252	-4.914	3811	ES
+քէօսէ մէհմէտ	Gandzak	Քէօսէ-Մէհմէտ	40.323	45.110	3810	AM
+naquera	Náquera		39.650	-0.417	3770	ES
+ασικλαρ	Evropós	Ασικλάρ	40.897	22.553	3757	GR
+wangge ertang	Wangge’ertang		35.242	102.833	3750	CN
+kobadukrom	Kobadukrom		7.291	-2.973	3747	CI
+santana do deserto	Santana do Deserto		-21.950	-43.166	3747	BR
+плешаново	Pleshanovo	Плешаново	52.847	53.488	3746	RU
+alim	Alim		9.565	122.488	3732	PH
+մարմարաշեն	Marmarashen	Մարմարաշեն	40.058	44.472	3689	AM
+catarman	Catarman		9.602	123.861	3688	PH
+paltin	Paltin		45.783	26.717	3687	RO
+catabangan	Catabangan		13.878	122.662	3665	PH
+mount gilead	Mount Gilead		40.549	-82.827	3653	US
+aragats	Aragats		40.489	44.353	3643	AM
+east angus	East Angus		45.483	-71.666	3634	CA
+coto laurel	Coto Laurel		18.050	-66.551	3606	PR
+edemissen	Edemissen		52.387	10.261	3600	DE
+рівне село	Ravno Selo	Рівне Село	45.450	19.621	3574	RS
+molina de aragon	Molina de Aragón		40.844	-1.888	3536	ES
+dakatia	Dākātia		23.204	89.196	3535	BD
+araguaiana	Araguaiana		-15.734	-51.831	3512	BR
+la isla km 10	La Isla Km 10		20.607	-97.499	3500	MX
+catalina	Catalina		45.967	26.150	3497	RO
+santana de cataguases	Santana de Cataguases		-21.287	-42.557	3489	BR
+offlaga	Offlaga		45.385	10.117	3487	IT
+qizilcha	Qizilcha		40.711	66.137	3400	UZ
+remanzacco	Remanzacco		46.085	13.324	3399	IT
+jirlau	Jirlău		45.167	27.167	3397	RO
+hennuyeres	Hennuyères		50.639	4.169	3379	BE
+chinchilla de monte aragon	Chinchilla de Monte Aragón		38.921	-1.720	3355	ES
+gensingen	Gensingen		49.900	7.933	3355	DE
+dugi rat	Dugi Rat		43.446	16.640	3338	HR
+tiegbayo	Tiégbayo		6.469	-5.977	3306	CI
+paltinis	Păltiniş		48.217	26.650	3302	RO
+lugavcina	Lugavčina		44.523	21.071	3300	RS
+cotofanesti	Coţofăneşti		46.150	26.983	3279	RO
+catalzeytin	Çatalzeytin		41.953	34.216	3273	TR
+lanvallay	Lanvallay		48.456	-2.028	3269	FR
+lugasu de jos	Lugaşu de Jos		47.067	22.350	3252	RO
+angulo	Ângulo		-23.195	-51.915	3235	BR
+ມ ນາແລ ຫລວງນາທາ	Luang Namtha	ມ. ນາແລ  ຫລວງນາທາ	20.949	101.402	3225	LA
+santa catarina barahona	Santa Catarina Barahona		14.551	-90.786	3214	GT
+wangen	Wangen		48.729	9.612	3209	DE
+mogpog	Mogpog		13.474	121.861	3192	PH
+catax	Çatax		40.726	45.559	3189	AZ
+koidioblekro	Koidioblekro		6.934	-4.317	3157	CI
+mitsoudje	Mitsoudjé		-11.812	43.280	3129	KM
+catas altas da noruega	Catas Altas da Noruega		-20.690	-43.498	3110	BR
+jar	Jar		27.736	80.597	3088	IN
+kobadala	Kobadala		8.251	-5.912	3085	CI
+kenova	Kenova		38.399	-82.578	3083	US
+santa catarina loxicha	Santa Catarina Loxicha		16.069	-96.755	3081	MX
+bouwel	Bouwel		51.169	4.740	3047	BE
+rothsville	Rothsville		40.151	-76.251	3044	US
+robbinsville	Robbinsville		40.215	-74.619	3041	US
+catarina	Catarina		14.854	-92.077	3040	GT
+setenil de las bodegas	Setenil de las Bodegas		36.864	-5.182	3016	ES
+aliman	Aliman		44.183	27.850	3015	RO
+medina yorofoula	Médina-Yorofoula		13.300	-14.717	3000	SN
+lugagnano val d arda	Lugagnano Val d'Arda		44.823	9.828	2994	IT
+heikinlaakso	Heikinlaakso		60.269	25.074	2990	FI
+catazaja	Catazajá		17.724	-92.012	2973	MX
+paltamo	Paltamo		64.417	27.833	2972	FI
+sao domingos	São Domingos		15.024	-23.562	2960	CV
+santa catarina palopo	Santa Catarina Palopó		14.723	-91.134	2948	GT
+chak sadat	Chak Sadat		22.674	88.071	2940	IN
+anguillara veneta	Anguillara Veneta		45.142	11.885	2938	IT
+rotheux rimiere	Rotheux-Rimière		50.534	5.481	2900	BE
+hegenheim	Hégenheim		47.563	7.524	2894	FR
+փանիկ	Panik	Փանիկ	40.664	43.971	2883	AM
+betzigau	Betzigau		47.733	10.383	2848	DE
+aragats	Aragats		40.219	44.233	2835	AM
+north catasauqua	North Catasauqua		40.660	-75.477	2828	US
+اسفیج	Āspīch	آسفیج	27.316	62.397	2819	IR
+pardeh gusheh	Pardeh Gūsheh		37.709	48.892	2801	IR
+فرانچی	Qazānchī	فرانچی	34.442	47.024	2755	IR
+sao domingos do sul	São Domingos do Sul		-28.531	-51.888	2754	BR
+alimono	Alimono		11.185	122.713	2708	PH
+cervera de pisuerga	Cervera de Pisuerga		42.867	-4.498	2699	ES
+tucurrique	Tucurrique		9.853	-83.723	2697	CR
+temkino	Tëmkino		55.109	35.014	2692	RU
+santovenia de pisuerga	Santovenia de Pisuerga		41.695	-4.690	2691	ES
+ξηροποταμος	Xiropótamos	Ξηροπόταμος	41.192	24.104	2670	GR
+alimanesti	Alimănești		44.257	24.539	2659	RO
+wangbuzhuang	Wangbuzhuang		39.678	117.429	2659	CN
+angut	Angut		39.044	47.745	2645	IR
+donhio	Donhio		5.895	-5.917	2630	CI
+lawang kupang	Lawang Kupang		15.348	120.858	2616	PH
+paltinis	Păltiniş		45.433	22.150	2595	RO
+sao domingos	São Domingos		-6.816	-37.942	2595	BR
+cotofenii din dos	Coţofenii din Dos		44.433	23.617	2594	RO
+sao domingos do cariri	São Domingos do Cariri		-7.636	-36.433	2585	BR
+desesti	Deseşti		47.767	23.850	2580	RO
+kaavi	Kaavi		62.983	28.500	2578	FI
+λουτρα αιδηψου	Loutrá Aidhipsoú	Λουτρά Αιδηψού	38.857	23.047	2560	GR
+catarman	Catarman		9.126	124.676	2521	PH
+rothenberg	Rothenberg		49.499	8.919	2515	DE
+cata	Caţa		46.083	25.267	2510	RO
+jaleaca de catalan	Jaleaca de Catalán		17.446	-99.860	2496	MX
+catadau	Catadau		39.267	-0.567	2487	ES
+zrabisseifla	Zrabisséifla		7.468	-5.914	2479	CI
+setermoen	Setermoen		68.861	18.349	2464	NO
+biccari	Biccari		41.397	15.196	2443	IT
+herrera de pisuerga	Herrera de Pisuerga		42.595	-4.330	2440	ES
+thezan les beziers	Thézan-lès-Béziers		43.422	3.169	2439	FR
+wangels	Wangels		54.272	10.764	2428	DE
+angustias	Angústias		38.525	-28.631	2418	PT
+tindikan dioulasso	Tindikan-Dioulasso		8.338	-4.384	2409	CI
+osdorf	Osdorf		54.426	10.016	2407	DE
+fraccionamiento ex hacienda catano	Fraccionamiento Ex-Hacienda Catano		17.227	-96.816	2403	MX
+desert view highlands	Desert View Highlands		34.591	-118.153	2360	US
+poilly lez gien	Poilly-lez-Gien		47.677	2.597	2354	FR
+banjar wangsian	Banjar Wangsian		-8.495	115.423	2353	ID
+coupar angus	Coupar Angus		56.546	-3.268	2350	GB
+catarina	Catarina		11.912	-86.074	2327	NI
+rothbury	Rothbury		55.311	-1.908	2326	GB
+lais	Lais		6.333	125.646	2298	PH
+wang	Wang		48.495	11.936	2284	DE
+lanveoc	Lanvéoc		48.288	-4.463	2282	FR
+rothis	Röthis		47.293	9.655	2281	AT
+santa catalina	Santa Catalina		14.121	121.342	2278	PH
+kılıclı	Kılıçlı		37.079	35.453	2250	TR
+desert hills	Desert Hills		34.554	-114.372	2245	US
+new wilmington	New Wilmington		41.122	-80.333	2233	US
+alimpesti	Alimpeşti		45.083	23.800	2232	RO
+jagodje	Jagodje		45.528	13.647	2225	SI
+santa catarina villanueva	Santa Catarina Villanueva		18.999	-97.615	2220	MX
+vessem	Vessem		51.421	5.289	2220	NL
+מרכז שפירא	Merkaz Shapira	מֶרְכַּז שַׁפִּירָא	31.699	34.709	2210	IL
+hennessey	Hennessey		36.109	-97.899	2199	US
+cupilco	Cupilco		18.238	-93.127	2136	MX
+gilet	Gilet		39.679	-0.325	2118	ES
+adeane	Adéane		12.630	-16.017	2115	SN
+san jose de los remates	San José de los Remates		12.598	-85.762	2115	NI
+alimena	Alimena		37.693	14.114	2100	IT
+anguil	Anguil		-36.526	-64.010	2099	AR
+rothenthurm	Rothenthurm		47.104	8.676	2098	CH
+new wes valley	New-Wes-Valley		49.150	-53.565	2044	CA
+رامين	Rāmīn	رامين	32.285	35.150	2040	PS
+incisa scapaccino	Incisa Scapaccino		44.808	8.376	2031	IT
+brea de aragon	Brea de Aragón		41.524	-1.603	2022	ES
+wangen	Wangen		47.412	8.645	2015	CH
+rothwesten	Rothwesten		51.385	9.523	2009	DE
+santa catarina	Santa Catarina		19.399	-99.494	2009	MX
+gniechowice	Gniechowice		50.988	16.834	2000	PL
+ust luga	Ust’-Luga		59.668	28.287	2000	RU
+saint viaud	Saint-Viaud		47.256	-2.019	1992	FR
+tasiilaq	Tasiilaq		65.615	-37.637	1985	GL
+rothenbuch	Rothenbuch		49.965	9.394	1976	DE
+kılıckaya	Kılıçkaya		37.796	40.014	1954	TR
+desert springs	Desert Springs		-23.716	133.888	1950	AU
+catarino rodriguez	Catarino Rodríguez		24.845	-100.319	1946	MX
+wangen an der aare	Wangen an der Aare		47.232	7.653	1944	CH
+gniewino	Gniewino		54.717	18.017	1940	PL
+santa catarina	Santa Catarina		17.549	-99.174	1936	MX
+mafa mafou	Mafa Mafou		5.847	-4.069	1915	CI
+sadaba	Sádaba		42.282	-1.270	1914	ES
+deseronto	Deseronto		44.200	-77.049	1897	CA
+kampong wang tepus	Kampong Wang Tepus		6.250	100.483	1857	MY
+hennstedt	Hennstedt		54.286	9.162	1852	DE
+cassinetta di lugagnano	Cassinetta di Lugagnano		45.422	8.906	1835	IT
+sete de setembro	Sete de Setembro		-28.131	-54.463	1830	BR
+dioulatiedougou	Dioulatiédougou		8.972	-7.232	1827	CI
+santa catarina quiane	Santa Catarina Quiané		16.880	-96.740	1813	MX
+kouroukono dioulasso	Kouroukono-Dioulasso		8.054	-4.446	1810	CI
+ban wang man	Ban Wang Man		17.206	99.091	1806	TH
+kupang	Kupang		4.843	114.794	1795	BN
+catamaresti deal	Cătămărești-Deal		47.770	26.599	1785	RO
+rothenbach	Röthenbach		47.623	9.974	1783	DE
+henniker	Henniker		43.180	-71.822	1747	US
+юнаковка	Yunakivka	Юнаковка	51.123	35.038	1741	UA
+юнаківка	Yunakivka	Юнаківка	51.123	35.038	1741	UA
+santa catarina minas	Santa Catarina Minas		16.779	-96.615	1733	MX
+σκυρος	Skýros	Σκύρος	38.904	24.563	1732	GR
+santa catarina	Santa Catarina		21.543	-101.067	1721	MX
+santa catarina roatina	Santa Catarina Roatina		16.279	-96.518	1689	MX
+gensac la pallue	Gensac-la-Pallue		45.651	-0.253	1687	FR
+lugansk	Lugansk		52.643	77.334	1677	KZ
+вэсэлэ	Vesele	Вэсэлэ	44.855	34.880	1675	UA
+baie de henne	Baie de Henne		19.663	-73.209	1660	HT
+rothau	Rothau		48.457	7.208	1653	FR
+hipolito yrigoyen	Hipólito Yrigoyen		-27.092	-55.286	1638	AR
+desert aire	Desert Aire		46.679	-119.917	1626	US
+santa catarina	Santa Catarina		20.777	-100.452	1607	MX
+santa catalina dique lujan	Santa Catalina - Dique Lujan		-34.384	-58.707	1600	AR
+մարմաշեն	Marmashen	Մարմաշեն	40.835	43.778	1598	AM
+մարմաշէն	Marmashen	Մարմաշէն	40.835	43.778	1598	AM
+diou	Diou		46.534	3.745	1594	FR
+rothem	Rothem		50.877	5.739	1590	NL
+cestereg	Čestereg		45.564	20.532	1581	RS
+ganwe	Ganwé		8.188	-7.851	1556	CI
+tiegem	Tiegem		50.809	3.475	1556	BE
+roth	Roth		50.762	7.700	1554	DE
+laissac	Laissac		44.381	2.823	1543	FR
+bet zayit	Bet Zayit		31.782	35.162	1540	IL
+las catarinas	Las Catarinas		23.091	-102.616	1535	MX
+an naqurah	An Nāqūrah		32.265	35.201	1528	PS
+nowjeh deh e sadat	Nowjeh Deh-e Sādāt		37.911	46.964	1527	IR
+تربقان	Forūtaqeh	تربقان	35.214	58.510	1515	IR
+catawissa	Catawissa		40.952	-76.460	1514	US
+hennersdorf	Hennersdorf		48.112	16.363	1513	AT
+рівне	Rivne	Рівне	46.018	29.140	1505	UA
+rotherfield peppard	Rotherfield Peppard		51.531	-0.978	1500	GB
+cotofenii din fata	Coțofenii din Față		44.460	23.657	1499	RO
+santa catalina	Santa Catalina		18.164	-95.208	1493	MX
+dezna	Dezna		46.400	22.250	1485	RO
+dyakobou	Dyakobou		8.219	-5.806	1479	CI
+joka	Joka		22.084	86.472	1479	IN
+lanvollon	Lanvollon		48.631	-2.986	1474	FR
+santa catarina cuixtla	Santa Catarina Cuixtla		16.304	-96.644	1474	MX
+בית השטה	Bet HaShitta	בית השטה	32.552	35.439	1468	IL
+santa catarina	Santa Catarina		21.142	-100.072	1463	MX
+قية باشي بزرغ	Qayah Bāshī	قية باشي بزرغ	39.110	47.218	1456	IR
+قيه باشي بزرگ	Qayah Bāshī	قَيَه باشئ بُزُرگ	39.110	47.218	1456	IR
+caraffa di catanzaro	Caraffa di Catanzaro		38.882	16.487	1452	IT
+suevres	Suèvres		47.667	1.462	1434	FR
+santa catarina	Santa Catarina		22.048	-100.460	1433	MX
+rothenstein	Rothenstein		50.850	11.600	1432	DE
+אורה	Ora	אורה	31.755	35.156	1428	IL
+catalcam	Çatalçam		38.194	36.079	1410	TR
+koba	Koba		9.869	-7.290	1407	CI
+tece	Tece		36.703	34.449	1407	TR
+new windsor	New Windsor		39.542	-77.108	1400	US
+рівне	Rovnoye	Рівне	45.351	34.352	1399	UA
+mafafas	Mafafas		19.659	-96.755	1392	MX
+theza	Théza		42.639	2.951	1384	FR
+ولایت رود	Velāyat Rūd	ولایت رود	36.080	51.381	1382	IR
+ولایترود	Velāyat Rūd	ولایترود	36.080	51.381	1382	IR
+ولایته رود	Velāyat Rūd	ولایته رود	36.080	51.381	1382	IR
+coto norte	Coto Norte		18.431	-66.442	1381	PR
+el coto	El Coto		20.395	-100.134	1379	MX
+באר אורה	Be’er Ora	בְּאֵר אוֹרָה	29.710	34.987	1378	IL
+ينگی کند خانه برق	Banājūy-e Shomālī	ينگی کند خانه برق	37.300	46.022	1366	IR
+vesseaux	Vesseaux		44.652	4.440	1350	FR
+catawba	Catawba		34.853	-80.911	1343	US
+gileiri	Giléiri		5.748	-5.310	1326	CI
+hennweiler	Hennweiler		49.817	7.433	1324	DE
+catagıl	Çatağıl		37.688	30.386	1324	TR
+שדה ורבורג	Sde Warburg	שְׂדֵה וַרְבּוּרְג	32.204	34.907	1318	IL
+lown e sadat	Lown-e Sādāt		34.884	46.701	1316	IR
+magny le desert	Magny-le-Désert		48.570	-0.327	1308	FR
+dese	Dese		45.530	12.304	1302	IT
+gilette	Gilette		43.850	7.163	1302	FR
+cotorina	Cotorina		21.752	-102.269	1298	MX
+paltineni	Păltineni		45.396	26.323	1296	RO
+aliminusa	Aliminusa		37.864	13.781	1291	IT
+cataloi	Cataloi		45.096	28.729	1289	RO
+צרופה	Tsrufa	צְרוּפָה	32.648	34.947	1287	IL
+hazas de cesto	Hazas de Cesto		43.397	-3.589	1284	ES
+kongossou koidiokro	Kongossou-Koidiokro		8.017	-5.487	1282	CI
+kampung kobah	Kampung Kobah		5.967	100.433	1278	MY
+raztocno	Ráztočno		48.769	18.759	1273	SK
+remalard	Rémalard		48.429	0.772	1268	FR
+new winthorpes	New Winthorpes		17.146	-61.813	1266	AG
+coccanile cesta	Coccanile-Cesta		44.917	11.867	1262	IT
+wangenbourg engenthal	Wangenbourg-Engenthal		48.628	7.305	1261	FR
+αιδηψος	Aidipsós	Αιδηψός	38.879	23.047	1249	GR
+aragon	Aragon		34.046	-85.056	1243	US
+nor kyurin	Nor Kyurin		40.074	44.497	1238	AM
+хрещатицьке	Khreshchatytske	Хрещатицьке	47.233	37.927	1235	UA
+cruilles	Cruïlles		41.950	3.017	1234	ES
+rothes	Rothes		57.526	-3.207	1230	GB
+խազանչի	Meghrashen	Խազանչի	40.670	43.957	1223	AM
+dyakivtsi	Dyakivtsi		48.100	26.250	1203	UA
+new waterford	New Waterford		40.845	-80.615	1202	US
+nowosielce gniewosz	Nowosielce-Gniewosz		49.568	22.069	1200	PL
+cynkow	Cynków		50.562	19.120	1198	PL
+պողազքեսան	Dzorakap	Պողազքեսան	40.568	43.881	1187	AM
+hegelsom	Hegelsom		51.439	6.039	1185	NL
+lanvenegen	Lanvénégen		47.998	-3.542	1184	FR
+robbins	Robbins		35.434	-79.587	1184	US
+kirwee	Kirwee		-43.500	172.217	1180	NZ
+mount gilead	Mount Gilead		35.215	-80.002	1180	US
+mitsushima	Mitsushima		35.267	137.850	1178	JP
+cataj	Čataj		48.270	17.479	1177	SK
+wangenies	Wangenies		50.480	4.520	1169	BE
+ينگی كند سيدلر	Yengī Kand-e Seyyedlar	يَنگی كَندِ سِيِّدلَر	36.452	48.258	1168	IR
+ينگی كند	Yengī Kand-e Seyyedlar	يِنگی كَند	36.452	48.258	1168	IR
+ignacio bastida santa catarina tlayca	Ignacio Bastida (Santa Catarina Tlayca)		18.940	-99.014	1164	MX
+gouleako dioula	Gouléako Dioula		5.840	-7.412	1159	CI
+aragyugh	Aragyugh		40.403	44.544	1158	AM
+mrakov	Mrákov		49.403	12.951	1153	CZ
+alhama de aragon	Alhama de Aragón		41.297	-1.894	1150	ES
+la isla kilometro 10	La Isla (Kilómetro 10)		20.608	-97.501	1149	MX
+betzendorf	Betzendorf		53.138	10.313	1141	DE
+շենիկ	Shenik	Շենիկ	40.213	43.770	1132	AM
+santa catarina otzolotepec	Santa Catarina Otzolotepec		18.577	-97.266	1126	MX
+zapote de cestau	Zapote de Cestau		20.484	-101.675	1125	MX
+kobarid	Kobarid		46.248	13.579	1121	SI
+gniezdzewo	Gnieżdżewo		54.747	18.379	1113	PL
+santa catarina	Santa Catarina		21.100	-98.381	1111	MX
+guzow	Guzów		52.116	20.337	1108	PL
+בית יהושע	Bet Yehoshua‘	בית יהושע	32.259	34.865	1107	IL
+desert shores	Desert Shores		33.404	-116.040	1104	US
+puicheric	Puichéric		43.224	2.624	1104	FR
+mbouedio	Mbouédio		7.217	-5.149	1101	CI
+catahoula	Catahoula		30.215	-91.709	1094	US
+mitspe aviv	Mitspe Aviv		32.839	35.199	1088	IL
+rothenfels	Rothenfels		49.891	9.593	1088	DE
+nordseeheilbad wangerooge	Nordseeheilbad Wangerooge		53.790	7.901	1081	DE
+trobsdorf	Tröbsdorf		50.983	11.279	1074	DE
+zoh laguna	Zoh-Laguna		18.593	-89.418	1074	MX
+la remaudiere	La Remaudière		47.238	-1.244	1068	FR
+natere dioulasso	Natéré-Dioulasso		8.297	-4.324	1068	CI
+santa catalina	Santa Catalina		-33.791	-57.488	1067	UY
+gurak sadat	Gūrak Sādāt		28.946	51.053	1066	IR
+rothienorman	Rothienorman		57.411	-2.465	1060	GB
+la isla	La Isla		20.488	-102.349	1055	MX
+zijtaart	Zijtaart		51.593	5.542	1055	NL
+хромове	Khromove	Хромове	48.601	37.949	1054	UA
+хромово	Khromove	Хромово	48.601	37.949	1054	UA
+catanele	Catanele		44.382	24.561	1050	RO
+gniebing	Gniebing		46.963	15.856	1047	AT
+govareshk	Govāreshk		36.572	59.504	1043	IR
+kawolo dioulasso	Kawolo-Dioulasso		8.268	-4.480	1043	CI
+new waverly	New Waverly		30.538	-95.483	1040	US
+cata	Čata		47.954	18.651	1035	SK
+slavonski kobas	Slavonski Kobaš		45.106	17.746	1034	HR
+геча	Hecha	Геча	48.140	22.657	1030	UA
+mitspe netofa	Mitspe Netofa		32.802	35.387	1029	IL
+adea	Adea		46.555	21.584	1025	RO
+betz	Betz		49.156	2.956	1014	FR
+خانيان	Khānīān	خانيّان	37.481	45.927	1014	IR
+araguainha	Araguainha		-16.856	-53.032	1006	BR
+la isla de chapachapa	La Isla de Chapachapa		20.122	-96.882	1004	MX
+santa catarina	Santa Catarina		19.289	-102.392	1003	MX
+jagodnjak	Jagodnjak		45.699	18.577	990	HR
+mafalda	Mafalda		41.943	14.716	981	IT
+sadali	Sadali		39.815	9.272	914	IT
+kılıc	Kılıç		40.633	29.395	876	TR
+santa catarina tlaltempan	Santa Catarina Tlaltempan		18.615	-98.081	874	MX
+uco	Uco		-9.188	-76.928	833	PE
+cruillas	Cruillas		24.755	-98.537	759	MX
+catache	Catache		-6.674	-79.033	717	PE
+hennepin	Hennepin		41.254	-89.342	698	US
+potzneusiedl	Potzneusiedl		48.045	16.948	689	AT
+wangle	Wängle		47.487	10.690	623	AT
+cataeggio	Cataeggio		46.214	9.638	611	IT
+robbinsville	Robbinsville		35.323	-83.807	598	US
+wang	Wang		48.045	15.027	578	AT
+anguiano	Anguiano		42.264	-2.765	531	ES
+cestica	Cestica		46.372	16.125	479	HR
+santa catalina	Santa Catalina		-6.112	-78.061	423	PE
+angues	Angüés		42.111	-0.153	419	ES
+catahuasi	Catahuasi		-12.799	-75.892	386	PE
+salinas de pisuerga	Salinas de Pisuerga		42.850	-4.378	351	ES
+anguia	Anguía		-6.342	-78.605	339	PE
+anguciana	Anguciana		42.574	-2.901	335	ES
+pozuelo de aragon	Pozuelo de Aragón		41.764	-1.423	332	ES
+lanvario	Lanvario		45.640	8.199	323	IT
+cupi	Cupi		-14.906	-70.867	317	PE
+catan	Catán		-7.300	-78.933	316	PE
+paltashaco	Paltashaco		-5.103	-79.887	301	PE
+calzada del coto	Calzada del Coto		42.386	-5.078	284	ES
+santa catarina tayata	Santa Catarina Tayata		17.347	-97.558	277	MX
+sodolovci	Šodolovci		45.400	18.620	267	HR
+anguita	Anguita		41.027	-2.368	254	ES
+betzdorf	Betzdorf		49.683	6.350	248	LU
+scapoli	Scapoli		41.614	14.059	242	IT
+vessalico	Vessalico		44.046	7.960	225	IT
+rothelstein	Röthelstein		47.317	15.367	199	AT
+santa catarina	Santa Catarina		21.656	-99.495	188	MX
+campillo de aragon	Campillo de Aragón		41.126	-1.844	169	ES
+aragues del puerto	Aragüés del Puerto		42.706	-0.670	143	ES
+anguix	Anguix		41.753	-3.931	138	ES
+torralba de aragon	Torralba de Aragón		41.935	-0.511	113	ES
+cortes de aragon	Cortes de Aragón		40.974	-0.836	107	ES
+palting	Palting		48.015	13.127	96	AT
+donhierro	Donhierro		41.116	-4.697	93	ES
+lugarski breg	Lugarski Breg		45.961	15.736	66	HR
+valbuena de pisuerga	Valbuena de Pisuerga		42.146	-4.240	66	ES
+molino vecchio scapitola baio	Molino Vecchio-Scapitola-Baio		44.556	9.068	61	IT
+berrocalejo de aragona	Berrocalejo de Aragona		40.694	-4.595	50	ES
+petilla de aragon	Petilla de Aragón		42.450	-1.117	32	ES

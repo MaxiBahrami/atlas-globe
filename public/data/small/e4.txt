@@ -1,0 +1,771 @@
+ATWN-SMALL	1	228
+სენაკი	Senaki	სენაკი	42.271	42.063	14991	GE
+petrov val	Petrov Val		50.143	45.210	14853	RU
+san ramon	San Ramón		-11.124	-75.357	14708	PE
+rayside balfour	Rayside-Balfour		46.609	-81.208	14557	CA
+mengka	Mengka		22.750	99.483	14096	CN
+petrovaradin	Petrovaradin		45.247	19.879	13917	RS
+stein	Stein		49.416	11.016	13902	DE
+steinheim	Steinheim		51.871	9.091	13797	DE
+ash shallal	Ash Shallāl		11.800	34.400	13638	SD
+botro	Botro		7.852	-5.311	13375	CI
+petrovskaya	Petrovskaya		45.431	37.955	13340	RU
+mengwang	Mengwang		22.450	101.383	13255	CN
+кагарлик	Kaharlyk	Кагарлик	49.859	30.823	13133	UA
+кагарлык	Kaharlyk	Кагарлык	49.859	30.823	13133	UA
+tornesch	Tornesch		53.699	9.717	13079	DE
+plon	Plön		54.162	10.428	13068	DE
+steinkjer	Steinkjer		64.015	11.495	13060	NO
+petrinja	Petrinja		45.438	16.290	12963	HR
+valparaiso	Valparaíso		22.771	-103.570	12919	MX
+zaguieta	Zaguiéta		6.788	-6.063	12690	CI
+早島町	Hayashima	早島町	34.604	133.829	12671	JP
+petrovo krasnosillya	Petrovo-Krasnosillya		48.297	38.879	12642	UA
+ramonville saint agne	Ramonville-Saint-Agne		43.546	1.475	12573	FR
+mengede	Mengede		51.572	7.384	12470	DE
+双龙场	Shuanglongchang	双龙场	30.132	107.721	12372	CN
+g oliblar qishlog i	G’oliblar Qishlog’i		40.495	67.876	12300	UZ
+speedway	Speedway		39.802	-86.267	12127	US
+hobro	Hobro		56.643	9.790	12071	DK
+chahar burj	Chahār Burj		34.245	62.192	11935	AF
+ugrinovci	Ugrinovci		44.876	20.188	11859	RS
+seryshevo	Seryshevo		51.094	128.381	11794	RU
+神河町	Kamikawa	神河町	35.076	134.740	11735	JP
+泔溪镇	Ganxi	泔溪镇	28.981	108.960	11643	CN
+यरकड	Yercaud	यरकौड	11.776	78.209	11582	IN
+યરકડ	Yercaud	યેરકાડ	11.776	78.209	11582	IN
+యరకడ	Yercaud	యేర్కాడ్	11.776	78.209	11582	IN
+velten	Velten		52.689	13.177	11498	DE
+steinheim an der murr	Steinheim an der Murr		48.968	9.277	11374	DE
+steinau an der straße	Steinau an der Straße		50.314	9.463	11302	DE
+stein	Stein		50.969	5.767	11290	NL
+urai	Uraí		-23.198	-50.796	11273	BR
+ash shajarah	Ash Shajarah		32.644	35.942	11243	JO
+manching	Manching		48.717	11.494	11239	DE
+bockenem	Bockenem		52.010	10.132	11177	DE
+central 14th street wmata northern bus barn	Central 14th Street / WMATA Northern Bus Barn		38.945	-77.033	11147	US
+mancha real	Mancha Real		37.786	-3.612	10972	ES
+jyllinge	Jyllinge		55.753	12.103	10920	DK
+san ramon	San Ramón		10.088	-84.470	10765	CR
+mengyan	Mengyan		26.317	108.883	10572	CN
+manchester	Manchester		35.482	-86.089	10517	US
+sant ambrogio di valpolicella	Sant'Ambrogio di Valpolicella		45.521	10.836	10384	IT
+niwari	Niwāri		28.876	77.538	10330	IN
+petrikov	Petrikov		52.130	28.496	10278	BY
+mengen	Mengen		48.050	9.330	10205	DE
+steinbach am taunus	Steinbach am Taunus		50.168	8.573	10170	DE
+nea kallikrateia	Néa Kallikráteia		40.313	23.063	10144	GR
+steinen	Steinen		47.644	7.739	10128	DE
+petrusburg	Petrusburg		-29.116	25.414	10106	ZA
+campo ramon	Campo Ramón		-27.455	-55.021	10088	AR
+mengibar	Mengíbar		37.970	-3.809	9927	ES
+konigsbach stein	Königsbach-Stein		48.966	8.606	9906	DE
+achchippatti	Achchippatti		10.700	77.012	9849	IN
+звездныи	Zvëzdnyy	Звездный	57.733	56.315	9800	RU
+tirhassaline	Tirhassaline		32.782	-5.653	9620	MA
+daqiao	Daqiao		33.746	105.279	9593	CN
+petrolina de goias	Petrolina de Goiás		-16.095	-49.338	9573	BR
+racale	Racale		39.961	18.092	9542	IT
+anlong thnaot	Anlong Thnaot		12.528	104.200	9451	KH
+steinfeld	Steinfeld		52.585	8.211	9392	DE
+economy	Economy		40.600	-80.225	9363	US
+великии бычков	Velykyy Bychkiv	Великий Бычков	47.968	24.011	9255	UA
+pardi kanade	Pardi Kanade		21.094	72.877	9167	IN
+steinbach hallenberg	Steinbach-Hallenberg		50.696	10.565	9130	DE
+mancora	Máncora		-4.108	-81.047	9101	PE
+庆隆乡	Qinglong	庆隆乡	29.778	106.137	9087	CN
+saalfelden am steinernen meer	Saalfelden am Steinernen Meer		47.427	12.848	9051	AT
+oras	Oras		12.141	125.440	9022	PH
+steinheim am albuch	Steinheim am Albuch		48.691	10.064	9013	DE
+backo petrovo selo	Bačko Petrovo Selo		45.707	20.079	8959	RS
+bockhorn	Bockhorn		53.395	8.020	8924	DE
+کلاکسار	Kolāksar	کلاکسار	36.496	52.344	8843	IR
+کلاکسر	Kolāksar	کلاکسر	36.496	52.344	8843	IR
+kisra sume a	Kisra - Sume'a		32.973	35.299	8818	IL
+развилка	Razvilka	Развилка	55.592	37.741	8701	RU
+pardanjan	Pardanjān		32.253	50.599	8699	IR
+salcea	Salcea		47.650	26.367	8655	RO
+valpoi	Valpoi		15.532	74.137	8532	IN
+steinhausen	Steinhausen		47.195	8.486	8509	CH
+beeskow	Beeskow		52.173	14.246	8468	DE
+togur	Togur		58.363	82.826	8442	RU
+五福	Wufu	五福	29.122	109.117	8410	CN
+ash shihaniyah	Ash Shīḩānīyah		25.371	51.223	8380	QA
+niwas	Niwas		23.046	80.445	8248	IN
+ash shuyukh	Ash Shuyūkh		31.570	35.156	8151	PS
+καλαμπακα	Kalampáka	Καλαμπάκα	39.704	21.627	8138	GR
+pardesiya	Pardesiya		32.307	34.911	7973	IL
+ramon	Ramon’		51.914	39.337	7928	RU
+llorente	Llorente		11.412	125.546	7908	PH
+フカウラ	Fukaura	フカウラ	40.641	139.932	7903	JP
+racaciuni	Răcăciuni		46.333	26.983	7839	RO
+pardi sondhpur	Pardi Sondhpur		20.620	72.940	7833	IN
+sawang wirawong	Sawang Wirawong		15.242	105.092	7773	TH
+novi petrivtsi	Novi Petrivtsi		50.627	30.443	7700	UA
+jamwa ramgarh	Jamwa Rāmgarh		27.020	76.011	7665	IN
+clear lake	Clear Lake		43.138	-93.379	7590	US
+petropavlovka	Petropavlovka		50.612	105.324	7582	RU
+tornquist	Tornquist		-38.101	-62.223	7508	AR
+asudubi	Asudubi		26.023	90.666	7356	IN
+petrvald	Petřvald		49.831	18.389	7350	CZ
+blijnii hutor	Blijnii Hutor		46.888	29.647	7292	MD
+backi petrovac	Bački Petrovac		45.361	19.592	7229	RS
+広尾	Hiroo	広尾	42.282	143.298	7182	JP
+pardinho	Pardinho		-23.081	-48.374	7153	BR
+petrove	Petrove		48.338	33.265	7150	UA
+san ramon	San Ramón		-34.292	-55.956	7133	UY
+racalmuto	Racalmuto		37.405	13.730	7083	IT
+hrinova	Hriňová		48.578	19.526	7045	SK
+пседах	Psedakh	Пседах	43.467	44.569	6964	RU
+petropavlivka	Petropavlivka		48.464	36.431	6944	UA
+couzeix	Couzeix		45.876	1.238	6942	FR
+cleator moor	Cleator Moor		54.521	-3.516	6936	GB
+canicattini bagni	Canicattini Bagni		37.032	15.064	6893	IT
+salcininkai	Šalčininkai		54.309	25.387	6891	LT
+кагальницкая	Kagal’nitskaya	Кагальницкая	46.881	40.148	6848	RU
+racari	Răcari		44.633	25.733	6828	RO
+vilholi	Vilholi		19.923	73.717	6798	IN
+tornala	Tornaľa		48.419	20.326	6766	SK
+petrosino	Petrosino		37.713	12.500	6761	IT
+orasu nou	Oraşu Nou		47.833	23.283	6737	RO
+petrolandia	Petrolândia		-27.535	-49.698	6716	BR
+petrovka	Petrovka		45.498	34.288	6714	UA
+petra dubrava	Petra-Dubrava		53.296	50.366	6699	RU
+petrova dubrava	Petrova Dubrava		53.300	50.367	6699	RU
+ono salci	Ono Salci		5.381	-3.566	6695	CI
+petropavlovskaya	Petropavlovskaya		45.082	40.451	6632	RU
+bocklersiedlung bugenhagen	Böcklersiedlung-Bugenhagen		54.074	9.955	6626	DE
+canicado	Caniçado		-24.417	32.943	6608	MZ
+botrivier	Botrivier		-34.226	19.203	6594	ZA
+stei	Ștei		46.533	22.450	6529	RO
+асесорське	Pryvillia	Асесорське	49.006	38.299	6520	UA
+tarazona de la mancha	Tarazona de la Mancha		39.250	-1.917	6514	ES
+petropavlivska borshchahivka	Petropavlivska Borshchahivka		50.434	30.329	6485	UA
+valpovo	Valpovo		45.661	18.419	6332	HR
+ramotswa station taung	Ramotswa Station/Taung		-24.978	25.678	6286	BW
+canitar	Canitar		-23.006	-49.783	6283	BR
+красни баррикади	Krasnyye Barrikady	Красни Баррикади	46.205	47.853	6275	RU
+красние баррикади	Krasnyye Barrikady	Красние Баррикади	46.205	47.853	6275	RU
+красные баррикады	Krasnyye Barrikady	Красные Баррикады	46.205	47.853	6275	RU
+steilacoom	Steilacoom		47.170	-122.603	6211	US
+vidal ramos	Vidal Ramos		-27.392	-49.356	6189	BR
+canitas de felipe pescador	Cañitas de Felipe Pescador		23.607	-102.726	6166	MX
+shwe pyauk	Shwe Pyauk		16.660	96.313	6149	MM
+menges	Mengeš		46.169	14.574	6112	SI
+niyor	Niyor		2.095	103.281	6092	MY
+steinenbronn	Steinenbronn		48.667	9.117	6089	DE
+visegrad	Višegrad		43.783	19.293	6087	BA
+valparaiso	Valparaíso		1.194	-75.707	6082	CO
+ash shuqayri	Ash Shuqayrī		17.131	42.827	6069	SA
+fraccionamiento arboledas san ramon	Fraccionamiento Arboledas San Ramón		19.094	-96.157	6050	MX
+clearfield	Clearfield		41.027	-78.439	6030	US
+petresti	Petreşti		44.650	25.333	6020	RO
+north manchester	North Manchester		41.001	-85.769	5971	US
+zaguinasso	Zaguinasso		10.049	-6.360	5934	CI
+ζαχαρω	Zacháro	Ζαχάρω	37.483	21.650	5894	GR
+sao jose dos ramos	São José dos Ramos		-7.249	-35.379	5891	BR
+mitzpe ramon	Mitzpe Ramon		30.609	34.801	5843	IL
+lloren	Lloren		16.333	120.433	5800	PH
+معز اباد جابری	Mo‘ezzābād-e Jāberī	معز آباد جابری	29.482	53.368	5785	IR
+petrovice	Petrovice		50.034	14.547	5753	CZ
+смидович	Smidovich	Смидович	48.594	133.810	5720	RU
+tarp	Tarp		54.667	9.400	5711	DE
+zarnovica	Žarnovica		48.481	18.716	5699	SK
+mengkofen	Mengkofen		48.719	12.440	5695	DE
+mengerskirchen	Mengerskirchen		50.564	8.156	5633	DE
+petrolia	Petrolia		42.882	-82.152	5632	CA
+petricani	Petricani		47.167	26.467	5580	RO
+petrele	Petrelë		41.253	19.853	5542	AL
+ramon castilla	Ramón Castilla		-4.261	-69.957	5495	PE
+zarnesti	Zărneşti		45.300	26.867	5459	RO
+pardi parnera	Pardi Parnera		20.571	72.951	5454	IN
+manchester	Manchester		47.556	-122.545	5413	US
+bugyi	Bugyi		47.227	19.147	5412	HU
+manchester	Manchester		39.661	-76.885	5408	US
+manchester by the sea	Manchester-by-the-Sea		42.578	-70.769	5366	US
+zarnaq	Zarnaq		38.091	47.083	5343	IR
+arienzo	Arienzo		41.027	14.498	5333	IT
+petrovsk	Petrovsk		57.010	39.269	5324	RU
+dzhubga	Dzhubga		44.321	38.707	5314	RU
+viseu de jos	Vişeu de Jos		47.726	24.366	5201	RO
+manchester	Manchester		42.484	-91.455	5073	US
+ножаи юрт	Nozhay-Yurt	Ножай-Юрт	43.094	46.376	5073	RU
+ногаи мирза юрт	Nogamerzin-Yurt	Ногай-Мирза-Юрт	43.654	44.889	5053	RU
+ploneour lanvern	Plonéour-Lanvern		47.903	-4.283	5038	FR
+lakkha nevre	Lakkha Nëvre		43.610	45.245	5036	RU
+valparaiso	Valparaiso		30.509	-86.503	5023	US
+saint valery en caux	Saint-Valery-en-Caux		49.867	0.733	5017	FR
+учкулан	Uchkulan	Учкулан	43.457	42.096	5000	RU
+petrovice u karvine	Petrovice u Karviné		49.896	18.548	4973	CZ
+scenic oaks	Scenic Oaks		29.711	-98.676	4957	US
+καλαμος	Kálamos	Κάλαμος	38.284	23.863	4941	GR
+togul	Togul		53.467	85.913	4937	RU
+conceicao do caninde	Conceição do Canindé		-7.878	-41.597	4932	BR
+petrykivka	Petrykivka		48.726	34.619	4896	UA
+蘭越町	Rankoshimachi	蘭越町	42.809	140.539	4893	JP
+ramon magsaysay	Ramon Magsaysay		8.002	123.509	4892	PH
+canino	Canino		42.466	11.753	4891	IT
+mancad	Mancad		8.298	77.170	4889	IN
+вахтан	Vakhtan	Вахтан	57.966	46.689	4889	RU
+pecky	Pečky		50.090	15.030	4874	CZ
+botricello	Botricello		38.930	16.858	4846	IT
+ash shamli	Ash Shamli		26.858	40.329	4830	SA
+kye	Kye		12.798	98.723	4747	MM
+zaykovo	Zaykovo		57.561	62.757	4731	RU
+steinach	Steinach		50.431	11.159	4729	DE
+asram	Asram		36.606	53.239	4712	IR
+veltem beisem	Veltem-Beisem		50.908	4.619	4698	BE
+steinhofel	Steinhöfel		52.400	14.167	4672	DE
+асыпэнка	Osypenko	Асыпэнка	46.913	36.822	4667	UA
+bad bocklet	Bad Bocklet		50.266	10.079	4642	DE
+capitan ramon	Capitan Ramon		10.760	123.115	4640	PH
+vargem grande do rio pardo	Vargem Grande do Rio Pardo		-15.403	-42.307	4633	BR
+salcedo	Salcedo		12.811	121.467	4618	PH
+kaytitinga	Kaytitinga		14.107	120.829	4610	PH
+valpacos	Valpaços		41.607	-7.311	4573	PT
+baia de aries	Baia de Arieş		46.380	23.281	4566	RO
+steißlingen	Steißlingen		47.800	8.933	4457	DE
+木古内	Kikonai	木古内	41.683	140.430	4448	JP
+san ramon	San Ramón		-13.266	-64.615	4389	BO
+golina	Golina		52.243	18.093	4387	PL
+clearwater	Clearwater		33.497	-81.892	4370	US
+goliahio	Goliahio		6.322	-6.375	4334	CI
+marcelino ramos	Marcelino Ramos		-27.462	-51.906	4320	BR
+speedwell	Speedwell		36.459	-83.872	4278	US
+ash shaqiq	Ash-Shaqīq		17.722	42.026	4275	SA
+ash shubak	Ash-Shūbak		30.519	35.558	4275	JO
+межирич	Mezhyrich	Межирич	48.562	35.770	4174	UA
+межиріч	Mezhyrich	Межиріч	48.562	35.770	4174	UA
+pardilho	Pardilhó		40.799	-8.626	4169	PT
+racalmas	Rácalmás		47.023	18.941	4148	HU
+salcioara	Sălcioara		44.717	25.583	4125	RO
+petresti	Petrești		45.921	23.561	4120	RO
+manchester	Manchester		32.860	-84.620	4095	US
+mancilang	Mancilang		11.284	123.746	4091	PH
+caniles	Caniles		37.437	-2.725	4060	ES
+san ramon	San Ramon		17.413	120.708	4054	PH
+acaxochitlan	Acaxochitlán		20.159	-98.201	4026	MX
+daqiao	Daqiao		26.615	118.906	4000	CN
+steinach	Steinach		48.300	8.050	3924	DE
+petritsi	Petrítsi		37.007	21.837	3900	GR
+canical	Caniçal		32.738	-16.738	3893	PT
+tarpey village	Tarpey Village		36.793	-119.701	3888	US
+caniapiscau	Caniapiscau		54.867	-69.915	3882	CA
+gitgit	Gitgit		-8.188	115.137	3876	ID
+steinwiesen	Steinwiesen		50.294	11.463	3869	DE
+pepillo salcedo	Pepillo Salcedo		19.698	-71.745	3866	DO
+orasac	Orašac		44.630	16.074	3856	BA
+colonia lomas de san ramon triquis	Colonia Lomas de San Ramón (Triquis)		30.702	-116.003	3805	MX
+liscate	Liscate		45.483	9.410	3803	IT
+awalezo	Awalézo		5.546	-5.207	3778	CI
+steinhoring	Steinhöring		48.087	12.031	3759	DE
+petrokamenskoye	Petrokamenskoye		57.716	60.648	3688	RU
+petropavlovskaya	Petropavlovskaya		43.380	45.828	3686	RU
+ramokgonami	Ramokgonami		-22.864	27.424	3681	BW
+el pardo	El Pardo		40.515	-3.773	3656	ES
+tarascon sur ariege	Tarascon-sur-Ariège		42.847	1.606	3644	FR
+valparaiso	Valparaíso		5.615	-75.624	3626	CO
+orasje	Orašje		45.034	18.693	3613	BA
+ribnica	Ribnica		45.739	14.727	3604	SI
+salcedo	Salcedo		11.147	125.665	3603	PH
+vilhelmina	Vilhelmina		64.624	16.656	3572	SE
+cires les mello	Cires-lès-Mello		49.272	2.358	3539	FR
+kan pyaung	Kan Pyaung		16.683	96.411	3531	MM
+ciresu	Cireşu		44.950	27.350	3524	RO
+рыково	Rykove	Рыково	46.331	34.749	3524	UA
+steinbach	Steinbach		50.153	11.651	3522	DE
+καλαμπακι	Kalampáki	Καλαμπάκι	41.050	24.183	3514	GR
+καλαμπακιον	Kalampáki	Καλαμπάκιον	41.050	24.183	3514	GR
+ccuntuma	Ccuntuma		-14.125	-71.412	3511	PE
+par da gyi	Par Da Gyi		16.657	96.324	3509	MM
+kaytazdere	Kaytazdere		40.682	29.532	3464	TR
+bockhorn	Bockhorn		48.315	11.987	3425	DE
+steinigtwolmsdorf	Steinigtwolmsdorf		51.063	14.345	3422	DE
+eystrup	Eystrup		52.779	9.213	3394	DE
+glemsford	Glemsford		52.104	0.669	3382	GB
+san ramon	San Ramon		13.722	123.540	3382	PH
+gros cailloux	Gros Cailloux		-20.207	57.430	3361	MU
+salcia	Salcia		44.141	22.928	3337	RO
+luis llorens torres	Luis Llorens Torres		18.057	-66.527	3328	PR
+clearview	Clearview		47.834	-122.126	3324	US
+saylorville	Saylorville		41.679	-93.630	3301	US
+caningay	Caningay		9.830	122.644	3296	PH
+canillo	Canillo		42.568	1.598	3292	AD
+petrivske	Petrivske		49.174	36.895	3275	UA
+ուրցաձոր	Urtsadzor	Ուրցաձոր	39.919	44.825	3261	AM
+salcia	Salcia		43.950	24.917	3243	RO
+ມ ນາແລ ຫລວງນາທາ	Luang Namtha	ມ. ນາແລ  ຫລວງນາທາ	20.949	101.402	3225	LA
+stein am rhein	Stein am Rhein		47.659	8.860	3224	CH
+timelkam	Timelkam		48.004	13.608	3214	AT
+raddusa	Raddusa		37.475	14.535	3192	IT
+el limon de los ramos	El Limón de los Ramos		24.914	-107.523	3191	MX
+petrignano	Petrignano		43.103	12.532	3184	IT
+cedonia	Cedonia		39.332	-76.532	3168	US
+replonges	Replonges		46.301	4.883	3128	FR
+petrodolynske	Petrodolynske		46.434	30.404	3118	UA
+manciano	Manciano		42.589	11.518	3104	IT
+gasny	Gasny		49.092	1.603	3093	FR
+clear lake riviera	Clear Lake Riviera		38.954	-122.721	3090	US
+goeferdinge	Goeferdinge		50.766	3.840	3088	BE
+дударков	Dudarkiv	Дударков	50.445	30.949	3081	UA
+дударків	Dudarkiv	Дударків	50.445	30.949	3081	UA
+bad teinach zavelstein	Bad Teinach-Zavelstein		48.691	8.693	3053	DE
+ramos west	Ramos West		16.698	121.614	3042	PH
+tornimparte	Tornimparte		42.290	13.301	3042	IT
+mylau	Mylau		50.619	12.265	3041	DE
+steinen	Steinen		47.050	8.612	3041	CH
+petrykiv	Petrykiv		49.528	25.581	3033	UA
+petra	Pétra		39.327	26.176	3029	GR
+شميل	Shamīl-e Bālā	شميل	28.145	56.093	3028	IR
+شميل بالا	Shamīl-e Bālā	شميل بالا	28.145	56.093	3028	IR
+salcia tudor	Salcia Tudor		45.367	27.517	3017	RO
+bippen	Bippen		52.581	7.739	3015	DE
+nyzhni petrivtsi	Nyzhni Petrivtsi		48.031	25.725	3004	UA
+petrivka romenska	Petrivka-Romenska		50.370	33.747	3003	UA
+golikro	Golikro		7.670	-5.436	2991	CI
+vouille	Vouillé		46.641	0.168	2986	FR
+beesd	Beesd		51.888	5.192	2980	NL
+mengersgereuth hammern	Mengersgereuth-Hämmern		50.397	11.116	2972	DE
+steinbrunn	Steinbrunn		47.833	16.417	2971	AT
+petrovirivka	Petrovirivka		47.238	30.327	2954	UA
+petrovskiy	Petrovskiy		56.642	40.320	2943	RU
+steinach	Steinach		48.954	12.607	2938	DE
+сельцо	Siltse	Сельцо	48.291	22.991	2934	UA
+vouille	Vouillé		46.315	-0.368	2933	FR
+petranka	Petranka		48.905	24.306	2929	UA
+steinmauern	Steinmauern		48.901	8.197	2916	DE
+զվարճաձոր	Panik	Զվարճաձոր	40.664	43.971	2883	AM
+steinheim	Steinheim		48.015	10.161	2878	DE
+petrachioaia	Petrăchioaia		44.581	26.313	2866	RO
+petrovo dal neye	Petrovo-Dal’neye		55.747	37.173	2850	RU
+steinach am brenner	Steinach am Brenner		47.083	11.467	2846	AT
+petropavlovskoye	Petropavlovskoye		52.073	84.109	2839	RU
+steingaden	Steingaden		47.700	10.867	2828	DE
+san ramon	San Ramón		12.923	-85.839	2827	NI
+celso ramos	Celso Ramos		-27.634	-51.336	2805	BR
+pardeh gusheh	Pardeh Gūsheh		37.709	48.892	2801	IR
+bockelwitz	Bockelwitz		51.199	12.956	2794	DE
+nea kios	Néa Kíos		37.590	22.743	2778	GR
+el pardo	El Pardo		9.660	123.494	2768	PH
+manchester	Manchester		40.063	-76.718	2753	US
+botrugno	Botrugno		40.064	18.323	2744	IT
+petralia sottana	Petralia Sottana		37.809	14.093	2738	IT
+steinhagen	Steinhagen		54.226	12.989	2738	DE
+tornyospalca	Tornyospálca		48.267	22.183	2725	HU
+αμυγδαλεων	Amygdaleónas	Αμυγδαλεών	40.963	24.360	2724	GR
+αμυγδαλεωνας	Amygdaleónas	Αμυγδαλεώνας	40.963	24.360	2724	GR
+νικητη	Níkiti	Νικήτη	40.222	23.668	2711	GR
+petrochori	Petrochóri		41.087	24.841	2709	GR
+petra	Petra		39.614	3.113	2707	ES
+petrushiv	Petrushiv		48.076	23.779	2687	UA
+scena schenna	Scena - Schenna		46.690	11.186	2677	IT
+clearbrook park	Clearbrook Park		40.310	-74.465	2667	US
+petrova	Petrova		47.830	24.215	2664	RO
+lloro	Lloró		5.498	-76.548	2651	CO
+ввэдэнка	Vvedenka	Ввэдэнка	49.824	36.503	2628	UA
+tarporley	Tarporley		53.159	-2.669	2614	GB
+menglembu	Menglembu		4.559	101.048	2600	MY
+bockau	Bockau		50.542	12.686	2599	DE
+salcioara	Sălcioara		44.533	26.883	2595	RO
+عامويی	‘Āmerī	عامُوئی	28.508	51.100	2581	IR
+manchester	Manchester		44.325	-69.860	2563	US
+valperga	Valperga		45.370	7.661	2548	IT
+couzon au mont d or	Couzon-au-Mont-d'Or		45.844	4.829	2545	FR
+clearwater	Clearwater		37.503	-97.504	2537	US
+steinwenden	Steinwenden		49.457	7.527	2535	DE
+salching	Salching		48.810	12.570	2532	DE
+le cailar	Le Cailar		43.676	4.236	2517	FR
+salcuta	Sălcuţa		44.250	23.433	2509	RO
+steimbke	Steimbke		52.655	9.391	2505	DE
+stein	Stein		47.544	7.953	2504	CH
+villa de ramos	Villa de Ramos		22.830	-101.911	2494	MX
+petropavlivka	Petropavlivka		49.721	37.709	2486	UA
+east peckham	East Peckham		51.212	0.386	2485	GB
+bad tennstedt	Bad Tennstedt		51.154	10.839	2480	DE
+kumluca	Kumluca		41.447	32.468	2459	TR
+yapak	Yapak		11.950	121.933	2450	PH
+petrona	Petronà		39.044	16.758	2448	IT
+bohners lake	Bohners Lake		42.623	-88.280	2444	US
+հայանիստ	Hayanist	Հայանիստ	40.120	44.373	2442	AM
+orastioara de sus	Orăştioara de Sus		45.733	23.167	2428	RO
+zarnaq	Zarnaq		37.981	46.430	2415	IR
+caudebec en caux	Caudebec-en-Caux		49.526	0.726	2408	FR
+golipla	Golipla		7.820	-5.835	2390	CI
+clearwater	Clearwater		51.641	-120.028	2388	CA
+جاينك	Jā’īnak	جائِنَك	28.788	51.069	2387	IR
+ларжанка	Larzhanka	Ларжанка	45.355	28.715	2386	UA
+al burj	Al Burj		31.436	34.917	2381	PS
+clearlake oaks	Clearlake Oaks		39.026	-122.672	2359	US
+plonevez du faou	Plonévez-du-Faou		48.253	-3.826	2332	FR
+tarpa	Tarpa		48.105	22.537	2331	HU
+manchioneal	Manchioneal		18.044	-76.277	2321	JM
+veltrusy	Veltrusy		50.270	14.329	2311	CZ
+steinfeld	Steinfeld		49.953	9.669	2302	DE
+salciile	Sălciile		44.817	26.483	2286	RO
+пудем	Pudem	Пудем	58.305	52.167	2278	RU
+cailloux sur fontaines	Cailloux-sur-Fontaines		45.853	4.875	2269	FR
+colonia san ramon	Colonia San Ramón		18.968	-99.572	2264	MX
+bockenheim	Bockenheim		49.607	8.185	2251	DE
+steinabruckl	Steinabrückl		47.871	16.203	2249	AT
+эгвекинот	Egvekinot	Эгвекинот	66.323	-179.118	2248	RU
+эгвекінот	Egvekinot	Эгвекінот	66.323	-179.118	2248	RU
+canillas de aceituno	Canillas de Aceituno		36.873	-4.083	2241	ES
+νικησιανη	Nikísiani	Νικήσιανη	40.947	24.143	2236	GR
+steinfort	Steinfort		49.661	5.919	2225	LU
+pardo	Pardo		21.884	-100.856	2224	MX
+aubigne racan	Aubigné-Racan		47.691	0.267	2211	FR
+caux	Caux		43.508	3.368	2210	FR
+canisteo	Canisteo		42.270	-77.606	2204	US
+великие межиричи	Velyki Mezhyrichi	Великие Межиричи	50.654	26.866	2192	UA
+великі межирічі	Velyki Mezhyrichi	Великі Межирічі	50.654	26.866	2192	UA
+isaac arriaga santa ana mancera	Isaac Arriaga (Santa Ana Mancera)		20.246	-101.494	2182	MX
+salcedo	Salcedo		15.857	120.600	2182	PH
+ramon santana	Ramón Santana		18.542	-69.180	2175	DO
+san ramon	San Ramon		13.618	123.038	2149	PH
+awallan	Awallan		17.924	121.913	2144	PH
+manchester	Manchester		42.150	-84.038	2143	US
+point clear	Point Clear		30.474	-87.919	2125	US
+manchester center	Manchester Center		43.177	-73.057	2120	US
+valea ciresului	Valea Cireșului		44.167	25.564	2108	RO
+racasdia	Răcăşdia		44.993	21.618	2101	RO
+replot	Replot		63.229	21.417	2100	FI
+beesel	Beesel		51.268	6.039	2090	NL
+raddestorf	Raddestorf		52.455	8.962	2090	DE
+pardeeville	Pardeeville		43.538	-89.300	2086	US
+cailungo	Cailungo		43.952	12.454	2076	SM
+fauville en caux	Fauville-en-Caux		49.653	0.592	2072	FR
+blijham	Blijham		53.109	7.076	2060	NL
+manchester	Manchester		40.937	-81.569	2048	US
+golianovo	Golianovo		48.272	18.192	2031	SK
+crasna viseului	Crasna Vișeului		47.829	24.230	2011	RO
+petrashivka	Petrashivka		48.100	26.100	2008	UA
+ramonchamp	Ramonchamp		47.894	6.742	2008	FR
+ramos	Ramos		18.340	-65.713	2004	PR
+nea karvali	Néa Karváli		40.961	24.511	2003	GR
+caux	Caux		46.432	6.939	2000	CH
+gokler	Gökler		39.012	29.545	2000	TR
+steinfeld	Steinfeld		49.048	8.037	1998	DE
+tlet ighoud	Tlet Ighoud		31.860	-8.882	1993	MA
+goliad	Goliad		28.668	-97.388	1986	US
+petroussa	Petroússa		41.195	24.017	1985	GR
+manchester	Manchester		38.688	-83.609	1976	US
+hokuryu	Hokuryū		43.783	141.917	1965	JP
+petro chemical complex ina	Petro-Chemical Complex INA		22.375	73.118	1951	IN
+nea kerasia	Néa Kerasiá		40.475	22.869	1948	GR
+petrijevci	Petrijevci		45.613	18.535	1948	HR
+la ceja	La Ceja		20.390	-100.269	1940	MX
+steinbourg	Steinbourg		48.770	7.414	1939	FR
+golikro	Golikro		7.145	-6.194	1937	CI
+ash shaykh sa d	Ash Shaykh Sa‘d		31.737	35.257	1932	PS
+neo petritsi	Néo Petrítsi		41.275	23.294	1932	GR
+fundu racaciuni	Fundu Răcăciuni		46.359	26.890	1913	RO
+golina	Golina		51.915	17.483	1909	PL
+salcombe	Salcombe		50.237	-3.769	1909	GB
+hnevotin	Hněvotín		49.572	17.180	1903	CZ
+steinsel	Steinsel		49.677	6.124	1879	LU
+arieseni	Arieşeni		46.476	22.757	1876	RO
+goli kpangbassou	Goli-Kpangbassou		7.961	-5.507	1871	CI
+ramon corona	Ramón Corona		24.186	-103.630	1870	MX
+petrestii de jos	Petreştii de Jos		46.583	23.650	1861	RO
+steinweiler	Steinweiler		49.121	8.141	1843	DE
+petris	Petriş		46.050	22.383	1842	RO
+steina	Steina		51.200	14.050	1842	DE
+visegrad	Visegrád		47.785	18.971	1841	HU
+goli maya	Goli-Maya		8.095	-5.457	1836	CI
+cleanov	Cleanov		44.353	23.210	1833	RO
+znob novhorodske	Znob Novhorodske		52.263	33.602	1830	UA
+mancuernas	Mancuernas		16.389	-98.110	1825	MX
+ciresoaia	Cireșoaia		46.248	26.549	1811	RO
+межисятки	Myazhysyatki	Межисятки	53.778	30.177	1807	BY
+bacqueville en caux	Bacqueville-en-Caux		49.788	0.999	1799	FR
+межирич	Mezhyrich	Межирич	50.700	34.487	1794	UA
+межиріч	Mezhyrich	Межиріч	50.700	34.487	1794	UA
+clearwater	Clearwater		45.419	-94.049	1783	US
+caniezza	Caniezza		45.853	11.899	1778	IT
+yedisu	Yedisu		39.433	40.534	1771	TR
+pischelsdorf in der steiermark	Pischelsdorf in der Steiermark		47.174	15.806	1769	AT
+ciresoaia	Cireșoaia		47.143	24.062	1767	RO
+davle	Davle		49.892	14.400	1765	CZ
+valea viseului	Valea Vișeului		47.912	24.158	1754	RO
+salciua de sus	Sălciua de Sus		46.400	23.417	1747	RO
+cirey sur vezouze	Cirey-sur-Vezouze		48.581	6.946	1741	FR
+petrvald	Petřvald		49.709	18.157	1728	CZ
+ash shuhada	Ash Shuhadā’		32.429	35.271	1727	PS
+acaxtlahuacan de albino zertuche	Acaxtlahuacán de Albino Zertuche		18.017	-98.540	1707	MX
+beesten	Beesten		52.434	7.502	1707	DE
+neumarkt in steiermark	Neumarkt in Steiermark		47.074	14.427	1700	AT
+canilla	Canillá		15.165	-90.853	1698	GT
+telve	Telve		46.070	11.480	1689	IT
+petrivtsi	Petrivtsi		49.878	33.516	1685	UA
+tarp	Tarp		55.525	8.464	1683	DK
+manchester	Manchester		42.970	-77.230	1661	US
+straß in steiermark	Straß in Steiermark		46.727	15.624	1656	AT
+steinkirchen	Steinkirchen		53.566	9.611	1650	DE
+petresti	Petreşti		47.600	22.367	1646	RO
+saint bees	Saint Bees		54.492	-3.590	1644	GB
+scenic	Scenic		36.794	-114.013	1643	US
+кагарлик	Kaharlyk	Кагарлик	46.600	30.196	1637	UA
+καλαβρυτα	Kalávryta	Καλάβρυτα	38.032	22.113	1629	GR
+petrovice	Petrovice		49.258	18.523	1620	SK
+cervene pecky	Červené Pečky		49.978	15.209	1617	CZ
+verkhni petrivtsi	Verkhni Petrivtsi		48.067	25.705	1610	UA
+saint clears	Saint Clears		51.820	-4.498	1605	GB
+evaux les bains	Évaux-les-Bains		46.175	2.485	1592	FR
+saint paterne racan	Saint-Paterne-Racan		47.602	0.485	1588	FR
+beesenlaublingen	Beesenlaublingen		51.713	11.697	1586	DE
+petrivka	Petrivka		49.743	34.984	1584	UA
+schwarzau am steinfeld	Schwarzau am Steinfeld		47.732	16.171	1570	AT
+tornillo	Tornillo		31.445	-106.088	1568	US
+کردیچال	Kordīchāl	کردیچال	36.530	51.229	1566	IR
+ash sha m	Ash Sha‘m		26.028	56.084	1550	AE
+awala yalimapo	Awala-Yalimapo		5.736	-53.909	1549	GF
+cleary	Cleary		32.165	-90.181	1544	US
+салаш црнобарски	Salaš Crnobarski	Салаш Црнобарски	44.828	19.394	1538	RS
+салаш црнобарскі	Salaš Crnobarski	Салаш Црнобарскі	44.828	19.394	1538	RS
+mengquan	Mengquan		39.825	117.477	1533	CN
+poxdorf	Poxdorf		49.936	11.122	1528	DE
+دو شخراط	Do Shakhkharāţ	دو شخّراط	33.149	50.446	1526	IR
+petreu	Petreu		47.337	22.296	1517	RO
+kumluca	Kumluca		39.595	43.439	1515	TR
+spital am pyhrn	Spital am Pyhrn		47.665	14.340	1515	AT
+nuevo torno largo	Nuevo Torno Largo		18.432	-93.164	1511	MX
+agios petros	Ágios Pétros		40.867	22.583	1505	GR
+ploneis	Plonéis		48.017	-4.210	1504	FR
+bocki	Boćki		52.652	23.045	1500	PL
+staryy togul	Staryy Togul		53.429	85.901	1500	RU
+межирич	Mezhyrich	Межирич	50.306	26.485	1490	UA
+межиріч	Mezhyrich	Межиріч	50.306	26.485	1490	UA
+steinhaus	Steinhaus		48.116	14.019	1487	AT
+petrovac na moru	Petrovac na Moru		42.206	18.942	1485	ME
+salcuta	Sălcuța		44.644	25.581	1476	RO
+tornabe	Tornabé		15.750	-87.550	1452	HN
+mancieulles	Mancieulles		49.282	5.896	1448	FR
+gossersweiler stein	Gossersweiler-Stein		49.150	7.933	1445	DE
+steinbergkirche	Steinbergkirche		54.755	9.761	1445	DE
+steinmaur	Steinmaur		47.497	8.452	1438	CH
+salcia	Salcia		44.482	23.446	1427	RO
+nea karya	Néa Karyá		40.906	24.707	1426	GR
+petrivsk	Petrivsk		46.447	28.970	1410	UA
+αφρατι	Afrátion	Αφράτι	38.452	23.688	1405	GR
+αφρατιον	Afrátion	Αφράτιον	38.452	23.688	1405	GR
+manchester	Manchester		37.154	-83.762	1401	US
+steinhorst	Steinhorst		52.688	10.404	1397	DE
+syburg	Syburg		51.425	7.489	1390	DE
+mancos	Mancos		37.345	-108.289	1380	US
+veltheim	Veltheim		47.438	8.147	1374	CH
+mancelona	Mancelona		44.902	-85.061	1365	US
+petrovice	Petrovice		49.554	14.337	1362	CZ
+xochicalco cirenio longares	Xochicalco (Cirenio Longares)		18.787	-99.299	1361	MX
+petrijanec	Petrijanec		46.349	16.225	1349	HR
+steimel	Steimel		50.617	7.633	1349	DE
+steinbach	Steinbach		50.833	10.364	1345	DE
+ban hin laem	Ban Hin Laem		14.639	98.682	1341	TH
+saint pardoux	Saint-Pardoux		46.571	-0.306	1337	FR
+zarnestii de slanic	Zărneștii de Slănic		45.277	26.755	1333	RO
+tornareccio	Tornareccio		42.038	14.415	1317	IT
+pecka	Pecka		50.480	15.608	1311	CZ
+steinheid	Steinheid		50.465	11.083	1311	DE
+смидович	Berezovka	Смидо́вич	45.575	33.344	1308	UA
+petro slavyanka	Petro-Slavyanka		59.802	30.507	1308	RU
+steinsfeld	Steinsfeld		49.417	10.217	1308	DE
+enosburg falls	Enosburg Falls		44.907	-72.807	1305	US
+petrovskiy	Petrovskiy		52.242	40.650	1304	RU
+scena	Scena		46.688	11.189	1304	IT
+مراح رباح	Marāḩ Rabbāḩ	مراح رباح	31.634	35.187	1303	PS
+petrov	Petrov		48.882	17.278	1302	CZ
+uerkheim	Uerkheim		47.304	8.023	1302	CH
+veltruby	Veltruby		50.071	15.185	1301	CZ
+velturno	Velturno		46.667	11.597	1300	IT
+steinbach	Steinbach		47.821	7.153	1296	FR
+petriolo	Petriolo		43.221	13.462	1294	IT
+los mancera	Los Mancera		20.470	-100.804	1291	MX
+beesenstedt	Beesenstedt		51.568	11.733	1287	DE
+tornavacas	Tornavacas		40.255	-5.689	1279	ES
+sant llorenc de cerdans	Sant Llorenç de Cerdans		42.385	2.613	1278	FR
+staro petrovo selo	Staro Petrovo Selo		45.231	17.520	1277	HR
+salcioara	Sălcioara		45.309	27.177	1277	RO
+kumlu	Kumlu		37.172	40.736	1274	TR
+steinfeld	Steinfeld		46.758	13.249	1274	AT
+clear lake	Clear Lake		44.746	-96.683	1273	US
+کلا کوب	Kolā Kūb	کلا کوب	36.433	59.627	1272	IR
+bretteville du grand caux	Bretteville-du-Grand-Caux		49.667	0.400	1271	FR
+saint pardoux isaac	Saint-Pardoux-Isaac		44.612	0.373	1270	FR
+bockfließ	Bockfließ		48.360	16.604	1265	AT
+jose refugio salcido	José Refugio Salcido		23.964	-104.518	1262	MX
+fara filiorum petri	Fara Filiorum Petri		42.242	14.180	1260	IT
+כפר בילו	Kfar Bilu	כְּפַר בִּילוּ	31.877	34.821	1258	IL
+gabriel hernandez mancinas	Gabriel Hernández (Mancinas)		23.812	-104.024	1256	MX
+petronell carnuntum	Petronell-Carnuntum		48.113	16.866	1256	AT
+petrov nad desnou	Petrov nad Desnou		50.006	17.044	1237	CZ
+καλαμακι	Kalamákion	Καλαμάκι	37.742	20.903	1226	GR
+agılbogazı	Ağılboğazı		37.483	35.825	1220	TR
+weißkirchen in steiermark	Weißkirchen in Steiermark		47.154	14.739	1218	AT
+bockenau	Bockenau		49.833	7.683	1209	DE
+лесичово	Lesichovo	Лесичово	42.356	24.112	1206	BG
+racauti	Răcăuți		46.225	26.787	1204	RO
+дьяковцы	Dyakivtsi	Дьяковцы	48.100	26.250	1203	UA
+дяківці	Dyakivtsi	Дяківці	48.100	26.250	1203	UA
+звездныи	Zvëzdnyy	Звездный	56.749	106.480	1200	RU
+pyhra	Pyhra		48.159	15.686	1197	AT
+zaguedia	Zaguédia		6.677	-6.428	1197	CI
+petrosino	Petrosino		37.884	14.799	1193	IT
+torno	Torno		45.856	9.117	1193	IT
+salcia	Salcia		45.183	26.333	1189	RO
+allonzier la caille	Allonzier-la-Caille		46.001	6.119	1188	FR
+racarii de sus	Răcarii de Sus		44.535	23.557	1187	RO
+steinkirchen	Steinkirchen		48.383	12.083	1185	DE
+orashac	Orashac		42.062	21.800	1179	MK
+cire d aunis	Ciré-d'Aunis		46.055	-0.931	1175	FR
+clear lake shores	Clear Lake Shores		29.547	-95.032	1169	US
+los ramones	Los Ramones		25.697	-99.625	1169	MX
+petrivka	Petrivka		46.998	31.764	1160	UA
+ramot menashe	Ramot Menashe		32.597	35.057	1159	IL
+manchenky	Manchenky		49.980	35.858	1147	UA
+saint pardoux la riviere	Saint-Pardoux-la-Rivière		45.494	0.746	1144	FR
+lloret de vistalegre	Lloret de Vistalegre		39.618	2.975	1134	ES
+manchaca	Manchaca		30.141	-97.833	1133	US
+francisco ibarra ramos	Francisco Ibarra Ramos		17.978	-97.917	1132	MX
+speers	Speers		40.125	-79.880	1132	US
+καλα δενδρα	Kalá Déndra	Καλά Δένδρα	41.099	23.424	1131	GR
+raben steinfeld	Raben Steinfeld		53.601	11.505	1131	DE
+saylorsburg	Saylorsburg		40.896	-75.324	1126	US
+atwater	Atwater		45.139	-94.778	1124	US
+petropavlivka	Petropavlivka		46.342	29.560	1120	UA
+lower economy	Lower Economy		45.401	-63.986	1111	CA
+mautern in steiermark	Mautern in Steiermark		47.400	14.833	1108	AT
+weikersdorf am steinfelde	Weikersdorf am Steinfelde		47.806	16.144	1103	AT
+ministro ramos mexia	Ministro Ramos Mexía		-40.507	-67.261	1101	AR
+petrella tifernina	Petrella Tifernina		41.691	14.698	1097	IT
+salcha	Salcha		64.524	-146.902	1095	US
+stein	Stein		52.003	4.782	1095	NL
+petris	Petriș		47.103	24.623	1090	RO
+salcioara	Sălcioara		44.767	28.883	1087	RO
+ceja de bravo	Ceja de Bravo		20.381	-100.390	1086	MX
+petrova ves	Petrova Ves		48.719	17.162	1081	SK
+tornado	Tornado		38.343	-81.844	1081	US
+petralia soprana	Petralia Soprana		37.801	14.108	1074	IT
+خشک اسطلخ	Khoshk Esţalkh	خشک اسطلخ	37.437	49.836	1072	IR
+pauanui	Pauanui		-37.017	175.867	1070	NZ
+ramon f balboa	Ramón F. Balboa		16.474	-91.403	1065	MX
+steinfeld	Steinfeld		47.713	13.633	1063	AT
+bohn	Bohn		5.316	-4.495	1062	CI
+poestenkill	Poestenkill		42.690	-73.565	1061	US
+kemajuan tanah bukit ramon	Kemajuan Tanah Bukit Ramon		1.753	103.726	1060	MY
+ourville en caux	Ourville-en-Caux		49.729	0.605	1060	FR
+steiri	Steíri		38.408	22.712	1056	GR
+sainte petronille	Sainte-Pétronille		46.852	-71.134	1055	CA
+uzemain	Uzemain		48.086	6.344	1055	FR
+petrosnita	Petroșnița		45.324	22.259	1050	RO
+steinhatchee	Steinhatchee		29.671	-83.388	1047	US
+salcuta	Sălcuța		44.160	23.702	1045	RO
+naceradec	Načeradec		49.610	14.906	1044	CZ
+veltheim	Veltheim		52.219	10.683	1044	DE
+mitterndorf im steirischen salzkammergut	Mitterndorf im Steirischen Salzkammergut		47.556	13.932	1043	AT
+rayske	Rayske		48.574	37.460	1043	UA
+clear lake	Clear Lake		45.252	-92.271	1040	US
+saint menges	Saint-Menges		49.739	4.926	1040	FR
+sunman	Sunman		39.237	-85.095	1039	US
+bockhorst	Bockhorst		53.033	7.576	1037	DE
+orasa	Orășa		46.422	26.744	1033	RO
+maria alm am steinernen meer	Maria Alm am Steinernen Meer		47.406	12.901	1032	AT
+barrio de san ramon	Barrio de San Ramón		19.374	-99.331	1031	MX
+petrivka	Petrivka		46.313	29.953	1031	UA
+steinberg	Steinberg		54.755	9.782	1031	DE
+oraseni deal	Orășeni-Deal		47.676	26.677	1030	RO
+pauatahanui	Pauatahanui		-41.100	174.917	1030	NZ
+le breuil sur couze	Le Breuil-sur-Couze		45.469	3.263	1020	FR
+manchester	Manchester		43.691	-89.048	1020	US
+καλαμια	Kalamiá	Καλαμιά	39.165	20.932	1018	GR
+petresti	Petrești		45.044	24.890	1014	RO
+ramon	Ramon		45.714	11.868	1013	IT
+goli nzikro	Goli-Nzikro		7.340	-4.360	1009	CI
+sail sous couzan	Sail-sous-Couzan		45.735	3.969	1009	FR
+petronou	Petronou		7.787	-3.693	1003	CI
+clear lake	Clear Lake		48.464	-122.234	1002	US
+burjuc	Burjuc		45.950	22.483	997	RO
+mancor de la vall	Mancor de la Vall		39.750	2.873	980	ES
+petrizzi	Petrizzi		38.702	16.472	946	IT
+steinakirchen am forst	Steinakirchen am Forst		48.070	15.048	910	AT
+steinerkirchen an der traun	Steinerkirchen an der Traun		48.079	13.958	894	AT
+maguri racatau	Măguri-Răcătău		46.645	23.197	889	RO
+arqua petrarca	Arquà Petrarca		45.269	11.720	878	IT
+petrola	Pétrola		38.826	-1.557	874	ES
+zarnow	Żarnów		51.246	20.175	870	PL
+kirchbach in steiermark	Kirchbach in Steiermark		46.932	15.662	868	AT
+petres	Petrés		39.683	-0.300	867	ES
+raca	Râca		44.434	25.043	866	RO
+togui	Togüí		5.935	-73.513	829	CO
+tornabous	Tornabous		41.701	1.054	820	ES
+ciresu	Cireşu		44.823	22.538	813	RO
+bocksdorf	Bocksdorf		47.143	16.178	800	AT
+canillas de albaida	Canillas de Albaida		36.847	-3.987	797	ES
+tornaco	Tornaco		45.357	8.717	789	IT
+petritoli	Petritoli		43.068	13.664	783	IT
+bad tatzmannsdorf	Bad Tatzmannsdorf		47.331	16.231	774	AT
+manchita	Manchita		38.814	-6.020	748	ES
+canistro inferiore	Canistro Inferiore		41.941	13.412	726	IT
+radda in chianti	Radda in Chianti		43.485	11.374	708	IT
+pardina	Pardina		45.300	28.967	702	RO
+liscia	Liscia		41.955	14.555	697	IT
+willendorf am steinfelde	Willendorf am Steinfelde		47.789	16.057	684	AT
+canis	Canis		-10.338	-77.171	662	PE
+canita	Cañita		9.222	-78.895	629	PA
+arielli	Arielli		42.260	14.310	623	IT
+canizares	Cañizares		40.519	-2.192	595	ES
+canizal	Cañizal		41.167	-5.368	590	ES
+pardosi	Pardoşi		45.457	26.878	572	RO
+canicosa de la sierra	Canicosa de la Sierra		41.937	-3.041	565	ES
+telve di sopra	Telve di Sopra		46.071	11.472	564	IT
+mengellang	Mengellang		7.696	134.631	488	PW
+steindorf am ossiacher see	Steindorf am Ossiacher See		46.698	14.009	473	AT
+valea salciei	Valea Salciei		45.496	26.824	458	RO
+mengabril	Mengabril		38.936	-5.933	457	ES
+stein	Stein		46.998	16.087	455	AT
+gornji petrovci	Gornji Petrovci		46.804	16.219	419	SI
+ribnica na pohorju	Ribnica na Pohorju		46.535	15.273	404	SI
+salcedo	Salcedo		45.758	11.566	401	IT
+valpelline	Valpelline		45.825	7.325	385	IT
+kumlinge	Kumlinge		60.260	20.779	384	AX
+nova raca	Nova Rača		45.797	16.954	382	HR
+salcahuasi	Salcahuasi		-12.104	-74.752	377	PE
+tornadizos de avila	Tornadizos de Ávila		40.628	-4.614	367	ES
+salcito	Salcito		41.746	14.511	332	IT
+yecla de yeltes	Yecla de Yeltes		40.959	-6.489	331	ES
+lisciano niccone	Lisciano Niccone		43.247	12.143	317	IT
+mancera de abajo	Mancera de Abajo		40.840	-5.199	316	ES
+canizo	Cañizo		41.770	-5.502	314	ES
+bad traunstein	Bad Traunstein		48.438	15.117	309	AT
+petriano	Petriano		43.779	12.732	303	IT
+marano di valpolicella	Marano di Valpolicella		45.556	10.916	293	IT
+canischio	Canischio		45.375	7.596	274	IT
+petrella salto	Petrella Salto		42.294	13.068	260	IT
+petruro irpino	Petruro Irpino		41.032	14.798	247	IT
+tornos	Tornos		40.962	-1.434	237	ES
+durnstein in der steiermark	Dürnstein in der Steiermark		46.988	14.392	223	AT
+tornata	Tornata		45.104	10.431	222	IT
+salcabamba	Salcabamba		-12.202	-74.781	208	PE
+petrovsko	Petrovsko		46.168	15.841	197	HR
+tornolo	Tornolo		44.485	9.627	197	IT
+steinbach am attersee	Steinbach am Attersee		47.831	13.546	185	AT
+santa cruz de la salceda	Santa Cruz de la Salceda		41.596	-3.593	184	ES
+san llorente	San Llorente		41.686	-4.066	170	ES
+valpalmas	Valpalmas		42.158	-0.855	166	ES
+manchones	Manchones		41.150	-1.467	146	ES
+salce	Salce		41.270	-6.219	127	ES
+villanueva de san mancio	Villanueva de San Mancio		41.928	-5.012	125	ES
+pardilla	Pardilla		41.552	-3.711	124	ES
+mancera de arriba	Mancera de Arriba		40.791	-5.148	116	ES
+canizar del olivar	Cañizar del Olivar		40.816	-0.646	110	ES
+canillas de esgueva	Canillas de Esgueva		41.755	-4.125	104	ES
+canizar	Cañizar		40.768	-3.064	104	ES
+canillas de abajo	Canillas de Abajo		40.923	-5.929	101	ES
+ribnik	Ribnik		45.577	15.350	98	HR
+castejon de tornos	Castejón de Tornos		40.997	-1.428	91	ES
+arauzo de salce	Arauzo de Salce		41.819	-3.412	76	ES
+mengamunoz	Mengamuñoz		40.500	-5.000	67	ES
+ash shawbak	Ash Shawbak		30.521	35.571	50	JO
+valprato soana	Valprato Soana		45.522	7.549	42	IT
+manciles	Manciles		42.457	-3.945	32	ES
+ash shawati	Ash Shawātī		16.783	43.813	25	YE
+salcedillo	Salcedillo		40.962	-1.004	8	ES
+bosanski petrovac	Bosanski Petrovac		44.555	16.369	4	BA

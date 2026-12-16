@@ -1,0 +1,524 @@
+ATWN-SMALL	1	154
+sinsang ni	Sinsang-ni		39.650	127.407	14960	KP
+przymorze małe	Przymorze Małe		54.410	18.578	14912	PL
+jacksonville	Jacksonville		31.964	-95.270	14884	US
+jackson	Jackson		37.382	-89.666	14869	US
+zhonggang	Zhonggang		31.524	108.869	14567	CN
+harnai	Harnai		30.101	67.938	14277	PK
+sitamau	Sītāmau		24.015	75.353	14056	IN
+usti nad orlici	Ústí nad Orlicí		49.974	16.394	13988	CZ
+esperance	Esperance		-33.859	121.892	13883	AU
+udayendram	Udayendram		12.696	78.623	13837	IN
+кызыл адыр	Kyzyl-Adyr	Кызыл-Адыр	42.620	71.589	13612	KG
+boa esperanca	Boa Esperança		-18.540	-40.296	13608	BR
+harnes	Harnes		50.446	2.905	13569	FR
+nesconset	Nesconset		40.852	-73.154	13387	US
+кірэнск	Kirensk	Кірэнск	57.776	108.115	13308	RU
+ares	Arês		-6.194	-35.160	13251	BR
+таиынша	Taiynsha	Тайынша	53.848	69.768	13148	KZ
+boa esperanca do sul	Boa Esperança do Sul		-21.992	-48.391	12978	BR
+wingene	Wingene		51.058	3.274	12887	BE
+nurdagı	Nurdağı		37.168	36.736	12827	TR
+cidade gaucha	Cidade Gaúcha		-23.380	-52.945	12797	BR
+nueva esperanza	Nueva Esperanza		-24.508	-54.855	12717	PY
+上片桐	Kamikatagiri	上片桐	35.616	137.902	12530	JP
+hakunila	Hakunila		60.278	25.103	12435	FI
+زابلی	Mehrestān	زابلی	27.131	61.674	12245	IR
+jacksonville	Jacksonville		33.814	-85.761	12222	US
+zhongmiao	Zhongmiao		32.767	105.355	11851	CN
+deltebre	Deltebre		40.719	0.708	11751	ES
+zhongfeng	Zhongfeng		28.900	106.440	11622	CN
+espergærde	Espergærde		55.995	12.547	11524	DK
+koszeg	Kőszeg		47.389	16.541	11500	HU
+profondeville	Profondeville		50.376	4.865	11401	BE
+zhongtang	Zhongtang		29.611	108.825	11324	CN
+udayagiri	Udayagiri		20.124	84.369	11302	IN
+meitingen	Meitingen		48.546	10.852	11201	DE
+酉水河镇	Houxi	酉水河镇	28.893	109.127	11097	CN
+gistel	Gistel		51.156	2.964	11084	BE
+almis du guigou	Almis du Guigou		33.387	-4.829	11060	MA
+chaumont gistoux	Chaumont-Gistoux		50.678	4.721	10943	BE
+nuevo ideal	Nuevo Ideal		24.888	-105.075	10876	MX
+tielt winge	Tielt-Winge		50.917	4.884	10707	BE
+al mahwit	Al Maḩwīt		15.470	43.545	10593	YE
+jackson	Jackson		43.480	-110.762	10523	US
+delta	Delta		-19.977	-47.771	10494	BR
+esperanza	Esperanza		22.446	-80.096	10462	CU
+நநதகன	Nandgaon	நந்தகோன்	27.711	77.387	10449	IN
+minicoy	Minicoy		8.289	73.062	10447	IN
+profesor carlos hank gonzalez	Profesor Carlos Hank González		19.372	-98.939	10416	MX
+шаховская	Shakhovskaya	Шаховская	56.031	35.506	10353	RU
+شاپور جان	Shāpūr Jān	شاپور جان	29.532	52.467	10280	IR
+таруса	Tarusa	Таруса	54.725	37.172	10180	RU
+тарусо	Tarusa	Тарусо	54.725	37.172	10180	RU
+porto esperidiao	Porto Esperidião		-15.853	-58.460	10167	BR
+la sierra	La Sierra		2.178	-76.763	9935	CO
+flat rock	Flat Rock		42.096	-83.292	9914	US
+wapakoneta	Wapakoneta		40.568	-84.194	9823	US
+zhongliao	Zhongliao		24.114	120.539	9668	TW
+pembroke dock	Pembroke Dock		51.692	-4.940	9657	GB
+siroki brijeg	Široki Brijeg		43.383	17.594	9370	BA
+sitapur	Sitapur		22.781	83.495	9361	IN
+hakuba	Hakuba		36.698	137.862	9246	JP
+al mindak	Al Mindak		20.159	41.283	9218	SA
+tyachiv	Tyachiv		48.011	23.572	9019	UA
+minignan	Minignan		9.997	-7.836	8855	CI
+el sauzal de rodriguez	El Sauzal de Rodríguez		31.895	-116.693	8832	MX
+wingles	Wingles		50.494	2.855	8815	FR
+delta	Delta		38.742	-108.069	8791	US
+almirante	Almirante		9.301	-82.402	8744	PA
+meitar	Meitar		31.327	34.939	8438	IL
+шамхал	Shamkhal	Шамхал	43.060	47.337	8375	RU
+sauzal	Sauzal		28.467	-16.417	8172	ES
+caspe	Caspe		41.234	-0.039	8054	ES
+bamboo flat	Bamboo Flat		11.700	92.717	7962	IN
+esperanza	Esperanza		18.859	-97.376	7833	MX
+dock junction	Dock Junction		31.202	-81.517	7721	US
+zhongqiao	Zhongqiao		29.328	107.304	7668	CN
+楠竹山镇	Nanzhushan	楠竹山镇	29.238	107.183	7657	CN
+outabgarh	Outabgarh		28.801	76.962	7639	IN
+магистральныи	Magistral’nyy	Магистральный	56.171	107.442	7638	RU
+outapi	Outapi		-17.504	14.984	7629	NA
+ryzdvyanyy	Ryzdvyanyy		45.266	41.839	7602	RU
+big flats airport	Big Flats Airport		42.169	-76.890	7595	US
+esperantina	Esperantina		-5.343	-48.511	7493	BR
+sezimovo usti	Sezimovo Ústí		49.385	14.685	7420	CZ
+gray	Gray		47.446	5.592	7402	FR
+flatwoods	Flatwoods		38.523	-82.717	7335	US
+南部	Nambu	南部	35.283	138.450	7222	JP
+harnai	Harnai		17.813	73.097	7144	IN
+nzodji	Nzodji		5.594	-3.851	7000	CI
+black jack	Black Jack		38.793	-90.267	6947	US
+jackson	Jackson		43.324	-88.167	6859	US
+fox point	Fox Point		43.158	-87.902	6755	US
+spisska bela	Spišská Belá		49.187	20.459	6663	SK
+isen	Isen		27.676	128.937	6594	JP
+בני עייש	Bnei Ayish	בני עייש	31.790	34.759	6579	IL
+el sauz	El Sauz		20.478	-100.115	6569	MX
+ministro andreazza	Ministro Andreazza		-11.074	-61.517	6466	BR
+wingerworth	Wingerworth		53.202	-1.434	6430	GB
+altbach	Altbach		48.723	9.381	6422	DE
+zhongshan	Zhongshan		22.547	113.918	6291	CN
+isenbuttel	Isenbüttel		52.435	10.579	6277	DE
+kawlet	Kawlet		14.522	75.775	6265	IN
+tenja	Tenja		45.498	18.747	6260	HR
+jackson	Jackson		39.052	-82.637	6243	US
+zhongxing	Zhongxing		22.577	113.939	6214	CN
+grayvoron	Grayvoron		50.479	35.681	6212	RU
+yalga	Yalga		54.126	45.130	6204	RU
+سحم الكفارات	Saḩam al Kaffārāt	سحم الكفارات	32.698	35.774	6203	JO
+esperanza	Esperanza		8.677	125.647	6193	PH
+minien east	Minien East		15.977	120.481	6111	PH
+esperanza	Esperanza		6.723	124.520	6009	PH
+zhongping	Zhongping		28.416	109.129	6003	CN
+imbuia	Imbuia		-27.493	-49.424	5982	BR
+facobly	Facobly		7.388	-7.376	5880	CI
+佐盖曼玛	Zuogaimanma	佐盖曼玛	34.997	103.049	5879	CN
+佐盖曼玛乡	Zuogaimanma	佐盖曼玛乡	34.997	103.049	5879	CN
+haukilahti	Haukilahti		60.159	24.771	5873	FI
+sitai	Sitai		33.486	105.610	5798	CN
+lohra	Lohra		50.733	8.633	5775	DE
+шамхал термен	Shamkhal-Termen	Шамхал-Термен	43.034	47.311	5774	RU
+boa esperanca do norte	Boa Esperança do Norte		-13.508	-55.152	5772	BR
+grayson valley	Grayson Valley		33.648	-86.639	5736	US
+тарутине	Bessarabske	Тарутине	46.188	29.146	5692	UA
+тарутино	Bessarabske	Тарутино	46.188	29.146	5692	UA
+тарутынэ	Bessarabske	Тарутынэ	46.188	29.146	5692	UA
+nova esperanca do sudoeste	Nova Esperança do Sudoeste		-25.907	-53.263	5597	BR
+gray	Gray		29.698	-90.786	5584	US
+भटटरई डड	Bhattarai Danda	भट्टराई डाँडा	27.883	83.933	5510	NP
+губиниха	Hubynykha	Губиниха	48.808	35.258	5471	UA
+esperalvillo	Esperalvillo		18.815	-70.036	5445	DO
+zhongyi	Zhongyi		30.094	108.331	5434	CN
+rio espera	Rio Espera		-20.855	-43.474	5429	BR
+ares	Ares		43.430	-8.243	5342	ES
+wingham	Wingham		-31.867	152.370	5329	AU
+kemnath	Kemnath		49.870	11.891	5322	DE
+la esperanza	La Esperanza		14.302	-88.167	5318	HN
+big flats	Big Flats		42.137	-76.937	5277	US
+sessa aurunca	Sessa Aurunca		41.240	13.930	5269	IT
+ivy city	Ivy City		38.911	-76.985	5264	US
+esperanza	Esperanza		10.700	124.314	5257	PH
+тарумовка	Tarumovka	Тарумовка	44.076	46.536	5245	RU
+isen	Isen		48.212	12.057	5222	DE
+delta	Delta		32.355	-115.196	5180	MX
+tamontaka	Tamontaka		7.181	124.226	5166	PH
+flat river	Flat River		37.850	-90.517	5157	US
+wingate	Wingate		54.732	-1.379	5134	GB
+dairy flat	Dairy Flat		-36.667	174.650	5090	NZ
+小淀	Xiaodian	小淀	39.254	117.227	5086	CN
+ares	Arès		44.766	-1.134	5081	FR
+wapato	Wapato		46.448	-120.420	5068	US
+la esperanza	La Esperanza		-24.225	-64.838	5002	AR
+ust ishim	Ust’-Ishim		57.693	71.166	4999	RU
+east flat rock	East Flat Rock		35.280	-82.422	4995	US
+jackson	Jackson		33.295	-83.966	4983	US
+jackson	Jackson		31.509	-87.894	4967	US
+aetsa	Äetsä		61.295	22.705	4929	FI
+قصر ابو هادي	Qasr Abu Hadi	قصر ابو هادي	31.059	16.659	4890	LY
+espenau	Espenau		51.397	9.470	4876	DE
+nova esperanca do sul	Nova Esperança do Sul		-29.410	-54.828	4865	BR
+vasoldsberg	Vasoldsberg		47.016	15.558	4858	AT
+san jose el cuartel	San José el Cuartel		18.960	-99.577	4855	MX
+friville escarbotin	Friville-Escarbotin		50.086	1.546	4852	FR
+ramagiri udayagiri	Rāmagiri Udayagiri		19.160	84.143	4851	IN
+almino afonso	Almino Afonso		-6.152	-37.766	4806	BR
+sita buzaului	Sita Buzăului		45.650	26.067	4788	RO
+nai harn	Nai Harn		7.779	98.307	4767	TH
+cidade nova	Cidade Nova		-22.912	-43.200	4745	BR
+jackson	Jackson		38.349	-120.774	4649	US
+boa esperanca	Boa Esperança		-24.242	-52.789	4558	BR
+wolkersdorf im weinviertel	Wolkersdorf im Weinviertel		48.383	16.517	4555	AT
+hennchir ksar rhaleb	Hennchir Ksar Rhaleb		36.983	11.050	4547	TN
+koszecin	Koszęcin		50.634	18.841	4471	PL
+sag	Şag		45.649	21.176	4461	RO
+ustikolina	Ustikolina		43.583	18.791	4446	BA
+jacksboro	Jacksboro		33.218	-98.159	4424	US
+tolfa	Tolfa		42.150	11.932	4421	IT
+mei tung estate	Mei Tung Estate		22.333	114.190	4411	HK
+wolkenstein	Wolkenstein		50.656	13.071	4359	DE
+jack s point	Jack's Point		-45.074	168.748	4300	NZ
+paiguano	Paiguano		-30.029	-70.517	4256	CL
+طبل	Ţabl	طبل	26.757	55.726	4069	IR
+nueva esperanza	Nueva Esperanza		17.247	-92.455	4059	MX
+grayson	Grayson		38.333	-82.948	4058	US
+sint eloois winkel	Sint-Eloois-Winkel		50.876	3.181	4057	BE
+tuganay	Tuganay		7.369	125.723	4054	PH
+zhongwu	Zhongwu		22.626	113.840	4042	CN
+sogndal	Sogndal		61.229	7.097	3995	NO
+munera	Munera		39.042	-2.481	3985	ES
+sint eloois vijve	Sint-Eloois-Vijve		50.909	3.415	3953	BE
+agana heights village	Agana Heights Village		13.466	144.748	3940	GU
+iraga	Iraga		17.701	121.655	3937	PH
+logobia	Logobia		6.185	-5.789	3917	CI
+tamos	Tamos		22.220	-97.997	3883	MX
+hmt pinjore	HMT Pinjore		30.785	76.909	3873	IN
+zhongliang	Zhongliang		31.590	109.339	3861	CN
+tenjo	Tenjo		4.873	-74.144	3858	CO
+wingate	Wingate		34.984	-80.449	3854	US
+kemnay	Kemnay		57.236	-2.444	3830	GB
+espera	Espera		36.874	-5.806	3810	ES
+espejo	Espejo		37.680	-4.554	3796	ES
+jinhe	Jinhe		27.717	109.605	3790	CN
+jackson	Jackson		30.837	-91.218	3788	US
+نادر علی	Naz̧arlū	نادِر عَلی	38.180	45.913	3773	IR
+نادرلی	Naz̧arlū	نادِرلی	38.180	45.913	3773	IR
+spisske podhradie	Spišské Podhradie		49.001	20.753	3769	SK
+paso de cuarenta	Paso de Cuarenta		21.504	-101.752	3727	MX
+gistrup	Gistrup		56.994	9.991	3679	DK
+professor jamil	Professor Jamil		-17.249	-49.242	3649	BR
+logon	Logon		11.330	124.115	3644	PH
+wing cheong estate	Wing Cheong Estate		22.329	114.155	3620	HK
+wingst	Wingst		53.736	9.081	3610	DE
+barrio cuarto la loma	Barrio Cuarto (La Loma)		19.769	-99.677	3601	MX
+esperance	Esperance		47.789	-122.355	3601	US
+sins	Sins		47.193	8.394	3600	CH
+suslonger	Suslonger		56.316	48.253	3597	RU
+վերին աղտան	Gandzakar	Վերին Աղտան	40.843	45.161	3563	AM
+tiasso	Tiasso		9.711	-6.255	3550	CI
+cuartero	Cuartero		11.341	122.669	3519	PH
+les noes pres troyes	Les Noës-près-Troyes		48.304	4.046	3502	FR
+楚米	Chumi	楚米	28.234	106.833	3500	CN
+delta	Delta		39.352	-112.577	3482	US
+jacksonwald	Jacksonwald		40.325	-75.850	3393	US
+ободовка	Obodivka	Ободовка	48.405	29.247	3378	UA
+ободівка	Obodivka	Ободівка	48.405	29.247	3378	UA
+ζαγοροχωρια	Zagorochória	Ζαγοροχώρια	39.881	20.873	3374	GR
+ζαγορι	Zagorochória	Ζαγόρι	39.881	20.873	3374	GR
+puerto esperanza	Puerto Esperanza		22.769	-83.732	3331	CU
+getigne	Gétigné		47.076	-1.250	3326	FR
+cidade velha	Cidade Velha		14.915	-23.605	3319	CV
+flat rock	Flat Rock		35.271	-82.442	3313	US
+spisske vlachy	Spišské Vlachy		48.947	20.796	3313	SK
+logouata	Logouata		6.472	-5.965	3312	CI
+flateby	Flateby		59.830	11.153	3298	NO
+ustia	Ustia		47.255	29.124	3295	MD
+konczyce małe	Kończyce Małe		49.858	18.630	3294	PL
+ekeby	Ekeby		56.000	12.967	3292	SE
+gray	Gray		33.010	-83.534	3269	US
+south jacksonville	South Jacksonville		39.709	-90.228	3261	US
+esperanza	Esperanza		10.703	124.414	3251	PH
+sitagroi	Sitagroí		41.111	24.028	3240	GR
+jackson	Jackson		43.621	-94.989	3234	US
+esperanca do sul	Esperança do Sul		-27.363	-53.990	3226	BR
+grayson	Grayson		33.894	-83.956	3147	US
+delta	Delta		41.574	-84.005	3121	US
+пришиб	Pryshyb	Пришиб	47.256	35.324	3110	UA
+βελο	Vélo	Βέλο	37.976	22.760	3096	GR
+βελον	Vélo	Βέλον	37.976	22.760	3096	GR
+ancasti	Ancasti		-28.813	-65.501	3082	AR
+годобери	Godoberi	Годобери	42.627	46.119	3049	RU
+miniac morvan	Miniac-Morvan		48.514	-1.900	3045	FR
+las esperanzas	Las Esperanzas		27.742	-101.352	3029	MX
+arc les gray	Arc-lès-Gray		47.457	5.585	2986	FR
+suslovo	Suslovo		56.217	88.117	2974	RU
+cuarta brigada	Cuarta Brigada		20.622	-101.280	2973	MX
+lake delton	Lake Delton		43.601	-89.794	2967	US
+graymoor devondale	Graymoor-Devondale		38.273	-85.623	2950	US
+liuwudiancun	Liuwudiancun		24.569	118.191	2950	CN
+spissky stiavnik	Spišský Štiavnik		48.994	20.359	2949	SK
+wingham	Wingham		43.888	-81.311	2934	CA
+батьево	Batiovo	Батьево	48.364	22.399	2914	UA
+батьово	Batiovo	Батьово	48.364	22.399	2914	UA
+cuarte de huerva	Cuarte de Huerva		41.595	-0.933	2913	ES
+sint joris winge	Sint-Joris-Winge		50.904	4.875	2908	BE
+jacksonville	Jacksonville		42.313	-122.967	2883	US
+جحر الديك	Juḩr ad Dīk	جحر الديك	31.456	34.437	2880	PS
+espenhain	Espenhain		51.189	12.479	2843	DE
+novyi yarychiv	Novyi Yarychiv		49.905	24.305	2841	UA
+船越	Funagoshi	船越	36.105	133.009	2788	JP
+aresing	Aresing		48.277	12.605	2741	DE
+esperanza	Esperanza		7.492	125.728	2723	PH
+la esperanza	La Esperanza		8.210	-72.464	2718	CO
+hakuninmaa	Hakuninmaa		60.254	24.892	2708	FI
+gray summit	Gray Summit		38.490	-90.817	2701	US
+nant hpar	Nant Hpar		26.068	95.804	2679	MM
+susleni	Susleni		47.412	28.990	2669	MD
+neschwitz	Neschwitz		51.271	14.329	2653	DE
+anca	Ançã		40.272	-8.521	2625	PT
+wing	Wing		51.895	-0.720	2589	GB
+koszyce wielkie	Koszyce Wielkie		49.981	20.946	2581	PL
+coex	Coëx		46.697	-1.760	2571	FR
+la esperanza	La Esperanza		16.152	-91.869	2549	MX
+koszarawa	Koszarawa		49.645	19.401	2538	PL
+esperanza	Esperanza		20.646	-100.111	2537	MX
+buena esperanza	Buena Esperanza		-34.758	-65.254	2531	AR
+aganan	Aganan		10.783	122.533	2522	PH
+tam o shanter ridge	Tam O'Shanter Ridge		44.689	-63.527	2519	CA
+tugaya	Tugaya		7.883	124.174	2501	PH
+zhongdeng	Zhongdeng		39.591	117.353	2485	CN
+boa esperanca do iguacu	Boa Esperança do Iguaçu		-25.636	-53.212	2455	BR
+tamorong	Tamorong		17.333	120.433	2442	PH
+las esperanzas el ranchito	Las Esperanzas (El Ranchito)		23.850	-103.131	2425	MX
+akhi jahan	Ākhī Jahān		37.789	45.944	2424	IR
+grayshott	Grayshott		51.111	-0.751	2413	GB
+esperanza	Esperanza		6.498	124.667	2398	PH
+stara zhadova	Stara Zhadova		48.200	25.517	2392	UA
+ζαγορα	Zagorá	Ζαγορά	39.450	23.100	2385	GR
+قوریجان	Qūrūjān	قوریجان	37.173	46.130	2371	IR
+jackson	Jackson		37.825	-84.871	2356	US
+esperance trebuchet	Espérance Trébuchet		-20.070	57.642	2323	MU
+la esperanza	La Esperanza		17.760	-99.248	2311	MX
+san miguel espejo	San Miguel Espejo		19.095	-98.067	2267	MX
+haukivuori	Haukivuori		62.018	27.219	2256	FI
+deltana	Deltana		63.872	-145.218	2251	US
+rogue river	Rogue River		42.436	-123.172	2227	US
+bletchingley	Bletchingley		51.241	-0.100	2221	GB
+spisska stara ves	Spišská Stará Ves		49.383	20.360	2187	SK
+mielno	Mielno		54.261	16.062	2184	PL
+esperanza east	Esperanza East		17.023	121.684	2181	PH
+esperaza	Espéraza		42.935	2.221	2175	FR
+loue	Loué		47.995	-0.154	2158	FR
+jackson	Jackson		37.553	-83.384	2152	US
+vreren	Vreren		50.752	5.496	2143	BE
+esperanza	Esperanza		8.181	124.007	2141	PH
+podstrana sita	Podstrana - Sita		43.504	16.537	2130	HR
+річки	Richky	Річки	51.122	34.494	2126	UA
+nueva esperanza	Nueva Esperanza		15.267	-87.600	2120	HN
+santa cruz da esperanca	Santa Cruz da Esperança		-21.291	-47.430	2116	BR
+hauknes	Hauknes		66.283	14.067	2110	NO
+moze sur louet	Mozé-sur-Louet		47.358	-0.552	2110	FR
+nuevo sitala	Nuevo Sitalá		17.139	-92.483	2101	MX
+fasito outa	Fasito‘outa		-13.812	-171.941	2098	WS
+zhadovka	Zhadovka		53.575	46.950	2098	RU
+graysville	Graysville		33.621	-86.971	2096	US
+ma agan mikha el	Ma‘agan Mikha’el		32.555	34.916	2093	IL
+річка	Rechka	Річка	48.280	24.933	2075	UA
+tugas	Tugas		11.613	122.382	2072	PH
+leechburg	Leechburg		40.627	-79.606	2069	US
+la esperanza	La Esperanza		22.008	-100.765	2054	MX
+burns flat	Burns Flat		35.349	-99.170	2049	US
+mount jackson	Mount Jackson		38.746	-78.642	2042	US
+espelette	Espelette		43.341	-1.448	2032	FR
+la esperanza	La Esperanza		15.633	-85.767	2014	HN
+tamoowoug	Tamoowoug		16.034	97.915	2005	MM
+بستی امام دین نگر	Basti Imam Din Nagar	بستی امام دین نگر	30.411	71.995	2000	PK
+chute aux outardes	Chute-aux-Outardes		49.117	-68.399	2000	CA
+لبتگاه	Les̄gā’	لَبتگاه	34.990	48.544	1973	IR
+almirante tamandare do sul	Almirante Tamandaré do Sul		-28.114	-52.912	1969	BR
+jacksboro	Jacksboro		36.330	-84.184	1951	US
+fonzaso	Fonzaso		46.016	11.799	1947	IT
+getinge	Getinge		56.817	12.733	1909	SE
+la esperanza	La Esperanza		8.406	-82.790	1890	PA
+olsany u prostejova	Olšany u Prostějova		49.536	17.165	1867	CZ
+esperanca nova	Esperança Nova		-23.724	-53.811	1849	BR
+grayling	Grayling		44.661	-84.715	1844	US
+sauzet	Sauzet		44.604	4.821	1819	FR
+wolka niedzwiedzka	Wólka Niedźwiedzka		50.242	22.188	1800	PL
+espeland	Espeland		60.382	5.466	1793	NO
+zhongxinqiao	Zhongxinqiao		39.038	117.561	1768	CN
+koszyce	Koszyce		49.972	20.942	1763	PL
+jackson	Jackson		33.325	-81.788	1762	US
+la sidra	La Sidra		18.934	-97.080	1752	MX
+el sauz el sauz de villasenor	El Sauz (El Sauz de Villaseñor)		20.411	-100.797	1751	MX
+pampa almiron	Pampa Almirón		-26.700	-59.123	1747	AR
+sitala	Sitalá		17.024	-92.307	1738	MX
+tha meit	Tha Meit		16.464	95.870	1723	MM
+flatrock	Flatrock		47.700	-52.715	1722	CA
+dorowa mining lease	Dorowa Mining Lease		-19.067	31.750	1676	ZW
+tathra	Tathra		-36.731	149.983	1662	AU
+logonna daoulas	Logonna-Daoulas		48.321	-4.299	1659	FR
+sauze vaussais	Sauzé-Vaussais		46.134	0.107	1640	FR
+grayville	Grayville		38.258	-87.994	1626	US
+bella esperanza	Bella Esperanza		19.433	-96.866	1618	MX
+roykka	Röykkä		60.488	24.649	1614	FI
+աղիս	Aghdzk	Աղիս	40.314	44.256	1613	AM
+cuaracurio	Cuaracurio		20.061	-101.148	1605	MX
+la esperanza	La Esperanza		25.348	-108.187	1565	MX
+wingen sur moder	Wingen-sur-Moder		48.919	7.380	1563	FR
+kyperounta	Kyperoúnta		34.938	32.976	1560	CY
+اطرب	Aţrab	اطرب	36.714	53.323	1558	IR
+flat rock	Flat Rock		36.512	-80.570	1556	US
+nescopeck	Nescopeck		41.052	-76.221	1552	US
+loma de la esperanza	Loma de la Esperanza		20.659	-101.557	1541	MX
+ekeby almby	Ekeby-Almby		59.260	15.330	1531	SE
+outarville	Outarville		48.214	2.022	1521	FR
+zothe	Zothé		20.369	-99.716	1519	MX
+cactus flat	Cactus Flat		32.758	-109.716	1518	US
+espel	Espel		52.724	5.642	1515	NL
+graysville	Graysville		35.447	-85.084	1515	US
+گور ابجیر	Gūrābjīr-e Şaḩrā	گور آبجیر	37.446	49.631	1507	IR
+گور ابجیر صحرا	Gūrābjīr-e Şaḩrā	گور ابجیر صحرا	37.446	49.631	1507	IR
+wolka pełkinska	Wólka Pełkińska		50.096	22.623	1500	PL
+wolka podlesna	Wólka Podleśna		50.118	22.112	1500	PL
+el sauz	El Sauz		29.050	-106.252	1499	MX
+el sauz de abajo	El Sauz de Abajo		20.075	-102.268	1492	MX
+profitis ilias	Profítis Ilías		35.206	25.100	1482	GR
+logovskoye	Logovskoye		53.494	84.202	1473	RU
+minieri	Minieri		44.984	25.761	1470	RO
+krasnyy profintern	Krasnyy Profintern		57.745	40.435	1468	RU
+san jose cuaro	San José Cuaro		19.988	-101.252	1463	MX
+la esperanza	La Esperanza		19.682	-99.515	1458	MX
+jackson center	Jackson Center		40.439	-84.040	1453	US
+wolka tanewska	Wólka Tanewska		50.500	22.261	1453	PL
+la esperanza	La Esperanza		25.566	-103.280	1447	MX
+bletterans	Bletterans		46.747	5.454	1427	FR
+la esperanza	La Esperanza		19.825	-99.557	1421	MX
+mielkendorf	Mielkendorf		54.283	10.041	1414	DE
+магинск	Maginsk	Магинск	55.763	56.966	1404	RU
+flatonia	Flatonia		29.688	-97.109	1401	US
+yoqneam	Yoqneam		32.655	35.114	1398	IL
+wingrave	Wingrave		51.865	-0.742	1389	GB
+jack	Jack		31.574	-86.000	1379	US
+caspoggio	Caspoggio		46.264	9.862	1375	IT
+כפר ראש הנקרה	Kfar Rosh HaNiqra	כפר ראש הנקרה	33.086	35.116	1363	IL
+ust isha	Ust’-Isha		52.182	85.968	1362	RU
+mielan	Miélan		43.429	0.308	1360	FR
+zhongfang	Zhongfang		27.411	109.932	1360	CN
+ust izhora	Ust’-Izhora		59.812	30.581	1354	RU
+spisic bukovica	Špišić-Bukovica		45.857	17.299	1346	HR
+zdorivka	Zdorivka		50.199	30.253	1340	UA
+річки	Richky	Річки	50.277	23.647	1319	UA
+le minihic sur rance	Le Minihic-sur-Rance		48.577	-2.012	1303	FR
+wingham	Wingham		51.272	1.215	1303	GB
+лавки	Lavky	Лавки	48.479	22.695	1299	UA
+ancaster	Ancaster		52.983	-0.536	1294	GB
+west leechburg	West Leechburg		40.622	-79.613	1294	US
+enigma	Enigma		31.413	-83.329	1293	US
+al midyah	Al Midyah		31.936	35.005	1284	PS
+aurukun	Aurukun		-13.356	141.727	1282	AU
+maapi	Maapi		-22.758	27.350	1275	BW
+logovardi	Logovardi		41.031	21.410	1272	MK
+ahuacatitlan cuarto y quinto cuartel	Ahuacatitlán Cuarto y Quinto Cuartel		19.962	-99.987	1269	MX
+kemnitz	Kemnitz		54.077	13.535	1253	DE
+el espejo	El Espejo		20.440	-100.556	1247	MX
+zhadove	Zhadove		52.053	32.692	1246	UA
+wingerode	Wingerode		51.390	10.240	1243	DE
+la esperanza	La Esperanza		20.055	-102.411	1225	MX
+profitis ilias	Profítis Ilías		40.814	22.162	1225	GR
+minier	Minier		40.434	-89.313	1224	US
+قروق	Qorūq	قروق	37.829	48.958	1223	IR
+gray	Gray		36.420	-82.477	1222	US
+zhongshang garden	Zhongshang Garden		22.555	113.900	1203	CN
+radowo małe	Radowo Małe		53.666	15.448	1200	PL
+jackpot	Jackpot		41.983	-114.675	1195	US
+logouale	Logoualé		7.237	-7.779	1195	CI
+saint marcel les sauzet	Saint-Marcel-lès-Sauzet		44.598	4.805	1188	FR
+jenlain	Jenlain		50.312	3.629	1184	FR
+zhongfang	Zhongfang		26.601	119.426	1180	CN
+la esperanza granjas familiares	La Esperanza [Granjas Familiares]		32.463	-117.105	1173	MX
+profesor roberto barrios	Profesor Roberto Barrios		17.326	-91.926	1173	MX
+sauz de calera	Sauz de Calera		22.867	-102.188	1166	MX
+eyvigues et eybenes	Eyvigues-et-Eybènes		44.933	1.350	1164	FR
+esperanza	Esperanza		17.175	-89.044	1162	BZ
+brijesce	Briješće		45.524	18.627	1153	HR
+jacks hill	Jacks Hill		17.109	-61.863	1151	AG
+san martin esperilla	San Martín Esperilla		18.732	-97.547	1149	MX
+金竹乡	Jinzhu	金竹乡	29.961	108.459	1145	CN
+salignac eyvigues	Salignac-Eyvigues		44.975	1.324	1141	FR
+gray la ville	Gray-la-Ville		47.439	5.573	1133	FR
+tenjay	Tenjay		19.807	-99.553	1131	MX
+minihy treguier	Minihy-Tréguier		48.775	-3.229	1128	FR
+بندر مغویه	Moghūyeh	بندر مغویه	26.605	54.509	1125	IR
+مغویه	Moghūyeh	مغویه	26.605	54.509	1125	IR
+lone jack	Lone Jack		38.871	-94.174	1124	US
+deltaville	Deltaville		37.555	-76.337	1119	US
+wingersheim	Wingersheim		48.721	7.635	1119	FR
+mieleras	Mieleras		25.399	-103.267	1116	MX
+meitzendorf	Meitzendorf		52.213	11.562	1113	DE
+ifou	Ifou		7.243	-3.015	1112	CI
+zhongzhai	Zhongzhai		27.195	109.269	1110	CN
+olsany	Olšany		49.965	16.859	1108	CZ
+ministro ramos mexia	Ministro Ramos Mexía		-40.507	-67.261	1101	AR
+sauze d oulx	Sauze d'Oulx		45.027	6.861	1096	IT
+grizzly flats	Grizzly Flats		38.636	-120.527	1093	US
+wolken	Wolken		50.333	7.467	1093	DE
+esperanza	Esperanza		18.097	-65.471	1092	PR
+south wingfield	South Wingfield		53.096	-1.440	1088	GB
+շահալի	Vahagni	Շահալի	40.907	44.609	1081	AM
+kawlchaw e	Kawlchaw ?E?		22.402	92.952	1071	IN
+la presita segundo cuartel	La Presita Segundo Cuartel		20.163	-99.873	1070	MX
+ash flat	Ash Flat		36.224	-91.608	1064	US
+wolkrange	Wolkrange		49.629	5.799	1060	BE
+el salto de espejo	El Salto de Espejo		20.450	-100.506	1052	MX
+fonz	Fonz		42.010	0.259	1050	ES
+mielen boven aalst	Mielen-boven-Aalst		50.756	5.214	1047	BE
+cuartel la mesa el asoleadero	Cuartel la Mesa (El Asoleadero)		19.570	-100.287	1034	MX
+ony tabre	Ony-Tabré		6.180	-5.959	1033	CI
+la esperanza	La Esperanza		15.451	-93.163	1031	MX
+la esperanza el zapotal	La Esperanza (El Zapotal)		15.449	-93.164	1031	MX
+wingatui	Wingatui		-45.883	170.383	1030	NZ
+cuareim	Cuareim		-30.225	-57.568	1025	UY
+pfetterhouse	Pfetterhouse		47.501	7.166	1020	FR
+cuto de la esperanza	Cuto de la Esperanza		19.731	-101.340	1019	MX
+brijest	Brijest		45.521	18.672	1005	HR
+צפורי	Tsippori	צפורי	32.745	35.280	1002	IL
+пришиб	Pryshyb	Пришиб	49.048	33.729	997	UA
+ancarano	Ancarano		42.838	13.747	946	IT
+mieleszyn	Mieleszyn		52.669	17.498	921	PL
+esperia	Esperia		41.382	13.685	903	IT
+шахове	Shakhove	Шахове	48.460	37.350	899	UA
+шахово	Shakhove	Шахово	48.460	37.350	899	UA
+torre d arese	Torre d'Arese		45.243	9.317	888	IT
+sitabamba	Sitabamba		-8.023	-77.732	867	PE
+sag	Sâg		47.075	22.781	851	RO
+ustica	Ustica		38.710	13.193	819	IT
+tarłow	Tarłów		51.002	21.715	790	PL
+espeluy	Espelúy		38.032	-3.863	771	ES
+lasino	Lasino		46.024	10.984	688	IT
+casperia	Casperia		42.339	12.670	613	IT
+oencia	Oencia		42.548	-6.969	579	ES
+lasinja	Lasinja		45.528	15.859	542	HR
+jackson	Jackson		36.390	-77.421	481	US
+sitajara	Sitajara		-17.376	-70.134	451	PE
+munebrega	Munébrega		41.252	-1.706	436	ES
+flattach	Flattach		46.939	13.134	368	AT
+arauzo de miel	Arauzo de Miel		41.859	-3.388	354	ES
+sinsicap	Sinsicap		-7.852	-78.756	327	PE
+areso	Areso		43.082	-1.952	298	ES
+espeja	Espeja		40.566	-6.716	272	ES
+almisera	Almiserà		38.917	-0.283	262	ES
+espeja de san marcelino	Espeja de San Marcelino		41.802	-3.222	237	ES
+ares del maestre	Ares del Maestre		40.457	-0.133	227	ES
+osidda	Osidda		40.524	9.221	221	IT
+flatschach	Flatschach		47.217	14.750	205	AT
+espejon	Espejón		41.830	-3.259	200	ES
+zelbio	Zelbio		45.905	9.181	181	IT
+la esperanza	La Esperanza		-6.593	-78.895	179	PE
+fonzaleche	Fonzaleche		42.581	-3.012	163	ES
+gistain	Gistaín		42.591	0.335	158	ES
+riumors	Riumors		42.227	3.042	154	ES
+la miel	La Miel		7.560	-80.327	102	PA
+caspuenas	Caspueñas		40.695	-2.979	96	ES
+sauze di cesana	Sauze di Cesana		44.941	6.860	65	IT
+cidamon	Cidamón		42.495	-2.878	33	ES

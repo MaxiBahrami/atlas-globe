@@ -1,0 +1,905 @@
+ATWN-SMALL	1	9
+dursley	Dursley		51.681	-2.353	14992	GB
+aikou	Aikou		28.329	108.803	14956	CN
+san nicolas de bari	San Nicolás de Bari		22.784	-81.913	14914	CU
+zubin potok	Zubin Potok		42.914	20.690	14900	XK
+new bongaigaon railway colony	New Bongaigaon Railway Colony		26.477	90.536	14896	IN
+palanisettipatti	Palanisettipatti		10.000	77.464	14879	IN
+diancun	Diancun		33.771	105.818	14852	CN
+kunjanpalaiyam	Kunjānpālaiyam		11.586	77.801	14834	IN
+mineral wells	Mineral Wells		32.808	-98.113	14754	US
+cinnaminson	Cinnaminson		39.997	-74.993	14646	US
+bariarpur	Bariārpur		25.288	86.576	14595	IN
+jejuri	Jejūri		18.277	74.160	14515	IN
+niedernhausen	Niedernhausen		50.163	8.313	14494	DE
+niederzier	Niederzier		50.883	6.467	14363	DE
+永兴场	Yongrong	永兴场	29.339	105.658	14305	CN
+razan	Razan		35.386	49.033	14275	IR
+nina rodrigues	Nina Rodrigues		-3.466	-43.905	14176	BR
+barillas	Barillas		15.804	-91.316	14100	GT
+شهرک احمد اباد مستوفی	Aḥmad Ābād Mostūfī	شهرک احمد آباد مستوفی	35.640	51.213	14077	IR
+dianra village	Dianra-Village		8.764	-6.244	14028	CI
+araruna	Araruna		-23.932	-52.496	14000	BR
+azevedo	Azevedo		41.150	-8.567	14000	PT
+new barnet	New Barnet		51.650	-0.175	14000	GB
+sungai pelek new village	Sungai Pelek New Village		2.650	101.700	13829	MY
+kunjatturu	Kunjatturu		12.747	74.888	13633	IN
+cesate	Cesate		45.596	9.076	13531	IT
+dungas	Dungas		13.062	9.343	13351	NE
+huron	Huron		44.363	-98.214	13313	US
+গনদই	Gandai	গানদাই	21.667	81.100	13278	IN
+diangobo	Diangobo		6.146	-3.642	13205	CI
+mogeiro	Mogeiro		-7.299	-35.479	13178	BR
+恰尔巴格	Qia'erbage	恰尔巴格	38.342	77.305	12972	CN
+tierra amarilla	Tierra Amarilla		-27.466	-70.263	12898	CL
+new baltimore	New Baltimore		42.681	-82.737	12354	US
+crystal palace	Crystal Palace		51.419	-0.079	12255	GB
+kasumkent	Kasumkent		41.677	48.152	12225	RU
+arara	Arara		-6.828	-35.758	12212	BR
+wells branch	Wells Branch		30.446	-97.679	12120	US
+dungannon	Dungannon		54.503	-6.767	11935	GB
+mamqan	Mamqān		37.843	45.976	11892	IR
+північне	Pivnichne	Північне	48.398	37.909	11747	UA
+tierra colorada	Tierra Colorada		17.165	-99.526	11540	MX
+byram	Byram		32.179	-90.245	11509	US
+boldesti scaeni	Boldeşti-Scăeni		45.033	26.033	11460	RO
+rey bouba	Rey Bouba		8.672	14.179	11454	CM
+lexeiba un	Lexeiba Un		16.225	-13.141	11417	MR
+дрезна	Drezna	Дрезна	55.742	38.848	11386	RU
+дрезна балһсн	Drezna	Дрезна балһсн	55.742	38.848	11386	RU
+पदवयल	Puduvayal	पुदुवयल	10.103	78.846	11284	IN
+the wharf	The Wharf		38.879	-77.025	11274	US
+wells	Wells		51.208	-2.649	11145	GB
+চইযর	Cheyyur	চেইয়ুর	12.349	80.003	11060	IN
+san juan cotzal	San Juan Cotzal		15.434	-91.035	11046	GT
+ararenda	Ararendá		-4.753	-40.833	10959	BR
+assie koumassi	Assié koumassi		6.770	-4.290	10856	CI
+仙女湖	Sanba	仙女湖	29.672	107.758	10791	CN
+kenzhe	Kenzhe		43.499	43.554	10636	RU
+анат мактама	Nizhnyaya Maktama	Анат Мактама	54.864	52.428	10600	RU
+нижня мактама	Nizhnyaya Maktama	Нижня Мактама	54.864	52.428	10600	RU
+нижняя мактама	Nizhnyaya Maktama	Нижняя Мактама	54.864	52.428	10600	RU
+ніжняя мактама	Nizhnyaya Maktama	Ніжняя Мактама	54.864	52.428	10600	RU
+түбән мактама	Nizhnyaya Maktama	Түбән Мактама	54.864	52.428	10600	RU
+al burikent	Al’burikent		42.974	47.471	10591	RU
+san cesareo	San Cesareo		41.821	12.804	10529	IT
+palamedu	Pālamedu		10.105	78.113	10493	IN
+palatka	Palatka		29.649	-81.638	10390	US
+newberry	Newberry		34.275	-81.619	10331	US
+bolekhiv	Bolekhiv		49.065	23.860	10259	UA
+lancaster	Lancaster		42.901	-78.670	10258	US
+khaira bari	Khaira Bari		26.511	90.969	10210	IN
+pototan	Pototan		10.944	122.635	10195	PH
+potosi	Potosí		0.807	-77.572	10186	CO
+wells beach station	Wells Beach Station		43.324	-70.591	10162	US
+wellawaya	Wellawaya		6.737	81.103	10000	LK
+cuesmes	Cuesmes		50.436	3.923	9992	BE
+south huron	South Huron		43.317	-81.516	9982	CA
+ζεφυρι	Zefyri	Ζεφύρι	38.066	23.717	9901	GR
+асламбековское	Sernovodsk	Асламбековское	43.313	45.160	9882	RU
+асланбек	Sernovodsk	Асланбек	43.313	45.160	9882	RU
+kirby muxloe	Kirby Muxloe		52.630	-1.228	9712	GB
+чавуси	Chausy	Чавуси	53.807	30.966	9690	BY
+чавусы	Chausy	Чавусы	53.807	30.966	9690	BY
+白石洲	Baishizhou	白石洲	22.537	113.962	9650	CN
+palangue	Palangue		14.284	120.811	9567	PH
+润溪	Runxi	润溪	29.080	107.918	9441	CN
+သၼဝ ဝင	Hsenwi	သႅၼ်ဝီ၊ ဝဵင်း	23.303	97.966	9392	MM
+manaure balcon del cesar	Manaure Balcón del Cesar		10.393	-73.032	9313	CO
+palauli	Palauli		-13.759	-172.299	9300	WS
+huron east	Huron East		43.617	-81.300	9264	CA
+sannicandro di bari	Sannicandro di Bari		41.000	16.797	9261	IT
+finike	Finike		36.295	30.141	9250	TR
+askarovo	Askarovo		53.333	58.517	9208	RU
+firuraq	Fīrūraq		38.580	44.836	9190	IR
+zavety il icha	Zavety Il’icha		49.035	140.259	9144	RU
+kenzingen	Kenzingen		48.196	7.770	9095	DE
+palampas	Palampas		10.525	123.421	9037	PH
+steinheim am albuch	Steinheim am Albuch		48.691	10.064	9013	DE
+mburucuya	Mburucuyá		-28.045	-58.228	9012	AR
+sæby	Sæby		57.332	10.523	9012	DK
+みなとみらい	Minatomirai	みなとみらい	35.460	139.630	8975	JP
+lancaster	Lancaster		34.720	-80.771	8956	US
+barigarh	Bārīgarh		25.232	80.035	8918	IN
+今帰仁村	Nakijin	今帰仁村	26.676	127.972	8894	JP
+new batu batu	New Batu Batu		5.067	119.883	8881	PH
+opole lubelskie	Opole Lubelskie		51.148	21.969	8780	PL
+桥梓	Qiaozi	桥梓	29.412	108.391	8773	CN
+nor kharberd	Nor Kharberd		40.092	44.481	8766	AM
+firuzabad	Fīrūzābād		35.545	51.484	8756	IR
+wharton	Wharton		29.312	-96.103	8726	US
+anina	Anina		45.079	21.857	8689	RO
+newbury park	Newbury Park		51.578	0.093	8617	GB
+raholt	Råholt		60.275	11.179	8593	NO
+des peres	Des Peres		38.601	-90.433	8572	US
+palari	Palāri		21.536	82.159	8567	IN
+ararica	Araricá		-29.614	-50.925	8525	BR
+nieder olm	Nieder-Olm		49.912	8.205	8511	DE
+ararat	Ararat		-37.285	142.927	8500	AU
+adeta	Adéta		7.133	0.733	8499	TG
+cesa	Cesa		40.963	14.231	8496	IT
+new basford	New Basford		52.973	-1.166	8371	GB
+palazzolo acreide	Palazzolo Acreide		37.063	14.906	8357	IT
+palapag	Palapag		12.546	125.115	8342	PH
+potoci	Potoci		43.410	17.879	8312	BA
+ararat village	Ararat village		39.832	44.705	8287	AM
+ділятин	Delyatyn	Ділятин	48.525	24.626	8276	UA
+俵口	Biaokou	俵口	39.325	117.554	8120	CN
+new baltimore	New Baltimore		38.767	-77.728	8119	US
+theobroma	Theobroma		-10.239	-62.358	8113	BR
+دهب	Dahab	دهب	28.482	34.495	8000	EG
+мурыгино	Murygino	Мурыгино	58.738	49.458	7996	RU
+wellington	Wellington		37.265	-97.372	7987	US
+niederwerrn	Niederwerrn		50.061	10.183	7974	DE
+barika chuburi	Barika Chuburi		26.636	92.809	7911	IN
+lanchyn	Lanchyn		48.552	24.749	7855	UA
+wellington	Wellington		40.704	-105.009	7807	US
+بيت لقيا	Bayt Liqyā	بيت لقيا	31.870	35.065	7795	PS
+krutinka	Krutinka		56.006	71.508	7752	RU
+північне	Severnyy	Північне	50.675	36.559	7752	RU
+santa maria de palautordera	Santa Maria de Palautordera		41.694	2.446	7739	ES
+santa maria degli angeli	Santa Maria degli Angeli		43.057	12.575	7719	IT
+west kirby	West Kirby		53.373	-3.184	7680	GB
+baringo	Baringo		0.467	35.967	7656	KE
+barili	Barili		10.115	123.510	7588	PH
+hinojosa del duque	Hinojosa del Duque		38.501	-5.147	7555	ES
+dungarvan	Dungarvan		52.088	-7.625	7551	IE
+lanco	Lanco		-39.452	-72.771	7550	CL
+韩家墅	Hanjiashu	韩家墅	39.188	117.073	7533	CN
+lancaster	Lancaster		42.456	-71.673	7509	US
+gnipi	Gnipi		5.669	-6.644	7478	CI
+santa cruz do arari	Santa Cruz do Arari		-0.663	-49.175	7445	BR
+palakurthy	Palakurthy		18.717	79.381	7380	IN
+vadghar	Vadghar		18.983	73.104	7341	IN
+niedergorsdorf	Niedergörsdorf		51.979	12.985	7197	DE
+palagianello	Palagianello		40.609	16.978	7195	IT
+wellinghofen	Wellinghofen		51.469	7.490	7160	DE
+diangbanasso	Diangbanasso		9.082	-4.641	7080	CI
+palachaurai	Pālāchaurai		22.200	78.659	7061	IN
+san cesario di lecce	San Cesario di Lecce		40.302	18.161	7036	IT
+lancon provence	Lançon-Provence		43.593	5.128	7031	FR
+мурына	Murino	Мурына	60.048	30.452	7023	RU
+huron	Huron		41.395	-82.555	7022	US
+dianoufla	Dianoufla		6.799	-6.014	6971	CI
+huron	Huron		36.203	-120.103	6836	US
+wellen	Wellen		50.841	5.339	6804	BE
+malaya purga	Malaya Purga		56.557	53.004	6803	RU
+cot	Cot		9.895	-83.874	6784	CR
+krutaya gorka	Krutaya Gorka		55.365	73.223	6779	RU
+zavetnoye	Zavetnoye		47.119	43.889	6711	RU
+rheurdt	Rheurdt		51.467	6.467	6669	DE
+小南海镇	Xiaonanhai	小南海镇	29.661	108.763	6662	CN
+wharton	Wharton		40.893	-74.582	6613	US
+le rheu	Le Rheu		48.102	-1.796	6601	FR
+diangobo	Diangobo		6.566	-3.337	6599	CI
+sammichele di bari	Sammichele di Bari		40.887	16.949	6578	IT
+cesano	Cesano		42.074	12.337	6549	IT
+п ята рота	Pryvillia	П'ята рота	49.006	38.299	6520	UA
+newbridge	Newbridge		51.667	-3.133	6509	GB
+san zenone degli ezzelini	San Zenone degli Ezzelini		45.780	11.837	6506	IT
+new brighton	New Brighton		-43.517	172.733	6480	NZ
+شهرک سلمان فارسی	Shahrak-e Salmān Fārsī	شهرک سلمان فارسی	32.202	48.281	6418	IR
+newbiggin by the sea	Newbiggin-by-the-Sea		55.185	-1.515	6308	GB
+hesla	Hesla		24.063	85.879	6286	IN
+dungamal	Dungamal		19.680	85.182	6271	IN
+lanchkhuti	Lanchkhuti		42.087	42.036	6214	GE
+saham al kaffarat	Saḩam al Kaffārāt		32.698	35.774	6203	JO
+albunol	Albuñol		36.792	-3.205	6157	ES
+theodore	Theodore		30.548	-88.175	6130	US
+dungarpur	Dungarpur		21.288	71.756	6105	IN
+dianambroufla	Dianambroufla		6.658	-5.623	6077	CI
+los ranchos de albuquerque	Los Ranchos de Albuquerque		35.162	-106.643	6063	US
+palavas les flots	Palavas-les-Flots		43.530	3.930	6055	FR
+wellesbourne mountford	Wellesbourne Mountford		52.192	-1.610	6007	GB
+niedereschach	Niedereschach		48.133	8.533	6004	DE
+burley in wharfedale	Burley in Wharfedale		53.910	-1.758	5996	GB
+saint cesaire	Saint-Césaire		45.409	-73.001	5972	CA
+le palais sur vienne	Le Palais-sur-Vienne		45.864	1.323	5944	FR
+aninoasa	Aninoasa		44.967	25.433	5907	RO
+new brighton	New Brighton		40.730	-80.310	5891	US
+firuzeh	Fīrūzeh		37.598	58.791	5884	IR
+wellesbourne	Wellesbourne		52.197	-1.591	5849	GB
+lancusi penta bolano	Lancusi-Penta-Bolano		40.761	14.785	5839	IT
+tierp	Tierp		60.343	17.518	5826	SE
+koumoudji	Koumoudji		6.644	-5.637	5773	CI
+بيت ليد	Bayt Līd	بيت ليد	32.261	35.132	5740	PS
+palamas	Palamás		39.467	22.083	5719	GR
+niedenstein	Niedenstein		51.233	9.310	5702	DE
+piana degli albanesi	Piana degli Albanesi		37.994	13.285	5651	IT
+despenaderos	Despeñaderos		-31.814	-64.295	5645	AR
+alburquerque	Alburquerque		39.221	-7.002	5619	ES
+potomac mills	Potomac Mills		38.646	-77.294	5614	US
+motilla del palancar	Motilla del Palancar		39.567	-1.883	5607	ES
+newberry	Newberry		29.646	-82.606	5564	US
+остер	Oster	Остер	50.950	30.877	5564	UA
+niederaula	Niederaula		50.800	9.600	5526	DE
+scaer	Scaër		48.027	-3.703	5525	FR
+niederstetten	Niederstetten		49.400	9.919	5496	DE
+wellston	Wellston		39.123	-82.533	5494	US
+bourbon lancy	Bourbon-Lancy		46.622	3.770	5484	FR
+մարալիկ	Maralik	Մարալիկ	40.576	43.871	5462	AM
+上大槽	Baiyun	上大槽	29.313	107.418	5457	CN
+barua bari gaon	Barua Bari Gaon		26.118	91.966	5444	IN
+barique	Barique		-8.833	126.067	5438	TL
+albury	Albury		-36.075	146.924	5323	AU
+llandrindod wells	Llandrindod Wells		52.242	-3.379	5309	GB
+indian wells	Indian Wells		33.718	-116.343	5289	US
+tierra nueva	Tierra Nueva		21.669	-100.573	5261	MX
+potosi	Potosí		11.494	-85.857	5222	NI
+niederwiesa	Niederwiesa		50.867	13.017	5221	DE
+niederwenigern	Niederwenigern		51.404	7.139	5200	DE
+firuzan	Fīrūzān		34.361	48.115	5173	IR
+dursunlu	Dursunlu		36.167	36.158	5147	TR
+diano marina	Diano Marina		43.911	8.080	5130	IT
+qumaym	Qumaym		32.572	35.735	5111	JO
+hanwell	Hanwell		45.883	-66.769	5108	CA
+dioulabougou boleko	Dioulabougou-Boléko		5.354	-5.170	5102	CI
+гошча	Hoshcha	Гошча	50.602	26.681	5084	UA
+eckersdorf	Eckersdorf		50.029	11.396	5071	DE
+new burlington	New Burlington		39.260	-84.557	5069	US
+dungarpur	Dungarpur		21.445	70.494	5039	IN
+niederfischbach	Niederfischbach		50.850	7.867	5035	DE
+baric	Barič		44.651	20.259	5033	RS
+la cuesta	La Cuesta		41.083	-3.960	5000	ES
+pototano	Pototano		-8.413	117.481	5000	ID
+aninoasa	Aninoasa		45.409	23.315	4998	RO
+albuera	Albuera		10.916	124.695	4968	PH
+potoru	Potoru		7.506	-11.479	4937	SL
+new boston	New Boston		42.976	-71.694	4934	US
+agioi theodoroi	Ágioi Theódoroi		37.927	23.142	4934	GR
+palasbari	Palāsbāri		26.124	91.540	4925	IN
+niederstotzingen	Niederstotzingen		48.541	10.235	4920	DE
+palazzo san gervasio	Palazzo San Gervasio		40.932	15.981	4917	IT
+wellington	Wellington		41.169	-82.218	4852	US
+leshukonskoye	Leshukonskoye		64.900	45.762	4813	RU
+niedernberg	Niedernberg		49.912	9.137	4793	DE
+pac miau	Pác Miầu		22.830	105.493	4793	VN
+dunguan	Dunguan		6.950	124.861	4774	PH
+wellsville	Wellsville		42.876	-74.272	4753	US
+dianzi	Dianzi		34.631	103.665	4722	CN
+welle	Welle		50.899	4.056	4722	BE
+hıdırlı	Hıdırlı		36.932	35.318	4718	TR
+palali	Palali		14.306	122.486	4703	PH
+new boston	New Boston		33.460	-94.415	4688	US
+palacios	Palacios		28.708	-96.217	4634	US
+niederbronn les bains	Niederbronn-les-Bains		48.952	7.643	4609	FR
+peleduy	Peleduy		59.629	112.741	4556	RU
+palatka	Palatka		60.101	150.934	4534	RU
+wellsville	Wellsville		42.122	-77.948	4533	US
+tecpatan	Tecpatán		17.135	-93.310	4530	MX
+mogente	Mogente		38.876	-0.751	4514	ES
+zavetnyy	Zavetnyy		44.932	41.137	4486	RU
+hesla	Heslā		23.621	85.280	4451	IN
+vezin le coquet	Vezin-le-Coquet		48.119	-1.756	4416	FR
+曲瓦	Quwa	曲瓦	33.919	103.993	4370	CN
+koumibara	Koumibara		36.056	138.478	4353	JP
+theog	Theog		31.122	77.358	4353	IN
+dianzi	Dianzi		33.220	105.501	4334	CN
+niederau	Niederau		51.177	13.546	4334	DE
+san rafael pie de la cuesta	San Rafael Pie de la Cuesta		14.931	-91.914	4320	GT
+niederndodeleben	Niederndodeleben		52.134	11.501	4307	DE
+krutikha	Krutikha		53.960	81.210	4294	RU
+aninoasa	Aninoasa		44.750	23.483	4288	RO
+niederbachem	Niederbachem		50.646	7.180	4276	DE
+bariano	Bariano		45.513	9.704	4263	IT
+могзон	Mogzon	Могзон	51.742	111.969	4262	RU
+porto cesareo	Porto Cesareo		40.262	17.899	4258	IT
+west newbury	West Newbury		42.801	-70.990	4221	US
+bouboury	Bouboury		5.339	-4.460	4218	CI
+palarikovo	Palárikovo		48.044	18.072	4176	SK
+barichara	Barichara		6.636	-73.223	4149	CO
+byram	Byram		41.004	-73.654	4146	US
+niedernhall	Niedernhall		49.295	9.616	4132	DE
+palampur	Pālampur		32.115	76.557	4131	IN
+orbaff	Orbaff		5.402	-4.414	4124	CI
+vrasene	Vrasene		51.221	4.191	4097	BE
+wellington	Wellington		-32.556	148.945	4075	AU
+viejo daan banua	Viejo Daan Banua		10.904	123.060	4036	PH
+santa maria nenetzintla	Santa María Nenetzintla		19.054	-97.967	4024	MX
+niederlenz	Niederlenz		47.401	8.176	4022	CH
+paladina	Paladina		45.731	9.606	3982	IT
+villeneuve de la raho	Villeneuve-de-la-Raho		42.637	2.917	3973	FR
+おこっへ	Okoppe	おこっぺ	44.469	143.120	3963	JP
+cuesta blanca	Cuesta Blanca		18.845	-97.468	3946	MX
+tierce	Tiercé		47.616	-0.468	3936	FR
+zavetnoye	Zavetnoye		44.749	41.599	3932	RU
+lunca banului	Lunca Banului		46.595	28.168	3931	RO
+lokvine	Lokvine		44.205	17.857	3928	BA
+cattolica eraclea	Cattolica Eraclea		37.441	13.393	3909	IT
+hinojos	Hinojos		37.292	-6.379	3909	ES
+niedrzwica duza	Niedrzwica Duża		51.115	22.389	3900	PL
+lancaster	Lancaster		37.620	-84.578	3864	US
+niederbipp	Niederbipp		47.272	7.696	3862	CH
+tenbury wells	Tenbury Wells		52.311	-2.596	3849	GB
+niedergosgen	Niedergösgen		47.372	7.988	3847	CH
+new baclayon	New Baclayon		6.584	125.369	3804	PH
+лази	Lazy	Лази	48.055	23.624	3801	UA
+tarnow opolski	Tarnów Opolski		50.576	18.084	3800	PL
+palairos	Pálairos		38.783	20.882	3799	GR
+baricella	Baricella		44.648	11.538	3783	IT
+lancaster	Lancaster		42.847	-90.711	3778	US
+new bohol	New Bohol		7.523	125.836	3749	PH
+tierra verde	Tierra Verde		27.692	-82.723	3721	US
+barira	Barira		7.487	124.299	3717	PH
+san juan cotzocon	San Juan Cotzocón		17.164	-95.783	3700	MX
+barice	Barice		44.541	18.481	3697	BA
+palacaguina	Palacagüina		13.456	-86.406	3678	NI
+palana	Palana		59.084	159.956	3671	RU
+kamiani potoky	Kamiani Potoky		48.979	33.527	3662	UA
+niederurnen	Niederurnen		47.126	9.054	3657	CH
+hinokage	Hinokage		32.650	131.400	3656	JP
+nea palatia	Néa Palátia		38.319	23.796	3656	GR
+saint palais sur mer	Saint-Palais-sur-Mer		45.643	-1.088	3656	FR
+wellsville	Wellsville		41.639	-111.934	3650	US
+anin	‘Anīn		32.503	35.167	3647	PS
+niederglatt	Niederglatt		47.491	8.500	3632	CH
+finis	Finiş		46.633	22.317	3624	RO
+dianalund	Dianalund		55.531	11.492	3605	DK
+niederaichbach	Niederaichbach		48.600	12.317	3602	DE
+zavet	Zavet		43.760	26.681	3589	BG
+arundel	Arundel		43.383	-70.478	3571	US
+lanchester	Lanchester		54.821	-1.743	3543	GB
+bariyar	Bariyār		32.064	75.435	3520	IN
+lokve	Lokve		45.152	21.031	3511	RS
+fubao	Fubao		28.769	106.077	3500	CN
+kaff al jaa	Kaff al-Jaa		35.086	36.206	3500	SY
+skui	Skui		59.927	10.447	3487	NO
+فارسيان	Fārsīyān	فارسيان	36.160	49.934	3473	IR
+opol	Opol		8.521	124.571	3468	PH
+niederorschel	Niederorschel		51.372	10.424	3453	DE
+den dungen	Den Dungen		51.665	5.372	3450	NL
+albuixech	Albuixech		39.550	-0.317	3443	ES
+tierra fria	Tierra Fría		20.461	-101.040	3415	MX
+wellsville	Wellsville		40.603	-80.649	3410	US
+palahanan uno	Palahanan Uno		13.831	121.356	3404	PH
+gawers	Gäwers		37.794	58.727	3396	TM
+new buildings	New Buildings		54.960	-7.356	3381	GB
+bari sardo	Bari Sardo		39.841	9.646	3374	IT
+nieder florstadt	Nieder-Florstadt		50.316	8.862	3359	DE
+palanit	Palanit		12.321	124.343	3358	PH
+dungiven	Dungiven		54.933	-6.917	3346	GB
+newbern	Newbern		36.113	-89.262	3336	US
+aninoasa	Aninoasa		45.183	24.933	3334	RO
+carobbio degli angeli	Carobbio degli Angeli		45.665	9.829	3317	IT
+new baden	New Baden		38.535	-89.701	3313	US
+hrusovany nad jevisovkou	Hrušovany nad Jevišovkou		48.830	16.403	3309	CZ
+niedersachswerfen	Niedersachswerfen		51.551	10.766	3301	DE
+wellsboro	Wellsboro		41.749	-77.301	3290	US
+pofadder	Pofadder		-29.128	19.395	3287	ZA
+arundel	Arundel		50.854	-0.554	3285	GB
+newburgh	Newburgh		37.944	-87.405	3277	US
+askam in furness	Askam in Furness		54.187	-3.205	3274	GB
+nieuwe niedorp	Nieuwe Niedorp		52.740	4.899	3265	NL
+wellesley	Wellesley		43.477	-80.762	3246	CA
+вільхівці лази	Vilkhivtsi-Lazy	Вільхівці-Лази	48.128	23.692	3215	UA
+cuesta blanca	Cuesta Blanca		-31.487	-64.572	3200	AR
+dian ay	Dian-ay		10.833	123.550	3195	PH
+san cesario sul panaro	San Cesario sul Panaro		44.564	11.035	3193	IT
+purgen	Pürgen		48.025	10.922	3186	DE
+dungon	Dungon		11.720	122.316	3181	PH
+catterick	Catterick		54.375	-1.633	3155	GB
+s p in palazzi	S.P. in Palazzi		43.328	10.509	3141	IT
+vezirhan	Vezirhan		40.245	30.020	3123	TR
+lancara	Láncara		42.864	-7.337	3121	ES
+wellendingen	Wellendingen		48.147	8.704	3117	DE
+diana malari	Diana Malari		12.848	-15.250	3066	SN
+palanca	Palanca		46.533	26.117	3065	RO
+koumac	Koumac		-20.567	164.283	3060	NC
+bad teinach zavelstein	Bad Teinach-Zavelstein		48.691	8.693	3053	DE
+new britain	New Britain		40.299	-75.181	3017	US
+potosi	Potosi		32.329	-99.656	2991	US
+les houches	Les Houches		45.893	6.806	2985	FR
+boleng	Boleng		28.334	94.962	2979	IN
+بيتللو	Al Ittiḩād	بيتللو	31.976	35.116	2978	PS
+new bremen	New Bremen		40.437	-84.380	2964	US
+palacpalac	Palacpalac		16.131	120.531	2956	PH
+tierra blanca	Tierra Blanca		20.779	-100.380	2955	MX
+palagao norte	Palagao Norte		18.044	121.719	2953	PH
+palauig	Palauig		15.435	119.904	2944	PH
+wellin	Wellin		50.081	5.114	2937	BE
+wellton	Wellton		32.673	-114.147	2936	US
+احمد اباد	Aḩmadābād	احمد آباد	35.143	59.307	2929	IR
+west wellow	West Wellow		50.973	-1.583	2929	GB
+akguzer	Akgüzer		37.296	62.266	2926	TM
+niederdorfelden	Niederdorfelden		50.194	8.800	2925	DE
+мала такмачка	Mala Tokmachka	Мала Такмачка	47.534	35.901	2912	UA
+niederndorf	Niederndorf		47.650	12.217	2902	AT
+palau	Palau		41.179	9.382	2885	IT
+newbold verdon	Newbold Verdon		52.630	-1.342	2850	GB
+niederhasli	Niederhasli		47.480	8.486	2848	CH
+builth wells	Builth Wells		52.149	-3.405	2829	GB
+jevicko	Jevíčko		49.632	16.711	2822	CZ
+hinova	Hinova		44.541	22.777	2808	RO
+михаило коцюбинське	Mykhailo-Kotsiubynske	Михайло-Коцюбинське	51.451	31.078	2797	UA
+wellfleet	Wellfleet		41.938	-70.033	2797	US
+banugao	Banugao		14.748	121.618	2795	PH
+niederzissen	Niederzissen		50.459	7.218	2791	DE
+niederrohrdorf	Niederrohrdorf		47.424	8.304	2784	CH
+nor kyank	Nor Kyank		39.902	44.630	2784	AM
+movila banului	Movila Banului		44.983	26.683	2760	RO
+palanca	Palanca		44.476	25.726	2760	RO
+palazuelos de eresma	Palazuelos de Eresma		40.931	-4.061	2751	ES
+niediekaha	Niédiékaha		8.934	-5.176	2739	CI
+gazoldo degli ippoliti	Gazoldo degli Ippoliti		45.200	10.578	2738	IT
+alburquerque	Alburquerque		9.608	123.958	2730	PH
+wellborn	Wellborn		30.231	-82.820	2724	US
+ابش احمد	Abīsh Aḩmad	آبِش اَحمَد	39.043	47.316	2715	IR
+ابیش احمد	Abīsh Aḩmad	ابیش احمد	39.043	47.316	2715	IR
+wellsburg	Wellsburg		40.272	-80.610	2704	US
+askaniya nova	Askaniya-Nova		46.454	33.871	2696	UA
+palanas	Palanas		12.146	123.922	2690	PH
+purgstall	Purgstall		48.058	15.135	2687	AT
+banuj	Bānūj		28.652	54.526	2676	IR
+niederhelfenschwil	Niederhelfenschwil		47.475	9.185	2668	CH
+barile	Barile		40.943	15.672	2665	IT
+albuccione	Albuccione		41.952	12.699	2661	IT
+horne srnie	Horné Srnie		48.992	18.100	2648	SK
+le palais	Le Palais		47.346	-3.156	2645	FR
+potosi	Potosi		37.936	-90.788	2640	US
+firuzi	Fīrūzī		30.442	53.275	2639	IR
+palaj	Palaj		23.221	72.701	2634	IN
+tierra y libertad	Tierra y Libertad		16.379	-93.861	2600	MX
+firuz salar	Fīrūz Sālār		37.789	45.933	2582	IR
+zwe bar kone tan	Zwe Bar Kone Tan		16.532	96.358	2560	MM
+palazzolo dello stella	Palazzolo dello Stella		45.798	13.088	2544	IT
+niederfrohna	Niederfrohna		50.900	12.717	2533	DE
+potomac park	Potomac Park		39.612	-78.806	2530	US
+potot	Potot		12.203	123.432	2529	PH
+wellford	Wellford		34.951	-82.106	2526	US
+alburtis	Alburtis		40.511	-75.603	2519	US
+the oaks	The Oaks		-34.080	150.570	2516	AU
+two wells	Two Wells		-34.593	138.514	2515	AU
+bolesław	Bolesław		50.297	19.481	2500	PL
+well	Well		51.550	6.089	2500	NL
+razac sur l isle	Razac-sur-l'Isle		45.164	0.600	2470	FR
+niedzwiada	Niedźwiada		49.989	21.522	2466	PL
+niederviehbach	Niederviehbach		48.617	12.383	2444	DE
+cap pele	Cap-Pele		46.213	-64.278	2441	CA
+lancefield	Lancefield		-37.277	144.736	2439	AU
+cattenom	Cattenom		49.406	6.243	2417	FR
+palaroo	Palaroo		11.406	124.483	2409	PH
+boleraz	Boleráz		48.468	17.495	2393	SK
+mbankomo	Mbankomo		3.783	11.383	2387	CM
+коблеве	Kobleve	Коблеве	46.665	31.208	2385	UA
+коблево	Kobleve	Коблево	46.665	31.208	2385	UA
+anini	Anini		28.798	95.902	2384	IN
+al burj	Al Burj		31.436	34.917	2381	PS
+niederkirchen bei deidesheim	Niederkirchen bei Deidesheim		49.415	8.210	2378	DE
+palaiochora	Palaióchora		35.231	23.682	2372	GR
+tierras nuevas poniente	Tierras Nuevas Poniente		18.462	-66.489	2366	PR
+пэршатраунэвэ	Kvartsytne	Пэршатраўнэвэ	51.393	28.871	2350	UA
+cesaro	Cesarò		37.845	14.713	2345	IT
+vezin	Vezin		50.496	5.009	2342	BE
+wanroij	Wanroij		51.657	5.818	2340	NL
+tierra blanca	Tierra Blanca		22.349	-102.065	2327	MX
+palau del vidre	Palau-del-Vidre		42.572	2.961	2324	FR
+wellston	Wellston		38.673	-90.299	2323	US
+כפר הארנים	Kfar NaOranim	כְּפָר הָאֳרָנִים	31.920	35.037	2314	IL
+scaesti	Scăeşti		44.467	23.583	2294	RO
+noardburgum	Noardburgum		53.221	6.005	2270	NL
+східниця	Skhidnytsia	Східниця	49.224	23.352	2259	UA
+східныця	Skhidnytsia	Східныця	49.224	23.352	2259	UA
+niederwinkling	Niederwinkling		48.883	12.800	2252	DE
+wells	Wells		43.746	-93.729	2247	US
+alixan	Alixan		44.974	5.029	2229	FR
+albuzzano	Albuzzano		45.187	9.274	2225	IT
+zavet leninskiy	Zavet-Leninskiy		45.863	34.392	2222	UA
+cesana brianza	Cesana Brianza		45.817	9.300	2221	IT
+koumbala	Koumbala		9.521	-5.175	2219	CI
+doctor rodulfo figueroa tierra blanca	Doctor Rodulfo Figueroa (Tierra Blanca)		15.851	-92.062	2218	MX
+mogelsberg	Mogelsberg		47.362	9.135	2213	CH
+union ejidal tierra y libertad	Unión Ejidal Tierra y Libertad		19.657	-98.338	2210	MX
+kasuku	Kasuku		-0.131	36.379	2209	KE
+palaio tsifliki	Palaió Tsiflíki		40.905	24.351	2195	GR
+trowbridge park	Trowbridge Park		46.557	-87.437	2176	US
+tecpantzacoalco	Tecpantzacoalco		18.477	-97.039	2175	MX
+new boston	New Boston		38.752	-82.937	2174	US
+wellington	Wellington		34.856	-100.214	2174	US
+wells next the sea	Wells-next-the-Sea		52.952	0.851	2165	GB
+известковыи	Izvestkovyy	Известковый	48.980	131.555	2159	RU
+سنگ تجن	Sang-e Tajan	سنگ تجن	36.625	51.494	2148	IR
+pala	Pala		8.136	-3.560	2140	CI
+kirbyville	Kirbyville		30.660	-93.893	2132	US
+احمد سر گوراب	Aḩmad Sar Gūrāb	احمد سر گوراب	37.131	49.365	2128	IR
+drabove bariatynske	Drabove-Bariatynske		49.944	32.291	2114	UA
+horna poton	Horná Potôň		48.039	17.490	2111	SK
+wellsford	Wellsford		-36.283	174.517	2110	NZ
+niederschona	Niederschöna		50.967	13.419	2108	DE
+lanckorona	Lanckorona		49.845	19.716	2100	PL
+orba	Orba		38.780	-0.063	2100	ES
+palazzo adriano	Palazzo Adriano		37.681	13.379	2098	IT
+newburgh heights	Newburgh Heights		41.450	-81.663	2096	US
+ipatele	Ipatele		46.917	27.417	2095	RO
+la cuesta	La Cuesta		18.790	-97.168	2095	MX
+despotovo	Despotovo		45.460	19.527	2077	RS
+bariw	Bariw		13.133	123.733	2070	PH
+boubker	Boubker		34.474	-1.730	2068	MA
+niederkirchen	Niederkirchen		49.583	7.700	2067	DE
+rahotu	Rahotu		-39.333	173.800	2067	NZ
+diang	Diang		4.250	10.017	2062	CM
+niedernwohren	Niedernwöhren		52.352	9.148	2061	DE
+newburgh	Newburgh		56.351	-3.236	2060	GB
+siyah banu iyeh	Sīyah Banū’īyeh		29.344	56.923	2060	IR
+tierra blanca	Tierra Blanca		21.100	-100.160	2058	MX
+paradiso degli aranci	Paradiso degli Aranci		37.430	15.086	2049	IT
+saint palais	Saint-Palais		43.328	-1.034	2038	FR
+catterall	Catterall		53.880	-2.765	2029	GB
+la albuera	La Albuera		38.718	-6.823	2029	ES
+palaja	Palaja		43.173	2.388	2022	FR
+palanca	Palanca		46.409	30.096	2020	MD
+ottmarsheim	Ottmarsheim		47.788	7.508	2018	FR
+barishal	Barishal		36.322	74.695	2005	PK
+niederroth	Niederroth		48.323	11.388	2000	DE
+razay balochi	Rāẕay Balochi		31.464	62.700	2000	AF
+kikerino	Kikerino		59.465	29.627	1995	RU
+banatski despotovac	Banatski Despotovac		45.366	20.664	1993	RS
+stajicevo	Stajićevo		45.295	20.458	1993	RS
+ахмечетка	Prybuzhzhya	Ахмечетка	47.673	31.234	1989	UA
+dungog	Dungog		-32.404	151.752	1978	AU
+lancaster mill	Lancaster Mill		34.709	-80.795	1978	US
+dlouha loucka	Dlouhá Loučka		49.818	17.188	1974	CZ
+abtissendorf	Abtissendorf		46.996	15.456	1959	AT
+saint nicolas du pelem	Saint-Nicolas-du-Pélem		48.313	-3.166	1959	FR
+mineral wells	Mineral Wells		39.178	-81.512	1950	US
+viono	Vioño		43.364	-3.969	1948	ES
+les hautes rivieres	Les Hautes-Rivières		49.886	4.842	1945	FR
+krutoiarivka	Krutoiarivka		46.357	29.821	1933	UA
+palazzago	Palazzago		45.753	9.534	1930	IT
+cesar chavez	César Chávez		26.303	-98.115	1929	US
+oeselgem	Oeselgem		50.938	3.432	1927	BE
+niedomice	Niedomice		50.107	20.895	1926	PL
+horion hozemont	Horion-Hozémont		50.626	5.388	1925	BE
+niederalteich	Niederalteich		48.766	13.024	1895	DE
+остер	Oster	Остер	54.017	32.802	1894	RU
+south lancaster	South Lancaster		42.445	-71.687	1894	US
+colonia diana laura riojas de colosio	Colonia Diana Laura Riojas de Colosio		26.977	-101.481	1885	MX
+احمد اباد	Aḩmadābād	احمد آباد	34.771	59.904	1876	IR
+new buffalo	New Buffalo		41.794	-86.744	1876	US
+баичунас	Baychunas	Байчунас	47.240	52.940	1864	KZ
+فارسجین	Fārsījīn	فارسجین	36.028	49.424	1860	IR
+فارسيجين	Fārsījīn	فارسيجين	36.028	49.424	1860	IR
+pelegodi	Pélégodi		8.304	-2.727	1857	CI
+bole	Bolè		9.667	-4.247	1853	CI
+santa maria palapa	Santa María Palapa		19.736	-98.850	1849	MX
+mischii	Mischii		44.383	23.850	1841	RO
+nea vrasna	Néa Vrasná		40.706	23.698	1841	GR
+vireux molhain	Vireux-Molhain		50.079	4.724	1833	FR
+boghesti	Bogheşti		46.167	27.400	1832	RO
+velyka palad	Velyka Palad		48.000	22.881	1824	UA
+bolecin	Bolęcin		50.117	19.481	1819	PL
+diangobo	Diangobo		6.520	-4.537	1818	CI
+wellsville	Wellsville		38.718	-95.082	1818	US
+palazzo	Palazzo		43.097	12.564	1817	IT
+newbury	Newbury		43.321	-72.036	1813	US
+niederlauer	Niederlauer		50.294	10.177	1801	DE
+wolka niedzwiedzka	Wólka Niedźwiedzka		50.242	22.188	1800	PL
+boubele	Boubélé		4.489	-7.243	1756	CI
+potoky	Potoky		49.100	33.579	1755	UA
+niedercunnersdorf	Niedercunnersdorf		51.054	14.658	1753	DE
+nieder grundau	Nieder-Gründau		50.211	9.108	1749	DE
+lancaster	Lancaster		44.489	-71.569	1725	US
+orechova poton	Orechová Potôň		48.017	17.538	1725	SK
+hıdırbeyli	Hıdırbeyli		37.892	27.588	1723	TR
+vionnaz	Vionnaz		46.311	6.901	1719	CH
+tierra blanca	Tierra Blanca		21.160	-97.920	1718	MX
+palaia epidavros	Palaiá Epídavros		37.638	23.156	1713	GR
+سنگ تراشان	Sang Tarāshān	سنگ تراشان	36.487	53.075	1712	IR
+黄金井	Huangjinjing	黄金井	27.586	110.891	1710	CN
+niedernissa	Niedernissa		50.950	11.103	1691	DE
+tieri	Tieri		-23.038	148.345	1685	AU
+vezins	Vezins		47.121	-0.712	1680	FR
+ułez	Ułęż		51.592	22.107	1677	PL
+langenleuba niederhain	Langenleuba-Niederhain		50.960	12.589	1675	DE
+нетьинка	Net’inka	Нетьинка	53.348	34.191	1673	RU
+niederfullbach	Niederfüllbach		50.220	10.991	1672	DE
+юбилеиныи	Yubileynyy	Юбилейный	58.779	57.782	1656	RU
+east palatka	East Palatka		29.658	-81.598	1654	US
+cesarolo	Cesarolo		45.719	13.016	1651	IT
+niederklein	Niederklein		50.794	8.997	1650	DE
+ab bariki	Āb Bārīkī		33.524	47.651	1648	IR
+lido degli estensi	Lido degli Estensi		44.666	12.250	1644	IT
+niederelbert	Niederelbert		50.408	7.810	1642	DE
+احمداباد	Aḩmadābād	احمدآباد	36.780	46.439	1639	IR
+احمد اباد	Aḩmadābād	اَحمَد آباد	36.780	46.439	1639	IR
+boles acres	Boles Acres		32.807	-105.986	1638	US
+niederwangen	Niederwangen		47.672	9.799	1635	DE
+gaweinstal	Gaweinstal		48.480	16.588	1632	AT
+zavetnoye	Zavetnoye		45.327	34.808	1628	UA
+klirou	Klírou		35.020	33.178	1623	CY
+los cues	Los Cues		20.502	-100.264	1622	MX
+wellington	Wellington		39.542	-110.735	1621	US
+bolesov	Bolešov		48.987	18.155	1618	SK
+niederalm	Niederalm		47.729	13.062	1610	AT
+ninakiri	Ninakiri		8.179	-5.799	1608	CI
+palanka	Palanka		48.732	30.105	1608	UA
+palazzolo	Palazzolo		37.562	14.930	1608	IT
+nor kyank	Nor Kyank		40.658	43.932	1606	AM
+tierra blanca booxter	Tierra Blanca Booxter		20.994	-97.718	1602	MX
+niedzica	Niedzica		49.410	20.303	1600	PL
+potoceni	Potoceni		45.197	26.776	1594	RO
+leshan	Leshan		42.328	20.781	1575	XK
+τοπολιανη	Chrysó	Τοπολιάνη	41.058	23.651	1571	GR
+niederdresselndorf	Niederdresselndorf		50.721	8.136	1569	DE
+юбилеиное	Yuvileyne	Юбилейное	46.487	33.215	1558	UA
+potossou	Potossou		7.289	-4.418	1555	CI
+diano castello	Diano Castello		43.924	8.066	1554	IT
+palata	Palata		41.888	14.788	1552	IT
+barikokro	Barikokro		7.250	-4.035	1547	CI
+tierras coloradas	Tierras Coloradas		20.729	-102.861	1546	MX
+koumokro	Koumokro		7.014	-4.470	1542	CI
+boghis	Boghiș		47.155	22.739	1533	RO
+silvano d orba	Silvano d'Orba		44.686	8.672	1524	IT
+irodouer	Irodouër		48.249	-1.950	1523	FR
+niedermohr	Niedermohr		49.459	7.470	1523	DE
+ab barik	Āb Bārīk		30.706	52.483	1521	IR
+bolechowice	Bolechowice		50.148	19.793	1515	PL
+krutyi bereh	Krutyi Bereh		49.620	34.597	1510	UA
+niederanven	Niederanven		49.652	6.262	1508	LU
+albudeite	Albudeite		38.029	-1.387	1502	ES
+bolesławiec	Bolesławiec		51.199	18.191	1500	PL
+spanish wells	Spanish Wells		25.547	-76.764	1500	BS
+san miguel tecpan	San Miguel Tecpan		19.532	-99.399	1495	MX
+lancram	Lancrăm		45.987	23.557	1487	RO
+koumouekro	Koumouékro		7.851	-3.694	1481	CI
+wellingara ba	Wellingara Ba		13.417	-15.400	1476	GM
+palaifyto	Palaífyto		40.783	22.274	1475	GR
+νησι	Nisí	Νησί	40.636	22.389	1473	GR
+νησιον	Nisí	Νησίον	40.636	22.389	1473	GR
+newburgh	Newburgh		57.317	-2.004	1470	GB
+niederdorla	Niederdorla		51.160	10.448	1464	DE
+san juan de los cues	San Juan de los Cués		18.047	-97.060	1464	MX
+niederneisen	Niederneisen		50.333	8.050	1462	DE
+niederbreitbach	Niederbreitbach		50.531	7.421	1459	DE
+nor kesaria	Nor Kesaria		40.059	43.907	1458	AM
+newberry	Newberry		46.355	-85.510	1455	US
+niederhausbergen	Niederhausbergen		48.624	7.702	1454	FR
+new beaver	New Beaver		40.876	-80.371	1450	US
+east wellington	East Wellington		49.174	-124.017	1444	CA
+wellman	Wellman		41.464	-91.838	1431	US
+la despensa	La Despensa		25.992	-109.272	1430	MX
+araro	Araró		19.911	-100.825	1427	MX
+велики лази	Velyki Lazy	Велики Лази	48.558	22.392	1426	UA
+великі лази	Velyki Lazy	Великі Лази	48.558	22.392	1426	UA
+niederschonenfeld	Niederschönenfeld		48.717	10.933	1419	DE
+niederburen	Niederbüren		47.465	9.206	1415	CH
+dianfla	Dianfla		7.135	-5.858	1412	CI
+orba infiernito	Orba (Infiernito)		25.689	-108.363	1407	MX
+byram	Byram		53.724	-1.261	1406	GB
+palaiochori	Palaiochóri		40.943	24.177	1404	GR
+niedzwiedz	Niedźwiedź		49.621	20.078	1400	PL
+niederwerth	Niederwerth		50.400	7.617	1391	DE
+cesa	Cesa		43.316	11.813	1387	IT
+niederdorf	Niederdorf		50.726	12.786	1377	DE
+las palas	Las Palas		37.663	-1.190	1368	ES
+new berlinville	New Berlinville		40.345	-75.633	1368	US
+palamutlu	Palamutlu		37.898	42.202	1368	TR
+palatca	Pălatca		46.850	23.983	1368	RO
+tierra blanca	Tierra Blanca		19.507	-99.584	1366	MX
+dungenheim	Düngenheim		50.261	7.165	1362	DE
+tierra blanca	Tierra Blanca		23.827	-103.077	1361	MX
+lido di pomposa lido degli scacchi	Lido di Pomposa-Lido degli Scacchi		44.707	12.236	1357	IT
+niedermurach	Niedermurach		49.450	12.376	1356	DE
+hummels wharf	Hummels Wharf		40.832	-76.836	1353	US
+new berlin	New Berlin		39.725	-89.911	1350	US
+ca degli oppi	Ca' degli Oppi		45.295	11.130	1349	IT
+theoule sur mer	Théoule-sur-Mer		43.508	6.941	1347	FR
+palacios del sil	Palacios del Sil		42.876	-6.431	1343	ES
+niederschaeffolsheim	Niederschaeffolsheim		48.772	7.739	1341	FR
+potok gorny	Potok Górny		50.385	22.562	1341	PL
+niederrieden	Niederrieden		48.058	10.183	1340	DE
+finiq	Finiq		39.906	20.058	1333	AL
+niedertaufkirchen	Niedertaufkirchen		48.333	12.550	1333	DE
+kruty	Kruty		51.060	32.106	1330	UA
+wellen	Wellen		52.145	11.441	1328	DE
+niederschockl	Niederschöckl		47.150	15.500	1327	AT
+احمد اباد	Aḩmadābād	احمد آباد	32.431	51.587	1325	IR
+niederstriegis	Niederstriegis		51.082	13.149	1317	DE
+boleszkowice	Boleszkowice		52.725	14.569	1316	PL
+banus vallarta verde vallarta	Banus Vallarta (Verde Vallarta)		20.716	-105.223	1315	MX
+niedernai	Niedernai		48.451	7.516	1313	FR
+dlouha trebova	Dlouhá Třebová		49.940	16.423	1310	CZ
+sicignano degli alburni	Sicignano degli Alburni		40.559	15.306	1310	IT
+diane	Diané		7.557	-7.436	1298	CI
+palazzolo vercellese	Palazzolo Vercellese		45.186	8.233	1285	IT
+tierra colorada	Tierra Colorada		19.226	-96.369	1281	MX
+بالا احمد كلا	Bālā Aḩmad Kolā	بالا احمد كلا	36.649	52.668	1277	IR
+el palacio	El Palacio		19.351	-99.357	1268	MX
+lancieux	Lancieux		48.608	-2.150	1264	FR
+palaiochori	Palaiochóri		40.492	23.649	1262	GR
+niederbreitenbach	Niederbreitenbach		47.533	12.083	1261	AT
+wells	Wells		41.112	-114.964	1261	US
+corte de peleas	Corte de Peleas		38.726	-6.670	1255	ES
+palaia fokaia	Palaiá Fókaia		37.720	23.948	1254	GR
+niederroßla	Niederroßla		51.033	11.483	1253	DE
+castelletto d orba	Castelletto d'Orba		44.685	8.704	1252	IT
+welle	Welle		53.240	9.802	1251	DE
+barisciano	Barisciano		42.325	13.590	1250	IT
+niederhaslach	Niederhaslach		48.543	7.343	1248	FR
+horton kirby	Horton Kirby		51.395	0.245	1241	GB
+tierra blanca	Tierra Blanca		18.972	-99.592	1240	MX
+nor kyurin	Nor Kyurin		40.074	44.497	1238	AM
+krutky	Krutky		49.565	32.220	1237	UA
+mbang	Mbang		4.583	13.333	1237	CM
+pelendri	Peléndri		34.896	32.968	1237	CY
+castelnovo bariano	Castelnovo Bariano		45.027	11.288	1234	IT
+newburg	Newburg		43.432	-88.046	1233	US
+capriata d orba	Capriata d'Orba		44.728	8.691	1231	IT
+boghicea	Boghicea		47.054	27.069	1229	RO
+guewenheim	Guewenheim		47.753	7.093	1229	FR
+hanwood	Hanwood		-34.331	146.041	1227	AU
+niederbergkirchen	Niederbergkirchen		48.317	12.500	1227	DE
+nenezra	Nénézra		7.307	-6.230	1225	CI
+wellerlooi	Wellerlooi		51.534	6.136	1225	NL
+teting sur nied	Teting-sur-Nied		49.057	6.663	1220	FR
+la cuesta de penones	La Cuesta de Peñones		21.083	-100.235	1219	MX
+los palacios	Los Palacios		14.857	-92.258	1217	MX
+מולדת	Moledet	מולדת	32.587	35.440	1211	IL
+punsk	Puńsk		54.251	23.181	1210	PL
+tierra nueva	Tierra Nueva		19.939	-97.016	1210	MX
+mogendorf	Mogendorf		50.494	7.760	1204	DE
+al buq ah	Al Buq‘ah		31.542	35.143	1200	PS
+niederlangen	Niederlangen		52.857	7.282	1200	DE
+palackattumala	Palackattumala		9.744	76.629	1200	IN
+cuesta de laja	Cuesta de Laja		18.293	-95.221	1195	MX
+palaiokomi	Palaiokómi		40.871	23.901	1195	GR
+palanca	Palanca		44.816	26.200	1189	RO
+palaiokipos	Palaiókipos		39.056	26.451	1184	GR
+boley	Boley		35.493	-96.484	1183	US
+palazzo pignano	Palazzo Pignano		45.390	9.570	1183	IT
+palaiomonastiro	Palaiomonástiro		39.463	21.658	1182	GR
+vion	Vion		47.819	-0.239	1181	FR
+cuesta amarilla	Cuesta Amarilla		18.347	-95.234	1176	MX
+zavetnoye	Zavetnoye		45.123	36.400	1175	UA
+bariometo	Bariometo		24.767	-107.663	1171	MX
+diangokro	Diangokro		6.760	-4.585	1167	CI
+orbais	Orbais		50.638	4.764	1166	BE
+misca	Mișca		46.603	21.600	1165	RO
+سلطان احمد	Solţān Aḩmad	سلطان احمد	38.209	44.930	1165	IR
+tierra blanca	Tierra Blanca		20.875	-97.460	1165	MX
+dungloe	Dungloe		54.951	-8.359	1164	IE
+jevisovice	Jevišovice		48.987	15.990	1162	CZ
+new brockton	New Brockton		31.386	-85.929	1159	US
+tierra nueva	Tierra Nueva		18.210	-95.021	1159	MX
+niederau	Niederau		47.450	12.083	1151	AT
+wellsville	Wellsville		39.072	-91.570	1151	US
+san vicente palapa	San Vicente Palapa		18.324	-99.410	1130	MX
+diangokokokro	Diangokokokro		6.954	-4.697	1129	CI
+niederfeulen	Niederfeulen		49.856	6.047	1125	LU
+tierras coloradas san pedro	Tierras Coloradas (San Pedro)		19.719	-100.646	1120	MX
+potomac heights	Potomac Heights		38.609	-77.141	1117	US
+north newbald	North Newbald		53.817	-0.617	1115	GB
+verkhnyaya sysert	Verkhnyaya Sysert’		56.440	60.756	1115	RU
+olynthos	Ólynthos		40.291	23.342	1111	GR
+tierra colorada	Tierra Colorada		18.269	-99.478	1106	MX
+firuzbahram	Fīrūzbahrām		35.628	51.249	1103	IR
+potok złoty	Potok Złoty		50.707	19.431	1101	PL
+los hinojosos	Los Hinojosos		39.604	-2.826	1098	ES
+niederfell	Niederfell		50.283	7.467	1091	DE
+great hanwood	Great Hanwood		52.683	-2.817	1090	GB
+rakov potok	Rakov Potok		45.738	15.797	1089	HR
+احمد اباد	Aḩmadābād	احمد آباد	27.250	60.871	1084	IR
+new bloomfield	New Bloomfield		40.420	-77.186	1080	US
+tierra negra	Tierra Negra		20.243	-97.957	1079	MX
+tierouma	Tiérouma		7.886	-5.971	1077	CI
+niederzimmern	Niederzimmern		51.005	11.190	1071	DE
+krutenky	Krutenky		48.373	26.548	1070	UA
+niederdorf	Niederdorf		46.617	14.400	1068	AT
+albunuelas	Albuñuelas		36.928	-3.632	1063	ES
+tierra blanca	Tierra Blanca		27.188	-109.345	1061	MX
+niederdurenbach	Niederdürenbach		50.450	7.183	1056	DE
+kruth	Kruth		47.931	6.965	1055	FR
+tierra larga campo nuevo	Tierra Larga (Campo Nuevo)		18.864	-98.948	1052	MX
+barice	Barice		45.182	21.083	1044	RS
+niederneukirchen	Niederneukirchen		48.161	14.340	1039	AT
+sika koumenakro	Sika Kouménakro		7.318	-3.995	1039	CI
+bariswil	Bäriswil		47.019	7.527	1036	CH
+palaiopyrgos	Palaiópyrgos		39.608	21.817	1035	GR
+san antonio de la cuesta	San Antonio de la Cuesta		14.643	-87.602	1033	HN
+norman wells	Norman Wells		65.282	-126.833	1027	CA
+nenehuaca	Nenehuaca		19.144	-97.042	1026	MX
+niedererbach	Niedererbach		50.426	7.974	1026	DE
+lancrans	Lancrans		46.127	5.833	1019	FR
+haq	Haq		36.982	45.042	1017	IR
+misca	Mișca		47.263	22.259	1017	RO
+newbridge	Newbridge		55.933	-3.400	1013	GB
+niedermerz	Niedermerz		50.882	6.267	1012	DE
+palangabad	Palangābād		35.734	50.621	1012	IR
+diangomenou	Diangoménou		6.752	-5.034	1011	CI
+askainen	Askainen		60.567	21.867	1004	FI
+despard	Despard		39.289	-80.306	1004	US
+niederdreisbach	Niederdreisbach		50.750	7.924	1003	DE
+eckero	Eckerö		60.212	19.614	959	AX
+san giacomo degli schiavoni	San Giacomo degli Schiavoni		41.962	14.945	944	IT
+niedernsill	Niedernsill		47.283	12.650	932	AT
+potom	Potom		40.488	20.373	897	AL
+razanac	Ražanac		44.282	15.348	883	HR
+palazzuolo sul senio	Palazzuolo sul Senio		44.113	11.543	880	IT
+palacios de la sierra	Palacios de la Sierra		41.964	-3.128	875	ES
+vetca	Veţca		46.350	24.783	849	RO
+cheyenne wells	Cheyenne Wells		38.821	-102.353	837	US
+hinojosa de duero	Hinojosa de Duero		40.987	-6.795	779	ES
+niedzwiada	Niedźwiada		51.544	22.691	754	PL
+castelfranco in miscano	Castelfranco in Miscano		41.301	15.086	731	IT
+palaia	Palaia		43.606	10.770	727	IT
+lancaster	Lancaster		40.521	-92.528	724	US
+terraverde corte palasio	Terraverde-Corte Palasio		45.316	9.562	724	IT
+мічурінське	Michurinskoye	Мічурінське	45.074	34.707	723	UA
+hinojosas de calatrava	Hinojosas de Calatrava		38.614	-4.140	712	ES
+diano d alba	Diano d'Alba		44.653	8.027	711	IT
+palazzo canavese	Palazzo Canavese		45.460	7.978	709	IT
+niederleis	Niederleis		48.550	16.400	695	AT
+palagano	Palagano		44.322	10.647	682	IT
+niederhollabrunn	Niederhollabrunn		48.449	16.301	675	AT
+mogersdorf	Mogersdorf		46.948	16.232	643	AT
+cefala diana	Cefalà Diana		37.916	13.463	641	IT
+cesana torinese	Cesana Torinese		44.953	6.792	617	IT
+niederwolz	Niederwölz		47.151	14.375	616	AT
+niederthalheim	Niederthalheim		48.099	13.769	584	AT
+san cristobal de la cuesta	San Cristóbal de la Cuesta		41.029	-5.618	567	ES
+hinojosa del valle	Hinojosa del Valle		38.483	-6.183	561	ES
+diano san pietro	Diano San Pietro		43.930	8.072	551	IT
+wellow	Wellow		51.324	-2.374	529	GB
+potok wielki	Potok Wielki		50.791	22.216	502	PL
+mischendorf	Mischendorf		47.193	16.314	498	AT
+hinojares	Hinojares		37.716	-2.998	497	ES
+leshnje	Leshnjë		40.537	20.313	496	AL
+palaciosrubios	Palaciosrubios		41.052	-5.195	491	ES
+hinojosa de san vicente	Hinojosa de San Vicente		40.105	-4.723	487	ES
+palacios de la valduerna	Palacios de la Valduerna		42.328	-5.938	485	ES
+ginestra degli schiavoni	Ginestra degli Schiavoni		41.280	15.044	468	IT
+albunan	Albuñán		37.227	-3.133	467	ES
+lokve	Lokve		45.359	14.749	464	HR
+hinojal	Hinojal		39.709	-6.356	458	ES
+san martino di finita	San Martino di Finita		39.490	16.110	453	IT
+palacios de goda	Palacios de Goda		41.118	-4.785	447	ES
+cesara	Cesara		45.834	8.368	445	IT
+fuente la lancha	Fuente la Lancha		38.417	-5.033	437	ES
+niederoblarn	Niederöblarn		47.477	14.019	424	AT
+potoni	Potoni		-14.390	-70.105	420	PE
+gualdo cattaneo	Gualdo Cattaneo		42.912	12.557	413	IT
+mogesti	Mogești		45.117	23.917	391	RO
+tierra amarilla	Tierra Amarilla		36.700	-106.550	382	US
+peleagonzalo	Peleagonzalo		41.482	-5.483	380	ES
+hrib loski potok	Hrib-Loški Potok		45.707	14.617	373	SI
+leaburu	Leaburu		43.122	-2.054	365	ES
+lokvicic	Lokvičič		43.463	17.092	358	HR
+anversa degli abruzzi	Anversa degli Abruzzi		41.995	13.804	347	IT
+santa cesarea terme	Santa Cesarea Terme		40.036	18.455	328	IT
+palacios de sanabria	Palacios de Sanabria		42.059	-6.524	321	ES
+tierz	Tierz		42.134	-0.355	314	ES
+espino de la orbada	Espino de la Orbada		41.107	-5.425	311	ES
+barilovic	Barilović		45.383	15.550	295	HR
+palanzano	Palanzano		44.436	10.194	289	IT
+palau sator	Palau-sator		41.989	3.110	282	ES
+vione	Vione		46.248	10.448	272	IT
+peleas de abajo	Peleas de Abajo		41.393	-5.690	254	ES
+montejo de tiermes	Montejo de Tiermes		41.368	-3.200	250	ES
+palazuelo de vedija	Palazuelo de Vedija		41.930	-5.145	235	ES
+san vicente del palacio	San Vicente del Palacio		41.219	-4.852	232	ES
+diano arentino	Diano Arentino		43.950	8.042	226	IT
+palacios del pan	Palacios del Pan		41.602	-5.878	225	ES
+albugnano	Albugnano		45.078	7.971	224	IT
+barillas	Barillas		41.967	-1.633	212	ES
+palacios del arzobispo	Palacios del Arzobispo		41.167	-5.889	193	ES
+neviano degli arduini	Neviano degli Arduini		44.583	10.316	163	IT
+villa santa lucia degli abruzzi	Villa Santa Lucia degli Abruzzi		42.333	13.778	159	IT
+hinojosa de jarque	Hinojosa de Jarque		40.690	-0.785	152	ES
+tione degli abruzzi	Tione degli Abruzzi		42.204	13.636	140	IT
+rocchetta palafea	Rocchetta Palafea		44.707	8.345	139	IT
+ventosa de la cuesta	Ventosa de la Cuesta		41.411	-4.829	129	ES
+honrubia de la cuesta	Honrubia de la Cuesta		41.510	-3.705	121	ES
+fort wellington	Fort Wellington		6.392	-57.596	118	GY
+san juan de lanca	San Juan de Lanca		-11.875	-76.545	114	PE
+la cuesta	La Cuesta		-7.919	-78.705	75	PE
+palazuelos de la sierra	Palazuelos de la Sierra		42.212	-3.460	72	ES
+hurones	Hurones		42.406	-3.616	71	ES
+sauze di cesana	Sauze di Cesana		44.941	6.860	65	IT
+pozos de hinojo	Pozos de Hinojo		40.913	-6.411	62	ES
+orbara	Orbara		42.967	-1.242	57	ES
+tierzo	Tierzo		40.749	-1.931	50	ES
+olmeda de la cuesta	Olmeda de la Cuesta		40.311	-2.476	43	ES
+banuelos de bureba	Bañuelos de Bureba		42.503	-3.280	41	ES
+hinojosa del campo	Hinojosa del Campo		41.738	-2.099	40	ES
+palanques	Palanques		40.718	-0.179	29	ES
+rezmondo	Rezmondo		42.516	-4.239	24	ES
+banuelos	Bañuelos		41.286	-2.915	20	ES

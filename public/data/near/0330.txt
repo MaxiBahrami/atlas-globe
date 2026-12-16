@@ -1,0 +1,652 @@
+ATWN-NEAR	1	0330
+Salinas da Margarida	-12.871	-38.764	14987	BR
+Ibipitanga	-12.882	-42.486	14947	BR
+Ibirataia	-14.067	-39.641	14882	BR
+Jacaraci	-14.850	-42.433	14850	BR
+Itamonte	-22.284	-44.870	14786	BR
+Entre Rios de Minas	-20.671	-44.066	14746	BR
+Tarumirim	-19.281	-42.007	14709	BR
+Rio Piracicaba	-19.929	-43.174	14631	BR
+Caetanos	-14.338	-40.909	14608	BR
+Itatim	-12.712	-39.698	14539	BR
+Bom Jesus do Galho	-19.829	-42.316	14536	BR
+Italva	-21.421	-41.691	14517	BR
+Água Fria	-11.867	-38.767	14497	BR
+Retirolândia	-11.495	-39.426	14495	BR
+Itagibá	-14.284	-39.843	14452	BR
+Boninal	-12.702	-41.828	14446	BR
+Ladainha	-17.632	-41.737	14383	BR
+Candiba	-14.411	-42.867	14368	BR
+Carapebus	-22.187	-41.661	14325	BR
+Sabinópolis	-18.666	-43.084	14240	BR
+Barro Alto	-11.761	-41.912	14172	BR
+Quatis	-22.407	-44.258	14158	BR
+Coribe	-13.829	-44.454	14149	BR
+Astolfo Dutra	-21.315	-42.862	14138	BR
+Matias Barbosa	-21.869	-43.319	14121	BR
+Capitão Enéas	-16.324	-43.711	14108	BR
+João Neiva	-19.758	-40.386	14079	BR
+Nilo Peçanha	-13.599	-39.107	14079	BR
+Montalvânia	-14.423	-44.366	14060	BR
+Águas Vermelhas	-15.747	-41.460	14037	BR
+Cristópolis	-12.236	-44.416	13993	BR
+Bicas	-21.725	-43.059	13978	BR
+Felixlândia	-18.758	-44.899	13978	BR
+Abre Campo	-20.301	-42.477	13927	BR
+Papagaios	-19.449	-44.748	13920	BR
+Grão Mogol	-16.566	-42.893	13901	BR
+Joaíma	-16.654	-41.031	13888	BR
+Itaguara	-20.392	-44.487	13846	BR
+Alfredo Chaves	-20.635	-40.750	13836	BR
+Barra do Mendes	-11.810	-42.059	13833	BR
+Várzea da Roça	-11.607	-40.137	13800	BR
+Itinga	-16.613	-41.765	13745	BR
+Muqui	-20.952	-41.346	13745	BR
+Ataléia	-18.044	-41.110	13736	BR
+Angical	-12.007	-44.694	13732	BR
+Vila Valério	-18.998	-40.389	13728	BR
+Mascote	-15.563	-39.303	13717	BR
+Nova Canaã	-14.794	-40.142	13715	BR
+Irupi	-20.345	-41.641	13710	BR
+Ipecaetá	-12.316	-39.307	13709	BR
+Presidente Kennedy	-21.099	-41.047	13696	BR
+Boa Nova	-14.363	-40.208	13690	BR
+Poté	-17.807	-41.786	13666	BR
+Mirabela	-16.263	-44.164	13651	BR
+Miraí	-21.195	-42.614	13633	BR
+Jiquiriça	-13.257	-39.572	13629	BR
+Engenheiro Caldas	-19.200	-42.047	13622	BR
+Santa Luzia do Itanhy	-11.355	-37.449	13616	BR
+Baianópolis	-12.308	-44.539	13614	BR
+Boa Esperança	-18.540	-40.296	13608	BR
+Itaguaçu	-19.802	-40.856	13589	BR
+Serrolândia	-11.416	-40.302	13446	BR
+Uibaí	-11.337	-42.133	13432	BR
+Sítio do Mato	-13.085	-43.465	13408	BR
+Cardoso Moreira	-21.488	-41.616	13403	BR
+Várzea Nova	-11.256	-40.947	13377	BR
+Pé de Serra	-11.834	-39.612	13243	BR
+Andaraí	-12.807	-41.331	13132	BR
+Santa Leopoldina	-20.101	-40.530	13106	BR
+Igrapiúna	-13.826	-39.142	13091	BR
+Manoel Vitorino	-14.148	-40.241	13087	BR
+Cotegipe	-12.028	-44.258	13063	BR
+Aracatu	-14.428	-41.462	13045	BR
+Ubaporanga	-19.635	-42.106	13017	BR
+Brejetuba	-20.146	-41.290	12985	BR
+Wanderley	-12.120	-43.888	12968	BR
+Itatiaiuçu	-20.197	-44.421	12966	BR
+Brejões	-13.104	-39.796	12943	BR
+Rio de Contas	-13.585	-41.816	12878	BR
+Rio Casca	-20.226	-42.651	12789	BR
+Santa Maria do Suaçuí	-18.190	-42.414	12788	BR
+Mantenópolis	-18.863	-41.123	12770	BR
+Lagoa Dourada	-20.914	-44.078	12769	BR
+Mar de Espanha	-21.867	-43.010	12721	BR
+Rio Vermelho	-18.294	-43.009	12641	BR
+Santana	-14.467	-41.800	12628	BR
+Água Boa	-17.996	-42.389	12589	BR
+Itiruçu	-13.532	-40.150	12528	BR
+Novo Horizonte	-12.808	-42.168	12522	BR
+Santa Luzia	-15.429	-39.334	12449	BR
+Jequeri	-20.456	-42.666	12419	BR
+Marilândia	-19.413	-40.542	12387	BR
+Iconha	-20.793	-40.811	12326	BR
+Teixeiras	-20.651	-42.857	12255	BR
+Itagi	-14.163	-40.006	12242	BR
+Areal	-22.231	-43.106	12236	BR
+Presidente Jânio Quadros	-14.689	-41.678	12179	BR
+Mucugê	-13.008	-41.372	12137	BR
+Saubara	-12.738	-38.769	12105	BR
+Mortugaba	-15.023	-42.368	12052	BR
+Água Doce do Norte	-18.547	-40.979	12042	BR
+Mato Verde	-15.397	-42.866	12038	BR
+Iapu	-19.437	-42.218	12030	BR
+Tomar do Geru	-11.373	-37.841	12012	BR
+Tabocas do Brejo Velho	-12.704	-44.010	11979	BR
+Conceição do Castelo	-20.368	-41.244	11937	BR
+Andrelândia	-21.740	-44.309	11927	BR
+Dom Basílio	-13.760	-41.771	11884	BR
+São Gonçalo do Rio Abaixo	-19.826	-43.362	11850	BR
+Licínio de Almeida	-14.682	-42.508	11834	BR
+Virgem da Lapa	-16.804	-42.343	11804	BR
+São Gonçalo do Pará	-19.983	-44.859	11770	BR
+Ibiraçu	-19.832	-40.370	11723	BR
+Ubaí	-16.285	-44.778	11708	BR
+São Miguel das Matas	-13.048	-39.456	11704	BR
+Rio do Pires	-13.128	-42.292	11663	BR
+Capela do Alto Alegre	-11.668	-39.838	11616	BR
+Piraúba	-21.276	-43.026	11610	BR
+Jerônimo Monteiro	-20.789	-41.395	11575	BR
+Araçás	-12.211	-38.203	11557	BR
+Lençóis	-12.563	-41.390	11499	BR
+Prudente de Morais	-19.482	-44.155	11466	BR
+Caetanópolis	-19.295	-44.419	11435	BR
+Aperibé	-21.621	-42.103	11420	BR
+Duas Barras	-22.051	-42.522	11354	BR
+Gouveia	-18.454	-43.741	11331	BR
+Anguera	-12.151	-39.246	11297	BR
+Gentio do Ouro	-11.429	-42.503	11259	BR
+São João do Manhuaçu	-20.394	-42.151	11246	BR
+Resende Costa	-20.922	-44.237	11230	BR
+São Tiago	-20.913	-44.509	11192	BR
+Aurelino Leal	-14.317	-39.327	11179	BR
+Terra Nova	-12.367	-40.667	11169	BR
+Antônio Cardoso	-12.435	-39.120	11146	BR
+Itanhomi	-19.172	-41.865	11128	BR
+Governador Lindenberg	-19.253	-40.460	11099	BR
+Antônio Carlos	-21.318	-43.747	11095	BR
+Laranja da Terra	-19.899	-41.057	11094	BR
+Rio Novo do Sul	-20.863	-40.936	11069	BR
+Jacinto	-16.144	-40.293	11042	BR
+São Félix	-12.605	-38.972	11026	BR
+Carmo da Mata	-20.558	-44.871	11019	BR
+Iuiu	-14.414	-43.554	11016	BR
+Recreio	-21.525	-42.469	11007	BR
+Milagres	-12.870	-39.859	10893	BR
+Alto Rio Doce	-21.026	-43.411	10891	BR
+Coroaci	-18.622	-42.286	10884	BR
+Ponto dos Volantes	-16.753	-41.504	10883	BR
+São José do Calçado	-21.025	-41.654	10878	BR
+Igaratinga	-19.955	-44.709	10830	BR
+Dário Meira	-14.436	-39.908	10820	BR
+Jitaúna	-14.013	-39.898	10808	BR
+Eugenópolis	-21.099	-42.187	10801	BR
+Terra Nova	-12.392	-38.625	10798	BR
+Icaraí de Minas	-16.218	-44.903	10677	BR
+Mulungu do Morro	-11.966	-41.639	10673	BR
+Capim Branco	-19.549	-44.117	10663	BR
+Trajano de Morais	-22.063	-42.066	10652	BR
+Érico Cardoso	-13.418	-42.140	10604	BR
+Urucânia	-20.351	-42.739	10600	BR
+Itarana	-19.874	-40.875	10597	BR
+Ninheira	-15.321	-41.754	10588	BR
+Santa Maria Madalena	-21.955	-42.008	10579	BR
+Floresta Azul	-14.860	-39.660	10575	BR
+Porto Firme	-20.673	-43.084	10569	BR
+Varre-Sai	-20.931	-41.869	10559	BR
+Atilio Vivacqua	-20.914	-41.198	10540	BR
+Santa Maria de Itabira	-19.449	-43.112	10485	BR
+Itaipé	-17.402	-41.669	10463	BR
+Macajuba	-12.136	-40.360	10454	BR
+Fervedouro	-20.726	-42.279	10445	BR
+Muquém do São Francisco	-12.066	-43.549	10443	BR
+Santa Terezinha	-12.772	-39.523	10441	BR
+Pedras de Maria da Cruz	-15.607	-44.391	10433	BR
+Pintadas	-11.812	-39.909	10394	BR
+Senhora dos Remédios	-21.028	-43.583	10384	BR
+Mercês	-21.194	-43.341	10373	BR
+Itabirinha	-18.566	-41.233	10362	BR
+Chapada do Norte	-17.093	-42.541	10337	BR
+Matina	-13.909	-42.849	10330	BR
+Santo Antônio do Jacinto	-16.534	-40.176	10327	BR
+Virginópolis	-18.823	-42.704	10314	BR
+Jordânia	-15.900	-40.178	10304	BR
+Santa Inês	-13.292	-39.819	10300	BR
+Rubim	-16.375	-40.538	10298	BR
+São Geraldo	-20.924	-42.835	10282	BR
+Itapitanga	-14.423	-39.565	10279	BR
+Novo Oriente de Minas	-17.415	-41.215	10275	BR
+Rio Acima	-20.087	-43.789	10261	BR
+Bom Jesus do Norte	-21.132	-41.677	10254	BR
+Canápolis	-13.071	-44.202	10225	BR
+Divisópolis	-15.726	-41.000	10213	BR
+Bonito de Minas	-15.323	-44.757	10204	BR
+Arataca	-15.263	-39.414	10191	BR
+Mirante	-14.242	-40.778	10187	BR
+São José do Jacuípe	-11.504	-40.022	10187	BR
+Bela Vista de Minas	-19.830	-43.091	10167	BR
+Brotas de Macaúbas	-11.999	-42.626	10130	BR
+Botuporã	-13.382	-42.523	10129	BR
+São Sebastião do Maranhão	-18.084	-42.571	10079	BR
+Piraí do Norte	-13.762	-39.379	10036	BR
+Dores de Campos	-21.109	-44.023	10007	BR
+Arauá	-11.262	-37.620	9947	BR
+Caraíbas	-14.726	-41.259	9940	BR
+Ipupiara	-11.820	-42.614	9935	BR
+Setubinha	-17.602	-42.163	9917	BR
+Varzedo	-12.972	-39.394	9913	BR
+Aramari	-12.082	-38.499	9833	BR
+Berilo	-16.952	-42.466	9826	BR
+Guaraciaba	-20.571	-43.008	9753	BR
+Ribeirão do Largo	-15.459	-40.741	9740	BR
+Bom Jesus da Serra	-14.374	-40.505	9730	BR
+Águia Branca	-18.983	-40.740	9711	BR
+Jucuruçu	-16.843	-40.159	9655	BR
+Ferros	-19.232	-43.023	9590	BR
+São Felipe	-14.840	-41.395	9574	BR
+Ibitirama	-20.541	-41.667	9520	BR
+Wagner	-12.287	-41.168	9503	BR
+Quixabeira	-11.412	-40.128	9461	BR
+Pau Brasil	-15.464	-39.651	9370	BR
+Sebastião Laranjeiras	-14.573	-42.940	9360	BR
+Jandaíra	-11.564	-37.784	9285	BR
+Jaborandi	-13.620	-44.470	9275	BR
+Marcionílio Souza	-13.003	-40.531	9267	BR
+Rio das Flores	-22.168	-43.586	9264	BR
+Itapebi	-15.969	-39.533	9174	BR
+Piripá	-14.940	-41.720	9152	BR
+Buenópolis	-17.873	-44.180	9150	BR
+Antônio Dias	-19.653	-42.872	9129	BR
+Mata Verde	-15.686	-40.741	9112	BR
+Cachoeira de Pajeú	-15.967	-41.496	9110	BR
+Brejolândia	-12.486	-43.961	9108	BR
+Palmeiras	-12.529	-41.559	9071	BR
+Prados	-21.058	-44.080	9048	BR
+Comendador Levy Gasparian	-22.029	-43.205	9044	BR
+Ibiassucê	-14.259	-42.257	9031	BR
+Lamarão	-11.793	-38.884	9015	BR
+Santana do Manhuaçu	-20.108	-41.925	8987	BR
+Miradouro	-20.891	-42.343	8968	BR
+Açucena	-19.073	-42.546	8943	BR
+Caputira	-20.172	-42.271	8936	BR
+Vila Pavão	-18.615	-40.611	8911	BR
+Ibirapuã	-17.688	-40.109	8896	BR
+Matias Cardoso	-14.855	-43.922	8895	BR
+Caturama	-13.329	-42.291	8841	BR
+Lontra	-15.903	-44.305	8790	BR
+Riacho dos Machados	-16.006	-43.049	8756	BR
+Maiquinique	-15.621	-40.266	8731	BR
+Santanópolis	-12.025	-38.866	8716	BR
+Aratuípe	-13.079	-39.002	8677	BR
+Malhada de Pedras	-14.388	-41.879	8670	BR
+Rodeiro	-21.200	-42.865	8664	BR
+Paula Cândido	-20.874	-42.980	8659	BR
+Belo Vale	-20.408	-44.024	8627	BR
+Tombos	-20.905	-42.023	8609	BR
+São Domingos do Norte	-19.145	-40.622	8589	BR
+Piedade de Caratinga	-19.761	-42.076	8529	BR
+Itapé	-14.898	-39.421	8526	BR
+Rio Novo	-21.477	-43.126	8518	BR
+Carbonita	-17.527	-43.016	8512	BR
+Passa Tempo	-20.651	-44.496	8473	BR
+Santa Bárbara do Leste	-19.978	-42.143	8458	BR
+Orizânia	-20.506	-42.210	8437	BR
+São Domingos	-11.466	-39.526	8426	BR
+Alto Jequitibá	-20.428	-41.965	8397	BR
+Martins Soares	-20.257	-41.877	8396	BR
+Cardeal da Silva	-11.942	-37.949	8365	BR
+Pocrane	-19.620	-41.637	8350	BR
+Frei Inocêncio	-18.565	-41.914	8226	BR
+Coronel Murta	-16.619	-42.182	8200	BR
+Iramaia	-13.286	-40.951	8197	BR
+Nazareno	-21.216	-44.611	8179	BR
+Coluna	-18.234	-42.840	8163	BR
+Itaquara	-13.451	-39.941	8153	BR
+Japonvar	-15.995	-44.270	8127	BR
+Santa Cruz de Minas	-21.120	-44.223	8109	BR
+Várzea do Poço	-11.529	-40.320	8101	BR
+Guajeru	-14.547	-41.940	8050	BR
+Araponga	-20.667	-42.521	8048	BR
+Pavão	-17.428	-40.999	8047	BR
+Florestal	-19.889	-44.432	8045	BR
+Planaltino	-13.259	-40.369	8022	BR
+São Sebastião do Alto	-21.957	-42.135	7999	BR
+Morpará	-11.559	-43.281	7996	BR
+Nova Fátima	-11.608	-39.630	7967	BR
+Reduto	-20.219	-41.983	7848	BR
+Durandé	-20.203	-41.798	7817	BR
+Elísio Medrado	-12.946	-39.522	7808	BR
+Nova Itarana	-13.027	-40.069	7780	BR
+Guiricema	-21.008	-42.718	7778	BR
+Candeal	-11.808	-39.119	7772	BR
+Tiradentes	-21.110	-44.178	7744	BR
+Angelândia	-17.727	-42.273	7718	BR
+Tanquinho	-11.979	-39.104	7717	BR
+Ouriçangas	-12.012	-38.628	7716	BR
+Senador Firmino	-20.912	-43.097	7716	BR
+Guarani	-21.352	-43.047	7714	BR
+Verdelândia	-15.589	-43.603	7672	BR
+Desterro de Entre Rios	-20.660	-44.333	7653	BR
+Laje do Muriaé	-21.206	-42.123	7584	BR
+Cordisburgo	-19.125	-44.321	7547	BR
+Cordeiros	-15.039	-41.935	7546	BR
+Nova Redenção	-12.817	-41.071	7538	BR
+Lajedo do Tabocal	-13.475	-40.223	7494	BR
+Baldim	-19.288	-43.957	7492	BR
+Alto Rio Novo	-19.056	-41.017	7434	BR
+Bonfim	-20.327	-44.239	7434	BR
+Curral de Dentro	-15.938	-41.844	7406	BR
+Jussiape	-13.517	-41.593	7379	BR
+Inimutaba	-18.729	-44.361	7371	BR
+Francisco Badaró	-16.992	-42.352	7366	BR
+Confins	-19.633	-43.983	7350	BR
+Sericita	-20.474	-42.482	7345	BR
+Maravilhas	-19.516	-44.676	7333	BR
+Pedra Bonita	-20.521	-42.330	7320	BR
+São José de Ubá	-21.358	-41.943	7315	BR
+Abaíra	-13.250	-41.664	7301	BR
+Cônego Marinho	-15.294	-44.418	7237	BR
+Apiacá	-21.154	-41.568	7223	BR
+Muniz Ferreira	-13.003	-39.110	7190	BR
+Claro dos Poções	-17.080	-44.209	7166	BR
+São Pedro dos Ferros	-20.170	-42.524	7166	BR
+Guidoval	-21.152	-42.797	7131	BR
+Lassance	-17.887	-44.578	7124	BR
+Coimbra	-20.857	-42.803	7117	BR
+Teodoro Sampaio	-12.304	-38.641	7110	BR
+São João do Oriente	-19.339	-42.158	7070	BR
+Itamari	-13.778	-39.684	7051	BR
+Catuji	-17.299	-41.517	7030	BR
+Santana de Pirapama	-19.006	-44.043	7030	BR
+Ijaci	-21.170	-44.925	7003	BR
+Imbé de Minas	-19.598	-41.970	6986	BR
+Maetinga	-14.663	-41.492	6973	BR
+Luisburgo	-20.440	-42.103	6956	BR
+Serra dos Aimorés	-17.782	-40.248	6944	BR
+Alfredo Vasconcelos	-21.145	-43.777	6931	BR
+Potiraguá	-15.595	-39.877	6916	BR
+Apuarema	-13.856	-39.744	6913	BR
+São Thomé das Letras	-21.722	-44.985	6904	BR
+Alpercata	-18.990	-41.990	6903	BR
+Montezuma	-15.172	-42.497	6888	BR
+Dores do Rio Preto	-20.689	-41.845	6885	BR
+Dionísio	-19.841	-42.778	6847	BR
+São Vicente de Minas	-21.712	-44.444	6804	BR
+Bom Jardim de Minas	-21.947	-44.191	6783	BR
+Santa Rita de Minas	-19.874	-42.132	6773	BR
+Nova Porteirinha	-15.803	-43.301	6706	BR
+Piracema	-20.508	-44.483	6700	BR
+Comercinho	-16.296	-41.793	6660	BR
+Itumirim	-21.317	-44.871	6638	BR
+Santo Antônio do Retiro	-15.343	-42.622	6629	BR
+Pouso Alto	-22.194	-44.972	6566	BR
+Periquito	-19.155	-42.241	6553	BR
+Divinolândia de Minas	-18.802	-42.615	6516	BR
+Nova Ibiá	-13.810	-39.626	6501	BR
+Ponto Belo	-18.124	-40.541	6497	BR
+Felisburgo	-16.639	-40.761	6489	BR
+Machacalis	-17.077	-40.716	6487	BR
+Jequitaí	-17.236	-44.446	6484	BR
+Engenheiro Navarro	-17.280	-43.950	6354	BR
+Itagimirim	-16.088	-39.616	6347	BR
+Indaiabira	-15.492	-42.197	6346	BR
+São Miguel do Anta	-20.707	-42.719	6334	BR
+Divisa Alegre	-15.722	-41.344	6321	BR
+Naque	-19.230	-42.328	6303	BR
+Palmópolis	-16.735	-40.420	6301	BR
+Ibiaí	-16.861	-44.914	6286	BR
+Inhaúma	-19.491	-44.390	6239	BR
+Pedrão	-12.146	-38.643	6235	BR
+Aiuruoca	-21.976	-44.603	6233	BR
+Galiléia	-18.999	-41.538	6222	BR
+Luislândia	-16.117	-44.589	6210	BR
+Caatiba	-14.977	-40.407	6205	BR
+Jeceaba	-20.534	-43.992	6197	BR
+São José do Jacuri	-18.275	-42.670	6197	BR
+Ichu	-11.749	-39.192	6190	BR
+São Francisco de Paula	-20.710	-44.985	6187	BR
+Central de Minas	-18.762	-41.306	6171	BR
+Salto da Divisa	-16.003	-39.947	6110	BR
+Irajuba	-13.251	-40.084	6101	BR
+Jenipapo de Minas	-17.083	-42.258	6100	BR
+Dona Euzébia	-21.316	-42.811	6093	BR
+Chalé	-20.044	-41.688	6075	BR
+Itueta	-19.396	-41.226	6055	BR
+Itaju do Colônia	-15.143	-39.724	6037	BR
+Vereda	-17.223	-40.085	6003	BR
+Mamonas	-15.050	-42.949	5997	BR
+Laranjal	-21.374	-42.477	5963	BR
+Santa Helena de Minas	-16.939	-40.683	5938	BR
+Itanagra	-12.263	-38.042	5914	BR
+Nova União	-19.688	-43.583	5909	BR
+Jussari	-15.191	-39.495	5888	BR
+Tumiritinga	-18.979	-41.645	5886	BR
+Jequitibá	-19.236	-44.028	5883	BR
+Jetibá	-20.021	-40.681	5883	BR
+Barro Preto	-14.810	-39.471	5833	BR
+Santa Rita do Itueto	-19.360	-41.380	5826	BR
+Alto Caparaó	-20.444	-41.871	5795	BR
+Botumirim	-16.861	-43.010	5790	BR
+Juvenília	-14.262	-44.160	5789	BR
+Vargem Alegre	-19.608	-42.298	5780	BR
+Barra do Rocha	-14.206	-39.605	5775	BR
+Ouro Verde de Minas	-18.071	-41.270	5757	BR
+Palma	-21.375	-42.314	5707	BR
+Rubelita	-16.407	-42.263	5679	BR
+Barra Longa	-20.283	-43.041	5666	BR
+Itaverava	-20.678	-43.610	5642	BR
+Frei Gaspar	-18.066	-41.429	5640	BR
+Bom Jesus do Amparo	-19.704	-43.474	5631	BR
+Feira da Mata	-14.213	-44.281	5631	BR
+São Domingos das Dores	-19.527	-42.011	5626	BR
+Mendes Pimentel	-18.661	-41.405	5606	BR
+Macuco	-21.984	-42.253	5601	BR
+Luminárias	-21.511	-44.903	5586	BR
+Cipotânea	-20.905	-43.366	5581	BR
+Patrocínio do Muriaé	-21.152	-42.215	5576	BR
+Rio Manso	-20.265	-44.308	5568	BR
+Gongogi	-14.325	-39.468	5555	BR
+Pai Pedro	-15.517	-43.065	5551	BR
+Senhora de Oliveira	-20.794	-43.344	5483	BR
+Catas Altas	-20.075	-43.407	5473	BR
+Mucurici	-18.093	-40.516	5466	BR
+Datas	-18.446	-43.656	5465	BR
+Crucilândia	-20.384	-44.337	5434	BR
+Rio Espera	-20.855	-43.474	5429	BR
+Conceição do Pará	-19.753	-44.897	5415	BR
+São José do Goiabal	-19.929	-42.705	5396	BR
+Olhos d'Água	-17.397	-43.573	5385	BR
+Bocaina de Minas	-22.168	-44.395	5348	BR
+São João do Manteninha	-18.721	-41.160	5331	BR
+São José da Vitória	-15.081	-39.338	5315	BR
+Santana do Riacho	-19.169	-43.714	5313	BR
+Caiana	-20.696	-41.925	5304	BR
+Crisólita	-17.237	-40.912	5265	BR
+Gonzaga	-18.822	-42.479	5230	BR
+Dom Silvério	-20.160	-42.968	5228	BR
+Almadina	-14.705	-39.637	5218	BR
+Ibertioga	-21.430	-43.963	5198	BR
+Madre de Deus de Minas	-21.483	-44.330	5191	BR
+Veredinha	-17.399	-42.736	5181	BR
+Entre Folhas	-19.625	-42.231	5179	BR
+Rio Preto	-22.089	-43.828	5141	BR
+Sobrália	-19.235	-42.098	5137	BR
+Felício dos Santos	-18.077	-43.247	5133	BR
+Moeda	-20.333	-44.053	5125	BR
+Cristália	-16.718	-42.866	5121	BR
+Sardoá	-18.784	-42.365	5104	BR
+São Pedro do Suaçuí	-18.366	-42.602	5103	BR
+Divino de São Lourenço	-20.620	-41.683	5083	BR
+Ibiracatu	-15.664	-44.164	5081	BR
+Padre Carvalho	-16.364	-42.515	5058	BR
+Guaraciama	-17.014	-43.673	5051	BR
+Caparaó	-20.523	-41.904	5048	BR
+Mesquita	-19.223	-42.607	5040	BR
+Franciscópolis	-17.960	-42.009	5034	BR
+Dores de Guanhães	-19.058	-42.929	5029	BR
+Piedade dos Gerais	-20.471	-44.227	5019	BR
+Ritápolis	-21.026	-44.324	4994	BR
+Dores do Turvo	-20.976	-43.189	4987	BR
+Barão do Monte Alto	-21.245	-42.236	4964	BR
+Descoberto	-21.460	-42.968	4928	BR
+Oratórios	-20.431	-42.806	4917	BR
+Dom Cavati	-19.374	-42.106	4904	BR
+Dom Joaquim	-18.967	-43.256	4899	BR
+Vermelho Novo	-20.036	-42.267	4899	BR
+Firmino Alves	-14.985	-39.924	4873	BR
+Presidente Bernardes	-20.769	-43.188	4850	BR
+Patis	-16.076	-44.082	4837	BR
+Congonhas do Norte	-18.807	-43.681	4831	BR
+São João da Lagoa	-16.853	-44.352	4822	BR
+São Francisco do Glória	-20.789	-42.267	4800	BR
+Gameleiras	-15.082	-43.124	4793	BR
+Santa Maria do Salto	-16.249	-40.149	4755	BR
+Santa Rita de Jacutinga	-22.149	-44.095	4755	BR
+Bandeira	-15.885	-40.559	4741	BR
+Catuti	-15.358	-42.963	4739	BR
+Liberdade	-22.029	-44.320	4737	BR
+Rosário da Limeira	-20.979	-42.512	4734	BR
+Aricanduva	-17.867	-42.557	4719	BR
+Canaã	-20.686	-42.620	4715	BR
+Pingo-d’Água	-19.728	-42.411	4706	BR
+Funilândia	-19.367	-44.056	4686	BR
+Santa Cruz da Vitória	-14.961	-39.812	4681	BR
+Santa Cruz do Escalvado	-20.236	-42.814	4673	BR
+Cristiano Otoni	-20.832	-43.806	4667	BR
+Fruta de Leite	-16.117	-42.528	4647	BR
+Rio do Prado	-16.608	-40.570	4639	BR
+Vargem Grande do Rio Pardo	-15.403	-42.307	4633	BR
+Piedade do Rio Grande	-21.469	-44.196	4604	BR
+Marliéria	-19.712	-42.732	4592	BR
+Capitão Andrade	-19.071	-41.864	4585	BR
+Novorizonte	-16.017	-42.408	4571	BR
+Virgolândia	-18.476	-42.307	4552	BR
+Ressaquinha	-21.062	-43.763	4548	BR
+Amparo do Serra	-20.507	-42.803	4541	BR
+Augusto de Lima	-18.109	-44.267	4538	BR
+São José da Varginha	-19.710	-44.557	4536	BR
+Francisco Dumont	-17.315	-44.234	4503	BR
+Bertópolis	-17.063	-40.574	4451	BR
+Aiquara	-14.129	-39.888	4447	BR
+Volta Grande	-21.771	-42.539	4443	BR
+Braúnas	-19.056	-42.716	4441	BR
+Carvalhos	-22.001	-44.461	4422	BR
+Cravolândia	-13.359	-39.815	4415	BR
+Conceição de Ipanema	-19.928	-41.694	4409	BR
+Dom Macedo Costa	-12.905	-39.193	4407	BR
+Serranópolis de Minas	-15.811	-42.871	4399	BR
+Paulistas	-18.427	-42.868	4389	BR
+Monte Formoso	-16.867	-41.255	4381	BR
+Capela Nova	-20.923	-43.618	4362	BR
+Gavião	-11.471	-39.784	4360	BR
+Fronteira dos Vales	-16.890	-40.925	4345	BR
+Leme do Prado	-17.083	-42.693	4341	BR
+Contendas do Sincorá	-13.763	-41.041	4333	BR
+Joanésia	-19.172	-42.679	4329	BR
+Jampruca	-18.463	-41.804	4296	BR
+José Raydan	-18.219	-42.499	4268	BR
+Brás Pires	-20.921	-43.242	4260	BR
+Itacambira	-17.065	-43.309	4252	BR
+Couto de Magalhães de Minas	-18.074	-43.473	4245	BR
+Santo Antônio do Grama	-20.314	-42.609	4229	BR
+Divinésia	-20.990	-43.004	4226	BR
+Marilac	-18.508	-42.084	4224	BR
+Taquaraçu de Minas	-19.670	-43.689	4224	BR
+Itutinga	-21.298	-44.658	4217	BR
+Santa Bárbara do Tugúrio	-21.246	-43.559	4208	BR
+Berizal	-15.613	-41.745	4201	BR
+Divino das Laranjeiras	-18.778	-41.480	4178	BR
+Alvorada de Minas	-18.736	-43.365	4159	BR
+Pequi	-19.633	-44.659	4155	BR
+Cajuri	-20.791	-42.797	4088	BR
+Lafaiete Coutinho	-13.656	-40.212	4075	BR
+Goianá	-21.537	-43.202	4053	BR
+Carrancas	-21.488	-44.642	4049	BR
+Bugre	-19.426	-42.244	4041	BR
+Santa Efigênia de Minas	-18.825	-42.438	4039	BR
+Tabuleiro	-21.359	-43.248	4014	BR
+Senador Modestino Gonçalves	-17.948	-43.223	4008	BR
+São Brás do Suaçuí	-20.625	-43.949	3989	BR
+Miravânia	-14.741	-44.404	3985	BR
+Cuparaque	-18.969	-41.099	3983	BR
+Piedade de Ponte Nova	-20.245	-42.734	3976	BR
+Alvarenga	-19.417	-41.729	3975	BR
+Cantagalo	-18.526	-42.627	3974	BR
+São João do Pacuí	-16.542	-44.516	3972	BR
+José Gonçalves de Minas	-16.907	-42.604	3969	BR
+Materlândia	-18.474	-43.060	3963	BR
+Santo Antônio do Itambé	-18.466	-43.307	3915	BR
+Santa Cruz de Salinas	-16.098	-41.746	3910	BR
+Acaiaca	-20.363	-43.145	3909	BR
+Ewbank da Câmara	-21.551	-43.509	3875	BR
+Joaquim Felício	-17.758	-44.172	3854	BR
+Lajedão	-17.614	-40.345	3845	BR
+São José da Safira	-18.324	-42.143	3806	BR
+Serra Azul de Minas	-18.363	-43.170	3792	BR
+Juramento	-16.848	-43.587	3768	BR
+Santana do Deserto	-21.950	-43.166	3747	BR
+Minduri	-21.682	-44.604	3741	BR
+Ibiquera	-12.651	-40.934	3725	BR
+Campo Azul	-16.504	-44.811	3714	BR
+Vieiras	-20.866	-42.244	3700	BR
+Cachoeira da Prata	-19.524	-44.453	3693	BR
+Itamarati de Minas	-21.417	-42.816	3690	BR
+Nova Módica	-18.437	-41.501	3663	BR
+Josenópolis	-16.547	-42.515	3630	BR
+Pescador	-18.357	-41.598	3570	BR
+Conceição da Barra de Minas	-21.129	-44.473	3560	BR
+Diogo de Vasconcelos	-20.488	-43.198	3549	BR
+Lajedinho	-12.356	-40.906	3527	BR
+Beira Rio	-12.254	-42.755	3500	BR
+Santana de Cataguases	-21.287	-42.557	3489	BR
+Coronel Xavier Chaves	-21.024	-44.223	3486	BR
+Santana dos Montes	-20.788	-43.692	3469	BR
+São José do Divino	-18.479	-41.389	3464	BR
+Catolândia	-12.318	-44.861	3434	BR
+Frei Lagonegro	-18.168	-42.766	3391	BR
+Maripá de Minas	-21.697	-42.963	3387	BR
+Taparuba	-19.759	-41.616	3387	BR
+Bias Fortes	-21.606	-43.757	3361	BR
+Pequeri	-21.834	-43.121	3351	BR
+Lagoa dos Patos	-16.983	-44.582	3313	BR
+Pedra do Anta	-20.597	-42.714	3311	BR
+São Geraldo da Piedade	-18.836	-42.288	3305	BR
+Santa Rita de Ibitipoca	-21.563	-43.915	3301	BR
+Belmiro Braga	-21.949	-43.415	3244	BR
+São Félix de Minas	-18.591	-41.488	3200	BR
+Faria Lemos	-20.806	-42.012	3188	BR
+Lamim	-20.790	-43.474	3184	BR
+Nova Belém	-18.475	-41.017	3151	BR
+Guarará	-21.732	-43.038	3149	BR
+São Geraldo do Baixio	-18.900	-41.360	3143	BR
+Morro do Pilar	-19.216	-43.376	3133	BR
+Catas Altas da Noruega	-20.690	-43.498	3110	BR
+Santa Bárbara do Monte Verde	-21.959	-43.702	3095	BR
+Fortuna de Minas	-19.561	-44.447	3093	BR
+Jaguaraçu	-19.649	-42.750	3092	BR
+Chácara	-21.672	-43.222	3075	BR
+Senhora do Porto	-18.892	-43.084	3067	BR
+Mathias Lobato	-18.578	-41.909	3038	BR
+São Gonçalo do Rio Preto	-18.003	-43.380	3032	BR
+Desterro do Melo	-21.147	-43.518	2994	BR
+Onça de Pitangui	-19.730	-44.807	2969	BR
+Simão Pereira	-21.964	-43.312	2947	BR
+Caranaíba	-20.876	-43.739	2933	BR
+Glaucilândia	-16.850	-43.697	2928	BR
+Campanário	-18.237	-41.726	2923	BR
+Arantina	-21.911	-44.256	2915	BR
+Córrego Novo	-19.832	-42.396	2875	BR
+Goiabeira	-18.982	-41.222	2830	BR
+Chiador	-22.003	-43.058	2800	BR
+Piau	-21.509	-43.323	2796	BR
+Fernandes Tourinho	-19.153	-42.080	2789	BR
+Coronel Pacheco	-21.588	-43.266	2762	BR
+Pedra Dourada	-20.830	-42.154	2757	BR
+São José do Mantimento	-20.005	-41.745	2753	BR
+Alagoa	-22.171	-44.642	2749	BR
+Santo Hipólito	-18.297	-44.223	2717	BR
+Ibituruna	-21.152	-44.748	2698	BR
+Argirita	-21.610	-42.836	2688	BR
+Umburatiba	-17.256	-40.573	2684	BR
+Carmésia	-19.089	-43.142	2605	BR
+Caravelas	-17.713	-39.248	2580	BR
+Ingaí	-21.401	-44.917	2580	BR
+Rio Doce	-20.245	-42.896	2484	BR
+Nacip Raydan	-18.457	-42.249	2459	BR
+Sem-Peixe	-20.109	-42.839	2433	BR
+Morro da Garça	-18.547	-44.602	2411	BR
+Silveirânia	-21.159	-43.215	2323	BR
+São Sebastião do Rio Verde	-22.218	-44.976	2300	BR
+Rochedo de Minas	-21.630	-43.020	2291	BR
+Senador Cortes	-21.801	-42.946	2240	BR
+Passa Vinte	-22.209	-44.234	2233	BR
+Casa Grande	-20.793	-43.930	2214	BR
+Estrela Dalva	-21.742	-42.461	2186	BR
+Araçaí	-19.199	-44.248	2181	BR
+Monjolos	-18.325	-44.119	2169	BR
+Itambé do Mato Dentro	-19.414	-43.321	2142	BR
+Santana do Garambéu	-21.601	-44.104	2137	BR
+Aracitaba	-21.343	-43.378	2049	BR
+Oliveira Fortes	-21.339	-43.456	2027	BR
+Serranos	-21.890	-44.510	1990	BR
+Olaria	-21.861	-43.937	1945	BR
+Quem-Quem	-16.004	-43.533	1882	BR
+Seritinga	-21.909	-44.519	1819	BR
+Pedro Teixeira	-21.706	-43.746	1810	BR
+Santo Antônio do Rio Abaixo	-19.228	-43.254	1808	BR
+Queluzito	-20.740	-43.884	1770	BR
+Passabém	-19.353	-43.136	1600	BR
+Antônio Prado de Minas	-21.018	-42.110	1538	BR
+Paiva	-21.289	-43.416	1474	BR
+São Sebastião do Rio Preto	-19.292	-43.174	1259	BR

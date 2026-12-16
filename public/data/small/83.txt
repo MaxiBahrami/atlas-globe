@@ -1,0 +1,637 @@
+ATWN-SMALL	1	131
+ifatsy	Ifatsy		-22.400	47.750	15000	MG
+moamba	Moamba		-25.603	32.246	14940	MZ
+al azraq ash shamali	Al Azraq ash Shamālī		31.882	36.830	14800	JO
+フソウ	Buzō	ブゾウ	35.841	139.671	14678	JP
+алексинац	Aleksinac	Алексинац	43.542	21.708	14593	RS
+ерментау	Yereymentau	Ерментау	51.624	73.103	14169	KZ
+tavares	Tavares		-7.636	-37.878	14101	BR
+usti nad orlici	Ústí nad Orlicí		49.974	16.394	13988	CZ
+dostluk	Dostluk		37.745	65.338	13655	TM
+fuk loi	Fuk Loi		22.374	114.114	13490	HK
+nyirbator	Nyírbátor		47.833	22.133	13434	HU
+ilha comprida	Ilha Comprida		-24.741	-47.540	13419	BR
+el tarf	El Tarf		36.767	8.314	13346	DZ
+shorewood	Shorewood		43.089	-87.888	13311	US
+piove di sacco piovega	Piove di Sacco-Piovega		45.297	12.037	13287	IT
+guntur	Guntur		17.996	79.644	13183	IN
+short hills	Short Hills		40.748	-74.325	13165	US
+వడల	Udala	వూడల	21.578	86.567	13152	IN
+gvardeysk	Gvardeysk		54.648	21.065	13088	RU
+huilong	Huilong		29.729	105.863	12974	CN
+بن	Ben	بن	32.540	50.745	12971	IR
+dostpur	Dostpur		26.275	82.471	12688	IN
+ак давурак	Ak-Dovurak	Ак-Давурак	51.175	90.598	12593	RU
+silvi	Silvi		42.550	14.118	12551	IT
+hukumati azrah	Ḩukūmatī Azrah		34.174	69.646	12526	AF
+wundanyi	Wundanyi		-3.396	38.357	12501	KE
+el tambo	El Tambo		1.408	-77.392	12457	CO
+մանասգոմ	Alaverdi	Մանասգոմ	41.098	44.673	12152	AM
+մանասգոմեր	Alaverdi	Մանասգոմեր	41.098	44.673	12152	AM
+александровск сахалинскии	Aleksandrovsk-Sakhalinskiy	Александровск-Сахалинский	50.896	142.163	12024	RU
+jilava	Jilava		44.333	26.078	12023	RO
+угриновци	Ugrinovci	Угриновци	44.876	20.188	11859	RS
+nisporeni	Nisporeni		47.080	28.171	11718	MD
+ambriz	Ambriz		-7.846	13.108	11640	AO
+tavagnacco	Tavagnacco		46.110	13.223	11638	IT
+tavas	Tavas		37.574	29.071	11584	TR
+kichijoji honcho	Kichijōji-honchō		35.706	139.577	11551	JP
+мулино	Mulino	Мулино	56.289	42.920	11513	RU
+monbetsu honcho	Monbetsu-honchō		42.479	142.071	11279	JP
+ครมาศ	Khiri Mat	คีรีมาศ	16.833	99.800	11272	TH
+guntupalle	Guntupalle		16.568	80.548	11187	IN
+αρχαια ολυμπια	Archaía Olympía	Αρχαία Ολυμπία	37.648	21.627	11153	GR
+gulf shores	Gulf Shores		30.246	-87.701	11131	US
+солдато александровское	Soldato-Aleksandrovskoye	Солдато-Александровское	44.266	43.753	11059	RU
+prachatice	Prachatice		49.013	13.998	11036	CZ
+silves	Silves		37.189	-8.438	10917	PT
+miami shores	Miami Shores		25.863	-80.193	10831	US
+巴山镇	Bashan	巴山镇	32.112	108.467	10820	CN
+алексеевка	Alekseyevka	Алексеевка	53.248	50.491	10737	RU
+lambton shores	Lambton Shores		43.167	-81.933	10631	CA
+jupille sur meuse	Jupille-sur-Meuse		50.646	5.633	10604	BE
+mugango	Mugango		-1.683	33.700	10550	TZ
+temiskaming shores	Temiskaming Shores		47.494	-79.715	10442	CA
+sant ambrogio di valpolicella	Sant'Ambrogio di Valpolicella		45.521	10.836	10384	IT
+bystrzyca kłodzka	Bystrzyca Kłodzka		50.302	16.642	10375	PL
+серафимовскии	Serafimovskiy	Серафимовский	54.424	53.796	10360	RU
+silver springs	Silver Springs		29.217	-82.058	10334	US
+александрииская	Aleksandriyskaya	Александрийская	44.227	43.345	10279	RU
+fairview shores	Fairview Shores		28.591	-81.394	10239	US
+александровскии	Prokhorovka	Александровский	51.036	36.731	10136	RU
+taman ikan emas	Taman Ikan Emas		3.116	101.720	10046	MY
+silver city	Silver City		32.770	-108.280	10004	US
+嘉陵	Jialing	嘉陵	33.699	106.196	9957	CN
+александров гаи	Aleksandrov Gay	Александров Гай	50.142	48.569	9919	RU
+серафимович	Serafimovich	Серафимович	49.576	42.732	9847	RU
+серафимович балһсн	Serafimovich	Серафимович балһсн	49.576	42.732	9847	RU
+серафімовіч	Serafimovich	Серафімовіч	49.576	42.732	9847	RU
+silverton	Silverton		45.005	-122.783	9753	US
+алексеевск	Alekseyevskoye	Алексеевск	55.307	50.119	9738	RU
+алексеевское	Alekseyevskoye	Алексеевское	55.307	50.119	9738	RU
+鰺澤町	Ajigasawa	鰺澤町	40.774	140.203	9613	JP
+зымагір я	Zymohirya	Зымагір’я	48.585	38.938	9557	UA
+anlong thnaot	Anlong Thnaot		12.528	104.200	9451	KH
+guntramsdorf	Guntramsdorf		48.047	16.314	9441	AT
+ορχομενος	Orchomenós	Ορχομενός	38.493	22.980	9381	GR
+shortlands	Shortlands		51.399	0.004	9303	GB
+ilha grande	Ilha Grande		-2.852	-41.817	9274	BR
+silves	Silves		-2.839	-58.209	9230	BR
+barhi majra	Bārhi Mājra		30.114	77.305	9188	IN
+didoko	Didoko		6.021	-5.312	9166	CI
+el tabo	El Tabo		-33.455	-71.667	9133	CL
+neu guntramsdorf	Neu-Guntramsdorf		48.064	16.316	9071	AT
+novyye lyady	Novyye Lyady		58.055	56.610	9050	RU
+clapham junction	Clapham Junction		51.464	-0.168	8916	GB
+tavarede	Tavarede		40.167	-8.846	8586	PT
+dubai motor city	Dubai Motor City		25.046	55.241	8561	AE
+александровка	Oleksandrivka	Александровка	48.968	32.240	8464	UA
+jastrowie	Jastrowie		53.420	16.818	8452	PL
+guntersville	Guntersville		34.358	-86.294	8385	US
+silva escura	Silva Escura		41.258	-8.581	8380	PT
+cardeal da silva	Cardeal da Silva		-11.942	-37.949	8365	BR
+ilha das flores	Ilha das Flores		-10.436	-36.540	8321	BR
+konra	Konrā		24.310	85.422	8258	IN
+雪宝山	Baiquan	雪宝山	31.594	108.783	8229	CN
+piovene rocchette	Piovene Rocchette		45.756	11.433	8069	IT
+odobesti	Odobeşti		45.760	27.063	8026	RO
+пандж	Panj	Пандж	37.236	69.099	8019	TJ
+александровское	Aleksandrovskoye	Александровское	56.741	85.391	7999	RU
+алексеево дружковка	Oleksiyevo-Druzhkivka	Алексеево-Дружковка	48.579	37.609	7959	UA
+кардоникская	Kardonikskaya	Кардоникская	43.866	41.714	7830	RU
+nyiradony	Nyíradony		47.697	21.919	7827	HU
+bosfontein	Bosfontein		-25.742	31.618	7811	ZA
+yerrabalem	Yerrabalem		13.705	80.019	7803	IN
+αρχαγγελος	Archángelos	Αρχάγγελος	36.215	28.115	7786	GR
+kuhnani	Kūhnānī		33.403	47.327	7768	IR
+shorewood	Shorewood		44.901	-93.589	7614	US
+александровка	Oleksandrivka	Александровка	46.329	30.636	7600	UA
+silvis	Silvis		41.512	-90.415	7491	US
+silvia	Silvia		2.616	-76.383	7474	CO
+saint augustine shores	Saint Augustine Shores		29.811	-81.310	7359	US
+mala danylivka	Mala Danylivka		50.062	36.168	7211	UA
+усць баргузін	Ust’-Barguzin	Усць-Баргузін	53.411	109.031	7195	RU
+silvalde	Silvalde		40.992	-8.626	7188	PT
+santa anita huiloac	Santa Anita Huiloac		19.388	-98.144	7183	MX
+tavarnelle val di pesa	Tavarnelle Val di Pesa		43.562	11.172	7153	IT
+nyirtelek	Nyírtelek		48.017	21.633	7138	HU
+gwio kura	Gwio Kura		12.675	11.067	7091	NG
+tadworth	Tadworth		51.292	-0.236	6999	GB
+jesus de otoro	Jesús de Otoro		14.488	-87.982	6988	HN
+shortandy	Shortandy		51.699	70.991	6980	KZ
+zutendaal	Zutendaal		50.933	5.575	6962	BE
+silveira	Silveira		39.111	-9.364	6942	PT
+nachrodt wiblingwerde	Nachrodt-Wiblingwerde		51.317	7.617	6860	DE
+ambridge	Ambridge		40.589	-80.225	6859	US
+hezui	Hezui		30.512	108.398	6787	CN
+kłodawa	Kłodawa		52.254	18.914	6714	PL
+east shoreham	East Shoreham		40.945	-72.880	6666	US
+beablo	Béablo		6.379	-7.334	6663	CI
+великая александровка	Velyka Oleksandrivka	Великая Александровка	47.319	33.291	6654	UA
+lake shore	Lake Shore		45.691	-122.691	6571	US
+silver springs shores	Silver Springs Shores		29.104	-82.021	6539	US
+bryukhovychi	Bryukhovychi		49.905	23.960	6440	UA
+gonnosfanadiga	Gonnosfanadiga		39.494	8.662	6423	IT
+александровск	Oleksandrivsk	Александровск	48.586	39.189	6401	UA
+huningue	Huningue		47.605	7.578	6375	FR
+el tambo	El Tambo		2.452	-76.810	6355	CO
+tyniste nad orlici	Týniště nad Orlicí		50.151	16.078	6342	CZ
+джамбеиты	Zhympity	Джамбейты	50.256	52.597	6262	KZ
+silveiras	Silveiras		-22.664	-44.853	6186	BR
+kostelec nad orlici	Kostelec nad Orlicí		50.123	16.213	6184	CZ
+silvianopolis	Silvianópolis		-22.029	-45.835	6179	BR
+moama	Moama		-36.104	144.761	6164	AU
+sant angelo di piove di sacco	Sant'Angelo di Piove di Sacco		45.317	12.009	6128	IT
+odobere	Odobéré		15.561	-13.099	6029	SN
+posta calnau	Poşta Câlnău		45.233	26.850	5982	RO
+silver hill	Silver Hill		38.842	-76.946	5950	US
+little silver	Little Silver		40.337	-74.047	5913	US
+south patrick shores	South Patrick Shores		28.202	-80.609	5875	US
+danyi apeyeme	Danyi-Apéyémé		7.204	0.696	5850	TG
+nashtarud	Nashtārūd		36.751	51.024	5837	IR
+duba yurt	Duba-Yurt		43.035	45.730	5751	RU
+александровка	Oleksandrivka	Александровка	48.707	36.913	5740	UA
+александровка	Oleksandrivka	Александровка	47.921	37.579	5740	UA
+بازار جمعه شاندرمن	Bāzār Jom‘eh-ye Shānderman	بازار جمعه شاندرمن	37.405	49.119	5729	IR
+marange silvange	Marange-Silvange		49.208	6.104	5708	FR
+ocean shores	Ocean Shores		46.974	-124.156	5699	US
+silver lakes	Silver Lakes		34.746	-117.341	5623	US
+trebechovice pod orebem	Třebechovice pod Orebem		50.201	15.992	5611	CZ
+staraya vichuga	Staraya Vichuga		57.268	41.879	5599	RU
+silver lake	Silver Lake		34.149	-77.914	5598	US
+syumsi	Syumsi		57.111	51.615	5582	RU
+mugardos	Mugardos		43.460	-8.255	5514	ES
+bairro silva braga	Bairro Silva Braga		41.175	-8.627	5500	PT
+fort myers shores	Fort Myers Shores		26.709	-81.746	5487	US
+мстера	Mstera	Мстера	56.379	41.920	5470	RU
+nashville	Nashville		35.975	-77.966	5460	US
+владимиро александровское	Vladimiro-Aleksandrovskoye	Владимиро-Александровское	42.892	133.078	5444	RU
+saint georges de didonne	Saint-Georges-de-Didonne		45.605	-1.000	5406	FR
+jastrebarsko	Jastrebarsko		45.668	15.649	5312	HR
+панджи поен	Panji Poyon	Панджи Поён	37.194	68.577	5303	TJ
+silver springs	Silver Springs		39.415	-119.225	5296	US
+silvanopolis	Silvanópolis		-11.147	-48.169	5252	BR
+clapiers	Clapiers		43.658	3.889	5237	FR
+dom silverio	Dom Silvério		-20.160	-42.968	5228	BR
+tavares	Tavares		-31.287	-51.094	5212	BR
+odobesti	Odobeşti		44.617	25.567	5211	RO
+poolesville	Poolesville		39.146	-77.417	5201	US
+александровка	Oleksandrivka	Александровка	47.690	31.278	5200	UA
+anlong reab	Anlong Reab		12.279	103.017	5198	KH
+tavazzano	Tavazzano		45.328	9.405	5183	IT
+乾丰	Ganfeng	乾丰	29.417	107.007	5174	CN
+усць уда	Ust’-Uda	Усць-Уда	54.174	103.029	5169	RU
+ocean shores	Ocean Shores		-28.509	153.538	5145	AU
+старая выжевка	Stara Vyzhivka	Старая Выжевка	51.437	24.440	5058	UA
+стари выжевка	Stara Vyzhivka	Стари Выжевка	51.437	24.440	5058	UA
+honcho	Honchō		42.811	143.653	5023	JP
+honcho	Honchō		43.704	144.021	5011	JP
+بيلوند	Bīland	بيلوند	34.392	58.701	5004	IR
+anlong romiet	Anlong Romiet		11.422	104.803	4999	KH
+кардымово	Kardymovo	Кардымово	54.890	32.432	4951	RU
+νιγριτα	Nigríta	Νιγρίτα	40.905	23.499	4947	GR
+majra	Mājra		30.451	77.037	4884	IN
+صرفا	Şarfā	صرفا	31.330	35.654	4873	JO
+nashville	Nashville		31.207	-83.250	4854	US
+novaya lyada	Novaya Lyada		52.713	41.639	4851	RU
+новая ляда	Novaya Lyada	Новая Ляда	52.713	41.639	4851	RU
+silvolde	Silvolde		51.909	6.388	4850	NL
+kanysh kyya	Kanysh-Kyya		41.765	71.092	4805	KG
+silverton	Silverton		39.193	-84.400	4764	US
+nyirmada	Nyírmada		48.067	22.200	4743	HU
+vichte	Vichte		50.839	3.401	4721	BE
+александрииское	Oleksandriyske	Александрийское	48.604	32.989	4718	UA
+sant ambrogio di torino	Sant'Ambrogio di Torino		45.096	7.366	4688	IT
+west bay shore	West Bay Shore		40.709	-73.281	4648	US
+vahakyro	Vähäkyrö		63.056	22.106	4638	FI
+кокино	Kokino	Кокино	52.498	34.779	4616	RU
+хутаг	Hutag	Хутаг	49.395	102.693	4591	MN
+туньшонь веле	Tonshayevo	Туньшонь веле	57.736	47.012	4574	RU
+clapham	Clapham		52.161	-0.495	4560	GB
+下弓削	Shimoyuge	下弓削	34.924	133.964	4530	JP
+honcho	Honchō		42.128	142.918	4482	JP
+nashville	Nashville		33.946	-93.847	4479	US
+anlong run	Anlong Run		13.167	103.025	4478	KH
+guntersleben	Güntersleben		49.870	9.905	4472	DE
+adir	Adir		31.202	35.762	4441	JO
+silverthorne	Silverthorne		39.632	-106.074	4418	US
+daytona beach shores	Daytona Beach Shores		29.176	-80.983	4389	US
+dany	Dány		47.520	19.544	4378	HU
+воика	Vojka	Войка	44.937	20.152	4343	RS
+mosciano sant angelo	Mosciano Sant'Angelo		42.747	13.889	4318	IT
+воикове	Voykovo	Войкове	45.383	36.437	4284	UA
+воиково	Voykovo	Войково	45.383	36.437	4284	UA
+jersey shore	Jersey Shore		41.202	-77.264	4279	US
+tito	Tito		40.584	15.676	4237	IT
+фурси	Fursy	Фурси	49.800	30.001	4230	UA
+фурсы	Fursy	Фурсы	49.800	30.001	4230	UA
+tavarnuzze	Tavarnuzze		43.710	11.217	4228	IT
+александрия	Aleksandriya	Александрия	45.095	43.246	4223	RU
+rumford	Rumford		44.554	-70.551	4218	US
+ермекеево	Yermekeyevo	Ермекеево	54.073	53.675	4214	RU
+ерменеево	Yermekeyevo	Ерменеево	54.073	53.675	4214	RU
+алексеевская	Alekseyevskaya	Алексеевская	50.291	42.185	4205	RU
+anlong phe	Anlong Phe		13.536	105.609	4204	KH
+омсукчан	Omsukchan	Омсукчан	62.515	155.794	4201	RU
+nam vi	Nằm Vi		22.217	102.517	4163	VN
+indian river shores	Indian River Shores		27.717	-80.384	4156	US
+gonnesa	Gonnesa		39.265	8.470	4154	IT
+calnali	Calnali		20.898	-98.584	4147	MX
+huiloapan de cuauhtemoc	Huiloapan de Cuauhtémoc		18.817	-97.154	4125	MX
+saint ambroise de kildare	Saint-Ambroise-de-Kildare		46.076	-73.556	4090	CA
+tavaux	Tavaux		47.034	5.405	4066	FR
+nyiracsad	Nyíracsád		47.603	21.972	4047	HU
+александро невскии	Aleksandro-Nevskiy	Александро-Невский	53.475	40.210	4030	RU
+bitag grande	Bitag Grande		17.902	121.850	4006	PH
+iecava	Iecava		56.598	24.208	4000	LV
+алексеевка	Alekseyevka	Алексеевка	54.850	55.233	3966	RU
+ratiskovice	Ratíškovice		48.920	17.166	3955	CZ
+nyirabrany	Nyírábrány		47.553	22.024	3940	HU
+jastarnia	Jastarnia		54.698	18.677	3925	PL
+wilbraham	Wilbraham		42.124	-72.431	3915	US
+ανω αρχανες	Ano Arhanes	Άνω Αρχάνες	35.233	25.167	3913	GR
+επανω αρχαναι	Ano Arhanes	Επάνω Αρχάναι	35.233	25.167	3913	GR
+silver end	Silver End		51.847	0.624	3861	GB
+עין נקובא	‘Ein Naqūbā	עֵין נַקוּבָּא	31.794	35.121	3849	IL
+ကညငကန	Ka Nyin Kone	ကညင်ကုန်း	16.337	96.125	3825	MM
+pracuuba	Pracuúba		1.743	-50.791	3803	BR
+nash mills	Nash Mills		51.724	-0.447	3800	GB
+carolina shores	Carolina Shores		33.901	-78.581	3767	US
+jilavele	Jilavele		44.767	26.533	3747	RO
+afidnes	Afidnés		38.203	23.840	3739	GR
+guntersblum	Guntersblum		49.797	8.346	3702	DE
+vichadero	Vichadero		-31.778	-54.692	3698	UY
+александровка	Oleksandrivka	Александровка	46.611	30.864	3660	UA
+silverdale	Silverdale		-33.915	150.610	3637	AU
+silver summit	Silver Summit		40.741	-111.488	3632	US
+danylivka	Danylivka		50.251	30.220	3600	UA
+boo	Boo		43.431	-3.946	3570	ES
+silverstream	Silverstream		-41.150	175.000	3570	NZ
+lake clarke shores	Lake Clarke Shores		26.645	-80.076	3552	US
+saint ambroix	Saint-Ambroix		44.261	4.198	3541	FR
+konradsreuth	Konradsreuth		50.267	11.850	3540	DE
+smimou	Smimou		31.210	-9.709	3505	MA
+снегири	Snegiri	Снегири	55.889	37.024	3465	RU
+kimmeria	Kimméria		41.148	24.939	3424	GR
+n grakon	N'Grakon		6.615	-3.636	3380	CI
+tavannes	Tavannes		47.221	7.198	3367	CH
+egmond aan den hoef	Egmond aan den Hoef		52.623	4.653	3360	NL
+el tarra	El Tarra		8.575	-73.096	3336	CO
+nyirbogat	Nyírbogát		47.803	22.066	3336	HU
+алексеевская	Alekseyevskaya	Алексеевская	45.772	40.155	3303	RU
+honcharivske	Honcharivske		51.299	30.920	3289	UA
+bitangan	Bitangan		14.254	120.878	3284	PH
+otorohanga	Otorohanga		-38.183	175.200	3280	NZ
+kakar majra	Kakar Mājra		30.483	77.025	3246	IN
+n grah	N'Grah		7.073	-3.411	3218	CI
+behiri	Béhiri		5.635	-5.440	3174	CI
+nyirpazony	Nyírpazony		47.983	21.800	3162	HU
+eugies	Eugies		50.389	3.885	3160	BE
+ближне песочное	Blizhne-Pesochnoye	Ближне-Песочное	55.346	42.102	3156	RU
+карджин	Kardzhin	Карджин	43.274	44.291	3154	RU
+jablonne nad orlici	Jablonné nad Orlicí		50.030	16.601	3147	CZ
+nash	Nash		33.442	-94.131	3141	US
+nashville	Nashville		38.344	-89.381	3132	US
+shorudan	Shorūdān		32.539	51.489	3114	IR
+north shore	North Shore		37.082	-79.658	3094	US
+угринів	Uhryniv	Угринів	48.955	24.694	3090	UA
+алексеевка	Alekseyevskaya	Алексеевка	57.850	108.400	3082	RU
+алексеевск	Alekseyevskaya	Алексеевск	57.850	108.400	3082	RU
+алексеевская	Alekseyevskaya	Алексеевская	57.850	108.400	3082	RU
+north river shores	North River Shores		27.218	-80.270	3079	US
+alexandru odobescu	Alexandru Odobescu		44.267	27.083	3062	RO
+усць мая	Ust-Maya	Усць-Мая	60.416	134.544	3062	RU
+александрово	Aleksandrovo	Александрово	45.638	20.593	3061	RS
+odala	Odala		13.478	120.822	3047	PH
+orlivka	Orlivka		45.317	28.440	3047	UA
+nyirbogdany	Nyírbogdány		48.057	21.882	3039	HU
+кардаилово	Kardailovo	Кардаилово	51.539	53.904	3036	RU
+nyirbeltek	Nyírbéltek		47.700	22.133	3021	HU
+bitadtun	Bitadtun		11.497	122.085	3017	PH
+emas	Emas		-7.108	-37.716	3011	BR
+nyirlugos	Nyírlugos		47.693	22.045	3004	HU
+jahedpur	Jahedpur		24.833	91.650	3000	BD
+gunthersleben wechmar	Günthersleben-Wechmar		50.894	10.770	2999	DE
+moame	Moamé		5.169	-3.550	2993	CI
+orlianske	Orlianske		47.334	35.099	2974	UA
+wilberforce	Wilberforce		-33.563	150.838	2972	AU
+calnic	Câlnic		45.883	23.667	2959	RO
+holiday shores	Holiday Shores		38.922	-89.941	2882	US
+huiloapan	Huiloapan		19.387	-98.270	2877	MX
+hillsmere shores	Hillsmere Shores		38.940	-76.495	2872	US
+southern shores	Southern Shores		36.139	-75.732	2867	US
+shady shores	Shady Shores		33.165	-97.029	2866	US
+bitanjuan	Bitanjuan		10.595	124.766	2841	PH
+huillapima	Huillapima		-28.726	-65.979	2829	AR
+san pedro huilotepec	San Pedro Huilotepec		16.245	-95.151	2827	MX
+pabillonis	Pabillonis		39.592	8.721	2806	IT
+ambrieres les vallees	Ambrières-les-Vallées		48.402	-0.631	2786	FR
+ближняя баибуга	Blizhnye	Бли́жняя Байбуга́	45.057	35.331	2779	UA
+ближнее	Blizhnye	Ближнее	45.057	35.331	2779	UA
+ближнє	Blizhnye	Ближнє	45.057	35.331	2779	UA
+valea iasului	Valea Iaşului		45.183	24.717	2778	RO
+nyirmeggyes	Nyírmeggyes		47.917	22.267	2757	HU
+oak trail shores	Oak Trail Shores		32.489	-97.834	2755	US
+silvino lobos	Silvino Lobos		12.300	124.833	2719	PH
+grosse pointe shores	Grosse Pointe Shores		42.437	-82.877	2718	US
+shorewood forest	Shorewood Forest		41.463	-87.145	2708	US
+deh sahra	Deh Şaḩrā		31.510	51.111	2697	IR
+prackenbach	Prackenbach		49.095	12.826	2688	DE
+wilburton	Wilburton		34.919	-95.309	2683	US
+roitzsch	Roitzsch		51.575	12.263	2650	DE
+ванҷ	Vanj	Ванҷ	38.371	71.455	2636	TJ
+dos torres	Dos Torres		38.450	-4.900	2628	ES
+guntown	Guntown		34.443	-88.660	2608	US
+алексеевка	Akkol	Алексеевка	51.994	70.947	2605	KZ
+rio tavares	Rio Tavares		-27.645	-48.475	2600	BR
+pracinha	Pracinha		-21.851	-51.087	2578	BR
+moscow mills	Moscow Mills		38.948	-90.918	2567	US
+jupia	Jupiá		-26.398	-52.728	2555	BR
+silver creek	Silver Creek		42.544	-79.167	2545	US
+ludwikowice kłodzkie	Ludwikowice Kłodzkie		50.625	16.461	2540	PL
+алексополь	Nekhvoroshcha	Алексополь	49.151	34.723	2538	UA
+silver lake	Silver Lake		41.159	-81.454	2523	US
+александровскии завод	Aleksandrovskiy Zavod	Александровский Завод	50.926	117.937	2516	RU
+xhimojay	Xhimójay		19.905	-99.637	2503	MX
+pidsandawan	Pidsandawan		6.932	124.591	2481	PH
+silver lake	Silver Lake		44.055	-89.226	2480	US
+αρχαια πελλα	Pélla	Αρχαία Πέλλα	40.762	22.526	2476	GR
+el nispero	El Níspero		14.767	-88.333	2474	HN
+александровка	Oleksandrivka	Александровка	45.891	28.947	2457	UA
+coronel tito hernandez	Coronel Tito Hernández		20.456	-97.736	2432	MX
+kryry	Kryry		50.174	13.427	2431	CZ
+dwingeloo	Dwingeloo		52.834	6.369	2430	NL
+пандъкли	Orikhivka	Пандъкли	45.807	28.903	2426	UA
+silver lake	Silver Lake		42.546	-88.166	2417	US
+sho rsuv	Sho‘rsuv		40.284	70.800	2400	UZ
+nyirkarasz	Nyírkarász		48.095	22.105	2395	HU
+el tablon	El Tablón		1.427	-77.097	2373	CO
+silverdale	Silverdale		-36.619	174.678	2370	NZ
+taman naga emas	Taman Naga Emas		3.078	101.698	2350	MY
+silveirania	Silveirânia		-21.159	-43.215	2323	BR
+wilberforce	Wilberforce		39.716	-83.878	2271	US
+gonnehem	Gonnehem		50.561	2.573	2257	FR
+nyircsaholy	Nyírcsaholy		47.904	22.336	2251	HU
+ambronay	Ambronay		46.005	5.363	2238	FR
+redington shores	Redington Shores		27.826	-82.829	2205	US
+nyirtass	Nyírtass		48.117	22.033	2194	HU
+воссиятское	Vozsiyatske	Воссиятское	47.660	32.113	2185	UA
+wilburgstetten	Wilburgstetten		49.024	10.395	2183	DE
+nash	Nash		32.266	-96.813	2177	US
+тридуби	Tryduby	Тридуби	48.076	30.413	2157	UA
+тридубы	Tryduby	Тридубы	48.076	30.413	2157	UA
+luby	Luby		50.252	12.406	2147	CZ
+bitaogan	Bitaogan		6.768	126.077	2145	PH
+4 arm kharwali	4 Arm (Kharwali)		28.749	73.067	2139	IN
+dubai	Dubai		27.084	82.932	2139	IN
+nyirgyulaj	Nyírgyulaj		47.886	22.098	2130	HU
+nyirmartonfalva	Nyírmártonfalva		47.583	21.900	2130	HU
+נורדיה	Nordiya	נוֹרְדִיָּה	32.314	34.896	2128	IL
+נורדייה	Nordiya	נורדייה	32.314	34.896	2128	IL
+алексеевка	Alekseyevka	Алексеевка	52.306	48.026	2127	RU
+rokytnice v orlickych horach	Rokytnice v Orlických Horách		50.165	16.466	2125	CZ
+զարթոնք	Zartonk	Զարթոնք	40.108	44.164	2117	AM
+gonnoi	Gónnoi		39.862	22.476	2110	GR
+white island shores	White Island Shores		41.800	-70.635	2106	US
+shorabad	Shorabad		40.820	49.468	2100	AZ
+moscenica	Mošćenica		45.438	16.361	2096	HR
+orlienas	Orliénas		45.659	4.718	2094	FR
+elsdorf	Elsdorf		53.241	9.351	2083	DE
+strait shores	Strait Shores		46.090	-64.076	2077	CA
+fundy shores	Fundy Shores		45.167	-66.392	2050	CA
+golden shores	Golden Shores		34.782	-114.478	2047	US
+shorewood hills	Shorewood Hills		43.078	-89.446	2037	US
+roreto	Roreto		44.669	7.834	2031	IT
+silveira martins	Silveira Martins		-29.642	-53.586	2028	BR
+orlik	Orlik		52.515	99.826	2008	RU
+nyirmihalydi	Nyírmihálydi		47.740	21.964	1997	HU
+danyang	Danyang		26.351	119.480	1990	CN
+nyirvasvari	Nyírvasvári		47.817	22.187	1971	HU
+dubai	Dubai		26.312	80.752	1969	IN
+bitapia	Bitapia		6.495	-6.484	1962	CI
+moscow	Moscow		41.337	-75.519	1960	US
+ambrolauri	Ambrolauri		42.523	43.150	1952	GE
+konradsreuth	Konradsreuth		49.742	12.296	1946	DE
+тимановка	Tymanivka	Тимановка	48.573	28.840	1942	UA
+тиманівка	Tymanivka	Тиманівка	48.573	28.840	1942	UA
+αρχαια κορινθος	Arkhaía Kórinthos	Αρχαία Κόρινθος	37.910	22.884	1939	GR
+pool	Pool		53.900	-1.617	1935	GB
+μηθυμνα	Míthymna	Μήθυμνα	39.368	26.176	1933	GR
+doudleby nad orlici	Doudleby nad Orlicí		50.107	16.261	1926	CZ
+silverstone	Silverstone		52.092	-1.026	1907	GB
+hunia	Hunia		44.055	23.099	1899	RO
+lubyany	Lubyany		56.038	51.400	1899	RU
+ticvaniu mare	Ticvaniu Mare		45.135	21.638	1894	RO
+pohizra	Pohizra		7.645	-5.916	1883	CI
+silver lake	Silver Lake		28.842	-81.798	1879	US
+wilber	Wilber		40.481	-96.961	1870	US
+wilberfoss	Wilberfoss		53.949	-0.889	1866	GB
+kwaczała	Kwaczała		50.064	19.492	1857	PL
+danylovo	Danylovo		48.147	23.456	1851	UA
+александровка	Oleksandrivka	Александровка	46.443	29.455	1834	UA
+алексеевка	Oleksiivka	Алексеевка	49.398	36.287	1820	UA
+федурново	Fedurnovo	Федурново	55.755	38.047	1814	RU
+silver bay	Silver Bay		47.294	-91.257	1813	US
+lubyanka	Lubyanka		50.654	30.170	1812	UA
+lubycza krolewska	Lubycza Królewska		50.341	23.519	1800	PL
+алекзюсверт	Veselyy Kut	Алекзюсверт	46.054	29.289	1797	UA
+orebic	Orebić		42.977	17.186	1794	HR
+бужанка	Buzhanka	Бужанка	49.236	30.745	1782	UA
+elsdorf westermuhlen	Elsdorf-Westermühlen		54.267	9.517	1766	DE
+kłodawa	Kłodawa		52.786	15.215	1762	PL
+duba	Dubá		50.540	14.540	1753	CZ
+ашага джамин	Heroyske	Ашага́-Джами́н	45.139	33.747	1740	UA
+كفر عين	Kafr ‘Ayn	كفر عين	32.048	35.120	1720	PS
+ratibor	Ratiboř		49.368	17.915	1719	CZ
+gvardinita	Gvardinița		44.395	23.146	1711	RO
+dostoyevka	Dostoyevka		44.326	133.481	1700	RU
+курячьи лозы	Kuriachi Lozy	Курячьи Лозы	48.084	30.348	1698	UA
+курячі лози	Kuriachi Lozy	Курячі Лози	48.084	30.348	1698	UA
+воикове	Voykovo	Войкове	45.512	33.875	1694	UA
+воиково	Voykovo	Войково	45.512	33.875	1694	UA
+calnic	Câlnic		45.338	21.858	1687	RO
+saint ambroise	Saint-Ambroise		48.554	-71.321	1678	CA
+gunter	Gunter		32.869	-95.630	1666	US
+zabcice	Žabčice		49.012	16.603	1664	CZ
+ambrosden	Ambrosden		51.871	-1.121	1662	GB
+салькове	Salkove	Салькове	48.257	29.983	1651	UA
+сальково	Salkove	Сальково	48.257	29.983	1651	UA
+nashville	Nashville		42.603	-85.093	1633	US
+moschiano	Moschiano		40.873	14.656	1627	IT
+nashua	Nashua		42.953	-92.536	1621	US
+silvana	Sīlvānā		37.422	44.853	1614	IR
+shoreacres	Shoreacres		29.620	-95.010	1603	US
+huilacapixtla	Huilacapixtla		20.212	-98.082	1580	MX
+שדה עוזיהו	Sde ‘Uziyyahu	שְׂדֵה עוֹזִיָּהוּ	31.757	34.679	1571	IL
+behiboue	Behiboue		6.365	-6.518	1565	CI
+pracht	Pracht		50.760	7.649	1562	DE
+kuhnsdorf	Kühnsdorf		46.622	14.636	1559	AT
+jastrzebia	Jastrzębia		49.797	20.881	1557	PL
+el tamarindo	El Tamarindo		21.958	-105.232	1548	MX
+усць чорна	Ust-Chorna	Усць-Чорна	48.325	23.934	1547	UA
+τσικαλαρια	Tsikalariá	Τσικαλαριά	35.476	24.063	1545	GR
+silvano d orba	Silvano d'Orba		44.686	8.672	1524	IT
+caln	Caln		39.991	-75.780	1519	US
+усць куига	Ust-Kuyga	Усць-Куйга	70.002	135.549	1517	RU
+gurabjir e sahra	Gūrābjīr-e Şaḩrā		37.446	49.631	1507	IR
+silverton	Silverton		50.817	-3.483	1494	GB
+zovaber	Zovaber		40.567	44.790	1482	AM
+gonnheim	Gönnheim		49.448	8.239	1478	DE
+roaming shores	Roaming Shores		41.643	-80.823	1477	US
+indian shores	Indian Shores		27.863	-82.848	1470	US
+كفر عبوش	Kafr ‘Abbūsh	كفر عبوش	32.224	35.085	1444	PS
+велика кардашинка	Velyka Kardashynka	Велика Кардашинка	46.509	32.659	1443	UA
+великая кардашинка	Velyka Kardashynka	Великая Кардашинка	46.509	32.659	1443	UA
+prachovice	Prachovice		49.894	15.629	1442	CZ
+yerri	Yerri		42.702	-1.938	1436	ES
+brandys nad orlici	Brandýs nad Orlicí		50.002	16.285	1435	CZ
+silver lake	Silver Lake		39.104	-95.859	1430	US
+shortsville	Shortsville		42.956	-77.221	1429	US
+atglen	Atglen		39.949	-75.974	1408	US
+san isidro huilotepec	San Isidro Huilotepec		18.881	-98.383	1408	MX
+fognano	Fognano		44.205	11.738	1400	IT
+shoresh	Shoresh		31.797	35.065	1399	IL
+gunter	Gunter		33.448	-96.747	1394	US
+thorpe le soken	Thorpe le Soken		51.856	1.166	1394	GB
+nashotah	Nashotah		43.098	-88.402	1393	US
+moscu	Moscu		45.903	27.931	1384	RO
+siesta shores	Siesta Shores		26.858	-99.254	1382	US
+el ronquillo	El Ronquillo		37.726	-6.176	1378	ES
+crizbav	Crizbav		45.815	25.467	1373	RO
+ronquieres	Ronquières		50.609	4.221	1369	BE
+eenrum	Eenrum		53.362	6.458	1365	NL
+pine knoll shores	Pine Knoll Shores		34.697	-76.813	1364	US
+san juan huiluco	San Juan Huiluco		18.789	-98.449	1358	MX
+kryry	Kryry		50.017	18.806	1349	PL
+lakewood shores	Lakewood Shores		41.282	-88.145	1347	US
+shorewood tower hills harbert	Shorewood-Tower Hills-Harbert		41.882	-86.614	1344	US
+джамбул	Dzhambul	Джамбул	47.206	71.395	1336	KZ
+александровка	Oleksandrivka	Александровка	46.838	32.763	1336	UA
+silverdale	Silverdale		54.167	-2.817	1326	GB
+rativtsi	Rativtsi		48.517	22.267	1325	UA
+gbezio	Gbézio		7.398	-7.326	1315	CI
+wundowie	Wundowie		-31.762	116.380	1306	AU
+кардашинка	Kardashynka	Кардашинка	46.554	32.616	1303	UA
+александровка	Aleksandrovka	Александровка	45.577	34.099	1301	UA
+jastrzab	Jastrząb		50.670	19.182	1295	PL
+גבעת חיים	Giv‘at H̱ayyim Iẖud	גבעת חיים	32.400	34.933	1283	IL
+גבעת חיים איחוד	Giv‘at H̱ayyim Iẖud	גבעת חיים (איחוד)	32.400	34.933	1283	IL
+גבעת חיים אחוד	Giv‘at H̱ayyim Iẖud	גבעת חיים אחוד	32.400	34.933	1283	IL
+general mosconi	General Mosconi		-23.185	-62.307	1279	AR
+стуково	Stukovo	Стуково	53.213	83.338	1266	RU
+zimbor	Zimbor		47.000	23.267	1262	RO
+shorapani	Shorapani		42.096	43.082	1258	GE
+ambra	Ambra		43.415	11.603	1247	IT
+nispen	Nispen		51.483	4.461	1245	NL
+trencianske jastrabie	Trenčianske Jastrabie		48.801	18.109	1242	SK
+la fuliola	La Fuliola		41.714	1.017	1238	ES
+кирьяковка	Kyryakivka	Кирьяковка	47.057	31.851	1223	UA
+بيلوردی	Bīlverdī	بيلوردی	38.260	46.870	1215	IR
+بيلويردی	Bīlverdī	بيلويردی	38.260	46.870	1215	IR
+cha da silva	Chã da Silva		15.115	-23.552	1211	CV
+palm beach shores	Palm Beach Shores		26.778	-80.036	1208	US
+isieres	Isières		50.663	3.819	1205	BE
+chevillon sur huillard	Chevillon-sur-Huillard		47.962	2.626	1201	FR
+lagja e poshtme	Lagja e Poshtme		42.389	21.730	1200	RS
+lewin kłodzki	Lewin Kłodzki		50.406	16.291	1200	PL
+danyal peyghambar	Dānyāl Peyghambar		36.680	51.186	1192	IR
+sherwood shores	Sherwood Shores		33.852	-96.818	1190	US
+gunthersdorf	Günthersdorf		51.346	12.172	1179	DE
+dubaso	Dubaso		7.600	-6.304	1177	CI
+dziadowa kłoda	Dziadowa Kłoda		51.235	17.709	1174	PL
+clear lake shores	Clear Lake Shores		29.547	-95.032	1169	US
+ينگی كند سيدلر	Yengī Kand-e Seyyedlar	يَنگی كَندِ سِيِّدلَر	36.452	48.258	1168	IR
+gonneville la mallet	Gonneville-la-Mallet		49.639	0.222	1165	FR
+александровская	Aleksandrovskaya	Александровская	59.731	30.332	1159	RU
+tłuchowo	Tłuchowo		52.747	19.466	1159	PL
+cottonwood shores	Cottonwood Shores		30.556	-98.324	1158	US
+vahaheikkila	Vähäheikkilä		60.434	22.257	1153	FI
+duba	Duba		48.847	24.156	1150	UA
+лозно александровка	Lozno-Oleksandrivka	Лозно-Александровка	49.840	38.741	1149	UA
+yerrinbool	Yerrinbool		-34.369	150.538	1146	AU
+алексеевка	Oleksiyvka	Алексеевка	48.410	27.263	1142	UA
+بيل وار	Bīlevār	بيل وار	38.675	45.117	1139	IR
+silver ridge	Silver Ridge		39.963	-74.238	1133	US
+шонгуи	Shonguy	Шонгуй	68.743	33.158	1122	RU
+el tablon	El Tablón		14.033	-87.167	1121	HN
+silver grove	Silver Grove		39.035	-84.390	1120	US
+чутівка	Chutivka	Чутівка	49.700	32.686	1118	UA
+kuhndorf	Kühndorf		50.609	10.489	1116	DE
+curdworth	Curdworth		52.534	-1.737	1115	GB
+desert shores	Desert Shores		33.404	-116.040	1104	US
+воиковскии	Kopani	Войковский	47.760	38.338	1102	UA
+воиковськии	Kopani	Войковський	47.760	38.338	1102	UA
+керамзавода имени воикова	Kopani	Керамзавода имени Войкова	47.760	38.338	1102	UA
+south shore	South Shore		38.721	-82.958	1101	US
+اهق	Āhaq	آهق	37.437	46.156	1095	IR
+kuhnhausen	Kühnhausen		51.035	10.971	1083	DE
+dubai	Dubai		27.084	81.751	1081	IN
+vahagni	Vahagni		40.907	44.609	1081	AM
+nashville	Nashville		39.207	-86.251	1077	US
+александровка	Oleksandrivka	Александровка	46.117	33.478	1075	UA
+jastrzebia gora	Jastrzębia Góra		54.831	18.313	1068	PL
+albrechtice nad orlici	Albrechtice nad Orlicí		50.140	16.064	1063	CZ
+pixoy	Pixoy		20.716	-88.263	1054	MX
+roitham	Roitham		48.024	13.822	1051	AT
+dostat	Doştat		45.967	23.850	1049	RO
+мала кардашинка	Mala Kardashynka	Мала Кардашинка	46.504	32.587	1049	UA
+малая кардашинка	Mala Kardashynka	Малая Кардашинка	46.504	32.587	1049	UA
+александровка	Oleksandrivka	Александровка	46.537	35.487	1049	UA
+new shoreham	New Shoreham		41.172	-71.558	1047	US
+алтынемел	Altynemel	Алтынемел	44.336	78.448	1040	KZ
+алтынемель	Altynemel	Алтынемель	44.336	78.448	1040	KZ
+алтынэмель	Altynemel	Алтынэмель	44.336	78.448	1040	KZ
+گل چينی	Gol Chīnī	گل چينی	36.540	53.058	1038	IR
+nashville	Nashville		45.523	-89.025	1037	US
+lake shore	Lake Shore		46.486	-94.361	1023	US
+macy	Macy		42.113	-96.356	1023	US
+moscufo	Moscufo		42.427	14.054	1020	IT
+doctor miguel silva san guillermo	Doctor Miguel Silva (San Guillermo)		19.966	-101.174	1014	MX
+silva	Silva		20.946	-101.857	1014	MX
+saint gonnery	Saint-Gonnery		48.124	-2.820	1013	FR
+wilburton	Wilburton		52.352	0.177	1013	GB
+jastrzebia	Jastrzębia		51.497	21.237	1011	PL
+старии угринів	Staryi Uhryniv	Старий Угринів	48.947	24.371	1010	UA
+גבעת חיים מאוחד	Giv‘at H̱ayyim Me’uẖad	גבעת חיים (מאוחד)	32.392	34.930	1006	IL
+גבעת חיים מאחד	Giv‘at H̱ayyim Me’uẖad	גבעת חיים מאחד	32.392	34.930	1006	IL
+el tarter	El Tarter		42.580	1.654	1003	AD
+okcular	Okçular		37.739	42.438	1002	TR
+silvaplana	Silvaplana		46.458	9.795	973	CH
+burton pidsea	Burton Pidsea		53.763	-0.107	944	GB
+gonnostramatza	Gonnostramatza		39.683	8.833	930	IT
+алексеевка	Alekseyevka	Алексеевка	45.582	33.630	913	UA
+jastrzab	Jastrząb		51.247	20.948	891	PL
+gvarv	Gvarv		59.388	9.172	871	NO
+guntersdorf	Guntersdorf		48.650	16.050	834	AT
+джамчи	Tokarevo	Джамчи́	45.284	35.152	831	UA
+воиковштадт	Kirovo	Войковшта́дт	45.221	35.842	807	UA
+wundschuh	Wundschuh		46.926	15.451	804	AT
+gonnosno	Gonnosnò		39.761	8.871	800	IT
+tavagnasco	Tavagnasco		45.544	7.823	795	IT
+mosca	Mosca		-10.343	-76.292	775	PE
+piovera	Piovera		44.958	8.736	767	IT
+vichten	Vichten		49.803	6.000	764	LU
+jastkow	Jastków		51.304	22.435	700	PL
+moscazzano	Moscazzano		45.294	9.681	700	IT
+silverton	Silverton		34.474	-101.305	672	US
+silvano pietra	Silvano Pietra		45.039	8.946	641	IT
+silverton	Silverton		37.812	-107.665	637	US
+san silvestre de guzman	San Silvestre de Guzmán		37.388	-7.349	624	ES
+sant ambrogio sul garigliano	Sant'Ambrogio sul Garigliano		41.394	13.869	622	IT
+ngracan	Ngraçan		40.644	19.793	588	AL
+calnic	Câlnic		44.950	23.083	578	RO
+gonnoscodina	Gonnoscodina		39.700	8.836	504	IT
+debowa kłoda	Dębowa Kłoda		51.594	23.006	474	PL
+muga de sayago	Muga de Sayago		41.388	-6.198	460	ES
+odobesti	Odobești		46.676	27.150	459	RO
+moscenicka draga	Mošćenička Draga		45.238	14.252	452	HR
+piova massaia	Piovà Massaia		45.055	8.050	426	IT
+moschendorf	Moschendorf		47.058	16.477	357	AT
+moscheri	Moscheri		45.869	11.074	333	IT
+llano nopo	Llano Ñopo		8.424	-81.616	289	PA
+odalengo piccolo	Odalengo Piccolo		45.072	8.206	274	IT
+encina de san silvestre	Encina de San Silvestre		41.014	-6.093	122	ES
+santa maria del invierno	Santa María del Invierno		42.443	-3.438	70	ES
+moscardon	Moscardón		40.333	-1.537	49	ES
+odalengo grande	Odalengo Grande		45.109	8.167	45	IT
+dubac varsan	Dubac-Varsan		44.615	14.816	6	HR

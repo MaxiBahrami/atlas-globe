@@ -1,0 +1,718 @@
+ATWN-NEAR	1	3022320
+Castelfidardo	43.459	13.550	14892	IT
+Grottammare	42.982	13.868	14572	IT
+Gubbio	43.350	12.573	14378	IT
+Recanati	43.404	13.554	14337	IT
+Sansepolcro	43.573	12.139	12364	IT
+Tarquinia	42.254	11.757	11949	IT
+Civita Castellana	42.293	12.409	11745	IT
+Montegranaro	43.231	13.630	11493	IT
+Vetralla	42.318	12.073	11231	IT
+Alba Adriatica	42.832	13.926	11165	IT
+Umbertide	43.303	12.337	11040	IT
+Montefiascone	42.543	12.032	10637	IT
+Chiugiana-La Commenda	43.098	12.308	10604	IT
+Martinsicuro	42.880	13.913	10317	IT
+Porto Recanati	43.433	13.662	10308	IT
+Gualdo Tadino	43.229	12.779	9748	IT
+Marsciano	42.921	12.351	9631	IT
+Matelica	43.258	13.008	8891	IT
+San Severino Marche	43.230	13.180	8655	IT
+Corridonia	43.247	13.507	8626	IT
+Centobuchi	42.895	13.848	8384	IT
+Castiglion Fiorentino	43.343	11.920	8315	IT
+Sant'Egidio alla Vibrata	42.817	13.722	7753	IT
+Piattoni-Villa Sant'Antonio	42.866	13.711	7733	IT
+Santa Maria degli Angeli	43.057	12.575	7719	IT
+Porto Potenza Picena	43.358	13.697	7596	IT
+Tuscania	42.419	11.868	7226	IT
+Castel di Lama	42.864	13.719	7216	IT
+Loreto	43.436	13.612	7212	IT
+Ronciglione	42.289	12.215	7211	IT
+Rignano Flaminio	42.206	12.481	6822	IT
+Sinalunga	43.215	11.745	6567	IT
+Monte Urano	43.190	13.662	6527	IT
+Abbadia San Salvatore	42.881	11.672	6364	IT
+Magione	43.142	12.212	6363	IT
+Foiano della Chiana	43.253	11.816	6215	IT
+Monte San Giusto	43.236	13.593	6213	IT
+Tortoreto Lido	42.800	13.942	6203	IT
+Nepi	42.242	12.344	6186	IT
+Chianciano Terme	43.042	11.812	6162	IT
+Camucia-Monsigliolo	43.259	11.971	6074	IT
+Penne	42.455	13.928	5985	IT
+Terranuova Bracciolini	43.551	11.581	5983	IT
+Atri	42.576	13.989	5854	IT
+Filottrano	43.436	13.351	5637	IT
+Soriano nel Cimino	42.418	12.234	5553	IT
+Amelia	42.552	12.421	5537	IT
+Orvieto	42.719	12.112	5440	IT
+Camerano	43.528	13.553	5368	IT
+Sant'Elpidio a Mare	43.230	13.688	5365	IT
+Torrita di Siena	43.172	11.784	5347	IT
+Castiglione del Lago	43.125	12.040	5344	IT
+Narni	42.520	12.528	5279	IT
+Capranica	42.258	12.173	5271	IT
+Fabrica di Roma	42.334	12.299	5108	IT
+Montorio al Vomano	42.581	13.637	5107	IT
+Cagli	43.548	12.652	5094	IT
+San Nicolò a Tordino	42.696	13.797	5092	IT
+Villa Pigna	42.833	13.634	5077	IT
+Narni Scalo	42.536	12.517	5010	IT
+Ponte Felcino	43.130	12.449	5000	IT
+Moie	43.504	13.133	4985	IT
+Trevi	42.878	12.749	4906	IT
+Canino	42.466	11.753	4891	IT
+Monteroni d'Arbia	43.230	11.422	4881	IT
+San Giustino	43.547	12.175	4862	IT
+Pagliare	42.869	13.769	4847	IT
+Selci-Lama	43.517	12.213	4837	IT
+Montalto di Castro	42.350	11.608	4623	IT
+Ciconia	42.734	12.134	4540	IT
+Passignano sul Trasimeno	43.190	12.135	4464	IT
+Camerino	43.139	13.068	4444	IT
+Spello	42.992	12.666	4410	IT
+Trodica	43.275	13.594	4397	IT
+Villa Rosa	42.851	13.920	4349	IT
+Potenza Picena	43.366	13.622	4326	IT
+Vignanello	42.379	12.278	4326	IT
+Mosciano Sant'Angelo	42.747	13.889	4318	IT
+Borgo Stazione	43.285	13.644	4244	IT
+Paganica-Tempera	42.357	13.471	4205	IT
+Deruta	42.985	12.418	4162	IT
+Sutri	42.246	12.217	4162	IT
+Acquapendente	42.743	11.868	4158	IT
+Pergola	43.555	12.836	4137	IT
+Asciano	43.232	11.567	4114	IT
+Cupra Marittima	43.019	13.862	4107	IT
+Caprarola	42.323	12.238	4083	IT
+Chiusi Scalo	42.996	11.954	4061	IT
+Pitigliano	43.450	11.933	4055	IT
+Castelraimondo	43.209	13.055	4046	IT
+Sarteano	42.992	11.865	4026	IT
+Nereto	42.815	13.820	3951	IT
+Loreto Aprutino	42.431	13.981	3930	IT
+Vasanello	42.415	12.348	3881	IT
+Orte	42.461	12.386	3865	IT
+Castelnuovo Vomano	42.629	13.850	3833	IT
+Sassoferrato	43.431	12.857	3806	IT
+Greve in Chianti	43.585	11.317	3792	IT
+Assisi	43.067	12.621	3732	IT
+Bassano Romano	42.222	12.188	3728	IT
+Manoppello Scalo	42.308	14.054	3641	IT
+Subbiano	43.578	11.871	3620	IT
+Cupramontana	43.450	13.113	3617	IT
+Castel del Piano	42.892	11.539	3507	IT
+Cerreto d'Esi	43.317	12.988	3491	IT
+Santa Maria Nuova	43.492	13.324	3476	IT
+Bolsena	42.643	11.985	3468	IT
+Agugliano	43.544	13.386	3465	IT
+Montepulciano	43.100	11.787	3446	IT
+Cingoli	43.376	13.208	3427	IT
+Pizzoli	42.436	13.299	3413	IT
+Bellante Stazione	42.706	13.840	3393	IT
+Giano dell'Umbria	42.834	12.578	3383	IT
+San Gemini	42.614	12.545	3375	IT
+Città della Pieve	42.959	12.007	3360	IT
+Lido di Fermo	43.206	13.785	3352	IT
+Monte San Savino	43.332	11.727	3347	IT
+Poggio Mirteto	42.268	12.688	3343	IT
+Casette d'Ete	43.254	13.683	3299	IT
+Marta	42.533	11.924	3253	IT
+Orte Scalo	42.435	12.408	3251	IT
+Colombella	43.153	12.482	3199	IT
+Petrignano	43.103	12.532	3184	IT
+Tavernelle	43.003	12.145	3177	IT
+Torre de' Passeri	42.243	13.933	3174	IT
+Acquasparta	42.689	12.543	3161	IT
+Piancastagnaio	42.851	11.690	3158	IT
+Manciano	42.589	11.518	3104	IT
+Pratantico-Indicatore	43.481	11.805	3067	IT
+Tornimparte	42.290	13.301	3042	IT
+Pitigliano	42.636	11.675	3040	IT
+Santa Maria Apparente	43.297	13.692	3040	IT
+Lettomanoppello	42.243	14.038	3019	IT
+Rapolano Terme	43.295	11.603	2989	IT
+Appignano	43.363	13.348	2987	IT
+Loro Ciuffenna	43.588	11.629	2986	IT
+Cologna Spiaggia	42.722	13.983	2965	IT
+Norcia	42.791	13.096	2964	IT
+Stella	42.887	13.809	2963	IT
+Corropoli	42.827	13.835	2953	IT
+Pianella	42.399	14.048	2946	IT
+Polverigi	43.529	13.383	2927	IT
+Canepina	42.383	12.232	2916	IT
+Coppito	42.367	13.344	2903	IT
+Cannara	42.995	12.582	2888	IT
+Corchiano	42.345	12.357	2861	IT
+Sant'Oreste	42.233	12.515	2830	IT
+Torgiano	43.028	12.440	2816	IT
+Santa Rufina	42.409	12.918	2813	IT
+Mogliano	43.188	13.491	2809	IT
+Valentano	42.564	11.827	2809	IT
+Grotte Santo Stefano	42.517	12.172	2802	IT
+Offida	42.935	13.698	2798	IT
+Anghiari	43.541	12.058	2784	IT
+Capolona	43.567	11.864	2763	IT
+Marciano della Chiana	43.305	11.786	2757	IT
+Grottazzolina	43.119	13.607	2748	IT
+Bevagna	42.937	12.615	2705	IT
+Buonconvento	43.133	11.484	2688	IT
+Battifolle-Ruscello-Poggiola	43.450	11.800	2676	IT
+San Martino in Campo	43.036	12.403	2662	IT
+Notaresco	42.657	13.895	2656	IT
+Nucleo Industriale di Bazzano	42.336	13.468	2619	IT
+Montegiorgio	43.130	13.539	2616	IT
+Bettolle	43.207	11.804	2612	IT
+Civitanova Alta	43.316	13.680	2608	IT
+Bucine	43.477	11.614	2572	IT
+Grotte di Castro	42.676	11.869	2560	IT
+Monterosi	42.197	12.308	2554	IT
+Blera	42.273	12.030	2549	IT
+Sirolo	43.522	13.615	2545	IT
+Scafa	42.266	13.997	2536	IT
+Vallerano	42.383	12.261	2530	IT
+Antrodoco	42.415	13.077	2517	IT
+Mazzano Romano	42.206	12.396	2493	IT
+Borgo Santa Maria Immacolata	42.612	14.046	2491	IT
+Acquaviva Picena	42.940	13.822	2468	IT
+San Quirico d'Orcia	43.058	11.605	2467	IT
+Semonte-Casamorcia	43.368	12.531	2459	IT
+Comunanza	42.957	13.413	2452	IT
+Città Sant'Angelo	42.513	14.062	2451	IT
+Stazione	43.500	13.151	2446	IT
+Bussi sul Tirino	42.213	13.825	2432	IT
+Taverne D'Arbia	43.295	11.395	2416	IT
+Padule-San Marco	43.329	12.609	2413	IT
+Cittaducale	42.387	12.955	2411	IT
+Piediripa	43.278	13.487	2374	IT
+Passo di Treia	43.286	13.332	2368	IT
+San Martino al Cimino	42.370	12.125	2340	IT
+Tocco da Casauria	42.212	13.915	2338	IT
+Stroncone	42.512	12.648	2332	IT
+Montefano	43.410	13.437	2331	IT
+Bagnoregio	42.628	12.090	2326	IT
+Monsano	43.562	13.252	2318	IT
+Tuoro sul Trasimeno	43.207	12.075	2306	IT
+Treia	43.309	13.310	2299	IT
+Chiusi	43.014	11.948	2294	IT
+Orvieto Scalo	42.721	12.134	2285	IT
+Poggio Moiano	42.204	12.881	2279	IT
+Contigliano	42.411	12.772	2230	IT
+Ischia di Castro	42.544	11.758	2217	IT
+Cavriglia-Monastero	43.520	11.487	2195	IT
+Sigillo	43.331	12.741	2192	IT
+Folignano	42.821	13.633	2171	IT
+Cortona	43.275	11.985	2167	IT
+Isola del Gran Sasso d'Italia	42.503	13.657	2162	IT
+Marina di Altidona	43.106	13.835	2154	IT
+Pianello Vallesina	43.488	13.162	2154	IT
+Villa Musone	43.446	13.603	2150	IT
+Montalcino	43.054	11.489	2121	IT
+Sforzacosta	43.257	13.423	2102	IT
+Montecassiano	43.365	13.440	2099	IT
+Villa Potenza	43.321	13.426	2086	IT
+Castel Sant'Elia	42.251	12.370	2077	IT
+Preturo	42.378	13.296	2076	IT
+Magliano Sabina	42.366	12.485	2075	IT
+Campello sul Clitunno	42.827	12.769	2058	IT
+San Giacomo	42.794	12.752	2055	IT
+Mantignana	43.160	12.289	2053	IT
+Villa San Giuseppe	42.869	13.745	2050	IT
+Bastardo	42.871	12.559	2027	IT
+Arcidosso	42.872	11.536	2018	IT
+San Tommaso Tre Archi	43.228	13.775	2011	IT
+Castiglione in Teverina	42.651	12.203	1995	IT
+Sferracavallo	42.726	12.096	1990	IT
+Scerne	42.648	14.038	1982	IT
+Vitorchiano	42.466	12.172	1982	IT
+San Cipriano-S.Barbara-Centinale	43.569	11.485	1977	IT
+Serra de' Conti	43.542	13.036	1973	IT
+Monte Romano	42.267	11.897	1965	IT
+Cerbara	43.499	12.211	1955	IT
+Carbognano	42.330	12.265	1932	IT
+Macine-Borgo Loreto	43.486	13.087	1923	IT
+San Lorenzo Nuovo	42.686	11.907	1921	IT
+Collecorvino	42.460	14.016	1887	IT
+Sarnano	43.035	13.298	1883	IT
+Amandola	42.978	13.355	1871	IT
+Ponte Pattoli	43.178	12.428	1869	IT
+Urbisaglia	43.193	13.375	1862	IT
+Castiglion Fibocchi	43.527	11.762	1858	IT
+Vejano	42.219	12.094	1856	IT
+Pollenza	43.266	13.348	1846	IT
+Montelupone	43.343	13.571	1827	IT
+Morrovalle	43.318	13.595	1821	IT
+Pedaso	43.098	13.841	1818	IT
+Palazzo	43.097	12.564	1817	IT
+Pila	43.053	12.329	1811	IT
+Trestina	43.366	12.237	1806	IT
+Monte San Pietrangeli	43.190	13.577	1788	IT
+Serra San Quirico	43.446	13.023	1780	IT
+Piansano	42.524	11.830	1775	IT
+Chiassa-Tregozzano	43.513	11.891	1767	IT
+Attigliano	42.515	12.295	1754	IT
+Lucignano	43.273	11.746	1748	IT
+San Demetrio Ne' Vestini	42.290	13.555	1728	IT
+Piobbico	43.588	12.510	1727	IT
+Esanatoglia	43.252	12.949	1720	IT
+Corvaro	42.205	13.265	1715	IT
+Giovi-Ponte alla Chiassa	43.526	11.866	1715	IT
+Zepponami	42.525	12.054	1707	IT
+Ripatransone	43.000	13.762	1695	IT
+Nocera Umbra	43.114	12.789	1690	IT
+Casette Verdini	43.251	13.402	1666	IT
+Castelnuovo Berardenga	43.345	11.500	1654	IT
+Castel Giorgio	42.707	11.977	1652	IT
+San Biagio	43.516	13.496	1651	IT
+Pagliare	42.644	13.952	1649	IT
+Pieve al Toppo	43.408	11.797	1635	IT
+Porano	42.681	12.103	1624	IT
+Fabro Scalo	42.876	12.046	1614	IT
+Terontola	43.210	12.011	1608	IT
+Faleria	42.226	12.445	1607	IT
+Bomarzo	42.483	12.250	1595	IT
+Montecarotto	43.528	13.067	1584	IT
+Arbia	43.293	11.410	1582	IT
+San Martino in Trignano	42.741	12.668	1581	IT
+Progetto Case Bazzano	42.336	13.444	1575	IT
+Farnese	42.549	11.726	1572	IT
+Montepulciano Stazione	43.135	11.855	1572	IT
+Pistrino	43.510	12.152	1569	IT
+Sant'Omero	42.790	13.789	1569	IT
+Piane di Montegiorgio	43.116	13.567	1568	IT
+Sassa	42.352	13.299	1557	IT
+Cascia	42.718	13.017	1555	IT
+Strada	43.403	13.221	1547	IT
+Forano	42.298	12.595	1544	IT
+Gallese	42.374	12.396	1542	IT
+Valfabbrica	43.158	12.602	1534	IT
+Torre San Patrizio	43.183	13.611	1530	IT
+Belforte del Chienti	43.164	13.243	1528	IT
+San Giustino Valdarno	43.553	11.705	1528	IT
+Via Lippia	43.086	12.481	1521	IT
+Arrone	42.583	12.767	1520	IT
+Montappone	43.136	13.469	1516	IT
+Campocavallo	43.461	13.497	1508	IT
+Ponticino	43.480	11.716	1507	IT
+Avigliano Umbro	42.653	12.426	1506	IT
+Piane	43.097	13.495	1503	IT
+Serre di Rapolano	43.257	11.617	1492	IT
+Zona Industriale	43.262	13.488	1478	IT
+Marcelli	43.492	13.625	1473	IT
+Pianura Vomano	42.630	13.915	1465	IT
+Ponterio-Pian di Porto	42.808	12.410	1460	IT
+Montecosaro	43.316	13.638	1453	IT
+Scansano	42.688	11.330	1447	IT
+Colleranesco	42.721	13.937	1432	IT
+Monteprandone	42.920	13.839	1432	IT
+Servigliano	43.080	13.493	1431	IT
+Pantalla	42.873	12.399	1430	IT
+Rivotorto	43.044	12.621	1425	IT
+Osteria del Gatto	43.285	12.745	1415	IT
+Arcevia	43.502	12.945	1406	IT
+Ospedalicchio	43.078	12.501	1405	IT
+Nepezzano	42.690	13.757	1403	IT
+Capodimonte	42.548	11.907	1399	IT
+Cesa	43.316	11.813	1387	IT
+Offagna	43.526	13.441	1386	IT
+Tegoleto	43.395	11.785	1373	IT
+Castellina in Chianti	43.464	11.290	1365	IT
+Santa Fiora	42.831	11.585	1364	IT
+Ponte A Tressa	43.252	11.395	1353	IT
+Collepepe	42.915	12.395	1347	IT
+Torrenieri	43.086	11.548	1342	IT
+Montecastrilli	42.651	12.488	1339	IT
+Campiglione	43.176	13.670	1336	IT
+Casa del Diavolo	43.188	12.449	1332	IT
+Piane di Morro	42.823	13.653	1331	IT
+Acquaviva	43.116	11.862	1330	IT
+Caldarola	43.143	13.224	1330	IT
+Numana	43.511	13.621	1322	IT
+Laterina	43.502	11.717	1320	IT
+Fornole	42.542	12.456	1308	IT
+Loro Piceno	43.164	13.412	1308	IT
+Gradoli	42.645	11.856	1305	IT
+Capodarco	43.190	13.759	1304	IT
+Loreto Stazione	43.448	13.620	1298	IT
+Petriolo	43.221	13.462	1294	IT
+Progetto Case Coppito 3	42.370	13.320	1294	IT
+Oscano	43.159	12.338	1293	IT
+Montefalco	42.891	12.648	1290	IT
+Cantiano	43.471	12.629	1285	IT
+Cantalupo in Sabina	42.307	12.645	1284	IT
+Belvedere Ostrense	43.579	13.167	1283	IT
+Cetona	42.967	11.903	1283	IT
+Quarata	43.499	11.827	1282	IT
+Regolelli	42.293	12.351	1279	IT
+Montefiore dell'Aso	43.053	13.755	1278	IT
+Pietralunga	43.436	12.429	1276	IT
+Colli del Tronto	42.877	13.747	1274	IT
+Ferentillo	42.620	12.787	1272	IT
+Staffolo	43.433	13.185	1269	IT
+Bruna	42.821	12.689	1265	IT
+Castignano	42.939	13.625	1265	IT
+San Marcello	43.575	13.208	1265	IT
+Villa San Giovanni in Tuscia	42.279	12.053	1251	IT
+Barisciano	42.325	13.590	1250	IT
+Pienza	43.079	11.677	1249	IT
+Ambra	43.415	11.603	1247	IT
+Barberi	42.441	14.043	1244	IT
+Castelnuovo dei Sabbioni	43.541	11.452	1242	IT
+Giove	42.510	12.330	1238	IT
+Sant'Albino	43.071	11.807	1227	IT
+Massa Martana	42.773	12.526	1221	IT
+Montopoli in Sabina	42.246	12.692	1216	IT
+Civitella San Paolo	42.199	12.575	1214	IT
+Monticchio	42.320	13.464	1211	IT
+Guardea	42.624	12.299	1203	IT
+Lacugnano	43.095	12.332	1202	IT
+San Secondo	43.405	12.234	1199	IT
+Belverde	43.348	11.308	1189	IT
+Apecchio	43.559	12.422	1186	IT
+Cellere	42.510	11.771	1186	IT
+Progetto Case Sassa Nsi	42.366	13.315	1180	IT
+Colonnella	42.872	13.870	1179	IT
+Monte Grimano	43.467	12.467	1178	IT
+Pianola	42.323	13.404	1178	IT
+Panzano in Chianti	43.544	11.314	1161	IT
+Nazzano	42.230	12.594	1156	IT
+San Terenziano	42.867	12.473	1153	IT
+Osteria	43.550	13.022	1144	IT
+Badia al Pino	43.404	11.772	1127	IT
+Costano	43.044	12.534	1127	IT
+Gaiole in Chianti	43.467	11.434	1122	IT
+Leonessa	42.569	12.960	1118	IT
+Stimigliano	42.301	12.563	1114	IT
+Capitan Loreto	43.017	12.648	1109	IT
+Stazione di Allerona	42.785	12.037	1107	IT
+Padiglione	43.469	13.463	1106	IT
+Passaggio	43.022	12.508	1106	IT
+Salino	42.786	13.914	1106	IT
+Casteltodino	42.667	12.500	1097	IT
+Venarotta	42.883	13.492	1091	IT
+Villa Lempa	42.793	13.644	1090	IT
+Cascinare	43.264	13.712	1089	IT
+San Niccolò di Celle	43.017	12.383	1086	IT
+Casoli	42.617	13.979	1085	IT
+Castel Viscardo	42.754	12.001	1085	IT
+Troviggiano	43.379	13.250	1085	IT
+Rocca di Mezzo	42.204	13.518	1082	IT
+Sassacci	42.323	12.441	1073	IT
+Controguerra	42.854	13.818	1063	IT
+Isola D'Arbia	43.259	11.379	1060	IT
+Montalto	43.499	11.664	1057	IT
+Villa San Filippo	43.260	13.593	1050	IT
+Appignano del Tronto	42.898	13.662	1049	IT
+Vacchereccia	43.561	11.501	1049	IT
+Amatrice	42.627	13.295	1046	IT
+San Valentino in Abruzzo Citeriore	42.233	13.986	1046	IT
+Torricella	42.659	13.657	1046	IT
+Camerata Picena	43.578	13.352	1040	IT
+Poggio Picenze	42.321	13.540	1036	IT
+Cipolleto	43.324	12.577	1034	IT
+Fontignano	43.024	12.192	1029	IT
+Fabro	42.873	12.015	1028	IT
+Pozzuolo	43.122	11.956	1028	IT
+San Ginesio	43.108	13.321	1027	IT
+Bassano in Teverina	42.464	12.308	1025	IT
+Viciomaggio	43.432	11.773	1021	IT
+Moscufo	42.427	14.054	1020	IT
+Marsia	42.860	13.476	1014	IT
+Stazione di Padule	43.308	12.616	1014	IT
+Pescia Romana	42.400	11.497	1013	IT
+Santa Fiora	43.560	12.113	1013	IT
+Pieve Torina	43.043	13.048	1009	IT
+Cominio	42.312	13.432	1008	IT
+Guazzino	43.213	11.782	1004	IT
+Lugnano in Teverina	42.576	12.333	997	IT
+Bellante	42.744	13.802	984	IT
+Castell'Azzara	42.773	11.698	980	IT
+San Venanzo	42.869	12.269	980	IT
+Otricoli	42.421	12.477	962	IT
+Apiro	43.393	13.130	954	IT
+Barbara	43.580	13.027	953	IT
+Ancarano	42.838	13.747	946	IT
+Maltignano	42.832	13.688	945	IT
+Lucoli	42.291	13.338	944	IT
+Ponzano Romano	42.257	12.570	942	IT
+Baschi	42.673	12.218	941	IT
+Graffignano	42.575	12.201	939	IT
+Celleno	42.560	12.124	932	IT
+Pioraco	43.181	12.977	927	IT
+Penna in Teverina	42.493	12.358	905	IT
+Marciano	43.307	11.792	890	IT
+Manoppello	42.259	14.060	889	IT
+Borgo Velino	42.405	13.056	867	IT
+Onano	42.691	11.816	864	IT
+Arlena di Castro	42.466	11.821	856	IT
+Ficulle	42.832	12.068	848	IT
+Poggio Bustone	42.503	12.885	847	IT
+Spinetoli	42.890	13.765	840	IT
+Tortoreto	42.804	13.913	839	IT
+Magliano in Toscana	42.598	11.292	835	IT
+Rapagnano	43.160	13.589	828	IT
+Borgorose	42.191	13.233	824	IT
+Vescovado	43.170	11.392	821	IT
+Campofilone	43.081	13.822	810	IT
+Corciano	43.128	12.287	806	IT
+Latera	42.629	11.829	806	IT
+Visso	42.934	13.081	793	IT
+Poggio Nativo	42.218	12.797	786	IT
+Petritoli	43.068	13.664	783	IT
+Sorano	42.681	11.719	779	IT
+Montecchio	42.662	12.288	758	IT
+Castorano	42.898	13.730	757	IT
+Piegaro	42.966	12.084	757	IT
+Alanno	42.296	13.971	754	IT
+Torano Nuovo	42.823	13.777	751	IT
+Monsampietro Morico	43.068	13.556	744	IT
+Catignano	42.347	13.952	743	IT
+Scheggia	43.404	12.666	740	IT
+Villagrande	42.295	13.300	734	IT
+Monteleone Sabino	42.233	12.858	729	IT
+Limiti di Greccio	42.453	12.770	726	IT
+Toffia	42.213	12.755	724	IT
+Force	42.961	13.488	722	IT
+Valtopina	43.057	12.753	714	IT
+Radda in Chianti	43.485	11.374	708	IT
+Francavilla d'Ete	43.188	13.540	700	IT
+Capestrano	42.268	13.768	698	IT
+Civitella del Tronto	42.773	13.676	691	IT
+Basciano	42.596	13.736	688	IT
+Fratta Todina	42.857	12.364	686	IT
+Massa	43.188	12.931	681	IT
+Montalto delle Marche	42.990	13.608	669	IT
+Radicofani	42.896	11.768	655	IT
+Cinigiano	42.891	11.392	645	IT
+Poggio Catino	42.294	12.698	637	IT
+Picciano	42.475	13.990	635	IT
+Collevecchio	42.334	12.553	632	IT
+Capalbio	42.453	11.422	630	IT
+Frontone	43.515	12.738	630	IT
+Barbarano Romano	42.249	12.068	628	IT
+Montegabbione	42.920	12.092	628	IT
+Selci	42.303	12.621	623	IT
+Castiglione d'Orcia	43.005	11.615	622	IT
+Rosciano	42.322	14.046	620	IT
+Scoppito	42.369	13.259	616	IT
+Bettona	43.011	12.487	615	IT
+Cermignano	42.591	13.795	614	IT
+Casperia	42.339	12.670	613	IT
+Castelnuovo di Farfa	42.232	12.743	612	IT
+Calcata Nuova	42.220	12.426	611	IT
+Cellino Attanasio	42.586	13.861	605	IT
+Monterubbiano	43.086	13.719	603	IT
+Monteleone d'Orvieto	42.922	12.053	601	IT
+Pescorocchiano	42.206	13.147	599	IT
+Muccia	43.082	13.043	590	IT
+Campagnatico	42.883	11.274	589	IT
+Carassai	43.033	13.688	587	IT
+Civitella d'Agliano	42.603	12.186	582	IT
+Acquasanta Terme	42.771	13.414	579	IT
+Colmurano	43.165	13.359	579	IT
+Bisenti	42.529	13.800	577	IT
+Pergine Valdarno	43.470	11.686	577	IT
+Montereale	42.523	13.246	574	IT
+Montefranco	42.598	12.764	573	IT
+Castel Ritaldi	42.822	12.674	569	IT
+Montone	43.361	12.323	567	IT
+Colledara	42.539	13.676	564	IT
+Torrita Tiberina	42.238	12.616	558	IT
+Monterchi	43.487	12.111	557	IT
+Penna San Giovanni	43.056	13.425	554	IT
+Pievebovigliana	43.063	13.084	553	IT
+Santa Vittoria in Matenano	43.020	13.496	552	IT
+Calvi dell'Umbria	42.404	12.568	548	IT
+Fossa	42.293	13.488	546	IT
+Massa Fermana	43.147	13.476	544	IT
+Monte Castello di Vibio	42.840	12.352	538	IT
+Borbona	42.509	13.132	533	IT
+Costacciaro	43.359	12.713	533	IT
+San Casciano dei Bagni	42.870	11.877	530	IT
+Civitella Marittima	42.994	11.281	529	IT
+Paciano	43.023	12.068	529	IT
+Montefalcone Appennino	42.990	13.457	527	IT
+Torricella in Sabina	42.263	12.872	526	IT
+Colli sul Velino	42.498	12.782	524	IT
+Montottone	43.062	13.590	522	IT
+Monsampolo del Tronto	42.897	13.793	519	IT
+Lubriano	42.636	12.109	511	IT
+Monte Vidon Combatte	43.049	13.631	511	IT
+Panicale	43.028	12.100	510	IT
+Falerone	43.104	13.472	500	IT
+Farindola	42.443	13.821	498	IT
+Cantalice	42.465	12.905	497	IT
+Castelplanio	43.494	13.082	495	IT
+Massignano	43.051	13.798	492	IT
+Filacciano	42.254	12.599	490	IT
+Semproniano	42.729	11.541	487	IT
+Seggiano	42.929	11.557	485	IT
+Castel Sant'Angelo	42.394	13.027	480	IT
+Lapedona	43.109	13.771	480	IT
+Nocciano	42.334	13.986	470	IT
+Torri in Sabina	42.351	12.642	470	IT
+Maiolati Spontini	43.476	13.120	466	IT
+Serravalle di Chienti	43.072	12.952	457	IT
+Castilenti	42.533	13.917	456	IT
+Civitella Casanova	42.364	13.885	456	IT
+Ofena	42.325	13.759	454	IT
+Trequanda	43.187	11.668	452	IT
+Civitaquana	42.326	13.900	450	IT
+Sant'Angelo in Pontano	43.098	13.397	449	IT
+Castel del Monte	42.365	13.726	447	IT
+Montefortino	42.944	13.344	444	IT
+Poggio San Marcello	43.511	13.074	442	IT
+Capitignano	42.520	13.301	436	IT
+Castiglione Messer Raimondo	42.532	13.880	436	IT
+San Paolo di Jesi	43.455	13.173	431	IT
+Canzano	42.646	13.804	424	IT
+Fossato di Vico	43.296	12.761	421	IT
+Cugnoli	42.307	13.935	416	IT
+Campli	42.727	13.687	415	IT
+Gualdo Cattaneo	42.912	12.557	413	IT
+Monte Rinaldo	43.028	13.582	412	IT
+Smerillo	43.005	13.445	411	IT
+Proceno	42.757	11.829	410	IT
+Rotella	42.954	13.558	406	IT
+Serra Sant'Abbondio	43.492	12.774	403	IT
+Castellalto	42.677	13.821	397	IT
+Cossignano	42.984	13.690	396	IT
+Ponzano di Fermo	43.104	13.660	396	IT
+Collazzone	42.901	12.436	392	IT
+Mergo	43.474	13.035	389	IT
+Allerona	42.812	11.975	388	IT
+Alviano	42.591	12.298	388	IT
+Casaprota	42.252	12.804	388	IT
+Roccamorice	42.213	14.025	388	IT
+Barete	42.450	13.281	386	IT
+Poggio San Lorenzo	42.252	12.843	382	IT
+Navelli	42.237	13.730	376	IT
+Villa Sant'Angelo	42.270	13.537	372	IT
+Gualdo	43.066	13.343	371	IT
+Colle di Tora	42.208	12.947	367	IT
+Cerreto di Spoleto	42.822	12.920	366	IT
+Elice	42.523	13.971	366	IT
+Nerito	42.548	13.478	354	IT
+Monte Vidon Corrado	43.121	13.489	352	IT
+Altidona	43.108	13.796	345	IT
+San Pio delle Camere	42.284	13.656	345	IT
+Morro d'Oro	42.663	13.921	335	IT
+Tessennano	42.478	11.791	335	IT
+Parrano	42.866	12.110	334	IT
+Montebuono	42.368	12.597	333	IT
+Cagnano Amiterno	42.457	13.228	330	IT
+Prata d'Ansidonia	42.278	13.608	330	IT
+San Giovanni d'Asso	43.153	11.589	329	IT
+Montebello di Bertona	42.417	13.871	324	IT
+Fontecchio	42.230	13.606	323	IT
+Rocca di Cambio	42.238	13.489	320	IT
+Penna Sant'Andrea	42.594	13.772	318	IT
+Belmonte Piceno	43.092	13.539	317	IT
+Lisciano Niccone	43.247	12.143	317	IT
+Moresco	43.087	13.730	305	IT
+Roccantica	42.321	12.694	300	IT
+Citerna	43.499	12.114	299	IT
+Concerviano	42.322	12.985	296	IT
+Preci	42.881	13.037	292	IT
+Ortezzano	43.030	13.605	290	IT
+Montedinove	42.973	13.590	286	IT
+Fara in Sabina	42.208	12.730	284	IT
+Tossicia	42.545	13.646	283	IT
+Castiglione a Casauria	42.236	13.898	281	IT
+Salisano	42.259	12.748	278	IT
+Pietranico	42.276	13.911	277	IT
+Monte San Martino	43.032	13.440	275	IT
+Monteleone di Spoleto	42.650	12.952	275	IT
+Monte Giberto	43.091	13.631	273	IT
+Scheggino	42.713	12.830	273	IT
+Castelli	42.485	13.712	271	IT
+Sant'Anatolia di Narco	42.733	12.836	268	IT
+Magliano di Tenna	43.138	13.587	266	IT
+Rosora	43.483	13.068	264	IT
+Camporotondo di Fiastrone	43.132	13.266	262	IT
+Petrella Salto	42.294	13.068	260	IT
+Roccalbegna	42.786	11.508	260	IT
+Sefro	43.147	12.949	260	IT
+Monte Roberto	43.481	13.138	256	IT
+Castel di Tora	42.214	12.971	254	IT
+San Panfilo d'Ocre	42.286	13.475	254	IT
+Valle Castellana	42.736	13.497	254	IT
+Arsita	42.503	13.785	250	IT
+Sellano	42.887	12.923	247	IT
+Campotosto	42.559	13.368	244	IT
+Montelparo	43.018	13.537	241	IT
+Collepietro	42.221	13.781	235	IT
+Posta	42.526	13.097	235	IT
+Villa Celiera	42.382	13.859	231	IT
+Montemonaco	42.899	13.330	229	IT
+Montefino	42.546	13.885	228	IT
+Rivodutri	42.517	12.856	228	IT
+Bolognano	42.218	13.960	227	IT
+Frasso Sabino	42.229	12.807	223	IT
+Castelbellino	43.487	13.145	220	IT
+Sant'Eusanio Forconese	42.290	13.524	220	IT
+Castelsantangelo sul Nera	42.894	13.155	219	IT
+Fano Adriano	42.552	13.538	214	IT
+Pescosansonesco Nuovo	42.255	13.885	213	IT
+Serrapetrona	43.177	13.190	212	IT
+Turrivalignani	42.263	14.029	211	IT
+Monteleone di Fermo	43.048	13.529	209	IT
+Mompeo	42.248	12.751	208	IT
+Polino	42.584	12.844	207	IT
+Accumoli	42.695	13.248	198	IT
+Castelvecchio Calvisio	42.311	13.687	198	IT
+Caporciano	42.250	13.675	197	IT
+Abbateggio	42.224	14.010	196	IT
+Civitella in Val di Chiana	43.417	11.723	185	IT
+Tarano	42.356	12.595	185	IT
+Fiamignano	42.265	13.124	184	IT
+Paganico Sabino	42.190	12.997	180	IT
+Carpineto della Nora	42.334	13.861	175	IT
+Belmonte in Sabina	42.315	12.892	170	IT
+Pietracamela	42.523	13.554	162	IT
+Ripe San Ginesio	43.142	13.367	161	IT
+Villa Santa Lucia degli Abruzzi	42.333	13.778	159	IT
+Cittareale	42.616	13.158	158	IT
+Cottanello	42.408	12.686	154	IT
+Trebbio	43.037	13.154	152	IT
+Configni	42.425	12.644	148	IT
+Vicoli	42.341	13.897	148	IT
+Ascrea	42.198	12.995	142	IT
+Labro	42.526	12.801	142	IT
+Bolognola	42.993	13.227	140	IT
+Tione degli Abruzzi	42.204	13.636	140	IT
+Calascio	42.326	13.697	136	IT
+Imposte	42.686	13.528	136	IT
+Rocca Sinibalda	42.272	12.925	136	IT
+Meggiano	42.755	12.864	135	IT
+Cortino	42.622	13.508	133	IT
+Montenero Sabino	42.281	12.814	131	IT
+Gagliole	43.238	13.068	130	IT
+Poggio San Vicino	43.375	13.080	130	IT
+Vacone	42.381	12.645	128	IT
+Cessapalombo	43.108	13.258	126	IT
+Marcetelli	42.227	13.046	126	IT
+Micigliano	42.452	13.053	125	IT
+Monte San Giovanni in Sabina	42.327	12.779	125	IT
+Balzo	42.842	13.332	123	IT
+Santo Stefano di Sessanio	42.343	13.645	118	IT
+Varco Sabino	42.240	13.021	110	IT
+Brittoli	42.315	13.860	109	IT
+Genga	43.430	12.935	108	IT
+Castel Castagna	42.543	13.716	103	IT
+Longone Sabino	42.273	12.967	102	IT
+Arquata del Tronto	42.772	13.294	97	IT
+Carapelle Calvisio	42.299	13.686	95	IT
+Monte Santa Maria Tiberina	43.437	12.162	86	IT
+Pie' del Sasso	42.994	12.999	83	IT
+Poggiodomo	42.712	12.933	81	IT
+Montasola	42.385	12.681	79	IT
+Valle e Castello	43.037	13.087	66	IT
+Morro Reatino	42.522	12.834	63	IT
+Palmiano	42.899	13.459	62	IT
+Vallecupa	42.254	13.575	42	IT
+Pie' del Colle	43.030	13.175	37	IT
+Murlo	43.161	11.388	29	IT
+Crognaleto	42.588	13.489	28	IT
+Corvara	42.275	13.874	15	IT

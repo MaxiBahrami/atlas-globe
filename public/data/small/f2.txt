@@ -1,0 +1,613 @@
+ATWN-SMALL	1	242
+свирск	Svirsk	Свирск	53.091	103.343	14717	RU
+rayside balfour	Rayside-Balfour		46.609	-81.208	14557	CA
+قصيبة المديوني	Ksibet el Mediouni	قصيبة المديوني	35.686	10.843	14490	TN
+жабинка	Zhabinka	Жабинка	52.199	24.011	14430	BY
+rokycany	Rokycany		49.743	13.595	14248	CZ
+drapetsona	Drapetsóna		37.950	23.623	13815	GR
+zbarazh	Zbarazh		49.662	25.779	13746	UA
+bois guillaume	Bois-Guillaume		49.460	1.122	13711	FR
+umri	Umri		19.039	77.645	13501	IN
+bois d arcy	Bois-d'Arcy		48.800	2.023	13475	FR
+panjab	Panjāb		34.388	67.023	13471	AF
+chuguyevka	Chuguyevka		44.163	133.866	13354	RU
+ndofane	Ndofane		13.917	-15.933	12898	SN
+avsallar	Avsallar		36.624	31.769	12829	TR
+dokkum	Dokkum		53.322	5.997	12669	NL
+puthukkad	Puthukkad		10.418	76.270	12615	IN
+wetaskiwin	Wetaskiwin		52.967	-113.369	12594	CA
+surcin	Surčin		44.793	20.280	12575	RS
+haselunne	Haselünne		52.673	7.487	12562	DE
+brzeg dolny	Brzeg Dolny		51.273	16.708	12511	PL
+志津川町	Minamisanriku	志津川町	38.678	141.443	12225	JP
+zuyevka	Zuyevka		58.402	51.132	11953	RU
+obiaruku	Obiaruku		5.847	6.153	11936	NG
+porto vecchio	Porto-Vecchio		41.591	9.279	11820	FR
+plan de ayala	Plan de Ayala		20.547	-97.475	11657	MX
+রহত	Rehti	রেহতি	22.738	77.434	11611	IN
+dolneni	Dolneni		41.425	21.455	11534	MK
+requinoa	Requínoa		-34.286	-70.817	11452	CL
+kadiyampatti	Kādiyāmpatti		11.872	78.096	11390	IN
+شيرود	Shīrūd	شيرود	36.850	50.803	11377	IR
+پايين شيرود	Shīrūd	پائين شيرود	36.850	50.803	11377	IR
+урыссу	Urussu	Урыссу	54.597	53.456	11279	RU
+ბორჯომი	Borjomi	ბორჯომი	41.847	43.397	11248	GE
+elwood	Elwood		40.845	-73.335	11177	US
+oneida	Oneida		43.093	-75.651	11134	US
+htantabin	Htantabin		17.133	95.917	10977	MM
+matsuda soryo	Matsuda-sōryō		35.351	139.139	10836	JP
+puth khurd	Pūth Khurd		28.770	77.049	10654	IN
+sarai ekdil	Sarai Ekdil		26.744	79.094	10594	IN
+galmurti	Galmūrtī		27.482	59.447	10292	IR
+воздвиженская	Staryye Atagi	Воздвиженская	43.120	45.741	10183	RU
+воздвиженское укрепление	Staryye Atagi	Воздвиженское укрепление	43.120	45.741	10183	RU
+dolna banjica	Dolna Banjica		41.786	20.906	10147	MK
+原木	Baraki	原木	35.698	139.951	9991	JP
+puthukkadai	Puthukkadai		8.276	77.179	9909	IN
+reque	Reque		-6.866	-79.818	9808	PE
+flexeiras	Flexeiras		-10.332	-36.314	9767	BR
+андреевка	Andriyivka	Андреевка	49.535	36.626	9705	UA
+андріівка	Andriyivka	Андріївка	49.535	36.626	9705	UA
+teddington	Teddington		51.422	-0.331	9615	GB
+ustrzyki dolne	Ustrzyki Dolne		49.430	22.594	9610	PL
+orange cove	Orange Cove		36.624	-119.314	9598	US
+garstang	Garstang		53.901	-2.774	9530	GB
+finale ligure	Finale Ligure		44.170	8.344	9495	IT
+eft	Eft		49.476	6.447	9405	DE
+umri	Umri		26.511	78.937	9364	IN
+bably	Bably		7.026	-7.873	9271	CI
+андреаполь	Andreapol’	Андреаполь	56.651	32.264	9209	RU
+la plata	La Plata		38.529	-76.975	9125	US
+tommot	Tommot		58.957	126.292	9034	RU
+чаны	Chany	Чаны	55.312	76.760	8923	RU
+чаныи	Chany	Чаный	55.312	76.760	8923	RU
+kadipikonda	Kadipikonda		17.964	79.510	8685	IN
+padinska skela	Padinska Skela		44.943	20.425	8519	RS
+kuluncak	Kuluncak		38.877	37.663	8495	TR
+pietra ligure	Pietra Ligure		44.149	8.282	8478	IT
+ercilla	Ercilla		-38.063	-72.374	8466	CL
+андрушевка	Andrushivka	Андрушёвка	50.019	29.019	8458	UA
+андрушівка	Andrushivka	Андрушівка	50.019	29.019	8458	UA
+elwood	Elwood		40.277	-85.842	8455	US
+santa margherita ligure	Santa Margherita Ligure		44.335	9.212	8428	IT
+portugal cove st phillip s	Portugal Cove-St. Phillip’s		47.629	-52.848	8415	CA
+андреевка	Andreyevka	Андреевка	55.980	37.135	8395	RU
+bois des filion	Bois-des-Filion		45.667	-73.749	8383	CA
+eusebio ayala	Eusebio Ayala		-25.383	-56.961	8253	PY
+kulundu	Kulundu		40.106	69.641	8250	KG
+pasir panjang	Pasir Panjang		2.432	101.935	8249	MY
+boischatel	Boischatel		46.894	-71.145	8231	CA
+la bruyere	La Bruyère		50.395	4.614	8194	BE
+covelong	Covelong		12.787	80.251	8124	IN
+panj	Panj		37.236	69.099	8019	TJ
+vado ligure	Vado Ligure		44.269	8.434	7991	IT
+galmaarden	Galmaarden		50.754	3.971	7939	BE
+grand bois	Grand Bois		-20.419	57.544	7804	MU
+flexeiras	Flexeiras		-9.197	-35.781	7782	BR
+pittston	Pittston		41.326	-75.789	7651	US
+mszana dolna	Mszana Dolna		49.674	20.080	7500	PL
+kadipur	Kādīpur		26.168	82.370	7472	IN
+garston	Garston		51.689	-0.395	7300	GB
+blaxland	Blaxland		-33.750	150.600	7288	AU
+green cove springs	Green Cove Springs		29.992	-81.678	7277	US
+dih	Dih		26.143	81.409	7267	IN
+kelejar	Kelejar		38.099	58.050	7260	TM
+labrador city	Labrador City		52.946	-66.911	7220	CA
+bakchar	Bakchar		57.021	82.072	7195	RU
+garsen	Garsen		-2.266	40.110	7176	KE
+lodi vecchio	Lodi Vecchio		45.304	9.418	7170	IT
+dolni chiflik	Dolni Chiflik		42.993	27.716	7169	BG
+воздвиженка	Vozdvizhenka	Воздвиженка	43.895	131.945	7102	RU
+cove	Cove		57.100	-2.083	7060	GB
+kadingilan	Kadingilan		7.601	124.909	7020	PH
+vif	Vif		45.057	5.672	6942	FR
+la plaine des palmistes	La Plaine-des-Palmistes		-21.134	55.628	6821	RE
+ciudad ayala	Ciudad Ayala		18.767	-98.982	6777	MX
+ариље	Arilje	Ариље	43.753	20.096	6762	RS
+လဝ	Longwa	လုံဝ	26.662	95.220	6703	MM
+pittem	Pittem		50.993	3.263	6589	BE
+kadiganahalli	Kādiganahalli		13.169	77.628	6587	IN
+cove	Cove		51.295	-0.791	6548	GB
+skelton	Skelton		53.725	-0.842	6538	GB
+skelton	Skelton		54.561	-0.988	6535	GB
+rokytne	Rokytne		51.279	27.217	6521	UA
+gelinkaya	Gelinkaya		37.417	41.270	6470	TR
+peishi	Peishi		31.007	110.095	6460	CN
+covedale	Covedale		39.121	-84.606	6447	US
+高楼镇	Gaolou	高楼镇	30.048	105.979	6364	CN
+mezapa	Mezapa		15.583	-87.650	6324	HN
+vecchiano nodica	Vecchiano-Nodica		43.783	10.384	6324	IT
+neumarkt sankt veit	Neumarkt-Sankt Veit		48.361	12.507	6231	DE
+la ville du bois	La Ville-du-Bois		48.655	2.268	6224	FR
+garswood	Garswood		53.489	-2.672	6183	GB
+keene	Keene		32.397	-97.324	6181	US
+梨树	Lishu	梨树	30.664	108.748	6116	CN
+aginskoye	Aginskoye		55.259	94.912	6077	RU
+focuri	Focuri		47.350	27.217	6030	RO
+kadioha	Kadioha		8.968	-5.883	5996	CI
+bois le roi	Bois-le-Roi		48.473	2.705	5903	FR
+skeldon	Skeldon		5.870	-57.147	5859	GY
+labruguiere	Labruguière		43.539	2.263	5846	FR
+kinsealy drinan	Kinsealy-Drinan		53.444	-6.203	5814	IE
+quinto barrio ejido cahuacan	Quinto Barrio (Ejido Cahuacán)		19.622	-99.418	5795	MX
+carrick on suir	Carrick-on-Suir		52.349	-7.413	5771	IE
+gelida	Gelida		41.433	1.867	5750	ES
+kyshtovka	Kyshtovka		56.556	76.630	5724	RU
+snowflake	Snowflake		34.513	-110.078	5666	US
+avsar	Avşar		39.974	47.424	5600	AZ
+εκαλη	Ekáli	Εκάλη	38.110	23.835	5574	GR
+gweta	Gweta		-20.183	25.233	5548	BW
+гдов	Gdov	Гдов	58.744	27.820	5521	RU
+shell cove	Shell Cove		-34.590	150.862	5497	AU
+saint galmier	Saint-Galmier		45.598	4.311	5485	FR
+casarza ligure	Casarza Ligure		44.272	9.447	5439	IT
+kelegbala	Kélégbala		10.032	-6.760	5421	CI
+chuganwan	Chugānwān		31.706	74.663	5416	IN
+dolni lutyne	Dolní Lutyně		49.899	18.428	5350	CZ
+panji poyon	Panji Poyon		37.194	68.577	5303	TJ
+kinsale	Kinsale		51.708	-8.531	5281	IE
+santa maria magdalena cahuacan	Santa María Magdalena Cahuacán		19.638	-99.413	5279	MX
+dolni dabnik	Dolni Dabnik		43.400	24.433	5259	BG
+rovnoye	Rovnoye		50.776	46.049	5228	RU
+андреево	Andreyevo	Андреево	55.947	41.151	5204	RU
+maji mazuri	Maji Mazuri		-0.020	35.691	5138	KE
+plan de ayala	Plan de Ayala		21.071	-101.723	5134	MX
+la bresse	La Bresse		48.000	6.865	5096	FR
+tossa de mar	Tossa de Mar		41.717	2.933	5001	ES
+dolna banya	Dolna Banya		42.311	23.765	4990	BG
+aqtoghay	Aqtoghay		46.951	79.676	4974	KZ
+saint jean de boiseau	Saint-Jean-de-Boiseau		47.194	-1.725	4906	FR
+عسگران کردن	‘Asgarān	عسگران کردن	32.865	50.853	4858	IR
+neumarkt am wallersee	Neumarkt am Wallersee		47.950	13.233	4851	AT
+sant joan de labritja	Sant Joan de Labritja		39.079	1.514	4838	ES
+dolni brezany	Dolní Břežany		49.963	14.459	4806	CZ
+west pittston	West Pittston		41.328	-75.793	4772	US
+pittsburg	Pittsburg		32.995	-94.966	4602	US
+skelmanthorpe	Skelmanthorpe		53.591	-1.652	4549	GB
+celle ligure	Celle Ligure		44.345	8.547	4510	IT
+drap	Drap		43.755	7.322	4504	FR
+pittsfield	Pittsfield		39.608	-90.805	4485	US
+bois d haine	Bois-d'Haine		50.502	4.216	4467	BE
+keent	Keent		51.242	5.701	4465	NL
+pittal	Pittal		19.532	84.730	4458	IN
+пнев	Pniv	Пнев	48.615	24.528	4443	UA
+lakitelek	Lakitelek		46.876	19.995	4435	HU
+hasenkamp	Hasenkamp		-31.512	-59.835	4413	AR
+casino vecchiarello	Casino Vecchiarello		39.517	16.833	4331	IT
+dolni benesov	Dolní Benešov		49.921	18.108	4314	CZ
+ophain bois seigneur isaac	Ophain-Bois-Seigneur-Isaac		50.666	4.349	4255	BE
+neum	Neum		42.923	17.616	4200	BA
+pittsboro	Pittsboro		35.720	-79.177	4198	US
+ερετρια	Erétria	Ερέτρια	38.401	23.802	4166	GR
+neuville aux bois	Neuville-aux-Bois		48.068	2.054	4140	FR
+chouhat	Chouhāt		24.023	90.076	4134	BD
+jaromerice nad rokytnou	Jaroměřice nad Rokytnou		49.094	15.893	4087	CZ
+boissise le roi	Boissise-le-Roi		48.525	2.570	4021	FR
+گروک	Garūk	گروک	26.588	57.094	4008	IR
+kol chugino	Kol’chugino		44.944	33.789	3992	UA
+cahuanuyo	Cahuanuyo		-14.341	-71.463	3935	PE
+bois joli	Bois-Joli		47.991	-66.512	3900	CA
+idyllwild pine cove	Idyllwild-Pine Cove		33.744	-116.726	3874	US
+lednicke rovne	Lednické Rovne		49.066	18.285	3844	SK
+theydon bois	Theydon Bois		51.674	0.098	3829	GB
+gars	Gars		48.154	12.278	3802	DE
+keles	Keles		39.914	29.229	3772	TR
+boissy sous saint yon	Boissy-sous-Saint-Yon		48.554	2.212	3762	FR
+velke rovne	Veľké Rovné		49.291	18.584	3740	SK
+covelo	Covelo		42.232	-8.363	3710	ES
+oneida	Oneida		36.498	-84.513	3709	US
+jablonne v podjestedi	Jablonné v Podještědí		50.765	14.761	3704	CZ
+zugliano terenzano cargnacco	Zugliano-Terenzano-Cargnacco		46.008	13.217	3687	IT
+o neill	O'Neill		42.458	-98.648	3653	US
+vrigne aux bois	Vrigne-aux-Bois		49.737	4.856	3645	FR
+tixtlancingo	Tixtlancingo		17.057	-99.961	3635	MX
+gulyantsi	Gulyantsi		43.641	24.694	3589	BG
+mazuko	Mazuko		-13.100	-70.367	3586	PE
+malhada dos bois	Malhada dos Bois		-10.349	-36.924	3579	BR
+kazimierz dolny	Kazimierz Dolny		51.319	21.955	3485	PL
+dolna mitropolia	Dolna Mitropolia		43.467	24.533	3479	BG
+цыбуліу	Tsybuliv	Цыбуліў	49.072	29.845	3469	UA
+mid calder	Mid Calder		55.893	-3.480	3460	GB
+swierklany dolne	Świerklany Dolne		50.018	18.577	3420	PL
+łososina dolna	Łososina Dolna		49.750	20.631	3400	PL
+dolni chabry	Dolní Chabry		50.146	14.448	3382	CZ
+gulyazı	Gülyazı		37.390	42.989	3372	TR
+skellingthorpe	Skellingthorpe		53.235	-0.619	3359	GB
+bois de villers	Bois-de-Villers		50.390	4.824	3325	BE
+la bruffiere	La Bruffière		47.014	-1.198	3320	FR
+neumark	Neumark		50.660	12.356	3281	DE
+laki	Laki		41.850	24.817	3258	BG
+siezenheim	Siezenheim		47.815	12.990	3242	AT
+saint gildas des bois	Saint-Gildas-des-Bois		47.516	-2.037	3239	FR
+pittsboro	Pittsboro		39.864	-86.467	3205	US
+pittsworth	Pittsworth		-27.716	151.634	3197	AU
+balfour	Balfour		-32.540	26.679	3187	ZA
+sexau	Sexau		48.102	7.908	3186	DE
+plan de ayala	Plan de Ayala		16.472	-92.027	3164	MX
+pittsfield	Pittsfield		44.783	-69.383	3150	US
+starza vecchia	Starza Vecchia		40.890	14.401	3135	IT
+south pittsburg	South Pittsburg		35.012	-85.704	3114	US
+kinski rozdory	Kinski Rozdory		47.412	36.423	3113	UA
+lakihegy	Lakihegy		47.378	19.010	3088	HU
+krasnyy gulyay	Krasnyy Gulyay		54.028	48.333	3080	RU
+dolni bojanovice	Dolní Bojanovice		48.859	17.029	3076	CZ
+skelleftehamn	Skelleftehamn		64.683	21.233	3069	SE
+haselbach	Haselbach		48.253	13.056	3041	AT
+لوشکان	Lūshkān	لوشکان	35.910	49.715	3028	IR
+dolna suca	Dolná Súča		48.961	18.032	3024	SK
+chouk chey	Chouk Chey		13.759	102.705	3022	KH
+chesham bois	Chesham Bois		51.708	-0.614	3000	GB
+coventry lake	Coventry Lake		41.772	-72.333	2990	US
+kelebia	Kelebia		46.197	19.617	2985	HU
+la boisse	La Boisse		45.843	5.036	2958	FR
+boissy le chatel	Boissy-le-Châtel		48.821	3.137	2926	FR
+dokka	Dokka		60.835	10.074	2924	NO
+snowmass village	Snowmass Village		39.213	-106.938	2916	US
+shady cove	Shady Cove		42.611	-122.813	2904	US
+lherm	Lherm		43.430	1.222	2887	FR
+dolni nemci	Dolní Němčí		48.968	17.586	2866	CZ
+rio dos bois	Rio dos Bois		-9.345	-48.535	2833	BR
+neu moresnet	Neu-Moresnet		50.716	6.021	2807	BE
+liguge	Ligugé		46.520	0.327	2806	FR
+geli	Geli		42.729	47.402	2798	RU
+رنتيس	Rantīs	رنتيس	32.028	35.019	2795	PS
+herring cove	Herring Cove		44.570	-63.568	2790	CA
+campo ligure	Campo Ligure		44.537	8.699	2783	IT
+андреевка	Andriyivka	Андреевка	47.094	36.589	2755	UA
+андріівка	Andriyivka	Андріївка	47.094	36.589	2755	UA
+мантурово	Manturovo	Мантурово	51.455	37.128	2755	RU
+kadina	Kadina		-33.965	137.716	2739	AU
+la broque	La Broque		48.473	7.216	2738	FR
+saint florent des bois	Saint-Florent-des-Bois		46.594	-1.316	2725	FR
+la plaine sur mer	La Plaine-sur-Mer		47.137	-2.192	2711	FR
+pittsfield	Pittsfield		44.599	-88.245	2704	US
+lubicz dolny	Lubicz Dolny		53.032	18.746	2700	PL
+coven	Coven		52.656	-2.135	2694	GB
+geer	Geer		50.670	5.174	2682	BE
+андреевка	Zhelyabovka	Андре́евка	45.399	34.758	2669	UA
+saint christophe du bois	Saint-Christophe-du-Bois		47.029	-0.945	2667	FR
+аққу	Akkuly	Аққу	51.470	77.779	2661	KZ
+аққулы	Akkuly	Аққулы	51.470	77.779	2661	KZ
+pittston	Pittston		44.222	-69.756	2649	US
+андреевка	Andriyivka	Андреевка	47.460	37.655	2616	UA
+андріівка	Andriyivka	Андріївка	47.460	37.655	2616	UA
+chouani	Chouani		-11.823	43.294	2615	KM
+snow	Snow		53.221	26.401	2600	BY
+dolni dobrouc	Dolní Dobrouč		49.993	16.498	2597	CZ
+otegem	Otegem		50.807	3.420	2565	BE
+cooloola cove	Cooloola Cove		-25.986	152.994	2555	AU
+la planada	La Planada		19.781	-99.183	2554	MX
+penvenan	Penvénan		48.812	-3.296	2545	FR
+pieve ligure	Pieve Ligure		44.375	9.094	2542	IT
+bonville	Bonville		-30.383	153.060	2535	AU
+panj peykar	Panj Peykar		36.949	54.160	2528	IR
+tommerup stationsby	Tommerup Stationsby		55.345	10.176	2518	DK
+lens sur geer	Lens-sur-Geer		50.722	5.351	2516	BE
+kulumadau	Kulumadau		-9.085	152.719	2500	PG
+riva ligure	Riva Ligure		43.839	7.879	2496	IT
+rokytnice nad jizerou	Rokytnice nad Jizerou		50.726	15.434	2478	CZ
+rokytne	Rokytne		48.330	26.190	2468	UA
+queue du bois	Queue-du-Bois		50.638	5.680	2461	BE
+dolna krupa	Dolná Krupá		48.483	17.551	2430	SK
+piano dei geli	Piano dei Geli		38.099	13.275	2428	IT
+dolno palciste	Dolno Palčište		41.969	20.929	2414	MK
+dolni kounice	Dolní Kounice		49.070	16.465	2403	CZ
+le bois plage en re	Le Bois-Plage-en-Ré		46.186	-1.392	2401	FR
+redang panjang	Redang Panjang		5.117	100.783	2400	MY
+جايینک	Jā’īnak	جائینک	28.788	51.069	2387	IR
+la playosa	La Playosa		-32.099	-63.032	2376	AR
+սայաթ նովա	Sayat-Nova	Սայաթ-Նովա	40.075	44.400	2376	AM
+ovoshchi	Ovoshchi		45.366	43.323	2370	RU
+logy bay middle cove outer cove	Logy Bay-Middle Cove-Outer Cove		47.633	-52.681	2364	CA
+rantau panjang	Rantau Panjang		6.022	101.977	2364	MY
+neumagen dhron	Neumagen-Dhron		49.856	6.898	2355	DE
+dolne vestenice	Dolné Vestenice		48.703	18.397	2346	SK
+tedder	Tedder		26.284	-80.122	2299	US
+zemianska olca	Zemianska Olča		47.808	17.867	2281	SK
+dolni bousov	Dolní Bousov		50.438	15.128	2275	CZ
+elwood	Elwood		41.404	-88.112	2258	US
+saint etienne du bois	Saint-Étienne-du-Bois		46.290	5.295	2257	FR
+dolni cernilov	Dolní Černilov		50.261	15.961	2255	CZ
+oyster bay cove	Oyster Bay Cove		40.871	-73.511	2251	US
+la planche	La Planche		47.017	-1.435	2239	FR
+flexbury	Flexbury		50.835	-4.545	2211	GB
+pitten	Pitten		47.717	16.183	2211	AT
+garsten	Garsten		48.022	14.407	2207	AT
+borgo tossignano	Borgo Tossignano		44.282	11.597	2206	IT
+skelky	Skelky		47.440	35.124	2205	UA
+lakin	Lakin		37.941	-101.255	2202	US
+kinsey	Kinsey		31.299	-85.344	2197	US
+chouze sur loire	Chouzé-sur-Loire		47.237	0.124	2191	FR
+klecza dolna	Klecza Dolna		49.883	19.538	2188	PL
+ligueil	Ligueil		47.042	0.819	2187	FR
+boissano	Boissano		44.136	8.222	2184	IT
+boisset	Boisset		44.048	4.009	2181	FR
+le bois d oingt	Le Bois-d'Oingt		45.917	4.583	2161	FR
+dolni pocernice	Dolní Počernice		50.088	14.572	2157	CZ
+boisseron	Boisseron		43.758	4.080	2153	FR
+la playa	La Playa		18.287	-67.187	2139	PR
+stanisław dolny	Stanisław Dolny		49.905	19.653	2135	PL
+mazumiapam	Mazumiapam		18.307	-95.330	2133	MX
+nof ayalon	Nof Ayalon		31.871	34.991	2128	IL
+rokytnice v orlickych horach	Rokytnice v Orlických Horách		50.165	16.466	2125	CZ
+ينگجه	Yengījeh	ينگجه	37.758	46.009	2119	IR
+labrador	Labrador		16.028	120.144	2108	PH
+requista	Réquista		44.033	2.535	2107	FR
+ochotnica dolna	Ochotnica Dolna		49.527	20.343	2100	PL
+chouteau	Chouteau		36.186	-95.343	2092	US
+snow hill	Snow Hill		38.177	-75.393	2086	US
+la brecha	La Brecha		25.370	-108.419	2085	MX
+bowmansville	Bowmansville		40.197	-76.017	2077	US
+boisseuil	Boisseuil		45.770	1.331	2066	FR
+saint liguori	Saint-Liguori		46.007	-73.572	2066	CA
+pouch cove	Pouch Cove		47.767	-52.765	2063	CA
+дьабарыкы хаиа	Dzhebariki-Khaya	Дьабарыкы Хайа	62.211	135.849	2056	RU
+la plaza	La Plaza		43.164	-6.099	2029	ES
+palos amarillos palos amarillos yebucivi	Palos Amarillos (Palos Amarillos Yebuciví)		19.539	-99.917	2017	MX
+андра	Andra	Андра	62.515	65.888	2013	RU
+chey chouk	Chey Chouk		10.691	105.026	2012	KH
+san tommaso tre archi	San Tommaso Tre Archi		43.228	13.775	2011	IT
+γυμνο	Yimnón	Γυμνό	38.440	23.884	2008	GR
+γυμνον	Yimnón	Γυμνόν	38.440	23.884	2008	GR
+lluveras	Lluveras		18.038	-66.905	2005	PR
+saint pierre du bois parish	Saint Pierre du Bois Parish		49.454	-2.638	2001	GG
+al qabyal	Al Qabyal		13.237	44.406	2000	YE
+puth	Puth		50.954	5.874	1990	NL
+skelmorlie	Skelmorlie		55.870	-4.885	1990	GB
+bois des amourettes	Bois des Amourettes		-20.363	57.731	1986	MU
+ဆပဂ	Sa Bagan	ဆပုဂံ	16.489	96.063	1984	MM
+micfalau	Micfalău		46.053	25.837	1975	RO
+zvole	Zvole		49.935	14.418	1964	CZ
+dolni ujezd	Dolní Újezd		49.826	16.255	1963	CZ
+dolni poustevna	Dolní Poustevna		50.983	14.287	1941	CZ
+shahrak e kuluri	Shahrak-e Kūlūrī		32.353	48.471	1941	IR
+dolny stal	Dolný Štál		47.933	17.717	1911	SK
+ricse	Ricse		48.326	21.971	1907	HU
+la plaza del limon	La Plaza del Limón		20.134	-102.432	1905	MX
+el cahulote de santa ana	El Cahulote de Santa Ana		19.076	-101.582	1901	MX
+dolni roven	Dolní Roveň		50.029	15.968	1899	CZ
+gars am kamp	Gars am Kamp		48.598	15.661	1870	AT
+balfron	Balfron		56.068	-4.336	1860	GB
+saint georges du bois	Saint-Georges-du-Bois		47.973	0.100	1847	FR
+برکان	Barqan	برکان	32.109	35.112	1833	PS
+tosse	Tosse		43.689	-1.333	1820	FR
+chilleurs aux bois	Chilleurs-aux-Bois		48.072	2.135	1810	FR
+brenno useria	Brenno Useria		45.861	8.878	1808	IT
+saint germain du bois	Saint-Germain-du-Bois		46.753	5.245	1806	FR
+dolni becva	Dolní Bečva		49.455	18.194	1805	CZ
+chouzy sur cisse	Chouzy-sur-Cisse		47.526	1.247	1798	FR
+east pittsburgh	East Pittsburgh		40.396	-79.839	1794	US
+mezapa la fabrica	Mezapa la Fábrica		19.176	-99.445	1762	MX
+kadino	Kadino		53.884	30.520	1753	BY
+saint sernin du bois	Saint-Sernin-du-Bois		46.841	4.433	1749	FR
+bowman	Bowman		46.183	-103.395	1744	US
+haseldorf	Haseldorf		53.638	9.592	1743	DE
+draperstown	Draperstown		54.800	-6.767	1734	GB
+dolni sloupnice	Dolní Sloupnice		49.927	16.294	1729	CZ
+zemianske kostolany	Zemianske Kostoľany		48.688	18.527	1725	SK
+dolni dunajovice	Dolní Dunajovice		48.854	16.593	1715	CZ
+babli yaya	Babli Yaya		6.612	-8.153	1708	CI
+grodzisko dolne	Grodzisko Dolne		50.162	22.463	1700	PL
+neumarkt in steiermark	Neumarkt in Steiermark		47.074	14.427	1700	AT
+андриево ивановка	Andriyevo-Ivanivka	Андриево-Ивановка	47.503	30.462	1692	UA
+андрієво іванівка	Andriyevo-Ivanivka	Андрієво-Іванівка	47.503	30.462	1692	UA
+zubrzyca dolna	Zubrzyca Dolna		49.527	19.673	1690	PL
+haselbach	Haselbach		48.646	13.390	1683	DE
+la boissiere de montaigu	La Boissière-de-Montaigu		46.951	-1.192	1683	FR
+kelestan	Kelestān		29.885	52.307	1673	IR
+bois d amont	Bois-d'Amont		46.533	6.138	1665	FR
+boissevain	Boissevain		49.231	-100.056	1656	CA
+ejido plan de ayala	Ejido Plan de Ayala		32.220	-115.032	1654	MX
+boisoara	Boişoara		45.433	24.383	1653	RO
+bois de lessines	Bois-de-Lessines		50.697	3.896	1645	BE
+kadiasso	Kadiasso		9.707	-6.962	1641	CI
+labry	Labry		49.173	5.881	1623	FR
+caselle in pittari	Caselle in Pittari		40.173	15.543	1617	IT
+saint benoit labre	Saint-Benoît-Labre		46.070	-70.793	1617	CA
+pittenhart	Pittenhart		47.977	12.390	1614	DE
+вел андрусовка	Velyka Andrusivka	Вел.андрусовка	49.058	32.947	1600	UA
+велика андрусівка	Velyka Andrusivka	Велика Андрусівка	49.058	32.947	1600	UA
+plan de ayala	Plan de Ayala		22.540	-98.767	1578	MX
+pittsfield	Pittsfield		43.306	-71.324	1576	US
+snow hill	Snow Hill		35.452	-77.681	1574	US
+saint georges du bois	Saint-Georges-du-Bois		46.142	-0.735	1570	FR
+porpetto	Porpetto		45.857	13.217	1550	IT
+skelton	Skelton		54.000	-1.133	1549	GB
+dolni berkovice	Dolní Beřkovice		50.393	14.450	1546	CZ
+tommerup	Tommerup		55.320	10.207	1545	DK
+saint etienne du bois	Saint-Étienne-du-Bois		46.831	-1.595	1544	FR
+ветрянка	Vitrianka	Ветрянка	48.541	27.248	1542	UA
+rokytnice	Rokytnice		49.466	17.391	1532	CZ
+sauvigny les bois	Sauvigny-les-Bois		46.967	3.272	1527	FR
+dampierre les bois	Dampierre-les-Bois		47.506	6.913	1524	FR
+banie mazurskie	Banie Mazurskie		54.247	22.036	1500	PL
+tarnawa dolna	Tarnawa Dolna		49.780	19.565	1500	PL
+łeki dolne	Łęki Dolne		49.974	21.247	1500	PL
+андреевка	Andriyivka	Андреевка	44.817	33.563	1498	UA
+андріівка	Andriyivka	Андріївка	44.817	33.563	1498	UA
+vitznau	Vitznau		47.010	8.484	1496	CH
+bois grenier	Bois-Grenier		50.650	2.874	1491	FR
+pittenweem	Pittenweem		56.214	-2.728	1490	GB
+gelinden	Gelinden		50.766	5.261	1484	BE
+south coventry	South Coventry		41.770	-72.305	1483	US
+rycerka dolna	Rycerka Dolna		49.478	19.062	1475	PL
+saint leger des bois	Saint-Léger-des-Bois		47.461	-0.710	1474	FR
+dolni bukovsko	Dolní Bukovsko		49.171	14.581	1473	CZ
+kadino	Kadino		41.969	21.601	1466	MK
+plan de ayala	Plan de Ayala		17.474	-93.488	1463	MX
+garstedt	Garstedt		53.285	10.161	1459	DE
+թայուզ	Tavush	Թայուզ	40.918	45.405	1458	AM
+cahuatache	Cahuatache		17.417	-98.533	1449	MX
+lake cargelligo	Lake Cargelligo		-33.299	146.373	1445	AU
+kampung pasir panjang	Kampung Pasir Panjang		5.298	100.185	1444	MY
+neumarkt im hausruckkreis	Neumarkt im Hausruckkreis		48.273	13.728	1443	AT
+plan de ayala	Plan de Ayala		14.984	-92.477	1443	MX
+la placita de morelos	La Placita de Morelos		18.532	-103.588	1442	MX
+dolne oresany	Dolné Orešany		48.440	17.429	1441	SK
+neumarkt an der ybbs	Neumarkt an der Ybbs		48.141	15.058	1438	AT
+elwood	Elwood		39.577	-74.717	1437	US
+changy les bois	Changy-les-Bois		47.858	2.685	1434	FR
+kampung parit panjang	Kampung Parit Panjang		5.706	100.746	1434	MY
+dolno srpci	Dolno Srpci		41.175	21.365	1433	MK
+pittsville	Pittsville		38.395	-75.413	1428	US
+андровка	Andrivka	Андровка	46.897	36.613	1426	UA
+андрівка	Andrivka	Андрівка	46.897	36.613	1426	UA
+noville les bois	Noville-les-Bois		50.557	4.985	1426	BE
+kinsley	Kinsley		37.923	-99.410	1422	US
+la playa	La Playa		23.064	-109.668	1417	MX
+damgan	Damgan		47.520	-2.578	1415	FR
+san jose de ayala	San José de Ayala		20.387	-101.442	1415	MX
+dolna streda	Dolná Streda		48.269	17.750	1410	SK
+walnut cove	Walnut Cove		36.295	-80.142	1402	US
+ligueguhe	Liguéguhé		6.689	-6.600	1400	CI
+rovnoye	Rovnoye		45.351	34.352	1399	UA
+κιρρα	Kírra	Κίρρα	38.429	22.444	1392	GR
+vezzano ligure	Vezzano Ligure		44.141	9.887	1392	IT
+laplaigne	Laplaigne		50.522	3.447	1391	BE
+laplje selo	Laplje Selo		42.597	21.141	1387	XK
+dolni cermna	Dolní Čermná		49.980	16.565	1371	CZ
+幌加内町	Horokanai	幌加内町	44.012	142.152	1370	JP
+ветрино	Vetrino	Ветрино	43.317	27.433	1368	BG
+bois de cene	Bois-de-Céné		46.938	-1.886	1364	FR
+قشلاق چرخلو	Qeshlāq-e Charkhlū	قشلاق چرخلو	35.801	49.801	1360	IR
+boisgervilly	Boisgervilly		48.167	-2.064	1350	FR
+pittsford	Pittsford		43.091	-77.515	1350	US
+dolni rychnov	Dolní Rychnov		50.165	12.645	1337	CZ
+la plata	La Plata		40.023	-92.492	1336	US
+garsington	Garsington		51.716	-1.161	1333	GB
+la plaine	La Plaine		15.328	-61.248	1332	DM
+erxleben	Erxleben		52.218	11.242	1329	DE
+labrecque	Labrecque		48.667	-71.532	1328	CA
+андреевка	Sukhanivka	Андреевка	48.818	37.550	1325	UA
+андріівка	Sukhanivka	Андріївка	48.818	37.550	1325	UA
+воздвижевка	Vozdvyzhivka	Воздвижевка	47.752	36.080	1324	UA
+воздвижівка	Vozdvyzhivka	Воздвижівка	47.752	36.080	1324	UA
+plan de ayala campo cinco	Plan de Ayala (Campo Cinco)		25.769	-109.041	1323	MX
+htan ta pin	Htan Ta Pin		16.492	96.206	1319	MM
+ivashkiv	Ivashkiv		48.126	29.204	1319	UA
+грчец	Grčec	Грчец	41.988	21.330	1315	MK
+долни грчец	Grčec	Долни Грчец	41.988	21.330	1315	MK
+dolni lhota	Dolní Lhota		49.842	18.092	1308	CZ
+kadieoule sourdian	Kadiéoulé-Sourdian		8.410	-4.544	1307	CI
+saint malo du bois	Saint-Malô-du-Bois		46.929	-0.900	1291	FR
+dihtiari	Dihtiari		50.583	32.770	1289	UA
+la playona	La Playona		15.118	-88.982	1285	HN
+dolni studenky	Dolní Studénky		49.935	16.971	1278	CZ
+dolno kolicani	Dolno Količani		41.886	21.486	1276	MK
+neumarkt im muhlkreis	Neumarkt im Mühlkreis		48.428	14.484	1270	AT
+laplume	Laplume		44.113	0.530	1269	FR
+αγιος παυλος	Aroanía	Άγιος Παύλος	37.885	22.012	1259	GR
+boissy le cutte	Boissy-le-Cutté		48.470	2.283	1258	FR
+covelo	Covelo		39.793	-123.249	1255	US
+colonia wenceslao labra	Colonia Wenceslao Labra		19.828	-99.124	1248	MX
+dolno orizari	Dolno Orizari		41.050	21.379	1236	MK
+dolni dvoriste	Dolní Dvořiště		48.656	14.452	1235	CZ
+dolni cerekev	Dolní Cerekev		49.344	15.457	1233	CZ
+masseria vecchia ovest	Masseria Vecchia Ovest		40.890	14.066	1233	IT
+tossiat	Tossiat		46.140	5.312	1231	FR
+saint gatien des bois	Saint-Gatien-des-Bois		49.350	0.183	1230	FR
+kangrassou aluibo	Kangrassou Aluibo		6.714	-4.765	1225	CI
+ագրագ	Agarak	Ագրագ	41.011	44.468	1221	AM
+ագրակ	Agarak	Ագրակ	41.011	44.468	1221	AM
+la playa	La Playa		8.213	-73.238	1215	CO
+dolne kockovce	Dolné Kočkovce		49.094	18.325	1214	SK
+oneida	Oneida		44.499	-88.183	1210	US
+dolni zandov	Dolní Žandov		50.018	12.551	1204	CZ
+андриевка	Andriivka	Андриевка	46.221	30.085	1203	UA
+андрыіука	Andriivka	Андрыіўка	46.221	30.085	1203	UA
+андріівка	Andriivka	Андріївка	46.221	30.085	1203	UA
+roclenge sur geer	Roclenge-sur-Geer		50.757	5.594	1203	BE
+dolni podluzi	Dolní Podluží		50.880	14.595	1199	CZ
+keenesburg	Keenesburg		40.108	-104.520	1195	US
+elwood	Elwood		39.756	-94.872	1188	US
+balfour	Balfour		35.347	-82.472	1187	US
+choulex	Choulex		46.225	6.228	1182	CH
+deep cove	Deep Cove		48.683	-123.467	1177	CA
+dolne obdokovce	Dolné Obdokovce		48.313	18.210	1175	SK
+cove creek	Cove Creek		35.606	-83.011	1171	US
+la bridoire	La Bridoire		45.525	5.741	1170	FR
+la boissiere des landes	La Boissière-des-Landes		46.564	-1.459	1162	FR
+dolna	Dolna		47.122	28.270	1155	MD
+choum	Choum		21.300	-13.067	1153	MR
+san giuliano vecchio	San Giuliano Vecchio		44.889	8.761	1145	IT
+dolni zivotice	Dolní Životice		49.897	17.780	1143	CZ
+upper island cove	Upper Island Cove		47.650	-53.215	1142	CA
+dolni ujezd	Dolní Újezd		49.546	17.535	1138	CZ
+boise city	Boise City		36.729	-102.513	1127	US
+haselau	Haselau		53.662	9.620	1125	DE
+rokytne	Rokytne		49.142	33.531	1124	UA
+boisme	Boismé		46.775	-0.436	1123	FR
+la planada el arenal	La Planada (El Arenal)		19.333	-99.677	1117	MX
+hasel	Hasel		47.653	7.897	1115	DE
+piedra labrada	Piedra Labrada		15.682	-92.306	1115	MX
+dolni loucky	Dolní Loućky		49.361	16.359	1111	CZ
+boiscommun	Boiscommun		48.036	2.383	1104	FR
+les bois	Les Bois		47.177	6.905	1104	CH
+porporano	Porporano		44.753	10.351	1104	IT
+nzi nzi blekro	Nzi-Nzi-Blékro		7.379	-4.000	1103	CI
+mazubon e sofla	Māzūbon-e Soflá		36.734	50.945	1095	IR
+garsnas	Gärsnäs		55.549	14.179	1094	SE
+calice ligure	Calice Ligure		44.205	8.295	1089	IT
+snow lake	Snow Lake		54.879	-100.037	1088	CA
+sainte genevieve des bois	Sainte-Geneviève-des-Bois		47.818	2.817	1087	FR
+cahuzac sur vere	Cahuzac-sur-Vère		43.983	1.910	1084	FR
+la broquerie	La Broquerie		49.517	-96.500	1073	CA
+elwood	Elwood		41.690	-112.141	1070	US
+requeil	Requeil		47.785	0.162	1067	FR
+harbour main chapel s cove lakeview	Harbour Main-Chapel's Cove-Lakeview		47.417	-53.165	1065	CA
+poce les bois	Pocé-les-Bois		48.116	-1.250	1062	FR
+skelivka	Skelivka		49.537	22.967	1062	UA
+miedzyrzecze dolne	Międzyrzecze Dolne		49.855	18.954	1059	PL
+la brea	La Brea		15.800	-85.967	1055	HN
+андриевка	Andriyivka	Андриевка	48.617	37.287	1044	UA
+андріівка	Andriyivka	Андріївка	48.617	37.287	1044	UA
+captains cove	Captains Cove		37.990	-75.423	1042	US
+la plena	La Plena		18.047	-66.205	1036	PR
+raon aux bois	Raon-aux-Bois		48.057	6.521	1033	FR
+cargese	Cargèse		42.136	8.596	1032	FR
+saint aubin des bois	Saint-Aubin-des-Bois		48.465	1.358	1029	FR
+la place	La Place		45.654	7.684	1026	IT
+בן זכאי	Ben Zakkay	בֶּן זַכַּאי	31.856	34.727	1025	IL
+colonia rafael corrales ayala	Colonia Rafael Corrales Ayala		20.902	-101.516	1020	MX
+san jose mezapa seccion i	San José Mezapa Sección I		19.163	-99.455	1016	MX
+dolna breznica	Dolná Breznica		49.081	18.261	1011	SK
+king cove	King Cove		55.061	-162.319	1009	US
+zinasco vecchio	Zinasco Vecchio		45.128	9.030	984	IT
+surco	Surco		-11.884	-76.440	969	PE
+labranzagrande	Labranzagrande		5.562	-72.575	902	CO
+oshkosh	Oshkosh		41.405	-102.344	828	US
+elwood	Elwood		40.590	-99.861	682	US
+cargeghe	Cargeghe		40.669	8.615	604	IT
+haselgehr	Häselgehr		47.317	10.500	565	AT
+varese ligure	Varese Ligure		44.377	9.594	525	IT
+kinsarvik	Kinsarvik		60.376	6.719	459	NO
+covelo	Covelo		45.979	11.070	440	IT
+dizzasco biazzeno	Dizzasco-Biazzeno		45.944	9.100	371	IT
+mazuecos	Mazuecos		40.260	-3.008	359	ES
+cabella ligure	Cabella Ligure		44.675	9.096	356	IT
+sankt marein bei neumarkt	Sankt Marein bei Neumarkt		47.066	14.429	346	AT
+mezalocha	Mezalocha		41.426	-1.083	287	ES
+mercato vecchio	Mercato Vecchio		43.804	12.377	285	IT
+tossicia	Tossicia		42.545	13.646	283	IT
+cahuacho	Cahuacho		-15.506	-73.479	252	PE
+montalto ligure	Montalto Ligure		43.929	7.845	250	IT
+chugur	Chugur		-6.671	-78.739	234	PE
+drapia	Drapia		38.666	15.911	203	IT
+pittsboro	Pittsboro		33.940	-89.338	199	US
+cantalupo ligure	Cantalupo Ligure		44.718	9.046	184	IT
+cuevas labradas	Cuevas Labradas		40.453	-1.050	170	ES
+labro	Labro		42.526	12.801	142	IT
+parodi ligure	Parodi Ligure		44.670	8.759	136	IT
+mazuecos de valdeginate	Mazuecos de Valdeginate		42.168	-4.841	119	ES
+rocchetta ligure	Rocchetta Ligure		44.707	9.050	107	IT
+coreglia ligure	Coreglia Ligure		44.388	9.261	99	IT
+mazuela	Mazuela		42.208	-3.919	75	ES
+albera ligure	Albera Ligure		44.702	9.067	65	IT
+cargados carajos	Cargados Carajos		-16.603	59.659	63	MU
+molino vecchio scapitola baio	Molino Vecchio-Scapitola-Baio		44.556	9.068	61	IT
+requena de campos	Requena de Campos		42.308	-4.343	39	ES
+apice vecchio	Apice Vecchio		41.120	14.931	37	IT
+bonvicino	Bonvicino		44.504	8.018	34	IT
+roccaforte ligure	Roccaforte Ligure		44.678	9.028	26	IT
+carrega ligure	Carrega Ligure		44.619	9.176	22	IT
+mongiardino ligure	Mongiardino Ligure		44.634	9.065	22	IT

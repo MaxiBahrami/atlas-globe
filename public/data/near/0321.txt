@@ -1,0 +1,810 @@
+ATWN-NEAR	1	0321
+Panorama	-21.356	-51.860	14964	BR
+Pacaembu	-21.562	-51.261	14877	BR
+Araputanga	-15.471	-58.353	14854	BR
+Botelhos	-21.633	-46.395	14828	BR
+Tabatinga	-21.737	-48.686	14769	BR
+La Quiaca	-22.104	-65.596	14751	AR
+São José do Rio Claro	-13.447	-56.721	14662	BR
+Capinópolis	-18.682	-49.570	14655	BR
+Nova Ponte	-19.152	-47.675	14598	BR
+Severínia	-20.809	-48.803	14576	BR
+Pindorama	-21.186	-48.907	14542	BR
+Fronteira	-20.268	-49.199	14540	BR
+Rio Paranaíba	-19.194	-46.247	14532	BR
+Sonora	-17.577	-54.758	14516	BR
+Patrocínio Paulista	-20.639	-47.282	14512	BR
+Presidente Bernardes	-22.006	-51.553	14490	BR
+Ipuã	-20.438	-48.012	14454	BR
+Ascensión	-15.700	-63.083	14429	BO
+Itaú de Minas	-20.739	-46.752	14406	BR
+Mineros	-17.119	-63.232	14385	BO
+Ckochas	-19.907	-64.865	14338	BO
+São Félix do Araguaia	-11.617	-50.669	14332	BR
+Maria da Fé	-22.308	-45.375	14247	BR
+Brazópolis	-22.474	-45.608	14246	BR
+Borborema	-21.620	-49.074	14226	BR
+Caldas	-21.924	-46.386	14217	BR
+Guapó	-16.831	-49.532	14207	BR
+Valentim Gentil	-20.422	-50.087	14098	BR
+São João d'Aliança	-14.706	-47.525	14085	BR
+Iaciara	-14.096	-46.632	14082	BR
+Candangolândia	-15.852	-47.947	14040	BR
+Santa Adélia	-21.243	-48.804	14018	BR
+Martinho Campos	-19.332	-45.237	14003	BR
+Candeias	-20.767	-45.276	14001	BR
+Vianópolis	-16.742	-48.516	13977	BR
+Alterosa	-21.249	-46.143	13915	BR
+Areado	-21.359	-46.146	13881	BR
+Auriflama	-20.686	-50.555	13873	BR
+Carmo de Minas	-22.122	-45.129	13797	BR
+Caçu	-18.557	-51.131	13774	BR
+Guapé	-20.762	-45.917	13772	BR
+Flores de Goiás	-14.457	-47.040	13744	BR
+Urupês	-21.202	-49.290	13744	BR
+Uruana	-15.504	-49.683	13729	BR
+Taguatinga	-12.404	-46.436	13711	BR
+Alto Garças	-16.944	-53.528	13707	BR
+Itapagipe	-19.909	-49.381	13690	BR
+Montividiu	-17.444	-51.175	13672	BR
+Deodápolis	-22.276	-54.165	13663	BR
+Itapuí	-22.233	-48.719	13659	BR
+Camapuã	-19.531	-54.044	13583	BR
+Firminópolis	-16.582	-50.305	13449	BR
+São Simão	-21.479	-47.551	13442	BR
+Vera	-12.306	-55.317	13389	BR
+Nioaque	-21.135	-55.830	13220	BR
+Quatá	-22.247	-50.698	13163	BR
+Alvorada d'Oeste	-11.341	-62.286	13117	BR
+Monte Belo	-21.326	-46.367	13046	BR
+Campos Altos	-19.696	-46.171	12979	BR
+Boa Esperança do Sul	-21.992	-48.391	12978	BR
+Flórida Paulista	-21.615	-51.172	12958	BR
+Nova Crixás	-14.099	-50.327	12945	BR
+Chapadão do Céu	-18.390	-52.673	12870	BR
+Porto Murtinho	-21.699	-57.883	12864	BR
+Santa Ana de Yacuma	-13.744	-65.427	12783	BO
+Campinorte	-14.311	-49.151	12764	BR
+Serra Azul	-21.311	-47.566	12746	BR
+Ilicínea	-20.936	-45.833	12741	BR
+Bom Repouso	-22.471	-46.145	12649	BR
+Dores do Indaiá	-19.463	-45.602	12630	BR
+Costa Marques	-12.445	-64.227	12627	BR
+Cedral	-20.903	-49.268	12618	BR
+Puerto Suárez	-18.967	-57.801	12546	BO
+Conceição do Rio Verde	-21.881	-45.085	12541	BR
+Itiquira	-17.209	-54.150	12519	BR
+Okinawa Uno	-17.219	-62.895	12482	BO
+Chapada Gaúcha	-15.306	-45.618	12355	BR
+Duartina	-22.414	-49.404	12328	BR
+Cambuquira	-21.852	-45.296	12313	BR
+Perdigão	-19.953	-45.084	12268	BR
+Luís Antônio	-21.555	-47.704	12265	BR
+Cristais	-20.876	-45.519	12197	BR
+Rialma	-15.315	-49.584	12165	BR
+Nova Ubiratã	-13.033	-55.255	12108	BR
+Colchani	-20.300	-66.933	11988	BO
+Aguaray	-22.245	-63.735	11887	AR
+Cachoeira de Minas	-22.355	-45.779	11883	BR
+Tapiratiba	-21.468	-46.749	11816	BR
+Serra do Salitre	-19.111	-46.690	11801	BR
+Edéia	-17.338	-49.931	11747	BR
+Piranhas	-16.427	-51.822	11712	BR
+Ibirá	-21.080	-49.241	11690	BR
+Nossa Senhora do Livramento	-15.775	-56.346	11658	BR
+Juscimeira	-16.051	-54.884	11620	BR
+Brasilândia	-21.256	-52.037	11579	BR
+Alto Taquari	-17.836	-53.282	11571	BR
+Carmo da Cachoeira	-21.461	-45.224	11547	BR
+Cachoeira Alta	-18.763	-50.942	11513	BR
+Estiva	-22.463	-46.017	11502	BR
+Portachuelo	-17.354	-63.396	11485	BO
+Alto Alegre dos Parecis	-12.128	-61.851	11479	BR
+Palestina	-20.390	-49.433	11476	BR
+Avanhandava	-21.461	-49.950	11438	BR
+Sales Oliveira	-20.772	-47.838	11411	BR
+Cabo Verde	-21.472	-46.396	11410	BR
+Campo do Meio	-21.107	-45.830	11377	BR
+Cardoso	-20.082	-49.914	11345	BR
+Tabapuã	-20.964	-49.032	11323	BR
+Estiva Gerbi	-22.271	-46.945	11295	BR
+Bocaina	-22.136	-48.518	11259	BR
+Guaiçara	-21.622	-49.799	11239	BR
+Mineiros do Tietê	-22.409	-48.451	11230	BR
+Goianápolis	-16.511	-49.024	11224	BR
+Seringueiras	-11.798	-63.031	11171	BR
+Corumbá de Goiás	-15.924	-48.809	11169	BR
+Divinolândia	-21.661	-46.739	11158	BR
+Planura	-20.138	-48.702	11145	BR
+Dois Irmãos do Buriti	-20.680	-55.296	11100	BR
+Juruaia	-21.253	-46.577	11084	BR
+Congonhal	-22.153	-46.039	11083	BR
+Ribeirão Bonito	-22.067	-48.176	10989	BR
+Paraúna	-16.948	-50.449	10980	BR
+Ibiraci	-20.462	-47.122	10948	BR
+Bueno Brandão	-22.441	-46.351	10911	BR
+Pirangi	-21.091	-48.658	10885	BR
+Conceição dos Ouros	-22.413	-45.798	10880	BR
+Itamogi	-21.078	-47.048	10770	BR
+Pedralva	-22.243	-45.466	10760	BR
+Arenápolis	-14.450	-56.846	10747	BR
+Batayporã	-22.295	-53.271	10712	BR
+Mara Rosa	-14.016	-49.177	10700	BR
+Canápolis	-18.725	-49.204	10608	BR
+Parapuã	-21.783	-50.791	10580	BR
+Riolândia	-19.981	-49.682	10575	BR
+Feliz Natal	-12.386	-54.920	10564	BR
+Arraias	-12.931	-46.938	10534	BR
+Guiratinga	-16.345	-53.762	10532	BR
+Aragoiânia	-16.912	-49.451	10496	BR
+Buriti Alegre	-18.140	-49.040	10495	BR
+Delta	-19.977	-47.771	10494	BR
+São Sebastião da Grama	-21.711	-46.821	10441	BR
+Iacanga	-21.890	-49.025	10437	BR
+Paranã	-12.615	-47.883	10437	BR
+Ribeirão Cascalheira	-12.942	-51.824	10431	BR
+Uchoa	-20.953	-49.175	10394	BR
+Puerto Quijarro	-17.783	-57.767	10392	BO
+Capitólio	-20.615	-46.050	10380	BR
+Cristina	-22.212	-45.264	10374	BR
+Conceição da Aparecida	-21.094	-46.204	10371	BR
+Guaraci	-20.499	-48.945	10350	BR
+São Romão	-16.369	-45.069	10315	BR
+General Salgado	-20.648	-50.361	10312	BR
+Alto Paraíso de Goiás	-14.136	-47.522	10306	BR
+Maurilândia	-17.971	-50.339	10304	BR
+Ouroeste	-20.001	-50.372	10294	BR
+Uyuni	-20.460	-66.825	10293	BO
+Fercal	-15.591	-47.883	10268	BR
+Getulina	-21.799	-49.929	10232	BR
+Centralina	-18.584	-49.199	10207	BR
+Vera Cruz	-22.220	-49.819	10176	BR
+Porto Esperidião	-15.853	-58.460	10167	BR
+San Ignacio de Moxo	-14.995	-65.641	10054	BO
+Guia Lopes da Laguna	-21.458	-56.114	9940	BR
+Bonfinópolis	-16.618	-48.963	9919	BR
+Tabaporã	-11.308	-56.819	9908	BR
+Roboré	-18.335	-59.761	9882	BO
+Nhandeara	-20.690	-50.041	9852	BR
+São Domingos	-13.398	-46.318	9711	BR
+Carmo do Rio Verde	-15.354	-49.708	9710	BR
+Neves Paulista	-20.846	-49.630	9699	BR
+Lavínia	-21.168	-51.040	9689	BR
+Palmares Paulista	-21.083	-48.801	9650	BR
+Campos de Júlio	-13.899	-59.148	9608	BR
+Bálsamo	-20.735	-49.584	9596	BR
+Cavalcante	-13.797	-47.458	9583	BR
+Petrolina de Goiás	-16.095	-49.338	9573	BR
+Nova Veneza	-16.371	-49.323	9481	BR
+Dumont	-21.236	-47.973	9471	BR
+Peixe	-12.025	-48.539	9438	BR
+Cláudia	-11.515	-54.891	9436	BR
+Carneirinho	-19.698	-50.688	9422	BR
+Estrela d'Oeste	-20.288	-50.401	9417	BR
+Torrinha	-22.426	-48.169	9335	BR
+Chupinguaia	-12.552	-60.900	9324	BR
+Nova Europa	-21.778	-48.561	9311	BR
+Pailón	-17.664	-62.718	9304	BO
+Antônio João	-22.191	-55.947	9303	BR
+Cristais Paulista	-20.405	-47.418	9272	BR
+Rinópolis	-21.726	-50.722	9259	BR
+Araújos	-19.948	-45.166	9199	BR
+Gaúcha do Norte	-13.242	-53.080	9181	BR
+Arceburgo	-21.364	-46.940	9177	BR
+Corumbaíba	-18.142	-48.561	9164	BR
+Ipuiúna	-22.099	-46.190	9135	BR
+Cajobi	-20.880	-48.809	9133	BR
+Herculândia	-22.004	-50.385	9125	BR
+Piranguinho	-22.401	-45.532	9120	BR
+Rincão	-21.587	-48.071	9098	BR
+Alvorada	-12.480	-49.125	9094	BR
+Morada Nova de Minas	-18.604	-45.357	9067	BR
+Coqueiral	-21.189	-45.441	9023	BR
+Lagoa Grande	-17.835	-46.514	8969	BR
+Virgínia	-22.333	-45.092	8908	BR
+Palmeira d'Oeste	-20.416	-50.762	8903	BR
+Uncía	-18.467	-66.567	8902	BO
+Urânia	-20.246	-50.643	8833	BR
+São Sebastião do Oeste	-20.276	-45.005	8815	BR
+Vicentinópolis	-17.735	-49.805	8768	BR
+Dobrada	-21.517	-48.394	8759	BR
+Montes Claros de Goiás	-16.008	-51.397	8756	BR
+Leopoldo de Bulhões	-16.619	-48.744	8745	BR
+Cosmorama	-20.478	-49.778	8719	BR
+Limeira do Oeste	-19.551	-50.581	8687	BR
+Cliza	-17.588	-65.933	8654	BO
+Varjão	-15.710	-47.877	8609	BR
+Bodoquena	-20.539	-56.715	8567	BR
+Pimenta	-20.484	-45.799	8563	BR
+Araporã	-18.436	-49.185	8479	BR
+Guimarânia	-18.844	-46.793	8478	BR
+Campo Florido	-19.761	-48.572	8466	BR
+Santa Rita de Caldas	-22.029	-46.337	8460	BR
+Alvorada do Norte	-14.481	-46.492	8446	BR
+Vallegrande	-18.489	-64.108	8422	BO
+Ipiranga do Norte	-12.241	-56.153	8409	BR
+Pratápolis	-20.745	-46.861	8406	BR
+Inocência	-19.726	-51.930	8404	BR
+Delfinópolis	-20.344	-46.854	8393	BR
+Santo Antônio do Aracanguá	-20.937	-50.496	8379	BR
+Monsenhor Paulo	-21.758	-45.541	8340	BR
+Nova Glória	-15.143	-49.571	8310	BR
+Aruanã	-14.920	-51.083	8300	BR
+Monteagudo	-19.800	-63.956	8289	BO
+Arealva	-22.029	-48.911	8280	BR
+Araguaçu	-12.931	-49.826	8273	BR
+Aiquile	-18.204	-65.181	8224	BO
+Nazário	-16.582	-49.882	8189	BR
+Pains	-20.371	-45.661	8142	BR
+Selvíria	-20.367	-51.419	8142	BR
+Mambaí	-14.488	-46.113	8124	BR
+Vista Alegre do Alto	-21.171	-48.629	8109	BR
+Dourado	-22.100	-48.318	8096	BR
+Cezarina	-16.972	-49.776	8090	BR
+Campo Limpo de Goiás	-16.293	-49.091	8081	BR
+Jauru	-15.342	-58.866	8076	BR
+Itobi	-21.737	-46.975	8046	BR
+Tarata	-17.609	-66.021	8043	BO
+Serranópolis	-18.306	-51.962	8027	BR
+Challapata	-18.902	-66.770	8016	BO
+Itapirapuã	-15.823	-50.613	8007	BR
+Paulicéia	-21.318	-51.831	7955	BR
+Formoso	-14.947	-46.232	7949	BR
+Terezópolis de Goias	-16.481	-49.092	7944	BR
+Bandeirantes	-19.918	-54.364	7940	BR
+Sanclerlândia	-16.198	-50.314	7918	BR
+Dom Aquino	-15.810	-54.921	7915	BR
+Terra Roxa	-20.789	-48.330	7904	BR
+Tiros	-19.004	-45.964	7883	BR
+Bom Jardim de Goiás	-16.210	-52.172	7826	BR
+Icém	-20.342	-49.195	7819	BR
+São José da Barra	-20.718	-46.311	7793	BR
+Cachoeira Dourada	-18.492	-49.475	7782	BR
+Ouro Verde	-21.489	-51.700	7779	BR
+Itauçu	-16.201	-49.608	7736	BR
+Bom Jesus do Araguaia	-12.174	-51.508	7731	BR
+Alto Paraguai	-14.514	-56.483	7717	BR
+San Julian	-17.783	-62.867	7706	BO
+Novo Horizonte do Oeste	-11.710	-62.000	7667	BR
+Reginópolis	-21.888	-49.225	7662	BR
+Anaurilândia	-22.188	-52.718	7653	BR
+Ariranha	-21.188	-48.787	7653	BR
+São João Batista do Glória	-20.641	-46.506	7652	BR
+Barro Alto	-14.971	-48.916	7633	BR
+São José da Bela Vista	-20.593	-47.640	7626	BR
+Serrania	-21.548	-46.040	7621	BR
+Jaci	-20.882	-49.570	7613	BR
+Paranaiguara	-18.916	-50.654	7607	BR
+Cabeceiras	-15.801	-46.927	7560	BR
+Moema	-19.843	-45.411	7548	BR
+Corumbiara	-12.962	-60.887	7519	BR
+Jacuí	-21.017	-46.741	7495	BR
+Macaubal	-20.806	-49.964	7481	BR
+Águas da Prata	-21.937	-46.717	7470	BR
+Jangada	-15.236	-56.489	7447	BR
+Guaraçaí	-21.028	-51.207	7441	BR
+Campo Alegre de Goiás	-17.633	-47.778	7422	BR
+Santa Luzia d'Oeste	-11.908	-61.779	7419	BR
+Paulo de Faria	-20.032	-49.406	7400	BR
+Nuporanga	-20.731	-47.752	7391	BR
+Santo Antônio de Goiás	-16.484	-49.311	7386	BR
+Reyes	-14.295	-67.336	7376	BO
+São Gonçalo do Abaeté	-18.338	-45.833	7375	BR
+Sud Mennucci	-20.691	-50.924	7355	BR
+Guatapará	-21.496	-48.035	7320	BR
+Bilac	-21.403	-50.471	7319	BR
+Inconfidentes	-22.317	-46.328	7301	BR
+Pontal do Araguaia	-15.907	-52.257	7299	BR
+Barão de Melgaço	-16.194	-55.968	7204	BR
+Ouvidor	-18.234	-47.839	7200	BR
+Iraí de Minas	-18.984	-47.461	7180	BR
+Novo São Joaquim	-14.906	-53.018	7160	BR
+Joviânia	-17.806	-49.613	7159	BR
+Araguapaz	-15.091	-50.632	7153	BR
+Santa Lúcia	-21.685	-48.084	7149	BR
+Jaraguari	-20.142	-54.399	7139	BR
+São Roque de Minas	-20.245	-46.366	7129	BR
+Palmeirópolis	-13.044	-48.402	7119	BR
+Irapuru	-21.571	-51.345	7085	BR
+Pintópolis	-16.059	-45.156	7084	BR
+Faina	-15.446	-50.361	7070	BR
+Abadiânia	-16.204	-48.707	7062	BR
+Quintana	-22.073	-50.307	7038	BR
+Catiguá	-21.049	-49.058	7003	BR
+Clementina	-21.560	-50.449	6982	BR
+Varjão de Minas	-18.378	-46.032	6969	BR
+Nova Lacerda	-14.476	-59.609	6965	BR
+Doverlândia	-16.720	-52.319	6956	BR
+Pedro Gomes	-18.101	-54.552	6941	BR
+Concepción	-16.433	-60.900	6900	BO
+Irapuã	-21.279	-49.409	6867	BR
+Riachinho	-16.230	-45.992	6863	BR
+Estrela do Sul	-18.746	-47.693	6840	BR
+Ipeúna	-22.436	-47.719	6831	BR
+Iguatama	-20.174	-45.711	6826	BR
+Careaçu	-22.043	-45.699	6816	BR
+Denise	-14.740	-57.054	6815	BR
+Três Fronteiras	-20.235	-50.890	6804	BR
+Santo Antônio da Alegria	-21.087	-47.151	6775	BR
+Ipiguá	-20.657	-49.387	6761	BR
+São Tomás de Aquino	-20.784	-47.098	6740	BR
+Conquista	-19.937	-47.542	6694	BR
+Nova Aliança	-21.016	-49.496	6693	BR
+Monte Alegre de Goiás	-13.260	-46.888	6692	BR
+Santana da Vargem	-21.249	-45.507	6691	BR
+Lagamar	-18.178	-46.807	6631	BR
+Colômbia	-20.176	-48.689	6629	BR
+Cabeceira Grande	-16.030	-47.091	6627	BR
+Espírito Santo do Dourado	-22.046	-45.951	6611	BR
+Capetinga	-20.616	-47.054	6562	BR
+Taiúva	-21.124	-48.452	6548	BR
+Almas	-11.574	-47.170	6542	BR
+Guarda-Mor	-17.771	-47.098	6539	BR
+Tarabai	-22.302	-51.559	6536	BR
+Sales	-21.342	-49.499	6437	BR
+Cocalinho	-14.397	-50.996	6428	BR
+Guarantã	-21.895	-49.590	6427	BR
+Restinga	-20.603	-47.483	6404	BR
+Santa Albertina	-20.032	-50.728	6393	BR
+São Sebastião da Bela Vista	-22.159	-45.754	6387	BR
+Gália	-22.291	-49.553	6380	BR
+São Francisco de Goiás	-15.931	-49.261	6378	BR
+San Matías	-16.360	-58.400	6352	BO
+Vicentina	-22.409	-54.436	6336	BR
+Abadia dos Dourados	-18.486	-47.403	6272	BR
+Jandaia	-17.049	-50.146	6272	BR
+Taciba	-22.390	-51.285	6260	BR
+General Carneiro	-15.711	-52.755	6250	BR
+Jaborandi	-20.688	-48.413	6221	BR
+Echaporã	-22.429	-50.201	6205	BR
+Mundo Novo	-13.776	-50.281	6189	BR
+Silvianópolis	-22.029	-45.835	6179	BR
+Indianópolis	-19.039	-47.917	6171	BR
+Mendonça	-21.185	-49.580	6159	BR
+Santa Bárbara de Goiás	-16.578	-49.698	6149	BR
+Heliodora	-22.067	-45.542	6134	BR
+Córrego Fundo	-20.449	-45.555	6133	BR
+Iacri	-21.858	-50.689	6131	BR
+Santo Antônio do Jardim	-22.115	-46.684	6126	BR
+Santa Ernestina	-21.463	-48.391	6118	BR
+Itarumã	-18.769	-51.348	6101	BR
+Paraíso	-21.016	-48.774	6099	BR
+Oriente	-22.153	-50.091	6085	BR
+Alto Horizonte	-14.196	-49.339	6072	BR
+Orindiúva	-20.182	-49.351	6024	BR
+Américo de Campos	-20.299	-49.732	5975	BR
+Porco	-21.053	-66.430	5959	BO
+Inaciolândia	-18.488	-49.987	5954	BR
+Bandeira do Sul	-21.728	-46.386	5943	BR
+Fernando Prestes	-21.264	-48.685	5942	BR
+Nortelândia	-14.455	-56.803	5935	BR
+Santa Rita do Araguaia	-17.326	-53.205	5924	BR
+Fazenda Nova	-16.183	-50.780	5877	BR
+Alto Boa Vista	-11.674	-51.379	5875	BR
+Divisa Nova	-21.511	-46.196	5851	BR
+Vila Propício	-15.457	-48.889	5815	BR
+Itirapuã	-20.641	-47.219	5779	BR
+Nova Maringá	-13.026	-57.074	5775	BR
+Boa Esperança do Norte	-13.508	-55.152	5772	BR
+Simolândia	-14.474	-46.483	5742	BR
+São Francisco de Sales	-19.863	-49.774	5732	BR
+Narandiba	-22.407	-51.524	5713	BR
+Britânia	-15.241	-51.161	5695	BR
+Porto dos Gaúchos	-11.535	-57.414	5690	BR
+Santa Carmem	-11.975	-55.279	5677	BR
+Taiaçu	-21.144	-48.513	5677	BR
+Bella Vista	-22.122	-56.515	5653	PY
+Barbosa	-21.267	-49.949	5640	BR
+Colonia Menno	-22.367	-59.817	5615	PY
+Soledade de Minas	-22.060	-45.045	5613	BR
+Poloni	-20.785	-49.824	5592	BR
+Douradina	-22.040	-54.613	5578	BR
+Pirajuba	-19.907	-48.701	5537	BR
+Bonfinópolis de Minas	-16.566	-45.987	5528	BR
+Aramina	-20.090	-47.786	5526	BR
+Piacatu	-21.592	-50.599	5519	BR
+Guaimbê	-21.910	-49.897	5512	BR
+Paraíso das Águas	-19.017	-53.012	5510	BR
+La Bélgica	-17.550	-63.217	5501	BO
+Caiuá	-21.832	-51.998	5466	BR
+Coroados	-21.352	-50.281	5400	BR
+Ubarana	-21.166	-49.718	5365	BR
+Braúna	-21.499	-50.316	5356	BR
+Cabixi	-13.498	-60.554	5351	BR
+Figueirópolis	-12.131	-49.174	5336	BR
+Puerto Vallemí	-22.158	-57.951	5332	PY
+Cana Verde	-21.021	-45.182	5272	BR
+Americano do Brasil	-16.255	-49.983	5259	BR
+São Felipe d'Oeste	-11.902	-61.502	5258	BR
+Santa Rosa del Sara	-17.108	-63.600	5251	BO
+Aliança do Tocantins	-11.306	-48.936	5222	BR
+Rochedo	-19.953	-54.892	5199	BR
+Gurinhatã	-19.213	-49.786	5192	BR
+Caturaí	-16.447	-49.494	5184	BR
+Capinota	-17.711	-66.261	5157	BO
+Chimoré	-16.994	-65.153	5147	BO
+Jesuânia	-21.998	-45.291	5138	BR
+Setor de Indústria e Abastecimiento	-15.807	-47.958	5131	BR
+Sabino	-21.460	-49.578	5112	BR
+Indiana	-22.174	-51.252	5090	BR
+Caracol	-22.014	-57.024	5036	BR
+Acorizal	-15.205	-56.366	4990	BR
+Turvelândia	-17.853	-50.302	4985	BR
+Goiandira	-18.132	-48.085	4973	BR
+Curvelândia	-15.602	-57.923	4967	BR
+Itaguari	-15.919	-49.604	4963	BR
+Água Fria de Goiás	-14.979	-47.782	4954	BR
+Santa Fé de Goiás	-15.769	-51.106	4951	BR
+Okinawa Número Uno	-17.233	-62.817	4944	BO
+Itaguaru	-15.758	-49.634	4904	BR
+Combinado	-12.792	-46.539	4896	BR
+Álvaro de Carvalho	-22.089	-49.719	4896	BR
+São Pedro da União	-21.127	-46.615	4885	BR
+Betanzos	-19.553	-65.454	4847	BO
+Rio Negro	-19.449	-54.987	4841	BR
+São Luiz do Norte	-14.863	-49.329	4837	BR
+Salmourão	-21.624	-50.861	4808	BR
+Santa Rosa do Tocantins	-11.449	-48.121	4789	BR
+Corguinho	-19.832	-54.829	4783	BR
+Onda Verde	-20.608	-49.295	4771	BR
+Nipoã	-20.913	-49.778	4750	BR
+Boracéia	-22.193	-48.779	4715	BR
+Camargo	-20.641	-65.209	4715	BO
+São Bento Abade	-21.584	-45.072	4713	BR
+Gavião Peixoto	-21.839	-48.495	4702	BR
+Luiziânia	-21.676	-50.327	4701	BR
+Natércia	-22.120	-45.512	4691	BR
+Analândia	-22.126	-47.663	4684	BR
+Mirassolândia	-20.617	-49.464	4669	BR
+Formoso	-13.654	-48.882	4660	BR
+Claraval	-20.401	-47.285	4658	BR
+Mossâmedes	-16.127	-50.215	4654	BR
+Nova Independência	-21.104	-51.490	4609	BR
+Ribeirão Corrente	-20.457	-47.590	4608	BR
+Marabá Paulista	-22.108	-51.962	4573	BR
+Meridiano	-20.359	-50.173	4572	BR
+Alfredo Marcondes	-21.955	-51.413	4556	BR
+Valério	-11.633	-48.233	4547	BR
+Alcinópolis	-18.324	-53.706	4537	BR
+Avaí	-22.147	-49.333	4519	BR
+Caldazinha	-16.714	-49.002	4507	BR
+Japaraíba	-20.141	-45.503	4506	BR
+Rio Branco	-15.241	-58.116	4489	BR
+Turvânia	-16.614	-50.134	4480	BR
+Adolfo	-21.235	-49.644	4478	BR
+Bom Jesus da Penha	-21.017	-46.523	4474	BR
+Nova Nazaré	-13.990	-51.799	4467	BR
+Santa Rosa de Yacuma	-14.077	-66.793	4459	BO
+Comarapa	-17.915	-64.532	4445	BO
+Novais	-20.992	-48.919	4412	BR
+Carmelo Peralta	-21.680	-57.907	4402	PY
+Gouvelândia	-18.440	-50.135	4390	BR
+Planalto	-21.034	-49.929	4389	BR
+San Ramón	-13.266	-64.615	4389	BO
+Itajá	-19.067	-51.544	4380	BR
+João Ramalho	-22.250	-50.768	4371	BR
+Aguanil	-20.942	-45.393	4357	BR
+Buritizal	-20.191	-47.708	4356	BR
+Ocauçu	-22.439	-49.923	4331	BR
+Aporé	-18.965	-51.926	4325	BR
+Dueré	-11.344	-49.271	4321	BR
+Cabrália Paulista	-22.456	-49.337	4299	BR
+Mairana	-18.120	-63.961	4298	BO
+Ponte Alta do Bom Jesus	-12.091	-46.479	4295	BR
+Buena Vista	-17.458	-63.671	4282	BO
+Santa Cruz da Conceição	-22.140	-47.452	4277	BR
+Santo Antônio da Barra	-17.561	-50.634	4267	BR
+Júlio Mesquita	-22.009	-49.787	4254	BR
+São Pedro da Cipa	-16.001	-54.921	4247	BR
+Guzolândia	-20.650	-50.662	4246	BR
+Torixoreu	-16.199	-52.556	4230	BR
+Paineiras	-18.900	-45.534	4224	BR
+Monte Castelo	-21.299	-51.569	4222	BR
+Vila Boa	-15.038	-47.059	4215	BR
+Santana do Jacaré	-20.898	-45.131	4214	BR
+Santo Antônio do Leste	-14.802	-53.610	4212	BR
+Corumbataí	-22.220	-47.626	4195	BR
+San Carlos	-17.404	-63.732	4180	BO
+Cariri do Tocantins	-11.891	-49.161	4147	BR
+Glicério	-21.376	-50.206	4138	BR
+São José do Alegre	-22.329	-45.526	4133	BR
+Pontalinda	-20.441	-50.523	4127	BR
+Populina	-19.933	-50.538	4127	BR
+Parecis	-12.196	-61.601	4125	BR
+Aparecida d'Oeste	-20.449	-50.880	4124	BR
+Tapira	-19.922	-46.823	4118	BR
+Pedra do Indaiá	-20.258	-45.209	4112	BR
+Anhumas	-22.295	-51.387	4108	BR
+Guarani de Goiás	-13.936	-46.480	4085	BR
+Ribeirão Vermelho	-21.191	-45.062	4080	BR
+Porteirão	-17.815	-50.164	4070	BR
+Ouro Verde de Goiás	-16.220	-49.193	4057	BR
+Rifaina	-20.081	-47.421	4049	BR
+Matrinchã	-15.444	-50.746	4042	BR
+Indiaporã	-19.980	-50.290	4035	BR
+Motuca	-21.508	-48.151	4034	BR
+Paranapuã	-20.104	-50.587	4031	BR
+Taquaral de Goiás	-16.054	-49.603	4026	BR
+Jorochito	-18.056	-63.428	4013	BO
+Campos Verdes	-14.258	-49.657	4005	BR
+Edealina	-17.424	-49.663	4001	BR
+Brazabrantes	-16.431	-49.389	3992	BR
+Lupércio	-22.415	-49.817	3981	BR
+Rianápolis	-15.447	-49.510	3980	BR
+Itapura	-20.646	-51.509	3979	BR
+Álvares Florence	-20.321	-49.911	3978	BR
+Macedônia	-20.146	-50.194	3963	BR
+Conceição do Tocantins	-12.219	-47.298	3956	BR
+Campamento Colquiri	-17.392	-67.125	3933	BO
+Colomi	-17.350	-65.867	3921	BO
+Arani	-17.569	-65.769	3906	BO
+Medeiros	-19.996	-46.226	3900	BR
+Santópolis do Aguapeí	-21.637	-50.500	3899	BR
+União do Sul	-11.533	-54.353	3897	BR
+Balbinos	-21.900	-49.357	3887	BR
+Alto Alegre	-21.581	-50.164	3883	BR
+Cromínia	-17.287	-49.381	3883	BR
+Conquista d'Oeste	-14.541	-59.541	3874	BR
+Sandolândia	-12.537	-49.925	3873	BR
+Rio Quente	-17.774	-48.773	3864	BR
+Jeriquara	-20.311	-47.589	3863	BR
+Nova Brasilândia	-14.957	-54.966	3853	BR
+Palminópolis	-16.796	-50.165	3851	BR
+Rubinéia	-20.179	-51.002	3833	BR
+União de Minas	-19.529	-50.334	3828	BR
+Tocos do Moji	-22.371	-46.096	3826	BR
+Matutina	-19.223	-45.969	3814	BR
+Presidente Alves	-22.100	-49.438	3804	BR
+Araçu	-16.358	-49.681	3799	BR
+Montividiu do Norte	-13.349	-48.688	3779	BR
+Ipiaçu	-18.692	-49.943	3775	BR
+Damianópolis	-14.564	-46.177	3770	BR
+Campestre de Goiás	-16.762	-49.694	3755	BR
+Ponto Chique	-16.631	-45.066	3747	BR
+Murutinga do Sul	-20.993	-51.278	3737	BR
+Novo Planalto	-13.244	-49.504	3716	BR
+Varjão	-17.045	-49.631	3716	BR
+Caiabu	-22.012	-51.236	3712	BR
+Campinaçu	-13.790	-48.571	3708	BR
+San Juan del Surutú	-17.483	-63.700	3707	BO
+Dom Bosco	-16.652	-46.271	3697	BR
+Salto do Céu	-15.130	-58.127	3679	BR
+Nova Marilândia	-14.366	-56.974	3678	BR
+Professor Jamil	-17.249	-49.242	3649	BR
+Sandovalina	-22.456	-51.763	3645	BR
+Taquarussu	-22.488	-53.351	3625	BR
+Limoncito	-18.028	-63.403	3622	BO
+Itaju	-21.981	-48.805	3618	BR
+Inúbia Paulista	-21.770	-50.962	3615	BR
+Jateí	-22.482	-54.303	3586	BR
+Mutunópolis	-13.732	-49.275	3564	BR
+Pratinha	-19.751	-46.378	3559	BR
+Urutaí	-17.464	-48.202	3553	BR
+Hidrolina	-14.724	-49.465	3545	BR
+Figueirão	-18.679	-53.638	3539	BR
+Santa Isabel	-15.298	-49.427	3538	BR
+Novo Brasil	-16.034	-50.711	3527	BR
+Santa Fé de Minas	-16.695	-45.413	3522	BR
+Cruzeiro da Fortaleza	-18.946	-46.674	3521	BR
+Natalândia	-16.504	-46.493	3520	BR
+Mariápolis	-21.799	-51.181	3513	BR
+Araguaiana	-15.734	-51.831	3512	BR
+Cristianópolis	-17.199	-48.706	3504	BR
+Samaipata	-18.178	-63.876	3500	BO
+Altair	-20.524	-49.059	3479	BR
+Fortaleza de Minas	-20.849	-46.718	3477	BR
+Santa Rita do Trivelato	-13.815	-55.276	3463	BR
+Gameleira de Goiás	-16.487	-48.646	3456	BR
+Veríssimo	-19.663	-48.308	3411	BR
+Suzanápolis	-20.501	-51.025	3408	BR
+Jaú do Tocantins	-12.655	-48.593	3403	BR
+Pongaí	-21.736	-49.367	3395	BR
+Romaria	-18.883	-47.586	3386	BR
+Santa Rosa da Serra	-19.530	-45.966	3382	BR
+Ibitiúra de Minas	-22.062	-46.440	3365	BR
+Heitoraí	-15.719	-49.829	3354	BR
+Baliza	-16.196	-52.545	3351	BR
+Pedrinópolis	-19.228	-47.462	3344	BR
+Carvalhópolis	-21.779	-45.841	3341	BR
+Novo Horizonte do Norte	-11.413	-57.352	3307	BR
+Bonópolis	-13.636	-49.810	3299	BR
+Santa Tereza de Goiás	-13.718	-49.016	3293	BR
+Marapoama	-21.259	-49.129	3292	BR
+Planalto da Serra	-14.663	-54.776	3287	BR
+Aurilândia	-16.682	-50.465	3284	BR
+Uruana de Minas	-16.064	-46.254	3282	BR
+Portelândia	-17.354	-52.679	3280	BR
+Amaralina	-13.926	-49.297	3268	BR
+Urubichá	-15.393	-62.947	3267	BO
+Queiroz	-21.799	-50.240	3265	BR
+Piquerobi	-21.889	-51.731	3264	BR
+Gastão Vidigal	-20.799	-50.187	3252	BR
+Castanheiras	-11.418	-61.939	3233	BR
+Estrela do Norte	-13.868	-49.072	3205	BR
+Cordislândia	-21.793	-45.701	3200	BR
+Marmelópolis	-22.449	-45.165	3200	BR
+Leandro Ferreira	-19.718	-45.025	3199	BR
+Chapada da Natividade	-11.613	-47.750	3182	BR
+Porto Estrela	-15.324	-57.227	3181	BR
+Quartel Geral	-19.274	-45.557	3179	BR
+Magda	-20.644	-50.226	3165	BR
+Buritinópolis	-14.457	-46.437	3145	BR
+Elisiário	-21.166	-49.112	3138	BR
+Palestina de Goiás	-16.733	-51.532	3132	BR
+Sebastianópolis do Sul	-20.655	-49.921	3130	BR
+Mira Estrela	-19.979	-50.137	3126	BR
+Trombas	-13.509	-48.740	3120	BR
+Figueirópolis dOeste	-15.445	-58.740	3112	BR
+Santa Victoria Este	-22.274	-62.713	3101	AR
+Dom Viçoso	-22.254	-45.161	3095	BR
+Nova Roma	-13.742	-46.880	3076	BR
+Primavera de Rondônia	-11.817	-61.323	3076	BR
+Boyuibe	-20.433	-63.282	3075	BO
+Los Negros	-17.733	-63.433	3046	BO
+Charagua	-19.790	-63.198	3025	BO
+Emilianópolis	-21.833	-51.483	3014	BR
+Nova Iguaçu de Goiás	-14.288	-49.388	3010	BR
+Amorinópolis	-16.619	-51.094	3007	BR
+Santa Cruz de Goiás	-17.316	-48.482	3002	BR
+Santo Expedito	-21.851	-51.392	3000	BR
+San Pedro	-18.287	-59.817	2990	BO
+Castelândia	-18.089	-50.223	2985	BR
+Tesouro	-16.079	-53.553	2977	BR
+Irpa Irpa	-17.717	-66.267	2968	BO
+Perolândia	-17.529	-52.064	2964	BR
+Córrego Danta	-19.824	-45.904	2960	BR
+Santa Mercedes	-21.351	-51.755	2956	BR
+Porto Alegre do Tocantins	-11.609	-47.049	2953	BR
+Albertina	-22.201	-46.616	2952	BR
+Arenópolis	-16.386	-51.560	2946	BR
+Cumari	-18.263	-48.151	2927	BR
+Sítio dAbadia	-14.805	-46.253	2927	BR
+Jaupaci	-16.178	-50.953	2924	BR
+Alvinlândia	-22.444	-49.763	2923	BR
+Três Ranchos	-18.354	-47.782	2921	BR
+Padilla	-19.309	-64.303	2920	BO
+Ipiranga de Goiás	-15.173	-49.672	2919	BR
+São João da Mata	-21.930	-45.929	2914	BR
+Aparecida do Rio Doce	-18.299	-51.145	2907	BR
+Vale de São Domingos	-15.298	-59.067	2907	BR
+Glória d’Oeste	-15.769	-58.310	2899	BR
+Parisi	-20.304	-50.015	2892	BR
+Cândido Rodrigues	-21.325	-48.631	2889	BR
+Avelinópolis	-16.466	-49.758	2868	BR
+Camacho	-20.625	-45.157	2838	BR
+Nova Luzitânia	-20.856	-50.262	2837	BR
+Santa Rosa de Goiás	-16.085	-49.494	2820	BR
+Cássia dos Coqueiros	-21.283	-47.170	2799	BR
+Uirapuru	-14.285	-49.922	2798	BR
+Pedranópolis	-20.247	-50.110	2787	BR
+São José do Povo	-16.465	-54.255	2780	BR
+Comendador Gomes	-19.698	-49.081	2773	BR
+Conceição das Pedras	-22.160	-45.455	2772	BR
+Estrela do Indaiá	-19.522	-45.788	2772	BR
+Gabriel Monteiro	-21.531	-50.555	2763	BR
+Marzagão	-17.981	-48.640	2758	BR
+Floreal	-20.677	-50.145	2733	BR
+Santa Rita d'Oeste	-20.144	-50.830	2733	BR
+Buriti de Goiás	-16.181	-50.431	2732	BR
+Damolândia	-16.253	-49.370	2724	BR
+Cascalho Rico	-18.576	-47.877	2712	BR
+Estrela do Norte	-22.488	-51.660	2703	BR
+Teresina de Goiás	-13.777	-47.263	2701	BR
+Rubiácea	-21.301	-50.727	2700	BR
+Ribeirãozinho	-16.489	-52.694	2697	BR
+Ivolândia	-16.602	-50.794	2693	BR
+Zacarias	-21.052	-50.051	2692	BR
+Santa Rita do Novo Destino	-15.135	-49.120	2689	BR
+Entre Ríos	-21.527	-64.173	2685	BO
+Puerto Pailas	-17.668	-62.790	2675	BO
+Lutécia	-22.340	-50.392	2661	BR
+Arapuá	-19.034	-46.156	2631	BR
+Taquaral	-21.072	-48.410	2619	BR
+Bento de Abreu	-21.271	-50.812	2606	BR
+São Francisco	-20.359	-50.697	2602	BR
+Santa Clara d'Oeste	-20.094	-50.926	2598	BR
+São João das Duas Pontes	-20.389	-50.378	2580	BR
+Fama	-21.406	-45.829	2578	BR
+Pracinha	-21.851	-51.087	2578	BR
+Brejo Alegre	-21.166	-50.185	2565	BR
+Mairipotaba	-17.299	-49.491	2561	BR
+Israelândia	-16.318	-50.908	2560	BR
+Olímpio Noronha	-22.068	-45.264	2555	BR
+Puerto Bahía Negra	-20.230	-58.169	2537	PY
+Talismã	-12.795	-49.093	2509	BR
+Fuerte Olimpo	-21.042	-57.874	2475	PY
+Sagres	-21.884	-50.956	2474	BR
+Oscar Bressane	-22.318	-50.281	2470	BR
+Morro Agudo de Goiás	-15.321	-50.057	2456	BR
+Panamá	-18.177	-49.354	2455	BR
+Córrego do Ouro	-16.294	-50.548	2454	BR
+Santa Rita	-17.980	-63.371	2444	BO
+Santa Bárbara	-20.917	-66.050	2434	BO
+La Merced	-22.234	-62.680	2430	AR
+Tarabuco	-19.182	-64.915	2428	BO
+Abapó Viejo	-18.886	-63.383	2419	BO
+General Eugenio A. Garay	-20.517	-62.133	2409	PY
+Quime	-16.983	-67.217	2404	BO
+Pontes Gestal	-20.167	-49.703	2387	BR
+São Salvador do Tocantins	-12.744	-48.236	2385	BR
+Biquinhas	-18.783	-45.502	2383	BR
+Lucianópolis	-22.431	-49.523	2372	BR
+Nova América	-15.022	-49.896	2337	BR
+Pilar de Goiás	-14.764	-49.578	2328	BR
+Embaúba	-20.983	-48.836	2323	BR
+Adelândia	-16.415	-50.166	2297	BR
+Novo Jardim	-11.820	-46.626	2263	BR
+Palmelo	-17.324	-48.423	2259	BR
+São João do Pau d'Alho	-21.268	-51.666	2242	BR
+Dolcinópolis	-20.123	-50.513	2207	BR
+Indiavaí	-15.494	-58.573	2194	BR
+Paurito	-17.881	-62.941	2191	BO
+Guaraíta	-15.614	-50.024	2188	BR
+Guarinos	-14.732	-49.702	2161	BR
+Vargem Bonita	-20.327	-46.366	2158	BR
+Nova Guataporanga	-21.334	-51.644	2156	BR
+São Patrício	-15.350	-49.818	2143	BR
+Jesúpolis	-15.951	-49.374	2123	BR
+Santa Cruz da Esperança	-21.291	-47.430	2116	BR
+Nova Aurora	-18.058	-48.254	2101	BR
+Taipas do Tocantins	-12.188	-46.989	2086	BR
+Ponte Branca	-16.764	-52.833	2076	BR
+Senador José Bento	-22.164	-46.179	2068	BR
+Diorama	-16.234	-51.256	2062	BR
+Reserva do Cabaçal	-15.122	-58.383	2062	BR
+Arco-Íris	-21.773	-50.465	2044	BR
+Machacamarca	-18.173	-67.021	2044	BO
+Novo Santo Antônio	-12.291	-50.968	2040	BR
+Nova Canaã Paulista	-20.386	-50.949	2032	BR
+Ribeirão dos Índios	-21.838	-51.602	2025	BR
+Água Comprida	-20.056	-48.109	2018	BR
+Aloândia	-17.727	-49.480	1973	BR
+Guarani d'Oeste	-20.075	-50.339	1968	BR
+Mesópolis	-19.966	-50.638	1952	BR
+Lourdes	-20.967	-50.224	1950	BR
+Monções	-20.850	-50.092	1937	BR
+Santiago de Cotagaita	-20.817	-65.661	1904	BO
+Davinópolis	-18.153	-47.562	1902	BR
+Serra Nova Dourada	-12.091	-51.400	1901	BR
+Aspásia	-20.159	-50.727	1873	BR
+Marinópolis	-20.441	-50.823	1860	BR
+Água Limpa	-18.074	-48.762	1858	BR
+São João de Iracema	-20.513	-50.352	1846	BR
+Novo Alegre	-12.931	-46.574	1841	BR
+Atocha	-20.935	-66.221	1833	BO
+Douradoquara	-18.431	-47.609	1829	BR
+Rio da Conceição	-11.400	-46.883	1822	BR
+Turiúba	-20.949	-50.108	1818	BR
+Vitória Brasil	-20.197	-50.484	1794	BR
+Puerto Villarroel	-16.843	-64.800	1778	BO
+São João da Paraúna	-16.815	-50.410	1774	BR
+Poopó	-18.380	-66.969	1720	BO
+Colquechaca	-18.700	-66.004	1706	BO
+Tapiraí	-19.888	-46.020	1690	BR
+Moiporá	-16.546	-50.739	1685	BR
+Trabiju	-22.042	-48.336	1682	BR
+Lavandeira	-12.789	-46.506	1673	BR
+Santana da Ponte Pensa	-20.253	-50.797	1670	BR
+Turmalina	-20.052	-50.476	1669	BR
+Fernão	-22.359	-49.521	1656	BR
+Santa Salete	-20.245	-50.688	1645	BR
+Totoral	-18.496	-66.874	1645	BO
+Dirce Reis	-20.466	-50.606	1620	BR
+União Paulista	-20.888	-49.898	1603	BR
+Sucupira	-11.993	-48.971	1599	BR
+Totora	-17.727	-65.193	1597	BO
+Flora Rica	-21.676	-51.384	1487	BR
+Santa María	-22.153	-62.809	1475	AR
+Doresópolis	-20.287	-45.903	1461	BR
+Cachoeira de Goiás	-16.668	-50.647	1405	BR
+Grupiara	-18.494	-47.722	1392	BR
+Lagoa Santa	-19.183	-51.400	1390	BR
+Uru	-21.784	-49.281	1387	BR
+Santa Victoria	-22.251	-64.965	1288	AR
+Capitán Pablo Lagerenza	-19.917	-60.783	1200	PY
+Los Toldos	-22.280	-64.699	1096	AR
+Cedro do Abaeté	-19.148	-45.711	1081	BR
+Calchani	-17.323	-66.691	1074	BO
+Nova Castilho	-20.764	-50.343	1062	BR
+Santiváñez	-17.546	-66.246	1046	BO
+Araguainha	-16.856	-53.032	1006	BR

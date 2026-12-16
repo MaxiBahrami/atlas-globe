@@ -1,0 +1,286 @@
+ATWN-NEAR	1	3022220
+Saint-Orens-de-Gameville	43.552	1.534	12576	FR
+Ramonville-Saint-Agne	43.546	1.475	12573	FR
+Castelnaudary	43.318	1.953	12432	FR
+Saint-Gaudens	43.108	0.723	12193	FR
+La Seu d'Urgell	42.359	1.461	12041	ES
+Castanet-Tolosan	43.516	1.499	11561	FR
+Mazamet	43.493	2.374	11479	FR
+Encamp	42.535	1.580	11223	AD
+Ripoll	42.201	2.190	11057	ES
+Limoux	43.055	2.222	10844	FR
+Foix	42.965	1.607	9860	FR
+Portet-sur-Garonne	43.523	1.405	9794	FR
+Villeneuve-Tolosane	43.523	1.341	9258	FR
+Lézignan-Corbières	43.201	2.757	9042	FR
+Bagnères-de-Bigorre	43.065	0.149	8967	FR
+Puigcerdà	42.432	1.928	8845	ES
+Revel	43.459	2.004	8710	FR
+Ceret	42.485	2.748	8171	FR
+Sant Julià de Lòria	42.464	1.491	8022	AD
+Thuir	42.632	2.756	7933	FR
+Aureilhan	43.244	0.096	7859	FR
+Fonsorbes	43.539	1.229	7745	FR
+Lavelanet	42.933	1.848	7382	FR
+Auterive	43.351	1.475	7369	FR
+Aussillon	43.499	2.363	7309	FR
+la Massana	42.545	1.515	7211	AD
+Saint-Girons	42.985	1.146	7004	FR
+Prades	42.618	2.422	6836	FR
+Lannemezan	43.125	0.384	6606	FR
+Seysses	43.498	1.311	6466	FR
+Frouzins	43.515	1.325	6418	FR
+Le Soler	42.682	2.793	6377	FR
+La Salvetat-Saint-Gilles	43.576	1.272	6289	FR
+Escalquens	43.518	1.561	6162	FR
+Saint-Lys	43.514	1.177	6130	FR
+Trèbes	43.210	2.442	5972	FR
+Labruguière	43.539	2.263	5846	FR
+Ille-sur-Têt	42.671	2.621	5470	FR
+Roques	43.501	1.371	5436	FR
+Vielha	42.702	0.796	5385	ES
+Vic-en-Bigorre	43.387	0.055	5375	FR
+Labarthe-sur-Lèze	43.452	1.400	5208	FR
+Séméac	43.228	0.105	4999	FR
+Carbonne	43.297	1.219	4215	FR
+Mirande	43.514	0.404	4135	FR
+Saverdun	43.235	1.574	3901	FR
+Quillan	42.875	2.181	3893	FR
+Eaunes	43.425	1.353	3831	FR
+els Banys d'Arles	42.473	2.669	3829	FR
+Millas	42.692	2.695	3789	FR
+Cazères	43.207	1.086	3769	FR
+Juillan	43.201	0.023	3759	FR
+Roquettes	43.497	1.368	3714	FR
+Villefranche-de-Lauragais	43.400	1.717	3701	FR
+Labège	43.529	1.530	3691	FR
+Tarascon-sur-Ariège	42.847	1.606	3644	FR
+Sant Joan de les Abadesses	42.233	2.285	3593	ES
+Saïx	43.581	2.183	3509	FR
+Odos	43.196	0.057	3451	FR
+Graus	42.189	0.337	3436	ES
+Barbazan-Debat	43.196	0.121	3399	FR
+Bagnères-de-Luchon	42.791	0.593	3380	FR
+Campdevànol	42.224	2.169	3349	ES
+Canillo	42.568	1.598	3292	AD
+Fontenilles	43.553	1.191	3266	FR
+Bram	43.244	2.113	3255	FR
+Santa Coloma	42.495	1.499	3236	AD
+Soues	43.207	0.099	3192	FR
+Ordino	42.556	1.533	3066	AD
+Mirepoix	43.088	1.874	3062	FR
+Arles	42.457	2.635	3028	FR
+Mazères	43.252	1.678	3006	FR
+Pézilla-la-Rivière	42.695	2.770	3002	FR
+Pas de la Casa	42.543	1.734	2996	AD
+Rieumes	43.412	1.118	2980	FR
+Villemoustaussou	43.253	2.364	2943	FR
+Auzeville-Tolosane	43.528	1.483	2933	FR
+Montréjeau	43.086	0.568	2930	FR
+Pont-de-Larn	43.504	2.406	2913	FR
+Varilhes	43.046	1.628	2892	FR
+Puylaurens	43.572	2.011	2888	FR
+Lherm	43.430	1.222	2887	FR
+Saint-Pons-de-Thomières	43.483	2.767	2792	FR
+Aiguefonde	43.494	2.317	2786	FR
+Laroque-d'Olmes	42.970	1.871	2713	FR
+Lavernose-Lacasse	43.397	1.262	2673	FR
+Ibos	43.233	0.001	2643	FR
+Montesquieu-Volvestre	43.208	1.230	2635	FR
+Venerque	43.434	1.443	2633	FR
+Sant Joan les Fonts	42.212	2.513	2615	ES
+Pinsaguel	43.510	1.388	2609	FR
+Cintegabelle	43.314	1.531	2516	FR
+Maubourguet	43.468	0.035	2492	FR
+Maureillas-las-Illas	42.490	2.808	2491	FR
+Baziège	43.455	1.614	2468	FR
+Lagardelle-sur-Lèze	43.412	1.388	2447	FR
+Saint-Féliu-d'Avall	42.682	2.738	2444	FR
+Camprodon	42.312	2.365	2435	ES
+Sorèze	43.453	2.067	2435	FR
+Baixas	42.750	2.809	2419	FR
+Saint-Jean-du-Falga	43.086	1.628	2418	FR
+Pennautier	43.246	2.319	2409	FR
+Noé	43.354	1.274	2395	FR
+Lacasse	43.399	1.270	2351	FR
+Salies-du-Salat	43.102	0.958	2262	FR
+Lézat-sur-Lèze	43.276	1.347	2233	FR
+Benasque	42.605	0.523	2231	ES
+Conques-sur-Orbiel	43.267	2.417	2225	FR
+Rieux-Minervois	43.282	2.587	2221	FR
+el Pont de Suert	42.408	0.742	2216	ES
+Besalú	42.199	2.700	2213	ES
+La Tour-du-Crieu	43.104	1.654	2213	FR
+Montgiscard	43.458	1.573	2207	FR
+Caraman	43.530	1.758	2195	FR
+Bagà	42.253	1.861	2178	ES
+Espéraza	42.935	2.221	2175	FR
+Sort	42.413	1.130	2164	ES
+Vernet	43.433	1.417	2162	FR
+Longages	43.355	1.240	2141	FR
+Verniolle	43.082	1.648	2140	FR
+Rieux-Volvestre	43.258	1.196	2130	FR
+Estagel	42.773	2.698	2129	FR
+Payrin-Augmontel	43.544	2.354	2123	FR
+Soual	43.556	2.117	2098	FR
+Samatan	43.493	0.931	2059	FR
+Saint-Paul-de-Fenouillet	42.811	2.504	2049	FR
+L'Isle-en-Dodon	43.382	0.835	2034	FR
+Ribes de Freser	42.304	2.168	2033	ES
+Ayguesvives	43.437	1.598	2030	FR
+Palaja	43.173	2.388	2022	FR
+Sémalens	43.591	2.110	2010	FR
+St. Jean-Pla-de-Corts	42.511	2.791	1942	FR
+Montréal	43.200	2.141	1932	FR
+Martres-Tolosane	43.199	1.011	1927	FR
+Llupia	42.621	2.769	1893	FR
+Font-Romeu-Odeillo-Via	42.506	2.040	1889	FR
+Saint-Sulpice-sur-Lèze	43.329	1.322	1841	FR
+Saint-Amans-Soult	43.477	2.487	1839	FR
+Labastide-Rouairoux	43.476	2.639	1831	FR
+Vinça	42.645	2.528	1826	FR
+Calmont	43.287	1.633	1810	FR
+Bellver de Cerdanya	42.367	1.783	1809	ES
+Auzielle	43.542	1.566	1756	FR
+Gourdan-Polignan	43.071	0.575	1754	FR
+Orleix	43.279	0.120	1750	FR
+Lagarrigue	43.577	2.276	1749	FR
+Viviers-lès-Montagnes	43.555	2.177	1738	FR
+Alp	42.373	1.887	1724	ES
+Flourens	43.593	1.563	1703	FR
+Saint-Lizier	43.002	1.137	1698	FR
+Lacroix-Falgarde	43.500	1.410	1678	FR
+Osséja	42.414	1.982	1673	FR
+Boulogne-sur-Gesse	43.288	0.648	1662	FR
+Le Fousseret	43.282	1.066	1640	FR
+Olonzac	43.284	2.730	1633	FR
+Miremont	43.370	1.417	1617	FR
+Sainte-Foy-de-Peyrolières	43.493	1.146	1615	FR
+Caunes-Minervois	43.328	2.527	1593	FR
+Beaumont-sur-Lèze	43.381	1.357	1590	FR
+Bérat	43.378	1.176	1589	FR
+Campan	43.017	0.177	1585	FR
+Llívia	42.465	1.981	1562	ES
+Trouillas	42.611	2.808	1552	FR
+Villeneuve-de-Rivière	43.121	0.666	1552	FR
+Cazilhac	43.184	2.362	1545	FR
+Corneilla-la-Rivière	42.697	2.730	1538	FR
+Éller	42.416	1.792	1535	ES
+Capendu	43.187	2.556	1525	FR
+Masseube	43.430	0.579	1518	FR
+Villegailhenc	43.269	2.355	1517	FR
+Ax-les-Thermes	42.720	1.839	1510	FR
+Labastidette	43.461	1.246	1501	FR
+Aínsa	42.415	0.140	1500	ES
+Saint-Félix-Lauragais	43.449	1.888	1495	FR
+Vernet-les-Bains	42.549	2.387	1493	FR
+Le Fauga	43.397	1.294	1472	FR
+Saubens	43.478	1.354	1465	FR
+Péchabou	43.501	1.508	1461	FR
+Lombez	43.475	0.910	1451	FR
+Laloubère	43.204	0.073	1450	FR
+Arinsal	42.572	1.485	1419	AD
+Vila	42.532	1.567	1418	AD
+Montgaillard	42.935	1.634	1412	FR
+Rabastens-de-Bigorre	43.388	0.151	1391	FR
+Nailloux	43.356	1.623	1385	FR
+Lanta	43.561	1.655	1373	FR
+Pezens	43.254	2.269	1372	FR
+Miélan	43.429	0.308	1360	FR
+Pompertuzat	43.491	1.517	1357	FR
+Bazet	43.291	0.071	1331	FR
+Alzonne	43.254	2.176	1308	FR
+Saint-Paul-de-Jarrat	42.914	1.660	1302	FR
+Dourgne	43.485	2.138	1288	FR
+Andrest	43.317	0.061	1284	FR
+Couiza	42.943	2.256	1281	FR
+Sant Llorenç de Cerdans	42.385	2.613	1278	FR
+Belberaud	43.508	1.569	1271	FR
+Reynès	42.477	2.707	1271	FR
+Marciac	43.524	0.161	1258	FR
+Chalabre	42.984	2.006	1251	FR
+Oursbelille	43.287	0.037	1251	FR
+Labarthe-Rivière	43.080	0.672	1247	FR
+Ria-Sirach	42.617	2.400	1246	FR
+Belpech	43.198	1.752	1237	FR
+Bélesta	42.904	1.934	1237	FR
+Pujaudran	43.591	1.149	1218	FR
+Villepinte	43.282	2.087	1214	FR
+Sant Julià de Cerdanyola	42.224	1.893	1212	ES
+Aurignac	43.217	0.882	1209	FR
+Fabrezan	43.136	2.697	1207	FR
+la Guingueta d'Ix	42.434	1.944	1206	FR
+Avignonet-Lauragais	43.367	1.786	1201	FR
+Tournay	43.185	0.245	1192	FR
+Prats de Molló	42.404	2.479	1191	FR
+La Barthe-de-Neste	43.080	0.384	1173	FR
+Laure-Minervois	43.271	2.520	1172	FR
+Les Bons	42.539	1.586	1171	AD
+Gerde	43.055	0.167	1170	FR
+Villeneuve-d'Olmes	42.908	1.821	1159	FR
+Aspet	43.015	0.801	1154	FR
+Villeneuve-la-Rivière	42.694	2.801	1154	FR
+Lavalette	43.184	2.268	1153	FR
+Bout-du-Pont-de-Larn	43.501	2.404	1138	FR
+Capvern	43.102	0.317	1126	FR
+Pouzac	43.086	0.134	1124	FR
+Gaillac-Toulza	43.255	1.471	1123	FR
+Villeneuve-la-Comptal	43.287	1.921	1122	FR
+Alàs i Cerc	42.350	1.517	1112	ES
+Gardouch	43.391	1.684	1111	FR
+Puichéric	43.224	2.624	1104	FR
+Azille	43.278	2.659	1086	FR
+Auriac-sur-Vendinelle	43.524	1.827	1082	FR
+Arzens	43.199	2.210	1074	FR
+Pépieux	43.298	2.678	1072	FR
+Trie-sur-Baïse	43.321	0.371	1072	FR
+Ferrals-les-Corbières	43.148	2.728	1071	FR
+Peyriac-Minervois	43.291	2.566	1070	FR
+Saint-Lary-Soulan	42.817	0.322	1068	FR
+Mercus-Garrabet	42.878	1.629	1056	FR
+Villenouvelle	43.436	1.663	1050	FR
+Seissan	43.492	0.592	1048	FR
+Aixirivall	42.462	1.502	1041	AD
+Horgues	43.188	0.088	1040	FR
+Montjoie-en-Couserans	43.002	1.160	1037	FR
+Marquefave	43.317	1.246	1032	FR
+Saint-Amans-Valtoret	43.482	2.491	1027	FR
+Saint-Martin-Lalande	43.300	2.018	1026	FR
+Vieille-Toulouse	43.524	1.442	1020	FR
+Cuxac-Cabardès	43.371	2.283	1016	FR
+Labastide-Beauvoir	43.482	1.665	1016	FR
+Toloriu	42.362	1.628	1009	ES
+Anyós	42.535	1.525	1006	AD
+El Tarter	42.580	1.654	1003	AD
+Montlaur	43.489	1.568	1002	FR
+Boltaña	42.446	0.068	897	ES
+Castejón de Sos	42.512	0.492	781	ES
+Les	42.811	0.711	755	ES
+Bielsa	42.633	0.219	462	ES
+Espot	42.578	1.087	388	ES
+Capella	42.196	0.396	386	ES
+Argelaguer	42.216	2.642	371	ES
+Sahún	42.576	0.465	323	ES
+Plan	42.581	0.337	311	ES
+Naval	42.195	0.152	295	ES
+Laspaúles	42.471	0.597	272	ES
+Laspuña	42.504	0.154	270	ES
+Bisaurri	42.497	0.506	259	ES
+Lles de Cerdanya	42.390	1.687	236	ES
+Puértolas	42.547	0.132	226	ES
+Gósol	42.237	1.660	220	ES
+Seira	42.477	0.431	167	ES
+Labuerda	42.452	0.136	164	ES
+Gistaín	42.591	0.335	158	ES
+Lascuarre	42.196	0.520	143	ES
+Abizanda	42.242	0.197	130	ES
+Sesué	42.551	0.472	129	ES
+Castigaleu	42.204	0.579	117	ES
+Chía	42.521	0.466	114	ES
+Bonansa	42.427	0.667	106	ES
+Farrera	42.497	1.272	105	ES
+Bárcabo	42.242	0.069	100	ES
+Sales de Llierca	42.233	2.650	92	ES
+Beuda	42.237	2.709	77	ES
+Sant Ferriol	42.200	2.667	61	ES
+Palo	42.323	0.244	29	ES

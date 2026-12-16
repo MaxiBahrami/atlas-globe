@@ -1,0 +1,606 @@
+ATWN-SMALL	1	16
+imandipur	Imandipur		23.839	90.268	14740	BD
+uch korgon	Uch-Korgon		40.229	72.059	14708	KG
+үch korgon	Uch-Korgon	Үch-Korgon	40.229	72.059	14708	KG
+imanshahr	Imanshahr		32.474	51.477	14633	IR
+romilly sur seine	Romilly-sur-Seine		48.511	3.726	14566	FR
+ธาตพนม	That Phanom	ธาตุพนม	16.936	104.710	14424	TH
+trinitapoli	Trinitapoli		41.357	16.089	13885	IT
+державин	Derzhavinsk	Державин	51.097	66.319	13856	KZ
+державинск	Derzhavinsk	Державинск	51.097	66.319	13856	KZ
+morungaba	Morungaba		-22.879	-46.796	13720	BR
+嘉手納	Kadena	嘉手納	26.365	127.759	13671	JP
+सखळ	Sanquelim	साखळी	15.564	74.008	13651	IN
+פארדיס	Furaydis	פארדיס	32.597	34.953	13548	IL
+feucht	Feucht		49.376	11.214	13482	DE
+yengema	Yengema		8.714	-11.171	13358	SL
+নগর	Nagri	নগরি	20.346	81.960	13308	IN
+गद	Gandai	गंदै	21.667	81.100	13278	IN
+powell river	Powell River		49.833	-124.524	13157	CA
+eichstatt	Eichstätt		48.889	11.197	13125	DE
+vikasnagar	Vikāsnagar		30.469	77.773	13055	IN
+powell	Powell		40.158	-83.075	12972	US
+truro	Truro		45.367	-63.265	12954	CA
+golub dobrzyn	Golub-Dobrzyń		53.111	19.054	12937	PL
+romitan shahri	Romitan Shahri		39.929	64.379	12927	UZ
+quivican	Quivicán		22.823	-82.356	12919	CU
+bog walk	Bog Walk		18.102	-77.005	12873	JM
+poco das trincheiras	Poço das Trincheiras		-9.312	-37.286	12518	BR
+demmin	Demmin		53.908	13.031	12495	DE
+feuchtwangen	Feuchtwangen		49.163	10.338	12267	DE
+черлак	Cherlak	Черлак	54.154	74.809	12122	RU
+いちのへ	Ichinohe	いちのへ	40.220	141.290	12053	JP
+biao	Biao		7.163	125.521	12043	PH
+tring	Tring		51.795	-0.658	11929	GB
+satgawan	Satgawan		24.548	84.282	11811	IN
+纸坊镇	Zhifang	纸坊镇	33.726	105.484	11799	CN
+trinidad	Trinidad		5.408	-71.662	11734	CO
+белая холуница	Belaya Kholunitsa	Белая Холуница	58.840	50.839	11658	RU
+белаја холуница	Belaya Kholunitsa	Белаја Холуница	58.840	50.839	11658	RU
+біла холуниця	Belaya Kholunitsa	Біла Холуниця	58.840	50.839	11658	RU
+ош холунице	Belaya Kholunitsa	Ош Холунице	58.840	50.839	11658	RU
+eichenau	Eichenau		48.167	11.317	11637	DE
+bweyogerere	Bweyogerere		0.358	32.663	11473	UG
+walker mill	Walker Mill		38.875	-76.888	11302	US
+muromtsevo	Muromtsevo		56.369	75.250	11147	RU
+isola di capo rizzuto	Isola di Capo Rizzuto		38.958	17.092	11045	IT
+eichenzell	Eichenzell		50.495	9.697	11042	DE
+codicote	Codicote		51.851	-0.237	10938	GB
+mehmood pora	Mehmood Pora		33.687	74.995	10910	IN
+trinity	Trinity		28.181	-82.682	10907	US
+nohfelden	Nohfelden		49.587	7.143	10687	DE
+dobre miasto	Dobre Miasto		53.987	20.397	10514	PL
+каа хем	Kaa-Khem	Каа-Хем	51.694	94.570	10375	RU
+obuchi	Obuchi		40.967	141.373	10367	JP
+fraccionamiento la trinidad	Fraccionamiento la Trinidad		19.829	-99.083	10230	MX
+lysogorskaya	Lysogorskaya		44.106	43.276	10219	RU
+tacourably	Tacourably		7.255	-7.179	10160	CI
+la trinite	La Trinité		43.740	7.314	10128	FR
+dobrinka	Dobrinka		52.165	40.473	10063	RU
+muros	Muros		42.776	-9.060	9999	ES
+murowana goslina	Murowana Goślina		52.575	17.009	9989	PL
+ревда	Revda	Ревда	67.937	34.561	9780	RU
+νεα χαλκηδονα	Néa Chalkidóna	Νέα Χαλκηδόνα	38.027	23.731	9760	GR
+ақадыр	Aqadyr	Ақадыр	48.260	72.859	9710	KZ
+redlynch	Redlynch		-16.925	145.696	9666	AU
+jabrayil	Jabrayil		39.399	47.028	9600	AZ
+каинды	Kaindy	Каинды	42.825	73.676	9561	KG
+teixeira soares	Teixeira Soares		-25.368	-50.461	9547	BR
+tocuyo de la costa	Tocuyo de La Costa		11.036	-68.374	9504	VE
+famoes	Famões		38.788	-9.210	9435	PT
+eslohe	Eslohe		51.254	8.169	9304	DE
+alsbach hahnlein	Alsbach-Hähnlein		49.739	8.596	9300	DE
+zacualpa	Zacualpa		15.027	-90.878	9241	GT
+maoli	Maoli		24.783	73.984	9199	IN
+yengibag	Yengibag		36.966	81.678	9070	CN
+la trinitaria	La Trinitaria		16.119	-92.052	9042	MX
+naro moru	Naro Moru		-0.164	37.018	9018	KE
+хотин	Khotyn	Хотин	48.506	26.490	8936	UA
+rodnikovskaya	Rodnikovskaya		44.764	40.666	8925	RU
+ኣቆርዳት	Ak’ordat	ኣቆርዳት	15.548	37.883	8857	ER
+dobris	Dobříš		49.781	14.167	8828	CZ
+dobrada	Dobrada		-21.517	-48.394	8759	BR
+redlands	Redlands		39.079	-108.636	8685	US
+tacoaleche	Tacoaleche		22.820	-102.403	8612	MX
+новр гіала	Naurskaya	Новр-ГІала	43.650	45.311	8550	RU
+le muy	Le Muy		43.473	6.566	8474	FR
+taco pozo	Taco Pozo		-25.616	-63.267	8470	AR
+martins soares	Martins Soares		-20.257	-41.877	8396	BR
+جكني	Djiguenni	جكني	15.732	-8.666	8293	MR
+doiwala	Doiwāla		30.177	78.117	8247	IN
+mehmand	Mehmand		22.037	82.196	8231	IN
+eichlinghofen	Eichlinghofen		51.479	7.409	8170	DE
+trinidad	Trinidad		37.169	-104.501	8153	US
+kregbe	Kregbé		6.972	-3.984	8138	CI
+biaokou	Biaokou		39.325	117.554	8120	CN
+tacotalpa	Tacotalpa		17.596	-92.826	8071	MX
+satghara	Satghara		26.398	86.168	8060	IN
+old forge	Old Forge		41.371	-75.735	8048	US
+muro del alcoy	Muro del Alcoy		38.781	-0.436	7983	ES
+walkerville	Walkerville		-26.421	27.953	7981	ZA
+qeshlaq e jitu	Qeshlāq-e Jītū		35.448	51.607	7909	IR
+рогатин	Rohatyn	Рогатин	49.410	24.611	7797	UA
+korgun	Korgun		40.735	33.518	7659	TR
+нов рогачик	Novyy Rogachik	Нов.Рогачик	48.677	44.061	7575	RU
+новии рогачик	Novyy Rogachik	Новий Рогачик	48.677	44.061	7575	RU
+новыи рогачик	Novyy Rogachik	Новый Рогачик	48.677	44.061	7575	RU
+gayduk	Gayduk		44.785	37.700	7266	RU
+咸吉寺	Xianyi	咸吉寺	31.689	108.654	7232	CN
+шэучэнкавэ	Shevchenkove	Шэўчэнкавэ	49.695	37.176	7090	UA
+dobruska	Dobruška		50.292	16.160	7085	CZ
+trinidad de copan	Trinidad de Copán		14.946	-88.742	7031	HN
+вишнево	Vishnyeva	Вишнево	54.710	26.523	7000	BY
+trino	Trino		45.195	8.296	6953	IT
+dobroslav	Dobroslav		46.821	30.945	6847	UA
+walkinstown	Walkinstown		53.330	-6.340	6819	IE
+codigoro	Codigoro		44.831	12.111	6752	IT
+trinity	Trinity		35.895	-79.991	6669	US
+eichendorf	Eichendorf		48.633	12.856	6617	DE
+muro	Muro		39.737	3.056	6610	ES
+dobroesti	Dobroeşti		44.450	26.183	6599	RO
+biao	Biao		10.109	122.977	6559	PH
+судова вишня	Sudova Vyshnia	Судова Вишня	49.787	23.374	6470	UA
+powell	Powell		44.754	-108.757	6462	US
+daroot korgon	Daroot-Korgon		39.553	72.205	6421	KG
+dobrotvir	Dobrotvir		50.205	24.384	6381	UA
+red lion	Red Lion		39.901	-76.606	6321	US
+klyavlino	Klyavlino		54.265	52.027	6318	RU
+walker	Walker		30.488	-90.861	6318	US
+egremont	Egremont		54.479	-3.528	6222	GB
+rodna	Rodna		47.417	24.817	6218	RO
+vaison la romaine	Vaison-la-Romaine		44.239	5.075	6207	FR
+qeshlaq e pa in	Qeshlāq-e Pā’īn		35.397	51.579	6177	IR
+zhirnov	Zhirnov		48.171	41.126	6069	RU
+red lion	Red Lion		40.481	-75.616	6055	US
+walkersville	Walkersville		39.486	-77.352	5993	US
+побугское	Pobuzke	Побугское	48.160	30.592	5897	UA
+побузьке	Pobuzke	Побузьке	48.160	30.592	5897	UA
+murovani kurylivtsi	Murovani Kurylivtsi		48.718	27.531	5859	UA
+eichwalde	Eichwalde		52.367	13.617	5849	DE
+вишневогорск	Vishnëvogorsk	Вишневогорск	55.991	60.658	5800	RU
+dobrany	Dobřany		49.655	13.293	5779	CZ
+компрессорныи	Istok	Компрессорный	56.791	60.779	5670	RU
+coronel domingos soares	Coronel Domingos Soares		-26.228	-52.032	5649	BR
+ostiglia	Ostiglia		45.070	11.135	5648	IT
+шэучэнкавэ	Shevchenkove	Шэўчэнкавэ	45.555	29.334	5625	UA
+velyka dobron	Velyka Dobron		48.420	22.389	5607	UA
+biograd na moru	Biograd na Moru		43.943	15.452	5601	HR
+dobrovelychkivka	Dobrovelychkivka		48.389	31.180	5575	UA
+dobresti	Dobreşti		46.850	22.300	5573	RO
+dobroye	Dobroye		52.863	39.805	5550	RU
+pledran	Plédran		48.446	-2.746	5550	FR
+温水	Wenshui	温水	28.451	106.527	5531	CN
+agria	Agriá		39.341	23.013	5519	GR
+tilff	Tilff		50.564	5.576	5455	BE
+dobrota	Dobrota		42.454	18.768	5435	ME
+верхнии рогачик	Verkhniy Rohachyk	Верхний Рогачик	47.252	34.336	5404	UA
+верхніи рогачик	Verkhniy Rohachyk	Верхній Рогачик	47.252	34.336	5404	UA
+old fig garden	Old Fig Garden		36.799	-119.805	5365	US
+перущица	Perushtitsa	Перущица	42.050	24.550	5350	BG
+spokoynaya	Spokoynaya		44.247	41.401	5291	RU
+walheim hahn	Walheim - Hahn		50.707	6.178	5280	DE
+hahnbach	Hahnbach		49.534	11.803	5257	DE
+barrow upon soar	Barrow upon Soar		52.752	-1.146	5196	GB
+石莲	Shilian	石莲	29.069	106.925	5153	CN
+ebimpe	Ebimpe		5.499	-4.082	5119	CI
+qeshlaq e malard	Qeshlāq-e Malārd		35.642	50.978	5110	IR
+dobrotesti	Dobroteşti		44.283	24.883	5096	RO
+ភម រកកណតល	Roka Kandal	ភូមិ រកាកណ្តាល	12.461	106.028	5010	KH
+mehmand chak	Mehmand Chak		32.785	73.823	5000	PK
+anlong romiet	Anlong Romiet		11.422	104.803	4999	KH
+yengi emam	Yengī Emām		35.939	50.722	4999	IR
+walkertown	Walkertown		36.175	-80.153	4969	US
+agricolandia	Agricolândia		-5.797	-42.662	4940	BR
+zacualpan	Zacualpan		21.248	-105.166	4893	MX
+muro leccese	Muro Leccese		40.103	18.337	4883	IT
+walkerton	Walkerton		44.130	-81.153	4724	CA
+casale di scodosia	Casale di Scodosia		45.192	11.474	4661	IT
+boyu	Boyu		33.432	104.392	4623	CN
+завалля	Zavallya	Завалля	48.217	30.017	4623	UA
+завалье	Zavallya	Завалье	48.217	30.017	4623	UA
+qeshlaq akhund	Qeshlāq Ākhūnd		37.359	46.020	4611	IR
+trinidad de viguera	Trinidad de Viguera		17.131	-96.750	4608	MX
+eiche	Eiche		52.405	12.988	4552	DE
+morunyaneng	Morunyaneng		-29.831	27.533	4541	LS
+dobromyl	Dobromyl		49.572	22.785	4537	UA
+prizzi	Prizzi		37.721	13.434	4514	IT
+dobrzen wielki	Dobrzeń Wielki		50.768	17.847	4500	PL
+демир капия	Demir Kapija	Демир Капия	41.406	22.243	4451	MK
+демир капија	Demir Kapija	Демир Капија	41.406	22.243	4451	MK
+sotira	Sotíra		34.712	32.863	4444	CY
+компанеевка	Kompaniyivka	Компанеевка	48.250	32.201	4429	UA
+компаніівка	Kompaniyivka	Компаніївка	48.250	32.201	4429	UA
+усть кишертское	Ust’-Kishert’	Усть-Кишертское	57.366	57.248	4413	RU
+усть кишерть	Ust’-Kishert’	Усть-Кишерть	57.366	57.248	4413	RU
+gabuyan	Gabuyan		7.608	125.669	4402	PH
+red lake	Red Lake		51.017	-93.827	4366	CA
+iniesta	Iniesta		39.433	-1.750	4352	ES
+kekrenou	Kékrénou		7.528	-5.597	4336	CI
+walkertown	Walkertown		35.286	-78.814	4331	US
+trinidad	Trinidad		15.142	-88.233	4276	HN
+murovane	Murovane		49.521	22.937	4251	UA
+tacopan	Tacopan		19.837	-97.431	4248	MX
+la trinidad	La Trinidad		25.733	-108.484	4230	MX
+sotik	Sotik		-0.691	35.111	4194	KE
+sotillo de la adrada	Sotillo de la Adrada		40.291	-4.584	4188	ES
+аброшынэ	Obroshyne	Аброшынэ	49.784	23.872	4186	UA
+σουφλι	Souflí	Σουφλί	41.192	26.299	4149	GR
+σουφλιον	Souflí	Σουφλίον	41.192	26.299	4149	GR
+dobri dol	Dobri Dol		41.865	20.890	4124	MK
+dobrun	Dobrun’		53.187	34.240	4123	RU
+rizziconi	Rizziconi		38.410	15.960	4108	IT
+dobrodzien	Dobrodzień		50.729	18.445	4014	PL
+dobrinje	Dobrinje		44.050	18.120	3987	BA
+moruya	Moruya		-35.913	150.081	3943	AU
+la trinidad chautenco	La Trinidad Chautenco		19.090	-98.264	3927	MX
+دژکرد	Dezhkord	دژکرد	30.721	51.959	3924	IR
+kiedrich	Kiedrich		50.040	8.085	3869	DE
+la trinidad	La Trinidad		18.966	-99.581	3832	MX
+dobrosloveni	Dobrosloveni		44.183	24.367	3821	RO
+dobrichovice	Dobřichovice		49.927	14.275	3821	CZ
+dobra	Dobra		44.783	25.717	3806	RO
+zhireken	Zhireken		52.826	117.306	3766	RU
+kholm zhirkovskiy	Kholm-Zhirkovskiy		55.511	33.487	3726	RU
+rodniki	Rodniki		55.652	38.067	3710	RU
+dobreni	Dobreni		46.983	26.417	3641	RO
+ефимовскии	Yefimovskiy	Ефимовский	59.496	34.672	3622	RU
+muro lucano	Muro Lucano		40.754	15.488	3598	IT
+villa d agri	Villa d'Agri		40.354	15.828	3595	IT
+dobrljin	Dobrljin		45.151	16.479	3582	BA
+risum lindholm	Risum-Lindholm		54.758	8.869	3581	DE
+木西合	Muxihe	木西合	33.757	101.245	3578	CN
+arroio trinta	Arroio Trinta		-26.933	-51.339	3556	BR
+wizernes	Wizernes		50.712	2.243	3544	FR
+rodnikovo	Rodnikovo		45.043	33.954	3492	UA
+zacualpan de amilpas	Zacualpan de Amilpas		18.784	-98.766	3492	MX
+san jeronimo zacualpan	San Jerónimo Zacualpan		19.241	-98.261	3485	MX
+dona remedios trinidad	Doña Remedios Trinidad		15.000	121.083	3463	PH
+dobra	Dobra		45.917	22.567	3459	RO
+dobrun	Dobrun		44.267	24.217	3419	RO
+qeshlaq e chelqa i	Qeshlāq-e Chelqā’ī		37.320	46.101	3412	IR
+rodnykivka	Rodnykivka		48.798	30.230	3385	UA
+рогачево	Rogachëvo	Рогачево	56.432	37.161	3379	RU
+trinity	Trinity		49.234	-2.093	3355	JE
+hahnville	Hahnville		29.977	-90.409	3344	US
+dobroste	Dobrošte		42.103	21.078	3339	MK
+мочище	Mochishche	Мочище	55.159	83.123	3314	RU
+yunwu	Yunwu		30.601	109.125	3287	CN
+nizhniy tsasuchey	Nizhniy Tsasuchey		50.511	115.125	3278	RU
+agricola lazaro cardenas	Agrícola Lázaro Cárdenas		18.814	-97.198	3273	MX
+dobreni	Dobreni		44.417	25.117	3271	RO
+dobra	Dobrá		49.674	18.414	3268	CZ
+рогань	Rohan	Рогань	49.903	36.483	3262	UA
+dobrzyca	Dobrzyca		51.867	17.603	3254	PL
+dobrianka	Dobrianka		52.062	31.183	3250	UA
+trinidad	Trinidad		10.080	124.343	3225	PH
+вишневец	Vyshnivets	Вишневец	49.901	25.744	3211	UA
+вишнівець	Vyshnivets	Вишнівець	49.901	25.744	3211	UA
+walkerston	Walkerston		-21.161	149.058	3200	AU
+eichstetten	Eichstetten		48.094	7.742	3184	DE
+sedco hills	Sedco Hills		33.642	-117.291	3158	US
+αλεπου	Alepoú	Αλεπού	39.616	19.896	3149	GR
+creon	Créon		44.775	-0.348	3139	FR
+dobra	Dobra		49.718	20.253	3100	PL
+ხეივანი	Kheivani	ხეივანი	43.384	40.044	3096	GE
+boyuibe	Boyuibe		-20.433	-63.282	3075	BO
+buxheim	Buxheim		48.000	10.133	3060	DE
+trinity park	Trinity Park		-16.807	145.705	3052	AU
+island walk	Island Walk		26.251	-81.711	3035	US
+yupiltepeque	Yupiltepeque		14.197	-89.793	3028	GT
+khimar	Khimār		14.320	46.739	3000	YE
+muromtsevo	Muromtsevo		55.931	40.907	3000	RU
+zetten	Zetten		51.928	5.714	2985	NL
+appelterre eichem	Appelterre-Eichem		50.816	3.978	2981	BE
+dobroye	Dobroye		44.866	34.227	2976	UA
+feucherolles	Feucherolles		48.870	1.974	2976	FR
+zacualpan	Zacualpan		18.719	-99.776	2970	MX
+auxi le chateau	Auxi-le-Château		50.231	2.116	2969	FR
+dobrogea	Dobrogea		46.884	28.988	2962	MD
+morunglav	Morunglav		44.467	24.117	2958	RO
+dobrovice	Dobrovice		50.369	14.962	2954	CZ
+romille	Romillé		48.216	-1.892	2951	FR
+villa trinidad	Villa Trinidad		-30.215	-61.876	2945	AR
+лисец	Lysets	Лисец	48.869	24.609	2926	UA
+лисець	Lysets	Лисець	48.869	24.609	2926	UA
+hahn	Hahn		49.795	8.556	2900	DE
+hahnstatten	Hahnstätten		50.300	8.067	2900	DE
+trinity ville	Trinity Ville		17.961	-76.514	2895	JM
+la trinidad tenexyecac	La Trinidad Tenexyecac		19.336	-98.315	2863	MX
+gomba	Gomba		47.371	19.531	2861	HU
+trinidad	Trinidad		-27.131	-55.706	2837	PY
+ostiano	Ostiano		45.223	10.255	2808	IT
+dobresti	Dobreşti		43.967	23.950	2799	RO
+romilly sur andelle	Romilly-sur-Andelle		49.332	1.261	2789	FR
+eichenbuhl	Eichenbühl		49.706	9.329	2756	DE
+trinity	Trinity		30.945	-95.376	2752	US
+hahndorf	Hahndorf		-35.029	138.808	2715	AU
+dobrianske	Dobrianske		48.066	23.715	2714	UA
+colonia agricola mexico palmitas	Colonia Agrícola México (Palmitas)		25.110	-107.945	2692	MX
+boyuk qaramurad	Böyük Qaramurad		40.576	45.637	2684	AZ
+yaxe	Yaxe		16.725	-96.472	2683	MX
+redlynch	Redlynch		51.099	-2.427	2674	GB
+avoca	Avoca		41.340	-75.736	2661	US
+dobra voda u ceskych budejovic	Dobrá Voda u Českých Budějovic		48.972	14.533	2652	CZ
+dobrovat	Dobrovăţ		46.950	27.700	2644	RO
+tocumwal	Tocumwal		-35.812	145.569	2633	AU
+ebimlossou	Ebimlossou		6.612	-4.638	2621	CI
+мала рогань	Mala Rohan	Мала Рогань	49.938	36.489	2603	UA
+dobromir	Dobromir		44.017	27.783	2597	RO
+dolni dobrouc	Dolní Dobrouč		49.993	16.498	2597	CZ
+etwall	Etwall		52.884	-1.600	2572	GB
+cassina rizzardi	Cassina Rizzardi		45.752	9.025	2565	IT
+romito magra	Romito Magra		44.098	9.932	2558	IT
+santiago zacualuca	Santiago Zacualuca		19.699	-98.929	2546	MX
+капитановка	Kapitanivka	Капитановка	48.920	31.716	2539	UA
+بشوسقه	Panj Peykar	بِشوسقِه	36.949	54.160	2528	IR
+dobre	Dobre		52.684	18.578	2500	PL
+zacualpan	Zacualpan		17.089	-100.326	2488	MX
+rominimbang	Rominimbang		7.500	124.300	2485	PH
+walkenried	Walkenried		51.583	10.617	2485	DE
+鴛泊	Oshidomari	鴛泊	45.242	141.211	2458	JP
+三岔	Sancha	三岔	34.587	103.761	2393	CN
+isola rizza	Isola Rizza		45.292	11.199	2387	IT
+dobroszyce	Dobroszyce		51.268	17.342	2376	PL
+сухиндол	Suhindol	Сухиндол	43.192	25.181	2364	BG
+dobrzany	Dobrzany		53.359	15.429	2360	PL
+himensulan	Himensulan		10.597	124.282	2343	PH
+вишнeвое	Vyshneve	Вишнëвое	48.437	33.912	2340	UA
+вишневе	Vyshneve	Вишневе	48.437	33.912	2340	UA
+вишневи	Vyshneve	Вишневи	48.437	33.912	2340	UA
+dobra	Dobra		53.586	15.310	2336	PL
+отља	Otlja	Отља	42.143	21.587	2326	MK
+zhiryatino	Zhiryatino		53.227	33.726	2324	RU
+dobrzyn nad wisła	Dobrzyń nad Wisłą		52.638	19.319	2268	PL
+dobreni	Dobreni		44.254	26.213	2265	RO
+walkerton	Walkerton		41.467	-86.483	2264	US
+черленовка	Cherlenivka	Черленовка	48.293	26.403	2236	UA
+черленівка	Cherlenivka	Черленівка	48.293	26.403	2236	UA
+red lodge	Red Lodge		45.186	-109.247	2222	US
+korgon	Korgon		39.889	69.936	2204	KG
+trinity	Trinity		34.607	-87.088	2157	US
+rakek	Rakek		45.813	14.311	2152	SI
+orsenigo	Orsenigo		45.778	9.180	2134	IT
+ilisesti	Ilișești		47.609	26.051	2126	RO
+saint martin d auxigny	Saint-Martin-d'Auxigny		47.204	2.416	2124	FR
+truro	Truro		41.993	-70.050	2123	US
+dobroteasa	Dobroteasa		44.783	24.383	2121	RO
+dobrokoz	Döbrököz		46.422	18.240	2120	HU
+yengijeh	Yengījeh		37.758	46.009	2119	IR
+вишняки	Vyshniaky	Вишняки	49.761	33.312	2108	UA
+dobrusevo	Dobruševo		41.169	21.483	2103	MK
+مشراگه	Moshrāgeh	مشراگه	31.009	49.437	2095	IR
+χαλκουτσι	Khalkoútsion	Χαλκούτσι	38.333	23.732	2094	GR
+χαλκουτσιον	Khalkoútsion	Χαλκούτσιον	38.333	23.732	2094	GR
+стрюкове	Striukove	Стрюкове	47.374	30.576	2066	UA
+вишневе	Vyshneve	Вишневе	45.482	29.046	2046	UA
+korgoz	Korgöz		40.304	49.624	2036	AZ
+eichenried	Eichenried		48.277	11.782	2035	DE
+himeville	Himeville		-29.747	29.514	2033	ZA
+вишничево	Višnjićevo	Вишничево	44.967	19.290	2030	RS
+вишньичево	Višnjićevo	Вишньичево	44.967	19.290	2030	RS
+trinita d agultu e vignola	Trinità d'Agultu e Vignola		40.984	8.916	2026	IT
+egreville	Égreville		48.176	2.873	2020	FR
+dobrica	Dobrica		45.213	20.850	2006	RS
+взморье	Vzmorye	Взморье	54.696	20.236	1988	RU
+iscroni	Iscroni		45.378	23.342	1987	RO
+slemien	Ślemień		49.718	19.367	1977	PL
+morud	Morud		55.448	10.190	1972	DK
+dobrnja	Dobrnja		44.580	18.579	1966	BA
+creola	Creola		30.892	-88.040	1955	US
+pukou	Pukou		26.522	109.556	1950	CN
+codiverno	Codiverno		45.476	11.946	1948	IT
+kriel power station	Kriel Power Station		-26.275	29.172	1939	ZA
+la iruela	La Iruela		37.920	-2.997	1935	ES
+dobryatino	Dobryatino		55.505	41.319	1934	RU
+colonia agricola alvaro obregon	Colonia Agrícola Álvaro Obregón		19.228	-99.556	1922	MX
+շավարշավան	Koti	Շավարշավան	41.132	45.130	1922	AM
+klyachanovo	Klyachanovo		48.475	22.500	1905	UA
+zacualpan	Zacualpan		19.364	-103.823	1905	MX
+colonia agricola de ocotepec colonia san jose	Colonia Agrícola de Ocotepec (Colonia San José)		18.930	-98.544	1898	MX
+dobrooleksandrivka	Dobrooleksandrivka		46.337	30.488	1886	UA
+dobronin	Dobronín		49.478	15.650	1883	CZ
+mala dobron	Mala Dobron		48.438	22.357	1872	UA
+soars	Şoarş		45.929	24.929	1870	RO
+muros de nalon	Muros de Nalón		43.543	-6.103	1846	ES
+χαλκη	Chálki	Χάλκη	39.569	22.540	1837	GR
+la trinidad	La Trinidad		20.515	-99.963	1836	MX
+tezhuatepec	Tezhuatepec		19.812	-97.463	1829	MX
+dobresti	Dobreşti		44.967	25.133	1820	RO
+walkringen	Walkringen		46.949	7.620	1817	CH
+santa maria codifiume	Santa Maria Codifiume		44.664	11.651	1816	IT
+zhirovichi	Zhirovichi		53.013	25.344	1800	BY
+tocumbo	Tocumbo		19.703	-102.521	1799	MX
+verona walk	Verona Walk		26.084	-81.680	1782	US
+reeßum	Reeßum		53.132	9.206	1778	DE
+вишняковские дачи	Vishnyakovskiye Dachi	Вишняковские Дачи	55.765	38.133	1773	RU
+walkington	Walkington		53.819	-0.490	1769	GB
+عقدا	Aqda	عقدا	32.441	53.630	1754	IR
+rodnykivka	Rodnykivka		48.750	32.083	1752	UA
+lemu	Lemu		60.567	21.967	1738	FI
+dobrin	Dobrin		47.283	23.133	1736	RO
+קדרון	Qidron	קִדְרוֹן	31.814	34.797	1732	IL
+red lake	Red Lake		47.876	-95.017	1731	US
+dobre	Dobre		47.310	32.449	1727	UA
+南浦	Minamiura	南浦	33.723	131.647	1725	JP
+alp	Alp		42.373	1.887	1724	ES
+colonia agricola analco	Colonia Agrícola Analco		19.350	-99.475	1712	MX
+donji dobric	Donji Dobrić		44.612	19.331	1695	RS
+trinity	Trinity		17.300	-62.776	1692	KN
+саккырыр	Batagay-Alyta	Саккырыр	67.799	130.404	1666	RU
+nuevo centro de poblacion agricola el chacon	Nuevo Centro de Población Agrícola el Chacón		20.070	-98.739	1655	MX
+trinity bay north	Trinity Bay North		48.522	-53.071	1649	CA
+la trinite sur mer	La Trinité-sur-Mer		47.586	-3.030	1641	FR
+dobre	Dobre		52.321	21.679	1627	PL
+eich	Eich		47.151	8.167	1627	CH
+dobrusa	Dobrușa		44.626	24.208	1620	RO
+hahnheim	Hahnheim		49.861	8.237	1619	DE
+powers lake	Powers Lake		42.554	-88.295	1615	US
+la trinidad tianguismanalco	La Trinidad Tianguismanalco		18.894	-98.032	1613	MX
+murow	Murów		50.863	17.946	1577	PL
+naikuli	Naikuli		22.668	88.100	1564	IN
+rake	Rake		51.043	-0.858	1556	GB
+pewel slemienska	Pewel Ślemieńska		49.690	19.334	1555	PL
+κορυφη	Koryfí	Κορυφή	40.603	22.507	1552	GR
+walkern	Walkern		51.919	-0.128	1541	GB
+черная холуница	Chërnaya Kholunitsa	Черная Холуница	58.851	51.715	1539	RU
+شروين	Charouine	شروين	29.015	-0.264	1536	DZ
+moidieu	Moidieu		45.517	5.007	1532	FR
+montboucher sur jabron	Montboucher-sur-Jabron		44.550	4.802	1531	FR
+dobrynivtsi	Dobrynivtsi		48.483	26.020	1528	UA
+hahnichen	Hähnichen		51.365	14.861	1528	DE
+tring jonction	Tring-Jonction		46.273	-70.995	1526	CA
+poselok turisticheskogo pansionata klyazminskoe vodohranilische	Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"		55.995	37.672	1520	RU
+avoca	Avoca		41.477	-95.338	1504	US
+dobretu	Dobreţu		44.500	23.950	1502	RO
+zacualtipanito	Zacualtipanito		21.154	-98.799	1502	MX
+ugale	Ugāle		57.275	22.032	1500	LV
+rodney village	Rodney Village		39.132	-75.532	1487	US
+капитолевка	Kapytolivka	Капитолевка	49.194	37.348	1485	UA
+капитолівка	Kapytolivka	Капитолівка	49.194	37.348	1485	UA
+petrovac na moru	Petrovac na Moru		42.206	18.942	1485	ME
+genaro codina	Genaro Codina		22.487	-102.456	1479	MX
+qadimabad	Qadīmābād		36.181	49.974	1469	IR
+dobra	Dobra		51.917	18.616	1450	PL
+verkhnia vyznytsia	Verkhnia Vyznytsia		48.545	22.745	1440	UA
+trinita	Trinità		44.507	7.756	1421	IT
+trinwillershagen	Trinwillershagen		54.250	12.623	1418	DE
+вишневе	Vyshneve	Вишневе	45.807	29.774	1415	UA
+вишневое	Vyshneve	Вишнёвое	45.807	29.774	1415	UA
+caobas	Caobas		18.445	-89.105	1412	MX
+ojo de agua de la trinidad	Ojo de Agua de la Trinidad		20.393	-100.632	1408	MX
+red lake falls	Red Lake Falls		47.882	-96.274	1406	US
+усятское	Usyatskoye	Усятское	52.568	85.761	1400	RU
+aq bolagh e aqdagh	Āq Bolāgh-e Āqdāgh		35.612	48.442	1400	IR
+اق بلاغ	Āq Bolāgh-e Āqdāgh	آق بلاغ	35.612	48.442	1400	IR
+اق بلاغ اقداغ	Āq Bolāgh-e Āqdāgh	آق بلاغ آقداغ	35.612	48.442	1400	IR
+اق بلاغ اقداق	Āq Bolāgh-e Āqdāgh	آق بلاغ آقداق	35.612	48.442	1400	IR
+oued el himer	Oued el Himer		34.449	-1.901	1399	MA
+dobrotesti	Dobrotești		43.961	24.124	1392	RO
+sizanane	Sizanane		-26.114	29.409	1383	ZA
+trins	Trins		47.083	11.417	1383	AT
+dobric	Dobrić		44.702	19.579	1375	RS
+agrij	Agrij		47.067	23.099	1374	RO
+ほろかない	Horokanai	ほろかない	44.012	142.152	1370	JP
+ホロカナイ	Horokanai	ホロカナイ	44.012	142.152	1370	JP
+qeshlaq e charkhlu	Qeshlāq-e Charkhlū		35.801	49.801	1360	IR
+eichigt	Eichigt		50.350	12.167	1354	DE
+dobriv	Dobřív		49.716	13.687	1351	CZ
+вишневе	Vyshneve	Вишневе	49.997	32.631	1346	UA
+торунь	Torun	Торунь	48.673	23.602	1344	UA
+dobre	Dobre		51.692	24.784	1339	UA
+dobrejovice	Dobřejovice		49.982	14.578	1339	CZ
+san pietro di morubio	San Pietro di Morubio		45.242	11.227	1332	IT
+dobra	Dobra		47.495	22.828	1330	RO
+dobromerice	Dobroměřice		50.370	13.795	1329	CZ
+powells crossroads	Powells Crossroads		35.190	-85.486	1317	US
+la trinidad	La Trinidad		15.100	-87.200	1314	HN
+priziac priziac	Priziac ( Priziac )		48.060	-3.410	1310	FR
+dobrita	Dobrița		45.135	23.174	1295	RO
+trinita d agultu	Trinità d'Agultu		40.986	8.914	1287	IT
+dobriach	Döbriach		46.780	13.657	1285	AT
+χαλκιαδες	Chalkiádes	Χαλκιάδες	39.160	20.933	1284	GR
+pledeliac	Plédéliac		48.450	-2.389	1284	FR
+сухии лиман	Sukhyi Lyman	Сухий Лиман	46.392	30.646	1277	UA
+orsett	Orsett		51.512	0.368	1267	GB
+velka dobra	Velká Dobrá		50.110	14.070	1264	CZ
+codisotto	Codisotto		44.983	10.727	1262	IT
+eichberg	Eichberg		47.344	9.531	1260	CH
+gombe	Gömbe		36.553	29.669	1260	TR
+атоліна	Atolina	Атоліна	53.782	27.435	1253	BY
+zocoteaca de leon	Zocoteaca de León		16.638	-98.003	1237	MX
+dobrushino	Dobrushino		45.374	33.365	1213	UA
+dobron	Dobroń		51.639	19.245	1210	PL
+גמזו	Gimzo	גִּמְזוֹ	31.928	34.940	1206	IL
+avoca	Avoca		43.062	-82.691	1200	US
+dobrzyniewo duze	Dobrzyniewo Duże		53.200	23.011	1200	PL
+staryi dobrotvir	Staryi Dobrotvir		50.232	24.377	1200	UA
+il romito	Il Romito		43.649	10.645	1197	IT
+la trinidad chimalpa	La Trinidad Chimalpa		19.329	-98.245	1193	MX
+vikarbyn	Vikarbyn		60.917	15.017	1193	SE
+boyunlu	Boyunlu		38.228	40.985	1187	TR
+вишнов	Vyshniv	Вишнов	51.198	24.030	1187	UA
+вишнів	Vyshniv	Вишнів	51.198	24.030	1187	UA
+feuchy	Feuchy		50.294	2.843	1184	FR
+dobrepa	Dobrépa		6.209	-5.881	1179	CI
+dobrotinet	Dobrotinet		44.480	24.347	1177	RO
+lysovychi	Lysovychi		49.123	23.889	1170	UA
+avoca	Avoca		-37.090	143.474	1169	AU
+yengi kand e seyyedlar	Yengī Kand-e Seyyedlar		36.452	48.258	1168	IR
+trincheras	Trincheras		30.398	-111.531	1166	MX
+dobrodol	Dobrodol		45.861	16.097	1165	HR
+eichenbarleben	Eichenbarleben		52.167	11.401	1163	DE
+تلمبه قهرمانی	Jahādābād	تلمبه قهرمانی	28.870	52.477	1159	IR
+каинаш	Krasnoflotskoye	Кайна́ш	45.316	34.948	1143	UA
+lezignan la cebe	Lézignan-la-Cèbe		43.494	3.437	1138	FR
+ujmisht	Ujmisht		41.908	20.347	1136	AL
+вишневчик	Vyshnivchyk	Вишневчик	49.231	25.372	1134	UA
+вишнівчик	Vyshnivchyk	Вишнівчик	49.231	25.372	1134	UA
+walkertshofen	Walkertshofen		48.226	10.588	1120	DE
+aliabad e qeshlaq	‘Alīābād-e Qeshlāq		37.232	46.069	1118	IR
+centreville wareham trinity	Centreville-Wareham-Trinity		49.011	-53.889	1116	CA
+dobric	Dobric		47.247	24.128	1110	RO
+la trinidad	La Trinidad		19.961	-98.708	1110	MX
+کارون	Kārūn	کارون	27.685	52.633	1109	IR
+igney	Igney		48.274	6.397	1107	FR
+каинарджа	Kaynardzha	Кайнарджа	43.993	27.507	1107	BG
+каинаржа	Kaynardzha	Кайнаржа	43.993	27.507	1107	BG
+dobrik	Dobrik		48.013	23.901	1106	UA
+dobrivliany	Dobrivliany		49.441	23.567	1105	UA
+kokluce	Köklüce		37.469	37.621	1104	TR
+dobra	Dobra		45.769	23.642	1096	RO
+konan kekrekro	Konan-Kékrékro		6.967	-4.893	1088	CI
+kokluce	Köklüce		36.940	35.423	1088	TR
+завадка	Zavadka	Завадка	48.787	23.127	1087	UA
+muron	Muron		46.035	-0.829	1086	FR
+dobropillia	Dobropillia		48.421	37.049	1084	UA
+muhlen eichsen	Mühlen Eichsen		53.758	11.250	1083	DE
+zacualpa	Zacualpa		15.168	-92.627	1076	MX
+денневіц	Pryamobalka	Денневіц	45.891	29.302	1075	UA
+qeshlaq	Qeshlāq		30.563	53.023	1072	IR
+trinle	Trinlé		7.207	-7.617	1069	CI
+la trinidad	La Trinidad		20.563	-100.784	1065	MX
+تبرته	Tabarteh	تبرته	34.520	49.513	1064	IR
+dobropillia	Dobropillia		46.235	32.581	1062	UA
+yengi kand	Yengī Kand		37.289	46.154	1061	IR
+agris	Agriș		47.881	23.003	1058	RO
+la trinidad	La Trinidad		19.681	-99.172	1051	MX
+ဒလဘမ	Da La Ban	ဒလဘမ်း	16.944	96.360	1050	MM
+dobratice	Dobratice		49.660	18.492	1047	CZ
+redland	Redland		31.404	-94.721	1047	US
+capo rizzuto	Capo Rizzuto		38.904	17.099	1045	IT
+peroy les gombries	Péroy-les-Gombries		49.162	2.846	1042	FR
+koklo kouassikro	Koklo Kouassikro		7.380	-4.931	1034	CI
+کارویه	Kārūyeh	کارویه	32.499	51.479	1031	IR
+agries	Agrieș		47.400	24.135	1024	RO
+大河原	Ichiba	大河原	35.550	138.050	1023	JP
+dobrotu	Dobrotu		45.206	24.659	1021	RO
+dobridor	Dobridor		44.119	23.170	1020	RO
+agrisu mare	Agrișu Mare		46.272	21.756	1013	RO
+caobanal 1ra seccion mezcalapa	Caobanal 1ra. Sección (Mezcalapa)		17.649	-93.395	1009	MX
+mehmandar e sofla	Mehmāndār-e Soflá		37.058	46.123	1008	IR
+cenobio aguilar la trinidad	Cenobio Aguilar (La Trinidad)		17.405	-92.319	1006	MX
+red lick	Red Lick		33.465	-94.171	1006	US
+tacoignieres	Tacoignières		48.836	1.675	1003	FR
+сухии єланець	Sukhyi Yelanets	Сухий Єланець	47.370	31.987	1002	UA
+вишневка	Vishnyovka	Вишнёвка	45.960	33.953	995	UA
+вишнівка	Vishnyovka	Вишнівка	45.960	33.953	995	UA
+dobrovnik	Dobrovnik		46.651	16.352	972	SI
+valle agricola	Valle Agricola		41.425	14.256	971	IT
+dobra	Dobra		53.488	14.386	950	PL
+trinidad zaachila	Trinidad Zaachila		16.921	-96.764	934	MX
+walker	Walker		47.101	-94.587	928	US
+dobrova	Dobrova		46.046	14.392	921	SI
+korgen	Korgen		66.077	13.822	878	NO
+тешии	Krayneye	Теши́й	45.230	33.832	875	UA
+moruzzo	Moruzzo		46.120	13.124	864	IT
+ignesti	Igneşti		46.400	22.167	809	RO
+muros	Muros		40.679	8.618	781	IT
+muromskoye	Muromskoye		45.091	34.849	755	UA
+zacualpan	Zacualpan		20.433	-98.348	633	MX
+sotillo de la ribera	Sotillo de la Ribera		41.777	-3.825	602	ES
+gombito	Gombito		45.262	9.729	578	IT
+dobrna	Dobrna		46.337	15.226	548	SI
+san martino d agri	San Martino d'Agri		40.239	16.052	542	IT
+zettling	Zettling		46.952	15.434	504	AT
+graja de iniesta	Graja de Iniesta		39.517	-1.667	444	ES
+eichberg	Eichberg		47.382	15.974	420	AT
+eichenberg	Eichenberg		47.533	9.783	410	AT
+redlham	Redlham		48.024	13.747	349	AT
+dobrovo	Dobrovo		45.997	13.527	334	SI
+eichfeld	Eichfeld		46.725	15.768	327	AT
+jakubowice murowane	Jakubowice Murowane		51.270	22.634	259	PL
+eichgraben	Eichgraben		48.172	15.984	251	AT
+sotillo del rincon	Sotillo del Rincón		41.932	-2.603	239	ES
+trinidad	Trinidad		-7.349	-79.030	233	PE
+sotillo de las palomas	Sotillo de las Palomas		40.104	-4.827	215	ES
+castillejo de iniesta	Castillejo de Iniesta		39.533	-1.767	194	ES
+gressoney la trinite	Gressoney-La-Trinitè		45.830	7.823	164	IT
+la trinidad	La Trinidad		7.916	-80.704	123	PA
+dobrinj	Dobrinj		45.130	14.604	89	HR
+famorca	Famorca		38.731	-0.247	61	ES
+irueste	Irueste		40.612	-2.891	61	ES
+muro de aguas	Muro de Aguas		42.134	-2.112	59	ES
+iruelos	Iruelos		41.141	-6.328	54	ES
+sotillo	Sotillo		41.258	-3.637	38	ES
+muro en cameros	Muro en Cameros		42.225	-2.530	34	ES
+iniestola	Iniéstola		40.994	-2.371	16	ES

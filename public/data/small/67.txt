@@ -1,0 +1,707 @@
+ATWN-SMALL	1	103
+abala	Abala		14.937	3.434	14979	NE
+svirsk	Svirsk		53.091	103.343	14717	RU
+inverurie	Inverurie		57.284	-2.377	14660	GB
+bishops cleeve	Bishops Cleeve		51.947	-2.063	14231	GB
+sobradinho	Sobradinho		-29.421	-53.029	14226	BR
+samora correia	Samora Correia		38.937	-8.872	14154	PT
+governador eugenio barros	Governador Eugênio Barros		-5.323	-44.247	13930	BR
+окуловка	Okulovka	Окуловка	58.408	33.289	13852	RU
+corralejo	Corralejo		28.731	-13.867	13618	ES
+abalak	Abalak		58.129	68.594	13555	RU
+toboso	Toboso		10.714	123.516	13006	PH
+m dhilla	M’dhilla		34.251	8.747	12814	TN
+خلیل اباد	Khalīlābād	خلیل آباد	35.254	58.286	12751	IR
+el sobrante	El Sobrante		37.977	-122.295	12669	US
+saint orens de gameville	Saint-Orens-de-Gameville		43.552	1.534	12576	FR
+mettingen	Mettingen		52.317	7.782	12532	DE
+bishnupur	Bishnupur		24.628	93.762	12167	IN
+sobrado	Sobrado		-9.296	-40.819	12155	BR
+inverell	Inverell		-29.774	151.112	12057	AU
+mettet	Mettet		50.321	4.662	12014	BE
+каримське	Karymskoye	Каримське	51.627	114.337	11901	RU
+bishnah	Bishnāh		32.611	74.856	11645	IN
+helston	Helston		50.103	-5.270	11611	GB
+los corrales de buelna	Los Corrales de Buelna		43.264	-4.073	11519	ES
+corriverton	Corriverton		5.933	-57.149	11488	GY
+bishrampur	Bishrampur		23.190	83.005	11367	IN
+calbe	Calbe		51.907	11.775	11322	DE
+macusani	Macusani		-14.083	-70.433	11242	PE
+kimamba	Kimamba		-6.783	37.133	11235	TZ
+sobreda	Sobreda		38.650	-9.190	11146	PT
+вытегра	Vytegra	Вытегра	61.006	36.448	11099	RU
+fuensalida	Fuensalida		40.053	-4.207	10967	ES
+eugenopolis	Eugenópolis		-21.099	-42.187	10801	BR
+fuente palmera	Fuente Palmera		37.705	-5.100	10788	ES
+bagli	Bāgli		22.641	76.349	10764	IN
+kuhbanan	Kūhbanān		31.410	56.283	10761	IR
+darb e behesht	Darb-e Behesht		29.236	57.332	10670	IR
+shapur jan	Shāpūr Jān		29.532	52.467	10280	IR
+le locle	Le Locle		47.056	6.749	10216	CH
+kimana	Kimana		-2.799	37.537	10116	KE
+wielki kack	Wielki Kack		54.468	18.488	10012	PL
+zapadnaya dvina	Zapadnaya Dvina		56.259	32.075	9962	RU
+corral de bustos	Corral de Bustos		-33.284	-62.186	9882	AR
+halwara	Halwāra		30.725	75.643	9761	IN
+bishunpur hakimabad	Bishunpur Hakīmābād		25.845	85.843	9653	IN
+рудня	Rudnya	Рудня	54.947	31.092	9615	RU
+шелковская	Shelkovskaya	Шелковская	43.508	46.336	9602	RU
+шелковски	Shelkovskaya	Шелковски	43.508	46.336	9602	RU
+шелковська	Shelkovskaya	Шелковська	43.508	46.336	9602	RU
+mettuppalaiyam	Mettuppālaiyam		11.168	78.449	9587	IN
+fuente alamo de murcia	Fuente-Álamo de Murcia		37.724	-1.170	9500	ES
+坊所	Bōjo	坊所	33.320	130.422	9286	JP
+بهاباد	Bahābād	بهاباد	31.873	56.023	9232	IR
+mettuppalaiyam	Mettuppālaiyam		11.450	77.568	9109	IN
+rutana	Rutana		-3.928	29.992	9075	BI
+hunenberg	Hünenberg		47.175	8.425	9032	CH
+sokilnyky	Sokilnyky		49.782	23.982	9021	UA
+emiliano zapata	Emiliano Zapata		19.654	-98.544	8722	MX
+corridonia	Corridonia		43.247	13.507	8626	IT
+helsinge	Helsinge		56.023	12.198	8616	DK
+corrales	Corrales		35.238	-106.607	8502	US
+inverigo	Inverigo		45.738	9.218	8475	IT
+буштино	Bushtyno	Буштино	48.047	23.486	8444	UA
+буштына	Bushtyno	Буштына	48.047	23.486	8444	UA
+буштыно	Bushtyno	Буштыно	48.047	23.486	8444	UA
+le lorrain	Le Lorrain		14.833	-61.056	8341	MQ
+topanga	Topanga		34.094	-118.601	8289	US
+lorgues	Lorgues		43.493	6.362	8237	FR
+sobrado	Sobrado		-7.145	-35.236	8236	BR
+colonia emiliano zapata	Colonia Emiliano Zapata		28.371	-105.612	8161	MX
+flushing	Flushing		43.063	-83.851	8086	US
+рудня	Rudnya	Рудня	50.806	44.556	8062	RU
+odongk	Ŏdŏngk		11.823	104.744	8000	KH
+caqueza	Cáqueza		4.406	-73.947	7958	CO
+kahf nssar	Kahf Nssar		32.914	-5.959	7821	MA
+kurpania	Kurpania		23.792	85.932	7789	IN
+中桥	Zhongqiao	中桥	29.328	107.304	7668	CN
+inverness	Inverness		42.118	-88.096	7583	US
+buctzotz	Buctzotz		21.202	-88.794	7515	MX
+bishunpur urf maharajganj	Bishunpur Urf Mahārājganj		26.259	83.116	7499	IN
+рудно	Rudne	Рудно	49.833	23.900	7350	UA
+fuentes de andalucia	Fuentes de Andalucía		37.464	-5.346	7344	ES
+inveruno	Inveruno		45.514	8.850	7342	IT
+emiliano zapata santo domingo	Emiliano Zapata (Santo Domingo)		19.580	-99.788	7331	MX
+titchfield	Titchfield		50.851	-1.237	7280	GB
+napili honokowai	Napili-Honokowai		20.975	-156.678	7261	US
+macurure	Macururé		-9.168	-39.057	7256	BR
+inverness	Inverness		28.836	-82.330	7233	US
+eugendorf	Eugendorf		47.868	13.126	7175	AT
+панино	Panino	Панино	51.654	40.131	7164	RU
+tobol	Tobol		52.694	62.591	7155	KZ
+west vero corridor	West Vero Corridor		27.638	-80.486	7138	US
+malemort sur correze	Malemort-sur-Corrèze		45.171	1.564	7124	FR
+ben qarrich	Ben Qarrich		35.511	-5.420	7021	MA
+los corralitos	Los Corralitos		-32.901	-68.698	6928	AR
+جناح	Jenāḩ	جناح	27.020	54.284	6910	IR
+چاله	Jenāḩ	چالِه	27.020	54.284	6910	IR
+jonuta	Jonuta		18.090	-92.138	6899	MX
+хаандыга	Khandyga	Хаандыга	62.653	135.566	6796	RU
+vinnytski khutory	Vinnytski Khutory		49.207	28.555	6770	UA
+团山堡	Xiaolin	团山堡	29.788	105.852	6753	CN
+fuente del maestre	Fuente del Maestre		38.527	-6.448	6748	ES
+sobrado	Sobrado		41.210	-8.455	6703	PT
+тогыл	Tughyl	Тогыл	47.725	84.206	6696	KZ
+baglo	Baglo		6.372	-7.144	6607	CI
+brosteni	Broşteni		47.233	25.700	6578	RO
+west fens	West Fens		42.343	-71.098	6548	US
+inverness highlands south	Inverness Highlands South		28.801	-82.337	6542	US
+shahrak e pabedana	Shahrak-e Pābedānā		31.134	56.398	6503	IR
+macultepec	Macultepec		18.143	-92.860	6485	MX
+курумоч	Kurumoch	Курумоч	53.490	50.037	6443	RU
+河原	Kawahara	河原	32.807	130.897	6426	JP
+corry	Corry		41.920	-79.640	6420	US
+saint honore	Saint-Honoré		48.533	-71.082	6376	CA
+浅川	Asakawa	浅川	37.083	140.414	6315	JP
+浅川町	Asakawa	浅川町	37.083	140.414	6315	JP
+bishops waltham	Bishops Waltham		50.956	-1.215	6275	GB
+pabean	Pabean		-8.650	115.239	6212	ID
+emiliano zapata	Emiliano Zapata		25.910	-100.281	6174	MX
+corrego fundo	Córrego Fundo		-20.449	-45.555	6133	BR
+אל בוקיעה	Buqei‘a	אל-בוקיעה	32.978	35.334	6114	IL
+פקיעין	Buqei‘a	פְּקִיעִין	32.978	35.334	6114	IL
+suncho corral	Suncho Corral		-27.932	-63.430	6087	AR
+洛大	Luoda	洛大	33.986	103.981	6078	CN
+zapatoca	Zapatoca		6.815	-73.268	6052	CO
+passo do sobrado	Passo do Sobrado		-29.748	-52.275	6025	BR
+bojano	Bojano		41.485	14.471	6014	IT
+jilma	Jilma		35.273	9.424	5887	TN
+helsa	Helsa		51.260	9.689	5882	DE
+курумкан	Kurumkan	Курумкан	54.321	110.307	5848	RU
+sobrance	Sobrance		48.745	22.181	5848	SK
+tobong	Tobong		3.291	106.291	5828	ID
+yrozon	Yrozon		6.840	-7.219	5813	CI
+望尧	Wangyao	望尧	22.906	115.699	5800	CN
+emiliano zapata	Emiliano Zapata		30.754	-116.003	5756	MX
+corral de almaguer	Corral de Almaguer		39.760	-3.165	5743	ES
+wilnis	Wilnis		52.197	4.897	5715	NL
+kazlu ruda	Kazlų Rūda		54.749	23.490	5666	LT
+broseley	Broseley		52.613	-2.483	5644	GB
+eltmann	Eltmann		49.971	10.667	5614	DE
+macuco	Macuco		-21.984	-42.253	5601	BR
+рудничныи	Rudnichnyy	Рудничный	59.617	52.470	5555	RU
+rironi	Rironi		-1.151	36.636	5544	KE
+fuente el saz	Fuente el Saz		40.632	-3.511	5524	ES
+梅窝	Mui Wo Kau Tsuen	梅窝	22.269	113.986	5485	HK
+broshniv osada	Broshniv-Osada		48.998	24.194	5482	UA
+fuente obejuna	Fuente Obejuna		38.267	-5.417	5451	ES
+bishkul	Bishkul		54.778	69.100	5423	KZ
+aceuchal	Aceuchal		38.646	-6.486	5408	ES
+сарс	Sars	Сарс	56.550	57.137	5404	RU
+htein hnit pin	Htein Hnit Pin		16.967	95.991	5383	MM
+san sebastian xolalpa	San Sebastián Xolalpa		19.683	-98.837	5383	MX
+thyez	Thyez		46.082	6.538	5383	FR
+lelouma	Lélouma		11.424	-12.682	5337	GN
+le loroux bottereau	Le Loroux-Bottereau		47.238	-1.350	5326	FR
+لاريم	Lārīm	لاريم	36.719	52.938	5300	IR
+hono	Hönö		57.690	11.650	5293	SE
+inverloch	Inverloch		-38.627	145.723	5257	AU
+inverkeithing	Inverkeithing		56.033	-3.396	5220	GB
+khutir mykhaylivskyi	Khutir-Mykhaylivskyi		52.048	33.945	5220	UA
+mettamalai	Mettamalai		9.396	77.895	5175	IN
+helsby	Helsby		53.274	-2.769	5166	GB
+sobralia	Sobrália		-19.235	-42.098	5137	BR
+zapata	Zapata		26.907	-99.271	5089	US
+corral	Corral		-39.887	-73.431	5084	CL
+topa	Topa		23.736	85.473	5028	IN
+corrego grande	Corrego Grande		-27.601	-48.506	5000	BR
+calberlah	Calberlah		52.421	10.623	4987	DE
+crivitz	Crivitz		53.574	11.651	4970	DE
+behebou	Béhébou		6.317	-7.420	4967	CI
+fuente de cantos	Fuente de Cantos		38.250	-6.300	4952	ES
+honorio serpa	Honório Serpa		-26.141	-52.387	4941	BR
+ovlaok	Ovlaok		11.568	104.753	4919	KH
+mosoriot	Mosoriot		0.321	35.176	4916	KE
+gerlafingen	Gerlafingen		47.171	7.572	4864	CH
+bishungarh	Bishungarh		24.015	85.755	4847	IN
+srifa	Srîfa		33.281	35.396	4750	LB
+keswick	Keswick		54.599	-3.133	4658	GB
+bishopton	Bishopton		55.910	-4.506	4640	GB
+ribeirao corrente	Ribeirão Corrente		-20.457	-47.590	4608	BR
+wouw	Wouw		51.522	4.390	4600	NL
+буялик	Buialyk	Буялик	46.911	30.720	4595	UA
+буялык	Buialyk	Буялык	46.911	30.720	4595	UA
+orlea	Orlea		43.750	24.383	4591	RO
+utevka	Utevka		52.904	50.950	4556	RU
+za bougrine	Za Bougrine		33.855	-4.488	4490	MA
+villa emiliano zapata	Villa Emiliano Zapata		19.364	-96.658	4469	MX
+sobralinho	Sobralinho		38.917	-9.027	4453	PT
+mosoc cancha	Mosoc Cancha		-14.285	-71.088	4450	PE
+рудногорск	Rudnogorsk	Рудногорск	57.264	103.752	4441	RU
+stadecken elsheim	Stadecken-Elsheim		49.912	8.125	4438	DE
+bojaca	Bojacá		4.732	-74.341	4399	CO
+metten	Metten		48.855	12.916	4335	DE
+zabolottya	Zabolottya		51.630	24.253	4333	UA
+bretteville sur odon	Bretteville-sur-Odon		49.166	-0.417	4320	FR
+pabellon de hidalgo	Pabellón de Hidalgo		22.177	-102.340	4316	MX
+рудничныи	Rudnichnyy	Рудничный	56.085	86.250	4308	RU
+corrego do bom jesus	Córrego do Bom Jesus		-22.630	-46.020	4272	BR
+la fuente	La Fuente		20.552	-100.036	4272	MX
+mosoaia	Moşoaia		44.817	24.767	4267	RO
+sobreira	Sobreira		41.524	-7.802	4219	PT
+myrnyi	Myrnyi		45.308	33.035	4209	UA
+fensmark	Fensmark		55.279	11.804	4203	DK
+рудничныи	Rudnichnyy	Рудничный	59.701	60.288	4201	RU
+сыртыч	Syrtych	Сыртыч	41.834	48.229	4185	RU
+скала падзільска	Skala-Podilska	Скала-Падзільска	48.850	26.201	4174	UA
+fuentes de ebro	Fuentes de Ebro		41.513	-0.632	4150	ES
+کشاور	Keshāvarz	کشاور	36.836	46.356	4138	IR
+metter	Metter		32.397	-82.060	4111	US
+prao	Prao		15.924	107.648	4075	VN
+tobosi	Tobosi		9.838	-83.984	4060	CR
+سيناون	Sīnāwin	سيناون	31.026	10.602	4059	LY
+مال خلیفه	Māl Khalīfeh	مال خلیفه	31.291	51.260	4024	IR
+zabolotiv	Zabolotiv		48.467	25.285	3998	UA
+kuhbach	Kühbach		48.491	11.187	3997	DE
+los corrales	Los Corrales		37.099	-4.984	3958	ES
+fuente vaqueros	Fuente Vaqueros		37.220	-3.783	3955	ES
+kimaya	Kimaya		8.565	124.840	3944	PH
+invergordon	Invergordon		57.689	-4.167	3930	GB
+ποταμος	Potamós	Ποταμός	39.624	19.878	3840	GR
+mosocho	Mosocho		-0.589	34.734	3824	KE
+bishop	Bishop		37.364	-118.395	3806	US
+mosoc llacta	Mosoc Llacta		-14.120	-71.473	3802	PE
+minas de corrales	Minas de Corrales		-31.574	-55.471	3788	UY
+wickham bishops	Wickham Bishops		51.778	0.668	3788	GB
+osno lubuskie	Ośno Lubuskie		52.454	14.875	3730	PL
+san eugenio	San Eugenio		16.360	120.357	3719	PH
+broska	Broska		45.369	28.788	3704	UA
+emiliano zapata	Emiliano Zapata		19.992	-102.614	3687	MX
+bishopston	Bishopston		51.578	-4.048	3647	GB
+кизема	Kizema	Кизема	61.113	44.830	3644	RU
+kehrsatz	Kehrsatz		46.910	7.471	3636	CH
+силикатни	Silikatnyy	Силикатни	53.990	48.327	3614	RU
+силикатныи	Silikatnyy	Силикатный	53.990	48.327	3614	RU
+fuente de oro	Fuente de Oro		3.463	-73.622	3609	CO
+dona eugenia	Dona Eugénia		0.140	6.611	3605	ST
+мыкулынці	Mykulyntsi	Мыкулынці	49.392	25.607	3604	UA
+एन वनलईफई	North Vanlaiphai	एन्. वन्लईफई	23.132	93.065	3602	IN
+kimanuit	Kimanuit		7.760	124.725	3590	PH
+bucium orlea	Bucium-Orlea		45.583	22.967	3485	RO
+vomp	Vomp		47.333	11.683	3477	AT
+блызнюкы	Blyzniuky	Блызнюкы	48.856	36.554	3467	UA
+орто халыма	Srednekolymsk	Орто Халыма	67.456	153.704	3459	RU
+fuente el fresno	Fuente el Fresno		39.228	-3.775	3454	ES
+broscauti	Broscăuţi		47.950	26.450	3430	RO
+zabok	Zabok		46.026	15.904	3408	HR
+sobral de monte agraco	Sobral de Monte Agraço		39.020	-9.151	3406	PT
+куруксаи	Quruqsoy	Куруксай	40.576	69.380	3400	TJ
+massanzago ca baglioni san dono	Massanzago-Ca' Baglioni-San Dono		45.556	12.007	3397	IT
+invermere	Invermere		50.517	-116.035	3391	CA
+quartier d orleans	Quartier d’Orléans		18.069	-63.035	3385	MF
+tha khut pin	Tha Khut Pin		16.606	96.229	3384	MM
+orlesti	Orleşti		44.800	24.217	3372	RO
+ratesti	Răteşti		44.733	25.133	3368	RO
+emiliano zapata	Emiliano Zapata		16.172	-94.064	3353	MX
+sulfeld	Sülfeld		53.801	10.231	3349	DE
+corral nuevo	Corral Nuevo		18.115	-95.115	3335	MX
+shapu	Shapu		22.781	113.825	3321	CN
+zabolotovka	Zabolotovka		50.278	39.314	3308	RU
+mettenheim	Mettenheim		48.267	12.467	3307	DE
+ajo	Ajo		32.372	-112.861	3304	US
+আরকই	Arki	আরকাই	31.152	76.967	3293	IN
+crivina	Crivina		45.583	25.983	3289	RO
+mettlach	Mettlach		49.495	6.586	3279	DE
+bishopville	Bishopville		34.218	-80.248	3274	US
+bishopthorpe	Bishopthorpe		53.919	-1.099	3237	GB
+fuensanta de martos	Fuensanta de Martos		37.648	-3.908	3231	ES
+oskil	Oskil		49.177	37.424	3217	UA
+colonia emiliano zapata	Colonia Emiliano Zapata		19.391	-99.525	3213	MX
+mugma	Mugma		23.770	86.727	3195	IN
+tea tree gully	Tea Tree Gully		-34.817	138.733	3188	AU
+corral de barrancos	Corral de Barrancos		21.950	-102.332	3158	MX
+bishop	Bishop		27.586	-97.799	3150	US
+wesselburen	Wesselburen		54.212	8.924	3146	DE
+دیزج خلیل	Dīzaj Khalīl	دیزج خلیل	38.152	45.727	3137	IR
+macungie	Macungie		40.516	-75.555	3134	US
+كفرصغير	Kafr Şaghīr	كفرصغير	36.293	37.256	3130	SY
+corral falso	Corral Falso		18.245	-100.560	3123	MX
+bean station	Bean Station		36.344	-83.284	3104	US
+valea danului	Valea Danului		45.183	24.650	3089	RO
+bishop s falls	Bishop's Falls		49.017	-55.481	3082	CA
+toboy	Toboy		16.027	120.637	3082	PH
+dolni bojanovice	Dolní Bojanovice		48.859	17.029	3076	CZ
+inverkip	Inverkip		55.908	-4.871	3060	GB
+fraccionamiento las fuentes	Fraccionamiento las Fuentes		19.496	-96.886	3039	MX
+aunay sur odon	Aunay-sur-Odon		49.020	-0.632	3038	FR
+ходзь	Khodz’	Ходзь	44.510	40.714	3028	RU
+brosteni	Broşteni		44.761	22.979	3017	RO
+emiliano zapata	Emiliano Zapata		22.106	-102.300	2995	MX
+bojanowo	Bojanowo		51.707	16.748	2960	PL
+corrego danta	Córrego Danta		-19.824	-45.904	2960	BR
+corropoli	Corropoli		42.827	13.835	2953	IT
+myrne	Myrne		46.950	35.441	2944	UA
+calbiga	Calbiga		11.625	125.016	2920	PH
+fuentezuelas	Fuentezuelas		20.556	-99.982	2895	MX
+lubuagan	Lubuagan		17.355	121.175	2893	PH
+corrego novo	Córrego Novo		-19.832	-42.396	2875	BR
+ko ʻolina honokai hale	Ko ʻOlina-Honokai Hale		21.337	-158.117	2871	US
+villa emiliano zapata	Villa Emiliano Zapata		20.166	-102.992	2869	MX
+myrne	Myrne		46.718	35.264	2859	UA
+emiliano zapata	Emiliano Zapata		19.559	-97.917	2843	MX
+fuenmayor	Fuenmayor		42.467	-2.562	2827	ES
+pohenegamook	Pohénégamook		47.463	-69.227	2770	CA
+ab ali	Āb‘alī		35.763	51.965	2758	IR
+oludeniz	Ölüdeniz		36.567	29.145	2748	TR
+crivat	Crivăț		44.193	26.438	2747	RO
+фирово	Firovo	Фирово	57.481	33.702	2746	RU
+fuente alamo	Fuente-Álamo		38.693	-1.432	2746	ES
+tlokh	Tlokh		42.672	46.468	2739	RU
+kehra	Kehra		59.336	25.321	2694	EE
+fuentes de leon	Fuentes de León		38.069	-6.539	2652	ES
+fenstanton	Fenstanton		52.299	-0.067	2639	GB
+emiliano zapata	Emiliano Zapata		17.995	-92.963	2633	MX
+eugenio de castro	Eugênio de Castro		-28.526	-54.149	2633	BR
+macuilxochitl de artigas carranza	Macuilxóchitl de Artigas Carranza		17.016	-96.540	2633	MX
+elmvale acres	Elmvale Acres		45.397	-75.632	2627	CA
+عزموط	‘Azmūţ	عزموط	32.223	35.310	2622	PS
+west bishop	West Bishop		37.361	-118.455	2607	US
+villanueva de la fuente	Villanueva de la Fuente		38.695	-2.696	2602	ES
+correzzana	Correzzana		45.667	9.308	2595	IT
+abala	Abala		-3.360	15.476	2584	CG
+silz	Silz		47.267	10.933	2584	AT
+рудныи	Rudnyy	Рудный	44.278	134.962	2567	RU
+dohiriguekaha	Dohiriguékaha		9.464	-5.403	2516	CI
+stari broskivtsi	Stari Broskivtsi		48.239	25.747	2503	UA
+zaborze	Zaborze		50.022	19.241	2489	PL
+mosorin	Mošorin		45.302	20.169	2483	RS
+nezobly	Nézobly		6.600	-8.473	2477	CI
+cecil bishop	Cecil-Bishop		40.318	-80.193	2476	US
+مال خليفه	Māl-e Khalīfeh	مال خليفه	29.598	50.497	2463	IR
+colonia emiliano zapata ejido de tenancingo	Colonia Emiliano Zapata Ejido de Tenancingo		18.954	-99.559	2461	MX
+corrego do ouro	Córrego do Ouro		-16.294	-50.548	2454	BR
+myrne	Myrne		46.468	30.371	2443	UA
+shapleigh	Shapleigh		43.541	-70.848	2418	US
+幌延	Horonobe	幌延	45.017	141.851	2415	JP
+幌延町	Horonobe	幌延町	45.017	141.851	2415	JP
+okushiri	Okushiri		42.172	139.512	2410	JP
+general eugenio a garay	General Eugenio A. Garay		-20.517	-62.133	2409	PY
+haw river	Haw River		36.092	-79.364	2402	US
+inverness highlands north	Inverness Highlands North		28.864	-82.377	2401	US
+δελφοι	Delphi	Δελφοί	38.479	22.494	2373	GR
+mihla	Mihla		51.076	10.332	2353	DE
+mosonszentmiklos	Mosonszentmiklós		47.728	17.428	2339	HU
+рудная пристань	Rudnaya Pristan’	Рудная Пристань	44.358	135.811	2332	RU
+sobrado	Sobrado		43.039	-8.028	2327	ES
+corralitos	Corralitos		36.989	-121.806	2326	US
+elmvale	Elmvale		44.583	-79.866	2314	CA
+inverbervie	Inverbervie		56.845	-2.280	2310	GB
+corral del risco punta de mita	Corral del Risco (Punta de Mita)		20.774	-105.517	2304	MX
+схидныця	Skhidnytsia	Схидныця	49.224	23.352	2259	UA
+honoka a	Honoka‘a		20.079	-155.467	2258	US
+a ting	A Ting		15.986	107.827	2243	VN
+corrooy	Corrooy		16.796	120.445	2233	PH
+le louroux beconnais	Le Louroux Béconnais		47.521	-0.886	2225	FR
+merkaz shapira	Merkaz Shapira		31.699	34.709	2210	IL
+bishopsteignton	Bishopsteignton		50.552	-3.539	2209	GB
+emiliano zapata san jose bata	Emiliano Zapata (San José Bata)		19.911	-99.007	2207	MX
+santa maria macua	Santa María Macua		20.136	-99.476	2197	MX
+scuol	Scuol		46.797	10.298	2184	CH
+боичиновци	Boychinovtsi	Бойчиновци	43.471	23.335	2181	BG
+боичиновцы	Boychinovtsi	Бойчиновцы	43.471	23.335	2181	BG
+el toboso	El Toboso		39.513	-2.997	2156	ES
+brosteni	Broşteni		45.750	27.033	2152	RO
+uptar	Uptar		59.900	150.873	2144	RU
+darb e gonbad	Darb-e Gonbad		33.689	47.151	2131	IR
+orleans	Orleans		38.662	-86.452	2129	US
+lelow	Lelów		50.683	19.626	2127	PL
+μουζακι	Mouzáki	Μουζάκι	39.430	21.664	2127	GR
+μουζακιον	Mouzáki	Μουζάκιον	39.430	21.664	2127	GR
+unidad habitacional antonio osorio de leon bojay	Unidad Habitacional Antonio Osorio de León (Bojay)		20.044	-99.245	2119	MX
+lauli i	Lauli’i		-13.864	-171.704	2109	WS
+bojano	Bojano		54.471	18.384	2100	PL
+fuente de piedra	Fuente de Piedra		37.135	-4.730	2095	ES
+macieira de rates	Macieira de Rates		41.441	-8.634	2083	PT
+wessobrunn	Wessobrunn		47.874	11.025	2076	DE
+emiliano zapata	Emiliano Zapata		23.716	-103.194	2055	MX
+emiliano zapata	Emiliano Zapata		24.443	-103.889	2050	MX
+wessem	Wessem		51.160	5.881	2050	NL
+myrnopillia	Myrnopillia		46.058	29.393	2043	UA
+တကက	Taik Gyi	တိုက်ကြီး	16.454	95.905	2043	MM
+bishops lydeard	Bishops Lydeard		51.059	-3.188	2040	GB
+corral de piedras de arriba	Corral de Piedras de Arriba		20.977	-100.594	2037	MX
+santa eugenia de berga	Santa Eugènia de Berga		41.900	2.283	2035	ES
+le longeron	Le Longeron		47.018	-1.058	2004	FR
+atins	Atins		-2.570	-42.742	2000	BR
+gon ba	Gon’ba		53.417	83.575	2000	RU
+sierra de fuentes	Sierra de Fuentes		39.440	-6.272	1996	ES
+opytne	Opytne		48.556	38.017	1983	UA
+emiliano zapata	Emiliano Zapata		20.548	-97.525	1965	MX
+ازمناباد	Āzmanābād	آزمناباد	27.252	60.939	1959	IR
+velykyi khutir	Velykyi Khutir		49.857	32.100	1948	UA
+fuentealbilla	Fuentealbilla		39.267	-1.550	1942	ES
+fuenlabrada de los montes	Fuenlabrada de los Montes		39.133	-4.935	1929	ES
+orencik	Örencik		37.213	38.898	1924	TR
+mettray	Mettray		47.453	0.649	1914	FR
+corroy le grand	Corroy-le-Grand		50.663	4.674	1908	BE
+wesson	Wesson		31.701	-90.398	1908	US
+fuencaliente de la palma	Fuencaliente de la Palma		28.492	-17.845	1894	ES
+bishop s castle	Bishop's Castle		52.492	-3.002	1893	GB
+topalu	Topalu		44.544	28.046	1891	RO
+abala	Abalá		20.648	-89.681	1890	MX
+colonia emiliano zapata san juan zitacuaro	Colonia Emiliano Zapata (San Juan Zitácuaro)		19.448	-100.306	1887	MX
+myrne	Myrne		46.250	33.466	1880	UA
+fuentesauco	Fuentesaúco		41.230	-5.497	1879	ES
+gonbadli	Gonbadlī		36.385	60.860	1877	IR
+corralito	Corralito		-32.024	-64.192	1873	AR
+ripa teatina	Ripa Teatina		42.366	14.244	1867	IT
+sobradelo	Sobradelo		42.583	-8.783	1856	ES
+cropwell bishop	Cropwell Bishop		52.915	-0.985	1853	GB
+augier	Augier		13.763	-60.979	1850	LC
+topallı	Topallı		37.035	30.810	1847	TR
+emiliano zapata	Emiliano Zapata		23.573	-103.301	1832	MX
+emiliano zapata el ranchito	Emiliano Zapata (El Ranchito)		19.244	-104.719	1831	MX
+mosorrofa	Mosorrofa		38.095	15.713	1830	IT
+vespasiano correa	Vespasiano Corrêa		-29.067	-51.859	1818	BR
+orleat	Orléat		45.861	3.421	1814	FR
+алышыука	Olyshivka	Алышыўка	51.219	31.336	1794	UA
+estacion corral	Estación Corral		27.629	-109.966	1788	MX
+nehalim	Neẖalim		32.060	34.913	1788	IL
+shahrak e beheshti	Shahrak-e Beheshtī		37.164	54.968	1778	IR
+invergowrie	Invergowrie		56.461	-3.062	1770	GB
+dasbiyo	Dasbiyo		11.253	42.799	1750	DJ
+orleix	Orleix		43.279	0.120	1750	FR
+corralero	Corralero		16.238	-98.189	1735	MX
+курулу кенеге	Veresayevo	Курулу́-Кенеге́	45.306	33.500	1708	UA
+μουζακι	Mouzaki	Μουζάκι	37.736	20.823	1702	GR
+emiliano zapata	Emiliano Zapata		21.365	-104.914	1697	MX
+великии буялик	Velykyi Buialyk	Великий Буялик	46.939	30.650	1694	UA
+bojanowo stare	Bojanowo Stare		51.993	16.584	1692	PL
+teaticket	Teaticket		41.565	-70.596	1692	US
+corrubbio	Corrubbio		45.487	10.904	1685	IT
+orentano	Orentano		43.779	10.659	1676	IT
+fuentiduena de tajo	Fuentidueña de Tajo		40.116	-3.157	1673	ES
+colonia emiliano zapata	Colonia Emiliano Zapata		21.829	-105.220	1657	MX
+elshout	Elshout		51.701	5.142	1655	NL
+keswick ridge	Keswick Ridge		46.000	-66.882	1652	CA
+каринское	Karinskoye	Каринское	55.710	36.689	1643	RU
+myrne	Myrne		47.426	37.734	1631	UA
+inverness	Inverness		32.015	-85.746	1621	US
+orleans	Orleans		41.790	-69.990	1621	US
+atintis	Aţintiş		46.433	24.100	1606	RO
+myrne	Myrne		48.863	37.542	1587	UA
+bojane	Bojane		42.000	21.193	1579	MK
+corrales	Corrales		5.830	-72.843	1561	CO
+mettenheim	Mettenheim		49.740	8.326	1551	DE
+myrne	Myrne		45.580	29.461	1548	UA
+corrigan	Corrigan		30.997	-94.827	1539	US
+fuentes de onoro	Fuentes de Oñoro		40.591	-6.811	1538	ES
+inverness	Inverness		39.577	-104.861	1532	US
+saint laurent de l ile d orleans	Saint-Laurent-de-l'Île-d'Orléans		46.861	-71.005	1532	CA
+fulenbach	Fulenbach		47.271	7.831	1526	CH
+emiliano zapata	Emiliano Zapata		16.727	-93.810	1507	MX
+corriente 1ra seccion	Corriente 1ra. Sección		18.158	-92.994	1501	MX
+emiliano zapata	Emiliano Zapata		20.379	-97.184	1501	MX
+topaz ranch estates	Topaz Ranch Estates		38.736	-119.501	1501	US
+emiliano zapata	Emiliano Zapata		16.162	-93.262	1496	MX
+tarbor e lay bisheh	Tarbor-e Lāy Bīsheh		29.610	52.900	1491	IR
+crivesti	Crivești		47.324	26.782	1473	RO
+novi broskivtsi	Novi Broskivtsi		48.220	25.705	1469	UA
+μουζουρας	Mouzourás	Μουζουράς	35.539	24.156	1462	GR
+emiliano zapata	Emiliano Zapata		21.921	-100.914	1460	MX
+տաուշ	Tavush	Տաուշ	40.918	45.405	1458	AM
+la fuente de san esteban	La Fuente de San Esteban		40.802	-6.259	1453	ES
+нижня визниця	Nyzhnia Viznytsia	Нижня Визниця	48.516	22.762	1453	UA
+нижняя визниця	Nyzhnia Viznytsia	Нижняя Визниця	48.516	22.762	1453	UA
+culver	Culver		44.526	-121.213	1442	US
+верхня визниця	Verkhnia Vyznytsia	Верхня Визниця	48.545	22.745	1440	UA
+atina inferiore	Atina Inferiore		41.627	13.793	1426	IT
+بهاباد	Bahābād	بهاباد	34.327	58.718	1423	IR
+inverleigh	Inverleigh		-38.102	144.051	1423	AU
+santa eugenia	Santa Eugènia		39.624	2.839	1420	ES
+red corral	Red Corral		38.412	-120.606	1413	US
+emiliano zapata	Emiliano Zapata		20.863	-97.721	1411	MX
+brosteni	Broșteni		44.672	26.748	1406	RO
+odon	Odon		38.843	-86.991	1401	US
+perii brosteni	Perii Broșteni		44.203	25.264	1400	RO
+wesseln	Wesseln		54.210	9.076	1398	DE
+culver	Culver		41.219	-86.423	1396	US
+elsau raterschen	Elsau-Räterschen		47.502	8.799	1395	CH
+bagley	Bagley		47.522	-95.398	1394	US
+orle	Orle		54.640	18.171	1373	PL
+خاصبان	Khāşābād	خاصبان	37.907	45.937	1370	IR
+emiliano zapata	Emiliano Zapata		19.338	-101.935	1367	MX
+шелковичное	Shelkovichnoye	Шелковичное	45.187	33.688	1357	UA
+mosovce	Mošovce		48.909	18.885	1353	SK
+emiliano zapata	Emiliano Zapata		20.227	-89.467	1350	MX
+colonia emiliano zapata	Colonia Emiliano Zapata		19.124	-99.581	1348	MX
+چاله سیاه	Jahādābād	چاله سیاه	32.867	51.371	1347	IR
+vovchanski khutori	Vovchanski Khutori		50.299	37.033	1340	UA
+emiliano zapata	Emiliano Zapata		19.385	-104.966	1339	MX
+orenkaya	Örenkaya		38.370	30.159	1331	TR
+baglıca	Bağlıca		37.527	40.686	1329	TR
+corralillos	Corralillos		20.483	-97.525	1328	MX
+orenhofen	Orenhofen		49.900	6.650	1326	DE
+corral falso	Corral Falso		17.173	-100.460	1322	MX
+corroy le chateau	Corroy-le-Château		50.539	4.663	1315	BE
+colonia emiliano zapata	Colonia Emiliano Zapata		18.665	-92.311	1311	MX
+inverness	Inverness		38.101	-122.857	1304	US
+hirel	Hirel		48.606	-1.802	1288	FR
+fuente de pedro naharro	Fuente de Pedro Naharro		39.924	-3.009	1280	ES
+ποταμια	Potamiá	Ποταμιά	40.716	24.729	1274	GR
+corryong	Corryong		-36.197	147.903	1268	AU
+sobreposta	Sobreposta		41.553	-8.336	1267	PT
+shap	Shap		54.531	-2.676	1264	GB
+corral de calatrava	Corral de Calatrava		38.858	-4.081	1261	ES
+zimnicele	Zimnicele		43.661	25.413	1259	RO
+baglar	Bağlar		39.345	42.082	1257	TR
+ညငငတတ	Nyaung Ngoke To	ညောင်ငုတ်တို	16.728	96.140	1256	MM
+brosteni	Broșteni		44.721	25.509	1252	RO
+fuencaliente	Fuencaliente		39.186	-4.026	1235	ES
+emiliano zapata	Emiliano Zapata		16.182	-91.968	1234	MX
+gonbadan	Gonbadān		35.070	48.382	1233	IR
+emiliano zapata	Emiliano Zapata		15.669	-92.239	1232	MX
+inverness	Inverness		46.233	-61.299	1228	CA
+east keswick	East Keswick		53.894	-1.452	1224	GB
+topaly	Topaly		47.602	29.298	1224	UA
+topana	Topana		44.817	24.517	1220	RO
+paso del correo	Paso del Correo		20.315	-97.272	1217	MX
+san antonio de corrales	San Antonio de Corrales		20.746	-100.964	1205	MX
+ποταρια	Portariá	Ποταριά	40.284	23.295	1202	GR
+brosteni	Broșteni		47.305	26.556	1201	RO
+рудник	Rudnik	Рудник	44.140	20.494	1201	RS
+bojadła	Bojadła		51.953	15.810	1200	PL
+bojanow	Bojanów		50.425	21.951	1200	PL
+lorgies	Lorgies		50.569	2.790	1197	FR
+bishop sutton	Bishop Sutton		51.334	-2.595	1193	GB
+macutzio	Macutzio		19.499	-100.355	1191	MX
+fuensaldana	Fuensaldaña		41.706	-4.765	1177	ES
+correze	Corrèze		45.372	1.875	1176	FR
+samal e jonubi	Samal-e Jonūbī		29.101	51.227	1172	IR
+denyshi	Denyshi		50.214	28.404	1164	UA
+correderos	Correderos		15.418	-88.455	1162	HN
+puerta de corral quemado	Puerta de Corral Quemado		-27.228	-66.933	1158	AR
+union de corrientes	Unión de Corrientes		21.976	-105.431	1156	MX
+toboly	Toboly		51.599	25.344	1153	UA
+bishop middleham	Bishop Middleham		54.678	-1.488	1151	GB
+crivina	Crivina		44.786	26.056	1150	RO
+куру узень	Sonyachnohirske	Куру-Узень	44.747	34.540	1150	UA
+sainte honorine du fay	Sainte-Honorine-du-Fay		49.078	-0.493	1145	FR
+kehrig	Kehrig		50.283	7.217	1139	DE
+рудница	Rudnytsya	Рудница	48.260	28.934	1132	UA
+рудниця	Rudnytsya	Рудниця	48.260	28.934	1132	UA
+general juan jose baz san jose del corral	General Juan José Baz (San José del Corral)		18.822	-96.818	1127	MX
+emiliano zapata casahuates	Emiliano Zapata (Casahuates)		18.931	-98.959	1120	MX
+mettendorf	Mettendorf		49.948	6.330	1119	DE
+cleden poher	Cléden-Poher		48.236	-3.669	1115	FR
+tourville sur odon	Tourville-sur-Odon		49.142	-0.501	1112	FR
+νεα ολυνθος	Ólynthos	Νέα Όλυνθος	40.291	23.342	1111	GR
+كفر صور	Kafr Şūr	كفر صور	32.244	35.064	1107	PS
+bellas fuentes	Bellas Fuentes		19.821	-101.680	1104	MX
+san jose corral blanco	San José Corral Blanco		19.909	-98.178	1099	MX
+topaipi	Topaipí		5.335	-74.303	1099	CO
+גילון	Gilon	גִּילוֹן	32.904	35.235	1092	IL
+la corregidora	La Corregidora		21.444	-104.812	1089	MX
+chalan laulau village	Chalan Laulau Village		15.181	145.714	1087	MP
+kateh gonbad	Kateh Gonbad		29.270	53.143	1086	IR
+emiliano zapata	Emiliano Zapata		16.289	-90.621	1082	MX
+курулу	Stolbovoye	Курулу́	45.363	33.496	1082	UA
+خلیل اباد	Khalīlābād	خلیل آباد	34.791	59.851	1080	IR
+morchard bishop	Morchard Bishop		50.854	-3.749	1078	GB
+orencik	Örencik		39.780	32.833	1074	TR
+inverno e monteleone	Inverno e Monteleone		45.198	9.385	1069	IT
+corral de piedra	Corral de Piedra		18.245	-96.306	1066	MX
+santa croce scuole	Santa Croce Scuole		44.763	10.849	1066	IT
+gerlachov	Gerlachov		49.320	21.116	1060	SK
+tom bean	Tom Bean		33.520	-96.484	1055	US
+aguas corrientes	Aguas Corrientes		-34.522	-56.394	1047	UY
+orlea noua	Orlea Nouă		43.755	24.358	1047	RO
+нємсє кьоп кари	Ruchyi	Нємсє-Кьоп-Кари	45.786	33.661	1047	UA
+ლენინოვკა	Ch’iauri	ლენინოვკა	41.703	46.150	1044	GE
+gonbad e vaz	Gonbad-e Vāz		36.456	59.589	1036	IR
+corrales	Corrales		41.358	-5.725	1029	ES
+corralejo de arriba	Corralejo de Arriba		20.897	-100.654	1026	MX
+las primaveras invernadero	Las Primaveras [Invernadero]		19.695	-103.833	1023	MX
+colonia rafael corrales ayala	Colonia Rafael Corrales Ayala		20.902	-101.516	1020	MX
+husseren wesserling	Husseren-Wesserling		47.884	6.990	1017	FR
+сырт бии болуш	Orlovskoye	Сырт-Бий-Болу́ш	45.811	33.973	1014	UA
+topaga	Tópaga		5.760	-72.826	1014	CO
+قليچ اباد	Palangābād	قِليچ آباد	35.734	50.621	1012	IR
+grainville sur odon	Grainville-sur-Odon		49.139	-0.530	1010	FR
+estacion corralejo	Estación Corralejo		20.470	-101.616	1008	MX
+zaborze	Zaborze		49.873	18.804	1005	PL
+oriental de zapata	Oriental de Zapata		19.985	-99.032	1004	MX
+xiteje de zapata	Xiteje de Zapata		20.099	-99.381	1004	MX
+fuentepelayo	Fuentepelayo		41.222	-4.176	979	ES
+santamaria orlea	Sântămăria-Orlea		45.589	22.970	974	RO
+pioz	Pioz		40.462	-3.172	969	ES
+zabor	Zabór		51.952	15.717	950	PL
+brossasco	Brossasco		44.568	7.365	943	IT
+fuentelapena	Fuentelapeña		41.251	-5.383	920	ES
+wessington springs	Wessington Springs		44.079	-98.570	919	US
+giuliano teatino	Giuliano Teatino		42.312	14.281	908	IT
+anticoli corrado	Anticoli Corrado		42.008	12.990	886	IT
+atina	Atina		41.620	13.799	883	IT
+fuenteguinaldo	Fuenteguinaldo		40.429	-6.675	858	ES
+santiago xanica	Santiago Xanica		16.010	-96.224	851	MX
+oniferi	Oniferi		40.272	9.170	819	IT
+corrido	Corrido		46.048	9.136	810	IT
+fuente tojar	Fuente-Tójar		37.511	-4.146	807	ES
+gerlos	Gerlos		47.225	12.030	798	AT
+caudete de las fuentes	Caudete de las Fuentes		39.560	-1.279	795	ES
+honoria	Honoria		-8.769	-74.709	787	PE
+fuentes de nava	Fuentes de Nava		42.083	-4.783	767	ES
+zapatero	Zapatero		-6.531	-76.491	766	PE
+sobradiel	Sobradiel		41.739	-1.038	754	ES
+fuendejalon	Fuendejalón		41.761	-1.472	750	ES
+inverso pinasca	Inverso Pinasca		44.946	7.218	743	IT
+fuenterrobles	Fuenterrobles		39.583	-1.350	737	ES
+villarejo de fuentes	Villarejo de Fuentes		39.788	-2.697	736	ES
+onifai	Onifai		40.407	9.650	719	IT
+topas	Topas		41.158	-5.634	681	ES
+zontecomatlan de lopez y fuentes	Zontecomatlán de López y Fuentes		20.762	-98.343	672	MX
+san rufo	San Rufo		40.435	15.464	670	IT
+fuentespina	Fuentespina		41.631	-3.685	667	ES
+macugnaga	Macugnaga		45.969	7.968	651	IT
+inverno	Inverno		45.199	9.384	647	IT
+tobobe	Tobobe		9.121	-81.828	607	PA
+correzzola	Correzzola		45.235	12.067	586	IT
+orleton	Orleton		52.300	-2.750	573	GB
+mettersdorf am saßbach	Mettersdorf am Saßbach		46.806	15.711	567	AT
+fuentes de ropel	Fuentes de Ropel		42.004	-5.545	563	ES
+fuentes claras	Fuentes Claras		40.864	-1.323	554	ES
+fuentes	Fuentes		39.967	-2.017	503	ES
+gerlosberg	Gerlosberg		47.220	11.935	482	AT
+piozzo	Piozzo		44.514	7.893	480	IT
+flussio	Flussio		40.265	8.538	454	IT
+fuente la lancha	Fuente la Lancha		38.417	-5.033	437	ES
+corral rubio	Corral-Rubio		38.835	-1.460	425	ES
+bishopstone	Bishopstone		51.551	-1.647	424	GB
+brosso	Brosso		45.492	7.802	410	IT
+fuentespalda	Fuentespalda		40.807	0.065	379	ES
+fuentenovilla	Fuentenovilla		40.362	-3.091	378	ES
+macuelizo	Macuelizo		13.653	-86.613	374	NI
+san pablo macuiltianguis	San Pablo Macuiltianguis		17.534	-96.553	371	MX
+fuentespreadas	Fuentespreadas		41.326	-5.628	369	ES
+monte vidon corrado	Monte Vidon Corrado		43.121	13.489	352	IT
+sobradillo	Sobradillo		40.918	-6.797	323	ES
+moso in passiria	Moso in Passiria		46.832	11.167	322	IT
+fuensanta	Fuensanta		39.233	-2.067	319	ES
+fuentelespino de haro	Fuentelespino de Haro		39.689	-2.669	312	ES
+fuentesauco de fuentiduena	Fuentesaúco de Fuentidueña		41.424	-4.062	310	ES
+abalos	Ábalos		42.572	-2.710	304	ES
+fuentes de jiloca	Fuentes de Jiloca		41.229	-1.536	300	ES
+fuentecen	Fuentecén		41.629	-3.869	294	ES
+fuentes de bejar	Fuentes de Béjar		40.508	-5.693	289	ES
+fuentearmegil	Fuentearmegil		41.715	-3.184	282	ES
+piozzano	Piozzano		44.925	9.496	281	IT
+fuente el sol	Fuente el Sol		41.176	-4.934	280	ES
+bercial de zapardiel	Bercial de Zapardiel		41.047	-4.969	278	ES
+fuenllana	Fuenllana		38.756	-2.958	274	ES
+fuenterroble de salvatierra	Fuenterroble de Salvatierra		40.565	-5.734	262	ES
+odon	Odón		40.884	-1.568	257	ES
+ulrome	Ulrome		53.992	-0.230	239	GB
+fuentelencina	Fuentelencina		40.518	-2.882	237	ES
+fuentes de valdepero	Fuentes de Valdepero		42.075	-4.500	232	ES
+itero de la vega	Itero de la Vega		42.288	-4.257	213	ES
+fuentelcesped	Fuentelcésped		41.592	-3.641	205	ES
+bajo corral	Bajo Corral		7.606	-80.259	192	PA
+salvador de zapardiel	Salvador de Zapardiel		41.117	-4.875	186	ES
+fuendetodos	Fuendetodos		41.342	-0.960	175	ES
+fuentes de ano	Fuentes de Año		41.018	-4.899	173	ES
+fuentelahiguera de albatages	Fuentelahiguera de Albatages		40.783	-3.305	166	ES
+fuentenebro	Fuentenebro		41.529	-3.754	165	ES
+fuentesoto	Fuentesoto		41.457	-3.918	165	ES
+orendain	Orendain		43.079	-2.112	164	ES
+fuentelespino de moya	Fuentelespino de Moya		39.917	-1.467	163	ES
+cozuelos de fuentiduena	Cozuelos de Fuentidueña		41.391	-4.096	161	ES
+fuente de santa cruz	Fuente de Santa Cruz		41.210	-4.635	159	ES
+fuentiduena	Fuentidueña		41.442	-3.979	158	ES
+zapardiel de la canada	Zapardiel de la Cañada		40.606	-5.338	157	ES
+fuentepinilla	Fuentepinilla		41.567	-2.763	143	ES
+fuentepinel	Fuentepiñel		41.399	-4.043	142	ES
+castellanos de zapardiel	Castellanos de Zapardiel		41.084	-4.910	138	ES
+fuentes calientes	Fuentes Calientes		40.700	-0.967	132	ES
+fuentes de rubielos	Fuentes de Rubielos		40.167	-0.617	129	ES
+fuente encalada	Fuente Encalada		42.110	-5.996	128	ES
+zapardiel de la ribera	Zapardiel de la Ribera		40.356	-5.328	123	ES
+fuente el olmo de fuentiduena	Fuente el Olmo de Fuentidueña		41.379	-4.001	117	ES
+corrales de duero	Corrales de Duero		41.672	-4.048	116	ES
+fuentelsaz	Fuentelsaz		41.074	-1.831	116	ES
+fuentemolinos	Fuentemolinos		41.605	-3.850	113	ES
+crivillen	Crivillén		40.883	-0.577	110	ES
+fuentelisendo	Fuentelisendo		41.623	-3.901	109	ES
+itero del castillo	Itero del Castillo		42.290	-4.244	104	ES
+fuencemillan	Fuencemillán		40.921	-3.098	103	ES
+muriel de la fuente	Muriel de la Fuente		41.723	-2.860	97	ES
+corral de ayllon	Corral de Ayllón		41.391	-3.459	96	ES
+fuentes de ayodar	Fuentes de Ayódar		40.033	-0.417	96	ES
+gallegos de sobrinos	Gallegos de Sobrinos		40.717	-5.112	91	ES
+fuentestrun	Fuentestrún		41.875	-2.083	87	ES
+fresno de la fuente	Fresno de la Fuente		41.392	-3.645	83	ES
+fuentesecas	Fuentesecas		41.631	-5.473	82	ES
+fuentes de magana	Fuentes de Magaña		41.935	-2.179	80	ES
+fuentebureba	Fuentebureba		42.634	-3.235	72	ES
+orle	Orle		45.683	16.233	71	HR
+castro de fuentiduena	Castro de Fuentidueña		41.420	-3.855	69	ES
+cobos de fuentiduena	Cobos de Fuentidueña		41.383	-3.927	56	ES
+fuentecantos	Fuentecantos		41.849	-2.428	56	ES
+fuentecambron	Fuentecambrón		41.506	-3.329	54	ES
+fuentelviejo	Fuentelviejo		40.526	-2.984	54	ES
+torrecilla sobre alesanco	Torrecilla sobre Alesanco		42.408	-2.834	53	ES
+jaramillo de la fuente	Jaramillo de la Fuente		42.115	-3.312	52	ES
+fuentelsaz de soria	Fuentelsaz de Soria		41.866	-2.415	50	ES
+fuenferrada	Fuenferrada		40.869	-1.012	46	ES
+valhermoso de la fuente	Valhermoso de la Fuente		39.567	-2.017	44	ES
+fuente la reina	Fuente la Reina		40.067	-0.600	42	ES

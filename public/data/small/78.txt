@@ -1,0 +1,611 @@
+ATWN-SMALL	1	120
+kilgore	Kilgore		32.386	-94.876	14947	US
+rauch	Rauch		-36.774	-59.088	14793	AR
+मठड मरवड	Meethari Marwar	मीठड़ी मारवाड़	27.576	74.687	14760	IN
+entre rios de minas	Entre Rios de Minas		-20.671	-44.066	14746	BR
+la entrada	La Entrada		15.064	-88.746	14739	HN
+thornton heath	Thornton Heath		51.399	-0.099	14669	GB
+bad	Bād		27.411	77.692	14559	IN
+oncativo	Oncativo		-31.913	-63.682	14551	AR
+patrocinio paulista	Patrocínio Paulista		-20.639	-47.282	14512	BR
+kalyvia thorikou	Kalývia Thorikoú		37.839	23.925	14424	GR
+میر اباد	Mīrābād	میر آباد	30.436	61.838	14160	AF
+monte patria	Monte Patria		-30.695	-70.958	13945	CL
+lamas	Lamas		-6.417	-76.533	13693	PE
+ataco	Ataco		3.591	-75.382	13470	CO
+alsager	Alsager		53.096	-2.306	13347	GB
+องครกษ	Ongkharak	องครักษ์	14.120	101.001	13338	TH
+north walsham	North Walsham		52.821	1.387	13007	GB
+சயரபரம	Sawyerpuram	சாயர்புரம்	8.682	78.027	12792	IN
+quintanar de la orden	Quintanar de la Orden		39.594	-3.042	12736	ES
+ijsselmuiden	IJsselmuiden		52.565	5.929	12670	NL
+zetland	Zetland		-33.907	151.209	12622	AU
+lunteren	Lunteren		52.085	5.622	12510	NL
+kampung bukit tinggi bentong	Kampung Bukit Tinggi, Bentong		3.349	101.826	12346	MY
+iapu	Iapu		-19.437	-42.218	12030	BR
+अठनर	Athner	अठनेर	21.624	77.915	11915	IN
+thornbury	Thornbury		51.609	-2.520	11687	GB
+الارد چهار دانگ	Ālārd	الارد چهار دانگ	35.513	51.060	11616	IR
+patrasaer	Pātrasāer		23.197	87.533	11520	IN
+pribrezhnyy	Pribrezhnyy		53.487	49.858	11500	RU
+юрьевец	Yur’yevets	Юрьевец	57.312	43.104	11488	RU
+асықата	Asyqata	Асықата	40.895	68.364	11378	KZ
+ficarazzi	Ficarazzi		38.092	13.464	11356	IT
+edd	Edd		13.931	41.694	11259	ER
+la massimina casal lumbroso	La Massimina-Casal Lumbroso		41.873	12.357	11112	IT
+san pedro de atacama	San Pedro de Atacama		-22.911	-68.201	10960	CL
+passa e fica	Passa e Fica		-6.436	-35.643	10896	BR
+kilgoris	Kilgoris		-1.008	34.878	10845	KE
+bellefontaine neighbors	Bellefontaine Neighbors		38.740	-90.227	10798	US
+kuytun	Kuytun		54.339	101.508	10566	RU
+天萬	Tenman	天萬	35.376	133.365	10323	JP
+la maddalena	La Maddalena		41.214	9.408	10297	IT
+akil	Akil		20.265	-89.347	10176	MX
+沙鱼	Shayu	沙鱼	30.243	106.367	10117	CN
+lemmer	Lemmer		52.846	5.709	10050	NL
+yunoo	Yunoo		35.793	136.196	10002	JP
+la manga del mar menor	La Manga del Mar Menor		37.641	-0.717	10000	ES
+nieuwerkerk aan den ijssel	Nieuwerkerk aan den IJssel		51.968	4.610	10000	NL
+石溪	Shixi	石溪	29.335	107.039	9982	CN
+thorigny sur marne	Thorigny-sur-Marne		48.887	2.718	9887	FR
+грес	Hresivskyi	Грес	45.008	34.027	9835	UA
+гресівськии	Hresivskyi	Гресівський	45.008	34.027	9835	UA
+sitio do quinto	Sítio do Quinto		-10.366	-38.203	9701	BR
+trujillo	Trujillo		15.917	-85.953	9646	HN
+rauco	Rauco		-34.925	-71.317	9543	CL
+patra	Patra		24.970	87.842	9536	IN
+hemiksem	Hemiksem		51.145	4.339	9504	BE
+старыи крым	Staryi Krym	Старый Крым	45.029	35.092	9370	UA
+trujillo	Trujillo		39.458	-5.882	9317	ES
+lamarque	Lamarque		-39.425	-65.702	9282	AR
+kabala	Kabala		37.350	40.803	9275	TR
+entre ijuis	Entre-Ijuís		-28.359	-54.268	9158	BR
+quinta do anjo	Quinta do Anjo		38.568	-8.942	9124	PT
+kabatas	Kabataş		40.750	37.450	9066	TR
+lamarao	Lamarão		-11.793	-38.884	9015	BR
+la malbaie	La Malbaie		47.654	-70.153	8959	CA
+صما	Şammā	صما	32.571	35.690	8926	JO
+tsakani	Tsakani		-24.619	31.051	8907	ZA
+ledbury	Ledbury		52.036	-2.426	8862	GB
+entrerrios	Entrerríos		6.565	-75.517	8820	CO
+laman permai	Laman Permai		3.174	101.542	8800	MY
+pribor	Příbor		49.641	18.145	8789	CZ
+quinns rocks	Quinns Rocks		-31.674	115.704	8442	AU
+raucesti	Răuceşti		47.250	26.417	8204	RO
+quinta do gato	Quinta do Gato		40.630	-8.621	8026	PT
+uhldingen muhlhofen	Uhldingen-Mühlhofen		47.733	9.250	8013	DE
+beicang	Beicang		39.236	117.123	7955	CN
+lamac	Lamač		48.193	17.051	7878	SK
+la maddalena	La Maddalena		39.144	9.012	7877	IT
+quincy	Quincy		30.587	-84.583	7830	US
+crewkerne	Crewkerne		50.883	-2.796	7826	GB
+il	Il		-2.098	36.792	7812	KE
+quincy sous senart	Quincy-sous-Sénart		48.673	2.534	7808	FR
+concepcion de ataco	Concepción de Ataco		13.870	-89.849	7797	SV
+la matanza de acentejo	La Matanza de Acentejo		28.452	-16.447	7709	ES
+kabaw	Kābāw		31.847	11.331	7686	LY
+مامولون	Ma‘mūlān	مامولون	33.379	47.960	7656	IR
+desterro de entre rios	Desterro de Entre Rios		-20.660	-44.333	7653	BR
+quinta de tilcoco	Quinta de Tilcoco		-34.355	-70.965	7626	CL
+san patricio	San Patricio		19.225	-104.704	7569	MX
+lamar	Lamar		38.087	-102.621	7555	US
+quintanar del rey	Quintanar del Rey		39.333	-1.933	7539	ES
+peymeinade	Peymeinade		43.642	6.876	7465	FR
+پير بست لولمان	Lūlamān	پير بست لولمان	37.256	49.816	7426	IR
+l entregu el entrego	L'Entregu/El Entrego		43.288	-5.638	7400	ES
+kabardinka	Kabardinka		44.652	37.937	7395	RU
+quincy	Quincy		47.234	-119.853	7365	US
+pivdenne	Pivdenne		49.881	36.068	7319	UA
+纳浪	Nalang	纳浪	34.515	103.701	7275	CN
+mehun sur yevre	Mehun-sur-Yèvre		47.138	2.211	7257	FR
+castel di lama	Castel di Lama		42.864	13.719	7216	IT
+la massana	la Massana		42.545	1.515	7211	AD
+entraigues sur la sorgue	Entraigues-sur-la-Sorgue		44.003	4.927	7206	FR
+lamani	Lamaní		14.196	-87.621	7117	HN
+entre deux	Entre-Deux		-21.233	55.467	7105	RE
+le thor	Le Thor		43.929	4.995	7055	FR
+quintana	Quintana		-22.073	-50.307	7038	BR
+tsuwano	Tsuwano		34.467	131.767	6875	JP
+خميس الساحل	Khemis Sahel	خميس الساحل	35.253	-6.080	6816	MA
+quinto di treviso	Quinto di Treviso		45.644	12.165	6796	IT
+thornhill	Thornhill		51.542	-3.193	6635	GB
+quinhamel	Quinhámel		11.887	-15.856	6602	GW
+bledi dieya	Blédi Diéya		6.586	-8.067	6580	CI
+deh pahn	Deh Pahn		34.346	47.138	6548	IR
+sao jorge do patrocinio	São Jorge do Patrocínio		-23.762	-53.879	6504	BR
+la magdalena tetela morelos	La Magdalena Tetela Morelos		19.049	-97.941	6421	MX
+kaba	Kaba		47.350	21.283	6392	HU
+hofbieber	Hofbieber		50.586	9.835	6372	DE
+tepecoacuilco de trujano	Tepecoacuilco de Trujano		18.287	-99.465	6298	MX
+kabansk	Kabansk		52.052	106.655	6257	RU
+quinzano d oglio	Quinzano d'Oglio		45.314	10.008	6062	IT
+patrapur	Pātrapur		19.132	84.570	6059	IN
+kemajuan tanah bukit goh	Kemajuan Tanah Bukit Goh		3.913	103.257	6053	MY
+میر اباد	Mīrābād	میر آباد	36.405	45.372	6000	IR
+старыи крым	Staryi Krym	Старый Крым	47.161	37.488	5977	UA
+les arcs	Les Arcs		43.463	6.479	5910	FR
+鶴橋	Tsuruhashi	鶴橋	34.665	135.530	5897	JP
+thornton	Thornton		53.790	-1.852	5881	GB
+south patrick shores	South Patrick Shores		28.202	-80.609	5875	US
+trujillo	Trujillo		4.213	-76.319	5874	CO
+long lama	Long Lama		3.767	114.400	5870	MY
+la matanza	La Matanza		-5.213	-80.091	5828	PE
+paso de la patria	Paso de la Patria		-27.317	-58.573	5818	AR
+quinto barrio ejido cahuacan	Quinto Barrio (Ejido Cahuacán)		19.622	-99.418	5795	MX
+quinta del cedro	Quinta del Cedro		32.438	-117.066	5704	MX
+тіксі	Tiksi	Тіксі	71.691	128.865	5700	RU
+casorate sempione	Casorate Sempione		45.671	8.745	5696	IT
+alsayid tribe	AlSayid Tribe		31.283	34.915	5663	IL
+jedlicze	Jedlicze		49.717	21.649	5629	PL
+lamas	Lamas		40.986	-8.569	5628	PT
+patrocinio do muriae	Patrocínio do Muriaé		-21.152	-42.215	5576	BR
+thorpe	Thorpe		51.406	-0.536	5465	GB
+ατσιποπουλο	Atsipópoulo	Ατσιπόπουλο	35.353	24.434	5417	GR
+ατσιποπουλον	Atsipópoulo	Ατσιπόπουλον	35.353	24.434	5417	GR
+samtse	Samtse		26.899	89.100	5396	BT
+patrodih	Patrodih		24.158	86.317	5293	IN
+ляхівці	Bilohirya	Ляхівці	49.999	26.414	5244	UA
+quintana de la serena	Quintana de la Serena		38.746	-5.672	5242	ES
+rosolina	Rosolina		45.077	12.230	5185	IT
+entre folhas	Entre Folhas		-19.625	-42.231	5179	BR
+quintin arauz	Quintín Arauz		18.367	-93.214	5178	MX
+bukit damansara	Bukit Damansara		3.150	101.655	5161	MY
+quinta de santo antonio	Quinta de Santo António		38.653	-9.235	5154	PT
+koktokay	Koktokay		47.217	89.817	5120	CN
+jedlina zdroj	Jedlina-Zdrój		50.720	16.346	5062	PL
+lemmon valley	Lemmon Valley		39.636	-119.843	5040	US
+quincy voisins	Quincy-Voisins		48.901	2.876	5018	FR
+bukit pinang	Bukit Pinang		5.933	100.450	5012	MY
+quinta do sol	Quinta do Sol		-23.852	-52.130	5001	BR
+aci trezza	Aci Trezza		37.564	15.161	5000	IT
+acitrezza	Acitrezza		37.560	15.160	5000	IT
+thornhill	Thornhill		-33.895	25.139	5000	ZA
+bukit kayu hitam	Bukit Kayu Hitam		6.517	100.419	4983	MY
+san pedro amuzgos	San Pedro Amuzgos		16.654	-98.092	4925	MX
+kabalen	Kabalen		6.319	125.011	4852	PH
+lakes entrance	Lakes Entrance		-37.867	148.002	4850	AU
+selci lama	Selci-Lama		43.517	12.213	4837	IT
+samtengang	Samtengang		27.518	89.979	4829	BT
+san quintin	San Quintín		30.572	-115.946	4777	MX
+بير نبالا	Bīr Nabālā	بير نبالا	31.851	35.204	4776	PS
+mormant	Mormant		48.609	2.890	4765	FR
+dumesti	Dumeşti		47.183	27.350	4732	RO
+jim thorpe	Jim Thorpe		40.876	-75.732	4641	US
+entre rios do oeste	Entre Rios do Oeste		-24.706	-54.245	4575	BR
+la magdalena	La Magdalena		19.948	-100.001	4505	MX
+losevo	Losevo		50.677	40.049	4476	RU
+крым	Krym	Крым	47.304	39.516	4475	RU
+lamam	Lamam		15.417	106.695	4463	LA
+祐天寺	Yūtenji	祐天寺	35.638	139.693	4459	JP
+اقبلي	Akabli	أقبلي	26.708	1.375	4409	DZ
+lamar	Lamar		37.495	-94.277	4361	US
+meopham	Meopham		51.368	0.360	4361	GB
+priboj	Priboj		44.602	18.932	4351	BA
+արշալույս	Arshaluys	Արշալույս	40.169	44.214	4300	AM
+patrauti	Pătrăuţi		47.717	26.200	4283	RO
+taw kha yan lay	Taw Kha Yan Lay		16.423	95.921	4283	MM
+loseto	Loseto		41.042	16.849	4279	IT
+ostseebad zinnowitz	Ostseebad Zinnowitz		54.076	13.909	4194	DE
+thornliebank	Thornliebank		55.805	-4.317	4190	GB
+kabac	Kabac		11.235	123.698	4149	PH
+میران شاہ	Miran Shah	میران شاہ	33.001	70.071	4131	PK
+میران شاه	Miran Shah	میران‌شاه	33.001	70.071	4131	PK
+rosoman	Rosoman		41.517	21.946	4106	MK
+kabatabandha	Kabatabandha		20.876	86.025	4080	IN
+yunomae	Yunomae		32.283	130.983	4046	JP
+ouderkerk aan den ijssel	Ouderkerk aan den IJssel		51.934	4.636	4025	NL
+la masica	La Masica		15.617	-87.117	4022	HN
+pribyslav	Přibyslav		49.577	15.739	3997	CZ
+φαλανη	Fálanna	Φάλανη	39.720	22.397	3987	GR
+φαλαννα	Fálanna	Φάλαννα	39.720	22.397	3987	GR
+trivero prativero ponzone	Trivero-Prativero-Ponzone		45.660	8.174	3970	IT
+trivieres	Trivières		50.448	4.145	3960	BE
+тывров	Tyvriv	Тывров	49.012	28.500	3953	UA
+c 32 licenciado francisco trujillo gurria	C-32 (Licenciado Francisco Trujillo Gurría)		17.968	-93.501	3917	MX
+quinze de novembro	Quinze de Novembro		-28.748	-53.094	3910	BR
+wals	Wals		47.783	12.967	3893	AT
+ga maotole	Ga-Maotole		-24.605	30.992	3834	ZA
+زراعی شوش	Montazeran	زراعی شوش	32.269	48.384	3804	IR
+thornwood	Thornwood		41.123	-73.779	3759	US
+sempach	Sempach		47.136	8.191	3754	CH
+sempeter pri gorici	Šempeter pri Gorici		45.929	13.641	3694	SI
+jedlnia letnisko	Jedlnia-Letnisko		51.431	21.335	3692	PL
+kabakouma	Kabakouma		7.721	-7.687	3668	CI
+hof bei salzburg	Hof bei Salzburg		47.819	13.215	3655	AT
+san patricio	San Patricio		15.098	120.729	3647	PH
+kabaduz	Kabadüz		40.861	37.885	3642	TR
+la machine	La Machine		46.892	3.464	3637	FR
+dumesti	Dumeşti		46.850	27.283	3625	RO
+koktobe	Koktobe		51.530	77.471	3610	KZ
+walsbets	Walsbets		50.738	5.084	3609	BE
+san pietro in lama	San Pietro in Lama		40.307	18.128	3600	IT
+priboieni	Priboieni		44.883	25.083	3583	RO
+pribinic	Pribinić		44.610	17.690	3558	BA
+hidrolina	Hidrolina		-14.724	-49.465	3545	BR
+quinipot	Quinipot		7.180	122.220	3508	PH
+animas trujano	Ánimas Trujano		16.989	-96.714	3505	MX
+quinapundan	Quinapundan		11.158	125.522	3471	PH
+la macarena	La Macarena		2.183	-73.787	3466	CO
+santa rita do trivelato	Santa Rita do Trivelato		-13.815	-55.276	3463	BR
+muhen	Muhen		47.336	8.055	3419	CH
+thorndale	Thorndale		39.993	-75.745	3407	US
+entre rios	Entre Rios		-26.724	-52.561	3402	BR
+heyu	Heyu		31.871	108.949	3382	CN
+trivalea mosteni	Trivalea-Moşteni		44.267	25.233	3359	RO
+ကလထ	Ka Li Htaw	ကလီထော်	16.779	95.993	3355	MM
+الیزای کورام	Alizai	الیزای، کورام	33.536	70.346	3334	PK
+patrocinio	Patrocinio		8.613	124.846	3325	PH
+مبركه بفغ	Mobārakeh	مُبَرَكِه بَفغ	31.624	55.438	3301	IR
+las quintas fronterizas	Las Quintas Fronterizas		28.691	-100.469	3290	US
+las quintas fronterizas colonia	Las Quintas Fronterizas Colonia		28.691	-100.469	3290	US
+kabalantian	Kabalantian		8.371	124.328	3242	PH
+yamnytsia	Yamnytsia		48.986	24.708	3223	UA
+lamadelaine	Lamadelaine		49.546	5.856	3219	LU
+铁矿乡	Tiekuang	铁矿乡	29.240	107.438	3210	CN
+hemingford grey	Hemingford Grey		52.318	-0.100	3163	GB
+quintong	Quintong		15.956	120.322	3162	PH
+kabakovo	Kabakovo		54.537	56.152	3078	RU
+голема речица	Golema Rečica	Голема Речица	41.988	20.945	3050	MK
+гордеевка	Gordeyevka	Гордеевка	52.957	31.970	3005	RU
+quintin	Quintin		48.403	-2.910	2994	FR
+patroha	Pátroha		48.167	22.000	2976	HU
+thorngumbald	Thorngumbald		53.721	-0.172	2973	GB
+onca de pitangui	Onça de Pitangui		-19.730	-44.807	2969	BR
+pribislavec	Pribislavec		46.392	16.483	2963	HR
+mouhijarvi	Mouhijärvi		61.500	23.017	2961	FI
+итум кале	Itum-Kali	Итум-Кале	42.736	45.577	2922	RU
+итум кали	Itum-Kali	Итум-Кали	42.736	45.577	2922	RU
+walsenburg	Walsenburg		37.624	-104.780	2898	US
+юрьевка	Yurivka	Юрьевка	48.505	38.978	2893	UA
+tsakkar	Tsakkar		40.174	45.222	2881	AM
+lama	Lama		42.400	-8.433	2864	ES
+thorens glieres	Thorens-Glières		45.995	6.246	2829	FR
+quincieux	Quincieux		45.914	4.777	2828	FR
+maranola trivio	Maranola-Trivio		41.285	13.628	2823	IT
+koktebel	Koktebel		44.965	35.248	2807	UA
+gruchet le valasse	Gruchet-le-Valasse		49.555	0.487	2788	FR
+alfara del patriarca	Alfara del Patriarca		39.550	-0.383	2779	ES
+quincampoix	Quincampoix		49.527	1.188	2777	FR
+mormanno	Mormanno		39.893	15.992	2771	IT
+luntal	Luntal		14.029	120.717	2765	PH
+entronque laredo salinas victoria	Entronque Laredo-Salinas Victoria		25.855	-100.247	2758	MX
+میر اباد	Mīrābād	میر آباد	32.863	51.046	2758	IR
+շինիզ	Shnogh	Շինիզ	41.147	44.840	2758	AM
+շինիխ	Shnogh	Շինիխ	41.147	44.840	2758	AM
+mormaco	Mormaço		-28.692	-52.692	2756	BR
+oktisi	Oktisi		41.233	20.607	2692	MK
+quinceo	Quinceo		19.594	-101.999	2692	MX
+tsa kholo	Tsa Kholo		-29.669	27.152	2688	LS
+entre rios do sul	Entre Rios do Sul		-27.528	-52.733	2685	BR
+entre rios	Entre Ríos		-21.527	-64.173	2685	BO
+pribeta	Pribeta		47.900	18.315	2671	SK
+lamastre	Lamastre		44.987	4.580	2670	FR
+ulagan	Ulagan		50.631	87.959	2623	RU
+quinabigan	Quinabigan		12.994	121.478	2575	PH
+bukit ibam	Bukit Ibam		3.164	102.978	2568	MY
+القلعة الخصباء	Kalaat Khasba	القلعة الخصباء	35.663	8.586	2558	TN
+quinarayan	Quinarayan		17.444	120.472	2558	PH
+la manzanilla de la paz	La Manzanilla de la Paz		20.005	-103.154	2549	MX
+walsdorf	Walsdorf		49.867	10.783	2541	DE
+thaxted	Thaxted		51.953	0.345	2538	GB
+brissac quince	Brissac-Quincé		47.356	-0.449	2531	FR
+val thorens	Val Thorens		45.298	6.584	2500	FR
+naisud	Naisud		11.806	122.194	2499	PH
+thornton	Thornton		41.568	-87.608	2492	US
+east quincy	East Quincy		39.934	-120.898	2489	US
+hemingbrough	Hemingbrough		53.769	-0.977	2483	GB
+patria	Patria		11.740	122.017	2463	PH
+thornley	Thornley		54.750	-1.433	2457	GB
+lamalou les bains	Lamalou-les-Bains		43.598	3.080	2453	FR
+sem peixe	Sem-Peixe		-20.109	-42.839	2433	BR
+arc sur tille	Arc-sur-Tille		47.343	5.187	2412	FR
+kampung bukit jering	Kampung Bukit Jering		5.477	101.908	2396	MY
+manzana quinta la canada	Manzana Quinta (La Cañada)		19.542	-99.603	2393	MX
+ujsoły	Ujsoły		49.483	19.138	2392	PL
+kokterek	Kokterek		42.494	70.255	2384	KZ
+naisano dua	Naisano Dua		-9.598	123.770	2345	ID
+ejido quintana roo	Ejido Quintana Roo		32.469	-115.084	2311	MX
+kemajuan tanah bukit aping timur	Kemajuan Tanah Bukit Aping Timur		1.835	104.021	2309	MY
+talpa trivalea	Talpa-Trivalea		44.283	25.283	2309	RO
+kaba	Kaba		33.980	103.495	2302	CN
+kampung bukit bunga	Kampung Bukit Bunga		5.834	101.900	2300	MY
+camp thorel	Camp Thorel		-20.215	57.616	2299	MU
+thorn	Thorn		51.162	5.842	2295	NL
+rososh	Rososh		48.497	23.144	2250	UA
+ατσικη	Atsikí	Ατσική	39.946	25.224	2246	GR
+crewe	Crewe		37.173	-78.123	2241	US
+الساوية	As Sāwiyah	الساوية	32.085	35.258	2236	PS
+bukid	Bukid		5.572	125.406	2232	PH
+trivignano	Trivignano		45.532	12.187	2227	IT
+զորակ	Zorak	Զորակ	40.092	44.394	2226	AM
+gytsjerk	Gytsjerk		53.243	5.895	2225	NL
+taw ku ah shey	Taw Ku Ah Shey		16.439	96.116	2213	MM
+la magdalena yancuitlalpan	La Magdalena Yancuitlalpan		18.911	-98.589	2210	MX
+beica de jos	Beica de Jos		46.733	24.800	2207	RO
+lamak	Lamak		10.400	124.739	2201	PH
+металлист	Metalist	Металлист	48.622	39.282	2197	UA
+металіст	Metalist	Металіст	48.622	39.282	2197	UA
+юрьевка	Yuryivka	Юрьевка	48.743	36.017	2193	UA
+pobra de trives	Pobra de Trives		42.339	-7.253	2191	ES
+kabasalan	Kabasalan		7.067	124.650	2190	PH
+la mare	La Mare		-20.898	55.533	2189	RE
+thornhill	Thornhill		44.603	-63.611	2188	CA
+velka hledsebe	Velká Hleďsebe		49.962	12.668	2164	CZ
+vaike maarja	Väike-Maarja		59.126	26.250	2155	EE
+quinagaringan	Quinagaringan		11.122	122.588	2153	PH
+sao patricio	São Patrício		-15.350	-49.818	2143	BR
+ladrillera entronque pesqueria	Ladrillera (Entronque Pesquería)		25.803	-100.101	2133	MX
+dyeifla	Dyéifla		7.717	-6.002	2128	CI
+rososhany	Rososhany		48.399	27.002	2125	UA
+san francisco cozoaltepec	San Francisco Cozoaltepec		15.815	-96.724	2121	MX
+bukit mandai village	Bukit Mandai Village		1.412	103.757	2120	SG
+tayeeglow	Tayeeglow		4.019	44.511	2119	SO
+thornton	Thornton		56.167	-3.150	2110	GB
+мигія	Myhiia	Мигія	48.035	30.954	2099	UA
+стрілеча	Strilecha	Стрілеча	50.301	36.399	2097	UA
+karıncalı	Karıncalı		39.971	28.859	2087	TR
+samtens	Samtens		54.355	13.293	2085	DE
+стрілецькии кут	Striletskyy Kut	Стрілецький Кут	48.332	25.820	2069	UA
+vikyrovice	Vikýřovice		49.978	17.012	2064	CZ
+ұлытау	Ulytau	Ұлытау	48.655	67.006	2055	KZ
+thorsby	Thorsby		32.916	-86.716	2044	US
+sempeter v savinjski dolini	Šempeter v Savinjski Dolini		46.256	15.122	2021	SI
+quinto	Quinto		41.424	-0.496	2020	ES
+trivolzio	Trivolzio		45.258	9.043	2020	IT
+kemajuan tanah bukit kepayang	Kemajuan Tanah Bukit Kepayang		3.323	102.579	2019	MY
+ficarolo	Ficarolo		44.954	11.437	2007	IT
+kemajuan tanah bukit besar	Kemajuan Tanah Bukit Besar		1.770	103.706	2000	MY
+walsden	Walsden		53.694	-2.100	2000	GB
+quinto vicentino	Quinto Vicentino		45.575	11.628	1984	IT
+bad	Bād		25.113	84.293	1979	IN
+kilgetty	Kilgetty		51.732	-4.720	1968	GB
+thornton	Thornton		43.893	-71.676	1963	US
+entrammes	Entrammes		47.999	-0.715	1951	FR
+la mailleraye sur seine	La Mailleraye-sur-Seine		49.483	0.770	1916	FR
+پير بلوط	Pīr Balūţ	پير بلوط	32.412	50.708	1916	IR
+quinsac	Quinsac		44.755	-0.488	1907	FR
+kemajuan tanah bukit easter	Kemajuan Tanah Bukit Easter		1.749	104.078	1905	MY
+walschleben	Walschleben		51.067	10.933	1904	DE
+la martella	La Martella		40.663	16.536	1888	IT
+bukit jambul	Bukit Jambul		5.334	100.290	1875	MY
+felda bukit damar	FELDA Bukit Damar		3.540	102.119	1875	MY
+taw kha lu	Taw Kha Lu		16.486	96.278	1872	MM
+thoreau	Thoreau		35.403	-108.223	1865	US
+patrick springs	Patrick Springs		36.642	-80.195	1845	US
+quintanar de la sierra	Quintanar de la Sierra		41.983	-3.038	1831	ES
+dumeni	Dumeni		48.007	26.543	1826	RO
+kabakca	Kabakça		41.232	28.370	1825	TR
+крымское	Krymskoye	Крымское	45.188	33.801	1822	UA
+lamanon	Lamanon		43.700	5.089	1815	FR
+kabakum	Kabakum		39.131	26.887	1812	TR
+دم شهر	Dom Shahr	دم شهر	27.270	57.013	1806	IR
+دمشهر	Dom Shahr	دمشهر	27.270	57.013	1806	IR
+la lande patry	La Lande-Patry		48.762	-0.599	1804	FR
+trivento	Trivento		41.770	14.546	1804	IT
+lamadrid	Lamadrid		27.051	-101.796	1801	MX
+vagen	Vagen		47.874	11.884	1792	DE
+los dolores las quince letras	Los Dolores (Las Quince Letras)		21.318	-100.566	1778	MX
+φιλωτας	Filótas	Φιλώτας	40.625	21.709	1772	GR
+thornton dale	Thornton Dale		54.235	-0.720	1759	GB
+крымская роза	Krymskaya Roza	Крымская Роза	45.058	34.356	1755	UA
+thorsø	Thorsø		56.300	9.789	1753	DK
+patria nueva	Patria Nueva		20.370	-99.053	1752	MX
+kampung bukit beruang	Kampung Bukit Beruang		2.241	102.279	1746	MY
+thorney	Thorney		52.621	-0.108	1745	GB
+romaneche thorins	Romanèche-Thorins		46.184	4.742	1743	FR
+entratico	Entratico		45.708	9.873	1734	IT
+san quintin	San Quintín		16.407	-91.346	1732	MX
+la fundicion quinta manzana	La Fundición (Quinta Manzana)		19.455	-100.304	1731	MX
+quindici	Quindici		40.865	14.647	1731	IT
+quincy	Quincy		39.937	-120.946	1728	US
+lamartine	Lamartine		43.733	-88.569	1727	US
+thorembais saint trond	Thorembais-Saint-Trond		50.635	4.784	1725	BE
+զորավան	Zoravan	Զորավան	40.356	44.522	1725	AM
+jedlinsk	Jedlińsk		51.514	21.116	1700	PL
+zinna	Zinna		51.568	12.954	1696	DE
+losenstein	Losenstein		47.924	14.437	1695	AT
+ledbetter	Ledbetter		37.048	-88.477	1683	US
+saint trivier sur moignans	Saint-Trivier-sur-Moignans		46.072	4.897	1683	FR
+kabangbe	Kabangbe		10.143	-7.554	1673	CI
+walscheid	Walscheid		48.653	7.150	1671	FR
+lamar	Lamar		35.441	-93.388	1668	US
+mormoiron	Mormoiron		44.068	5.183	1667	FR
+крымское	Krymske	Крымское	48.752	38.792	1662	UA
+le thoronet	Le Thoronet		43.452	6.304	1649	FR
+san cristobal de entrevinas	San Cristóbal de Entreviñas		42.046	-5.635	1642	ES
+quincy	Quincy		41.944	-84.884	1640	US
+kabasakal	Kabasakal		37.058	35.226	1625	TR
+thorp	Thorp		44.961	-90.800	1624	US
+la patria	La Patria		16.230	-91.911	1616	MX
+entre deux guiers	Entre-Deux-Guiers		45.431	5.752	1612	FR
+thornhill	Thornhill		55.233	-3.767	1610	GB
+ducklington	Ducklington		51.768	-1.484	1608	GB
+quintero	Quintero		22.663	-99.036	1608	MX
+sizyy bugor	Sizyy Bugor		46.213	48.505	1582	RU
+la magdalena	La Magdalena		20.257	-98.275	1568	MX
+thorigne sur due	Thorigné-sur-Dué		48.039	0.536	1561	FR
+buenavista de trujillo	Buenavista de Trujillo		23.151	-103.189	1541	MX
+miguel valdez quintero el corazon	Miguel Valdez Quintero (El Corazón)		24.494	-107.318	1530	MX
+torre san patrizio	Torre San Patrizio		43.183	13.611	1530	IT
+san patricio	San Patricio		-26.976	-56.827	1525	PY
+entrena	Entrena		42.388	-2.531	1519	ES
+крымка	Krymka	Крымка	45.705	34.188	1510	UA
+cozotlan norte	Cozotlán Norte		19.708	-98.860	1505	MX
+thorp arch	Thorp Arch		53.916	-1.320	1505	GB
+patrington	Patrington		53.684	-0.013	1501	GB
+quinton heights	Quinton Heights		45.252	-66.120	1493	CA
+thorntown	Thorntown		40.129	-86.607	1485	US
+viddalba	Viddalba		40.913	8.890	1483	IT
+entronque de matehuala el huizache	Entronque de Matehuala (El Huizache)		22.925	-100.459	1467	MX
+φαλαισια	Falaisía	Φαλαισία	37.287	22.173	1455	GR
+mi patria es primero	Mi Patria es Primero		28.051	-110.678	1455	MX
+kemajuan tanah bukit aping barat	Kemajuan Tanah Bukit Aping Barat		1.829	103.990	1441	MY
+quinlan	Quinlan		32.910	-96.136	1439	US
+the entrance north	The Entrance North		-33.336	151.503	1439	AU
+czaszyn	Czaszyn		49.449	22.216	1433	PL
+atacheo de regalado	Atacheo de Regalado		20.062	-102.187	1425	MX
+la magdalena de los reyes la magdalena	La Magdalena de los Reyes (La Magdalena)		19.190	-99.410	1423	MX
+polvillos san bartolo quinta seccion	Polvillos (San Bartolo Quinta Sección)		19.236	-100.080	1421	MX
+entraygues sur truyere	Entraygues-sur-Truyère		44.646	2.567	1417	FR
+стрілкове	Strilkove	Стрілкове	45.896	34.883	1415	UA
+thorner	Thorner		53.861	-1.427	1408	GB
+lamaseni	Lămășeni		47.493	26.228	1406	RO
+nijnsel	Nijnsel		51.551	5.483	1405	NL
+pivdenne	Pivdenne		48.356	37.926	1404	UA
+koktal	Koktal		49.650	73.517	1403	KZ
+mouhoua aby	Mouhoua Aby		5.148	-3.130	1402	CI
+اق بلاغ	Āq Bolāgh-e Āqdāgh	آق بلاغ	35.612	48.442	1400	IR
+اق بلاغ اقداغ	Āq Bolāgh-e Āqdāgh	آق بلاغ آقداغ	35.612	48.442	1400	IR
+اق بلاغ اقداق	Āq Bolāgh-e Āqdāgh	آق بلاغ آقداق	35.612	48.442	1400	IR
+اق بلغ	Āq Bolāgh-e Āqdāgh	آق بُلَغ	35.612	48.442	1400	IR
+اقبلاغ داغ	Āq Bolāgh-e Āqdāgh	اَقبُلاغ داغ	35.612	48.442	1400	IR
+thorpe le soken	Thorpe le Soken		51.856	1.166	1394	GB
+la maruja	La Maruja		-35.674	-64.940	1389	AR
+حشه رود	Ḩāshīyeh Rūd	حشه رود	38.571	45.067	1381	IR
+brniste	Brniště		50.729	14.703	1358	CZ
+محموداباد دو دانگ	Maḩmūdābād-e Do Dāng	محمودآباد دو دانگ	29.253	52.732	1353	IR
+entrimo	Entrimo		41.933	-8.117	1351	ES
+trujillanos	Trujillanos		38.952	-6.258	1347	ES
+quintenas	Quintenas		45.189	4.687	1339	FR
+תל עדשים	Tel ‘Adashim	תֵּל עֲדָשִׁים	32.657	35.302	1335	IL
+lama pezzoli	Lama Pezzoli		45.044	11.909	1334	IT
+patrida	Patrída		40.561	22.185	1330	GR
+appleton thorn	Appleton Thorn		53.350	-2.545	1324	GB
+pribylina	Pribylina		49.099	19.794	1323	SK
+thorndale	Thorndale		30.614	-97.206	1316	US
+thorigny sur oreuse	Thorigny-sur-Oreuse		48.293	3.401	1308	FR
+pribesti	Pribești		46.910	27.797	1306	RO
+la manzanilla	La Manzanilla		19.281	-104.788	1305	MX
+quindalup	Quindalup		-33.636	115.149	1302	AU
+металист	Metalist	Металист	47.825	38.292	1298	UA
+металіст	Metalist	Металіст	47.825	38.292	1298	UA
+la manga 2da seccion el jobal	La Manga 2da. Sección (El Jobal)		18.019	-92.869	1292	MX
+patria nueva san jose el contento	Patria Nueva (San José el Contento)		16.928	-92.114	1282	MX
+la magdalena tenexpan	La Magdalena Tenexpan		19.463	-99.589	1278	MX
+ahuacatitlan cuarto y quinto cuartel	Ahuacatitlán Cuarto y Quinto Cuartel		19.962	-99.987	1269	MX
+entrange	Entrange		49.413	6.105	1263	FR
+lamagistere	Lamagistère		44.125	0.824	1262	FR
+los encinos	Los Encinos		19.179	-98.398	1261	MX
+lamarche sur saone	Lamarche-sur-Saône		47.269	5.386	1246	FR
+quintana roo	Quintana Roo		16.607	-93.562	1243	MX
+beicaicun	Beicaicun		39.487	117.026	1237	CN
+lemmon	Lemmon		45.941	-102.159	1232	US
+velka losenice	Velká Losenice		49.581	15.837	1215	CZ
+colonia patria nueva	Colonia Patria Nueva		20.528	-100.879	1214	MX
+duck hill	Duck Hill		33.633	-89.711	1210	US
+крымка	Krymka	Крымка	47.938	30.765	1204	UA
+atacco	Atacco		19.927	-103.743	1202	MX
+patria nueva	Patria Nueva		20.632	-100.477	1202	MX
+quincie en beaujolais	Quincié-en-Beaujolais		46.119	4.616	1202	FR
+baixa do quinquim	Baixa do QuinQuim		-5.218	-35.617	1200	BR
+notre dame des neiges	Notre-Dame-des-Neiges		48.103	-69.208	1194	CA
+quinnesec	Quinnesec		45.806	-87.988	1191	US
+olost	Olost		41.985	2.095	1188	ES
+тасты	Tasty	Тасты	50.464	65.973	1187	KZ
+dumeny	Dumeny		48.222	26.501	1186	UA
+lamarche	Lamarche		48.070	5.781	1171	FR
+la madeleine de nonancourt	La Madeleine-de-Nonancourt		48.773	1.203	1170	FR
+akvara	Akvara		43.239	40.395	1164	GE
+lama dei peligni	Lama dei Peligni		42.042	14.187	1163	IT
+patru frati	Patru Frați		44.737	26.471	1161	RO
+quintanilla de onesimo	Quintanilla de Onésimo		41.625	-4.363	1147	ES
+sempas	Šempas		45.930	13.744	1146	SI
+quinebaug	Quinebaug		42.024	-71.950	1133	US
+thornton	Thornton		38.226	-121.425	1131	US
+la entrada	La Entrada		19.554	-69.908	1112	DO
+lamarque	Lamarque		45.096	-0.718	1104	FR
+plounevez quintin	Plounévez-Quintin		48.290	-3.231	1101	FR
+lama	Lama		44.307	10.731	1094	IT
+enhagen ekbacken	Enhagen-Ekbacken		59.565	16.530	1091	SE
+quingey	Quingey		47.102	5.883	1088	FR
+بندر بند معلم	Bandar-e Mo‘allem	بندر بند معلم	26.658	55.050	1086	IR
+بندر معلم	Bandar-e Mo‘allem	بندر معلم	26.658	55.050	1086	IR
+quincey	Quincey		47.612	6.186	1085	FR
+walserberg	Walserberg		47.774	12.957	1085	AT
+priboiu	Priboiu		45.030	25.258	1083	RO
+علما الشعب	Aalma ech Chaab	علما الشعب	33.105	35.182	1080	LB
+boa entrada	Boa Entrada		15.115	-23.668	1071	CV
+north thoresby	North Thoresby		53.467	-0.056	1068	GB
+andres quintana roo	Andrés Quintana Roo		17.708	-93.011	1066	MX
+alcı	Alcı		37.146	29.191	1061	TR
+kemajuan tanah bukit ramon	Kemajuan Tanah Bukit Ramon		1.753	103.726	1060	MY
+quinicuena	Quinicuena		16.531	-97.524	1053	MX
+میراباد	Mīrābād	میرآباد	36.987	45.016	1052	IR
+walserfeld	Walserfeld		47.789	12.977	1052	AT
+entradero	Entradero		8.567	-80.213	1049	PA
+miola di pine	Miola di Pinè		46.127	11.248	1038	IT
+quinssaines	Quinssaines		46.327	2.510	1038	FR
+quincinetto	Quincinetto		45.562	7.808	1036	IT
+thorigne	Thorigné		46.291	-0.251	1030	FR
+saint trivier de courtes	Saint-Trivier-de-Courtes		46.460	5.078	1025	FR
+czastary	Czastary		51.259	18.320	1024	PL
+quintana del castillo	Quintana del Castillo		42.660	-6.050	1018	ES
+jedlova	Jedlová		49.661	16.306	1010	CZ
+quinton	Quinton		35.123	-95.371	1009	US
+saint christophe sur le nais	Saint-Christophe-sur-le-Nais		47.617	0.478	1004	FR
+thornport	Thornport		39.913	-82.411	1004	US
+enemonzo quinis	Enemonzo-Quinis		46.408	12.879	1000	IT
+trivignano udinese	Trivignano Udinese		45.946	13.340	944	IT
+quintana roo	Quintana Roo		20.869	-88.631	942	MX
+quingentole	Quingentole		45.038	11.046	927	IT
+quintano	Quintano		45.420	9.619	903	IT
+dumenza	Dumenza		46.021	8.787	882	IT
+λιδορικιον	Lidoríki	Λιδορίκιον	38.524	22.200	840	GR
+quintela de leirado	Quintela de Leirado		42.140	-8.101	812	ES
+rauchenwarth	Rauchenwarth		48.083	16.528	803	AT
+ficarra	Ficarra		38.108	14.830	793	IT
+paccaritambo	Paccaritambo		-13.756	-71.956	734	PE
+quinota	Quiñota		-14.312	-72.139	726	PE
+entracque	Entracque		44.240	7.398	722	IT
+тасты талды	Tasty-Taldy	Тасты-Талды	50.728	66.620	692	KZ
+quintana y congosto	Quintana y Congosto		42.256	-6.036	673	ES
+paccha	Paccha		-11.854	-75.507	665	PE
+trivigno	Trivigno		40.580	15.989	625	IT
+entrin bajo	Entrín Bajo		38.719	-6.713	591	ES
+quintana redonda	Quintana Redonda		41.639	-2.614	559	ES
+quinistaquillas	Quinistaquillas		-16.749	-70.880	524	PE
+quintana del marco	Quintana del Marco		42.207	-5.850	503	ES
+semproniano	Semproniano		42.729	11.541	487	IT
+patrica	Patrica		41.591	13.244	471	IT
+robledillo de trujillo	Robledillo de Trujillo		39.270	-5.980	462	ES
+brzuze	Brzuze		53.055	19.262	449	PL
+paccho	Paccho		-10.957	-76.932	393	PE
+quinto vercellese	Quinto Vercellese		45.379	8.362	367	IT
+hof bei straden	Hof bei Straden		46.800	15.933	328	AT
+quincod	Quincod		45.715	7.735	278	IT
+rosora	Rosora		43.483	13.068	264	IT
+trivigliano	Trivigliano		41.776	13.272	254	IT
+quintana del puente	Quintana del Puente		42.085	-4.206	243	ES
+sankt ilgen	Sankt Ilgen		47.550	15.167	241	AT
+quintanilla de arriba	Quintanilla de Arriba		41.620	-4.218	230	ES
+quinocay	Quinocay		-12.367	-76.233	227	PE
+thorl	Thörl		47.520	15.223	221	AT
+quintanilla de onsona	Quintanilla de Onsoña		42.469	-4.664	220	ES
+tocmoche	Tocmoche		-6.412	-79.362	219	PE
+una de quintana	Uña de Quintana		42.087	-6.145	210	ES
+quintanas de gormaz	Quintanas de Gormaz		41.509	-2.976	196	ES
+quintana del pidio	Quintana del Pidio		41.759	-3.751	181	ES
+villarta quintana	Villarta-Quintana		42.430	-3.048	179	ES
+quintanavides	Quintanavides		42.481	-3.424	165	ES
+entrala	Entrala		41.430	-5.756	159	ES
+quintanaortuno	Quintanaortuño		42.450	-3.683	158	ES
+quintanilla de la mata	Quintanilla de la Mata		41.989	-3.768	153	ES
+quinjalca	Quinjalca		-6.092	-77.678	143	PE
+borgoratto mormorolo	Borgoratto Mormorolo		44.929	9.194	140	IT
+quintanilla de urz	Quintanilla de Urz		42.033	-5.849	139	ES
+quintanilla del monte	Quintanilla del Monte		41.868	-5.349	129	ES
+quintanilla de trigueros	Quintanilla de Trigueros		41.854	-4.659	120	ES
+quintanapalla	Quintanapalla		42.409	-3.533	116	ES
+dobje pri planini	Dobje pri Planini		46.137	15.394	114	SI
+ituero y lama	Ituero y Lama		40.801	-4.379	112	ES
+oncala	Oncala		41.970	-2.315	107	ES
+quintanilla del coco	Quintanilla del Coco		41.983	-3.517	104	ES
+la magdeleine	La Magdeleine		45.810	7.619	91	IT
+quintanilla del molar	Quintanilla del Molar		41.989	-5.449	86	ES
+quintanaelez	Quintanaélez		42.669	-3.299	81	ES
+riaguas de san bartolome	Riaguas de San Bartolomé		41.426	-3.489	78	ES
+paccha huallhua	Paccha Huallhua		-13.852	-73.877	52	PE
+quintanilla del olmo	Quintanilla del Olmo		41.906	-5.407	47	ES
+quintanabureba	Quintanabureba		42.587	-3.367	37	ES
+sempere	Sempere		38.920	-0.481	34	ES
+priboj	Priboj		43.583	19.525	3	RS

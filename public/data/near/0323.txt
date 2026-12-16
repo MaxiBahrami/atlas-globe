@@ -1,0 +1,217 @@
+ATWN-NEAR	1	0323
+São Francisco do Pará	-1.169	-47.795	14894	BR
+Cujubim	-9.363	-62.585	14863	BR
+Cidelândia	-5.174	-47.782	14777	BR
+Pedro Afonso	-8.967	-48.175	14731	BR
+Senador La Rocque	-5.442	-47.291	14700	BR
+Davinópolis	-5.526	-47.391	14404	BR
+São Pedro da Água Branca	-5.085	-48.429	14338	BR
+Nova Olinda do Maranhão	-2.810	-45.703	14314	BR
+Nova Bandeirantes	-9.850	-57.811	14160	BR
+Curuá	-1.888	-55.117	14117	BR
+São João do Araguaia	-5.358	-48.791	14051	BR
+Acrelândia	-9.828	-66.883	14021	BR
+Igarapé do Meio	-3.639	-45.189	13974	BR
+Quatipuru	-0.897	-47.005	13702	BR
+Lagoa da Confusão	-10.794	-49.624	13676	BR
+Miranorte	-9.529	-48.590	13493	BR
+Caapiranga	-3.328	-61.209	13283	BR
+Baixa Grande do Ribeiro	-7.850	-45.214	13272	BR
+Goiatins	-7.710	-47.314	13095	BR
+Buritirama	-5.593	-47.018	12918	BR
+Colares	-0.937	-48.282	12868	BR
+Piçarra	-6.438	-48.872	12832	BR
+Fortaleza dos Nogueiras	-6.964	-46.177	12640	BR
+Porto Alegre do Norte	-10.877	-51.633	12524	BR
+Bom Lugar	-4.372	-45.034	12414	BR
+Bom Jardim	-7.017	-46.483	12343	BR
+Centro do Guilherme	-2.451	-46.039	12342	BR
+Campestre do Maranhão	-6.172	-47.364	12301	BR
+São Miguel do Tocantins	-5.552	-47.578	12294	BR
+São João do Carú	-3.554	-46.256	12251	BR
+Loreto	-7.084	-45.141	12214	BR
+Paranaíta	-9.665	-56.477	11989	BR
+Castelo dos Sonhos	-8.317	-55.100	11952	BR
+Nova Olinda	-7.632	-48.422	11917	BR
+Inhangapi	-1.430	-47.920	11861	BR
+Nova Canaã do Norte	-10.638	-55.709	11771	BR
+Bela Vista do Maranhão	-3.741	-45.251	11750	BR
+Wanderlândia	-6.849	-47.963	11734	BR
+São Sebastião do Uatumã	-2.565	-57.873	11670	BR
+Xambioá	-6.411	-48.536	11520	BR
+Senador José Porfírio	-2.591	-51.954	11480	BR
+Marcelândia	-11.089	-54.451	11414	BR
+Lagoa Grande do Maranhão	-4.991	-45.386	11411	BR
+Vale do Anari	-9.857	-62.176	11377	BR
+Sítio Novo do Tocantins	-5.600	-47.641	11334	BR
+Vitória do Jari	-0.807	-52.453	11291	BR
+Araguanã	-2.946	-45.661	11181	BR
+Gilbués	-9.832	-45.344	11166	BR
+Alto Parnaíba	-9.111	-45.930	11109	BR
+Pirapetinga	-7.033	-62.867	11077	BR
+Primavera	-0.940	-47.116	10851	BR
+Urupá	-11.126	-62.372	10725	BR
+Governador Newton Bello	-3.426	-45.676	10713	BR
+Axixá do Tocantins	-5.616	-47.786	10663	BR
+Ananás	-6.365	-48.073	10662	BR
+Monte Alegre do Piauí	-9.754	-45.304	10660	BR
+Buriti do Tocantins	-5.315	-48.230	10654	BR
+Terra Nova do Norte	-10.517	-55.231	10641	BR
+Terra Alta	-1.041	-47.907	10400	BR
+Cotriguaçu	-9.902	-58.568	10398	BR
+Vila Nova dos Martírios	-5.184	-48.140	10362	BR
+Carlinda	-9.958	-55.832	10324	BR
+Anamã	-3.580	-61.404	10318	BR
+Serrano do Maranhão	-1.856	-45.123	10202	BR
+Godofredo Viana	-1.415	-45.772	10186	BR
+Juruena	-10.318	-58.359	10149	BR
+Manaquiri	-3.317	-60.350	9981	BR
+São João do Paraíso	-6.461	-47.057	9904	BR
+Guajará	-2.967	-57.667	9774	BR
+Lago do Junco	-4.606	-45.054	9506	BR
+Praia Norte	-5.393	-47.811	9460	BR
+Japurá	-1.826	-66.599	9397	BR
+Mirante da Serra	-11.030	-62.675	9235	BR
+Itapiranga	-2.749	-58.022	9230	BR
+Silves	-2.839	-58.209	9230	BR
+Brejo de Areia	-4.331	-45.585	9218	BR
+Colméia	-8.729	-48.765	9158	BR
+Montes Altos	-5.833	-47.067	9106	BR
+São Francisco do Brejão	-5.123	-47.386	9051	BR
+Campos Lindos	-7.994	-46.868	8951	BR
+Tasso Fragoso	-8.475	-45.743	8862	BR
+Campo Novo de Rondônia	-10.597	-63.612	8844	BR
+Satubinha	-4.038	-45.238	8784	BR
+Faro	-2.171	-56.745	8728	BR
+Apiacás	-9.544	-57.449	8692	BR
+Itapuã do Oeste	-9.186	-63.185	8548	BR
+Nova Monte Verde	-9.982	-57.535	8451	BR
+Peixe-Boi	-1.192	-47.312	8285	BR
+Magalhães Barata	-0.794	-47.599	8115	BR
+Theobroma	-10.239	-62.358	8113	BR
+Feira Nova do Maranhão	-6.960	-46.686	8048	BR
+Governador Jorge Teixeira	-10.525	-62.644	8001	BR
+Ponte Alta do Tocantins	-10.744	-47.536	7842	BR
+Filadélfia	-7.336	-47.490	7823	BR
+Babaçulândia	-7.205	-47.757	7779	BR
+Tocantínia	-9.564	-48.377	7751	BR
+Santa Terezinha	-10.471	-50.514	7720	BR
+Boa Vista do Gurupi	-1.788	-46.303	7574	BR
+Esperantina	-5.343	-48.511	7493	BR
+Santa Fé do Araguaia	-7.156	-48.703	7489	BR
+Castanheira	-11.133	-58.602	7459	BR
+Santa Cruz do Arari	-0.663	-49.175	7445	BR
+Ribamar Fiquene	-5.930	-47.384	7420	BR
+Pium	-10.443	-49.182	7375	BR
+Cristalândia do Piauí	-10.651	-45.186	7356	BR
+Divinópolis do Tocantins	-9.800	-49.214	7297	BR
+Amapá do Maranhão	-1.676	-46.013	7170	BR
+Luís Domingues	-1.327	-45.898	7161	BR
+Lajeado Novo	-6.189	-47.035	7057	BR
+Marajá do Sena	-4.624	-45.452	7027	BR
+Itacajá	-8.392	-47.768	6969	BR
+Pau d'Arco	-7.833	-50.044	6931	BR
+Palestina do Pará	-5.742	-48.317	6885	BR
+Brejo Grande do Araguaia	-5.699	-48.413	6783	BR
+Alter do Chão	-2.504	-54.953	6740	BR
+Vale do Paraíso	-10.448	-62.134	6479	BR
+Ministro Andreazza	-11.074	-61.517	6466	BR
+Altamira do Maranhão	-4.166	-45.465	6447	BR
+Novo Mundo	-9.950	-55.198	6444	BR
+Cristalândia	-10.600	-49.193	6437	BR
+Dois Irmãos do Tocantins	-9.258	-49.064	6395	BR
+Nova União	-10.904	-62.561	6200	BR
+Extrema	-9.771	-66.356	6176	BR
+São José do Xingu	-10.804	-52.744	6168	BR
+Ribeiro Gonçalves	-7.558	-45.242	6164	BR
+Abel Figueiredo	-4.954	-48.393	6136	BR
+Santarém Novo	-0.929	-47.397	6116	BR
+Santa Filomena	-9.112	-45.922	6087	BR
+Darcinópolis	-6.707	-47.749	6054	BR
+Araguacema	-8.804	-49.556	6039	BR
+São Bento do Tocantins	-6.020	-47.902	5936	BR
+Sapucaia	-6.947	-49.682	5847	BR
+São Pedro dos Crentes	-6.826	-46.532	5783	BR
+Monte do Carmo	-10.763	-48.109	5722	BR
+São Raimundo do Doca Bezerra	-5.105	-45.077	5650	BR
+Sambaíba	-7.140	-45.346	5568	BR
+Arapoema	-7.658	-49.064	5553	BR
+Couto Magalhães	-8.361	-49.178	5515	BR
+Tufilândia	-3.673	-45.635	5507	BR
+Aragominas	-7.160	-48.528	5360	BR
+Silvanópolis	-11.147	-48.169	5252	BR
+Itaguatins	-5.769	-47.483	5206	BR
+Itaúba	-11.008	-55.242	5161	BR
+Junco do Maranhão	-1.879	-46.072	5146	BR
+Aparecida do Rio Negro	-9.952	-47.972	5067	BR
+Pequizeiro	-8.594	-48.934	5038	BR
+Nova Colinas	-7.120	-46.262	5021	BR
+Caseara	-9.278	-49.956	5009	BR
+Barrolândia	-9.836	-48.725	4915	BR
+Palmeirante	-7.860	-47.926	4909	BR
+Palmeiras do Tocantins	-6.612	-47.546	4897	BR
+Goianorte	-8.776	-48.932	4840	BR
+Morros	-9.447	-46.300	4829	BR
+Rio Sono	-9.344	-47.902	4798	BR
+Brejinho de Nazaré	-11.000	-48.566	4796	BR
+Marianópolis do Tocantins	-9.796	-49.654	4772	BR
+Presidente Médici	-2.387	-45.820	4696	BR
+Nazaré	-6.372	-47.664	4660	BR
+Barra do Ouro	-7.689	-47.683	4641	BR
+Pindorama do Tocantins	-11.139	-47.579	4596	BR
+Nova Guarita	-10.313	-55.408	4579	BR
+Aguiarnópolis	-6.562	-47.466	4537	BR
+Canabrava do Norte	-11.054	-51.831	4480	BR
+Nova Santa Helena	-10.849	-55.183	4431	BR
+São João da Ponta	-0.850	-47.920	4430	BR
+Maraã	-1.824	-65.359	4387	BR
+Sampaio	-5.348	-47.873	4372	BR
+Araguanã	-6.581	-48.644	4338	BR
+Bernardo Sayão	-7.874	-48.888	4316	BR
+Teixeirópolis	-10.918	-62.249	4256	BR
+São Sebastião do Tocantins	-5.257	-48.200	4189	BR
+Bom Jesus do Tocantins	-8.965	-48.166	4181	BR
+Cacaulândia	-10.339	-62.895	4150	BR
+Novo Acordo	-9.963	-47.677	4102	BR
+Pau d'Arco	-7.540	-49.372	4085	BR
+Riachinho	-6.438	-48.138	4039	BR
+Bannach	-7.348	-50.396	4031	BR
+Itapiratins	-8.384	-48.111	3679	BR
+Fortaleza do Tabocão	-9.057	-48.519	3676	BR
+Lagoa do Tocantins	-10.378	-47.551	3610	BR
+Bandeirantes do Tocantins	-7.756	-48.584	3534	BR
+Rondolândia	-10.842	-61.461	3527	BR
+Fátima	-10.759	-48.908	3520	BR
+Lajeado	-9.751	-48.358	3520	BR
+Muricilândia	-7.146	-48.610	3485	BR
+Recursolândia	-8.728	-47.243	3471	BR
+Rio Crespo	-9.705	-62.900	3471	BR
+Nova Rosalândia	-10.567	-48.914	3403	BR
+Carrasco Bonito	-5.322	-48.035	3362	BR
+Barreiras do Piauí	-9.923	-45.477	3264	BR
+Maurilândia do Tocantins	-5.953	-47.506	3171	BR
+Presidente Kennedy	-8.539	-48.506	3051	BR
+Fordlândia	-3.830	-55.497	3000	BR
+Lizarda	-9.594	-46.673	2991	BR
+São Gonçalo do Gurguéia	-10.030	-45.303	2947	BR
+Angico	-6.389	-47.864	2918	BR
+Mateiros	-10.547	-46.421	2888	BR
+Santa Cruz Do Xingu	-10.156	-52.394	2834	BR
+Rio dos Bois	-9.345	-48.535	2833	BR
+Luzinópolis	-6.182	-47.856	2803	BR
+Santa Maria do Tocantins	-8.797	-47.795	2726	BR
+Abreulândia	-9.621	-49.151	2668	BR
+Itaporã do Tocantins	-8.571	-48.689	2464	BR
+Santa Tereza do Tocantins	-10.282	-47.808	2463	BR
+Juarina	-8.119	-49.065	2305	BR
+Piraquê	-6.774	-48.297	2265	BR
+Carmolândia	-7.033	-48.396	2246	BR
+Pugmil	-10.425	-48.898	2231	BR
+Centenário	-8.951	-47.336	2135	BR
+Brasilândia do Tocantins	-8.387	-48.481	2016	BR
+Tupirama	-8.973	-48.188	2003	BR
+Tupiratins	-8.394	-48.116	1897	BR
+São Félix do Tocantins	-10.168	-46.659	1875	BR
+Ipueiras	-11.239	-48.463	1627	BR
+Chapada de Areia	-10.142	-49.180	1563	BR
+Oliveira de Fátima	-10.708	-48.907	1211	BR

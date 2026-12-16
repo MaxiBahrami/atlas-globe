@@ -1,0 +1,362 @@
+ATWN-SMALL	1	22
+silute	Silute		55.349	21.483	14968	LT
+ubagai	Ubagai		36.550	140.067	14961	JP
+hythe	Hythe		51.072	1.084	14604	GB
+nafplio	Náfplio		37.569	22.807	14582	GR
+ភម ពរធន	Ou Char	ភូមិ ព្រៃធិន	13.107	103.187	14182	KH
+wilanow	Wilanów		52.163	21.087	14032	PL
+yan anxiang	Yan’anxiang		34.460	104.917	13871	CN
+nafpaktos	Náfpaktos		38.392	21.828	13415	GR
+zimapan	Zimapán		20.738	-99.383	13243	MX
+ticuantepe	Ticuantepe		12.023	-86.205	13209	NI
+ново сергиевскии	Novosergiyevka	Ново-Сергиевский	52.087	53.646	13188	RU
+ga kgapane	Ga-Kgapane		-23.644	30.223	13000	ZA
+bitburg	Bitburg		49.968	6.527	12908	DE
+lontras	Lontras		-27.166	-49.542	12873	BR
+sulingen	Sulingen		52.683	8.813	12835	DE
+fortaleza dos nogueiras	Fortaleza dos Nogueiras		-6.964	-46.177	12640	BR
+gluckstadt	Glückstadt		53.788	9.424	12121	DE
+нижни серги	Nizhniye Sergi	Нижни Серги	56.661	59.300	12077	RU
+нижние серги	Nizhniye Sergi	Нижние Серги	56.661	59.300	12077	RU
+нижні серги	Nizhniye Sergi	Нижні Серги	56.661	59.300	12077	RU
+нижњије серги	Nizhniye Sergi	Нижњије Серги	56.661	59.300	12077	RU
+ніжнія сергі	Nizhniye Sergi	Ніжнія Сергі	56.661	59.300	12077	RU
+irmo	Irmo		34.086	-81.183	12056	US
+نوش اباد	Nūshābād	نوش آباد	34.080	51.437	11838	IR
+بني عباس	Béni Abbès	بني عباس	30.133	-2.166	11416	DZ
+鲗鱼涌	Quarry Bay	鲗鱼涌	22.288	114.213	11198	HK
+若洲	Wakasu	若洲	32.603	130.643	11094	JP
+noykkio	Nöykkiö		60.161	24.668	11063	FI
+zimatlan de alvarez	Zimatlán de Álvarez		16.867	-96.785	10986	MX
+巴山	Bashan	巴山	32.112	108.467	10820	CN
+guiratinga	Guiratinga		-16.345	-53.762	10532	BR
+柴山	Shibayama	柴山	40.612	141.335	10447	JP
+dona ines	Dona Inês		-6.604	-35.627	10413	BR
+باغین	Bāghīn	باغین	30.182	56.803	10407	IR
+santa ines	Santa Inês		-13.292	-39.819	10300	BR
+牟礼	Mure	牟礼	36.751	138.240	10296	JP
+kahi kuchi	Kahi Kuchi		26.101	91.599	9917	IN
+taoyuan	Taoyuan		22.580	113.961	9715	CN
+sulibele	Sūlibele		13.184	77.801	9587	IN
+enkakad	Enkakād		10.658	76.256	9584	IN
+oulunsalo	Oulunsalo		64.935	25.411	9556	FI
+kitee	Kitee		62.100	30.150	9483	FI
+moanalua	Moanalua		21.368	-157.891	9461	US
+nova paka	Nová Paka		50.494	15.515	9219	CZ
+六都寨镇	Liuduzhai	六都寨镇	27.366	110.935	8970	CN
+сергеев	Sergeyevka	Сергеев	53.881	67.409	8845	KZ
+сергеевка	Sergeyevka	Сергеевка	53.881	67.409	8845	KZ
+lontra	Lontra		-15.903	-44.305	8790	BR
+haʻiku	Haʻikū		20.915	-156.322	8694	US
+пачелма	Pachelma	Пачелма	53.244	43.352	8620	RU
+gercus	Gercüş		37.562	41.378	8590	TR
+ғаравути	Gharavŭtí	Ғаравӯтӣ	37.567	68.447	8474	TJ
+argudan	Argudan		43.416	43.911	8250	RU
+сергокала	Sergokala	Сергокала	42.454	47.660	8165	RU
+пирдоп	Pirdop	Пирдоп	42.700	24.183	8136	BG
+perros guirec	Perros-Guirec		48.814	-3.444	8062	FR
+gbeya	Gbeya		10.311	-6.935	7960	CI
+siluko	Siluko		6.536	5.160	7920	NG
+юго камскии	Yugo-Kamskiy	Юго-Камский	57.703	55.590	7779	RU
+guiricema	Guiricema		-21.008	-42.718	7778	BR
+восточныи	Vostochnyy	Восточный	58.788	52.245	7622	RU
+жибек жоли	Zhibek Zholy	Жибек Жоли	41.476	69.365	7537	KZ
+しんまち	Shinmachi	しんまち	35.187	140.358	7523	JP
+bosel	Bösel		53.004	7.954	7511	DE
+lauchringen	Lauchringen		47.627	8.314	7416	DE
+kuhmo	Kuhmo		64.133	29.517	7413	FI
+кабардинка	Kabardinka	Кабардинка	44.652	37.937	7395	RU
+zimatepec	Zimatepec		19.421	-98.165	7378	MX
+しへちゃ	Shibecha	しべちゃ	43.278	144.563	7230	JP
+シヘチャ	Shibecha	シベチャ	43.278	144.563	7230	JP
+guirim	Guirim		15.576	73.807	7057	IN
+pohjois tapiola	Pohjois-Tapiola		60.187	24.797	7029	FI
+شلمزار	Shalamzār	شلمزار	32.047	50.816	6899	IR
+ilog	Ilog		10.027	122.768	6741	PH
+kozmin wielkopolski	Koźmin Wielkopolski		51.827	17.454	6678	PL
+верхние серги	Verkhniye Sergi	Верхние Серги	56.647	59.556	6520	RU
+верхні серги	Verkhniye Sergi	Верхні Серги	56.647	59.556	6520	RU
+үрге серге	Verkhniye Sergi	Үрге Серге	56.647	59.556	6520	RU
+bhapur	Bhapur		20.174	86.006	6438	IN
+bizhbulyak	Bizhbulyak		53.695	54.264	6385	RU
+мулловка	Mullovka	Мулловка	54.200	49.400	6383	RU
+падина	Padina	Падина	45.120	20.729	6367	RS
+trith saint leger	Trith-Saint-Léger		50.317	3.483	6357	FR
+lubz	Lübz		53.463	12.029	6355	DE
+aslan duz	Aşlān Dūz		39.444	47.406	6348	IR
+кабанск	Kabansk	Кабанск	52.052	106.655	6257	RU
+glucksburg	Glücksburg		54.835	9.552	6220	DE
+tuakau	Tuakau		-37.270	174.944	6180	NZ
+виньковцы	Vinkivtsi	Виньковцы	49.034	27.231	6127	UA
+taoyuan ju	Taoyuan Ju		22.619	113.860	6029	CN
+yanahuanca	Yanahuanca		-10.517	-76.499	5992	PE
+cetate	Cetate		44.100	23.050	5908	RO
+santa ines west	Santa Ines West		15.557	120.464	5821	PH
+behjoga	Behjoga		31.938	75.815	5722	IN
+peseux	Peseux		46.987	6.889	5716	CH
+costa calma	Costa Calma		28.162	-14.227	5670	ES
+bayt kahil	Bayt Kāḩil		31.570	35.065	5663	PS
+восточныи	Vostochnyy	Восточный	58.800	61.814	5635	RU
+nogueira	Nogueira		41.242	-8.587	5473	PT
+la habra heights	La Habra Heights		33.961	-117.951	5454	US
+кабаннє	Krasnorichenske	Кабаннє	49.219	38.210	5381	UA
+кабанье	Krasnorichenske	Кабанье	49.219	38.210	5381	UA
+ølstykke	Ølstykke		55.796	12.155	5348	DK
+сергеевка	Serhiyivka	Сергеевка	46.025	30.368	5343	UA
+сергиивка	Serhiyivka	Сергиивка	46.025	30.368	5343	UA
+сергіівка	Serhiyivka	Сергіївка	46.025	30.368	5343	UA
+taoyan	Taoyan		34.770	103.790	5329	CN
+nogueira da regedoura	Nogueira da Regedoura		41.005	-8.592	5328	PT
+木叶乡	Muye	木叶乡	29.256	108.988	5275	CN
+велика янисоль	Velyka Novosilka	Велика Янисоль	47.843	36.836	5235	UA
+jaswantpura	Jaswantpura		24.804	72.460	5111	IN
+сергеевка	Sergeyevka	Сергеевка	43.350	133.358	5081	RU
+kgapamadi	Kgapamadi		-24.609	31.018	5049	ZA
+bojnice	Bojnice		48.785	18.586	5024	SK
+sulit	Sulit		6.236	125.021	5019	PH
+bad lauchstadt	Bad Lauchstädt		51.387	11.870	5018	DE
+ex hacienda santa ines	Ex-Hacienda Santa Inés		19.707	-99.073	5013	MX
+azuga	Azuga		45.450	25.550	4961	RO
+nairagi enkare	Nairagi Enkare		-1.044	36.163	4954	KE
+rumes	Rumes		50.554	3.305	4918	BE
+oelegem	Oelegem		51.213	4.598	4906	BE
+denver city	Denver City		32.965	-102.829	4864	US
+lontzen	Lontzen		50.681	6.007	4862	BE
+peseggia gardigiano	Peseggia-Gardigiano		45.562	12.179	4798	IT
+сивинское	Siva	Сивинское	58.381	54.374	4744	RU
+oniipa	Oniipa		-17.917	16.033	4740	NA
+calmeca	Calmeca		18.635	-98.634	4669	MX
+lauchheim	Lauchheim		48.871	10.242	4609	DE
+skydra	Skýdra		40.767	22.152	4562	GR
+jonzac	Jonzac		45.446	-0.435	4524	FR
+sulina	Sulina		45.156	29.654	4443	RO
+zimandu nou	Zimandu Nou		46.283	21.400	4412	RO
+rumenka	Rumenka		45.294	19.743	4367	RS
+borne sulinowo	Borne Sulinowo		53.577	16.534	4349	PL
+rumelifeneri	Rumelifeneri		41.233	29.111	4337	TR
+кумане	Kumane	Кумане	45.539	20.229	4321	RS
+кафыр кумух	Kafyr-Kumukh	Кафыр-Кумух	42.838	47.154	4274	RU
+xarre	Xarrë		39.728	20.054	4263	AL
+yanase	Yanase		32.219	130.794	4070	JP
+مازات	Mazad	مازات	31.546	62.735	4000	AF
+مازاد	Mazad	مازاد	31.546	62.735	4000	AF
+ilogbo	Ilogbo		6.722	3.162	3996	NG
+orkoien	Orkoien		42.824	-1.705	3996	ES
+lege	Legé		46.885	-1.599	3916	FR
+yanaoca	Yanaoca		-14.218	-71.432	3913	PE
+rasova	Rasova		44.246	27.935	3909	RO
+ticuman	Ticumán		18.760	-99.119	3897	MX
+denver	Denver		40.233	-76.137	3875	US
+vicksville	Vicksville		19.378	-81.416	3831	KY
+cetariu	Cetariu		47.133	22.017	3819	RO
+сергеевка	Sergeyevka	Сергеевка	44.337	131.661	3760	RU
+сергиевскии	Sergeyevka	Сергиевский	44.337	131.661	3760	RU
+mizia	Mizia		43.686	23.854	3712	BG
+rhuddlan	Rhuddlan		53.292	-3.470	3709	GB
+punta silum	Punta Silum		8.382	124.269	3613	PH
+восток	Vostok	Восток	46.452	135.828	3452	RU
+кузедеево	Kuzedeyevo	Кузедеево	53.331	87.202	3448	RU
+calmon	Calmon		-26.600	-51.097	3443	BR
+sulina	Sulina		-25.702	-52.722	3440	BR
+el ticui	El Ticui		17.216	-100.445	3389	MX
+lunca cetatuii	Lunca Cetățuii		47.097	27.563	3386	RO
+pixley	Pixley		35.969	-119.292	3310	US
+yanaizu	Yanaizu		37.524	139.722	3304	JP
+nissan lez enserune	Nissan-lez-Enserune		43.288	3.128	3301	FR
+arguvan	Arguvan		38.774	38.263	3282	TR
+csepreg	Csepreg		47.401	16.709	3241	HU
+vicksburg	Vicksburg		42.120	-85.533	3230	US
+santa ines	Santa Inês		-7.621	-38.554	3227	BR
+lyttelton	Lyttelton		-43.603	172.718	3220	NZ
+major gercino	Major Gercino		-27.417	-48.952	3214	BR
+saint leger du bourg denis	Saint-Léger-du-Bourg-Denis		49.433	1.158	3191	FR
+အငဂလ	In Ga Lone	အင်္ဂလုံး	16.484	96.060	3166	MM
+lagindingan	Lagindingan		8.575	124.442	3120	PH
+saint leger	Saint-Léger		49.612	5.657	3092	BE
+кабак	Kabakovo	Кабак	54.537	56.152	3078	RU
+кабаково	Kabakovo	Кабаково	54.537	56.152	3078	RU
+namuac	Namuac		18.611	121.166	3037	PH
+cetateni	Cetăţeni		45.200	25.183	3032	RO
+янисъярви	Yanis’yarvi	Янисъярви	61.891	30.948	3000	RU
+anekouadiokro	Anékouadiokro		6.641	-3.714	2972	CI
+abra de ilog	Abra de Ilog		13.444	120.729	2971	PH
+nissoria	Nissoria		37.654	14.448	2969	IT
+puygouzon	Puygouzon		43.899	2.170	2910	FR
+сергювец	Parvomaytsi	Сергювец	43.150	25.650	2867	BG
+wilamowice	Wilamowice		49.917	19.152	2813	PL
+saint leger sous cholet	Saint-Léger-sous-Cholet		47.093	-0.910	2797	FR
+շանիխ	Shnogh	Շանիխ	41.147	44.840	2758	AM
+puy guillaume	Puy-Guillaume		45.960	3.474	2754	FR
+cienega de zimatlan	Ciénega de Zimatlán		16.893	-96.767	2753	MX
+велика мощаница	Velika Moštanica	Велика Мощаница	44.665	20.354	2751	RS
+cwm	Cwm		51.740	-3.180	2739	GB
+ابراهیم سمیع	Ebrāhīm Samī‘	ابراهیم سمیع	38.956	46.668	2721	IR
+sulice	Sulice		49.926	14.557	2716	CZ
+ягмурча	Fontany	Ягмурча́	44.897	34.073	2681	UA
+sneads ferry	Sneads Ferry		34.553	-77.397	2646	US
+calmatuiu	Călmăţuiu		43.967	24.867	2602	RO
+pese	Pesé		7.909	-80.614	2565	PA
+pakali nding	Pakali Nding		13.467	-15.550	2537	GM
+laucha	Laucha		51.224	11.680	2517	DE
+かふかむら	Kafukamura	かふかむら	45.302	141.041	2509	JP
+カフカムラ	Kafukamura	カフカムラ	45.302	141.041	2509	JP
+guirang	Guirang		11.350	125.117	2504	PH
+восточныи	Vostochny	Восточный	44.315	44.196	2500	RU
+abaca	Abaca		9.920	124.505	2480	PH
+skriveri	Skrīveri		56.645	25.121	2424	LV
+киря	Kirya	Киря	55.081	46.861	2402	RU
+aslanapa	Aslanapa		39.216	29.870	2388	TR
+arguedas	Arguedas		42.178	-1.597	2380	ES
+nepantla de sor juana ines de la cruz	Nepantla de Sor Juana Inés de la Cruz		18.980	-98.841	2324	MX
+nazlat isa	Nazlat ‘Īsá		32.416	35.059	2313	PS
+denver	Denver		35.531	-81.030	2309	US
+yanantifla	Yanantifla		6.593	-6.045	2298	CI
+an nazlah	An Nazlah		31.533	34.483	2284	PS
+بو الخير	Bū ol Kheyr	بو الخير	28.531	51.096	2252	IR
+calmar	Calmar		53.267	-113.819	2228	CA
+oreavu	Oreavu		45.368	27.023	2223	RO
+kahir	Kahīr		25.588	60.128	2213	IR
+небалчы	Nebolchi	Небалчы	59.124	33.345	2198	RU
+sirkan	Sīrkān		26.829	62.641	2196	IR
+сергіівка	Serhiivka	Сергіївка	50.402	33.754	2153	UA
+san luis taxhimay	San Luis Taxhimay		19.840	-99.399	2145	MX
+abaca	Abaca		11.134	122.716	2139	PH
+la gineta	La Gineta		39.115	-1.996	2137	ES
+ueberstorf	Ueberstorf		46.866	7.310	2133	CH
+saint leger des vignes	Saint-Léger-des-Vignes		46.841	3.455	2086	FR
+мілієве	Miliyeve	Мілієве	48.327	25.289	2071	UA
+pinasca dubbione	Pinasca-Dubbione		44.943	7.229	2068	IT
+moldova sulita	Moldova Suliţa		47.683	25.250	2059	RO
+cetara	Cetara		40.648	14.701	2034	IT
+cetatea de balta	Cetatea de Baltă		46.248	24.172	2031	RO
+stara paka	Stará Paka		50.510	15.494	2026	CZ
+kuhmoinen	Kuhmoinen		61.567	25.183	2020	FI
+legefeld	Legefeld		50.933	11.294	2017	DE
+sulikow	Sulików		51.076	15.068	2014	PL
+nisswa	Nisswa		46.521	-94.289	2011	US
+nogueira de ramuin	Nogueira de Ramuín		42.417	-7.750	2011	ES
+etaules	Étaules		45.732	-1.099	2009	FR
+classe	Classe		44.380	12.237	1989	IT
+куземин	Kuzemyn	Куземин	50.144	34.652	1954	UA
+ølsted	Ølsted		55.923	12.071	1946	DK
+اسپرج خوان	Sefīdeh Khān	اسپرج خوان	37.831	46.402	1929	IR
+سفيده خوان	Sefīdeh Khān	سفيده خوان	37.831	46.402	1929	IR
+jezdovec	Ježdovec		45.773	15.852	1844	HR
+denver	Denver		42.671	-92.337	1835	US
+calmont	Calmont		43.287	1.633	1810	FR
+kozmice	Kozmice		49.913	18.156	1808	CZ
+la calmette	La Calmette		43.924	4.263	1808	FR
+чепа	Chepa	Чепа	48.071	23.019	1803	UA
+kozminek	Koźminek		51.799	18.339	1800	PL
+calmont	Calmont		44.249	2.512	1787	FR
+saint leger les domart	Saint-Léger-lès-Domart		50.052	2.141	1781	FR
+sneads	Sneads		30.708	-84.926	1776	US
+loma alta taxhimay	Loma Alta Taxhimay		19.842	-99.408	1772	MX
+nissequogue	Nissequogue		40.904	-73.198	1760	US
+santa ines	Santa Inês		-22.637	-51.903	1748	BR
+угерсько	Uhersko	Угерсько	49.301	23.906	1683	UA
+bol	Bol		43.262	16.655	1656	HR
+万場	Manba	万場	36.117	138.917	1645	JP
+сергеевка	Serhiyivka	Сергеевка	48.675	37.373	1596	UA
+сергіівка	Serhiyivka	Сергіївка	48.675	37.373	1596	UA
+guire	Guiré		5.516	-6.590	1587	CI
+legend lake	Legend Lake		44.891	-88.544	1525	US
+etauliers	Étauliers		45.224	-0.574	1514	FR
+razboieni cetate	Războieni-Cetate		46.413	23.872	1508	RO
+an nazlah ash sharqiyah	An Nazlah ash Sharqīyah		32.411	35.109	1500	PS
+el censo	El Censo		16.863	-91.560	1500	MX
+saint leger des bois	Saint-Léger-des-Bois		47.461	-0.710	1474	FR
+bosenbrunn	Bösenbrunn		50.397	12.100	1460	DE
+kfar sirkin	Kfar Sirkin		32.077	34.925	1439	IL
+كرخان	Karkān	كَرخان	34.253	49.303	1437	IR
+rumegies	Rumegies		50.489	3.351	1434	FR
+сергиевка	Serhiivka	Сергиевка	46.001	29.958	1420	UA
+сергіівка	Serhiivka	Сергіївка	46.001	29.958	1420	UA
+镇海村	Zhenhaicun	镇海村	24.259	118.092	1400	CN
+saint leger en yvelines	Saint-Léger-en-Yvelines		48.722	1.766	1395	FR
+wila	Wila		47.419	8.845	1387	CH
+nigoline bonomelli	Nigoline-Bonomelli		45.629	9.987	1381	IT
+خاص اباد	Khāşābād	خاص اباد	37.907	45.937	1370	IR
+gercebahsis	Gercebahşiş		36.148	32.882	1359	TR
+sulita	Sulița		47.650	26.917	1357	RO
+шелехівка	Vozdvyzhivka	Шелехівка	47.752	36.080	1324	UA
+saint leger sur dheune	Saint-Léger-sur-Dheune		46.845	4.636	1317	FR
+добарце	Dobarce	Добарце	41.955	21.089	1306	MK
+habry	Habry		49.756	15.485	1305	CZ
+pa kauk	Pa Kauk		16.457	96.252	1293	MM
+vijlen	Vijlen		50.788	5.965	1290	NL
+jonzieux	Jonzieux		45.314	4.362	1263	FR
+yana	Yana		25.615	95.445	1255	MM
+saint leger les vignes	Saint-Léger-les-Vignes		47.136	-1.732	1245	FR
+pidplesha	Pidplesha		48.131	23.800	1244	UA
+кир яківка	Kyryakivka	Кир'яківка	47.057	31.851	1223	UA
+etaux	Etaux		46.068	6.295	1212	FR
+сергиевка	Serhiivka	Сергиевка	50.718	26.302	1201	UA
+сергіівка	Serhiivka	Сергіївка	50.718	26.302	1201	UA
+yrougouin	Yrougouin		7.641	-7.608	1187	CI
+кумари	Kumari	Кумари	47.936	30.669	1186	UA
+кумарі	Kumari	Кумарі	47.936	30.669	1186	UA
+curgies	Curgies		50.330	3.603	1184	FR
+վերնաշեն	Vernashen	Վերնաշեն	39.792	45.364	1171	AM
+saint leger de montbrun	Saint-Léger-de-Montbrun		47.000	-0.133	1153	FR
+curgy	Curgy		46.987	4.385	1149	FR
+kuhmalahden kirkonkyla	Kuhmalahden Kirkonkylä		61.505	24.560	1143	FI
+moanbaso	Moanbaso		9.015	-7.765	1126	CI
+tadten	Tadten		47.764	16.986	1123	AT
+kiten	Kiten		43.083	27.317	1115	BG
+kiten	Kiten		42.234	27.775	1115	BG
+san juan bautista coixtlahuaca	San Juan Bautista Coixtlahuaca		17.725	-97.324	1107	MX
+danzourou	Danzourou		10.432	-6.350	1104	CI
+сергии	Serhiyi	Сергии	47.988	25.155	1097	UA
+сергіі	Serhiyi	Сергії	47.988	25.155	1097	UA
+buyuk oluklu	Büyük Oluklu		40.308	42.884	1083	TR
+santa ines varela la luz	Santa Inés Varela la Luz		19.155	-97.389	1075	MX
+лівадія	Livadiya	Лівадія	44.470	34.143	1074	UA
+kahitohourililie	Kahitohourililié		5.848	-5.771	1069	CI
+kahi	Kahi		7.151	-7.427	1064	CI
+rumersheim le haut	Rumersheim-le-Haut		47.851	7.521	1050	FR
+cetatea	Cetatea		43.951	25.934	1039	RO
+ղոնախկրան	Shirak	Ղոնախկրան	40.840	43.916	1038	AM
+ղոնախղրան	Shirak	Ղոնախղրան	40.840	43.916	1038	AM
+ղոնախռան	Shirak	Ղոնախռան	40.840	43.916	1038	AM
+ղոնաղխղռան	Shirak	Ղոնաղխղռան	40.840	43.916	1038	AM
+ղոնաղռան	Shirak	Ղոնաղռան	40.840	43.916	1038	AM
+lauchroden	Lauchröden		50.994	10.157	1028	DE
+legen	Legen		46.507	15.144	1026	SI
+skripov	Skřipov		49.819	17.910	1025	CZ
+marsova rasov	Maršová-Rašov		49.181	18.512	1020	SK
+альт ельфт	Sadove	Альт-Ельфт	46.020	29.276	1020	UA
+calmasino	Calmasino		45.521	10.752	1011	IT
+saint leger sur roanne	Saint-Léger-sur-Roanne		46.042	3.996	1009	FR
+santa ines yatzeche	Santa Inés Yatzeche		16.806	-96.757	921	MX
+goszczyn	Goszczyn		51.732	20.852	920	PL
+yanas	Yanas		-9.715	-76.749	894	PE
+ticusu vechi	Ticuşu Vechi		45.933	25.100	849	RO
+calmatuiu de sus	Călmățuiu de Sus		44.026	24.812	840	RO
+goszczanow	Goszczanów		51.792	18.506	824	PL
+myra	Myra		58.749	8.863	781	NO
+bosentino migazzone	Bosentino-Migazzone		46.002	11.223	728	IT
+kloulklubed	Kloulklubed		7.042	134.256	702	PW
+gołymin osrodek	Gołymin-Ośrodek		52.808	20.873	700	PL
+yanaca	Yanaca		-14.226	-73.160	648	PE
+santa ines del monte	Santa Inés del Monte		16.926	-96.862	642	MX
+nestelbach im ilztal	Nestelbach im Ilztal		47.093	15.879	611	AT
+yanacancha	Yanacancha		-12.201	-75.386	586	PE
+yanama	Yanama		-9.021	-77.471	556	PE
+yanaquihua	Yanaquihua		-15.775	-72.876	554	PE
+argusto	Argusto		38.681	16.436	392	IT
+albalate de las nogueras	Albalate de las Nogueras		40.366	-2.277	378	ES
+argujillo	Argujillo		41.312	-5.588	344	ES
+yanac	Yanac		-8.618	-77.864	311	PE
+lauco	Lauco		46.424	12.932	290	IT
+orea	Orea		40.557	-1.727	263	ES
+la ginebrosa	La Ginebrosa		40.870	-0.135	236	ES
+nogueruelas	Nogueruelas		40.236	-0.636	230	ES
+santa ines	Santa Inés		42.040	-3.703	183	ES
+arguisuelas	Arguisuelas		39.833	-1.817	160	ES
+guirguillano	Guirguillano		42.717	-1.878	96	ES
+calmarza	Calmarza		41.158	-1.912	78	ES
+arguis	Arguis		42.315	-0.440	60	ES
+santa cruz de nogueras	Santa Cruz de Nogueras		41.115	-1.089	30	ES
+nogueras	Nogueras		41.135	-1.067	17	ES
+arguello	Arguello		44.583	8.111	8	IT

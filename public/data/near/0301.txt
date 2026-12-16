@@ -1,0 +1,201 @@
+ATWN-NEAR	1	0301
+Capitán Sarmiento	-34.171	-59.791	14887	AR
+Rauch	-36.774	-59.088	14793	AR
+Canning	-34.864	-58.502	14323	AR
+Máximo Paz	-34.937	-58.619	14278	AR
+Lobería	-38.163	-58.782	14215	AR
+San Andrés de Giles	-34.447	-59.444	13941	AR
+Daireaux	-36.600	-61.750	13914	AR
+Lima	-34.045	-59.196	13871	AR
+América	-35.498	-62.974	13619	AR
+Choele Choel	-39.289	-65.661	13013	AR
+Juan L. Lacaze	-34.419	-57.453	12816	UY
+Roque Pérez	-35.401	-59.335	12273	AR
+Coronel Dorrego	-38.719	-61.288	11850	AR
+Capilla del Señor	-34.292	-59.101	11191	AR
+San Clemente del Tuyú	-36.354	-56.726	11174	AR
+Pedro Luro	-39.501	-62.680	11114	AR
+Libertad	-34.635	-56.617	10166	UY
+Eduardo Castex	-35.916	-64.296	10125	AR
+Rosario	-34.317	-57.350	10085	UY
+Nueva Helvecia	-34.300	-57.233	10054	UY
+Nueva Palmira	-33.870	-58.412	9857	UY
+Henderson	-36.298	-61.719	9781	AR
+Justo Daract	-33.861	-65.182	9680	AR
+Suipacha	-34.769	-59.687	9609	AR
+Vedia	-34.498	-61.542	9595	AR
+Tapalqué	-36.356	-60.025	9408	AR
+General La Madrid	-37.247	-61.263	9400	AR
+Villa Cañás	-34.004	-61.607	9328	AR
+Laprida	-37.544	-60.801	9320	AR
+Lamarque	-39.425	-65.702	9282	AR
+Punta del Este	-34.947	-54.934	9277	UY
+Alberti	-35.032	-60.280	9254	AR
+General Alvear	-36.022	-60.014	9209	AR
+Florentino Ameghino	-34.844	-62.467	9099	AR
+Vicuña Mackenna	-33.918	-64.391	8994	AR
+Colonia Nicolich	-34.815	-56.024	8902	UY
+Huinca Renancó	-34.841	-64.375	8637	AR
+Salinas	-34.777	-55.840	8626	UY
+Salliqueló	-36.752	-62.959	8456	AR
+Tres Lomas	-36.459	-62.862	8405	AR
+Intendente Alvear	-35.235	-63.592	8295	AR
+Realicó	-35.038	-64.246	8172	AR
+Piriápolis	-34.863	-55.275	7968	UY
+Castelli	-36.091	-57.807	7935	AR
+Monte Hermoso	-38.983	-61.295	7844	AR
+General Daniel Cerri	-38.719	-62.395	7704	AR
+Coronel Vidal	-37.447	-57.729	7575	AR
+Castillos	-34.199	-53.859	7541	UY
+Tornquist	-38.101	-62.223	7508	AR
+San Ramón	-34.292	-55.956	7133	UY
+Comandante Nicanor Otamendi	-38.111	-57.841	6991	AR
+Sierra Grande	-41.605	-65.357	6978	AR
+San Bernardo del Tuyú	-36.697	-56.683	6966	AR
+Costa del Este	-36.611	-56.693	6916	AR
+Carlos Tejedor	-35.392	-62.420	6671	AR
+Tarariras	-34.266	-57.619	6632	UY
+Pan de Azúcar	-34.779	-55.236	6597	UY
+Joaquín Suárez	-34.735	-56.035	6570	UY
+Victorica	-36.217	-65.437	6565	AR
+Ingeniero Luis A. Huergo	-39.071	-67.238	6483	AR
+General Conesa	-40.104	-64.456	6432	AR
+Fray Luis Beltrán	-39.314	-65.760	6313	AR
+Darregueira	-37.689	-63.161	6221	AR
+Pellegrini	-36.267	-63.165	6213	AR
+Mayor Buratovich	-39.261	-62.615	6162	AR
+Médanos	-38.829	-62.693	5998	AR
+Villalonga	-39.917	-62.619	5987	AR
+Sauce	-34.652	-56.064	5910	UY
+Gaiman	-43.291	-65.498	5753	AR
+Atlántida	-34.772	-55.758	5562	UY
+Manuel J. Cobo	-35.875	-57.897	5515	AR
+Macachín	-37.137	-63.667	5493	AR
+General Levalle	-34.007	-63.923	5492	AR
+Barra de Carrasco	-34.877	-56.030	5410	UY
+Puán	-37.548	-62.768	5383	AR
+Guatraché	-37.671	-63.536	5271	AR
+Estación Camet	-37.889	-57.606	5241	AR
+Norberto de la Riestra	-35.273	-59.776	5206	AR
+Cervantes	-39.054	-67.394	5173	AR
+Villa Huidobro	-34.838	-64.587	5155	AR
+Pérez Millán	-33.770	-60.094	5137	AR
+Open Door	-34.491	-59.075	5014	AR
+Tala	-34.343	-55.764	4949	UY
+Domselaar	-35.072	-58.288	4814	AR
+Ingeniero Luiggi	-35.388	-64.467	4671	AR
+Cardona	-33.870	-57.370	4600	UY
+Puerto Ibicuy	-33.753	-59.178	4477	AR
+Toledo	-34.738	-56.095	4397	UY
+Hilario Ascasubi	-39.376	-62.647	4204	AR
+Empalme Olmos	-34.698	-55.893	4199	UY
+Quemú Quemú	-36.055	-63.566	4075	AR
+Chichinales	-39.115	-66.942	4060	AR
+Jovita	-34.519	-63.944	4059	AR
+San Jacinto	-34.545	-55.872	3954	UY
+Chimpay	-39.165	-66.146	3905	AR
+Cacharí	-36.380	-59.502	3903	AR
+General Enrique Godoy	-39.079	-67.158	3823	AR
+María Teresa	-34.012	-61.914	3767	AR
+Catriló	-36.407	-63.423	3743	AR
+Santa Rosa	-34.498	-56.038	3727	UY
+Florencio Sánchez	-33.878	-57.372	3716	UY
+Rancul	-35.068	-64.684	3699	AR
+Parera	-35.147	-64.502	3675	AR
+Valcheta	-40.680	-66.163	3596	AR
+Pila	-36.004	-58.141	3594	AR
+Las Toninas	-36.488	-56.705	3550	AR
+Marindia	-34.774	-55.824	3543	UY
+La Paloma	-34.663	-54.165	3495	UY
+Juan Bautista Alberdi	-34.439	-61.812	3491	AR
+Chillar	-37.313	-59.985	3453	AR
+Trenel	-35.698	-64.133	3426	AR
+Ombúes de Lavalle	-33.938	-57.810	3390	UY
+Colonia Barón	-36.154	-63.855	3317	AR
+Colonia Valdense	-34.340	-57.262	3235	UY
+Del Campillo	-34.376	-64.496	3155	AR
+Las Toscas	-34.733	-55.717	3146	UY
+Guaminí	-37.014	-62.419	3001	AR
+Tres Algarrobos	-35.196	-62.774	2993	AR
+Dolavón	-43.307	-65.707	2929	AR
+Winifreda	-36.226	-64.234	2902	AR
+General San Martín	-37.979	-63.603	2846	AR
+Solís de Mataojo	-34.600	-55.468	2825	UY
+Jacinto Aráuz	-38.085	-63.430	2773	AR
+Fray Marcos	-34.194	-55.734	2701	UY
+Serrano	-34.472	-63.538	2670	AR
+Mainqué	-39.064	-67.306	2658	AR
+Santa Teresa	-34.433	-57.717	2657	UY
+Rodríguez	-34.381	-56.538	2604	UY
+Ecilda Paullier	-34.358	-57.049	2585	UY
+Buena Esperanza	-34.758	-65.254	2531	AR
+Villa Valeria	-34.341	-64.921	2525	AR
+Los Cerrillos	-34.605	-56.356	2508	UY
+Santa Isabel	-36.230	-66.939	2493	AR
+Aiguá	-34.205	-54.757	2465	UY
+General Lavalle	-36.408	-56.943	2445	AR
+Claromecó	-38.857	-60.073	2442	AR
+Casupá	-34.100	-55.648	2402	UY
+La Adela	-38.983	-64.083	2395	AR
+Miguel Riglos	-36.854	-63.689	2385	AR
+Unión	-35.154	-65.946	2341	AR
+General Conesa	-36.521	-57.325	2190	AR
+Caleufú	-35.594	-64.559	2184	AR
+Alpachiri	-37.377	-63.773	2138	AR
+Stroeder	-40.186	-62.620	2117	AR
+Migues	-34.488	-55.628	2109	UY
+Anguil	-36.526	-64.010	2099	AR
+Juan Cousté	-38.894	-63.141	2014	AR
+Pajas Blancas	-34.802	-56.334	2000	UY
+San Bautista	-34.440	-55.959	1905	UY
+Doblas	-37.150	-64.012	1860	AR
+Alfredo Demarchi	-35.292	-61.406	1853	AR
+25 de Mayo	-34.189	-56.339	1852	UY
+25 de Agosto	-34.412	-56.402	1849	UY
+Coronel Belisle	-39.187	-65.954	1841	AR
+Villa Iris	-38.172	-63.236	1824	AR
+Sierra de la Ventana	-38.138	-61.795	1819	AR
+Bernasconi	-37.902	-63.743	1781	AR
+Montes	-34.493	-55.562	1760	UY
+Hipólito Bouchard	-34.724	-63.507	1756	AR
+Soca	-34.684	-55.702	1742	UY
+Mattaldi	-34.482	-64.172	1714	AR
+Lonquimay	-36.466	-63.624	1672	AR
+Uribelarrea	-35.124	-58.892	1660	AR
+General Guido	-36.642	-57.792	1647	AR
+Pavón	-36.711	-56.754	1637	AR
+Mariscala	-34.041	-54.777	1626	UY
+Bernardo Larroudé	-35.026	-63.582	1619	AR
+Santa Catalina - Dique Lujan	-34.384	-58.707	1600	AR
+Germania	-34.577	-62.048	1554	AR
+Cariló	-37.165	-56.891	1553	AR
+Telén	-36.264	-65.510	1549	AR
+Puntas de Valdéz	-34.586	-56.701	1491	UY
+Alta Italia	-35.334	-64.117	1481	AR
+Santiago Vázquez	-34.790	-56.350	1468	UY
+Mechita	-35.070	-60.407	1461	AR
+San Antonio	-34.451	-56.080	1453	UY
+Banderaló	-35.015	-63.376	1424	AR
+La Maruja	-35.674	-64.940	1389	AR
+Fortín Olavarría	-35.703	-63.024	1386	AR
+Alejandro Gallinal	-33.863	-55.543	1357	UY
+Puimayen	-33.774	-53.409	1346	UY
+Juanicó	-34.595	-56.253	1305	UY
+Embajador Martini	-35.387	-64.283	1298	AR
+Cardal	-34.291	-56.389	1291	UY
+Rafael Perazza	-34.523	-56.797	1274	UY
+Arata	-35.639	-64.356	1202	AR
+Uriburu	-36.507	-63.862	1200	AR
+La Cesira	-33.954	-62.977	1140	AR
+Italó	-34.792	-63.781	1139	AR
+La Floresta	-34.756	-55.681	1107	UY
+Ministro Ramos Mexía	-40.507	-67.261	1101	AR
+Costa Azul	-34.629	-54.153	1090	UY
+Camarones	-44.798	-65.710	1079	AR
+Santa Catalina	-33.791	-57.488	1067	UY
+Darwin	-39.203	-65.740	1052	AR
+Aguas Corrientes	-34.522	-56.394	1047	UY
+Juan A. Pradere	-39.602	-62.652	1042	AR
+Velázquez	-34.036	-54.281	1022	UY
+General Manuel J. Campos	-37.461	-63.586	1016	AR
+Algarrobo del Águila	-36.401	-67.145	486	AR

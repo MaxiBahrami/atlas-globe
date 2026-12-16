@@ -1,0 +1,964 @@
+ATWN-SMALL	1	66
+masdar city	Masdar City		24.432	54.616	15000	AE
+tredegar	Tredegar		51.773	-3.247	14855	GB
+johnson city	Johnson City		42.116	-75.959	14773	US
+alexander city	Alexander City		32.944	-85.954	14718	US
+forrest city	Forrest City		35.008	-90.790	14672	US
+shichinohe	Shichinohe		40.691	141.155	14556	JP
+san carlos	San Carlos		7.792	-74.773	14480	CO
+warsaw	Warsaw		41.238	-85.853	14472	US
+jardine s lookout	Jardine's Lookout		22.269	114.193	14459	HK
+rio grande city	Rio Grande City		26.380	-98.820	14404	US
+san cristobal	San Cristóbal		-30.310	-61.235	14286	AR
+九华径	Kau Wa Keng	九华径	22.346	114.137	14283	HK
+บานสไหงปาด	Ban Su-ngai Pa Di	บ้านสุไหงปาดี	6.072	101.872	14274	TH
+jardim de piranhas	Jardim de Piranhas		-6.379	-37.352	13977	BR
+forfar	Forfar		56.644	-2.890	13970	GB
+king city	King City		36.213	-121.126	13902	US
+forest city	Forest City		28.667	-81.443	13854	US
+varzea da roca	Várzea da Roça		-11.607	-40.137	13800	BR
+san carlos	San Carlos		-33.775	-69.043	13678	AR
+pell city	Pell City		33.586	-86.286	13646	US
+حسین اباد قرقی	Ḩoseynābād-e Qorqī	حسین آباد قرقی	36.400	59.677	13644	IR
+包家	Baojia	包家	30.077	107.284	13452	CN
+san carlos	San Carlos		11.127	-84.778	13451	NI
+lockhart	Lockhart		29.885	-97.670	13446	US
+บานสามชก	Ban Sam Chuk	บ้านสามชุก	14.742	100.095	13438	TH
+san cipriano d aversa	San Cipriano d'Aversa		40.999	14.132	13416	IT
+south sioux city	South Sioux City		42.474	-96.414	13319	US
+แวง	Waeng	แวง	16.300	103.978	13317	TH
+west carrollton city	West Carrollton City		39.672	-84.252	13297	US
+california city	California City		35.126	-117.986	13277	US
+测鱼	Ceyu	测鱼	37.792	114.086	13161	CN
+florida city	Florida City		25.448	-80.479	13085	US
+lockhart	Lockhart		28.619	-81.443	13060	US
+sancang	Sancang		33.014	105.115	12833	CN
+holiday city berkeley	Holiday City-Berkeley		39.964	-74.278	12831	US
+al hadd	Al Ḩadd		26.246	50.654	12797	BH
+herzberg am harz	Herzberg am Harz		51.655	10.339	12792	DE
+elk city	Elk City		35.412	-99.404	12717	US
+moulay driss zerhoun	Moulay Driss Zerhoun		34.056	-5.521	12683	MA
+panama city beach	Panama City Beach		30.177	-85.805	12624	US
+tempoal de sanchez	Tempoal de Sánchez		21.520	-98.388	12526	MX
+windsor locks	Windsor Locks		41.929	-72.627	12498	US
+kepala batas	Kepala Batas		6.204	100.408	12397	MY
+bom jardim	Bom Jardim		-7.017	-46.483	12343	BR
+big bear city	Big Bear City		34.261	-116.845	12304	US
+dordrecht	Dordrecht		-31.372	27.049	12292	ZA
+lake city	Lake City		30.190	-82.639	12161	US
+arkansas city	Arkansas City		37.062	-97.038	12136	US
+باغ معروف	Bāgh-e Ma‘rūf	باغ معروف	38.043	46.107	12068	IR
+proton city	Proton City		3.743	101.535	12009	MY
+قرقی سفلی	Qorqī-ye Soflá	قرقی سفلی	36.393	59.673	11952	IR
+morgan city	Morgan City		29.699	-91.207	11835	US
+zundorf	Zündorf		50.868	7.047	11671	DE
+jardim do serido	Jardim do Seridó		-6.584	-36.774	11655	BR
+zonnebeke	Zonnebeke		50.873	2.987	11581	BE
+garden city	Garden City		43.622	-116.238	11550	US
+san carlos de guaroa	San Carlos de Guaroa		3.712	-73.243	11512	CO
+royse city	Royse City		32.975	-96.332	11465	US
+goulds	Goulds		25.563	-80.382	11446	US
+haddonfield	Haddonfield		39.892	-75.038	11414	US
+شهر امام خمینی	Shahr-e Emām	شهر امام خمینی	32.228	48.426	11393	IR
+شهرک امام خمینی	Shahr-e Emām	شهرک امام خمینی	32.228	48.426	11393	IR
+shichijo	Shichijō		34.119	134.406	11384	JP
+sanchez	Sánchez		19.228	-69.614	11365	DO
+ocean city	Ocean City		39.278	-74.575	11355	US
+gloucester city	Gloucester City		39.893	-75.120	11329	US
+yazoo city	Yazoo City		32.855	-90.406	11245	US
+xinzhai	Xinzhai		33.644	104.684	11242	CN
+orange city	Orange City		28.949	-81.299	11210	US
+anastasiyevskaya	Anastasiyevskaya		45.216	37.893	11204	RU
+jardim alegre	Jardim Alegre		-24.179	-51.692	11196	BR
+san clemente del tuyu	San Clemente del Tuyú		-36.354	-56.726	11174	AR
+webb city	Webb City		37.146	-94.463	11165	US
+sao sebastiao de lagoa de roca	São Sebastião de Lagoa de Roça		-7.106	-35.869	11040	BR
+herzberg	Herzberg		51.687	13.220	11033	DE
+highland city	Highland City		27.965	-81.878	10834	US
+platon sanchez	Platón Sánchez		21.272	-98.375	10758	MX
+union city	Union City		36.424	-89.057	10573	US
+san cesareo	San Cesareo		41.821	12.804	10529	IT
+ludlow	Ludlow		52.374	-2.713	10515	GB
+ventnor city	Ventnor City		39.340	-74.477	10486	US
+arizona city	Arizona City		32.756	-111.671	10475	US
+san carlos centro	San Carlos Centro		-31.729	-61.092	10465	AR
+l alcora	l'Alcora		40.067	-0.200	10430	ES
+roca sales	Roca Sales		-29.284	-51.867	10418	BR
+zhydachiv	Zhydachiv		49.383	24.139	10353	UA
+rocafuerte	Rocafuerte		-0.924	-80.450	10274	EC
+la roca del valles	La Roca del Vallès		41.583	2.333	10214	ES
+xinzo de limia	Xinzo de Limia		42.063	-7.725	10161	ES
+oil city	Oil City		41.434	-79.706	10137	US
+igurubi	Igurubi		-4.000	33.700	10083	TZ
+silver city	Silver City		32.770	-108.280	10004	US
+gudauri	Gudauri		42.478	44.476	10000	GE
+king abdullah city	King Abdullah City		22.446	39.125	10000	SA
+ketengah jaya	Ketengah Jaya		4.572	103.319	9993	MY
+simbach am inn	Simbach am Inn		48.265	13.023	9979	DE
+tipp city	Tipp City		39.958	-84.172	9899	US
+warsop	Warsop		53.214	-1.151	9766	GB
+baker city	Baker City		44.775	-117.834	9752	US
+nalbach	Nalbach		49.383	6.783	9715	DE
+alcochete	Alcochete		38.755	-8.961	9705	PT
+lock haven	Lock Haven		41.137	-77.447	9604	US
+rainbow city	Rainbow City		33.955	-86.042	9580	US
+tibbi jay singh	Tibbi Jay Singh		30.877	73.216	9559	PK
+سيلة الحارثية	Sīlat al Ḩārithīyah	سيلة الحارثية	32.508	35.228	9557	PS
+uejima	Uejima		32.741	130.747	9547	JP
+ಗರತ	Garautha	ಗರ್ತಾ	25.572	79.298	9489	IN
+morehead city	Morehead City		34.723	-76.726	9347	US
+alcoa	Alcoa		35.790	-83.974	9316	US
+garden city	Garden City		33.593	-79.009	9209	US
+heber city	Heber City		40.507	-111.413	9198	US
+san cristobal cucho	San Cristóbal Cucho		14.905	-91.781	9152	GT
+lenoir city	Lenoir City		35.797	-84.256	9091	US
+east haddam	East Haddam		41.453	-72.461	9042	US
+motta sant anastasia	Motta Sant'Anastasia		37.512	14.966	9025	IT
+haddington	Haddington		55.956	-2.783	9020	GB
+market warsop	Market Warsop		53.205	-1.153	9018	GB
+garden city	Garden City		32.114	-81.154	8999	US
+cumnock	Cumnock		55.454	-4.266	8920	GB
+columbia city	Columbia City		41.157	-85.488	8857	US
+miles city	Miles City		46.408	-105.841	8796	US
+gudauta	Gudauta		43.102	40.622	8752	GE
+tuba city	Tuba City		36.135	-111.240	8611	US
+dubai motor city	Dubai Motor City		25.046	55.241	8561	AE
+lincoln city	Lincoln City		44.958	-124.018	8536	US
+jefferson city	Jefferson City		36.122	-83.492	8504	US
+sanchi	Sānchi		23.486	77.738	8401	IN
+king city	King City		43.929	-79.527	8396	CA
+siler city	Siler City		35.723	-79.462	8396	US
+kihurio	Kihurio		-4.467	38.067	8377	TZ
+south lockport	South Lockport		43.150	-78.697	8324	US
+vert saint denis	Vert-Saint-Denis		48.568	2.620	8275	FR
+tekman	Tekman		39.641	41.505	8270	TR
+malchin	Malchin		53.738	12.769	8202	DE
+grove city	Grove City		41.158	-80.089	8193	US
+basse goulaine	Basse-Goulaine		47.215	-1.466	8160	FR
+butzow	Bützow		53.841	11.981	8146	DE
+park city	Park City		40.646	-111.498	8128	US
+djelisso	Djélisso		10.195	-5.391	8076	CI
+city of london	City of London		51.513	-0.092	8072	GB
+sengiley	Sengiley		53.958	48.795	8018	RU
+андарак	Andarak	Андарак	39.768	69.464	8001	KG
+tan ninh	Tân Ninh		10.334	106.445	8000	VN
+ညငဝင	Nyaung Waing	ညောင်ဝိုင်း	16.667	96.323	7988	MM
+muro del alcoy	Muro del Alcoy		38.781	-0.436	7983	ES
+white city	White City		42.437	-122.832	7975	US
+gatundu	Gatundu		-1.050	36.900	7947	KE
+bridge city	Bridge City		30.021	-93.846	7941	US
+sanclerlandia	Sanclerlândia		-16.198	-50.314	7918	BR
+uitkerke	Uitkerke		51.307	3.137	7863	BE
+bom jardim de goias	Bom Jardim de Goiás		-16.210	-52.172	7826	BR
+webster city	Webster City		42.469	-93.816	7814	US
+garden city park	Garden City Park		40.741	-73.663	7806	US
+jardin	Jardín		5.599	-75.820	7747	CO
+san carlos	San Carlos		6.188	-74.993	7742	CO
+bridge city	Bridge City		29.933	-90.170	7706	US
+park city	Park City		37.800	-97.318	7618	US
+ellwood city	Ellwood City		40.862	-80.286	7617	US
+vertente do lerio	Vertente do Lério		-7.771	-35.850	7558	BR
+omer	‘Omer		31.265	34.848	7530	IL
+haddon heights	Haddon Heights		39.877	-75.065	7514	US
+دینن بشنويیاں والہ	Dinan Bashnoian Wala	دینن بشنوئیاں والہ	29.766	73.266	7500	PK
+sharur city	Sharur City		39.553	44.980	7500	AZ
+crystal city	Crystal City		28.677	-99.828	7496	US
+charles city	Charles City		43.066	-92.672	7455	US
+lathikata	Lathikata		22.131	84.890	7405	IN
+park city	Park City		42.348	-87.884	7392	US
+malchow	Malchow		53.475	12.422	7384	DE
+nebraska city	Nebraska City		40.677	-95.859	7335	US
+vapnyarka	Vapnyarka		48.531	28.747	7316	UA
+djebel abiod	Djebel Abiod		36.976	9.078	7302	TN
+forest city	Forest City		35.334	-81.865	7282	US
+nidrou	Nidrou		6.902	-7.181	7280	CI
+booue	Booué		-0.092	11.938	7259	GA
+tell city	Tell City		37.951	-86.768	7255	US
+labrador city	Labrador City		52.946	-66.911	7220	CA
+cojasca	Cojasca		44.717	25.850	7205	RO
+barao de melgaco	Barão de Melgaço		-16.194	-55.968	7204	BR
+omerli	Ömerli		37.399	40.954	7194	TR
+jardim	Jardim		-3.464	-39.057	7189	BR
+nuevo baztan	Nuevo Baztán		40.367	-3.241	7126	ES
+گیوی	Gīvī	گیوی	37.686	48.342	7101	IR
+isola delle femmine	Isola delle Femmine		38.191	13.247	7100	IT
+ban karon	Ban Karon		7.848	98.299	7094	TH
+ocean city	Ocean City		38.337	-75.085	7055	US
+san cesario di lecce	San Cesario di Lecce		40.302	18.161	7036	IT
+san ciro de acosta	San Ciro de Acosta		21.651	-99.819	7026	MX
+sanctuary point	Sanctuary Point		-35.104	150.627	7020	AU
+dade city	Dade City		28.365	-82.196	6955	US
+gudari	Gudāri		19.348	83.781	6931	IN
+san colombano al lambro	San Colombano al Lambro		45.183	9.490	6896	IT
+zundert	Zundert		51.472	4.656	6835	NL
+san carlos sija	San Carlos Sija		14.984	-91.549	6831	GT
+pearl city	Pearl City		12.343	-83.671	6809	NI
+lockwood	Lockwood		45.819	-108.415	6797	US
+lake city	Lake City		33.871	-79.755	6788	US
+河嘴	Hezui	河嘴	30.512	108.398	6787	CN
+bom jardim de minas	Bom Jardim de Minas		-21.947	-44.191	6783	BR
+crescent city	Crescent City		41.756	-124.202	6774	US
+san clemente	San Clemente		39.404	-2.428	6765	ES
+jardas al abid	Jardas al ‘Abīd		32.303	20.986	6744	LY
+watford city	Watford City		47.802	-103.283	6708	US
+gouloure	Goulouré		12.235	-1.934	6677	BF
+valley city	Valley City		46.923	-98.003	6669	US
+san cristobal nexquipayac	San Cristóbal Nexquipayac		19.581	-98.930	6661	MX
+dahlonega	Dahlonega		34.533	-83.985	6394	US
+寿桥镇	Shouqiao	寿桥镇	29.900	105.894	6388	CN
+asarganj	Asarganj		25.150	86.686	6327	IN
+gobernador roca	Gobernador Roca		-27.191	-55.469	6315	AR
+plain city	Plain City		41.298	-112.086	6299	US
+margate city	Margate City		39.328	-74.503	6237	US
+chak one hundred twenty fifteen left	Chak One Hundred Twenty -Fifteen Left		30.370	72.404	6236	PK
+san casciano in val di pesa	San Casciano in Val di Pesa		43.660	11.185	6216	IT
+east garden city	East Garden City		40.731	-73.598	6208	US
+розкішне	Rozkishne	Розкішне	48.490	39.279	6205	UA
+orange city	Orange City		43.007	-96.058	6198	US
+sancraiu de mures	Sâncraiu de Mureş		46.551	24.527	6161	RO
+goulikao	Goulikao		6.507	-5.524	6158	CI
+anasco	Añasco		18.283	-67.140	6136	PR
+jayanca	Jayanca		-6.391	-79.822	6126	PE
+santo antonio do jardim	Santo Antônio do Jardim		-22.115	-46.684	6126	BR
+lamitan city	Lamitan City		6.650	122.130	6114	PH
+sancraieni	Sâncrăieni		46.314	25.839	6105	RO
+rocafort	Rocafort		39.533	-0.400	6049	ES
+hartford city	Hartford City		40.451	-85.370	5992	US
+gun barrel city	Gun Barrel City		32.335	-96.151	5985	US
+gas city	Gas City		40.487	-85.613	5968	US
+برقن	Barqin	برقن	27.548	13.629	5902	LY
+james city	James City		35.089	-77.035	5899	US
+central city	Central City		37.294	-87.123	5892	US
+ceyrat	Ceyrat		45.733	3.063	5880	FR
+dickson city	Dickson City		41.471	-75.608	5877	US
+bikkatti	Bikkatti		11.277	76.626	5864	IN
+junction city	Junction City		44.219	-123.206	5842	US
+skhour rehamna	Skhour Rehamna		32.482	-7.915	5835	MA
+eco sanctuary	Eco Sanctuary		2.937	101.535	5827	MY
+ludlow	Ludlow		-24.669	31.279	5766	ZA
+waibstadt	Waibstadt		49.295	8.918	5762	DE
+lathen	Lathen		52.860	7.324	5754	DE
+ehuasso	Ehuasso		6.326	-3.444	5750	CI
+simbahan	Simbahan		6.303	120.584	5573	PH
+ocean city	Ocean City		30.441	-86.614	5550	US
+bessemer city	Bessemer City		35.285	-81.284	5548	US
+sanchursk	Sanchursk		56.941	47.250	5544	RU
+herzogenbuchsee	Herzogenbuchsee		47.188	7.706	5522	CH
+coal city	Coal City		41.288	-88.286	5489	US
+chak fifty six four right	Chak Fifty-six -Four Right		30.740	73.093	5480	PK
+taiki	Taiki		42.502	143.272	5420	JP
+pozo alcon	Pozo Alcón		37.703	-2.934	5414	ES
+white city	White City		40.566	-111.864	5407	US
+みなみた	Minamida	みなみだ	40.215	141.418	5378	JP
+chak one hundred fifty three nine left	Chak One Hundred Fifty-three -Nine Left		30.445	72.992	5348	PK
+johlingen	Jöhlingen		49.032	8.573	5336	DE
+haute goulaine	Haute-Goulaine		47.199	-1.430	5290	FR
+ivy city	Ivy City		38.911	-76.985	5264	US
+floral city	Floral City		28.750	-82.297	5217	US
+dahlen	Dahlen		51.365	12.999	5211	DE
+tannum sands	Tannum Sands		-23.947	151.367	5192	AU
+xinzhuang	Xinzhuang		39.025	117.344	5191	CN
+三义乡	Sanyi	三义乡	29.724	108.383	5153	CN
+san cipirello	San Cipirello		37.961	13.177	5136	IT
+андалалы	Nozhay-Yurt	Андалалы	43.094	46.376	5073	RU
+kenneth city	Kenneth City		27.816	-82.720	5072	US
+sengmai	Sengmai		24.946	93.881	5065	IN
+omerli	Ömerli		40.312	28.048	5057	TR
+lake city	Lake City		44.450	-92.268	5027	US
+pya tha taik	Pya Tha Taik		16.643	95.918	5014	MM
+abu simbel	Abu Simbel		22.346	31.616	5000	EG
+alcoceber	Alcocéber		40.251	0.284	5000	ES
+preston city	Preston City		41.529	-71.974	5000	US
+senggigi	Senggigi		-8.492	116.042	5000	ID
+presidencia roca	Presidencia Roca		-26.142	-59.596	4987	AR
+chisago city	Chisago City		45.374	-92.890	4932	US
+vertop	Vërtop		40.629	20.054	4919	AL
+n da gnamien	N'Da-Gnamien		6.167	-4.935	4913	CI
+gnama	Gnama		5.739	-5.483	4870	CI
+denver city	Denver City		32.965	-102.829	4864	US
+san clemente	San Clemente		20.515	-100.086	4852	MX
+crystal city	Crystal City		38.221	-90.379	4847	US
+platte city	Platte City		39.370	-94.782	4833	US
+colorado city	Colorado City		36.990	-112.976	4832	US
+neptune city	Neptune City		40.200	-74.028	4803	US
+بندزرک	Band-e Zarak	بندزرک	27.067	56.976	4796	IR
+بندزک	Band-e Zarak	بندزک	27.067	56.976	4796	IR
+san cristobal	San Cristóbal		9.878	-75.252	4737	CO
+sanctorum	Sanctórum		19.493	-98.472	4731	MX
+alejandro roca	Alejandro Roca		-33.353	-63.717	4724	AR
+vertova	Vertova		45.810	9.849	4714	IT
+mirissa city	Mirissa city		5.947	80.458	4695	LK
+tann	Tann		50.643	10.024	4695	DE
+baldwin city	Baldwin City		38.775	-95.186	4669	US
+片桐	Katagiri	片桐	35.634	137.926	4651	JP
+ashland city	Ashland City		36.274	-87.064	4649	US
+san carlos	San Carlos		13.842	121.242	4644	PH
+gatuncillo	Gatuncillo		9.245	-79.646	4605	PA
+suvorovo	Suvorovo		43.331	27.599	4563	BG
+ludlow	Ludlow		39.093	-84.547	4551	US
+scott city	Scott City		37.217	-89.525	4526	US
+san cristobal	San Cristóbal		20.658	-101.476	4439	MX
+alcover	Alcover		41.263	1.170	4431	ES
+san cosme	San Cosme		-27.371	-58.511	4429	AR
+nalbandyan	Nalbandyan		40.064	43.989	4428	AM
+graciano sanchez	Graciano Sánchez		22.654	-98.555	4426	MX
+goulds	Goulds		47.455	-52.776	4418	CA
+haddenham	Haddenham		51.773	-0.926	4391	GB
+west ocean city	West Ocean City		38.331	-75.107	4375	US
+north kansas city	North Kansas City		39.130	-94.562	4354	US
+san cayetano	San Cayetano		21.449	-104.815	4345	MX
+polk city	Polk City		41.771	-93.713	4323	US
+plain city	Plain City		40.108	-83.267	4302	US
+venhuizen	Venhuizen		52.663	5.203	4290	NL
+針尾	Hario	針尾	36.120	137.843	4279	JP
+ford city	Ford City		35.154	-119.456	4278	US
+century city	Century City		-33.891	18.513	4239	ZA
+egg harbor city	Egg Harbor City		39.529	-74.648	4239	US
+dahlem	Dahlem		50.386	6.548	4221	DE
+new tredegar	New Tredegar		51.721	-3.241	4208	GB
+falls city	Falls City		40.061	-95.602	4198	US
+tanna	Tanna		50.495	11.857	4193	DE
+san cristobal totonicapan	San Cristóbal Totonicapán		14.917	-91.441	4191	GT
+lockerbie	Lockerbie		55.123	-3.356	4190	GB
+sullivan city	Sullivan City		26.278	-98.564	4189	US
+jardim do mulato	Jardim do Mulato		-6.099	-42.630	4180	BR
+san carlos	San Carlos		-17.404	-63.732	4180	BO
+san carlo condofuri marina	San Carlo-Condofuri Marina		37.933	15.872	4161	IT
+marine city	Marine City		42.719	-82.492	4143	US
+lathrup village	Lathrup Village		42.496	-83.223	4135	US
+pocomoke city	Pocomoke City		38.076	-75.568	4133	US
+colorado city	Colorado City		32.388	-100.865	4117	US
+san carlos	San Carlos		33.346	-111.851	4103	US
+goulding	Goulding		30.443	-87.222	4102	US
+jebha	Jebha		35.205	-4.665	4102	MA
+san cristobal amatlan	San Cristóbal Amatlán		16.318	-96.409	4097	MX
+saint joachim	Saint-Joachim		47.382	-2.201	4087	FR
+mahanoy city	Mahanoy City		40.813	-76.142	4070	US
+goulia	Goulia		10.019	-7.201	4050	CI
+tann	Tann		48.315	12.893	4039	DE
+san carlos	San Carlos		33.346	-110.455	4038	US
+кронау	Vysokopillya	Кронау	47.489	33.531	4035	UA
+herzlake	Herzlake		52.685	7.599	4027	DE
+bom jardim da serra	Bom Jardim da Serra		-28.337	-49.625	4026	BR
+garden city south	Garden City South		40.712	-73.661	4024	US
+forest city	Forest City		43.262	-93.637	4018	US
+forest city	Forest City		1.339	103.589	4000	MY
+кроненталь	Kol’chugino	Кронента́ль	44.944	33.789	3992	UA
+vollenhove	Vollenhove		52.681	5.954	3955	NL
+tri city	Tri-City		42.985	-123.312	3931	US
+tabor city	Tabor City		34.149	-78.877	3927	US
+alcoentre	Alcoentre		39.209	-8.960	3923	PT
+vertemate con minoprio	Vertemate Con Minoprio		45.725	9.073	3897	IT
+nihalpur simba	Nihālpur Simba		32.624	74.782	3869	IN
+vertiyivka	Vertiyivka		51.166	31.860	3849	UA
+scott city	Scott City		38.483	-100.907	3838	US
+ceyreste	Ceyreste		43.214	5.629	3798	FR
+saint james city	Saint James City		26.498	-82.078	3784	US
+boyne city	Boyne City		45.217	-85.014	3776	US
+salton city	Salton City		33.299	-115.956	3763	US
+white city	White City		27.374	-80.334	3719	US
+florencio sanchez	Florencio Sánchez		-33.878	-57.372	3716	UY
+holiday city south	Holiday City South		39.953	-74.238	3689	US
+king city	King City		45.391	-122.816	3680	US
+simbach	Simbach		48.566	12.739	3672	DE
+san calogero	San Calogero		38.574	16.019	3630	IT
+ta ge hle	Ta Ge Hle		16.746	95.988	3612	MM
+гимра	Gimry	Гимра	42.760	46.840	3599	RU
+гимри	Gimry	Гимри	42.760	46.840	3599	RU
+гимры	Gimry	Гимры	42.760	46.840	3599	RU
+ճարխեչ	Haghartsin	Ճարխեչ	40.776	44.968	3586	AM
+sancoins	Sancoins		46.833	2.922	3576	FR
+imlay city	Imlay City		43.025	-83.078	3573	US
+alcorisa	Alcorisa		40.892	-0.381	3562	ES
+combined locks	Combined Locks		44.266	-88.314	3532	US
+jardines de san sebastian	Jardines de San Sebastián		20.519	-103.422	3513	MX
+hominy	Hominy		36.414	-96.395	3508	US
+johnston city	Johnston City		37.821	-88.928	3500	US
+sauk city	Sauk City		43.271	-89.722	3489	US
+dahlenburg	Dahlenburg		53.188	10.737	3465	DE
+joachimsthal	Joachimsthal		52.979	13.745	3459	DE
+asara	Āsara		20.059	78.013	3449	IN
+union city	Union City		40.202	-84.809	3447	US
+wright city	Wright City		38.828	-91.020	3445	US
+jewett city	Jewett City		41.607	-71.981	3441	US
+story city	Story City		42.187	-93.596	3438	US
+鹤塘镇	Hetang	鹤塘镇	26.663	119.111	3430	CN
+lockland	Lockland		39.229	-84.458	3426	US
+tagerwilen	Tägerwilen		47.657	9.140	3414	CH
+gibson city	Gibson City		40.458	-88.385	3409	US
+villalba del alcor	Villalba del Alcor		37.397	-6.475	3406	ES
+初步乡	Chubu	初步乡	34.618	103.292	3377	CN
+warsaw	Warsaw		42.740	-78.133	3376	US
+karnes city	Karnes City		28.885	-97.901	3371	US
+san carlos	San Carlos		-27.747	-55.896	3350	AR
+zletovo	Zletovo		41.989	22.236	3340	MK
+alcolea del rio	Alcolea del Río		37.615	-5.667	3339	ES
+spring city	Spring City		40.177	-75.548	3322	US
+mopipi	Mopipi		-21.183	24.883	3301	BW
+fjerritslev	Fjerritslev		57.088	9.266	3300	DK
+herzogenburg	Herzogenburg		48.281	15.694	3243	AT
+benton city	Benton City		46.263	-119.488	3234	US
+lockeford	Lockeford		38.164	-121.150	3233	US
+union city	Union City		41.900	-79.845	3217	US
+vollersode	Vollersode		53.326	8.913	3209	DE
+san cristobal	San Cristobal		15.554	120.767	3201	PH
+suvorovskoye	Suvorovskoye		45.252	33.372	3200	UA
+san cesario sul panaro	San Cesario sul Panaro		44.564	11.035	3193	IT
+san carlos	San Carlos		7.960	125.078	3186	PH
+warsaw	Warsaw		34.999	-78.091	3175	US
+nevada city	Nevada City		39.262	-121.018	3152	US
+розкішна	Rozkishna	Розкішна	49.369	30.194	3140	UA
+san carlos	San Carlos		26.296	-98.072	3130	US
+melgven	Melgven		47.906	-3.835	3115	FR
+dade city north	Dade City North		28.383	-82.194	3113	US
+lanai city	Lanai City		20.828	-156.924	3102	US
+malczyce	Malczyce		51.220	16.494	3100	PL
+white city	White City		50.433	-104.368	3099	CA
+pine city	Pine City		45.826	-92.969	3078	US
+breuil le vert	Breuil-le-Vert		49.362	2.436	3074	FR
+rush city	Rush City		45.686	-92.965	3072	US
+san carlos	San Carlos		-25.893	-65.929	3051	AR
+tann	Tann		47.269	8.850	3034	CH
+genoa city	Genoa City		42.498	-88.328	3029	US
+san clemente	San Clemente		15.712	120.359	3019	PH
+alcoy	Alcoy		9.710	123.507	3015	PH
+venha ver	Venha-Ver		-6.326	-38.484	3014	BR
+orchard city	Orchard City		38.828	-107.971	3011	US
+san carlo canavese	San Carlo Canavese		45.245	7.606	3011	IT
+rieumes	Rieumes		43.412	1.118	2980	FR
+lake city	Lake City		42.014	-80.345	2965	US
+haddenham	Haddenham		52.358	0.148	2937	GB
+malcesine	Malcesine		45.761	10.809	2929	IT
+locknitz	Löcknitz		53.286	11.779	2919	DE
+central city	Central City		41.116	-98.002	2886	US
+csobanka	Csobánka		47.646	18.962	2881	HU
+jardines del grijalva	Jardínes del Grijalva		16.728	-93.035	2881	MX
+ford city	Ford City		40.772	-79.530	2878	US
+puebla de sancho perez	Puebla de Sancho Pérez		38.400	-6.400	2861	ES
+osage city	Osage City		38.634	-95.826	2844	US
+new cumnock	New Cumnock		55.396	-4.185	2840	GB
+black canyon city	Black Canyon City		34.071	-112.151	2837	US
+david city	David City		41.253	-97.130	2836	US
+san casimiro	San Casimiro		15.553	120.781	2833	PH
+ده میر	Deh Mīr	ده میر	27.194	60.424	2803	IR
+nalbant	Nalbant		45.050	28.617	2789	RO
+nor kyank	Nor Kyank		39.902	44.630	2784	AM
+tannersville	Tannersville		41.040	-75.306	2784	US
+κασσανδρεια	Kassándreia	Κασσάνδρεια	40.048	23.414	2775	GR
+p irveli ot obaia	P’irveli Ot’obaia		42.486	41.623	2772	GE
+dordives	Dordives		48.143	2.768	2749	FR
+vertesszolos	Vértesszőlős		47.621	18.381	2747	HU
+rieux	Rieux		47.598	-2.109	2736	FR
+sancel	Sâncel		46.200	23.950	2735	RO
+montgomery city	Montgomery City		38.978	-91.505	2734	US
+north sioux city	North Sioux City		42.527	-96.483	2731	US
+lake city	Lake City		33.606	-84.335	2727	US
+bel ridge	Bel-Ridge		38.709	-90.325	2722	US
+senglea	Senglea		35.888	14.516	2720	MT
+montana city	Montana City		46.538	-111.933	2715	US
+rogers city	Rogers City		45.421	-83.818	2712	US
+senguio	Senguio		19.734	-100.353	2707	MX
+san cono	San Cono		37.290	14.367	2690	IT
+marin city	Marin City		37.869	-122.509	2666	US
+san maurizio d opaglio	San Maurizio D'Opaglio		45.773	8.396	2663	IT
+dahlgren	Dahlgren		38.331	-77.051	2653	US
+صنوبر	Şenowbar	صنوبر	35.419	59.132	2646	IR
+sanchakou	Sanchakou		39.784	117.319	2636	CN
+sengenthal	Sengenthal		49.233	11.467	2633	DE
+san carlos	San Carlos		15.040	120.763	2623	PH
+joachin	Joachín		18.638	-96.235	2621	MX
+vertus	Vertus		48.906	4.002	2619	FR
+san pablo ixayoc	San Pablo Ixayoc		19.473	-98.795	2608	MX
+port ludlow	Port Ludlow		47.925	-122.683	2603	US
+yolagzı	Yolağzı		37.525	41.353	2600	TR
+general roca	General Roca		-32.731	-61.916	2597	AR
+beach city	Beach City		29.662	-94.890	2566	US
+alcoitao	Alcoitão		38.734	-9.392	2563	PT
+hlavekisa	Hlavekisa		-24.629	31.380	2563	ZA
+vert le petit	Vert-le-Petit		48.552	2.365	2561	FR
+goulaleu	Goulaleu		6.703	-8.362	2552	CI
+alcozauca de guerrero	Alcozauca de Guerrero		17.463	-98.384	2545	MX
+zonneu	Zonneu		7.171	-8.067	2543	CI
+san carlos	San Carlos		15.545	120.893	2536	PH
+central heights midland city	Central Heights-Midland City		33.404	-110.815	2534	US
+calvert city	Calvert City		37.033	-88.350	2532	US
+lockport	Lockport		29.646	-90.539	2531	US
+بش يوسقه	Panj Peykar	بِش يوسقِه	36.949	54.160	2528	IR
+simbakoro	Simbakoro		8.612	-11.008	2514	SL
+hlavani	Hlavani		45.845	29.195	2510	UA
+paden city	Paden City		39.603	-80.937	2506	US
+simba	Simba		-2.158	37.592	2504	KE
+fairmont city	Fairmont City		38.650	-90.093	2502	US
+fifth street	Fifth Street		29.598	-95.551	2486	US
+san cristobal	San Cristóbal		20.982	-101.702	2485	MX
+navy yard city	Navy Yard City		47.553	-122.665	2477	US
+mountain city	Mountain City		36.475	-81.805	2475	US
+san cipriano picentino	San Cipriano Picentino		40.720	14.872	2475	IT
+جولرستان	Jowlarestān	جولرستان	32.576	51.550	2473	IR
+dahlewitz	Dahlewitz		52.321	13.440	2461	DE
+goulaonfla	Goulaonfla		7.677	-6.543	2447	CI
+monroe city	Monroe City		39.654	-91.735	2446	US
+park city	Park City		35.082	-86.571	2442	US
+jardim de angicos	Jardim de Angicos		-5.654	-35.969	2437	BR
+san cristobal de segovia	San Cristóbal de Segovia		40.952	-4.077	2437	ES
+oakland city	Oakland City		38.339	-87.345	2430	US
+ασπροβαλτα	Asproválta	Ασπροβάλτα	40.730	23.712	2405	GR
+xinzhan	Xinzhan		28.388	106.857	2400	CN
+vertaizon	Vertaizon		45.770	3.287	2399	FR
+cave city	Cave City		37.137	-85.957	2394	US
+sancha	Sancha		34.587	103.761	2393	CN
+reed city	Reed City		43.875	-85.510	2390	US
+ele ele	‘Ele‘ele		21.907	-159.583	2390	US
+midland city	Midland City		31.319	-85.494	2386	US
+jard sur mer	Jard-sur-Mer		46.416	-1.577	2368	FR
+san cosme atlamaxac	San Cosme Atlamaxac		19.238	-98.225	2364	MX
+cass city	Cass City		43.601	-83.175	2357	US
+la roca	La Roca		20.513	-103.426	2351	MX
+liberty city	Liberty City		32.445	-94.949	2351	US
+tannheim	Tannheim		48.000	10.083	2346	DE
+maypangdan	Maypangdan		11.652	125.450	2342	PH
+karolinka	Karolinka		49.351	18.240	2340	CZ
+lake city	Lake City		35.816	-90.434	2324	US
+citrus city	Citrus City		26.326	-98.385	2321	US
+kimberling city	Kimberling City		36.633	-93.417	2313	US
+mulwala	Mulwala		-35.985	146.005	2302	AU
+chase city	Chase City		36.799	-78.458	2296	US
+la porte city	La Porte City		42.315	-92.192	2290	US
+junction city	Junction City		37.587	-84.794	2283	US
+san candido	San Candido		46.732	12.279	2282	IT
+san carlos	San Carlos		27.957	-111.044	2264	MX
+novo jardim	Novo Jardim		-11.820	-46.626	2263	BR
+karolino buhaz	Karolino-Buhaz		46.144	30.531	2241	UA
+san cosme y damian	San Cosme y Damián		-27.319	-56.332	2223	PY
+san celestio	San Celestio		13.926	121.235	2222	PH
+rieux minervois	Rieux-Minervois		43.282	2.587	2221	FR
+royal city	Royal City		46.901	-119.631	2220	US
+san ciro ulmi filci	San Ciro-Ulmi-Filci		37.833	12.782	2214	IT
+стаики	Stayky	Стайки	50.078	30.904	2203	UA
+san costanzo	San Costanzo		43.767	13.073	2196	IT
+colorado city	Colorado City		37.945	-104.835	2193	US
+surf city	Surf City		34.427	-77.546	2193	US
+verton	Verton		50.402	1.648	2185	FR
+mason city	Mason City		40.202	-89.698	2180	US
+star city	Star City		33.943	-91.843	2180	US
+san cristobal acasaguastlan	San Cristóbal Acasaguastlán		14.925	-89.874	2171	GT
+asarcık	Asarcık		41.036	36.236	2154	TR
+avegno	Avegno		44.383	9.158	2151	IT
+sac city	Sac City		42.422	-94.990	2144	US
+eshera	Eshera		43.041	40.936	2141	GE
+rockwell city	Rockwell City		42.395	-94.634	2141	US
+rieux volvestre	Rieux-Volvestre		43.258	1.196	2130	FR
+san cristobal zapotitlan	San Cristóbal Zapotitlán		20.225	-103.372	2119	MX
+granja de rocamora	Granja de Rocamora		38.152	-0.892	2117	ES
+gnamagnoa	Gnamagnoa		5.936	-5.850	2102	CI
+warsaw	Warsaw		38.243	-93.382	2100	US
+san costantino calabro	San Costantino Calabro		38.633	16.076	2097	IT
+میدان جیق	Meydān Jīq	میدان جیق	37.150	46.125	2087	IR
+میدانجیق	Meydān Jīq	میدانجیق	37.150	46.125	2087	IR
+sea isle city	Sea Isle City		39.153	-74.693	2087	US
+san calixto	San Calixto		8.403	-73.208	2080	CO
+valle lomellina	Valle Lomellina		45.151	8.670	2067	IT
+lomello	Lomello		45.120	8.796	2065	IT
+vertrijk	Vertrijk		50.829	4.835	2059	BE
+cuba city	Cuba City		42.606	-90.430	2055	US
+san cassiano	San Cassiano		40.056	18.334	2053	IT
+malad city	Malad City		42.192	-112.251	2050	US
+lathrop	Lathrop		39.548	-94.330	2049	US
+alcoletge	Alcoletge		41.648	0.694	2043	ES
+taik gyi	Taik Gyi		16.454	95.905	2043	MM
+rieupeyroux	Rieupeyroux		44.308	2.236	2025	FR
+jardin	Jardin		45.496	4.908	2019	FR
+kemajuan tanah bukit kepayang	Kemajuan Tanah Bukit Kepayang		3.323	102.579	2019	MY
+gouldsboro	Gouldsboro		44.478	-68.038	2018	US
+star city	Star City		39.658	-79.986	2014	US
+vert le grand	Vert-le-Grand		48.572	2.358	2014	FR
+farmer city	Farmer City		40.243	-88.643	2004	US
+zonno	Zonno		10.784	-0.784	2000	GH
+wiarton	Wiarton		44.742	-81.140	1996	CA
+maella	Maella		41.123	0.139	1995	ES
+spring city	Spring City		35.692	-84.861	1995	US
+fall city	Fall City		47.567	-121.889	1993	US
+senggarang	Senggarang		1.751	103.049	1991	MY
+alconchel	Alconchel		38.516	-7.072	1980	ES
+san cipriano s barbara centinale	San Cipriano-S.Barbara-Centinale		43.569	11.485	1977	IT
+корнин	Kornyn	Корнин	50.097	29.539	1974	UA
+vollezele	Vollezele		50.761	4.024	1961	BE
+johnson city	Johnson City		30.277	-98.412	1959	US
+columbia city	Columbia City		45.890	-122.807	1958	US
+warson woods	Warson Woods		38.607	-90.383	1958	US
+gate city	Gate City		36.638	-82.581	1955	US
+union city	Union City		35.392	-97.941	1942	US
+stephens city	Stephens City		39.083	-78.218	1940	US
+melgar de fernamental	Melgar de Fernamental		42.404	-4.245	1932	ES
+jutrosin	Jutrosin		51.650	17.170	1908	PL
+polk city	Polk City		28.183	-81.824	1907	US
+dakota city	Dakota City		42.416	-96.418	1906	US
+mill city	Mill City		44.754	-122.478	1875	US
+cave city	Cave City		35.942	-91.548	1868	US
+tannhausen	Tannhausen		48.979	10.361	1868	DE
+san carlos	San Carlos		19.439	-97.690	1861	MX
+san carlo	San Carlo		44.804	11.410	1851	IT
+sance	Sancé		46.339	4.830	1843	FR
+jardines del eden	Jardines del Edén		20.532	-103.363	1841	MX
+sancerre	Sancerre		47.329	2.834	1839	FR
+san cayetano	San Cayetano		16.961	-92.760	1833	MX
+foucherans	Foucherans		47.081	5.455	1827	FR
+sancraiu	Sâncraiu		46.833	22.983	1826	RO
+شنقر	Shenqar	شنقر	36.289	50.136	1823	IR
+kluszkowce	Kluszkowce		49.451	20.302	1820	PL
+coal city	Coal City		37.679	-81.210	1815	US
+forest city	Forest City		41.651	-75.467	1809	US
+grove city	Grove City		26.914	-82.327	1804	US
+kampung sri jaya	Kampung Sri Jaya		3.830	101.928	1801	MY
+howard city	Howard City		43.396	-85.468	1792	US
+san francisco zentlalpan	San Francisco Zentlalpan		19.149	-98.786	1792	MX
+tawas city	Tawas City		44.269	-83.515	1786	US
+cambridge city	Cambridge City		39.813	-85.172	1784	US
+tuolumne city	Tuolumne City		37.963	-120.241	1779	US
+jardinopolis	Jardinópolis		-26.722	-52.860	1776	BR
+կոտայք	Kotayk	Կոտայք	40.278	44.664	1776	AM
+evans city	Evans City		40.769	-80.063	1773	US
+sanchahe	Sanchahe		28.495	106.428	1770	CN
+kyan pin	Kyan Pin		16.624	96.393	1766	MM
+hamilton city	Hamilton City		39.743	-122.014	1759	US
+huachuca city	Huachuca City		31.628	-110.334	1755	US
+sardis city	Sardis City		34.174	-86.123	1755	US
+warsage	Warsage		50.735	5.769	1755	BE
+archer city	Archer City		33.596	-98.626	1754	US
+locking	Locking		51.333	-2.914	1742	GB
+delaware city	Delaware City		39.578	-75.589	1741	US
+calhoun city	Calhoun City		33.855	-89.311	1739	US
+bluff city	Bluff City		36.474	-82.261	1723	US
+ognyovka	Ognyovka		49.684	83.017	1722	KZ
+esanatoglia	Esanatoglia		43.252	12.949	1720	IT
+san sebastian alcomunga	San Sebastián Alcomunga		18.437	-97.027	1720	MX
+west haddon	West Haddon		52.342	-1.078	1718	GB
+djelebele	Djélébélé		9.568	-4.981	1712	CI
+prairie city	Prairie City		41.599	-93.235	1709	US
+cross city	Cross City		29.635	-83.127	1707	US
+alto rio senguer	Alto Río Senguer		-45.042	-70.823	1700	AR
+warsaw	Warsaw		38.783	-84.902	1695	US
+sengkarai	Sengkarai		4.805	114.646	1694	BN
+lockney	Lockney		34.125	-101.442	1689	US
+anastasiyevka	Anastasiyevka		47.561	38.528	1684	RU
+ciavolo	Ciavolo		37.779	12.538	1682	IT
+san canzian d isonzo	San Canzian d'Isonzo		45.797	13.466	1679	IT
+rieux	Rieux		49.300	2.517	1677	FR
+twin city	Twin City		32.583	-82.155	1674	US
+sartirana lomellina	Sartirana Lomellina		45.114	8.667	1672	IT
+lake city	Lake City		42.267	-94.734	1670	US
+sainte anastasie sur issole	Sainte-Anastasie-sur-Issole		43.343	6.125	1667	FR
+jardanhaza	Járdánháza		48.150	20.250	1660	HU
+homer city	Homer City		40.543	-79.162	1652	US
+لیچاء	Līchāh	لیچاء	37.369	49.895	1648	IR
+لیچاه	Līchāh	لیچاه	37.369	49.895	1648	IR
+san cristobal de entrevinas	San Cristóbal de Entreviñas		42.046	-5.635	1642	ES
+besse et saint anastaise	Besse-et-Saint-Anastaise		45.517	2.933	1636	FR
+malcov	Malcov		49.305	21.060	1635	SK
+alcolea de calatrava	Alcolea de Calatrava		38.987	-4.116	1634	ES
+el jardin	El Jardín		17.167	-92.599	1626	MX
+garden city	Garden City		38.561	-94.191	1625	US
+pedro sanchez	Pedro Sánchez		18.864	-69.109	1621	DO
+شنقر	Reshtaqūn	شَنقَر	36.333	50.152	1608	IR
+nor kyank	Nor Kyank		40.658	43.932	1606	AM
+tagelswangen	Tagelswangen		47.431	8.673	1606	CH
+san caralampio	San Caralampio		15.829	-92.036	1604	MX
+dordunju zobujug	Dordunju Zobujug		39.570	47.402	1600	AZ
+میدان شهر	Maydanshakhr	میدان شهر	34.396	68.866	1600	AF
+میدان شہر	Maydanshakhr	میدان شہر	34.396	68.866	1600	AF
+union city	Union City		42.067	-85.136	1584	US
+heeßen	Heeßen		52.232	9.096	1576	DE
+alconbury	Alconbury		52.369	-0.260	1569	GB
+sant omero	Sant'Omero		42.790	13.789	1569	IT
+sunnyside tahoe city	Sunnyside-Tahoe City		39.150	-120.161	1557	US
+sun city	Sun City		-25.340	27.097	1556	ZA
+gatun	Gatún		9.289	-79.768	1553	PA
+warsaw	Warsaw		40.359	-91.435	1551	US
+maria anzbach	Maria-Anzbach		48.190	15.932	1548	AT
+crescent city	Crescent City		29.430	-81.511	1540	US
+bohdanovce nad trnavou	Bohdanovce nad Trnavou		48.430	17.545	1537	SK
+tannenbergsthal	Tannenbergsthal		50.437	12.458	1536	DE
+tannesberg	Tännesberg		49.532	12.328	1536	DE
+otice	Otice		49.917	17.870	1525	CZ
+san cristobal	San Cristóbal		22.590	-102.231	1525	MX
+gesher haziv	Gesher HaZiv		33.040	35.112	1513	IL
+mael carhaix	Maël-Carhaix		48.284	-3.424	1509	FR
+candia lomellina	Candia Lomellina		45.177	8.595	1504	IT
+metro city new township	Metro City New Township		1.568	110.306	1500	MY
+warsaw	Warsaw		37.959	-76.758	1495	US
+cojata	Cojata		-15.015	-69.365	1490	PE
+ostrozska lhota	Ostrožská Lhota		48.976	17.468	1489	CZ
+la roca de la sierra	La Roca de la Sierra		39.110	-6.689	1473	ES
+queen city	Queen City		33.149	-94.150	1468	US
+hill city	Hill City		39.365	-99.842	1467	US
+kluse	Kluse		52.936	7.341	1466	DE
+francova lhota	Francova Lhota		49.202	18.112	1463	CZ
+san chirico nuovo	San Chirico Nuovo		40.678	16.079	1463	IT
+san juan bautista jayacatlan	San Juan Bautista Jayacatlán		17.423	-96.823	1462	MX
+bryson city	Bryson City		35.431	-83.449	1458	US
+rieulay	Rieulay		50.379	3.253	1458	FR
+tredrez locquemeau	Trédrez-Locquémeau		48.700	-3.567	1456	FR
+sagliano micca	Sagliano Micca		45.626	8.043	1453	IT
+tracy city	Tracy City		35.260	-85.736	1440	US
+kettleman city	Kettleman City		36.008	-119.962	1439	US
+san cayetano	San Cayetano		7.877	-72.624	1430	CO
+saint joachim	Saint-Joachim		47.056	-70.856	1427	CA
+mestecko trnavka	Městečko Trnávka		49.709	16.727	1425	CZ
+dahlenwarsleben	Dahlenwarsleben		52.195	11.537	1424	DE
+wolfe city	Wolfe City		33.371	-96.069	1416	US
+tanneron	Tanneron		43.591	6.875	1410	FR
+ness city	Ness City		38.453	-99.907	1407	US
+rieux en cambresis	Rieux-en-Cambrésis		50.201	3.352	1397	FR
+joseph city	Joseph City		34.956	-110.334	1386	US
+goult	Goult		43.863	5.244	1381	FR
+rome city	Rome City		41.496	-85.377	1377	US
+dawson city	Dawson City		64.060	-139.433	1375	CA
+cottage city	Cottage City		38.938	-76.948	1370	US
+nieuw dordrecht	Nieuw-Dordrecht		52.748	6.968	1370	NL
+parker city	Parker City		40.189	-85.204	1370	US
+san cassiano	San Cassiano		46.277	9.397	1370	IT
+central city	Central City		41.238	-88.282	1359	US
+lathus saint remy	Lathus-Saint-Rémy		46.334	0.958	1358	FR
+suvorove	Suvorove		46.088	33.688	1357	UA
+l isle verte	L'Isle-Verte		48.013	-69.341	1356	CA
+rapid city	Rapid City		44.834	-85.283	1352	US
+elm city	Elm City		35.807	-77.863	1350	US
+city view	City View		34.862	-82.432	1345	US
+jardim olinda	Jardim Olinda		-22.550	-52.036	1343	BR
+dunes city	Dunes City		43.883	-124.115	1339	US
+asara	Āsārā		36.037	51.195	1339	IR
+bay city	Bay City		45.523	-123.889	1332	US
+fraccionamiento villa jardin	Fraccionamiento Villa Jardín		20.992	-101.852	1330	MX
+herzeele	Herzeele		50.886	2.535	1328	FR
+sugar city	Sugar City		43.873	-111.748	1328	US
+sokala djelisso	Sokala-Djélisso		8.352	-4.545	1327	CI
+beaulieu sur dordogne	Beaulieu-sur-Dordogne		44.978	1.838	1326	FR
+clara city	Clara City		44.955	-95.366	1320	US
+klein zundert	Klein-Zundert		51.481	4.654	1320	NL
+tower city	Tower City		40.589	-76.552	1316	US
+baie verte	Baie Verte		49.933	-56.182	1311	CA
+dolni lhota	Dolní Lhota		49.842	18.092	1308	CZ
+tibbetts turn	Tibbetts Turn		19.733	-79.784	1306	KY
+maharishi vedic city	Maharishi Vedic City		41.053	-91.995	1299	US
+san cristobal	San Cristóbal		16.822	-98.402	1297	MX
+alcozacan	Alcozacán		17.504	-99.095	1293	MX
+lockport heights	Lockport Heights		29.650	-90.546	1286	US
+malching	Malching		48.312	13.187	1285	DE
+tannenberg	Tannenberg		50.607	12.938	1283	DE
+san cristobal hidalgo	San Cristóbal Hidalgo		19.022	-97.810	1281	MX
+pierce city	Pierce City		36.946	-94.000	1279	US
+weber city	Weber City		37.755	-78.284	1276	US
+brown city	Brown City		43.212	-82.990	1274	US
+east carbon city	East Carbon City		39.548	-110.415	1270	US
+lockyer	Lockyer		-35.006	117.859	1270	AU
+central city	Central City		42.204	-91.524	1269	US
+weber city	Weber City		36.623	-82.562	1262	US
+alcolea de cinca	Alcolea de Cinca		41.719	0.117	1254	ES
+lumber city	Lumber City		31.929	-82.680	1254	US
+san cristobal	San Cristóbal		18.169	-100.488	1253	MX
+saint omer en chaussee	Saint-Omer-en-Chaussée		49.531	2.003	1249	FR
+norris city	Norris City		37.981	-88.329	1247	US
+ασπροχωμα	Asprókhoma	Ασπρόχωμα	37.048	22.075	1244	GR
+einville au jard	Einville-au-Jard		48.656	6.484	1241	FR
+hanna city	Hanna City		40.692	-89.795	1232	US
+ouayeri djelisso	Ouayéri-Djélisso		9.408	-5.979	1232	CI
+san cristobal lachirioag	San Cristóbal Lachirioag		17.336	-96.165	1229	MX
+alcocer	Alcocer		20.869	-100.704	1224	MX
+frisco city	Frisco City		31.433	-87.401	1223	US
+rosa sanchez	Rosa Sanchez		18.062	-65.913	1221	PR
+glenwood city	Glenwood City		45.059	-92.172	1219	US
+san cristobal los nava	San Cristóbal los Nava		18.995	-97.832	1219	MX
+san carlos minas	San Carlos Minas		-31.176	-65.102	1215	AR
+san carlos del valle	San Carlos del Valle		38.844	-3.241	1215	ES
+saglıklı	Sağlıklı		37.033	34.908	1212	TR
+potrero de los sanchez estacion techa	Potrero de los Sánchez (Estación Techa)		25.110	-107.901	1205	MX
+taik tee	Taik Tee		26.271	96.070	1205	MM
+surf city	Surf City		39.662	-74.165	1204	US
+san carlos autopan	San Carlos Autopan		19.386	-99.687	1202	MX
+sengan	Sengān		37.014	45.064	1198	IR
+ore city	Ore City		32.800	-94.721	1189	US
+puebla de alcocer	Puebla de Alcocer		38.986	-5.256	1188	ES
+knox city	Knox City		33.418	-99.819	1183	US
+san clemente	San Clemente		20.084	-104.251	1182	MX
+suc tuc	Suc-Tuc		19.712	-90.037	1179	MX
+zenting	Zenting		48.791	13.260	1179	DE
+haddon	Haddon		-37.600	143.717	1175	AU
+شوه	Samal-e Jonūbī	شُوِه	29.101	51.227	1172	IR
+kpakpanou	Kpakpanou		7.782	-4.460	1171	CI
+tannheim	Tannheim		47.499	10.516	1171	AT
+whitley city	Whitley City		36.723	-84.470	1170	US
+karo gblobo	Karo-Gblobo		7.797	-4.962	1161	CI
+cascade locks	Cascade Locks		45.670	-121.891	1159	US
+gouleako dioula	Gouléako Dioula		5.840	-7.412	1159	CI
+vertheuil	Vertheuil		45.250	-0.834	1156	FR
+hroznova lhota	Hroznová Lhota		48.908	17.417	1153	CZ
+san cristobal chacon	San Cristóbal Chacón		20.080	-98.733	1147	MX
+malche santa croce serroni	Malche-Santa Croce-Serroni		40.709	14.907	1144	IT
+корнеевка	Korniyivka	Корнеевка	50.417	31.463	1137	UA
+корніівка	Korniyivka	Корніївка	50.417	31.463	1137	UA
+central city	Central City		38.549	-89.127	1129	US
+boise city	Boise City		36.729	-102.513	1127	US
+san carlos	San Carlos		18.513	-98.518	1120	MX
+komorni lhotka	Komorní Lhotka		49.658	18.528	1119	CZ
+klusov	Kľušov		49.245	21.259	1119	SK
+trnava	Trnava		49.296	17.842	1118	CZ
+san carlos	San Carlos		24.583	-98.943	1116	MX
+san giorgio di lomellina	San Giorgio di Lomellina		45.175	8.790	1116	IT
+los anastacios	Los Anastacios		8.530	-82.423	1110	PA
+sancrai	Sâncrai		46.367	25.317	1105	RO
+undløse	Undløse		55.605	11.588	1105	DK
+san cristobal	San Cristóbal		21.680	-101.940	1103	MX
+kent city	Kent City		43.220	-85.751	1102	US
+lockenhaus	Lockenhaus		47.408	16.416	1101	AT
+san chirico raparo	San Chirico Raparo		40.192	16.076	1101	IT
+savigne sur lathan	Savigné-sur-Lathan		47.445	0.321	1100	FR
+klusserath	Klüsserath		49.845	6.851	1099	DE
+clay city	Clay City		37.859	-83.919	1095	US
+appleton city	Appleton City		38.191	-94.029	1092	US
+basin city	Basin City		46.594	-119.152	1092	US
+bila lhota	Bílá Lhota		49.710	16.975	1091	CZ
+carson city	Carson City		43.177	-84.846	1090	US
+αγιος ματθαιος	Ágios Matthaíos	Άγιος Ματθαίος	39.495	19.873	1088	GR
+coada izvorului	Coada Izvorului		44.858	25.819	1086	RO
+san cristobal honduras	San Cristóbal Honduras		16.325	-97.041	1086	MX
+sancey le grand	Sancey-le-Grand		47.295	6.583	1085	FR
+бузинове	Buzinove	Бузинове	46.988	30.486	1077	UA
+malcoci	Malcoci		45.139	28.888	1077	RO
+san cristobal xochimilpa	San Cristóbal Xochimilpa		20.066	-97.907	1077	MX
+san castrese	San Castrese		41.259	13.865	1076	IT
+san cristobal	San Cristóbal		17.276	-99.940	1076	MX
+vert en drouais	Vert-en-Drouais		48.760	1.295	1076	FR
+savigny en sancerre	Savigny-en-Sancerre		47.441	2.810	1074	FR
+central city	Central City		40.111	-78.802	1073	US
+echunga	Echunga		-35.104	138.796	1072	AU
+foucarmont	Foucarmont		49.847	1.569	1072	FR
+tredarzec	Trédarzec		48.787	-3.201	1068	FR
+mountain city	Mountain City		34.918	-83.385	1061	US
+herzhorn	Herzhorn		53.787	9.485	1059	DE
+mound city	Mound City		40.131	-95.232	1059	US
+ray city	Ray City		31.075	-83.199	1053	US
+zemo eshera	Zemo Eshera		43.075	40.879	1052	GE
+keijenborg	Keijenborg		52.029	6.294	1050	NL
+розквит	Rozkvit	Розквит	47.123	30.616	1050	UA
+розквіт	Rozkvit	Розквіт	47.123	30.616	1050	UA
+venhorst	Venhorst		51.608	5.737	1050	NL
+san cayetano	San Cayetano		20.603	-100.821	1049	MX
+sterling city	Sterling City		31.836	-100.985	1049	US
+pacific city	Pacific City		45.202	-123.963	1035	US
+kuslukcayırı	Kuşlukçayırı		37.904	39.568	1034	TR
+flint city	Flint City		34.523	-86.970	1033	US
+lockhart	Lockhart		-35.223	146.718	1030	AU
+gnambouasso	Gnambouasso		5.598	-5.245	1027	CI
+sancrai	Sâncrai		46.294	23.752	1023	RO
+san clemente de lima	San Clemente de Lima		20.737	-105.271	1021	MX
+tanner	Tanner		47.475	-121.746	1018	US
+alcolea	Alcolea		36.975	-2.962	1012	ES
+electric city	Electric City		47.932	-119.038	1012	US
+loup city	Loup City		41.276	-98.967	1012	US
+wayne city	Wayne City		38.345	-88.588	1012	US
+beach city	Beach City		40.653	-81.581	1011	US
+sanchez	Sánchez		21.787	-100.696	1008	MX
+king city	King City		40.051	-94.524	1006	US
+island city	Island City		45.341	-118.045	1005	US
+tredozio	Tredozio		44.080	11.741	1004	IT
+spring city	Spring City		39.482	-111.496	1002	US
+uszod	Uszód		46.570	18.901	1001	HU
+san cristobal de la polantera	San Cristóbal de la Polantera		42.390	-5.907	939	ES
+san clemente	San Clemente		41.340	13.956	883	IT
+san carlos yautepec	San Carlos Yautepec		16.498	-96.105	880	MX
+simbario	Simbario		38.612	16.336	873	IT
+san cristobal de la barranca	San Cristóbal de la Barranca		21.045	-103.429	859	MX
+san carlos	San Carlos		8.473	-79.956	857	PA
+virginia city	Virginia City		39.310	-119.650	855	US
+lake city	Lake City		44.335	-85.215	843	US
+sanchonuno	Sanchonuño		41.323	-4.305	837	ES
+pawnee city	Pawnee City		40.108	-96.154	827	US
+alcolea de tajo	Alcolea de Tajo		39.810	-5.147	822	ES
+dakota city	Dakota City		42.722	-94.197	813	US
+grant city	Grant City		40.487	-94.411	812	US
+simbal	Simbal		-7.976	-78.813	805	PE
+sant angelo lomellina	Sant'Angelo Lomellina		45.247	8.643	803	IT
+alconera	Alconera		38.400	-6.467	767	ES
+sanchidrian	Sanchidrián		40.893	-4.581	763	ES
+la thuile	La Thuile		45.714	6.951	762	IT
+olevano di lomellina	Olevano di Lomellina		45.213	8.717	745	IT
+alcoba	Alcoba		39.260	-4.477	738	ES
+central city	Central City		39.802	-105.514	724	US
+maello	Maello		40.809	-4.512	684	ES
+mound city	Mound City		38.143	-94.814	680	US
+canyon city	Canyon City		44.390	-118.950	672	US
+alcontar	Alcóntar		37.336	-2.597	669	ES
+san cristobal de jacas chico	San Cristobal de Jacas Chico		-9.886	-76.503	667	PE
+center city	Center City		45.394	-92.817	628	US
+san clemente	San Clemente		43.933	12.627	602	IT
+beaver city	Beaver City		40.138	-99.830	591	US
+san cristoforo	San Cristoforo		44.693	8.749	588	IT
+san cosmo albanese	San Cosmo Albanese		39.584	16.415	581	IT
+morra de sanctis	Morra de Sanctis		40.929	15.243	573	IT
+san cristobal de la cuesta	San Cristóbal de la Cuesta		41.029	-5.618	567	ES
+розкішне	Roskoshnoye	Розкішне	45.652	34.116	559	UA
+kuslin	Kuślin		52.364	16.315	558	PL
+mound city	Mound City		37.085	-89.163	544	US
+san costantino albanese	San Costantino Albanese		40.037	16.305	534	IT
+san casciano dei bagni	San Casciano dei Bagni		42.870	11.877	530	IT
+villalba de los alcores	Villalba de los Alcores		41.864	-4.861	530	ES
+sancos	Sancos		-15.063	-73.952	526	PE
+trnava	Trnava		45.261	18.253	524	HR
+melgar de tera	Melgar de Tera		41.966	-6.014	514	ES
+herzogsdorf	Herzogsdorf		48.430	14.113	502	AT
+malcocinado	Malcocinado		38.117	-5.683	484	ES
+idaho city	Idaho City		43.828	-115.835	474	US
+videm pri ptuju	Videm pri Ptuju		46.369	15.906	471	SI
+san cristobal amoltepec	San Cristóbal Amoltepec		17.285	-97.570	461	MX
+san cebrian de campos	San Cebrián de Campos		42.201	-4.531	452	ES
+alcolea del pinar	Alcolea del Pinar		41.036	-2.466	424	ES
+karojba	Karojba		45.301	13.823	413	HR
+san cipriano po	San Cipriano Po		45.109	9.281	403	IT
+san carlos	San Carlos		8.521	-82.505	392	PA
+modubar de la emparedada	Modúbar de la Emparedada		42.261	-3.660	383	ES
+lockington	Lockington		53.914	-0.486	374	GB
+lake city	Lake City		38.030	-107.315	367	US
+melgar de yuso	Melgar de Yuso		42.254	-4.254	345	ES
+garden city	Garden City		31.864	-101.481	334	US
+arkansas city	Arkansas City		33.609	-91.207	327	US
+san cebrian de castro	San Cebrián de Castro		41.706	-5.756	326	ES
+alcocer	Alcocer		40.470	-2.609	311	ES
+alcollarin	Alcollarín		39.245	-5.739	300	ES
+villanueva de alcoron	Villanueva de Alcorón		40.680	-2.251	296	ES
+san carlos	San Carlos		-5.967	-77.933	295	PE
+sanchotello	Sanchotello		40.438	-5.754	282	ES
+melgar de arriba	Melgar de Arriba		42.268	-5.097	259	ES
+forfoleda	Forfoleda		41.098	-5.750	234	ES
+quintanilla de onsona	Quintanilla de Onsoña		42.469	-4.664	220	ES
+vertavillo	Vertavillo		41.833	-4.327	214	ES
+alconada	Alconada		40.911	-5.363	203	ES
+breitenfeld am tannenriegel	Breitenfeld am Tannenriegel		46.850	15.633	201	AT
+san cristobal de cuellar	San Cristóbal de Cuéllar		41.406	-4.404	201	ES
+virginia city	Virginia City		45.294	-111.946	199	US
+villa general roca	Villa General Roca		-32.666	-66.451	196	AR
+san cebrian de mazote	San Cebrián de Mazote		41.680	-5.148	192	ES
+alcocer de planes	Alcocer de Planes		38.795	-0.402	189	ES
+san cebrian de muda	San Cebrián de Mudá		42.893	-4.387	184	ES
+alconaba	Alconaba		41.724	-2.385	183	ES
+ceretto lomellina	Ceretto Lomellina		45.245	8.672	180	IT
+villamartin de don sancho	Villamartín de Don Sancho		42.569	-5.061	180	ES
+alconchel de la estrella	Alconchel de la Estrella		39.720	-2.574	172	ES
+alcoroches	Alcoroches		40.627	-1.746	167	ES
+melgar de abajo	Melgar de Abajo		42.243	-5.142	166	ES
+ασπραγγελοι	Asprángeloi	Ασπράγγελοι	39.823	20.729	165	GR
+santa cecilia del alcor	Santa Cecilia del Alcor		41.932	-4.655	149	ES
+san colombano belmonte	San Colombano Belmonte		45.382	7.621	139	IT
+san cristobal de la vega	San Cristóbal de la Vega		41.112	-4.644	139	ES
+sanchorreja	Sanchorreja		40.665	-4.915	138	ES
+charles city	Charles City		37.343	-77.073	133	US
+alconchel de ariza	Alconchel de Ariza		41.204	-2.122	124	ES
+sanchon de la ribera	Sanchón de la Ribera		41.088	-6.413	110	ES
+alcohujate	Alcohujate		40.418	-2.615	82	ES
+gudar	Gúdar		40.441	-0.720	80	ES
+mound city	Mound City		45.725	-100.068	68	US
+alconada de maderuelo	Alconada de Maderuelo		41.450	-3.486	57	ES
+velezzo lomellina	Velezzo Lomellina		45.163	8.737	55	IT
+alcocero de mola	Alcocero de Mola		42.472	-3.358	53	ES
+sanchon de la sagrada	Sanchón de la Sagrada		40.743	-6.025	49	ES
+san cristobal de boedo	San Cristóbal de Boedo		42.542	-4.353	37	ES
+alcolea de las penas	Alcolea de las Peñas		41.210	-2.785	23	ES

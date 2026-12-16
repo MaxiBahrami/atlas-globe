@@ -1,0 +1,906 @@
+ATWN-SMALL	1	69
+hollogne aux pierres	Hollogne-aux-Pierres		50.641	5.472	14944	BE
+perchtoldsdorf	Perchtoldsdorf		48.119	16.266	14904	AT
+महनगर	Mehnagar	मेहनगर	25.879	83.116	14897	IN
+মহনগর	Mehnagar	মেহনগর	25.879	83.116	14897	IN
+bodden town	Bodden Town		19.276	-81.254	14845	KY
+涂市	Tushi	涂市	28.917	108.867	14817	CN
+bachi yurt	Bachi-Yurt		43.224	46.194	14788	RU
+alexander city	Alexander City		32.944	-85.954	14718	US
+tapes	Tapes		-30.673	-51.396	14695	BR
+миколаів	Mykolayiv	Миколаїв	49.526	23.978	14498	UA
+andalgala	Andalgalá		-27.582	-66.316	14311	AR
+narayanapuram	Nārāyanapuram		14.704	77.578	14227	IN
+batonyterenye	Bátonyterenye		47.970	19.841	14214	HU
+миколаів	Mykolaivka	Миколаїв	48.862	37.768	14210	UA
+миколаівка	Mykolaivka	Миколаївка	48.862	37.768	14210	UA
+llica d amunt	Lliçà d'Amunt		41.617	2.233	14143	ES
+pierre	Pierre		44.368	-100.351	14091	US
+taperoa	Taperoá		-7.207	-36.827	14068	BR
+pipa	Pipa		33.166	105.313	14053	CN
+civril	Çivril		38.301	29.739	14002	TR
+horizon west	Horizon West		28.434	-81.623	14000	US
+وادي موسى	Wādī Mūsá	وادي موسى	30.321	35.479	14000	JO
+pedro alexandre	Pedro Alexandre		-10.013	-37.895	13954	BR
+wabrzezno	Wąbrzeźno		53.280	18.948	13911	PL
+horikoshi	Horikoshi		34.458	134.301	13870	JP
+nagrota	Nagrota		32.801	74.913	13836	IN
+alexandreia	Alexándreia		40.627	22.444	13665	GR
+alexandria	Alexandria		-6.412	-38.016	13640	BR
+naranja	Naranja		25.518	-80.423	13509	US
+hamza	Hamza		40.428	71.505	13470	UZ
+south park township	South Park Township		40.299	-79.994	13416	US
+nagri	Nagri		20.346	81.960	13308	IN
+baixa grande do ribeiro	Baixa Grande do Ribeiro		-7.850	-45.214	13272	BR
+уяр	Uyar	Уяр	55.815	94.327	13167	RU
+andarai	Andaraí		-12.807	-41.331	13132	BR
+narath	Narath		11.960	75.389	13092	IN
+وادي الجوز	Wadi al-Joz	وادي الجوز	31.790	35.237	13000	PS
+wawarsing	Wawarsing		41.759	-74.357	12925	US
+baixa	Baixa		38.711	-9.137	12765	PT
+quemado de guines	Quemado de Güines		22.788	-80.253	12736	CU
+digboi oil town	Digboi Oil Town		27.389	95.619	12726	IN
+pierrelatte	Pierrelatte		44.375	4.703	12691	FR
+koror town	Koror Town		7.343	134.479	12676	PW
+novo horizonte	Novo Horizonte		-12.808	-42.168	12522	BR
+fangda town	Fangda Town		22.556	113.973	12300	CN
+anolaima	Anolaima		4.763	-74.465	12204	CO
+alexandria	Alexandria		-33.653	26.413	12084	ZA
+jork	Jork		53.532	9.681	12014	DE
+خربة السودة	Qabbāsīn	خربة السودة	36.308	38.156	12000	SY
+ჭიათურა	Chiatura	ჭიათურა	42.298	43.299	11943	GE
+ماماگان	Mamqān	ماماگان	37.843	45.976	11892	IR
+naranjo	Naranjo		10.099	-84.378	11853	CR
+alexandria	Alexandria		45.885	-95.378	11843	US
+lido town	Lido Town		27.294	95.742	11717	IN
+naranapuram	Naranapuram		9.451	77.835	11665	IN
+ஏறகட	Yercaud	ஏற்காடு	11.776	78.209	11582	IN
+santa cruz da baixa verde	Santa Cruz da Baixa Verde		-7.821	-38.153	11567	BR
+bin yauri	Bin Yauri		10.782	4.811	11501	NG
+narayanavanam	Nārāyanavanam		13.426	79.589	11432	IN
+el retorno	El Retorno		2.330	-72.628	11340	CO
+kanjikkovil	Kānjikkovil		11.369	77.596	11294	IN
+新寨	Xinzhai	新寨	33.644	104.684	11242	CN
+tawang town	Tawang Town		27.574	91.795	11202	IN
+mesker yurt	Mesker-Yurt		43.251	45.907	11147	RU
+town and country	Town and Country		38.612	-90.463	11106	US
+andacollo	Andacollo		-30.234	-71.085	11093	CL
+narasingapuram	Narasingāpuram		13.608	79.317	10875	IN
+pambujan	Pambujan		12.564	124.928	10812	PH
+cheval	Cheval		28.149	-82.515	10702	US
+chevigny saint sauveur	Chevigny-Saint-Sauveur		47.299	5.134	10620	FR
+tapera	Tapera		-28.626	-52.870	10592	BR
+el naranjo	El Naranjo		22.526	-99.330	10562	MX
+وادي لو	Oued Laou	وادي لو	35.448	-5.096	10553	MA
+borculo	Borculo		52.116	6.522	10373	NL
+kampur town	Kampur Town		26.160	92.659	10371	IN
+green model town	Green Model Town		23.728	90.452	10337	BD
+kanjhawala	Kanjhawāla		28.737	77.005	10331	IN
+chapakhowa town	Chapakhowa Town		27.915	95.766	10305	IN
+narayangarh	Nārāyangarh		24.271	75.050	10233	IN
+neon karlovasion	Néon Karlovásion		37.792	26.705	10220	GR
+senador alexandre costa	Senador Alexandre Costa		-5.256	-44.056	10207	BR
+kanjiza	Kanjiža		46.067	20.050	10200	RS
+wawa	Wawa		9.903	4.408	10200	NG
+glodeni	Glodeni		47.775	27.518	10146	MD
+шэрэгеш	Sheregesh	Шэрэгеш	52.921	87.987	10114	RU
+princes town	Princes Town		10.272	-61.371	10000	TT
+pierre benite	Pierre-Bénite		45.704	4.824	9971	FR
+западная двина	Zapadnaya Dvina	Западная Двина	56.259	32.075	9962	RU
+bato	Bato		10.328	124.791	9952	PH
+borcka	Borçka		41.358	41.666	9942	TR
+mirdad muafi	Mirdad Muafi		30.677	72.929	9933	PK
+nagram	Nagrām		26.619	81.140	9858	IN
+bhuragaon rev town	Bhuragaon Rev. Town		26.404	92.239	9845	IN
+златни пясъци	Zlatni Pyasatsi	Златни пясъци	43.285	28.042	9760	BG
+мырзакент	Myrzakent	Мырзакент	40.663	68.545	9752	KZ
+batobato	Batobato		6.825	126.085	9714	PH
+sparta	Sparta		43.944	-90.813	9679	US
+pipalrawan	Pipalrawān		23.163	76.470	9652	IN
+cristuru secuiesc	Cristuru Secuiesc		46.283	25.033	9554	RO
+borcea	Borcea		44.333	27.750	9546	RO
+chevy chase	Chevy Chase		38.981	-77.083	9545	US
+sisa	Sisa		-6.611	-76.693	9477	PE
+nagri kalan	Nagri Kalan		23.816	86.344	9410	IN
+ナカオタ	Nagaoda	ナガオダ	33.000	130.603	9342	JP
+port townsend	Port Townsend		48.117	-122.761	9335	US
+katyr yurt	Katyr-Yurt		43.172	45.370	9202	RU
+andalusia	Andalusia		31.308	-86.482	9063	US
+alexandria	Alexandria		38.960	-84.388	9009	US
+badarpur railway town	Badarpur Railway Town		24.871	92.570	8882	IN
+alkhan yurt	Alkhan-Yurt		43.232	45.572	8879	RU
+eil	Eil		50.894	7.080	8849	DE
+السوسة	As Sūsah	السوسة	34.534	40.958	8797	SY
+maiquinique	Maiquinique		-15.621	-40.266	8731	BR
+kennedy township	Kennedy Township		40.478	-80.103	8701	US
+saint pierre les elbeuf	Saint-Pierre-lès-Elbeuf		49.279	1.043	8602	FR
+crvenka	Crvenka		45.661	19.454	8532	RS
+tin wan estate	Tin Wan Estate		22.251	114.149	8491	HK
+moran town	Moran Town		27.187	94.915	8434	IN
+horice	Hořice		50.366	15.632	8427	CZ
+cooper s town	Cooper’s Town		26.871	-77.511	8413	BS
+cheviot	Cheviot		39.157	-84.613	8295	US
+saint remy les chevreuse	Saint-Rémy-lès-Chevreuse		48.707	2.077	8072	FR
+rupahi town	Rupahi Town		26.420	92.746	8052	IN
+andarak	Andarak		39.768	69.464	8001	KG
+بهنمير	Bahnemīr	بهنمير	36.668	52.762	7906	IR
+saint yrieix la perche	Saint-Yrieix-la-Perche		45.514	1.203	7895	FR
+китаево	Volya	Китаево	51.770	39.536	7869	RU
+sisakht	Sīsakht		30.864	51.456	7855	IR
+drosia	Drosiá		38.120	23.864	7837	GR
+narasimharajapura	Narasimharājapura		13.611	75.512	7775	IN
+imeni karla libknekhta	Imeni Karla Libknekhta		51.620	35.476	7773	RU
+tolstoy yurt	Tolstoy-Yurt		43.444	45.779	7772	RU
+novo horizonte do oeste	Novo Horizonte do Oeste		-11.710	-62.000	7667	BR
+haine saint pierre	Haine-Saint-Pierre		50.457	4.207	7662	BE
+saint pierre du mont	Saint-Pierre-du-Mont		43.885	-0.522	7660	FR
+old town	Old Town		44.934	-68.645	7624	US
+ali yurt	Ali-Yurt		43.142	44.852	7593	RU
+el naranjito	El Naranjito		18.002	-94.608	7574	MX
+lafollette	LaFollette		36.383	-84.120	7456	US
+emgwenya	Emgwenya		-25.637	30.324	7410	ZA
+fuentes de andalucia	Fuentes de Andalucía		37.464	-5.346	7344	ES
+златоград	Zlatograd	Златоград	41.380	25.096	7331	BG
+george town	George Town		23.516	-75.787	7314	BS
+pierrelaye	Pierrelaye		49.021	2.155	7295	FR
+isıklar	Işıklar		38.671	30.741	7250	TR
+elin yurt	Elin-Yurt		43.673	44.959	7200	RU
+united townships of dysart dudley harcourt guilford harburn bruton havelock eyre and clyde	United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde		45.200	-78.417	7182	CA
+mairabari town	Mairabari Town		26.454	92.423	7177	IN
+sparanise	Sparanise		41.188	14.096	7175	IT
+bir el maksur	Bīr el Maksūr		32.777	35.221	7106	IL
+xihai town	Xihai Town		36.955	100.900	7100	CN
+این گیزام	In Guezzam	این گیزام	19.574	5.768	7045	DZ
+doutor severiano	Doutor Severiano		-6.094	-38.375	7044	BR
+nagri	Nagri		23.848	75.144	7034	IN
+alexandria	Alexandria		55.994	-4.586	6940	GB
+bank town	Bank Town		23.821	90.260	6903	BD
+թաուզկալա	Berd	Թաուզկալա	40.881	45.389	6900	AM
+թաուզքենդ	Berd	Թաուզքենդ	40.881	45.389	6900	AM
+padmabil	Padmabīl		26.436	89.963	6874	IN
+kagal nitskaya	Kagal’nitskaya		46.881	40.148	6848	RU
+abronambue	Abronambué		6.756	-3.341	6836	CI
+rignano flaminio	Rignano Flaminio		42.206	12.481	6822	IT
+saint pierre d oleron	Saint-Pierre-d'Oléron		45.944	-1.306	6751	FR
+nazir town	Nazir Town		33.306	73.483	6750	PK
+donimalai township	Donimalai Township		15.060	76.592	6672	IN
+супсех	Supsekh	Супсех	44.863	37.366	6669	RU
+simon s town	Simon's Town		-34.193	18.436	6569	ZA
+borca	Borca		47.183	25.767	6556	RO
+san jose de sisa	San Jose De Sisa		-6.614	-76.693	6546	PE
+vaux sous chevremont	Vaux-sous-Chèvremont		50.603	5.633	6503	BE
+bir el hafey	Bir el Hafey		34.932	9.193	6498	TN
+cheverly	Cheverly		38.928	-76.916	6485	US
+fort pierce north	Fort Pierce North		27.474	-80.359	6474	US
+begbessou	Bégbessou		7.067	-5.597	6463	CI
+yass	Yass		-34.840	148.910	6454	AU
+sudden valley	Sudden Valley		48.723	-122.347	6441	US
+saint pierre les nemours	Saint-Pierre-lès-Nemours		48.267	2.680	6435	FR
+wixhausen	Wixhausen		49.931	8.650	6400	DE
+doutor camargo	Doutor Camargo		-23.556	-52.218	6327	BR
+lozen	Lozen		42.603	23.476	6312	BG
+estacion naranjo	Estación Naranjo		25.806	-108.481	6307	MX
+el refugio	El Refugio		20.672	-103.738	6262	MX
+santa cruz naranjo	Santa Cruz Naranjo		14.388	-90.370	6254	GT
+миколаівка	Novovorontsovka	Миколаївка	47.505	33.923	6248	UA
+el realejo	El Realejo		12.543	-87.165	6208	NI
+турбив	Turbiv	Турбив	49.341	28.718	6166	UA
+турбов	Turbiv	Турбов	49.341	28.718	6166	UA
+турбів	Turbiv	Турбів	49.341	28.718	6166	UA
+турбіу	Turbiv	Турбіў	49.341	28.718	6166	UA
+еткуль	Yetkul’	Еткуль	54.823	61.584	6163	RU
+aztec	Aztec		36.822	-107.993	6147	US
+saint pierre du perray	Saint-Pierre-du-Perray		48.611	2.494	6140	FR
+nagrota	Nagrota		32.057	76.091	6125	IN
+alto horizonte	Alto Horizonte		-14.196	-49.339	6072	BR
+narasingam	Narasingam		9.966	78.183	5971	IN
+yurty	Yurty		56.050	97.635	5902	RU
+nagrota bagwan	Nagrota Bagwān		32.107	76.377	5900	IN
+saint pierre d irube	Saint-Pierre-d'Irube		43.474	-1.453	5900	FR
+charles town	Charles Town		39.289	-77.860	5899	US
+le pian medoc	Le Pian-Médoc		44.955	-0.670	5897	FR
+naracoorte	Naracoorte		-36.958	140.738	5876	AU
+alexandra	Alexandra		-45.248	169.370	5830	NZ
+bornu yassu	Bornu Yassu		12.275	12.569	5811	NG
+asentamiento humano nicolas de pierola	Asentamiento Humano Nicolas de Pierola		-11.936	-76.706	5800	PE
+большие дворы	Bol’shiye Dvory	Большие Дворы	55.820	38.645	5790	RU
+златица	Zlatitsa	Златица	42.717	24.133	5786	BG
+duba yurt	Duba-Yurt		43.035	45.730	5751	RU
+secusigiu	Secusigiu		46.083	20.983	5748	RO
+dudestii vechi	Dudeştii Vechi		46.050	20.483	5746	RO
+tahably glode	Tahably Glodé		6.744	-7.242	5742	CI
+水口镇	Shuikou	水口镇	29.930	106.113	5729	CN
+narandiba	Narandiba		-22.407	-51.524	5713	BR
+dudenhofen	Dudenhofen		49.319	8.389	5709	DE
+baixio	Baixio		-6.730	-38.717	5704	BR
+doutor ulysses	Doutor Ulysses		-24.568	-49.420	5697	BR
+کورونی	Kūrūnī	کورونی	29.533	52.505	5689	IR
+chevreuse	Chevreuse		48.707	2.033	5687	FR
+kolonia town	Kolonia Town		6.964	158.206	5681	FM
+mooinooi	Mooinooi		-25.749	27.556	5670	ZA
+bato	Bato		10.809	123.373	5665	PH
+天元	Tianyuan	天元	31.588	109.206	5663	CN
+darkhovin	Dārkhovīn		30.744	48.423	5655	IR
+benoy yurt	Benoy-Yurt		43.693	45.050	5642	RU
+ревуцкое	Dobrovelychkivka	Ревуцкое	48.389	31.180	5575	UA
+ревуцьке	Dobrovelychkivka	Ревуцьке	48.389	31.180	5575	UA
+geva binyamin	Geva Binyamin		31.850	35.274	5525	PS
+efpalio	Efpálio		38.419	21.929	5508	GR
+engel yurt	Engel’-Yurt		43.326	46.360	5508	RU
+nanteuil les meaux	Nanteuil-lès-Meaux		48.929	2.896	5499	FR
+viscount alexander park	Viscount Alexander Park		45.453	-75.631	5430	CA
+st ives	St Ives		50.209	-5.487	5410	GB
+fish town	Fish Town		5.197	-7.876	5383	LR
+ភម ខពបអទវ	Khpob Ateav	ភូមិ ខ្ពបអាទាវ	11.063	105.190	5383	KH
+lionel town	Lionel Town		17.810	-77.241	5362	JM
+la chevroliere	La Chevrolière		47.091	-1.611	5220	FR
+大王台	Dawangtai	大王台	39.275	117.485	5195	CN
+sarvabad	Sarvābād		35.313	46.367	5121	IR
+高楠	Gaonan	高楠	32.133	108.515	5099	CN
+sparta	Sparta		35.926	-85.464	5096	US
+nozhay yurt	Nozhay-Yurt		43.094	46.376	5073	RU
+fort pierce south	Fort Pierce South		27.410	-80.355	5062	US
+nogamerzin yurt	Nogamerzin-Yurt		43.654	44.889	5053	RU
+alexandria	Alexandria		40.263	-85.676	5047	US
+lampazos de naranjo	Lampazos de Naranjo		27.025	-100.504	5026	MX
+batobalane	Batobalane		14.233	122.750	5025	PH
+bato	Bato		7.043	125.473	5008	PH
+ella town	Ella Town		6.876	81.046	5000	LK
+洪田新	Hongtianxin	洪田新	22.708	113.849	5000	CN
+andaeuk haeb	Andaeuk Haeb		12.859	102.972	4940	KH
+zakan yurt	Zakan-Yurt		43.262	45.423	4939	RU
+αυγορου	Avgórou	Αυγόρου	35.036	33.839	4921	CY
+faja de baixo	Fajã de Baixo		37.750	-25.650	4915	PT
+mortagne au perche	Mortagne-au-Perche		48.520	0.547	4893	FR
+uchte	Uchte		52.500	8.909	4892	DE
+wawa	Wawa		13.463	120.744	4881	PH
+piparia	Piparia		22.002	81.326	4859	IN
+town and country	Town and Country		47.727	-117.422	4857	US
+گوراب زرمیخ	Gūrāb Zarmīkh	گوراب زرمیخ	37.293	49.238	4840	IR
+isıklı	Işıklı		37.835	27.804	4830	TR
+pierrefeu du var	Pierrefeu-du-Var		43.224	6.145	4818	FR
+serzhen yurt	Serzhen’-Yurt		43.123	45.986	4773	RU
+novo horizonte do sul	Novo Horizonte do Sul		-22.672	-53.861	4721	BR
+чырвоная слабада	Chyrvonaya Slabada	Чырвоная Слабада	52.852	27.170	4700	BY
+glodeanu sarat	Glodeanu-Sărat		44.867	26.650	4683	RO
+rouffach	Rouffach		47.958	7.300	4656	FR
+niseko town	Niseko Town		42.779	140.669	4654	JP
+листвяги	Listvyagi	Листвяги	53.677	86.951	4627	RU
+وراوی	Varāvī	وراوی	27.466	53.054	4622	IR
+whitney pier	Whitney Pier		46.159	-60.187	4612	CA
+l epiphanie	L'Épiphanie		45.850	-73.482	4606	CA
+dulles town center	Dulles Town Center		39.038	-77.416	4601	US
+alexandra headland	Alexandra Headland		-26.672	153.101	4593	AU
+шикирли китаи	Katlabuh	Шикирли Китай	45.582	28.982	4586	UA
+шикирлі китаи	Katlabuh	Шикирлі-Китай	45.582	28.982	4586	UA
+glodeanu silistea	Glodeanu-Siliştea		44.833	26.800	4585	RO
+وادي السلقا	Wādī as Salqā	وادي السلقا	31.387	34.358	4552	PS
+surjya narayanpur	Surjya Narayanpur		24.118	90.521	4537	BD
+pipalibari	Pipalibari		26.377	91.336	4534	IN
+sparks	Sparks		31.673	-106.240	4529	US
+عكار	Halba	عكار	34.543	36.080	4500	LB
+ilaskhan yurt	Ilaskhan-Yurt		43.279	46.102	4496	RU
+yassegouine	Yasségouiné		7.526	-8.014	4495	CI
+san pedro de los naranjos	San Pedro de los Naranjos		20.226	-100.938	4494	MX
+τρικωμο	Tríkomo	Τρίκωμο	35.286	33.892	4490	CY
+doutor mauricio cardoso	Doutor Maurício Cardoso		-27.506	-54.361	4470	BR
+kerzers	Kerzers		46.976	7.196	4459	CH
+миколаівка	Mykolaivka	Миколаївка	50.941	34.374	4457	UA
+eferding	Eferding		48.309	14.022	4435	AT
+arslev	Årslev		55.304	10.464	4427	DK
+sparta	Sparta		38.123	-89.702	4419	US
+wawa	Wawa		13.740	121.053	4416	PH
+secuieni	Secuieni		46.650	27.100	4375	RO
+glodeni	Glodeni		45.017	25.467	4367	RO
+saint pierre de chandieu	Saint-Pierre-de-Chandieu		45.646	5.015	4357	FR
+yad binyamin	Yad Binyamin		31.797	34.821	4338	IL
+la fouillouse	La Fouillouse		45.505	4.315	4335	FR
+batoti	Batoti		33.118	75.309	4315	IN
+οινοφυτα	Oinófyta	Οινόφυτα	38.312	23.640	4314	GR
+sparta	Sparta		43.161	-85.710	4311	US
+סאג ור	Sājūr	סאג'ור	32.943	35.342	4303	IL
+george town	George Town		-41.106	146.826	4257	AU
+la roda de andalucia	La Roda de Andalucía		37.204	-4.778	4243	ES
+两河镇	Lianghe	两河镇	33.122	105.919	4240	CN
+sparks	Sparks		30.929	-97.360	4211	US
+нов заимка	Novaya Zaimka	Нов.Заимка	56.486	66.924	4202	RU
+mooiplaas	Mooiplaas		-26.063	30.879	4196	ZA
+وادي الناقة	Ouâd Nâga	وادي الناقة	17.953	-15.695	4179	MR
+кваркено	Kvarkeno	Кваркено	52.083	59.725	4161	RU
+saint pierre	Saint-Pierre		14.743	-61.175	4125	MQ
+batos	Batoş		46.883	24.667	4107	RO
+taperakan	Taperakan		39.925	44.597	4104	AM
+clohars carnoet	Clohars-Carnoët		47.796	-3.586	4085	FR
+quemu quemu	Quemú Quemú		-36.055	-63.566	4075	AR
+uchtelhausen	Üchtelhausen		50.092	10.269	4073	DE
+cregy les meaux	Crégy-lès-Meaux		48.976	2.875	4061	FR
+dudesti	Dudeşti		44.887	27.435	4061	RO
+حسين بيك ديزه	Dīzaj Ḩoseyn Beyg	حُسِين بِيك ديزِه	38.467	45.618	4060	IR
+حسين بيگ ديزه	Dīzaj Ḩoseyn Beyg	حُسِين بِيگ ديزِه	38.467	45.618	4060	IR
+ديزج حسين بيگ	Dīzaj Ḩoseyn Beyg	ديزَج حُسِين بِيگ	38.467	45.618	4060	IR
+ديزج حسين بيك	Dīzaj Ḩoseyn Beyg	ديزَجِ حُسِين بِيك	38.467	45.618	4060	IR
+ديزه حسين بگ	Dīzaj Ḩoseyn Beyg	ديزِه حُسِين بَگ	38.467	45.618	4060	IR
+شيخ حسين اباد	Sarāb Ḩammām	شِيخ حُسِين آباد	33.115	47.693	4054	IR
+dilan	Dilan		16.088	120.521	4031	PH
+tinwald	Tinwald		-43.917	171.717	4000	NZ
+sparwood	Sparwood		49.733	-114.885	3990	CA
+մերձավան	Merdzavan	Մերձավան	40.181	44.400	3981	AM
+dar kebdani	Dar Kebdani		35.122	-3.331	3939	MA
+belen de los andaquies	Belén de los Andaquíes		1.418	-75.878	3937	CO
+arslanbey	Arslanbey		40.690	30.031	3927	TR
+ралевка	Ralivka	Ралевка	49.500	23.230	3926	UA
+alexandria	Alexandria		33.774	-85.886	3917	US
+hayfield	Hayfield		38.752	-77.136	3909	US
+root	Root		47.115	8.390	3886	CH
+naranjito	Naranjito		14.953	-88.683	3813	HN
+spanish town	Spanish Town		18.448	-64.435	3800	VG
+шыпіцына	Shipitsyno	Шыпіцына	61.281	46.521	3780	RU
+cheval blanc	Cheval-Blanc		43.802	5.062	3775	FR
+水口镇	Shuikou	水口镇	26.384	118.730	3760	CN
+lafokpokaha	Lafokpokaha		9.597	-5.068	3741	CI
+bato bato	Bato Bato		6.034	120.946	3735	PH
+voyvozh	Voyvozh		62.892	54.963	3727	RU
+glodeni	Glodeni		46.650	24.600	3719	RO
+jrashen	Jrashen		40.790	44.187	3706	AM
+tapeguhe	Tapéguhé		6.526	-6.789	3700	CI
+horicon	Horicon		43.451	-88.631	3689	US
+hiliseu horia	Hilişeu-Horia		48.033	26.250	3684	RO
+kailua town	Kailua Town		21.393	-157.735	3664	US
+saint pierre sur dives	Saint-Pierre-sur-Dives		49.017	-0.033	3658	FR
+doutor pedrinho	Doutor Pedrinho		-26.714	-49.483	3637	BR
+миколаівка	Mykolayivka	Миколаївка	47.539	30.760	3629	UA
+utzenstorf	Utzenstorf		47.132	7.554	3625	CH
+абзаково	Abzakovo	Абзаково	53.829	58.593	3600	RU
+hushak	Hūshak		27.403	62.301	3578	IR
+chevry cossigny	Chevry-Cossigny		48.725	2.661	3575	FR
+los naranjos	Los Naranjos		18.354	-96.165	3573	MX
+laajalahti	Laajalahti		60.201	24.804	3567	FI
+pierrevert	Pierrevert		43.811	5.750	3564	FR
+nagrumbuan	Nagrumbuan		16.900	121.710	3547	PH
+town hall crescent	Town Hall Crescent		19.375	-81.407	3479	KY
+west end cobb town	West End-Cobb Town		33.653	-85.874	3465	US
+havre saint pierre	Havre-Saint-Pierre		50.243	-63.603	3460	CA
+albert town	Albert Town		18.294	-77.542	3449	JM
+narragansett pier	Narragansett Pier		41.432	-71.456	3409	US
+narach	Narach		54.910	26.708	3400	BY
+narach	Narach		54.565	26.731	3400	BY
+rignano sull arno	Rignano sull'Arno		43.721	11.452	3343	IT
+huntingtown town center	Huntingtown Town Center		38.621	-76.616	3311	US
+khsach andaet	Khsach Andaet		12.252	105.867	3309	KH
+novo horizonte do norte	Novo Horizonte do Norte		-11.413	-57.352	3307	BR
+batorove kosihy	Bátorove Kosihy		47.829	18.420	3296	SK
+дворічна	Dvorichna	Дворічна	49.851	37.685	3290	UA
+horia	Horia		46.907	26.919	3277	RO
+bethisy saint pierre	Béthisy-Saint-Pierre		49.305	2.796	3272	FR
+labastide saint pierre	Labastide-Saint-Pierre		43.919	1.367	3253	FR
+тоустэ	Tovste	Тоўстэ	48.846	25.726	3248	UA
+shuniah township	Shuniah Township		48.524	-89.115	3247	CA
+saint pierre montlimart	Saint-Pierre-Montlimart		47.270	-1.027	3238	FR
+blue earth	Blue Earth		43.637	-94.102	3236	US
+beiriz de baixo	Beiriz de Baixo		41.397	-8.724	3229	PT
+el realito	El Realito		25.665	-97.876	3228	MX
+san piero in bagno	San Piero in Bagno		43.858	11.977	3210	IT
+shaami yurt	Shaami-Yurt		43.226	45.388	3209	RU
+tapeguia	Tapéguia		6.387	-6.510	3187	CI
+viile satu mare	Viile Satu Mare		47.667	22.950	3178	RO
+naranja de tapia	Naranja de Tapia		19.777	-101.760	3172	MX
+pierre part	Pierre Part		29.965	-91.203	3169	US
+raihorodok	Raihorodok		48.902	37.725	3166	UA
+anda	Anda		16.289	119.950	3160	PH
+chevremont	Chevremont		50.876	6.060	3160	NL
+sao geraldo do baixio	São Geraldo do Baixio		-18.900	-41.360	3143	BR
+pieris	Pieris		45.812	13.449	3140	IT
+sandy point town	Sandy Point Town		17.359	-62.849	3140	KN
+alexandru vlahuta	Alexandru Vlăhuţă		46.417	27.633	3139	RO
+ap long tho	Ấp Long Thọ		10.133	106.033	3126	VN
+perce	Perce		48.488	-64.299	3095	CA
+maroon town	Maroon Town		18.345	-77.795	3085	JM
+gaiceana	Găiceana		46.333	27.217	3063	RO
+alexandru odobescu	Alexandru Odobescu		44.267	27.083	3062	RO
+felda taib andak	FELDA Taib Andak		1.734	103.645	3058	MY
+civray	Civray		46.148	0.295	3056	FR
+ishkhoy yurt	Ishkhoy-Yurt		43.213	46.389	3051	RU
+casa quemada	Casa Quemada		15.117	-88.083	3036	HN
+la fortuna	La Fortuna		10.471	-84.645	3010	CR
+boa cica	Boa Cica		-5.281	-35.567	3000	BR
+vary	Vary		48.123	22.709	2998	UA
+malu spart	Malu Spart		44.444	25.718	2961	RO
+черниченские дворы	Chernichenskiye Dvory	Черниченские Дворы	51.507	36.051	2959	RU
+horinchovo	Horinchovo		48.270	23.434	2959	UA
+la foret fouesnant	La Forêt-Fouesnant		47.909	-3.979	2955	FR
+san piero a sieve	San Piero a Sieve		43.963	11.324	2951	IT
+la foa	La Foa		-21.711	165.828	2947	NC
+alexandria	Alexandria		45.313	-74.637	2906	CA
+wawa	Wawa		47.989	-84.774	2905	CA
+horiult	Horiult		45.200	100.767	2900	MN
+藤琴	Fujikoto	藤琴	40.281	140.263	2896	JP
+синдор	Sindor	Синдор	62.863	51.891	2880	RU
+wawa	Wawa		14.302	121.460	2873	PH
+pedini	Pediní		39.600	20.843	2871	GR
+alexander	Alexander		34.630	-92.441	2848	US
+foresto sparso	Foresto Sparso		45.691	9.920	2847	IT
+pambisan	Pambisan		13.014	121.413	2844	PH
+saint pierre	Saint-Pierre		45.712	7.227	2830	IT
+миколаівка	Nikolayevka	Миколаївка	44.962	33.611	2817	UA
+horishni sherivtsi	Horishni Sherivtsi		48.398	25.948	2793	UA
+bato	Bato		8.603	123.645	2789	PH
+bodiba	Bodiba		6.445	-5.714	2787	CI
+pierres	Pierres		48.592	1.564	2781	FR
+dudej	Dūdej		29.743	52.694	2774	IR
+isıklı	Işıklı		37.145	37.192	2760	TR
+piparwani	Pīparwāni		21.660	79.570	2746	IN
+hindustan paper corporation ltd township	Hindustan Paper Corporation Ltd. Township		24.861	92.601	2732	IN
+vanegas	Vanegas		23.885	-100.951	2728	MX
+торда	Torda	Торда	45.584	20.459	2697	RS
+klein offenseth sparrieshoop	Klein Offenseth-Sparrieshoop		53.797	9.687	2687	DE
+rishiri town	Rishiri Town		45.159	141.196	2684	JP
+cour cheverny	Cour-Cheverny		47.510	1.456	2675	FR
+листвянскии	Listvyanskiy	Листвянский	54.440	83.498	2673	RU
+andalan	Andalan		5.959	121.390	2644	PH
+novo horizonte	Novo Horizonte		-26.444	-52.834	2643	BR
+andacollo	Andacollo		-37.180	-70.670	2627	AR
+bato	Bato		10.825	119.471	2615	PH
+clarks town	Clarks Town		18.418	-77.546	2606	JM
+naraq	Narāq		34.011	50.838	2592	IR
+wawaylan calocan	Wawaylan Calocan		7.994	124.303	2589	PH
+alexandra	Alexandra		-37.191	145.711	2575	AU
+piermont	Piermont		41.042	-73.918	2573	US
+tapel	Tapel		18.289	122.029	2548	PH
+قلعه حسينيه	Qal‘eh-ye Ḩoseynīyeh	قلعه حسينيه	36.247	49.170	2534	IR
+پنج پيكر	Panj Peykar	پنج پيكر	36.949	54.160	2528	IR
+pambuhan	Pambuhan		13.974	123.084	2526	PH
+dasyu narayanpur	Dasyu Nārāyanpur		24.135	90.544	2524	BD
+new town	New Town		47.981	-102.490	2521	US
+dunkirk town center	Dunkirk Town Center		38.720	-76.659	2520	US
+wola batorska	Wola Batorska		50.053	20.266	2520	PL
+chevilly	Chevilly		48.030	1.874	2510	FR
+la force	La Force		44.869	0.375	2500	FR
+la fortuna	La Fortuna		8.280	125.001	2496	PH
+普代村	Fudai	普代村	40.000	141.883	2487	JP
+rusne	Rusnė		55.298	21.371	2484	LT
+ebcor town	Ebcor Town		7.441	124.397	2483	PH
+高池	Takaike	高池	33.533	135.817	2480	JP
+alexeni	Alexeni		44.683	26.700	2478	RO
+златарица	Zlataritsa	Златарица	43.050	25.900	2468	BG
+vovkovyntsi	Vovkovyntsi		49.207	27.656	2458	UA
+byahoml	Byahoml’		54.732	28.058	2457	BY
+andros town	Andros Town		24.705	-77.769	2455	BS
+irabin de baixo	Irabin de Baixo		-8.749	126.697	2454	TL
+китаигород	Kytayhorod	Китайгород	48.900	34.447	2445	UA
+миколаівка	Myrne	Миколаївка	46.468	30.371	2443	UA
+el refugio	El Refugio		20.727	-102.898	2425	MX
+baixas	Baixas		42.750	2.809	2419	FR
+وادي مليز	Wadi Maliz	وادي مليز	36.468	8.550	2417	TN
+bethel town	Bethel Town		18.295	-77.951	2416	JM
+el recuerdo de ancon xoconoxtle de arriba	El Recuerdo de Ancón (Xoconoxtle de Arriba)		20.638	-101.127	2405	MX
+andalsnes	Åndalsnes		62.567	7.687	2403	NO
+o c l industrial township	O.C.L. Industrial Township		22.206	84.592	2397	IN
+borchtlombeek	Borchtlombeek		50.848	4.139	2380	BE
+san salvador naranjillo	San Salvador (Naranjillo)		19.831	-97.315	2371	MX
+hayfork	Hayfork		40.554	-123.183	2368	US
+town line	Town Line		42.891	-78.578	2367	US
+yaogotouo	Yaogotouo		6.847	-8.285	2360	CI
+شهرک گلريز	Khalāzīr	شهرک گلريز	35.608	51.362	2356	IR
+кварцитне	Kvartsytne	Кварцитне	51.393	28.871	2350	UA
+los naranjos	Los Naranjos		17.264	-92.620	2348	MX
+price town	Price Town		51.618	-3.537	2348	GB
+narazeni	Narazeni		42.372	41.911	2345	GE
+златибор	Zlatibor	Златибор	43.729	19.700	2344	RS
+la foret sur sevre	La Forêt-sur-Sèvre		46.770	-0.649	2333	FR
+saint pierre quiberon	Saint-Pierre-Quiberon		47.521	-3.133	2322	FR
+numaligarh refinery township	Numaligarh Refinery Township		26.589	93.744	2318	IN
+saint pierre de varengeville	Saint-Pierre-de-Varengeville		49.502	0.931	2318	FR
+andard	Andard		47.457	-0.398	2302	FR
+andarab	Andarāb		37.886	47.518	2296	IR
+hill town	Hill Town		24.340	93.691	2293	IN
+sisavan	Sisavan		39.908	44.667	2281	AM
+kerzenheim	Kerzenheim		49.576	8.060	2271	DE
+sao miguel da baixa grande	São Miguel da Baixa Grande		-5.865	-42.187	2269	BR
+dudestii noi	Dudeștii Noi		45.840	21.102	2265	RO
+naranjal	Naranjal		18.811	-96.963	2261	MX
+andau	Andau		47.774	17.033	2257	AT
+weoulo	Wèoulo		4.666	-7.081	2256	CI
+percy	Percy		48.917	-1.189	2236	FR
+pierrefonds	Pierrefonds		49.349	2.978	2217	FR
+اليكوه	Ālīkūh	آليكوه	32.130	50.502	2206	IR
+horia	Horia		46.208	21.463	2205	RO
+narab	Narāb		37.015	55.591	2187	IR
+townsend	Townsend		39.395	-75.692	2177	US
+saint pierre de plesguen	Saint-Pierre-de-Plesguen		48.447	-1.914	2174	FR
+мукша китаигородська	Muksha Kytaihorodska	Мукша Китайгородська	48.670	26.616	2170	UA
+naranjal	Naranjal		-25.974	-55.187	2151	PY
+миколаевка	Mykolaivka	Миколаевка	48.590	39.522	2135	UA
+миколаівка	Mykolaivka	Миколаївка	48.590	39.522	2135	UA
+bato	Bato		13.607	124.299	2117	PH
+fort pierre	Fort Pierre		44.354	-100.374	2117	US
+glodenii gandului	Glodenii Gândului		46.952	27.299	2117	RO
+piersciec	Pierściec		49.833	18.814	2111	PL
+saint pierre la palud	Saint-Pierre-la-Palud		45.791	4.612	2110	FR
+دير السودان	Dayr as Sūdān	دير السودان	32.032	35.148	2104	PS
+glo djekro	Glo Djekro		7.199	-4.834	2102	CI
+sparrow bush	Sparrow Bush		41.400	-74.723	2097	US
+nioboguhe	Nioboguhé		6.581	-6.614	2087	CI
+evxinoupolis	Evxinoúpolis		39.184	22.738	2078	GR
+los aztecas	Los Aztecas		22.500	-98.613	2077	MX
+bodio	Bodio		45.790	8.751	2070	IT
+رافات	Rāfāt	رافات	31.871	35.192	2061	PS
+chevy chase village	Chevy Chase Village		38.969	-77.079	2060	US
+nicola town	Nicola Town		17.380	-62.753	2059	KN
+cicagna	Cicagna		44.407	9.239	2057	IT
+san piero patti	San Piero Patti		38.052	14.968	2056	IT
+judson	Judson		34.833	-82.428	2050	US
+真狩	Makkari	真狩	42.758	140.803	2045	JP
+la font de la figuera	La Font de la Figuera		38.800	-0.883	2038	ES
+judsonia	Judsonia		35.270	-91.640	2027	US
+saint pierre le moutier	Saint-Pierre-le-Moûtier		46.793	3.117	2023	FR
+pierre de bresse	Pierre-de-Bresse		46.883	5.250	2015	FR
+bodio lomnago	Bodio Lomnago		45.789	8.751	2012	IT
+ta xbiex	Ta’ Xbiex		35.899	14.495	2012	MT
+sparks	Sparks		31.167	-83.437	2007	US
+naranjito	Naranjito		18.301	-66.245	2005	PR
+saint pierre du bois parish	Saint Pierre du Bois Parish		49.454	-2.638	2001	GG
+pipalkoti	Pīpalkoti		30.426	79.431	2000	IN
+clohars fouesnant	Clohars-Fouesnant		47.898	-4.068	1994	FR
+noslac	Noşlac		46.400	23.933	1992	RO
+valea viilor	Valea Viilor		46.083	24.283	1991	RO
+bodi	Bodi		8.580	-3.171	1979	CI
+rignano garganico	Rignano Garganico		41.679	15.588	1972	IT
+klerken	Klerken		50.996	2.908	1962	BE
+townsend	Townsend		46.319	-111.521	1959	US
+spartak	Spartak		48.081	37.769	1956	UA
+cerbara	Cerbara		43.499	12.211	1955	IT
+spardorf	Spardorf		49.609	11.056	1953	DE
+رافات	Rāfāt	رافات	32.078	35.044	1952	PS
+varybobi	Varybóbi		38.127	23.787	1950	GR
+olaria	Olaria		-21.861	-43.937	1945	BR
+clarence town	Clarence Town		-32.584	151.778	1943	AU
+birenbach	Birenbach		48.747	9.661	1941	DE
+بنه حسين کلولی	Shahrak-e Kūlūrī	بنه حسين کلولی	32.353	48.471	1941	IR
+hayfield	Hayfield		53.379	-1.945	1940	GB
+cheveresu mare	Chevereşu Mare		45.667	21.491	1938	RO
+alexandria	Alexandria		18.308	-77.353	1927	JM
+horion hozemont	Horion-Hozémont		50.626	5.388	1925	BE
+rignac	Rignac		44.409	2.290	1918	FR
+olari	Olari		46.383	21.550	1905	RO
+andalen	Andalen		57.700	11.761	1897	SE
+perches	Perches		19.522	-71.923	1889	HT
+doutor ricardo	Doutor Ricardo		-29.086	-51.992	1888	BR
+pambasso	Pambasso		7.612	-3.137	1884	CI
+quem quem	Quem-Quem		-16.004	-43.533	1882	BR
+san pierino	San Pierino		43.714	10.814	1881	IT
+pipavav bandar	Pipāvāv Bandar		20.973	71.558	1858	IN
+secugnago	Secugnago		45.231	9.594	1852	IT
+amiaes de baixo	Amiães de Baixo		39.443	-8.734	1851	PT
+neuille pont pierre	Neuillé-Pont-Pierre		47.548	0.550	1838	FR
+sisal	Sisal		21.167	-90.025	1837	MX
+el refugio	El Refugio		20.004	-99.188	1830	MX
+azteca	Azteca		16.218	-93.946	1829	MX
+saint pierre eglise	Saint-Pierre-Église		49.668	-1.404	1829	FR
+andania	Andanía		37.266	21.985	1820	GR
+el retiro	El Retiro		25.828	-103.130	1806	MX
+cicarlau	Cicârlău		47.692	23.404	1804	RO
+sparneck	Sparneck		50.162	11.843	1802	DE
+saint pierre des nids	Saint-Pierre-des-Nids		48.399	-0.100	1798	FR
+sparta	Sparta		37.001	-93.082	1792	US
+ernolsheim bruche	Ernolsheim-Bruche		48.565	7.565	1786	FR
+saint denis la chevasse	Saint-Denis-la-Chevasse		46.823	-1.359	1775	FR
+sisante	Sisante		39.408	-2.202	1775	ES
+la fortuna	La Fortuna		10.674	-85.200	1774	CR
+saint pierre	Saint-Pierre		49.904	5.388	1773	BE
+pierson	Pierson		29.239	-81.466	1772	US
+solferino	Solferino		45.372	10.566	1767	IT
+chevrieres	Chevrières		49.346	2.682	1763	FR
+mareuil les meaux	Mareuil-lès-Meaux		48.926	2.861	1762	FR
+sparks	Sparks		33.088	-82.738	1760	US
+chevaigne	Chevaigné		48.211	-1.630	1756	FR
+clarence town	Clarence Town		23.100	-74.983	1752	BS
+east chevington	East Chevington		55.283	-1.583	1751	GB
+ruzindol	Ružindol		48.372	17.491	1749	SK
+pierce	Pierce		42.199	-97.527	1748	US
+north judson	North Judson		41.215	-86.776	1739	US
+alexander bay	Alexander Bay		-28.596	16.485	1736	ZA
+viile	Viile		45.807	27.947	1731	RO
+dunmore town	Dunmore Town		25.502	-76.636	1726	BS
+sparta	Sparta		36.505	-81.121	1726	US
+jrashen	Jrashen		40.053	44.513	1717	AM
+el refugio	El Refugio		22.370	-101.761	1715	MX
+saint pierre la cour	Saint-Pierre-la-Cour		48.115	-1.026	1711	FR
+moycullen	Moycullen		53.338	-9.180	1704	IE
+san pier niceto	San Pier Niceto		38.160	15.350	1703	IT
+листвянка	Listvyanka	Листвянка	51.856	104.861	1700	RU
+ujazd	Ujazd		51.598	19.922	1700	PL
+cruz quemada	Cruz Quemada		16.997	-99.179	1694	MX
+la forest landerneau	La Forest-Landerneau		48.428	-4.316	1686	FR
+los naranjos	Los Naranjos		14.944	-88.037	1684	HN
+миколаівка	Mykolayivka	Миколаївка	46.373	29.405	1678	UA
+dilar	Dílar		37.073	-3.601	1659	ES
+sarvas	Sarvaš		45.527	18.837	1658	HR
+san francisco de horizonte horizonte	San Francisco de Horizonte (Horizonte)		25.937	-103.417	1657	MX
+old road town	Old Road Town		17.322	-62.803	1647	KN
+ujazd	Ujazd		50.389	18.349	1638	PL
+hortela de baixo	Hortelã de Baixo		16.758	-22.939	1634	CV
+longny au perche	Longny-au-Perche		48.530	0.752	1630	FR
+naramata	Naramata		49.595	-119.594	1625	CA
+el refugio de penuelas	El Refugio de Peñuelas		21.717	-102.289	1624	MX
+colonia azteca	Colonia Azteca		19.078	-99.654	1619	MX
+abrobakro	Abrobakro		5.277	-3.513	1613	CI
+andarvar	Andarvar		36.582	51.735	1611	IR
+cerbaia	Cerbaia		43.685	11.129	1606	IT
+демня	Demnya	Демня	49.567	23.946	1602	UA
+rouffiac tolosan	Rouffiac-Tolosan		43.666	1.525	1590	FR
+civray de touraine	Civray-de-Touraine		47.333	1.050	1589	FR
+horia	Horia		45.017	28.450	1588	RO
+pipaix	Pipaix		50.583	3.580	1582	BE
+el naranjillo	El Naranjillo		20.714	-101.001	1566	MX
+sparkill	Sparkill		41.031	-73.927	1565	US
+san pier d isonzo	San Pier d'Isonzo		45.845	13.468	1552	IT
+percoto	Percoto		45.975	13.323	1542	IT
+tal y bont	Tal-y-bont		52.775	-4.092	1540	GB
+laujar de andarax	Laujar de Andarax		36.995	-2.890	1538	ES
+isıklı	Işıklı		36.385	33.367	1532	TR
+isıklar	Işıklar		40.149	26.497	1522	TR
+saint pierre du chemin	Saint-Pierre-du-Chemin		46.695	-0.702	1521	FR
+миколаівка	Mykolayivka	Миколаївка	45.907	30.222	1516	UA
+la forma	La Forma		41.834	13.091	1515	IT
+rouffignac saint cernin de reilhac	Rouffignac-Saint-Cernin-de-Reilhac		45.050	0.967	1508	FR
+secui	Secui		44.192	23.863	1506	RO
+chevy chase heights	Chevy Chase Heights		40.637	-79.144	1502	US
+ghana town	Ghana Town		13.384	-16.766	1500	GM
+metro city new township	Metro City New Township		1.568	110.306	1500	MY
+tapera	Tapera		-27.685	-48.551	1500	BR
+وادي النخيل	Wed Alnkil	وادي النخيل	25.427	42.834	1500	SA
+дворцы	Dvortsy	Дворцы	54.617	35.997	1492	RU
+китаи	Shirokoye	Кита́й	45.200	34.051	1491	UA
+uchtspringe	Uchtspringe		52.539	11.598	1487	DE
+ဥယဉ	U Yin	ဥယျာဉ်	16.614	96.415	1482	MM
+el naranjo	El Naranjo		19.129	-104.416	1480	MX
+chevannes	Chevannes		48.533	2.444	1477	FR
+συνοικισμος χαβαριου	Synoikismós Chavaríou	Συνοικισμός Χαβαρίου	37.856	21.388	1466	GR
+шеиново	Sheynovo	Шейново	42.683	25.317	1461	BG
+клевань	Klevan	Клевань	50.749	26.013	1458	UA
+etulia	Etulia		45.539	28.442	1457	MD
+pierrot	Pierrot		13.771	-60.944	1457	LC
+san juan de dios naranjas de dios	San Juan de Dios (Naranjas de Dios)		18.550	-99.556	1457	MX
+миколаевка	Mykolaivka	Миколаевка	46.305	30.332	1448	UA
+миколаівка	Mykolaivka	Миколаївка	46.305	30.332	1448	UA
+bodilis	Bodilis		48.530	-4.117	1439	FR
+pierry	Pierry		49.020	3.941	1439	FR
+pierrefontaine les varans	Pierrefontaine-les-Varans		47.216	6.540	1433	FR
+uch tappeh ye kord	Ūch Tappeh-ye Kord		37.035	46.050	1433	IR
+avhustivka	Avhustivka		46.640	30.649	1432	UA
+chevillon	Chevillon		48.529	5.131	1429	FR
+миколаевка	Mykolayivka	Миколаевка	47.537	30.246	1423	UA
+миколаівка	Mykolayivka	Миколаївка	47.537	30.246	1423	UA
+santiago tapextla	Santiago Tapextla		16.341	-98.447	1422	MX
+alexandria	Alexandria		43.611	-71.793	1415	US
+saint pierre du vauvray	Saint-Pierre-du-Vauvray		49.232	1.221	1412	FR
+piershil	Piershil		51.793	4.314	1410	NL
+colonia abraham gonzalez la quemada	Colonia Abraham González (La Quemada)		28.207	-105.407	1404	MX
+black earth	Black Earth		43.137	-89.747	1403	US
+وادي رحال	Wādī Raḩḩāl	وادي رحال	31.665	35.167	1401	PS
+tzummarum	Tzummarum		53.237	5.546	1390	NL
+luna pier	Luna Pier		41.807	-83.442	1389	US
+abrotchi	Abrotchi		5.543	-3.635	1384	CI
+el refugio de providencia providencia	El Refugio de Providencia (Providencia)		22.347	-102.258	1377	MX
+pierrevillers	Pierrevillers		49.225	6.103	1377	FR
+saint alexis	Saint-Alexis		45.933	-73.617	1370	CA
+wijbosch	Wijbosch		51.617	5.468	1365	NL
+կյոլանլու	Yerazgavors	Կյոլանլու	40.703	43.776	1365	AM
+darkovice	Darkovice		49.936	18.222	1362	CZ
+pierz	Pierz		45.982	-94.105	1362	US
+el refugio de los sauces	El Refugio de los Sauces		21.015	-101.530	1360	MX
+fertilizer corporation of india township	Fertilizer Corporation of India Township		20.907	85.172	1359	IN
+saint just en chevalet	Saint-Just-en-Chevalet		45.915	3.842	1347	FR
+west alexandria	West Alexandria		39.745	-84.532	1341	US
+civrieux	Civrieux		45.921	4.882	1338	FR
+saint pierre des fleurs	Saint-Pierre-des-Fleurs		49.250	0.967	1330	FR
+horitschon	Horitschon		47.587	16.547	1329	AT
+ozelonacaxtla	Ozelonacaxtla		20.047	-97.614	1326	MX
+saint pierre de bœuf	Saint-Pierre-de-Bœuf		45.384	4.746	1326	FR
+ситники	Sitniki	Ситники	56.455	44.067	1321	RU
+hayfield	Hayfield		43.891	-92.848	1320	US
+las quemazones	Las Quemazones		25.686	-108.452	1319	MX
+secu	Secu		44.467	23.300	1319	RO
+گرم دره	Garm Darreh	گرم دره	32.689	50.816	1315	IR
+گرمدره	Garm Darreh	گرمدره	32.689	50.816	1315	IR
+sparta	Sparta'		38.294	15.535	1315	IT
+pierrefitte nestalas	Pierrefitte-Nestalas		42.961	-0.074	1314	FR
+saint pierre d aurillac	Saint-Pierre-d'Aurillac		44.572	-0.192	1312	FR
+چینی جان	Chīnī Jān	چینی جان	37.150	50.256	1311	IR
+st pierre jolys	St-Pierre-Jolys		49.440	-96.985	1305	CA
+saint alexandre	Saint-Alexandre		45.500	-75.749	1304	CA
+valea borcutului	Valea Borcutului		47.375	24.653	1304	RO
+andabil	Andabīl		37.633	48.547	1302	IR
+pierre chatel	Pierre-Châtel		44.957	5.775	1295	FR
+sparta	Sparta		33.276	-82.976	1293	US
+konan kuikro	Konan Kuikro		7.122	-5.330	1292	CI
+coqueiro baixo	Coqueiro Baixo		-29.179	-52.090	1290	BR
+saint pierre des echaubrognes	Saint-Pierre-des-Échaubrognes		46.989	-0.744	1290	FR
+saint pierre du regard	Saint-Pierre-du-Regard		48.843	-0.546	1289	FR
+nitsane oz	Nitsane ‘Oz		32.306	35.004	1288	IL
+meaulte	Méaulte		49.982	2.661	1287	FR
+chevanceaux	Chevanceaux		45.304	-0.233	1284	FR
+giv at hayyim ihud	Giv‘at H̱ayyim Iẖud		32.400	34.933	1283	IL
+chevremont	Chèvremont		47.629	6.921	1281	FR
+darkton	Darkton		-26.233	31.033	1281	SZ
+pierce city	Pierce City		36.946	-94.000	1279	US
+glod	Glod		45.242	25.450	1276	RO
+la quemada	La Quemada		28.846	-107.021	1272	MX
+authon du perche	Authon-du-Perche		48.196	0.892	1268	FR
+tapere	Tapéré		9.084	-5.862	1265	CI
+миколаівка	Mykolaivka	Миколаївка	47.753	32.847	1264	UA
+horia	Horia		44.633	28.117	1249	RO
+caporal alexa	Caporal Alexa		46.338	21.583	1248	RO
+borca	Borča		44.870	20.454	1246	RS
+la quemada	La Quemada		20.972	-104.048	1238	MX
+le pin en mauges	Le Pin-en-Mauges		47.254	-0.899	1237	FR
+берізки	Berizky	Берізки	47.903	30.550	1230	UA
+andancette	Andancette		45.249	4.809	1229	FR
+ach andara	Ach’andara		43.189	40.719	1226	GE
+el remolino	El Remolino		20.389	-97.212	1225	MX
+el refugio	El Refugio		17.038	-99.201	1222	MX
+batopilas de manuel gomez morin	Batopilas de Manuel Gómez Morín		27.027	-107.739	1220	MX
+townhill	Townhill		56.089	-3.439	1220	GB
+миколаівка новоросіиська	Mykolayivka-Novorosiyska	Миколаївка-Новоросійська	46.134	29.904	1218	UA
+ano lekhonia	Áno Lekhónia		39.328	23.054	1214	GR
+townshend	Townshend		43.047	-72.668	1205	US
+le pin	Le Pin		45.456	5.505	1202	FR
+chevillon sur huillard	Chevillon-sur-Huillard		47.962	2.626	1201	FR
+baixa do quinquim	Baixa do QuinQuim		-5.218	-35.617	1200	BR
+meaudre	Méaudre		45.130	5.529	1200	FR
+el naranjito	El Naranjito		17.988	-102.157	1197	MX
+bad alexandersbad	Bad Alexandersbad		50.017	12.017	1188	DE
+чикча	Chikcha	Чикча	57.146	65.978	1188	RU
+pad mel nichnaya	Pad’ Mel’nichnaya		52.161	104.380	1185	RU
+andalusia	Andalusia		41.439	-90.718	1182	US
+ajani khurd	Ajani Khurd		18.620	76.941	1178	IN
+la secuita	La Secuita		41.205	1.280	1177	ES
+athgarvan	Athgarvan		53.152	-6.782	1176	IE
+stanisławow pierwszy	Stanisławów Pierwszy		52.375	21.052	1176	PL
+arthur s town	Arthur’s Town		24.622	-75.672	1175	BS
+la meaugon	La Méaugon		48.498	-2.842	1173	FR
+spartimento	Spartimento		40.891	14.472	1172	IT
+აყვარა	Akvara	აყვარა	43.239	40.395	1164	GE
+isıklar	Işıklar		36.994	40.126	1164	TR
+puerta de corral quemado	Puerta de Corral Quemado		-27.228	-66.933	1158	AR
+quemeneven	Quéménéven		48.114	-4.122	1157	FR
+le pizou	Le Pizou		45.025	0.062	1156	FR
+وادي فوكين	Wādī Fūkīn	وادي فوكين	31.707	35.104	1153	PS
+le pin	Le Pin		48.915	2.628	1137	FR
+los naranjos esquipulas	Los Naranjos Esquipulas		15.982	-96.459	1136	MX
+los naranjos	Los Naranjos		18.331	-95.242	1132	MX
+pierre buffiere	Pierre-Buffière		45.695	1.359	1130	FR
+igesti	Igești		45.820	27.183	1129	RO
+townsend	Townsend		42.667	-71.705	1128	US
+chevry	Chevry		46.281	6.039	1126	FR
+viile tecii	Viile Tecii		46.933	24.483	1125	RO
+τρικαλα	Tríkala	Τρίκαλα	40.598	22.557	1124	GR
+cerro quemado	Cerro Quemado		18.154	-96.575	1122	MX
+moore town	Moore Town		18.078	-76.426	1119	JM
+nuevo naranjo	Nuevo Naranjo		17.154	-93.433	1119	MX
+pierreville	Pierreville		46.070	-72.811	1119	CA
+el recreo	El Recreo		18.281	-93.093	1118	MX
+tzum	Tzum		53.159	5.563	1105	NL
+кварцитныи	Kvartsitnyy	Кварцитный	61.493	35.029	1100	RU
+la fouillade	La Fouillade		44.231	2.042	1099	FR
+alexandria bay	Alexandria Bay		44.336	-75.918	1097	US
+hamzabey	Hamzabey		40.136	29.526	1096	TR
+tuklaty	Tuklaty		50.085	14.770	1094	CZ
+saint alexandre	Saint-Alexandre		50.025	-66.862	1093	CA
+villaz saint pierre	Villaz-Saint-Pierre		46.721	6.956	1093	CH
+pont saint pierre	Pont-Saint-Pierre		49.336	1.276	1092	FR
+suddendorf	Suddendorf		52.301	7.226	1091	DE
+gordon town	Gordon Town		18.036	-76.718	1088	JM
+narayanpur	Narayanpur		23.650	91.158	1086	BD
+talysarn	Talysarn		53.054	-4.258	1086	GB
+pieranica	Pieranica		45.426	9.610	1083	IT
+cusercoli	Cusercoli		44.045	12.007	1076	IT
+dedulesti	Dedulești		45.470	26.967	1076	RO
+quemper guezennec	Quemper-Guézennec		48.704	-3.106	1074	FR
+juvigny sous andaine	Juvigny-sous-Andaine		48.552	-0.509	1071	FR
+la meauffe	La Meauffe		49.176	-1.111	1069	FR
+mata naranjo	Mata Naranjo		18.778	-96.714	1069	MX
+hugh town	Hugh Town		49.914	-6.311	1068	GB
+аидар миколаівка	Aidar-Mykolaivka	Айдар-Миколаївка	48.975	38.969	1067	UA
+shuvakish	Shuvakish		56.919	60.477	1067	RU
+le pin	Le Pin		46.863	-0.655	1066	FR
+dedulesti	Dedulești		45.147	27.389	1065	RO
+dudeldorf	Dudeldorf		49.975	6.637	1065	DE
+el naranjo	El Naranjo		18.022	-91.128	1065	MX
+saint alexandre	Saint-Alexandre		44.228	4.622	1065	FR
+town creek	Town Creek		34.681	-87.406	1065	US
+ben metir	Ben Metir		36.754	8.751	1064	TN
+el real de san vicente	El Real de San Vicente		40.136	-4.691	1064	ES
+el refugio	El Refugio		25.996	-109.300	1064	MX
+escolin de olarte	Escolín de Olarte		20.498	-97.423	1055	MX
+saint pierre en val	Saint-Pierre-en-Val		50.022	1.447	1054	FR
+el recodo	El Recodo		27.077	-109.528	1050	MX
+la fortuna	La Fortuna		21.553	-104.951	1046	MX
+hori	Höri		47.508	8.512	1041	CH
+ruyton xi towns	Ruyton-XI-Towns		52.796	-2.903	1040	GB
+andance	Andance		45.241	4.799	1036	FR
+el recodo de san jose axalco	El Recodo de San José Axalco		19.203	-98.903	1032	MX
+hushakert	Hushakert		40.083	43.930	1032	AM
+casa quemada	Casa Quemada		15.267	-88.550	1030	HN
+camkoy	Çamköy		37.957	27.590	1030	TR
+viile	Viile		44.162	27.758	1028	RO
+pierceton	Pierceton		41.200	-85.706	1027	US
+tapeyo	Tapéyo		5.915	-6.592	1027	CI
+moapa town	Moapa Town		36.682	-114.594	1025	US
+стара миколаівка	Stara Mykolayivka	Стара Миколаївка	50.221	25.768	1024	UA
+cicacalco	Cicacalco		21.716	-103.313	1023	MX
+cheverny	Cheverny		47.501	1.460	1019	FR
+chevak	Chevak		61.528	-165.586	1018	US
+avhustynivka	Avhustynivka		48.037	35.032	1017	UA
+borcut	Borcut		47.482	23.841	1017	RO
+bournoncle saint pierre	Bournoncle-Saint-Pierre		45.344	3.318	1016	FR
+pambariba	Pambariba		7.402	-3.286	1016	CI
+pierzchnica	Pierzchnica		50.698	20.755	1016	PL
+pierrefort	Pierrefort		44.922	2.838	1014	FR
+pierrepont	Pierrepont		49.416	5.709	1014	FR
+earth	Earth		34.233	-102.411	1012	US
+retkovci	Retkovci		45.233	18.653	1011	HR
+pouligny saint pierre	Pouligny-Saint-Pierre		46.681	1.039	1010	FR
+san gabriel azteca	San Gabriel Azteca		19.880	-98.615	1009	MX
+sisan	Šišan		44.852	13.943	1007	HR
+миколаівське	Mykolayivske	Миколаївське	46.929	32.126	1006	UA
+andalo	Andalo		46.166	11.004	1005	IT
+olari	Olari		44.308	24.209	1003	RO
+bodio	Bodio		46.378	8.910	1001	CH
+cicala	Cicala		39.022	16.486	990	IT
+batorz	Batorz		50.850	22.493	982	PL
+alice town	Alice Town		25.728	-79.297	949	BS
+drosing	Drösing		48.539	16.903	861	AT
+sparone	Sparone		45.414	7.545	847	IT
+alexandru i cuza	Alexandru I. Cuza		47.133	26.850	841	RO
+cockburn town	Cockburn Town		24.052	-74.531	831	BS
+secuieni	Secuieni		46.850	26.833	813	RO
+nitscha	Nitscha		47.128	15.749	795	AT
+οινουσσαι	Oinoússes	Οινούσσαι	38.515	26.222	792	GR
+οινουσσες	Oinoússes	Οινούσσες	38.515	26.222	792	GR
+olari	Olari		44.785	26.217	792	RO
+zołkiewka	Żółkiewka		50.910	22.835	790	PL
+utzenaich	Utzenaich		48.276	13.461	778	AT
+andali	Andali		39.013	16.769	754	IT
+huabal	Huabal		-5.613	-78.900	732	PE
+neoneli	Neoneli		40.065	8.947	713	IT
+casaletto spartano	Casaletto Spartano		40.151	15.621	703	IT
+cerbal	Cerbăl		45.783	22.717	655	RO
+grey town	Grey Town		10.947	-83.735	642	NI
+perca	Perca		46.793	11.983	639	IT
+rzgow pierwszy	Rzgów Pierwszy		52.151	18.050	627	PL
+alexandria	Alexandria		43.654	-97.783	623	US
+andajes	Andajes		-10.793	-76.909	621	PE
+borca	Borca		46.435	12.222	617	IT
+dieppe bay town	Dieppe Bay Town		17.415	-62.814	592	KN
+towner	Towner		48.346	-100.405	564	US
+andalo valtellino	Andalo Valtellino		46.136	9.474	552	IT
+лиственное	Listvennoye	Лиственное	45.481	34.811	549	UA
+листвинне	Listvennoye	Листвинне	45.481	34.811	549	UA
+cicanesti	Cicănești		45.246	24.605	506	RO
+hope town	Hope Town		26.539	-76.957	458	BS
+los naranjos	Los Naranjos		8.794	-82.446	452	PA
+matthew town	Matthew Town		20.950	-73.673	452	BS
+el retiro	El Retiro		8.477	-80.157	450	PA
+pedivigliano	Pedivigliano		39.110	16.305	432	IT
+santa cruz de andamarca	Santa Cruz de Andamarca		-11.195	-76.634	430	PE
+andarapa	Andarapa		-13.526	-73.366	427	PE
+omignano	Omignano		40.249	15.084	424	IT
+andamarca	Andamarca		-11.728	-74.802	395	PE
+andaray	Andaray		-15.797	-72.861	351	PE
+tambo quemado	Tambo Quemado		-14.728	-74.670	338	PE
+glodnitz	Glödnitz		46.874	14.119	336	AT
+pieria prato carnico	Pieria-Prato Carnico		46.520	12.803	335	IT
+andaymarca	Andaymarca		-12.315	-74.635	306	PE
+perchau am sattel	Perchau am Sattel		47.100	14.450	294	AT
+solfjellsjøen	Solfjellsjøen		66.117	12.483	281	NO
+pierbach	Pierbach		48.348	14.756	279	AT
+percile	Percile		42.095	12.910	277	IT
+quemada	Quemada		41.701	-3.575	257	ES
+ruzic	Ružić		43.824	16.257	228	HR
+duncan town	Duncan Town		22.191	-75.726	70	BS
+sisamon	Sisamón		41.171	-2.004	56	ES
+cerbon	Cerbón		41.929	-2.169	45	ES
+piernigas	Piérnigas		42.590	-3.413	38	ES
+centenera de andaluz	Centenera de Andaluz		41.507	-2.718	23	ES
+jaramillo quemado	Jaramillo Quemado		42.086	-3.359	15	ES

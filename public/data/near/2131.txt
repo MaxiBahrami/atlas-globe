@@ -1,0 +1,260 @@
+ATWN-NEAR	1	2131
+Vecindario	27.846	-15.445	14910	ES
+Sidi Lmokhtar	31.577	-9.016	14803	MA
+Naama	33.267	-0.317	14624	DZ
+Zemamra	32.623	-8.702	14500	MA
+Oulad Frej	32.960	-8.227	14492	MA
+Afourer	32.207	-6.538	14397	MA
+Guia	28.140	-15.633	14031	ES
+Sidi Zouine	31.669	-8.345	14017	MA
+Santa Úrsula	28.426	-16.489	14013	ES
+Zag	28.022	-9.294	13936	MA
+Sidi Bou Lanouar	32.860	-6.880	13929	MA
+Loudaya	31.633	-8.249	13775	MA
+Tuineje	28.324	-14.047	13632	ES
+Corralejo	28.731	-13.867	13618	ES
+Moulay Abdallah	33.197	-8.588	13601	MA
+Abadla	31.019	-2.724	13544	DZ
+Tamaraceite	28.099	-15.472	13520	ES
+Boumalne Dades	31.380	-5.988	13461	MA
+El Guerdane	30.378	-9.020	13445	MA
+Jorf	31.494	-4.406	13433	MA
+Ar Rommani	33.528	-6.603	13428	MA
+Zaouïa Aït Ishak	32.762	-5.725	13299	MA
+Tahannout	31.352	-7.950	13215	MA
+Ifrane	31.702	-6.349	13000	MA
+Machico	32.716	-16.768	12567	PT
+Dar Ould Zidouh	32.312	-6.905	12547	MA
+Figuig	32.109	-1.229	12516	MA
+Teror	28.061	-15.549	12449	ES
+Boudenib	31.952	-3.606	12419	MA
+Jem’at Oulad ’Abbou	33.115	-7.934	12338	MA
+Jamaat Shaim	32.347	-8.842	12285	MA
+Santiago del Teide	28.294	-16.816	12050	ES
+Meharrize	26.148	-11.069	12000	EH
+Antigua	28.423	-14.014	11948	ES
+Oulad Embarek	32.272	-6.450	11840	MA
+Santa Maria Maior	32.648	-16.891	11768	PT
+Agdz	30.694	-6.446	11663	MA
+Hattane	32.841	-6.800	11594	MA
+Tamanar	31.001	-9.678	11557	MA
+Tassila	29.971	-9.642	11419	MA
+Béni Abbès	30.133	-2.166	11416	DZ
+Almis du Guigou	33.387	-4.829	11060	MA
+Puerto Rico	27.789	-15.710	11000	ES
+Sidi Rahhal	31.650	-7.473	10817	MA
+Tegueste	28.522	-16.341	10666	ES
+Oulad Yaïch	32.435	-6.324	10560	MA
+Ouaouizeght	32.159	-6.354	10318	MA
+El Ouatia	28.496	-11.333	10149	MA
+Sidi Bou Othmane	31.902	-7.942	10025	MA
+Mhamid	29.820	-5.720	10000	MA
+Nazaret	29.038	-13.564	10000	ES
+Playa Blanca	28.864	-13.828	10000	ES
+Tameslouht	31.495	-8.098	9929	MA
+Talsint	32.536	-3.441	9914	MA
+Foum Zguid	30.088	-6.871	9812	MA
+Tinajdad	31.508	-5.033	9764	MA
+Al M’aziz	33.671	-6.316	9719	MA
+Tirhassaline	32.782	-5.653	9620	MA
+Oulad M'Rah	32.913	-7.264	9496	MA
+Ighram Laalam	32.524	-6.150	9467	MA
+Sidi Ali Ben Hamdouche	33.287	-8.327	9463	MA
+São Roque	32.667	-16.917	9385	PT
+Estreito de Câmara de Lobos	32.661	-17.000	9348	PT
+Tendrara	33.050	-2.000	9289	MA
+Bni Tajjit	32.289	-3.466	9269	MA
+Al Qbab	32.741	-5.520	9112	MA
+Souq Al Had Bradya	32.449	-6.537	9080	MA
+La Victoria de Acentejo	28.432	-16.462	9040	ES
+San Sebastián de la Gomera	28.092	-17.113	8964	ES
+Tounfit	32.469	-5.245	8920	MA
+Santana	32.800	-16.883	8804	PT
+Valsequillo de Gran Canaria	27.986	-15.497	8635	ES
+Oualidia	32.734	-9.031	8484	MA
+Sauzal	28.467	-16.417	8172	ES
+Camacha	32.679	-16.845	7991	PT
+San Nicolás	27.989	-15.781	7950	ES
+Taznakht	30.578	-7.203	7950	MA
+Zayda	32.819	-4.961	7831	MA
+Kahf Nssar	32.914	-5.959	7821	MA
+Sidi Ahmed	32.208	-8.491	7781	MA
+Boulemane	33.364	-4.729	7757	MA
+La Matanza de Acentejo	28.452	-16.447	7709	ES
+Talat-n-Ya’qoub	30.989	-8.189	7702	MA
+Vega de San Mateo	28.009	-15.533	7687	ES
+Costa Teguise	28.998	-13.499	7629	ES
+El Paso	28.650	-17.883	7543	ES
+Akka	29.389	-8.255	7501	MA
+Moya	28.111	-15.583	7492	ES
+Nossa Senhora do Monte	32.667	-16.900	7444	PT
+Aghbala	32.481	-5.643	7365	MA
+Taliouine	30.529	-7.913	7345	MA
+Al Mahbas	27.414	-9.048	7334	EH
+Tarhjicht	29.058	-9.429	7316	MA
+Lomo de Arico	28.167	-16.483	7189	ES
+Firgas	28.107	-15.563	7106	ES
+Breña Alta	28.650	-17.783	7092	ES
+Playa de San Juan	28.182	-16.817	7036	ES
+Fam El Hisn	29.019	-8.891	6937	MA
+Tafraout	29.724	-8.975	6928	MA
+Sidi Bouzid	33.232	-8.551	6741	MA
+Gueltat Zemmour	25.143	-12.372	6740	MA
+Sidi Bibi	30.238	-9.529	6728	MA
+Oulad El Rhadabne	33.175	-8.606	6717	MA
+Souq at Tlata des Loulad	32.995	-7.120	6614	MA
+Itzer	32.878	-5.051	6438	MA
+Foum Jam’a	31.962	-6.984	6359	MA
+Souk El Arba Des Aït Baha	30.070	-9.155	6189	MA
+Gourrama	32.340	-4.073	6129	MA
+Tilouline	27.039	-0.094	6120	DZ
+Sidi Smai’il	32.825	-8.511	6076	MA
+São Vicente	32.797	-17.043	6063	PT
+Santa Cruz	32.688	-16.794	6010	PT
+Aït Ouaoumana	32.710	-5.806	6001	MA
+Garachico	28.778	-17.765	6000	ES
+Garachico	28.374	-16.763	6000	ES
+Ribeira Brava	32.675	-17.063	5932	PT
+Skhour Rehamna	32.482	-7.915	5835	MA
+Aousserd	22.554	-14.330	5832	MA
+São Gonçalo	32.658	-16.871	5806	PT
+Moulay Bou ’azza	33.226	-6.198	5753	MA
+Costa Calma	28.162	-14.227	5670	ES
+Tazacorte	28.642	-17.934	5670	ES
+Arbaa Laaounate	32.743	-8.195	5661	MA
+Corujeira de Dentro	32.667	-16.917	5627	PT
+Tarfaya	27.939	-12.926	5615	MA
+Santa Luzia	32.657	-16.905	5490	PT
+Agaete	28.100	-15.700	5459	ES
+Aïn Leuh	33.290	-5.339	5426	MA
+La Guancha	28.373	-16.652	5424	ES
+Tlet El Hanchane	31.522	-9.436	5421	MA
+Arafo	28.340	-16.422	5375	ES
+Taghazout	30.544	-9.707	5233	MA
+Buenavista del Norte	28.375	-16.861	5231	ES
+Tinajo	29.063	-13.676	5228	ES
+Bellaa	30.051	-9.562	5186	MA
+Lakhsas	29.366	-9.751	5163	MA
+Alnif	31.114	-5.172	5162	MA
+Camacha	33.087	-16.343	5149	PT
+Sidi Jaber	32.390	-6.421	5100	MA
+Mirleft	29.578	-10.032	5092	MA
+El Aargub	23.609	-15.867	5020	EH
+San Juan de la Rambla	28.393	-16.650	5007	ES
+Valverde	27.806	-17.916	5000	ES
+Tamentit	27.761	-0.260	4835	DZ
+Haría	29.146	-13.500	4833	ES
+Mazo	28.609	-17.778	4805	ES
+El Akarta	32.674	-9.095	4770	MA
+Los Silos	28.366	-16.816	4757	ES
+Skoura	31.063	-6.553	4730	MA
+Talmest	31.812	-9.338	4726	MA
+Sidi ’Addi	33.396	-5.333	4604	MA
+Imouzzer des Marmoucha	33.470	-4.296	4600	MA
+Bzou	32.092	-7.048	4588	MA
+Ighram	30.089	-8.460	4485	MA
+Lake Lalla Takerkoust	31.362	-8.134	4455	MA
+In Zghmir	27.097	-0.115	4442	DZ
+Tidmaine	27.083	-0.109	4442	DZ
+Oukaïmedene	31.206	-7.861	4440	MA
+Amgala	26.287	-11.135	4398	EH
+Idmine	30.611	-9.350	4279	MA
+Breña Baja	28.630	-17.790	4245	ES
+Ponta do Sol	32.680	-17.100	4235	PT
+Ezzhiliga	33.300	-6.530	4211	MA
+Valleseco	28.043	-15.576	4116	ES
+Sebt Jahjouh	33.716	-5.669	4094	MA
+Fderîck	22.678	-12.711	4073	MR
+Frontera	27.754	-18.004	4010	ES
+Campanário	32.666	-17.036	3987	PT
+Kantina	33.732	-5.579	3976	MA
+Sali	26.965	-0.040	3948	DZ
+Ras El Aïn	32.983	-7.397	3946	MA
+Timahdit	33.237	-5.060	3895	MA
+Caniçal	32.738	-16.738	3893	PT
+Tiddas	33.570	-6.266	3843	MA
+Canhas	32.695	-17.113	3769	PT
+Bou’nane	32.037	-3.050	3635	MA
+Smimou	31.210	-9.709	3505	MA
+Moulay Brahim	31.288	-7.968	3401	MA
+Had Bouhssoussen	33.149	-6.080	3329	MA
+Arco da Calheta	32.715	-17.150	3241	PT
+Aït Lous	31.108	-9.344	3228	MA
+Oum Dreyga	24.101	-13.296	3146	EH
+Tanque	28.356	-16.780	3068	ES
+Taoudenni	22.677	-3.979	3019	ML
+Playa de las Américas	28.064	-16.730	3000	ES
+Tifariti	26.158	-10.559	3000	EH
+Souq al Had	33.292	-5.491	2973	MA
+Méchouar de Casablanca	33.579	-7.606	2888	MA
+Vallehermosa	28.179	-17.267	2829	ES
+Fasnia	28.236	-16.439	2777	ES
+Porto Moniz	32.867	-17.167	2762	PT
+Los Gigantes	28.244	-16.842	2721	ES
+Cruce de Arinaga	27.877	-15.428	2700	ES
+Guisser	32.766	-7.498	2698	MA
+Tijarafe	28.700	-17.950	2648	ES
+Porto da Cruz	32.767	-16.833	2597	PT
+Bu Craa	26.354	-12.784	2519	EH
+Aghbalou N Sardane	32.680	-5.299	2511	MA
+Skoura	33.519	-4.544	2479	MA
+Água de Pena	32.701	-16.779	2434	PT
+Oulad Saïd	32.968	-7.813	2407	MA
+Haouza	27.100	-11.010	2400	EH
+Puntallana	28.733	-17.733	2394	ES
+Bouda	28.003	-0.424	2349	DZ
+Tejeda	27.995	-15.615	2338	ES
+Barlovento	28.827	-17.804	2334	ES
+Imlili	23.234	-16.080	2269	MA
+Kerrouchen	32.796	-5.319	2241	MA
+Aç-çahrij	31.805	-7.146	2195	MA
+Hermigua	28.168	-17.191	2195	ES
+Tlet Sidi Bouguedra	32.255	-8.981	2127	MA
+Ait Khallouf	31.262	-9.273	2109	MA
+Alajeró	28.062	-17.241	2066	ES
+Sebt El Maarif	32.501	-8.575	2002	MA
+Bir Mogran	25.230	-11.579	1993	MR
+Tlet Ighoud	31.860	-8.882	1993	MA
+Vilaflor	28.156	-16.636	1981	ES
+Oulad Amrane	32.393	-8.520	1964	MA
+Tighza	33.187	-5.624	1950	MA
+Garafía	28.817	-17.933	1929	ES
+Fuencaliente de la Palma	28.492	-17.845	1894	ES
+Had Abdallah Rhiat	31.519	-7.837	1857	MA
+Foum el Oued	27.174	-13.399	1844	EH
+Dchira	27.026	-13.052	1745	EH
+Curral das Freiras	32.720	-16.970	1673	PT
+Puntagorda	28.775	-17.977	1659	ES
+Estreito da Calheta	32.737	-17.187	1630	PT
+Calheta	32.728	-17.179	1618	PT
+Bîr Mogreïn	25.221	-11.579	1613	MR
+Akhfennir	28.095	-12.052	1583	MA
+Faial	32.783	-16.850	1567	PT
+Artenara	28.021	-15.647	1565	ES
+Charouine	29.015	-0.264	1536	DZ
+Tah	27.673	-12.958	1516	MA
+Messeïed	28.015	-10.814	1501	MA
+São Jorge	32.817	-16.900	1473	PT
+Had Hrara	32.441	-9.133	1387	MA
+Tafetachte	31.583	-9.256	1387	MA
+Jraifia	24.912	-14.821	1385	EH
+Oulad Aïssa	29.418	-0.088	1350	DZ
+Ounagha	31.532	-9.549	1347	MA
+Aghmat	31.422	-7.801	1319	MA
+Aoufous	31.680	-4.170	1295	MA
+M'Nabha	31.867	-8.182	1276	MA
+Bir Anzarane	23.890	-14.536	1273	EH
+Metarfa	28.584	-0.150	1262	DZ
+Agulo	28.188	-17.197	1252	ES
+Tsabit	28.350	-0.224	1224	DZ
+Boaventura	32.818	-16.973	1221	PT
+Jebel Tiskaouine	31.027	-5.116	1197	MA
+El Cotillo	28.683	-14.006	1190	ES
+Lemsid	26.539	-13.839	1161	EH
+Tamest	27.426	-0.243	1133	DZ
+Daoura	27.462	-12.994	1108	EH
+Uad Damran	27.462	-12.992	1108	EH
+Punta de Mujeres	29.147	-13.448	1107	ES
+Talmine	29.329	-0.497	1067	DZ
+Mácher	28.948	-13.691	1065	ES
+Fajã da Ovelha	32.775	-17.234	1016	PT

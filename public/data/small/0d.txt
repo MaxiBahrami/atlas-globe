@@ -1,0 +1,653 @@
+ATWN-SMALL	1	13
+punta gorda	Punta Gorda		10.334	-71.414	14855	VE
+सखरखरड	Sakharkherda	साखरखेर्डा	20.206	76.398	14719	IN
+las varas	Las Varas		21.180	-105.136	14419	MX
+ckochas	Ckochas		-19.907	-64.865	14338	BO
+chengbei	Chengbei		30.721	107.785	14306	CN
+wake	Wake		34.812	134.143	14191	JP
+柏家镇	Baijia	柏家镇	30.593	107.904	14163	CN
+kerben	Kerben		41.494	71.758	14141	KG
+黄沙乡	Huangsha	黄沙乡	30.264	107.376	14091	CN
+二水	Ershui	二水	23.810	120.617	14080	TW
+reidsville	Reidsville		36.355	-79.664	14067	US
+binagadi	Binagadi		40.466	49.828	14012	AZ
+獐子	Zhangzi	獐子	39.030	122.729	13808	CN
+rosario del tala	Rosario del Tala		-32.301	-59.139	13807	AR
+tinogasta	Tinogasta		-28.066	-67.564	13617	AR
+new hamburg	New Hamburg		43.383	-80.700	13595	CA
+talanga	Talanga		14.400	-87.083	13492	HN
+yang talat	Yang Talat		16.400	103.368	13360	TH
+โพนทอง	Waeng	โพนทอง	16.300	103.978	13317	TH
+fiorenzuola d arda	Fiorenzuola d'Arda		44.924	9.913	13207	IT
+brackley	Brackley		52.033	-1.150	13018	GB
+хрещатицьке урочище	Khreshchatyi Yar	Хрещатицьке урочище	50.455	30.529	13000	UA
+talainayar agraharam	Talaināyar Agrahāram		10.561	79.772	12798	IN
+meambar	Meámbar		14.783	-87.767	12522	HN
+bracciano	Bracciano		42.103	12.166	12459	IT
+glarus	Glarus		47.041	9.068	12425	CH
+chennithala	Chennithala		9.281	76.518	12360	IN
+escanaba	Escanaba		45.745	-87.065	12334	US
+shlissel burg	Shlissel’burg		59.947	31.038	12115	RU
+wentorf bei hamburg	Wentorf bei Hamburg		53.495	10.254	12104	DE
+ג ת	Jatt	גַ'ת	32.398	35.038	12100	IL
+talant	Talant		47.337	5.009	12082	FR
+escazu	Escazú		9.919	-84.140	12071	CR
+capdepera	Capdepera		39.702	3.435	11911	ES
+la queue en brie	La Queue-en-Brie		48.785	2.581	11826	FR
+bruay sur l escaut	Bruay-sur-l'Escaut		50.399	3.544	11690	FR
+laarne	Laarne		51.031	3.851	11600	BE
+sakib	Sakib		32.284	35.809	11586	JO
+cheney	Cheney		47.487	-117.576	11534	US
+varazze	Varazze		44.364	8.596	11534	IT
+talaiyur	Talaiyūr		11.010	76.849	11500	IN
+liangdang chengguanzhen	Liangdang Chengguanzhen		33.910	106.302	11477	CN
+tala	Tala		-1.268	37.322	11446	KE
+দলম	Dalmau	দালমৌ	26.065	81.030	11432	IN
+gjellerup	Gjellerup		56.157	10.130	11406	DK
+azhagiapandipuram	Azhagiapāndipuram		8.301	77.444	11392	IN
+lei cheng uk estate	Lei Cheng Uk Estate		22.339	114.159	11259	HK
+enduli	eNduli		-33.356	19.341	11203	ZA
+l vovskiy	L’vovskiy		55.319	37.523	11202	RU
+montelupo fiorentino	Montelupo Fiorentino		43.730	11.010	11177	IT
+gordes	Gördes		38.933	28.289	11168	TR
+brachenfeld ruthenberg	Brachenfeld-Ruthenberg		54.072	10.009	10573	DE
+شوكة الصوفي	Shūkat aş Şūfī	شوكة الصوفي	31.260	34.283	10566	PS
+el naranjo	El Naranjo		22.526	-99.330	10562	MX
+horqueta	Horqueta		-23.343	-57.052	10531	PY
+chene bougeries	Chêne-Bougeries		46.198	6.186	10487	CH
+l escala	l'Escala		42.126	3.133	10417	ES
+sarnen	Sarnen		46.896	8.245	10368	CH
+ouaouizeght	Ouaouizeght		32.159	-6.354	10318	MA
+hambuhren	Hambühren		52.630	9.972	10259	DE
+conde sur l escaut	Condé-sur-l'Escaut		50.454	3.589	10215	FR
+filipestii de padure	Filipeştii de Pădure		45.000	25.750	10169	RO
+mscislau	Mscislau		54.019	31.722	9959	BY
+arden hills	Arden Hills		45.050	-93.157	9951	US
+san ignacio cerro gordo	San Ignacio Cerro Gordo		20.743	-102.537	9774	MX
+deohra	Deohra		23.143	81.596	9686	IN
+naryshkino	Naryshkino		52.968	35.727	9600	RU
+богандинскии	Bogandinskiy	Богандинский	56.894	65.894	9586	RU
+hamburg	Hamburg		42.716	-78.829	9576	US
+chenyuan	Chenyuan		33.764	105.676	9571	CN
+guagua	Guagua		14.965	120.632	9519	PH
+escaudain	Escaudain		50.333	3.344	9479	FR
+san marzano sul sarno	San Marzano sul Sarno		40.778	14.580	9449	IT
+saint doulchard	Saint-Doulchard		47.104	2.352	9433	FR
+chak sixty five a gugera distributary	Chak Sixty-five A Gugera Distributary		30.819	73.227	9401	PK
+lititz	Lititz		40.157	-76.307	9225	US
+chenee	Chênée		50.612	5.614	9163	BE
+raipur rani	Rāipur Rāni		30.586	77.022	9028	IN
+своге	Svoge	Своге	42.967	23.350	8964	BG
+лев толстои	Lev Tolstoy	Лев Толстой	53.210	39.454	8955	RU
+bracquegnies	Bracquegnies		50.471	4.120	8880	BE
+strepy bracquegnies	Strépy-Bracquegnies		50.473	4.120	8880	BE
+earlimart	Earlimart		35.884	-119.272	8537	US
+wakefield peacedale	Wakefield-Peacedale		41.446	-71.500	8487	US
+тасеево	Taseyevo	Тасеево	57.217	94.894	8479	RU
+talaban	Talaban		10.125	122.867	8392	PH
+ascurra	Ascurra		-26.955	-49.376	8319	BR
+castiglion fiorentino	Castiglion Fiorentino		43.343	11.920	8315	IT
+san pedro piedra gorda	San Pedro Piedra Gorda		22.450	-102.346	8297	MX
+varadarajampettai	Varadarājampettai		11.355	79.419	8259	IN
+aiquile	Aiquile		-18.204	-65.181	8224	BO
+talange	Talange		49.236	6.172	8175	FR
+binalonan	Binalonan		16.050	120.593	8145	PH
+chennasamudram	Chennasamudram		11.059	77.900	8111	IN
+pa du mone	Pa Du Mone		26.007	95.865	7996	MM
+talagutong	Talagutong		6.264	125.668	7983	PH
+chene bourg	Chêne-Bourg		46.195	6.194	7959	CH
+binatang	Binatang		2.167	111.633	7912	MY
+l escalier	L’Escalier		-20.470	57.612	7899	MU
+talakag	Talakag		8.234	124.600	7860	PH
+saki	Saki		34.298	136.393	7815	JP
+sakit	Sakīt		27.435	78.779	7811	IN
+narynkol	Narynkol		42.726	80.175	7731	KZ
+talat n ya qoub	Talat-n-Ya’qoub		30.989	-8.189	7702	MA
+定海村	Dinghaicun	定海村	26.280	119.790	7620	CN
+big flats airport	Big Flats Airport		42.169	-76.890	7595	US
+el naranjito	El Naranjito		18.002	-94.608	7574	MX
+fresnes sur escaut	Fresnes-sur-Escaut		50.434	3.578	7573	FR
+happy valley goose bay	Happy Valley-Goose Bay		53.304	-60.326	7572	CA
+मलद	Malaudh	मलौद	30.633	75.936	7567	IN
+ਮਲਦ	Malaudh	ਮਲੌਦ	30.633	75.936	7567	IN
+escalon	Escalon		37.798	-120.998	7523	US
+es castell	Es Castell		39.878	4.290	7440	ES
+talavera	Talavera		-13.653	-73.429	7381	PE
+komijan	Komījān		34.721	49.327	7358	IR
+talayuela	Talayuela		39.987	-5.610	7345	ES
+cagnano varano	Cagnano Varano		41.828	15.772	7309	IT
+fermignano	Fermignano		43.693	12.654	7309	IT
+padul	Padul		37.025	-3.627	7266	ES
+komin	Komín		49.220	16.552	7228	CZ
+pudasjarvi	Pudasjärvi		65.383	26.917	7226	FI
+богатич	Bogatić	Богатич	44.837	19.481	7225	RS
+богатић	Bogatić	Богатић	44.837	19.481	7225	RS
+богатые сабы	Bogatyye Saby	Богатые Сабы	56.009	50.447	7209	RU
+la arena	La Arena		7.969	-80.462	7175	PA
+dadiya	Dadiya		9.619	11.441	7152	NG
+binasco	Binasco		45.331	9.094	7102	IT
+ouzhou chengshi	Ouzhou chengshi		22.556	113.965	7100	CN
+san stino di livenza	San Stino di Livenza		45.726	12.690	7080	IT
+chennamukkapalle	Chennamukkapalle		14.060	78.770	7065	IN
+queula	Queula		15.390	73.986	6852	IN
+ヒカシエミ	Higashiemi	ヒガシエミ	35.064	140.062	6841	JP
+varamballi	Varamballi		13.364	74.763	6809	IN
+la talaudiere	La Talaudière		45.476	4.426	6791	FR
+velyki komiaty	Velyki Komiaty		48.237	22.977	6772	UA
+chengappalli	Chengappalli		11.199	77.423	6587	IN
+fermoy	Fermoy		52.136	-8.276	6585	IE
+zolakar	Zolakar		40.125	45.381	6529	AM
+litija	Litija		46.060	14.822	6505	SI
+sakiet sidi youssef	Sakiet Sidi Youssef		36.223	8.355	6442	TN
+varasti	Vărăşti		44.238	26.249	6412	RO
+богатое	Bogatoye	Богатое	53.061	51.329	6391	RU
+doullens	Doullens		50.157	2.340	6295	FR
+talakan	Talakan		50.264	130.268	6294	RU
+penaranda de bracamonte	Peñaranda de Bracamonte		40.901	-5.200	6260	ES
+talaigua viejo	Talaigua Viejo		9.312	-74.585	6217	CO
+sarnico	Sarnico		45.671	9.962	6177	IT
+escalquens	Escalquens		43.518	1.561	6162	FR
+тавилдара	Tavildara	Тавилдара	38.695	70.484	6071	TJ
+ait ouaoumana	Aït Ouaoumana		32.710	-5.806	6001	MA
+naryanpur	Naryanpur		26.950	93.858	6001	IN
+terranuova bracciolini	Terranuova Bracciolini		43.551	11.581	5983	IT
+anta gorda	Anta Gorda		-28.970	-52.005	5957	BR
+foindu	Foindu		7.409	-11.543	5868	SL
+sarna	Sarna		32.263	75.583	5847	IN
+pilerne	Pilerne		15.534	73.795	5827	IN
+viitasaari	Viitasaari		63.067	25.867	5787	FI
+talakkudi	Tālakkudi		10.874	78.718	5740	IN
+飛鳥	Asuka	飛鳥	34.481	135.820	5681	JP
+bracebridge heath	Bracebridge Heath		53.196	-0.534	5656	GB
+arjona	Arjona		37.935	-4.055	5645	ES
+chak sixty eight four right	Chak Sixty-eight-Four Right		30.752	73.203	5589	PK
+chenar village	Chenar Village		27.202	73.760	5579	IN
+turochak	Turochak		52.260	87.123	5514	RU
+hambergen	Hambergen		53.308	8.825	5472	DE
+wake village	Wake Village		33.427	-94.106	5471	US
+cerro gordo	Cerro Gordo		20.593	-101.127	5460	MX
+varallo	Varallo		45.814	8.258	5427	IT
+punta gorda	Punta Gorda		16.098	-88.810	5406	BZ
+great wakering	Great Wakering		51.552	0.804	5400	GB
+earls barton	Earls Barton		52.266	-0.752	5387	GB
+talavera la real	Talavera La Real		38.878	-6.769	5376	ES
+bracigliano	Bracigliano		40.819	14.708	5375	IT
+varazqan	Varazqān		38.675	46.112	5348	IR
+chennagiri	Chennagiri		11.536	78.068	5338	IN
+hambrucken	Hambrücken		49.190	8.541	5302	DE
+big flats	Big Flats		42.137	-76.937	5277	US
+batwar salarzai	Batwar Salarzai		34.926	71.514	5267	PK
+talalaivka	Talalaivka		50.843	33.142	5249	UA
+sinaloa de leyva	Sinaloa de Leyva		25.822	-108.223	5240	MX
+ulken naryn	Ulken Naryn		49.212	84.508	5236	KZ
+viby	Viby		55.549	12.024	5227	DK
+villa de leyva	Villa de Leyva		5.634	-73.524	5103	CO
+al machouar stinia	Al Machouar - Stinia		33.885	-5.556	5092	MA
+nane	Nané		7.688	-7.187	5080	CI
+talalaivka	Talalaivka		50.958	31.921	5054	UA
+tuktuk sonak	Tuktuk Sonak		2.669	98.858	5000	ID
+sakiai	Šakiai		54.953	23.048	4998	LT
+cap d ail	Cap-d'Ail		43.721	7.406	4997	FR
+tala	Tala		-34.343	-55.764	4949	UY
+αγιοι θεοδωροι	Ágioi Theódoroi	Άγιοι Θεόδωροι	37.927	23.142	4934	GR
+ardee	Ardee		53.860	-6.541	4928	IE
+мал сердоба	Malaya Serdoba	Мал.Сердоба	52.466	44.951	4922	RU
+guagnano	Guagnano		40.401	17.949	4881	IT
+gefrees	Gefrees		50.095	11.738	4876	DE
+friville escarbotin	Friville-Escarbotin		50.086	1.546	4852	FR
+samine escale	Samine Escale		12.494	-15.631	4848	SN
+ocuituco	Ocuituco		18.878	-98.775	4846	MX
+binahaan	Binahaan		13.992	121.754	4843	PH
+竹貫	Takanuki	竹貫	37.098	140.544	4825	JP
+easton in gordano	Easton-in-Gordano		51.476	-2.700	4824	GB
+gway tauk aing	Gway Tauk Aing		17.294	96.191	4814	MM
+la argentina	La Argentina		2.198	-75.980	4800	CO
+sangeorgiu de padure	Sângeorgiu de Pădure		46.431	24.843	4794	RO
+escalerillas	Escalerillas		22.112	-101.073	4778	MX
+talamona	Talamona		46.138	9.613	4766	IT
+santa maria huazolotitlan	Santa María Huazolotitlán		16.303	-97.913	4763	MX
+локня	Loknya	Локня	56.826	30.141	4762	RU
+wakefield	Wakefield		43.568	-71.030	4705	US
+κρεμαστη	Kremastí	Κρεμαστή	36.410	28.119	4700	GR
+fraccionamiento ocuiltzapotlan dos	Fraccionamiento Ocuiltzapotlán Dos		18.109	-92.868	4675	MX
+santa cruz do escalvado	Santa Cruz do Escalvado		-20.236	-42.814	4673	BR
+talaga	Talaga		15.384	120.589	4655	PH
+varavi	Varāvī		27.466	53.054	4622	IR
+брагин	Bragin	Брагин	51.791	30.267	4579	BY
+брагін	Bragin	Брагін	51.791	30.267	4579	BY
+tinos	Tínos		37.538	25.163	4573	GR
+binago	Binago		45.782	8.922	4550	IT
+varallo pombia	Varallo Pombia		45.668	8.629	4531	IT
+saint denis de pile	Saint-Denis-de-Pile		44.992	-0.206	4512	FR
+reidland	Reidland		37.018	-88.531	4491	US
+nojorid	Nojorid		46.983	21.883	4484	RO
+ភម អនលងរន	Anlong Run	ភូមិ អន្លង់រុន	13.167	103.025	4478	KH
+sao joao da urtiga	São João da Urtiga		-27.820	-51.828	4461	BR
+aiquara	Aiquara		-14.129	-39.888	4447	BR
+viitivka	Viitivka		48.423	29.545	4434	UA
+hamburg	Hamburg		40.556	-75.982	4398	US
+escautpont	Escautpont		50.419	3.553	4324	FR
+varangeville	Varangéville		48.637	6.319	4320	FR
+cuffley	Cuffley		51.708	-0.112	4282	GB
+monte gordo	Monte Gordo		37.182	-7.452	4282	PT
+chengmen	Chengmen		25.993	119.361	4280	CN
+bigfork	Bigfork		48.063	-114.073	4270	US
+tala	Tala		13.274	122.586	4270	PH
+la pola de gordon	La Pola de Gordón		42.857	-5.668	4241	ES
+binantocan	Binantocan		11.407	122.860	4213	PH
+bicazu ardelean	Bicazu Ardelean		46.850	25.933	4212	RO
+la roche en ardenne	La Roche-en-Ardenne		50.184	5.575	4200	BE
+san fermo della battaglia	San Fermo della Battaglia		45.809	9.047	4176	IT
+грышкіуці	Hryshkivtsi	Грышкіўці	49.934	28.608	4175	UA
+talakivka	Talakivka		47.185	37.721	4160	UA
+yasky	Yasky		46.510	30.076	4145	UA
+uggi	Uggi		31.215	75.431	4117	IN
+le chenit	Le Chenit		46.607	6.231	4062	CH
+yurla	Yurla		59.324	54.322	4058	RU
+vara	Vara		58.262	12.954	4052	SE
+gordon heights	Gordon Heights		40.859	-72.971	4042	US
+braco do trombudo	Braço do Trombudo		-27.358	-49.886	4026	BR
+zegreboue	Zégréboué		5.373	-5.918	4021	CI
+tala	Tala		7.887	-7.011	4019	CI
+богатое	Bahate	Богатое	45.407	28.943	3977	UA
+gordola	Gordola		46.183	8.867	3974	CH
+ембаево	Yembayevo	Ембаево	57.151	65.773	3944	RU
+hamble le rice	Hamble-le-Rice		50.860	-1.324	3939	GB
+molango de escamilla	Molango de Escamilla		20.788	-98.730	3929	MX
+reiden	Reiden		47.247	7.971	3926	CH
+ягодное	Yagodnoye	Ягодное	62.527	149.625	3921	RU
+raipur rasulpur	Raipur Rasulpur		31.402	75.594	3916	IN
+arjonilla	Arjonilla		37.974	-4.107	3910	ES
+sakiare	Sakiaré		5.381	-6.644	3896	CI
+k ardenakhi	K’ardenakhi		41.674	45.889	3873	GE
+earls colne	Earls Colne		51.927	0.701	3862	GB
+huazulco	Huazulco		18.753	-98.775	3847	MX
+dadizele	Dadizele		50.851	3.095	3794	BE
+богашево	Bogashevo	Богашево	56.368	85.144	3773	RU
+gjellerup	Gjellerup		56.146	9.055	3731	DK
+tinoto	Tinoto		5.887	125.071	3724	PH
+escatawpa	Escatawpa		30.487	-88.552	3722	US
+лог	Log	Лог	49.484	43.861	3695	RU
+uggiate trevano	Uggiate Trevano		45.823	8.960	3668	IT
+bou nane	Bou’nane		32.037	-3.050	3635	MA
+chenar e sofla	Chenār-e Soflá		34.771	47.976	3628	IR
+talarrubias	Talarrubias		39.037	-5.234	3599	ES
+shunhua	Shunhua		26.086	109.259	3589	CN
+sarnaghbyur	Sarnaghbyur		40.524	43.912	3564	AM
+talabaan	Talabaan		6.941	122.172	3553	PH
+talawakele	Talawakele		6.937	80.658	3545	LK
+sarnitsa	Sarnitsa		41.738	24.024	3511	BG
+løgumkloster	Løgumkloster		55.059	8.955	3458	DK
+varades	Varades		47.385	-1.030	3452	FR
+talahini tomora	Talahini-Tomora		8.093	-3.574	3439	CI
+sainte marie aux chenes	Sainte-Marie-aux-Chênes		49.193	6.002	3422	FR
+ferma	Ferma		57.902	56.306	3402	RU
+kampong chenderong balai	Kampong Chenderong Balai		4.133	101.083	3400	MY
+talahiban i	Talahiban I		13.806	121.381	3385	PH
+talahini	Talahini		8.395	-3.565	3382	CI
+escaudœuvres	Escaudœuvres		50.200	3.267	3375	FR
+ardentes	Ardentes		46.742	1.834	3356	FR
+lido di fermo	Lido di Fermo		43.206	13.785	3352	IT
+dyshne vedeno	Dyshne-Vedeno		42.964	46.116	3330	RU
+ղզըլխաչ	Ashotsk	Ղզըլխաչ	41.038	43.858	3325	AM
+ղզըլխոչ	Ashotsk	Ղզըլխոչ	41.038	43.858	3325	AM
+ղզըլղոչ	Ashotsk	Ղզըլղոչ	41.038	43.858	3325	AM
+ղզըլղոջ	Ashotsk	Ղզըլղոջ	41.038	43.858	3325	AM
+el nayar	El Nayar		23.963	-104.696	3308	MX
+liti	Lití		40.745	22.980	3302	GR
+binabalian	Binabalian		16.420	119.928	3298	PH
+uggiano la chiesa	Uggiano la Chiesa		40.101	18.449	3294	IT
+eefde	Eefde		52.167	6.225	3285	NL
+talangnan	Talangnan		9.634	123.334	3276	PH
+shuniah township	Shuniah Township		48.524	-89.115	3247	CA
+talaga	Talaga		13.736	120.936	3231	PH
+brackenridge	Brackenridge		40.608	-79.741	3211	US
+богаи	Suvorovskoye	Бога́й	45.252	33.372	3200	UA
+la fermina	La Fermina		18.176	-65.853	3177	PR
+huazuntlan	Huazuntlán		18.157	-94.793	3160	MX
+hamburg	Hamburg		41.153	-74.576	3155	US
+chenalho	Chenalhó		16.894	-92.626	3143	MX
+cerza	Cerza		37.543	15.105	3124	IT
+talahib payap	Talahib Payap		13.661	121.136	3117	PH
+ghyvelde	Ghyvelde		51.053	2.526	3110	FR
+کاظم اباد پنجشنبه	Kāz̧emābād	کاظم آباد پنجشنبه	36.373	59.639	3102	IR
+fiorano al serio	Fiorano al Serio		45.800	9.843	3057	IT
+ardenno	Ardenno		46.167	9.647	3051	IT
+binanwanaan	Binanwanaan		13.700	123.300	3034	PH
+gordeyevka	Gordeyevka		52.957	31.970	3005	RU
+retsag	Rétság		47.928	19.137	3004	HU
+chenderong	Chenderong		4.409	101.049	3000	MY
+fermont	Fermont		52.794	-67.084	2966	CA
+sixteen mile stand	Sixteen Mile Stand		39.273	-84.327	2928	US
+douleu	Douleu		7.176	-7.804	2927	CI
+san fior di sopra	San Fior di Sopra		45.922	12.361	2898	IT
+gripazo	Gripazo		5.831	-6.594	2895	CI
+chenango bridge	Chenango Bridge		42.167	-75.862	2883	US
+cinq mars la pile	Cinq-Mars-la-Pile		47.346	0.459	2877	FR
+la reid	La Reid		50.489	5.791	2874	BE
+henley in arden	Henley in Arden		52.290	-1.778	2859	GB
+אבטין	Ibṭīn	אבטין	32.761	35.114	2835	IL
+early	Early		31.742	-98.946	2833	US
+binay	Binay		13.502	122.598	2828	PH
+talaibon	Talaibon		13.838	121.140	2820	PH
+hamburg	Hamburg		33.228	-91.798	2791	US
+pablo escaleras	Pablo Escaleras		22.249	-102.333	2790	MX
+wakefield	Wakefield		18.412	-77.722	2763	JM
+knob noster	Knob Noster		38.767	-93.559	2762	US
+շեն	Shnogh	Շեն	41.147	44.840	2758	AM
+neuville sur escaut	Neuville-sur-Escaut		50.300	3.350	2733	FR
+escalona	Escalona		40.167	-4.405	2700	ES
+padula	Padula		40.339	15.656	2688	IT
+wakefield	Wakefield		-41.400	173.050	2680	NZ
+el varal san sebastian numero uno	El Varal (San Sebastián Número Uno)		25.643	-108.425	2677	MX
+cheny	Cheny		47.952	3.533	2644	FR
+binabaan	Binabaan		11.019	122.522	2640	PH
+ភម នងសវ	Neang Sav	ភូមិ នាងសាវ	12.554	104.494	2618	KH
+reidsville	Reidsville		32.087	-82.118	2616	US
+hambach	Hambach		49.059	7.035	2587	FR
+tinosu	Tinosu		44.817	26.017	2551	RO
+doulayeko	Doulayéko		4.814	-6.427	2536	CI
+flims	Flims		46.837	9.285	2536	CH
+ardeoani	Ardeoani		46.533	26.600	2532	RO
+gabriel leyva velazquez	Gabriel Leyva Velázquez		25.791	-108.563	2529	MX
+newa talai	Newa Talai		24.352	73.748	2525	IN
+arden	Arden		56.769	9.862	2516	DK
+fiorentino	Fiorentino		43.910	12.457	2510	SM
+talang	Talang		15.025	120.838	2497	PH
+queue du bois	Queue-du-Bois		50.638	5.680	2461	BE
+brachbach	Brachbach		50.817	7.933	2458	DE
+el nabo	El Nabo		20.694	-100.480	2448	MX
+nanesti	Năneşti		45.550	27.500	2427	RO
+varano borghi	Varano Borghi		45.774	8.704	2418	IT
+padule san marco	Padule-San Marco		43.329	12.609	2413	IT
+las varas	Las Varas		28.154	-105.342	2410	MX
+meschers sur gironde	Meschers-sur-Gironde		45.559	-0.957	2404	FR
+saint marcel d ardeche	Saint-Marcel-d'Ardèche		44.327	4.618	2393	FR
+l escarene	L'Escarène		43.835	7.355	2384	FR
+changar talai	Changar Talai		31.453	76.523	2372	IN
+clophill	Clophill		52.027	-0.424	2369	GB
+komiekro	Komiékro		7.426	-4.063	2365	CI
+varago	Varago		45.737	12.311	2356	IT
+padulle	Padulle		44.629	11.277	2350	IT
+piles	Piles		38.941	-0.133	2347	ES
+nova padua	Nova Pádua		-29.029	-51.307	2343	BR
+sant josep de sa talaia	Sant Josep de sa Talaia		38.922	1.294	2341	ES
+north coogee	North Coogee		-32.095	115.760	2318	AU
+ardesio	Ardesio		45.936	9.930	2315	IT
+lofall	Lofall		47.812	-122.658	2289	US
+earle	Earle		35.275	-90.467	2282	US
+binalan	Binalan		18.328	121.545	2276	PH
+binatlı	Binatlı		37.847	41.216	2259	TR
+gordes	Gordes		43.913	5.199	2242	FR
+varapodio	Varapodio		38.316	15.983	2223	IT
+escalaplano	Escalaplano		39.626	9.354	2220	IT
+nodeland	Nodeland		58.155	7.836	2208	NO
+tinogboc	Tinogboc		12.007	121.412	2208	PH
+laar	Laar		52.356	8.254	2193	DE
+talalora	Talalora		11.529	124.836	2186	PH
+tuross head	Tuross Head		-36.053	150.133	2183	AU
+jumprava	Jumprava		56.676	24.972	2177	LV
+new glarus	New Glarus		42.814	-89.635	2172	US
+cheney	Cheney		37.630	-97.783	2159	US
+escacena del campo	Escacena del Campo		37.408	-6.389	2156	ES
+sungai chenaam	Sungai Chenaam		5.146	100.409	2142	MY
+cerro gordo	Cerro Gordo		21.974	-100.807	2123	MX
+ferme neuve	Ferme-Neuve		46.700	-75.449	2115	CA
+sixt sur aff	Sixt-sur-Aff		47.776	-2.080	2093	FR
+basri	Basri		39.602	32.106	2082	TR
+varadia de mures	Vărădia de Mureş		46.017	22.150	2082	RO
+limni	Límni		38.767	23.317	2072	GR
+la escalera	La Escalera		17.844	-92.526	2052	MX
+goostrey	Goostrey		53.227	-2.339	2008	GB
+el varadero	El Varadero		36.725	-3.522	2000	ES
+tala bay	Tala Bay		29.408	34.979	2000	JO
+wakefield	Wakefield		45.667	-75.833	2000	CA
+cerro gordo	Cerro Gordo		20.373	-99.914	1987	MX
+talamanca de jarama	Talamanca de Jarama		40.743	-3.509	1984	ES
+west hamburg	West Hamburg		40.548	-76.002	1979	US
+gordon	Gordon		32.882	-83.332	1956	US
+ocuilan de arteaga	Ocuilan de Arteaga		18.979	-99.417	1954	MX
+arden on the severn	Arden on the Severn		39.066	-76.579	1953	US
+la queue les yvelines	La Queue-les-Yvelines		48.800	1.767	1939	FR
+piedra gorda	Piedra Gorda		18.430	-66.888	1927	PR
+kominapla	Kominapla		7.812	-5.944	1921	CI
+el nacimiento	El Nacimiento		20.540	-102.549	1898	MX
+higuera de arjona	Higuera de Arjona		37.971	-3.991	1889	ES
+sarnano	Sarnano		43.035	13.298	1883	IT
+paduli	Paduli		41.168	14.887	1870	IT
+stinnett	Stinnett		35.827	-101.443	1856	US
+chenoweth	Chenoweth		45.628	-121.243	1855	US
+宇検村	Uken	宇検村	28.300	129.233	1843	JP
+dadiasse	Dadiassé		7.813	-2.948	1832	CI
+mescal	Mescal		31.990	-110.435	1812	US
+wakeeney	WaKeeney		39.025	-99.880	1811	US
+natalicio talavera	Natalicio Talavera		-25.654	-56.309	1809	PY
+sarnow	Sarnów		50.374	19.151	1791	PL
+earlston	Earlston		55.639	-2.675	1780	GB
+binarowa	Binarowa		49.756	21.228	1763	PL
+chenoa	Chenoa		40.742	-88.720	1763	US
+hambleton	Hambleton		53.767	-1.167	1749	GB
+wakefield	Wakefield		46.475	-89.940	1725	US
+mezquite gordo	Mezquite Gordo		20.816	-101.492	1723	MX
+varayneh	Varāyneh		34.079	48.405	1719	IR
+wakefield	Wakefield		39.313	-76.698	1710	US
+flimby	Flimby		54.690	-3.521	1707	GB
+богатырь	Bahatyr	Богатырь	47.995	36.939	1695	UA
+hampton in arden	Hampton in Arden		52.425	-1.703	1692	GB
+gordo	Gordo		33.320	-87.903	1687	US
+la torre de esteban hambran	La Torre de Esteban Hambrán		40.169	-4.215	1678	ES
+uggiano montefusco	Uggiano Montefusco		40.386	17.605	1667	IT
+varazdin breg	Varaždin Breg		46.232	16.385	1661	HR
+brackettville	Brackettville		29.311	-100.418	1655	US
+tala	Tála		34.836	32.431	1655	CY
+brackel	Brackel		53.300	10.049	1653	DE
+cuffies	Cuffies		49.404	3.321	1649	FR
+earlville	Earlville		41.589	-88.922	1632	US
+chendu	Chendu		46.392	24.729	1628	RO
+san fiorano	San Fiorano		45.138	9.721	1626	IT
+varaklani	Varakļāni		56.608	26.754	1619	LV
+hamburg	Hamburg		-33.290	27.475	1615	ZA
+el nacimiento	El Nacimiento		20.536	-100.610	1608	MX
+binaced	Binaced		41.826	0.201	1607	ES
+varazdinske toplice	Varaždinske Toplice		46.209	16.419	1606	HR
+shun ga	Shun’ga		62.594	34.946	1600	RU
+padureni	Pădureni		44.346	25.805	1597	RO
+valencia de cerro gordo	Valencia de Cerro Gordo		20.601	-101.082	1591	MX
+նշավան	Nshavan	Նշավան	40.028	44.526	1588	AM
+gordonsville	Gordonsville		38.137	-78.188	1577	US
+el naranjillo	El Naranjillo		20.714	-101.001	1566	MX
+padureni	Pădureni		45.600	21.218	1566	RO
+bracke	Bräcke		62.751	15.422	1559	SE
+talashkino	Talashkino		54.655	32.183	1559	RU
+chengtougu	Chengtougu		39.140	117.779	1558	CN
+cerro gordo	Cerro Gordo		19.434	-96.700	1557	MX
+bracey	Bracey		36.600	-78.143	1554	US
+wenceslao escalante	Wenceslao Escalante		-33.172	-62.769	1549	AR
+ile des chenes	Ile des Chênes		49.711	-96.989	1546	CA
+fermoselle	Fermoselle		41.317	-6.396	1538	ES
+fuentes de onoro	Fuentes de Oñoro		40.591	-6.811	1538	ES
+esquipulas palo gordo	Esquipulas Palo Gordo		14.941	-91.826	1533	GT
+gordon	Gordon		42.805	-102.203	1531	US
+hambanathi	Hambanathi		-29.554	31.105	1520	ZA
+huazantlan del rio	Huazantlán del Río		16.218	-95.129	1514	MX
+nostlbach	Nöstlbach		48.167	14.246	1499	AT
+piletas	Piletas		19.588	-96.979	1493	MX
+la horqueta poblado doce	La Horqueta (Poblado Doce)		17.210	-94.202	1492	MX
+ginestra fiorentina	Ginestra Fiorentina		43.709	11.074	1489	IT
+sarni	Sarni		34.317	73.049	1485	PK
+varadia	Vărădia		45.078	21.547	1483	RO
+el naranjo	El Naranjo		19.129	-104.416	1480	MX
+վերին կզըլբուլաղ վերին ղզըլբուլաղ	Verin Karmiraghbyur	Վերին Կզըլբուլաղ  Վերին Ղզըլբուլաղ	40.880	45.442	1471	AM
+fermin rabadan cervantes	Fermín Rabadán Cervantes		18.315	-99.567	1459	MX
+escalonilla	Escalonilla		39.926	-4.351	1458	ES
+fermanville	Fermanville		49.687	-1.463	1451	FR
+gabriel leyva solano zapotillo dos	Gabriel Leyva Solano (Zapotillo Dos)		25.883	-109.009	1450	MX
+smartno pri litiji	Šmartno pri Litiji		46.044	14.845	1444	SI
+идвор	Idvor	Идвор	45.189	20.514	1442	RS
+bina	Bíňa		47.922	18.642	1433	SK
+pierrefontaine les varans	Pierrefontaine-les-Varans		47.216	6.540	1433	FR
+padureni	Pădureni		46.593	24.027	1428	RO
+varatec	Văratec		47.640	26.403	1428	RO
+gordona	Gordona		46.292	9.367	1423	IT
+las varas estacion babicora	Las Varas (Estación Babícora)		29.481	-108.026	1417	MX
+chens sur leman	Chens-sur-Léman		46.325	6.271	1408	FR
+varano de melegari	Varano De' Melegari		44.688	10.011	1408	IT
+nuestra senora de talavera	Nuestra Señora de Talavera		-25.460	-63.779	1406	AR
+earlham	Earlham		41.492	-94.124	1405	US
+wakefield	Wakefield		42.269	-96.865	1403	US
+goosnargh	Goosnargh		53.822	-2.670	1398	GB
+ouaouakro	Ouaouakro		6.517	-5.067	1397	CI
+cours de pile	Cours-de-Pile		44.841	0.545	1395	FR
+earlington	Earlington		37.274	-87.512	1395	US
+cabeca gorda	Cabeça Gorda		37.924	-7.793	1386	PT
+sardang e komiz	Sardang-e Komīz		27.388	57.228	1383	IR
+uggia pazzera bizzarrino	Uggia-Pazzera-Bizzarrino		43.834	10.832	1375	IT
+покровская богачка	Pokrovska Bahachka	Покровская_богачка	49.861	33.149	1369	UA
+el casar de escalona	El Casar de Escalona		40.046	-4.525	1367	ES
+santa fiora	Santa Fiora		42.831	11.585	1364	IT
+בני ראם	Bne Re’em	בְּנֵי רְאֵם	31.770	34.791	1359	IL
+hamberge	Hamberge		53.839	10.582	1357	DE
+cerro gordo	Cerro Gordo		39.891	-88.728	1353	US
+גבעות בר	Giv'ot Bar	גבעות בר	31.357	34.755	1352	IL
+bouxieres aux chenes	Bouxières-aux-Chênes		48.772	6.262	1343	FR
+mescalero	Mescalero		33.158	-105.774	1338	US
+varale	Varalé		9.659	-3.280	1337	CI
+padureni	Pădureni		46.622	28.083	1334	RO
+jaula de abajo	Jaula de Abajo		22.029	-101.589	1326	MX
+binau	Binau		49.368	9.058	1311	DE
+ouaouassi	Ouaouassi		7.713	-5.552	1306	CI
+st pierre jolys	St-Pierre-Jolys		49.440	-96.985	1305	CA
+saint paul de varax	Saint-Paul-de-Varax		46.097	5.130	1297	FR
+varasti	Vărăști		44.212	26.972	1289	RO
+l escale	L'Escale		44.082	6.024	1282	FR
+cerro gordo	Cerro Gordo		19.569	-96.649	1273	MX
+santa cruz escandon	Santa Cruz Escandón		20.416	-99.955	1272	MX
+le doulieu	Le Doulieu		50.682	2.717	1267	FR
+ano komi	Áno Kómi		40.227	21.828	1263	GR
+komiza	Komiža		43.043	16.093	1261	HR
+nostang	Nostang		47.750	-3.187	1261	FR
+ohinemutu	Ohinemutu		-38.150	176.283	1260	NZ
+chenimenil	Cheniménil		48.139	6.603	1257	FR
+zuilichem	Zuilichem		51.809	5.136	1245	NL
+chenoise	Chenoise		48.615	3.195	1240	FR
+san antonio de litin	San Antonio de Litín		-32.214	-62.631	1240	AR
+saint just d ardeche	Saint-Just-d'Ardèche		44.304	4.611	1238	FR
+hrasce turopoljsko	Hrašće Turopoljsko		45.730	16.005	1232	HR
+bar aftab e milas	Bar Āftāb-e Mīlās		31.497	50.786	1223	IR
+brachterbeek	Brachterbeek		51.147	5.904	1220	NL
+limna	Limna		49.255	22.830	1216	UA
+limnokhorion	Limnokhórion		38.141	21.480	1213	GR
+berzo san fermo	Berzo San Fermo		45.719	9.903	1211	IT
+gordonsville	Gordonsville		36.173	-85.930	1204	US
+bracieux	Bracieux		47.549	1.541	1203	FR
+el naranjito	El Naranjito		17.988	-102.157	1197	MX
+escalerilla lagunas	Escalerilla Lagunas		17.378	-98.847	1196	MX
+sarnaki	Sarnaki		52.315	22.890	1194	PL
+fabara	Fabara		41.178	0.169	1188	ES
+stinatz	Stinatz		47.203	16.133	1188	AT
+el escanito	El Escanito		14.667	-87.100	1184	HN
+גבעון החדשה	Giv'on HaHadasha	גִּבְעוֹן הַחֲדָשָׁה	31.849	35.161	1171	IL
+penedo gordo	Penedo Gordo		37.985	-7.917	1167	PT
+chenehutte treves cunault	Chênehutte-Trèves-Cunault		47.311	-0.160	1164	FR
+stintino	Stintino		40.952	8.220	1159	IT
+lalevade d ardeche	Lalevade-d'Ardèche		44.648	4.323	1156	FR
+шабурново	Shaburnovo	Шабурново	56.550	37.933	1155	RU
+doulourovogo	Doulourovogo		9.654	-5.483	1152	CI
+escatron	Escatrón		41.291	-0.323	1145	ES
+east earl	East Earl		40.110	-76.033	1144	US
+hambye	Hambye		48.948	-1.264	1141	FR
+escanaffles	Escanaffles		50.757	3.453	1138	BE
+glareu	Glareu		6.673	-8.272	1134	CI
+gordon	Gordon		-37.582	144.109	1130	AU
+mantiglia di ardea	Mantiglia di Ardea		41.677	12.615	1130	IT
+padureni	Pădureni		47.974	26.317	1125	RO
+arjomand	Arjomand		35.815	52.512	1124	IR
+earlston	Earlston		40.006	-78.370	1122	US
+paducah	Paducah		34.012	-100.302	1122	US
+el varal	El Varal		20.349	-101.603	1113	MX
+capdenac	Capdenac		44.581	2.070	1112	FR
+ardersier	Ardersier		57.567	-4.038	1110	GB
+cuffy	Cuffy		46.963	3.052	1107	FR
+saint jean de sixt	Saint-Jean-de-Sixt		45.923	6.412	1106	FR
+flimwell	Flimwell		51.055	0.445	1100	GB
+богатырь	Bogatyr’	Богатырь	53.429	49.960	1098	RU
+talamello	Talamello		43.906	12.285	1093	IT
+gordon town	Gordon Town		18.036	-76.718	1088	JM
+escamillas	Escamillas		23.272	-106.247	1083	MX
+hamburg	Hamburg		40.604	-95.658	1082	US
+nostorf	Nostorf		53.407	10.654	1081	DE
+tinonee	Tinonee		-31.936	152.414	1077	AU
+capdenac gare	Capdenac-Gare		44.576	2.081	1075	FR
+брагиновка	Bohynivka	Брагиновка	48.489	36.354	1073	UA
+брагинівка	Bohynivka	Брагинівка	48.489	36.354	1073	UA
+naneko	Nanéko		5.547	-5.240	1073	CI
+reidling	Reidling		48.319	15.818	1073	AT
+sierra gorda	Sierra Gorda		-22.891	-69.320	1069	CL
+cap de richibucto	Cap-de-Richibucto		46.595	-64.779	1067	CA
+el naranjo	El Naranjo		18.022	-91.128	1065	MX
+ocuiltzapoyo	Ocuiltzapoyo		21.324	-98.729	1060	MX
+dar salam	Dar Salam		-12.251	44.388	1059	KM
+chahar chenar	Chahār Chenār		36.908	54.553	1055	IR
+doulaincourt saucourt	Doulaincourt-Saucourt		48.317	5.200	1051	FR
+retschow	Retschow		54.046	11.878	1043	DE
+padurea neagra	Pădurea Neagră		47.166	22.413	1040	RO
+braccagni	Braccagni		42.873	11.073	1036	IT
+turobin	Turobin		50.824	22.743	1036	PL
+wakeman	Wakeman		41.255	-82.400	1032	US
+basra	Basra		32.366	72.698	1029	PK
+el escano de tepale	El Escaño de Tepale		14.750	-87.067	1026	HN
+kerbach	Kerbach		49.167	6.965	1024	FR
+agua gorda	Agua Gorda		22.107	-101.922	1023	MX
+dadiekro	Dadiékro		7.681	-4.345	1021	CI
+красныи богатырь	Krasnyy Bogatyr’	Красный Богатырь	56.015	41.130	1019	RU
+las varas	Las Varas		-31.803	-62.617	1017	AR
+stazione di padule	Stazione di Padule		43.308	12.616	1014	IT
+santa fiora	Santa Fiora		43.560	12.113	1013	IT
+piedra gorda	Piedra Gorda		22.509	-102.332	1007	MX
+chendrea	Chendrea		47.122	23.299	1001	RO
+santa domenica talao	Santa Domenica Talao		39.819	15.854	998	IT
+talana	Talana		40.042	9.496	976	IT
+богатое	Bogatoye	Богатое	45.029	34.767	973	UA
+escanuela	Escañuela		37.879	-4.034	930	ES
+talavan	Talaván		39.717	-6.281	926	ES
+fiorano canavese	Fiorano Canavese		45.468	7.834	828	IT
+tinosillos	Tiñosillos		40.934	-4.728	785	ES
+escalante	Escalante		43.437	-3.513	763	ES
+onore	Onore		45.892	10.011	756	IT
+sant angelo all esca	Sant'Angelo All'Esca		41.007	14.993	721	IT
+benuza	Benuza		42.399	-6.710	719	ES
+villanova d ardenghi	Villanova d'Ardenghi		45.170	9.041	716	IT
+turosn koscielna	Turośń Kościelna		53.015	23.055	700	PL
+seaca de padure	Seaca de Pădure		44.366	23.306	699	RO
+cerzeto	Cerzeto		39.508	16.116	655	IT
+sarnonico	Sarnonico		46.419	11.142	647	IT
+gordoncillo	Gordoncillo		42.136	-5.402	637	ES
+vara de rey	Vara de Rey		39.426	-2.294	629	ES
+escalona del prado	Escalona del Prado		41.167	-4.123	628	ES
+borghetto di vara	Borghetto di Vara		44.224	9.721	611	IT
+shunqui	Shunqui		-9.731	-76.783	570	PE
+massa fermana	Massa Fermana		43.147	13.476	544	IT
+piedras gordas	Piedras Gordas		8.639	-80.511	510	PA
+ponuga	Ponuga		7.883	-80.977	509	PA
+ibanesti padure	Ibănești-Pădure		46.759	24.987	492	RO
+padules	Padules		36.998	-2.774	458	ES
+ponzano di fermo	Ponzano di Fermo		43.104	13.660	396	IT
+canas gordas	Cañas Gordas		8.747	-82.917	374	PA
+escarabajosa de cabezas	Escarabajosa de Cabezas		41.105	-4.194	357	ES
+jaulin	Jaulín		41.452	-0.993	322	ES
+la arenosa	La Arenosa		9.042	-79.950	319	PA
+rubi de bracamonte	Rubí de Bracamonte		41.214	-4.925	304	ES
+gordaliza del pino	Gordaliza del Pino		42.344	-5.157	301	ES
+el nancito	El Nancito		8.241	-81.732	288	PA
+salvatierra de esca	Salvatierra de Esca		42.670	-1.005	267	ES
+escariche	Escariche		40.406	-3.053	222	ES
+monteleone di fermo	Monteleone di Fermo		43.048	13.529	209	IT
+la arena	La Arena		7.751	-80.592	194	PA
+capdesaso	Capdesaso		41.843	-0.183	155	ES
+rocchetta di vara	Rocchetta di Vara		44.251	9.758	149	IT
+bracca	Bracca		45.823	9.708	136	IT
+talamanca	Talamanca		41.737	1.978	116	ES
+paredes de escalona	Paredes de Escalona		40.205	-4.431	107	ES
+escamilla	Escamilla		40.550	-2.563	104	ES
+piedras gordas	Piedras Gordas		8.526	-80.910	94	PA
+talamantes	Talamantes		41.731	-1.679	70	ES

@@ -1,0 +1,897 @@
+ATWN-NEAR	1	20131
+Santa Catarina Ixtahuacán	14.798	-91.359	14734	GT
+Ciudad Hidalgo	14.680	-92.151	14606	MX
+San Lucas Tolimán	14.595	-91.147	14545	GT
+San Pedro Sacatepéquez	14.686	-90.643	14315	GT
+Zunil	14.785	-91.483	14118	GT
+Barillas	15.804	-91.316	14100	GT
+Acala	16.556	-92.808	13889	MX
+San Miguel Chicaj	15.095	-90.394	13747	GT
+Brisas del Suchiate	14.536	-92.224	13743	MX
+San Pedro Pochutla	15.746	-96.466	13685	MX
+Unión Hidalgo	16.472	-94.830	13683	MX
+San Pablo	14.933	-92.004	13668	GT
+San Antonio Suchitepéquez	14.539	-91.414	13666	GT
+La Democracia	14.229	-90.948	13400	GT
+San Marcos	16.796	-99.389	13282	MX
+San Juan Chamelco	15.424	-90.330	13264	GT
+San Mateo Ixtatán	15.832	-91.478	13213	GT
+Joyabaj	14.993	-90.802	13164	GT
+Río Grande	16.011	-97.436	12943	MX
+Chiquimulilla	14.084	-90.385	12842	GT
+Pastores	14.594	-90.755	12621	GT
+Almolonga	14.816	-91.495	12299	GT
+Santa Lucía Milpas Altas	14.577	-90.676	12234	GT
+Acatenango	14.555	-90.944	12136	GT
+El Quetzal	14.769	-91.818	12122	GT
+Sacapulas	15.288	-91.089	12088	GT
+Flores Costa Cuca	14.632	-91.863	11984	GT
+Heroica Villa de San Blas Atempa	16.326	-95.227	11959	MX
+Magdalena Milpas Altas	14.548	-90.675	11856	GT
+Cruz Grande	16.723	-99.124	11783	MX
+Chajul	15.485	-91.035	11657	GT
+Ciudad Tecún Umán	14.677	-92.140	11432	GT
+Panajachel	14.742	-91.157	11142	GT
+Nueva Concepción	14.200	-91.300	11121	GT
+San Juan Cotzal	15.434	-91.035	11046	GT
+Zimatlán de Álvarez	16.867	-96.785	10986	MX
+El Parral	16.371	-93.004	10865	MX
+Villa Corzo	16.185	-93.268	10841	MX
+Cuyotenango	14.540	-91.572	10825	GT
+Chahuites	16.288	-94.195	10763	MX
+Cubulco	15.105	-90.629	10681	GT
+Nueva Palestina	16.817	-91.260	10588	MX
+Jaltenango de la Paz	15.872	-92.724	10427	MX
+Cuajinicuilapa	16.471	-98.414	10282	MX
+Oratorio	14.228	-90.176	10155	GT
+Nueva Santa Rosa	14.381	-90.276	10130	GT
+Santiago Jamiltepec	16.281	-97.823	10107	MX
+Nuevo León	15.794	-91.092	10000	GT
+Huitán	15.049	-91.639	9958	GT
+Champerico	14.292	-91.913	9941	GT
+Jiquipilas	16.668	-93.647	9894	MX
+San Martín Jilotepeque	14.780	-90.793	9846	GT
+Chahuite	16.300	-94.183	9837	MX
+Brisas de Zicatela	15.837	-97.042	9771	MX
+Heroica Ciudad de Ejutla de Crespo	16.565	-96.732	9748	MX
+San Pedro La Laguna	14.693	-91.272	9681	GT
+San Fernando	16.871	-93.207	9651	MX
+Parramos	14.609	-90.803	9613	GT
+Escuintla	15.319	-92.658	9570	MX
+Puerto Madero	14.721	-92.421	9557	MX
+Zacualpa	15.027	-90.878	9241	GT
+Altamirano	16.734	-92.039	9200	MX
+San Cristóbal Cucho	14.905	-91.781	9152	GT
+Sayaxché	16.524	-90.188	9100	GT
+La Trinitaria	16.119	-92.052	9042	MX
+Tactic	15.322	-90.354	8999	GT
+Santa María Jalapa del Marqués	16.440	-95.444	8996	MX
+Samayac	14.581	-91.461	8994	GT
+Concepción Huista	15.624	-91.665	8925	GT
+El Tumbador	14.864	-91.934	8856	GT
+Santo Domingo Xenacoj	14.681	-90.700	8791	GT
+San Pablo Huixtepec	16.822	-96.781	8786	MX
+San Raimundo	14.765	-90.595	8689	GT
+La Libertad	16.788	-90.117	8646	GT
+Chiantla	15.355	-91.458	8465	GT
+San Miguel Dueñas	14.522	-90.799	8424	GT
+Cunén	15.336	-91.028	8400	GT
+San Pedro Buenavista	16.083	-93.117	8390	MX
+San Luis Acatlán	16.809	-98.734	8276	MX
+Pajapita	14.722	-92.035	8164	GT
+Copoya	16.712	-93.121	8160	MX
+Moyuta	14.039	-90.081	8145	GT
+Nuevo Progreso	14.792	-91.919	8113	GT
+San Jerónimo	15.060	-90.240	8093	GT
+Concepción Chiquirichapa	14.855	-91.624	8080	GT
+Revolución Mexicana	16.171	-93.075	7989	MX
+Santa Cruz Balanyá	14.685	-90.919	7825	GT
+El Espinal	16.486	-95.040	7823	MX
+San Antonio Aguas Calientes	14.547	-90.781	7811	GT
+San Antonio La Paz	14.759	-90.285	7781	GT
+Huehuetán	15.020	-92.383	7755	MX
+Casillas	14.419	-90.243	7698	GT
+La Concordia	16.118	-92.691	7641	MX
+El Espinal	16.369	-94.104	7616	MX
+Santa María Xadani	16.362	-95.018	7613	MX
+Río Bravo	14.400	-91.317	7568	GT
+San Miguel Sigüilá	14.895	-91.615	7551	GT
+Mataquescuintla	14.529	-90.184	7539	GT
+Acacoyagua	15.342	-92.675	7515	MX
+San Pedro Tapanatepec	16.371	-94.193	7441	MX
+Santa María Huatulco	15.833	-96.321	7409	MX
+Benemérito de las Américas	16.515	-90.653	7259	MX
+Santo Domingo Zanatepec	16.483	-94.348	7249	MX
+Asunción Ixtaltepec	16.503	-95.060	7203	MX
+Villa Comaltitlán	15.213	-92.576	7201	MX
+San Vicente Pacaya	14.415	-90.636	7162	GT
+Chuarrancho	14.818	-90.516	7149	GT
+San Francisco Pujiltic	16.279	-92.453	7137	MX
+Santo Tomás La Unión	14.632	-91.411	7081	GT
+Tuxtla Chico	14.940	-92.167	7026	MX
+Chanal	16.657	-92.257	7008	MX
+Santa María Chiquimula	15.030	-91.329	6980	GT
+Mazatán	14.863	-92.449	6838	MX
+San Carlos Sija	14.984	-91.549	6831	GT
+Jesús María Garza	16.397	-93.294	6724	MX
+Oxchuc	16.787	-92.344	6675	MX
+Uspantán	15.347	-90.871	6664	GT
+Copala	16.608	-98.978	6619	MX
+Marquelia	16.582	-98.816	6553	MX
+Taxisco	14.067	-90.468	6518	GT
+Vida Mejor I	14.870	-92.308	6460	MX
+Tzimol	16.179	-92.185	6441	MX
+La Libertad	15.514	-91.869	6439	GT
+Tacaná	15.241	-92.067	6438	GT
+San José Acatempa	14.265	-90.127	6367	GT
+Huehuetán Estación FFCC	15.011	-92.407	6314	MX
+Santo Domingo Suchitepéquez	14.479	-91.483	6270	GT
+San Bartolomé Milpas Altas	14.607	-90.678	6261	GT
+Santa Cruz Naranjo	14.388	-90.370	6254	GT
+Santa Catarina Juquila	16.238	-97.292	6220	MX
+Acapetahua	15.282	-92.689	6194	MX
+San Pablo La Laguna	14.721	-91.272	6186	GT
+Paredón	16.051	-93.867	6126	MX
+Ixtapa	16.803	-92.905	6086	MX
+Concepción Tutuapa	15.239	-91.845	6006	GT
+San José Poaquil	14.818	-90.912	5987	GT
+Santa Rosa de Lima	14.388	-90.296	5984	GT
+Chicomuselo	15.742	-92.286	5938	MX
+Santa Cruz Verapaz	15.373	-90.429	5843	GT
+San Mateo del Mar	16.211	-94.982	5734	MX
+Álvaro Obregón	14.923	-92.378	5717	MX
+Pinotepa de Don Luis	16.428	-97.977	5692	MX
+San Miguel Panixtlahuaca	16.260	-97.377	5682	MX
+San Antonio Huista	15.650	-91.772	5669	GT
+Chanal	16.717	-92.400	5592	MX
+Aguacatán	15.342	-91.311	5572	GT
+San Juan Colorado	16.461	-97.954	5561	MX
+San Mateo	14.858	-91.590	5534	GT
+San Bernardino	14.542	-91.458	5501	GT
+El Triunfo	16.202	-91.859	5478	MX
+San Dionisio Ocotepec	16.797	-96.396	5459	MX
+Santo Domingo Petapa	16.818	-95.140	5429	MX
+Bajos de Chila	15.923	-97.121	5425	MX
+San Francisco Ixhuatan	16.351	-94.484	5408	MX
+Purulhá	15.236	-90.236	5370	GT
+San Antonino Castillo Velasco	16.801	-96.683	5354	MX
+Santa Clara La Laguna	14.715	-91.304	5306	GT
+Santos Reyes Nopala	16.107	-97.144	5201	MX
+Frontera Corozal	16.815	-90.884	5184	MX
+San Andrés Villa Seca	14.578	-91.585	5102	GT
+Venustiano Carranza	16.190	-91.927	5081	MX
+Tres Palos	16.830	-99.778	5001	MX
+San Pedro Amuzgos	16.654	-98.092	4925	MX
+Santa Eulalia	15.731	-91.458	4921	GT
+San José del Golfo	14.764	-90.372	4908	GT
+La Reforma	14.801	-91.822	4905	GT
+Zacoalpan	16.743	-98.288	4900	MX
+La Ventosa	16.552	-94.948	4884	MX
+Socoltenango	16.245	-92.350	4863	MX
+Zacatepec	16.764	-97.990	4854	MX
+Tucurú	15.294	-90.119	4772	GT
+Santa María Huazolotitlán	16.303	-97.913	4763	MX
+San Francisco del Mar	16.340	-94.515	4724	MX
+San Lucas	16.612	-92.718	4716	MX
+San Pedro Jicayán	16.451	-98.014	4710	MX
+Cristóbal Obregón	16.432	-93.457	4664	MX
+Amatenango del Valle	16.527	-92.435	4661	MX
+El Jobo	16.704	-93.106	4632	MX
+Navenchauc	16.735	-92.779	4625	MX
+San Juan La Laguna	14.695	-91.287	4608	GT
+Totolapa	16.544	-92.681	4596	MX
+Las Vigas	16.761	-99.228	4504	MX
+La Libertad	14.592	-92.193	4500	MX
+Santa Catarina Mechoacán	16.335	-97.836	4500	MX
+San Martín Zapotitlán	14.608	-91.606	4419	GT
+Ocós	14.510	-92.193	4417	GT
+Tres Picos	15.882	-93.529	4403	MX
+Tlacoachistlahuaca	16.811	-98.300	4359	MX
+Tajumulco	15.083	-91.922	4329	GT
+San Rafael Pie de la Cuesta	14.931	-91.914	4320	GT
+Veinte de Noviembre	14.977	-92.265	4309	MX
+San Pablo Guilá	16.803	-96.440	4303	MX
+San Pedro las Playas	16.823	-99.731	4292	MX
+Nicolás Ruiz	16.439	-92.582	4277	MX
+Buenos Aires	14.890	-92.482	4260	MX
+Cochoapa	16.722	-98.374	4237	MX
+San Juan Cacahuatepec	16.615	-98.155	4236	MX
+Azoyú	16.733	-98.602	4211	MX
+Pueblo Nuevo Viñas	14.226	-90.476	4211	GT
+San Cristóbal Totonicapán	14.917	-91.441	4191	GT
+2da. Sección de Medio Monte	14.882	-92.184	4182	MX
+Xochistlahuaca	16.794	-98.241	4152	MX
+San Andrés Huaxpaltepec	16.330	-97.916	4146	MX
+Santiago Yaitepec	16.226	-97.270	4120	MX
+San Gabriel	14.511	-91.507	4118	GT
+San José del Progreso	16.096	-97.697	4110	MX
+San Cristóbal Amatlán	16.318	-96.409	4097	MX
+San Francisco del Mar Viejo	16.232	-94.633	4033	MX
+Iztapa	13.933	-90.707	4020	GT
+San Pedro Comitancillo	16.491	-95.158	3941	MX
+Soyatitán	16.294	-92.424	3904	MX
+Pochuta	14.544	-91.089	3879	GT
+Zinacantán	16.760	-92.723	3876	MX
+Santa Cruz Xitla	16.322	-96.673	3857	MX
+Ayoquezco de Aldama	16.684	-96.844	3833	MX
+Magdalena Tequisistlán	16.399	-95.603	3829	MX
+San Pedro Mixtepec Distrito Veintiséis	16.272	-96.284	3816	MX
+Chiapilla	16.570	-92.720	3809	MX
+Santo Domingo	15.031	-92.104	3796	MX
+Sansare	14.746	-90.116	3792	GT
+Pasté	16.704	-92.741	3771	MX
+Génova	14.622	-91.836	3744	GT
+Yoshib	16.845	-92.446	3722	MX
+Ixtahuacán	15.417	-91.769	3708	GT
+Lázaro Cárdenas	16.116	-91.834	3699	MX
+San Miguel Ixtahuacán	15.272	-91.748	3662	GT
+San Martín Sacatepéquez	14.824	-91.642	3658	GT
+Paso Hondo	15.684	-92.019	3654	MX
+Santa María Mixtequilla	16.376	-95.260	3638	MX
+Santa María Ixhuatán	14.190	-90.275	3634	GT
+Santiago Apóstol	16.804	-96.720	3616	MX
+San Vicente Coatlán	16.389	-96.844	3606	MX
+San Antonio Palopó	14.692	-91.116	3588	GT
+Benito Juárez	16.428	-93.322	3567	MX
+Cuautepec	16.749	-99.003	3567	MX
+Álvaro Obregón	16.298	-95.084	3558	MX
+San Pedro Necta	15.491	-91.766	3554	GT
+Santa Lucía Ocotlán	16.738	-96.679	3544	MX
+Frontera Hidalgo	14.778	-92.177	3519	MX
+San Gabriel Mixtepec	16.096	-97.082	3518	MX
+Ricardo Flores Magón	16.394	-92.696	3483	MX
+Nueva Palestina	15.805	-92.752	3475	MX
+Santiago Matatlán	16.865	-96.382	3441	MX
+Conguaco	14.044	-90.031	3415	GT
+Aguacatenango	16.474	-92.409	3413	MX
+Cabeza de Toro	15.937	-93.783	3413	MX
+Siltepec	15.557	-92.322	3400	MX
+San Baltazar Guelavila	16.797	-96.303	3385	MX
+Huixtepec	16.655	-98.305	3370	MX
+Emiliano Zapata	16.172	-94.064	3353	MX
+Juchitán	16.627	-98.637	3346	MX
+Chamula	16.784	-92.690	3329	MX
+Amatillo	16.820	-99.666	3298	MX
+Acatepec	16.738	-98.427	3296	MX
+Concepción	14.784	-91.148	3292	GT
+Niltepec	16.564	-94.614	3289	MX
+Todos Santos Cuchumatán	15.508	-91.604	3289	GT
+San Nicolás	16.417	-98.518	3267	MX
+Nachig	16.731	-92.725	3260	MX
+Santa Catarina Barahona	14.551	-90.786	3214	GT
+Yoloxóchitl	16.816	-98.686	3191	MX
+Plan de Ayala	16.472	-92.027	3164	MX
+San Miguel Tilquiápam	16.782	-96.581	3153	MX
+Chicapa de Castro	16.437	-94.821	3143	MX
+San Dionisio del Mar	16.324	-94.758	3140	MX
+Cuanacaxtitlán	16.800	-98.640	3122	MX
+Pueblo Nuevo	14.647	-91.539	3116	GT
+Cuauhtémoc	16.314	-93.210	3084	MX
+Presidente Echeverría (Laja Tendida)	16.336	-92.669	3084	MX
+Santa Catarina Loxicha	16.069	-96.755	3081	MX
+La Soledad Salinas	16.662	-96.000	3076	MX
+Pablo L. Sidar	15.830	-92.279	3070	MX
+Los Cafetales	14.867	-92.302	3054	MX
+Raymundo Enríquez	14.867	-92.314	3049	MX
+El Pacayal	15.599	-92.043	3045	MX
+La Independencia	16.253	-92.024	3041	MX
+Catarina	14.854	-92.077	3040	GT
+Santiago Chimaltenango	15.477	-91.697	3020	GT
+Nuevo México	16.469	-93.438	3014	MX
+Lázaro Cárdenas	16.604	-93.791	3002	MX
+San Vicente la Mesilla	16.179	-92.293	2971	MX
+Doctor Domingo Chanona	16.346	-93.417	2962	MX
+Santa Catarina Palopó	14.723	-91.134	2948	GT
+Cajolá	14.922	-91.615	2927	GT
+Nuevo Vicente Guerrero	16.039	-92.976	2906	MX
+Abasolo	16.821	-92.216	2884	MX
+Jardínes del Grijalva	16.728	-93.035	2881	MX
+Tuzantán	15.147	-92.423	2863	MX
+Igualapa	16.745	-98.477	2856	MX
+Coatecas Altas	16.538	-96.668	2851	MX
+Guanagazapa	14.226	-90.643	2842	GT
+Sector H Tres	15.766	-96.147	2837	MX
+San José del Progreso	16.687	-96.685	2833	MX
+San Pedro Huilotepec	16.245	-95.151	2827	MX
+Colonia Juárez	16.210	-95.027	2803	MX
+San Pedro Quiatoni	16.783	-96.031	2792	MX
+Nuevo León	16.486	-92.571	2782	MX
+San Miguel Acatán	15.704	-91.598	2773	GT
+Zunilito	14.613	-91.510	2745	GT
+El Triunfo	15.350	-92.546	2719	MX
+Benito Juárez	16.043	-92.819	2715	MX
+Santa Cruz Muluá	14.582	-91.624	2706	GT
+Colonia Progreso	16.801	-95.080	2703	MX
+Chinique	15.041	-91.026	2693	GT
+Yaxe	16.725	-96.472	2683	MX
+San Marcos La Laguna	14.725	-91.258	2681	GT
+San Juan Bautista	14.423	-91.179	2680	GT
+Carrillo Puerto	15.011	-92.195	2676	MX
+Reforma de Pineda	16.401	-94.458	2671	MX
+Tejutla	15.123	-91.806	2653	GT
+Puerto Ángel	15.669	-96.492	2645	MX
+Unión Juárez	15.063	-92.081	2635	MX
+Morro de Mazatán	16.097	-95.379	2625	MX
+San Antonio Tepetlapa	16.543	-98.066	2621	MX
+Santa Ana Zegache	16.838	-96.728	2617	MX
+Metapa de Domínguez	14.836	-92.191	2610	MX
+San Andrés Semetabaj	14.745	-91.133	2605	GT
+José María Morelos	16.042	-91.832	2601	MX
+Tierra y Libertad	16.379	-93.861	2600	MX
+El Ámbar (El Ámbar de Echeverría)	16.096	-92.833	2592	MX
+Asunción Ocotlán	16.761	-96.721	2580	MX
+Santo Domingo Armenta	16.332	-98.378	2577	MX
+San Rafael Las Flores	14.476	-90.179	2572	GT
+Tuncingo	16.851	-99.789	2570	MX
+Huajintepec	16.610	-98.230	2567	MX
+Xochiltepec	15.128	-92.434	2563	MX
+Salvador Urbina	15.035	-92.208	2555	MX
+Morazán	14.933	-90.143	2554	GT
+Tepenixtlahuaca	16.292	-97.492	2551	MX
+Santiago Laollaga	16.585	-95.205	2550	MX
+La Esperanza	16.152	-91.869	2549	MX
+Montecristo de Guerrero	15.693	-92.620	2546	MX
+San Juan Ixcoy	15.600	-91.446	2535	GT
+Nentón	15.801	-91.754	2530	GT
+San Pedro Atoyac	16.490	-97.986	2527	MX
+Kotolte	16.864	-92.461	2503	MX
+Soconusco	15.316	-92.726	2502	MX
+Villa Hidalgo	16.305	-93.155	2502	MX
+Santa Rosa	16.317	-95.099	2491	MX
+El Porvenir Agrarista	16.165	-91.836	2468	MX
+Jericó	16.288	-92.967	2467	MX
+Llano Suchiapa	16.866	-95.054	2465	MX
+Ignacio Zaragoza	14.741	-92.171	2464	MX
+La Luz	16.115	-97.595	2444	MX
+Pacú	16.636	-93.134	2440	MX
+Miguel Hidalgo	16.104	-91.778	2428	MX
+El Barrio de la Soledad	16.803	-95.112	2422	MX
+Santa Gertrudis	16.786	-96.798	2422	MX
+La Noria	16.254	-95.221	2420	MX
+San Baltazar Chichicápam	16.762	-96.490	2412	MX
+San José El Ídolo	14.450	-91.422	2412	GT
+San Francisco (El Calvito)	16.322	-92.562	2409	MX
+Chiché	15.009	-91.064	2406	GT
+Santa Apolonia	14.790	-90.973	2396	GT
+Julián Grajales	16.487	-92.969	2394	MX
+El Chol	14.961	-90.488	2391	GT
+Villahermosa Yaluma	16.334	-92.078	2368	MX
+Faja de Oro	15.033	-92.156	2356	MX
+La Tigrilla	15.987	-92.852	2346	MX
+Pachalum	14.925	-90.663	2344	GT
+Guadalupe Victoria	16.756	-98.182	2342	MX
+José María Morelos	16.202	-97.929	2331	MX
+Ciudad Cuauhtémoc	15.666	-92.005	2325	MX
+Santa María Petapa	16.820	-95.119	2322	MX
+Rodulfo Figueroa	15.920	-91.904	2321	MX
+Tzajalchén	16.842	-92.460	2276	MX
+Betania	16.606	-92.522	2274	MX
+El Bejuco	16.825	-99.706	2271	MX
+Tataltepec de Valdés	16.306	-97.546	2269	MX
+San Agustín Loxicha	16.017	-96.616	2266	MX
+Ixchiguán	15.164	-91.933	2263	GT
+Quesada	14.270	-90.040	2250	GT
+San Pedro Huamelula	16.029	-95.668	2247	MX
+Cereso 14 (El Amate)	16.595	-93.803	2243	MX
+Verapaz	15.711	-92.062	2237	MX
+Collantes	16.187	-97.971	2235	MX
+Santa María	16.770	-98.391	2230	MX
+Doctor Rodulfo Figueroa (Tierra Blanca)	15.851	-92.062	2218	MX
+El Ciruelo	16.317	-98.257	2215	MX
+Agustín de Iturbide	15.076	-92.199	2211	MX
+San Juan Tecuaco	14.084	-90.266	2210	GT
+Santiago Astata	15.987	-95.676	2207	MX
+Veinte de Noviembre	16.620	-92.082	2207	MX
+El Coyul	15.915	-95.810	2204	MX
+Querétaro	15.838	-92.759	2203	MX
+Santa Rosa de Lima	16.071	-97.623	2200	MX
+San Antonio del Monte	16.760	-92.653	2196	MX
+Tonalá	16.862	-99.054	2176	MX
+Tz'Aquiviljok	16.855	-92.460	2176	MX
+Merced del Potrero	16.047	-96.070	2175	MX
+San Baltazar Loxicha	16.074	-96.790	2175	MX
+Lomas de Chapultepec	16.715	-99.610	2173	MX
+El Camarón	16.556	-96.029	2170	MX
+San Lorenzo	14.486	-91.513	2165	GT
+Santa María Tiltepec	16.063	-97.170	2163	MX
+La Venta	16.571	-94.818	2161	MX
+El Diamante de Echeverría	16.112	-92.879	2157	MX
+Sesecapa	15.402	-92.822	2143	MX
+Las Delicias	15.969	-91.863	2121	MX
+Malacatancito	15.245	-91.499	2121	GT
+San Francisco Cozoaltepec	15.815	-96.724	2121	MX
+San Juan Quiahue	16.302	-97.317	2120	MX
+Taniperla	16.822	-91.523	2106	MX
+José María Pino Suárez	16.506	-93.739	2091	MX
+Santo Domingo Teojomulco	16.590	-97.226	2091	MX
+Chicamán	15.348	-90.800	2090	GT
+Dolores Jaltenango	15.897	-92.777	2090	MX
+Nuevo Vicente Guerrero (El Chichonal)	16.485	-92.871	2088	MX
+San Lorenzo	16.394	-97.874	2079	MX
+Candelaria Loxicha	15.927	-96.492	2072	MX
+Potrerillo	15.631	-92.021	2062	MX
+San José Chacalapa	15.830	-96.464	2041	MX
+San Miguel Panán	14.529	-91.367	2024	GT
+San Antonio Ilotenango	15.055	-91.230	2021	GT
+Belisario Domínguez	15.299	-92.381	2011	MX
+Vicente Guerrero	16.680	-93.261	2009	MX
+Tiltepec	16.394	-93.870	2007	MX
+San Agustín Chayuco	16.403	-97.808	2004	MX
+San Miguel Tlacamama	16.415	-98.063	2004	MX
+Santa Ana Huista	15.681	-91.820	2004	GT
+Nueva Independencia	15.783	-92.209	2001	MX
+Tenejapa	16.819	-92.507	1998	MX
+Vicente Guerrero	16.439	-92.712	1997	MX
+Francisco I. Madero	16.874	-93.217	1993	MX
+La Pe	16.630	-96.799	1990	MX
+San Andrés Sajcabajá	15.176	-90.942	1988	GT
+La Candelaria	16.743	-92.522	1955	MX
+Independencia	16.086	-92.839	1953	MX
+San Miguel Coatlán	16.196	-96.694	1938	MX
+Consuelo Ulapa	15.386	-92.793	1937	MX
+Paraíso del Grijalva	16.226	-92.643	1930	MX
+San Juan Jicayán	16.476	-98.013	1925	MX
+La Azozuca	16.821	-99.042	1924	MX
+Jalisco	16.430	-91.975	1915	MX
+Huehuetán	16.636	-98.559	1910	MX
+San Juan Atitán	15.429	-91.624	1910	GT
+Ipalapa	16.639	-98.032	1907	MX
+Santa Ana	16.341	-96.716	1906	MX
+Santiago Ixtayutla	16.566	-97.653	1901	MX
+Yashanal	16.829	-92.452	1893	MX
+San Juan Bautista Lo de Soto	16.512	-98.348	1890	MX
+El Rodeo	14.914	-91.976	1887	GT
+San Antonio Buenavista	16.152	-91.650	1887	MX
+Santiago Llano Grande	16.488	-98.290	1880	MX
+Guadalupe Victoria	16.627	-93.335	1876	MX
+La Gloria	15.964	-91.965	1874	MX
+Pasaco	13.977	-90.206	1873	GT
+Yasha	16.391	-92.069	1862	MX
+Santa María Tonameca	15.747	-96.546	1850	MX
+Unión Buena Vista	16.486	-92.818	1847	MX
+Villa Sola de Vega	16.518	-96.978	1846	MX
+Santa Lucía Teotepec	16.143	-97.209	1844	MX
+Azteca	16.218	-93.946	1829	MX
+Unión Roja	15.047	-92.217	1829	MX
+Huamúchil	16.369	-94.669	1828	MX
+Manuel Lazos	14.972	-92.187	1826	MX
+Mancuernas	16.389	-98.110	1825	MX
+Santa María Jicaltepec	16.379	-98.043	1822	MX
+Francisco I. Madero	15.828	-92.686	1819	MX
+San José Yocnajab	16.254	-92.087	1809	MX
+Sabinalito	15.702	-91.986	1808	MX
+Francisco I. Madero	15.070	-92.544	1804	MX
+La Gloria	16.149	-94.093	1801	MX
+San Miguel Suchixtepec	16.094	-96.469	1798	MX
+Álvaro Obregón	16.095	-91.843	1790	MX
+Nuevo Milenio Valdivia	15.503	-92.949	1789	MX
+Manuel Ávila Camacho (Ponte Duro)	15.810	-93.589	1778	MX
+Guadalupe Victoria	16.405	-92.552	1767	MX
+Santiago Jocotepec	16.128	-97.438	1767	MX
+Cruztón	16.762	-92.579	1756	MX
+Plan de Agua Prieta	16.131	-92.791	1752	MX
+La Floresta	16.509	-92.313	1743	MX
+Texcaltic	14.790	-92.188	1743	MX
+Los Riegos	16.305	-92.124	1740	MX
+San Miguel Tetepelcingo	16.398	-97.901	1738	MX
+Corralero	16.238	-98.189	1735	MX
+Zamora Pico de Oro	16.332	-90.766	1734	MX
+Santa Catarina Minas	16.779	-96.615	1733	MX
+San Quintín	16.407	-91.346	1732	MX
+San Martín Tilcajete	16.860	-96.695	1730	MX
+Roblada Grande	16.489	-93.195	1729	MX
+El Encanto	14.731	-92.410	1726	MX
+El Carrizo	16.254	-98.031	1723	MX
+Las Brisas	15.517	-93.117	1718	MX
+San Pedro Tulixtlahuaca	16.540	-98.035	1717	MX
+Huixtán	16.711	-92.454	1716	MX
+Cuilco	15.407	-91.947	1713	GT
+San Bernardo Mixtepec	16.825	-96.899	1707	MX
+Joaquín Miguel Gutiérrez	15.814	-91.949	1701	MX
+Canillá	15.165	-90.853	1698	GT
+Palestina de los Altos	14.933	-91.694	1691	GT
+Viva México	14.911	-92.327	1691	MX
+Colotenango	15.406	-91.713	1690	GT
+Ignacio Ramírez	16.111	-93.873	1689	MX
+Santa Catarina Roatina	16.279	-96.518	1689	MX
+San Jerónimo Taviche	16.714	-96.594	1688	MX
+Guadalupe	14.981	-92.339	1687	MX
+Santa María Zoquitlán	16.559	-96.354	1686	MX
+Nuevo San Juan Chamula	16.144	-91.444	1684	MX
+Villamorelos	16.480	-93.928	1677	MX
+Ignacio Zaragoza (El Morro)	16.599	-93.351	1675	MX
+San Pedro Mártir	16.744	-96.711	1674	MX
+Francisco Sarabia	16.159	-92.105	1673	MX
+Bella Vista	15.583	-92.246	1672	MX
+Bajucu	16.475	-92.065	1665	MX
+Yaltem	16.844	-92.791	1664	MX
+Joaquín Miguel Gutiérrez	16.370	-93.366	1663	MX
+Aguas Calientes	16.843	-99.641	1660	MX
+San Antonio Sacatepéquez	14.961	-91.732	1658	GT
+Sibinal	15.150	-92.049	1657	GT
+Flor de Cacao	16.129	-90.451	1655	MX
+Salvador Urbina	16.635	-93.002	1653	MX
+Santiago Lachiguiri	16.686	-95.532	1652	MX
+Jalapa	16.712	-99.056	1651	MX
+Hidalgo	15.163	-92.630	1640	MX
+Nueva Tenochtitlán (Rizo de Oro)	16.476	-94.081	1640	MX
+Quetzalapa	16.786	-98.503	1640	MX
+Francisco I. Madero	16.294	-91.908	1626	MX
+San Isidro	15.744	-93.353	1626	MX
+San Bartolomé Jocotenango	15.192	-91.078	1620	GT
+Santo Domingo de Morelos	15.834	-96.667	1620	MX
+El Pitahayo	16.532	-98.527	1617	MX
+Joaquín Miguel Gutiérrez (Margaritas)	15.550	-93.093	1617	MX
+La Patria	16.230	-91.911	1616	MX
+Santa Lucía	16.189	-96.614	1608	MX
+San Caralampio	15.829	-92.036	1604	MX
+Unión Buenavista	15.794	-92.545	1600	MX
+Chicumtantic	16.866	-92.605	1599	MX
+Matzam	16.789	-92.477	1599	MX
+El Tzay	16.864	-92.312	1594	MX
+Nuevo Amatenango	15.509	-92.110	1594	MX
+San Juan Cabeza del Río	16.753	-97.882	1586	MX
+San Pedro Totolápam	16.667	-96.302	1585	MX
+Ahuacatlán	15.040	-92.181	1583	MX
+San José la Garzona	16.680	-96.639	1583	MX
+Mazapa de Madero	15.388	-92.188	1580	MX
+Las Flechas	16.700	-93.026	1579	MX
+Llano de la Lima	14.866	-92.297	1579	MX
+Praxedis de Guerrero	16.720	-96.640	1576	MX
+Ignacio López Rayón	14.622	-92.187	1573	MX
+San Francisco Coatlán	16.182	-96.761	1569	MX
+Nueva Colombia	15.697	-92.721	1568	MX
+Tamaulipas	15.772	-93.407	1567	MX
+Mariano Matamoros	16.481	-92.585	1566	MX
+Tziscao	16.082	-91.666	1562	MX
+Santo Tomás Tamazulapam	16.271	-96.582	1559	MX
+Galecio Narcia	16.588	-93.021	1553	MX
+Jolotichán	16.752	-98.731	1550	MX
+Guadalupe Victoria	15.607	-92.063	1541	MX
+Cerro del Aire	16.110	-97.204	1535	MX
+El Arador	16.541	-97.182	1533	MX
+Esquipulas Palo Gordo	14.941	-91.826	1533	GT
+Lázaro Cárdenas	15.173	-92.552	1531	MX
+Perla de Acapulco	16.796	-91.478	1527	MX
+San Rafael Petzal	15.405	-91.665	1525	GT
+San Roque	15.787	-96.463	1525	MX
+Coacoyulichán	16.795	-98.935	1522	MX
+Huazantlán del Río	16.218	-95.129	1514	MX
+Nejapa de Madero	16.606	-95.978	1513	MX
+Emiliano Zapata	16.727	-93.810	1507	MX
+Mixcum	15.025	-92.141	1502	MX
+El Censo	16.863	-91.560	1500	MX
+Francisco Sarabia	16.247	-91.963	1499	MX
+Temaxcaltepec	16.166	-97.197	1498	MX
+Emiliano Zapata	16.162	-93.262	1496	MX
+Agua Zarca	15.634	-92.145	1495	MX
+Pomposo Castellanos	16.590	-93.867	1489	MX
+Cerro de Piedra	16.775	-99.629	1487	MX
+Santa María Guenagati	16.739	-95.354	1487	MX
+Santa María Visitación	14.717	-91.308	1487	GT
+Apas	16.711	-92.793	1485	MX
+El Sacrificio	14.889	-92.229	1483	MX
+Muquén	16.806	-92.610	1480	MX
+Santa María Chicometepec	16.174	-97.965	1480	MX
+Tapanalá	15.966	-95.726	1479	MX
+El Palmar (San Gabriel)	16.846	-93.016	1477	MX
+Maravilla Tenejapa	16.141	-91.295	1477	MX
+Primer Cantón	15.121	-92.440	1477	MX
+San José Lachiguiri	16.378	-96.336	1474	MX
+Santa Catarina Cuixtla	16.304	-96.644	1474	MX
+Benito Juárez	15.055	-92.191	1473	MX
+Santiago Quiavicuzas	16.863	-95.718	1459	MX
+El Salto	16.864	-99.766	1453	MX
+La Línea	16.131	-94.036	1452	MX
+Patosil	16.752	-92.741	1452	MX
+Majomut	16.849	-92.659	1450	MX
+San Pedro Apóstol	16.737	-96.725	1447	MX
+Francisco I. Madero	16.804	-93.758	1444	MX
+San Miguel Chimalapa	16.714	-94.748	1444	MX
+Plan de Ayala	14.984	-92.477	1443	MX
+San Juan Chilateca	16.830	-96.669	1442	MX
+El Porvenir de Velasco Suárez	15.458	-92.281	1436	MX
+Los Pozos	16.648	-92.407	1436	MX
+La Humedad	16.582	-97.667	1434	MX
+Rizo de Oro	15.971	-92.483	1434	MX
+Río Blanco	16.205	-91.634	1433	MX
+Nuevo Pumpuapa (Cereso)	14.926	-92.365	1431	MX
+Viva Cárdenas	16.836	-93.193	1431	MX
+Cash	16.264	-92.098	1429	MX
+Juan del Grijalva	16.728	-92.978	1428	MX
+Colonia Obrera	15.098	-92.498	1427	MX
+Santa Martha Chichihualtepec	16.649	-96.775	1426	MX
+Santa Cruz La Laguna	14.744	-91.207	1422	GT
+Santiago Tapextla	16.341	-98.447	1422	MX
+Huizachal	16.051	-93.800	1421	MX
+Arcelia del Progreso	16.736	-98.645	1419	MX
+El Carmen	15.576	-93.129	1416	MX
+El Polvorín	16.578	-98.801	1415	MX
+Mérida	16.567	-93.817	1412	MX
+San Bartolomé Loxicha	15.970	-96.709	1408	MX
+Santa Lucia La Reforma	15.128	-91.236	1406	GT
+San Pedro Juchaltengo	16.345	-97.090	1404	MX
+Buenavista	16.243	-91.988	1403	MX
+El Progreso	16.116	-91.860	1399	MX
+Ignacio Allende	16.526	-92.992	1396	MX
+Santa Rita	16.132	-91.975	1389	MX
+Justo Sierra	16.542	-92.057	1386	MX
+Zaragoza	16.669	-97.793	1386	MX
+El Zapotal	16.750	-91.442	1385	MX
+Cebadilla 1ra. Sección	14.864	-92.280	1384	MX
+Vicente Guerrero	16.660	-93.583	1383	MX
+Las Tazas	16.757	-91.615	1381	MX
+Lázaro Cárdenas	16.728	-94.860	1375	MX
+Santa María	15.992	-95.703	1374	MX
+Apalani	16.854	-99.589	1371	MX
+Chacalapa	16.808	-98.458	1371	MX
+Santa María Colotepec	15.898	-96.938	1369	MX
+La Estación	16.767	-99.666	1366	MX
+La Reforma	16.624	-97.845	1362	MX
+Manuel Ávila Camacho	16.146	-93.017	1362	MX
+Francisco Villa	16.214	-93.337	1360	MX
+San Pedro Cacahuatepec	16.815	-99.668	1353	MX
+Señor del Pozo	16.296	-92.112	1353	MX
+Saclamantón	16.788	-92.635	1348	MX
+Zaniza	16.655	-97.338	1342	MX
+Santa Cruz Mixtepec	16.792	-96.882	1338	MX
+Chamulapita	15.069	-92.369	1337	MX
+Ixcapa	16.545	-98.145	1337	MX
+San Andrés Playa Encantada (El Podrido)	16.692	-99.634	1333	MX
+Cieneguilla	16.324	-97.318	1330	MX
+1ra. Sección de Izapa	14.921	-92.171	1329	MX
+Nueva Libertad	15.757	-92.201	1329	MX
+Las Chicharras	15.671	-92.211	1324	MX
+Libertad Melchor Ocampo	16.374	-93.475	1324	MX
+Llano de la Puerta	16.743	-99.527	1322	MX
+Ochusjob	16.225	-92.252	1322	MX
+Lázaro Cárdenas	15.718	-92.255	1321	MX
+Catishtic	16.780	-92.738	1319	MX
+Ahuacachahue (Ndog'yo Itún Tichi)	16.829	-98.986	1313	MX
+San Sebastián Huehuetenango	15.388	-91.615	1311	GT
+Talismán	14.963	-92.147	1311	MX
+Romerillo	16.765	-92.567	1310	MX
+Benito Juárez	15.882	-96.324	1305	MX
+Santa Lucía Utatlán	14.771	-91.267	1305	GT
+Santo Domingo Chihuitán	16.592	-95.163	1304	MX
+Cuauhtémoc	16.550	-93.716	1300	MX
+El Triunfo de las Tres Maravillas	15.647	-92.156	1300	MX
+San Cristóbal	16.822	-98.402	1297	MX
+San Vicente Lachixío	16.704	-97.019	1295	MX
+San Agustín Amatengo	16.510	-96.789	1294	MX
+Julián Grajales	16.429	-93.714	1293	MX
+Mitzitón	16.646	-92.543	1293	MX
+Santa Gertrudis Miramar	16.064	-95.393	1291	MX
+Colonia Renacimiento	16.763	-98.182	1290	MX
+San Bartolo	15.084	-91.456	1290	GT
+Yogana	16.462	-96.788	1284	MX
+El Edén	16.292	-91.638	1283	MX
+Libertad Ventanas	15.539	-92.276	1283	MX
+Nueva Independencia	15.673	-92.576	1283	MX
+Cuchulumtic	16.777	-92.704	1275	MX
+El Águila	15.093	-92.185	1274	MX
+San José Ojetenán	15.217	-91.967	1269	GT
+San Simón Almolongas	16.407	-96.719	1269	MX
+San Francisco Menéndez	13.843	-90.016	1264	SV
+Marte R. Gómez	14.927	-92.444	1263	MX
+Santiago Amoltepec	16.643	-97.497	1263	MX
+Zaragoza la Montaña	16.417	-92.205	1263	MX
+Cuapinolito (Azulillo)	15.822	-96.318	1259	MX
+San Sebastián Coatlán	16.202	-96.827	1258	MX
+Santiago Cuixtla	16.062	-97.186	1254	MX
+Guadalupe Victoria	14.804	-92.251	1251	MX
+Santo Domingo de las Palmas	16.137	-91.322	1248	MX
+Tzopilja	16.740	-92.309	1245	MX
+Santo Domingo Jalieza	16.868	-96.629	1244	MX
+Quintana Roo	16.607	-93.562	1243	MX
+El Cortés	16.778	-99.501	1242	MX
+Zocoteaca de León	16.638	-98.003	1237	MX
+Emiliano Zapata	16.182	-91.968	1234	MX
+Emiliano Zapata	15.669	-92.239	1232	MX
+Santiago Tetepec	16.322	-97.748	1231	MX
+Cacaté	16.845	-92.835	1225	MX
+Estación Tuzantán	15.105	-92.451	1225	MX
+La Barra de Colotepec	15.824	-97.028	1224	MX
+La Blanca	16.595	-94.693	1223	MX
+La Laguna	16.694	-91.949	1222	MX
+Saltillo	16.394	-91.949	1222	MX
+Cumbre de Barranca Honda	16.732	-98.337	1219	MX
+Los Palacios	14.857	-92.258	1217	MX
+Campanario	16.833	-99.567	1213	MX
+Hidalgo	15.349	-92.742	1209	MX
+Once de Abril	15.053	-92.142	1209	MX
+La Dicha	16.768	-99.010	1204	MX
+Agrónomos Mexicanos	16.350	-93.530	1202	MX
+Zequentic	16.717	-92.827	1201	MX
+San Andrés Paxtlán	16.216	-96.508	1196	MX
+San Juan Lachao	16.159	-97.124	1195	MX
+Narciso Mendoza	16.580	-92.989	1193	MX
+Ococh	16.838	-92.475	1187	MX
+Nicolás Bravo	16.511	-92.992	1184	MX
+Monte Redondo	15.651	-92.051	1183	MX
+Colonia Jordán	16.389	-95.202	1182	MX
+Nueva Libertad (El Colorado)	15.899	-92.059	1182	MX
+Magdalena Tlacotepec	16.504	-95.202	1180	MX
+Sibilia	14.994	-91.624	1180	GT
+La Independencia (Las Pilas)	16.677	-93.249	1178	MX
+Miguel Hidalgo	16.351	-92.629	1178	MX
+Dieciséis de Septiembre	16.297	-93.175	1177	MX
+El Vergel	16.580	-92.081	1177	MX
+Lázaro Cárdenas (Chilil)	16.676	-92.489	1177	MX
+Santa María Velato	16.504	-96.645	1175	MX
+Bautista Chico	16.800	-92.712	1173	MX
+Lázaro Cárdenas	16.288	-93.978	1172	MX
+Santa María Acatepec	16.148	-97.513	1171	MX
+San Francisco la Unión	14.924	-91.542	1170	GT
+Las Ollas	16.781	-92.553	1165	MX
+Santiago Ixtaltepec	16.688	-94.906	1164	MX
+Barra de Tecoanapa	16.509	-98.732	1162	MX
+Hermenegildo Galeana	15.553	-93.007	1158	MX
+El Arenal	15.173	-92.699	1157	MX
+Morelia (Victórico Rodolfo Grajales)	16.723	-91.968	1156	MX
+Héroes de Chapultepec	16.069	-92.286	1154	MX
+Efraín A. Gutiérrez	16.344	-92.199	1153	MX
+Agua Zarca	16.623	-98.701	1149	MX
+Aztlán	16.769	-92.923	1148	MX
+Reforma	15.919	-92.664	1148	MX
+La Guadalupe	16.688	-98.262	1147	MX
+Macvilhó	16.858	-92.694	1142	MX
+San Miguel Figueroa	15.786	-96.404	1137	MX
+Los Naranjos Esquipulas	15.982	-96.459	1136	MX
+Aquiles Serdán	14.940	-92.514	1135	MX
+El Palmarcito	15.497	-93.214	1135	MX
+San José Piedras Negras	15.836	-96.591	1135	MX
+Concepción	16.809	-92.965	1133	MX
+Congregación Reforma	14.782	-92.314	1132	MX
+Omoha	14.838	-92.227	1131	MX
+El Palmar Grande	15.501	-92.254	1127	MX
+Ignacio Zaragoza	16.028	-92.588	1127	MX
+Álvaro Obregón	16.844	-93.193	1126	MX
+Carmen Yalchuch	16.645	-92.362	1124	MX
+Octavio Paz	14.858	-92.264	1124	MX
+Cantón Rancho Nuevo	15.064	-92.527	1123	MX
+Tentic	16.863	-92.682	1121	MX
+Jiquilpan (Estación Bonanza)	15.342	-92.748	1119	MX
+Ojo de Agua	16.158	-91.758	1119	MX
+Rancho Viejo	16.865	-99.289	1119	MX
+Zoyatlán	16.709	-98.734	1119	MX
+Santo Tomás Jalieza	16.844	-96.671	1118	MX
+Nueva Palestina	16.493	-93.634	1116	MX
+Piedra Labrada	15.682	-92.306	1115	MX
+San José Yashitinín	16.655	-92.445	1109	MX
+Arvenza Uno	16.780	-92.720	1107	MX
+Tzinil	16.258	-92.322	1106	MX
+Los Corazones	16.210	-94.074	1104	MX
+Santa María Zapotitlán	16.128	-95.852	1104	MX
+Agua del Espino	16.591	-96.802	1097	MX
+Los Liros	16.740	-98.217	1095	MX
+Valdeflores	16.766	-96.824	1094	MX
+Santiago Jicayán	16.479	-98.010	1093	MX
+El Puerto	16.426	-92.431	1092	MX
+Santa María Lachixío	16.727	-97.019	1091	MX
+San Antonio Ocotlán	16.649	-98.166	1090	MX
+Santa Cruz Ozolotepec	16.070	-96.302	1090	MX
+San Pedro Taviche	16.638	-96.537	1089	MX
+Villa Hidalgo	15.107	-92.375	1089	MX
+Bochojbo Alto	16.736	-92.717	1088	MX
+Chihuahua	16.030	-91.973	1088	MX
+San Felipe Tizapa	15.277	-92.613	1087	MX
+Monterrey	16.061	-93.369	1086	MX
+San Cristóbal Honduras	16.325	-97.041	1086	MX
+Magdalena Ocotlán	16.709	-96.710	1084	MX
+El Metlapil	16.842	-99.749	1082	MX
+Emiliano Zapata	16.289	-90.621	1082	MX
+General Pascual Fentes	16.435	-94.263	1082	MX
+San José las Chicharras	15.643	-92.207	1080	MX
+La Rinconada	15.593	-92.268	1078	MX
+La Erradura	15.834	-96.335	1077	MX
+San Francisco Logueche	16.354	-96.378	1077	MX
+San Juan Lachigalla	16.592	-96.548	1077	MX
+Zacualpa	15.168	-92.627	1076	MX
+Rafael Ramírez	16.462	-91.945	1075	MX
+Santa María Cortijo	16.451	-98.286	1075	MX
+América Libre	16.615	-92.992	1073	MX
+San Francisco Sola	16.516	-96.974	1069	MX
+Hermenegildo Galeana	16.577	-93.359	1068	MX
+San Martín Lachila	16.612	-96.849	1066	MX
+Ramón F. Balboa	16.474	-91.403	1065	MX
+Agua Azul	16.814	-91.524	1064	MX
+Cantón las Delicias	15.102	-92.501	1062	MX
+Veracruz	16.404	-91.999	1062	MX
+San Rafael La Independencia	15.701	-91.536	1059	GT
+El Zapotillo	16.837	-92.952	1058	MX
+El Mesón	16.846	-99.059	1057	MX
+Nueva América	15.922	-92.306	1057	MX
+Chacaljocóm	16.299	-92.183	1056	MX
+Ignacio Zaragoza	16.372	-93.134	1055	MX
+Laguna del Cofre	15.628	-92.642	1055	MX
+San Marcial Ozolotepec	16.089	-96.406	1055	MX
+Tinajas 1ra. Sección	14.717	-92.329	1055	MX
+El Ramal (Porvenir)	15.866	-92.946	1054	MX
+Quinicuena	16.531	-97.524	1053	MX
+10 de Abril	16.829	-99.741	1051	MX
+Unión Juárez	16.128	-91.933	1050	MX
+Calzada Larga	16.351	-93.315	1049	MX
+Cantón Villaflor	15.114	-92.353	1046	MX
+El Camalote	15.873	-96.624	1046	MX
+Pugchén Mumuntic	16.864	-92.824	1046	MX
+Santa Ana Tlapacoyan	16.743	-96.837	1046	MX
+La Grandeza	15.511	-92.226	1044	MX
+Doctor Belisario Domínguez (La Barra)	15.889	-93.704	1043	MX
+San Nicolás Quialana	16.843	-96.779	1042	MX
+Santa María Xadani	15.949	-96.073	1042	MX
+San Francisco Loxicha	15.907	-96.613	1041	MX
+San Pédro Jocopilas	15.095	-91.151	1040	GT
+Pavencul	15.203	-92.180	1039	MX
+Quelové	15.983	-96.679	1037	MX
+Camotinchan	16.559	-98.124	1035	MX
+Guadalupe Grijalva	15.700	-92.164	1034	MX
+Lomantán	16.440	-92.064	1034	MX
+San Marcos Zacatepec	16.143	-97.357	1034	MX
+Guixé	16.470	-96.703	1033	MX
+Oxinam	16.863	-92.549	1033	MX
+Nueva Morelia	15.618	-92.145	1032	MX
+La Esperanza	15.451	-93.163	1031	MX
+La Esperanza (El Zapotal)	15.449	-93.164	1031	MX
+San Isidro Apango	15.810	-96.359	1030	MX
+Colonia San Luis	16.380	-95.241	1027	MX
+Alfonso Moguel	16.668	-93.506	1022	MX
+Sinaloa	15.893	-92.129	1020	MX
+Nuevo Pacayal	15.661	-92.315	1019	MX
+Rincón Moreno	16.229	-95.314	1018	MX
+San Luqueño	16.013	-93.846	1016	MX
+Vega del Rosario	15.521	-92.307	1014	MX
+Rancho Viejo	16.340	-97.964	1013	MX
+Tamahú	15.309	-90.236	1012	GT
+Montecillos	16.390	-98.497	1011	MX
+Las Plazuelas	16.874	-99.786	1010	MX
+Nuevo Carmen Tonapac	16.697	-92.956	1010	MX
+El Progreso	16.303	-91.927	1007	MX
+San Dionisio Ocotlán	16.747	-96.680	1007	MX
+Nueva Libertad	16.090	-92.809	1005	MX
+Tzontehuitz	16.833	-92.580	1004	MX
+Patzité	14.964	-91.208	1003	GT
+San Vicente Piñas	16.785	-98.060	1003	MX
+El Portal	15.677	-92.096	1002	MX
+San Sebastián Río Hondo	16.184	-96.465	1002	MX
+San Jerónimo Coatlán	16.232	-96.869	961	MX
+San José Estancia Grande	16.365	-98.251	960	MX
+San Lorenzo	15.031	-91.735	945	GT
+Granados	14.916	-90.523	937	GT
+Santa Inés Yatzeche	16.806	-96.757	921	MX
+Santa Bárbara	15.316	-91.633	888	GT
+San Ildefonso Amatlán	16.334	-96.492	883	MX
+San Carlos Yautepec	16.498	-96.105	880	MX
+San Francisco Ozolotepec	16.100	-96.221	871	MX
+Santiago Xanica	16.010	-96.224	851	MX
+Santiago Textitlán	16.692	-97.259	850	MX
+San José Chacayá	14.771	-91.216	839	GT
+Santo Domingo Ozolotepec	16.150	-96.310	834	MX
+Santa María Quiegolani	16.277	-96.052	830	MX
+Río Blanco	15.038	-91.685	829	GT
+Heroica San Martín de los Cansecos	16.656	-96.729	816	MX
+San Miguel Ejutla	16.580	-96.739	803	MX
+San Sebastián Coatán	15.736	-91.563	801	GT
+San Nicolás	16.416	-96.740	797	MX
+Amatenango de la Frontera	15.435	-92.115	781	MX
+San Miguel del Puerto	15.922	-96.175	779	MX
+San Miguel Mixtepec	16.778	-96.957	758	MX
+San Pedro Mártir Quiechapa	16.415	-96.246	753	MX
+Taniche	16.567	-96.753	746	MX
+Tectitán	15.306	-92.061	743	GT
+San Luis Amatlán	16.389	-96.497	742	MX
+San Pablo Coatlán	16.224	-96.783	738	MX
+Sipacapa	15.212	-91.634	661	GT
+San Miguel Tenango	16.267	-95.593	640	MX
+San Juan Ozolotepec	16.133	-96.259	615	MX
+San Bartolo Yautepec	16.430	-95.974	614	MX
+Pluma Hidalgo	15.926	-96.419	587	MX
+Capitán Luis Ángel Vidal	15.601	-92.628	563	MX
+San Gaspar Ixchil	15.388	-91.726	551	GT
+Santa María Sola	16.566	-97.013	548	MX
+Asunción Tlacolulita	16.300	-95.727	540	MX
+Santa María Ecatepec	16.285	-95.881	524	MX
+Sitio de Xitlapehua	16.351	-96.533	522	MX
+Honduras de la Sierra	15.589	-92.476	507	MX
+Bejucal de Ocampo	15.455	-92.159	315	MX
+San Mateo Piñas	16.000	-96.335	297	MX

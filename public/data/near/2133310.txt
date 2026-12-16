@@ -1,0 +1,534 @@
+ATWN-NEAR	1	2133310
+Guadarrama	40.673	-4.089	14800	ES
+Paracuellos de Jarama	40.504	-3.528	14329	ES
+Las Matas	40.558	-3.892	14213	ES
+San Agustín del Guadalix	40.679	-3.616	13273	ES
+Torrijos	39.982	-4.283	13117	ES
+Alpedrete	40.659	-4.025	12797	ES
+Quintanar de la Orden	39.594	-3.042	12736	ES
+Meco	40.553	-3.329	12419	ES
+Moralzarzal	40.678	-3.971	11582	ES
+Velilla de San Antonio	40.365	-3.485	11553	ES
+Madridejos	39.468	-3.532	11404	ES
+Sonseca	39.677	-3.974	11265	ES
+Valdemorillo	40.501	-4.067	11045	ES
+Fuensalida	40.053	-4.207	10967	ES
+Consuegra	39.462	-3.608	10932	ES
+Alovera	40.594	-3.245	10734	ES
+Villacañas	39.624	-3.338	10645	ES
+Mora	39.685	-3.774	10554	ES
+El Álamo	40.231	-3.994	9353	ES
+Soto del Real	40.753	-3.780	8694	ES
+El Molar	40.732	-3.580	8666	ES
+Villalbilla	40.430	-3.299	8055	ES
+Brunete	40.405	-3.998	7799	ES
+Pedro Muñoz	39.403	-2.947	7789	ES
+Bargas	39.941	-4.020	7731	ES
+Torres de la Alameda	40.403	-3.358	7712	ES
+Cobeña	40.567	-3.500	7702	ES
+La Puebla de Montalbán	39.863	-4.359	7695	ES
+Griñón	40.212	-3.855	7484	ES
+Collado Mediano	40.693	-4.023	7463	ES
+Talayuela	39.987	-5.610	7345	ES
+Villarejo de Salvanés	40.167	-3.273	7291	ES
+Villa del Prado	40.279	-4.305	7253	ES
+Daganzo de Arriba	40.543	-3.455	7242	ES
+Cabanillas del Campo	40.634	-3.229	7194	ES
+Argés	39.806	-4.057	7178	ES
+Colmenarejo	40.561	-4.017	7173	ES
+Nuevo Baztán	40.367	-3.241	7126	ES
+Hoyo de Manzanares	40.623	-3.907	7093	ES
+Colmenar de Oreja	40.107	-3.385	6968	ES
+San Martín de Valdeiglesias	40.362	-4.398	6965	ES
+Ocaña	39.958	-3.498	6913	ES
+Cubas	40.189	-3.835	6807	ES
+Cercedilla	40.741	-4.056	6747	ES
+Campo Real	40.333	-3.383	6711	ES
+Arenas de San Pedro	40.210	-5.087	6539	ES
+Sevilla La Nueva	40.348	-4.027	6445	ES
+Pedrezuela	40.743	-3.600	6391	ES
+Becerril de la Sierra	40.717	-3.989	6267	ES
+Manzanares el Real	40.726	-3.863	6231	ES
+Los Yébenes	39.582	-3.871	6224	ES
+Morata de Tajuña	40.227	-3.433	6159	ES
+Mota del Cuervo	39.502	-2.870	6020	ES
+Corral de Almaguer	39.760	-3.165	5743	ES
+Chinchón	40.140	-3.423	5670	ES
+La Puebla de Almoradiel	39.599	-3.118	5629	ES
+Yuncos	40.086	-3.871	5615	ES
+Fuente el Saz	40.632	-3.511	5524	ES
+Moraleja de Enmedio	40.261	-3.860	5506	ES
+Torrejón de la Calzada	40.199	-3.797	5339	ES
+Olías del Rey	39.944	-3.987	5336	ES
+La Poveda	40.300	-3.467	5183	ES
+Villafranca de los Caballeros	39.428	-3.361	5181	ES
+Miguel Esteban	39.524	-3.076	5170	ES
+Boalo	40.716	-3.917	5094	ES
+Añover de Tajo	39.989	-3.766	5075	ES
+Candeleda	40.155	-5.240	5062	ES
+Camarma de Esteruelas	40.550	-3.373	5032	ES
+Cerceda	40.699	-3.934	5023	ES
+Las Navas del Marqués	40.602	-4.334	5005	ES
+Valdetorres de Jarama	40.694	-3.512	5001	ES
+Villanueva de la Torre	40.582	-3.298	4892	ES
+Loeches	40.383	-3.415	4805	ES
+Santa Cruz de la Zarza	39.981	-3.188	4755	ES
+Yepes	39.902	-3.625	4752	ES
+Marchamalo	40.667	-3.199	4698	ES
+Esquivias	40.104	-3.767	4634	ES
+Los Molinos	40.716	-4.074	4452	ES
+Mocejón	39.939	-3.917	4449	ES
+Villa de Don Fadrique	39.615	-3.219	4200	ES
+Sotillo de la Adrada	40.291	-4.584	4188	ES
+Navahermosa	39.635	-4.470	4146	ES
+Calera y Chozas	39.883	-4.982	4124	ES
+Casarrubios del Monte	40.187	-4.036	4102	ES
+El Tiemblo	40.415	-4.502	3837	ES
+Horcajo de Santiago	39.842	-2.997	3764	ES
+Numancia de la Sagra	40.074	-3.851	3707	ES
+Villanueva de Alcardete	39.673	-3.014	3658	ES
+El Pardo	40.515	-3.773	3656	ES
+Polán	39.788	-4.168	3527	ES
+Gálvez	39.702	-4.272	3363	ES
+Noblejas	39.981	-3.440	3322	ES
+Cebolla	39.949	-4.572	3274	ES
+Robledo de Chavela	40.501	-4.236	3239	ES
+Cebreros	40.458	-4.464	3226	ES
+Torrejón de Velasco	40.187	-3.777	3207	ES
+Losar de la Vera	40.122	-5.605	3146	ES
+Méntrida	40.239	-4.193	3143	ES
+Urda	39.412	-3.715	3123	ES
+Ajalvir	40.532	-3.478	3096	ES
+La Alameda de la Sagra	40.012	-3.793	3076	ES
+Pantoja	40.043	-3.833	3071	ES
+Santa Olalla	40.023	-4.430	3024	ES
+Villaconejos	40.101	-3.483	3010	ES
+Navalquejigo	40.607	-4.050	3000	ES
+Yeles	40.120	-3.805	2967	ES
+Ugena	40.156	-3.876	2950	ES
+Nambroca	39.798	-3.944	2920	ES
+Valmojado	40.204	-4.091	2887	ES
+Recas	40.053	-3.991	2877	ES
+Torrejón del Rey	40.643	-3.334	2877	ES
+Cobisa	39.804	-4.025	2868	ES
+Villarrubia de Santiago	39.986	-3.369	2852	ES
+Oropesa	39.917	-5.174	2831	ES
+Brihuega	40.760	-2.870	2776	ES
+Villamayor de Santiago	39.731	-2.924	2766	ES
+Los Navalmorales	39.725	-4.642	2759	ES
+Orgaz	39.648	-3.876	2757	ES
+Los Navalucillos	39.667	-4.642	2748	ES
+Serranillos del Valle	40.202	-3.882	2710	ES
+Camarena	40.093	-4.119	2704	ES
+Menasalbas	39.640	-4.284	2702	ES
+Escalona	40.167	-4.405	2700	ES
+Mondéjar	40.321	-3.107	2621	ES
+Lillo	39.723	-3.306	2615	ES
+Borox	40.068	-3.738	2596	ES
+Villasequilla de Yepes	39.876	-3.731	2496	ES
+Carranque	40.170	-3.901	2494	ES
+Yuncler	40.041	-3.900	2467	ES
+Perales de Tajuña	40.231	-3.350	2462	ES
+El Hoyo de Pinares	40.501	-4.424	2429	ES
+Velada	39.977	-4.976	2429	ES
+Yunquera de Henares	40.751	-3.163	2420	ES
+Navacerrada	40.729	-4.017	2402	ES
+Santa Cruz del Retamar	40.119	-4.242	2383	ES
+El Barco de Ávila	40.357	-5.524	2368	ES
+Tielmes	40.247	-3.315	2359	ES
+Villatobas	39.902	-3.324	2356	ES
+Valdilecha	40.295	-3.302	2347	ES
+Navas del Rey	40.386	-4.251	2342	ES
+La Guardia	39.788	-3.476	2329	ES
+Almorox	40.234	-4.390	2319	ES
+La Adrada	40.300	-4.636	2265	ES
+Guadalupe	39.451	-5.326	2252	ES
+Navalcán	40.067	-5.083	2227	ES
+Dosbarrios	39.882	-3.484	2223	ES
+Los Hueros	40.444	-3.350	2220	ES
+Valdeolmos	40.637	-3.451	2207	ES
+Tembleque	39.695	-3.504	2202	ES
+Pelayos de la Presa	40.361	-4.335	2197	ES
+Ajofrín	39.711	-3.982	2183	ES
+El Carpio de Tajo	39.888	-4.454	2181	ES
+Portillo de Toledo	40.064	-4.228	2171	ES
+Gerindote	39.966	-4.303	2157	ES
+El Toboso	39.513	-2.997	2156	ES
+Casarrubuelos	40.171	-3.831	2155	ES
+Piedralaves	40.317	-4.700	2135	ES
+Quijorna	40.428	-4.057	2127	ES
+Navaluenga	40.411	-4.709	2118	ES
+Barraco	40.476	-4.643	2111	ES
+La Pueblanueva	39.912	-4.679	2097	ES
+Cedillo del Condado	40.113	-3.921	2070	ES
+Villanueva de la Vera	40.130	-5.463	2046	ES
+Cobeja	40.021	-3.856	2037	ES
+El Viso de San Juan	40.142	-3.918	1992	ES
+Aldea del Fresno	40.324	-4.203	1989	ES
+Talamanca de Jarama	40.743	-3.509	1984	ES
+Soto de Viñuelas	40.610	-3.689	1976	ES
+Malpica	39.897	-4.550	1971	ES
+Ontígola	40.004	-3.572	1965	ES
+El Vellón	40.765	-3.580	1942	ES
+Chozas de Canales	40.100	-4.043	1912	ES
+Villamanta	40.299	-4.109	1901	ES
+Horche	40.564	-3.061	1853	ES
+Villar del Olmo	40.335	-3.234	1835	ES
+Chapinería	40.379	-4.210	1832	ES
+Camuñas	39.427	-3.455	1812	ES
+Chiloeches	40.570	-3.160	1791	ES
+Belvis de la Jara	39.758	-4.949	1774	ES
+Cabañas de la Sagra	40.006	-3.946	1767	ES
+Guadamur	39.812	-4.149	1737	ES
+Huerta de Valdecarábanos	39.863	-3.613	1728	ES
+Fresno de Torote	40.590	-3.410	1723	ES
+Madrigal de la Vera	40.148	-5.368	1722	ES
+Burguillos de Toledo	39.796	-3.993	1708	ES
+Alberche del Caudillo	39.911	-4.930	1700	ES
+Navalagamella	40.469	-4.123	1700	ES
+La Torre de Esteban Hambrán	40.169	-4.215	1678	ES
+Fuentidueña de Tajo	40.116	-3.157	1673	ES
+Magán	39.961	-3.932	1668	ES
+Cañamero	39.380	-5.389	1626	ES
+Villacastín	40.780	-4.414	1619	ES
+Lagartera	39.906	-5.201	1607	ES
+Villaseca de la Sagra	39.962	-3.883	1602	ES
+Peraleda de la Mata	39.853	-5.461	1545	ES
+Quismondo	40.105	-4.324	1525	ES
+Carabaña	40.254	-3.236	1491	ES
+El Puente del Arzobispo	39.802	-5.172	1478	ES
+Casavieja	40.283	-4.767	1459	ES
+Cazalegas	40.010	-4.676	1458	ES
+Escalonilla	39.926	-4.351	1458	ES
+Los Santos de la Humosa	40.500	-3.253	1454	ES
+Lominchar	40.091	-3.967	1453	ES
+Burujón	39.901	-4.297	1449	ES
+Las Ventas de Retamosa	40.155	-4.115	1432	ES
+Batres	40.210	-3.923	1398	ES
+Fontanar	40.725	-3.173	1393	ES
+Pulgar	39.694	-4.152	1393	ES
+Ventas con Peña Aguilera	39.610	-4.231	1386	ES
+Rosalejo	39.437	-4.908	1376	ES
+El Casar de Escalona	40.046	-4.525	1367	ES
+Cuerva	39.664	-4.211	1349	ES
+Mazarambroz	39.694	-4.020	1331	ES
+Zarzalejo	40.548	-4.182	1327	ES
+Fuente de Pedro Naharro	39.924	-3.009	1280	ES
+Mejorada	40.010	-4.885	1272	ES
+Pedro Bernardo	40.242	-4.910	1243	ES
+Quero	39.511	-3.247	1240	ES
+Belmonte de Tajo	40.132	-3.336	1199	ES
+Burgohondo	40.414	-4.785	1180	ES
+Estremera	40.183	-3.100	1180	ES
+Colmenar del Arroyo	40.419	-4.198	1174	ES
+Navalperal de Pinares	40.594	-4.411	1174	ES
+Alía	39.448	-5.218	1169	ES
+Mombeltrán	40.260	-5.017	1152	ES
+Segurilla	40.024	-4.864	1132	ES
+Fresnedillas	40.487	-4.171	1131	ES
+Castillo de Bayuela	40.100	-4.686	1103	ES
+Los Hinojosos	39.604	-2.826	1098	ES
+Pastrana	40.419	-2.923	1081	ES
+El Real de San Vicente	40.136	-4.691	1064	ES
+Trijueque	40.774	-2.993	1055	ES
+Castañar de Ibor	39.628	-5.417	1053	ES
+Retuerta de Bullaque	39.464	-4.414	1049	ES
+Solosancho	40.553	-4.905	1021	ES
+Quer	40.605	-3.275	1008	ES
+Nombela	40.155	-4.502	998	ES
+Santa María de la Alameda	40.595	-4.258	992	ES
+Pioz	40.462	-3.172	969	ES
+Villanueva de Perales	40.345	-4.099	960	ES
+Sevilleja de la Jara	39.575	-4.964	953	ES
+Titulcia	40.135	-3.568	945	ES
+Turleque	39.601	-3.614	921	ES
+Mijares	40.297	-4.837	906	ES
+Carmena	39.956	-4.401	858	ES
+San Esteban del Valle	40.275	-4.982	855	ES
+Torrico	39.829	-5.226	843	ES
+Casillas	40.326	-4.572	838	ES
+Palomeque	40.120	-3.964	835	ES
+Galápagos	40.693	-3.335	833	ES
+Almonacid de Zorita	40.329	-2.850	825	ES
+Alcolea de Tajo	39.810	-5.147	822	ES
+Villanueva de Bogas	39.723	-3.657	816	ES
+Barajas de Melo	40.123	-2.917	805	ES
+Noez	39.741	-4.184	802	ES
+San Martín de Pusa	39.784	-4.633	790	ES
+Valdeavero	40.630	-3.330	790	ES
+Albalate de Zorita	40.308	-2.843	780	ES
+Valdemaqueda	40.512	-4.297	775	ES
+Illana	40.184	-2.909	756	ES
+Pozo de Guadalajara	40.495	-3.181	752	ES
+Villar del Pedroso	39.706	-5.196	747	ES
+San Martín de Montalbán	39.702	-4.388	745	ES
+Aldeanueva de Barbarroya	39.759	-5.023	733	ES
+Navezuelas	39.509	-5.438	732	ES
+Santorcaz	40.472	-3.235	729	ES
+Villamuelas	39.818	-3.735	729	ES
+Villamiel de Toledo	39.965	-4.126	725	ES
+Valdeverdeja	39.796	-5.245	721	ES
+Loranca de Tajuña	40.444	-3.111	711	ES
+Valverde de la Vera	40.123	-5.495	706	ES
+Navamorcuende	40.157	-4.786	702	ES
+Alcabón	40.002	-4.369	688	ES
+Gavilanes	40.278	-4.853	686	ES
+Albarreal de Tajo	39.897	-4.229	670	ES
+Villamanrique de Tajo	40.066	-3.237	664	ES
+Arcicóllar	40.055	-4.116	662	ES
+Guisando	40.222	-5.139	635	ES
+Valdaracete	40.208	-3.191	630	ES
+San Juan de la Nava	40.479	-4.682	626	ES
+Torija	40.743	-3.028	619	ES
+Poyales del Hoyo	40.173	-5.166	616	ES
+Alaraz	40.749	-5.288	610	ES
+Santibáñez de Béjar	40.488	-5.611	606	ES
+Espinoso del Rey	39.653	-4.784	599	ES
+Villaminaya	39.712	-3.871	589	ES
+Rielves	39.962	-4.193	586	ES
+Cuevas del Valle	40.294	-5.009	570	ES
+Valdeaveruelo	40.635	-3.314	570	ES
+Villamantilla	40.338	-4.130	567	ES
+Mohedas de la Jara	39.604	-5.142	565	ES
+Corpa	40.423	-3.260	547	ES
+Bohonal de Ibor	39.785	-5.485	546	ES
+Anchuelo	40.465	-3.268	540	ES
+Albares	40.307	-3.009	532	ES
+Cardeñosa	40.742	-4.746	532	ES
+Galinduste	40.663	-5.540	531	ES
+Muñana	40.590	-5.014	530	ES
+Huecas	40.012	-4.195	526	ES
+Manzaneque	39.635	-3.792	523	ES
+Herreruela de Oropesa	39.889	-5.243	520	ES
+Cabañas del Castillo	39.548	-5.512	518	ES
+Aldeanueva de San Bartolomé	39.636	-5.113	517	ES
+Yebra	40.357	-2.966	515	ES
+Santa María del Berrocal	40.508	-5.405	514	ES
+Maqueda	40.066	-4.371	513	ES
+Camarenilla	40.017	-4.076	512	ES
+Domingo Pérez	39.977	-4.506	501	ES
+Buenaventura	40.177	-4.850	500	ES
+Cabezamesada	39.816	-3.102	500	ES
+Valdelacasa de Tajo	39.726	-5.283	500	ES
+Montearagón	39.964	-4.632	499	ES
+Hormigos	40.098	-4.445	492	ES
+Santa Cruz del Valle	40.252	-5.001	492	ES
+Navalmoral	40.460	-4.769	491	ES
+Hinojosa de San Vicente	40.105	-4.723	487	ES
+Tórtola de Henares	40.704	-3.123	487	ES
+Lucillos	39.985	-4.613	483	ES
+Brea de Tajo	40.233	-3.100	481	ES
+Pezuela de las Torres	40.416	-3.174	481	ES
+Villarejo del Valle	40.286	-4.997	476	ES
+Mascaraque	39.716	-3.813	475	ES
+Puebla de Almenara	39.784	-2.814	473	ES
+Mingorría	40.752	-4.666	465	ES
+Galisancho	40.744	-5.555	459	ES
+San Bartolomé de las Abiertas	39.830	-4.719	458	ES
+Hoyos del Espino	40.356	-5.175	453	ES
+Pozorrubio	39.816	-2.949	442	ES
+Ribatejada	40.664	-3.390	437	ES
+Muñogalindo	40.603	-4.899	435	ES
+Navalvillar de Ibor	39.584	-5.413	430	ES
+Montesclaros	40.106	-4.938	427	ES
+Hontanaya	39.716	-2.835	425	ES
+Cabezas del Villar	40.716	-5.210	419	ES
+Santa Ana de Pusa	39.762	-4.709	417	ES
+Valdepiélagos	40.758	-3.462	414	ES
+Ciruelos	39.939	-3.614	412	ES
+Navarrevisca	40.364	-4.894	411	ES
+Parrillas	40.062	-5.064	407	ES
+Navalosa	40.402	-4.930	405	ES
+Bohoyo	40.316	-5.443	402	ES
+Totanés	39.711	-4.227	398	ES
+Valdecarros	40.770	-5.422	397	ES
+Aranzueque	40.491	-3.074	394	ES
+Navas de Estena	39.495	-4.522	392	ES
+Ambite	40.332	-3.180	381	ES
+Robledollano	39.610	-5.509	380	ES
+Fuentenovilla	40.362	-3.091	378	ES
+Almendral de la Cañada	40.185	-4.742	375	ES
+Tornadizos de Ávila	40.628	-4.614	367	ES
+Hoyocasero	40.399	-4.975	365	ES
+Layos	39.777	-4.064	365	ES
+Pelahustán	40.176	-4.598	364	ES
+Driebes	40.245	-3.042	360	ES
+Mazuecos	40.260	-3.008	359	ES
+Serranillos	40.336	-4.912	359	ES
+Belinchón	40.046	-3.055	356	ES
+Fresnedoso de Ibor	39.684	-5.509	349	ES
+Peraleda de San Román	39.741	-5.387	348	ES
+Cervera de los Montes	40.052	-4.811	346	ES
+Peguerinos	40.626	-4.232	346	ES
+Valverde de Alcalá	40.417	-3.296	346	ES
+Tendilla	40.544	-2.958	345	ES
+Torrubia del Campo	39.897	-2.961	338	ES
+Azután	39.786	-5.127	324	ES
+Pozuelo del Rey	40.365	-3.317	323	ES
+Torrecilla de la Jara	39.704	-4.772	317	ES
+San Juan del Molinillo	40.459	-4.817	315	ES
+Alcañizo	39.903	-5.106	314	ES
+Robledillo de la Vera	40.101	-5.589	314	ES
+Carriches	39.964	-4.459	312	ES
+Viandar de la Vera	40.122	-5.536	306	ES
+Armenteros	40.593	-5.448	305	ES
+Navatalgordo	40.415	-4.872	302	ES
+Higuera de las Dueñas	40.239	-4.604	300	ES
+Marjaliza	39.563	-3.935	300	ES
+Caleruela	39.875	-5.257	296	ES
+Puerto de San Vicente	39.523	-5.114	288	ES
+Pedraza de Alba	40.755	-5.375	279	ES
+Anaya de Alba	40.728	-5.493	277	ES
+Cabañas de Yepes	39.891	-3.535	277	ES
+Larrodrigo	40.737	-5.449	277	ES
+Uclés	39.979	-2.861	276	ES
+Encinas de Arriba	40.771	-5.557	275	ES
+San Martín del Pimpollar	40.368	-5.054	274	ES
+Navalacruz	40.440	-4.931	271	ES
+Puente del Congosto	40.490	-5.526	270	ES
+Sotalbo	40.542	-4.845	267	ES
+Torralba de Oropesa	39.934	-5.154	267	ES
+Zarza de Tajo	40.016	-3.129	267	ES
+Santiago del Collado	40.433	-5.356	257	ES
+Villarrubio	39.945	-2.894	254	ES
+Villatoro	40.556	-5.113	247	ES
+Yebes	40.532	-3.108	246	ES
+Leganiel	40.166	-2.950	244	ES
+San Martín de la Vega del Alberche	40.431	-5.155	243	ES
+Alhóndiga	40.527	-2.824	242	ES
+Fuentelencina	40.518	-2.882	237	ES
+Cardiel de los Montes	40.063	-4.655	236	ES
+Pradosegar	40.550	-5.070	230	ES
+Hontoba	40.454	-3.039	229	ES
+Chueca	39.732	-3.944	228	ES
+Otero	40.001	-4.515	227	ES
+Escariche	40.406	-3.053	222	ES
+Lupiana	40.608	-3.051	221	ES
+Montejo	40.632	-5.623	221	ES
+Padiernos	40.622	-4.845	220	ES
+Sotillo de las Palomas	40.104	-4.827	215	ES
+Erustes	39.957	-4.497	212	ES
+Navahondilla	40.325	-4.497	211	ES
+Casasbuenas	39.761	-4.126	209	ES
+Valdehúncar	39.837	-5.523	207	ES
+Mesas de Ibor	39.756	-5.546	206	ES
+Valdecañas de Tajo	39.759	-5.620	205	ES
+Nuño Gómez	40.114	-4.620	204	ES
+Peñalver	40.581	-2.889	204	ES
+Martiherrero	40.674	-4.782	202	ES
+Santa Cruz de Pinares	40.543	-4.580	196	ES
+Amavida	40.574	-5.065	190	ES
+Gemuño	40.592	-4.782	187	ES
+Martínez	40.630	-5.348	187	ES
+Millanes	39.849	-5.581	182	ES
+Niharra	40.589	-4.839	178	ES
+Malpartida de Corneja	40.522	-5.350	177	ES
+San Miguel de Serrezuela	40.671	-5.289	174	ES
+Villafranca de la Sierra	40.498	-5.230	172	ES
+Aldeanueva de Santa Cruz	40.382	-5.421	166	ES
+Villanueva del Campillo	40.576	-5.180	165	ES
+Vellisca	40.130	-2.814	163	ES
+Bonilla de la Sierra	40.531	-5.265	161	ES
+Medinilla	40.440	-5.618	161	ES
+Ejeme	40.767	-5.538	159	ES
+Buenavista	40.768	-5.611	157	ES
+Zapardiel de la Cañada	40.606	-5.338	157	ES
+Becedillas	40.538	-5.326	156	ES
+Navacepedilla de Corneja	40.486	-5.184	155	ES
+Pozo de Almoguera	40.340	-3.026	152	ES
+Umbrías	40.315	-5.580	149	ES
+Hontanar	39.613	-4.497	148	ES
+Hueva	40.462	-2.960	146	ES
+Puerto Castilla	40.288	-5.624	145	ES
+Villaflor	40.759	-4.874	143	ES
+Malpartida	40.763	-5.231	140	ES
+Sanchorreja	40.665	-4.915	138	ES
+Mironcillo	40.554	-4.824	136	ES
+Narrillos del Álamo	40.567	-5.466	136	ES
+Nava del Barco	40.293	-5.540	136	ES
+San García de Ingelmos	40.769	-5.115	135	ES
+Navalperal de Tormes	40.353	-5.301	134	ES
+Sartajada	40.213	-4.794	134	ES
+Aldeavieja de Tormes	40.583	-5.617	131	ES
+Cillán	40.707	-4.981	131	ES
+Pelayos	40.650	-5.576	131	ES
+Romanones	40.571	-2.991	131	ES
+Sayatón	40.376	-2.853	131	ES
+Peñalba de Ávila	40.773	-4.746	130	ES
+Armuña de Tajuña	40.529	-3.028	129	ES
+Navamorales	40.476	-5.479	127	ES
+Muñico	40.707	-5.027	126	ES
+Campillo de Deleitosa	39.703	-5.574	124	ES
+Tribaldos	39.973	-2.898	124	ES
+Zapardiel de la Ribera	40.356	-5.328	123	ES
+Vadillo de la Sierra	40.606	-5.125	119	ES
+Yélamos de Arriba	40.640	-2.843	119	ES
+Berrocalejo	39.819	-5.350	118	ES
+Salobral	40.612	-4.810	118	ES
+Aldeanueva de Guadalajara	40.680	-3.044	116	ES
+Santa María de los Caballeros	40.389	-5.451	114	ES
+Mediana de Voltoya	40.701	-4.563	108	ES
+Hoyorredondo	40.463	-5.411	107	ES
+Paredes de Escalona	40.205	-4.431	107	ES
+Tolbaños	40.752	-4.582	107	ES
+Cepeda la Mora	40.458	-5.048	106	ES
+Muñotello	40.542	-5.042	106	ES
+Cañizar	40.768	-3.064	104	ES
+Garvín	39.720	-5.347	104	ES
+Valdeavellano	40.666	-2.970	104	ES
+Hurtumpascual	40.692	-5.114	102	ES
+Muñopepe	40.634	-4.819	102	ES
+Moratilla de los Meleros	40.502	-2.943	101	ES
+Saceda-Trasierra	40.155	-2.854	101	ES
+San Miguel de Corneja	40.487	-5.287	100	ES
+Fresnedilla	40.232	-4.622	99	ES
+Zorita de los Canes	40.331	-2.888	99	ES
+Centenera	40.651	-3.051	98	ES
+Ciruelas	40.750	-3.086	98	ES
+Caspueñas	40.695	-2.979	96	ES
+Mesegar de Corneja	40.502	-5.301	95	ES
+Chamartín	40.703	-4.958	94	ES
+Valfermoso de Tajuña	40.619	-2.954	93	ES
+Barcience	39.984	-4.234	92	ES
+Tórtoles	40.561	-5.261	92	ES
+Gallegos de Sobrinos	40.717	-5.112	91	ES
+Tormellas	40.304	-5.512	88	ES
+Valdecasa	40.659	-5.012	88	ES
+Junciana	40.411	-5.557	81	ES
+Navatejares	40.336	-5.532	81	ES
+Paredes	40.066	-2.854	81	ES
+Yélamos de Abajo	40.631	-2.858	81	ES
+Poveda	40.568	-5.079	80	ES
+Villarejo de Montalbán	39.769	-4.573	76	ES
+Escopete	40.413	-3.005	74	ES
+San Bartolomé de Corneja	40.493	-5.385	74	ES
+Navaescurial	40.472	-5.278	73	ES
+Brabos	40.778	-4.939	72	ES
+Villar de Corneja	40.475	-5.433	72	ES
+Navalmoralejo	39.739	-5.144	70	ES
+Monsalupe	40.770	-4.781	69	ES
+Mengamuñoz	40.500	-5.000	67	ES
+Salvatierra de Tormes	40.590	-5.598	67	ES
+Narrillos del Rebollar	40.665	-4.966	65	ES
+Renera	40.490	-3.014	65	ES
+Valdegrudas	40.711	-3.012	63	ES
+Collado del Mirón	40.553	-5.354	62	ES
+Irueste	40.612	-2.891	61	ES
+Ojos-Albos	40.706	-4.516	58	ES
+San Lorenzo de Tormes	40.370	-5.488	58	ES
+Huelves	40.043	-2.884	57	ES
+Navadijos	40.425	-5.083	57	ES
+Garganta del Villar	40.450	-5.104	55	ES
+Fuentelviejo	40.526	-2.984	54	ES
+Manjabálago	40.664	-5.077	53	ES
+Berrocalejo de Aragona	40.694	-4.595	50	ES
+Hoyos de Miguel Muñoz	40.392	-5.067	50	ES
+Valdeconcha	40.456	-2.877	49	ES
+Navaquesera	40.426	-4.911	47	ES
+San Andrés del Rey	40.638	-2.820	46	ES
+Narros del Puerto	40.541	-4.993	43	ES
+Avellaneda	40.389	-5.388	41	ES
+Hoyos del Collado	40.359	-5.200	38	ES
+San Esteban de los Patos	40.747	-4.624	36	ES
+Valdarachas	40.517	-3.127	28	ES
+Illán de Vacas	39.971	-4.557	8	ES

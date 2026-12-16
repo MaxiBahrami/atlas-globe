@@ -1,0 +1,510 @@
+ATWN-SMALL	1	206
+قادر اباد	Qāderābād	قادر آباد	30.278	53.266	14973	IR
+围龙	Weilong	围龙	29.623	106.007	14690	CN
+walajabad	Wālājābād		12.790	79.824	14684	IN
+ναυπλιο	Náfplio	Ναύπλιο	37.569	22.807	14582	GR
+ναυπλιον	Náfplio	Ναύπλιον	37.569	22.807	14582	GR
+麻油口	Changtan	麻油口	29.347	108.220	14396	CN
+hunters creek	Hunters Creek		28.361	-81.422	14321	US
+hewitt	Hewitt		31.462	-97.196	14252	US
+famenin	Fāmenīn		35.116	48.973	14208	IR
+kakti	Kākti		15.932	74.526	13946	IN
+tung tau tsuen	Tung Tau Tsuen		22.453	114.029	13928	HK
+ban khlong bang phrom	Ban Khlong Bang Phrom		13.758	100.411	13553	TH
+jertih	Jertih		5.734	102.490	13526	MY
+پیر بکران	Pīr Bakrān	پیر بکران	32.468	51.560	13469	IR
+ναυπακτος	Náfpaktos	Ναύπακτος	38.392	21.828	13415	GR
+ডপরজ	Daporijo	ডাপোরিজো	27.991	94.230	13405	IN
+ડપરજ	Daporijo	ડાપોરીજો	27.991	94.230	13405	IN
+金集	Jinji	金集	34.650	105.900	13250	CN
+redfern	Redfern		-33.893	151.204	13072	AU
+codcod	Codcod		10.463	123.249	13026	PH
+szprotawa	Szprotawa		51.566	15.537	12786	PL
+sembedu	Sembedu		13.130	79.563	12548	IN
+tigaon	Tigaon		13.633	123.497	12509	PH
+utiel	Utiel		39.567	-1.200	12420	ES
+kormend	Körmend		47.011	16.606	12368	HU
+spring creek	Spring Creek		40.727	-115.586	12361	US
+orsova	Orşova		44.723	22.396	12350	RO
+dawson creek	Dawson Creek		55.760	-120.240	12323	CA
+arcachon	Arcachon		44.661	-1.173	12321	FR
+azzano decimo	Azzano Decimo		45.909	12.664	12320	IT
+fameck	Fameck		49.299	6.109	12291	FR
+kremenki	Kremenki		54.886	37.120	11994	RU
+mbekenyera	Mbekenyera		-10.000	38.983	11794	TZ
+murewa	Murewa		-17.643	31.784	11750	ZW
+arcadas	Arcadas		-22.723	-46.845	11614	BR
+микунь	Mikun’	Микунь	62.355	50.077	11502	RU
+广兴	Guangxing	广兴	29.056	106.555	11222	CN
+pike creek valley	Pike Creek Valley		39.736	-75.698	11217	US
+diwakari	Diwākari		27.555	76.659	11188	IN
+哈尔盖大队	Ha’ergai Dadui	哈尔盖大队	37.252	100.421	11128	CN
+cherry creek	Cherry Creek		39.611	-104.861	11120	US
+陇东	Longdong	陇东	34.626	106.191	10814	CN
+tyrnavos	Týrnavos		39.738	22.289	10796	GR
+ayutinskiy	Ayutinskiy		47.782	40.148	10623	RU
+lamshang	Lamshang		24.816	93.874	10593	IN
+te puke	Te Puke		-37.778	176.330	10500	NZ
+ічня	Ichnia	Ічня	50.859	32.391	10390	UA
+таксимо суурин	Taksimo	Таксимо суурин	56.345	114.894	10359	RU
+ниджони	Nijoní	Ниджони	39.959	68.924	10350	TJ
+mure	Mure		36.751	138.240	10296	JP
+kormilovka	Kormilovka		55.003	74.103	10166	RU
+tillicum	Tillicum		48.450	-123.400	10080	CA
+ельня	Yel’nya	Ельня	54.577	33.185	10050	RU
+尚德	Shangde	尚德	32.907	104.770	9905	CN
+قوروه	Qorveh-ye Dargazīn	قوروِه	35.310	49.100	9540	IR
+pryor creek	Pryor Creek		36.309	-95.318	9469	US
+cislago	Cislago		45.659	8.973	8997	IT
+montigny le tilleul	Montigny-le-Tilleul		50.381	4.376	8938	BE
+hlevakha	Hlevakha		50.274	30.325	8742	UA
+saint affrique	Saint-Affrique		43.956	2.889	8548	FR
+little cottonwood creek valley	Little Cottonwood Creek Valley		40.604	-111.829	8285	US
+dzepciste	Džepčište		42.033	20.998	8166	MK
+кушмурун	Qusmuryn	Кушмурун	52.451	64.617	8049	KZ
+深浦	Fukaura	深浦	40.641	139.932	7903	JP
+pike creek	Pike Creek		39.731	-75.704	7898	US
+arcadia	Arcadia		27.216	-81.858	7851	US
+рагатын	Rohatyn	Рагатын	49.410	24.611	7797	UA
+بيت يافا	Bayt Yāfā	بيت يافا	32.523	35.786	7788	JO
+sangeorgiu de mures	Sângeorgiu de Mureş		46.570	24.595	7776	RO
+giubiasco	Giubiasco		46.172	9.008	7752	CH
+круцінка	Krutinka	Круцінка	56.006	71.508	7752	RU
+lysekil	Lysekil		58.274	11.436	7734	SE
+bokurdak	Bokurdak		38.763	58.493	7726	TM
+pebble creek	Pebble Creek		28.148	-82.346	7622	US
+sembianallur	Sembianallur		11.177	77.241	7586	IN
+новы рагачык	Novyy Rogachik	Новы Рагачык	48.677	44.061	7575	RU
+kremmen	Kremmen		52.762	13.025	7567	DE
+dinan bashnoian wala	Dinan Bashnoian Wala		29.766	73.266	7500	PK
+diekirch	Diekirch		49.867	6.155	7295	LU
+ayutla	Ayutla		20.129	-104.347	7244	MX
+decimomannu	Decimomannu		39.310	8.970	7168	IT
+sembe	Sémbé		1.648	14.581	7153	CG
+kremsmunster	Kremsmünster		48.053	14.129	7039	AT
+智頭町	Chizu	智頭町	35.267	134.233	7031	JP
+森下	Morishita	森下	36.613	139.050	6953	JP
+diekholzen	Diekholzen		52.096	9.919	6941	DE
+fam el hisn	Fam El Hisn		29.019	-8.891	6937	MA
+neuhofen an der krems	Neuhofen an der Krems		48.139	14.228	6915	AT
+水口场	Dong’an	水口场	31.778	109.086	6834	CN
+kak	Kak		11.196	104.537	6724	KH
+decize	Decize		46.829	3.462	6605	FR
+southeast arcadia	Southeast Arcadia		27.186	-81.852	6554	US
+tyrnava	Tyrnävä		64.765	25.652	6538	FI
+ابی بيگلو	Ābī Beyglū	آبی بيگلو	38.281	48.551	6515	IR
+ابیبگلو	Ābī Beyglū	آبیبگلو	38.281	48.551	6515	IR
+puke	Pukë		42.044	19.900	6495	AL
+тума	Tuma	Тума	55.148	40.554	6432	RU
+драбов	Drabiv	Драбов	49.959	32.150	6358	UA
+драбів	Drabiv	Драбів	49.959	32.150	6358	UA
+драбіу	Drabiv	Драбіў	49.959	32.150	6358	UA
+lai tak tsuen	Lai Tak Tsuen		22.278	114.195	6211	HK
+rada tilly	Rada Tilly		-45.925	-67.554	6208	AR
+pepper pike	Pepper Pike		41.478	-81.464	6204	US
+рось	Ross’	Рось	53.284	24.407	6200	BY
+aszod	Aszód		47.652	19.479	6186	HU
+sancraiu de mures	Sâncraiu de Mureş		46.551	24.527	6161	RO
+village of oak creek big park	Village of Oak Creek (Big Park)		34.781	-111.762	6147	US
+bangor trident base	Bangor Trident Base		47.723	-122.714	6054	US
+tanque d arca	Tanque d'Arca		-9.532	-36.433	5909	BR
+saint bonnet de mure	Saint-Bonnet-de-Mure		45.690	5.029	5890	FR
+シホロ	Shihoro	シホロ	43.167	143.250	5848	JP
+кяхулаи	Kyakhulay	Кяхулай	42.968	47.483	5731	RU
+rakova	Raková		49.445	18.738	5626	SK
+scone	Scone		-32.050	150.869	5613	AU
+woods creek	Woods Creek		47.879	-121.898	5589	US
+swartz creek	Swartz Creek		42.957	-83.831	5567	US
+五通乡	Wutong	五通乡	30.890	108.057	5530	CN
+доор ангар суурин	Nizhneangarsk	Доор Ангар суурин	55.793	109.580	5493	RU
+mui wo kau tsuen	Mui Wo Kau Tsuen		22.269	113.986	5485	HK
+rakoczifalva	Rákóczifalva		47.083	20.233	5481	HU
+sedico	Sedico		46.106	12.093	5478	IT
+batu tiga	Batu Tiga		3.078	101.547	5419	MY
+katy wrocławskie	Kąty Wrocławskie		51.031	16.768	5418	PL
+bavtugay	Bavtugay		43.168	46.834	5398	RU
+tiganesti	Ţigăneşti		43.900	25.367	5397	RO
+پیر بازار	Pīr Bāzār	پیر بازار	37.343	49.548	5373	IR
+ورزغن دزمر	Varazqān	وَرزَغَن دِزمَر	38.675	46.112	5348	IR
+cave creek	Cave Creek		33.833	-111.951	5341	US
+τυμπακι	Tympáki	Τυμπάκι	35.073	24.769	5285	GR
+τυμπακιον	Tympáki	Τυμπάκιον	35.073	24.769	5285	GR
+turtle creek	Turtle Creek		40.406	-79.825	5272	US
+plenita	Pleniţa		44.217	23.183	5260	RO
+микуличин	Mykulychyn	Микуличин	48.409	24.609	5221	UA
+мосрентген	Mosrentgen	Мосрентген	55.618	37.466	5214	RU
+αθιενου	Athíenou	Αθίενου	35.062	33.542	5202	CY
+la mure	La Mure		44.901	5.789	5190	FR
+kylemore	Kylemore		-33.915	18.950	5185	ZA
+decima	Decima		44.710	11.230	5181	IT
+so kwun wat tsuen	So Kwun Wat Tsuen		22.385	114.004	5172	HK
+tillicoultry	Tillicoultry		56.153	-3.740	5160	GB
+sihasa	Sihāsa		22.703	75.779	5050	IN
+samsula spruce creek	Samsula-Spruce Creek		29.049	-81.062	5047	US
+scone	Scone		56.419	-3.405	5030	GB
+kirchdorf an der krems	Kirchdorf an der Krems		47.906	14.122	5027	AT
+creel	Creel		27.753	-107.635	5026	MX
+tillamook	Tillamook		45.456	-123.846	4997	US
+cislau	Cislău		45.250	26.367	4961	RO
+boulder creek	Boulder Creek		37.126	-122.122	4923	US
+peppermill village	Peppermill Village		38.895	-76.887	4895	US
+independence and mango creek	Independence and Mango Creek		16.534	-88.419	4878	BZ
+здовбиця	Zdovbytsia	Здовбиця	50.499	26.247	4858	UA
+kremnica	Kremnica		48.705	18.918	4783	SK
+saint laurent de mure	Saint-Laurent-de-Mure		45.686	5.045	4762	FR
+kremasti	Kremastí		36.410	28.119	4700	GR
+walagan	Walagan		52.583	124.567	4695	CN
+whiskey creek	Whiskey Creek		26.573	-81.890	4655	US
+till	Till		32.201	35.213	4605	PS
+tillia	Tillia		16.123	4.790	4598	NE
+браілів	Brayiliv	Браїлів	49.107	28.165	4559	UA
+velykyi rakovets	Velykyi Rakovets		48.274	23.149	4545	UA
+саяқ	Sayaq	Саяқ	47.000	77.267	4543	KZ
+nocatee	Nocatee		27.160	-81.882	4524	US
+nocatee	Nocatee		30.083	-81.403	4524	US
+kefar adummim	Kefar Adummim		31.826	35.336	4513	PS
+lost creek	Lost Creek		30.295	-97.844	4509	US
+creedmoor	Creedmoor		36.122	-78.686	4425	US
+松坎镇	Songkan	松坎镇	28.550	106.860	4400	CN
+tesila	Teșila		45.304	25.723	4356	RO
+taylor creek	Taylor Creek		27.217	-80.790	4348	US
+βουλιαγμενη	Vouliagméni	Βουλιαγμένη	37.814	23.779	4332	GR
+gayny	Gayny		60.304	54.324	4331	RU
+кишпек	Kishpek	Кишпек	43.655	43.641	4327	RU
+sembabule	Sembabule		-0.077	31.457	4320	UG
+la d	La D		20.440	-100.154	4298	MX
+kirke hvalsø	Kirke Hvalsø		55.592	11.863	4294	DK
+tiganasi	Ţigănaşi		47.333	27.467	4283	RO
+tilleur	Tilleur		50.619	5.530	4189	BE
+giubega	Giubega		44.127	23.408	4166	RO
+hickory creek	Hickory Creek		33.122	-97.043	4139	US
+arcahaie	Arcahaie		19.817	-72.917	4119	HT
+is sur tille	Is-sur-Tille		47.527	5.106	4082	FR
+ранковце	Rankovce	Ранковце	42.170	22.116	4071	MK
+ранковци	Rankovce	Ранковци	42.170	22.116	4071	MK
+атемар	Atemar	Атемар	54.181	45.409	4052	RU
+saw creek	Saw Creek		41.113	-75.051	4016	US
+pleneuf val andre	Pléneuf-Val-André		48.591	-2.548	3942	FR
+кудряшовскии	Kudryashovskiy	Кудряшовский	55.097	82.774	3935	RU
+pincher creek	Pincher Creek		49.483	-113.952	3855	CA
+decimoputzu	Decimoputzu		39.335	8.914	3840	IT
+todd creek	Todd Creek		39.978	-104.873	3768	US
+wehingen	Wehingen		48.145	8.792	3731	DE
+คลองเขอน	Khlong Khuean	คลองเขื่อน	13.790	101.164	3703	TH
+arcadia	Arcadia		45.808	-66.064	3700	CA
+本山	Motoyama	本山	33.794	133.581	3605	JP
+микулинцы	Mykulyntsi	Микулинцы	49.392	25.607	3604	UA
+микулинці	Mykulyntsi	Микулинці	49.392	25.607	3604	UA
+orsogna	Orsogna		42.223	14.281	3499	IT
+конце	Konče	Конце	41.495	22.385	3475	MK
+arcangel	Arcangel		11.540	122.346	3470	PH
+εβροστινα	Evrostína	Εβροστίνα	38.072	22.394	3468	GR
+myrtle creek	Myrtle Creek		43.020	-123.293	3459	US
+arcade	Arcade		45.784	12.220	3430	IT
+cisliano	Cisliano		45.444	8.987	3398	IT
+lamstedt	Lamstedt		53.635	9.097	3380	DE
+rakoniewice	Rakoniewice		52.139	16.273	3322	PL
+sugar creek	Sugar Creek		39.110	-94.445	3320	US
+falls creek	Falls Creek		-36.865	147.278	3288	AU
+улу теляк	Ulu-Telyak	Улу-Теляк	54.916	56.983	3287	RU
+cebolla	Cebolla		39.949	-4.572	3274	ES
+lam san village	Lam San Village		1.377	103.731	3270	SG
+古平町	Furubira	古平町	43.273	140.637	3265	JP
+lamspringe	Lamspringe		51.961	10.011	3223	DE
+bielany wrocławskie	Bielany Wrocławskie		51.036	16.968	3219	PL
+tie n diekro	Tié-N'Diékro		7.428	-4.766	3166	CI
+ayutla	Ayutla		18.545	-98.505	3162	MX
+grape creek	Grape Creek		31.579	-100.548	3154	US
+rakoshyno	Rakoshyno		48.466	22.597	3145	UA
+malyi rakovets	Malyi Rakovets		48.262	23.208	3127	UA
+taywanak ilaya	Taywanak Ilaya		14.158	120.847	3093	PH
+el walamo	El Walamo		23.141	-106.246	3085	MX
+tennant creek	Tennant Creek		-19.650	134.191	3080	AU
+barton creek	Barton Creek		30.285	-97.869	3077	US
+brices creek	Brices Creek		35.056	-77.088	3073	US
+hickory creek	Hickory Creek		31.379	-95.321	3066	US
+nouvelle arcadie	Nouvelle-Arcadie		46.698	-65.361	3060	CA
+tillo	Tillo		37.949	42.012	3052	TR
+kien chrey	Kien Chrey		12.069	105.496	3030	KH
+sætre	Sætre		59.681	10.527	3009	NO
+tuikwerd	Tuikwerd		53.317	6.900	3005	NL
+arcadia	Arcadia		44.253	-91.502	2991	US
+kremze	Křemže		48.905	14.306	2989	CZ
+arcangues	Arcangues		43.437	-1.521	2947	FR
+buies creek	Buies Creek		35.413	-78.736	2942	US
+садки	Sadky	Садки	49.005	33.472	2939	UA
+ralja	Ralja		44.572	20.562	2933	RS
+lysets	Lysets		48.869	24.609	2926	UA
+johnson creek	Johnson Creek		43.076	-88.774	2913	US
+arcadia	Arcadia		32.549	-92.920	2861	US
+sale creek	Sale Creek		35.382	-85.109	2845	US
+cannes ecluse	Cannes-Écluse		48.363	2.987	2842	FR
+golßen	Golßen		51.972	13.601	2813	DE
+paloma creek south	Paloma Creek South		33.211	-96.936	2753	US
+palazuelos de eresma	Palazuelos de Eresma		40.931	-4.061	2751	ES
+siclong	Siclong		15.581	121.224	2700	PH
+thabo mbeki	Thabo Mbeki		-23.341	28.014	2700	ZA
+dixon lane meadow creek	Dixon Lane-Meadow Creek		37.386	-118.415	2645	US
+arcadia	Arcadia		34.958	-81.991	2634	US
+kremperheide	Kremperheide		53.887	9.478	2625	DE
+lunca muresului	Lunca Mureşului		46.433	23.900	2617	RO
+saint germain sur moine	Saint-Germain-sur-Moine		47.117	-1.122	2611	FR
+reed creek	Reed Creek		34.446	-82.925	2604	US
+sedibia	Sédibia		6.289	-6.750	2596	CI
+верх суетка	Verkh-Suyetka	Верх-Суетка	53.304	80.048	2580	RU
+priponesti	Priponeşti		46.083	27.433	2574	RO
+ဇဘကနတန	Zwe Bar Kone Tan	ဇွဲဘာကုန်းတန်း	16.532	96.358	2560	MM
+mouzon	Mouzon		49.607	5.076	2546	FR
+silver creek	Silver Creek		42.544	-79.167	2545	US
+kremidivka	Kremidivka		46.734	30.785	2533	UA
+sambo creek	Sambo Creek		15.817	-86.683	2532	HN
+pepperell	Pepperell		42.666	-71.588	2504	US
+paloma creek	Paloma Creek		33.225	-96.937	2501	US
+замасточча	Zamostochye	Замасточча	53.820	27.869	2500	BY
+sutter creek	Sutter Creek		38.393	-120.802	2488	US
+тумак	Tumak	Тумак	46.234	48.506	2488	RU
+nocaima	Nocaima		5.067	-74.384	2475	CO
+elm creek	Elm Creek		28.774	-100.492	2469	US
+जतग	Jutogh	जतोग	31.100	77.117	2467	IN
+fox creek	Fox Creek		54.400	-116.802	2457	CA
+krempe	Krempe		53.837	9.490	2441	DE
+sant arcangelo	Sant'Arcangelo		40.249	16.270	2432	IT
+roaring creek	Roaring Creek		17.259	-88.796	2430	BZ
+arc sur tille	Arc-sur-Tille		47.343	5.187	2412	FR
+plenee jugon	Plénée-Jugon		48.365	-2.400	2405	FR
+coal creek	Coal Creek		39.906	-105.377	2400	US
+mouzillon	Mouzillon		47.141	-1.284	2385	FR
+redfield	Redfield		44.876	-98.519	2379	US
+бешуи эли	Pyatikhatka	Бешу́й-Эли́	45.323	34.255	2375	UA
+antlers	Antlers		34.231	-95.620	2354	US
+decindeni	Decindeni		44.912	25.326	2342	RO
+broad creek	Broad Creek		34.721	-76.936	2334	US
+sediogo	Sédiogo		9.512	-5.476	2315	CI
+ξυνιαδα	Xiniás	Ξυνιάδα	39.042	22.314	2264	GR
+ξυνιας	Xiniás	Ξυνιάς	39.042	22.314	2264	GR
+sedilo	Sedilo		40.173	8.920	2207	IT
+avagou	Avagou		5.211	-4.326	2197	CI
+tillberga	Tillberga		59.683	16.617	2151	SE
+san pedro y san pablo ayutla	San Pedro y San Pablo Ayutla		17.027	-96.076	2134	MX
+mouzaki	Mouzáki		39.430	21.664	2127	GR
+rohrendorf bei krems	Rohrendorf bei Krems		48.419	15.658	2127	AT
+diekadiokro	Diékadiokro		6.496	-4.414	2122	CI
+maple creek	Maple Creek		49.906	-109.481	2121	CA
+драбове барятинське	Drabove-Bariatynske	Драбове-Барятинське	49.944	32.291	2114	UA
+millers creek	Millers Creek		36.189	-81.238	2112	US
+mbekro	Mbékro		6.897	-5.152	2106	CI
+stompetoren	Stompetoren		52.613	4.821	2090	NL
+arcanum	Arcanum		39.990	-84.553	2087	US
+varadia de mures	Vărădia de Mureş		46.017	22.150	2082	RO
+tigao	Tigao		9.209	126.176	2077	PH
+jones creek	Jones Creek		28.969	-95.455	2074	US
+prairie creek	Prairie Creek		36.342	-94.062	2066	US
+east pepperell	East Pepperell		42.665	-71.573	2059	US
+kremouye	Krémouyé		4.876	-6.721	2057	CI
+semblancay	Semblançay		47.500	0.583	2057	FR
+חספין	H̱ispin	חספין	32.845	35.793	2055	IL
+ban hatxao	Ban Hatxao		20.571	102.611	2045	LA
+gayndah	Gayndah		-25.625	151.611	2029	AU
+trail creek	Trail Creek		41.698	-86.859	2029	US
+rakocziujfalu	Rákócziújfalu		47.067	20.267	2012	HU
+ऑरवहल	Auroville	ऑरोव्हिल	12.005	79.809	2000	IN
+culp creek	Culp Creek		43.703	-122.848	2000	US
+tillmitsch	Tillmitsch		46.812	15.517	1989	AT
+arcade	Arcade		42.534	-78.423	1986	US
+kamieniec wrocławski	Kamieniec Wrocławski		51.072	17.182	1970	PL
+pukerua bay	Pukerua Bay		-41.033	174.900	1970	NZ
+tilly	Tilly		50.561	4.555	1965	BE
+дібрівка	Velykomykhaylivka	Дібрівка	47.967	36.471	1963	UA
+bear creek	Bear Creek		60.164	-149.395	1956	US
+avery creek	Avery Creek		35.463	-82.583	1950	US
+roberts creek	Roberts Creek		49.424	-123.648	1949	CA
+fritz creek	Fritz Creek		59.736	-151.295	1932	US
+plentywood	Plentywood		48.775	-104.562	1923	US
+avoine	Avoine		47.205	0.183	1886	FR
+yo creek	Yo Creek		18.091	-88.646	1885	BZ
+salas nocajski	Salaš Noćajski		44.947	19.586	1876	RS
+kematen an der krems	Kematen an der Krems		48.111	14.194	1875	AT
+kiendi ba	Kiendi-Ba		8.150	-2.917	1862	CI
+arcavacata	Arcavacata		39.358	16.208	1831	IT
+arcade	Arcade		34.078	-83.562	1799	US
+creech saint michael	Creech Saint Michael		51.023	-3.038	1795	GB
+ကပင	Kyan Pin	ကြံပင်	16.624	96.393	1766	MM
+haacht	Haacht		50.977	4.638	1763	BE
+دره شور	Darreh Shūr	درّه شور	28.296	54.381	1761	IR
+la murette	La Murette		45.379	5.542	1752	FR
+alum creek	Alum Creek		38.286	-81.811	1749	US
+halls creek	Halls Creek		-18.225	127.666	1734	AU
+campbells creek	Campbells Creek		-37.087	144.202	1722	AU
+la cuchilla extramuros de tesistan	La Cuchilla (Extramuros de Tesistán)		20.780	-103.462	1712	MX
+willow creek	Willow Creek		40.940	-123.631	1710	US
+eresing	Eresing		48.087	11.024	1709	DE
+mouzaki	Mouzaki		37.736	20.823	1702	GR
+дібрівськ	Dibrivsk	Дібрівськ	51.690	26.146	1680	UA
+arcadia	Arcadia		40.176	-86.022	1666	US
+daphu	Daphu		26.967	89.383	1666	BT
+ritzville	Ritzville		47.128	-118.380	1665	US
+nerpio	Nerpio		38.148	-2.302	1655	ES
+quail creek	Quail Creek		28.776	-97.082	1628	US
+la meilleraie tillay	La Meilleraie-Tillay		46.741	-0.846	1613	FR
+cebollati	Cebollatí		-33.267	-53.794	1609	UY
+kremenchug konstantinovskoye	Kremenchug-Konstantinovskoye		43.794	43.648	1603	RU
+rock creek	Rock Creek		45.757	-92.962	1600	US
+tillson	Tillson		41.829	-74.068	1586	US
+честерег	Čestereg	Честерег	45.564	20.532	1581	RS
+καρελλας	Karellás	Καρελλάς	37.934	23.865	1579	GR
+بیهود	Bīhūd	بیهود	33.775	58.860	1577	IR
+arcabuco	Arcabuco		5.755	-73.437	1564	CO
+labarque creek	LaBarque Creek		38.417	-90.680	1558	US
+tilloy les mofflaines	Tilloy-lès-Mofflaines		50.275	2.815	1556	FR
+кванхи	Kenkhi	Кванхи	42.640	45.949	1552	RU
+zadverice rakova	Zádveřice-Raková		49.216	17.805	1546	CZ
+кисач	Kisač	Кисач	45.354	19.730	1545	RS
+redfield	Redfield		34.445	-92.183	1541	US
+elk creek	Elk Creek		38.100	-85.371	1539	US
+werris creek	Werris Creek		-31.349	150.649	1530	AU
+masłow	Masłów		50.901	20.723	1528	PL
+plum creek	Plum Creek		37.130	-80.501	1524	US
+grljevac	Grljevac		43.487	16.551	1523	HR
+kiendi	Kièndi		8.169	-2.776	1511	CI
+mureck	Mureck		46.708	15.775	1501	AT
+kormezhka	Kormëzhka		51.901	48.016	1500	RU
+rotherfield peppard	Rotherfield Peppard		51.531	-0.978	1500	GB
+tuplice	Tuplice		51.676	14.829	1500	PL
+toquerville	Toquerville		37.253	-113.285	1493	US
+saint ouen du tilleul	Saint-Ouen-du-Tilleul		49.297	0.948	1487	FR
+marcilly sur tille	Marcilly-sur-Tille		47.517	5.130	1480	FR
+saint crespin sur moine	Saint-Crespin-sur-Moine		47.100	-1.187	1474	FR
+قوروق	Qūrūq	قوروق	38.464	44.930	1471	IR
+mouzouras	Mouzourás		35.539	24.156	1462	GR
+saint antoine de tilly	Saint-Antoine-de-Tilly		46.663	-71.573	1462	CA
+kremmling	Kremmling		40.059	-106.389	1457	US
+rock creek	Rock Creek		33.477	-87.080	1456	US
+kormista	Kormísta		40.980	24.056	1450	GR
+lunca priporului	Lunca Priporului		45.439	26.309	1443	RO
+lad	Lād		22.843	82.491	1440	IN
+بندپی	Bandpey	بندپی	36.609	51.585	1436	IR
+eslettes	Eslettes		49.548	1.055	1431	FR
+zerniki wrocławskie	Żerniki Wrocławskie		51.033	17.057	1427	PL
+arcani	Arcani		45.083	23.133	1424	RO
+berry creek	Berry Creek		39.645	-121.403	1424	US
+smythes creek	Smythes Creek		-37.600	143.783	1423	AU
+wartberg an der krems	Wartberg an der Krems		47.989	14.119	1405	AT
+satmarel	Sătmărel		47.735	22.795	1403	RO
+shoal creek	Shoal Creek		33.431	-86.611	1400	US
+נוה ימין	Neve Yamin	נוה ימין	32.172	34.940	1377	IL
+נווה ימין	Neve Yamin	נווה ימין	32.172	34.940	1377	IL
+kormovoye	Kormovoye		45.500	33.612	1360	UA
+tillieres	Tillières		47.144	-1.163	1343	FR
+valenii de mures	Vălenii de Mureș		46.893	24.798	1341	RO
+eresos	Eresós		39.170	25.934	1337	GR
+wolf creek	Wolf Creek		41.333	-111.827	1336	US
+black creek	Black Creek		44.477	-88.451	1322	US
+kienberg	Kienberg		48.035	12.463	1320	DE
+fall creek	Fall Creek		44.764	-91.277	1315	US
+jerte	Jerte		40.223	-5.750	1312	ES
+tilly sur seulles	Tilly-sur-Seulles		49.176	-0.626	1311	FR
+mouzeil	Mouzeil		47.448	-1.348	1306	FR
+long creek	Long Creek		39.812	-88.848	1302	US
+sedia	Sédia		7.741	-3.067	1296	CI
+микулино	Mikulino	Микулино	56.452	35.607	1292	RU
+bent creek	Bent Creek		35.509	-82.608	1287	US
+גבעת חיים איחוד	Giv‘at H̱ayyim Iẖud	גבעת חיים (איחוד)	32.400	34.933	1283	IL
+концово	Kontsovo	Концово	48.571	22.248	1278	UA
+چشمیدر	Cheshmīdar	چشمیدر	35.166	46.537	1273	IR
+saint sulpice les feuilles	Saint-Sulpice-les-Feuilles		46.318	1.368	1262	FR
+tillieres sur avre	Tillières-sur-Avre		48.756	1.054	1252	FR
+rohr im kremstal	Rohr im Kremstal		48.069	14.193	1251	AT
+diekabo	Diékabo		6.508	-4.521	1245	CI
+hope creek	Hope Creek		17.003	-88.313	1244	BZ
+old leake	Old Leake		53.031	0.099	1242	GB
+san pedro tesistan	San Pedro Tesistán		20.228	-103.414	1242	MX
+colonia plenitud	Colonia Plenitud		23.233	-103.075	1233	MX
+kremenchuky	Kremenchuky		49.807	26.977	1233	UA
+sedini	Sedini		40.853	8.817	1231	IT
+зыбины	Zybiny	Зыбины	45.237	34.650	1220	UA
+sembach	Sembach		49.512	7.867	1199	DE
+battle creek	Battle Creek		41.999	-97.598	1193	US
+apple creek	Apple Creek		40.752	-81.839	1184	US
+siclau	Șiclău		46.491	21.368	1177	RO
+saint martin sous mouzeuil	Saint-Martin sous Mouzeuil		46.460	-0.988	1175	FR
+драбиновка	Drabynivka	Драбиновка	49.269	34.604	1174	UA
+драбинівка	Drabynivka	Драбинівка	49.269	34.604	1174	UA
+rakow	Raków		50.674	21.045	1174	PL
+cove creek	Cove Creek		35.606	-83.011	1171	US
+انگهران	Gūharān	انگهران	26.595	57.897	1170	IR
+انگهرن	Gūharān	اَنگَهرَن	26.595	57.897	1170	IR
+inzersdorf im kremstal	Inzersdorf im Kremstal		47.928	14.081	1166	AT
+cripple creek	Cripple Creek		38.747	-105.178	1155	US
+rakosh	Rakosh		48.043	23.377	1147	UA
+oyster creek	Oyster Creek		29.003	-95.332	1132	US
+дібрівка	Dubrivka	Дібрівка	48.303	23.087	1131	UA
+creek	Creek		19.744	-79.766	1125	KY
+ross creek	Ross Creek		-37.650	143.750	1125	AU
+la feuillie	La Feuillie		49.464	1.515	1124	FR
+yvignac la tour	Yvignac-la-Tour		48.350	-2.183	1124	FR
+roddi	Roddi		44.680	7.975	1121	IT
+cislita prut	Cîşliţa-Prut		45.539	28.171	1104	MD
+virle piemonte	Virle Piemonte		44.864	7.570	1099	IT
+castello tesino	Castello Tesino		46.063	11.632	1097	IT
+kremenivka	Kremenivka		47.334	37.479	1092	UA
+aloukro diekro	Aloukro Diékro		7.347	-5.258	1091	CI
+gilbert creek	Gilbert Creek		37.576	-81.895	1090	US
+rakov potok	Rakov Potok		45.738	15.797	1089	HR
+indian creek	Indian Creek		17.752	-88.719	1080	BZ
+bistra muresului	Bistra Mureșului		46.961	24.906	1079	RO
+heritage creek	Heritage Creek		38.124	-85.720	1076	US
+town creek	Town Creek		34.681	-87.406	1065	US
+cache creek	Cache Creek		50.810	-121.325	1061	CA
+خنغه	Khāneqāh	خَنِغَه	37.625	45.822	1060	IR
+upper bear creek	Upper Bear Creek		39.624	-105.418	1059	US
+kangkar sedili kecil	Kangkar Sedili Kecil		1.750	104.150	1058	MY
+hoopers creek	Hoopers Creek		35.439	-82.467	1056	US
+бөке	Boko	Бөке	49.056	81.637	1052	KZ
+bear creek	Bear Creek		34.275	-87.701	1047	US
+stony creek mills	Stony Creek Mills		40.346	-75.870	1045	US
+tille	Tillé		49.464	2.110	1041	FR
+la plena	La Plena		18.047	-66.205	1036	PR
+kampung batu sembilan luar	Kampung Batu Sembilan Luar		4.349	103.394	1028	MY
+french creek	French Creek		49.341	-124.355	1024	CA
+falls creek	Falls Creek		41.145	-78.804	1019	US
+пии	Piyi	Пии	49.875	31.126	1019	UA
+limestone creek	Limestone Creek		26.943	-80.141	1014	US
+pie creek	Pie Creek		-26.230	152.608	1008	AU
+orsomarso	Orsomarso		39.799	15.907	931	IT
+ritzing	Ritzing		47.613	16.495	914	AT
+sant orsola terme	Sant'Orsola Terme		46.109	11.302	906	IT
+wala	Wala		-19.712	163.647	890	NC
+бешуи иляк	Stakhanovka	Бешу́й-Иля́к	45.371	33.949	857	UA
+ataquines	Ataquines		41.182	-4.803	808	ES
+dove creek	Dove Creek		37.766	-108.906	697	US
+hvalba	Hvalba		61.602	-6.961	673	FO
+murello	Murello		44.752	7.601	672	IT
+rive d arcano	Rive d'Arcano		46.127	13.032	638	IT
+tesimo	Tesimo		46.565	11.169	628	IT
+erl	Erl		47.683	12.183	593	AT
+βουλγαρελι	Voulgaréli	Βουλγαρέλι	39.372	21.183	590	GR
+mure	Mure		45.734	11.611	564	IT
+pieve tesino	Pieve Tesino		46.068	11.611	538	IT
+taceno	Taceno		46.023	9.364	508	IT
+krempna	Krempna		49.511	21.500	500	PL
+zadzim	Zadzim		51.777	18.849	500	PL
+creede	Creede		37.849	-106.926	405	US
+santiago tillo	Santiago Tillo		17.461	-97.320	388	MX
+nocara	Nocara		40.099	16.482	348	IT
+cinte tesino	Cinte Tesino		46.057	11.614	332	IT
+sant arcangelo trimonte	Sant'Arcangelo Trimonte		41.169	14.939	319	IT
+sant orsola	Sant'Orsola		46.109	11.302	294	IT
+hontanares de eresma	Hontanares de Eresma		40.983	-4.204	288	ES
+inio	Iniö		60.400	21.400	279	FI
+rakovica	Rakovica		44.993	15.650	247	HR
+rakovec	Rakovec		45.932	16.315	226	HR
+scontrone	Scontrone		41.747	14.039	212	IT
+yanguas de eresma	Yanguas de Eresma		41.072	-4.239	202	ES
+cisla	Cisla		40.967	-5.014	173	ES
+roddino	Roddino		44.574	8.019	146	IT
+murero	Murero		41.160	-1.483	139	ES
+roda de eresma	Roda de Eresma		41.029	-4.181	128	ES
+plenas	Plenas		41.112	-0.964	127	ES
+torre de arcas	Torre de Arcas		40.751	-0.069	96	ES
+sediles	Sediles		41.346	-1.532	88	ES
+torre de las arcas	Torre de las Arcas		40.842	-0.718	37	ES

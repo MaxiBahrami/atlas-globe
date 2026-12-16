@@ -1,0 +1,664 @@
+ATWN-SMALL	1	140
+sakran	Sakran		25.064	66.958	23457	PK
+cheung sha wan	Cheung Sha Wan		22.334	114.156	14966	HK
+mairang	Mairang		25.562	91.636	14363	IN
+双路	Shuanglu	双路	29.864	107.775	14275	CN
+bennane bodheur	Bennane Bodheur		35.675	10.836	14258	TN
+amarwara	Amarwāra		22.298	79.169	14141	IN
+kailahun	Kailahun		8.279	-10.573	14085	SL
+villefranche de rouergue	Villefranche-de-Rouergue		44.352	2.037	14030	FR
+mcfarland	McFarland		35.678	-119.229	13985	US
+οικισμος παπαγου	Papágou	Οικισμός Παπάγου	37.986	23.793	13962	GR
+棚倉	Tanagura	棚倉	37.030	140.383	13827	JP
+varzea da roca	Várzea da Roça		-11.607	-40.137	13800	BR
+红磡	Hung Hom	红磡	22.307	114.185	13762	HK
+صيادة	Seïada	صيادة	35.669	10.892	13711	TN
+pama	Pama		11.250	0.708	13579	BF
+qobustan	Qobustan		40.082	49.412	13398	AZ
+varzea nova	Várzea Nova		-11.256	-40.947	13377	BR
+yeghvard	Yeghvard		40.323	44.484	13238	AM
+kaniyarakod kizhakumuri	Kaniyārakōd-Kizhakumuri		10.744	76.434	13236	IN
+nioaque	Nioaque		-21.135	-55.830	13220	BR
+rethabiseng	Rethabiseng		-25.723	28.717	13136	ZA
+dadra	Dadra		20.325	72.966	13039	IN
+kanina khas	Kanīna Khās		28.331	76.311	12989	IN
+menzel hayet	Menzel Hayet		35.542	10.574	12952	TN
+saruhanlı	Saruhanlı		38.735	27.568	12947	TR
+михаилов	Mikhaylov	Михайлов	54.232	39.029	12907	RU
+tierra amarilla	Tierra Amarilla		-27.466	-70.263	12898	CL
+ouattaradougou	Ouattaradougou		6.592	-7.196	12880	CI
+sakri	Sakrī		22.105	82.082	12861	IN
+蒲原町	Kanbara	蒲原町	35.117	138.607	12777	JP
+varzaneh	Varzaneh		33.542	50.501	12714	IR
+ponnamaravati	Ponnamarāvati		10.280	78.536	12676	IN
+oxie	Oxie		55.540	13.096	12665	SE
+գեղամաբակ	Vardenis	Գեղամաբակ	40.183	45.732	12651	AM
+caburan	Caburan		5.918	125.641	12618	PH
+звянігава	Zvenigovo	Звянігава	55.975	48.018	12484	RU
+siat	Siāt		25.888	73.738	12472	IN
+bomminayakkanpatti	Bommināyakkanpatti		11.682	78.055	12448	IN
+soledad de doblado	Soledad de Doblado		19.046	-96.421	12398	MX
+turtle rock	Turtle Rock		33.643	-117.810	12288	US
+ponnampatti	Ponnampatti		10.367	78.396	12167	IN
+မငကန	Min Kone	မင်းကုန်း	17.352	96.210	12127	MM
+котельва	Kotelva	Котельва	50.068	34.747	12122	UA
+kaniyur	Kaniyūr		11.093	77.156	12011	IN
+digora	Digora		43.157	44.156	11999	RU
+kailua kona	Kailua-Kona		19.640	-155.999	11975	US
+муминобод	Mŭ’minobod	Мӯминобод	38.107	70.032	11955	TJ
+михаиловка	Mykhaylivka	Михайловка	47.269	35.222	11949	UA
+михаилівка	Mykhaylivka	Михайлівка	47.269	35.222	11949	UA
+bennsville	Bennsville		38.609	-77.012	11923	US
+amarpur	Amarpur		23.526	91.659	11906	IN
+dom basilio	Dom Basílio		-13.760	-41.771	11884	BR
+kani	Kani		8.478	-6.605	11547	CI
+михаиловскии	Mikhaylovskoye	Михайловский	51.822	79.721	11467	RU
+михаиловское	Mikhaylovskoye	Михайловское	51.822	79.721	11467	RU
+pamandzi	Pamandzi		-12.797	45.279	11442	YT
+pogar	Pogar		52.553	33.260	11242	RU
+海晏县	Sanjiaocheng	海晏县	36.891	101.000	11196	CN
+tupac amaru	Tupac Amaru		-13.711	-76.150	11159	PE
+santo amaro das brotas	Santo Amaro das Brotas		-10.789	-37.054	11092	BR
+ဢငတ ဝင	Indaw	ဢၢင်းတေႃႇ၊ ဝဵင်း	24.221	96.142	10706	MM
+o grove	O Grove		42.494	-8.865	10700	ES
+limulunga	Limulunga		-15.097	23.138	10684	ZM
+jiachuan	Jiachuan		34.702	105.930	10587	CN
+deville les rouen	Déville-lès-Rouen		49.469	1.052	10548	FR
+plan les ouates	Plan-les-Ouates		46.168	6.117	10540	CH
+kotur	Kotūr		17.148	78.287	10519	IN
+soledar	Soledar		48.692	38.071	10490	UA
+михаиловское	Mikhaylovskoye	Михайловское	43.100	44.632	10479	RU
+fervedouro	Fervedouro		-20.726	-42.279	10445	BR
+эха борзе	Assinovskaya	Эха-Борзе	43.242	45.182	10270	RU
+benning road	Benning Road		38.890	-76.938	10269	US
+михаиловск	Mikhaylovsk	Михайловск	56.436	59.120	10209	RU
+el ouatia	El Ouatia		28.496	-11.333	10149	MA
+হমপ	Hampi	হাম্পি	15.335	76.460	10000	IN
+હમપ	Hampi	હમ્પી	15.335	76.460	10000	IN
+ஹமப	Hampi	ஹம்பி	15.335	76.460	10000	IN
+πολυγυρος	Polýgyros	Πολύγυρος	40.377	23.441	10000	GR
+嘉陵镇	Jialing	嘉陵镇	33.699	106.196	9957	CN
+mirdad muafi	Mirdad Muafi		30.677	72.929	9933	PK
+sarupathar	Sarupathar		26.193	93.864	9931	IN
+varzedo	Varzedo		-12.972	-39.394	9913	BR
+михаиловская	Sernovodsk	Михайловская	43.313	45.160	9882	RU
+begampur	Begampur		22.731	88.258	9831	IN
+sarupathar	Sarupathar		26.206	96.810	9827	IN
+patha deosar	Patha Deōsar		33.634	75.072	9765	IN
+hayes	Hayes		17.876	-77.237	9701	JM
+дно	Dno	Дно	57.829	29.969	9607	RU
+kaniyambadi	Kaniyambādi		12.812	79.134	9597	IN
+sarushi	Sarushi		33.217	130.167	9566	JP
+нижняя поима	Nizhnyaya Poyma	Нижняя Пойма	56.164	97.207	9560	RU
+ніжняя поима	Nizhnyaya Poyma	Ніжняя Пойма	56.164	97.207	9560	RU
+жешарт	Zheshart	Жешарт	62.073	49.573	9534	RU
+蒲莲乡	Pulian	蒲莲乡	31.301	109.560	9443	CN
+kailasagiri	Kailasagiri		12.836	78.712	9421	IN
+михаиловка	Mikhaylovka	Михайловка	43.934	132.009	9300	RU
+bennington	Bennington		42.878	-73.197	9074	US
+英巴格	Yengibag	英巴格	36.966	81.678	9070	CN
+benning	Benning		38.895	-76.949	8978	US
+digoin	Digoin		46.481	3.979	8941	FR
+князе волконское	Knyaze-Volkonskoye	Князе-Волконское	48.465	135.455	8936	RU
+rebrikha	Rebrikha		53.079	82.339	8858	RU
+sarupathar bengali	Sarupathar Bengali		27.341	95.314	8752	IN
+bennettsville	Bennettsville		34.617	-79.685	8605	US
+nuwerus nc	Nuwerus NC		-28.474	21.270	8531	ZA
+rethel	Rethel		49.510	4.367	8505	FR
+amarkantak	Amarkantak		22.675	81.759	8416	IN
+inyati	Inyati		-19.676	28.847	8402	ZW
+mirpur sakro	Mirpur Sakro		24.547	67.628	8371	PK
+luquillo	Luquillo		18.372	-65.717	8326	PR
+雪宝山镇	Baiquan	雪宝山镇	31.594	108.783	8229	CN
+mcfarland	McFarland		43.013	-89.290	8209	US
+san basilio	San Basilio		15.033	120.584	8125	PH
+varzea do poco	Várzea do Poço		-11.529	-40.320	8101	BR
+слов яносербськ	Slov`yanoserbsk	Слов'яносербськ	48.698	38.981	8065	UA
+михаиловская	Mikhaylovskaya	Михайловская	44.995	40.596	8050	RU
+کیا کلا	Kīā Kolā	کیا کلا	36.686	51.314	8040	IR
+کیا کلا	Kīā Kolā	کیا کلا	36.580	52.813	8040	IR
+byakabanda	Byakabanda		-0.743	31.406	7608	UG
+amara	Amara		44.617	27.317	7557	RO
+sarukhan	Sarukhan		40.292	45.131	7475	AM
+михаиловка	Mikhaylovka	Михайловка	52.959	103.285	7410	RU
+basiglio	Basiglio		45.359	9.159	7390	IT
+kanisail pt i	Kanisail Pt I		24.855	92.370	7358	IN
+amargarh	Amargarh		30.462	76.014	7339	IN
+siaton	Siaton		9.065	123.034	7328	PH
+yeghegnadzor	Yeghegnadzor		39.764	45.333	7300	AM
+lee on the solent	Lee-on-the-Solent		50.802	-1.202	7224	GB
+мал даниловка	Mala Danylivka	Мал.Даниловка	50.062	36.168	7211	UA
+мала данилівка	Mala Danylivka	Мала Данилівка	50.062	36.168	7211	UA
+малая даниловка	Mala Danylivka	Малая Даниловка	50.062	36.168	7211	UA
+mairabari town	Mairabari Town		26.454	92.423	7177	IN
+πολυκαστρο	Polýkastro	Πολύκαστρο	40.994	22.569	7064	GR
+πολυκαστρον	Polýkastro	Πολύκαστρον	40.994	22.569	7064	GR
+luque	Luque		-31.648	-63.345	7034	AR
+sao jose dos basilios	São José dos Basílios		-5.051	-44.584	6957	BR
+yehualtepec	Yehualtepec		18.795	-97.662	6903	MX
+cabugao	Cabugao		17.793	120.458	6874	PH
+solesino	Solesino		45.179	11.746	6794	IT
+amarante	Amarante		41.273	-8.082	6782	PT
+turt	Turţ		47.983	23.217	6693	RO
+cerano	Cerano		20.108	-101.387	6530	MX
+cerano	Cerano		45.409	8.784	6499	IT
+тополовград	Topolovgrad	Тополовград	42.083	26.333	6464	BG
+carry le rouet	Carry-le-Rouet		43.331	5.152	6434	FR
+onagawa cho	Onagawa Chō		38.447	141.448	6430	JP
+котел	Kotel	Котел	42.883	26.450	6421	BG
+soleuvre	Soleuvre		49.521	5.938	6420	LU
+麻布十番	Azabu-jūban	麻布十番	35.656	139.735	6394	JP
+le soler	Le Soler		42.682	2.793	6377	FR
+basiawan	Basiawan		6.534	125.487	6351	PH
+narborough	Narborough		52.578	-1.210	6321	GB
+saint quentin fallavier	Saint-Quentin-Fallavier		45.643	5.113	6302	FR
+saruhashi	Saruhashi		35.617	138.983	6229	JP
+senador amaral	Senador Amaral		-22.587	-46.177	6206	BR
+ponnampet	Ponnampet		12.145	75.945	6117	IN
+المزرعة القبلية	Az Zaytūnīyah	المزرعة القبلية	31.954	35.162	6107	PS
+amarynthos	Amárynthos		38.393	23.885	6085	GR
+火草坝	Pengdong	火草坝	29.386	108.823	6066	CN
+羊沙	Yangsha	羊沙	34.832	103.668	6042	CN
+oya	Oya		2.867	111.883	6027	MY
+bennetts end	Bennetts End		51.743	-0.449	6000	GB
+даниловка	Danilovka	Даниловка	50.358	44.115	5956	RU
+sarugamori	Sarugamori		41.291	141.396	5955	JP
+amardad	Amardad		21.697	69.721	5872	IN
+amarastii de jos	Amărăştii de Jos		43.950	24.167	5870	RO
+wem	Wem		52.858	-2.718	5870	GB
+arsodiya	Arsodiya		23.249	72.521	5859	IN
+albestii pamanteni	Albeştii Pământeni		45.207	24.668	5815	RO
+чесма	Chesma	Чесма	53.809	60.649	5789	RU
+gavmishabad	Gāvmīshābād		32.014	48.848	5722	IR
+odia	Odia		9.374	-6.169	5614	CI
+soledade de minas	Soledade de Minas		-22.060	-45.045	5613	BR
+siatista	Siátista		40.262	21.544	5612	GR
+castrocaro terme e terra del sole	Castrocaro Terme e Terra del Sole		44.187	11.961	5555	IT
+pedro amaro	Pedro Amaro		18.596	-99.173	5551	MX
+ostseebad binz	Ostseebad Binz		54.400	13.611	5531	DE
+fratesti	Frăteşti		43.967	25.967	5527	RO
+fratautii noi	Frătăuţii Noi		47.943	25.845	5512	RO
+benningen am neckar	Benningen am Neckar		48.947	9.242	5481	DE
+tintafor	Tintafor		8.627	-13.215	5460	SL
+bennebroek	Bennebroek		52.321	4.599	5410	NL
+паселак ерафеи паулавіч	Yerofey Pavlovich	Пасёлак Ерафей Паўлавіч	53.961	121.958	5409	RU
+kanita	Kanita		41.042	140.644	5401	JP
+бея	Beya	Бея	53.050	90.922	5338	RU
+amaral ferrador	Amaral Ferrador		-30.878	-52.258	5310	BR
+voat angk khang cheung	Voat Angk Khang Cheung		10.743	104.518	5306	KH
+велика михаилівка	Velyka Mykhaylivka	Велика Михайлівка	47.078	29.853	5303	UA
+великая михаиловка	Velyka Mykhaylivka	Великая Михайловка	47.078	29.853	5303	UA
+turtle creek	Turtle Creek		40.406	-79.825	5272	US
+βρονταδος	Vrontádos	Βροντάδος	38.409	26.129	5270	GR
+bennett springs	Bennett Springs		-31.859	115.945	5246	AU
+varzea	Várzea		-6.348	-35.376	5233	BR
+sdach kong khang cheung	Sdach Kong Khang Cheung		10.606	104.553	5228	KH
+хутир михајливски	Khutir-Mykhaylivskyi	Хутир-Михајливски	52.048	33.945	5220	UA
+хутор михаиловскии	Khutir-Mykhaylivskyi	Хутор-Михайловский	52.048	33.945	5220	UA
+хутір михаилівськии	Khutir-Mykhaylivskyi	Хутір-Михайлівський	52.048	33.945	5220	UA
+amaragui	Amaragui		5.813	-6.716	5178	CI
+乾丰镇	Ganfeng	乾丰镇	29.417	107.007	5174	CN
+антипино	Antipino	Антипино	57.107	65.758	5147	RU
+cerasu	Ceraşu		45.317	26.033	5105	RO
+soleto	Soleto		40.188	18.206	5098	IT
+varzea branca	Várzea Branca		-9.239	-42.964	5055	BR
+turtas	Turtas		58.939	69.134	5050	RU
+gloggnitz	Gloggnitz		47.675	15.939	5044	AT
+acorizal	Acorizal		-15.205	-56.366	4990	BR
+djiroutou	Djiroutou		5.368	-7.284	4977	CI
+solesmes	Solesmes		50.185	3.498	4963	FR
+basiliano	Basiliano		46.014	13.070	4894	IT
+kani keli	Kani-Kéli		-12.954	45.103	4854	YT
+михановичи	Michanovichi	Михановичи	53.739	27.693	4800	BY
+begard	Bégard		48.628	-3.302	4779	FR
+sakre	Sakré		5.682	-7.392	4743	CI
+δαρατσος	Darátsos	Δαράτσος	35.500	23.975	4732	GR
+soledad	Soledad		15.428	120.984	4728	PH
+imperial	Imperial		38.370	-90.378	4709	US
+ادري	Idrī	أدري	27.447	13.052	4696	LY
+bega	Bega		-36.674	149.842	4683	AU
+厚坪乡	Houping	厚坪乡	31.740	108.937	4645	CN
+rebrisoara	Rebrişoara		47.283	24.450	4637	RO
+fratautii vechi	Frătăuţii Vechi		47.900	25.883	4635	RO
+գեղաշեն	Geghashen	Գեղաշեն	40.228	44.725	4634	AM
+djiro gnepahio	Djiro-Gnépahio		4.847	-6.627	4618	CI
+mapulaneng view	Mapulaneng View		-24.850	31.071	4600	ZA
+উজলপর	Ujalpur	উজলপুর	23.806	88.624	4548	BD
+yuhe	Yuhe		32.999	105.486	4539	CN
+varzea grande	Várzea Grande		-6.545	-42.246	4515	BR
+tintesti	Ţinteşti		45.067	26.867	4475	RO
+ogrodzieniec	Ogrodzieniec		50.452	19.520	4467	PL
+топоровцы	Toporivtsi	Топоровцы	48.386	26.091	4425	UA
+топорівці	Toporivtsi	Топорівці	48.386	26.091	4425	UA
+iclod	Iclod		46.983	23.800	4351	RO
+михаиловка	Mikhaylovka	Михайловка	54.805	55.892	4344	RU
+frata	Frata		46.700	24.050	4323	RO
+mapulaca	Mapulaca		14.033	-88.617	4314	HN
+narberth	Narberth		40.008	-75.260	4309	US
+saru dornei	Şaru Dornei		47.283	25.350	4301	RO
+mairana	Mairana		-18.120	-63.961	4298	BO
+бескарагаи	Besqaraghay	Бескарагай	50.887	79.482	4268	KZ
+cabugao	Cabugao		10.810	122.545	4267	PH
+euharlee	Euharlee		34.145	-84.933	4261	US
+cerat	Cerăt		44.067	23.667	4226	RO
+ouatigbeu	Ouatigbeu		6.668	-6.898	4213	CI
+دریان	Daryān	دریان	38.216	45.628	4138	IR
+тополево	Topolevo	Тополево	48.507	135.176	4117	RU
+novo acordo	Novo Acordo		-9.963	-47.677	4102	BR
+tapfheim	Tapfheim		48.673	10.684	4077	DE
+villa basilio nievas	Villa Basilio Nievas		-31.550	-68.733	4038	AR
+soledad atzompa	Soledad Atzompa		18.726	-97.184	3964	MX
+san fratello	San Fratello		38.016	14.598	3942	IT
+limulan	Limulan		6.585	124.062	3933	PH
+occhieppo inferiore	Occhieppo Inferiore		45.550	8.021	3893	IT
+amarastii de sus	Amărăştii de Sus		43.983	24.150	3879	RO
+kanianka	Kanianka		48.816	18.585	3878	SK
+old basing	Old Basing		51.267	-1.033	3876	GB
+tintina	Tintina		-27.027	-62.706	3868	AR
+rio quente	Rio Quente		-17.774	-48.773	3864	BR
+solesti	Soleşti		46.767	27.783	3862	RO
+cabul an	Cabul-an		10.157	124.044	3850	PH
+ceranesi	Ceranesi		44.506	8.893	3762	IT
+sarutaia	Sarutaiá		-23.273	-49.480	3704	BR
+kailua town	Kailua Town		21.393	-157.735	3664	US
+basiano	Basiano		45.582	9.463	3639	IT
+dak cheung	Dak Cheung		15.467	107.267	3625	LA
+rebricea	Rebricea		46.867	27.550	3605	RO
+даниловка	Danylivka	Даниловка	50.251	30.220	3600	UA
+данилівка	Danylivka	Данилівка	50.251	30.220	3600	UA
+tintigny	Tintigny		49.683	5.513	3538	BE
+antonio amaro	Antonio Amaro		24.277	-104.017	3526	MX
+старыи кулчук	Rodnikovo	Старый Кулчу́к	45.043	33.954	3492	UA
+tinta	Tinta		-14.145	-71.407	3466	PE
+rosia de amaradia	Roşia de Amaradia		45.050	23.750	3463	RO
+conselheiro mairinck	Conselheiro Mairinck		-23.630	-50.169	3461	BR
+gol soleymanabad	Gol Soleymānābād		36.950	46.253	3436	IR
+գեղանիստ	Geghanist	Գեղանիստ	40.146	44.430	3419	AM
+pogana	Pogana		46.317	27.567	3378	RO
+կըզըլկոչ	Ashotsk	Կըզըլկոչ	41.038	43.858	3325	AM
+михаиловка	Mykhaylivka	Михайловка	45.113	33.611	3325	UA
+михаилівка	Mykhaylivka	Михайлівка	45.113	33.611	3325	UA
+sarubera	Sāruberā		23.818	85.996	3310	IN
+kaniasso	Kaniasso		9.815	-7.513	3299	CI
+amaralina	Amaralina		-13.926	-49.297	3268	BR
+luque	Luque		37.558	-4.280	3253	ES
+quenast	Quenast		50.670	4.157	3226	BE
+fratte	Fratte		45.583	11.900	3221	IT
+cheung sha wan estate	Cheung Sha Wan Estate		22.335	114.156	3209	HK
+ouate	Ouaté		7.634	-3.372	3185	CI
+ام ادريكة	Oum Dreyga	أم ادريكة‎	24.101	-13.296	3146	EH
+поим	Poim	Поим	53.026	43.187	3138	RU
+sarulesti	Săruleşti		44.417	26.650	3134	RO
+красная поима	Krasnaya Poyma	Красная Пойма	55.001	39.080	3113	RU
+kefenrod	Kefenrod		50.345	9.211	3101	DE
+la soledad salinas	La Soledad Salinas		16.662	-96.000	3076	MX
+pamatacuaro	Pamatácuaro		19.692	-102.345	3064	MX
+cabungan	Cabungan		16.340	119.995	3059	PH
+赤坂中野	Akasaka-nakano	赤坂中野	37.047	140.502	3049	JP
+tintea	Țintea		45.034	25.905	3042	RO
+rebra	Rebra		47.317	24.500	3028	RO
+антиповка	Antipovka	Антиповка	49.830	45.312	3021	RU
+pamafrique	Pamafrique		5.317	-3.800	3019	CI
+михаиловка	Mikhaylovka	Михайловка	52.232	35.377	3012	RU
+laoguie	Laoguié		5.977	-4.168	3004	CI
+котелеве	Koteleve	Котелеве	48.283	26.358	2991	UA
+котелево	Koteleve	Котелево	48.283	26.358	2991	UA
+saint quentin la poterie	Saint-Quentin-la-Poterie		44.045	4.441	2986	FR
+kaniow	Kaniów		49.943	19.051	2978	PL
+imper	Imper		46.217	26.100	2936	RO
+la flotte	La Flotte		46.186	-1.327	2933	FR
+dar haj ahmed ben ameur	Dar Haj Ahmed Ben Ameur		35.666	9.967	2921	TN
+glain	Glain		50.648	5.544	2905	BE
+la florida	La Florida		1.299	-77.406	2882	CO
+san basilio	San Basilio		-33.498	-64.315	2882	AR
+tinteniac	Tinténiac		48.329	-1.835	2877	FR
+գեղակերտ	Geghakert	Գեղակերտ	40.185	44.245	2868	AM
+stiubieni	Ştiubieni		47.967	26.783	2853	RO
+basiad	Basiad		14.156	122.337	2849	PH
+pamatawan	Pamatawan		14.928	120.214	2849	PH
+cabulay	Cabulay		16.746	121.498	2829	PH
+mapulo	Mapulo		13.732	121.184	2828	PH
+st georges basin	St. Georges Basin		-35.090	150.598	2814	AU
+михаило коцюбинське	Mykhailo-Kotsiubynske	Михайло-Коцюбинське	51.451	31.078	2797	UA
+basista	Basista		15.852	120.398	2781	PH
+pamantingan	Pamantingan		6.714	124.381	2776	PH
+тополчани	Topolčani	Тополчани	41.228	21.431	2773	MK
+poggio imperiale	Poggio Imperiale		41.825	15.367	2750	IT
+amaru	Amaru		44.933	26.583	2749	RO
+poukoube	Poukoubé		8.403	-2.690	2733	CI
+сечањ	Sečanj	Сечањ	45.367	20.772	2718	RS
+cabucgayan	Cabucgayan		11.472	124.575	2700	PH
+strøby egede	Strøby Egede		55.414	12.245	2700	DK
+mapulot	Mapulot		14.033	122.540	2668	PH
+varzea	Várzea		-6.772	-36.992	2668	BR
+basicao coastal	Basicao Coastal		13.046	123.404	2662	PH
+binzen	Binzen		47.633	7.617	2661	DE
+kłecko	Kłecko		52.632	17.431	2648	PL
+cabugao	Cabugao		13.596	124.280	2642	PH
+amaravati	Amaravati		14.516	75.819	2628	IN
+тополово	Topolovo	Тополово	41.900	25.000	2600	BG
+михаиловка	Mykhaylivka	Михайловка	45.950	29.697	2577	UA
+михаилівка	Mykhaylivka	Михайлівка	45.950	29.697	2577	UA
+gavmishabad e sharqi	Gāvmīshābād-e Sharqī		32.365	48.371	2569	IR
+cerans foulletourte	Cérans-Foulletourte		47.827	0.075	2561	FR
+mairipotaba	Mairipotaba		-17.299	-49.491	2561	BR
+saint amarin	Saint-Amarin		47.875	7.029	2556	FR
+сурско михаиловка	Sursko-Mykhaylivka	Сурско-Михайловка	48.274	34.727	2552	UA
+сурсько михаилівка	Sursko-Mykhaylivka	Сурсько-Михайлівка	48.274	34.727	2552	UA
+imperial	Imperial		40.450	-80.245	2541	US
+dropleu	Dropleu		7.241	-7.996	2534	CI
+new egypt	New Egypt		40.068	-74.531	2512	US
+kotun	Kotuń		52.176	22.068	2503	PL
+benndorf	Benndorf		51.570	11.493	2491	DE
+dadressio	Dadressio		5.503	-2.834	2486	CI
+bennett	Bennett		39.759	-104.427	2484	US
+rethem	Rethem		52.785	9.379	2478	DE
+basiao	Basiao		11.549	122.638	2475	PH
+волковинцы	Vovkovyntsi	Волковинцы	49.207	27.656	2458	UA
+occhieppo superiore	Occhieppo Superiore		45.564	8.006	2450	IT
+ဝငနနယန	Nanyun	ဝေင်ꩻနန်းယွန်း	26.980	96.169	2444	MM
+bommidi	Bommidi		16.801	81.470	2443	IN
+el barrio de la soledad	El Barrio de la Soledad		16.803	-95.112	2422	MX
+saru kola	Sārū Kolā		36.457	52.894	2402	IR
+egypt	Egypt		40.680	-75.530	2391	US
+begang	Begang		6.691	122.017	2384	PH
+fratostita	Fratoștița		44.587	23.570	2381	RO
+ejido la soledad	Ejido la Soledad		19.645	-100.106	2379	MX
+yeghegnut	Yeghegnut		40.089	44.167	2379	AM
+isneauville	Isneauville		49.498	1.154	2375	FR
+basing	Basing		15.985	120.268	2367	PH
+михаиловка	Mykhailivka	Михайловка	48.498	38.900	2350	UA
+михаилівка	Mykhailivka	Михайлівка	48.498	38.900	2350	UA
+عصيرة القبلية	‘Aşīrah al Qiblīyah	عصيرة القبلية	32.178	35.216	2341	PS
+basilicanova	Basilicanova		44.698	10.352	2325	IT
+brax	Brax		43.618	1.240	2314	FR
+queniborough	Queniborough		52.706	-1.047	2307	GB
+varzi	Varzi		44.823	9.198	2306	IT
+maputi	Maputi		8.450	124.291	2304	PH
+yuhexin	Yuhexin		22.565	113.879	2301	CN
+inya	Inya		53.504	82.671	2300	RU
+συκια	Sykiá	Συκιά	40.039	23.940	2276	GR
+puschendorf	Puschendorf		49.524	10.832	2274	DE
+cabusao	Cabusao		13.723	123.117	2269	PH
+narberth	Narberth		51.798	-4.743	2265	GB
+benneckenstein	Benneckenstein		51.668	10.717	2256	DE
+digor	Digor		40.369	43.410	2255	TR
+бока	Boka	Бока	45.355	20.830	2246	RS
+михаиловка	Mikhaylovka	Михайловка	45.528	34.641	2241	UA
+михаилівка	Mikhaylovka	Михайлівка	45.528	34.641	2241	UA
+青山	Qingshancun	青山	36.154	120.683	2233	CN
+пордим	Pordim	Пордим	43.383	24.850	2230	BG
+nayot	Nayot		31.796	35.245	2223	PS
+mcadoo	McAdoo		40.901	-75.991	2205	US
+amarete	Amarete		-15.237	-68.985	2203	BO
+jose batlle y ordonez	José Batlle y Ordóñez		-33.474	-55.146	2203	UY
+varzob	Varzob		38.774	68.818	2154	TJ
+михаиловка	Mykhailivka	Михайловка	46.281	32.653	2152	UA
+михаилівка	Mykhailivka	Михайлівка	46.281	32.653	2152	UA
+շիրակամուտ	Shirakamut	Շիրակամուտ	40.853	44.164	2142	AM
+saint quentin	Saint-Quentin		47.513	-67.393	2141	CA
+turt	Turt		51.507	100.663	2140	MN
+михалкове	Mikhalkove	Михалкове	48.567	27.297	2139	UA
+михалково	Mikhalkove	Михалково	48.567	27.297	2139	UA
+la flecha	La Flecha		15.292	-88.490	2136	HN
+benningen	Benningen		47.967	10.217	2118	DE
+amarasti	Amărăşti		44.767	24.150	2109	RO
+idio	Idio		11.624	122.098	2102	PH
+voyutychi	Voyutychi		49.557	23.094	2099	UA
+basiliano vissandone	Basiliano-Vissandone		46.023	13.093	2096	IT
+نخل ابراهيمی	Nakhl-e Ebrāhīmī	نخل ابراهيمی	27.131	56.915	2094	IR
+волково	Volkovo	Волково	50.250	127.778	2075	RU
+imperial	Imperial		40.517	-101.643	2056	US
+mapusagafou	Mapusagafou		-14.323	-170.754	2052	AS
+long bennington	Long Bennington		52.993	-0.758	2018	GB
+palos amarillos palos amarillos yebucivi	Palos Amarillos (Palos Amarillos Yebuciví)		19.539	-99.917	2017	MX
+القبيبة	Al Qubaybah	القبيبة	31.839	35.137	2008	PS
+la flocelliere	La Flocellière		46.832	-0.861	2001	FR
+inya	Inya		50.456	86.627	2000	RU
+cerami	Cerami		37.810	14.507	1995	IT
+mairano	Mairano		45.448	10.080	1992	IT
+mairano	Mairano		45.310	9.359	1991	IT
+occhiobello	Occhiobello		44.922	11.581	1991	IT
+san antonio soledad	San Antonio Soledad		18.784	-97.407	1990	MX
+glogova	Glogova		44.928	22.907	1980	RO
+saruja	Saruja		13.550	-14.917	1959	GM
+pogaceaua	Pogăceaua		46.683	24.300	1952	RO
+rocca imperiale marina	Rocca Imperiale Marina		40.100	16.613	1939	IT
+fratta polesine	Fratta Polesine		45.028	11.643	1932	IT
+михаило ларине	Mykhaylo-Laryne	Михайло-Ларине	47.108	32.204	1918	UA
+михаило ларино	Mykhaylo-Laryne	Михайло-Ларино	47.108	32.204	1918	UA
+soledad morelos	Soledad Morelos		18.828	-98.490	1917	MX
+varzea	Várzea		41.515	-8.584	1904	PT
+bennecourt	Bennecourt		49.041	1.555	1877	FR
+գեղամավան	Geghamavan	Գեղամավան	40.562	44.889	1870	AM
+данилово	Danylovo	Данилово	48.147	23.456	1851	UA
+varzo	Varzo		46.207	8.253	1839	IT
+ceranova	Ceranova		45.260	9.243	1831	IT
+sault les rethel	Sault-lès-Rethel		49.500	4.362	1823	FR
+stiuca	Ştiuca		45.571	21.977	1821	RO
+mapua	Mapua		-41.250	173.100	1819	NZ
+basile	Basile		30.485	-92.596	1816	US
+la haye du puits	La Haye-du-Puits		49.290	-1.543	1810	FR
+sarulesti gara	Sărulești-Gară		44.444	26.658	1797	RO
+գեղարքունիք	Gegharkunik	Գեղարքունիք	40.256	45.147	1790	AM
+puscasi	Pușcași		46.622	27.645	1790	RO
+la soledad barrio	La Soledad Barrio		20.092	-99.823	1787	MX
+narbolia	Narbolia		40.048	8.576	1787	IT
+la florida	La Florida		25.769	-103.324	1782	MX
+mapusaga	Mapusaga		-14.323	-170.755	1772	AS
+libhost	Libhošť		49.624	18.074	1769	CZ
+sarule	Sarule		40.228	9.166	1769	IT
+zeigler	Zeigler		37.899	-89.052	1765	US
+βροντου	Vrontoú	Βροντού	40.194	22.432	1762	GR
+ecourt saint quentin	Écourt-Saint-Quentin		50.252	3.073	1760	FR
+borgerende rethwisch	Börgerende-Rethwisch		54.142	11.925	1744	DE
+la floresta	La Floresta		16.509	-92.313	1743	MX
+soleminis	Soleminis		39.348	9.181	1734	IT
+amara	Amara		45.249	27.292	1733	RO
+amaroni	Amaroni		38.794	16.448	1724	IT
+santa cruz de la soledad	Santa Cruz de la Soledad		20.317	-103.159	1723	MX
+siata	Siata		5.749	-5.038	1720	CI
+omidcheh	Omīdcheh		38.287	48.141	1710	IR
+vibble	Vibble		57.605	18.256	1709	SE
+brax	Brax		44.203	0.551	1694	FR
+bennington	Bennington		41.365	-96.158	1669	US
+layer de la haye	Layer de la Haye		51.846	0.857	1656	GB
+solec nad wisła	Solec Nad Wisłą		51.136	21.766	1650	PL
+neagra sarului	Neagra Șarului		47.239	25.329	1639	RO
+impe	Impe		50.960	3.950	1634	BE
+north bennington	North Bennington		42.930	-73.243	1620	US
+binz	Binz		47.356	8.627	1601	CH
+la flor	La Flor		25.681	-103.369	1593	MX
+raikhenfeld	Raikhenfeld		47.165	35.315	1577	UA
+михаиловка	Mykhaylivka	Михайловка	47.137	31.625	1574	UA
+михаилівка	Mykhaylivka	Михайлівка	47.137	31.625	1574	UA
+yeghegnavan	Yeghegnavan		39.839	44.620	1572	AM
+valera fratta	Valera Fratta		45.257	9.336	1563	IT
+sarulesti	Săruleşti		45.500	26.750	1559	RO
+solen	Şölen		38.284	39.896	1556	TR
+madar soleyman	Mādar Soleymān		30.191	53.175	1546	IR
+vaglio basilicata	Vaglio Basilicata		40.666	15.914	1534	IT
+kaniene	Kaniéné		8.694	-4.710	1520	CI
+la haye malherbe	La Haye-Malherbe		49.226	1.068	1520	FR
+bennstedt	Bennstedt		51.482	11.826	1514	DE
+digosville	Digosville		49.631	-1.526	1505	FR
+soleh bon	Soleh Bon		35.768	52.561	1500	IR
+усяж	Usiazh	Усяж	54.076	28.007	1500	BY
+basin view	Basin View		-35.088	150.555	1498	AU
+arsoli	Arsoli		42.042	13.016	1497	IT
+velaine en haye	Velaine-en-Haye		48.700	6.028	1494	FR
+михальча	Mykhalcha	Михальча	48.248	25.852	1490	UA
+fratta terme	Fratta Terme		44.142	12.102	1487	IT
+laflin	Laflin		41.289	-75.805	1479	US
+villaggio del sole	Villaggio del Sole		45.614	9.107	1477	IT
+varzy	Varzy		47.358	3.386	1473	FR
+кузьминские отвержки	Kuz’minskiye Otverzhki	Кузьминские Отвержки	52.696	39.470	1464	RU
+poganesti	Pogăneşti		46.692	28.232	1462	MD
+oestii pamanteni	Oeștii Pământeni		45.252	24.657	1448	RO
+ξυλαγανη	Xylaganí	Ξυλαγανή	40.974	25.420	1445	GR
+basir	Başīr		33.063	36.232	1442	SY
+rio de la soledad	Rio de la Soledad		20.115	-98.712	1436	MX
+solero	Solero		44.918	8.508	1426	IT
+tonto basin	Tonto Basin		33.832	-111.295	1424	US
+ceramida pellegrina	Ceramida-Pellegrina		38.297	15.826	1418	IT
+beganne	Béganne		47.596	-2.241	1407	FR
+upper basildon	Upper Basildon		51.482	-1.141	1405	GB
+velyki kanivtsi	Velyki Kanivtsi		49.605	32.346	1397	UA
+husken	Husken		50.896	5.956	1380	NL
+la haye pesnel	La Haye-Pesnel		48.796	-1.397	1379	FR
+котельникове	Kotel’nikovo	Котельникове	45.366	34.026	1373	UA
+котельниково	Kotel’nikovo	Котельниково	45.366	34.026	1373	UA
+solers	Solers		48.659	2.716	1357	FR
+san amaro	San Amaro		42.374	-8.073	1354	ES
+isnello	Isnello		37.943	14.007	1352	IT
+saruq	Sārūq		34.412	49.504	1345	IR
+kanitelegue	Kanitélégué		9.637	-6.230	1333	CI
+oermingen	Oermingen		49.000	7.129	1330	FR
+horjul	Horjul		46.023	14.297	1329	SI
+saint quentin sur isere	Saint-Quentin-sur-Isère		45.278	5.545	1326	FR
+solesmes	Solesmes		47.851	-0.302	1325	FR
+михаилово	Mihajlovo	Михайлово	45.471	20.415	1318	RS
+قره مصلی	Qarah Moşallá	قره مصلی	37.559	56.878	1311	IR
+cerasolo	Cerasolo		43.988	12.530	1309	IT
+basin	Basin		44.380	-108.039	1305	US
+la soledad	La Soledad		16.920	-98.167	1302	MX
+καλυβαι πολυγυρου	Kalýves Polygýrou	Καλύβαι Πολυγύρου	40.287	23.390	1286	GR
+καλυβες πολυγυρου	Kalýves Polygýrou	Καλύβες Πολυγύρου	40.287	23.390	1286	GR
+kani sur	Kānī Sūr		36.058	45.748	1284	IR
+san basilio	San Basilio		39.538	9.198	1281	IT
+pama	Pama		48.047	17.033	1271	AT
+batlow	Batlow		-35.520	148.147	1267	AU
+михаиловка	Mykhailivka	Михайловка	49.299	34.865	1264	UA
+михаилівка	Mykhailivka	Михайлівка	49.299	34.865	1264	UA
+la soledad	La Soledad		20.609	-101.415	1261	MX
+mcadam	McAdam		45.592	-67.307	1261	CA
+vegas de la soledad y soledad dos	Vegas de la Soledad y Soledad Dos		20.945	-97.833	1258	MX
+kaniow	Kaniów		50.986	20.664	1257	PL
+tirat yehuda	Tirat Yehuda		32.014	34.934	1256	IL
+գյոգարան	Gogaran	Գյոգարան	40.893	44.199	1255	AM
+գյոգարչին	Gogaran	Գյոգարչին	40.893	44.199	1255	AM
+kaniene	Kaniéné		9.366	-6.628	1241	CI
+kaniemene	Kaniéméné		8.280	-4.560	1239	CI
+πολυχρονο	Políkhronon	Πολύχρονο	40.017	23.528	1239	GR
+πολυχρονον	Políkhronon	Πολύχρονον	40.017	23.528	1239	GR
+la soledad	La Soledad		20.169	-100.191	1236	MX
+rebrechien	Rebréchien		47.987	2.044	1236	FR
+quend	Quend		50.316	1.636	1235	FR
+kołczygłowy	Kołczygłowy		54.239	17.232	1233	PL
+գեղադիր	Geghanist	Գեղադիր	40.685	44.023	1225	AM
+գեղանիստ	Geghanist	Գեղանիստ	40.685	44.023	1225	AM
+corte de frati	Corte de' Frati		45.218	10.102	1224	IT
+ဆတငမတ	Sar Taing Hmut	ဆားတိုင်မွှတ်	16.537	96.250	1222	MM
+πολυδενδρι	Polydéndri	Πολυδένδρι	38.216	23.868	1221	GR
+πολυδενδριον	Polydéndri	Πολυδένδριον	38.216	23.868	1221	GR
+ခရမက	Kha Yan Gyi	ခရမ်းကြီး	16.825	96.004	1212	MM
+ձիթհանքով	Dzithankov	Ձիթհանքով	40.508	43.821	1210	AM
+ocurio	Ocurio		19.484	-100.419	1203	MX
+diabugu basilla	Diabugu Basilla		13.333	-13.950	1199	GM
+euan	Euán		20.997	-89.341	1186	MX
+bennwihr	Bennwihr		48.145	7.324	1177	FR
+cuesta amarilla	Cuesta Amarilla		18.347	-95.234	1176	MX
+patru frati	Patru Frați		44.737	26.471	1161	RO
+soledad nueva	Soledad Nueva		21.280	-100.922	1161	MX
+benna	Benna		45.515	8.124	1156	IT
+a ineh varzan	Ā’īneh Varzān		35.662	52.207	1156	IR
+sari solenzara	Sari-Solenzara		41.835	9.375	1150	FR
+kanizh	Kanizh		48.721	31.931	1147	UA
+la soledad	La Soledad		19.521	-100.483	1144	MX
+cheux	Cheux		49.166	-0.525	1141	FR
+cabuyaro	Cabuyaro		4.282	-72.794	1140	CO
+ситово	Sitovo	Ситово	44.027	27.020	1140	BG
+rethen	Rethen		52.377	10.479	1137	DE
+poganesti	Pogănești		46.692	28.168	1129	RO
+saint quentin sur le homme	Saint-Quentin-sur-le-Homme		48.648	-1.318	1125	FR
+gironde sur dropt	Gironde-sur-Dropt		44.583	-0.083	1122	FR
+hayes subdivision	Hayes Subdivision		45.055	-64.588	1121	CA
+kanice	Kanice		49.264	16.715	1120	CZ
+basilicagoiano	Basilicagoiano		44.705	10.405	1110	IT
+топори	Topory	Топори	49.650	29.317	1109	UA
+топоры	Topory	Топоры	49.650	29.317	1109	UA
+la flamengrie	La Flamengrie		50.002	3.921	1107	FR
+la floresta	La Floresta		-34.756	-55.681	1107	UY
+la soledad	La Soledad		19.538	-98.618	1107	MX
+verkhniy fiagdon	Verkhniy Fiagdon		42.835	44.306	1102	RU
+zhdeniyevo	Zhdeniyevo		48.773	22.972	1102	UA
+la florida	La Florida		23.805	-103.076	1101	MX
+топольное	Topol’noye	Топольное	51.511	84.481	1100	RU
+leymen	Leymen		47.496	7.485	1099	FR
+zacate colorado segundo fraternidad	Zacate Colorado Segundo (Fraternidad)		18.683	-95.971	1099	MX
+narborough	Narborough		52.683	0.583	1094	GB
+basin city	Basin City		46.594	-119.152	1092	US
+puscine	Pušćine		46.351	16.365	1089	HR
+գեղամասար	Geghamasar	Գեղամասար	40.311	45.679	1083	AM
+el tintal	El Tintal		20.892	-87.466	1074	MX
+san jose de rio tinto	San José de Río Tinto		14.933	-85.700	1071	HN
+digouale	Digoualé		7.723	-7.517	1068	CI
+la soledad	La Soledad		18.810	-97.764	1067	MX
+groß quenstedt	Groß Quenstedt		51.933	11.117	1064	DE
+santo amaro	Santo Amaro		0.366	6.689	1063	ST
+canada de luque	Cañada de Luque		-30.735	-63.724	1054	AR
+πολυκαρπι	Polykárpi	Πολυκάρπι	40.926	22.016	1049	GR
+πολυκαρπιον	Polykárpi	Πολυκάρπιον	40.926	22.016	1049	GR
+puschwitz	Puschwitz		51.250	14.292	1049	DE
+saint quentin en mauges	Saint-Quentin-en-Mauges		47.291	-0.912	1047	FR
+кулчора	Nekrasovka	Кулчора́[	45.441	34.986	1044	UA
+cerani	Cerani		44.878	17.859	1043	BA
+saint quentin de baron	Saint-Quentin-de-Baron		44.818	-0.287	1043	FR
+basivka	Basivka		49.783	23.917	1042	UA
+тополине	Topolyne	Тополине	47.236	37.390	1040	UA
+շիրակ	Shirak	Շիրակ	40.840	43.916	1038	AM
+cabuloan	Cabuloan		17.593	120.608	1033	PH
+turtle lake	Turtle Lake		45.394	-92.142	1033	US
+tintagel	Tintagel		50.663	-4.750	1028	GB
+πολυδροσος	Polídhrosos	Πολύδροσος	38.640	22.532	1027	GR
+turtmann	Turtmann		46.300	7.702	1025	CH
+quentar	Quéntar		37.193	-3.467	1022	ES
+begaar	Bégaar		43.824	-0.849	1018	FR
+san luqueno	San Luqueño		16.013	-93.846	1016	MX
+varzeqan	Varzeqān		37.672	47.402	1015	IR
+баи болуш	Orlovskoye	Бай-Болу́ш	45.811	33.973	1014	UA
+сырт бии болуш	Orlovskoye	Сырт-Бий-Болу́ш	45.811	33.973	1014	UA
+leyme	Leyme		44.785	1.900	1013	FR
+leyment	Leyment		45.924	5.292	1011	FR
+bennungen	Bennungen		51.461	11.118	1004	DE
+san basile	San Basile		39.810	16.163	999	IT
+solec zdroj	Solec-Zdrój		50.366	20.890	900	PL
+боз оглу монтанаи	Vynohradove	Боз-Оглу-Монтанай	45.393	33.647	881	UA
+бузул монтанаи	Vynohradove	Бузул-Монтанай	45.393	33.647	881	UA
+donja pusca	Donja Pušća		45.917	15.778	846	HR
+amaro	Amaro		46.374	13.094	836	IT
+ceranow	Ceranów		52.631	22.228	810	PL
+rocca imperiale	Rocca Imperiale		40.110	16.578	799	IT
+sant angelo le fratte	Sant'Angelo le Fratte		40.545	15.562	796	IT
+mairano	Mairano		45.358	9.069	795	IT
+tintern	Tintern		51.697	-2.681	750	GB
+tintay	Tintay		-13.960	-73.185	740	PE
+cabuya	Cabuya		8.577	-79.923	699	PA
+mairago	Mairago		45.252	9.578	693	IT
+fratta todina	Fratta Todina		42.857	12.364	686	IT
+adsubia	Adsubia		38.848	-0.153	678	ES
+mirgas	Mirgas		-9.079	-77.093	654	PE
+ceraso	Ceraso		40.194	15.256	612	IT
+la florida	La Florida		-6.869	-79.123	592	PE
+capatanenii pamanteni	Căpățânenii Pământeni		45.317	24.650	586	RO
+basico	Basicò		38.061	15.063	583	IT
+santo domingo roayaga	Santo Domingo Roayaga		17.338	-96.115	583	MX
+ceparii pamanteni	Ceparii Pământeni		45.217	24.567	564	RO
+santo stefano del sole	Santo Stefano del Sole		40.894	14.867	547	IT
+fratte rosa	Fratte Rosa		43.633	12.902	525	IT
+sorbo san basile	Sorbo San Basile		39.019	16.569	507	IT
+el plateado de joaquin amaro	El Plateado de Joaquín Amaro		21.936	-103.092	486	MX
+villa basilica	Villa Basilica		43.926	10.645	477	IT
+cabuya	Cabuya		8.031	-80.631	417	PA
+cerano d intelvi	Cerano d'Intelvi		45.944	9.088	397	IT
+tierra amarilla	Tierra Amarilla		36.700	-106.550	382	US
+hayesville	Hayesville		35.046	-83.818	364	US
+ujue	Ujué		42.500	-1.500	239	ES
+maire de castroponce	Maire de Castroponce		42.113	-5.785	227	ES
+posestii pamanteni	Poseștii-Pământeni		45.267	26.150	220	RO
+hayes center	Hayes Center		40.511	-101.020	207	US
+ponna superiore	Ponna Superiore		45.990	9.094	204	IT
+narboneta	Narboneta		39.750	-1.467	101	ES
+cabuya	Cabuya		8.547	-80.168	93	PA
+ajamil	Ajamil		42.167	-2.488	83	ES
+orcajo	Orcajo		41.110	-1.489	36	ES

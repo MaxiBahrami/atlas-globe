@@ -1,0 +1,586 @@
+ATWN-SMALL	1	53
+новии кодак	Novi Kodaky	Новий Кодак	48.487	34.956	15000	UA
+нові кодаки	Novi Kodaky	Нові Кодаки	48.487	34.956	15000	UA
+huchuan	Huchuan		34.926	106.147	14993	CN
+থততযম	Thottiyam	থোত্তিয়াম	10.990	78.334	14909	IN
+burquitlam	Burquitlam		49.267	-122.883	14896	CA
+tel mond	Tel Mond		32.253	34.918	14771	IL
+chirgaon	Chirgaon		25.572	78.814	14147	IN
+sterling	Sterling		40.626	-103.208	14104	US
+santo tirso	Santo Tirso		41.343	-8.477	14021	PT
+कनकर	Kunkuri	कुनकुरी	22.742	83.951	13846	IN
+leinefelde worbis	Leinefelde-Worbis		51.388	10.326	13740	DE
+plougastel daoulas	Plougastel-Daoulas		48.374	-4.370	13679	FR
+bohunice	Bohunice		49.167	16.578	13671	CZ
+leini	Leini		45.183	7.714	13644	IT
+elesbao veloso	Elesbão Veloso		-6.202	-42.140	13607	BR
+чкаловск	Chkalovsk	Чкаловск	56.765	43.247	13577	RU
+alhos vedros	Alhos Vedros		38.655	-9.024	13384	PT
+sternberk	Šternberk		49.730	17.299	13207	CZ
+plouzane	Plouzané		48.381	-4.618	13118	FR
+chiras	Chīras		35.417	65.982	12779	AF
+petite ile	Petite-Île		-21.353	55.564	12617	RE
+zaruma	Zaruma		-3.692	-79.613	12505	EC
+jem at oulad abbou	Jem’at Oulad ’Abbou		33.115	-7.934	12338	MA
+evander	Evander		-26.471	29.110	12180	ZA
+evanston	Evanston		41.268	-110.963	12133	US
+тәтеш	Tetyushi	Тәтеш	54.938	48.833	11826	RU
+高燕乡	Gaoyan	高燕乡	31.936	108.620	11655	CN
+uba	Uba		10.455	13.222	11648	NG
+ploufragan	Ploufragan		48.490	-2.796	11577	FR
+sun village	Sun Village		34.560	-117.957	11565	US
+bad iburg	Bad Iburg		52.155	8.042	11554	DE
+vilsbiburg	Vilsbiburg		48.453	12.356	11416	DE
+chiramanangad	Chiramanangād		10.690	76.118	11060	IN
+камінь каширськии	Kamin-Kashyrskyi	Камінь-Каширський	51.625	24.963	11042	UA
+єтрополе	Etropole	Єтрополе	42.833	23.996	11031	BG
+leingarten	Leingarten		49.146	9.117	10579	DE
+tarki	Tarki		42.944	47.495	10554	RU
+blumberg	Blumberg		47.841	8.533	10500	DE
+abbots langley	Abbots Langley		51.706	-0.418	10472	GB
+valky	Valky		49.837	35.614	10381	UA
+bad orb	Bad Orb		50.228	9.348	10186	DE
+chiranellur	Chiranellūr		10.632	76.141	10145	IN
+meymand	Meymand		28.869	52.750	10120	IR
+caudebec les elbeuf	Caudebec-lès-Elbeuf		49.281	1.022	10104	FR
+شهرک دکتر علی شریعتی	Şafīābād	شهرک دکتر علی شریعتی	32.263	48.419	9879	IR
+شهرک شریعتی	Şafīābād	شهرک شریعتی	32.263	48.419	9879	IR
+alholm	Alholm		54.665	11.723	9848	DK
+kizner	Kizner		56.275	51.508	9847	RU
+mohpada	Mohpada		18.900	73.182	9694	IN
+shyroke	Shyroke		47.685	33.261	9623	UA
+dergachi	Dergachi		51.235	48.766	9570	RU
+ذهبان	Dhahabān	ذهبان	18.100	41.616	9436	SA
+petit raffray	Petit Raffray		-20.020	57.623	9410	MU
+tirschenreuth	Tirschenreuth		49.883	12.331	9410	DE
+ja fariyeh	Ja‘farīyeh		34.775	50.517	9387	IR
+шира	Shira	Шира	54.494	89.970	9358	RU
+решетиловка	Reshetylivka	Решетиловка	49.563	34.079	9240	UA
+решетилівка	Reshetylivka	Решетилівка	49.563	34.079	9240	UA
+houping	Houping		28.696	108.398	9202	CN
+capitan bado	Capitán Bado		-23.267	-55.539	9114	PY
+zeydabad	Zeydābād		29.600	55.537	9112	IR
+тамот	Tommot	Тамот	58.957	126.292	9034	RU
+petit badien	Petit Badien		5.257	-4.640	8987	CI
+petit couronne	Petit-Couronne		49.383	1.017	8761	FR
+saint pierre les elbeuf	Saint-Pierre-lès-Elbeuf		49.279	1.043	8602	FR
+sterkstroom	Sterkstroom		-31.557	26.554	8584	ZA
+petit canal	Petit-Canal		16.379	-61.487	8554	GP
+oakengates	Oakengates		52.695	-2.450	8517	GB
+شند اباد	Shendābād	شند آباد	38.144	45.630	8489	IR
+saint aubin les elbeuf	Saint-Aubin-lès-Elbeuf		49.304	1.011	8486	FR
+sterrebeek	Sterrebeek		50.862	4.494	8357	BE
+carhaix plouguer	Carhaix-Plouguer		48.276	-3.573	8270	FR
+petit valley	Petit Valley		10.700	-61.547	8140	TT
+houplines	Houplines		50.695	2.915	8119	FR
+chirnogi	Chirnogi		44.117	26.567	8022	RO
+aintree	Aintree		-37.723	144.668	7982	AU
+benatky nad jizerou	Benátky nad Jizerou		50.291	14.823	7963	CZ
+chirkey	Chirkey		42.961	46.979	7959	RU
+аханск	Okhansk	Аханск	57.715	55.391	7920	RU
+biberist	Biberist		47.180	7.562	7889	CH
+quevy le petit	Quévy-le-Petit		50.369	3.936	7689	BE
+ecouen	Écouen		49.021	2.383	7583	FR
+novyy chirkey	Novyy Chirkey		43.162	47.056	7556	RU
+acacoyagua	Acacoyagua		15.342	-92.675	7515	MX
+sterling	Sterling		42.438	-71.761	7384	US
+胜利乡	Shengli	胜利乡	31.434	109.447	7328	CN
+сaр	Surskoye	Сăр	54.480	46.721	7324	RU
+浪坪	Langping	浪坪	29.081	108.546	7304	CN
+قطنه	Qaţanah	قطنه	31.834	35.119	7274	PS
+nea peramos	Néa Péramos		38.006	23.423	7260	GR
+tarkastad	Tarkastad		-32.009	26.259	7260	ZA
+zanica	Zanica		45.641	9.686	7242	IT
+neapoli	Neápoli		36.511	23.060	7235	GR
+ja farabad	Ja‘farābād		39.435	48.094	7226	IR
+mount sterling	Mount Sterling		38.056	-83.943	7208	US
+ববগড	Babugarh	বাবুগড়	28.724	77.847	7156	IN
+aghlal	Aghlal		35.201	-1.070	7146	DZ
+mohpa	Mohpa		21.310	78.830	7140	IN
+kisiwani	Kisiwani		-4.133	37.950	7126	TZ
+badagal ulipadi	Badagal Ulipādi		12.952	74.958	7062	IN
+caucel	Caucel		21.016	-89.707	6988	MX
+下坝	Guanzhou	下坝	28.416	109.018	6978	CN
+petite rosselle	Petite-Rosselle		49.212	6.856	6973	FR
+nea penteli	Néa Pentéli		38.061	23.859	6916	GR
+ابدون	Ābdān	آبدون	28.080	51.768	6827	IR
+priula colfosco	Priula-Colfosco		45.820	12.258	6743	IT
+решетиха	Reshetikha	Решетиха	56.216	43.288	6710	RU
+vilshany	Vilshany		50.054	35.882	6682	UA
+haparanda	Haparanda		65.835	24.137	6679	SE
+jafarpur kalan	Jāfarpur Kalān		28.590	76.920	6573	IN
+vilseck	Vilseck		49.615	11.803	6560	DE
+shyryayeve	Shyryayeve		47.385	30.191	6537	UA
+கரடசசர	Koradacheri	கொரடாச்சேரி	10.770	79.492	6450	IN
+leinburg	Leinburg		49.452	11.310	6446	DE
+ovria	Ovriá		38.189	21.729	6424	GR
+chirilagua	Chirilagua		13.220	-88.139	6393	SV
+югары тәтешле	Verkhniye Tatyshly	Югары Тәтешле	56.289	55.860	6341	RU
+үрге тәтешле	Verkhniye Tatyshly	Үрге Тәтешле	56.289	55.860	6341	RU
+san marco evangelista	San Marco Evangelista		41.037	14.340	6296	IT
+son loc	Sơn Lộc		18.372	105.780	6263	VN
+ramtown	Ramtown		40.121	-74.144	6242	US
+tunstall	Tunstall		53.058	-2.211	6232	GB
+bruchhausen vilsen	Bruchhausen-Vilsen		52.829	8.991	6205	DE
+немішаєве	Nemishayeve	Немішаєве	50.559	30.087	6178	UA
+chirongui	Chirongui		-12.932	45.148	6173	YT
+rhoose	Rhoose		51.388	-3.354	6160	GB
+rowlands gill	Rowlands Gill		54.919	-1.745	6096	GB
+novska	Novska		45.341	16.977	5922	HR
+plouguerneau	Plouguerneau		48.607	-4.506	5883	FR
+badovinci	Badovinci		44.785	19.371	5879	RS
+meymanatabad	Meymanatābād		35.499	51.162	5821	IR
+mikomeseng	Mikomeseng		2.136	10.613	5813	GQ
+sterlibashevo	Sterlibashevo		53.438	55.257	5786	RU
+boticas	Boticas		41.689	-7.669	5750	PT
+kayo	Kayo		5.810	-6.475	5738	CI
+petilia policastro	Petilia Policastro		39.113	16.782	5704	IT
+司门前镇	Simenqian	司门前镇	27.487	110.886	5640	CN
+sterling	Sterling		60.537	-150.765	5617	US
+orahovica donja	Orahovica Donja		44.653	18.370	5612	BA
+ده محمدی	Moḩammadī	ده محمدی	27.317	62.380	5606	IR
+ялта	Yalta	Ялта	46.961	37.274	5519	UA
+kayogoro	Kayogoro		-4.230	29.766	5474	BI
+breganze	Breganze		45.705	11.561	5470	IT
+bakov nad jizerou	Bakov nad Jizerou		50.482	14.941	5355	CZ
+breguiagui	Bréguiagui		5.249	-6.379	5349	CI
+petite riviere	Petite Rivière		-20.196	57.446	5331	MU
+нижняя омка	Nizhnyaya Omka	Нижняя Омка	55.434	74.940	5246	RU
+ploudalmezeau	Ploudalmézeau		48.540	-4.658	5243	FR
+evansville	Evansville		42.780	-89.299	5228	US
+ده محسن	Deh-e Moḩsen	ده محسن	33.430	48.330	5216	IR
+neviano	Neviano		40.106	18.115	5182	IT
+plouay	Plouay		47.915	-3.335	5166	FR
+спас дземенск	Spas-Demensk	Спас-Дземенск	54.412	34.023	5114	RU
+bregnano	Bregnano		45.698	9.059	5113	IT
+la voulte sur rhone	La Voulte-sur-Rhône		44.800	4.779	5108	FR
+агалатово	Agalatovo	Агалатово	60.219	30.274	5028	RU
+petite foret	Petite-Forêt		50.367	3.483	5017	FR
+ghindari	Ghindari		46.500	24.917	4997	RO
+petit bondoukou	Petit-Bondoukou		5.604	-6.648	4889	CI
+sternberg	Sternberg		53.712	11.827	4863	DE
+houping	Houping		29.602	108.030	4853	CN
+torul	Torul		40.551	39.283	4832	TR
+plourin les morlaix	Plourin-lès-Morlaix		48.533	-3.783	4815	FR
+evansdale	Evansdale		42.469	-92.281	4812	US
+botiz	Botiz		47.833	22.950	4779	RO
+chirsova	Chirsova		46.231	28.648	4774	MD
+botinde	Botindé		5.778	-4.755	4765	CI
+nizhniy chir	Nizhniy Chir		48.360	43.087	4765	RU
+oakey	Oakey		-27.433	151.721	4724	AU
+houping	Houping		31.740	108.937	4645	CN
+muqeibila	Muqeibila		32.514	35.296	4638	IL
+valka	Valka		57.775	26.010	4615	LV
+ploumagoar	Ploumagoar		48.545	-3.132	4603	FR
+tel ma	Tel’ma		52.698	103.714	4600	RU
+vilshanka	Vilshanka		48.234	30.873	4596	UA
+пижымбал	Tonshayevo	Пижымбал	57.736	47.012	4574	RU
+浜井川	Hamaikawa	浜井川	39.914	140.074	4566	JP
+rancho veloz	Rancho Veloz		22.881	-80.391	4549	CU
+пасічна	Pasichna	Пасічна	48.570	24.415	4530	UA
+aloja	Aloja		57.767	24.877	4520	LV
+abbotsdale	Abbotsdale		-33.487	18.676	4507	ZA
+elberton	Elberton		34.112	-82.869	4453	US
+derga	Derga		6.121	100.389	4449	MY
+aladag	Aladağ		37.548	35.396	4445	TR
+plouha	Plouha		48.676	-2.928	4435	FR
+plouhinec	Plouhinec		48.014	-4.487	4428	FR
+salto veloso	Salto Veloso		-26.907	-51.406	4390	BR
+ust tarka	Ust’-Tarka		55.567	75.706	4325	RU
+neapoli	Neápoli		35.256	25.604	4320	GR
+badoc	Badoc		17.927	120.476	4319	PH
+plouigneau	Plouigneau		48.567	-3.701	4311	FR
+lavos	Lavos		40.094	-8.828	4164	PT
+ikikopru	İkiköprü		37.965	41.331	4065	TR
+grant valkaria	Grant-Valkaria		27.940	-80.571	4056	US
+san juan evangelista	San Juan Evangelista		17.886	-95.140	4044	MX
+chirk	Chirk		52.936	-3.057	4007	GB
+hucheln	Hücheln		50.927	6.804	3969	DE
+վաղաշեն	Vaghashen	Վաղաշեն	40.136	45.331	3964	AM
+chiria	Chiria		22.311	85.276	3945	IN
+svelvik	Svelvik		59.614	10.409	3926	NO
+valkenburg	Valkenburg		52.180	4.432	3925	NL
+ploudaniel	Ploudaniel		48.537	-4.311	3910	FR
+ecouflant	Écouflant		47.531	-0.528	3894	FR
+plouescat	Plouescat		48.657	-4.175	3891	FR
+mikołajki	Mikołajki		53.803	21.570	3851	PL
+lypetske	Lypetske		47.736	29.715	3740	UA
+houplin ancoisne	Houplin-Ancoisne		50.563	3.003	3703	FR
+im telmana posyolok	Im. Telmana Posyolok		55.564	38.039	3673	RU
+чкаловское	Prolisne	Чкаловское	49.716	36.930	3664	UA
+чкаловське	Prolisne	Чкаловське	49.716	36.930	3664	UA
+nea palatia	Néa Palátia		38.319	23.796	3656	GR
+burqah	Burqah		32.302	35.193	3631	PS
+vlamertinge	Vlamertinge		50.855	2.820	3619	BE
+чкаловское	Chkalovskoye	Чкаловское	44.838	133.044	3606	RU
+plougasnou	Plougasnou		48.696	-3.792	3575	FR
+las toninas	Las Toninas		-36.488	-56.705	3550	AR
+ploubazlanec	Ploubazlanec		48.800	-3.032	3536	FR
+chirnogeni	Chirnogeni		43.900	28.233	3533	RO
+дуліби	Duliby	Дуліби	49.232	23.819	3533	UA
+benesov nad ploucnici	Benešov nad Ploučnicí		50.742	14.312	3526	CZ
+petit rechain	Petit-Rechain		50.615	5.834	3522	BE
+nea peramos	Néa Péramos		40.839	24.301	3516	GR
+petit pedro	Petit-Pédro		4.773	-6.552	3514	CI
+hiezu	Hiezu		35.440	133.381	3501	JP
+biberbach	Biberbach		48.518	10.811	3492	DE
+petit	Petit		5.669	-5.343	3480	CI
+valkenburg	Valkenburg		50.865	5.832	3400	NL
+orahovica	Orahovica		45.530	17.880	3384	HR
+biberach	Biberach		48.333	8.033	3382	DE
+ashhurst	Ashhurst		-40.291	175.755	3350	NZ
+plouvien	Plouvien		48.530	-4.452	3346	FR
+tonila	Tonila		19.434	-103.517	3345	MX
+тур я пасіка	Tur'ya Pasika	Тур'я Пасіка	48.685	22.684	3340	UA
+axapusco	Axapusco		19.724	-98.758	3324	MX
+plouezec	Plouézec		48.749	-2.985	3321	FR
+evans head	Evans Head		-29.118	153.431	3320	AU
+plougonven	Plougonven		48.521	-3.713	3261	FR
+biberach	Biberach		48.610	8.277	3257	DE
+neapoli	Neápoli		40.313	21.388	3246	GR
+решетниково	Reshetnikovo	Решетниково	56.450	36.567	3192	RU
+badolatosa	Badolatosa		37.308	-4.673	3184	ES
+itbayat	Itbayat		20.787	121.842	3128	PH
+serbanesti	Şerbăneşti		44.333	24.700	3120	RO
+velo	Vélo		37.976	22.760	3096	GR
+uhryniv	Uhryniv		48.955	24.694	3090	UA
+meymac	Meymac		45.536	2.147	3048	FR
+plougonvelin	Plougonvelin		48.341	-4.718	3009	FR
+botigues	Botigues		11.100	123.668	2973	PH
+lypetska poliana	Lypetska Poliana		48.331	23.359	2965	UA
+vilshana	Vilshana		49.217	31.218	2956	UA
+botiza	Botiza		47.667	24.150	2949	RO
+evansville	Evansville		42.860	-106.268	2931	US
+cauchy a la tour	Cauchy-à-la-Tour		50.504	2.446	2920	FR
+黄庄	Huangzhuang	黄庄	39.343	117.055	2908	CN
+vourles	Vourles		45.659	4.773	2906	FR
+bregovo	Bregovo		44.152	22.639	2892	BG
+lavon	Lavon		33.028	-96.434	2889	US
+saint paul d abbotsford	Saint-Paul-d'Abbotsford		45.435	-72.883	2886	CA
+colfax	Colfax		46.880	-117.364	2870	US
+plouer sur rance	Plouër-sur-Rance		48.528	-2.003	2848	FR
+ناظریه	Nāz̧erīyeh	ناظریه	36.475	59.390	2827	IR
+irsta	Irsta		59.600	16.700	2809	SE
+sternenfels	Sternenfels		49.051	8.851	2797	DE
+ploubezre	Ploubezre		48.704	-3.448	2762	FR
+kamena vourla	Kaména Voúrla		38.778	22.786	2761	GR
+plouvorn	Plouvorn		48.579	-4.037	2725	FR
+plouedern	Plouédern		48.484	-4.246	2700	FR
+bugbrooke	Bugbrooke		52.210	-1.013	2692	GB
+tsvetochnoye	Tsvetochnoye		45.087	34.385	2681	UA
+ghindaresti	Ghindăreşti		44.650	28.033	2669	RO
+bregbo	Brégbo		5.304	-3.822	2657	CI
+rujiena	Rūjiena		57.898	25.332	2633	LV
+petit mars	Petit-Mars		47.394	-1.455	2629	FR
+plouarzel	Plouarzel		48.434	-4.731	2596	FR
+faneuil	Faneuil		42.356	-71.163	2590	US
+evangelista	Evangelista		13.334	121.097	2585	PH
+elbeyli	Elbeyli		40.486	29.725	2569	TR
+vert le petit	Vert-le-Petit		48.552	2.365	2561	FR
+bohusovice nad ohri	Bohušovice nad Ohří		50.493	14.150	2544	CZ
+alad	Alad		12.617	122.248	2543	PH
+gornji breg	Gornji Breg		45.920	20.018	2536	RS
+bohunovice	Bohuňovice		49.663	17.287	2534	CZ
+irsta	Irsta		59.700	16.933	2534	SE
+sterling	Sterling		31.272	-81.561	2534	US
+ледмозеро	Ledmozero	Ледмозеро	64.254	32.028	2526	RU
+ghindaoani	Ghindăoani		47.110	26.339	2510	RO
+ploubalay	Ploubalay		48.580	-2.142	2506	FR
+san lucas evangelista	San Lucas Evangelista		20.408	-103.362	2505	MX
+plouenan	Plouénan		48.628	-3.988	2499	FR
+chiraftei	Chiraftei		45.772	28.027	2491	RO
+badolato marina	Badolato Marina		38.576	16.565	2490	IT
+zarubino	Zarubino		42.645	131.067	2479	RU
+rokytnice nad jizerou	Rokytnice nad Jizerou		50.726	15.434	2478	CZ
+houppeville	Houppeville		49.513	1.080	2472	FR
+plounevez lochrist	Plounévez-Lochrist		48.617	-4.212	2463	FR
+sterlington	Sterlington		32.696	-92.086	2463	US
+valko	Valkó		47.564	19.513	2461	HU
+acachuen	Acachuén		19.848	-102.092	2460	MX
+jaslovske bohunice	Jaslovské Bohunice		48.476	17.647	2458	SK
+бабино	Babino	Бабино	56.211	43.603	2456	RU
+uus lavola	Uus-Lavola		61.043	28.102	2453	FI
+chiriqui	Chiriquí		8.397	-82.322	2429	PA
+shyroke	Shyroke		48.221	23.113	2411	UA
+vilsheim	Vilsheim		48.449	12.107	2404	DE
+sun valley	Sun Valley		40.982	-75.466	2399	US
+chironkamba	Chironkamba		-12.191	44.352	2391	KM
+נופית	Nofit	נוֹפִית	32.760	35.148	2380	IL
+古谷本郷	Furuya-hongō	古谷本郷	35.905	139.540	2373	JP
+استوه	Ostūh	استوه	34.325	49.243	2363	IR
+velo d astico	Velo d'Astico		45.788	11.368	2350	IT
+biberbach	Biberbach		48.030	14.708	2348	AT
+plouguernevel	Plouguernével		48.240	-3.254	2343	FR
+petit guiglo	Petit-Guiglo		6.352	-8.218	2337	CI
+raczki	Raczki		53.987	22.785	2322	PL
+petimpe	Pétimpé		5.719	-5.211	2320	CI
+sternatia	Sternatia		40.220	18.227	2308	IT
+sterling	Sterling		38.210	-98.207	2293	US
+plouagat	Plouagat		48.536	-2.999	2288	FR
+sykia	Sykiá		40.039	23.940	2276	GR
+el bejuco	El Bejuco		16.825	-99.706	2271	MX
+ploumilliau	Ploumilliau		48.680	-3.524	2268	FR
+abbotsford	Abbotsford		44.946	-90.316	2264	US
+мір	Mir	Мір	53.454	26.467	2248	BY
+sao joao do pau d alho	São João do Pau d'Alho		-21.268	-51.666	2242	BR
+leinzell	Leinzell		48.849	9.877	2241	DE
+burqah	Burqah		31.897	35.254	2238	PS
+kisielice	Kisielice		53.609	19.264	2234	PL
+elbeyli	Elbeyli		36.674	37.467	2224	TR
+kvetoslavov	Kvetoslavov		48.055	17.338	2216	SK
+plouaret	Plouaret		48.612	-3.473	2207	FR
+zaniemysl	Zaniemyśl		52.156	17.162	2200	PL
+bregana	Bregana		45.840	15.688	2198	HR
+вэлыкі мэжырычы	Velyki Mezhyrichi	Вэлыкі Мэжырычы	50.654	26.866	2192	UA
+hapao	Hapao		16.880	121.016	2188	PH
+canroma	Canroma		10.361	122.879	2170	PH
+badoere	Badoere		45.634	12.085	2165	IT
+lavonia	Lavonia		34.436	-83.107	2165	US
+inotesti	Inotești		44.961	26.358	2148	RO
+бабин	Babyn	Бабин	48.525	26.857	2143	UA
+petit trou de nippes	Petit Trou de Nippes		18.525	-73.508	2130	HT
+evansburg	Evansburg		40.181	-75.429	2129	US
+kvetnice	Květnice		50.057	14.684	2120	CZ
+abbotts ann	Abbotts Ann		51.190	-1.532	2112	GB
+ghindesti	Ghindești		47.855	28.377	2100	MD
+tarkhankut	Tarkhankut		45.545	33.078	2096	UA
+veedersburg	Veedersburg		40.113	-87.263	2095	US
+plourivo	Plourivo		48.746	-3.071	2094	FR
+apud	Apud		13.139	123.292	2071	PH
+botifla	Botifla		7.715	-6.472	2071	CI
+plouguin	Plouguin		48.524	-4.601	2058	FR
+chirens	Chirens		45.410	5.556	2057	FR
+plouisy	Plouisy		48.579	-3.184	2053	FR
+colfax	Colfax		41.678	-93.245	2051	US
+lampaul plouarzel	Lampaul-Plouarzel		48.447	-4.760	2010	FR
+gjader dajc	Gjadër, Dajc		41.880	19.591	2000	AL
+colfax	Colfax		39.101	-120.953	1995	US
+botindin	Botindin		5.643	-4.909	1991	CI
+serbauti	Șerbăuți		47.827	26.140	1983	RO
+chiriacu	Chiriacu		44.050	25.777	1982	RO
+jablonec nad jizerou	Jablonec nad Jizerou		50.703	15.430	1968	CZ
+mount sterling	Mount Sterling		39.987	-90.763	1968	US
+shyrokyi luh	Shyrokyi Luh		48.215	23.754	1964	UA
+plouguiel	Plouguiel		48.797	-3.241	1962	FR
+petit rocher	Petit-Rocher		47.783	-65.717	1954	CA
+serbka	Serbka		47.005	30.763	1943	UA
+blumau	Blumau		47.916	16.289	1934	AT
+ghindeni	Ghindeni		44.212	23.923	1929	RO
+aghlavashli	Aghlavashli		40.812	46.259	1925	AZ
+petit yapo	Petit Yapo		5.795	-4.136	1923	CI
+serby	Serby		48.101	29.065	1920	UA
+serby	Serby		51.685	16.112	1917	PL
+chirundu	Chirundu		-16.033	28.850	1911	ZW
+كزاز	Kazzāz-e Bālā	كزاز	34.003	49.438	1908	IR
+كزاز عليا	Kazzāz-e Bālā	كزاز عليا	34.003	49.438	1908	IR
+freiburg elbe flecken	Freiburg (Elbe) Flecken		53.825	9.288	1890	DE
+plougoumelen	Plougoumelen		47.652	-2.918	1885	FR
+acacia bay	Acacia Bay		-38.703	176.031	1870	NZ
+ala dei sardi	Alà dei Sardi		40.650	9.328	1864	IT
+vao	Vao		-22.666	167.496	1862	NC
+plouider	Plouider		48.608	-4.299	1855	FR
+elbe	Elbe		52.083	10.283	1853	DE
+aladizgeh	Ālādīzgeh		38.284	48.588	1850	IR
+shyrokolanivka	Shyrokolanivka		47.166	31.432	1833	UA
+chirivel	Chirivel		37.595	-2.268	1816	ES
+abborrberget	Abborrberget		60.150	14.800	1814	SE
+torud	Torūd		35.428	55.015	1813	IR
+plouharnel	Plouharnel		47.599	-3.114	1812	FR
+plouguenast	Plouguenast		48.281	-2.705	1806	FR
+shyrivtsi	Shyrivtsi		48.424	26.297	1806	UA
+oakes	Oakes		46.139	-98.090	1797	US
+petite riviere de nippes	Petite Rivière de Nippes		18.476	-73.235	1794	HT
+bohuslavice	Bohuslavice		49.942	18.129	1786	CZ
+ja farabad e akhavan	Ja‘farābād-e Akhavān		35.370	51.638	1786	IR
+evans city	Evans City		40.769	-80.063	1773	US
+backi breg	Bački Breg		45.920	18.929	1770	RS
+ecourt saint quentin	Écourt-Saint-Quentin		50.252	3.073	1760	FR
+sun valley	Sun Valley		34.254	-111.261	1755	US
+toniataba	Toniataba		13.433	-15.583	1755	GM
+mount sterling	Mount Sterling		39.720	-83.265	1745	US
+raczna	Rączna		50.010	19.768	1736	PL
+kiougou kandaga	Kiougou-Kandaga		11.793	0.075	1732	BF
+ploumoguer	Ploumoguer		48.403	-4.723	1726	FR
+zagnansk	Zagnańsk		50.980	20.663	1726	PL
+plougoulm	Plougoulm		48.664	-4.045	1718	FR
+cucerdea	Cucerdea		46.400	24.267	1680	RO
+vourey	Vourey		45.322	5.519	1668	FR
+varazdin breg	Varaždin Breg		46.232	16.385	1661	HR
+elberta	Elberta		30.414	-87.598	1652	US
+arroyo hondo abejonal	Arroyo Hondo Abejonal		17.977	-93.410	1643	MX
+اور زمان تپه قيلی	Āvarzamān	آوَر زَمان تَپِّه قَيِلی	34.266	48.512	1621	IR
+кодак	Stari Kodaky	Кодак	48.377	35.124	1619	UA
+старии кодак	Stari Kodaky	Старий Кодак	48.377	35.124	1619	UA
+старі кодаки	Stari Kodaky	Старі Кодаки	48.377	35.124	1619	UA
+serboeni	Șerboeni		44.638	24.894	1619	RO
+badonviller	Badonviller		48.501	6.892	1617	FR
+botiieve	Botiieve		46.682	35.838	1615	UA
+zarubino	Zarubino		58.735	33.476	1612	RU
+puhechang	Puhechang		28.953	106.831	1600	CN
+plouezoc h	Plouezoc'h		48.639	-3.823	1596	FR
+nea pella	Néa Pélla		40.765	22.492	1595	GR
+kahen zagna	Kahen-Zagna		6.974	-7.547	1593	CI
+sun village	Sun Village		-25.359	27.103	1592	ZA
+chiradzulu	Chiradzulu		-15.675	35.141	1580	MW
+rowledge	Rowledge		51.185	-0.824	1578	GB
+plelan le petit	Plélan-le-Petit		48.434	-2.219	1575	FR
+serbychany	Serbychany		48.497	27.291	1570	UA
+plouneventer	Plounéventer		48.514	-4.213	1567	FR
+nea potidhaia	Néa Potídhaia		40.194	23.329	1559	GR
+geest gerompont petit rosiere	Geest-Gérompont-Petit-Rosière		50.640	4.859	1545	BE
+bohutin	Bohutín		49.656	13.944	1544	CZ
+nea poteidaia	Néa Poteídaia		40.194	23.328	1543	GR
+zepo	Zépo		8.119	-3.211	1541	CI
+petite anse	Petite Anse		19.630	-73.155	1539	HT
+chiriqui grande	Chiriquí Grande		8.949	-82.117	1525	PA
+petit	Petit		7.025	-7.434	1525	CI
+petite case noyale	Petite Case Noyale		-20.404	57.371	1525	MU
+colfax	Colfax		31.519	-92.707	1524	US
+vils	Vils		47.550	10.633	1517	AT
+petit rederching	Petit-Réderching		49.055	7.306	1511	FR
+elb el jmel	’Elb el Jmel		17.011	-13.971	1500	MR
+tarkio	Tarkio		40.440	-95.378	1477	US
+petitcodiac	Petitcodiac		45.939	-65.180	1476	CA
+san chirico nuovo	San Chirico Nuovo		40.678	16.079	1463	IT
+plougrescant	Plougrescant		48.840	-3.229	1462	FR
+badoua	Badoua		5.175	-3.073	1453	CI
+plouasne	Plouasne		48.302	-2.008	1451	FR
+sterup	Sterup		54.727	9.736	1449	DE
+chirpar	Chirpăr		45.900	24.600	1448	RO
+neapolis	Neápolis		38.671	21.363	1442	GR
+plouzevede	Plouzévédé		48.596	-4.112	1429	FR
+pyanhirou	Pyanhirou		7.284	-7.458	1423	CI
+sun valley	Sun Valley		43.697	-114.352	1422	US
+saint hilaire petitville	Saint-Hilaire-Petitville		49.303	-1.220	1417	FR
+mikołajki pomorskie	Mikołajki Pomorskie		53.851	19.166	1416	PL
+rowley	Rowley		42.717	-70.879	1416	US
+ecouche	Écouché		48.718	-0.124	1413	FR
+badon	Badon		9.450	-6.068	1406	CI
+chirnside	Chirnside		55.802	-2.209	1400	GB
+plounevez moedec	Plounévez-Moëdec		48.557	-3.446	1398	FR
+evanton	Evanton		57.664	-4.340	1390	GB
+զառիթափ	Zaritap	Զառիթափ	39.639	45.511	1386	AM
+shyroke	Shyroke		45.965	30.090	1374	UA
+vysoke nad jizerou	Vysoké nad Jizerou		50.686	15.402	1363	CZ
+acachapan y colmena 3ra seccion	Acachapan y Colmena 3ra. Sección		18.049	-92.778	1352	MX
+abbots bromley	Abbots Bromley		52.817	-1.877	1351	GB
+shyroke	Shyroke		46.200	32.904	1347	UA
+torun	Torun		48.673	23.602	1344	UA
+zaniza	Zaniza		16.655	-97.338	1342	MX
+leinster	Leinster		-27.920	120.697	1334	AU
+bohuslavka	Bohuslavka		49.474	37.684	1321	UA
+petites anses	Petites Anses		15.850	-61.645	1314	GP
+кодаки	Kodaky	Кодаки	50.100	30.271	1313	UA
+ifta	Ifta		51.067	10.183	1309	DE
+evandale	Evandale		-41.569	147.253	1303	AU
+signy le petit	Signy-le-Petit		49.903	4.280	1287	FR
+chircesti	Chircești		46.846	27.849	1285	RO
+mucka	Mücka		51.317	14.700	1275	DE
+la couarde sur mer	La Couarde-sur-Mer		46.194	-1.426	1272	FR
+abbotskerswell	Abbotskerswell		50.508	-3.613	1267	GB
+chiry ourscamp	Chiry-Ourscamp		49.544	2.947	1257	FR
+petit nado	Petit-Nado		4.762	-6.808	1252	CI
+chiriet lunga	Chiriet-Lunga		46.209	28.945	1251	MD
+torup	Torup		56.957	13.077	1245	SE
+قلعه ناظر	Qal‘eh-ye Nāz̧er	قلعه ناظر	32.884	50.817	1241	IR
+serbanesti	Șerbănești		44.681	24.992	1241	RO
+plouneour trez	Plounéour-Trez		48.651	-4.318	1238	FR
+deuben	Deuben		51.110	12.073	1236	DE
+sterche	Sterche		48.032	26.035	1231	UA
+plouneour menez	Plounéour-Ménez		48.439	-3.892	1229	FR
+muckendorf an der donau	Muckendorf an der Donau		48.332	16.155	1228	AT
+badouboua	Badouboua		6.687	-6.432	1212	CI
+mikoma	Mikoma		33.950	-90.284	1209	US
+villers en cauchies	Villers-en-Cauchies		50.226	3.404	1208	FR
+plougourvest	Plougourvest		48.555	-4.086	1207	FR
+svelgen	Svelgen		61.770	5.295	1207	NO
+ways	Ways		50.611	4.464	1200	BE
+lavochne	Lavochne		48.810	23.341	1198	UA
+пасіка	Pasika	Пасіка	48.530	22.906	1193	UA
+zarudchi	Zarudchi		51.773	25.526	1190	UA
+sikyon	Sikyón		37.982	22.725	1185	GR
+oinville sur montcient	Oinville-sur-Montcient		49.027	1.849	1183	FR
+shyrokyne	Shyrokyne		47.098	37.818	1180	UA
+petina	Petina		40.532	15.373	1178	IT
+yedrovo	Yedrovo		57.913	33.620	1166	RU
+colfax	Colfax		44.997	-91.727	1161	US
+nevian	Névian		43.212	2.902	1160	FR
+blumenstein	Blumenstein		46.742	7.521	1154	CH
+zanikro	Zanikro		7.818	-5.297	1142	CI
+بیلوار	Bīlevār	بیلوار	38.675	45.117	1139	IR
+neville	Néville		49.825	0.709	1137	FR
+plouec du trieux	Plouëc-du-Trieux		48.683	-3.200	1133	FR
+nea plagia	Néa Plágia		40.265	23.204	1127	GR
+vilshany	Vilshany		48.339	23.614	1125	UA
+koprivnicki bregi	Koprivnički Bregi		46.139	16.906	1118	HR
+el bellote miguel de la madrid	El Bellote (Miguel de la Madrid)		18.425	-93.151	1113	MX
+fane	Fane		45.579	10.964	1112	IT
+shyroke	Shyroke		48.096	35.649	1112	UA
+seugy	Seugy		49.122	2.394	1108	FR
+ghinesti	Ghinești		44.748	25.553	1106	RO
+plouray	Plouray		48.146	-3.388	1105	FR
+el benque	El Benque		14.033	-86.467	1101	HN
+plounevez quintin	Plounévez-Quintin		48.290	-3.231	1101	FR
+san chirico raparo	San Chirico Raparo		40.192	16.076	1101	IT
+serbanesti	Șerbănești		47.810	26.319	1101	RO
+zorkino	Zorkino		45.548	34.710	1099	UA
+чкалове	Chkalovo	Чкалове	45.605	34.834	1098	UA
+чкалово	Chkalovo	Чкалово	45.605	34.834	1098	UA
+raßnitz	Raßnitz		51.391	12.094	1097	DE
+chirac	Chirac		44.523	3.267	1095	FR
+podstrana miljevac	Podstrana - Miljevac		43.492	16.543	1092	HR
+kouassi badoukro	Kouassi-Badoukro		7.409	-3.206	1090	CI
+petin	Petín		42.382	-7.129	1088	ES
+чкалове	Havrylivka	Чкалове	47.071	34.708	1086	UA
+чкалово	Havrylivka	Чкалово	47.071	34.708	1086	UA
+petit bordel	Petit Bordel		13.287	-61.245	1084	VC
+vorwerk	Vorwerk		53.190	9.153	1083	DE
+lavoux	Lavoux		46.596	0.530	1069	FR
+ciervo petiso	Ciervo Petiso		-26.580	-59.630	1055	AR
+sterpoaia	Sterpoaia		44.791	23.436	1051	RO
+rowland	Rowland		34.537	-79.291	1050	US
+sterling city	Sterling City		31.836	-100.985	1049	US
+shyroke	Shyroke		46.943	34.932	1048	UA
+colfax	Colfax		40.567	-88.616	1046	US
+dom le mesnil	Dom-le-Mesnil		49.690	4.804	1046	FR
+plounevezel	Plounévézel		48.294	-3.594	1046	FR
+badosi	Bădoși		44.147	23.890	1036	RO
+petigny	Petigny		50.057	4.533	1033	BE
+dergneau	Dergneau		50.714	3.580	1031	BE
+bohuslavice	Bohuslavice		50.313	16.089	1027	CZ
+abbottstown	Abbottstown		39.886	-76.985	1020	US
+chirimoya estacion chirimoya	Chirimoya (Estación Chirimoya)		21.593	-101.091	1014	MX
+petiville	Petiville		49.461	0.587	1014	FR
+staryi uhryniv	Staryi Uhryniv		48.947	24.371	1010	UA
+abejones	Abejones		17.437	-96.609	1009	MX
+petit noir	Petit-Noir		46.933	5.333	1002	FR
+rowley regis	Rowley Regis		52.483	-2.044	1001	GB
+shyroke	Shyroke		47.957	38.232	1001	UA
+cuceglio	Cuceglio		45.359	7.816	959	IT
+bregano	Bregano		45.826	8.688	836	IT
+sterdyn	Sterdyń		52.580	22.294	814	PL
+velo	Velo		45.790	11.367	749	IT
+biberwier	Biberwier		47.383	10.900	640	AT
+ula tirso	Ulà Tirso		40.046	8.903	579	IT
+breguzzo	Breguzzo		46.007	10.698	545	IT
+evangelisti rubino	Evangelisti-Rubino		37.984	15.173	540	IT
+el chiru	El Chirú		8.403	-80.190	531	PA
+bad blumau	Bad Blumau		47.117	16.050	523	AT
+grazzano badoglio	Grazzano Badoglio		45.040	8.311	458	IT
+abejar	Abejar		41.808	-2.784	407	ES
+serra sant abbondio	Serra Sant'Abbondio		43.492	12.774	403	IT
+badolato	Badolato		38.569	16.525	398	IT
+ala di stura	Ala di Stura		45.315	7.303	328	IT
+velo veronese	Velo Veronese		45.607	11.095	245	IT
+alhondiga	Alhóndiga		40.527	-2.824	242	ES
+neviano degli arduini	Neviano degli Arduini		44.583	10.316	163	IT
+botija	Botija		39.345	-6.073	150	ES
+canredondo	Canredondo		40.813	-2.494	120	ES
+neviglie	Neviglie		44.692	8.117	105	IT
+aladren	Aladrén		41.249	-1.156	71	ES
+lugarski breg	Lugarski Breg		45.961	15.736	66	HR
+petit fenis	Petit Fenis		45.751	7.464	59	IT
+plou	Plou		40.993	-0.854	49	ES
+cauchero	Cauchero		9.152	-82.264	40	PA
+cauco	Cauco		46.335	9.121	34	CH
+petilla de aragon	Petilla de Aragón		42.450	-1.117	32	ES

@@ -1,0 +1,881 @@
+ATWN-NEAR	1	230
+Le Plateau	45.435	-75.780	15000	CA
+Summerside	46.391	-63.789	14829	CA
+Gaspé	48.833	-64.482	14819	CA
+Matane	48.829	-67.522	14812	CA
+Mississippi Mills	45.233	-76.199	14740	CA
+West Nipissing	46.372	-79.925	14583	CA
+Saint John East	45.288	-66.041	14579	CA
+Rayside-Balfour	46.609	-81.208	14557	CA
+Tantramar	45.934	-64.400	14545	CA
+Belle-Baie	47.765	-65.745	14335	CA
+Blossom Park	45.349	-75.627	14190	CA
+Rosemère	45.633	-73.799	14173	CA
+Sainte-Monique	48.733	-71.849	14150	CA
+Duvernay-Est	45.655	-73.605	14000	CA
+Pembroke	45.817	-77.116	13882	CA
+Grand Falls-Windsor	48.933	-55.665	13853	CA
+Sault Ste. Marie	46.495	-84.345	13827	US
+Sainte-Marie	46.434	-71.012	13565	CA
+Mont-Laurier	46.550	-75.499	13405	CA
+Truro	45.367	-63.265	12954	CA
+Dolbeau-Mistassini	48.879	-72.231	12916	CA
+Lowertown	45.432	-75.693	12824	CA
+Laurentides	47.133	-72.282	12710	CA
+Kentville	45.077	-64.496	12636	CA
+Elliot Lake	46.383	-82.633	12508	CA
+Sandy Hill	45.425	-75.679	12490	CA
+Sydney Mines	46.237	-60.218	12353	CA
+Escanaba	45.745	-87.065	12334	US
+Cap-aux-Meules	47.382	-61.860	12190	CA
+Queenswood Heights	45.471	-75.506	12000	CA
+Rothesay	45.380	-65.967	11977	CA
+Beauharnois	45.313	-73.873	11918	CA
+Carleton Place	45.133	-76.149	11901	CA
+Bathurst	47.618	-65.651	11897	CA
+Gander	48.956	-54.616	11880	CA
+Glen Cairn	45.293	-75.880	11836	CA
+Montmagny	46.980	-70.555	11724	CA
+Saint Romuald	46.758	-71.239	11663	CA
+Hauterive	49.196	-68.258	11549	CA
+Sainte-Marthe-sur-le-Lac	45.533	-73.933	11311	CA
+Farnham	45.283	-72.982	11228	CA
+Pincourt	45.383	-73.983	11197	CA
+Bécancour	46.341	-72.432	11134	CA
+Saint-Raymond	46.890	-71.834	11108	CA
+La Tuque	47.433	-72.782	11001	CA
+Stratford	46.218	-63.079	10927	CA
+Cowansville	45.200	-72.749	10887	CA
+Marinette	45.100	-87.631	10799	US
+Sainte-Anne-des-Plaines	45.765	-73.812	10680	CA
+Saint-Canut	45.715	-74.084	10643	CA
+Sainte-Adèle	45.950	-74.133	10634	CA
+Temiskaming Shores	47.494	-79.715	10442	CA
+Cantley	45.567	-75.783	10412	CA
+Saint-Félicien	48.650	-72.449	10278	CA
+Hawkesbury	45.600	-74.616	10263	CA
+Roberval	48.517	-72.232	10227	CA
+Sainte-Agathe-des-Monts	46.050	-74.283	10223	CA
+Alpena	45.062	-83.433	10175	US
+Prévost	45.867	-74.083	10132	CA
+Mercier	45.310	-73.740	10121	CA
+L'Île-Perrot	45.383	-73.949	9927	CA
+Notre-Dame-de-l'Île-Perrot	45.367	-73.933	9885	CA
+Plantagenet	45.533	-74.994	9680	CA
+Overbrook	45.427	-75.652	9650	CA
+Lorraine	45.680	-73.786	9613	CA
+Lachute	45.650	-74.333	9562	CA
+Maple Hills	46.213	-64.869	9547	CA
+Val-des-Monts	45.650	-75.666	9539	CA
+Saint-Amable	45.650	-73.299	9486	CA
+Gunningsville	46.074	-64.773	9479	CA
+Amherst	45.833	-64.199	9404	CA
+Bells Corners	45.316	-75.830	9272	CA
+Merrill	45.181	-89.683	9233	US
+Saint-Sauveur	45.887	-74.179	9191	CA
+Presque Isle	46.681	-68.016	9171	US
+Carleton North	46.499	-67.558	9170	CA
+Cap-Acadie	46.201	-64.324	9165	CA
+Lewisville	46.104	-64.753	9060	CA
+Greely	45.261	-75.561	9049	CA
+Glen Cairn	46.117	-64.850	8960	CA
+La Malbaie	47.654	-70.153	8959	CA
+Mont-Tremblant	46.213	-74.584	8892	CA
+Oromocto	45.835	-66.479	8805	CA
+Arnprior	45.433	-76.349	8795	CA
+Lavaltrie	45.883	-73.282	8762	CA
+Pont-Rouge	46.755	-71.696	8723	CA
+Embrun	45.276	-75.273	8680	CA
+Beausoleil	46.298	-64.603	8620	CA
+Otterburn Park	45.533	-73.216	8464	CA
+Portugal Cove-St. Phillip’s	47.629	-52.848	8415	CA
+Bois-des-Filion	45.667	-73.749	8383	CA
+Menominee	45.108	-87.614	8382	US
+Kapuskasing	49.417	-82.433	8292	CA
+Boischatel	46.894	-71.145	8231	CA
+Notre-Dame-des-Prairies	46.050	-73.432	8230	CA
+Renfrew	45.467	-76.683	8223	CA
+Humphrey	46.120	-64.778	8195	CA
+Blackburn Hamlet	45.437	-75.565	8173	CA
+Saint-Hippolyte	45.933	-74.016	8083	CA
+Chelsea	45.500	-75.783	8000	CA
+Houghton	47.122	-88.569	7970	US
+Saint-Apollinaire	46.613	-71.513	7968	CA
+Kahnawake	45.411	-73.681	7965	CA
+Chandler	48.349	-64.679	7914	CA
+Three Rivers	46.184	-62.568	7883	CA
+Antigo	45.140	-89.152	7869	US
+Torbay	47.667	-52.731	7852	CA
+Saint-Sauveur-des-Monts	45.900	-74.166	7849	CA
+Hintonburg	45.404	-75.728	7844	CA
+Caribou	46.861	-68.012	7816	US
+Kirkland Lake	48.145	-80.038	7775	CA
+La Sarre	48.800	-79.200	7719	CA
+Centennial Place	46.083	-64.817	7698	CA
+Acton Vale	45.650	-72.566	7656	CA
+Saint-Philippe	45.376	-73.481	7597	CA
+Happy Valley-Goose Bay	53.304	-60.326	7572	CA
+Chibougamau	49.917	-74.366	7563	CA
+Shediac	46.220	-64.541	7535	CA
+Rhinelander	45.637	-89.412	7526	US
+Pont Rouge	48.883	-72.082	7518	CA
+Iron Mountain	45.820	-88.066	7504	US
+Sunbury-York South	45.838	-66.610	7455	CA
+Iqaluit	63.747	-68.517	7429	CA
+Carignan	45.450	-73.299	7426	CA
+Eastern Charlotte	45.103	-66.795	7325	CA
+Delson	45.367	-73.549	7322	CA
+Shefford	45.345	-72.571	7253	CA
+Labrador City	52.946	-66.911	7220	CA
+Donnacona	46.680	-71.724	7200	CA
+United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde	45.200	-78.417	7182	CA
+Baie-Saint-Paul	47.441	-70.499	7146	CA
+Pointe-du-Lac	48.500	-71.782	7104	CA
+Val-des-Sources	45.767	-71.932	7088	CA
+Coteau-du-Lac	45.300	-74.183	7044	CA
+Coaticook	45.133	-71.799	7021	CA
+Hampstead	45.481	-73.647	6996	CA
+Sturgeon Falls	46.367	-79.916	6939	CA
+Central York	46.005	-66.908	6930	CA
+Saint-Rémi	45.267	-73.616	6891	CA
+Campbellton	48.008	-66.673	6883	CA
+Saint-Zotique	45.250	-74.249	6773	CA
+Saint-Anselme	46.064	-64.713	6740	CA
+New Waterford	46.250	-60.082	6723	CA
+Beaubassin East	46.209	-64.418	6718	CA
+Clarenville	48.167	-53.965	6704	CA
+Plessisville	46.219	-71.762	6677	CA
+Brownsburg-Chatham	45.683	-74.416	6664	CA
+Cornwall	46.227	-63.218	6574	CA
+Mont-Joli	48.584	-68.192	6568	CA
+Stephenville	48.550	-58.582	6540	CA
+Millidgeville	45.302	-66.103	6527	CA
+Port-Cartier	50.033	-66.865	6516	CA
+Ishpeming	46.489	-87.668	6483	US
+Pointe-Calumet	45.500	-73.966	6396	CA
+Saint-Honoré	48.533	-71.082	6376	CA
+Beauceville	46.218	-70.779	6354	CA
+Parry Sound	45.347	-80.035	6321	CA
+Amqui	48.464	-67.431	6261	CA
+Saint-Joseph-du-Lac	45.533	-73.999	6195	CA
+Beaurivage	46.682	-64.960	6160	CA
+Hautes-Terres	47.629	-65.093	6140	CA
+Russell	45.250	-75.366	6135	CA
+Notre-Dame-du-Mont-Carmel	46.488	-72.656	6121	CA
+Fundy Albert	45.803	-64.660	6100	CA
+Saint-Félix-de-Valois	46.170	-73.425	6029	CA
+Bay Roberts	47.600	-53.265	6012	CA
+Saint-Césaire	45.409	-73.001	5972	CA
+Roxboro	45.508	-73.808	5948	CA
+McMasterville	45.550	-73.266	5936	CA
+Douglas	45.994	-66.765	5935	CA
+Louiseville	46.256	-72.941	5819	CA
+Bay Harbor	45.364	-85.082	5749	US
+Lac-Mégantic	45.583	-70.882	5747	CA
+Grand Lake	46.113	-65.957	5725	CA
+Petoskey	45.373	-84.955	5719	US
+North Sydney	46.208	-60.255	5699	CA
+Princeville	46.172	-71.875	5693	CA
+Nicolet	46.231	-72.613	5669	CA
+Lac-Brome	45.217	-72.516	5629	CA
+Île-de-Lamèque	47.847	-64.596	5627	CA
+Lively	46.433	-81.150	5608	CA
+Sainte-Anne-des-Monts	49.124	-66.492	5602	CA
+Chartersville	46.085	-64.733	5600	CA
+Marieville	45.433	-73.166	5600	CA
+Charlemagne	45.717	-73.482	5594	CA
+Princeville	45.767	-61.299	5571	CA
+Woodstock	46.158	-67.584	5553	CA
+Heron Bay	48.022	-66.396	5536	CA
+Saint-Roch-de-l'Achigan	45.859	-73.590	5453	CA
+Saint-Pie	45.503	-72.909	5438	CA
+Butternut Valley	45.833	-65.535	5435	CA
+Viscount Alexander Park	45.453	-75.631	5430	CA
+Windsor	45.567	-71.999	5408	CA
+Chisasibi	53.783	-78.900	5397	CA
+Cochrane	49.067	-81.033	5390	CA
+Cookshire-Eaton	45.417	-71.632	5344	CA
+Hildegarde	46.123	-64.854	5327	CA
+Deer Lake	49.167	-57.432	5319	CA
+Sussex	45.723	-65.507	5298	CA
+Sisimiut	66.939	-53.673	5227	GL
+Fundy-St. Martins	45.408	-65.439	5225	CA
+Grand Falls	47.046	-67.742	5220	CA
+Val-David	46.033	-74.216	5209	CA
+Richelieu	45.443	-73.246	5208	CA
+Marystown	47.167	-55.148	5204	CA
+Sainte-Anne-de-Bellevue	45.406	-73.946	5197	CA
+Rawdon	46.050	-73.716	5188	CA
+Montréal-Ouest	45.453	-73.649	5184	CA
+Champdoré	46.386	-64.782	5115	CA
+Hanwell	45.883	-66.769	5108	CA
+Hudson	45.450	-74.149	5088	CA
+Shannon	46.880	-71.515	5086	CA
+Bible Hill	45.375	-63.238	5076	CA
+Fairvale	45.401	-65.972	5075	CA
+Kingsford	45.795	-88.072	5069	US
+Témiscouata-sur-le-Lac	47.678	-68.877	5054	CA
+Almonte	45.230	-76.196	5039	CA
+Memramcook	46.004	-64.552	5029	CA
+Saint-Henri	46.693	-71.069	5023	CA
+Sainte Catherine de la Jacques Cartier	46.852	-71.621	5021	CA
+Lakeburn	46.100	-64.682	5014	CA
+Saint-Joseph-de-Beauce	46.300	-70.867	5014	CA
+Orford	45.383	-72.201	5007	CA
+Antigonish	45.617	-61.999	5003	CA
+Houlton	46.126	-67.840	5002	US
+Breakeyville	46.680	-71.223	5000	CA
+Grand Bay-Westfield	45.341	-66.253	4967	CA
+Carbonear	47.739	-53.227	4838	CA
+Saint-Jean-de-Matha	46.231	-73.534	4838	CA
+Chertsey	46.071	-73.891	4836	CA
+Gladstone	45.853	-87.022	4830	US
+Warwick	45.950	-71.982	4766	CA
+Humphreys Mills	46.112	-64.759	4754	CA
+Hearst	49.684	-83.667	4746	CA
+Cheboygan	45.647	-84.474	4733	US
+Espanola	46.258	-81.766	4682	CA
+Azilda	46.550	-81.100	4663	CA
+New Minas	45.069	-64.470	4662	CA
+Rusagonis	45.803	-66.620	4661	CA
+Rivière-Rouge	46.417	-74.866	4645	CA
+Greenstone	49.733	-87.167	4636	CA
+Grand Bank	47.100	-55.765	4623	CA
+Whitney Pier	46.159	-60.187	4612	CA
+L'Épiphanie	45.850	-73.482	4606	CA
+Saint-Denis-de-Brompton	45.458	-72.080	4594	CA
+Negaunee	46.499	-87.612	4582	US
+La Pocatière	47.367	-70.035	4575	CA
+Hancock	47.127	-88.581	4555	US
+Valley Waters	45.673	-65.837	4549	CA
+Saint-Étienne-des-Grès	46.442	-72.776	4539	CA
+Saint-Agapit	46.557	-71.442	4526	CA
+Lac-Alouette	45.817	-73.959	4473	CA
+Millinocket	45.657	-68.710	4466	US
+Lanoraie	45.967	-73.216	4447	CA
+Goulds	47.455	-52.776	4418	CA
+St. Stephen	45.180	-67.295	4415	CA
+Berthierville	46.083	-73.182	4411	CA
+Waterloo	45.350	-72.516	4410	CA
+Hampton	45.529	-65.854	4395	CA
+Deep River	46.100	-77.499	4296	CA
+Beresford	47.691	-65.699	4294	CA
+Caraquet	47.794	-64.939	4285	CA
+Terrasse-des-Pins	45.864	-74.066	4268	CA
+Vallée-des-Rivières	47.215	-67.961	4250	CA
+Maniwaki	46.383	-75.966	4236	CA
+Iroquois Falls	48.767	-80.683	4232	CA
+Roxton Pond	45.483	-72.666	4224	CA
+Harrisville	46.118	-64.722	4201	CA
+Wolfville	45.083	-64.365	4195	CA
+New Maryland	45.897	-66.682	4153	CA
+Saint-Ambroise-de-Kildare	46.076	-73.556	4090	CA
+Metabetchouan-Lac-a-la-Croix	48.410	-71.780	4084	CA
+Carleton-sur-Mer	48.107	-66.128	4077	CA
+Bancroft	45.058	-77.857	4065	CA
+Richmond	45.183	-75.833	4055	CA
+Verchères	45.783	-73.349	4030	CA
+Berry Mills Heights	46.100	-64.850	4021	CA
+Stellarton	45.559	-62.661	4007	CA
+Three Rivers	45.912	-65.152	3990	CA
+Callander	46.217	-79.366	3964	CA
+Saint-Augustin	51.226	-58.650	3961	CA
+Morin-Heights	45.900	-74.249	3925	CA
+Sutton	45.100	-72.616	3906	CA
+Baie-D'Urfé	45.414	-73.916	3902	CA
+Bois-Joli	47.991	-66.512	3900	CA
+Bromont	45.317	-72.649	3895	CA
+Caniapiscau	54.867	-69.915	3882	CA
+Saint-Tite	46.733	-72.566	3880	CA
+Sainte-Anne-des-Lacs	45.854	-74.137	3862	CA
+Montréal-Est	45.632	-73.507	3850	CA
+L'Islet-sur-Mer	47.129	-70.371	3803	CA
+Boyne City	45.217	-85.014	3776	US
+Nackawic-Millville	46.078	-67.233	3765	CA
+New-Richmond	48.161	-65.858	3748	CA
+Haut-Madawaska	47.261	-68.637	3720	CA
+Malartic	48.136	-78.125	3710	CA
+Saint-Adolphe-d'Howard	45.967	-74.333	3702	CA
+Arcadia	45.808	-66.064	3700	CA
+Gaylord	45.028	-84.675	3660	US
+Neuville	46.698	-71.583	3638	CA
+East Angus	45.483	-71.666	3634	CA
+L'Ange-Gardien	46.920	-71.083	3634	CA
+Westville	45.567	-62.715	3628	CA
+Pasadena	49.017	-57.598	3620	CA
+Rigaud	45.479	-74.302	3613	CA
+Saint-Prosper	46.212	-70.481	3596	CA
+Contrecoeur	45.850	-73.232	3587	CA
+Alnwick	47.216	-65.181	3575	CA
+Château-Richer	46.960	-71.032	3563	CA
+Saint-André-Avellin	45.717	-75.066	3562	CA
+Channel-Port aux Basques	47.573	-59.138	3547	CA
+New Edinburgh	45.441	-75.688	3539	CA
+Rivière-du-Nord	47.723	-65.184	3530	CA
+Sainte-Claire	46.601	-70.863	3526	CA
+Eskasoni 3	45.945	-60.616	3521	CA
+Saint-Pascal	47.518	-69.803	3490	CA
+Saint-Germain-de-Grantham	45.833	-72.566	3485	CA
+Clarenville-Shoal Harbour	48.181	-53.970	3478	CA
+Dunham	45.133	-72.799	3471	CA
+Havre-Saint-Pierre	50.243	-63.603	3460	CA
+Bonavista	48.650	-53.115	3448	CA
+Peshtigo	45.054	-87.749	3430	US
+Blind River	46.183	-82.958	3422	CA
+Five Rivers	46.557	-64.905	3400	CA
+Grande-Riviere	48.400	-64.501	3384	CA
+Sainte-Marguerite-du-Lac-Masson	46.033	-74.066	3367	CA
+Kashechewan	52.291	-81.640	3309	CA
+St-Jean-Port-Joli	47.214	-70.270	3304	CA
+Magnetic Hill	46.135	-64.889	3300	CA
+Atholville	47.989	-66.713	3290	CA
+Lebel-sur-Quévillon	49.050	-76.983	3289	CA
+Placentia	47.233	-53.965	3289	CA
+Lewisporte	49.243	-55.062	3288	CA
+Saint-Isidore	46.582	-71.090	3286	CA
+Sainte-Julienne	45.967	-73.716	3263	CA
+Capreol	46.706	-80.921	3260	CA
+Amethyst Harbour	48.543	-88.873	3247	CA
+Haileybury	47.449	-79.637	3247	CA
+Shuniah Township	48.524	-89.115	3247	CA
+Richmond	45.667	-72.149	3232	CA
+Saint-Raymond	45.467	-73.609	3227	CA
+Qaqortoq	60.718	-46.036	3224	GL
+Dalhousie	48.064	-66.375	3223	CA
+Tomahawk	45.471	-89.730	3223	US
+Port Hawkesbury	45.617	-61.356	3210	CA
+Cabano	47.681	-68.878	3199	CA
+Saint-Thomas	46.017	-73.349	3193	CA
+Tracadie-Sheila	47.514	-64.918	3184	CA
+Notre-Dame-de-Lourdes	46.099	-73.428	3141	CA
+Saint-Alphonse-de-Granby	45.333	-72.816	3125	CA
+Napierville	45.186	-73.405	3124	CA
+Trois Pistoles	48.117	-69.167	3115	CA
+Pictou	45.679	-62.709	3107	CA
+Portneuf	46.691	-71.890	3107	CA
+Perce	48.488	-64.299	3095	CA
+Mont-Saint-Grégoire	45.333	-73.166	3086	CA
+Forest Hills	45.312	-66.012	3084	CA
+Bishop's Falls	49.017	-55.481	3082	CA
+Indiantown	45.275	-66.078	3078	CA
+Casselman	45.317	-75.083	3074	CA
+ByWard Market	45.427	-75.692	3063	CA
+Nouvelle-Arcadie	46.698	-65.361	3060	CA
+Chéticamp	46.633	-61.015	3039	CA
+Saint-Christophe-d'Arthabaska	46.034	-71.940	3021	CA
+Saint-Anaclet-de-Lessard	48.466	-68.416	3019	CA
+Westmount	46.135	-60.219	3000	CA
+Manistique	45.958	-86.246	2982	US
+Calais	45.184	-67.277	2980	US
+Madawaska	47.355	-68.322	2967	US
+Madawaska	46.884	-67.947	2967	US
+Fermont	52.794	-67.084	2966	CA
+Sackville	45.899	-64.368	2963	CA
+Fort-Coulonge	45.842	-76.739	2911	CA
+Alexandria	45.313	-74.637	2906	CA
+Wawa	47.989	-84.774	2905	CA
+Iron River	46.093	-88.642	2904	US
+Saint-Gabriel	46.300	-73.382	2901	CA
+Saint-Paul-d'Abbotsford	45.435	-72.883	2886	CA
+Dégelis	47.547	-68.643	2884	CA
+Lincoln	45.362	-68.505	2884	US
+Mistissini	50.418	-73.869	2869	CA
+Huntingdon	45.083	-74.166	2865	CA
+Stanstead	45.015	-72.091	2857	CA
+Kingsclear	45.884	-66.909	2839	CA
+Ville-Marie	47.333	-79.433	2831	CA
+Beaupré	47.044	-70.895	2803	CA
+Norway	45.787	-87.904	2798	US
+Harbour Grace	47.686	-53.233	2796	CA
+Botwood	49.150	-55.348	2778	CA
+Val-Morin	46.000	-74.183	2772	CA
+Pohénégamook	47.463	-69.227	2770	CA
+Saint-Isidore	45.300	-73.680	2769	CA
+Cocagne	46.335	-64.615	2757	CA
+Springhill	45.650	-64.049	2743	CA
+Tobique Valley	46.935	-67.391	2740	CA
+Elsipogtog First Nation	46.585	-64.986	2736	CA
+Macamic	48.750	-79.000	2734	CA
+Sainte-Anne-de-Sorel	46.052	-73.070	2731	CA
+Normandin	48.833	-72.532	2728	CA
+Piedmont	45.900	-74.133	2721	CA
+Rogers City	45.421	-83.818	2712	US
+Markstay-Warren	46.467	-80.483	2708	CA
+Saint-Léonard	47.163	-67.925	2700	CA
+Bedford	45.117	-72.982	2684	CA
+Saint-Gabriel-de-Brandon	46.281	-73.380	2684	CA
+Bonaventure	48.046	-65.493	2673	CA
+Ingonish	46.700	-60.365	2673	CA
+Kuujjuaq	58.107	-68.400	2668	CA
+Cap-Santé	46.672	-71.788	2666	CA
+West Ishpeming	46.484	-87.701	2662	US
+Sainte-Clotilde	45.150	-73.682	2646	CA
+Adstock	46.050	-71.082	2643	CA
+Saint-Bruno	48.467	-71.649	2636	CA
+Westmorland Heights	45.292	-66.042	2635	CA
+St. Peter's	45.657	-60.874	2634	CA
+Spaniard's Bay	47.617	-53.281	2630	CA
+Elmvale Acres	45.397	-75.632	2627	CA
+K. I. Sawyer Air Force Base	46.332	-87.366	2624	US
+Saint-Elzéar	46.410	-71.059	2623	CA
+Woodhaven Court	46.117	-64.867	2608	CA
+Saint-Charles-de-Bellechasse	46.769	-70.944	2583	CA
+Saint-Côme	46.268	-73.773	2583	CA
+Shippagan	47.744	-64.708	2580	CA
+Osgoode	45.149	-75.598	2578	CA
+Saint-Joseph	45.958	-73.220	2576	CA
+Scott	46.499	-71.068	2566	CA
+Southern Victoria	46.774	-67.721	2550	CA
+Saint-Anselme	46.629	-70.973	2541	CA
+Charlevoix	45.318	-85.258	2540	US
+Sainte-Martine	45.250	-73.799	2535	CA
+Maniitsoq	65.415	-52.898	2534	GL
+Dover-Foxcroft	45.183	-69.227	2528	US
+Grand-Bouctouche	46.489	-64.710	2513	CA
+Lincoln	45.900	-66.582	2504	CA
+Fort Kent	47.259	-68.589	2488	US
+Lac-Lapierre	45.898	-73.773	2480	CA
+Thurso	45.600	-75.249	2476	CA
+Holyrood	47.383	-53.131	2471	CA
+Saint-Raphaël	46.796	-70.756	2458	CA
+Berwick	45.050	-64.732	2455	CA
+Saint Ignace	45.866	-84.728	2452	US
+Valcourt	45.500	-72.316	2451	CA
+Lakeland Ridges	45.971	-67.490	2450	CA
+Saint-Lambert-de-Lauzon	46.586	-71.209	2443	CA
+Cap-Pele	46.213	-64.278	2441	CA
+Betsiamites	48.941	-68.646	2428	CA
+Ange-Gardien	45.350	-72.932	2420	CA
+Trenton	45.615	-62.637	2407	CA
+Reserve Mines	46.180	-60.020	2402	CA
+River John	45.750	-63.049	2399	CA
+Winchester	45.083	-75.349	2394	CA
+Saint-Damien	46.335	-73.479	2393	CA
+Salisbury	46.039	-65.046	2387	CA
+Gracefield	46.100	-76.049	2376	CA
+East Jordan	45.158	-85.124	2371	US
+Logy Bay-Middle Cove-Outer Cove	47.633	-52.681	2364	CA
+Maine	45.027	-89.690	2364	US
+Bouctouche	46.468	-64.739	2361	CA
+Saint-Marc-des-Carrières	46.683	-72.049	2358	CA
+Sainte-Croix	46.624	-71.733	2352	CA
+Coxheath	46.117	-60.232	2333	CA
+Forestville	48.738	-69.085	2333	CA
+Fundy Heights	45.252	-66.072	2331	CA
+Constance Bay	45.500	-76.083	2314	CA
+Saint-Victor	46.150	-70.902	2313	CA
+Gore	45.767	-74.249	2296	CA
+Munising	46.411	-86.649	2288	US
+Saint-Pamphile	46.958	-69.781	2274	CA
+Grande-Digue	46.300	-64.565	2261	CA
+Sainte-Geneviève-de-Berthier	46.092	-73.212	2253	CA
+Crabtree	45.967	-73.466	2248	CA
+Senneterre	48.393	-77.240	2239	CA
+Burin	47.083	-55.191	2237	CA
+Deschambault-Grondines	46.648	-71.927	2235	CA
+Minto	46.085	-66.062	2234	CA
+Marysville	45.983	-66.582	2223	CA
+Pennfield	45.102	-66.739	2222	CA
+Disraeli	45.900	-71.349	2212	CA
+Wendake	46.861	-71.357	2200	CA
+Sainte-Cécile-de-Milton	45.483	-72.744	2195	CA
+Trowbridge Park	46.557	-87.437	2176	US
+Upper Miramichi	46.466	-66.411	2175	CA
+Saint-Côme-Linière	46.067	-70.516	2167	CA
+Dexter	45.024	-69.290	2158	US
+Little Current	45.979	-81.925	2156	CA
+Causapscal	48.364	-67.233	2147	CA
+Wabana	47.633	-52.948	2146	CA
+Saint-Paul-de-l'Île-aux-Noix	45.129	-73.279	2141	CA
+Saint-Quentin	47.513	-67.393	2141	CA
+Saint-Gervais	46.715	-70.890	2138	CA
+Sunny Brae	46.104	-64.777	2135	CA
+Puvirnituq	60.036	-77.274	2129	CA
+Métabetchouan	48.367	-72.016	2123	CA
+Twillingate	49.650	-54.765	2121	CA
+Fogo Island	49.716	-54.170	2117	CA
+Ferme-Neuve	46.700	-75.449	2115	CA
+Saint-François-Xavier-de-Brompton	45.534	-72.049	2101	CA
+Atlantic Mine	47.097	-88.628	2082	US
+Springdale	49.500	-56.065	2080	CA
+Strait Shores	46.090	-64.076	2077	CA
+Sainte-Anne-de-Sabrevois	45.207	-73.230	2074	CA
+Saint-Liguori	46.007	-73.572	2066	CA
+Pouch Cove	47.767	-52.765	2063	CA
+Saint-Fulgence	48.450	-70.899	2061	CA
+Fundy Shores	45.167	-66.392	2050	CA
+St. Anthony	51.370	-55.597	2049	CA
+Limoges	45.333	-75.249	2048	CA
+Saint Andrews	45.074	-67.053	2048	CA
+Saint-Ignace-de-Loyola	46.063	-73.130	2048	CA
+New-Wes-Valley	49.150	-53.565	2044	CA
+Mandeville	46.367	-73.349	2043	CA
+Sainte-Anne-de-la-Pérade	46.583	-72.199	2031	CA
+Montague	46.167	-62.649	2027	CA
+Saint-Esprit	45.900	-73.666	2011	CA
+Chute-aux-Outardes	49.117	-68.399	2000	CA
+Fossambault-sur-le-Lac	46.877	-71.615	2000	CA
+Wakefield	45.667	-75.833	2000	CA
+Baraga	46.779	-88.489	1996	US
+Miramichi River Valley	46.615	-65.902	1996	CA
+Mattawa	46.317	-78.700	1993	CA
+Kedgwick	47.645	-67.343	1986	CA
+Neebing	48.167	-89.417	1986	CA
+Terrasse-Vaudreuil	45.400	-73.983	1986	CA
+Gambo	48.783	-54.215	1978	CA
+Lac du Flambeau	45.970	-89.892	1969	US
+Caplan	48.103	-65.684	1966	CA
+Matagami	49.763	-77.627	1966	CA
+Wabush	52.900	-66.865	1964	CA
+Indian River	45.413	-84.613	1959	US
+Sainte-Madeleine	45.600	-73.099	1959	CA
+Petit-Rocher	47.783	-65.717	1954	CA
+Dominion	46.217	-60.015	1953	CA
+Saint-Louis-de-Gonzague	45.214	-74.000	1950	CA
+Glovertown	48.683	-54.031	1948	CA
+Chapleau	47.841	-83.403	1942	CA
+Laurium	47.237	-88.443	1941	US
+Vallée-Jonction	46.374	-70.919	1940	CA
+Cacouna	47.917	-69.501	1939	CA
+Van Buren	47.157	-67.935	1937	US
+L'Anse	46.757	-88.453	1934	US
+Saint-Élie-de-Caxton	46.483	-72.966	1934	CA
+Manners Sutton	45.689	-67.040	1920	CA
+Gwinn	46.281	-87.441	1917	US
+Estey's Bridge	46.035	-66.714	1908	CA
+Harbour Breton	47.483	-55.798	1898	CA
+Rockcliffe Park	45.450	-75.683	1888	CA
+Sacré-Coeur	48.230	-69.801	1881	CA
+Saint-Mathieu	45.317	-73.516	1879	CA
+Crandon	45.572	-88.903	1863	US
+Greendale	45.253	-66.103	1863	CA
+Saint-Gédéon	48.500	-71.766	1859	CA
+Témiscaming	46.721	-79.097	1854	CA
+Saint-Stanislas-de-Kostka	45.181	-74.131	1852	CA
+Sainte-Béatrix	46.200	-73.616	1849	CA
+Milo	45.254	-68.986	1847	US
+Eel River Crossing	48.016	-66.422	1844	CA
+Kippens	48.550	-58.632	1842	CA
+Waskaganish	51.483	-78.750	1839	CA
+East Broughton	46.214	-71.077	1832	CA
+Fort Fairfield	46.772	-67.834	1825	US
+Chapais	49.783	-74.849	1824	CA
+Inukjuak	58.455	-78.101	1821	CA
+Saint-Robert	45.972	-73.000	1813	CA
+Notre-Dame-des-Pins	46.188	-70.709	1812	CA
+Sainte-Angèle-de-Monnoir	45.389	-73.113	1812	CA
+Maugerville	45.872	-66.445	1808	CA
+Moose Factory	51.267	-80.616	1807	CA
+Saint-Narcisse	46.564	-72.471	1801	CA
+St-André	47.101	-67.759	1794	CA
+Saint-Placide	45.533	-74.199	1784	CA
+Metcalfe	45.233	-75.466	1776	CA
+Saint-Liboire	45.651	-72.763	1775	CA
+Chambord	48.433	-72.066	1773	CA
+Louisdale	45.607	-61.066	1770	CA
+Danville	45.783	-72.016	1761	CA
+Geraldton	49.727	-86.948	1761	CA
+Ripon	45.783	-75.099	1735	CA
+Ormstown	45.133	-73.999	1730	CA
+Price	48.604	-68.130	1729	CA
+Wakefield	46.475	-89.940	1725	US
+Flatrock	47.700	-52.715	1722	CA
+Burnt Church	47.199	-65.140	1715	CA
+Sainte-Perpétue	47.064	-69.929	1715	CA
+Marion Bridge	45.981	-60.212	1711	CA
+Manitouwadge	49.122	-85.840	1708	CA
+Sayabec	48.562	-67.687	1706	CA
+Saint-Jean-Baptiste	45.381	-74.012	1703	CA
+Neguac	47.249	-65.074	1692	CA
+Franklin	45.033	-73.916	1688	CA
+Belfast	46.083	-62.882	1687	CA
+Florence	46.260	-60.266	1684	CA
+Enfield	45.249	-68.568	1680	US
+Saint-Ambroise	48.554	-71.321	1678	CA
+Saint-Jacques-le-Mineur	45.283	-73.416	1672	CA
+Saint-Édouard	45.233	-73.516	1672	CA
+Victoria	47.767	-53.231	1658	CA
+Keswick Ridge	46.000	-66.882	1652	CA
+North Devon	45.971	-66.633	1652	CA
+Trinity Bay North	48.522	-53.071	1649	CA
+Manawan	47.220	-74.386	1648	CA
+Witless Bay	47.283	-52.831	1640	CA
+Florenceville-Bristol	46.444	-67.615	1639	CA
+Gentilly	46.400	-72.274	1634	CA
+Sainte-Sophie	45.817	-73.899	1634	CA
+Stephenville Crossing	48.504	-58.437	1634	CA
+Balmoral	47.973	-66.445	1628	CA
+Kensington	46.433	-63.649	1619	CA
+Saint-Benoît-Labre	46.070	-70.793	1617	CA
+Sainte-Barbe	45.163	-74.195	1609	CA
+Massey Drive	48.933	-57.898	1606	CA
+Papineauville	45.617	-75.016	1600	CA
+Niagara	45.771	-87.995	1587	US
+Saint-Lucien	45.874	-72.269	1584	CA
+Cleveland	45.667	-72.082	1581	CA
+Saint-Joseph-de-Sorel	46.033	-73.116	1581	CA
+Saint-François-de-la-Rivière-du-Sud	46.887	-70.715	1580	CA
+St. George	45.127	-66.831	1579	CA
+Perth-Andover	46.736	-67.704	1574	CA
+East Millinocket	45.628	-68.574	1567	US
+Saint-Ulric	48.787	-67.702	1567	CA
+Bay Bulls	47.317	-52.815	1566	CA
+Sainte-Clotilde-de-Horton	45.983	-72.232	1563	CA
+Amherst	46.050	-74.766	1559	CA
+Sainte-Élisabeth	46.095	-73.352	1559	CA
+Stewiacke	45.133	-63.349	1557	CA
+Medway	45.609	-68.531	1548	US
+Venise-en-Québec	45.083	-73.132	1547	CA
+Saint-Bernard-de-Lacolle	45.080	-73.435	1542	CA
+Humber Arm South	49.009	-58.135	1537	CA
+Saint-Laurent-de-l'Île-d'Orléans	46.861	-71.005	1532	CA
+Sussex Corner	45.710	-65.483	1532	CA
+Greater Lakeburn	46.077	-64.668	1529	CA
+Lacolle	45.083	-73.366	1528	CA
+Terrace Bay	48.783	-87.100	1528	CA
+Tring-Jonction	46.273	-70.995	1526	CA
+Leblanc	48.267	-74.349	1513	CA
+Pangnirtung	66.146	-65.700	1504	CA
+Attawapiskat	52.928	-82.417	1501	CA
+Penobsquis	45.776	-65.381	1500	CA
+Red Head	45.249	-66.000	1500	CA
+Henryville	45.133	-73.182	1497	CA
+Quinton Heights	45.252	-66.120	1493	CA
+Lac-au-Saumon	48.421	-67.348	1488	CA
+Tingwick	45.880	-71.942	1484	CA
+Saint-Charles	45.703	-73.554	1482	CA
+Rougemont	45.433	-73.049	1481	CA
+Kingsey Falls	45.850	-72.066	1480	CA
+Englehart	47.824	-79.874	1479	CA
+Carp	45.350	-76.033	1477	CA
+Devon	45.964	-66.617	1477	CA
+Greenbush	45.080	-68.651	1477	US
+Petitcodiac	45.939	-65.180	1476	CA
+Nipigon	49.017	-88.267	1473	CA
+Waswanipi	49.733	-76.166	1473	CA
+Nauwigewauk	45.467	-65.899	1472	CA
+Parrsboro	45.406	-64.326	1472	CA
+Cap-Chat	49.097	-66.685	1466	CA
+Dowling	46.591	-81.339	1466	CA
+McEwen	46.145	-64.786	1462	CA
+Saint-Antoine-de-Tilly	46.663	-71.573	1462	CA
+Saint-Ubalde	46.750	-72.266	1456	CA
+Newberry	46.355	-85.510	1455	US
+Charleston	45.085	-69.041	1452	US
+L'Orignal	45.620	-74.692	1450	CA
+Hudson	45.001	-68.881	1448	US
+Sainte-Hénédine	46.559	-70.984	1440	CA
+Lappe	48.567	-89.350	1436	CA
+Les Cèdres	45.310	-74.059	1434	CA
+Saint-Joachim	47.056	-70.856	1427	CA
+Tobermory	45.250	-81.666	1427	CA
+Debert	45.433	-63.465	1422	CA
+Noyan	45.067	-73.299	1418	CA
+Crystal Falls	46.098	-88.334	1414	US
+Saint-Simon	45.734	-72.873	1413	CA
+Richibucto	46.681	-64.880	1411	CA
+Godefroy	51.750	-68.082	1410	CA
+Norton	45.639	-65.698	1410	CA
+Moosonee	51.279	-80.635	1405	CA
+Godmanchester	45.126	-74.172	1403	CA
+Sainte-Croix	45.134	-72.801	1401	CA
+Clarke's Beach	47.542	-53.284	1400	CA
+Kinngait	64.234	-76.544	1396	CA
+Harvey	46.495	-87.354	1393	US
+Clarendon	45.650	-76.516	1392	CA
+Middleton	45.717	-63.179	1391	CA
+Saint-Barnabé-Sud	45.730	-72.922	1387	CA
+Linière	46.000	-70.416	1385	CA
+Saint-Éphrem-de-Beauce	46.067	-70.949	1385	CA
+Saint-Majorique-de-Grantham	45.932	-72.584	1384	CA
+Saint-Alexis	45.933	-73.617	1370	CA
+Eagle River	45.917	-89.244	1363	US
+New Carlisle	48.010	-65.336	1358	CA
+L'Isle-Verte	48.013	-69.341	1356	CA
+Sainte-Ursule	46.281	-73.024	1355	CA
+Saint-Damase	45.533	-72.999	1349	CA
+Hillsborough	45.920	-64.655	1348	CA
+Narsaq	60.913	-46.051	1346	GL
+Pointe-à-la-Croix	48.016	-66.682	1344	CA
+Hérouxville	46.666	-72.625	1340	CA
+Les Escoumins	48.352	-69.407	1339	CA
+Saint-Léonard-d'Aston	46.107	-72.374	1336	CA
+Sainte-Thècle	46.817	-72.499	1333	CA
+Smooth Rock Falls	49.283	-81.633	1330	CA
+Labrecque	48.667	-71.532	1328	CA
+Tidnish	45.994	-64.009	1327	CA
+Belledune	47.886	-65.811	1325	CA
+Ontonagon	46.871	-89.314	1324	US
+Charlo	48.001	-66.329	1323	CA
+Sangerville	45.165	-69.356	1320	US
+Baie Ste. Anne	47.052	-64.954	1319	CA
+Saint-Joseph-de-Coleraine	45.967	-71.366	1319	CA
+Daveluyville	46.200	-72.132	1318	CA
+Longlac	49.782	-86.535	1316	CA
+Maliotenam	50.211	-66.182	1316	CA
+Ragueneau	49.071	-68.534	1314	CA
+Laurierville	46.297	-71.659	1313	CA
+Baie Verte	49.933	-56.182	1311	CA
+Bas-Caraquet	47.801	-64.832	1311	CA
+Saint-Louis-du-Ha! Ha!	47.666	-68.976	1311	CA
+Brownville	45.307	-69.033	1309	US
+Paamiut	61.994	-49.668	1308	GL
+Burgeo	47.617	-57.615	1307	CA
+Saint-Alexandre	45.500	-75.749	1304	CA
+Wendover	45.573	-75.128	1302	CA
+Alberton	46.817	-64.065	1301	CA
+Lamèque	47.794	-64.647	1301	CA
+Port Hood	46.017	-61.532	1300	CA
+Saint-Siméon	47.844	-69.878	1300	CA
+Easton	46.641	-67.909	1299	US
+Notre-Dame-du-Portage	47.768	-69.607	1296	CA
+Hodgdon	46.054	-67.867	1289	US
+La Conception	46.150	-74.699	1287	CA
+Albert Bridge	46.017	-60.060	1285	CA
+Fortune	47.067	-55.832	1285	CA
+Saint-Cyrille-de-Wendover	45.933	-72.432	1279	CA
+Louisbourg	45.920	-59.971	1265	CA
+McAdam	45.592	-67.307	1261	CA
+Riviere-Bleue	47.434	-69.043	1261	CA
+Irishtown-Summerside	48.983	-57.982	1260	CA
+Greenville	45.459	-69.591	1257	US
+Oka	45.465	-74.089	1254	CA
+Hantsport	45.067	-64.180	1253	CA
+Saint-Antoine	46.363	-64.750	1252	CA
+Saint-Norbert-d'Arthabaska	46.092	-71.769	1247	CA
+Lac-Simon	46.157	-74.741	1243	CA
+Powassan	46.033	-79.350	1243	CA
+Saint-Édouard-de-Lotbinière	46.569	-71.836	1240	CA
+Yamachiche	46.282	-72.829	1240	CA
+Labelle	46.283	-74.733	1239	CA
+La Minerve	46.250	-74.933	1234	CA
+Bradford	45.067	-68.938	1233	US
+Saint-Victor	45.611	-73.515	1233	CA
+Trécesson	48.652	-78.301	1232	CA
+Inverness	46.233	-61.299	1228	CA
+Naujaat	66.529	-86.244	1225	CA
+Sheshatshiu	53.519	-60.146	1225	CA
+Sainte-Marie-Salomé	45.932	-73.497	1221	CA
+Hébertville-Station	48.447	-71.664	1216	CA
+Saint-Donat-de-Montcalm	46.319	-74.222	1213	CA
+Lac-Connelly	45.898	-73.972	1212	CA
+Mabou	46.067	-61.382	1207	CA
+Saint-Siméon	48.071	-65.568	1207	CA
+Coldbrook	45.067	-64.582	1206	CA
+Nain	56.542	-61.695	1204	CA
+Shawville	45.600	-76.483	1203	CA
+Chipman	46.169	-65.884	1201	CA
+Harbor Springs	45.432	-84.992	1201	US
+Mont-Carmel	47.441	-69.857	1200	CA
+Notre-Dame-des-Neiges	48.103	-69.208	1194	CA
+Rogersville	46.735	-65.427	1193	CA
+Quinnesec	45.806	-87.988	1191	US
+St. Alban's	47.867	-55.848	1189	CA
+Nanortalik	60.142	-45.241	1185	GL
+Notre-Dame-du-Lac	46.750	-79.050	1184	CA
+Ayer's Cliff	45.168	-72.040	1180	CA
+Barraute	48.433	-77.633	1180	CA
+Shediac Bridge-Shediac River	46.269	-64.600	1177	CA
+Sainte-Marguerite	46.512	-70.940	1175	CA
+Thessalon	46.250	-83.567	1175	CA
+Oxford	45.733	-63.865	1170	CA
+Bourget	45.435	-75.160	1169	CA
+Nelson-Miramichi	46.979	-65.541	1164	CA
+Centreville	45.133	-64.532	1159	CA
+Patten	45.996	-68.446	1155	US
+Clarenceville	45.067	-73.249	1154	CA
+Bertrand	47.757	-65.066	1153	CA
+Saint-Narcisse-de-Beaurivage	46.483	-71.233	1152	CA
+Eganville	45.533	-77.099	1149	CA
+Haliburton Village	45.049	-78.509	1149	CA
+Newcastle	47.000	-65.565	1149	CA
+Island View Heights	45.234	-66.127	1148	CA
+Munster	45.165	-75.940	1145	CA
+Upper Island Cove	47.650	-53.215	1142	CA
+Miquelon	47.097	-56.381	1141	PM
+St. George's	48.429	-58.482	1139	CA
+L'Ascension-de-Notre-Seigneur	48.683	-71.666	1134	CA
+Saint-Michel-des-Saints	46.677	-73.919	1131	CA
+Parc-Boutin	45.292	-73.262	1127	CA
+Maria	48.175	-65.986	1124	CA
+Saint-Isidore	47.433	-79.300	1122	CA
+Hayes Subdivision	45.055	-64.588	1121	CA
+Bristol	45.532	-76.457	1120	CA
+Pierreville	46.070	-72.811	1119	CA
+Saint-Valère	46.067	-72.099	1118	CA
+Centreville-Wareham-Trinity	49.011	-53.889	1116	CA
+L'Isle-aux-Coudres	47.371	-70.403	1116	CA
+Le Bic	48.375	-68.694	1115	CA
+St. Lawrence	46.917	-55.398	1115	CA
+South River	45.833	-79.383	1114	CA
+Saint-Raphaël	46.250	-76.016	1113	CA
+Luceville	48.545	-68.397	1112	CA
+Lower Economy	45.401	-63.986	1111	CA
+Port Williams	45.100	-64.415	1110	CA
+Howie Centre	46.075	-60.268	1106	CA
+Maskinongé	46.229	-73.019	1105	CA
+Bay St. George South	48.228	-58.842	1103	CA
+Carleton	48.103	-66.120	1101	CA
+Sainte-Jeanne-d'Arc	48.867	-72.082	1101	CA
+Sainte-Jeanne-d'Arc	48.496	-67.960	1101	CA
+Milford Station	45.041	-63.436	1100	CA
+Saint-Bruno-de-Guigues	47.467	-79.433	1100	CA
+Westbury	45.508	-71.662	1097	CA
+Howland	45.239	-68.664	1096	US
+Eel Ground	46.965	-65.629	1094	CA
+New Victoria	46.254	-60.128	1093	CA
+Roxton	45.551	-72.515	1093	CA
+Saint-Alexandre	50.025	-66.862	1093	CA
+Notre-Dame-du-Mont-Carmel	46.017	-75.083	1091	CA
+Saint-Benjamin	46.284	-70.594	1090	CA
+Albanel	48.883	-72.449	1087	CA
+Saint-Pacôme	47.405	-69.950	1087	CA
+Dollar Bay	47.120	-88.512	1082	US
+Scotchtown	46.239	-60.100	1082	CA
+Sydney Forks	46.060	-60.304	1081	CA
+Saint-Janvier-de-Joly	46.484	-71.666	1079	CA
+Souris	46.350	-62.249	1079	CA
+Saint-Cyprien	47.896	-69.020	1078	CA
+Grande-Vallée	49.224	-65.133	1077	CA
+Saint-Louis-de-Blandford	46.255	-72.010	1076	CA
+Saint-Michel-du-Squatec	47.882	-68.719	1076	CA
+Limestone	46.909	-67.826	1075	US
+Salluit	62.204	-75.643	1075	CA
+Cobden	45.633	-76.883	1071	CA
+Black River-Hardwicke	47.021	-65.208	1067	CA
+Cap-de-Richibucto	46.595	-64.779	1067	CA
+Saint-Denis-sur-Richelieu	45.783	-73.149	1067	CA
+Whitbourne	47.417	-53.531	1066	CA
+Harbour Main-Chapel's Cove-Lakeview	47.417	-53.165	1065	CA
+Saint-Frédéric	46.296	-70.975	1065	CA
+Saint-Norbert	46.169	-73.315	1059	CA
+Weedon Centre	45.708	-71.460	1059	CA
+Saint-Elzéar	45.603	-73.727	1057	CA
+Sainte-Pétronille	46.852	-71.134	1055	CA
+Hornepayne	49.215	-84.776	1050	CA
+Sainte-Agathe-de-Lotbinière	46.384	-71.409	1049	CA
+Noonan	45.967	-66.532	1042	CA
+Otter Lake	45.850	-76.433	1041	CA
+Schreiber	48.813	-87.265	1039	CA
+Weymontachie	47.899	-73.777	1038	CA
+Frenchville	47.281	-68.380	1037	US
+Nashville	45.523	-89.025	1037	US
+Quarryville	46.833	-65.782	1036	CA
+Stratford	45.792	-71.336	1036	CA
+Coral Harbour	64.138	-83.165	1035	CA
+Saint-Boniface	46.500	-75.983	1035	CA
+Desbiens	48.418	-71.948	1034	CA
+Garland	45.038	-69.160	1029	US
+Sainte-Geneviève-de-Batiscan	46.530	-72.339	1028	CA
+Chalk River	46.017	-77.449	1025	CA
+Cookshire	45.415	-71.630	1021	CA
+Saint-Prime	48.592	-72.336	1021	CA
+Saint-Sylvestre	46.363	-71.227	1019	CA
+Sanikiluaq	56.541	-79.226	1010	CA
+Brébeuf	46.076	-74.678	1009	CA
+Plaster Rock	46.907	-67.390	1002	CA
+Atlanta	45.005	-84.144	827	US
+Lac-des-Aigles	47.990	-68.678	629	CA
+Florence	45.922	-88.252	592	US
+Leland	45.023	-85.760	377	US
+Eagle River	47.414	-88.296	71	US

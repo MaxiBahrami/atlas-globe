@@ -1,0 +1,419 @@
+ATWN-NEAR	1	3022302
+Palestrina	41.833	12.882	14925	IT
+Ceccano	41.572	13.329	14805	IT
+Anguillara Sabazia	42.079	12.284	14121	IT
+Santa Marinella	42.034	11.854	14034	IT
+Valmontone	41.773	12.919	13001	IT
+Monte di Procida	40.798	14.050	12975	IT
+Lariano	41.718	12.829	12893	IT
+Ferentino	41.691	13.256	12539	IT
+Bracciano	42.103	12.166	12459	IT
+Villa Adriana	41.955	12.772	12008	IT
+Zagarolo	41.842	12.815	11509	IT
+Fiano Romano	42.155	12.595	11417	IT
+La Massimina-Casal Lumbroso	41.873	12.357	11112	IT
+Artena	41.741	12.907	10805	IT
+Isola del Liri	41.687	13.597	10805	IT
+San Cesareo	41.821	12.804	10529	IT
+Alatri	41.732	13.341	10308	IT
+Priverno	41.470	13.179	10005	IT
+Celano	42.081	13.517	9966	IT
+Bagni di Tivoli	41.950	12.717	9418	IT
+Venafro	41.483	14.048	9384	IT
+Fiuggi	41.798	13.224	9325	IT
+Anagni	41.743	13.155	9206	IT
+Cecchina	41.702	12.650	9141	IT
+Rocca Priora	41.766	12.766	9034	IT
+Villalba	41.954	12.729	8831	IT
+Itri	41.290	13.530	8360	IT
+Cave	41.817	12.941	8210	IT
+Pontecorvo	41.459	13.666	7994	IT
+Marina di Cerveteri	41.980	12.053	7720	IT
+Campagnano di Roma	42.136	12.374	7179	IT
+Santa Lucia	41.982	12.656	7053	IT
+Pratola Peligna	42.097	13.875	7043	IT
+Latina Scalo	41.532	12.946	6883	IT
+Marco Simone	41.955	12.648	6839	IT
+Monte Porzio Catone	41.816	12.714	6821	IT
+Riano	42.093	12.515	6784	IT
+Selcetta	41.765	12.475	6772	IT
+Fregene	41.851	12.197	6727	IT
+Segni	41.689	13.019	6713	IT
+Cesano	42.074	12.337	6549	IT
+San Felice Circeo	41.237	13.094	6497	IT
+Lanuvio	41.673	12.694	6467	IT
+Morlupo	42.150	12.503	6424	IT
+Pontinia	41.411	13.043	6407	IT
+Marcellina	42.024	12.804	6406	IT
+Cori	41.644	12.911	6376	IT
+Ara Nova	41.933	12.240	6158	IT
+Trasacco	41.957	13.533	6144	IT
+Manziana	42.130	12.125	6125	IT
+Palombara Sabina	42.069	12.767	6044	IT
+Castel Madama	41.974	12.868	6037	IT
+Subiaco	41.926	13.089	6025	IT
+Monte Compatri	41.809	12.738	5821	IT
+Vitinia	41.791	12.408	5799	IT
+Corcolle	41.904	12.737	5788	IT
+Cellole	41.203	13.853	5765	IT
+Paliano	41.780	13.077	5748	IT
+Ceprano	41.546	13.515	5740	IT
+Luco dei Marsi	41.959	13.473	5675	IT
+Olevano Romano	41.859	13.036	5614	IT
+Capena	42.142	12.545	5542	IT
+Popoli	42.169	13.830	5394	IT
+Sessa Aurunca	41.240	13.930	5269	IT
+Formello	42.062	12.394	5143	IT
+Tecchiena	41.688	13.345	5044	IT
+Setteville	41.944	12.651	4851	IT
+Capistrello	41.972	13.396	4795	IT
+Colle Verde	41.977	12.619	4777	IT
+Pavona	41.726	12.616	4766	IT
+Tagliacozzo	42.069	13.255	4637	IT
+Genazzano	41.828	12.972	4599	IT
+Carpineto Romano	41.605	13.084	4483	IT
+Supino	41.621	13.235	4482	IT
+Tolfa	42.150	11.932	4421	IT
+Valle Martella	41.878	12.747	4410	IT
+Labico	41.793	12.871	4408	IT
+Genio Civile	41.548	12.692	4298	IT
+Ponte Galeria-La Pisana	41.846	12.339	4292	IT
+Sant'Elia Fiumerapido	41.533	13.863	4218	IT
+Parco Leonardo	41.800	12.300	4196	IT
+Colleverde II	41.975	12.632	4175	IT
+Passoscuro	41.902	12.157	4173	IT
+Cervaro	41.483	13.902	4141	IT
+Laghetto	41.967	12.656	4038	IT
+Grunuovo-Campomaggiore San Luca	41.272	13.807	3912	IT
+San Benedetto dei Marsi	42.008	13.624	3896	IT
+Montelibretti	42.136	12.739	3824	IT
+Campo di Carne	41.553	12.641	3792	IT
+Gallicano nel Lazio	41.864	12.835	3776	IT
+Valcanneto	41.951	12.157	3764	IT
+Sant'Andrea-Pizzone-Ciamprisco	41.150	14.033	3763	IT
+Castelnuovo di Porto	42.123	12.510	3760	IT
+Aquino	41.494	13.705	3735	IT
+Fossignano	41.592	12.563	3718	IT
+Balsorano	41.810	13.560	3705	IT
+Castel Gandolfo	41.749	12.650	3694	IT
+Falciano del Massico	41.163	13.948	3640	IT
+Colonna	41.835	12.755	3620	IT
+Carsoli	42.099	13.089	3617	IT
+Vicovaro	42.019	12.900	3617	IT
+Allumiere	42.158	11.904	3603	IT
+Campo Limpido-Favale	41.967	12.770	3528	IT
+Trevignano Romano	42.160	12.238	3515	IT
+Pescina	42.024	13.651	3492	IT
+Monte San Biagio	41.354	13.352	3481	IT
+Norma	41.586	12.971	3473	IT
+Piglio	41.830	13.133	3399	IT
+Sonnino	41.417	13.246	3350	IT
+San Vito Romano	41.880	12.978	3337	IT
+Montecelio	42.021	12.744	3165	IT
+San Bartolomeo	41.483	13.857	3153	IT
+Magliano De'Marsi	42.092	13.364	3144	IT
+Focene	41.814	12.214	3143	IT
+Oriolo Romano	42.163	12.139	3108	IT
+Lido dei Pini	41.537	12.590	3094	IT
+Marzano Appio	41.318	14.045	3087	IT
+Borgo Hermada	41.306	13.172	3037	IT
+Roccasecca Stazione	41.533	13.650	3029	IT
+Sperlonga	41.259	13.433	3008	IT
+Le Rughe	42.069	12.376	2879	IT
+Sacrofano	42.105	12.448	2871	IT
+Sezze Scalo	41.497	13.043	2865	IT
+Lenola	41.405	13.459	2855	IT
+Laghetto	41.856	12.725	2829	IT
+Maranola-Trivio	41.285	13.628	2823	IT
+Raiano	42.102	13.814	2726	IT
+Torvaianica Alta	41.632	12.498	2694	IT
+Civitella Roveto	41.913	13.424	2687	IT
+Castelforte	41.294	13.831	2676	IT
+Albuccione	41.952	12.699	2661	IT
+Collefontana-Fontana Liri Inferiore	41.612	13.549	2532	IT
+Giulianello	41.686	12.879	2519	IT
+Piedimonte San Germano	41.498	13.750	2513	IT
+Roccagorga	41.525	13.155	2477	IT
+Veroli	41.694	13.417	2419	IT
+Monte Migliore La Selvotta	41.721	12.502	2416	IT
+Moricone	42.117	12.772	2383	IT
+Nocelleto	41.171	14.016	2374	IT
+Vallecorsa	41.444	13.406	2353	IT
+Roccamonfina	41.287	13.979	2338	IT
+Castelliri	41.678	13.540	2300	IT
+Carchitti	41.787	12.830	2255	IT
+Carrara-Pontenuovo	41.540	12.955	2235	IT
+Area Produttiva	41.682	12.507	2234	IT
+Pescasseroli	41.803	13.787	2224	IT
+Arce	41.578	13.586	2154	IT
+Borgo San Michele	41.438	12.974	2149	IT
+Penitro	41.273	13.693	2132	IT
+Anitrella-Chiaiamari	41.638	13.548	2108	IT
+Gioia dei Marsi	41.957	13.691	2099	IT
+Canale Monterano	42.136	12.103	2080	IT
+San Giorgio a Liri	41.406	13.760	2069	IT
+Sant'Angelo in Villa-Giglio	41.662	13.429	2063	IT
+Borgo Sabotino-Foce Verde	41.417	12.833	2045	IT
+Montorio Romano	42.137	12.804	2035	IT
+Balsorano Nuovo	41.809	13.561	1992	IT
+Poli	41.889	12.890	1987	IT
+Colle Campano-Scrima	41.624	13.463	1958	IT
+San Polo dei Cavalieri	42.010	12.840	1953	IT
+Colli di Enea	41.656	12.490	1952	IT
+Sant'Angelo Romano	42.036	12.713	1931	IT
+Bellegra	41.882	13.029	1929	IT
+Scanno	41.904	13.880	1900	IT
+Mignano Monte Lungo	41.406	13.986	1870	IT
+Ponza	40.895	12.959	1831	IT
+Carano	41.205	13.910	1772	IT
+Ripi	41.614	13.424	1769	IT
+Bivio di Capanelle	42.120	12.594	1767	IT
+Valle Santa	41.945	12.320	1763	IT
+Ortucchio	41.955	13.647	1757	IT
+Colle di Fuori	41.801	12.807	1740	IT
+Ponton dell'Elce	42.023	12.235	1736	IT
+Lecce Nei Marsi	41.934	13.684	1730	IT
+Montelanico	41.651	13.040	1715	IT
+Piedimonte San Germano Alta	41.504	13.749	1709	IT
+San Giuseppe le Prata-Cotropagno	41.678	13.397	1655	IT
+Castel Chiodato	42.056	12.698	1654	IT
+Maenza	41.524	13.183	1627	IT
+Acuto	41.791	13.174	1624	IT
+Borgo Podgora	41.515	12.854	1623	IT
+Castel Fusano	41.747	12.312	1623	IT
+Case Campoli-Panetta	41.673	13.472	1622	IT
+Cerchio	42.064	13.600	1621	IT
+Piedimonte	41.189	13.899	1620	IT
+Macere	41.749	12.858	1619	IT
+Amaseno	41.467	13.335	1616	IT
+Girardi-Bellavista-Terrazze	42.103	12.580	1616	IT
+Tragliatella Campitello	42.013	12.252	1608	IT
+Caira	41.533	13.817	1586	IT
+La Botte	41.982	12.768	1550	IT
+Casanova	41.193	13.963	1539	IT
+Arpino	41.647	13.612	1535	IT
+La Forma	41.834	13.091	1515	IT
+Broccostella	41.700	13.635	1507	IT
+Prato di Coppola	41.417	12.882	1501	IT
+Arsoli	42.042	13.016	1497	IT
+Casalazzara	41.623	12.576	1496	IT
+San Bartolomeo	41.814	12.917	1488	IT
+Sgurgola	41.669	13.150	1485	IT
+Roccasecca	41.551	13.667	1479	IT
+Monte Caminetto	42.066	12.474	1451	IT
+Scurcola Marsicana	42.063	13.339	1449	IT
+Costaroni	42.078	12.537	1439	IT
+Lauro	41.264	13.891	1435	IT
+Atina Inferiore	41.627	13.793	1426	IT
+Magliano Romano	42.157	12.437	1398	IT
+Monteflavio	42.109	12.831	1374	IT
+Castelmassimo	41.664	13.381	1373	IT
+Scandriglia	42.161	12.841	1373	IT
+Roviano	42.026	12.994	1370	IT
+Casale	41.220	14.002	1363	IT
+Fumone	41.735	13.270	1342	IT
+San Giovanni Incarico	41.500	13.559	1321	IT
+Affile	41.884	13.099	1320	IT
+Collelongo	41.887	13.584	1313	IT
+Montelarco	42.163	12.484	1303	IT
+Coreno Ausonio	41.347	13.776	1289	IT
+Campoleone	41.646	12.648	1273	IT
+Le Forna	40.925	12.969	1268	IT
+San Donato Val di Comino	41.707	13.812	1256	IT
+Monte San Marino	41.712	13.312	1254	IT
+Aurelia	42.139	11.787	1248	IT
+Colle Mainello	41.870	12.788	1228	IT
+Osteria Nuova	42.037	12.309	1210	IT
+Lido di Castel Fusano	41.715	12.318	1202	IT
+Carinola	41.188	13.982	1198	IT
+Colubro	41.735	12.867	1196	IT
+Bivio San Polo	41.974	12.830	1183	IT
+Campo Jemini	41.627	12.513	1173	IT
+Armetta	41.813	12.688	1166	IT
+Cerreto Laziale	41.943	12.982	1163	IT
+Guarcino	41.799	13.314	1157	IT
+Nemi	41.722	12.718	1156	IT
+Pacentro	42.050	13.992	1149	IT
+Cartiera-Stazione	41.656	13.241	1145	IT
+Mantiglia di Ardea	41.677	12.615	1130	IT
+Cretone	42.071	12.704	1120	IT
+Ciciliano	41.960	12.942	1117	IT
+Maccarese	41.877	12.220	1112	IT
+San Gregorio da Sassola	41.919	12.874	1108	IT
+Arcinazzo Romano	41.880	13.114	1105	IT
+Cascano	41.232	13.969	1102	IT
+Camilleri-Vallelata	41.598	12.617	1101	IT
+Borgo Grappa	41.402	12.961	1097	IT
+Molella	41.260	13.062	1090	IT
+San Giovanni-Patoni	41.772	13.275	1086	IT
+Cerquotti-Madonna del Piano	41.642	13.213	1082	IT
+San Castrese	41.259	13.865	1076	IT
+Sermoneta	41.549	12.985	1066	IT
+Poggio Ellera	42.114	12.372	1064	IT
+Castellafiume	41.989	13.334	1059	IT
+Agosta	41.981	13.035	1054	IT
+Gerano	41.935	12.990	1049	IT
+Roccavivi	41.812	13.537	1046	IT
+Caramanico Terme	42.156	14.005	1042	IT
+Borgo Lotti	41.764	12.555	1039	IT
+Arci-Empolitana	41.948	12.825	1024	IT
+Colle del Pino	41.742	12.496	1018	IT
+Colle Spina	41.782	12.847	1016	IT
+Bella Farnia	41.368	12.976	1002	IT
+Grottola	41.317	14.041	995	IT
+Villa Santa Lucia	41.512	13.769	994	IT
+Alvito	41.690	13.748	988	IT
+Sant'Apollinare	41.402	13.830	984	IT
+Castelvecchio Subequo	42.129	13.729	964	IT
+Campoli Appennino	41.735	13.683	961	IT
+Spigno Saturnia Inferiore	41.311	13.737	954	IT
+Collarmele	42.060	13.627	941	IT
+Corfinio	42.121	13.839	940	IT
+Introdacqua	42.010	13.898	939	IT
+San Vittore del Lazio	41.462	13.934	939	IT
+Villavallelonga	41.871	13.621	936	IT
+Licenza	42.074	12.900	935	IT
+Ausonia	41.358	13.750	932	IT
+Torre Caietani	41.787	13.265	923	IT
+Bassiano	41.552	13.027	922	IT
+Boville Ernica	41.643	13.473	918	IT
+Sambuci	41.985	12.938	916	IT
+Ovindoli	42.138	13.516	911	IT
+Villa Latina	41.615	13.836	909	IT
+Nerola	42.160	12.785	906	IT
+Esperia	41.382	13.685	903	IT
+Giuliano di Roma	41.539	13.280	900	IT
+Vittorito	42.127	13.817	898	IT
+Rocca Santo Stefano	41.911	13.024	889	IT
+Torrice	41.634	13.404	888	IT
+Anticoli Corrado	42.008	12.990	886	IT
+Atina	41.620	13.799	883	IT
+San Clemente	41.340	13.956	883	IT
+Pofi	41.565	13.415	879	IT
+Castelnuovo Parano	41.379	13.756	876	IT
+Castrocielo	41.527	13.696	871	IT
+Trevi nel Lazio	41.863	13.248	851	IT
+Posta Fibreno	41.692	13.680	828	IT
+Campo di Giove	42.010	14.039	825	IT
+San Pietro Infine	41.446	13.960	823	IT
+Gavignano	41.699	13.050	815	IT
+Vico nel Lazio	41.778	13.343	809	IT
+Alfedena	41.735	14.035	785	IT
+Marano Equo	41.995	13.015	785	IT
+Bugnara	42.024	13.861	776	IT
+Pisoniano	41.908	12.958	772	IT
+Santi Cosma e Damiano	41.301	13.816	753	IT
+Roccasecca dei Volsci	41.479	13.213	740	IT
+Riofreddo	42.059	12.997	730	IT
+Canistro Inferiore	41.941	13.412	726	IT
+Roiate	41.873	13.066	724	IT
+Barrea	41.755	13.991	722	IT
+Casape	41.907	12.886	719	IT
+Pico	41.450	13.559	704	IT
+Monte San Giovanni Campano	41.643	13.511	696	IT
+Rocca di Botte	42.031	13.072	695	IT
+Pereto	42.058	13.102	693	IT
+Prezza	42.058	13.836	683	IT
+Serrone	41.842	13.095	658	IT
+Pescosolido	41.749	13.657	652	IT
+Villetta Barrea	41.776	13.939	652	IT
+Cineto Romano	42.050	12.961	636	IT
+Mandela	42.028	12.921	635	IT
+Morolo	41.638	13.198	634	IT
+Pignataro Interamna	41.439	13.786	626	IT
+Sant'Ambrogio sul Garigliano	41.394	13.869	622	IT
+Aielli	42.081	13.591	600	IT
+Massa d'Albe-Corona	42.107	13.394	599	IT
+Goriano Sicoli	42.080	13.775	597	IT
+Morino	41.864	13.457	594	IT
+Villalago	41.935	13.839	581	IT
+Prossedi	41.517	13.261	571	IT
+Bivio Mortola	41.396	13.897	567	IT
+Roccacasale	42.122	13.888	566	IT
+Strangolagalli	41.600	13.492	561	IT
+Sante Marie	42.104	13.202	558	IT
+Coldragone	41.555	13.604	544	IT
+Collepardo	41.764	13.368	544	IT
+Vicalvi	41.678	13.708	539	IT
+Ventotene	40.794	13.428	530	IT
+Filettino	41.891	13.325	516	IT
+Sant'Andrea del Garigliano	41.369	13.842	516	IT
+Pettorano sul Gizio	41.973	13.960	515	IT
+Colle San Magno	41.550	13.695	513	IT
+Francolise	41.185	14.057	507	IT
+Gorga	41.655	13.107	472	IT
+Patrica	41.591	13.244	471	IT
+Villa Santo Stefano	41.517	13.310	451	IT
+Pastena	41.468	13.491	445	IT
+Castel San Vincenzo	41.655	14.062	433	IT
+Oricola	42.049	13.039	417	IT
+Castel San Pietro Romano	41.846	12.895	411	IT
+Orvinio	42.130	12.938	409	IT
+Vallemaio	41.366	13.808	409	IT
+Camerata Nuova	42.018	13.110	405	IT
+Molina Aterno	42.149	13.735	401	IT
+Santopadre	41.602	13.635	395	IT
+Rocca Massima	41.679	12.921	392	IT
+Casalvieri	41.633	13.714	386	IT
+Secinaro	42.151	13.681	383	IT
+Jenne	41.889	13.170	371	IT
+Castro dei Volsci	41.508	13.406	358	IT
+Vallerotonda	41.551	13.914	354	IT
+Collalto Sabino	42.135	13.048	349	IT
+Viticuso	41.525	13.970	348	IT
+Anversa degli Abruzzi	41.995	13.804	347	IT
+Campodimele	41.388	13.531	338	IT
+Castel di Ieri	42.114	13.742	329	IT
+Arnara	41.585	13.388	326	IT
+Belmonte Castello	41.577	13.816	323	IT
+Salle	42.178	13.961	311	IT
+Vallepietra	41.926	13.231	306	IT
+Picinisco	41.646	13.868	304	IT
+Pizzone	41.673	14.037	301	IT
+Civitella Alfedena	41.765	13.943	300	IT
+Canterano	41.943	13.038	295	IT
+Opi	41.778	13.829	293	IT
+Tora	41.340	14.024	286	IT
+Cansano	42.004	14.013	281	IT
+Roccagiovine	42.051	12.899	280	IT
+Percile	42.095	12.910	277	IT
+Nespolo	42.157	13.069	274	IT
+Sant'Eufemia a Maiella	42.126	14.027	274	IT
+Conca Casale	41.495	14.007	269	IT
+Terelle	41.552	13.778	266	IT
+Gagliano Aterno	42.126	13.700	255	IT
+Trivigliano	41.776	13.272	254	IT
+Cappadocia	42.008	13.278	243	IT
+Conca della Campania	41.332	13.991	242	IT
+Scapoli	41.614	14.059	242	IT
+Fontechiari	41.668	13.675	241	IT
+Turania	42.135	13.010	239	IT
+Vallinfreda	42.085	12.996	239	IT
+Pozzaglia Sabina	42.159	12.964	233	IT
+Gallinaro	41.655	13.798	231	IT
+Spigno Saturnia Superiore	41.314	13.709	231	IT
+Civita d'Antino	41.886	13.472	224	IT
+Vivaro Romano	42.101	13.006	223	IT
+Acquafondata	41.543	13.953	219	IT
+Capranica Prenestina	41.863	12.951	215	IT
+San Vincenzo Valle Roveto	41.845	13.536	213	IT
+Scontrone	41.747	14.039	212	IT
+Casali	41.378	13.755	209	IT
+Filignano	41.546	14.058	209	IT
+Ortona dei Marsi	41.998	13.729	205	IT
+Cervara di Roma	41.988	13.068	202	IT
+Settefrati	41.670	13.851	201	IT
+Rocca di Cave	41.846	12.945	200	IT
+Cocullo	42.033	13.775	186	IT
+Falvaterra	41.504	13.523	185	IT
+Rocca Pia	41.934	13.977	183	IT
+Rocca Canterano	41.957	13.022	179	IT
+Bisegna	41.921	13.758	173	IT
+Collegiove	42.175	13.038	167	IT
+Rocca d'Arce	41.587	13.585	157	IT
+San Benedetto in Perillis	42.184	13.770	145	IT
+Acciano	42.177	13.718	143	IT
+San Biagio Saracinisco	41.613	13.928	126	IT
+Casalattico	41.622	13.726	106	IT
+Saracinesco	42.003	12.953	88	IT
+Galluccio	41.352	13.954	52	IT

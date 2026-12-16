@@ -1,0 +1,549 @@
+ATWN-SMALL	1	6
+duong đong	Dương Đông		10.217	103.959	15000	VN
+紀北町	Kihoku	紀北町	34.211	136.335	14604	JP
+новыи городок	Novyy Gorodok	Новый Городок	54.307	86.293	14509	RU
+los osos	Los Osos		35.311	-120.832	14276	US
+гороховец	Gorokhovets	Гороховец	56.200	42.689	14247	RU
+гороховець	Gorokhovets	Гороховець	56.200	42.689	14247	RU
+rosemere	Rosemère		45.633	-73.799	14173	CA
+rosedale	Rosedale		35.384	-119.145	14058	US
+futrono	Futrono		-40.130	-72.385	13736	CL
+roselle park	Roselle Park		40.665	-74.264	13670	US
+ачакау	Ochakiv	Ачакаў	46.615	31.545	13663	UA
+городище	Horodyshche	Городище	49.291	31.440	13609	UA
+黄水镇	Huangshui	黄水镇	30.245	108.390	13563	CN
+bois d arcy	Bois-d'Arcy		48.800	2.023	13475	FR
+龙滩子街道	Longtanzi	龙滩子街道	29.501	105.797	13258	CN
+stoughton	Stoughton		42.917	-89.218	13067	US
+rose belle	Rose Belle		-20.400	57.597	12619	MU
+joppatowne	Joppatowne		39.414	-76.358	12616	US
+василивка	Vasylivka	Василивка	47.442	35.282	12567	UA
+васильевка	Vasylivka	Васильевка	47.442	35.282	12567	UA
+василівка	Vasylivka	Василівка	47.442	35.282	12567	UA
+ski	Ski		59.719	10.836	12513	NO
+василево	Vasilevo	Василево	41.474	22.645	12382	MK
+tharike	Tharīke		30.867	75.782	12294	IN
+васильковка	Vasylkivka	Васильковка	48.208	36.022	12028	UA
+васильківка	Vasylkivka	Васильківка	48.208	36.022	12028	UA
+morgan city	Morgan City		29.699	-91.207	11835	US
+pivnichne	Pivnichne		48.398	37.909	11747	UA
+otsuchi	Ōtsuchi		39.367	141.900	11572	JP
+городня	Horodnia	Городня	51.891	31.596	11506	UA
+satuek	Satuek		15.297	103.292	11481	TH
+hoogkerk	Hoogkerk		53.211	6.501	11405	NL
+پايين شيرود	Shīrūd	پائين شيرود	36.850	50.803	11377	IR
+городок	Gorodok	Городок	55.462	29.985	11321	BY
+fort morgan	Fort Morgan		40.250	-103.800	11319	US
+virton	Virton		49.568	5.533	11259	BE
+tawang town	Tawang Town		27.574	91.795	11202	IN
+αρχαια ολυμπια	Archaía Olympía	Αρχαία Ολυμπία	37.648	21.627	11153	GR
+ολυμπια	Archaía Olympía	Ολυμπια	37.648	21.627	11153	GR
+kampung jerlun	Kampung Jerlun		6.214	100.266	11094	MY
+roseira	Roseira		-22.898	-45.305	10832	BR
+городовики	Gorodoviki	Городовики	46.135	41.966	10706	RU
+novaya igirma	Novaya Igirma		57.133	103.911	10681	RU
+đai đong	Đại Đồng		15.874	108.021	10659	VN
+परयपटट	Periyapatti	पेरियपट्टी	10.758	77.271	10647	IN
+পরযপতত	Periyapatti	পেরিয়াপাত্তি	10.758	77.271	10647	IN
+பரயபபடட	Periyapatti	பெரியப்பட்டி	10.758	77.271	10647	IN
+yenugonda	Yenugonda		16.757	78.036	10611	IN
+hoogland	Hoogland		52.182	5.374	10587	NL
+yenumalapalle	Yenumalapalle		14.144	77.817	10482	IN
+zindah jan	Zindah Jān		34.343	61.747	10418	AF
+cuatro cienegas de carranza	Cuatro Ciénegas de Carranza		26.985	-102.064	10309	MX
+阳日镇	Yangri	阳日镇	31.740	110.815	10085	CN
+rosebank	Rosebank		-33.956	18.474	10000	ZA
+isheyevka	Isheyevka		54.426	48.270	9944	RU
+hooglede	Hooglede		50.983	3.083	9900	BE
+городовиковск	Gorodovikovsk	Городовиковск	46.088	41.933	9809	RU
+городовиковськ	Gorodovikovsk	Городовиковськ	46.088	41.933	9809	RU
+பரயபடடனம	Periyapattinam	பெரியபட்டினம்	9.273	78.902	9730	IN
+kievskiy	Kievskiy		55.430	36.867	9700	RU
+городенка	Horodenka	Городенка	48.669	25.503	9508	UA
+dumont	Dumont		-21.236	-47.973	9471	BR
+morgenzon	Morgenzon		-26.737	29.618	9162	ZA
+thi tran đong khe	Thị Trấn Đông Khê		22.429	106.432	9099	VN
+малмыж	Malmyzh	Малмыж	56.520	50.681	8990	RU
+thi tran đong đang	Thị Trấn Đồng Đăng		21.951	106.698	8922	VN
+satubinha	Satubinha		-4.038	-45.238	8784	BR
+крыжопиль	Kryzhopil	Крыжопиль	48.382	28.868	8754	UA
+крыжополь	Kryzhopil	Крыжополь	48.382	28.868	8754	UA
+крыжопіль	Kryzhopil	Крыжопіль	48.382	28.868	8754	UA
+hoogkarspel	Hoogkarspel		52.695	5.181	8705	NL
+kampung tawar besar	Kampung Tawar Besar		5.557	100.812	8642	MY
+korukollu	Korukollu		16.500	81.250	8543	IN
+groß kreutz	Groß Kreutz		52.403	12.782	8453	DE
+горохов	Horokhiv	Горохов	50.502	24.757	8444	UA
+горохів	Horokhiv	Горохів	50.502	24.757	8444	UA
+городище	Gorodishche	Городище	53.278	45.702	8334	RU
+vaiano	Vaiano		43.968	11.124	8243	IT
+muhos	Muhos		64.808	25.993	8232	FI
+saint rose	Saint Rose		29.947	-90.323	8122	US
+rose hall	Rose Hall		6.256	-57.355	8000	GY
+thi tran đong van	Thị Trấn Đồng Văn		23.278	105.363	7912	VN
+kilmore	Kilmore		-37.296	144.953	7865	AU
+hohberg	Hohberg		48.323	7.900	7809	DE
+kas	Kaş		36.202	29.638	7800	TR
+caoping	Caoping		33.680	104.808	7772	CN
+太原	Taiyuan	太原	29.694	108.280	7745	CN
+los olivos	Los Olivos		20.439	-103.238	7647	MX
+old town	Old Town		44.934	-68.645	7624	US
+עומר	‘Omer	עומר	31.265	34.848	7530	IL
+پايين گتاب	Gatāb	پائين گتاب	36.433	52.659	7374	IR
+گتاب پايين	Gatāb	گَتابِ پائين	36.433	52.659	7374	IR
+горошки	Khoroshiv	Горошки	50.595	28.445	7337	UA
+tayo	Tayo		5.667	-6.350	7285	CI
+κρυα βρυση	Krýa Vrýsi	Κρύα Βρύση	40.687	22.305	7255	GR
+castello di cisterna	Castello di Cisterna		40.916	14.411	7187	IT
+gruiu	Gruiu		44.733	26.233	7183	RO
+ヒロオ	Hiroo	ヒロオ	42.282	143.298	7182	JP
+pacific	Pacific		38.482	-90.742	7161	US
+pacific	Pacific		47.265	-122.250	7123	US
+шабо	Shabo	Шабо	46.127	30.386	7108	UA
+sainte rose	Sainte-Rose		-21.129	55.796	7035	RE
+eglin village	Eglin Village		30.463	-86.539	7000	US
+pacific palisades	Pacific Palisades		21.426	-157.953	6997	US
+الوار پايين	Alvār-e Pā’īn	الوار پايين	38.145	46.147	6916	IR
+rosera	Rosera		22.942	79.215	6770	IN
+popricani	Popricani		47.300	27.517	6752	RO
+t harde	t Harde		52.416	5.879	6685	NL
+кичменгскии городок	Kichmengskiy Gorodok	Кичменгский Городок	59.982	45.785	6623	RU
+jimani	Jimaní		18.488	-71.851	6567	DO
+rosenfeld	Rosenfeld		48.286	8.724	6405	DE
+ភម ហនជល	Han Chey	ភូមិ ហាន់ជៃលើ	12.258	105.948	6358	KH
+jima abajo	Jima Abajo		19.133	-70.376	6299	DO
+siuntio	Siuntio		60.139	24.227	6251	FI
+городище	Hradyzk	Городище	49.239	33.139	6248	UA
+بنه خومه زار	Khūmeh Zār	بنه خومه زار	30.009	51.578	6220	IR
+قشلاق پايين	Qeshlāq-e Pā’īn	قشلاق پايين	35.397	51.579	6177	IR
+tawara	Tawara		9.657	-5.653	6161	CI
+đong loc	Đồng Lộc		18.376	105.717	6076	VN
+losone	Losone		46.169	8.759	6070	CH
+old tappan	Old Tappan		41.011	-73.991	6016	US
+cisterniga	Cistérniga		41.613	-4.687	5983	ES
+kil mez	Kil’mez’		56.945	51.064	5954	RU
+dappar	Dappar		30.521	76.816	5936	IN
+roseburg north	Roseburg North		43.269	-123.351	5912	US
+roseland	Roseland		40.821	-74.294	5876	US
+васищеве	Vasyshcheve	Васищеве	49.835	36.331	5862	UA
+васищево	Vasyshcheve	Васищево	49.835	36.331	5862	UA
+roseti	Roseţi		44.215	27.448	5843	RO
+হসনআগর	Hosanagara	হোসানআগ্রা	13.914	75.065	5839	IN
+hoogerheide	Hoogerheide		51.424	4.325	5810	NL
+igpit	Igpit		8.511	124.587	5753	PH
+cisternino	Cisternino		40.743	17.426	5746	IT
+боровськии городок	Borivske	Боровський городок	48.869	38.567	5692	UA
+morghan	Morghān		29.562	52.650	5660	IR
+давид городок	Davyd-Haradok	Давид-Городок	52.057	27.216	5658	BY
+kreuzokoue	Kreuzokoué		6.072	-5.444	5654	CI
+tiltil	Tiltil		-33.083	-70.929	5632	CL
+tharandt	Tharandt		50.985	13.580	5624	DE
+звeздныи городок	Zvëzdnyy Gorodok	Звëздный Городок	55.878	38.113	5622	RU
+the pacifica	The Pacifica		22.334	114.150	5604	HK
+тарногскии городок	Tarnogskiy Gorodok	Тарногский-Городок	60.500	43.576	5432	RU
+suolahti	Suolahti		62.564	25.854	5399	FI
+جنت مكان	Jannat Makān	جنت مكان	32.185	48.815	5360	IR
+جنت مکان	Jannat Makān	جنّت مکان	32.185	48.815	5360	IR
+satulung	Satulung		47.567	23.433	5334	RO
+kreuzau	Kreuzau		50.747	6.491	5310	DE
+gruiten	Gruiten		51.218	7.011	5260	DE
+городница	Horodnytsia	Городница	50.807	27.314	5238	UA
+городниця	Horodnytsia	Городниця	50.807	27.314	5238	UA
+городницја	Horodnytsia	Городницја	50.807	27.314	5238	UA
+le teich	Le Teich		44.634	-1.024	5237	FR
+hofheim in unterfranken	Hofheim in Unterfranken		50.137	10.523	5199	DE
+ヒカシフシミ	HIgashifushimi	ヒガシフシミ	35.725	139.560	5187	JP
+当阳乡	Dangyang	当阳乡	31.406	109.978	5160	CN
+городковка	Horodkivka	Городковка	48.379	28.693	5138	UA
+городківка	Horodkivka	Городківка	48.379	28.693	5138	UA
+tayoltita	Tayoltita		24.103	-105.931	5124	MX
+городнє	Horodnye	Городнє	45.892	28.849	5104	UA
+tharial	Thariāl		32.354	75.607	5081	IN
+egling	Egling		47.923	11.505	5061	DE
+леснои городок	Lesnoy Gorodok	Лесной Городок	55.639	37.208	5056	RU
+morganville	Morganville		40.377	-74.244	5040	US
+shipston on stour	Shipston on Stour		52.061	-1.628	5038	GB
+ishem	Ishëm		41.545	19.600	5001	AL
+городня	Gorodnya	Городня	56.706	36.318	5000	RU
+rosendal	Rosendal		-28.505	27.933	4950	ZA
+kaklık	Kaklık		37.833	29.414	4909	TR
+thar yar kone	Thar Yar Kone		21.857	96.063	4777	MM
+aksu ayuly	Aksu-Ayuly		48.768	73.673	4721	KZ
+vagos	Vagos		40.556	-8.682	4529	PT
+francisco dumont	Francisco Dumont		-17.315	-44.234	4503	BR
+горонда	Horonda	Горонда	48.381	22.565	4500	UA
+ထသ	Htaw Tho	ထော်သို	16.700	95.978	4488	MM
+schitu duca	Schitu-Duca		47.033	27.767	4347	RO
+korumburra	Korumburra		-38.432	145.824	4304	AU
+pekmezli	Pekmezli		36.754	39.450	4300	TR
+ducats	Ducats		-32.928	27.904	4248	ZA
+mandres les roses	Mandres-les-Roses		48.702	2.547	4243	FR
+rosemont	Rosemont		41.995	-87.885	4206	US
+ormidhia	Ormidhia		34.992	33.777	4189	CY
+morgans point resort	Morgans Point Resort		31.148	-97.463	4170	US
+городище млеев	Mliiv	Городище-Млеев	49.337	31.517	4158	UA
+roselawn	Roselawn		41.162	-87.284	4131	US
+kırka	Kırka		39.279	30.526	4097	TR
+saint saturnin les avignon	Saint-Saturnin-lès-Avignon		43.955	4.925	4093	FR
+satu mare	Satu Mare		47.833	26.017	4091	RO
+morgan	Morgan		41.036	-111.677	4049	US
+rosedale	Rosedale		47.331	-122.652	4044	US
+rosewood heights	Rosewood Heights		38.888	-90.085	4038	US
+tezze	Tezze		45.690	11.707	4037	IT
+kilmacolm	Kilmacolm		55.895	-4.626	4000	GB
+rosedale	Rosedale		-36.751	174.707	4000	NZ
+vago	Vago		45.420	11.130	4000	IT
+rose hill	Rose Hill		37.558	-97.135	3995	US
+ilia	Ilia		45.933	22.650	3967	RO
+hlengesha	Hlengesha		-25.749	31.540	3966	ZA
+василевка	Vasylivka	Василевка	45.643	28.833	3902	UA
+василівка	Vasylivka	Василівка	45.643	28.833	3902	UA
+cistierna	Cistierna		42.803	-5.127	3897	ES
+زريناباد پايين	Pahleh	زَرّينابادِ پائين	33.010	46.884	3870	IR
+kreuzwertheim	Kreuzwertheim		49.768	9.518	3862	DE
+ნინოწმინდა	Ninotsminda	ნინოწმინდა	41.267	43.590	3844	GE
+la cienega	La Cienega		35.563	-106.131	3819	US
+eglinton	Eglinton		55.017	-7.183	3818	GB
+բատիկյան բադիկյան	Gandzak	Բատիկյան  Բադիկյան	40.323	45.110	3810	AM
+五堡	Wubao	五堡	24.596	118.554	3800	CN
+vaiano cremasco	Vaiano Cremasco		45.371	9.588	3798	IT
+sankt stefan im rosental	Sankt Stefan im Rosental		46.904	15.710	3791	AT
+городище	Horodyshche	Городище	50.640	26.366	3757	UA
+kreuth	Kreuth		47.641	11.745	3715	DE
+hoogwoud	Hoogwoud		52.716	4.939	3700	NL
+gruitrode	Gruitrode		51.089	5.588	3694	BE
+diespeck	Diespeck		49.600	10.633	3690	DE
+rosenthal	Rosenthal		50.404	11.703	3669	DE
+tilton	Tilton		43.442	-71.589	3612	US
+казачьи лагери	Kozachi Laheri	Казачьи Лагери	46.705	32.982	3587	UA
+козачі лагері	Kozachi Laheri	Козачі Лагері	46.705	32.982	3587	UA
+tawan tawan	Tawan tawan		7.169	125.373	3585	PH
+morganfield	Morganfield		37.683	-87.917	3578	US
+городея	Gorodeya	Городея	53.312	26.540	3576	BY
+werchter	Werchter		50.973	4.701	3572	BE
+կրմըզքիլիսա	Sarnaghbyur	Կրմըզքիլիսա	40.524	43.912	3564	AM
+баляга	Balyaga	Баляга	51.155	108.915	3559	RU
+piazza caduti	Piazza Caduti		45.705	9.503	3541	IT
+los olvera	Los Olvera		20.533	-100.409	3539	MX
+یالقوز اغاج	Yālqūz Āghāj	یالقوز آغاج	38.482	45.652	3537	IR
+cienegas terrace	Cienegas Terrace		29.367	-100.944	3424	US
+maravatio del encinal	Maravatío del Encinal		20.205	-100.965	3398	MX
+cienega grande	Ciénega Grande		22.194	-102.019	3348	MX
+gruissan	Gruissan		43.108	3.087	3271	FR
+icano	Icaño		-28.919	-65.330	3223	AR
+jimalalud	Jimalalud		9.980	123.200	3212	PH
+bavleny	Bavleny		56.394	39.565	3209	RU
+крыжановка	Kryzhanivka	Крыжановка	46.563	30.795	3195	UA
+крыжаніука	Kryzhanivka	Крыжаніўка	46.563	30.795	3195	UA
+viile satu mare	Viile Satu Mare		47.667	22.950	3178	RO
+插岗	Chagang	插岗	33.582	104.344	3162	CN
+jicolapa	Jicolapa		19.966	-97.973	3151	MX
+lososina	Lososina		48.999	140.317	3151	RU
+василевичи	Vasilyevichy	Василевичи	52.251	29.829	3143	BY
+dieskau	Dieskau		51.436	12.040	3133	DE
+juqin	Jūqīn		36.371	48.321	3129	IR
+gruia	Gruia		44.267	22.705	3126	RO
+fay aux loges	Fay-aux-Loges		47.927	2.140	3082	FR
+tilton northfield	Tilton-Northfield		43.443	-71.594	3075	US
+hohburg	Hohburg		51.412	12.805	3061	DE
+պեմզաշեն	Pemzashen	Պեմզաշեն	40.586	43.943	3055	AM
+frunze	Frunze		45.027	33.630	3051	UA
+ayer tawar	Ayer Tawar		4.306	100.762	3050	MY
+korukoy	Koruköy		40.654	29.163	3050	TR
+अजन खरद	Anjani Khurd	अंजनी खुर्द	20.067	76.479	3021	IN
+eglise catholique centrale giko	Eglise Catholique, Centrale GIKO		-1.937	29.806	3000	RW
+stoumont	Stoumont		50.407	5.808	2970	BE
+kilmanagh	Kilmanagh		43.756	-83.357	2944	US
+san giorgio morgeto	San Giorgio Morgeto		38.392	16.088	2938	IT
+morgaushi	Morgaushi		55.964	46.774	2922	RU
+πιαλεια	Piáleia	Πιάλεια	39.506	21.595	2897	GR
+juhr ad dik	Juḩr ad Dīk		31.456	34.437	2880	PS
+la cienaga	La Ciénaga		18.069	-71.107	2875	DO
+xom muoi lam	Xóm Mười Lăm		19.223	105.657	2855	VN
+la cienega	La Ciénega		18.956	-99.581	2847	MX
+south rosemary	South Rosemary		36.452	-77.697	2836	US
+ايگدر پايين	Īgder-e Pā’īn	ايگدر پائين	37.272	55.285	2825	IR
+diessen	Diessen		51.476	5.175	2815	NL
+tawagan	Tawagan		7.843	123.473	2810	PH
+городок	Horodok	Городок	50.595	29.461	2801	UA
+kilmaurs	Kilmaurs		55.638	-4.527	2800	GB
+hoogstede	Hoogstede		52.579	6.949	2793	DE
+cieneguitas	Cieneguitas		22.714	-102.494	2782	MX
+cienega de zimatlan	Ciénega de Zimatlán		16.893	-96.767	2753	MX
+east tawas	East Tawas		44.279	-83.490	2747	US
+белыи городок	Belyy Gorodok	Белый Городок	56.965	37.513	2735	RU
+городок	Horodok	Городок	50.688	26.171	2719	UA
+roseau	Roseau		48.846	-95.763	2715	US
+tawala	Tawala		9.554	123.770	2695	PH
+научныи городок	Nauchnyy Gorodok	Научный Городок	53.420	83.521	2687	RU
+teichwolframsdorf	Teichwolframsdorf		50.721	12.247	2686	DE
+nyaung pin thar	Nyaung Pin Thar		16.487	96.124	2684	MM
+neram satu	Neram Satu		4.013	103.277	2675	MY
+rosenberg	Rosenberg		49.019	10.030	2656	DE
+poproc	Poproč		48.712	20.975	2644	SK
+безіменне	Bezimenne	Безіменне	47.107	37.940	2638	UA
+meix devant virton	Meix-devant-Virton		49.606	5.480	2637	BE
+tilton	Tilton		40.095	-87.648	2626	US
+banos de la encina	Baños de la Encina		38.174	-3.775	2611	ES
+городище	Gorodishche	Городище	53.325	26.008	2600	BY
+rosema	Rosema		0.351	6.569	2587	ST
+glen rose	Glen Rose		32.235	-97.755	2580	US
+陸別	Rikubetsu	陸別	43.471	143.746	2528	JP
+saint saturnin les apt	Saint-Saturnin-lès-Apt		43.933	5.383	2523	FR
+ortrand	Ortrand		51.375	13.760	2507	DE
+горопашник	Lesnovka	Горопа́шник	45.154	33.619	2476	UA
+morgantown	Morgantown		37.226	-86.684	2475	US
+kırkkoyun	Kırkkoyun		37.799	39.930	2469	TR
+encinas reales	Encinas Reales		37.274	-4.488	2439	ES
+feuquieres en vimeu	Feuquières-en-Vimeu		50.060	1.605	2429	FR
+верхнечусовские городки	Verkhnechusovskiye Gorodki	Верхнечусовские Городки	58.167	57.109	2427	RU
+roselies	Roselies		50.430	4.572	2424	BE
+крестово городище	Krestovo-Gorodishche	Крестово-Городище	54.184	48.623	2401	RU
+острошицкии городок	Astrashytski Haradok	Острошицкий Городок	54.065	27.695	2390	BY
+городище	Horodyshche	Городище	48.322	38.639	2386	UA
+васильевскии мох	Vasil’yevskiy Mokh	Васильевский Мох	57.013	35.919	2363	RU
+satu nou	Satu Nou		44.269	28.226	2319	RO
+saturnino maria laspiur	Saturnino María Laspiur		-31.703	-62.483	2316	AR
+rosetown	Rosetown		51.550	-108.001	2309	CA
+ruggell	Ruggell		47.238	9.525	2295	LI
+saint saturnin	Saint-Saturnin		48.065	0.160	2281	FR
+egling	Egling		48.186	10.977	2278	DE
+eglin air force base	Eglin Air Force Base		30.459	-86.550	2274	US
+gruibingen	Gruibingen		48.595	9.644	2266	DE
+чомонин	Chomonyn	Чомонин	48.402	22.461	2265	UA
+rosenthal heights	Rosenthal Heights		-28.240	152.013	2237	AU
+eglinton	Eglinton		-33.377	149.547	2234	AU
+rosenthal	Rosenthal		50.974	8.867	2209	DE
+vnanje gorice	Vnanje Gorice		46.007	14.422	2195	SI
+iklad	Iklad		47.665	19.436	2194	HU
+urkut	Úrkút		47.085	17.644	2178	HU
+inwil	Inwil		47.125	8.349	2163	CH
+santa maria tiltepec	Santa María Tiltepec		16.063	-97.170	2163	MX
+chah kabkan	Chāh Kabkān		27.709	52.617	2150	IR
+городок	Gorodok	Городок	53.926	91.794	2127	RU
+rosemount	Rosemount		38.786	-82.979	2112	US
+les eglisottes et chalaures	Les Églisottes-et-Chalaures		45.098	-0.039	2073	FR
+tigy	Tigy		47.794	2.198	2071	FR
+василовка	Vasylivka	Василовка	46.608	30.306	2068	UA
+василівка	Vasylivka	Василівка	46.608	30.306	2068	UA
+ormiston	Ormiston		55.913	-2.940	2040	GB
+зеленыи город	Zelyony Gorod	Зелёный город	56.178	44.074	2032	RU
+rosewell	Rosewell		55.851	-3.136	2020	GB
+satu mare	Satu Mare		46.341	25.384	2017	RO
+kilmia	Kilmia		12.186	52.233	2013	YE
+los ocotes	Los Ocotes		20.415	-101.961	2011	MX
+tiltepec	Tiltepec		16.394	-93.870	2007	MX
+kas	Kås		57.198	9.672	1990	DK
+cieneguilla	Cieneguilla		24.051	-104.051	1984	MX
+uctepe	Üçtepe		37.826	40.544	1983	TR
+peyghambar	Peyghambar		35.541	51.044	1980	IR
+satu nou	Satu Nou		46.696	27.749	1978	RO
+لثگاء	Les̄gā’	لثگاء	34.990	48.544	1973	IR
+cozes	Cozes		45.584	-0.832	1966	FR
+پايين دزا	Pā’īn Dezā	پائين دزا	36.530	53.080	1945	IR
+mount morgan	Mount Morgan		-23.645	150.389	1926	AU
+rosenau	Rosenau		47.637	7.536	1926	FR
+gutenzell hurbel	Gutenzell-Hürbel		48.117	9.983	1922	DE
+satul nou	Satul-Nou		46.615	28.908	1910	MD
+belle rose	Belle Rose		30.050	-91.041	1902	US
+تاجاباد پايين	Rasūlābād-e Soflá	تاجابادِ پائين	34.879	48.219	1901	IR
+yafi kouamekro	Yafi-Kouamékro		7.050	-4.296	1896	CI
+rose lodge	Rose Lodge		45.010	-123.880	1894	US
+горошова	Horoshova	Горошова	48.546	26.104	1892	UA
+el jicote	El Jicote		21.726	-105.058	1882	MX
+مسجد پايين	Masjed-e ‘Olyā	مَسجِدِ پائين	35.543	48.264	1873	IR
+bagno roselle	Bagno Roselle		42.811	11.139	1869	IT
+roseville	Roseville		39.807	-82.071	1853	US
+morgan	Morgan		31.538	-84.599	1849	US
+saint pierre eglise	Saint-Pierre-Église		49.668	-1.404	1829	FR
+groß rosenburg	Groß Rosenburg		51.917	11.892	1811	DE
+kırkoy	Kırköy		38.831	41.659	1801	TR
+cienega springs	Cienega Springs		34.189	-114.225	1798	US
+ناغون پايين	Nāghān-e Soflá	ناغون پائين	31.524	50.757	1792	IR
+hoogeloon	Hoogeloon		51.398	5.268	1790	NL
+saint satur	Saint-Satur		47.339	2.837	1789	FR
+tawas city	Tawas City		44.269	-83.515	1786	US
+городище	Horodyshche	Городище	49.055	39.649	1777	UA
+fraccionamiento y club de golf los encinos	Fraccionamiento y Club de Golf los Encinos		19.289	-99.480	1769	MX
+rosersberg	Rosersberg		59.583	17.883	1765	SE
+rosedale	Rosedale		33.853	-91.028	1756	US
+villie morgon	Villié-Morgon		46.162	4.681	1748	FR
+morgex	Morgex		45.757	7.041	1741	IT
+jicome	Jicomé		19.650	-70.949	1725	DO
+cienega de nuestra senora de guadalupe	Ciénega de Nuestra Señora de Guadalupe		25.063	-106.329	1720	MX
+tezze	Tezze		45.534	11.370	1716	IT
+iliatenco	Iliatenco		17.045	-98.686	1707	MX
+кожан городок	Kazhan-Haradok	Кожан-Городок	52.207	27.009	1700	BY
+łucka	Łucka		51.436	22.636	1700	PL
+satu nou	Satu Nou		46.244	26.653	1699	RO
+kilmallock	Kilmallock		52.400	-8.577	1688	IE
+la cienega	La Ciénega		21.301	-100.480	1673	MX
+penuelas el cienegal	Peñuelas (El Cienegal)		21.723	-102.276	1670	MX
+rose hill	Rose Hill		34.828	-78.023	1665	US
+rosental an der kainach	Rosental an der Kainach		47.052	15.122	1661	AT
+cieneguillas	Cieneguillas		22.761	-102.663	1650	MX
+feuquieres	Feuquières		49.647	1.848	1638	FR
+plevnik drienove	Plevník-Drienové		49.167	18.500	1638	SK
+rosepine	Rosepine		30.920	-93.282	1634	US
+sainte mere eglise	Sainte-Mère-Église		49.410	-1.317	1624	FR
+rosedale	Rosedale		-38.155	146.789	1620	AU
+frunzi	Frunzi		46.900	24.333	1614	RO
+satu nou	Satu Nou		47.321	27.096	1610	RO
+ჭლოუ	Ch’lou	ჭლოუ	42.883	41.495	1609	GE
+rosebud	Rosebud		43.233	-100.853	1587	US
+west tawakoni	West Tawakoni		32.894	-96.029	1576	US
+muhororo	Muhororo		0.938	30.759	1567	UG
+lwamondo	Lwamondo		-23.038	30.405	1557	ZA
+roseto	Roseto		40.881	-75.215	1549	US
+پايين محله	Pā’īn Maḩalleh-ye ‘Alīābād	پائين محله	36.678	52.644	1539	IR
+شبيلوی پايين	Shabīlū-ye Soflá	شَبيلوی پائين	37.006	46.145	1533	IR
+los organos de san agustin	Los Órganos de San Agustín		16.935	-99.824	1506	MX
+profitis ilias	Profítis Ilías		35.206	25.100	1482	GR
+hoogmade	Hoogmade		52.169	4.582	1480	NL
+teicha	Teicha		51.559	11.955	1479	DE
+roseland	Roseland		27.836	-80.493	1472	US
+eglington a	Eglington A		-24.657	31.364	1457	ZA
+morgongava	Morgongåva		59.934	16.964	1441	SE
+כפר סירקין	Kfar Sirkin	כְּפַר סִירְקִין	32.077	34.925	1439	IL
+csatalja	Csátalja		46.037	18.947	1437	HU
+kilmarnock	Kilmarnock		37.710	-76.380	1437	US
+osjecenik	Osječenik		43.145	19.859	1430	RS
+меткович	Metković	Меткович	44.856	19.547	1419	RS
+метковић	Metković	Метковић	44.856	19.547	1419	RS
+morgantown	Morgantown		31.573	-91.348	1412	US
+egliswil	Egliswil		47.349	8.186	1401	CH
+pacin	Pácin		48.335	21.836	1398	HU
+gutenstetten	Gutenstetten		49.617	10.633	1393	DE
+uctepe	Üçtepe		36.591	34.236	1387	TR
+martin eglise	Martin-Église		49.902	1.141	1381	FR
+rosebud	Rosebud		31.073	-96.979	1373	US
+василевка	Vasylivka	Василевка	48.527	27.474	1372	UA
+василівка	Vasylivka	Василівка	48.527	27.474	1372	UA
+امیر اباد کافتر	Kāftar	امیر آباد کافتر	30.535	52.733	1368	IR
+کافتر	Kāftar	کافتر	30.535	52.733	1368	IR
+plevna	Plevna		45.378	27.013	1360	RO
+diesseits	Diesseits		48.292	13.435	1352	AT
+rosendale village	Rosendale Village		41.850	-74.074	1349	US
+satu nou	Satu Nou		46.358	28.150	1336	RO
+las cieneguitas	Las Cieneguitas		20.247	-102.244	1335	MX
+васильевка	Vasilyevka	Васильевка	45.139	34.723	1331	UA
+василівка	Vasilyevka	Василівка	45.139	34.723	1331	UA
+cieneguilla	Cieneguilla		16.324	-97.318	1330	MX
+gutenbach	Gütenbach		48.050	8.150	1322	DE
+rosehearty	Rosehearty		57.697	-2.113	1320	GB
+tiltonsville	Tiltonsville		40.167	-80.700	1320	US
+la virtud	La Virtud		14.061	-88.695	1315	HN
+hooge mierde	Hooge Mierde		51.388	5.129	1310	NL
+de kieviet	De Kieviet		52.123	4.358	1300	NL
+јанковец	Jankovec	Јанковец	41.110	21.011	1291	MK
+ابراهيماباد پايين	Ebrāhīmābād-e ‘Olyā	اِبراهيمابادِ پائين	36.415	55.724	1284	IR
+saint saturnin sur loire	Saint-Saturnin-sur-Loire		47.394	-0.436	1273	FR
+tiltepec	Tiltepec		20.314	-98.682	1272	MX
+hooge zwaluwe	Hooge Zwaluwe		51.688	4.744	1265	NL
+los encinos	Los Encinos		19.179	-98.398	1261	MX
+uda paciurea	Uda-Paciurea		43.880	24.724	1253	RO
+francisco primo de verdad cienega de mata	Francisco Primo de Verdad (Ciénega de Mata)		21.745	-101.826	1251	MX
+gutenberg	Gutenberg		51.547	11.972	1246	DE
+la cieneguita	La Cieneguita		20.952	-100.791	1241	MX
+rose	Rose		39.399	16.294	1235	IT
+rosegaferro	Rosegaferro		45.344	10.809	1229	IT
+василев	Vasyliv	Василев	48.606	25.843	1229	UA
+василів	Vasyliv	Василів	48.606	25.843	1229	UA
+profitis ilias	Profítis Ilías		40.814	22.162	1225	GR
+morgandale	Morgandale		41.266	-80.783	1224	US
+ygos saint saturnin	Ygos-Saint-Saturnin		43.977	-0.738	1223	FR
+василевка	Vasylivka	Василевка	45.522	29.163	1220	UA
+василівка	Vasylivka	Василівка	45.522	29.163	1220	UA
+rosenow	Rosenow		53.630	13.038	1215	DE
+рясское	Riaske	Рясское	49.183	34.912	1203	UA
+roseboro	Roseboro		34.953	-78.509	1203	US
+roseland	Roseland		30.765	-90.512	1203	US
+in gyin thay taw	In Gyin Thay Taw		21.042	95.453	1200	MM
+шубенка	Shubenka	Шубенка	52.655	85.099	1200	RU
+los otates	Los Otates		20.400	-101.482	1199	MX
+saint saturnin	Saint-Saturnin		45.661	0.044	1199	FR
+danyal peyghambar	Dānyāl Peyghambar		36.680	51.186	1192	IR
+cieneguilla	Cieneguilla		21.248	-100.274	1190	MX
+vidnava	Vidnava		50.372	17.186	1190	CZ
+diesen	Diesen		49.178	6.678	1183	FR
+cienega	Ciénega		5.409	-73.296	1172	CO
+autre eglise	Autre-Église		50.669	4.904	1164	BE
+vieille eglise	Vieille-Église		50.928	2.077	1162	FR
+rosenau am sonntagberg	Rosenau am Sonntagberg		48.008	14.739	1159	AT
+c a rosetti	C.A. Rosetti		45.300	29.567	1157	RO
+roseto valfortore	Roseto Valfortore		41.375	15.098	1145	IT
+надіівка	Nadiyivka	Надіївка	48.229	34.754	1141	UA
+los olivos	Los Olivos		34.668	-120.115	1132	US
+virtasalmi	Virtasalmi		62.127	27.463	1123	FI
+encinal colorado	Encinal Colorado		17.010	-95.107	1120	MX
+gœulzin	Gœulzin		50.317	3.100	1117	FR
+اراسنج پايين	Ārāsanj-e Pā’īn	آراسنج پائين	35.711	50.079	1117	IR
+chaumont sur tharonne	Chaumont-sur-Tharonne		47.610	1.905	1108	FR
+cut and shoot	Cut and Shoot		30.333	-95.358	1105	US
+rosenhayn	Rosenhayn		39.478	-75.131	1098	US
+горошовцы	Horoshivtsi	Горошовцы	48.478	25.980	1096	UA
+горошівці	Horoshivtsi	Горошівці	48.478	25.980	1096	UA
+hoogblokland	Hoogblokland		51.875	4.976	1090	NL
+городок	Horodok	Городок	51.371	25.474	1086	UA
+تاشكوه پايين	Tāshkūh-e Soflá	تاشكوه پائين	36.556	51.957	1086	IR
+san benito encinal	San Benito Encinal		17.987	-95.911	1082	MX
+đong son	Đông Sơn		16.113	107.320	1081	VN
+saint saturnin	Saint-Saturnin		45.660	3.092	1079	FR
+zoyotla	Zoyotla		19.928	-97.694	1066	MX
+горобинци	Gorobinci	Горобинци	41.875	21.876	1061	MK
+eglington b	Eglington B		-24.674	31.317	1054	ZA
+los olivos	Los Olivos		19.208	-102.862	1054	MX
+سی تق	Setaq	سی تَق	35.047	49.295	1046	IR
+rosendale	Rosendale		43.808	-88.675	1043	US
+василсурск	Vasil’sursk	Василсурск	56.131	46.016	1038	RU
+василсурски	Vasil’sursk	Василсурски	56.131	46.016	1038	RU
+васильсурск	Vasil’sursk	Васильсурск	56.131	46.016	1038	RU
+pacific city	Pacific City		45.202	-123.963	1035	US
+la cienega	La Ciénega		19.837	-104.139	1032	MX
+kilmacanoge	Kilmacanoge		53.167	-6.134	1028	IE
+гороховское	Horokhivske	Гороховское	46.957	32.704	1022	UA
+горохівське	Horokhivske	Горохівське	46.957	32.704	1022	UA
+los otates	Los Otates		21.703	-105.376	1009	MX
+satu mare	Satu Mare		46.066	20.958	1005	RO
+gutenberg	Gutenberg		49.883	7.800	1001	DE
+joppolo giancaxio	Joppolo Giancaxio		37.387	13.556	1001	IT
+feistritz im rosental	Feistritz im Rosental		46.523	14.168	992	AT
+c a rosetti	C.a. Rosetti		45.046	27.166	959	RO
+spigno saturnia inferiore	Spigno Saturnia Inferiore		41.311	13.737	954	IT
+encinedo	Encinedo		42.270	-6.594	949	ES
+fruntiseni	Fruntișeni		46.206	27.769	918	RO
+кісточківка	Kostochkovka	Кісточківка	45.317	34.674	892	UA
+rosendal	Rosendal		59.986	6.012	804	NO
+morgongiori	Morgongiori		39.746	8.770	775	IT
+bad kreuzen	Bad Kreuzen		48.267	14.806	763	AT
+joppolo	Joppolo		38.583	15.897	750	IT
+enciso	Enciso		6.668	-72.700	698	CO
+torre di ruggiero	Torre di Ruggiero		38.653	16.372	679	IT
+cisterna d asti	Cisterna d'Asti		44.825	8.001	657	IT
+encinas de abajo	Encinas de Abajo		40.935	-5.470	648	ES
+cutar	Cútar		36.831	-4.227	638	ES
+los olivos	Los Olivos		7.919	-80.488	618	PA
+roseto capo spulico	Roseto Capo Spulico		39.986	16.604	604	IT
+paciano	Paciano		43.023	12.068	529	IT
+rosegg	Rosegg		46.588	14.017	464	AT
+gutenbrunn	Gutenbrunn		48.365	15.119	422	AT
+encino	Encino		6.137	-73.098	412	CO
+cista provo	Cista Provo		43.513	16.943	404	HR
+encinas de esgueva	Encinas de Esgueva		41.757	-4.104	342	ES
+gutenstein	Gutenstein		47.876	15.889	331	AT
+encinacorba	Encinacorba		41.285	-1.275	283	ES
+encinas de arriba	Encinas de Arriba		40.771	-5.557	275	ES
+sankt margareten im rosental	Sankt Margareten im Rosental		46.544	14.424	256	AT
+encinasola de los comendadores	Encinasola de los Comendadores		41.031	-6.533	253	ES
+cistella	Cistella		42.269	2.848	233	ES
+spigno saturnia superiore	Spigno Saturnia Superiore		41.314	13.709	231	IT
+villar de la encina	Villar de la Encina		39.637	-2.522	217	ES
+rosello	Rosello		41.901	14.349	212	IT
+enciso	Enciso		42.149	-2.270	150	ES
+encina de san silvestre	Encina de San Silvestre		41.014	-6.093	122	ES
+san juan de la encinilla	San Juan de la Encinilla		40.830	-4.840	121	ES
+vaiatu	Vaiatu		59.356	25.995	102	EE
+encinillas	Encinillas		41.018	-4.158	88	ES
+anquela del ducado	Anquela del Ducado		40.971	-2.131	87	ES
+encinas	Encinas		41.375	-3.668	69	ES
+encio	Encío		42.671	-3.087	46	ES

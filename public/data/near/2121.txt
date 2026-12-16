@@ -1,0 +1,10 @@
+ATWN-NEAR	1	2121
+Warwick Parish	32.266	-64.809	8615	BM
+Sandys Parish	32.296	-64.869	7653	BM
+Devonshire Parish	32.306	-64.757	7330	BM
+Southampton Parish	32.252	-64.855	6633	BM
+Hamilton Parish	32.342	-64.730	5862	BM
+Paget Parish	32.280	-64.783	5702	BM
+St George's Parish	32.372	-64.698	5659	BM
+Smith's Parish	32.314	-64.739	5406	BM
+Saint George	32.382	-64.678	1896	BM

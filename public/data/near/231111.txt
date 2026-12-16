@@ -1,0 +1,837 @@
+ATWN-NEAR	1	231111
+Hennebont	47.805	-3.278	14288	FR
+Avrillé	47.507	-0.590	13723	FR
+Château-d'Olonne	46.504	-1.741	13420	FR
+Sainte-Luce-sur-Loire	47.255	-1.483	13056	FR
+Châteaubriant	47.717	-1.376	13024	FR
+Les Ponts-de-Cé	47.423	-0.525	12915	FR
+Pornic	47.116	-2.103	12897	FR
+Auray	47.667	-2.984	12269	FR
+Trélazé	47.446	-0.467	11740	FR
+Parthenay	46.648	-0.247	11599	FR
+Thouars	46.981	-0.212	11517	FR
+Olonne-sur-Mer	46.535	-1.773	11157	FR
+Pornichet	47.267	-2.338	10584	FR
+Saint-Brevin-les-Pins	47.247	-2.166	10396	FR
+Luçon	46.455	-1.166	10140	FR
+Guidel-Plage	47.768	-3.522	9800	FR
+Redon	47.652	-2.084	9472	FR
+Saint-Hilaire-de-Riez	46.721	-1.946	9358	FR
+Quéven	47.789	-3.416	9316	FR
+Larmor-Plage	47.706	-3.383	9151	FR
+Saint-Avé	47.687	-2.735	8907	FR
+Pontchâteau	47.439	-2.094	8474	FR
+Séné	47.619	-2.737	8465	FR
+Chantonnay	46.687	-1.051	8375	FR
+Aytré	46.134	-1.118	8335	FR
+Blain	47.476	-1.764	8274	FR
+Basse-Goulaine	47.215	-1.466	8160	FR
+Doué-la-Fontaine	47.193	-0.276	8089	FR
+Ancenis	47.367	-1.167	7840	FR
+Coutras	45.041	-0.129	7682	FR
+Vallet	47.161	-1.267	7483	FR
+Segré	47.687	-0.873	7428	FR
+Saint-Jean-de-Monts	46.793	-2.061	7414	FR
+Sautron	47.263	-1.672	7405	FR
+Jumelles	47.435	-0.104	7328	FR
+Saint-Gilles-Croix-de-Vie	46.700	-1.946	7280	FR
+Caudan	47.810	-3.343	7241	FR
+Tonnay-Charente	45.944	-0.892	7229	FR
+Thouaré-sur-Loire	47.270	-1.444	7172	FR
+Trignac	47.318	-2.189	7132	FR
+Sarzeau	47.527	-2.770	7116	FR
+Saint-Jean-d'Angély	45.944	-0.521	7066	FR
+Juigné	47.719	-0.394	7007	FR
+Lagord	46.189	-1.154	6987	FR
+Beaupréau	47.202	-0.995	6932	FR
+Saint-Étienne-de-Montluc	47.276	-1.780	6809	FR
+Savenay	47.361	-1.942	6770	FR
+Montoir-de-Bretagne	47.328	-2.149	6762	FR
+Saint-Julien-de-Concelles	47.254	-1.386	6758	FR
+Saint-Philbert-de-Grand-Lieu	47.036	-1.641	6757	FR
+Saint-Pierre-d'Oléron	45.944	-1.306	6751	FR
+Donges	47.318	-2.075	6749	FR
+Les Sorinières	47.147	-1.530	6698	FR
+Chemillé-Melay	47.215	-0.725	6683	FR
+Treillières	47.331	-1.627	6572	FR
+Bouchemaine	47.422	-0.609	6534	FR
+Aizenay	46.740	-1.609	6531	FR
+Clisson	47.087	-1.283	6480	FR
+Nort-sur-Erdre	47.440	-1.499	6461	FR
+Périgny	46.154	-1.097	6460	FR
+Mortagne-sur-Sèvre	46.992	-0.953	6428	FR
+Questembert	47.661	-2.453	6392	FR
+Sucé-sur-Erdre	47.333	-1.533	6335	FR
+Le Poiré-sur-Vie	46.769	-1.509	6273	FR
+Châtelaillon-Plage	46.073	-1.088	6059	FR
+Nieul-sur-Mer	46.204	-1.168	6058	FR
+Machecoul	46.993	-1.823	6054	FR
+Saint-Macaire-en-Mauges	47.124	-0.992	6033	FR
+La Montagne	47.190	-1.684	6012	FR
+Chalonnes-sur-Loire	47.351	-0.764	5950	FR
+Pouzauges	46.782	-0.838	5912	FR
+Surgères	46.108	-0.751	5888	FR
+Saujon	45.672	-0.926	5803	FR
+Pauillac	45.200	-0.749	5792	FR
+Pluvigner	47.775	-3.010	5775	FR
+Saint-Hilaire de Talmont	46.470	-1.603	5737	FR
+Beaufort-en-Vallée	47.440	-0.217	5677	FR
+Bouaye	47.143	-1.689	5673	FR
+Le Pouliguen	47.272	-2.433	5438	FR
+Quiberon	47.484	-3.120	5430	FR
+Lesparre-Médoc	45.307	-0.938	5406	FR
+Saint-Georges-de-Didonne	45.605	-1.000	5406	FR
+Theix	47.629	-2.651	5402	FR
+Mûrs-Erigné	47.396	-0.553	5384	FR
+Le Loroux-Bottereau	47.238	-1.350	5326	FR
+Dompierre-sur-Mer	46.188	-1.064	5295	FR
+Haute-Goulaine	47.199	-1.430	5290	FR
+Blaye	45.128	-0.662	5277	FR
+La Chevrolière	47.091	-1.611	5220	FR
+Arradon	47.626	-2.823	5206	FR
+Nueil-les-Aubiers	46.933	-0.583	5195	FR
+Barbezieux-Saint-Hilaire	45.473	-0.152	5184	FR
+Pont-Saint-Martin	47.124	-1.585	5114	FR
+Pons	45.580	-0.548	5111	FR
+Vigneux-de-Bretagne	47.325	-1.737	5095	FR
+Brech	47.721	-2.997	5071	FR
+Montaigu	46.975	-1.311	5070	FR
+Marennes	45.823	-1.105	5027	FR
+La Tremblade	45.770	-1.142	4970	FR
+Guémené-Penfao	47.630	-1.833	4963	FR
+Riantec	47.712	-3.310	4945	FR
+Saint-Jean-de-Boiseau	47.194	-1.725	4906	FR
+Puilboreau	46.186	-1.118	4887	FR
+La Crèche	46.367	-0.300	4883	FR
+Chauray	46.361	-0.378	4858	FR
+L'Île-d'Yeu	46.725	-2.349	4850	FR
+Aiffres	46.289	-0.415	4815	FR
+Noirmoutier-en-l'Île	47.005	-2.242	4800	FR
+Saint-Laurent-sur-Sèvre	46.959	-0.893	4799	FR
+Carnac	47.584	-3.079	4777	FR
+Cerizay	46.822	-0.665	4777	FR
+Herbignac	47.449	-2.317	4724	FR
+Marans	46.309	-0.992	4663	FR
+Montreuil-Bellay	47.131	-0.154	4631	FR
+La Chapelle-Basse-Mer	47.272	-1.338	4595	FR
+Le Croisic	47.293	-2.518	4593	FR
+Beaucouzé	47.475	-0.632	4534	FR
+Grand-Champ	47.759	-2.846	4528	FR
+Jonzac	45.446	-0.435	4524	FR
+Jarnac	45.682	-0.173	4486	FR
+Les Essarts	46.774	-1.230	4483	FR
+Kervignac	47.764	-3.239	4477	FR
+Saint-Xandre	46.204	-1.104	4414	FR
+La Ferrière	46.714	-1.315	4362	FR
+La Turballe	47.346	-2.507	4356	FR
+Melle	46.224	-0.143	4342	FR
+Muzillac	47.553	-2.482	4308	FR
+Héric	47.413	-1.652	4286	FR
+Plescop	47.698	-2.806	4275	FR
+Ploeren	47.656	-2.866	4245	FR
+Locmiquélic	47.725	-3.341	4181	FR
+Missillac	47.482	-2.159	4180	FR
+Sainte-Gemmes-sur-Loire	47.423	-0.557	4157	FR
+Le Pellerin	47.199	-1.755	4147	FR
+Fouras	45.988	-1.093	4127	FR
+Le May-sur-Èvre	47.137	-0.893	4125	FR
+Vihiers	47.146	-0.535	4118	FR
+Mazé	47.456	-0.273	4094	FR
+Saint-Joachim	47.382	-2.201	4087	FR
+Clohars-Carnoët	47.796	-3.586	4085	FR
+La Haie-Fouassière	47.155	-1.399	4047	FR
+Saint-Mars-du-Désert	47.364	-1.410	4002	FR
+Pluneret	47.676	-2.959	3987	FR
+La Pommeraye	47.355	-0.860	3982	FR
+Venansault	46.686	-1.514	3955	FR
+Tiercé	47.616	-0.468	3936	FR
+Legé	46.885	-1.599	3916	FR
+Indre	47.200	-1.667	3897	FR
+Écouflant	47.531	-0.528	3894	FR
+Châteaubernard	45.673	-0.315	3890	FR
+Saint-Père-en-Retz	47.207	-2.045	3882	FR
+Saint-André-des-Eaux	47.314	-2.311	3873	FR
+Saint-Hilaire-de-Loulay	47.002	-1.331	3840	FR
+Plessé	47.542	-1.887	3833	FR
+La Garnache	46.892	-1.832	3826	FR
+Elven	47.732	-2.591	3824	FR
+Mouilleron-le-Captif	46.720	-1.459	3807	FR
+La Séguinière	47.063	-0.940	3744	FR
+Vaux-sur-Mer	45.645	-1.060	3738	FR
+Sainte-Pazanne	47.104	-1.810	3734	FR
+Angoulins	46.105	-1.107	3682	FR
+Soullans	46.796	-1.901	3676	FR
+Saint-Palais-sur-Mer	45.643	-1.088	3656	FR
+Beauvoir-sur-Mer	46.915	-2.041	3625	FR
+La Verrie	46.961	-0.995	3613	FR
+Baden	47.618	-2.920	3611	FR
+Celles-sur-Belle	46.262	-0.212	3600	FR
+Saint-Georges-de-Montaigu	46.947	-1.293	3598	FR
+Le Cellier	47.320	-1.347	3596	FR
+Saint-Nolff	47.704	-2.652	3571	FR
+Pouancé	47.740	-1.176	3559	FR
+Vieillevigne	46.972	-1.434	3529	FR
+Belz	47.676	-3.170	3523	FR
+Châteauneuf-sur-Charente	45.598	-0.054	3523	FR
+Chaniers	45.718	-0.558	3488	FR
+Hourtin	45.186	-1.058	3485	FR
+Benet	46.368	-0.598	3471	FR
+Saint-Lyphard	47.398	-2.309	3463	FR
+Castelnau-de-Médoc	45.027	-0.799	3457	FR
+Varades	47.385	-1.030	3452	FR
+Dompierre-sur-Yon	46.739	-1.388	3443	FR
+Mésanger	47.433	-1.231	3435	FR
+Saint-Michel-Chef-Chef	47.180	-2.157	3435	FR
+Nivillac	47.535	-2.283	3433	FR
+Le Fenouiller	46.719	-1.900	3430	FR
+Allaire	47.637	-2.165	3427	FR
+Durtal	47.672	-0.234	3423	FR
+Nozay	47.565	-1.626	3419	FR
+Montendre	45.286	-0.408	3413	FR
+Saint-Malo-de-Guersac	47.351	-2.180	3408	FR
+Baugé-en-Anjou	47.544	-0.107	3403	FR
+Saint-Ciers-sur-Gironde	45.291	-0.611	3365	FR
+Campbon	47.412	-1.970	3327	FR
+Gétigné	47.076	-1.250	3326	FR
+La Bruffière	47.014	-1.198	3320	FR
+Bains-sur-Oust	47.703	-2.072	3317	FR
+Bretignolles-sur-Mer	46.628	-1.857	3293	FR
+Bourcefranc-le-Chapus	45.850	-1.150	3275	FR
+Malville	47.360	-1.863	3271	FR
+Saint-Fulgent	46.853	-1.178	3271	FR
+Batz-sur-Mer	47.277	-2.480	3243	FR
+Crach	47.617	-3.002	3241	FR
+Saint-Gildas-des-Bois	47.516	-2.037	3239	FR
+Saint-Pierre-Montlimart	47.270	-1.027	3238	FR
+Ligné	47.411	-1.378	3222	FR
+Airvault	46.827	-0.138	3221	FR
+Macau	45.006	-0.619	3212	FR
+Pipriac	47.808	-1.948	3208	FR
+Guilvinec	47.797	-4.285	3201	FR
+Belleville-sur-Vie	46.783	-1.431	3200	FR
+Cugand	47.064	-1.255	3189	FR
+La Chapelle-des-Marais	47.448	-2.242	3183	FR
+Saint-Georges-sur-Loire	47.408	-0.763	3177	FR
+Chavagnes-en-Paillers	46.892	-1.252	3168	FR
+Plumergat	47.742	-2.918	3156	FR
+Jallais	47.197	-0.867	3130	FR
+La Tessoualle	47.005	-0.851	3128	FR
+Derval	47.668	-1.672	3127	FR
+Dolus-d'Oléron	45.917	-1.267	3114	FR
+Arvert	45.741	-1.128	3112	FR
+Gorges	47.101	-1.303	3087	FR
+Soubise	45.924	-1.009	3068	FR
+Ambès	45.011	-0.532	3058	FR
+Saint-Nicolas-de-Redon	47.644	-2.066	3055	FR
+Échillais	45.899	-0.953	3046	FR
+Échiré	46.390	-0.416	3042	FR
+Moncoutant	46.724	-0.589	3029	FR
+Soulac-sur-Mer	45.511	-1.125	3021	FR
+Port-Louis	47.706	-3.353	3020	FR
+Paimboeuf	47.287	-2.030	3015	FR
+Trémentines	47.123	-0.787	3009	FR
+Boyard-Ville	45.967	-1.243	2991	FR
+Le Boupère	46.796	-0.926	2985	FR
+Magné	46.315	-0.547	2975	FR
+Renazé	47.793	-1.057	2940	FR
+La Flotte	46.186	-1.327	2933	FR
+Vouillé	46.315	-0.368	2933	FR
+Châtillon-sur-Thouet	46.663	-0.239	2904	FR
+Les Lucs-sur-Boulogne	46.844	-1.494	2892	FR
+Arthon-en-Retz	47.117	-1.939	2888	FR
+Saffré	47.501	-1.579	2884	FR
+Maulévrier	47.010	-0.745	2864	FR
+Saint-Molf	47.392	-2.426	2860	FR
+La Chaize-le-Vicomte	46.673	-1.292	2858	FR
+La Jarrie	46.129	-1.010	2855	FR
+Oudon	47.347	-1.287	2845	FR
+Sainte-Soulle	46.189	-1.016	2840	FR
+Sainte-Marie-de-Ré	46.150	-1.311	2832	FR
+Saint-Martin-de-Ré	46.203	-1.367	2812	FR
+Saint-Léger-sous-Cholet	47.093	-0.910	2797	FR
+Montjean-sur-Loire	47.388	-0.859	2796	FR
+Le Bignon	47.099	-1.491	2793	FR
+Saint-Florent-le-Vieil	47.361	-1.015	2793	FR
+Précigné	47.766	-0.325	2768	FR
+Bournezeau	46.636	-1.172	2755	FR
+Candé	47.561	-1.037	2755	FR
+Frontenay-Rohan-Rohan	46.253	-0.538	2753	FR
+Villevêque	47.561	-0.424	2751	FR
+Cordemais	47.291	-1.879	2747	FR
+Rieux	47.598	-2.109	2736	FR
+Saint-Géréon	47.370	-1.199	2727	FR
+Erdeven	47.642	-3.157	2725	FR
+Saint-Florent-des-Bois	46.594	-1.316	2725	FR
+La Plaine-sur-Mer	47.137	-2.192	2711	FR
+Corné	47.471	-0.350	2706	FR
+Saint-André-de-la-Marche	47.100	-0.994	2701	FR
+La Gaubretière	46.943	-1.065	2689	FR
+Fay-de-Bretagne	47.415	-1.792	2687	FR
+Combrée	47.704	-1.030	2685	FR
+Malestroit	47.810	-2.384	2675	FR
+Le Landreau	47.204	-1.305	2674	FR
+La Tranche-sur-Mer	46.343	-1.437	2671	FR
+Saint-Savinien	45.878	-0.680	2671	FR
+Saint-Christophe-du-Bois	47.029	-0.945	2667	FR
+Châteauneuf-sur-Sarthe	47.681	-0.488	2651	FR
+La Châtaigneraie	46.650	-0.741	2649	FR
+Mareuil-sur-Lay-Dissais	46.533	-1.233	2647	FR
+Le Palais	47.346	-3.156	2645	FR
+La Guyonnière	46.965	-1.251	2629	FR
+Petit-Mars	47.394	-1.455	2629	FR
+Mouchamps	46.781	-1.063	2628	FR
+Bouvron	47.418	-1.849	2618	FR
+Saint-Germain-sur-Moine	47.117	-1.122	2611	FR
+Erbray	47.656	-1.318	2609	FR
+Guenrouet	47.519	-1.957	2601	FR
+Saint-Seurin-sur-l'Isle	45.014	-0.002	2598	FR
+Surzur	47.579	-2.630	2597	FR
+Bourgneuf-en-Retz	47.043	-1.953	2591	FR
+Mauves-sur-Loire	47.297	-1.391	2579	FR
+Le Pallet	47.138	-1.336	2574	FR
+Coëx	46.697	-1.760	2571	FR
+Treize-Septiers	46.985	-1.230	2561	FR
+Boussay	47.044	-1.187	2553	FR
+Saint-Varent	46.890	-0.232	2552	FR
+Médis	45.643	-0.965	2550	FR
+Gémozac	45.569	-0.675	2542	FR
+Seiches-sur-le-Loir	47.574	-0.356	2537	FR
+Brissac-Quincé	47.356	-0.449	2531	FR
+Bécon-les-Granits	47.503	-0.802	2525	FR
+Aubigny	46.598	-1.454	2508	FR
+Montbert	47.058	-1.489	2481	FR
+Corcoué-sur-Logne	46.967	-1.583	2480	FR
+Mauzé-sur-le-Mignon	46.196	-0.668	2477	FR
+Gesté	47.182	-1.109	2471	FR
+La Chapelle-Launay	47.372	-1.972	2467	FR
+Saint-Sulpice-de-Royan	45.672	-1.012	2466	FR
+Frossay	47.245	-1.936	2463	FR
+Merlevenez	47.737	-3.234	2457	FR
+La Gacilly	47.765	-2.132	2453	FR
+Commequiers	46.763	-1.838	2441	FR
+Sainte-Hermine	46.556	-1.056	2435	FR
+Chef-Boutonne	46.109	-0.070	2434	FR
+Groix	47.639	-3.454	2429	FR
+Briollay	47.564	-0.508	2416	FR
+Saint-Philbert-de-Bouaine	46.987	-1.520	2413	FR
+Juigné sur Loire	47.407	-0.476	2412	FR
+Cherves-Richemont	45.743	-0.351	2411	FR
+Sallertaine	46.860	-1.957	2410	FR
+Saint-Lambert-la-Potherie	47.483	-0.678	2405	FR
+Meschers-sur-Gironde	45.559	-0.957	2404	FR
+Rocheservière	46.939	-1.510	2404	FR
+Gestel	47.803	-3.445	2403	FR
+Le Bois-Plage-en-Ré	46.186	-1.392	2401	FR
+Sulniac	47.676	-2.572	2386	FR
+Bouin	46.974	-1.998	2385	FR
+Mouzillon	47.141	-1.284	2385	FR
+Treffiagat	47.804	-4.264	2376	FR
+Coulonges-sur-l'Autize	46.483	-0.599	2373	FR
+Saint-Mars-la-Jaille	47.525	-1.185	2371	FR
+Jard-sur-Mer	46.416	-1.577	2368	FR
+Les Rosiers-sur-Loire	47.352	-0.225	2365	FR
+Liré	47.343	-1.165	2365	FR
+Marsilly	46.231	-1.138	2365	FR
+Péaule	47.581	-2.357	2362	FR
+Saint-Mars-de-Coutais	47.113	-1.736	2360	FR
+Saint-Mathurin-sur-Loire	47.412	-0.320	2356	FR
+Aigrefeuille-sur-Maine	47.080	-1.404	2355	FR
+Breuillet	45.692	-1.055	2349	FR
+Sainte-Anne-d'Auray	47.704	-2.954	2347	FR
+Avessac	47.653	-1.990	2346	FR
+Ploemel	47.652	-3.072	2340	FR
+La Forêt-sur-Sèvre	46.770	-0.649	2333	FR
+Pellouailles-les-Vignes	47.522	-0.440	2333	FR
+Courlay	46.779	-0.568	2330	FR
+Crossac	47.412	-2.168	2329	FR
+Rougé	47.783	-1.448	2328	FR
+Brains	47.169	-1.723	2325	FR
+Bourg	45.041	-0.559	2323	FR
+Locoal-Mendon	47.705	-3.108	2322	FR
+Saint-Pierre-Quiberon	47.521	-3.133	2322	FR
+Les Brouzils	46.887	-1.322	2311	FR
+Port-Saint-Père	47.134	-1.749	2306	FR
+Andard	47.457	-0.398	2302	FR
+Soucelles	47.569	-0.421	2297	FR
+La Bernerie-en-Retz	47.081	-2.037	2296	FR
+Vendays-Montalivet	45.356	-1.061	2288	FR
+Rouans	47.185	-1.860	2283	FR
+Matha	45.868	-0.320	2272	FR
+Landévant	47.765	-3.122	2270	FR
+Saint-Savin	45.139	-0.449	2263	FR
+La Mothe-Achard	46.618	-1.659	2257	FR
+Les Clouzeaux	46.630	-1.509	2257	FR
+Les Epesses	46.883	-0.900	2255	FR
+La Possonnière	47.374	-0.688	2252	FR
+Prinquiau	47.363	-2.012	2243	FR
+La Planche	47.017	-1.435	2239	FR
+Villedieu-la-Blouère	47.147	-1.063	2236	FR
+Monterblanc	47.743	-2.681	2226	FR
+Le Louroux Béconnais	47.521	-0.886	2225	FR
+Maisdon-sur-Sèvre	47.098	-1.385	2218	FR
+Geneston	47.056	-1.511	2217	FR
+Besné	47.397	-2.091	2212	FR
+La Jarne	46.128	-1.072	2206	FR
+Coulon	46.324	-0.585	2203	FR
+Soudan	47.738	-1.306	2199	FR
+Saint-Georges-des-Coteaux	45.764	-0.711	2198	FR
+Arzon	47.549	-2.896	2193	FR
+Saint-Agnant	45.872	-0.961	2193	FR
+Férel	47.482	-2.344	2189	FR
+Segonzac	45.618	-0.220	2181	FR
+Lezay	46.265	-0.009	2176	FR
+Longeville-sur-Mer	46.417	-1.500	2171	FR
+Saint-Médard-de-Guizières	45.016	-0.059	2162	FR
+Fégréac	47.585	-2.045	2156	FR
+Grand-Fougeray	47.724	-1.733	2156	FR
+Saint-Martin-des-Noyers	46.722	-1.179	2148	FR
+La Meignanne	47.517	-0.669	2147	FR
+Saint-Aigulin	45.157	-0.009	2147	FR
+Gennes	47.340	-0.231	2138	FR
+Les Landes-Genusson	46.964	-1.119	2138	FR
+Nesmy	46.591	-1.402	2131	FR
+Le Plessis-Grammoire	47.499	-0.430	2123	FR
+Corsept	47.277	-2.061	2116	FR
+Saint-Dolay	47.545	-2.155	2116	FR
+Les Touches	47.442	-1.431	2111	FR
+Mozé-sur-Louet	47.358	-0.552	2110	FR
+Fontcouverte	45.772	-0.591	2100	FR
+Sixt-sur-Aff	47.776	-2.080	2093	FR
+Gaillan-en-Médoc	45.325	-0.955	2092	FR
+Rochefort-sur-Loire	47.357	-0.656	2090	FR
+Sainte-Anne-sur-Brivet	47.461	-2.004	2086	FR
+Les Églisottes-et-Chalaures	45.098	-0.039	2073	FR
+Saint-Michel-Mont-Mercure	46.829	-0.883	2073	FR
+Vern-d'Anjou	47.601	-0.835	2071	FR
+Étel	47.658	-3.201	2068	FR
+Mauzé-Thouarsais	46.976	-0.278	2067	FR
+Pugnac	45.082	-0.496	2056	FR
+Chauché	46.829	-1.273	2055	FR
+Vivy	47.326	-0.056	2054	FR
+Noyal-Muzillac	47.592	-2.457	2053	FR
+Saint-Melaine-sur-Aubance	47.370	-0.495	2052	FR
+Piriac-sur-Mer	47.379	-2.547	2046	FR
+Malansac	47.677	-2.297	2041	FR
+Torfou	47.037	-1.116	2023	FR
+La Ménitré	47.403	-0.269	2020	FR
+Salles-sur-Mer	46.105	-1.055	2015	FR
+Nalliers	46.471	-1.030	2012	FR
+Étaules	45.732	-1.099	2009	FR
+Le Longeron	47.018	-1.058	2004	FR
+Saint-Aubin-le-Cloud	46.652	-0.354	2004	FR
+Listrac-Médoc	45.074	-0.792	2002	FR
+La Flocellière	46.832	-0.861	2001	FR
+Quimiac	47.406	-2.481	2000	FR
+La Chapelle-Heulin	47.177	-1.341	1997	FR
+Bono	47.640	-2.950	1994	FR
+Saint-Viaud	47.256	-2.019	1992	FR
+Cantenay-Épinard	47.533	-0.569	1986	FR
+Nieul-le-Dolent	46.575	-1.510	1981	FR
+Sainte-Radegonde	46.983	-0.250	1971	FR
+Cozes	45.584	-0.832	1966	FR
+Esnandes	46.250	-1.116	1959	FR
+Saint-Christoly-de-Blaye	45.131	-0.508	1955	FR
+Saint-Herblon	47.408	-1.096	1950	FR
+Saint-Estèphe	45.265	-0.772	1949	FR
+Sainte-Marie	47.694	-2.001	1949	FR
+Landeronde	46.658	-1.571	1946	FR
+Saint-Christophe-du-Ligneron	46.824	-1.764	1940	FR
+Le Tallud	46.631	-0.298	1939	FR
+Issé	47.623	-1.451	1937	FR
+Couffé	47.392	-1.292	1936	FR
+Le Gua	45.726	-0.944	1936	FR
+Sainte-Gemme-la-Plaine	46.484	-1.112	1928	FR
+Saint-Rogatien	46.151	-1.071	1927	FR
+Le Fuilet	47.283	-1.113	1925	FR
+La Barre-de-Monts	46.884	-2.119	1922	FR
+Riaillé	47.519	-1.296	1916	FR
+Avensan	45.036	-0.758	1911	FR
+Andrezé	47.172	-0.952	1905	FR
+Pompaire	46.608	-0.234	1904	FR
+Feneu	47.572	-0.593	1899	FR
+Saint-Mesmin	46.794	-0.734	1896	FR
+Boufféré	46.962	-1.340	1892	FR
+Plougoumelen	47.652	-2.918	1885	FR
+Rivedoux-Plage	46.159	-1.271	1885	FR
+Martigné-Briand	47.234	-0.429	1883	FR
+Sainte-Flaive-des-Loups	46.612	-1.580	1881	FR
+La Mothe-Saint-Héray	46.361	-0.113	1860	FR
+Angles	46.408	-1.404	1858	FR
+Laruscade	45.108	-0.341	1852	FR
+Cézac	45.090	-0.420	1850	FR
+Montournais	46.743	-0.766	1846	FR
+Beaulieu-sous-la-Roche	46.677	-1.611	1843	FR
+Champtoceaux	47.337	-1.266	1840	FR
+Andilly	46.253	-1.027	1838	FR
+Bourg de Joué-sur-Erdre	47.496	-1.420	1834	FR
+Sainte-Reine-de-Bretagne	47.441	-2.194	1829	FR
+Saint-Jean-de-Liversay	46.269	-0.875	1827	FR
+Rouillac	45.776	-0.064	1824	FR
+Chauvé	47.152	-1.987	1822	FR
+Plouharnel	47.599	-3.114	1812	FR
+Marzan	47.541	-2.324	1806	FR
+Moisdon-la-Rivière	47.621	-1.373	1789	FR
+Peillac	47.713	-2.220	1787	FR
+La Chapelle-Saint-Laurent	46.746	-0.477	1785	FR
+Saint-Hilaire-des-Loges	46.471	-0.664	1781	FR
+Thouarcé	47.267	-0.501	1780	FR
+Les Gonds	45.715	-0.617	1779	FR
+Saint-Denis-la-Chevasse	46.823	-1.359	1775	FR
+Notre-Dame-des-Landes	47.381	-1.709	1773	FR
+Notre-Dame-de-Riez	46.745	-1.908	1771	FR
+Noyant-la-Gravoyère	47.703	-0.957	1771	FR
+Saint-Lumine-de-Coutais	47.055	-1.727	1770	FR
+Saint-Gervais	46.903	-1.999	1763	FR
+Saint-Hilaire-de-Chaléons	47.103	-1.866	1760	FR
+Drain	47.337	-1.208	1757	FR
+Charron	46.295	-1.107	1756	FR
+Montfaucon-Montigné	47.100	-1.117	1756	FR
+Saint-Hilaire-de-Clisson	47.062	-1.309	1754	FR
+Abzac	45.016	-0.129	1732	FR
+Pont-l'Abbé-d'Arnoult	45.828	-0.875	1716	FR
+Prahecq	46.259	-0.346	1714	FR
+Secondigny	46.610	-0.417	1713	FR
+Champigné	47.664	-0.572	1710	FR
+Chaillé-les-Marais	46.397	-1.023	1707	FR
+Chéméré	47.117	-1.917	1707	FR
+Carcans	45.079	-1.045	1700	FR
+Mougon	46.295	-0.287	1698	FR
+Belligné	47.468	-1.028	1690	FR
+Vix	46.364	-0.860	1690	FR
+Gensac-la-Pallue	45.651	-0.253	1687	FR
+La Boissière-de-Montaigu	46.951	-1.192	1683	FR
+Pamproux	46.396	-0.054	1682	FR
+Vezins	47.121	-0.712	1680	FR
+Morannes	47.745	-0.417	1679	FR
+Saint-Jacut-les-Pins	47.685	-2.215	1677	FR
+Beaurepaire	46.910	-1.089	1676	FR
+Le Temple-de-Bretagne	47.329	-1.791	1665	FR
+Vérines	46.194	-0.967	1664	FR
+Monnières	47.132	-1.356	1659	FR
+Berson	45.108	-0.587	1658	FR
+Saint-Yzan-de-Soudiac	45.141	-0.411	1656	FR
+Saint-Fort	47.799	-0.721	1655	FR
+Saint-Just-Luzac	45.800	-1.033	1653	FR
+La Romagne	47.061	-1.022	1652	FR
+Port-des-Barques	45.948	-1.078	1642	FR
+La Trinité-sur-Mer	47.586	-3.030	1641	FR
+Saint-Laurent-de-la-Plaine	47.317	-0.803	1633	FR
+Abbaretz	47.553	-1.533	1627	FR
+Notre-Dame-de-Monts	46.831	-2.131	1627	FR
+Pénestin	47.482	-2.476	1627	FR
+Le Perrier	46.820	-1.993	1625	FR
+Aulnay	46.021	-0.347	1620	FR
+Bégrolles-en-Mauges	47.141	-0.940	1617	FR
+Vasles	46.576	-0.025	1615	FR
+La Meilleraie-Tillay	46.741	-0.846	1613	FR
+Champtocé-sur-Loire	47.413	-0.866	1610	FR
+Guîtres	45.041	-0.186	1607	FR
+Peujard	45.037	-0.440	1606	FR
+Azay-le-Brûlé	46.401	-0.247	1604	FR
+Nanteuil	46.412	-0.174	1604	FR
+Pleucadeuc	47.759	-2.376	1595	FR
+Saint-Vivien-de-Médoc	45.431	-1.036	1595	FR
+Corzé	47.560	-0.391	1591	FR
+Saint-Laurent-des-Autels	47.285	-1.189	1590	FR
+Nyoiseau	47.717	-0.917	1588	FR
+Mesquer	47.400	-2.460	1585	FR
+Moulis-en-Médoc	45.059	-0.770	1585	FR
+Saint-Symphorien	46.264	-0.492	1580	FR
+Montguyon	45.217	-0.187	1572	FR
+Saint-Georges-du-Bois	46.142	-0.735	1570	FR
+Landemont	47.265	-1.240	1568	FR
+Yzernay	47.021	-0.704	1565	FR
+Les Mathes	45.718	-1.148	1560	FR
+La Guérinière	46.967	-2.233	1559	FR
+Remouillé	47.056	-1.377	1558	FR
+Saint-Lambert-du-Lattay	47.302	-0.633	1550	FR
+Plaudren	47.779	-2.694	1549	FR
+La Membrolle-sur-Longuenée	47.561	-0.673	1548	FR
+Saint-Étienne-du-Bois	46.831	-1.595	1544	FR
+Treffléan	47.682	-2.614	1544	FR
+Champdeniers-Saint-Denis	46.483	-0.400	1542	FR
+Vauchrétien	47.332	-0.477	1534	FR
+Saint-Gildas-de-Rhuys	47.501	-2.839	1533	FR
+Saint-Jean-des-Mauvrets	47.399	-0.449	1529	FR
+Saint-Gelais	46.383	-0.390	1528	FR
+Saint-Sauveur-d'Aunis	46.216	-0.888	1528	FR
+Caden	47.631	-2.288	1521	FR
+Saint-Pierre-du-Chemin	46.695	-0.702	1521	FR
+La Limouzinière	46.993	-1.597	1518	FR
+Semussac	45.600	-0.913	1518	FR
+Barbâtre	46.944	-2.180	1517	FR
+Melay	47.183	-0.694	1517	FR
+Étauliers	45.224	-0.574	1514	FR
+Moutiers-les-Mauxfaits	46.494	-1.427	1508	FR
+Ingrandes	47.405	-0.923	1503	FR
+La Pouëze	47.554	-0.809	1499	FR
+Chaudron-en-Mauges	47.288	-0.985	1497	FR
+Brioux-sur-Boutonne	46.142	-0.223	1487	FR
+Sion-les-Mines	47.735	-1.592	1478	FR
+Saint-Crespin-sur-Moine	47.100	-1.187	1474	FR
+Saint-Léger-des-Bois	47.461	-0.710	1474	FR
+Saint-Trojan-les-Bains	45.842	-1.208	1474	FR
+Thénezay	46.720	-0.028	1474	FR
+Cussac-Fort-Médoc	45.117	-0.733	1473	FR
+Paulx	46.963	-1.755	1473	FR
+Saint-Romain-de-Benet	45.692	-0.847	1472	FR
+Saint-Jean	47.246	-0.384	1470	FR
+Anetz	47.381	-1.106	1468	FR
+Jarzé	47.555	-0.233	1468	FR
+Locmariaquer	47.569	-2.945	1468	FR
+Denée	47.379	-0.608	1467	FR
+Assérac	47.429	-2.391	1466	FR
+La Génétouze	46.733	-1.517	1465	FR
+Saint-Clément-de-la-Place	47.526	-0.747	1463	FR
+Soussans	45.056	-0.700	1460	FR
+Chiché	46.797	-0.360	1459	FR
+Margaux	45.041	-0.677	1455	FR
+Saint-Laurent-de-la-Prée	45.982	-1.041	1455	FR
+Saint-Martin-du-Fouilloux	47.431	-0.705	1454	FR
+Mirambeau	45.373	-0.571	1453	FR
+Saint-Jean-la-Poterie	47.636	-2.126	1453	FR
+Drefféac	47.476	-2.058	1452	FR
+La Varenne	47.311	-1.320	1451	FR
+Saint-Lumine-de-Clisson	47.083	-1.337	1451	FR
+Nuaillé	47.095	-0.796	1447	FR
+Ars-en-Ré	46.208	-1.516	1444	FR
+Les Magnils-Reigniers	46.483	-1.217	1443	FR
+Sainte-Foy	46.545	-1.675	1443	FR
+Saint-Porchaire	45.821	-0.784	1437	FR
+Sainte-Cécile	46.743	-1.114	1437	FR
+Tiffauges	47.013	-1.112	1437	FR
+Corme-Royal	45.745	-0.814	1434	FR
+Landaul	47.748	-3.077	1434	FR
+Casson	47.386	-1.558	1432	FR
+Boutiers-Saint-Trojan	45.713	-0.299	1430	FR
+Braud-et-Saint-Louis	45.248	-0.626	1424	FR
+Saint-Vincent-des-Landes	47.656	-1.495	1424	FR
+Bessines	46.302	-0.516	1421	FR
+Lagorce	45.070	-0.139	1418	FR
+Damgan	47.520	-2.578	1415	FR
+Saint-Germain-de-Prinçay	46.721	-1.022	1415	FR
+Champagné-les-Marais	46.381	-1.121	1412	FR
+Langon	47.720	-1.849	1411	FR
+Saint-Aubin-des-Châteaux	47.720	-1.487	1411	FR
+Marcamps	45.040	-0.493	1409	FR
+Béganne	47.596	-2.241	1407	FR
+Le Fief-Sauvin	47.221	-1.042	1407	FR
+Teillé	47.462	-1.278	1407	FR
+Touvois	46.903	-1.684	1407	FR
+Villebernier	47.254	-0.031	1407	FR
+Fors	46.236	-0.410	1406	FR
+Tauriac	45.049	-0.500	1406	FR
+Le Champ-Saint-Père	46.508	-1.346	1404	FR
+Givrand	46.671	-1.886	1400	FR
+Nueil-sur-Layon	47.118	-0.366	1395	FR
+Saint-Jean-de-Thouars	46.964	-0.212	1392	FR
+Saint-Prouant	46.758	-0.956	1390	FR
+Daumeray	47.701	-0.361	1387	FR
+Bauné	47.500	-0.319	1384	FR
+Coron	47.128	-0.647	1384	FR
+Saint-Martin-sur-Oust	47.746	-2.254	1384	FR
+Grez-Neuville	47.603	-0.682	1383	FR
+Sainte-Verge	47.008	-0.211	1383	FR
+Brézé	47.173	-0.061	1382	FR
+Saint-Hilaire-la-Palud	46.264	-0.713	1381	FR
+Beauvoir-sur-Niort	46.182	-0.474	1377	FR
+Chambretaud	46.922	-0.966	1377	FR
+Distré	47.223	-0.111	1377	FR
+Montlieu-la-Garde	45.250	-0.250	1365	FR
+Bois-de-Céné	46.938	-1.886	1364	FR
+Le Mesnil-en-Vallée	47.366	-0.935	1364	FR
+Meucon	47.718	-2.766	1361	FR
+Burie	45.773	-0.423	1355	FR
+Bouzillé	47.337	-1.111	1353	FR
+Saint-Mathurin	46.565	-1.715	1350	FR
+Reignac	45.234	-0.508	1349	FR
+Grosbreuil	46.541	-1.615	1344	FR
+Saint-Philibert	47.587	-3.000	1344	FR
+Tillières	47.144	-1.163	1343	FR
+Villiers-en-Plaine	46.409	-0.537	1343	FR
+Ambon	47.554	-2.557	1341	FR
+Saint-Pardoux	46.571	-0.306	1337	FR
+Le Verdon-sur-Mer	45.546	-1.062	1334	FR
+Le Vieil-Baugé	47.532	-0.119	1333	FR
+Vay	47.555	-1.702	1333	FR
+Thairé	46.074	-1.003	1331	FR
+Saint-Gervais	45.018	-0.463	1327	FR
+Le Puy-Notre-Dame	47.125	-0.235	1326	FR
+Breuil-Magné	45.984	-0.959	1324	FR
+Mouilleron-en-Pareds	46.676	-0.849	1324	FR
+Vue	47.199	-1.881	1324	FR
+Saint-Michel-le-Cloucq	46.485	-0.753	1320	FR
+Cherveux	46.416	-0.357	1316	FR
+La Grigonnais	47.527	-1.667	1314	FR
+La Daguenière	47.419	-0.431	1310	FR
+Mouzeil	47.448	-1.348	1306	FR
+Exireuil	46.433	-0.192	1305	FR
+Marsac-sur-Don	47.595	-1.680	1305	FR
+Cars	45.130	-0.620	1301	FR
+Chacé	47.214	-0.072	1301	FR
+La Bohalle	47.421	-0.397	1301	FR
+Les Peintures	45.069	-0.098	1298	FR
+Saint-Amand-sur-Sèvre	46.869	-0.796	1298	FR
+Saint-Rémy-en-Mauges	47.272	-1.075	1298	FR
+Cavignac	45.101	-0.390	1296	FR
+Saint-Sauveur	45.202	-0.835	1294	FR
+Saint-Malô-du-Bois	46.929	-0.900	1291	FR
+Saint-Pierre-des-Échaubrognes	46.989	-0.744	1290	FR
+Sévérac	47.550	-2.076	1288	FR
+Chevanceaux	45.304	-0.233	1284	FR
+Saint-Mariens	45.117	-0.403	1284	FR
+Foussais-Payré	46.533	-0.683	1283	FR
+Baignes-Sainte-Radegonde	45.385	-0.236	1279	FR
+La Tourlandry	47.144	-0.697	1278	FR
+Saint-Saturnin-sur-Loire	47.394	-0.436	1273	FR
+Cantenac	45.029	-0.654	1272	FR
+La Couarde-sur-Mer	46.194	-1.426	1272	FR
+Étriché	47.651	-0.444	1272	FR
+Montrevault	47.261	-1.046	1267	FR
+Saligny	46.808	-1.426	1264	FR
+Nostang	47.750	-3.187	1261	FR
+Soulaire	47.579	-0.553	1257	FR
+Salignac	45.016	-0.380	1255	FR
+La Bernardière	47.049	-1.266	1252	FR
+Falleron	46.882	-1.703	1249	FR
+Le Thou	46.084	-0.917	1249	FR
+Soulaines-sur-Aubance	47.364	-0.523	1249	FR
+Saint-Léger-les-Vignes	47.136	-1.732	1245	FR
+Thénac	45.668	-0.654	1243	FR
+Chaillevette	45.731	-1.058	1241	FR
+Saint-Germain-de-Marencennes	46.078	-0.789	1241	FR
+Saint-Hippolyte	45.919	-0.893	1239	FR
+Le Pin-en-Mauges	47.254	-0.899	1237	FR
+Saint-Aubin-des-Ormeaux	46.992	-1.043	1232	FR
+Sablons	45.026	-0.194	1228	FR
+Saint-Sulpice-de-Cognac	45.760	-0.382	1226	FR
+Savennières	47.382	-0.657	1224	FR
+Varrains	47.222	-0.064	1220	FR
+Pluherlin	47.696	-2.363	1219	FR
+Antigny	46.620	-0.769	1218	FR
+Saivres	46.433	-0.237	1218	FR
+Tonnay-Boutonne	45.968	-0.707	1217	FR
+Bussac-sur-Charente	45.783	-0.633	1215	FR
+Saint-Georges-de-Pointindoux	46.645	-1.623	1214	FR
+Bords	45.897	-0.795	1209	FR
+Saint-Germain-des-Prés	47.410	-0.834	1206	FR
+Pissotte	46.497	-0.808	1202	FR
+Trizay	45.882	-0.897	1201	FR
+Apremont	46.750	-1.741	1199	FR
+Bazouges-sur-le-Loir	47.689	-0.169	1197	FR
+Saint-Martin-Lacaussade	45.147	-0.643	1196	FR
+Saint-Ciers-d'Abzac	45.031	-0.278	1193	FR
+La Tardière	46.661	-0.733	1192	FR
+La Peyratte	46.675	-0.149	1187	FR
+Château-Guibert	46.580	-1.236	1186	FR
+Saint-Philbert-du-Peuple	47.393	-0.044	1186	FR
+Ardin	46.474	-0.558	1185	FR
+Limerzel	47.636	-2.354	1185	FR
+Préfailles	47.128	-2.216	1185	FR
+Saint-Vincent-sur-Oust	47.700	-2.147	1180	FR
+Saint-Germain-de-Lusignan	45.450	-0.461	1179	FR
+Saint-Julien-des-Landes	46.641	-1.714	1179	FR
+Ciré-d'Aunis	46.055	-0.931	1175	FR
+Saint-Martin sous Mouzeuil	46.460	-0.988	1175	FR
+Courçon	46.244	-0.813	1173	FR
+Saint-Denis-d'Oléron	46.034	-1.378	1172	FR
+Saint-Maxire	46.400	-0.478	1172	FR
+Combrand	46.865	-0.689	1171	FR
+La Regrippière	47.181	-1.176	1167	FR
+La Chapelle-du-Genêt	47.182	-1.019	1165	FR
+Maché	46.755	-1.686	1165	FR
+Chênehutte-Trèves-Cunault	47.311	-0.160	1164	FR
+La Boissière-des-Landes	46.564	-1.459	1162	FR
+La Jubaudière	47.172	-0.892	1161	FR
+Louzy	47.012	-0.187	1161	FR
+Vendrennes	46.826	-1.123	1160	FR
+Cabariot	45.926	-0.857	1158	FR
+Vertheuil	45.250	-0.834	1156	FR
+Saint-Léger-de-Montbrun	47.000	-0.133	1153	FR
+La Chapelle-Saint-Florent	47.334	-1.056	1148	FR
+Les Moutiers-en-Retz	47.064	-1.999	1145	FR
+Barbechat	47.278	-1.285	1140	FR
+Saint-Cyr-en-Bourg	47.195	-0.061	1140	FR
+La Vraie-Croix	47.690	-2.544	1138	FR
+Saint-Même-le-Tenu	47.021	-1.794	1138	FR
+Saint-Perreux	47.669	-2.108	1136	FR
+Saint-Martin-de-la-Place	47.317	-0.148	1135	FR
+Cercoux	45.130	-0.206	1132	FR
+Mervent	46.523	-0.756	1131	FR
+Yves	46.019	-1.048	1128	FR
+Bazoges-en-Pareds	46.657	-0.918	1127	FR
+Saint-Hilaire-de-Villefranche	45.851	-0.530	1127	FR
+Saint-Vincent-sur-Graon	46.517	-1.390	1127	FR
+Beaulieu-sur-Layon	47.311	-0.590	1126	FR
+Boismé	46.775	-0.436	1123	FR
+La Dominelais	47.762	-1.688	1123	FR
+La Jumellière	47.280	-0.730	1122	FR
+Bourgneuf	46.167	-1.024	1120	FR
+Saint-Urbain	46.877	-2.009	1119	FR
+Vaudelnay	47.137	-0.204	1117	FR
+La Meilleraye-de-Bretagne	47.560	-1.402	1113	FR
+Clermont-Créans	47.718	-0.015	1107	FR
+Lamarque	45.096	-0.718	1104	FR
+Bouillé-Loretz	47.079	-0.272	1103	FR
+Berric	47.632	-2.525	1100	FR
+Chassors	45.697	-0.210	1096	FR
+Chérac	45.705	-0.439	1094	FR
+Chermignac	45.685	-0.675	1092	FR
+La Salle-et-Chapelle-Aubry	47.250	-0.975	1091	FR
+Le Langon	46.438	-0.950	1090	FR
+Marcillac	45.269	-0.524	1089	FR
+Congrier	47.810	-1.117	1087	FR
+Muron	46.035	-0.829	1086	FR
+Saint-Genis-de-Saintonge	45.482	-0.568	1086	FR
+Brion	47.441	-0.156	1085	FR
+Saint-Même-les-Carrières	45.644	-0.142	1084	FR
+Saint-Étienne-de-Mer-Morte	46.929	-1.743	1084	FR
+Jans	47.621	-1.614	1081	FR
+La Chapelle-Achard	46.589	-1.647	1078	FR
+Argenton-les-Vallées	46.985	-0.450	1076	FR
+Meursac	45.650	-0.810	1076	FR
+Avrillé	46.469	-1.493	1075	FR
+Chemazé	47.787	-0.775	1072	FR
+Molac	47.730	-2.435	1072	FR
+Saint-Fiacre-sur-Maine	47.142	-1.417	1071	FR
+Vairé	46.603	-1.756	1071	FR
+Sablonceaux	45.719	-0.888	1069	FR
+La Remaudière	47.238	-1.244	1068	FR
+Saint-Clément-des-Levées	47.332	-0.184	1068	FR
+Viennay	46.690	-0.244	1067	FR
+Le Pin	46.863	-0.655	1066	FR
+Roussay	47.090	-1.064	1060	FR
+Nieul-lès-Saintes	45.760	-0.732	1056	FR
+Sainte-Hélène	47.720	-3.205	1050	FR
+Saint-Quentin-en-Mauges	47.291	-0.912	1047	FR
+Freigné	47.549	-1.123	1045	FR
+Moncontour	46.882	-0.018	1045	FR
+Aubie	45.019	-0.406	1043	FR
+Maillezais	46.372	-0.739	1042	FR
+Pérignac	45.624	-0.465	1041	FR
+Toutlemonde	47.056	-0.768	1038	FR
+Mortagne-sur-Gironde	45.481	-0.789	1034	FR
+Brandérion	47.794	-3.194	1030	FR
+Thorigné	46.291	-0.251	1030	FR
+Conquereuil	47.625	-1.751	1029	FR
+Triaize	46.393	-1.198	1028	FR
+Nercillac	45.715	-0.246	1027	FR
+Le Gâvre	47.521	-1.748	1026	FR
+Pannecé	47.485	-1.240	1025	FR
+Larmor-Baden	47.587	-2.897	1023	FR
+Lusanger	47.681	-1.588	1023	FR
+Mazières-en-Mauges	47.046	-0.817	1023	FR
+Saint-Brice	45.688	-0.277	1021	FR
+Gauriaguet	45.043	-0.397	1020	FR
+Saint-Just	47.765	-1.961	1020	FR
+Miré	47.758	-0.492	1019	FR
+Saint-André-Treize-Voies	46.934	-1.412	1019	FR
+Blaison-Gohier	47.400	-0.377	1014	FR
+Sérigné	46.501	-0.845	1010	FR
+Écoyeux	45.822	-0.506	1008	FR
+La Pommeraie-sur-Sèvre	46.835	-0.778	1005	FR
+Saint-Paul-en-Pareds	46.824	-0.986	1005	FR
+Clérac	45.182	-0.227	1002	FR
+Froidfond	46.869	-1.759	1001	FR
+Le Plessis-Macé	47.543	-0.674	1001	FR
+Quilly	47.462	-1.954	1001	FR

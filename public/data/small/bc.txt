@@ -1,0 +1,852 @@
+ATWN-SMALL	1	188
+knik fairview	Knik-Fairview		61.513	-149.600	14923	US
+armagh	Armagh		54.350	-6.667	14801	GB
+डगरगव	Dongargaon	डोंगरगांव	20.972	80.851	14693	IN
+aleksinac	Aleksinac		43.542	21.708	14593	RS
+fronteira	Fronteira		-20.268	-49.199	14540	BR
+novyy gorodok	Novyy Gorodok		54.307	86.293	14509	RU
+brahmakulam	Brahmakulam		10.581	76.069	14390	IN
+gorokhovets	Gorokhovets		56.200	42.689	14247	RU
+andresito	Andresito		-25.670	-54.046	14097	AR
+san andres de giles	San Andrés de Giles		-34.447	-59.444	13941	AR
+shivaji nagar	Shivaji Nagar		20.126	79.034	13877	IN
+andrews	Andrews		32.319	-102.546	13816	US
+san andres	San Andrés		14.217	-88.550	13585	HN
+san andres mixquic	San Andrés Mixquic		19.225	-98.964	13310	MX
+sarezzo	Sarezzo		45.661	10.197	13295	IT
+ngama	Ngama		11.787	17.159	13087	TD
+vejer de la frontera	Vejer de la Frontera		36.252	-5.967	12973	ES
+مهروان	Mehrabān	مِهرَوان	38.081	47.132	12937	IR
+andresy	Andrésy		48.982	2.057	12929	FR
+komb e moradabad	Komb-e Morādābād		25.284	60.698	12906	IR
+cam xuyen	Cẩm Xuyên		18.250	106.001	12857	VN
+васюринская	Vasyurinskaya	Васюринская	45.118	39.424	12830	RU
+nomathamasanqa	Nomathamasanqa		-33.523	25.710	12815	ZA
+hamilton square	Hamilton Square		40.227	-74.653	12784	US
+maboke	Maboke		-24.725	31.018	12752	ZA
+armadale	Armadale		55.883	-3.700	12720	GB
+gurun	Gürün		38.722	37.271	12715	TR
+桥头	Qiaotou	桥头	34.139	105.032	12649	CN
+engenheiro paulo de frontin	Engenheiro Paulo de Frontin		-22.550	-43.678	12648	BR
+nannilam	Nannilam		10.879	79.611	12618	IN
+uglovoye	Uglovoye		43.332	132.086	12429	RU
+அதமலக	Athmallik	அத்மாலிக்	20.721	84.535	12298	IN
+అతమలక	Athmallik	అత్మలిక్	20.721	84.535	12298	IN
+coolidge	Coolidge		32.978	-111.518	12297	US
+aleksandrow kujawski	Aleksandrów Kujawski		52.877	18.693	12290	PL
+志津川	Minamisanriku	志津川	38.678	141.443	12225	JP
+mirwah gorchani	Mirwah Gorchani		25.310	69.050	12139	PK
+kotelva	Kotelva		50.068	34.747	12122	UA
+capo d orlando	Capo d'Orlando		38.143	14.733	12038	IT
+aleksandrovsk sakhalinskiy	Aleksandrovsk-Sakhalinskiy		50.896	142.163	12024	RU
+чаики	Chaiky	Чайки	50.430	30.284	12000	UA
+andrelandia	Andrelândia		-21.740	-44.309	11927	BR
+nagapur	Nagapur		19.159	74.701	11790	IN
+жетібаи	Zhetybay	Жетібай	43.589	52.103	11731	KZ
+douglas	Douglas		31.509	-82.850	11718	US
+andratx	Andratx		39.576	2.420	11685	ES
+hamirgarh	Hamīrgarh		25.188	74.631	11678	IN
+fronteiras	Fronteiras		-7.088	-40.616	11659	BR
+gualcince	Gualcince		14.117	-88.550	11564	HN
+زاوێتە	Zāwītah	زاوێتە	36.905	43.145	11537	IQ
+excelsior springs	Excelsior Springs		39.339	-94.226	11486	US
+nagano	Nagano		38.091	140.655	11418	JP
+gorodok	Gorodok		55.462	29.985	11321	BY
+金武町	Kin	金武町	26.452	127.918	11259	JP
+capoterra	Capoterra		39.175	8.972	11255	IT
+santo andre	Santo André		39.055	-8.244	11213	PT
+saint andre les vergers	Saint-André-les-Vergers		48.285	4.052	11203	FR
+andrott	Andrott		10.812	73.674	11191	IN
+palos de la frontera	Palos de la Frontera		37.235	-6.895	11112	ES
+vokovice	Vokovice		50.099	14.345	11083	CZ
+soldato aleksandrovskoye	Soldato-Aleksandrovskoye		44.266	43.753	11059	RU
+isola di capo rizzuto	Isola di Capo Rizzuto		38.958	17.092	11045	IT
+yaotsu	Yaotsu		35.467	137.150	11036	JP
+budha theh	Budha Thēh		31.518	75.301	10979	IN
+saint andre lez lille	Saint-André-lez-Lille		50.667	3.050	10931	FR
+sant andreu de llavaneres	Sant Andreu de Llavaneres		41.567	2.483	10877	ES
+nagasaki	Nagasaki		38.326	140.276	10746	JP
+alekseyevka	Alekseyevka		53.248	50.491	10737	RU
+gorodoviki	Gorodoviki		46.135	41.966	10706	RU
+santo andre	Santo André		38.061	-8.782	10601	PT
+goronyo	Goronyo		13.442	5.672	10460	NG
+tindwari	Tindwāri		25.617	80.527	10406	IN
+wabash	Wabash		40.798	-85.821	10381	US
+hamilton	Hamilton		-37.744	142.022	10346	AU
+brahmani	Brāhmani		21.248	78.906	10341	IN
+naganuma	Naganuma		43.006	141.690	10289	JP
+baikunthpur	Baikunthpur		24.728	81.410	10282	IN
+aleksandriyskaya	Aleksandriyskaya		44.227	43.345	10279	RU
+koteshwar	Kōteshwar		13.589	74.696	10229	IN
+cabeceiras do piaui	Cabeceiras do Piauí		-4.476	-42.309	10212	BR
+s arenal	s'Arenal		39.500	2.750	10207	ES
+ceuti	Ceuti		38.079	-1.275	10174	ES
+lucon	Luçon		46.455	-1.166	10140	FR
+san andres ahuashuatepec	San Andrés Ahuashuatepec		19.378	-98.107	10114	MX
+north andrews gardens	North Andrews Gardens		26.191	-80.144	10056	US
+انار دره	Anār Darah	انار دره	32.759	61.654	10023	AF
+انار درہ	Anār Darah	انار درہ	32.759	61.654	10023	AF
+aleksandrov gay	Aleksandrov Gay		50.142	48.569	9919	RU
+bhuragaon rev town	Bhuragaon Rev. Town		26.404	92.239	9845	IN
+gorodovikovsk	Gorodovikovsk		46.088	41.933	9809	RU
+gorom gorom	Gorom-Gorom		14.443	-0.235	9752	BF
+gualdo tadino	Gualdo Tadino		43.229	12.779	9748	IT
+alekseyevskoye	Alekseyevskoye		55.307	50.119	9738	RU
+andriyivka	Andriyivka		49.535	36.626	9705	UA
+capodrise	Capodrise		41.043	14.306	9654	IT
+чӏуьлга юрт	Znamenskoye	ЧӀуьлга-Юрт	43.677	45.128	9641	RU
+ryki	Ryki		51.626	21.933	9619	PL
+santiago juxtlahuaca	Santiago Juxtlahuaca		17.335	-98.011	9565	MX
+saint amable	Saint-Amable		45.650	-73.299	9486	CA
+andrezieux boutheon	Andrézieux-Bouthéon		45.526	4.260	9452	FR
+kampung siong	Kampung Siong		5.789	100.909	9413	MY
+nagaoda	Nagaoda		33.000	130.603	9342	JP
+andreapol	Andreapol’		56.651	32.264	9209	RU
+清流镇	Qingliu	清流镇	29.591	105.327	9172	CN
+уус ньара	Ust-Nera	Уус Ньара	64.570	143.237	9148	RU
+cabestany	Cabestany		42.681	2.941	9103	FR
+durga nagar part v	Durga Nagar Part-V		24.881	92.882	9051	IN
+eriyodu	Eriyodu		10.517	78.063	8890	IN
+nagadoukou	Nagadoukou		6.426	-5.781	8835	CI
+armazem	Armazém		-28.262	-49.017	8834	BR
+birvadi	Birvādi		18.102	73.508	8829	IN
+andro	Andro		24.749	94.043	8744	IN
+limeira do oeste	Limeira do Oeste		-19.551	-50.581	8687	BR
+varjao	Varjão		-15.710	-47.877	8609	BR
+keriam	Keriam		4.816	114.694	8589	BN
+san andres azumiatla	San Andrés Azumiatla		18.904	-98.253	8509	MX
+mystic island	Mystic Island		39.544	-74.382	8493	US
+gond pipri	Gond Pīpri		19.715	79.686	8474	IN
+capoocan	Capoocan		11.293	124.642	8473	PH
+yuhuang	Yuhuang		33.292	105.225	8468	CN
+naga	Naga		7.770	122.751	8461	PH
+hamilton worcester	Hamilton Worcester		42.256	-71.768	8460	US
+andrushivka	Andrushivka		50.019	29.019	8458	UA
+andreyevka	Andreyevka		55.980	37.135	8395	RU
+kerikeri	Kerikeri		-35.227	173.947	8380	NZ
+maibong	Maibong		25.301	93.138	8364	IN
+gorodishche	Gorodishche		53.278	45.702	8334	RU
+borpukhuri	Borpukhuri		26.016	92.845	8318	IN
+dougodou	Dougodou		5.301	-5.351	8253	CI
+湛普	Zhanpu	湛普	29.844	107.637	8249	CN
+nagasao	Nagasao		35.883	140.283	8231	JP
+cabezon de la sal	Cabezón de la Sal		43.308	-4.236	8057	ES
+aleksandrovskoye	Aleksandrovskoye		56.741	85.391	7999	RU
+adaou	Adaou		5.428	-3.264	7898	CI
+yurgamysh	Yurgamysh		55.375	64.460	7888	RU
+narrabri	Narrabri		-30.325	149.783	7866	AU
+gretz armainvilliers	Gretz-Armainvilliers		48.741	2.731	7831	FR
+san andros	San Andros		25.067	-78.050	7800	BS
+stiens	Stiens		53.262	5.758	7760	NL
+sant egidio alla vibrata	Sant'Egidio alla Vibrata		42.817	13.722	7753	IT
+桥头	Qiaotou	桥头	30.109	108.258	7744	CN
+mtsamboro	Mtsamboro		-12.700	45.069	7724	YT
+brahasestii de sus	Brăhăşeştii de Sus		46.050	27.350	7692	RO
+excelsior	Excelsior		-28.941	27.061	7594	ZA
+boa vista do gurupi	Boa Vista do Gurupi		-1.788	-46.303	7574	BR
+cabeceiras	Cabeceiras		-15.801	-46.927	7560	BR
+nagam	Nagam		33.926	74.792	7365	IN
+swroop nagar	Swroop Nagar		23.827	77.942	7258	IN
+armasesti	Armăşeşti		44.750	26.583	7243	RO
+san andres	San Andrés		16.969	-89.912	7235	GT
+douglas	Douglas		42.054	-71.740	7168	US
+san andres calpan	San Andrés Calpan		19.104	-98.462	7161	MX
+andrimont	Andrimont		50.613	5.883	7064	BE
+باب انار	Bāb Anār	باب انار	28.975	53.217	7061	IR
+varjao de minas	Varjão de Minas		-18.378	-46.032	6969	BR
+nouvel ousrou	Nouvel-Ousrou		5.411	-4.513	6967	CI
+سردشت زیدون	Sardasht	سردشت زیدون	30.328	50.219	6912	IR
+villa alberto andres alvarado aramburo	Villa Alberto Andrés Alvarado Arámburo		27.644	-113.385	6902	MX
+nagatoro	Nagatoro		36.103	139.110	6838	JP
+loomis	Loomis		38.821	-121.193	6836	US
+pil na	Pil’na		55.554	45.918	6835	RU
+pipri	Pipri		22.063	75.401	6821	IN
+tres fronteiras	Três Fronteiras		-20.235	-50.890	6804	BR
+hamilton	Hamilton		34.142	-87.989	6772	US
+andreotta	Andreotta		39.307	16.218	6763	IT
+gualtar	Gualtar		41.565	-8.385	6761	PT
+горшечное	Gorshechnoye	Горшечное	51.524	38.038	6758	RU
+nagadomi	Nagadomi		35.429	140.231	6721	JP
+binji	Binji		13.223	4.909	6717	NG
+gwaram	Gwaram		10.233	10.286	6700	NG
+jimena de la frontera	Jimena de la Frontera		36.435	-5.454	6681	ES
+cabeceira grande	Cabeceira Grande		-16.030	-47.091	6627	BR
+kichmengskiy gorodok	Kichmengskiy Gorodok		59.982	45.785	6623	RU
+kanyosha	Kanyosha		-3.415	29.408	6610	BI
+la cabecera	La Cabecera		19.356	-99.748	6559	MX
+douglas	Douglas		42.760	-105.382	6531	US
+andres bonifacio	Andres Bonifacio		10.917	123.250	6494	PH
+swifterbant	Swifterbant		52.568	5.643	6475	NL
+ministro andreazza	Ministro Andreazza		-11.074	-61.517	6466	BR
+kotel	Kotel		42.883	26.450	6421	BG
+ngambe	Ngambé		4.233	10.615	6414	CM
+camp swift	Camp Swift		30.191	-97.292	6383	US
+paulo frontin	Paulo Frontin		-26.040	-50.836	6343	BR
+paragsha san andres jose carlos mariategui	Paragsha- San Andres - Jose Carlos Mariategui		-10.671	-76.271	6316	PE
+candelaria de la frontera	Candelaria de La Frontera		14.117	-89.650	6301	SV
+cabezas	Cabezas		19.372	-96.383	6167	MX
+morcellement saint andre	Morcellement Saint André		-20.072	57.568	6150	MU
+budhapanka	Budhapanka		20.858	85.242	6129	IN
+nagawa	Nagawa		36.271	138.261	6088	JP
+蓬东乡	Pengdong	蓬东乡	29.386	108.823	6066	CN
+armacao de pera	Armação de Pêra		37.103	-8.357	6003	PT
+sultan naga dimaporo	Sultan Naga Dimaporo		7.796	123.715	6000	PH
+yung shue wan	Yung Shue Wan		22.226	114.112	6000	HK
+fauske	Fauske		67.259	15.392	5953	NO
+douglas	Douglas		45.994	-66.765	5935	CA
+hamilton parish	Hamilton Parish		32.342	-64.730	5862	BM
+kerimaki	Kerimäki		61.911	29.282	5841	FI
+nagamangalam	Nāgamangalam		10.706	78.619	5785	IN
+اسك مهله	Emāmzādeh ‘Abdollāh	اُسكُّ مَهَلِّه	36.406	52.309	5768	IR
+bhurivel	Bhurivel		21.226	73.585	5730	IN
+कडगनहलल	Kodigenahalli	कोडिगेनहल्ली	13.721	77.386	5727	IN
+কডগনহলল	Kodigenahalli	কোড়িগেনহাল্লি	13.721	77.386	5727	IN
+mabouo	Mabouo		5.934	-6.024	5720	CI
+basyayla	Başyayla		36.753	32.680	5713	TR
+oliva de la frontera	Oliva de la Frontera		38.276	-6.919	5682	ES
+luco dei marsi	Luco dei Marsi		41.959	13.473	5675	IT
+douglass hills	Douglass Hills		38.238	-85.553	5669	US
+маслоускі прычал	Maslova Pristan’	Маслоўскі прычал	50.457	36.736	5669	RU
+zvezdnyy gorodok	Zvëzdnyy Gorodok		55.878	38.113	5622	RU
+komborodougou	Komborodougou		9.326	-5.429	5611	CI
+bhuran	Bhuran		29.353	76.508	5603	IN
+cabeza del buey	Cabeza del Buey		38.722	-5.219	5590	ES
+பரனம	Pernem	பேர்னெம்	15.723	73.795	5555	IN
+уркарах	Urkarakh	Уркарах	42.163	47.630	5548	RU
+kampung naga lilit	Kampung Naga Lilit		5.476	100.551	5547	MY
+san andres	San Andres		14.050	121.217	5527	PH
+sao joao da fronteira	São João da Fronteira		-3.956	-41.258	5522	BR
+naganohara	Naganohara		36.550	138.633	5495	JP
+limena	Limena		45.469	11.846	5448	IT
+vladimiro aleksandrovskoye	Vladimiro-Aleksandrovskoye		42.892	133.078	5444	RU
+ouadda	Ouadda		8.078	22.401	5434	CF
+tarnogskiy gorodok	Tarnogskiy Gorodok		60.500	43.576	5432	RU
+limelette	Limelette		50.684	4.572	5416	BE
+djibrosso	Djibrosso		8.770	-6.999	5392	CI
+narra	Narra		23.782	86.101	5390	IN
+san andres ocotlan	San Andrés Ocotlán		19.193	-99.586	5388	MX
+cheerful garden	Cheerful Garden		22.263	114.251	5367	HK
+chinampa de gorostiza	Chinampa de Gorostiza		21.360	-97.735	5317	MX
+լճատեղ	Lichk	Լճատեղ	40.159	45.235	5292	AM
+лотошино	Lotoshino	Лотошино	56.234	35.644	5286	RU
+san andres ixtlan	San Andrés Ixtlán		19.820	-103.470	5230	MX
+andreyevo	Andreyevo		55.947	41.151	5204	RU
+coolidge corner	Coolidge Corner		42.346	-71.124	5197	US
+san andres	San Andres		13.323	122.678	5192	PH
+frontera corozal	Frontera Corozal		16.815	-90.884	5184	MX
+ouad naga	Ouad Naga		17.966	-15.518	5165	MR
+شقا	Shaqqā	شقّا	32.898	36.697	5116	SY
+san andres villa seca	San Andrés Villa Seca		14.578	-91.585	5102	GT
+budhpura	Budhpura		25.113	75.458	5070	IN
+dhatau	Dhatau		18.428	73.151	5066	IN
+lesnoy gorodok	Lesnoy Gorodok		55.639	37.208	5056	RU
+gagliano del capo	Gagliano del Capo		39.843	18.370	5042	IT
+m tsangamouji	M'Tsangamouji		-12.759	45.084	5028	YT
+caponago	Caponago		45.566	9.376	5027	IT
+yu hu bay	Yu'hu Bay		22.574	113.854	5008	CN
+gorodnya	Gorodnya		56.706	36.318	5000	RU
+san juan ixcaquixtla	San Juan Ixcaquixtla		18.461	-97.831	4922	MX
+meaford	Meaford		44.607	-80.611	4910	CA
+gorowo iławeckie	Górowo Iławeckie		54.286	20.489	4900	PL
+قصر ابو هادى	Qasr Abu Hadi	قصر ابو هادى	31.059	16.659	4890	LY
+قصر ابو هادي	Qasr Abu Hadi	قصر ابو هادي	31.059	16.659	4890	LY
+قصر ابو هادی	Qasr Abu Hadi	قصر ابو هادی	31.059	16.659	4890	LY
+قصر ابو ہادی	Qasr Abu Hadi	قصر ابو ہادی	31.059	16.659	4890	LY
+mapello	Mapello		45.713	9.554	4878	IT
+acquarica del capo	Acquarica del Capo		39.910	18.247	4813	IT
+科任村	Kerencun	科任村	24.582	118.660	4810	CN
+kanysh kyya	Kanysh-Kyya		41.765	71.092	4805	KG
+keringet	Keringet		-0.468	35.682	4774	KE
+uglovskoye	Uglovskoye		51.361	80.190	4744	RU
+rosario da limeira	Rosário da Limeira		-20.979	-42.512	4734	BR
+ban tha ngam	Ban Tha Ngam		14.034	101.414	4720	TH
+楠木乡	Nanmu	楠木乡	28.603	108.764	4648	CN
+gualaquiza	Gualaquiza		-3.404	-78.581	4611	EC
+yurginskoye	Yurginskoye		56.819	67.393	4606	RU
+gyorujbarat	Győrújbarát		47.606	17.649	4603	HU
+hamilton	Hamilton		46.247	-114.160	4602	US
+narromine	Narromine		-32.231	148.241	4602	AU
+capitao andrade	Capitão Andrade		-19.071	-41.864	4585	BR
+gorodi	Gorodi		6.705	-6.912	4585	CI
+браилов	Brayiliv	Браилов	49.107	28.165	4559	UA
+la cote saint andre	La Côte-Saint-André		45.394	5.259	4555	FR
+katkona	Katkona		23.357	82.675	4552	IN
+san andres hueyacatitla	San Andrés Hueyacatitla		19.256	-98.536	4529	MX
+andrieseni	Andrieşeni		47.533	27.283	4501	RO
+dougbafra	Dougbafra		6.345	-5.401	4498	CI
+fronreute	Fronreute		47.871	9.569	4478	DE
+san pedro huaquilpan	San Pedro Huaquilpan		19.991	-98.868	4459	MX
+morro cabeca no tempo	Morro Cabeça no Tempo		-9.726	-43.909	4458	BR
+frontenhausen	Frontenhausen		48.546	12.531	4430	DE
+fronton	Fronton		43.840	1.389	4397	FR
+narrandera	Narrandera		-34.748	146.551	4391	AU
+meshchovsk	Meshchovsk		54.321	35.285	4386	RU
+sao joao da varjota	São João da Varjota		-6.915	-41.864	4383	BR
+fronteira dos vales	Fronteira dos Vales		-16.890	-40.925	4345	BR
+san andres huayapam	San Andrés Huayápam		17.103	-96.665	4344	MX
+abuyon	Abuyon		13.623	122.519	4342	PH
+saint andre de la roche	Saint-André-de-la-Roche		43.733	7.283	4336	FR
+cabaj capor	Cabaj-Čápor		48.244	18.029	4318	SK
+nudlingen	Nüdlingen		50.221	10.123	4273	DE
+saint andre de sangonis	Saint-André-de-Sangonis		43.650	3.503	4270	FR
+narrogin	Narrogin		-32.933	117.178	4245	AU
+mystras	Mystrás		37.069	22.372	4238	GR
+aleksandriya	Aleksandriya		45.095	43.246	4223	RU
+meshcherino	Meshcherino		55.196	38.360	4207	RU
+alekseyevskaya	Alekseyevskaya		50.291	42.185	4205	RU
+mystic	Mystic		41.354	-71.966	4205	US
+mount coolum	Mount Coolum		-26.566	153.091	4183	AU
+ouad naga	Ouâd Nâga		17.953	-15.695	4179	MR
+hamilton	Hamilton		42.827	-75.545	4176	US
+san andres huaxpaltepec	San Andrés Huaxpaltepec		16.330	-97.916	4146	MX
+fronhausen	Fronhausen		50.700	8.700	4116	DE
+cool	Cool		38.887	-121.015	4100	US
+gbombelo i	Gbombélo I		7.591	-7.645	4074	CI
+castle douglas	Castle Douglas		54.941	-3.928	4070	GB
+gho brahmanan de	Gho Brāhmanān de		32.556	74.954	4040	IN
+aleksandro nevskiy	Aleksandro-Nevskiy		53.475	40.210	4030	RU
+frontera	Frontera		27.754	-18.004	4010	ES
+civate	Civate		45.828	9.343	4003	IT
+nagarkot	Nagarkot		27.715	85.521	4000	NP
+baikunthpur barhanda	Baikunthpur Barhanda		25.683	85.768	3976	IN
+ixcatepec	Ixcatepec		21.237	-98.006	3975	MX
+alekseyevka	Alekseyevka		54.850	55.233	3966	RU
+wabag	Wabag		-5.491	143.722	3958	PG
+бірюкове	Krynychne	Бірюкове	47.956	39.738	3951	UA
+арбаж	Arbazh	Арбаж	57.679	48.306	3943	RU
+pleneuf val andre	Pléneuf-Val-André		48.591	-2.548	3942	FR
+ερμιονη	Ermióni	Ερμιόνη	37.385	23.247	3936	GR
+andros	Andros		37.837	24.937	3918	GR
+saint andre des eaux	Saint-André-des-Eaux		47.314	-2.311	3873	FR
+башаид	Bašaid	Башаид	45.641	20.414	3864	RS
+баммат юрт	Bammatyurt	Баммат-Юрт	43.346	46.608	3863	RU
+бамматюрт	Bammatyurt	Бамматюрт	43.346	46.608	3863	RU
+alekro	Alékro		7.965	-5.530	3844	CI
+ka nyin kone	Ka Nyin Kone		16.337	96.125	3825	MM
+ممدل	Mamehdal	ممدل	37.031	46.146	3821	IR
+gbominaso	Gbominaso		8.934	-6.376	3820	CI
+gurur	Gurur		20.681	81.401	3775	IN
+andrespol	Andrespol		51.728	19.642	3773	PL
+nuevo ixcatlan	Nuevo Ixcatlán		17.641	-95.438	3770	MX
+sant andrea pizzone ciamprisco	Sant'Andrea-Pizzone-Ciamprisco		41.150	14.033	3763	IT
+andravida	Andravída		37.906	21.269	3753	GR
+الزبابدة	Az Zabābidah	الزبابدة	32.387	35.324	3751	PS
+varjao	Varjão		-17.045	-49.631	3716	BR
+brahima	Brahima		8.152	-6.160	3715	CI
+parco scizzo parchitello	Parco Scizzo-Parchitello		41.075	16.993	3705	IT
+adaou	Adaou		6.276	-4.883	3684	CI
+port douglas	Port Douglas		-16.484	145.467	3650	AU
+邓家	Dengjia	邓家	30.842	110.053	3625	CN
+prado siongco	Prado Siongco		14.879	120.513	3590	PH
+yonibana	Yonibana		8.443	-12.239	3589	SL
+cortes de la frontera	Cortes de la Frontera		36.617	-5.343	3579	ES
+gorodeya	Gorodeya		53.312	26.540	3576	BY
+frontenac	Frontenac		38.636	-90.415	3574	US
+tindara	Tindara		10.010	-6.476	3573	CI
+saint andre avellin	Saint-André-Avellin		45.717	-75.066	3562	CA
+spaarndam	Spaarndam		52.413	4.683	3560	NL
+uzayr	‘Uzayr		32.791	35.325	3557	IL
+old mystic	Old Mystic		41.391	-71.962	3554	US
+sare yoba diega	Saré Yoba Diéga		12.766	-15.107	3551	SN
+frontera hidalgo	Frontera Hidalgo		14.778	-92.177	3519	MX
+san pedro ixcatlan	San Pedro Ixcatlán		18.146	-96.510	3504	MX
+san andres tlalamac	San Andrés Tlalamac		18.967	-98.808	3497	MX
+ташбунар	Kam'yanka	Ташбунар	45.564	28.882	3478	UA
+uglovka	Uglovka		58.239	33.511	3472	RU
+gualtieri	Gualtieri		44.897	10.629	3461	IT
+gualaca	Gualaca		8.530	-82.300	3453	PA
+braheri	Brahéri		5.468	-5.270	3437	CI
+frontenac	Frontenac		37.456	-94.689	3422	US
+cabeza de toro	Cabeza de Toro		15.937	-93.783	3413	MX
+portopalo di capo passero	Portopalo di Capo Passero		36.682	15.134	3411	IT
+fronteira	Fronteira		39.056	-7.649	3410	PT
+narragansett pier	Narragansett Pier		41.432	-71.456	3409	US
+saint symphorien	Saint-Symphorien		50.439	4.007	3402	BE
+moulay brahim	Moulay Brahim		31.288	-7.968	3401	MA
+انارستان	Anārestān	انارستان	28.031	52.062	3400	IR
+abuyog	Abuyog		12.946	124.052	3377	PH
+saint andre de corcy	Saint-André-de-Corcy		45.926	4.952	3373	FR
+san andres payuca	San Andrés Payuca		19.526	-97.618	3372	MX
+brienon sur armancon	Brienon-sur-Armançon		47.990	3.616	3366	FR
+castrignano del capo	Castrignano del Capo		39.833	18.351	3350	IT
+andrano	Andrano		39.985	18.382	3339	IT
+uglovoye	Uglovoye		44.821	33.605	3334	UA
+fronobo	Fronobo		6.709	-4.379	3332	CI
+腊子口	Lazikou	腊子口	34.066	103.894	3331	CN
+san andres	San Andres		15.719	120.778	3329	PH
+tindog	Tindog		11.125	124.012	3306	PH
+alekseyevskaya	Alekseyevskaya		45.772	40.155	3303	RU
+las quintas fronterizas	Las Quintas Fronterizas		28.691	-100.469	3290	US
+las quintas fronterizas colonia	Las Quintas Fronterizas Colonia		28.691	-100.469	3290	US
+saint symphorien sur coise	Saint-Symphorien-sur-Coise		45.632	4.457	3284	FR
+soluno dmitriyevskoye	Soluno-Dmitriyevskoye		44.407	42.724	3270	RU
+san andres cacaloapan	San Andrés Cacaloapan		18.584	-97.587	3263	MX
+太平坝乡	Taipingba	太平坝乡	29.730	108.152	3257	CN
+хрящевка	Khryashchevka	Хрящевка	53.812	49.092	3210	RU
+pipriac	Pipriac		47.808	-1.948	3208	FR
+nagar	Nagar		31.042	75.837	3187	IN
+nuci	Nuci		44.717	26.300	3174	RO
+san andres	San Andrés		6.903	-75.683	3154	CO
+aleksandrow	Aleksandrów		50.466	22.892	3135	PL
+باغ انار ميلاس	Bāgh Anār-e Mīlās	باغ انار ميلاس	31.482	50.765	3132	IR
+valado de frades	Valado de Frades		39.584	-9.023	3109	PT
+goro	Goro		44.852	12.297	3101	IT
+alekseyevskaya	Alekseyevskaya		57.850	108.400	3082	RU
+cool air	Cool Air		-29.364	30.634	3079	ZA
+aleksandrovo	Aleksandrovo		45.638	20.593	3061	RS
+танты	Ishkhoy-Yurt	Танты	43.213	46.389	3051	RU
+san andres	San Andrés		6.811	-72.849	3032	CO
+huaqingbei	Huaqingbei		22.547	114.087	3021	CN
+castellar de la frontera	Castellar de la Frontera		36.317	-5.454	3013	ES
+чаиковская	Chaykovskaya	Чайковская	58.129	55.535	3007	RU
+huaquechula	Huaquechula		18.771	-98.545	3005	MX
+wawrzenczyce	Wawrzeńczyce		50.110	20.316	3000	PL
+koteleve	Koteleve		48.283	26.358	2991	UA
+varjavi	Varjavī		37.335	46.241	2989	IR
+san andres duraznal	San Andrés Duraznal		17.132	-92.804	2987	MX
+kiupo	Kiupo		5.842	125.319	2976	PH
+clery saint andre	Cléry-Saint-André		47.822	1.751	2975	FR
+andrews air force base	Andrews Air Force Base		38.805	-76.875	2973	US
+gyorszemere	Győrszemere		47.553	17.564	2964	HU
+hamilton	Hamilton		31.704	-98.124	2937	US
+swift trail junction	Swift Trail Junction		32.730	-109.714	2935	US
+karizak e nagahani	Kārīzak-e Nāgahānī		35.307	59.393	2920	IR
+andrews	Andrews		33.451	-79.561	2888	US
+onawa	Onawa		42.027	-96.097	2881	US
+muitos capoes	Muitos Capões		-28.314	-51.182	2879	BR
+krcedin	Krčedin		45.139	20.133	2877	RS
+barrio de san pedro la cabecera	Barrio de San Pedro la Cabecera		19.565	-99.750	2874	MX
+hamilton	Hamilton		40.396	-91.339	2853	US
+san andreas	San Andreas		38.196	-120.680	2783	US
+gefyra	Géfyra		40.733	22.694	2782	GR
+narrosse	Narrosse		43.703	-1.008	2781	FR
+capolona	Capolona		43.567	11.864	2763	IT
+maboguhe	Maboguhé		6.356	-6.555	2758	CI
+sant andreu de sureda	Sant Andreu de Sureda		42.552	2.971	2757	FR
+andriyivka	Andriyivka		47.094	36.589	2755	UA
+frontenay rohan rohan	Frontenay-Rohan-Rohan		46.253	-0.538	2753	FR
+belyy gorodok	Belyy Gorodok		56.965	37.513	2735	RU
+san vito lo capo	San Vito Lo Capo		38.174	12.736	2730	IT
+sionogan	Sionogan		6.005	120.949	2730	PH
+vibraye	Vibraye		48.060	0.735	2707	FR
+saint andre de la marche	Saint-André-de-la-Marche		47.100	-0.994	2701	FR
+nauchnyy gorodok	Nauchnyy Gorodok		53.420	83.521	2687	RU
+el cabezon	El Cabezón		20.496	-103.951	2683	MX
+armash	Armash		39.767	44.811	2678	AM
+guruyan	Guruyan		12.739	123.939	2675	PH
+bakır	Bakır		39.080	27.703	2667	TR
+nagase	Nagase		35.230	139.716	2658	JP
+capoluca	Capoluca		18.806	-97.027	2641	MX
+brahasesti	Brăhășești		46.033	27.367	2637	RO
+andrid	Andrid		47.517	22.350	2627	RO
+santo andre	Santo André		-7.218	-36.633	2622	BR
+andriyivka	Andriyivka		47.460	37.655	2616	UA
+san andres semetabaj	San Andrés Semetabaj		14.745	-91.133	2605	GT
+gorodishche	Gorodishche		53.325	26.008	2600	BY
+maibu	Maibu		6.570	124.794	2565	PH
+nagalwari	Nāgalwāri		21.121	78.960	2562	IN
+gualchos	Gualchos		36.745	-3.391	2559	ES
+east douglas	East Douglas		42.072	-71.713	2557	US
+cooloola cove	Cooloola Cove		-25.986	152.994	2555	AU
+cabezon	Cabezón		41.734	-4.645	2540	ES
+la cerquilla	La Cerquilla		17.908	-95.055	2539	MX
+mtsahara	Mtsahara		-12.681	45.083	2538	YT
+eminence	Eminence		38.370	-85.181	2535	US
+aleksandrovskiy zavod	Aleksandrovskiy Zavod		50.926	117.937	2516	RU
+gualmatan	Gualmatán		0.920	-77.567	2510	CO
+ixcateopan de cuauhtemoc	Ixcateopan de Cuauhtémoc		18.501	-99.791	2502	MX
+armacao	Armação		-27.750	-48.507	2500	BR
+andros town	Andros Town		24.705	-77.769	2455	BS
+wabasha	Wabasha		44.384	-92.033	2451	US
+kombara mangorasso	Kombara Mangorasso		7.998	-4.563	2446	CI
+nomain	Nomain		50.499	3.250	2446	FR
+limenaria	Limenária		40.627	24.576	2428	GR
+verkhnechusovskiye gorodki	Verkhnechusovskiye Gorodki		58.167	57.109	2427	RU
+nucice	Nučice		50.018	14.230	2424	CZ
+tindikan dioulasso	Tindikan-Dioulasso		8.338	-4.384	2409	CI
+krestovo gorodishche	Krestovo-Gorodishche		54.184	48.623	2401	RU
+горшково	Gorshkovo	Горшково	56.376	37.412	2386	RU
+dougounoukouadiokro	Dougounoukouadiokro		6.834	-5.346	2383	CI
+coulonges sur l autize	Coulonges-sur-l'Autize		46.483	-0.599	2373	FR
+orcq	Orcq		50.603	3.349	2365	BE
+taman naga emas	Taman Naga Emas		3.078	101.698	2350	MY
+sare	Sare		43.313	-1.580	2330	FR
+limerick	Limerick		43.688	-70.794	2329	US
+armardeh	Ārmardeh		35.932	45.796	2305	IR
+san andres zirondaro	San Andrés Ziróndaro		19.670	-101.633	2302	MX
+dougoutiguidougou	Dougoutiguidougou		7.983	-3.397	2299	CI
+san andres	San Andrés		19.790	-97.339	2299	MX
+sarentino	Sarentino		46.641	11.354	2299	IT
+φολοη	Folói	Φολόη	37.790	21.720	2293	GR
+saint andre le gaz	Saint-André-le-Gaz		45.545	5.529	2284	FR
+excelsior	Excelsior		44.903	-93.566	2279	US
+pontcharra sur turdine	Pontcharra-sur-Turdine		45.874	4.490	2274	FR
+andrasesti	Andrăşeşti		44.567	27.133	2272	RO
+нов васюган	Novyy Vasyugan	Нов.Васюган	58.574	76.495	2265	RU
+новыи васюган	Novyy Vasyugan	Новый Васюган	58.574	76.495	2265	RU
+sant andrea in casale	Sant'Andrea in Casale		43.933	12.650	2263	IT
+urmenis	Urmeniş		46.767	24.367	2253	RO
+san andres	San Andres		13.261	123.779	2250	PH
+huaqiao	Huaqiao		27.708	110.142	2240	CN
+bodzentyn	Bodzentyn		50.941	20.957	2228	PL
+san andres coru	San Andrés Coru		19.467	-101.944	2223	MX
+sion mills	Sion Mills		54.788	-7.473	2212	GB
+oltrona di san mamette	Oltrona di San Mamette		45.756	8.977	2203	IT
+cabezuela del valle	Cabezuela del Valle		40.194	-5.806	2200	ES
+elysburg	Elysburg		40.865	-76.552	2194	US
+narrows	Narrows		37.205	-79.959	2171	US
+baikingon	Baikingon		8.472	124.554	2164	PH
+general andres figueroa	General Andrés Figueroa		20.300	-103.607	2164	MX
+bella coola	Bella Coola		52.372	-126.754	2163	CA
+adaou	Adaou		6.801	-5.049	2157	CI
+wabana	Wabana		47.633	-52.948	2146	CA
+dougba	Dougba		10.273	-6.409	2142	CI
+lake hamilton	Lake Hamilton		34.425	-93.095	2135	US
+coolamon	Coolamon		-34.816	147.196	2131	AU
+alekseyevka	Alekseyevka		52.306	48.026	2127	RU
+gorodok	Gorodok		53.926	91.794	2127	RU
+kotesova	Kotešová		49.241	18.599	2112	SK
+neuilly saint front	Neuilly-Saint-Front		49.170	3.264	2103	FR
+donji andrijevci	Donji Andrijevci		45.188	18.300	2097	HR
+ooij	Ooij		51.855	5.939	2090	NL
+san andres del pedregal	San Andrés del Pedregal		19.581	-99.868	2073	MX
+capo di ponte	Capo di Ponte		46.030	10.343	2067	IT
+anand nagar	Anand Nagar		26.224	90.227	2050	IN
+capoliveri	Capoliveri		42.746	10.378	2049	IT
+saint andrews	Saint Andrews		45.074	-67.053	2048	CA
+cabesti	Căbeşti		46.767	22.367	2043	RO
+sankt andreasberg	Sankt Andreasberg		51.710	10.519	2037	DE
+la lande de fronsac	La Lande-de-Fronsac		44.980	-0.381	2036	FR
+zelyony gorod	Zelyony Gorod		56.178	44.074	2032	RU
+ausleben	Ausleben		52.090	11.112	2023	DE
+سرباز	Sarbāz	سرباز	26.632	61.258	2020	IR
+nor armavir	Nor Armavir		40.086	43.995	2014	AM
+andra	Andra		62.515	65.888	2013	RU
+turdan	Ţūrdān		27.188	60.433	2008	IR
+andreiasu de jos	Andreiaşu de Jos		45.750	26.833	2000	RO
+бахчиванджи	Bakhchivandzhi	Бахчиванджи	55.883	38.083	2000	RU
+basti imam din nagar	Basti Imam Din Nagar		30.411	71.995	2000	PK
+cabecicos	Cabecicos		38.014	-1.081	2000	ES
+nagar	Nagar		32.138	77.174	2000	IN
+san andres sajcabaja	San Andrés Sajcabajá		15.176	-90.942	1988	GT
+san andres hidalgo	San Andrés Hidalgo		18.137	-96.806	1970	MX
+mabombo	Mabombo		-3.976	13.577	1955	CG
+narrows	Narrows		37.332	-80.811	1953	US
+stienta	Stienta		44.940	11.544	1947	IT
+pelican narrows	Pelican Narrows		55.167	-102.934	1942	CA
+turdas	Turdaş		45.850	23.117	1931	RO
+mtsamoudou	Mtsamoudou		-12.962	45.174	1923	YT
+andreze	Andrezé		47.172	-0.952	1905	FR
+انارک	Anārak	انارک	33.311	53.699	1903	IR
+γαιτανι	Gaïtánion	Γαϊτάνι	37.791	20.874	1899	GR
+nagambie	Nagambie		-36.785	145.154	1881	AU
+iles	Iles		0.970	-77.521	1879	CO
+ixcatlan	Ixcatlán		21.082	-98.534	1873	MX
+огуз оглу	Chernyshevo	Огу́з-Оглу́	45.782	33.428	1866	UA
+rafael capo	Rafael Capo		18.407	-66.782	1863	PR
+limerle	Limerlé		50.158	5.924	1855	BE
+wabasso beach	Wabasso Beach		27.765	-80.399	1853	US
+frontonas	Frontonas		45.645	5.197	1852	FR
+san andres zautla	San Andrés Zautla		17.187	-96.864	1852	MX
+rosal de la frontera	Rosal de la Frontera		37.968	-7.219	1846	ES
+van vleck	Van Vleck		29.018	-95.889	1844	US
+limetz villez	Limetz-Villez		49.067	1.550	1838	FR
+foieni	Foieni		47.698	22.381	1836	RO
+hayuliang	Hayuliang		28.073	96.543	1834	IN
+andrei saguna	Andrei Șaguna		46.288	21.392	1824	RO
+tindala	Tindala		9.551	-4.744	1808	CI
+androusa	Androúsa		37.110	21.943	1800	GR
+krizovany nad dudvahom	Krížovany nad Dudváhom		48.333	17.667	1797	SK
+st andre	St-André		47.101	-67.759	1794	CA
+kan yin ngu	Kan Yin Ngu		16.615	95.928	1774	MM
+braham	Braham		45.723	-93.171	1770	US
+tindene	Tindéné		8.470	-4.240	1766	CI
+san andres tepetitlan	San Andrés Tepetitlán		18.898	-99.920	1760	MX
+hamilton city	Hamilton City		39.743	-122.014	1759	US
+andrews	Andrews		35.202	-83.824	1752	US
+andrijasevci	Andrijaševci		45.225	18.738	1749	HR
+sant andrea frius	Sant'Andrea Frius		39.479	9.170	1747	IT
+armada	Armada		42.844	-82.884	1744	US
+stiefenhofen	Stiefenhofen		47.593	10.004	1738	DE
+pussay	Pussay		48.349	1.992	1733	FR
+frontenex	Frontenex		45.633	6.312	1732	FR
+sankt andra vor dem hagenthale	Sankt Andrä vor dem Hagenthale		48.322	16.207	1726	AT
+kombara bambarassou	Kombara Bambarassou		7.996	-4.559	1717	CI
+oglanly	Oglanly		39.848	54.494	1715	TM
+sainte perpetue	Sainte-Perpétue		47.064	-69.929	1715	CA
+hamilton	Hamilton		39.744	-93.998	1711	US
+san andres ocotepec	San Andrés Ocotepec		18.904	-100.047	1708	MX
+san pietro capofiume	San Pietro Capofiume		44.650	11.648	1708	IT
+douglass	Douglass		37.519	-97.013	1695	US
+aleksince	Alekšince		48.366	17.948	1692	SK
+andriyevo ivanivka	Andriyevo-Ivanivka		47.503	30.462	1692	UA
+oglaklı	Oğlaklı		37.877	39.942	1692	TR
+oltre brenta	Oltre Brenta		45.412	11.998	1680	IT
+saint andre sur orne	Saint-André-sur-Orne		49.117	-0.382	1679	FR
+la cabecera concepcion	La Cabecera Concepción		19.704	-99.941	1678	MX
+froncles	Froncles		48.298	5.146	1667	FR
+emines	Émines		50.513	4.844	1650	BE
+higueras de abuya	Higueras de Abuya		24.260	-107.071	1648	MX
+ziltendorf	Ziltendorf		52.206	14.624	1639	DE
+ouadane	Ouadane		20.928	-11.621	1638	MR
+san andres metla	San Andrés Metla		19.217	-98.842	1629	MX
+васютинцы	Vasiutyntsi	Васютинцы	49.450	32.464	1616	UA
+васютинці	Vasiutyntsi	Васютинці	49.450	32.464	1616	UA
+رشتقون	Reshtaqūn	رشتقون	36.333	50.152	1608	IR
+sant andrea di conza	Sant'Andrea di Conza		40.845	15.370	1608	IT
+velyka andrusivka	Velyka Andrusivka		49.058	32.947	1600	UA
+wabasca desmarais	Wabasca-Desmarais		55.967	-113.850	1594	CA
+san juan cabeza del rio	San Juan Cabeza del Río		16.753	-97.882	1586	MX
+fradelos	Fradelos		41.368	-8.599	1580	PT
+saint symphorien	Saint-Symphorien		46.264	-0.492	1580	FR
+san andres	San Andrés		20.924	-104.089	1564	MX
+limestone	Limestone		41.132	-87.968	1563	US
+douglas	Douglas		55.550	-3.850	1560	GB
+cabeza la vaca	Cabeza la Vaca		38.083	-6.417	1553	ES
+cazzano sant andrea	Cazzano Sant'Andrea		45.811	9.885	1551	IT
+hamilton	Hamilton		41.534	-84.913	1544	US
+sarego	Sarego		45.408	11.402	1543	IT
+san andres nicolas bravo	San Andrés Nicolás Bravo		18.768	-99.465	1535	MX
+mtsangadoua	Mtsangadoua		-12.711	45.051	1534	YT
+obyce	Obyce		48.427	18.456	1521	SK
+andriyivka	Andriyivka		44.817	33.563	1498	UA
+saint symphorien	Saint-Symphorien		44.428	-0.490	1491	FR
+sion les mines	Sion-les-Mines		47.735	-1.592	1478	FR
+andres	Andres		50.866	1.921	1476	FR
+gualtieri sicamino	Gualtieri Sicaminò		38.163	15.317	1475	IT
+andrup	Andrup		55.500	8.537	1471	DK
+pilning	Pilning		51.563	-2.643	1465	GB
+abokouma	Abokouma		7.714	-3.128	1463	CI
+el capomal	El Capomal		21.838	-105.121	1463	MX
+voyevodske	Voyevodske		48.069	31.227	1452	UA
+arma	Arma		37.544	-94.700	1451	US
+saint symphorien de lay	Saint-Symphorien-de-Lay		45.948	4.213	1449	FR
+san andres	San Andrés		20.053	-99.385	1437	MX
+andretta mattinella	Andretta-Mattinella		40.937	15.325	1435	IT
+gualjoco	Gualjoco		14.960	-88.237	1432	HN
+san andres teotilalpam	San Andrés Teotilalpam		17.954	-96.656	1429	MX
+انار مرز	Anār Marz	انار مرز	36.706	52.852	1428	IR
+andrivka	Andrivka		46.897	36.613	1426	UA
+ixcateopan	Ixcateopan		17.618	-98.516	1424	MX
+kerimbeyli	Kerimbeyli		39.991	44.379	1421	TR
+ardnacrusha	Ardnacrusha		52.709	-8.614	1414	IE
+arman	Arman’		59.671	150.131	1411	RU
+limesy	Limésy		49.613	0.925	1405	FR
+luco mugello	Luco Mugello		44.000	11.396	1405	IT
+الزبيدات	Az Zubaydāt	الزبيدات	32.173	35.530	1403	PS
+saint andre de seignanx	Saint-André-de-Seignanx		43.558	-1.352	1403	FR
+limekilns	Limekilns		56.033	-3.477	1400	GB
+capodimonte	Capodimonte		42.548	11.907	1399	IT
+cabeca gorda	Cabeça Gorda		37.924	-7.793	1386	PT
+san andres enguaro	San Andrés Enguaro		20.195	-101.236	1385	MX
+san andres de la cal	San Andrés de la Cal		18.957	-99.114	1383	MX
+ixcatla	Ixcatla		17.422	-98.999	1382	MX
+nagafou	Nagafou		7.892	-3.076	1381	CI
+sankt andra am zicksee	Sankt Andrä am Zicksee		47.784	16.942	1378	AT
+kotel nikovo	Kotel’nikovo		45.366	34.026	1373	UA
+幌加内	Horokanai	幌加内	44.012	142.152	1370	JP
+nagatoyomachi	Nagatoyomachi		42.700	140.062	1356	JP
+ixcamilpa	Ixcamilpa		18.028	-98.696	1354	MX
+lake hamilton	Lake Hamilton		28.044	-81.628	1346	US
+douglas park	Douglas Park		-34.185	150.714	1345	AU
+ixcapa	Ixcapa		16.545	-98.145	1337	MX
+kerimler	Kerimler		41.378	32.168	1335	TR
+mazzarra sant andrea	Mazzarrà Sant'Andrea		38.090	15.135	1335	IT
+sagoura dougoula	Sagoura-Dougoula		7.827	-7.021	1333	CI
+san andres playa encantada el podrido	San Andrés Playa Encantada (El Podrido)		16.692	-99.634	1333	MX
+sankt andra	Sankt Andrä		46.768	14.820	1331	AT
+cuauhtempan san andres cuauhtempan	Cuauhtempan (San Andrés Cuauhtempan)		18.975	-98.946	1320	MX
+बयस	Baisi	बायसी	25.863	87.745	1319	IN
+san andres cohamiata	San Andrés Cohamiata		22.189	-104.241	1317	MX
+ngam	Ngam		7.683	-2.896	1306	CI
+capodarco	Capodarco		43.190	13.759	1304	IT
+mtsangamboua	Mtsangamboua		-12.690	45.109	1304	YT
+alek	Alek		34.803	46.845	1303	IR
+abokro dame	Abokro-Damé		7.519	-3.359	1302	CI
+aleksandrovka	Aleksandrovka		45.577	34.099	1301	UA
+bodzanow	Bodzanów		52.500	20.029	1300	PL
+gefyra	Géfyra		36.687	23.035	1299	GR
+oglala	Oglala		43.189	-102.740	1290	US
+andrest	Andrest		43.317	0.061	1284	FR
+douglas	Douglas		42.643	-86.201	1284	US
+hamipre	Hamipré		49.837	5.457	1281	BE
+san andres san andres chichayotla	San Andrés (San Andrés Chichayotla)		20.927	-98.563	1280	MX
+keriq	Kerīq		38.189	48.564	1278	IR
+turda	Turda		44.975	28.624	1267	RO
+cerro armadillo grande	Cerro Armadillo Grande		17.866	-96.309	1266	MX
+estacion capomas	Estación Capomas		25.601	-108.223	1265	MX
+sant andrea	Sant'Andrea		44.033	12.419	1260	IT
+basye	Basye		38.807	-78.792	1253	US
+caporal alexa	Caporal Alexa		46.338	21.583	1248	RO
+guruieni	Guruieni		44.058	25.397	1248	RO
+san andres	San Andres		18.389	-88.409	1243	BZ
+tres capones	Tres Capones		-28.004	-55.609	1234	AR
+coolah	Coolah		-31.828	149.716	1231	AU
+colonia arboledas san andres	Colonia Arboledas (San Andrés)		19.203	-99.581	1219	MX
+saint andre le puy	Saint-André-le-Puy		45.648	4.259	1217	FR
+хрящувате	Khriashchuvate	Хрящувате	48.517	39.425	1216	UA
+san andres de los gama	San Andrés de los Gama		19.037	-99.973	1215	MX
+huaqiu	Huaqiu		28.117	106.602	1212	CN
+pilnikov	Pilníkov		50.532	15.820	1209	CZ
+ceuta	Ceuta		23.902	-106.928	1208	MX
+mabou	Mabou		46.067	-61.382	1207	CA
+andriivka	Andriivka		46.221	30.085	1203	UA
+wawrow	Wawrów		52.748	15.297	1200	PL
+san andres paxtlan	San Andrés Paxtlán		16.216	-96.508	1196	MX
+nagata	Nagata		30.395	130.425	1192	JP
+cool valley	Cool Valley		38.728	-90.310	1187	US
+limerzel	Limerzel		47.636	-2.354	1185	FR
+gorongui	Gorongui		8.297	-3.243	1178	CI
+mtsamdou	Mtsamdou		-11.607	43.381	1171	KM
+budhikhamari	Budhikhamari		22.092	86.493	1170	IN
+nagabare	Nagabaré		8.089	-3.197	1170	CI
+sant andrea	Sant'Andrea		45.647	11.896	1164	IT
+cittadella del capo	Cittadella del Capo		39.559	15.876	1163	IT
+aleksandrovskaya	Aleksandrovskaya		59.731	30.332	1159	RU
+sudwalde	Sudwalde		52.793	8.836	1159	DE
+hamilton	Hamilton		32.758	-84.875	1158	US
+san andres	San Andrés		8.602	-82.724	1152	PA
+san andres de las peras	San Andrés de las Peras		19.556	-98.791	1151	MX
+огњанци	Ognjaci	Огњанци	41.922	21.583	1145	MK
+caposele	Caposele		40.816	15.223	1139	IT
+ixcatla	Ixcatla		19.075	-96.919	1137	MX
+andre da rocha	André da Rocha		-28.631	-51.572	1135	BR
+andrews	Andrews		40.863	-85.602	1133	US
+san andres	San Andrés		20.503	-98.096	1132	MX
+abokouamikro	Abokouamikro		6.829	-5.055	1131	CI
+kerik	Kerīk		37.577	56.950	1122	IR
+san andres chicahuaxtla	San Andrés Chicahuaxtla		17.157	-97.837	1120	MX
+ներքին սասնաշեն	Nerkin Sasnashen	Ներքին Սասնաշեն	40.356	43.992	1114	AM
+桑木	Sangmu	桑木	28.215	106.269	1110	CN
+nagaro	Nagaro		14.474	33.249	1109	SD
+tindikoro	Tindikoro		9.207	-7.177	1092	CI
+cerquotti madonna del piano	Cerquotti-Madonna del Piano		41.642	13.213	1082	IT
+sant andrea ionio marina	Sant'Andrea Ionio Marina		38.620	16.549	1078	IT
+arma	Árma		38.351	23.486	1078	GR
+nueva frontera	Nueva Frontera		16.888	-99.816	1077	MX
+limestone	Limestone		46.909	-67.826	1075	US
+andrijevica	Andrijevica		42.734	19.792	1073	ME
+brahmenau	Brahmenau		50.924	12.159	1070	DE
+andres quintana roo	Andrés Quintana Roo		17.708	-93.011	1066	MX
+milborne st andrew	Milborne St Andrew		50.778	-2.281	1062	GB
+gorobinci	Gorobinci		41.875	21.876	1061	MK
+saint andre sur vieux jonc	Saint-André-sur-Vieux-Jonc		46.159	5.148	1059	FR
+كنرك بالا	Konarak-e ‘Olyā	كُنرُك بالا	31.799	51.149	1058	IR
+gbomeneda	Gboménéda		6.318	-5.659	1057	CI
+чаикине	Chaykyne	Чайкине	45.082	34.087	1051	UA
+чаикино	Chaykyne	Чайкино	45.082	34.087	1051	UA
+capo rizzuto	Capo Rizzuto		38.904	17.099	1045	IT
+andriyivka	Andriyivka		48.617	37.287	1044	UA
+cabecera de indigenas	Cabecera de Indígenas		19.371	-100.139	1042	MX
+las armas	Las Armas		21.697	-98.968	1042	MX
+san andres ixtlahuaca	San Andrés Ixtlahuaca		17.071	-96.826	1041	MX
+omitlan de juarez	Omitlán de Juárez		20.169	-98.649	1040	MX
+sarevere	Särevere		58.790	25.428	1035	EE
+agios andreas	Ágios Andréas		37.345	22.765	1033	GR
+fronsac	Fronsac		44.924	-0.272	1027	FR
+fyffe	Fyffe		34.447	-85.904	1023	US
+hamitabat	Hamitabat		41.507	27.285	1020	TR
+saint andre treize voies	Saint-André-Treize-Voies		46.934	-1.412	1019	FR
+san andres dinicuiti	San Andrés Dinicuiti		17.688	-97.727	1019	MX
+san andres yahuitlalpan	San Andrés Yahuitlalpan		19.673	-97.727	1019	MX
+ixcapantla	Ixcapantla		19.025	-96.970	1018	MX
+sionfan	Sionfan		9.788	-6.210	1016	CI
+glowe	Glowe		54.569	13.466	1015	DE
+buffalo narrows	Buffalo Narrows		55.861	-108.479	1014	CA
+limestone creek	Limestone Creek		26.943	-80.141	1014	US
+garha brahman	Garha Brahman		23.869	77.357	1013	IN
+پلنگ اباد	Palangābād	پلنگ آباد	35.734	50.621	1012	IR
+чаикине	Chaykino	Чайкине	45.811	34.595	1011	UA
+чаикино	Chaykino	Чайкино	45.811	34.595	1011	UA
+frontovoye	Frontovoye		44.667	33.738	1006	UA
+san andres timilpan	San Andrés Timilpan		19.876	-99.734	978	MX
+бахчи эли	Bogatoye	Бахчи́-Эли́	45.029	34.767	973	UA
+andreesti	Andreești		44.789	23.551	972	RO
+huaquirca	Huaquirca		-14.340	-72.895	962	PE
+lucoli	Lucoli		42.291	13.338	944	IT
+andriano	Andriano		46.518	11.231	916	IT
+alekseyevka	Alekseyevka		45.582	33.630	913	UA
+ardning	Ardning		47.591	14.364	889	AT
+боз оглу монтанаи	Vynohradove	Боз-Оглу-Монтанай	45.393	33.647	881	UA
+cabezas rubias	Cabezas Rubias		37.727	-7.087	873	ES
+calchera frontale	Calchera-Frontale		45.834	9.512	848	IT
+fronteras	Fronteras		30.897	-109.560	834	MX
+amatenango de la frontera	Amatenango de la Frontera		15.435	-92.115	781	MX
+sant andrea apostolo dello ionio	Sant'Andrea Apostolo dello Ionio		38.622	16.530	770	IT
+sankt andra im lungau	Sankt Andrä im Lungau		47.150	13.783	758	AT
+cabezuela	Cabezuela		41.236	-3.932	722	ES
+ixcapuzalco	Ixcapuzalco		18.512	-99.887	711	MX
+front	Front		45.279	7.664	709	IT
+castronuovo di sant andrea	Castronuovo di Sant'Andrea		40.189	16.186	676	IT
+san andres	San Andrés		28.547	-106.504	662	MX
+san andres solaga	San Andrés Solaga		17.271	-96.237	657	MX
+san andres tenejapan	San Andrés Tenejapan		18.789	-97.094	657	MX
+frontone	Frontone		43.515	12.738	630	IT
+llipa	Llipa		-10.381	-77.207	627	PE
+roseto capo spulico	Roseto Capo Spulico		39.986	16.604	604	IT
+eminence	Eminence		37.151	-91.358	587	US
+san andres sinaxtla	San Andrés Sinaxtla		17.469	-97.283	580	MX
+sankt georgen an der stiefing	Sankt Georgen an der Stiefing		46.873	15.580	579	AT
+sarezzano	Sarezzano		44.869	8.912	554	IT
+san vicente de la cabeza	San Vicente de la Cabeza		41.807	-6.250	543	ES
+sant andrea del garigliano	Sant'Andrea del Garigliano		41.369	13.842	516	IT
+bioglio portula andre	Bioglio-Portula-Andrè		45.615	8.136	504	IT
+oltre il colle	Oltre Il Colle		45.889	9.769	503	IT
+cabezamesada	Cabezamesada		39.816	-3.102	500	ES
+san andres tepetlapa	San Andrés Tepetlapa		17.666	-98.392	475	MX
+nanno	Nanno		46.315	11.047	456	IT
+cabeza del caballo	Cabeza del Caballo		41.130	-6.557	443	ES
+cabezabellosa	Cabezabellosa		40.138	-6.001	437	ES
+san andres yaa	San Andrés Yaá		17.293	-96.153	429	MX
+cabezas del villar	Cabezas del Villar		40.716	-5.210	419	ES
+gualdo cattaneo	Gualdo Cattaneo		42.912	12.557	413	IT
+andrate	Andrate		45.526	7.881	388	IT
+cabezarados	Cabezarados		38.845	-4.298	372	ES
+gualdo	Gualdo		43.066	13.343	371	IT
+escarabajosa de cabezas	Escarabajosa de Cabezas		41.105	-4.194	357	ES
+cabella ligure	Cabella Ligure		44.675	9.096	356	IT
+gualta	Gualta		42.030	3.103	338	ES
+llipata	Llipata		-14.563	-75.207	336	PE
+armadillo de los infante	Armadillo de los Infante		22.245	-100.656	328	MX
+aldeaseca de la frontera	Aldeaseca de la Frontera		40.942	-5.207	327	ES
+penna sant andrea	Penna Sant'Andrea		42.594	13.772	318	IT
+piea	Piea		45.027	8.071	294	IT
+nomaglio	Nomaglio		45.536	7.860	290	IT
+arma	Arma		-13.126	-75.542	284	PE
+narros de matalayegua	Narros de Matalayegua		40.699	-5.927	260	ES
+capovalle	Capovalle		45.753	10.544	257	IT
+frades de la sierra	Frades de la Sierra		40.657	-5.782	256	ES
+zorita de la frontera	Zorita de la Frontera		41.015	-5.197	256	ES
+huayacundo arma	Huayacundo Arma		-13.534	-75.315	250	PE
+antey saint andre	Antey-Saint-Andrè		45.806	7.587	247	IT
+autilla del pino	Autilla del Pino		41.992	-4.634	240	ES
+ryegate	Ryegate		46.297	-109.259	236	US
+sauquillo de cabezas	Sauquillo de Cabezas		41.194	-4.069	226	ES
+ca d andrea	Ca' d'Andrea		45.120	10.277	216	IT
+narros del castillo	Narros del Castillo		40.859	-5.060	208	ES
+la frontera	La Frontera		40.402	-2.217	204	ES
+andreis	Andreis		46.201	12.614	201	IT
+aleksandrow	Aleksandrów		51.271	19.990	200	PL
+caporciano	Caporciano		42.250	13.675	197	IT
+autillo de campos	Autillo de Campos		42.087	-4.834	196	ES
+oltressenda alta	Oltressenda Alta		45.915	9.945	194	IT
+imdina	Imdina		35.886	14.403	193	MT
+cabezas de alambre	Cabezas de Alambre		40.942	-4.842	191	ES
+narros de salduena	Narros de Saldueña		40.873	-4.869	142	ES
+narrillos del alamo	Narrillos del Álamo		40.567	-5.466	136	ES
+eminbey	Eminbey		41.548	42.782	134	TR
+cabezabellosa de la calzada	Cabezabellosa de la Calzada		41.044	-5.489	123	ES
+cabezas del pozo	Cabezas del Pozo		41.001	-4.955	120	ES
+saint andrews quay	Saint Andrews Quay		53.727	-0.376	100	GB
+castejon de las armas	Castejón de las Armas		41.310	-1.811	94	ES
+frontino	Frontino		43.765	12.377	93	IT
+san andres del congosto	San Andrés del Congosto		40.998	-3.024	79	ES
+armananzas	Armañanzas		42.560	-2.285	78	ES
+narrillos del rebollar	Narrillos del Rebollar		40.665	-4.966	65	ES
+cabezon de la sierra	Cabezón de la Sierra		41.934	-3.242	64	ES
+armallones	Armallones		40.736	-2.303	60	ES
+cabezon de valderaduey	Cabezón de Valderaduey		42.168	-5.159	52	ES
+narros	Narros		41.849	-2.295	52	ES
+san andres del rey	San Andrés del Rey		40.638	-2.820	46	ES
+narros del puerto	Narros del Puerto		40.541	-4.993	43	ES
+cabezon de cameros	Cabezón de Cameros		42.197	-2.520	28	ES

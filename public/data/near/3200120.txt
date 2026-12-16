@@ -1,0 +1,764 @@
+ATWN-NEAR	1	3200120
+Regenstauf	49.120	12.130	14999	DE
+Landau an der Isar	48.672	12.693	14801	DE
+Neustadt an der Donau	48.807	11.770	14778	DE
+Pocking	48.401	13.313	14646	DE
+Ismaning	48.233	11.683	14596	DE
+Mainburg	48.642	11.781	13959	DE
+Grafing bei München	48.046	11.968	13942	DE
+Dorfen	48.270	12.161	13487	DE
+Gmunden	47.918	13.799	13142	AT
+Gräfelfing	48.119	11.429	12978	DE
+Ried im Innkreis	48.211	13.489	12965	AT
+Altötting	48.225	12.677	12902	DE
+Eggenfelden	48.405	12.758	12860	DE
+Eching	48.300	11.617	12804	DE
+Lappersdorf	49.047	12.091	12744	DE
+Neubiberg	48.077	11.658	12717	DE
+Neutraubling	48.987	12.201	12620	DE
+Abensberg	48.817	11.850	12570	DE
+Bad Abbach	48.938	12.045	12545	DE
+Hauzenberg	48.650	13.626	12522	DE
+Maisach	48.217	11.267	12507	DE
+Oberhaching	48.025	11.597	12470	DE
+Plattling	48.779	12.875	12390	DE
+Wasserburg am Inn	48.053	12.223	12375	DE
+Regen	48.972	13.128	12296	DE
+Burglengenfeld	49.204	12.045	12095	DE
+Pfarrkirchen	48.432	12.938	11894	DE
+Osterhofen	48.700	13.022	11870	DE
+Trostberg an der Alz	48.028	12.558	11676	DE
+Eichenau	48.167	11.317	11637	DE
+Poing	48.170	11.819	11592	DE
+Ergolding	48.577	12.171	11438	DE
+Vilsbiburg	48.453	12.356	11416	DE
+Roding	49.194	12.520	11406	DE
+Altdorf	48.154	12.184	11355	DE
+Oberschleißheim	48.250	11.567	11290	DE
+Manching	48.717	11.494	11239	DE
+Essenbach	48.613	12.218	11070	DE
+Ebersberg	48.077	11.971	11041	DE
+Prachatice	49.013	13.998	11036	CZ
+Burgkirchen an der Alz	48.168	12.732	11006	DE
+Wolnzach	48.604	11.626	10973	DE
+Prien am Chiemsee	47.856	12.346	10915	DE
+Markt Schwaben	48.189	11.869	10857	DE
+Gaimersheim	48.807	11.368	10840	DE
+Grünwald	48.039	11.523	10836	DE
+Waldkirchen	48.733	13.601	10757	DE
+Maxhütte-Haidhof	49.200	12.092	10674	DE
+Planegg	48.107	11.425	10510	DE
+Unterföhring	48.193	11.643	10500	DE
+Feldkirchen-Westerham	47.907	11.843	10399	DE
+Zwiesel	49.017	13.238	10327	DE
+Bogen	48.911	12.690	10259	DE
+Ainring	47.813	12.940	10028	DE
+Simbach am Inn	48.265	13.023	9979	DE
+Geisenfeld	48.684	11.612	9769	DE
+Laakirchen	47.982	13.822	9726	AT
+Stephanskirchen	47.854	12.186	9554	DE
+Tutzing	47.909	11.280	9517	DE
+Höhenkirchen-Siegertsbrunn	48.019	11.719	9465	DE
+Töging am Inn	48.260	12.585	9392	DE
+Markt Indersdorf	48.361	11.378	9263	DE
+Nittendorf	49.025	11.961	9226	DE
+Kirchseeon	48.071	11.889	9174	DE
+Teisendorf	47.849	12.819	9019	DE
+Attnang-Puchheim	48.008	13.717	8908	AT
+Grafenau	48.858	13.397	8870	DE
+Garching an der Alz	48.135	12.582	8796	DE
+Neuötting	48.241	12.690	8741	DE
+Berching	49.107	11.441	8696	DE
+Taufkirchen	48.350	12.132	8690	DE
+Viechtach	49.080	12.886	8653	DE
+Hemau	49.054	11.782	8627	DE
+Hohenbrunn	48.048	11.702	8590	DE
+Pullach im Isartal	48.061	11.521	8589	DE
+Zorneding	48.084	11.824	8581	DE
+Freystadt	49.200	11.330	8555	DE
+Nittenau	49.194	12.267	8478	DE
+Bad Griesbach	48.452	13.193	8431	DE
+Siegsdorf	47.823	12.643	8230	DE
+Wenzenbach	49.076	12.200	8101	DE
+Hallbergmoos	48.327	11.751	8074	DE
+Vimperk	49.059	13.783	8043	CZ
+Vorchdorf	48.004	13.921	7890	AT
+Mattighofen	48.107	13.151	7763	AT
+Fürstenzell	48.522	13.317	7719	DE
+Rottenburg an der Laaber	48.702	12.027	7702	DE
+Reisbach	48.570	12.628	7610	DE
+Hengersberg	48.773	13.055	7551	DE
+Krailling	48.100	11.400	7528	DE
+Ergoldsbach	48.693	12.204	7482	DE
+Kötzting	49.176	12.855	7471	DE
+Neuried	48.093	11.466	7469	DE
+Bad Endorf	47.909	12.298	7465	DE
+Schierling	48.834	12.139	7347	DE
+Ortenburg	48.546	13.223	7317	DE
+Reichertshofen	48.658	11.466	7298	DE
+Altomünster	48.388	11.257	7275	DE
+Greding	49.047	11.357	7238	DE
+Eugendorf	47.868	13.126	7175	AT
+Vohburg an der Donau	48.770	11.618	7101	DE
+Ruhstorf	48.540	12.683	7098	DE
+Obertraubling	48.967	12.167	7037	DE
+Freyung	48.810	13.548	6987	DE
+Bergkirchen	48.257	11.365	6955	DE
+Geiselhöring	48.825	12.396	6872	DE
+Laufen	47.936	12.929	6869	DE
+Großkarolinenfeld	47.891	12.081	6865	DE
+Salzweg	48.617	13.483	6805	DE
+Parsberg	49.161	11.718	6772	DE
+Mallersdorf-Pfaffenberg	48.766	12.231	6742	DE
+Sinzing	49.000	12.033	6724	DE
+Wallersdorf	48.738	12.747	6702	DE
+Bad Füssing	48.351	13.312	6701	DE
+Tuntenhausen	47.935	12.015	6642	DE
+Gangkofen	48.437	12.564	6638	DE
+Eichendorf	48.633	12.856	6617	DE
+Arnstorf	48.558	12.817	6570	DE
+Aschheim	48.171	11.717	6531	DE
+Velden	48.366	12.256	6488	DE
+Lichtenegg	48.150	14.000	6465	AT
+Geisenhausen	48.476	12.258	6367	DE
+Untergriesbach	48.574	13.667	6294	DE
+Waging am See	47.934	12.734	6291	DE
+Neumarkt-Sankt Veit	48.361	12.507	6231	DE
+Haag in Oberbayern	48.162	12.179	6218	DE
+Röhrmoos	48.330	11.447	6199	DE
+Pilsting	48.701	12.651	6194	DE
+Ampfing	48.254	12.415	6188	DE
+Dietfurt	49.036	11.586	6161	DE
+Oberndorf bei Salzburg	47.939	12.951	6102	AT
+Tittmoning	48.062	12.768	6084	DE
+Emmering	48.183	11.283	6081	DE
+Rohrbach	48.617	11.567	6015	DE
+Sauerlach	47.972	11.654	5991	DE
+Petershausen	48.410	11.471	5965	DE
+Hutthurm	48.673	13.471	5950	DE
+Kleinschwabhausen	48.402	11.357	5911	DE
+Zeitlarn	49.078	12.112	5849	DE
+Wegscheid	48.601	13.787	5817	DE
+Putzbrunn	48.076	11.716	5747	DE
+Grasbrunn	48.079	11.744	5737	DE
+Pöcking	47.967	11.300	5734	DE
+Tacherting	48.078	12.570	5704	DE
+Mengkofen	48.719	12.440	5695	DE
+Riedenburg	48.964	11.689	5689	DE
+Erdweg	48.332	11.303	5629	DE
+Saal	48.901	11.932	5626	DE
+Bernhardswald	49.091	12.247	5596	DE
+Beratzhausen	49.095	11.810	5583	DE
+Feldkirchen	48.148	11.731	5573	DE
+Bad Birnbach	48.445	13.091	5533	DE
+Rohrbach	48.289	12.556	5513	DE
+Pentling	48.983	12.059	5485	DE
+Bodenkirchen	48.383	12.383	5442	DE
+Au in der Hallertau	48.558	11.741	5427	DE
+Triftern	48.395	13.006	5419	DE
+Kirchdorf am Inn	48.248	12.985	5366	DE
+Riedering	47.839	12.208	5315	DE
+Schäftlarn	47.990	11.456	5281	DE
+Schärding	48.453	13.437	5253	AT
+Dietramszell	47.849	11.595	5252	DE
+Isen	48.212	12.057	5222	DE
+Henndorf am Wallersee	47.900	13.183	5182	AT
+Moosinning	48.277	11.844	5166	DE
+Langquaid	48.823	12.051	5159	DE
+Hebertshausen	48.290	11.465	5121	DE
+Schöllnach	48.754	13.178	5120	DE
+Rotthalmünster	48.358	13.202	5115	DE
+Oberding	48.317	11.850	5101	DE
+Bürmoos	47.983	12.918	5089	AT
+Bruckberg	48.522	11.994	5071	DE
+Egling	47.923	11.505	5061	DE
+Nandlstadt	48.536	11.807	5044	DE
+Seubersdorf	49.162	11.627	5035	DE
+Karlshuld	48.682	11.285	5012	DE
+WÖS	48.166	14.037	5000	AT
+Reichertshausen	47.899	11.558	4986	DE
+Bernried	48.917	12.883	4972	DE
+Winhöring	48.267	12.650	4917	DE
+Schwanenstadt	48.055	13.775	4906	AT
+Übersee	47.817	12.483	4896	DE
+Schweitenkirchen	48.503	11.605	4876	DE
+Baar-Ebenhausen	48.671	11.470	4862	DE
+Neumarkt am Wallersee	47.950	13.233	4851	AT
+Kumhausen	48.509	12.156	4812	DE
+Pliening	48.196	11.801	4812	DE
+Grieskirchen	48.233	13.833	4808	AT
+Barbing	49.000	12.200	4776	DE
+Pfeffenhausen	48.665	11.966	4770	DE
+Allershausen	48.433	11.600	4734	DE
+Moosthenning	48.677	12.497	4700	DE
+Haimhausen	48.315	11.555	4680	DE
+Mintraching	48.954	12.242	4668	DE
+Karlskron	48.683	11.417	4661	DE
+Brunnthal	48.007	11.684	4628	DE
+Altmünster	47.902	13.764	4604	AT
+Thalheim bei Wels	48.150	14.033	4581	AT
+Röhrnbach	48.739	13.523	4579	DE
+Wörth	48.245	11.902	4559	DE
+Wartenberg	48.406	11.989	4548	DE
+Wörth an der Donau	49.001	12.405	4524	DE
+Seeon-Seebruck	47.967	12.467	4513	DE
+Chieming	47.893	12.540	4503	DE
+Neureichenau	48.749	13.747	4480	DE
+Fahrenzhausen	48.353	11.555	4466	DE
+Scheyern	48.500	11.467	4450	DE
+Tegernheim	49.024	12.173	4439	DE
+Eferding	48.309	14.022	4435	AT
+Frontenhausen	48.546	12.531	4430	DE
+Schechen	47.929	12.124	4430	DE
+Ihrlerstein	48.933	11.867	4419	DE
+Bad Schallerbach	48.230	13.919	4418	AT
+Altheim	48.252	13.234	4408	AT
+Seekirchen am Wallersee	47.900	13.133	4399	AT
+Eurasburg	47.854	11.406	4397	DE
+Otterfing	47.909	11.675	4383	DE
+Metten	48.855	12.916	4335	DE
+Glonn	47.988	11.867	4317	DE
+Neuburg	48.507	13.447	4313	DE
+Strasswalchen	47.979	13.255	4309	AT
+Aldersbach	48.590	13.090	4293	DE
+Feldafing	47.946	11.293	4293	DE
+Aßling	47.993	12.006	4288	DE
+Kirchberg	48.900	13.182	4279	DE
+Vöcklabruck	48.003	13.657	4229	AT
+Vierkirchen	48.367	11.467	4216	DE
+Gunskirchen	48.133	13.950	4208	AT
+Braunau am Inn	48.256	13.043	4184	AT
+Obertrum am See	47.937	13.077	4158	AT
+Grabenstätt	47.845	12.543	4152	DE
+Massing	48.391	12.609	4144	DE
+Fridolfing	47.998	12.826	4133	DE
+Spiegelau	48.915	13.362	4132	DE
+Kraiburg am Inn	48.182	12.431	4127	DE
+Sankt Wolfgang	48.217	12.133	4102	DE
+Thyrnau	48.617	13.533	4075	DE
+Traitsching	49.150	12.650	4074	DE
+Finsing	48.216	11.824	4068	DE
+Münsing	47.900	11.367	4047	DE
+Aying	47.970	11.778	4040	DE
+Tann	48.315	12.893	4039	DE
+Zolling	48.450	11.767	4029	DE
+Stadl-Traun	48.080	13.861	4001	AT
+Büchlberg	48.671	13.521	3984	DE
+Winzer	48.723	13.078	3964	DE
+Falkenberg	48.462	12.730	3956	DE
+Mondsee	47.856	13.349	3955	AT
+Obing	48.000	12.405	3938	DE
+Adlkofen	48.550	12.267	3934	DE
+Leiblfing	48.776	12.518	3919	DE
+Neufahrn	48.256	12.441	3899	DE
+Eging	48.463	12.190	3876	DE
+Obernzell	48.555	13.637	3843	DE
+Marklkofen	48.550	12.567	3818	DE
+Gars	48.154	12.278	3802	DE
+Tittling	48.726	13.382	3800	DE
+Pfaffing	48.055	12.109	3782	DE
+Lambach	48.093	13.875	3772	AT
+Steinhöring	48.087	12.031	3759	DE
+Hebertsfelden	48.406	12.823	3756	DE
+Langenbach	48.433	11.850	3755	DE
+Donaustauf	49.033	12.205	3745	DE
+Hohenthann	48.661	12.093	3741	DE
+Hofkirchen	48.678	13.119	3712	DE
+Wurmannsquick	48.353	12.786	3710	DE
+Kirchroth	48.950	12.550	3699	DE
+Volary	48.909	13.887	3692	CZ
+Simbach	48.566	12.739	3672	DE
+Hof bei Salzburg	47.819	13.215	3655	AT
+Rott	47.920	12.088	3616	DE
+Niederaichbach	48.600	12.317	3602	DE
+Warngau	47.832	11.722	3600	DE
+Wiesenfelden	49.041	12.540	3596	DE
+Icking	47.950	11.433	3586	DE
+Amerang	47.991	12.308	3574	DE
+Schnaitsee	48.067	12.367	3571	DE
+Mattsee	47.967	13.100	3561	AT
+Hohenau	48.850	13.488	3536	DE
+Anzing	48.152	11.853	3531	DE
+Eching	48.500	12.067	3516	DE
+Loiching	48.617	12.433	3506	DE
+Schwindegg	48.272	12.260	3501	DE
+Tiefenbach	48.500	12.100	3501	DE
+Stammham	48.296	11.870	3487	DE
+Rimsting	47.881	12.337	3476	DE
+Forstinning	48.169	11.912	3473	DE
+Polling	48.217	12.567	3465	DE
+Laberweinting	48.800	12.317	3463	DE
+Fürstenstein	48.717	13.333	3459	DE
+Aiterhofen	48.847	12.620	3454	DE
+Bockhorn	48.315	11.987	3425	DE
+Palling	48.002	12.637	3416	DE
+Jandelsbrunn	48.733	13.700	3408	DE
+Buch	48.652	12.163	3405	DE
+Neuhaus am Inn	48.461	13.421	3398	DE
+Siegenburg	48.754	11.848	3376	DE
+Offenberg	48.862	12.863	3364	DE
+Bodenmais	49.067	13.100	3362	DE
+Sankt Georgen im Attergau	47.936	13.483	3360	AT
+Rohr	48.768	11.972	3357	DE
+Falkenstein	49.097	12.488	3354	DE
+Hunderdorf	48.892	12.674	3352	DE
+Rinchnach	48.950	13.201	3348	DE
+Straßkirchen	48.831	12.721	3348	DE
+Thalmassing	48.912	12.155	3317	DE
+Mettenheim	48.267	12.467	3307	DE
+Alling	48.140	11.301	3286	DE
+Künzing	48.667	13.083	3262	DE
+Hilgertshausen-Tandern	48.430	11.354	3258	DE
+Gerolsbach	48.493	11.361	3244	DE
+Siezenheim	47.815	12.990	3242	AT
+Bischofsmais	48.918	13.082	3240	DE
+Tüßling	48.212	12.600	3240	DE
+Fraunberg	48.367	12.000	3236	DE
+Furth	48.406	12.381	3236	DE
+Weyarn	47.858	11.799	3217	DE
+Timelkam	48.004	13.608	3214	AT
+Alteglofsheim	48.917	12.200	3187	DE
+Elixhausen	47.867	13.067	3183	AT
+Surberg	47.867	12.700	3176	DE
+Dietersburg	48.492	12.925	3132	DE
+Bergheim	47.847	13.029	3131	AT
+Buchbach	48.312	12.273	3128	DE
+Weichs	48.383	11.417	3123	DE
+Rudelzhausen	48.600	11.767	3114	DE
+Stephansposching	48.817	12.800	3080	DE
+Irschenberg	47.833	11.917	3079	DE
+Ruderting	48.650	13.417	3074	DE
+Pfatter	48.963	12.383	3059	DE
+Vogtareuth	47.947	12.181	3045	DE
+Haselbach	48.253	13.056	3041	AT
+Aidenbach	48.570	13.090	3038	DE
+Volyně	49.166	13.886	3036	CZ
+Parkstetten	48.917	12.600	2992	DE
+Ried	48.477	11.261	2987	DE
+Unterneukirchen	48.167	12.617	2987	DE
+Kirchanschöring	47.953	12.834	2980	DE
+Perlesreut	48.782	13.438	2971	DE
+Valley	47.893	11.779	2968	DE
+Frauenau	48.989	13.301	2966	DE
+Teisnach	49.041	12.988	2962	DE
+Eiselfing	48.041	12.243	2956	DE
+Mamming	48.652	12.608	2948	DE
+Rossbach	48.583	12.950	2944	DE
+Münchsmünster	48.767	11.683	2938	DE
+Steinach	48.954	12.607	2938	DE
+Kollnburg	49.047	12.861	2934	DE
+Lenzing	47.973	13.608	2928	AT
+Königsdorf	47.815	11.481	2923	DE
+Jetzendorf	48.433	11.417	2919	DE
+Haag an der Amper	48.458	11.828	2909	DE
+Aschau am Inn	48.198	12.350	2907	DE
+Marzling	48.409	11.794	2899	DE
+Straßlach-Dingharting	48.005	11.514	2899	DE
+Schwarzach	48.916	12.811	2898	DE
+Kallmünz	49.161	11.961	2895	DE
+Babensham	48.083	12.267	2892	DE
+Lam	49.197	13.051	2884	DE
+Andorf	48.371	13.574	2880	AT
+Seeshaupt	47.825	11.302	2862	DE
+Eggstätt	47.927	12.379	2809	DE
+Engelsberg	48.116	12.543	2801	DE
+Wald	49.150	12.350	2787	DE
+Seewalchen	47.952	13.584	2780	AT
+Arrach	49.191	12.994	2769	DE
+Hohenlinden	48.156	11.995	2769	DE
+Baierbrunn	48.020	11.487	2755	DE
+Halfing	47.952	12.275	2754	DE
+Mauern	48.517	11.900	2752	DE
+Oberschneiding	48.796	12.642	2745	DE
+Aresing	48.277	12.605	2741	DE
+Soyen	48.108	12.210	2712	DE
+Dürnau	47.997	13.645	2709	AT
+Prackenbach	49.095	12.826	2688	DE
+Mauerkirchen	48.192	13.133	2684	AT
+Chamerau	49.200	12.750	2667	DE
+Marktl	48.255	12.845	2654	DE
+Kirchdorf	48.459	11.654	2652	DE
+Kastl	48.200	12.700	2651	DE
+Lengdorf	48.257	12.050	2648	DE
+Rain	48.905	12.469	2642	DE
+Söchtenau	47.931	12.230	2616	DE
+Haarbach	48.500	13.150	2604	DE
+Thalgau	47.841	13.253	2602	AT
+Attenkirchen	48.505	11.760	2585	DE
+Reischach	48.291	12.726	2581	DE
+Hinterschmiding	48.823	13.604	2578	DE
+Mauth	48.890	13.585	2566	DE
+Wiesent	49.017	12.383	2561	DE
+Schorndorf	49.160	12.593	2554	DE
+Salching	48.810	12.570	2532	DE
+Haiming	48.217	12.900	2516	DE
+Sulzemoos	48.291	11.264	2507	DE
+Langenpreising	48.426	11.972	2496	DE
+Griesstätt	47.994	12.177	2485	DE
+Weihmichl	48.600	12.050	2479	DE
+Nußdorf	47.906	12.596	2475	DE
+Johanniskirchen	48.533	12.950	2470	DE
+Thurmansbang	48.766	13.316	2458	DE
+Niederviehbach	48.617	12.383	2444	DE
+Egglham	48.529	13.054	2439	DE
+Kirchham	48.346	13.267	2435	DE
+Neuschönau	48.884	13.476	2432	DE
+Rohrbach in Oberösterreich	48.573	13.988	2432	AT
+Grainet	48.800	13.650	2425	DE
+Obertaufkirchen	48.260	12.279	2424	DE
+Berglern	48.384	11.930	2423	DE
+Pleiskirchen	48.307	12.598	2407	DE
+Mitterfels	48.976	12.678	2405	DE
+Postmünster	48.417	12.900	2405	DE
+Vilsheim	48.449	12.107	2404	DE
+Wörth an der Isar	48.623	12.339	2400	DE
+Frankenmarkt	47.983	13.417	2396	AT
+Miltach	49.162	12.768	2359	DE
+Drachselsried	49.108	13.012	2358	DE
+Lindberg	49.037	13.254	2355	DE
+Haag am Hausruck	48.184	13.644	2349	AT
+Petting	47.912	12.815	2346	DE
+Lupburg	49.155	11.756	2336	DE
+Ranshofen	48.233	13.016	2336	AT
+Runding	49.215	12.762	2336	DE
+Köfering	48.933	12.200	2329	DE
+Wolfersdorf	48.479	11.709	2327	DE
+Prutting	47.893	12.202	2325	DE
+Julbach	48.254	12.958	2317	DE
+Zeilarn	48.300	12.843	2291	DE
+Wang	48.495	11.936	2284	DE
+Pastetten	48.199	11.944	2281	DE
+Painten	48.997	11.819	2280	DE
+Kirchweidach	48.086	12.645	2274	DE
+Hohenkammer	48.424	11.525	2256	DE
+Niederwinkling	48.883	12.800	2252	DE
+Tiefenbach	49.185	12.323	2247	DE
+Weichering	48.717	11.321	2244	DE
+Mehring	48.183	12.783	2242	DE
+Eitting	48.360	11.891	2238	DE
+Geiersthal	49.046	12.982	2236	DE
+Aholming	48.735	12.910	2234	DE
+Vöcklamarkt	48.002	13.484	2217	AT
+Ostermiething	48.046	12.829	2206	AT
+Ilmmünster	48.483	11.500	2204	DE
+Ruhmannsfelden	48.983	12.983	2190	DE
+Oberpframmern	48.022	11.813	2188	DE
+Auerbach	48.804	13.100	2183	DE
+Kirchdorf im Wald	48.910	13.266	2176	DE
+Unterdietfurt	48.383	12.667	2174	DE
+Zachenberg	48.967	13.000	2173	DE
+Breitenberg	48.704	13.793	2163	DE
+Gottfrieding	48.637	12.536	2160	DE
+Hohenfels	49.204	11.848	2156	DE
+Waidhofen	48.577	11.335	2152	DE
+Lohberg	49.176	13.105	2151	DE
+Ringelai	48.813	13.471	2151	DE
+Hohenwarth	49.200	12.933	2132	DE
+Iggensbach	48.730	13.142	2132	DE
+Blaibach	49.167	12.817	2127	DE
+Deuerling	49.037	11.910	2124	DE
+Frankenburg	48.068	13.491	2122	AT
+Walderbach	49.183	12.383	2087	DE
+Mitterskirchen	48.350	12.733	2078	DE
+Elsendorf	48.708	11.810	2073	DE
+Hausen	48.860	12.006	2068	DE
+Schönau	48.483	12.850	2058	DE
+Altfraunhofen	48.450	12.167	2057	DE
+Grünau im Almtal	47.855	13.956	2050	AT
+Arnbruck	49.130	12.998	2048	DE
+Seeham	47.967	13.077	2048	AT
+Saldenburg	48.773	13.356	2040	DE
+Eichenried	48.277	11.782	2035	DE
+Egmating	48.004	11.795	2008	DE
+Wallern an der Trattnach	48.233	13.946	2007	AT
+Niederroth	48.323	11.388	2000	DE
+Gallspach	48.210	13.810	1986	AT
+Teising	48.227	12.611	1971	DE
+Pörnbach	48.617	11.467	1969	DE
+Walpertskirchen	48.258	11.975	1960	DE
+Aham	48.348	12.162	1957	DE
+Otzing	48.761	12.809	1956	DE
+Hörgertshausen	48.550	11.867	1944	DE
+Horní Planá	48.767	14.033	1943	CZ
+Kößlarn	48.371	13.121	1941	DE
+Taching am See	47.959	12.729	1937	DE
+Hettenshausen	48.500	11.500	1935	DE
+Sünching	48.879	12.351	1934	DE
+Aschach an der Donau	48.365	14.020	1920	AT
+Niederalteich	48.766	13.024	1895	DE
+Münzkirchen	48.483	13.567	1893	AT
+Ering	48.299	13.150	1885	DE
+Zandt	49.150	12.733	1875	DE
+Gschwandt	47.935	13.846	1871	AT
+Maitenbeth	48.151	12.093	1868	DE
+Gerzen	48.507	12.427	1864	DE
+Aigen im Mühlkreis	48.646	13.971	1861	AT
+Hagelstadt	48.900	12.217	1852	DE
+Rattenberg	49.086	12.749	1841	DE
+Rettenbach	49.067	12.450	1841	DE
+Brennberg	49.067	12.400	1834	DE
+Patersdorf	49.017	12.983	1822	DE
+Konzell	49.072	12.711	1810	DE
+Michelsneukirchen	49.123	12.553	1806	DE
+Ramsau	48.173	12.230	1806	DE
+Neukirchen	48.975	12.755	1802	DE
+Reut	48.592	13.123	1793	DE
+Vagen	47.874	11.884	1792	DE
+Train	48.733	11.833	1777	DE
+Schalchen	48.119	13.157	1773	AT
+Rechtmehring	48.125	12.161	1772	DE
+Vachendorf	47.843	12.606	1770	DE
+Aufhausen	48.872	12.282	1767	DE
+Lamprechtshausen	47.991	12.955	1762	AT
+Haslach an der Mühl	48.576	14.040	1754	AT
+Witzmannsberg	48.622	13.494	1742	DE
+Aholfing	48.943	12.469	1735	DE
+Bayerbach	48.705	12.297	1733	DE
+Obernberg am Inn	48.321	13.334	1729	AT
+Traunkirchen	47.845	13.789	1724	AT
+Innernzell	48.852	13.275	1722	DE
+Ottenhofen	48.217	11.883	1720	DE
+Peuerbach	48.345	13.772	1717	AT
+Atting	48.894	12.488	1716	DE
+Tettenweis	48.443	13.270	1702	DE
+Haselbach	48.646	13.390	1683	DE
+Pinsdorf	47.930	13.771	1683	AT
+Obersüßbach	48.617	11.950	1682	DE
+Sankt Lorenz	47.832	13.348	1679	AT
+Schörfling	47.945	13.604	1678	AT
+Aiglsbach	48.692	11.708	1677	DE
+Unterreit	48.117	12.333	1673	DE
+Vlachovo Březí	49.081	13.958	1672	CZ
+Anthering	47.883	13.017	1662	AT
+Reichertsheim	48.200	12.283	1662	DE
+Eberschwang	48.155	13.562	1657	AT
+Bayerbach	48.410	13.144	1651	DE
+Eschenlohe	48.017	12.030	1647	DE
+Postau	48.650	12.333	1644	DE
+Dornach	48.150	11.684	1640	DE
+Esch	47.840	13.092	1639	AT
+Volkenschwand	48.600	11.883	1634	DE
+Oberbergkirchen	48.300	12.383	1629	DE
+Böbrach	48.933	12.883	1622	DE
+Grafenwiesen	49.200	12.883	1622	DE
+Zdíkov	49.085	13.697	1616	CZ
+Čkyně	49.115	13.829	1616	CZ
+Pittenhart	47.977	12.390	1614	DE
+Altenthann	49.100	12.300	1607	DE
+Duggendorf	49.117	11.917	1605	DE
+Lalling	48.845	13.140	1589	DE
+Železná Ruda	49.137	13.235	1580	CZ
+Mühldorf	47.897	13.950	1579	AT
+Waldprechting	47.900	13.117	1578	AT
+Hallwang	47.850	13.083	1572	AT
+Sankt Englmar	49.003	12.827	1568	DE
+Tiefgraben	47.874	13.306	1562	AT
+Albaching	48.110	12.111	1558	DE
+Pettenbach	47.960	14.017	1540	AT
+Paunzhausen	48.475	11.565	1533	DE
+Pfakofen	48.858	12.227	1531	DE
+Sonnen	48.683	13.717	1528	DE
+Ascha	49.000	12.633	1517	DE
+Eching	47.973	12.888	1512	AT
+Teugn	48.893	12.012	1508	DE
+Wolfsegg	49.107	11.978	1506	DE
+Stubenberg	48.317	13.083	1503	DE
+Raab	48.352	13.647	1498	AT
+Schaufling	48.850	13.067	1494	DE
+Haidmühle	48.826	13.776	1488	DE
+Steinhaus	48.116	14.019	1487	AT
+Gammelsdorf	48.550	11.950	1471	DE
+Wagrain	48.005	13.672	1454	AT
+Mötzing	48.894	12.374	1447	DE
+Ernsgaden	48.733	11.583	1445	DE
+Neumarkt im Hausruckkreis	48.273	13.728	1443	AT
+Sankt Leonhard am Wonneberg	47.915	12.719	1443	DE
+Lengfelden	47.850	13.050	1432	AT
+Inning am Holz	48.347	12.075	1429	DE
+Emmering	47.998	12.056	1427	DE
+Grattersdorf	48.804	13.154	1424	DE
+Außernzell	48.724	13.203	1423	DE
+Breitbrunn	48.043	12.154	1423	DE
+Gaspoltshofen	48.143	13.736	1422	AT
+Munderfing	48.070	13.182	1417	AT
+Frauenneuharting	48.039	12.048	1416	DE
+Rattiszell	49.026	12.659	1412	DE
+Perkam	48.855	12.440	1411	DE
+Hohenpolding	48.383	12.133	1410	DE
+Schalchham	47.998	13.672	1406	AT
+Uttendorf	48.159	13.122	1406	AT
+Mariaposching	48.833	12.800	1397	DE
+Weng	48.659	12.369	1389	DE
+Wallerfing	48.684	12.880	1388	DE
+Berndorf bei Salzburg	47.995	13.061	1387	AT
+Stallwang	48.558	12.231	1382	DE
+Waizenkirchen	48.330	13.858	1376	AT
+Vacov	49.137	13.729	1372	CZ
+Kašperské Hory	49.143	13.556	1369	CZ
+Lembach im Mühlkreis	48.495	13.895	1367	AT
+Buch am Buchrain	48.215	11.995	1355	DE
+Gstadt am Chiemsee	47.885	12.418	1355	DE
+Wildenberg	48.730	11.898	1353	DE
+Attenhofen	48.651	11.848	1352	DE
+Diesseits	48.292	13.435	1352	AT
+Wurmsham	48.350	12.333	1351	DE
+Ramerberg	48.018	12.145	1346	DE
+Ohlsdorf	47.961	13.791	1345	AT
+Scharnstein	47.904	13.961	1343	AT
+Husinec	49.055	13.987	1339	CZ
+Moosach	48.032	11.875	1333	DE
+Niedertaufkirchen	48.333	12.550	1333	DE
+Hof	47.867	13.317	1331	AT
+Eberstalzell	48.044	13.983	1329	AT
+Sattledt	48.074	14.055	1326	AT
+Kienberg	48.035	12.463	1320	DE
+Bayerisch Eisenstein	49.117	13.200	1318	DE
+Pielenhofen	49.072	11.957	1315	DE
+Schöfweg	48.839	13.229	1314	DE
+Viechtwang	47.915	13.963	1314	AT
+Taufkirchen	48.150	12.450	1307	DE
+Plainfeld	47.833	13.183	1302	AT
+Sankt Martin im Mühlkreis	48.416	14.038	1300	AT
+Biburg	48.791	11.857	1297	DE
+Kirchdorf	48.175	12.196	1293	DE
+Malching	48.312	13.187	1285	DE
+Egglkofen	48.400	12.450	1279	DE
+Gotteszell	48.967	12.967	1267	DE
+Prambachkirchen	48.317	13.904	1247	AT
+Stadl-Hausruck	48.083	13.852	1244	AT
+Erlbach	48.300	12.783	1239	DE
+Hunding	48.842	13.177	1238	DE
+Strunkovice nad Blanicí	49.084	14.055	1230	CZ
+Höslwang	47.954	12.329	1228	DE
+Irrsdorf	47.967	13.283	1227	AT
+Niederbergkirchen	48.317	12.500	1227	DE
+Perach	48.267	12.767	1225	DE
+Stachy	49.102	13.667	1222	CZ
+Altenfelden	48.486	13.970	1215	AT
+Schonstett	47.983	12.250	1214	DE
+Bruck	48.021	11.908	1213	DE
+Zell an der Pram	48.316	13.629	1205	AT
+Aurolzmünster	48.248	13.455	1202	AT
+Ampflwang	48.083	13.567	1201	AT
+Malgersdorf	48.533	12.750	1198	DE
+Berg im Gau	48.633	11.250	1195	DE
+Köstendorf	47.950	13.200	1187	AT
+Wimsbach	48.067	13.900	1187	AT
+Steinkirchen	48.383	12.083	1185	DE
+Zenting	48.791	13.260	1179	DE
+Reichenbach	49.183	12.350	1178	DE
+Schleedorf	47.950	13.150	1168	AT
+Irlbach	48.841	12.751	1165	DE
+Reitberg	47.853	13.157	1156	AT
+Ulrichsberg	48.675	13.910	1144	AT
+Oberpöring	48.702	12.825	1143	DE
+Innerschwand	47.833	13.400	1142	AT
+Sarleinsbach	48.545	13.905	1120	AT
+Eggelsberg	48.079	12.990	1118	AT
+Habach	47.818	13.163	1110	AT
+Seewalchen	47.903	13.131	1108	AT
+Nußdorf am Haunsberg	47.959	13.009	1107	AT
+Herrngiersdorf	48.789	12.072	1103	DE
+Feldkirchen an der Donau	48.345	14.051	1093	AT
+Offenhausen	48.150	13.833	1091	AT
+Achslach	48.972	12.935	1089	DE
+Neufraunhofen	48.400	12.217	1089	DE
+Beutelsbach	48.550	13.117	1088	DE
+Unterdorf	47.845	13.228	1082	AT
+Natternbach	48.397	13.750	1061	AT
+Windberg	48.943	12.746	1059	DE
+Fürsteneck	48.717	13.467	1058	DE
+Roitham	48.024	13.822	1051	AT
+Stammham	48.250	12.883	1044	DE
+Brunn	47.890	13.135	1043	AT
+Mehrnbach	48.208	13.435	1041	AT
+Puchkirchen am Trattberg	48.045	13.572	1036	AT
+Tyrlaching	48.067	12.667	1031	DE
+Hartkirchen	48.363	14.004	1027	AT
+Zangberg	48.275	12.423	1021	DE
+Sankt Pantaleon	48.008	12.894	1013	AT
+Pfaffstätt	48.077	13.144	1011	AT
+Preising	47.995	13.707	1009	AT
+Antiesenhofen	48.345	13.400	1006	AT
+Ottnang am Hausruck	48.096	13.658	1003	AT
+Essing	48.935	11.790	1002	DE
+Neue Heimat	48.246	13.042	1002	AT
+Falkenfels	49.004	12.595	1001	DE
+Wolfsegg am Hausruck	48.107	13.673	972	AT
+Schardenberg	48.521	13.498	949	AT
+Ort im Innkreis	48.317	13.434	919	AT
+Schlüsslberg	48.219	13.872	912	AT
+Steinerkirchen an der Traun	48.079	13.958	894	AT
+Regau	47.991	13.688	832	AT
+Taiskirchen im Innkreis	48.265	13.573	830	AT
+Gampern	47.989	13.554	803	AT
+Neukirchen am Walde	48.406	13.782	800	AT
+Weyregg	47.903	13.572	799	AT
+Utzenaich	48.276	13.461	778	AT
+Weibern	48.183	13.700	776	AT
+Buchkirchen	48.224	14.022	758	AT
+Waldzell	48.136	13.427	751	AT
+Weng im Innkreis	48.235	13.178	730	AT
+Pichl bei Wels	48.185	13.899	696	AT
+Oberndorf bei Schwanenstadt	48.056	13.757	667	AT
+Zell am Moos	47.900	13.317	663	AT
+Oberwang	47.867	13.433	646	AT
+Pram	48.235	13.606	629	AT
+Wernstein am Inn	48.508	13.461	592	AT
+Kopfing im Innkreis	48.440	13.658	585	AT
+Niederthalheim	48.099	13.769	584	AT
+Moosdorf	48.045	12.989	578	AT
+Pattigham	48.155	13.484	558	AT
+Rüstorf	48.043	13.790	556	AT
+Sankt Peter am Hart	48.253	13.096	546	AT
+Bachmanning	48.131	13.794	524	AT
+Aistersheim	48.187	13.742	503	AT
+Schildorn	48.146	13.463	471	AT
+Atzbach	48.084	13.703	467	AT
+Desselbrunn	48.021	13.770	452	AT
+Geboltskirchen	48.153	13.634	452	AT
+Michaelnbach	48.288	13.831	450	AT
+Pramet	48.143	13.488	433	AT
+Wendling	48.232	13.666	427	AT
+Perwang am Grabensee	48.007	13.083	423	AT
+Aurach am Hongar	47.952	13.673	417	AT
+Klaffer am Hochficht	48.695	13.881	405	AT
+Kirchberg ob der Donau	48.444	13.938	399	AT
+Attersee	47.916	13.540	390	AT
+Neukirchen an der Vöckla	48.041	13.538	377	AT
+Oepping	48.603	13.946	361	AT
+Taufkirchen an der Trattnach	48.247	13.748	359	AT
+Maria Schmolln	48.138	13.220	350	AT
+Redlham	48.024	13.747	349	AT
+Dorfbeuern	48.017	13.017	339	AT
+Meggenhofen	48.180	13.796	339	AT
+Handenberg	48.134	13.008	298	AT
+Neukirchen bei Lambach	48.100	13.817	283	AT
+Borová Lada	48.990	13.660	276	CZ
+Pötting	48.283	13.771	266	AT
+Sankt Aegidi	48.479	13.737	257	AT
+Fornach	48.023	13.429	245	AT
+Zell am Pettenfirst	48.080	13.599	219	AT
+Pennewang	48.133	13.850	215	AT
+Oberhofen am Irrsee	47.950	13.300	193	AT
+Weilbach	48.277	13.372	188	AT
+Ungenach	48.048	13.615	187	AT
+Steinbach am Attersee	47.831	13.546	185	AT
+Waldkirchen am Wesen	48.441	13.822	174	AT
+Wippenham	48.222	13.379	172	AT
+Schlatt	48.072	13.789	156	AT
+Aichkirchen	48.109	13.792	155	AT
+Arnreit	48.525	13.995	152	AT
+Nebelberg	48.629	13.846	140	AT
+Pitzenberg	48.074	13.725	124	AT
+Sankt Georgen bei Obernberg am Inn	48.292	13.333	120	AT
+Manning	48.089	13.667	116	AT
+Pfaffing	48.018	13.475	113	AT
+Palting	48.015	13.127	96	AT
+Sankt Georgen am Fillmannsbach	48.126	13.008	96	AT
+Atzesberg	48.540	13.869	57	AT
+Pühret	48.035	13.723	55	AT
+Rutzenham	48.061	13.719	33	AT
+Weißenkirchen im Attergau	47.950	13.418	31	AT
+Edt bei Lambach	48.117	13.883	24	AT
+Wagnergraben	48.020	13.024	21	AT

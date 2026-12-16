@@ -1,0 +1,705 @@
+ATWN-SMALL	1	179
+poblacion san felipe	Poblacion, San Felipe		15.062	120.070	14981	PH
+sao felix do araguaia	São Félix do Araguaia		-11.617	-50.669	14332	BR
+বকৱর	Bakewar	বাকেৱার	26.662	79.176	14217	IN
+ikauna	Ikauna		27.531	81.969	14217	IN
+orunia sw wojciech lipce	Orunia-Św. Wojciech-Lipce		54.315	18.637	14136	PL
+valentim gentil	Valentim Gentil		-20.422	-50.087	14098	BR
+bang yai	Bang Yai		13.843	100.363	14012	TH
+felixlandia	Felixlândia		-18.758	-44.899	13978	BR
+feliz	Feliz		-29.451	-51.306	13764	BR
+somovo	Somovo		51.742	39.366	13729	RU
+ديندرس	Jindayris	ديندرس	36.395	36.689	13661	SY
+حسین اباد قرقی	Ḩoseynābād-e Qorqī	حسین آباد قرقی	36.400	59.677	13644	IR
+ban khlong bang phrom	Ban Khlong Bang Phrom		13.758	100.411	13553	TH
+bang khla	Bang Khla		13.721	101.207	13528	TH
+genthin	Genthin		52.409	12.159	13416	DE
+mittegroßefehn	Mittegroßefehn		53.390	7.561	13314	DE
+pio duran	Pio Duran		13.029	123.445	13249	PH
+vadugappatti	Vadugappatti		10.104	77.573	13204	IN
+oamaru	Oamaru		-45.098	170.971	13000	NZ
+正阳	Zhengyang	正阳	29.459	108.787	12998	CN
+vychegodskiy	Vychegodskiy		61.247	46.898	12923	RU
+mogwase	Mogwase		-25.185	27.267	12871	ZA
+newport	Newport		52.767	-2.377	12741	GB
+new providence	New Providence		40.698	-74.402	12469	US
+nha bang	Nhà Bàng		10.618	105.003	12343	VN
+figtree	Figtree		-28.456	152.892	12335	AU
+eldas	Eldas		2.492	39.567	12270	KE
+lanqiao	Lanqiao		28.188	108.993	12135	CN
+salgado de sao felix	Salgado de São Félix		-7.357	-35.441	12131	BR
+druskininkai	Druskininkai		54.016	23.987	12055	LT
+angra do heroismo	Angra do Heroísmo		38.654	-27.218	12045	PT
+alijo	Alijó		41.276	-7.475	11942	PT
+ad duraykish	Ad Duraykīsh		34.895	36.143	11918	SY
+janow lubelski	Janów Lubelski		50.707	22.410	11811	PL
+newport east	Newport East		41.516	-71.288	11769	US
+sao felix da marinha	São Félix da Marinha		41.036	-8.623	11685	PT
+duragan	Durağan		41.416	35.054	11626	TR
+aoyama hane	Aoyama-hane		34.662	136.170	11590	JP
+大网仔	Tai Mong Tsai	大网仔	22.400	114.302	11526	HK
+tafalla	Tafalla		42.527	-1.674	11394	ES
+robertsville	Robertsville		40.346	-74.288	11297	US
+gentio do ouro	Gentio do Ouro		-11.429	-42.503	11259	BR
+gilbues	Gilbués		-9.832	-45.344	11166	BR
+san jose de feliciano	San José de Feliciano		-30.385	-58.750	11137	AR
+bangar	Bangar		16.894	120.424	11068	PH
+sao felix	São Félix		-12.605	-38.972	11026	BR
+al muwaffaqiyah	Al-Mūwaffaqiyah		36.356	43.330	10896	IQ
+dugny	Dugny		48.954	2.417	10709	FR
+desborough	Desborough		52.442	-0.821	10697	GB
+бела црква	Bela Crkva	Бела Црква	44.898	21.417	10675	RS
+feliz natal	Feliz Natal		-12.386	-54.920	10564	BR
+tobly bangolo	Tobly Bangolo		6.743	-7.189	10552	CI
+lai tsui court	Lai Tsui Court		22.334	114.155	10438	HK
+sao carlos	São Carlos		-27.078	-53.004	10282	BR
+saint felicien	Saint-Félicien		48.650	-72.449	10278	CA
+newport	Newport		44.637	-124.053	10268	US
+roberval	Roberval		48.517	-72.232	10227	CA
+felipe carrillo puerto	Felipe Carrillo Puerto		19.161	-102.707	10217	MX
+พยคฆภมพสย	Phayakkhaphum Phisai	พยัคฆภูมิพิสัย	15.516	103.194	10212	TH
+palsud	Palsud		21.826	74.969	10113	IN
+new port richey east	New Port Richey East		28.260	-82.693	10036	US
+صوفيان	Şūfīān	صُوفيان	38.278	45.981	9963	IR
+bidadi	Bidadi		12.799	77.387	9917	IN
+sztum	Sztum		53.921	19.031	9766	PL
+janoshalma	Jánoshalma		46.299	19.326	9755	HU
+sao conrado	São Conrado		-22.997	-43.270	9739	BR
+holmen	Holmen		43.963	-91.256	9651	US
+油柞房	Longsha	油柞房	30.135	108.184	9648	CN
+sao felipe	São Felipe		-14.840	-41.395	9574	BR
+oblivskaya	Oblivskaya		48.536	42.501	9528	RU
+san felipe tlalmimilolpan	San Felipe Tlalmimilolpan		19.238	-99.644	9512	MX
+tasnad	Tăşnad		47.483	22.583	9466	RO
+heilsbronn	Heilsbronn		49.336	10.787	9374	DE
+heiligenhafen	Heiligenhafen		54.370	10.976	9308	DE
+holma	Holma		9.899	13.055	9199	NG
+bani bangou	Bani Bangou		15.042	2.704	9187	NE
+水市	Shuishi	水市	29.243	108.698	9170	CN
+subtanjalla	Subtanjalla		-14.019	-75.758	9096	PE
+newport	Newport		-33.656	151.314	9048	AU
+rye	Rye		50.951	0.734	9041	GB
+bangkirohan	Bangkirohan		13.055	123.747	9040	PH
+vadu pasii	Vadu Paşii		45.167	26.900	9034	RO
+zuromin	Żuromin		53.066	19.909	9019	PL
+miagao	Miagao		10.644	122.235	8881	PH
+orivesi	Orivesi		61.678	24.357	8846	FI
+rotonda west	Rotonda West		26.884	-82.290	8759	US
+mittenwalde	Mittenwalde		52.260	13.539	8730	DE
+pieve a nievole	Pieve a Nievole		43.881	10.800	8704	IT
+bang nam priao	Bang Nam Priao		13.848	101.054	8642	TH
+nieves	Nieves		15.328	120.949	8617	PH
+laitila	Laitila		60.876	21.698	8492	FI
+мглин	Mglin	Мглин	53.060	32.848	8368	RU
+мглин балһсн	Mglin	Мглин балһсн	53.060	32.848	8368	RU
+tsengel	Tsengel		49.478	100.889	8348	MN
+普子	Puzi	普子	30.571	108.818	8295	CN
+punadih	Punādih		25.548	85.265	8277	IN
+白泉	Baiquan	白泉	31.594	108.783	8229	CN
+بديا	Bidyā	بديا	32.115	35.080	8065	PS
+mittenwald	Mittenwald		47.442	11.262	7996	DE
+менделеево	Mendeleyevo	Менделеево	56.033	37.217	7964	RU
+durande	Durandé		-20.203	-41.798	7817	BR
+newport	Newport		35.605	-91.282	7767	US
+長南	Chōnan	長南	35.397	140.235	7743	JP
+eratap	Eratap		-17.786	168.363	7648	VU
+gilberts	Gilberts		42.103	-88.373	7638	US
+new prague	New Prague		44.543	-93.576	7582	US
+cesson	Cesson		48.562	2.608	7557	FR
+san miguel cuyutlan	San Miguel Cuyutlán		20.417	-103.389	7533	MX
+ikskile	Ikšķile		56.834	24.497	7448	LV
+mborou	Mborou		5.595	-4.363	7388	CI
+felida	Felida		45.710	-122.707	7385	US
+al muwayh	Al Muwayh		22.433	41.758	7364	SA
+vadu moldovei	Vadu Moldovei		47.383	26.367	7325	RO
+لطیفی	Laţīfī	لطیفی	27.690	54.387	7300	IR
+曼日玛	Maima	曼日玛	33.641	102.069	7282	CN
+bangoua	Bangoua		7.335	-3.473	7259	CI
+mitterteich	Mitterteich		49.951	12.242	7252	DE
+puruaran	Puruarán		19.097	-101.522	7162	MX
+san felice sul panaro	San Felice sul Panaro		44.837	11.138	7156	IT
+firgas	Firgas		28.107	-15.563	7106	ES
+新华	Xinhua	新华	29.324	108.604	7081	CN
+new paltz	New Paltz		41.748	-74.087	7070	US
+doxey	Doxey		20.091	-99.242	7066	MX
+bangjun	Bangjun		39.991	117.263	7052	CN
+appiano gentile	Appiano Gentile		45.735	8.981	6926	IT
+holm seppensen	Holm-Seppensen		53.287	9.870	6903	DE
+newport	Newport		35.967	-83.188	6834	US
+holmivskyi	Holmivskyi		48.404	38.082	6750	UA
+san felipe orizatlan	San Felipe Orizatlán		21.171	-98.608	6686	MX
+durach	Durach		47.694	10.344	6675	DE
+sao carlos do ivai	São Carlos do Ivaí		-23.315	-52.476	6587	BR
+mukurwe ini	Mukurwe-ini		-0.561	37.048	6508	KE
+san felice circeo	San Felice Circeo		41.237	13.094	6497	IT
+felisburgo	Felisburgo		-16.639	-40.761	6489	BR
+伴堂	Tomondo	伴堂	34.573	135.771	6439	JP
+obligado	Obligado		-27.055	-55.627	6350	PY
+heillecourt	Heillecourt		48.650	6.195	6327	FR
+janossomorja	Jánossomorja		47.786	17.136	6283	HU
+banguie i	Banguié I		5.902	-4.201	6259	CI
+lai tak tsuen	Lai Tak Tsuen		22.278	114.195	6211	HK
+san felipe jalapa de diaz	San Felipe Jalapa de Díaz		18.071	-96.536	6174	MX
+canitas de felipe pescador	Cañitas de Felipe Pescador		23.607	-102.726	6166	MX
+holmestrand	Holmestrand		59.488	10.318	6135	NO
+punay	Punay		5.961	121.198	6099	PH
+галіч	Halych	Галіч	49.124	24.727	6086	UA
+sao cristovao do sul	São Cristovão do Sul		-27.267	-50.441	6084	BR
+bangor trident base	Bangor Trident Base		47.723	-122.714	6054	US
+saint felix de valois	Saint-Félix-de-Valois		46.170	-73.425	6029	CA
+bay roberts	Bay Roberts		47.600	-53.265	6012	CA
+punao	Punao		10.565	123.408	5997	PH
+holmsund	Holmsund		63.706	20.364	5962	SE
+felipe guerra	Felipe Guerra		-5.597	-37.698	5944	BR
+زاغ مرز	Zāgh Marz	زاغ مرز	36.805	53.303	5932	IR
+robertsdale	Robertsdale		30.554	-87.712	5894	US
+bangaon	Bangaon		26.417	91.333	5873	IN
+mittelschontal	Mittelschöntal		48.946	9.395	5872	DE
+bangramanjeshvara	Bangramanjēshvara		12.709	74.895	5791	IN
+bangomunda	Bangomunda		20.343	82.911	5759	IN
+فرمهين	Farmahīn	فرمهين	34.504	49.684	5756	IR
+kupferzell	Kupferzell		49.228	9.690	5736	DE
+mittagong	Mittagong		-34.450	150.446	5725	AU
+ivoz ramet	Ivoz-Ramet		50.588	5.466	5672	BE
+tsentoroy	Tsentoroy		43.007	46.222	5670	RU
+nieves	Nieves		23.995	-103.020	5653	MX
+諸浦	Moroura	諸浦	33.474	129.872	5609	JP
+holmes chapel	Holmes Chapel		53.201	-2.357	5605	GB
+robel	Röbel		53.376	12.604	5521	DE
+шумск	Shumsk	Шумск	50.118	26.118	5470	UA
+шумськ	Shumsk	Шумськ	50.118	26.118	5470	UA
+somone	Somone		14.486	-17.075	5448	SN
+lesznowola	Lesznowola		52.091	20.935	5374	PL
+purulha	Purulhá		15.236	-90.236	5370	GT
+vestby	Vestby		59.605	10.752	5330	NO
+robertsport	Robertsport		6.753	-11.367	5306	LR
+janopol	Janopol		14.086	121.095	5297	PH
+rye	Rye		43.013	-70.771	5277	US
+mborla dioulasso	Mborla-Dioulasso		8.469	-4.481	5272	CI
+喀拉布勒根	Kalabulegen	喀拉布勒根	46.414	88.685	5261	CN
+喀拉布勒根乡	Kalabulegen	喀拉布勒根乡	46.414	88.685	5261	CN
+sao felipe d oeste	São Felipe d'Oeste		-11.902	-61.502	5258	BR
+bangor	Bangor		40.866	-75.207	5203	US
+felicio dos santos	Felício dos Santos		-18.077	-43.247	5133	BR
+сотниковское	Sotnikovskoye	Сотниковское	45.004	43.777	5116	RU
+janowiec wielkopolski	Janowiec Wielkopolski		52.756	17.490	5110	PL
+ασινη	Asíni	Ασίνη	37.544	22.864	5077	GR
+punahou	Punahou		21.300	-157.827	5057	US
+maffra	Maffra		-37.971	146.984	5050	AU
+donoratico	Donoratico		43.169	10.567	5046	IT
+bidart	Bidart		43.437	-1.593	5021	FR
+mittenaar	Mittenaar		50.700	8.383	5020	DE
+عجة	‘Ajjah	عجة	32.361	35.196	4995	PS
+drusenheim	Drusenheim		48.762	7.953	4966	FR
+viarmes	Viarmes		49.131	2.371	4961	FR
+zee hpyu kone	Zee Hpyu Kone		25.990	95.697	4960	MM
+kenhardt	Kenhardt		-29.346	21.158	4842	ZA
+san felipe usila	San Felipe Usila		17.885	-96.527	4838	MX
+gilbertsville	Gilbertsville		40.320	-75.610	4832	US
+diorhole	Diorholé		7.798	-6.368	4810	CI
+newport	Newport		43.365	-72.173	4769	US
+newport	Newport		34.787	-76.859	4723	US
+guzhan	Guzhan		34.695	103.297	4717	CN
+багдарин	Bagdarin	Багдарин	54.444	113.587	4676	RU
+donora	Donora		40.173	-79.858	4663	US
+vestmannaeyjar	Vestmannaeyjar		63.443	-20.273	4639	IS
+san felipe coamango	San Felipe Coamango		19.859	-99.607	4638	MX
+robecchetto con induno	Robecchetto Con Induno		45.528	8.771	4634	IT
+オウム	Ōmu	オウム	44.578	142.961	4596	JP
+heiligengrabe	Heiligengrabe		53.145	12.363	4581	DE
+palsong	Palsong		13.425	123.296	4566	PH
+felixdorf	Felixdorf		47.882	16.242	4557	AT
+angres	Angres		50.406	2.761	4553	FR
+san felipe	San Felipe		25.693	-103.382	4552	MX
+san felipe aztatan	San Felipe Aztatán		22.384	-105.419	4546	MX
+oy mittelberg	Oy-Mittelberg		47.633	10.433	4544	DE
+sao roberto	São Roberto		-5.021	-44.991	4544	BR
+bangad	Bangad		15.502	121.028	4498	PH
+caumont sur durance	Caumont-sur-Durance		43.894	4.947	4472	FR
+somova	Somova		45.183	28.667	4463	RO
+وردنجان	Vardanjān	وردنجان	32.474	50.768	4456	IR
+newport	Newport		44.936	-72.205	4442	US
+تيطاوين	Tidmaine	تيطاوين	27.083	-0.109	4442	DZ
+robert porte	Robert-Porte		5.622	-6.619	4430	CI
+横浜	Yokohama	横浜	41.083	141.250	4412	JP
+sao felix de balsas	São Félix de Balsas		-7.083	-44.813	4402	BR
+сотниково	Sotnikovo	Сотниково	51.884	107.483	4396	RU
+eisingen	Eisingen		48.950	8.667	4393	DE
+мешчовск	Meshchovsk	Мешчовск	54.321	35.285	4386	RU
+小原	Obara	小原	35.083	132.583	4355	JP
+zozutla	Zozutla		18.754	-97.655	4351	MX
+san felipe del progreso	San Felipe del Progreso		19.713	-99.953	4350	MX
+szodliget	Sződliget		47.733	19.147	4350	HU
+saint robert	Saint Robert		37.828	-92.178	4340	US
+mittelherwigsdorf	Mittelherwigsdorf		50.917	14.767	4334	DE
+vadu crisului	Vadu Crişului		46.983	22.517	4311	RO
+vestone	Vestone		45.708	10.396	4275	IT
+менделеево	Mendeleyevo	Менделеево	58.167	68.300	4270	RU
+heiligenrode	Heiligenrode		51.308	9.576	4250	DE
+felino	Felino		44.699	10.238	4226	IT
+newport on tay	Newport-on-Tay		56.439	-2.937	4203	GB
+野田	Noda	野田	40.106	141.818	4201	JP
+holmes beach	Holmes Beach		27.495	-82.711	4199	US
+венцы	Ventsy	Венцы	45.376	40.836	4193	RU
+robecco sul naviglio	Robecco sul Naviglio		45.437	8.886	4176	IT
+kaoh mitt	Kaoh Mitt		11.952	105.444	4143	KH
+newport	Newport		34.990	-81.101	4136	US
+κατω μητρουσι	Káto Mitroúsi	Κάτω Μητρούσι	41.058	23.457	4125	GR
+κατω μητρουσιον	Káto Mitroúsi	Κάτω Μητρούσιον	41.058	23.457	4125	GR
+еманжелинка	Yemanzhelinka	Еманжелинка	54.801	61.299	4117	RU
+еманжелинск	Yemanzhelinka	Еманжелинск	54.801	61.299	4117	RU
+neukirchen beim heiligen blut	Neukirchen beim Heiligen Blut		49.259	12.969	4071	DE
+دیزج حسین بیگ	Dīzaj Ḩoseyn Beyg	دیزج حسین بیگ	38.467	45.618	4060	IR
+feliz deserto	Feliz Deserto		-10.292	-36.306	4038	BR
+villa basilio nievas	Villa Basilio Nievas		-31.550	-68.733	4038	AR
+san felipe teotitlan	San Felipe Teotitlán		19.803	-98.702	3974	MX
+bangar	Bangar		4.709	115.072	3970	BN
+san bovio san felice	San Bovio-San Felice		45.463	9.313	3963	IT
+san juan amecac	San Juan Amecac		18.835	-98.659	3956	MX
+sar hpyu su	Sar Hpyu Su		16.853	95.946	3943	MM
+bangao	Bangao		16.821	120.840	3902	PH
+felipe carrillo puerto	Felipe Carrillo Puerto		20.137	-96.952	3877	MX
+osmo	Ösmo		58.983	17.900	3866	SE
+vadul lui voda	Vadul lui Vodă		47.090	29.076	3864	MD
+sas van gent	Sas van Gent		51.227	3.799	3856	NL
+joaquim felicio	Joaquim Felício		-17.758	-44.172	3854	BR
+kruft	Kruft		50.383	7.333	3854	DE
+mborje	Mborje		40.603	20.803	3850	AL
+ear	Eār		25.427	84.337	3821	IN
+mittelbiberach	Mittelbiberach		48.083	9.750	3818	DE
+general felipe angeles los angeles	General Felipe Ángeles (Los Ángeles)		19.898	-98.926	3776	MX
+сява	Syava	Сява	58.015	46.322	3776	RU
+тэли	Teeli	Тэли	51.014	90.201	3732	RU
+san felipe old	San Felipe Old		15.501	120.908	3707	PH
+bad heilbrunn	Bad Heilbrunn		47.747	11.459	3697	DE
+heiligenstadt	Heiligenstadt		49.863	11.172	3690	DE
+βοιτυλο	Oítilon	Βοίτυλο	36.706	22.390	3643	GR
+βοιτυλον	Oítilon	Βοίτυλον	36.706	22.390	3643	GR
+river cess	River Cess		5.457	-9.582	3606	LR
+马坪	Mapingcun	马坪	24.688	118.556	3590	CN
+eisingen	Eisingen		49.760	9.831	3539	DE
+кінецьпіль	Kinetspil	Кінецьпіль	48.004	30.787	3518	UA
+punau	Punaú		-5.352	-35.422	3500	BR
+nuvolento	Nuvolento		45.546	10.388	3491	IT
+bidak	Bīdak		37.472	57.220	3482	IR
+newport	Newport		44.866	-93.000	3480	US
+durania	Durania		7.713	-72.658	3470	CO
+bangan oda	Bangan-Oda		16.109	119.831	3456	PH
+gilberdyke	Gilberdyke		53.753	-0.739	3430	GB
+eisiskes	Eišiškės		54.174	24.999	3416	LT
+gentry	Gentry		36.268	-94.485	3397	US
+massanzago ca baglioni san dono	Massanzago-Ca' Baglioni-San Dono		45.556	12.007	3397	IT
+nuvolera	Nuvolera		45.532	10.369	3365	IT
+hauʻula punaluʻu	Hauʻula-Punaluʻu		21.598	-157.897	3363	US
+durand	Durand		42.912	-83.985	3338	US
+san felipe santiago	San Felipe Santiago		19.389	-100.107	3332	MX
+bangad	Bangad		12.161	123.401	3321	PH
+东岳庙	Yunwu	东岳庙	30.601	109.125	3287	CN
+leszno	Leszno		52.258	20.591	3253	PL
+vestec	Vestec		49.980	14.505	3252	CZ
+حور	Ḩūr	حور	38.202	48.653	3248	IR
+менделеево	Mendeleyevo	Менделеево	58.170	54.996	3245	RU
+laituri	Laituri		41.913	41.909	3225	GE
+airvault	Airvault		46.827	-0.138	3221	FR
+sao felix de minas	São Félix de Minas		-18.591	-41.488	3200	BR
+lopukhiv	Lopukhiv		48.370	23.971	3199	UA
+eldagsen	Eldagsen		52.171	9.659	3175	DE
+somokoro	Somokoro		8.480	-6.000	3172	CI
+heiligkreuzsteinach	Heiligkreuzsteinach		49.483	8.795	3164	DE
+mitterndorf an der fischa	Mitterndorf an der Fischa		47.997	16.474	3155	AT
+new panay	New Panay		6.742	124.560	3151	PH
+ban bang decha	Ban Bang Decha		14.006	101.334	3143	TH
+uhlirske janovice	Uhlířské Janovice		49.880	15.065	3114	CZ
+airville	Airville		39.832	-76.406	3100	US
+duran	Duran		11.262	122.592	3097	PH
+шумскии	Shumskiy	Шумский	54.832	99.133	3095	RU
+holm	Holm		53.620	9.674	3094	DE
+vestbjerg	Vestbjerg		57.132	9.959	3091	DK
+san felipe	San Felipe		14.018	122.930	3090	PH
+san felice del benaco	San Felice del Benaco		45.583	10.554	3081	IT
+hanerau hademarschen	Hanerau-Hademarschen		54.124	9.421	3074	DE
+alto feliz	Alto Feliz		-29.392	-51.312	3072	BR
+szod	Sződ		47.724	19.170	3059	HU
+oprisor	Oprişor		44.283	23.083	3030	RO
+rotondi	Rotondi		41.033	14.595	3009	IT
+баклаши	Baklashi	Баклаши	52.225	104.038	3000	RU
+ivanovice na hane	Ivanovice na Hané		49.305	17.093	2996	CZ
+sztutowo	Sztutowo		54.327	19.179	2988	PL
+san andres duraznal	San Andrés Duraznal		17.132	-92.804	2987	MX
+le boupere	Le Boupère		46.796	-0.926	2985	FR
+feliceni	Feliceni		46.267	25.267	2984	RO
+نی زنگ	Neyrang	نی زنگ	36.622	51.477	2972	IR
+tsentral nyy	Tsentral’nyy		56.297	42.789	2958	RU
+fig tree	Fig Tree		17.126	-62.603	2922	KN
+heiligenberg	Heiligenberg		47.821	9.313	2911	DE
+حسین اباد	Ḩoseynābād	حسین آباد	37.402	57.827	2909	IR
+kenhorst	Kenhorst		40.311	-75.939	2867	US
+dura al qar	Dūrā al Qar‘		31.959	35.227	2858	PS
+kostelec na hane	Kostelec na Hané		49.514	17.058	2857	CZ
+sao felix do piaui	São Félix do Piauí		-5.933	-42.114	2842	BR
+siriki bango	Siriki-Bango		8.355	-3.719	2841	CI
+thi tran pho bang	Thị Trấn Phố Bảng		23.254	105.184	2811	VN
+al jaghbub	Al Jaghbūb		29.743	24.517	2768	LY
+puruagua	Puruagua		20.080	-100.453	2766	MX
+cothen	Cothen		51.997	5.308	2765	NL
+janoshaza	Jánosháza		47.119	17.165	2754	HU
+san felipe los alzati colonia nueva	San Felipe los Alzati (Colonia Nueva)		19.490	-100.374	2747	MX
+janos	Janos		30.889	-108.193	2738	MX
+bangahan	Bangahan		7.796	124.734	2728	PH
+rotonda	Rotonda		6.492	124.886	2712	PH
+janoshida	Jánoshida		47.383	20.067	2709	HU
+janow podlaski	Janów Podlaski		52.194	23.212	2655	PL
+bangonay	Bangonay		9.314	125.554	2643	PH
+robegano	Robegano		45.543	12.119	2640	IT
+kita aoyama	Kita-aoyama		35.673	139.720	2633	JP
+robertville	Robertville		50.454	6.122	2633	BE
+狩別	Karibetsu	狩別	45.248	142.126	2611	JP
+vester hassing	Vester Hassing		57.068	10.126	2608	DK
+banganan	Banganan		16.314	121.054	2594	PH
+wuyang	Wuyang		26.743	110.328	2590	CN
+san felipe	San Felipe		15.826	120.598	2570	PH
+باكوميس	Bāghkomīsh	باكوميس	35.702	51.785	2566	IR
+punang	Punang		9.017	118.049	2533	PH
+cessy	Cessy		46.320	6.075	2513	FR
+gura vadului	Gura Vadului		45.050	26.467	2508	RO
+durant	Durant		33.075	-89.855	2486	US
+feliciano	Feliciano		11.579	122.358	2484	PH
+hondon de las nieves	Hondón de las Nieves		38.308	-0.853	2474	ES
+sol vychegodsk	Sol’vychegodsk		61.330	46.916	2465	RU
+bangui	Bangui		18.538	120.767	2458	PH
+bangbangar	Bangbangar		17.608	120.605	2455	PH
+janovice nad uhlavou	Janovice nad Úhlavou		49.345	13.218	2455	CZ
+saint feliu d avall	Saint-Féliu-d'Avall		42.682	2.738	2444	FR
+mitterfels	Mitterfels		48.976	12.678	2405	DE
+san felipe pueblo	San Felipe Pueblo		35.434	-106.447	2404	US
+puidoux	Puidoux		46.501	6.782	2398	CH
+pals	Pals		41.971	3.148	2366	ES
+newport	Newport		51.984	0.214	2352	GB
+dolne vestenice	Dolné Vestenice		48.703	18.397	2346	SK
+hanesti	Hăneşti		47.917	26.983	2339	RO
+witton gilbert	Witton Gilbert		54.806	-1.637	2339	GB
+vadu izei	Vadu Izei		47.888	23.932	2336	RO
+zurowa	Żurowa		49.826	21.169	2321	PL
+el daxtha	El Daxtha		20.280	-98.979	2313	MX
+san francisco de duran	San Francisco de Durán		21.004	-101.621	2311	MX
+san felipe tejalapam	San Felipe Tejalápam		17.111	-96.854	2308	MX
+bangoredoukou	Bangorédoukou		5.282	-5.134	2307	CI
+oaqui	Oaqui		16.858	120.412	2304	PH
+somoskoujfalu	Somoskőújfalu		48.164	19.823	2296	HU
+cessieu	Cessieu		45.564	5.376	2292	FR
+bangkal	Bangkal		6.067	121.067	2288	PH
+y felinheli	Y Felinheli		53.187	-4.205	2284	GB
+felizzano	Felizzano		44.899	8.436	2276	IT
+حسین اباد	Ḩoseynābād	حسین آباد	37.072	46.150	2258	IR
+namest na hane	Náměšť na Hané		49.602	17.065	2255	CZ
+bu ol kheyr	Bū ol Kheyr		28.531	51.096	2252	IR
+tsenovo	Tsenovo		43.536	25.658	2229	BG
+new palestine	New Palestine		39.722	-85.889	2221	US
+newport	Newport		47.571	-122.181	2218	US
+bangad	Bangad		17.495	121.777	2216	PH
+purullena	Purullena		37.318	-3.191	2215	ES
+somonino	Somonino		54.276	18.199	2206	PL
+new pandanon	New Pandanon		10.557	123.147	2201	PH
+vadu parului	Vadu Părului		44.931	26.209	2187	RO
+mittel grundau	Mittel-Gründau		50.229	9.110	2165	DE
+izvestkovyy	Izvestkovyy		48.980	131.555	2159	RU
+miaga	Miaga		12.238	123.817	2149	PH
+храброво	Khrabrovo	Храброво	54.897	20.580	2143	RU
+newport	Newport		48.180	-117.043	2137	US
+banga	Bañga		11.639	122.334	2136	PH
+alijis	Alijis		10.458	122.835	2132	PH
+erath	Erath		29.958	-92.036	2107	US
+janowice wielkie	Janowice Wielkie		50.876	15.923	2100	PL
+san felipe cihualtepec	San Felipe Cihualtepec		17.478	-95.368	2096	MX
+vestnes	Vestnes		62.625	7.087	2088	NO
+robecco d oglio	Robecco d'Oglio		45.259	10.077	2087	IT
+mitterskirchen	Mitterskirchen		48.350	12.733	2078	DE
+robesonia	Robesonia		40.352	-76.134	2064	US
+diorama	Diorama		-16.234	-51.256	2062	BR
+banga	Banga		10.502	122.829	2058	PH
+tryokhizbenka	Tryokhizbenka		48.757	38.965	2054	UA
+janovice	Janovice		49.621	18.406	2052	CZ
+robertsbridge	Robertsbridge		50.986	0.473	2047	GB
+colonia felipe angeles	Colonia Felipe Ángeles		20.054	-98.419	2045	MX
+robertsfors	Robertsfors		64.193	20.848	2030	SE
+somogyvar	Somogyvár		46.581	17.663	2023	HU
+felipe carrillo puerto	Felipe Carrillo Puerto		24.333	-104.011	2019	MX
+lanquin	Lanquín		15.576	-89.981	2006	GT
+mittersill	Mittersill		47.283	12.483	1997	AT
+выползово	Vypolzovo	Выползово	57.877	33.699	1982	RU
+bangalow	Bangalow		-28.686	153.522	1980	AU
+holmfirth	Holmfirth		53.570	-1.788	1980	GB
+vadum	Vadum		57.118	9.857	1978	DK
+cessenon sur orb	Cessenon-sur-Orb		43.450	3.052	1966	FR
+roberts creek	Roberts Creek		49.424	-123.648	1949	CA
+felipe yofre	Felipe Yofré		-29.103	-58.341	1947	AR
+el rincon de san felipe tercera manzana san felipe	El Rincón de San Felipe (Tercera Manzana San Felipe)		19.506	-100.373	1945	MX
+luong bang	Lương Bằng		21.648	105.029	1937	VN
+hukvaldy	Hukvaldy		49.624	18.222	1924	CZ
+mitterdorf im murztal	Mitterdorf im Mürztal		47.533	15.517	1916	AT
+subteniente lopez	Subteniente López		18.495	-88.391	1915	MX
+فشتکه زادگاه مهندس حسین نوروزی	Fashtakeh	فشتکه - زادگاه مهندس حسین نوروزی	37.428	49.661	1901	IR
+barrio la rotonda	Barrio La Rotonda		-25.083	-65.538	1899	AR
+san felipe otlaltepec	San Felipe Otlaltepec		18.402	-97.908	1899	MX
+san felipe	San Felipe		17.873	-88.773	1898	BZ
+san felipe de los herreros	San Felipe de los Herreros		19.617	-102.181	1898	MX
+bangofla	Bangofla		7.689	-5.932	1893	CI
+lipcan	Lipcan		17.580	120.623	1881	PH
+somonauk	Somonauk		41.634	-88.681	1877	US
+sao felix do tocantins	São Félix do Tocantins		-10.168	-46.659	1875	BR
+gusoeni	Guşoeni		44.733	24.117	1870	RO
+watrous	Watrous		51.667	-105.468	1865	CA
+nor yerznka	Nor Yerznka		40.300	44.389	1861	AM
+bangor	Bangor		42.313	-86.113	1850	US
+durand	Durand		44.626	-91.966	1847	US
+gblaleu	Gblaleu		7.047	-8.180	1845	CI
+durant	Durant		41.600	-90.911	1816	US
+san felipe pueblo nuevo	San Felipe Pueblo Nuevo		19.768	-99.758	1816	MX
+saint robert	Saint-Robert		45.972	-73.000	1813	CA
+saint victor de cessieu	Saint-Victor-de-Cessieu		45.541	5.391	1810	FR
+newport	Newport		52.711	-8.410	1806	IE
+বকলহ	Bakloh	বাকলোহ	32.479	75.919	1805	IN
+robertson	Robertson		-34.587	150.591	1800	AU
+gilbert	Gilbert		47.489	-92.465	1792	US
+san felipe	San Felipe		21.563	-88.233	1789	MX
+punat	Punat		45.015	14.629	1784	HR
+saint felix	Saint-Félix		45.803	5.977	1782	FR
+newport	Newport		44.835	-69.274	1776	US
+durazzano	Durazzano		41.063	14.449	1772	IT
+senice na hane	Senice na Hané		49.624	17.086	1760	CZ
+mittelhausbergen	Mittelhausbergen		48.614	7.690	1753	FR
+gentil	Gentil		-28.430	-52.036	1744	BR
+حسین اباد	Ḩoseynābād	حسین آباد	33.778	51.499	1743	IR
+donori	Donorì		39.432	9.127	1736	IT
+capitan felipe castellanos diaz san pedro	Capitán Felipe Castellanos Díaz (San Pedro)		17.773	-91.147	1735	MX
+cessalto	Cessalto		45.714	12.613	1734	IT
+maffle	Maffle		50.618	3.803	1733	BE
+kaftarak	Kaftarak		29.575	52.693	1732	IR
+san demetrio ne vestini	San Demetrio Ne' Vestini		42.290	13.555	1728	IT
+heiligenstedten	Heiligenstedten		53.933	9.475	1724	DE
+tryon	Tryon		35.340	-81.322	1721	US
+san felix	San Félix		-32.346	-58.101	1718	UY
+vestem	Veștem		45.718	24.240	1715	RO
+janowice	Janowice		49.885	19.094	1708	PL
+kralice na hane	Kralice na Hané		49.463	17.180	1707	CZ
+rotonda	Rotonda		39.952	16.039	1699	IT
+long itchington	Long Itchington		52.284	-1.392	1683	GB
+maffliers	Maffliers		49.078	2.308	1668	FR
+εργατες	Ergátes	Εργάτες	35.054	33.243	1656	CY
+roberts	Roberts		44.984	-92.556	1638	US
+holma	Holma		47.929	29.849	1635	UA
+gentilly	Gentilly		46.400	-72.274	1634	CA
+gilberto camacho	Gilberto Camacho		20.374	-97.885	1633	MX
+fahandougou	Fahandougou		9.613	-6.411	1632	CI
+tryon	Tryon		35.208	-82.238	1632	US
+scawby	Scawby		53.538	-0.541	1631	GB
+mittelstetten	Mittelstetten		48.250	11.100	1630	DE
+san felix hidalgo	San Félix Hidalgo		18.899	-98.399	1628	MX
+bangalidougou	Bangalidougou		5.627	-6.042	1617	CI
+palsboda	Pålsboda		59.066	15.337	1610	SE
+صوفيان	Şūfīān	صوفيان	37.472	55.502	1608	IR
+mittelberg	Mittelberg		47.351	10.172	1605	AT
+vestenbergsgreuth	Vestenbergsgreuth		49.688	10.652	1595	DE
+ejido durango	Ejido Durango		32.248	-115.252	1593	MX
+bangs	Bangs		31.717	-99.133	1581	US
+new paris	New Paris		39.857	-84.793	1580	US
+newport	Newport		53.763	-0.700	1580	GB
+mitteleschenbach	Mitteleschenbach		49.212	10.798	1573	DE
+μητροπολη	Mitrópoli	Μητρόπολη	39.339	21.838	1572	GR
+μητροπολις	Mitrópoli	Μητρόπολις	39.339	21.838	1572	GR
+bangokro	Bangokro		6.755	-4.555	1571	CI
+east bangor	East Bangor		40.880	-75.184	1566	US
+newport	Newport		40.478	-77.131	1566	US
+san felipe hidalgo	San Felipe Hidalgo		19.468	-98.559	1549	MX
+vadu soresti	Vadu Sorești		45.315	26.877	1547	RO
+heiligenkreuz am waasen	Heiligenkreuz am Waasen		46.956	15.588	1537	AT
+janov nad nisou	Janov nad Nisou		50.772	15.169	1531	CZ
+vadu motilor	Vadu Moţilor		46.400	22.967	1523	RO
+el durazno	El Durazno		19.653	-101.171	1518	MX
+doghs	Doghs		40.222	44.272	1515	AM
+donovan estates	Donovan Estates		32.709	-114.678	1508	US
+new plymouth	New Plymouth		43.970	-116.819	1503	US
+vila punau	Vila Punaú		-5.363	-35.415	1500	BR
+saint felix lauragais	Saint-Félix-Lauragais		43.449	1.888	1495	FR
+new paris	New Paris		41.500	-85.828	1494	US
+bangor	Bangor		43.893	-90.990	1492	US
+cuyuxtlahuac	Cuyuxtlahuac		17.481	-98.344	1480	MX
+ανω μητρουσι	Mitroúsi	Άνω Μητρούσι	41.070	23.461	1479	GR
+μητρουσι	Mitroúsi	Μητρούσι	41.070	23.461	1479	GR
+μητρουσιον	Mitroúsi	Μητρούσιον	41.070	23.461	1479	GR
+felina	Felina		44.455	10.461	1478	IT
+yae hpyu twin	Yae Hpyu Twin		16.621	96.090	1478	MM
+nievroz	Niévroz		45.826	5.061	1476	FR
+kudara somon	Kudara-Somon		50.160	107.396	1475	RU
+heiligeneich	Heiligeneich		48.300	15.894	1474	AT
+rotondella	Rotondella		40.171	16.525	1467	IT
+bangdong	Bangdong		26.976	109.186	1460	CN
+troense	Troense		55.033	10.644	1442	DK
+alijilan	Alijilán		-28.179	-65.495	1435	AR
+bangert	Bangert		52.736	5.180	1435	NL
+heiligenroth	Heiligenroth		50.450	7.867	1435	DE
+nor yedesia	Nor Yedesia		40.222	44.133	1432	AM
+vestric et candiac	Vestric-et-Candiac		43.741	4.259	1429	FR
+robersonville	Robersonville		35.825	-77.249	1424	US
+zurow	Zurow		53.864	11.614	1421	DE
+durand	Durand		42.436	-89.332	1409	US
+daux	Daux		43.695	1.269	1403	FR
+felipe angeles	Felipe Ángeles		25.868	-109.041	1403	MX
+somozas	Somozas		43.533	-7.933	1382	ES
+new pekin	New Pekin		38.505	-86.017	1378	US
+pezmatlan	Pezmatlán		19.847	-97.485	1375	MX
+janosik	Janošik		45.171	21.007	1372	RS
+kaftar	Kāftar		30.535	52.733	1368	IR
+heiligerlee	Heiligerlee		53.157	7.010	1365	NL
+tsentralne	Tsentralne		51.476	30.685	1362	UA
+heilangkou	Heilangkou		39.613	117.402	1357	CN
+felipe neri cuatepec	Felipe Neri (Cuatepec)		19.039	-98.944	1338	MX
+eckwersheim	Eckwersheim		48.682	7.697	1337	FR
+mittertreffling	Mittertreffling		48.339	14.365	1336	AT
+vadue	Vadue		39.281	16.229	1336	IT
+celechovice na hane	Čelechovice na Hané		49.516	17.094	1329	CZ
+holmesville	Holmesville		-32.917	151.583	1326	AU
+mitterberghutten	Mitterberghütten		47.400	13.217	1325	AT
+dugny sur meuse	Dugny-sur-Meuse		49.110	5.386	1319	FR
+vester skerninge	Vester-Skerninge		55.073	10.455	1315	DK
+point roberts	Point Roberts		48.985	-123.078	1314	US
+santa maria la real de nieva	Santa María la Real de Nieva		41.070	-4.407	1310	ES
+port gentil	Port-Gentil		5.756	-7.395	1301	CI
+ban bang boribun	Ban Bang Boribun		14.031	101.428	1296	TH
+las nieves	Las Nieves		18.184	-98.046	1290	MX
+robeasca	Robeasca		45.160	27.141	1290	RO
+كانيسور	Kānī Sūr	كانيسور	36.058	45.748	1284	IR
+janowice	Janowice		49.892	20.861	1279	PL
+rotova	Rótova		38.932	-0.258	1277	ES
+poiana vadului	Poiana Vadului		46.400	22.883	1276	RO
+vadu rosca	Vadu Roșca		45.639	27.457	1276	RO
+cokesina	Čokešina		44.653	19.390	1262	RS
+vestmanna	Vestmanna		62.154	-7.173	1260	FO
+עין אילה	‘En Ayyala	עֵין אַיָּלָה	32.629	34.945	1260	IL
+vestiaria	Vestiaria		39.553	-8.998	1258	PT
+colonia felipe angeles	Colonia Felipe Ángeles		28.386	-105.513	1254	MX
+saint felicien	Saint-Félicien		45.086	4.627	1253	FR
+gil bispo	Gil Bispo		15.109	-23.660	1252	CV
+san felice	San Felice		45.143	10.074	1229	IT
+felixton	Felixton		-28.830	31.891	1225	ZA
+san felipe de hijar	San Felipe de Híjar		20.901	-104.722	1221	MX
+feliapla	Féliapla		7.969	-5.766	1213	CI
+angresse	Angresse		43.659	-1.372	1207	FR
+tazumbos	Tazumbos		19.294	-102.645	1201	MX
+lipce reymontowskie	Lipce Reymontowskie		51.899	19.942	1200	PL
+lipci	Lipci		42.497	18.658	1200	ME
+нудоль	Nudol’	Нудоль	56.100	36.517	1200	RU
+duras	Duras		44.676	0.182	1195	FR
+san jose de duran los troncoso	San José de Durán (Los Troncoso)		21.063	-101.674	1188	MX
+saint philbert du peuple	Saint-Philbert-du-Peuple		47.393	-0.044	1186	FR
+new preston	New Preston		41.675	-73.352	1182	US
+попово лежачи	Popovo-Lezhachi	Попово-Лежачи	51.301	34.339	1177	RU
+profesor roberto barrios	Profesor Roberto Barrios		17.326	-91.926	1173	MX
+el durazno	El Durazno		17.528	-99.291	1170	MX
+felines	Félines		45.317	4.728	1167	FR
+حسین اباد	Ḩoseynābād	حسین آباد	27.174	60.460	1166	IR
+punalu u	Punalu‘u		21.570	-157.876	1164	US
+west coker	West Coker		50.919	-2.687	1161	GB
+bangbangcag	Bangbangcag		17.571	120.738	1158	PH
+felipe carrillo puerto	Felipe Carrillo Puerto		21.132	-104.861	1154	MX
+bidache	Bidache		43.483	-1.141	1152	FR
+boe hpyu chaung	Boe Hpyu Chaung		16.627	96.173	1152	MM
+mitterhofen	Mitterhofen		47.383	12.800	1152	AT
+дуба ивано франковская область	Duba	Дуба (Ивано-Франковская Область)	48.847	24.156	1150	UA
+new pitsligo	New Pitsligo		57.590	-2.195	1150	GB
+robecq	Robecq		50.596	2.563	1147	FR
+mittelhof	Mittelhof		50.775	7.805	1130	DE
+kupferberg	Kupferberg		50.140	11.578	1129	DE
+сабовка	Sabivka	Сабовка	48.579	39.145	1129	UA
+vadurele	Vădurele		46.730	26.572	1127	RO
+vestbygd	Vestbygd		58.100	6.587	1123	NO
+san felipe tilpam	San Felipe Tílpam		18.189	-96.586	1118	MX
+san felix rijo	San Félix Rijo		18.620	-98.550	1118	MX
+san felipe sultepec	San Felipe Sultepec		19.591	-98.615	1117	MX
+bogza	Bogza		45.508	27.198	1116	RO
+gilbert	Gilbert		42.107	-93.650	1116	US
+joux la ville	Joux-la-Ville		47.622	3.862	1112	FR
+dunum	Dunum		53.597	7.647	1111	DE
+robe	Robe		-37.164	139.760	1096	AU
+holmwood	Holmwood		51.180	-0.322	1094	GB
+gilbert creek	Gilbert Creek		37.576	-81.895	1090	US
+orival	Orival		49.724	1.205	1088	FR
+san felipe tizapa	San Felipe Tizapa		15.277	-92.613	1087	MX
+llamas de la ribera	Llamas de la Ribera		42.635	-5.825	1084	ES
+felipe carrillo puerto	Felipe Carrillo Puerto		19.399	-97.855	1081	MX
+mittelhausen	Mittelhausen		51.041	11.006	1080	DE
+mittelschefflenz	Mittelschefflenz		49.402	9.280	1070	DE
+heiligenblut	Heiligenblut		47.040	12.843	1069	AT
+new philadelphia	New Philadelphia		40.720	-76.116	1064	US
+dezidougou	Dézidougou		7.731	-4.269	1062	CI
+vadurele	Vădurele		46.933	26.251	1061	RO
+mittelneufnach	Mittelneufnach		48.176	10.598	1058	DE
+newport	Newport		39.714	-75.609	1058	US
+saint martin osmonville	Saint-Martin-Osmonville		49.639	1.300	1058	FR
+san felix	San Félix		8.293	-81.869	1051	PA
+general luis felipe dominguez suarez	General Luis Felipe Domínguez Suárez		17.656	-91.537	1049	MX
+el durazno	El Durazno		25.469	-106.929	1044	MX
+mitterndorf im steirischen salzkammergut	Mitterndorf im Steirischen Salzkammergut		47.556	13.932	1043	AT
+colonia felipe angeles	Colonia Felipe Ángeles		22.546	-102.793	1039	MX
+haneffe	Haneffe		50.638	5.320	1036	BE
+desbiens	Desbiens		48.418	-71.948	1034	CA
+lanquetot	Lanquetot		49.585	0.526	1034	FR
+san felipe quiriceo	San Felipe Quiriceo		20.443	-101.289	1033	MX
+felipe carrillo puerto	Felipe Carrillo Puerto		19.897	-101.038	1029	MX
+somondoco	Somondoco		4.985	-73.432	1029	CO
+bangandho	Bangandhó		20.484	-99.149	1027	MX
+la mintzita piedra dura	La Mintzita (Piedra Dura)		19.652	-101.278	1026	MX
+robert lee	Robert Lee		31.892	-100.485	1020	US
+saint paul cap de joux	Saint-Paul-Cap-de-Joux		43.647	1.975	1015	FR
+tsentralne	Tsentralne		46.907	32.470	1012	UA
+mishmar hanegev	Mishmar HaNegev		31.364	34.719	1005	IL
+dyobala	Dyobala		7.812	-6.414	1004	CI
+newport	Newport		39.391	-81.227	1003	US
+cuyutlan	Cuyutlán		18.919	-104.070	1002	MX
+janowiec	Janowiec		51.324	21.889	1000	PL
+llama	Llama		-6.515	-79.120	968	PE
+mlini	Mlini		42.623	18.207	933	HR
+vadu sapat	Vadu Săpat		45.040	26.387	932	RO
+newport	Newport		52.017	-4.833	851	GB
+heiligenkreuz im lafnitztal	Heiligenkreuz im Lafnitztal		46.989	16.261	849	AT
+felitto	Felitto		40.374	15.243	795	IT
+oprisavci	Oprisavci		45.146	18.216	715	HR
+vestenanova	Vestenanova		45.574	11.229	695	IT
+cessaniti	Cessaniti		38.664	16.030	687	IT
+ixpantepec nieves	Ixpantepec Nieves		17.506	-98.043	687	MX
+miagliano	Miagliano		45.613	8.045	628	IT
+san felice del molise	San Felice del Molise		41.890	14.701	579	IT
+san felices de los gallegos	San Felices de los Gallegos		40.850	-6.708	579	ES
+heiligenkreuz	Heiligenkreuz		48.056	16.125	567	AT
+somontin	Somontín		37.392	-2.388	552	ES
+felidhoo	Felidhoo		3.472	73.547	541	MV
+vestigne	Vestignè		45.387	7.953	531	IT
+santa colomba de somoza	Santa Colomba de Somoza		42.445	-6.245	510	ES
+newport	Newport		39.884	-87.409	489	US
+viarigi	Viarigi		44.981	8.357	476	IT
+san felipe de jesus	San Felipe de Jesús		29.863	-110.239	392	MX
+san felipe	San Felipe		-5.770	-79.314	382	PE
+lola	Lolá		8.093	-81.467	364	PA
+rocca san felice	Rocca San Felice		40.950	15.167	358	IT
+nieva	Nieva		41.082	-4.425	349	ES
+san roberto	San Roberto		38.211	15.736	316	IT
+monte roberto	Monte Roberto		43.481	13.138	256	IT
+robecco pavese	Robecco Pavese		45.048	9.150	256	IT
+mliniste	Mlinište		42.992	17.616	254	HR
+duraznopampa	Duraznopampa		-6.593	-77.808	249	PE
+san felice	San Felice		46.494	11.130	244	IT
+mitterlabill	Mitterlabill		46.889	15.636	233	AT
+vestreno	Vestreno		46.083	9.325	228	IT
+mitterdorf an der raab	Mitterdorf an der Raab		47.167	15.600	222	AT
+heiligenbrunn	Heiligenbrunn		47.027	16.417	221	AT
+mitterkirchen im machland	Mitterkirchen im Machland		48.188	14.696	179	AT
+llama	Llama		-8.915	-77.301	175	PE
+tryon	Tryon		41.553	-100.958	157	US
+nieva de cameros	Nieva de Cameros		42.218	-2.667	156	ES
+cessole	Cessole		44.649	8.244	138	IT
+cessapalombo	Cessapalombo		43.108	13.258	126	IT
+robella	Robella		45.102	8.102	105	IT
+purujosa	Purujosa		41.683	-1.765	60	ES
+somolinos	Somolinos		41.246	-3.060	36	ES
+angrogna	Angrogna		44.844	7.224	28	IT
+olmo gentile	Olmo Gentile		44.586	8.247	14	IT

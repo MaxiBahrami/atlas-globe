@@ -1,0 +1,304 @@
+ATWN-NEAR	1	03030
+La Punta	-33.184	-66.313	15000	AR
+Funes	-32.916	-60.810	14750	AR
+Oncativo	-31.913	-63.682	14551	AR
+Fray Luis A. Beltrán	-32.791	-60.728	14390	AR
+San Cristóbal	-30.310	-61.235	14286	AR
+Recreo	-29.282	-65.061	14204	AR
+Santa Lucía	-28.990	-59.101	14056	AR
+San José del Rincón	-31.604	-60.568	13996	AR
+Rosario del Tala	-32.301	-59.139	13807	AR
+Federación	-30.991	-57.918	13789	AR
+Arauco	-28.581	-66.793	13720	AR
+Montecristo	-31.341	-63.945	13458	AR
+Chamical	-30.359	-66.314	13383	AR
+Ceres	-29.881	-61.945	13063	AR
+Paso de los Toros	-32.817	-56.517	12985	UY
+Oliva	-32.038	-63.571	12890	AR
+Recreo	-31.491	-60.733	12798	AR
+Las Rosas	-32.475	-61.577	12793	AR
+San José	-28.388	-65.701	12700	AR
+Roldán	-32.898	-60.907	12468	AR
+Laguna Paiva	-31.307	-60.661	12250	AR
+Bella Unión	-30.260	-57.599	12200	UY
+Las Toscas	-28.354	-59.259	11811	AR
+San Salvador	-31.625	-58.505	11626	AR
+Río Primero	-31.334	-63.619	11574	AR
+La Carlota	-33.420	-63.297	11490	AR
+Las Parejas	-32.685	-61.516	11317	AR
+Brinkmann	-30.867	-62.043	11241	AR
+Armstrong	-32.785	-61.603	11181	AR
+Merlo	-32.343	-65.014	11159	AR
+San José de Feliciano	-30.385	-58.750	11137	AR
+El Trébol	-32.199	-61.702	10871	AR
+Basavilbaso	-32.372	-58.879	10597	AR
+Almafuerte	-32.192	-64.256	10534	AR
+Hernando	-32.428	-63.733	10486	AR
+San Carlos Centro	-31.729	-61.092	10465	AR
+General Cabrera	-32.810	-63.872	10351	AR
+Calchaquí	-29.888	-60.284	10221	AR
+Leones	-32.658	-62.298	9971	AR
+Corral de Bustos	-33.284	-62.186	9882	AR
+Totoras	-32.585	-61.168	9587	AR
+Santa Rosa de Calamuchita	-32.064	-64.540	9504	AR
+Malagueño	-31.467	-64.359	9364	AR
+Villa Elisa	-32.163	-58.401	9334	AR
+Capilla del Monte	-30.861	-64.525	9085	AR
+Viale	-31.868	-60.008	8939	AR
+San Guillermo	-30.359	-61.917	8691	AR
+Malvinas Argentinas	-31.382	-64.055	8628	AR
+General Ramírez	-32.177	-60.202	8614	AR
+La Cruz	-29.176	-56.643	8591	AR
+Canals	-33.562	-62.885	8343	AR
+Santa Rosa	-28.266	-58.121	8330	AR
+Coronel Moldes	-33.622	-64.597	8104	AR
+Urdinarrain	-32.691	-58.888	7992	AR
+Bovril	-31.344	-59.447	7977	AR
+Alvear	-29.097	-56.550	7917	AR
+Laguna Larga	-31.776	-63.800	7854	AR
+Freyre	-31.165	-62.096	7630	AR
+Justiniano Posse	-32.883	-62.680	7406	AR
+Villa de Soto	-30.855	-64.985	7303	AR
+Sampacho	-33.385	-64.723	7238	AR
+La Cumbre	-30.982	-64.491	7235	AR
+Suardi	-30.534	-61.960	7172	AR
+Villa del Totoral	-30.817	-63.717	7110	AR
+María Grande	-31.665	-59.900	7101	AR
+Luque	-31.648	-63.345	7034	AR
+Malabrigo	-29.348	-59.969	7026	AR
+Arias	-33.640	-62.403	6928	AR
+Monte Maíz	-33.204	-62.601	6920	AR
+Cruz Alta	-33.008	-61.808	6862	AR
+Mina Clavero	-31.729	-65.005	6855	AR
+Santa Rosa de Río Primero	-31.154	-63.399	6788	AR
+San Benito	-31.783	-60.439	6771	AR
+Balnearia	-31.013	-62.665	6747	AR
+Monte Vera	-31.518	-60.678	6737	AR
+La Toma	-33.054	-65.623	6663	AR
+Berrotarán	-32.450	-64.388	6446	AR
+Adelia María	-33.632	-64.021	6434	AR
+Salsipuedes	-31.138	-64.293	6411	AR
+Capayán	-28.774	-66.047	6358	AR
+Franck	-31.587	-60.939	6292	AR
+Larroque	-33.035	-59.000	6200	AR
+Sarandí Grande	-33.733	-56.333	6130	UY
+Mocoretá	-30.618	-57.967	6088	AR
+Villa de María	-29.907	-63.723	6035	AR
+Villa Minetti	-28.622	-61.627	6022	AR
+Villa General Belgrano	-31.978	-64.556	5888	AR
+Villa Ojo de Agua	-29.503	-63.695	5832	AR
+Maciá	-32.173	-59.401	5806	AR
+San José de la Dormida	-30.356	-63.950	5727	AR
+Santa Rosa de Calchines	-31.421	-60.333	5693	AR
+Perugorría	-29.341	-58.608	5685	AR
+Villa San Agustín	-30.635	-67.468	5682	AR
+Despeñaderos	-31.814	-64.295	5645	AR
+Chañar Ladeado	-33.325	-62.037	5639	AR
+Huerta Grande	-31.075	-64.491	5630	AR
+Chumbicha	-28.853	-66.238	5600	AR
+Devoto	-31.402	-62.306	5597	AR
+Sastre	-31.767	-61.829	5521	AR
+Monte Buey	-32.916	-62.456	5497	AR
+Laborde	-33.155	-62.857	5492	AR
+Valle Hermoso	-31.112	-64.481	5486	AR
+Tilisarao	-32.731	-65.291	5478	AR
+Pozo del Molle	-32.021	-62.919	5429	AR
+Umberto I	-30.868	-61.348	5379	AR
+Villa Hernandarias	-31.231	-59.985	5375	AR
+Las Higueras	-33.094	-64.288	5282	AR
+Tancacha	-32.238	-63.980	5184	AR
+Guichón	-32.358	-57.198	5051	UY
+Villa Berna	-31.914	-64.732	5000	AR
+Camilo Aldao	-33.127	-62.095	4895	AR
+Sumampa	-29.382	-63.477	4812	AR
+Concepción	-28.393	-57.887	4800	AR
+Ucacha	-33.032	-63.507	4747	AR
+Alejandro Roca	-33.353	-63.717	4724	AR
+Villa Cura Brochero	-31.706	-65.019	4707	AR
+Villa Giardino	-31.050	-64.497	4679	AR
+Porteña	-31.014	-62.062	4624	AR
+Las Perdices	-32.699	-63.705	4615	AR
+James Craik	-32.161	-63.468	4560	AR
+Quilino	-30.214	-64.499	4534	AR
+Concarán	-32.561	-65.245	4530	AR
+Noetinger	-32.366	-62.307	4508	AR
+Santa Rosa del Conlara	-32.343	-65.205	4489	AR
+Lucas González	-32.384	-59.531	4466	AR
+Hasenkamp	-31.512	-59.835	4413	AR
+Castro Barros	-30.580	-65.726	4322	AR
+Arroyo Leyes	-31.572	-60.531	4257	AR
+Isla Verde	-33.239	-62.403	4245	AR
+Barra do Quaraí	-30.207	-57.555	4241	BR
+General Galarza	-32.720	-59.396	4150	AR
+Villa Paranacito	-33.714	-58.658	3988	AR
+Pueblo Libertador	-30.220	-59.390	3973	AR
+Etruria	-32.939	-63.247	3788	AR
+Inriville	-32.944	-62.230	3778	AR
+Seguí	-31.956	-60.128	3646	AR
+Villa General Mitre	-29.142	-62.655	3605	AR
+Gobernador Juan E. Martínez	-28.912	-58.936	3529	AR
+La Francia	-31.406	-62.633	3503	AR
+Villa del Rosario	-30.796	-57.912	3488	AR
+Los Charrúas	-31.170	-58.186	3414	AR
+San Marcos Sierra	-30.783	-64.641	3355	AR
+Alejo Ledesma	-33.605	-62.624	3310	AR
+Alicia	-31.939	-62.464	3307	AR
+San Francisco del Monte de Oro	-32.600	-66.127	3295	AR
+Morrison	-32.595	-62.835	3245	AR
+Icaño	-28.919	-65.330	3223	AR
+Los Juríes	-28.463	-62.110	3212	AR
+Cuesta Blanca	-31.487	-64.572	3200	AR
+Pomán	-28.395	-66.218	3200	AR
+Naschel	-32.917	-65.375	3157	AR
+Ancasti	-28.813	-65.501	3082	AR
+Tacuarendí	-28.413	-59.260	3067	AR
+Toledo	-31.554	-64.007	3046	AR
+La Para	-30.892	-62.999	3021	AR
+Hersilia	-30.004	-61.839	3000	AR
+General Campos	-31.523	-58.406	2982	AR
+Saujil	-28.175	-66.216	2946	AR
+Villa Trinidad	-30.215	-61.876	2945	AR
+Sauce de Luna	-31.240	-59.218	2901	AR
+San Basilio	-33.498	-64.315	2882	AR
+Tomás Gomensoro	-30.429	-57.436	2872	UY
+San Agustín	-31.977	-64.374	2870	AR
+Quebracho	-31.935	-57.901	2853	UY
+Villa Constitución	-31.069	-57.849	2846	UY
+Huillapima	-28.726	-65.979	2829	AR
+Villa del Dique	-32.176	-64.457	2829	AR
+Elena	-32.572	-64.395	2815	AR
+Los Surgentes	-32.985	-62.022	2804	AR
+Colonia Nueva Coneta	-28.579	-65.836	2797	AR
+Sacanta	-31.663	-63.048	2791	AR
+Villa Mugueta	-33.311	-61.055	2789	AR
+La Puerta	-30.893	-63.255	2770	AR
+Arroyo Cabral	-32.491	-63.400	2727	AR
+Los Cóndores	-32.320	-64.279	2720	AR
+Villa Atamisqui	-28.496	-63.817	2683	AR
+Nueve de Julio	-28.841	-58.830	2671	AR
+General Roca	-32.731	-61.916	2597	AR
+Pascanas	-33.125	-63.040	2567	AR
+Oro Verde	-31.825	-60.516	2548	AR
+Villa de las Rosas	-31.947	-65.052	2535	AR
+Baltasar Brum	-30.719	-57.326	2531	UY
+Guatimozín	-33.464	-62.438	2524	AR
+Nuevo Berlín	-32.980	-58.059	2450	UY
+Nono	-31.797	-65.003	2408	AR
+Colonia Dora	-28.600	-62.952	2406	AR
+La Granja	-31.009	-64.268	2406	AR
+Tío Pujio	-32.288	-63.355	2383	AR
+La Playosa	-32.099	-63.032	2376	AR
+Santiago Temple	-31.386	-63.420	2358	AR
+Chavarría	-28.955	-58.572	2337	AR
+Ubajay	-31.795	-58.315	2334	AR
+Ordoñez	-32.841	-62.866	2328	AR
+Saturnino María Laspiur	-31.703	-62.483	2316	AR
+Serrezuela	-30.640	-65.387	2291	AR
+Candelaria	-32.061	-65.825	2269	AR
+Gobernador Mansilla	-32.545	-59.357	2264	AR
+Arrufo	-30.233	-61.728	2190	AR
+Santa Eufemia	-33.176	-63.283	2179	AR
+Achiras	-33.177	-64.994	2173	AR
+Villa Bustos	-29.286	-67.021	2165	AR
+General Baldissera	-33.122	-62.304	2133	AR
+Yapeyú	-29.469	-56.818	2124	AR
+Palmitas	-33.507	-57.801	2123	UY
+José Enrique Rodó	-33.696	-57.532	2120	UY
+Las Acequias	-33.281	-63.976	2116	AR
+Yatayti Calle	-29.028	-58.912	2114	AR
+Caseros	-32.465	-58.477	2109	AR
+La Merced	-28.154	-65.659	2088	AR
+Villa Ascasubi	-32.163	-63.892	2081	AR
+San Francisco del Chañar	-29.788	-63.944	2067	AR
+Santa Ana	-30.901	-57.932	2059	AR
+Pedro R. Fernández	-28.751	-58.655	2058	AR
+Sebastián Elcano	-30.160	-63.592	2042	AR
+Belén	-30.787	-57.776	2033	UY
+Altos de Chipión	-30.957	-62.338	2032	AR
+Los Telares	-28.985	-63.450	2032	AR
+Mariano I. Loza	-29.377	-58.192	2015	AR
+Miramar	-30.915	-62.675	1979	AR
+Felipe Yofré	-29.103	-58.341	1947	AR
+Villa Domínguez	-31.986	-58.962	1925	AR
+Villa Rumipal	-32.189	-64.479	1922	AR
+Obispo Trejo	-30.781	-63.410	1911	AR
+Luján	-32.367	-65.936	1896	AR
+Ticino	-32.693	-63.436	1895	AR
+Corralito	-32.024	-64.192	1873	AR
+La Criolla	-31.269	-58.109	1852	AR
+Hernández	-32.337	-60.031	1801	AR
+San Javier	-32.665	-58.133	1781	UY
+Cruz de los Milagros	-28.836	-59.006	1768	AR
+Marull	-30.994	-62.825	1765	AR
+Miraflores	-28.599	-65.904	1763	AR
+San Félix	-32.346	-58.101	1718	UY
+Piedras Blancas	-31.186	-59.952	1714	AR
+Colonia Elía	-32.671	-58.325	1620	AR
+Viamonte	-33.746	-63.097	1598	AR
+Ángel Gallardo	-31.561	-60.677	1597	AR
+Herrera	-32.434	-58.632	1587	AR
+Villa Concepción del Tío	-31.322	-62.814	1585	AR
+Aranguren	-32.243	-60.161	1581	AR
+Carnerillo	-32.915	-64.024	1575	AR
+Idiazabal	-32.813	-63.032	1567	AR
+Villa Urquiza	-31.648	-60.375	1566	AR
+Gregoria Pérez de Denis	-28.227	-61.527	1560	AR
+Agua de Oro	-31.062	-64.301	1553	AR
+Wenceslao Escalante	-33.172	-62.769	1549	AR
+Las Junturas	-31.832	-63.451	1541	AR
+Puerto Yeruá	-31.533	-58.015	1541	AR
+Villa Mantero	-32.398	-58.746	1526	AR
+Carrilobo	-31.874	-63.117	1522	AR
+Los Laureles	-29.368	-59.736	1519	AR
+El Tío	-31.385	-62.828	1510	AR
+Juan Pujol	-30.419	-57.856	1487	AR
+Villa San Justo	-32.446	-58.435	1473	AR
+Villa Reducción	-33.201	-63.862	1467	AR
+Conscripto Bernardi	-31.047	-59.084	1464	AR
+Colonia Libertad	-30.043	-57.822	1438	AR
+Alijilán	-28.179	-65.495	1435	AR
+Ceibas	-33.499	-58.800	1405	AR
+El Arañado	-31.743	-62.890	1395	AR
+Dalmacio Vélez	-32.609	-63.583	1344	AR
+Coronel Baigorria	-32.849	-64.360	1334	AR
+Tabossi	-31.802	-59.936	1333	AR
+San Gustavo	-30.690	-59.399	1307	AR
+Pronunciamiento	-32.345	-58.443	1301	AR
+Costasacate	-31.648	-63.760	1288	AR
+Quirós	-28.786	-65.111	1275	AR
+Santa Anita	-32.174	-58.785	1254	AR
+Siján	-28.261	-66.224	1241	AR
+San Antonio de Litín	-32.214	-62.631	1240	AR
+San Carlos Minas	-31.176	-65.102	1215	AR
+Los Conquistadores	-30.590	-58.469	1214	AR
+Salsacate	-31.318	-65.090	1205	AR
+Villa Las Pirquitas	-28.280	-65.732	1179	AR
+Piquillín	-31.301	-63.758	1170	AR
+Villa Tulumba	-30.395	-64.122	1161	AR
+Porvenir	-32.393	-57.970	1159	UY
+Cavanagh	-33.478	-62.339	1150	AR
+Pueblo Sequeira	-30.989	-56.870	1149	UY
+La Tordilla	-31.237	-63.061	1138	AR
+Pueblo Centenario	-32.867	-56.467	1136	UY
+Aldea San Antonio	-32.623	-58.705	1127	AR
+Villa Soriano	-33.398	-58.322	1124	UY
+Mutquin	-28.315	-66.148	1116	AR
+Colonia San Bartolomé	-31.528	-62.724	1104	AR
+Bella Italia	-31.282	-61.411	1100	AR
+Piedras Coloradas	-32.372	-57.609	1094	UY
+Santa Bernardina	-33.354	-56.525	1094	UY
+El Rodeo	-28.213	-65.876	1083	AR
+Pasco	-32.747	-63.342	1072	AR
+Bonpland	-29.817	-57.430	1063	AR
+Estación Porvenir	-32.371	-57.854	1055	UY
+Cañada de Luque	-30.735	-63.724	1054	AR
+Cintra	-32.306	-62.652	1054	AR
+Los Cocos	-30.925	-64.503	1035	AR
+Cuareim	-30.225	-57.568	1025	UY
+Alto Alegre	-32.345	-62.883	1021	AR
+Huanchillas	-33.667	-63.636	1020	AR
+Candioti	-31.401	-60.748	1018	AR
+Las Varas	-31.803	-62.617	1017	AR
+Chazón	-33.079	-63.276	1010	AR
+Charras	-33.024	-64.046	1001	AR
+Villa General Roca	-32.666	-66.451	196	AR

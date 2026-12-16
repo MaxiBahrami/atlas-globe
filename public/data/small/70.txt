@@ -1,0 +1,703 @@
+ATWN-SMALL	1	112
+armenia	Armenia		13.744	-89.499	14997	SV
+sarangarh	Sārangarh		21.586	83.079	14954	IN
+pamukova	Pamukova		40.508	30.167	14885	TR
+limanowa	Limanowa		49.706	20.422	14738	PL
+varnsdorf	Varnsdorf		50.912	14.618	14645	CZ
+kota	Kota		24.446	83.131	14632	IN
+rajopatti urf kota bazar	Rajopatti urf Kota Bazar		26.584	85.505	14631	IN
+hammonton	Hammonton		39.637	-74.802	14618	US
+nyakahanga	Nyakahanga		-1.603	31.141	14611	TZ
+kerman	Kerman		36.724	-120.060	14475	US
+sarasota springs	Sarasota Springs		27.309	-82.480	14395	US
+shuanglu	Shuanglu		29.864	107.775	14275	CN
+ban su ngai pa di	Ban Su-ngai Pa Di		6.072	101.872	14274	TH
+saraikela	Saraikela		22.700	85.931	14252	IN
+гаджиево	Gadzhiyevo	Гаджиево	69.255	33.336	14225	RU
+гаджыева	Gadzhiyevo	Гаджыева	69.255	33.336	14225	RU
+гаджієво	Gadzhiyevo	Гаджієво	69.255	33.336	14225	RU
+narvik	Narvik		68.438	17.427	14141	NO
+binningen	Binningen		47.540	7.569	14130	CH
+صقيلبية	As Suqaylibīyah	صقيلبية	35.367	36.394	13920	SY
+saraland	Saraland		30.821	-88.071	13906	US
+lima	Lima		-34.045	-59.196	13871	AR
+sarayan	Sarāyān		33.860	58.522	13795	IR
+yahualica de gonzalez gallo	Yahualica de González Gallo		21.180	-102.886	13655	MX
+talne	Talne		48.889	30.697	13318	UA
+santa rosa de lima	Santa Rosa de Lima		13.625	-87.894	13249	SV
+muarajawa	Muarajawa		-0.633	117.300	13182	ID
+north perth	North Perth		43.725	-80.967	13130	CA
+chak one hundred thirty eight nine left	Chak One Hundred Thirty-eight Nine Left		30.560	72.967	13089	PK
+ильич	Atakent	Ильич	40.848	68.506	12895	KZ
+kota belud	Kota Belud		6.351	116.430	12825	MY
+shuangjinhui	Shuangjinhui		22.686	113.793	12822	CN
+shuanghekou	Shuanghekou		29.619	106.918	12739	CN
+kota samarahan	Kota Samarahan		1.460	110.488	12724	MY
+kota batu	Kota Batu		4.883	114.950	12676	BN
+біляіука	Bilyayivka	Біляіўка	46.484	30.209	12477	UA
+біляівка	Bilyayivka	Біляївка	46.484	30.209	12477	UA
+sarableh	Sarābleh		33.768	46.566	12393	IR
+shuanglongchang	Shuanglongchang		30.132	107.721	12372	CN
+baiona	Baiona		42.117	-8.850	12091	ES
+angel r cabada	Ángel R. Cabada		18.596	-95.446	12033	MX
+hammelburg	Hammelburg		50.116	9.891	12004	DE
+katoro	Katoro		-1.400	31.500	11925	TZ
+گوگان	Gūgān	گوگان	37.783	45.904	11742	IR
+armero guyabal	Armero-Guyabal		4.967	-74.903	11720	CO
+quezon	Quezon		10.436	123.260	11681	PH
+al awjam	Al Awjām		26.563	49.943	11460	SA
+hammerfest	Hammerfest		70.663	23.681	11448	NO
+cheadle	Cheadle		52.983	-1.983	11404	GB
+sarakagui	Sarakagui		5.819	-6.804	11385	CI
+lima campos	Lima Campos		-4.517	-44.467	11297	BR
+ильинцы	Illintsi	Ильинцы	49.105	29.206	11284	UA
+limavady	Limavady		55.050	-6.951	11279	GB
+saraykent	Saraykent		39.694	35.511	11175	TR
+mapandan	Mapandan		16.025	120.455	11165	PH
+обіточне	Prymorsk	Обіточне	46.734	36.346	11157	UA
+caballococha	Caballococha		-3.906	-70.516	11100	PE
+gaitania	Gaitania		3.150	-75.817	11000	CO
+sarafand	Sarafand		33.449	35.299	10965	LB
+sarai ekdil	Sarai Ekdil		26.744	79.094	10594	IN
+huautla de jimenez	Huautla de Jiménez		18.131	-96.841	10528	MX
+luckau	Luckau		51.852	13.707	10471	DE
+qulukay	Qulukay		43.956	81.662	10447	CN
+saravli	Saravli		19.777	72.753	10397	IN
+sarapui	Sarapuí		-23.641	-47.825	10369	BR
+lima	Lima		-23.885	-56.479	10367	PY
+douchy les mines	Douchy-les-Mines		50.301	3.393	10296	FR
+ponzano	Ponzano		45.715	12.204	10238	IT
+jerez de los caballeros	Jerez de los Caballeros		38.321	-6.773	10237	ES
+sarayonu	Sarayönü		38.262	32.405	10198	TR
+mutiara damansara	Mutiara Damansara		3.157	101.608	10000	MY
+pamukkale	Pamukkale		37.916	29.117	10000	TR
+sarajiq	Sarājīq		34.024	44.742	10000	IQ
+ljubuski	Ljubuški		43.197	17.545	9987	BA
+varna	Varna		53.380	60.973	9906	RU
+shuanghe	Shuanghe		29.549	107.718	9826	CN
+fort oglethorpe	Fort Oglethorpe		34.949	-85.257	9803	US
+廖家坝	Sanjian	廖家坝	29.805	107.864	9713	CN
+chak ninety eight nine left	Chak Ninety-eight -Nine Left		30.595	73.113	9500	PK
+chak one hundred twelve nine left	Chak One Hundred Twelve -Nine Left		30.536	73.139	9498	PK
+quezon	Quezon		17.313	121.607	9485	PH
+apolinario saravia	Apolinario Saravia		-24.432	-63.996	9480	AR
+limal	Limal		50.695	4.575	9443	BE
+banska stiavnica	Banská Štiavnica		48.449	18.910	9426	SK
+cabaritan east	Cabaritan East		18.418	121.489	9348	PH
+جوروغن	Jūraqān	جوروغَن	34.885	48.554	9234	IR
+заветы ильича	Zavety Il’icha	Заветы Ильича	49.035	140.259	9144	RU
+hammam el rhezez	Hammam el Rhezez		36.875	11.108	9087	TN
+elgin	Elgin		30.350	-97.370	9039	US
+fiasse	Fiassé		6.164	-3.636	9005	CI
+sa rai	Sa Rài		10.870	105.466	9003	VN
+ap tan ngai	Ấp Tân Ngãi		10.233	106.283	8887	VN
+shuangquan	Shuangquan		29.030	108.647	8875	CN
+liman	Liman		45.782	47.224	8858	RU
+ou svay	Ou Svay		14.326	104.320	8846	KH
+ranai kota	Ranai Kota		3.940	108.378	8735	ID
+马武镇	Mawu	马武镇	29.787	108.345	8646	CN
+hammam righa	Hammam Righa		36.380	2.399	8488	DZ
+đai cuong	Đại Cường		15.850	108.083	8436	VN
+shuangjiang	Shuangjiang		26.155	109.714	8320	CN
+atouguia da baleia	Atouguia da Baleia		39.338	-9.326	8313	PT
+deogiri	Deogiri		20.319	77.796	8303	IN
+chak one hundred ninety nine a left	Chak One Hundred Ninety Nine A Left		30.626	72.925	8296	PK
+ильинскии	Il’inskiy	Ильинский	55.619	38.118	8284	RU
+katoomba	Katoomba		-33.720	150.307	8268	AU
+ndjole	Ndjolé		-0.178	10.765	8265	GA
+saraiya	Saraiya		24.801	84.082	8260	IN
+архипо осиповка	Arkhipo-Osipovka	Архипо-Осиповка	44.372	38.530	8170	RU
+chak ninety nine nine left	Chak Ninety-nine -Nine Left		30.617	73.122	8105	PK
+cheat lake	Cheat Lake		39.672	-79.853	7988	US
+chak one hundred eighty six nine left	Chak One Hundred Eighty-six Nine Left		30.587	72.953	7942	PK
+hammarkullen	Hammarkullen		57.780	12.036	7914	SE
+shuanghe	Shuanghe		31.942	108.348	7871	CN
+port elgin	Port Elgin		44.436	-81.390	7862	CA
+quezon	Quezon		9.241	118.031	7860	PH
+suponevo	Suponevo		53.210	34.307	7845	RU
+лаішава	Laishevo	Лаішава	55.406	49.552	7744	RU
+chak one hundred eighty five a nine left	Chak One Hundred Eighty-five A Nine Left		30.564	72.929	7743	PK
+wabern	Wabern		51.100	9.350	7708	DE
+ხონი	Khoni	ხონი	42.325	42.422	7651	GE
+kotar	Kotār		24.698	80.981	7520	IN
+vanrhynsdorp	Vanrhynsdorp		-31.609	18.740	7515	ZA
+sarangani	Sarangani		5.403	125.464	7506	PH
+mszana dolna	Mszana Dolna		49.674	20.080	7500	PL
+သဝနတ	Tha Wun Taw	သဝန်းတော	16.761	95.936	7422	MM
+hammel	Hammel		56.258	9.863	7373	DK
+shuangshan	Shuangshan		29.821	105.829	7329	CN
+neptune beach	Neptune Beach		30.312	-81.396	7269	US
+ильиногорск	Ilyinogorsk	Ильиногорск	56.228	42.954	7267	RU
+chak one hundred eighty seven nine left	Chak One Hundred Eighty-seven Nine Left		30.606	72.957	7224	PK
+saragaon	Sāragaon		21.987	82.756	7216	IN
+cabacungan	Cabacungan		10.324	123.133	7200	PH
+cabanillas del campo	Cabanillas del Campo		40.634	-3.229	7194	ES
+chak one hundred twenty nine nine left	Chak One Hundred Twenty-nine -Nine Left		30.568	73.013	7180	PK
+sarandi del yi	Sarandí del Yi		-33.350	-55.633	7176	UY
+aktsyabrski	Aktsyabrski		52.648	28.880	7167	BY
+kotake	Kotake		33.691	130.712	7151	JP
+شاطره	Shahrak-e Shāţarreh	شاطَرِه	35.588	51.287	7150	IR
+شهرک شاطره	Shahrak-e Shāţarreh	شهرک شاطره	35.588	51.287	7150	IR
+sarai khas	Sarai Khas		31.409	75.511	7044	IN
+san giorgio delle pertiche	San Giorgio delle Pertiche		45.541	11.894	7009	IT
+north sarasota	North Sarasota		27.374	-82.518	6982	US
+chealea	Chealea		11.910	104.930	6981	KH
+таскала	Tasqala	Таскала	51.111	50.295	6980	KZ
+cabarroguis	Cabarroguis		16.511	121.521	6974	PH
+bad wimpfen	Bad Wimpfen		49.230	9.156	6968	DE
+bat xat	Bát Xát		22.543	103.890	6933	VN
+hat saraiya	Hāt Saraiyā		26.795	84.485	6863	IN
+benzra	Benzra		7.328	-6.008	6840	CI
+pertek	Pertek		38.866	39.323	6837	TR
+quezon	Quezon		14.006	122.184	6804	PH
+krutaya gorka	Krutaya Gorka		55.365	73.223	6779	RU
+kampung batu lima	Kampung Batu Lima		5.793	100.689	6739	MY
+wedgefield	Wedgefield		28.488	-81.077	6705	US
+色麻町	Shikama	色麻町	38.548	140.857	6698	JP
+chak one hundred eight nine left	Chak One Hundred Eight -Nine Left		30.560	73.093	6690	PK
+ekangar sarai	Ekangar Sarai		25.223	85.230	6672	IN
+el hamma djerid	El-Hamma-Djerid		34.012	8.153	6467	TN
+chak one hundred forty two nine left	Chak One Hundred Forty-two Nine Left		30.552	72.948	6465	PK
+sarayi	Sarayi		53.729	41.002	6439	RU
+kermit	Kermit		31.858	-103.093	6434	US
+ильинка	Il’inka	Ильинка	46.238	47.901	6427	RU
+saranga	Saranga		20.926	85.264	6426	IN
+нікалаеука	Nikolayevka	Нікалаеўка	53.131	47.212	6419	RU
+chak one hundred thirty nine nine left	Chak One Hundred Thirty-nine Nine Left		30.530	72.989	6354	PK
+chak one hundred eighteen nine left	Chak One Hundred Eighteen Nine Left		30.478	73.056	6314	PK
+izumizaki	Izumizaki		37.159	140.297	6265	JP
+urmary	Urmary		55.679	47.944	6256	RU
+hammonds plains	Hammonds Plains		44.734	-63.776	6242	CA
+chak one hundred twenty fifteen left	Chak One Hundred Twenty -Fifteen Left		30.370	72.404	6236	PK
+foiano della chiana	Foiano della Chiana		43.253	11.816	6215	IT
+luqa	Luqa		35.860	14.489	6162	MT
+sarandi grande	Sarandí Grande		-33.733	-56.333	6130	UY
+saratovskaya	Saratovskaya		44.708	39.222	6117	RU
+cabatuan	Cabatuan		10.879	122.486	6106	PH
+chak one hundred nine left	Chak One Hundred -Nine Left		30.594	73.090	6081	PK
+santa rosa de lima	Santa Rosa de Lima		14.388	-90.296	5984	GT
+puerto gaitan	Puerto Gaitán		4.313	-72.082	5928	CO
+rombergpark lucklemberg	Rombergpark-Lücklemberg		51.463	7.470	5900	DE
+cabanas	Cabañas		22.979	-82.922	5894	CU
+大毕庄镇	Dabizhuang	大毕庄镇	39.193	117.256	5818	CN
+cabano	Cabano		10.587	122.700	5812	PH
+hector caballero	Héctor Caballero		25.636	-100.127	5812	MX
+katoro	Katoro		10.150	-6.129	5769	CI
+kato achaia	Káto Achaḯa		38.150	21.550	5752	GR
+talni	Talni		19.882	76.473	5743	IN
+birr	Birr		53.091	-7.913	5741	IE
+xa an ngai	Xã An Ngãi		10.483	107.233	5740	VN
+chak one hundred ten nine left	Chak One Hundred Ten -Nine Left		30.564	73.139	5706	PK
+ngaio	Ngaio		-41.250	174.774	5660	NZ
+la lima	La Lima		17.911	-92.934	5638	MX
+chak one hundred forty nine left	Chak One Hundred Forty Nine Left		30.498	72.985	5630	PK
+iargara	Iargara		46.425	28.427	5600	MD
+chak three ten left	Chak Three Ten Left		30.582	72.881	5596	PK
+perth	Perth		44.900	-76.249	5573	CA
+saravan	Sarāvān		37.061	49.656	5542	IR
+begues	Begues		41.333	1.933	5538	ES
+tetbury	Tetbury		51.639	-2.162	5472	GB
+sara eyn	Sara'eyn		38.150	48.071	5459	IR
+chak one hundred four nine left	Chak One Hundred Four -Nine Left		30.595	73.030	5429	PK
+cabanglasan	Cabanglasan		8.121	125.328	5423	PH
+mapalacsiao	Mapalacsiao		15.428	120.653	5419	PH
+shuangcha	Shuangcha		34.561	102.830	5398	CN
+chak one hundred twenty one nine left	Chak One Hundred Twenty-one Nine Left		30.429	73.008	5383	PK
+chak one hundred fifty three nine left	Chak One Hundred Fifty-three -Nine Left		30.445	72.992	5348	PK
+cabaceiras	Cabaceiras		-7.489	-36.287	5335	BR
+sarabia	Sarabia		20.523	-101.061	5280	MX
+saranac lake	Saranac Lake		44.330	-74.131	5274	US
+ильинскии острожек	Orda	Ильинский Острожек	57.192	56.905	5270	RU
+santa rosa del sara	Santa Rosa del Sara		-17.108	-63.600	5251	BO
+saranap	Saranap		37.885	-122.076	5202	US
+chak one hundred seventeen nine left	Chak One Hundred Seventeen Nine Left		30.498	73.080	5198	PK
+saraura kalan	Saraura Kalān		27.419	80.841	5194	IN
+chak one hundred forty three nine left	Chak One Hundred Forty-three Nine Left		30.530	72.940	5190	PK
+budleigh salterton	Budleigh Salterton		50.630	-3.322	5185	GB
+villafranca de los caballeros	Villafranca de los Caballeros		39.428	-3.361	5181	ES
+hitzacker	Hitzacker		53.153	11.044	5173	DE
+chak one hundred thirty two nine left	Chak One Hundred Thirty-two -Nine Left		30.623	73.013	5167	PK
+chak one hundred eighty eight nine a left	Chak One Hundred Eighty-eight Nine A Left		30.622	72.960	5163	PK
+aarle rixtel	Aarle-Rixtel		51.510	5.638	5125	NL
+chak one hundred forty one nine left	Chak One Hundred Forty-one Nine Left		30.516	72.964	5087	PK
+quezon	Quezon		16.500	121.267	5080	PH
+chak one hundred six nine left	Chak One Hundred Six -Nine Left		30.569	73.051	5044	PK
+san juan de limay	San Juan de Limay		13.176	-86.612	4997	NI
+sarauni	Sarauni		24.818	87.314	4970	IN
+летняя ставка	Letnyaya Stavka	Летняя Ставка	45.428	43.444	4969	RU
+aushiger	Aushiger		43.393	43.737	4955	RU
+south sarasota	South Sarasota		27.286	-82.533	4950	US
+شربيان	Sharabīān	شربيان	37.882	47.101	4877	IR
+坪垭	Pingya	坪垭	33.509	104.669	4808	CN
+caba	Caba		16.432	120.345	4806	PH
+neptune city	Neptune City		40.200	-74.028	4803	US
+limanancong	Limanancong		10.989	119.359	4790	PH
+hammersbach	Hammersbach		50.217	8.983	4772	DE
+glodeanu sarat	Glodeanu-Sărat		44.867	26.650	4683	RO
+lake sarasota	Lake Sarasota		27.293	-82.438	4679	US
+cabanas	Cabañas		14.933	-89.800	4678	GT
+月照	Yuezhao	月照	33.141	105.161	4663	CN
+limanu	Limanu		43.800	28.533	4661	RO
+katonon	Katonon		10.036	-5.614	4635	CI
+saravali	Saraváli		38.190	21.762	4618	GR
+orel izumrud	Orël-Izumrud		43.460	39.924	4614	RU
+kotaj	Kótaj		48.050	21.717	4553	HU
+civesio	Civesio		45.396	9.267	4549	IT
+kermt	Kermt		50.948	5.248	4543	BE
+augusto de lima	Augusto de Lima		-18.109	-44.267	4538	BR
+lucka	Lucka		51.097	12.333	4526	DE
+دشتی	Dashtī	دشتی	27.178	53.005	4495	IR
+cabacao	Cabacao		13.336	120.659	4486	PH
+kota sarang samut	Kota Sarang Samut		5.946	100.365	4479	MY
+taman kota sarang semut	Taman Kota Sarang Semut		5.979	100.400	4479	MY
+cabanbanan	Cabanbanan		14.240	121.434	4469	PH
+nioulde	Niouldé		6.552	-7.690	4446	CI
+limas	Limas		45.976	4.705	4434	FR
+luckhoff	Luckhoff		-29.750	24.788	4430	ZA
+xalacapan de lucke	Xalacapan de Lucke		19.904	-97.590	4398	MX
+ильинское	Il’inskoye	Ильинское	55.249	37.958	4320	RU
+cabaj capor	Cabaj-Čápor		48.244	18.029	4318	SK
+cabannes	Cabannes		43.860	4.952	4295	FR
+سده	Sedeh	سده	34.829	59.890	4258	IR
+sarata	Sarata		46.021	29.664	4257	UA
+jiawa airikecun	Jiawa Airikecun		38.168	85.510	4235	CN
+ljubinje	Ljubinje		42.951	18.087	4235	BA
+wegierska gorka	Węgierska Górka		49.608	19.116	4233	PL
+cabatang	Cabatang		13.967	121.367	4211	PH
+ильинка	Il’inka	Ильинка	52.119	107.271	4200	RU
+mapaniqui	Mapaniqui		15.107	120.923	4200	PH
+khoshk e sara	Khoshk-e Sarā		36.632	51.457	4157	IR
+mirsk	Mirsk		50.971	15.386	4150	PL
+quezaltepeque	Quezaltepeque		14.636	-89.442	4126	GT
+kato mitrousi	Káto Mitroúsi		41.058	23.457	4125	GR
+izumozaki	Izumozaki		37.533	138.683	4113	JP
+cabarete	Cabarete		19.750	-70.408	4094	DO
+krasnaya gorka	Krasnaya Gorka		55.193	56.674	4079	RU
+al awja	Al ‘Awjā		31.951	35.468	4067	PS
+sara	Sara		11.258	123.014	4062	PH
+sarab hammam	Sarāb Ḩammām		33.115	47.693	4054	IR
+stiavnik	Štiavnik		49.238	18.467	4034	SK
+ильинскии погост	Il’inskiy Pogost	Ильинский Погост	55.478	38.909	4000	RU
+kota warisan	Kota Warisan		2.824	101.694	4000	MY
+varnita	Varniţa		46.866	29.466	4000	MD
+begur	Begur		41.950	3.217	3981	ES
+shuangxi	Shuangxi		27.022	119.041	3980	CN
+trivero prativero ponzone	Trivero-Prativero-Ponzone		45.660	8.174	3970	IT
+caban	Caban		18.443	-67.136	3959	PR
+cabaret	Cabaret		18.736	-72.419	3951	HT
+santa rosa de lima	Santa Rosa de Lima		-10.646	-37.194	3937	BR
+shuanggang	Shuanggang		39.044	117.310	3914	CN
+birr	Birr		47.434	8.209	3884	CH
+cabangahan	Cabangahan		9.078	122.947	3861	PH
+haccourt	Haccourt		50.731	5.670	3847	BE
+bralostita	Braloştiţa		44.500	23.517	3840	RO
+nome	Nome		64.501	-165.406	3806	US
+huautla	Huautla		21.031	-98.287	3755	MX
+pertteli	Pertteli		60.433	23.267	3740	FI
+plutarco elias calles la y griega	Plutarco Elías Calles (La Y Griega)		30.802	-112.718	3725	MX
+bort les orgues	Bort-les-Orgues		45.400	2.496	3703	FR
+ижевское	Izhevskoye	Ижевское	54.557	40.875	3703	RU
+druzhnaya gorka	Druzhnaya Gorka		59.280	30.127	3677	RU
+armenia	Armenia		12.253	123.744	3658	PH
+tamarit de llitera tamarite de litera	Tamarit de Llitera / Tamarite de Litera		41.869	0.422	3655	ES
+oglesby	Oglesby		41.295	-89.060	3647	US
+perth	Perth		43.018	-74.194	3646	US
+shuanglong	Shuanglong		29.090	108.258	3620	CN
+cabaluay	Cabaluay		7.001	122.180	3586	PH
+mapanas	Mapanas		12.475	125.256	3574	PH
+lima pampa	Lima Pampa		-14.090	-71.337	3569	PE
+ильинское хованское	Il’inskoye-Khovanskoye	Ильинское-Хованское	56.973	39.766	3562	RU
+mszana	Mszana		49.969	18.528	3559	PL
+begunitsy	Begunitsy		59.586	29.318	3558	RU
+gorki wielkie	Górki Wielkie		49.780	18.831	3554	PL
+ویر	Veyar	ویر	36.351	48.843	3548	IR
+летница	Letnitsa	Летница	43.312	25.073	3528	BG
+urma	Urma		42.539	47.286	3515	RU
+локве	Lokve	Локве	45.152	21.031	3511	RS
+saracena	Saracena		39.779	16.159	3469	IT
+mapachapa	Mapachapa		18.028	-94.567	3446	MX
+cabadiangan	Cabadiangan		9.753	122.474	3433	PH
+hamm sieg	Hamm (Sieg)		50.765	7.678	3406	DE
+shuangzhucun	Shuangzhucun		26.629	118.647	3390	CN
+mapalad	Mapalad		15.451	121.084	3353	PH
+limaong	Limaong		7.361	122.366	3321	PH
+francisco sarabia	Francisco Sarabia		16.946	-93.013	3318	MX
+hammar	Hammar		56.017	14.217	3311	SE
+kato	Kato		8.488	-6.829	3306	CI
+sarafovo	Sarafovo		42.561	27.522	3290	BG
+varnavino	Varnavino		57.402	45.089	3278	RU
+cabay	Cabay		13.871	121.380	3277	PH
+sarabetsu	Sarabetsu		42.656	143.187	3275	JP
+brezovica pri ljubljani	Brezovica pri Ljubljani		46.023	14.415	3221	SI
+червоныи оскол	Oskil	Червоный Оскол	49.177	37.424	3217	UA
+کهک	Kohak	کهک	30.827	61.758	3201	IR
+cabano	Cabano		47.681	-68.878	3199	CA
+miejska gorka	Miejska Górka		51.656	16.958	3169	PL
+armenoi	Arménoi		35.429	24.158	3159	GR
+летник	Letnik	Летник	46.011	41.266	3141	RU
+syrynia	Syrynia		50.020	18.346	3138	PL
+limana	Limana		46.100	12.186	3128	IT
+stiava	Stiava		43.897	10.318	3109	IT
+mirskoy	Mirskoy		45.544	40.400	3095	RU
+cabangan	Cabangan		15.158	120.057	3092	PH
+cabacungan	Cabacuñgan		10.933	124.982	3048	PH
+ou svay	Ou Svay		13.880	106.002	3036	KH
+hammerum	Hammerum		56.134	9.061	3025	DK
+narvacan	Narvacan		17.418	120.475	3019	PH
+armenta	Armenta		15.500	-88.050	2989	HN
+lucko	Lučko		45.762	15.880	2987	HR
+saranpaul	Saranpaul’		64.261	60.902	2985	RU
+ильинско подомское	Il’insko-Podomskoye	Ильинско-Подомское	61.120	47.976	2973	RU
+mengersgereuth hammern	Mengersgereuth-Hämmern		50.397	11.116	2972	DE
+elgin	Elgin		34.780	-98.292	2969	US
+gorki vtoryye	Gorki Vtoryye		55.726	37.163	2966	RU
+n djorekro	N'Djorekro		7.175	-3.601	2959	CI
+горькии хх	Tsentral’nyy	Горький-ХХ	56.297	42.789	2958	RU
+spissky stiavnik	Spišský Štiavnik		48.994	20.359	2949	SK
+el limar	El Limar		17.415	-92.403	2908	MX
+perth	Perth		-41.572	147.171	2907	AU
+урзуф	Urzuf	Урзуф	46.915	37.104	2904	UA
+имени владимира ильича ленина	Imeni Vladimira Il’icha Lenina	Имени Владимира Ильича Ленина	53.564	46.980	2889	RU
+գևդարլի	Panik	Գևդարլի	40.664	43.971	2883	AM
+novyye gorki	Novyye Gorki		56.725	41.060	2877	RU
+ko ʻolina honokai hale	Ko ʻOlina-Honokai Hale		21.337	-158.117	2871	US
+cabalawan	Cabalawan		10.741	123.953	2859	PH
+hammah	Hammah		53.618	9.367	2859	DE
+katochi	Katochí		38.412	21.253	2829	GR
+cabayaoasan	Cabayaoasan		15.663	120.551	2798	PH
+west hammond	West Hammond		36.681	-108.049	2790	US
+sudstadt	Südstadt		52.233	10.558	2781	DE
+niouboua	Niouboua		6.701	-6.437	2768	CI
+kato tithorea	Káto Tithoréa		38.608	22.713	2753	GR
+lima	Lima		39.917	-75.440	2735	US
+guinayangan fourth district of quezon	Guinayangan, Fourth District of Quezon		13.900	122.448	2732	PH
+saraya	Saraya		12.832	-11.754	2726	SN
+mnogovershinnyy	Mnogovershinnyy		53.934	139.930	2719	RU
+ljubovija	Ljubovija		44.189	19.377	2717	RS
+cabangahan	Cabangahan		8.023	125.138	2709	PH
+egmond binnen	Egmond-Binnen		52.596	4.656	2700	NL
+nioumachoua	Nioumachoua		-12.361	43.715	2687	KM
+meslay du maine	Meslay-du-Maine		47.951	-0.556	2685	FR
+narva joesuu	Narva-Jõesuu		59.459	28.041	2681	EE
+cabalaoangan	Cabalaoangan		15.983	120.783	2674	PH
+limatola	Limatola		41.140	14.394	2668	IT
+sarab bagh	Sarāb Bāgh		32.898	47.574	2659	IR
+hamme mille	Hamme-Mille		50.780	4.717	2652	BE
+zawyat umm ar rakham	Zāwyat Umm ar Rakham		31.396	27.045	2643	EG
+sarana	Sarana		56.477	57.726	2640	RU
+armenis	Armeniş		45.200	22.317	2613	RO
+cabanes	Cabanes		40.156	0.043	2609	ES
+elgin	Elgin		34.673	-80.719	2607	US
+pamukoren	Pamukören		37.923	28.542	2603	TR
+mszana gorna	Mszana Górna		49.662	20.097	2589	PL
+santo domingo armenta	Santo Domingo Armenta		16.332	-98.378	2577	MX
+zdanice	Ždánice		49.067	17.028	2549	CZ
+carıklar	Çarıklar		36.113	32.879	2544	TR
+muara	Muara		5.027	115.069	2539	BN
+cabazon	Cabazon		33.918	-116.787	2535	US
+saraza	Saraza		8.736	117.780	2533	PH
+urman	Urman		54.883	56.874	2509	RU
+bralin	Bralin		51.286	17.903	2500	PL
+krasnaya gorka	Krasnaya Gorka		55.387	46.109	2500	RU
+corleto perticara	Corleto Perticara		40.382	16.039	2459	IT
+saravale	Saravale		46.069	20.741	2457	RO
+sarasau	Sarasău		47.955	23.829	2444	RO
+katok	Katok		4.916	114.894	2427	BN
+armenia	Armenia		17.155	-88.746	2421	BZ
+պղնձահանք	Akhtala	Պղնձահանք	41.150	44.782	2395	AM
+kotablieoua	Kotabliéoua		6.207	-6.517	2389	CI
+cabatuan	Cabatuan		12.523	125.220	2381	PH
+kufayrit	Kufayrit		32.444	35.202	2376	PS
+stia	Stia		43.799	11.709	2359	IT
+ceruh	Ceruh		3.904	101.813	2350	MY
+sarand	Sáránd		47.400	21.633	2322	HU
+nomexy	Nomexy		48.307	6.386	2310	FR
+muti	Muti		7.276	122.280	2308	PH
+parcay meslay	Parçay-Meslay		47.442	0.748	2305	FR
+cabay	Cabay		11.446	125.493	2297	PH
+zeiskam	Zeiskam		49.233	8.247	2283	DE
+cabalitian	Cabalitian		16.088	120.792	2253	PH
+mirsid	Mirşid		47.233	23.133	2246	RO
+ильичево	Il’ichevo	Ильичево	53.279	91.840	2239	RU
+landi kotal	Landi Kotal		34.099	71.141	2223	PK
+kermen	Kermen		42.500	26.250	2222	BG
+mapaleng a	Mapaleng A		-24.598	31.011	2206	ZA
+santa rosa de lima	Santa Rosa de Lima		16.071	-97.623	2200	MX
+quezon	Quezon		12.600	123.950	2198	PH
+seh gel	Seh Gel		27.370	57.173	2187	IR
+adakie	Adakié		5.546	-4.167	2171	CI
+hitzkirch	Hitzkirch		47.224	8.264	2165	CH
+kato gouves	Káto Goúves		35.329	25.314	2153	GR
+cabannungan second	Cabannungan Second		17.125	121.851	2147	PH
+kato soulion	Káto Soúlion		38.168	24.016	2142	GR
+nioupinbeniekro	Nioupinbéniékro		6.132	-3.339	2142	CI
+sarata	Sărata		43.774	24.034	2139	RO
+դսեխ	Dsegh	Դսեխ	40.962	44.650	2137	AM
+shuangshu	Shuangshu		39.564	117.024	2134	CN
+kato kleines	Káto Kleinés		40.849	21.397	2132	GR
+limao	Limao		7.079	125.674	2123	PH
+shuangyang	Shuangyang		31.477	109.823	2111	CN
+mercato saraceno	Mercato Saraceno		43.963	12.196	2098	IT
+lima	Lima		42.905	-77.611	2095	US
+perthes	Perthes		48.478	2.555	2093	FR
+pertunmaa	Pertunmaa		61.500	26.483	2089	FI
+santa rosa de lima	Santa Rosa de Lima		-28.039	-49.128	2088	BR
+lima	Līmā’		25.942	56.424	2067	OM
+varnville	Varnville		32.850	-81.079	2067	US
+reserva do cabacal	Reserva do Cabaçal		-15.122	-58.383	2062	BR
+francisco sarabia cerrito pelon	Francisco Sarabia (Cerrito Pelón)		20.031	-102.702	2056	MX
+armenia	Armenia		6.156	-75.787	2035	CO
+hacienda de cabanas	Hacienda de Cabañas		17.097	-100.472	2011	MX
+ильич	Il’ich	Ильич	45.425	36.774	2000	RU
+port katon	Port-Katon		46.879	38.756	2000	RU
+benzu	Benzú		35.917	-5.373	1987	ES
+nuevo limar	Nuevo Limar		17.455	-92.399	1974	MX
+quezalguaque	Quezalguaque		12.507	-86.903	1974	NI
+sar asiab e shesh	Sar Āsīab-e Shesh		30.534	56.960	1968	IR
+kato scholari	Káto Scholári		40.429	23.030	1963	GR
+nagel	Nagel		49.983	11.917	1941	DE
+nagele	Nagele		52.644	5.725	1940	NL
+izumrudne	Izumrudne		45.737	34.413	1905	UA
+gaitanion	Gaïtánion		37.791	20.874	1899	GR
+pertegada	Pertegada		45.722	13.044	1899	IT
+hammond	Hammond		44.979	-92.436	1898	US
+simpang pertang	Simpang Pertang		2.943	102.259	1890	MY
+sarantaporo	Sarantáporo		40.068	22.053	1866	GR
+poguie	Poguié		6.061	-4.090	1861	CI
+ильичево	Ilychyovo	Ильичёво	45.283	35.739	1858	UA
+civezzano	Civezzano		46.091	11.185	1854	IT
+varna	Varna		46.739	11.637	1848	IT
+upper hammonds plains	Upper Hammonds Plains		44.754	-63.842	1840	CA
+jauca	Jauca		17.969	-66.366	1838	PR
+ильичовское	Pokrovske	Ильичовское	47.050	37.467	1838	UA
+ponza	Ponza		40.895	12.959	1831	IT
+jauche	Jauche		50.681	4.956	1826	BE
+bortlingen	Börtlingen		48.754	9.632	1816	DE
+gorki	Górki		49.644	22.043	1800	PL
+varnell	Varnell		34.901	-84.974	1790	US
+nyakouoboue	Nyakouoboué		5.908	-5.779	1778	CI
+kotayk	Kotayk		40.278	44.664	1776	AM
+varnavas	Varnávas		38.224	23.923	1771	GR
+cabanas de la sagra	Cabañas de la Sagra		40.006	-3.946	1767	ES
+san jeronimo yahuiche	San Jerónimo Yahuiche		17.109	-96.770	1762	MX
+kato glykovrysi	Káto Glykóvrysi		36.828	22.777	1753	GR
+kato lekhonia	Káto Lekhónia		39.331	23.040	1751	GR
+архиповка	Arkhipovka	Архиповка	56.663	41.254	1741	RU
+горьковское	Heroyske	Го́рьковское	45.139	33.747	1740	UA
+elgin	Elgin		45.565	-117.917	1732	US
+顿洞	Dundong	顿洞	26.012	109.141	1722	CN
+gorki leninskiye	Gorki-Leninskiye		55.509	37.776	1715	RU
+sarab e dureh	Sarāb-e Dūreh		33.564	48.022	1713	IR
+saint armel	Saint-Armel		48.012	-1.591	1708	FR
+sarata	Sărata		46.502	26.869	1708	RO
+kato deftera	Káto Defterá		35.085	33.276	1706	CY
+sarandara	Sarandara		9.444	-4.461	1704	CI
+wimpassing an der leitha	Wimpassing an der Leitha		47.917	16.433	1704	AT
+armeni	Arméni		39.488	22.698	1701	GR
+santa rosa de lima	Santa Rosa de Lima		20.666	-99.978	1700	MX
+katonah	Katonah		41.259	-73.685	1679	US
+saratoga	Saratoga		41.455	-106.806	1677	US
+armebe	Armébé		5.347	-4.338	1676	CI
+francisco sarabia	Francisco Sarabia		16.159	-92.105	1673	MX
+krakowiec gorki zachodnie	Krakowiec-Górki Zachodnie		54.361	18.751	1661	PL
+cuonetzingo	Cuonetzingo		17.527	-99.266	1644	MX
+katouo	Katouo		6.762	-8.328	1641	CI
+lucky	Lúčky		49.129	19.402	1635	SK
+katouna	Katoúna		38.785	21.114	1634	GR
+wedgewood	Wedgewood		33.884	-80.513	1628	US
+armeno	Armeno		45.821	8.446	1627	IT
+huautepec	Huautepec		18.102	-96.797	1620	MX
+wedgefield	Wedgefield		33.893	-80.518	1615	US
+zol noye	Zol’noye		53.442	49.798	1614	RU
+sarateni	Sărățeni		46.562	25.013	1610	RO
+ильинское	Il’inskoye	Ильинское	56.967	37.183	1607	RU
+wimpassing im schwarzatale	Wimpassing im Schwarzatale		47.703	16.033	1603	AT
+sarafinesti	Sarafinești		47.617	26.607	1589	RO
+meslin l eveque	Meslin-l'Évêque		50.649	3.847	1586	BE
+la lima	La Lima		21.927	-99.103	1579	MX
+llano de la lima	Llano de la Lima		14.866	-92.297	1579	MX
+perth andover	Perth-Andover		46.736	-67.704	1574	CA
+varna	Varna		44.679	19.651	1549	RS
+cabanac et villagrains	Cabanac-et-Villagrains		44.600	-0.550	1548	FR
+кісач	Kisač	Кісач	45.354	19.730	1545	RS
+sarahart	Sarahart		40.870	44.214	1538	AM
+saint alban sur limagnole	Saint-Alban-sur-Limagnole		44.781	3.388	1535	FR
+cabanas de viriato	Cabanas de Viriato		40.477	-7.974	1533	PT
+santa rosa de lima	Santa Rosa de Lima		19.783	-100.103	1533	MX
+el giral	El Giral		9.245	-79.693	1522	PA
+bralanda	Brålanda		58.563	12.349	1521	SE
+guadalupe sarabia	Guadalupe Sarabia		19.531	-97.428	1519	MX
+francisco sarabia	Francisco Sarabia		16.247	-91.963	1499	MX
+sarahan	Sarāhan		31.510	77.794	1495	IN
+armenia	Armenia		15.467	-86.367	1488	HN
+istia d ombrone le stiacciole	Istia D'Ombrone-Le Stiacciole		42.782	11.188	1486	IT
+saray	Sarāy		38.225	46.931	1484	IR
+roaming shores	Roaming Shores		41.643	-80.823	1477	US
+elgin	Elgin		34.171	-80.794	1475	US
+saraiu	Saraiu		44.717	28.150	1464	RO
+vrbice	Vrbice		49.883	18.317	1464	CZ
+urmatt	Urmatt		48.528	7.326	1436	FR
+մովսես	Movses	Մովսես	40.905	45.488	1417	AM
+մովսեսգեղ	Movses	Մովսեսգեղ	40.905	45.488	1417	AM
+մովսեսքենդ	Movses	Մովսեսքենդ	40.905	45.488	1417	AM
+sarateni	Sărățeni		44.634	26.927	1415	RO
+nages et solorgues	Nages-et-Solorgues		43.791	4.230	1413	FR
+sarab	Sarāb		33.755	46.365	1413	IR
+ильичево	Il’ichëvo	Ильичево	60.268	29.752	1400	RU
+اغبلغ اغدغ	Āq Bolāgh-e Āqdāgh	اَغبُلَغ اَغدَغ	35.612	48.442	1400	IR
+yahualica	Yahualica		20.954	-98.380	1398	MX
+hammarland	Hammarland		60.217	19.750	1395	AX
+hammerbrucke	Hammerbrücke		50.435	12.415	1395	DE
+kutkivtsi	Kutkivtsi		49.132	26.371	1392	UA
+nueva armenia	Nueva Armenia		15.796	-86.498	1392	HN
+cabasse	Cabasse		43.426	6.219	1390	FR
+ocland	Ocland		46.167	25.417	1383	RO
+zapoapan de cabanas	Zapoapan de Cabañas		18.333	-95.097	1382	MX
+zeiselmauer	Zeiselmauer		48.329	16.176	1381	AT
+le pertre	Le Pertre		48.034	-1.037	1374	FR
+ильинка	Illinka	Ильинка	46.681	30.638	1350	UA
+sarachy	Sarachy		52.787	28.019	1350	BY
+katovice	Katovice		49.273	13.830	1338	CZ
+saranac	Saranac		42.929	-85.213	1333	US
+bortigali	Bortigali		40.283	8.839	1331	IT
+saint denis de cabanne	Saint-Denis-de-Cabanne		46.172	4.214	1323	FR
+armentieres en brie	Armentières-en-Brie		48.978	3.021	1321	FR
+ильичевка	Ilichanka	Ильичевка	46.612	30.812	1321	UA
+mnogoudobnoye	Mnogoudobnoye		43.468	132.466	1317	RU
+sara kunda	Sara Kunda		13.533	-15.417	1316	GM
+la begude de mazenc	La Bégude-de-Mazenc		44.543	4.934	1315	FR
+izumrud	Izumrud		57.079	61.399	1307	RU
+birresborn	Birresborn		50.183	6.633	1299	DE
+saratak	Saratak		40.671	43.872	1298	AM
+francisco sarabia	Francisco Sarabia		18.964	-98.314	1294	MX
+niougoni	Niougoni		10.542	-6.422	1282	CI
+meslan	Meslan		47.995	-3.432	1278	FR
+saralanj	Saralanj		40.621	44.020	1270	AM
+borth	Borth		52.489	-4.050	1269	GB
+sarala	Sarala		8.614	-4.639	1269	CI
+kato asitai	Káto Asítai		35.203	24.998	1264	GR
+ljubin	Ljubin		42.001	21.309	1230	MK
+armenonville les gatineaux	Armenonville-les-Gâtineaux		48.544	1.647	1228	FR
+lucknow	Lucknow		-37.817	147.650	1227	AU
+hitzhusen	Hitzhusen		53.924	9.853	1225	DE
+sarany	Sarany		58.500	58.883	1224	RU
+sarakakro	Sarakakro		7.703	-4.728	1223	CI
+lacu sarat	Lacu Sărat		45.219	27.888	1218	RO
+ljubescica	Ljubešćica		46.174	16.390	1211	HR
+oglethorpe	Oglethorpe		32.294	-84.061	1211	US
+binningup	Binningup		-33.148	115.695	1205	AU
+kato dhiminio	Káto Dhiminió		38.025	22.733	1201	GR
+nyakhachava	Nyakhachava		52.644	25.203	1200	BY
+villa sara	Villa Sara		-33.253	-54.419	1199	UY
+մեծ քեփենեկ	Basen	Մեծ Քեփենեկ	40.758	43.993	1186	AM
+մեծ քյափանակ	Basen	Մեծ Քյափանակ	40.758	43.993	1186	AM
+limak	Līmāk		36.840	50.739	1183	IR
+katogbo	Katogbo		8.472	-6.671	1182	CI
+cabanas de tavira	Cabanas de Tavira		37.135	-7.600	1181	PT
+cabasakan	Cabasakan		10.085	124.212	1179	PH
+civens	Civens		45.780	4.252	1171	FR
+kato pyrgos	Káto Pýrgos		35.179	32.686	1170	CY
+armetta	Armetta		41.813	12.688	1166	IT
+ferbane	Ferbane		53.269	-7.827	1165	IE
+cabariot	Cabariot		45.926	-0.857	1158	FR
+lucknow	Lucknow		43.961	-81.513	1154	CA
+saracalarciftligi	Saracalarçiftliği		40.074	32.970	1148	TR
+ильинка	Illinka	Ильинка	45.818	33.795	1140	UA
+kato kamila	Káto Kamíla		41.021	23.483	1127	GR
+ильиновка	Illinivka	Ильиновка	48.494	37.663	1124	UA
+ильича	Illinivka	Ильича	48.494	37.663	1124	UA
+hammoor	Hammoor		53.714	10.322	1121	DE
+sarazhinka	Sarazhinka		48.088	29.449	1119	UA
+kolka sara	Kolkā Sarā		37.130	50.265	1118	IR
+nomeny	Nomeny		48.890	6.226	1117	FR
+hammarstrand	Hammarstrand		63.110	16.354	1116	SE
+quezailica	Quezailica		14.877	-88.727	1115	HN
+ljubno ob savinji	Ljubno ob Savinji		46.344	14.834	1104	SI
+weobley	Weobley		52.160	-2.875	1101	GB
+kermenchyk	Kermenchyk		47.710	36.940	1100	UA
+juan sarabia	Juan Sarabia		18.500	-88.480	1093	MX
+varnita	Varnița		44.807	25.945	1092	RO
+sarauad	Sărăuad		47.479	22.626	1086	RO
+santa rosa de lima	Santa Rosa de Lima		21.072	-101.197	1085	MX
+վաագնի	Vahagni	Վաագնի	40.907	44.609	1081	AM
+saramej	Saramej		40.775	44.222	1076	AM
+vrbice	Vrbice		48.915	16.898	1076	CZ
+kato lipochori	Káto Lipochóri		40.758	22.180	1074	GR
+ljubecna	Ljubečna		46.256	15.324	1071	SI
+luck	Luck		45.576	-92.483	1071	US
+nioumamilima	Nioumamilima		-11.855	43.446	1068	KM
+cabarlah	Cabarlah		-27.433	152.000	1059	AU
+dida n glossou	Dida-N'Glossou		6.442	-4.749	1057	CI
+elgin	Elgin		44.130	-92.252	1055	US
+hitzendorf	Hitzendorf		47.033	15.300	1052	AT
+binnen	Binnen		52.620	9.132	1051	DE
+luckey	Luckey		41.451	-83.487	1050	US
+dang sarak	Dang Sarak		36.793	53.247	1049	IR
+douchy	Douchy		47.943	3.054	1048	FR
+hammerdal	Hammerdal		63.576	15.365	1043	SE
+gyovren	Gyovren		41.663	24.376	1040	BG
+shuangxi	Shuangxi		27.228	109.856	1040	CN
+ben zakkay	Ben Zakkay		31.856	34.727	1025	IL
+san clemente de lima	San Clemente de Lima		20.737	-105.271	1021	MX
+paso real de sarabia	Paso Real de Sarabia		17.074	-95.047	1019	MX
+san andres yahuitlalpan	San Andrés Yahuitlalpan		19.673	-97.727	1019	MX
+تبريزك	Ţarvīzak	تبريزك	35.865	49.606	1019	IR
+cabanas de torres	Cabanas de Torres		39.156	-9.066	1018	PT
+γαβαλου	Gavaloú	Γαβαλού	38.529	21.532	1018	GR
+cuxac cabardes	Cuxac-Cabardès		43.371	2.283	1016	FR
+foiano di val fortore	Foiano di Val Fortore		41.353	14.976	1010	IT
+beaumont de pertuis	Beaumont-de-Pertuis		43.737	5.690	1008	FR
+sarabash	Sarabash		47.764	37.789	1008	UA
+kato mazaraki	Káto Mazaráki		38.070	21.651	1005	GR
+sailly flibeaucourt	Sailly-Flibeaucourt		50.184	1.772	1005	FR
+san luis de shuaro	San Luis de Shuaro		-10.888	-75.287	948	PE
+ponzano romano	Ponzano Romano		42.257	12.570	942	IT
+ильичево	Ilyichevo	Ильичёво	45.245	35.071	938	UA
+mutiscua	Mutiscua		7.301	-72.747	918	CO
+cabanilla	Cabanilla		-15.620	-70.346	895	PE
+cabana	Cabana		-15.649	-70.322	824	PE
+pertlstein	Pertlstein		46.941	15.962	765	AT
+pertica bassa	Pertica Bassa		45.753	10.372	711	IT
+біляівка	Bilyayivka	Біляївка	49.265	36.312	640	UA
+luckington	Luckington		51.554	-2.242	630	GB
+cabanillas de la sierra	Cabanillas de la Sierra		40.820	-3.624	621	ES
+pertica alta	Pertica Alta		45.742	10.344	608	IT
+armento	Armento		40.307	16.066	588	IT
+shuakhevi	Shuakhevi		41.626	42.186	566	GE
+guardia perticara	Guardia Perticara		40.362	16.098	559	IT
+pertusio	Pertusio		45.356	7.642	526	IT
+cabanas de ebro	Cabañas de Ebro		41.800	-1.200	523	ES
+cabanas del castillo	Cabañas del Castillo		39.548	-5.512	518	ES
+san miguel huautla	San Miguel Huautla		17.740	-97.143	508	MX
+pertosa	Pertosa		40.543	15.450	446	IT
+cabeza del caballo	Cabeza del Caballo		41.130	-6.557	443	ES
+bortigiadas	Bortigiadas		40.892	9.044	400	IT
+ponzano di fermo	Ponzano di Fermo		43.104	13.660	396	IT
+ceru bacainti	Ceru-Băcăinţi		45.983	23.250	367	RO
+civezza	Civezza		43.880	7.952	357	IT
+cabar	Čabar		45.596	14.646	325	HR
+armenteros	Armenteros		40.593	-5.448	305	ES
+pertengo	Pertengo		45.236	8.417	305	IT
+villavicencio de los caballeros	Villavicencio de los Caballeros		42.059	-5.236	294	ES
+cabanas de yepes	Cabañas de Yepes		39.891	-3.535	277	ES
+bortolot	Bortolot		46.386	12.174	271	IT
+camporotondo di fiastrone	Camporotondo di Fiastrone		43.132	13.266	262	IT
+muelas de los caballeros	Muelas de los Caballeros		42.128	-6.337	247	ES
+villanueva de los caballeros	Villanueva de los Caballeros		41.759	-5.248	244	ES
+dol pri ljubljani	Dol pri Ljubljani		46.089	14.601	241	SI
+cabanes de esgueva	Cabañes de Esgueva		41.830	-3.788	236	ES
+santiago huauclilla	Santiago Huauclilla		17.451	-97.071	233	MX
+san millan de los caballeros	San Millán de los Caballeros		42.285	-5.561	173	ES
+cabanas de sayago	Cabañas de Sayago		41.333	-5.783	172	ES
+ponzano monferrato	Ponzano Monferrato		45.085	8.266	165	IT
+mutiloa	Mutiloa		43.023	-2.273	154	ES
+castillejo de mesleon	Castillejo de Mesleón		41.281	-3.601	153	ES
+ponzone	Ponzone		44.588	8.459	150	IT
+pertusa	Pertusa		42.002	-0.127	127	ES
+san biagio saracinisco	San Biagio Saracinisco		41.613	13.928	126	IT
+cabanas de polendos	Cabañas de Polendos		41.067	-4.110	123	ES
+caballero	Caballero		8.545	-80.197	114	PA
+santa maria de los caballeros	Santa María de los Caballeros		40.389	-5.451	114	ES
+caballar	Caballar		41.122	-3.964	109	ES
+saracinesco	Saracinesco		42.003	12.953	88	IT
+molino vecchio scapitola baio	Molino Vecchio-Scapitola-Baio		44.556	9.068	61	IT

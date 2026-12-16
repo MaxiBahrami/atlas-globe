@@ -28,6 +28,9 @@ export interface LocalNames {
 export interface TownHit {
   i: number;
   as?: string;
+  /** How it was found (0 exact, 0.5 exact other name, 1 start or word, 2 typo) and how strongly: for merging lists. */
+  tier: number;
+  score: number;
 }
 
 const SCALE = 32767;
@@ -139,7 +142,7 @@ export function findTowns(t: Towns, query: string, limit = 6): TownHit[] {
     return Math.abs(a.length - own.length) <= most && new Typos(a, most).to(own) <= most;
   };
   return [...best].sort((a, b) => a[1].tier - b[1].tier || b[1].score - a[1].score)
-    .slice(0, limit).map(([i, b]) => (b.as && !sameAsOwn(b.as, i) ? { i, as: b.as } : { i }));
+    .slice(0, limit).map(([i, b]) => (b.as && !sameAsOwn(b.as, i) ? { i, as: b.as, tier: b.tier, score: b.score } : { i, tier: b.tier, score: b.score }));
 }
 
 /**

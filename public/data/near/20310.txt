@@ -1,0 +1,662 @@
+ATWN-NEAR	1	20310
+Loreto	26.012	-111.349	14724	MX
+El Rosario	24.256	-107.183	14577	MX
+Guachochi	26.820	-107.071	14513	MX
+Pueblo Yaqui	27.355	-110.034	14234	MX
+Trancoso	22.736	-102.366	14021	MX
+Villa Juárez	27.130	-109.837	13770	MX
+Miguel Auza	24.294	-103.451	13551	MX
+Villa Unión	23.190	-106.219	13404	MX
+Eldorado	24.324	-107.367	13197	MX
+Adolfo Ruiz Cortines	25.704	-108.719	12978	MX
+Adolfo Ruíz Cortínes	25.750	-108.750	12947	MX
+Valparaíso	22.771	-103.570	12919	MX
+El Fuerte	26.417	-108.618	12566	MX
+Santa Rosalía	27.340	-112.267	11765	MX
+Las Palmas	22.937	-109.942	11562	MX
+Canatlán	24.527	-104.774	11495	MX
+Ahome	25.920	-109.173	11331	MX
+Saucillo	28.030	-105.293	11004	MX
+Nuevo Ideal	24.888	-105.075	10876	MX
+Villa Unión	23.975	-104.045	10753	MX
+San Juanito	27.972	-107.601	10535	MX
+Las Veredas	23.150	-109.706	10478	MX
+Cuatro Ciénegas de Carranza	26.985	-102.064	10309	MX
+Cuencamé de Ceniceros	24.871	-103.697	9848	MX
+General Ángel Flores (La Palma)	24.819	-107.657	9812	MX
+Etchojoa	26.911	-109.625	9710	MX
+Higuera de Zaragoza	25.969	-109.302	9555	MX
+Tlahualilo de Zaragoza	26.107	-103.443	9517	MX
+Álamos	27.030	-108.939	9345	MX
+Choix	26.709	-108.325	9306	MX
+Bermejillo	25.888	-103.621	9149	MX
+San Antonio del Coyote	25.697	-103.284	8856	MX
+Vicam	27.643	-110.295	8837	MX
+Santa Bárbara	26.803	-105.820	8765	MX
+Ciudad Insurgentes	25.263	-111.774	8741	MX
+Marte R. Gómez (Tobarito)	27.368	-109.886	8700	MX
+Tacoaleche	22.820	-102.403	8612	MX
+Bacobampo	26.982	-109.653	8539	MX
+Concordia	23.287	-106.064	8328	MX
+Concordia	25.780	-103.116	7858	MX
+Minas de Barroterán	27.652	-101.284	7842	MX
+Cócorit	27.576	-109.959	7752	MX
+San Ignacio Río Muerto	27.416	-110.245	7718	MX
+Nazareno	25.399	-103.420	7515	MX
+Concepción del Oro	24.613	-101.420	7210	MX
+Villa Juárez	25.492	-103.594	7069	MX
+Pótam	27.626	-110.418	7044	MX
+El Diez	24.724	-107.452	6939	MX
+La Reforma	25.082	-108.056	6743	MX
+Estación Bamoa	25.707	-108.313	6733	MX
+Morelos	22.862	-102.610	6602	MX
+Cosalá	24.411	-106.692	6577	MX
+Constancia	25.966	-108.903	6500	MX
+Topolobampo	25.601	-109.050	6361	MX
+Pericos	25.081	-107.700	6341	MX
+Estación Naranjo	25.806	-108.481	6307	MX
+Fraccionamiento los Ángeles	23.188	-106.330	6282	MX
+Francisco Javier Mina	27.461	-110.109	6242	MX
+Villa González Ortega	22.513	-101.914	6181	MX
+Cañitas de Felipe Pescador	23.607	-102.726	6166	MX
+San Blas	26.082	-108.761	6075	MX
+San Miguel Zapotitlán	25.948	-109.047	6048	MX
+Dulce Grande	23.002	-102.174	5967	MX
+Los Zacatones	22.961	-102.056	5913	MX
+Santa María del Oro	25.949	-105.364	5878	MX
+Isla del Bosque	22.733	-105.846	5820	MX
+Guadalupe y Calvo	26.094	-106.964	5816	MX
+Quilá	24.423	-107.221	5793	MX
+Villa de Cos	23.294	-102.347	5759	MX
+Nieves	23.995	-103.020	5653	MX
+Mapimí	25.834	-103.848	5623	MX
+Mochicahui	25.951	-108.930	5623	MX
+Adolfo López Mateos (El Tamarindo)	24.896	-107.633	5546	MX
+Puerto San Carlos	24.789	-112.105	5538	MX
+Mocorito	25.482	-107.921	5426	MX
+San Jose de Lourdes	23.276	-103.010	5339	MX
+Nombre de Dios	23.849	-104.247	5302	MX
+Peñón Blanco	24.792	-104.034	5271	MX
+Sinaloa de Leyva	25.822	-108.223	5240	MX
+Pozo de Gamboa	22.949	-102.571	5221	MX
+Todos Santos	23.447	-110.223	5148	MX
+Tayoltita	24.103	-105.931	5124	MX
+Angostura	25.366	-108.161	5086	MX
+Sain Alto	23.580	-103.248	5037	MX
+Creel	27.753	-107.635	5026	MX
+Naica	27.857	-105.492	4938	MX
+Ejido la Ventana	24.014	-106.852	4931	MX
+Plateros	23.229	-102.841	4902	MX
+La Unión	26.820	-109.608	4812	MX
+Huejuquilla el Alto	22.628	-103.893	4811	MX
+Santa Catarina de Tepehuanes	25.338	-105.723	4761	MX
+El Centenario	24.102	-110.414	4696	MX
+Rodeo	25.179	-104.561	4666	MX
+El Barril	23.075	-102.154	4620	MX
+General Pánfilo Natera	22.665	-102.110	4599	MX
+San Felipe	25.693	-103.382	4552	MX
+Francisco I. Madero	24.402	-104.319	4550	MX
+San Ignacio	23.940	-106.425	4543	MX
+Providencia	27.512	-109.989	4501	MX
+General Cepeda	25.378	-101.476	4382	MX
+Buaysiacobe	27.069	-109.686	4356	MX
+Nadadores	27.028	-101.594	4343	MX
+San José de Bácum	27.515	-110.144	4318	MX
+Culiacancito	24.825	-107.534	4309	MX
+Venustiano Carranza	25.352	-102.957	4288	MX
+Teacapán	22.540	-105.738	4252	MX
+San Francisco del Oro	26.863	-105.848	4249	MX
+La Trinidad	25.733	-108.484	4230	MX
+Bácum	27.551	-110.083	4227	MX
+Los Ángeles	25.602	-108.481	4217	MX
+Valle de Ignacio Allende	26.935	-105.394	4185	MX
+Compuertas	25.842	-109.019	4156	MX
+Hidalgo	25.490	-103.140	4143	MX
+Gonzales Ortega	23.181	-102.476	4137	MX
+Súchil	23.622	-103.922	4107	MX
+Santa Clara	24.475	-103.357	4061	MX
+Agua Verde	22.892	-105.974	4053	MX
+La Loma	25.464	-103.673	4045	MX
+La Partida	25.591	-103.300	4010	MX
+Río Florido	23.345	-102.991	4005	MX
+El Burrión	25.540	-108.410	3942	MX
+Hércules	28.043	-103.791	3914	MX
+General Enrique Estrada	22.997	-102.743	3887	MX
+Lázaro Cárdenas (Rancho Grande)	23.451	-102.963	3857	MX
+Mulegé	26.891	-111.983	3851	MX
+Chalchihuites	23.477	-103.884	3799	MX
+La Concha	25.636	-103.378	3794	MX
+Zóquite	22.785	-102.422	3788	MX
+Chaparrosa	23.084	-102.277	3785	MX
+El Cambio	25.640	-103.329	3773	MX
+Ceballos	26.524	-104.130	3730	MX
+Badiraguato	25.363	-107.551	3725	MX
+Primero de Mayo	25.740	-108.935	3710	MX
+Yavaros	26.705	-109.520	3692	MX
+Corerepe	25.628	-108.715	3689	MX
+Ocampo	27.315	-102.397	3679	MX
+Salitral de Carrera	22.866	-102.083	3669	MX
+Nazas	25.225	-104.113	3622	MX
+Viesca	25.339	-102.805	3610	MX
+Antonio Amaro	24.277	-104.017	3526	MX
+Bacame Nuevo	27.159	-109.592	3501	MX
+Estación San José	23.190	-102.785	3487	MX
+Alfonso G. Calderón (Poblado Siete)	26.065	-109.020	3456	MX
+Hacienda Nueva	22.825	-102.608	3429	MX
+La Popular	25.679	-103.466	3406	MX
+Genaro Estrada	25.936	-108.396	3355	MX
+San Antonio del Cipres	22.939	-102.487	3338	MX
+León Guzmán	25.501	-103.659	3335	MX
+El Nayar	23.963	-104.696	3308	MX
+Baborigame	26.430	-107.268	3294	MX
+Bachoco	25.696	-108.813	3226	MX
+Tamazula	25.446	-108.455	3217	MX
+La Zacatecana	22.731	-102.475	3210	MX
+Malpaso	22.623	-102.763	3207	MX
+El Limón de los Ramos	24.914	-107.523	3191	MX
+El Saucito (El Horno)	22.731	-102.095	3190	MX
+Sauceda de La Borda	22.830	-102.503	3175	MX
+El Walamo	23.141	-106.246	3085	MX
+Charay	26.021	-108.831	3084	MX
+San Jerónimo	22.654	-102.493	3080	MX
+Nío	25.625	-108.400	3032	MX
+Las Esperanzas	27.742	-101.352	3029	MX
+Nuevo San Miguel	25.963	-109.054	3025	MX
+El Castillo	24.544	-107.703	3009	MX
+Huajicori	22.637	-105.320	3004	MX
+Quetchehueca	27.264	-109.950	3001	MX
+Cuauhtémoc	24.291	-103.809	2998	MX
+Bamoa	25.706	-108.346	2987	MX
+Luchana	25.790	-103.194	2929	MX
+Basconcobe	26.954	-109.670	2926	MX
+Mochis	25.827	-109.052	2924	MX
+San Juan del Rio del Centauro del Norte	24.778	-104.458	2912	MX
+Guanaceví	25.932	-105.955	2908	MX
+El Colorado	25.759	-109.315	2889	MX
+Juan Aldama (El Tigre)	24.940	-107.821	2889	MX
+Ojo de Agua de Palmillas	22.620	-105.604	2833	MX
+Rosario	27.841	-109.368	2815	MX
+Cieneguitas	22.714	-102.494	2782	MX
+Sahuaral	26.926	-109.666	2726	MX
+San José el Saladillo (El Saladillo)	22.685	-102.038	2718	MX
+El Huarache (El Guarache)	25.520	-103.487	2709	MX
+Pastor Rovaix	25.682	-103.510	2696	MX
+Chupaderos	23.160	-102.328	2693	MX
+Colonia Agrícola México (Palmitas)	25.110	-107.945	2692	MX
+Alhuey	25.378	-108.130	2686	MX
+Hernández	23.033	-102.038	2681	MX
+Cerrillos (Campo 35)	25.878	-108.901	2677	MX
+El Varal (San Sebastián Número Uno)	25.643	-108.425	2677	MX
+Paredón Colorado	27.080	-109.932	2665	MX
+Hidalgo	25.817	-103.284	2655	MX
+Laguna del Rey (Químicas del Rey)	27.031	-103.367	2651	MX
+Charco Blanco	23.863	-103.657	2645	MX
+Loreto	23.850	-103.011	2637	MX
+Cuauhtémoc (Campo Cinco)	27.433	-110.017	2629	MX
+Las Grullas Margen Izquierda	25.854	-109.329	2628	MX
+El Roble	23.246	-106.206	2627	MX
+Transporte	25.636	-103.542	2624	MX
+El Lucero	25.879	-103.402	2622	MX
+Mariano Matamoros	26.762	-105.585	2615	MX
+Cohuibampo	25.942	-109.160	2609	MX
+La Ciudad	23.733	-105.691	2609	MX
+Ignacio Allende	24.475	-103.998	2588	MX
+Pueblo Mayo	27.204	-109.555	2568	MX
+Gabriel Leyva Velázquez	25.791	-108.563	2529	MX
+Villa de Ramos	22.830	-101.911	2494	MX
+Juan E. García	25.492	-103.692	2457	MX
+Ignacio Ramírez	24.507	-104.087	2432	MX
+La Luz	25.726	-103.244	2432	MX
+Las Esperanzas (El Ranchito)	23.850	-103.131	2425	MX
+Velardeña	25.064	-103.736	2425	MX
+Seis de Enero	23.367	-103.075	2416	MX
+El Aguajito	25.959	-109.329	2383	MX
+Villa de Guadalupe	25.514	-103.489	2376	MX
+Hidalgo	23.978	-103.660	2373	MX
+Guadalupe Victoria	24.299	-107.271	2362	MX
+Ermita de Guadalupe	22.587	-103.032	2351	MX
+El Pescadero	23.364	-110.168	2338	MX
+Tamazula de Victoria	24.969	-106.966	2337	MX
+Jesús María	25.089	-107.452	2330	MX
+Chihuahuita	26.155	-109.055	2306	MX
+Sacramento	27.003	-101.725	2297	MX
+Antonio Rosales	27.351	-109.853	2287	MX
+Pueblos Unidos	24.293	-107.151	2287	MX
+El Huitusi	25.510	-108.779	2286	MX
+San Carlos	27.957	-111.044	2264	MX
+El Vergel	25.638	-103.520	2257	MX
+Paredoncito	27.059	-109.912	2251	MX
+Cinco de Mayo	24.101	-104.573	2249	MX
+Esmeralda	25.743	-103.431	2249	MX
+Primero de Mayo	27.389	-110.122	2225	MX
+Valle de Zaragoza	27.451	-105.808	2223	MX
+Lázaro Cárdenas	26.049	-108.798	2215	MX
+General Calixto Contreras	24.430	-104.046	2213	MX
+Puerto Adolfo López Mateos	25.192	-112.110	2212	MX
+El Castillo	23.195	-106.338	2208	MX
+El Salado	24.508	-107.160	2205	MX
+La Herradura	23.028	-101.745	2199	MX
+Cinco de Mayo	25.850	-108.959	2185	MX
+Chametla	24.099	-110.374	2178	MX
+Los Ramírez	23.846	-103.032	2177	MX
+Las Brisas	25.491	-108.246	2176	MX
+Bellavista	24.814	-107.461	2172	MX
+Santo Niño Aguanaval	25.431	-103.279	2164	MX
+San Rafael	27.489	-107.890	2160	MX
+Octaviano López	27.003	-105.033	2148	MX
+El Salto	23.196	-103.067	2137	MX
+Río de Medina	23.501	-103.017	2118	MX
+Dautillos	24.722	-107.975	2109	MX
+José María Morelos y Pavón	28.097	-110.690	2098	MX
+Benito Juárez (Vinatería)	25.974	-108.873	2093	MX
+Cubiri de Portelas	25.787	-108.260	2088	MX
+La Brecha	25.370	-108.419	2085	MX
+Rafael Yáñez Sosa (El Mezquite)	23.328	-102.610	2085	MX
+Hormiguero	25.683	-103.342	2069	MX
+Ejido Ohuira	25.717	-108.978	2066	MX
+El Guayabo	25.941	-109.140	2065	MX
+Heriberto Valdez Romero (El Guayabo)	25.941	-109.137	2065	MX
+San Ignacio	25.736	-103.090	2062	MX
+Santa Fe	25.567	-103.332	2057	MX
+Emiliano Zapata	23.716	-103.194	2055	MX
+Seis de Octubre (Santo Niño)	25.764	-103.239	2053	MX
+Témoris	27.277	-108.279	2053	MX
+Topia	25.211	-106.572	2051	MX
+Emiliano Zapata	24.443	-103.889	2050	MX
+La Ribera	23.596	-109.586	2050	MX
+Caimanero	24.954	-107.748	2041	MX
+Felipe Carrillo Puerto	24.333	-104.011	2019	MX
+José María Pino Suárez	23.877	-104.491	2014	MX
+Ejido el Vergel	26.476	-106.388	2008	MX
+Altata	24.632	-107.930	2001	MX
+Ricardo Flores Magón	25.741	-108.996	1993	MX
+Colonia Hidalgo	24.158	-104.584	1986	MX
+Cieneguilla	24.051	-104.051	1984	MX
+San José de Viñedo	25.649	-103.401	1984	MX
+Jesús María	23.155	-102.193	1979	MX
+Colonia Montemariana (Colonia Mariana)	23.326	-103.112	1978	MX
+El Pozole	22.915	-105.913	1971	MX
+La Ventana	25.327	-103.478	1966	MX
+Portugués de Gálvez	25.727	-108.396	1955	MX
+Llano Grande	23.864	-105.206	1938	MX
+Chínipas de Almada	27.395	-108.537	1934	MX
+Cristo Rey	22.582	-105.724	1934	MX
+Melchor Ocampo	25.047	-107.894	1933	MX
+Agiabampo Uno	26.366	-109.145	1929	MX
+General Lázaro Cárdenas	25.294	-103.998	1927	MX
+Apoderado	22.908	-105.924	1923	MX
+Lequeitio	25.846	-103.279	1914	MX
+El Higueral	24.310	-107.348	1913	MX
+Colonia Diana Laura Riojas de Colosio	26.977	-101.481	1885	MX
+Bacorehuis	26.319	-109.086	1882	MX
+Piaxtla de Abajo	23.833	-106.660	1877	MX
+Ramón Corona	24.186	-103.630	1870	MX
+Sapioris	25.453	-103.716	1866	MX
+Venecia	25.780	-103.353	1861	MX
+Emilio Carranza	24.103	-103.667	1849	MX
+San Atenógenes (La Villita)	23.991	-104.017	1844	MX
+Chametla	22.878	-105.957	1842	MX
+Las Arenitas	24.373	-107.536	1838	MX
+El Perú	25.603	-103.343	1836	MX
+Emiliano Zapata	23.573	-103.301	1832	MX
+Las Moras	25.658	-108.457	1828	MX
+La Joya	23.837	-103.999	1826	MX
+Francisco García Salinas	23.812	-103.182	1821	MX
+San Miguel de Cruces	24.412	-105.837	1816	MX
+Allende	27.192	-109.908	1810	MX
+El Retiro	25.828	-103.130	1806	MX
+Guásimas (De Belem)	27.886	-110.582	1804	MX
+Lamadrid	27.051	-101.796	1801	MX
+Tetillas	23.718	-102.909	1799	MX
+Barrón	23.123	-106.276	1792	MX
+Estación Corral	27.629	-109.966	1788	MX
+La Florida	25.769	-103.324	1782	MX
+Colonia Nicolás Bravo (Kilómetro Noventa y Dos)	28.092	-105.528	1772	MX
+Los Taxtes	25.916	-108.935	1771	MX
+Purísima	25.679	-103.321	1771	MX
+Santa Elena	22.592	-102.071	1770	MX
+Pedriceña	25.116	-103.788	1765	MX
+Ejido Cajón Ojo de Agua Número Dos	22.900	-105.971	1750	MX
+Ocho de Enero	26.997	-101.496	1746	MX
+San Francisco del Mezquital	23.473	-104.396	1742	MX
+José María Morelos y Pavón	23.861	-103.140	1737	MX
+El Quelite	23.559	-106.468	1733	MX
+Illescas	23.241	-102.145	1727	MX
+Guasavito	25.553	-108.435	1721	MX
+Ciénega de Nuestra Señora de Guadalupe	25.063	-106.329	1720	MX
+José Guadalupe Aguilera (Santa Lucía)	24.454	-104.709	1719	MX
+San Juan de Guadalupe	24.632	-102.781	1712	MX
+Sebastián Lerdo de Tejada	23.954	-104.636	1712	MX
+Campo la Arrocera	25.845	-108.918	1709	MX
+Pueblo Nuevo	23.991	-106.956	1709	MX
+Boquilla de las Perlas	25.328	-103.289	1705	MX
+Albia	25.666	-103.362	1694	MX
+Cacalotán	23.068	-105.842	1690	MX
+San Pedro Guasave	25.537	-108.456	1679	MX
+Coyotitán	23.794	-106.601	1676	MX
+Mesillas	23.246	-106.048	1676	MX
+Carichí	27.917	-107.056	1672	MX
+El Porvenir (El Porvenir de Arriba)	25.774	-103.325	1672	MX
+La Cruz	26.993	-101.497	1672	MX
+Chula Vista	27.041	-103.366	1671	MX
+La Cruz	27.863	-105.197	1671	MX
+Estación Conchos	27.976	-105.289	1670	MX
+Dos de Abril	25.912	-108.940	1669	MX
+San Francisco Javier	23.726	-104.034	1669	MX
+Jiménez del Teul	23.254	-103.799	1662	MX
+San Jacinto	25.480	-103.738	1661	MX
+San Francisco de Horizonte (Horizonte)	25.937	-103.417	1657	MX
+Ejido Mayocoba	25.939	-109.222	1656	MX
+Tanques	24.062	-107.015	1652	MX
+Cieneguillas	22.761	-102.663	1650	MX
+Pueblo Viejo	25.614	-108.416	1649	MX
+Higueras de Abuya	24.260	-107.071	1648	MX
+San Pablo	22.560	-102.100	1635	MX
+Arcinas	25.776	-103.409	1629	MX
+Las Aguamitas	24.576	-107.801	1629	MX
+Estación Obispo	24.293	-107.159	1622	MX
+Recoveco	24.995	-107.728	1618	MX
+Villa Montemorelos	23.991	-104.480	1617	MX
+Los Ángeles	25.519	-103.562	1616	MX
+Chucarit	27.032	-109.585	1609	MX
+San Isidro	25.977	-109.251	1606	MX
+Solima	25.663	-103.275	1602	MX
+La Flor	25.681	-103.369	1593	MX
+San Lorenzo	25.723	-103.153	1593	MX
+Melitón Albáñez Domínguez	23.661	-110.421	1588	MX
+Santa Cruz Luján	25.723	-103.359	1585	MX
+San Luis del Cordero	25.417	-104.278	1584	MX
+Martínez Domínguez	22.748	-102.481	1574	MX
+Jiménez	25.831	-103.357	1568	MX
+La Esperanza	25.348	-108.187	1565	MX
+Cerocahui	27.298	-108.055	1556	MX
+La Capilla	22.686	-102.237	1552	MX
+El Rodeo	27.017	-109.642	1543	MX
+Buenavista de Trujillo	23.151	-103.189	1541	MX
+Potrerillo del Norote	24.021	-106.974	1541	MX
+Agua Caliente Grande (De Gastélum)	26.538	-108.348	1540	MX
+Llano Grande	25.752	-108.085	1540	MX
+Las Catarinas	23.091	-102.616	1535	MX
+Miguel Valdez Quintero (El Corazón)	24.494	-107.318	1530	MX
+Seis de Octubre	25.814	-103.575	1528	MX
+Pueblo Nuevo	24.594	-107.353	1527	MX
+Altamira	23.382	-102.986	1526	MX
+San Cristóbal	22.590	-102.231	1525	MX
+La Goma	25.485	-103.688	1522	MX
+Palma Pegada	22.710	-101.792	1516	MX
+Ejido Benito Juárez	25.774	-109.033	1515	MX
+Masiaca	26.764	-109.235	1514	MX
+Huitrón	25.857	-103.348	1511	MX
+Mayrán	25.673	-102.843	1507	MX
+Cofradía de Navolato (Cofradía de los Rocha)	24.768	-107.648	1503	MX
+Loma de Bácum	27.588	-110.086	1503	MX
+Caimanero	25.607	-108.441	1500	MX
+Diez de Octubre	24.729	-104.637	1500	MX
+Palmito del Verde	22.659	-105.771	1499	MX
+Bajío de San Nicolás	22.564	-102.007	1498	MX
+El Fuerte	23.854	-103.121	1498	MX
+Chinobampo	26.389	-108.364	1495	MX
+Tapias de Santa Cruz (Pedro Ruiz González)	23.189	-103.131	1495	MX
+Ojitos	24.309	-103.344	1490	MX
+Colonia 24 de Febrero	25.647	-108.649	1486	MX
+Portaceli	24.347	-107.307	1483	MX
+Baburía	25.842	-108.204	1477	MX
+Pasaje	24.928	-103.807	1474	MX
+Tres Garantías	25.885	-108.718	1474	MX
+Ricardo Flores Magón	24.463	-104.530	1467	MX
+Costa Azul	25.102	-108.137	1466	MX
+San Pedro Nuevo	27.021	-109.632	1466	MX
+Campo Balbuena	24.746	-107.549	1458	MX
+La Concepción	22.516	-102.265	1457	MX
+Nuevo León	25.719	-103.295	1456	MX
+Mi Patria es Primero	28.051	-110.678	1455	MX
+Orizaba	23.957	-104.074	1452	MX
+Júpare	26.803	-109.702	1451	MX
+Gabriel Leyva Solano (Zapotillo Dos)	25.883	-109.009	1450	MX
+La Esperanza	25.566	-103.280	1447	MX
+Flor Azul	25.869	-109.009	1446	MX
+Villa Gregorio García	25.753	-103.352	1446	MX
+Moroncárit	26.735	-109.616	1445	MX
+31 de Octubre	27.296	-110.037	1440	MX
+Tacubaya	25.684	-103.069	1433	MX
+Las Virginias	25.801	-103.272	1432	MX
+La Despensa	25.992	-109.272	1430	MX
+Javier Rojo Gómez	25.495	-108.377	1429	MX
+Chichimequillas	23.240	-102.580	1422	MX
+Veinte de Noviembre	25.712	-103.329	1420	MX
+La Tesorera	22.697	-102.117	1418	MX
+Los Condes	23.839	-103.079	1418	MX
+Casa Blanca	25.432	-108.425	1417	MX
+La Playa	23.064	-109.668	1417	MX
+San Juan de Sabinas	27.929	-101.304	1415	MX
+Orba (Infiernito)	25.689	-108.363	1407	MX
+Felipe Ángeles	25.868	-109.041	1403	MX
+Las Higueras de los Natoches	25.956	-108.977	1402	MX
+La Concha (La Concepción)	22.532	-105.453	1400	MX
+Cañas	23.742	-103.245	1393	MX
+Ignacio Zaragoza	23.944	-103.417	1386	MX
+Miraflores	23.370	-109.774	1384	MX
+El Tule	22.640	-102.038	1383	MX
+Las Grullas Margen Derecha	25.878	-109.338	1383	MX
+Maripa	25.864	-108.158	1383	MX
+Pueblito de Allende	26.989	-105.327	1381	MX
+Bacabachi	26.895	-109.392	1380	MX
+Santiaguillo	23.146	-102.650	1378	MX
+Palos Verdes	25.379	-108.458	1377	MX
+Huepaco	25.984	-108.861	1374	MX
+José Guadalupe Rodríguez	24.319	-104.080	1374	MX
+Seis de Enero	25.520	-103.602	1372	MX
+El Rucio	23.407	-102.081	1369	MX
+El Lampotal	22.896	-102.419	1368	MX
+Paso Nacional	25.264	-104.019	1366	MX
+Bachomobampo Número Dos	25.739	-109.146	1365	MX
+Buen Retiro (El Retiro)	25.462	-108.478	1364	MX
+La Loma (La Loma de Quila)	24.381	-107.226	1362	MX
+Tierra Blanca	23.827	-103.077	1361	MX
+Álvaro Obregón	25.514	-103.505	1359	MX
+Villa Insurgentes (El Calabazal)	23.743	-103.843	1355	MX
+El Potrero de Sataya	24.690	-107.709	1351	MX
+San Rafael	25.493	-108.305	1351	MX
+La Bocana	26.886	-109.669	1349	MX
+Alfredo V. Bonfil (Siete Ejidos)	25.643	-108.233	1345	MX
+Milagros	22.501	-102.184	1339	MX
+José María Morelos	25.013	-105.209	1331	MX
+El Pochotal	25.995	-108.844	1323	MX
+Plan de Ayala (Campo Cinco)	25.769	-109.041	1323	MX
+General Simón Bolívar	24.688	-103.226	1321	MX
+San José de Zaragoza	25.227	-103.468	1321	MX
+Santa Rita	22.912	-102.418	1320	MX
+Las Quemazones	25.686	-108.452	1319	MX
+Vicente Guerrero	27.538	-109.977	1317	MX
+Fraccionamiento la Noria	25.557	-103.344	1313	MX
+San Martin	23.671	-103.750	1313	MX
+El Saladito	23.869	-106.848	1310	MX
+El Sabino	25.687	-108.392	1309	MX
+Los Bahuises	27.117	-109.467	1303	MX
+Laguna Seca	23.062	-102.495	1302	MX
+Guaymitas	27.110	-109.438	1301	MX
+Ranchito de Castro	25.587	-108.418	1301	MX
+San Bernardino de Milpillas Chico	23.383	-105.151	1296	MX
+Pozo Dulce	26.845	-109.753	1295	MX
+Pánuco de Coronado	24.539	-104.328	1291	MX
+Granada	25.641	-103.268	1286	MX
+Gilita	25.394	-103.200	1285	MX
+La Luz	25.635	-103.611	1285	MX
+Banderas del Águila	23.926	-105.341	1274	MX
+Nonoava	27.472	-106.735	1272	MX
+Empaque Tarriba	23.900	-106.931	1268	MX
+San Miguel	25.699	-102.951	1268	MX
+Estación Capomas	25.601	-108.223	1265	MX
+El Verde	23.364	-106.135	1263	MX
+José Refugio Salcido	23.964	-104.518	1262	MX
+Santa Ana del Pilar	25.709	-103.309	1260	MX
+Jitzámuri	26.215	-109.264	1259	MX
+Venustiano Carranza	24.472	-104.626	1259	MX
+Ejido Tosalibampo	25.981	-109.113	1258	MX
+Gabriel Hernández (Mancinas)	23.812	-104.024	1256	MX
+Higuera de los Vega	25.655	-107.958	1256	MX
+San José de Gracia	24.475	-104.741	1256	MX
+Nicolás Bravo	24.391	-104.743	1253	MX
+San José de la Era	22.851	-102.422	1253	MX
+Tecualilla	22.767	-105.672	1252	MX
+Arturo Martínez Adame	25.832	-103.385	1251	MX
+El Pitahayal	25.470	-108.367	1248	MX
+La Luz	22.880	-102.310	1244	MX
+La Palma	25.609	-103.321	1242	MX
+Samachique	27.300	-107.540	1241	MX
+San Diego	24.382	-107.331	1240	MX
+Colonia Plenitud	23.233	-103.075	1233	MX
+Rancho Alegre	25.503	-103.328	1228	MX
+CERESO Nuevo	25.891	-109.042	1227	MX
+Ladrilleras de Ocoro	25.598	-108.449	1226	MX
+Colonia Michoacana	24.725	-107.633	1225	MX
+José María Morelos (Santa Mónica)	23.606	-103.110	1225	MX
+Pozo de Jarillas	22.653	-102.198	1221	MX
+Batopilas de Manuel Gómez Morín	27.027	-107.739	1220	MX
+La Noria de San Antonio	23.507	-106.314	1220	MX
+San José de Aura	27.588	-101.373	1219	MX
+Santiago Bayacora	23.896	-104.614	1218	MX
+El Molino	24.571	-107.665	1215	MX
+Alejo González (Bilbao)	25.822	-103.195	1214	MX
+Rosales	27.132	-109.440	1214	MX
+Terminal de Providencia	24.691	-101.464	1210	MX
+Abasolo	25.311	-104.655	1208	MX
+Ceuta	23.902	-106.928	1208	MX
+Potrero de los Sánchez (Estación Techa)	25.110	-107.901	1205	MX
+La Palmita y Anexos (La Presita)	24.909	-107.452	1203	MX
+Eureka de Media Luna (Eureka)	25.799	-103.374	1201	MX
+Las Yerbitas [Aserradero]	26.080	-106.780	1200	MX
+Uruachi	27.868	-108.215	1199	MX
+Buayums	26.863	-109.434	1198	MX
+Jecopaco	27.198	-109.770	1196	MX
+Picardías	25.324	-103.486	1194	MX
+Gustavo Díaz Ordaz	25.267	-108.096	1193	MX
+Lobatos	22.824	-103.406	1192	MX
+Estación Camacho	24.440	-102.373	1189	MX
+El Cazadero	23.673	-103.123	1186	MX
+El Marcol	25.497	-108.515	1186	MX
+Boquilla de Babisas (La Boquilla de Conchos)	27.549	-105.404	1185	MX
+La Fe	25.848	-103.201	1183	MX
+José María Morelos	23.323	-103.014	1182	MX
+Los Barriles	23.683	-109.700	1174	MX
+Bacubirito	25.809	-107.915	1172	MX
+Bariometo	24.767	-107.663	1171	MX
+Progreso (Campo 47)	27.340	-110.094	1170	MX
+Sauz de Calera	22.867	-102.188	1166	MX
+La Pinta	25.903	-103.264	1165	MX
+El Saneal	26.911	-109.388	1164	MX
+Etchoropo	26.770	-109.683	1162	MX
+General Juan José Ríos	24.326	-103.406	1160	MX
+La Palma	28.050	-110.701	1160	MX
+San Esteban de Abajo	25.708	-103.000	1158	MX
+San Francisco de Arriba	25.750	-103.157	1157	MX
+San Francisco de Borja	27.901	-106.683	1157	MX
+Villa Morelos	24.930	-111.628	1153	MX
+Jaboncillo	25.747	-103.267	1152	MX
+Gambino	25.651	-108.387	1151	MX
+San Marcos	25.667	-103.009	1151	MX
+El Huajote	23.129	-106.059	1147	MX
+La Presita	25.708	-108.585	1147	MX
+Casa de Cerros	22.885	-102.520	1145	MX
+El Habal	23.350	-106.418	1144	MX
+El Consuelo	25.571	-103.276	1142	MX
+Pastelera	23.745	-103.098	1140	MX
+El Progreso	25.432	-108.592	1137	MX
+Loma de Guamúchil	27.611	-109.988	1135	MX
+Cinco de Febrero	24.076	-104.504	1131	MX
+Las Pilas	22.840	-102.613	1129	MX
+Las Cuevas	25.497	-103.549	1125	MX
+San Francisco de Tacuichamona	24.361	-107.077	1125	MX
+Ejido Zaragoza	23.948	-103.663	1123	MX
+José Esteban Coronado	26.737	-105.158	1121	MX
+Nogales	24.979	-104.721	1117	MX
+Mieleras	25.399	-103.267	1116	MX
+Jitonhueca	27.062	-109.605	1112	MX
+La Esmeralda	27.287	-103.663	1111	MX
+Los Pozos	23.009	-106.153	1110	MX
+Lo de Jesús (Campo Romero)	24.680	-107.546	1108	MX
+Mora Villalobos	27.512	-110.056	1105	MX
+Urique	27.212	-107.916	1102	MX
+Jauja	25.929	-103.374	1101	MX
+La Florida	23.805	-103.076	1101	MX
+J. Jesús González Ortega (San Mateo)	22.887	-103.485	1100	MX
+Vallejo (Porvenir Vallejo)	25.883	-109.074	1098	MX
+Sisoguichi	27.785	-107.497	1097	MX
+Veinte de Noviembre (Santa Lucía)	25.789	-103.151	1097	MX
+Sanalona	24.802	-107.140	1096	MX
+Macapule	25.886	-109.148	1095	MX
+Vetagrande	22.834	-102.556	1093	MX
+El Nilo	25.733	-102.943	1091	MX
+Carrillo	23.206	-102.985	1088	MX
+San José de Guaymas	27.987	-110.880	1088	MX
+Saín Bajo	23.616	-103.174	1088	MX
+Estación Rosales	24.837	-107.580	1085	MX
+Escamillas	23.272	-106.247	1083	MX
+Esfuerzos Unidos	24.821	-104.990	1083	MX
+Guanajuatillo	22.714	-102.143	1083	MX
+Guatimapé	24.807	-104.920	1083	MX
+Concentración 5 de Febrero	25.856	-108.629	1080	MX
+Santa Rita	23.944	-102.917	1076	MX
+Villa Ocampo	26.441	-105.506	1076	MX
+Banco Nacional	25.871	-103.357	1072	MX
+Santa Mónica	22.756	-102.422	1072	MX
+La Laguna	24.214	-103.183	1067	MX
+San Bernardo	27.399	-108.844	1067	MX
+Escuadrón Doscientos Uno	25.675	-103.349	1066	MX
+El Refugio	25.996	-109.300	1064	MX
+Quiriego	27.519	-109.252	1064	MX
+Tierra Blanca	27.188	-109.345	1061	MX
+Cantuna	23.625	-103.343	1056	MX
+Sahuaral de Otero	26.884	-109.733	1055	MX
+Narciso Mendoza	24.013	-103.966	1053	MX
+El Recodo	27.077	-109.528	1050	MX
+La Concepción	23.395	-106.169	1050	MX
+Las Bocas	26.590	-109.333	1049	MX
+San Julio	25.936	-103.421	1046	MX
+Maravillas	25.658	-103.341	1045	MX
+El Durazno	25.469	-106.929	1044	MX
+Santa María del Buaraje	27.303	-109.802	1044	MX
+La Noria	25.709	-108.492	1043	MX
+Colonia Felipe Ángeles	22.546	-102.793	1039	MX
+La Palma	25.383	-108.159	1038	MX
+Siqueros	23.341	-106.241	1038	MX
+El Carricito	25.975	-108.932	1036	MX
+Pánuco	22.876	-102.541	1034	MX
+Bachigualatito	24.713	-107.470	1032	MX
+California	25.761	-103.377	1032	MX
+El Rayo	25.521	-103.608	1030	MX
+Milpillas	27.205	-108.645	1025	MX
+Cerrito de la Cruz	22.657	-102.272	1021	MX
+El Siviral	27.101	-109.503	1021	MX
+El Siviral (Jigica)	27.102	-109.501	1021	MX
+Ignacio Zaragoza	25.136	-103.384	1019	MX
+Compuertas	25.746	-103.303	1017	MX
+El Arenal	24.060	-104.431	1015	MX
+El Cuije	25.696	-103.341	1015	MX
+Cedros	24.678	-101.772	1013	MX
+Paso de Méndez	22.516	-102.468	1010	MX
+Loma del Refugio	27.122	-109.459	1008	MX
+Sinahuisa	26.912	-109.438	1008	MX
+Piedra Gorda	22.509	-102.332	1007	MX
+Antonio Rosales	28.077	-110.612	1006	MX
+Cerro Agudo	25.597	-107.963	1003	MX
+Cruz Blanca	25.670	-108.374	1003	MX
+Susticacán	22.611	-103.099	932	MX
+Coneto de Comonfort	24.979	-104.769	858	MX
+Morelos	26.672	-107.677	813	MX
+El Tule	27.054	-106.266	811	MX
+Maguarichi	27.859	-107.994	801	MX
+Bocoyna	27.841	-107.589	796	MX
+Mazapil	24.638	-101.555	794	MX
+Abasolo	27.182	-101.428	739	MX
+Canelas	25.125	-106.546	734	MX
+Santo Domingo	23.327	-101.736	730	MX
+San Bernardo	26.000	-105.524	700	MX
+Indé	25.913	-105.223	659	MX
+San Francisco de Conchos	27.588	-105.334	644	MX
+San Pedro del Gallo	25.565	-104.293	634	MX
+Villa Hidalgo	26.251	-104.914	614	MX
+Escobedo	27.234	-101.413	533	MX
+Sierra Mojada	27.289	-103.701	478	MX
+Valle del Rosario	27.319	-106.295	263	MX
+Huejotitán	27.056	-106.178	243	MX

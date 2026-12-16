@@ -1,0 +1,2480 @@
+ATWN-SMALL	1	51
+knik fairview	Knik-Fairview		61.513	-149.600	14923	US
+povoa de santo adriao	Póvoa de Santo Adrião		38.800	-9.167	14897	PT
+santa ana nextlalpan	Santa Ana Nextlalpan		19.740	-99.073	14871	MX
+santa maria	Santa María		-12.005	-76.893	14853	PE
+santo tomas	Santo Tomás		12.069	-85.091	14809	NI
+pefine	Pefiné		11.872	-15.595	14808	GW
+santa catarina ixtahuacan	Santa Catarina Ixtahuacán		14.798	-91.359	14734	GT
+santa elena	Santa Elena		14.170	122.382	14641	PH
+santa cruz del valle	Santa Cruz del Valle		20.533	-103.433	14637	MX
+rio piracicaba	Rio Piracicaba		-19.929	-43.174	14631	BR
+santa marta de tormes	Santa Marta de Tormes		40.951	-5.627	14630	ES
+santo tomas	Santo Tomás		13.641	-89.133	14581	SV
+santo antonio dos lopes	Santo Antônio dos Lopes		-4.867	-44.367	14522	BR
+pirae	Pirae		-17.530	-149.551	14475	PF
+fairview	Fairview		40.813	-73.999	14451	US
+wemmel	Wemmel		50.908	4.306	14406	BE
+basse santa su	Basse Santa Su		13.310	-14.214	14380	GM
+santa clara del cobre	Santa Clara del Cobre		19.407	-101.640	14359	MX
+elk plain	Elk Plain		47.053	-122.398	14205	US
+pirangut	Pirangut		18.508	73.689	14174	IN
+alto santo	Alto Santo		-5.521	-38.272	14155	BR
+new fairfield	New Fairfield		41.466	-73.486	14126	US
+piraera	Piraera		14.067	-88.467	14124	HN
+santa maria a vico	Santa Maria A Vico		41.026	14.465	14095	IT
+santa izabel do oeste	Santa Izabel do Oeste		-25.821	-53.484	14070	BR
+puerto santa	Puerto Santa		-8.990	-78.646	14066	PE
+santa brigida	Santa Brígida		-9.736	-38.128	14063	BR
+santa lucia	Santa Lucía		-28.990	-59.101	14056	AR
+santa catalina	Santa Catalina		10.604	-75.288	14039	CO
+santa marinella	Santa Marinella		42.034	11.854	14034	IT
+santo tirso	Santo Tirso		41.343	-8.477	14021	PT
+santa adelia	Santa Adélia		-21.243	-48.804	14018	BR
+santa maria do cambuca	Santa Maria do Cambucá		-7.829	-35.881	14013	BR
+santa ursula	Santa Úrsula		28.426	-16.489	14013	ES
+jardim de piranhas	Jardim de Piranhas		-6.379	-37.352	13977	BR
+santa branca	Santa Branca		-23.397	-45.884	13975	BR
+fairburn	Fairburn		33.567	-84.581	13967	US
+santa ana	Santa Ana		9.321	-74.568	13950	CO
+ore	Ore		6.747	4.876	13905	NG
+修齐	Xiuqi	修齐	31.877	108.782	13874	CN
+santo augusto	Santo Augusto		-27.851	-53.777	13848	BR
+ぬまふくろ	Numabukuro	ぬまぶくろ	35.722	139.666	13829	JP
+santa maria atarasquillo	Santa María Atarasquillo		19.327	-99.461	13769	MX
+santa maria xonacatepec	Santa María Xonacatepec		19.089	-98.104	13673	MX
+santa luzia do itanhy	Santa Luzia do Itanhy		-11.355	-37.449	13616	BR
+sant antonio	Sant'Antonio		45.196	10.794	13596	IT
+tibu	Tibú		8.639	-72.736	13565	CO
+pirallahı	Pirallahı		40.470	50.325	13435	AZ
+santa barbara	Santa Bárbara		-37.668	-72.023	13405	CL
+juterbog	Jüterbog		51.996	13.080	13292	DE
+santa rosa de lima	Santa Rosa de Lima		13.625	-87.894	13249	SV
+santa juana	Santa Juana		-37.175	-72.943	13228	CL
+santa rita	Santa Rita		-3.864	-43.860	13224	BR
+san mateo ixtatan	San Mateo Ixtatán		15.832	-91.478	13213	GT
+santa tereza do oeste	Santa Tereza do Oeste		-25.053	-53.617	13174	BR
+warden	Warden		-27.855	28.965	13152	ZA
+santa leopoldina	Santa Leopoldina		-20.101	-40.530	13106	BR
+santiago tianguistenco de galeana	Santiago Tianguistenco de Galeana		19.181	-99.468	13106	MX
+santa maria del rio	Santa María del Río		21.796	-100.738	13099	MX
+santa fe	Santa Fe		29.378	-95.106	13037	US
+arona	Arona		45.759	8.557	12970	IT
+dinant	Dinant		50.258	4.912	12875	BE
+santa rita	Santa Rita		15.167	-87.283	12869	HN
+santa ana de vuelta larga	Santa Ana de Vuelta Larga		-1.208	-80.371	12833	EC
+san martin de las piramides	San Martín de las Pirámides		19.705	-98.835	12812	MX
+pirawa	Pirāwa		24.155	76.027	12807	IN
+santa maria do suacui	Santa Maria do Suaçuí		-18.190	-42.414	12788	BR
+santa ana de yacuma	Santa Ana de Yacuma		-13.744	-65.427	12783	BO
+santa barbara	Santa Bárbara		5.875	-75.567	12743	CO
+santana	Sântana		46.350	21.500	12706	RO
+santanyi	Santanyí		39.355	3.129	12664	ES
+santana	Santana		-14.467	-41.800	12628	BR
+santa lucia	Santa Lucía		-2.183	-80.000	12523	EC
+гатне	Hatne	Гатне	50.354	30.375	12500	UA
+гатное	Hatne	Гатное	50.354	30.375	12500	UA
+ৱনগরল	Vengurla	ৱেনগুরলা	15.861	73.632	12498	IN
+monte sant angelo	Monte Sant'Angelo		41.705	15.961	12482	IT
+bilyayivka	Bilyayivka		46.484	30.209	12477	UA
+santa maria zacatepec	Santa María Zacatepec		19.123	-98.365	12466	MX
+santa maria huexoculco	Santa María Huexoculco		19.257	-98.818	12456	MX
+santana do matos	Santana do Matos		-5.957	-36.656	12456	BR
+santa luzia	Santa Luzia		-15.429	-39.334	12449	BR
+santo domingo	Santo Domingo		6.473	-75.165	12394	CO
+santa filomena	Santa Filomena		-8.162	-40.616	12360	BR
+villa santiago cuautlalpan	Villa Santiago Cuautlalpan		19.432	-98.903	12336	MX
+sidney	Sidney		48.650	-123.403	12318	CA
+west plains	West Plains		36.728	-91.852	12285	US
+santa cruz	Santa Cruz		10.261	-85.585	12281	CR
+dinan	Dinan		48.456	-2.050	12237	FR
+sant sadurni d anoia	Sant Sadurní d'Anoia		41.426	1.785	12237	ES
+santa lucia milpas altas	Santa Lucía Milpas Altas		14.577	-90.676	12234	GT
+capela de santana	Capela de Santana		-29.700	-51.325	12064	BR
+santiago del teide	Santiago del Teide		28.294	-16.816	12050	ES
+fairfax station	Fairfax Station		38.801	-77.326	12030	US
+sant arpino	Sant'Arpino		40.957	14.251	12028	IT
+bonito de santa fe	Bonito de Santa Fé		-7.313	-38.515	12022	BR
+dinard	Dinard		48.633	-2.063	11993	FR
+santirbazar	Santirbazar		23.312	91.561	11921	IN
+santa ana	Santa Ana		30.541	-111.119	11864	MX
+maltrata	Maltrata		18.811	-97.275	11842	MX
+santa rita	Santa Rita		-25.796	-55.088	11823	PY
+shitab diara	Shitāb Diāra		25.756	84.613	11800	IN
+santuario	Santuario		5.073	-75.963	11787	CO
+santa maria maior	Santa Maria Maior		32.648	-16.891	11768	PT
+santa rosalia	Santa Rosalía		27.340	-112.267	11765	MX
+santa coloma de farners	Santa Coloma de Farners		41.867	2.667	11739	ES
+cordoba santa leticia	Córdoba (Santa Leticia)		18.909	-96.979	11720	MX
+piranhas	Piranhas		-16.427	-51.822	11712	BR
+santa croce sull arno	Santa Croce sull'Arno		43.717	10.772	11685	IT
+santa rosa	Santa Rosa		15.424	120.938	11683	PH
+santa mariana	Santa Mariana		-23.151	-50.519	11622	BR
+pirauba	Piraúba		-21.276	-43.026	11610	BR
+santa comba dao	Santa Comba Dão		40.399	-8.132	11597	PT
+santona	Santoña		43.444	-3.458	11569	ES
+santana do mundau	Santana do Mundaú		-9.168	-36.222	11568	BR
+santa cruz da baixa verde	Santa Cruz da Baixa Verde		-7.821	-38.153	11567	BR
+vila real de santo antonio	Vila Real de Santo António		37.195	-7.418	11560	PT
+sant agata de goti	Sant'Agata de'Goti		41.089	14.497	11558	IT
+santa margalida	Santa Margalida		39.701	3.102	11537	ES
+kgwaripe	Kgwaripe		-28.370	32.349	11519	ZA
+sant angelo lodigiano	Sant'Angelo Lodigiano		45.235	9.407	11516	IT
+santa ignacia	Santa Ignacia		15.617	120.436	11477	PH
+santa fe	Santa Fé		-23.038	-51.805	11378	BR
+santa rosa de viterbo	Santa Rosa de Viterbo		5.874	-72.982	11329	CO
+shitan	Shitan		29.176	106.885	11295	CN
+santa cruz de bezana	Santa Cruz de Bezana		43.444	-3.903	11279	ES
+santa rosa de sacco	Santa Rosa de Sacco		-11.551	-75.943	11257	PE
+santo andre	Santo André		39.055	-8.244	11213	PT
+santa maria la carita	Santa Maria La Carità		40.716	14.510	11210	IT
+santa cruz de las flores	Santa Cruz de las Flores		20.481	-103.503	11204	MX
+tres barras do parana	Três Barras do Paraná		-25.422	-53.183	11165	BR
+santo antonio da charneca	Santo António da Charneca		38.626	-9.030	11143	PT
+النفيضة	Enfidha	النفيضة	36.135	10.381	11138	TN
+bierazino	Bierazino		53.839	28.988	11125	BY
+tres cachoeiras	Três Cachoeiras		-29.456	-49.924	11115	BR
+santo amaro das brotas	Santo Amaro das Brotas		-10.789	-37.054	11092	BR
+atrobou	Atrobou		6.090	-4.059	11091	CI
+pirapetinga	Pirapetinga		-7.033	-62.867	11077	BR
+wardamah	Wardāmah		32.797	21.791	11058	LY
+sant antioco	Sant'Antioco		39.070	8.452	10997	IT
+santarcangelo	Santarcangelo		44.063	12.447	10934	IT
+fairfield	Fairfield		33.486	-86.912	10907	US
+aiseau	Aiseau		50.412	4.587	10906	BE
+pirangi	Pirangi		-21.091	-48.658	10885	BR
+sant andreu de llavaneres	Sant Andreu de Llavaneres		41.567	2.483	10877	ES
+сіверськ	Siversk	Сіверськ	48.865	38.097	10875	UA
+maltby	Maltby		47.805	-122.113	10830	US
+santa catarina mita	Santa Catarina Mita		14.451	-89.743	10817	GT
+belem de maria	Belém de Maria		-8.626	-35.830	10798	BR
+sant joan de vilatorrada	Sant Joan de Vilatorrada		41.745	1.805	10779	ES
+plaine magnien	Plaine Magnien		-20.430	57.670	10778	MU
+santa maria del real	Santa María del Real		14.767	-85.950	10767	HN
+vista hermosa de negrete	Vista Hermosa de Negrete		20.273	-102.474	10752	MX
+santa ponsa	Santa Ponsa		39.509	2.477	10736	ES
+nideggen	Nideggen		50.693	6.484	10727	DE
+အငတမ	Indaw	အင်းတော်မြို့	24.221	96.142	10706	MM
+santa catarina ayotzingo	Santa Catarina Ayotzingo		19.209	-98.930	10702	MX
+sainte anne des plaines	Sainte-Anne-des-Plaines		45.765	-73.812	10680	CA
+santa maria zolotepec	Santa María Zolotepec		19.418	-99.494	10656	MX
+santa rosa	Santa Rosa		-6.758	-79.827	10625	PE
+espirito santo	Espírito Santo		-6.332	-35.309	10620	BR
+santo andre	Santo André		38.061	-8.782	10601	PT
+santa ana tlacotenco	Santa Ana Tlacotenco		19.176	-98.998	10593	MX
+santa maria madalena	Santa Maria Madalena		-21.955	-42.008	10579	BR
+santaquin	Santaquin		39.976	-111.785	10572	US
+santana do maranhao	Santana do Maranhão		-3.116	-42.412	10567	BR
+santa comba	Santa Comba		43.033	-8.809	10487	ES
+santa maria de itabira	Santa Maria de Itabira		-19.449	-43.112	10485	BR
+santiago tangamandapio	Santiago Tangamandapio		19.956	-102.435	10463	MX
+santiago	Santiago		-14.185	-75.711	10449	PE
+santa terezinha	Santa Terezinha		-12.772	-39.523	10441	BR
+santena	Santena		44.946	7.773	10437	IT
+momiraso	Momiraso		9.707	-5.169	10431	CI
+tres rios	Tres Ríos		9.907	-83.988	10430	CR
+annfield plain	Annfield Plain		54.857	-1.738	10406	GB
+north ward	North Ward		19.284	-81.271	10394	KY
+sant ambrogio di valpolicella	Sant'Ambrogio di Valpolicella		45.521	10.836	10384	IT
+aci sant antonio	Aci Sant'Antonio		37.605	15.123	10373	IT
+fairview	Fairview		33.158	-96.632	10372	US
+新城	Xincheng	新城	34.856	106.221	10361	CN
+santo antonio do jacinto	Santo Antônio do Jacinto		-16.534	-40.176	10327	BR
+etinan	Etinan		4.843	7.853	10318	NG
+santa ines	Santa Inês		-13.292	-39.819	10300	BR
+santo antonio das missoes	Santo Antônio das Missões		-28.511	-55.227	10300	BR
+santa terezinha	Santa Terezinha		-7.378	-37.480	10244	BR
+fairview shores	Fairview Shores		28.591	-81.394	10239	US
+fairmount	Fairmount		43.047	-76.239	10224	US
+fairmont	Fairmont		43.652	-94.461	10221	US
+las matas de santa cruz	Las Matas de Santa Cruz		19.671	-71.505	10218	DO
+fair oak	Fair Oak		50.964	-1.297	10212	GB
+ixhuatlan del sureste	Ixhuatlán del Sureste		18.021	-94.389	10149	MX
+nueva santa rosa	Nueva Santa Rosa		14.381	-90.276	10130	GT
+fort knox	Fort Knox		37.891	-85.964	10124	US
+santa cruz amilpas	Santa Cruz Amilpas		17.058	-96.683	10120	MX
+santiago jamiltepec	Santiago Jamiltepec		16.281	-97.823	10107	MX
+efrata	Efrata		31.653	35.150	10088	PS
+santiago tilapa	Santiago Tílapa		19.190	-99.421	10087	MX
+santa ana pacueco	Santa Ana Pacueco		20.347	-102.016	10052	MX
+pirai do norte	Piraí do Norte		-13.762	-39.379	10036	BR
+santiago yancuitlalpan	Santiago Yancuitlalpan		19.386	-99.305	10013	MX
+fairview	Fairview		37.679	-122.046	10003	US
+strzelce krajenskie	Strzelce Krajeńskie		52.877	15.530	9978	PL
+piraziz	Piraziz		40.922	38.125	9959	TR
+santo cristo	Santo Cristo		-22.899	-43.201	9936	BR
+santa maria do oeste	Santa Maria do Oeste		-24.939	-51.871	9934	BR
+sant agata di militello	Sant'Agata di Militello		38.068	14.636	9916	IT
+fairfield	Fairfield		41.009	-91.963	9892	US
+santa rosa	Santa Rosa		25.823	-100.220	9880	MX
+santa cruz	Santa Cruz		13.476	122.028	9863	PH
+waiuku	Waiuku		-37.248	174.735	9860	NZ
+sant agata li battiati	Sant'Agata Li Battiati		37.557	15.080	9828	IT
+santa cruz	Santa Cruz		13.074	120.723	9826	PH
+torre santa susanna	Torre Santa Susanna		40.468	17.739	9810	IT
+santa rosa do sul	Santa Rosa do Sul		-29.136	-49.700	9792	BR
+santiago cuautlalpan	Santiago Cuautlalpan		19.685	-99.286	9786	MX
+hermantown	Hermantown		46.807	-92.238	9706	US
+nalundan	Nalundan		9.750	123.067	9674	PH
+grand santi	Grand-Santi		4.273	-54.381	9668	GF
+santo nino	Santo Niño		6.435	124.698	9662	PH
+polesworth	Polesworth		52.620	-1.610	9645	GB
+santa clara	Santa Clara		40.200	-8.440	9637	PT
+nembro	Nembro		45.744	9.761	9617	IT
+santo nino	Santo Niño		7.624	125.625	9611	PH
+santiago juxtlahuaca	Santiago Juxtlahuaca		17.335	-98.011	9565	MX
+santa catarina yecahuizotl	Santa Catarina Yecahuizotl		19.312	-98.965	9563	MX
+santa ana	Santa Ana		16.806	-89.827	9523	GT
+trescine	Trescine		41.023	14.620	9509	IT
+santa rosa de calamuchita	Santa Rosa de Calamuchita		-32.064	-64.540	9504	AR
+santiago nonualco	Santiago Nonualco		13.517	-88.950	9490	SV
+santa cruz	Santa Cruz		15.134	-23.559	9488	CV
+santa flavia	Santa Flavia		38.104	13.533	9365	IT
+santokhgarh	Santokhgarh		31.352	76.318	9363	IN
+costeira do pirajubae	Costeira do Pirajubae		-27.636	-48.521	9300	BR
+fairview	Fairview		45.538	-122.434	9280	US
+dos hermanas	Dos Hermanas		10.742	123.038	9270	PH
+nalua	Nalua		22.493	90.412	9270	BD
+sepolno krajenskie	Sępólno Krajeńskie		53.452	17.532	9223	PL
+tiburon	Tiburon		37.874	-122.457	9214	US
+santpur	Sāntpur		24.471	72.770	9186	IN
+santa maria ajoloapan	Santa María Ajoloapan		19.977	-99.045	9185	MX
+succasunna	Succasunna		40.868	-74.640	9152	US
+piranguinho	Piranguinho		-22.401	-45.532	9120	BR
+santa maria magdalena	Santa María Magdalena		20.598	-100.447	9099	MX
+stuttgart	Stuttgart		34.500	-91.553	9056	US
+santa sylvina	Santa Sylvina		-27.832	-61.136	9040	AR
+motta sant anastasia	Motta Sant'Anastasia		37.512	14.966	9025	IT
+santa maria jalapa del marques	Santa María Jalapa del Marqués		16.440	-95.444	8996	MX
+bierbeek	Bierbeek		50.829	4.759	8994	BE
+ixtapa	Ixtapa		17.668	-101.642	8992	MX
+santana do manhuacu	Santana do Manhuaçu		-20.108	-41.925	8987	BR
+rio tuba	Rio Tuba		8.506	117.432	8944	PH
+santa isabel do ivai	Santa Isabel do Ivaí		-23.003	-53.197	8912	BR
+santa rosa del sur	Santa Rosa del Sur		7.964	-74.054	8904	CO
+porto santo stefano	Porto Santo Stefano		42.438	11.115	8892	IT
+plainedge	Plainedge		40.717	-73.484	8817	US
+santana	Santana		32.800	-16.883	8804	PT
+lerici	Lerici		44.076	9.911	8793	IT
+sant cristofol de les fonts	Sant Cristòfol de les Fonts		42.170	2.499	8791	ES
+santo domingo xenacoj	Santo Domingo Xenacoj		14.681	-90.700	8791	GT
+santa barbara	Santa Bárbara		26.803	-105.820	8765	MX
+santiaguito tlalcilalcalli	Santiaguito Tlalcilalcalli		19.340	-99.729	8761	MX
+santanopolis	Santanópolis		-12.025	-38.866	8716	BR
+el cerrillo vista hermosa	El Cerrillo Vista Hermosa		19.323	-99.543	8699	MX
+san jose ixtapa barrio viejo	San José Ixtapa (Barrio Viejo)		17.702	-101.619	8698	MX
+santo cristo	Santo Cristo		15.297	120.890	8664	PH
+santiago de la pena	Santiago de la Peña		20.945	-97.407	8657	MX
+santa lucia	Santa Lucia		15.368	120.486	8642	PH
+hermannsburg	Hermannsburg		52.833	10.090	8634	DE
+santa barbara	Santa Barbara		10.823	122.534	8629	PH
+colonia santa barbara	Colonia Santa Bárbara		19.502	-96.878	8617	MX
+santa cruz de monte castelo	Santa Cruz de Monte Castelo		-22.953	-53.297	8613	BR
+tuba city	Tuba City		36.135	-111.240	8611	US
+santa maria rayon	Santa María Rayón		19.148	-99.582	8590	MX
+santa elena	Santa Elena		17.161	-89.055	8587	BZ
+santa lucia di piave	Santa Lucia di Piave		45.862	12.294	8581	IT
+puerto piray	Puerto Piray		-26.469	-54.707	8557	AR
+trescore balneario	Trescore Balneario		45.694	9.842	8479	IT
+taco pozo	Taco Pozo		-25.616	-63.267	8470	AR
+fairless hills	Fairless Hills		40.180	-74.855	8466	US
+santa rita de caldas	Santa Rita de Caldas		-22.029	-46.337	8460	BR
+santa barbara do leste	Santa Bárbara do Leste		-19.978	-42.143	8458	BR
+santa margherita ligure	Santa Margherita Ligure		44.335	9.212	8428	IT
+santa rita tlahuapan	Santa Rita Tlahuapan		19.332	-98.577	8412	MX
+tres lomas	Tres Lomas		-36.459	-62.862	8405	AR
+santa maria	Santa Maria		16.598	-22.905	8400	CV
+santo antonio do aracangua	Santo Antônio do Aracanguá		-20.937	-50.496	8379	BR
+fairview	Fairview		35.982	-87.121	8331	US
+santa rosa	Santa Rosa		-28.266	-58.121	8330	AR
+nova santa rosa	Nova Santa Rosa		-24.467	-53.954	8322	BR
+pol e sefid	Pol-e Sefīd		36.118	53.055	8294	IR
+santiago	Santiago		9.846	-84.314	8292	CR
+hadsten	Hadsten		56.328	10.049	8254	DK
+francisco santos	Francisco Santos		-6.993	-41.138	8237	BR
+fair oaks	Fair Oaks		33.916	-84.545	8225	US
+santa cruz	Santa Cruz		18.053	-77.698	8217	JM
+жәнібек	Zhanibek	Жәнібек	49.423	46.846	8212	KZ
+ягуновскии	Yagunovskiy	Ягуновский	55.283	85.978	8199	RU
+tubara	Tubará		10.876	-74.979	8180	CO
+santa maria maddalena	Santa Maria Maddalena		44.902	11.607	8174	IT
+santo stefano di magra	Santo Stefano di Magra		44.149	9.922	8153	IT
+fairdale	Fairdale		38.105	-85.759	8148	US
+succivo	Succivo		40.968	14.256	8148	IT
+sant ilario d enza	Sant'Ilario d'Enza		44.759	10.447	8140	IT
+los santos de maimona	Los Santos de Maimona		38.450	-6.383	8126	ES
+santa barbara do sul	Santa Bárbara do Sul		-28.358	-53.247	8122	BR
+santa cruz de minas	Santa Cruz de Minas		-21.120	-44.223	8109	BR
+gazli	Gazli		40.131	63.457	8100	UZ
+sant vicenc de castellet	Sant Vicenç de Castellet		41.667	1.867	8096	ES
+santhia	Santhià		45.368	8.170	8079	IT
+santa terezinha	Santa Terezinha		-26.779	-50.008	8066	BR
+santa cruz atizapan	Santa Cruz Atizapán		19.177	-99.488	8062	MX
+barra de santana	Barra de Santana		-7.523	-35.998	8059	BR
+santiago de la ribera	Santiago de la Ribera		37.797	-0.805	8058	ES
+santa ana	Santa Ana		9.933	-84.183	8029	CR
+sant julia de loria	Sant Julià de Lòria		42.464	1.491	8022	AD
+биектау	Vysokaya Gora	Биектау	55.910	49.313	8013	RU
+santo domingo de guzman	Santo Domingo de Guzmán		19.593	-99.780	8008	MX
+bierun nowy	Bieruń Nowy		50.073	19.182	8000	PL
+oyambarillo	Oyambarillo		-0.195	-78.332	8000	EC
+santa catarina ayometla	Santa Catarina Ayometla		19.198	-98.214	7992	MX
+santa teresa di riva	Santa Teresa di Riva		37.946	15.367	7977	IT
+tubay	Tubay		9.167	125.524	7946	PH
+plaine des papayes	Plaine des Papayes		-20.065	57.572	7925	MU
+pirambu	Pirambu		-10.738	-36.856	7913	BR
+fairwood	Fairwood		47.767	-117.417	7905	US
+plaistow	Plaistow		42.836	-71.095	7885	US
+mill plain	Mill Plain		45.643	-122.494	7874	US
+monte hermoso	Monte Hermoso		-38.983	-61.295	7844	AR
+santo tomas chiconautla	Santo Tomás Chiconautla		19.639	-99.008	7844	MX
+վարանցովկա	Tashir	Վարանցովկա	41.119	44.286	7840	AM
+polessk	Polessk		54.862	21.103	7835	RU
+santa cruz balanya	Santa Cruz Balanyá		14.685	-90.919	7825	GT
+plainville	Plainville		42.004	-71.333	7817	US
+hermsdorf	Hermsdorf		50.897	11.855	7800	DE
+santiago do cacem	Santiago do Cacém		38.017	-8.695	7797	PT
+کونانی	Kūhnānī	کونانی	33.403	47.327	7768	IR
+bilytske	Bilytske		48.406	37.181	7764	UA
+sant egidio alla vibrata	Sant'Egidio alla Vibrata		42.817	13.722	7753	IT
+santiago alseseca	Santiago Alseseca		18.845	-97.707	7744	MX
+santa maria de palautordera	Santa Maria de Palautordera		41.694	2.446	7739	ES
+dinas powys	Dinas Powys		51.435	-3.214	7738	GB
+piattoni villa sant antonio	Piattoni-Villa Sant'Antonio		42.866	13.711	7733	IT
+santa terezinha	Santa Terezinha		-10.471	-50.514	7720	BR
+santa maria degli angeli	Santa Maria degli Angeli		43.057	12.575	7719	IT
+albano sant alessandro	Albano Sant'Alessandro		45.688	9.767	7678	IT
+sant agnello	Sant'Agnello		40.629	14.400	7674	IT
+santa cecilia	Santa Cecília		-7.739	-35.879	7670	BR
+santa croce camerina	Santa Croce Camerina		36.828	14.525	7668	IT
+santa marta de ortigueira	Santa Marta de Ortigueira		43.683	-7.850	7663	ES
+santa maria del tule	Santa María del Tule		17.047	-96.636	7636	MX
+fair plain	Fair Plain		42.087	-86.456	7631	US
+fairfax	Fairfax		37.987	-122.589	7626	US
+santa maria xadani	Santa María Xadani		16.362	-95.018	7613	MX
+santa maria	Santa María		-32.747	-70.657	7603	CL
+santiago acatlan	Santiago Acatlán		18.993	-97.934	7601	MX
+santa venera	Santa Venera		35.890	14.473	7590	MT
+sant egidio del monte albino	Sant'Egidio del Monte Albino		40.739	14.595	7564	IT
+santiponce	Santiponce		37.436	-6.041	7561	ES
+vertente do lerio	Vertente do Lério		-7.771	-35.850	7558	BR
+dinan bashnoian wala	Dinan Bashnoian Wala		29.766	73.266	7500	PK
+santa rita village	Santa Rita Village		13.386	144.672	7500	GU
+santa fe do araguaia	Santa Fé do Araguaia		-7.156	-48.703	7489	BR
+belene	Belene		43.651	25.134	7487	BG
+las vegas santa barbara	Las Vegas, Santa Barbara		14.876	-88.075	7487	HN
+santa cruz cuauhtenco	Santa Cruz Cuauhtenco		19.248	-99.729	7460	MX
+santa cruz do arari	Santa Cruz do Arari		-0.663	-49.175	7445	BR
+napanee	Napanee		44.250	-76.949	7439	CA
+hermoso campo	Hermoso Campo		-27.610	-61.344	7435	AR
+santa luzia d oeste	Santa Luzia d'Oeste		-11.908	-61.779	7419	BR
+fairlawn	Fairlawn		41.128	-81.610	7413	US
+santa maria huatulco	Santa María Huatulco		15.833	-96.321	7409	MX
+fair oaks ranch	Fair Oaks Ranch		29.746	-98.643	7407	US
+aguas de santa barbara	Águas de Santa Bárbara		-22.881	-49.239	7407	BR
+santo antonio de goias	Santo Antônio de Goiás		-16.484	-49.311	7386	BR
+poshnje	Poshnjë		40.780	19.844	7375	AL
+santana do sao francisco	Santana do São Francisco		-10.291	-36.608	7346	BR
+emiliano zapata santo domingo	Emiliano Zapata (Santo Domingo)		19.580	-99.788	7331	MX
+santa maria ixtiyucan	Santa María Ixtiyucán		19.187	-97.811	7298	MX
+santiago suchilquitongo	Santiago Suchilquitongo		17.248	-96.874	7276	MX
+santa isabel	Santa Isabel		17.966	-66.405	7260	PR
+santpoort noord	Santpoort-Noord		52.434	4.642	7260	NL
+santa rosa	Santa Rosa		-26.887	-56.849	7257	PY
+wardle	Wardle		53.650	-2.133	7250	GB
+santo domingo zanatepec	Santo Domingo Zanatepec		16.483	-94.348	7249	MX
+knoxville	Knoxville		41.321	-93.109	7248	US
+asuncion ixtaltepec	Asunción Ixtaltepec		16.503	-95.060	7203	MX
+santa anita huiloac	Santa Anita Huiloac		19.388	-98.144	7183	MX
+bezopasnoye	Bezopasnoye		45.648	41.936	7176	RU
+tuba zangariya	Tūbā Zangarīya		32.966	35.593	7173	IL
+долни чифлик	Dolni Chiflik	Долни Чифлик	42.993	27.716	7169	BG
+belen	Belen		34.663	-106.776	7152	US
+santa lucia	Santa Lúcia		-21.685	-48.084	7149	BR
+சபரம	Sabroom	சாப்ரூம்	23.002	91.724	7142	IN
+santa eulalia	Santa Eulalia		28.595	-105.888	7135	MX
+santo antonio do pinhal	Santo Antônio do Pinhal		-22.827	-45.663	7133	BR
+santa ana	Santa Ana		-27.369	-55.582	7127	AR
+slapanice	Šlapanice		49.169	16.727	7109	CZ
+santa cruz	Santa Cruz		14.017	-88.383	7089	HN
+santa ana maya	Santa Ana Maya		20.007	-101.021	7087	MX
+santa coloma de cervello	Santa Coloma de Cervelló		41.367	2.014	7086	ES
+santo tomas la union	Santo Tomás La Unión		14.632	-91.411	7081	GT
+santa luzia do norte	Santa Luzia do Norte		-9.603	-35.822	7065	BR
+fairfield	Fairfield		40.884	-74.306	7063	US
+dinahican	Dinahican		14.717	121.717	7062	PH
+下仁田	Shimonita	下仁田	36.217	138.783	7058	JP
+santa lucia	Santa Lucia		41.982	12.656	7053	IT
+santana de pirapama	Santana de Pirapama		-19.006	-44.043	7030	BR
+santana da boa vista	Santana da Boa Vista		-30.872	-53.115	7024	BR
+santa luzia	Santa Luzia		-5.311	-35.475	7000	BR
+tres postes	Tres Postes		-1.987	-79.605	7000	EC
+santa teresa	Santa Teresa		20.960	-101.317	6998	MX
+fairfield glade	Fairfield Glade		36.000	-84.886	6989	US
+napajedla	Napajedla		49.172	17.512	6981	CZ
+santa maria chiquimula	Santa María Chiquimula		15.030	-91.329	6980	GT
+sidney	Sidney		41.143	-102.978	6942	US
+badia polesine	Badia Polesine		45.095	11.494	6940	IT
+belle plaine	Belle Plaine		44.623	-93.769	6918	US
+santa clara de valladares	Santa Clara de Valladares		19.639	-102.491	6917	MX
+poshekhon ye	Poshekhon’ye		58.499	39.135	6900	RU
+sant lluis	Sant Lluís		39.849	4.258	6892	ES
+mel pattambakkam	Mel Pattāmbākkam		11.788	79.628	6887	IN
+santa clara do sul	Santa Clara do Sul		-29.469	-52.087	6887	BR
+santa	Santa		7.664	-7.848	6874	CI
+west coast village	West Coast Village		1.317	103.750	6870	SG
+santa ana nopalucan	Santa Ana Nopalucan		19.298	-98.333	6848	MX
+santa clara	Santa Clara		37.133	-113.654	6841	US
+santa filomena do maranhao	Santa Filomena do Maranhão		-5.498	-44.559	6839	BR
+santiago	Santiago		1.148	-77.004	6836	CO
+belel	Bélel		7.050	14.433	6831	CM
+sidney	Sidney		47.717	-104.156	6828	US
+la plaine des palmistes	La Plaine-des-Palmistes		-21.134	55.628	6821	RE
+beshenkovichi	Beshenkovichi		55.043	29.457	6819	BY
+santa maria di licodia	Santa Maria di Licodia		37.617	14.893	6810	IT
+tres fronteiras	Três Fronteiras		-20.235	-50.890	6804	BR
+santa rosa de rio primero	Santa Rosa de Río Primero		-31.154	-63.399	6788	AR
+santo antonio da alegria	Santo Antônio da Alegria		-21.087	-47.151	6775	BR
+santa maria tonanitla	Santa María Tonanitla		19.688	-99.054	6774	MX
+santa rita de minas	Santa Rita de Minas		-19.874	-42.132	6773	BR
+fairview	Fairview		34.946	-85.284	6769	US
+santiago de chuco	Santiago de Chuco		-8.141	-78.173	6759	PE
+santa maria jajalpa	Santa María Jajalpa		19.112	-99.536	6755	MX
+marjaghal	Marjaghal		37.280	49.373	6735	IR
+pignon	Pignon		19.336	-72.117	6731	HT
+anadarko	Anadarko		35.073	-98.244	6717	US
+santa maria de cayon	Santa María de Cayón		43.308	-3.837	6710	ES
+santa cruz del monte	Santa Cruz del Monte		19.767	-99.229	6703	MX
+piracema	Piracema		-20.508	-44.483	6700	BR
+santa ana ixtlahuatzingo santa ana	Santa Ana Ixtlahuatzingo (Santa Ana)		18.971	-99.624	6697	MX
+santo domingo	Santo Domingo		-33.636	-71.627	6696	CL
+зборов	Zboriv	Зборов	49.665	25.140	6695	UA
+зборів	Zboriv	Зборів	49.665	25.140	6695	UA
+santana da vargem	Santana da Vargem		-21.249	-45.507	6691	BR
+ixhuatlan del cafe	Ixhuatlán del Café		19.051	-96.984	6649	MX
+santo antonio do retiro	Santo Antônio do Retiro		-15.343	-42.622	6629	BR
+santa maria la alta	Santa María la Alta		18.600	-97.658	6626	MX
+santa ana jilotzingo	Santa Ana Jilotzingo		19.455	-99.489	6625	MX
+espirito santo do dourado	Espírito Santo do Dourado		-22.046	-45.951	6611	BR
+estacion santa engracia	Estación Santa Engracia		24.015	-99.202	6606	MX
+lomas de santa anita	Lomas de Santa Anita		32.543	-116.651	6604	MX
+santa maria	Santa Maria		14.472	121.429	6603	PH
+santana dos garrotes	Santana dos Garrotes		-7.384	-37.986	6569	BR
+santa maria magdalena ocotitlan	Santa María Magdalena Ocotitlán		19.236	-99.623	6547	MX
+poletayevo	Poletayevo		55.034	61.114	6532	RU
+santa barbara	Santa Barbara		15.385	120.796	6525	PH
+santa margherita di belice	Santa Margherita di Belice		37.693	13.016	6525	IT
+santiago de cuenda	Santiago de Cuenda		20.599	-100.996	6524	MX
+santa maria a monte	Santa Maria a Monte		43.708	10.692	6438	IT
+santol	Santol		10.172	122.995	6435	PH
+santa albertina	Santa Albertina		-20.032	-50.728	6393	BR
+santa isabel	Santa Isabel		3.349	-74.981	6382	CO
+buizingen	Buizingen		50.742	4.253	6369	BE
+howland center	Howland Center		41.251	-80.745	6351	US
+pignan	Pignan		43.584	3.759	6348	FR
+santa maria do herval	Santa Maria do Herval		-29.498	-50.993	6340	BR
+villa santa rosa	Villa Santa Rosa		-31.745	-68.314	6332	AR
+santa ana	Santa Ana		18.470	122.148	6315	PH
+plain city	Plain City		41.298	-112.086	6299	US
+fairmount	Fairmount		42.251	-71.115	6282	US
+santo domingo suchitepequez	Santo Domingo Suchitepéquez		14.479	-91.483	6270	GT
+belem do brejo do cruz	Belém do Brejo do Cruz		-6.189	-37.536	6268	BR
+santa maria nativitas	Santa María Nativitas		19.211	-99.629	6258	MX
+santa cruz naranjo	Santa Cruz Naranjo		14.388	-90.370	6254	GT
+hammonds plains	Hammonds Plains		44.734	-63.776	6242	CA
+santo rosario	Santo Rosario		15.645	120.861	6234	PH
+santa cruz do bispo	Santa Cruz do Bispo		41.215	-8.674	6230	PT
+santo domingo de la calzada	Santo Domingo de la Calzada		42.440	-2.954	6223	ES
+santa catarina juquila	Santa Catarina Juquila		16.238	-97.292	6220	MX
+arzachena	Arzachena		41.076	9.391	6199	IT
+santa catalina sur	Santa Catalina Sur		13.874	121.431	6195	PH
+malters	Malters		47.036	8.182	6181	CH
+santo inacio	Santo Inácio		-22.698	-51.794	6181	BR
+parque urbano napateco	Parque Urbano Napateco		20.143	-98.341	6172	MX
+tres marias	Tres Marías		19.054	-99.244	6160	MX
+santa barbara de goias	Santa Bárbara de Goiás		-16.578	-49.698	6149	BR
+wardhamna	Wardhāmna		21.127	78.950	6148	IN
+santa maria citendeje	Santa María Citendeje		19.782	-99.928	6136	MX
+eldorado at santa fe	Eldorado at Santa Fe		35.526	-105.935	6130	US
+sant angelo di piove di sacco	Sant'Angelo di Piove di Sacco		45.317	12.009	6128	IT
+vinkivtsi	Vinkivtsi		49.034	27.231	6127	UA
+santo antonio do jardim	Santo Antônio do Jardim		-22.115	-46.684	6126	BR
+santa ernestina	Santa Ernestina		-21.463	-48.391	6118	BR
+santarem novo	Santarém Novo		-0.929	-47.397	6116	BR
+ruske pole	Ruske Pole		48.057	23.535	6112	UA
+santa filomena	Santa Filomena		-9.112	-45.922	6087	BR
+ixtapa	Ixtapa		16.803	-92.905	6086	MX
+malta	Malta		-6.904	-37.522	6046	BR
+pirangucu	Piranguçu		-22.528	-45.495	6041	BR
+borgoricco san michele delle badesse sant eufemia	Borgoricco-San Michele delle Badesse-Sant'Eufemia		45.535	11.941	6036	IT
+fair haven	Fair Haven		40.361	-74.038	6029	US
+santa cruz	Santa Cruz		32.688	-16.794	6010	PT
+sant vicenc de montalt	Sant Vicenç de Montalt		41.579	2.509	6007	ES
+santa maria del cami	Santa Maria del Camí		39.651	2.773	6007	ES
+santo rosario	Santo Rosario		15.434	120.890	6005	PH
+santa rosa de lima	Santa Rosa de Lima		14.388	-90.296	5984	GT
+santiago	Santiago		14.904	120.511	5971	PH
+los santos	Los Santos		7.934	-80.412	5970	PA
+santa cruz	Santa Cruz		-6.533	-38.062	5947	BR
+pol e sharqi	Pol-e Sharqī		27.009	55.739	5943	IR
+santa helena de minas	Santa Helena de Minas		-16.939	-40.683	5938	BR
+santaella	Santaella		37.563	-4.844	5933	ES
+santa rita do araguaia	Santa Rita do Araguaia		-17.326	-53.205	5924	BR
+tain l hermitage	Tain-l'Hermitage		45.067	4.856	5923	FR
+mandriola sant agostino	Mandriola-Sant'Agostino		45.369	11.851	5908	IT
+belen	Belén		17.787	-92.613	5892	MX
+santa elena	Santa Elena		13.383	-88.417	5887	SV
+santa maria del oro	Santa María del Oro		25.949	-105.364	5878	MX
+santiago acutzilapan	Santiago Acutzilapan		19.789	-99.767	5866	MX
+santa helena	Santa Helena		-6.720	-38.638	5865	BR
+sertao santana	Sertão Santana		-30.460	-51.603	5863	BR
+santa cruz verapaz	Santa Cruz Verapaz		15.373	-90.429	5843	GT
+santo antonio de lisboa	Santo Antônio de Lisboa		-6.981	-41.234	5839	BR
+oyama higashicho	Ōyama-higashichō		35.750	139.706	5832	JP
+santa cruz do piaui	Santa Cruz do Piauí		-7.185	-41.767	5831	BR
+santo domingo	Santo Domingo		12.264	-85.082	5827	NI
+santa rita do itueto	Santa Rita do Itueto		-19.360	-41.380	5826	BR
+granjas ampliacion santa rosa	Granjas Ampliación Santa Rosa		19.593	-98.967	5821	MX
+santa ines west	Santa Ines West		15.557	120.464	5821	PH
+santa eulalia de roncana	Santa Eulàlia de Ronçana		41.650	2.233	5814	ES
+punta santiago	Punta Santiago		18.166	-65.748	5803	PR
+trest	Třešť		49.291	15.482	5801	CZ
+куженер	Kuzhener	Куженер	56.811	48.915	5797	RU
+plaidt	Plaidt		50.393	7.393	5797	DE
+pignataro maggiore	Pignataro Maggiore		41.190	14.170	5783	IT
+santa ana tlachihualpa	Santa Ana Tlachihualpa		19.767	-98.911	5781	MX
+nozawa	Nozawa		37.587	139.647	5770	JP
+santa ana	Santa Ana		8.517	124.783	5770	PH
+piratuba	Piratuba		-27.420	-51.772	5769	BR
+kampong thkov	Kampong Thkov		13.600	103.417	5766	KH
+狮子	Shizi	狮子	33.744	104.680	5766	CN
+san lorenzo oyamel	San Lorenzo Oyamel		19.431	-99.576	5753	MX
+santo domingo	Santo Domingo		10.064	-84.155	5745	CR
+melpedu	Melpedu		13.156	80.041	5743	IN
+brejo dos santos	Brejo dos Santos		-6.377	-37.825	5742	BR
+piazza del galdo sant angelo	Piazza del Galdo-Sant'Angelo		40.774	14.717	5742	IT
+santa justina	Santa Justina		13.397	123.473	5712	PH
+hermeskeil	Hermeskeil		49.655	6.944	5710	DE
+santa ana hueytlalpan	Santa Ana Hueytlalpan		20.171	-98.310	5705	MX
+riebeek kasteel	Riebeek-Kasteel		-33.384	18.900	5704	ZA
+santa rosa de calchines	Santa Rosa de Calchines		-31.421	-60.333	5693	AR
+santa carmem	Santa Carmem		-11.975	-55.279	5677	BR
+pinugay	Pinugay		14.597	121.262	5666	PH
+oyama kanaicho	Ōyama-kanaichō		35.747	139.704	5659	JP
+ಬಮ ಜಸಸ ಬಸಲಕ ಮತತತರ ಚರಚ ಗಳ	Goa Velha	ಬಾಮ್ ಜೀಸಸ್ ಬೆಸಿಲಿಕಾ ಮತ್ತಿತರ ಚರ್ಚ್‌ಗಳು	15.444	73.886	5656	IN
+gatteo sant angelo	Gatteo-Sant'Angelo		44.112	12.391	5603	IT
+santa catarina del monte	Santa Catarina del Monte		19.488	-98.776	5599	MX
+pulung santol	Pulung Santol		15.046	120.562	5591	PH
+sant agata bolognese	Sant'Agata Bolognese		44.660	11.133	5591	IT
+santa cruz de rosales	Santa Cruz de Rosales		28.187	-105.556	5570	MX
+margarita belen	Margarita Belén		-27.259	-58.972	5547	AR
+pirajuba	Pirajuba		-19.907	-48.701	5537	BR
+morris plains	Morris Plains		40.822	-74.481	5532	US
+santa rosalia	Santa Rosalía		18.089	-93.358	5528	MX
+santa maria coatepec	Santa Maria Coatepec		19.109	-97.593	5524	MX
+fairview	Fairview		41.724	-73.920	5515	US
+santana do itarare	Santana do Itararé		-23.755	-49.629	5514	BR
+santa maria de avioso	Santa Maria de Avioso		41.268	-8.606	5513	PT
+santa caterina villarmosa	Santa Caterina Villarmosa		37.590	14.036	5507	IT
+santander jimenez	Santander Jiménez		24.216	-98.484	5504	MX
+dina huapi	Dina Huapi		-41.073	-71.165	5491	AR
+santa luzia	Santa Luzia		32.657	-16.905	5490	PT
+valle hermoso	Valle Hermoso		-31.112	-64.481	5486	AR
+santa monica	Santa Monica		15.358	120.720	5475	PH
+rafov	Râfov		44.867	26.133	5472	RO
+santa catalina norte	Santa Catalina Norte		13.871	121.358	5448	PH
+santo pipo	Santo Pipó		-27.141	-55.409	5447	AR
+santa rosa de aguan	Santa Rosa de Aguán		15.950	-85.717	5432	HN
+калевала	Kalevala	Калевала	65.199	31.190	5431	RU
+pozo del molle	Pozo del Molle		-32.021	-62.919	5429	AR
+santo domingo petapa	Santo Domingo Petapa		16.818	-95.140	5429	MX
+lidgetton	Lidgetton		-29.440	30.100	5416	ZA
+belen	Belén		11.503	-85.889	5415	NI
+pozo alcon	Pozo Alcón		37.703	-2.934	5414	ES
+belen	Belén		5.989	-72.913	5411	CO
+san francisco ixhuatan	San Francisco Ixhuatan		16.351	-94.484	5408	MX
+puerto santa cruz	Puerto Santa Cruz		-50.019	-68.524	5390	AR
+sant elpidio a mare	Sant'Elpidio a Mare		43.230	13.688	5365	IT
+fairport	Fairport		43.099	-77.442	5351	US
+santa luz	Santa Luz		-8.954	-44.129	5336	BR
+palo santo	Palo Santo		-25.565	-59.338	5324	AR
+santana do riacho	Santana do Riacho		-19.169	-43.714	5313	BR
+santa clara la laguna	Santa Clara La Laguna		14.715	-91.304	5306	GT
+santa maria ixtulco	Santa María Ixtulco		19.325	-98.208	5293	MX
+santa maria magdalena cahuacan	Santa María Magdalena Cahuacán		19.638	-99.413	5279	MX
+peal de becerro	Peal de Becerro		37.913	-3.121	5277	ES
+木叶	Muye	木叶	29.256	108.988	5275	CN
+lavena ponte tresa	Lavena Ponte Tresa		45.967	8.857	5268	IT
+san mateo ixtacalco	San Mateo Ixtacalco		19.702	-99.173	5258	MX
+fairfield	Fairfield		42.219	-88.061	5255	US
+santa rosa del sara	Santa Rosa del Sara		-17.108	-63.600	5251	BO
+santa maria da serra	Santa Maria da Serra		-22.567	-48.161	5243	BR
+lms	LMS		55.314	37.185	5238	RU
+boz beshik	Boz-Beshik		42.432	77.952	5237	KG
+santorso	Santorso		45.734	11.388	5236	IT
+pozo de gamboa	Pozo de Gamboa		22.949	-102.571	5221	MX
+речка выдрино	Rechka-Vydrino	Речка-Выдрино	51.487	104.848	5211	RU
+riebeek west	Riebeek West		-33.350	18.870	5211	ZA
+santos reyes nopala	Santos Reyes Nopala		16.107	-97.144	5201	MX
+santa rosa	Santa Rosa		12.117	-68.883	5198	CW
+tuban	Tuban		6.823	125.387	5194	PH
+santa gertrudis	Santa Gertrudis		19.733	-99.367	5185	MX
+momignies	Momignies		50.027	4.165	5183	BE
+santa barbara	Santa Barbara		18.394	-65.919	5168	PR
+quinta de santo antonio	Quinta de Santo António		38.653	-9.235	5154	PT
+arbizzano santa maria	Arbizzano-Santa Maria		45.495	10.938	5148	IT
+todos santos	Todos Santos		23.447	-110.223	5148	MX
+santo tomas	Santo Tomas		15.750	120.962	5138	PH
+malton	Malton		54.137	-0.800	5135	GB
+felicio dos santos	Felício dos Santos		-18.077	-43.247	5133	BR
+santa catarina	Santa Catarina		19.635	-98.925	5116	MX
+ejido hermosillo	Ejido Hermosillo		32.512	-114.923	5101	MX
+santa monica	Santa Monica		-27.591	-48.508	5100	BR
+xochitlan todos santos	Xochitlan Todos Santos		18.704	-97.776	5097	MX
+boalo	Boalo		40.716	-3.917	5094	ES
+santa cristina d aro	Santa Cristina d'Aro		41.817	3.000	5089	ES
+villa pigna	Villa Pigna		42.833	13.634	5077	IT
+sant pol de mar	Sant Pol de Mar		41.602	2.617	5076	ES
+fairvale	Fairvale		45.401	-65.972	5075	CA
+santes	Santes		50.593	2.963	5069	FR
+hadsund	Hadsund		56.715	10.117	5066	DK
+bierutow	Bierutów		51.124	17.546	5065	PL
+belecke	Belecke		51.481	8.332	5060	DE
+fontenay tresigny	Fontenay-Trésigny		48.706	2.870	5047	FR
+santo domingo	Santo Domingo		14.991	120.743	5045	PH
+fairfield	Fairfield		38.379	-88.360	5040	US
+fairwood	Fairwood		38.957	-76.778	5031	US
+santo domingo	Santo Domingo		13.420	123.449	5031	PH
+ex hacienda santa ines	Ex-Hacienda Santa Inés		19.707	-99.073	5013	MX
+santana de mangueira	Santana de Mangueira		-7.555	-38.332	5010	BR
+tres palos	Tres Palos		16.830	-99.778	5001	MX
+santa venerina	Santa Venerina		37.691	15.139	5000	IT
+oyama nishicho	Ōyama-nishichō		35.747	139.695	4992	JP
+nueva santa rosa	Nueva Santa Rosa		19.590	-98.960	4990	MX
+santa rita	Santa Rita		14.999	120.612	4990	PH
+كفر الديك	Kafr ad Dīk	كفر الديك	32.067	35.083	4986	PS
+santiago casandeje	Santiago Casandeje		19.770	-99.969	4977	MX
+ixhuatlancillo	Ixhuatlancillo		18.898	-97.149	4975	MX
+santa cruz ayotuzco	Santa Cruz Ayotuzco		19.382	-99.371	4952	MX
+santa fe de goias	Santa Fé de Goiás		-15.769	-51.106	4951	BR
+bierges	Bierges		50.711	4.587	4941	BE
+santiago	Santiago		14.021	121.279	4939	PH
+santa isabel	Santa Isabel		13.382	-81.369	4927	CO
+san tammaro	San Tammaro		41.076	14.231	4925	IT
+santa eulalia	Santa Eulalia		15.731	-91.458	4921	GT
+santo nino	Santo Niño		17.886	121.569	4915	PH
+yarkoye pole	Yarkoye Pole		45.206	35.198	4914	UA
+bilyky	Bilyky		49.251	34.271	4913	UA
+джида	Dzhida	Джида	50.677	106.181	4913	RU
+hermon	Hermon		44.810	-68.913	4909	US
+borghetto santo spirito	Borghetto Santo Spirito		44.112	8.241	4904	IT
+santa clara	Santa Clara		-24.310	-64.661	4883	AR
+santa teresa first	Santa Teresa First		14.927	120.558	4881	PH
+santa fe de la laguna	Santa Fe de la Laguna		19.673	-101.556	4879	MX
+santiago tenango	Santiago Tenango		19.003	-97.644	4870	MX
+santa margherita	Santa Margherita		45.634	9.230	4862	IT
+santa ninfa	Santa Ninfa		37.770	12.877	4856	IT
+santa cruz tlaxcala	Santa Cruz Tlaxcala		19.355	-98.151	4848	MX
+santa maria	Santa Maria		-5.840	-35.695	4847	BR
+hermanuv mestec	Heřmanův Městec		49.947	15.665	4841	CZ
+sant joan de labritja	Sant Joan de Labritja		39.079	1.514	4838	ES
+ixtacomitan	Ixtacomitán		17.431	-93.097	4835	MX
+nozay	Nozay		48.659	2.242	4833	FR
+san teodoro	San Teodoro		13.438	121.020	4827	PH
+santa cruz de mudela	Santa Cruz de Mudela		38.642	-3.466	4825	ES
+santa margarita	Santa Margarita		12.038	124.658	4825	PH
+belem	Belém		-9.571	-36.492	4820	BR
+santa rosa do tocantins	Santa Rosa do Tocantins		-11.449	-48.121	4789	BR
+santa maria huazolotitlan	Santa María Huazolotitlán		16.303	-97.913	4763	MX
+santa catarina de tepehuanes	Santa Catarina de Tepehuanes		25.338	-105.723	4761	MX
+santisteban del puerto	Santisteban del Puerto		38.248	-3.208	4756	ES
+santa cruz de la zarza	Santa Cruz de la Zarza		39.981	-3.188	4755	ES
+santa maria do salto	Santa Maria do Salto		-16.249	-40.149	4755	BR
+santa rita de jacutinga	Santa Rita de Jacutinga		-22.149	-44.095	4755	BR
+santa clara ocoyucan	Santa Clara Ocoyucan		18.976	-98.301	4747	MX
+santa cruz	Santa Cruz		9.535	123.105	4731	PH
+teneria del santuario	Tenería del Santuario		20.599	-100.799	4722	MX
+ayia napa	Ayia Napa		34.982	34.002	4717	CY
+tres palmeiras	Três Palmeiras		-27.615	-52.844	4716	BR
+ward	Ward		35.030	-91.950	4704	US
+santa rosa	Santa Rosa		-12.687	-73.735	4702	PE
+szirmabesenyo	Szirmabesenyő		48.150	20.800	4697	HU
+sant ambrogio di torino	Sant'Ambrogio di Torino		45.096	7.366	4688	IT
+santa croce di magliano	Santa Croce di Magliano		41.712	14.987	4683	IT
+santa cruz da vitoria	Santa Cruz da Vitória		-14.961	-39.812	4681	BR
+وايگان	Vāyqān	وايگان	38.129	45.713	4678	IR
+santa cruz do escalvado	Santa Cruz do Escalvado		-20.236	-42.814	4673	BR
+simunul	Simunul		4.898	119.849	4671	PH
+santo stefano ticino	Santo Stefano Ticino		45.486	8.916	4667	IT
+simuay	Simuay		7.277	124.307	4666	PH
+santa cruz de succhabamba	Santa Cruz De Succhabamba		-6.625	-78.946	4660	PE
+santa rosa do piaui	Santa Rosa do Piauí		-6.797	-42.279	4650	BR
+santa praxedes	Santa Praxedes		18.567	121.000	4643	PH
+santa justina ecatepec	Santa Justina Ecatepec		19.311	-98.355	4616	MX
+сапарева баня	Sapareva Banya	Сапарева Баня	42.289	23.263	4610	BG
+santa giustina	Santa Giustina		46.081	12.038	4587	IT
+santa ana ixtlahuaca santa ana ixtlahuacingo	Santa Ana Ixtlahuaca (Santa Ana Ixtlahuacingo)		19.585	-99.888	4574	MX
+shitara	Shitara		35.100	137.567	4531	JP
+великии любінь	Velykyi Liubin	Великий Любінь	49.722	23.734	4528	UA
+santa catarina	Santa Catarina		18.970	-99.140	4521	MX
+santa catarina mechoacan	Santa Catarina Mechoacán		16.335	-97.836	4500	MX
+santa rosa del conlara	Santa Rosa del Conlara		-32.343	-65.205	4489	AR
+santa maria del oro	Santa María del Oro		21.334	-104.587	4482	MX
+santa maria la stella	Santa Maria la Stella		37.623	15.121	4467	IT
+santa rosa de yacuma	Santa Rosa de Yacuma		-14.077	-66.793	4459	BO
+santa cruz quilehtla	Santa Cruz Quilehtla		19.215	-98.222	4455	MX
+santa giusta	Santa Giusta		39.881	8.609	4455	IT
+san jose vista hermosa	San José Vista Hermosa		18.655	-99.266	4447	MX
+santa isabel xiloxoxtla	Santa Isabel Xiloxoxtla		19.268	-98.214	4436	MX
+nova santa helena	Nova Santa Helena		-10.849	-55.183	4431	BR
+santa clara	Santa Clara		13.754	121.061	4430	PH
+santa ynez	Santa Ynez		34.614	-120.080	4418	US
+santa isabel ixtapan	Santa Isabel Ixtapan		19.587	-98.947	4407	MX
+santa catarina da serra	Santa Catarina da Serra		39.680	-8.687	4405	PT
+tres picos	Tres Picos		15.882	-93.529	4403	MX
+tibucani	Ţibucani		47.100	26.533	4403	RO
+santa teresinha	Santa Teresinha		-7.039	-37.445	4402	BR
+santiago tolman	Santiago Tolman		19.728	-98.790	4402	MX
+sant antonio	Sant'Antonio		40.636	14.898	4398	IT
+santo stefano di camastra	Santo Stefano di Camastra		38.013	14.351	4392	IT
+la paloma del espiritu santo	La Paloma del Espíritu Santo		-24.130	-54.614	4383	PY
+san rafael ixtapalucan	San Rafael Ixtapalucan		19.292	-98.558	4379	MX
+santiago etla	Santiago Etla		17.152	-96.790	4374	MX
+santa amalia	Santa Amalia		39.011	-6.012	4361	ES
+ферзиково	Ferzikovo	Ферзиково	54.519	36.757	4344	RU
+santa cruz	Santa Cruz		10.651	124.339	4339	PH
+santa rita	Santa Rita		11.450	124.942	4338	PH
+plains	Plains		41.275	-75.850	4335	US
+santo cristo	Santo Cristo		15.338	120.593	4326	PH
+santa lucia	Santa Lucía		-15.698	-70.607	4320	PE
+mosciano sant angelo	Mosciano Sant'Angelo		42.747	13.889	4318	IT
+santa clara	Santa Clara		6.678	122.060	4306	PH
+plain city	Plain City		40.108	-83.267	4302	US
+santa venetia	Santa Venetia		37.999	-122.525	4292	US
+oggiona con santo stefano	Oggiona con Santo Stefano		45.704	8.817	4288	IT
+santa cruz da conceicao	Santa Cruz da Conceição		-22.140	-47.452	4277	BR
+santo antonio da barra	Santo Antônio da Barra		-17.561	-50.634	4267	BR
+santa apolonia teacalco	Santa Apolonia Teacalco		19.242	-98.312	4261	MX
+santa teresa	Santa Teresa		31.856	-106.639	4258	US
+santa cecilia	Santa Cecilia		14.105	122.202	4230	PH
+santo antonio do grama	Santo Antônio do Grama		-20.314	-42.609	4229	BR
+santiago tezontlale	Santiago Tezontlale		20.162	-99.099	4226	MX
+santa lucia	Santa Lucia		14.035	121.431	4224	PH
+plaines des roches	Plaines des Roches		-20.118	57.696	4218	MU
+sant elia fiumerapido	Sant'Elia Fiumerapido		41.533	13.863	4218	IT
+audoin sante	Audoin Santé		5.290	-4.137	4216	CI
+santana do jacare	Santana do Jacaré		-20.898	-45.131	4214	BR
+santa maria de guadalupe	Santa María de Guadalupe		19.821	-99.128	4213	MX
+santo antonio do leste	Santo Antônio do Leste		-14.802	-53.610	4212	BR
+santa barbara do tugurio	Santa Bárbara do Tugúrio		-21.246	-43.559	4208	BR
+santa maria la asuncion	Santa María la Asunción		19.267	-99.552	4200	MX
+piran	Piran		45.528	13.571	4192	SI
+santisimo rosario	Santisimo Rosario		13.997	121.309	4190	PH
+santa ana amatlan	Santa Ana Amatlán		19.161	-102.540	4189	MX
+nova santa barbara	Nova Santa Bárbara		-23.590	-50.761	4184	BR
+beshpagir	Beshpagir		45.022	42.381	4183	RU
+santa teresa	Santa Teresa		20.889	-98.383	4178	MX
+santa marta	Santa Marta		38.614	-6.628	4177	ES
+santa josefa	Santa Josefa		7.991	126.030	4164	PH
+tubalan	Tubalan		6.495	125.566	4164	PH
+espirito santo do turvo	Espírito Santo do Turvo		-22.692	-49.430	4157	BR
+sant antonino di susa	Sant'Antonino di Susa		45.108	7.273	4156	IT
+santa ana tzacuala	Santa Ana Tzacuala		20.197	-98.203	4156	MX
+santo antao do tojal	Santo Antão do Tojal		38.852	-9.140	4156	PT
+plaisance	Plaisance		19.598	-72.470	4152	HT
+nova santa rita	Nova Santa Rita		-8.074	-42.050	4147	BR
+santa maria del valle	Santa María del Valle		20.879	-102.380	4142	MX
+santo tomas	Santo Tomas		-14.446	-72.084	4134	PE
+riacho de santana	Riacho de Santana		-6.263	-38.316	4127	BR
+santana do piaui	Santana do Piauí		-6.948	-41.519	4125	BR
+santiago yaitepec	Santiago Yaitepec		16.226	-97.270	4120	MX
+santa teresa	Santa Teresa		42.428	14.158	4116	IT
+santa lucia	Santa Lucia		15.482	120.775	4090	PH
+santa barbara de nexe	Santa Bárbara de Nexe		37.106	-7.966	4087	PT
+santa lucia del mela	Santa Lucia del Mela		38.144	15.281	4084	IT
+santa maria del llano	Santa María del Llano		19.634	-99.725	4078	MX
+santo stefano quisquina	Santo Stefano Quisquina		37.626	13.490	4072	IT
+santa giustina in colle	Santa Giustina in Colle		45.575	11.900	4069	IT
+santa clara	Santa Clara		24.475	-103.357	4061	MX
+كشمش تپه	Keshmesh Tappeh	كِشمِش تَپِّه	39.339	44.395	4046	IR
+santillana	Santillana		43.389	-4.108	4042	ES
+santa efigenia de minas	Santa Efigênia de Minas		-18.825	-42.438	4039	BR
+vercheres	Verchères		45.783	-73.349	4030	CA
+santa maria nenetzintla	Santa María Nenetzintla		19.054	-97.967	4024	MX
+maygatasan	Maygatasan		8.709	125.718	4014	PH
+santa rita de siguas	Santa Rita de Siguas		-16.496	-72.087	4014	PE
+cross plains	Cross Plains		43.114	-89.656	4000	US
+pirayu	Pirayú		-25.484	-57.236	4000	PY
+santa teresa	Santa Teresa		10.585	122.560	4000	PH
+santa lucia	Santa Lucia		43.883	10.703	3985	IT
+fairway	Fairway		39.022	-94.632	3970	US
+golfo de santa clara	Golfo de Santa Clara		31.689	-114.495	3967	MX
+mount hermon	Mount Hermon		36.678	-79.422	3966	US
+k urdghelauri	K’urdghelauri		41.929	45.488	3962	GE
+pozo del tigre	Pozo del Tigre		-24.898	-60.324	3948	AR
+tresigallo final di rero	Tresigallo-Final di Rero		44.816	11.895	3942	IT
+belen de los andaquies	Belén de los Andaquíes		1.418	-75.878	3937	CO
+santa rosa de lima	Santa Rosa de Lima		-10.646	-37.194	3937	BR
+hermee	Hermée		50.709	5.618	3930	BE
+santa maria del monte	Santa María del Monte		19.291	-99.820	3922	MX
+nalus	Nalus		6.012	124.585	3920	PH
+santo antonio do itambe	Santo Antônio do Itambé		-18.466	-43.307	3915	BR
+santa magdalena	Santa Magdalena		12.648	124.109	3913	PH
+agua santa	Água Santa		-28.177	-52.034	3912	BR
+santa cruz de salinas	Santa Cruz de Salinas		-16.098	-41.746	3910	BR
+santa rosa	Santa Rosa		15.368	120.617	3909	PH
+tresses	Tresses		44.849	-0.464	3907	FR
+santa cruz	Santa Cruz		20.709	-100.303	3902	MX
+santandrei	Sântandrei		47.066	21.854	3902	RO
+santokhpur unwan	Santokhpur Unwan		26.949	79.114	3900	IN
+stutzengrun	Stützengrün		50.533	12.533	3900	DE
+santopolis do aguapei	Santópolis do Aguapeí		-21.637	-50.500	3899	BR
+delfino victoria santa fe	Delfino Victoria (Santa Fe)		19.207	-96.273	3896	MX
+santa cruz aquiahuac	Santa Cruz Aquiahuac		19.239	-98.282	3896	MX
+santa maria malacatepec	Santa María Malacatepec		18.941	-98.302	3885	MX
+santa clara de juarez	Santa Clara de Juárez		19.722	-99.609	3878	MX
+santiago tepatlaxco	Santiago Tepatlaxco		19.476	-99.344	3864	MX
+santa cruz xitla	Santa Cruz Xitla		16.322	-96.673	3857	MX
+santiago oxtotitlan	Santiago Oxtotitlán		18.961	-99.668	3853	MX
+santa rosa	Santa Rosa		13.559	122.378	3843	PH
+plainwell	Plainwell		42.440	-85.649	3822	US
+fairview	Fairview		53.366	-6.240	3821	IE
+santiago maravatio	Santiago Maravatío		20.173	-100.995	3820	MX
+santo isidoro	Santo Isidoro		38.996	-9.399	3814	PT
+fairview	Fairview		40.373	-74.087	3806	US
+santo domingo	Santo Domingo		15.031	-92.104	3796	MX
+hacienda santa rosa	Hacienda Santa Rosa		10.572	123.101	3794	PH
+santo nino	Santo Niño		7.328	125.705	3787	PH
+santa maria	Santa Maria		40.298	14.952	3784	IT
+pano polemidia	Páno Polemídia		34.706	32.993	3781	CY
+ixtapa	Ixtapa		18.716	-97.459	3779	MX
+horcajo de santiago	Horcajo de Santiago		39.842	-2.997	3764	ES
+sant andrea pizzone ciamprisco	Sant'Andrea-Pizzone-Ciamprisco		41.150	14.033	3763	IT
+santo domingo keste	Santo Domingo Kesté		19.500	-90.511	3763	MX
+barrio santa cruz	Barrio Santa Cruz		19.351	-99.663	3757	MX
+sidney	Sidney		42.315	-75.392	3755	US
+santa maria texmelucan	Santa María Texmelucan		19.294	-98.538	3754	MX
+manzana tercera de santa cruz tepexpan	Manzana Tercera de Santa Cruz Tepexpan		19.569	-99.704	3753	MX
+santa maria	Santa Maria		15.523	120.793	3753	PH
+fairbury	Fairbury		40.137	-97.181	3751	US
+santa maria apaxco	Santa María Apaxco		19.950	-99.192	3747	MX
+santana do deserto	Santana do Deserto		-21.950	-43.166	3747	BR
+santiago coachochitlan	Santiago Coachochitlán		19.865	-100.034	3746	MX
+santa maria	Santa Maria		17.466	121.752	3736	PH
+villafranca del bierzo	Villafranca del Bierzo		42.606	-6.811	3733	ES
+santa rosa	Santa Rosa		-34.498	-56.038	3727	UY
+santiago chimalpa chimalpa	Santiago Chimalpa (Chimalpa)		19.569	-98.892	3727	MX
+boalsburg	Boalsburg		40.776	-77.793	3722	US
+ixtahuacan	Ixtahuacán		15.417	-91.769	3708	GT
+bilyi kolodiaz	Bilyi Kolodiaz		50.204	37.113	3698	UA
+plaintel	Plaintel		48.408	-2.818	3693	FR
+santa barbara	Santa Bárbara		40.715	0.493	3689	ES
+fairview	Fairview		35.138	-80.538	3684	US
+san miguel ixtahuacan	San Miguel Ixtahuacán		15.272	-91.748	3662	GT
+santiago puriatzicuaro	Santiago Puriatzícuaro		19.883	-100.589	3660	MX
+sidney	Sidney		44.413	-69.729	3653	US
+santa maria	Santa Maria		17.366	120.481	3651	PH
+santo inacio do piaui	Santo Inácio do Piauí		-7.424	-41.914	3646	BR
+santa lucia	Santa Lúcia		-25.407	-53.566	3644	BR
+santa lucia	Santa Lucía		19.748	-98.981	3639	MX
+sant angelo in vado	Sant'Angelo in Vado		43.665	12.418	3638	IT
+santa maria mixtequilla	Santa María Mixtequilla		16.376	-95.260	3638	MX
+santa maria ixhuatan	Santa María Ixhuatán		14.190	-90.275	3634	GT
+santo domingo	Santo Domingo		18.063	-66.752	3633	PR
+fairbury	Fairbury		40.747	-88.515	3630	US
+santa rosa santa barbara	Santa Rosa (Santa Bárbara)		19.383	-102.036	3622	MX
+ixhuatan	Ixhuatán		17.293	-93.008	3621	MX
+santiago apostol	Santiago Apóstol		16.804	-96.720	3616	MX
+krajenka	Krajenka		53.298	16.991	3609	PL
+pignola	Pignola		40.574	15.783	3599	IT
+knox	Knox		41.296	-86.625	3597	US
+santa rosa	Santa Rosa		18.877	-97.781	3597	MX
+dorsalanam	Dorsalanam		8.307	124.586	3595	PH
+sant joan de les abadesses	Sant Joan de les Abadesses		42.233	2.285	3593	ES
+santa maria actipac	Santa María Actipac		19.856	-98.746	3592	MX
+santa ana	Santa Ana		15.650	-87.067	3579	HN
+santa rosa xajay	Santa Rosa Xajay		20.436	-99.899	3578	MX
+hadston	Hadston		55.294	-1.604	3570	GB
+ارطاس	Arţās	أرطاس	31.689	35.187	3552	PS
+sant eufemia d aspromonte	Sant'Eufemia d'Aspromonte		38.263	15.857	3552	IT
+pozo azul	Pozo Azul		-26.346	-54.152	3548	AR
+santa lucia ocotlan	Santa Lucía Ocotlán		16.738	-96.679	3544	MX
+santa isabel	Santa Isabel		-15.298	-49.427	3538	BR
+santiago michac	Santiago Michac		19.220	-98.339	3533	MX
+bele	Bélé		10.280	-6.575	3523	CI
+santa fe de minas	Santa Fé de Minas		-16.695	-45.413	3522	BR
+крюкивщина	Kryukivschina	Крюкивщина	50.372	30.369	3509	UA
+крюківщина	Kryukivschina	Крюківщина	50.372	30.369	3509	UA
+sant eufemia della fonte	Sant'Eufemia della Fonte		45.521	10.283	3500	IT
+vista hermosa	Vista Hermosa		19.693	-103.340	3490	MX
+santana de cataguases	Santana de Cataguases		-21.287	-42.557	3489	BR
+santa	Santa		8.270	-8.059	3488	CI
+saint martin la plaine	Saint-Martin-la-Plaine		45.546	4.597	3482	FR
+santo domingo	Santo Domingo		14.134	122.888	3481	PH
+santa maria nuova	Santa Maria Nuova		43.492	13.324	3476	IT
+santa maria ilucan	Santa María Ilucan		19.991	-99.339	3475	MX
+santana dos montes	Santana dos Montes		-20.788	-43.692	3469	BR
+tres zapotes	Tres Zapotes		18.467	-95.438	3464	MX
+santa rita do trivelato	Santa Rita do Trivelato		-13.815	-55.276	3463	BR
+santa elena	Santa Elena		20.328	-89.645	3456	MX
+santa maria tlahuitoltepec	Santa María Tlahuitoltepec		17.098	-96.063	3452	MX
+san jeronimo ixtapantongo	San Jerónimo Ixtapantongo		19.540	-99.769	3449	MX
+santor	Santor		14.095	121.109	3448	PH
+santiago analco	Santiago Analco		19.331	-99.452	3446	MX
+toubalo	Toubalo		7.716	-6.104	3446	CI
+polesella	Polesella		44.965	11.749	3443	IT
+santa eufemia lamezia	Santa Eufemia Lamezia		38.920	16.252	3443	IT
+santiago matatlan	Santiago Matatlán		16.865	-96.382	3441	MX
+santa cruz dos milagres	Santa Cruz dos Milagres		-5.800	-41.959	3435	BR
+dinaodi	Dinaodi		8.127	-3.230	3430	CI
+santa cruz	Santa Cruz		41.760	-7.468	3430	PT
+פסוטה	Fassūta	פַסּוּטָה	33.049	35.309	3426	IL
+белая речка	Belaya Rechka	Белая Речка	43.438	43.535	3424	RU
+куженкино	Kuzhenkino	Куженкино	57.761	33.951	3424	RU
+σαρωνιδα	Saronída	Σαρωνίδα	37.748	23.911	3424	GR
+σαρωνις	Saronída	Σαρωνίς	37.748	23.911	3424	GR
+belem do piaui	Belém do Piauí		-7.376	-40.972	3423	BR
+nozay	Nozay		47.565	-1.626	3419	FR
+villa santiago	Villa Santiago		18.980	-99.185	3408	MX
+нелепино	Nelipyno	Нелепино	48.560	23.031	3403	UA
+santa maria cuevas	Santa María Cuevas		19.867	-99.098	3398	MX
+santa amelia	Santa Amélia		-23.266	-50.424	3394	BR
+santa cruz	Santa Cruz		15.308	120.853	3394	PH
+santpoort zuid	Santpoort-Zuid		52.421	4.631	3390	NL
+castellar de santisteban	Castellar de Santisteban		38.254	-3.132	3389	ES
+santa rosa da serra	Santa Rosa da Serra		-19.530	-45.966	3382	BR
+santa fe	Santa Fe		8.342	124.781	3380	PH
+hermit park	Hermit Park		-19.287	146.800	3378	AU
+colonia santa cecilia la sauceda	Colonia Santa Cecilia (La Sauceda)		21.253	-102.351	3369	MX
+santa ana mayorazgo	Santa Ana Mayorazgo		19.430	-99.513	3365	MX
+santa cecilia do pavao	Santa Cecília do Pavão		-23.517	-50.784	3365	BR
+santiago tlapacoya	Santiago Tlapacoya		20.102	-98.834	3362	MX
+maltana	Maltana		6.423	124.937	3361	PH
+santa monica	Santa Mônica		-23.108	-53.109	3356	BR
+san felipe santiago	San Felipe Santiago		19.389	-100.107	3332	MX
+santa maria huecatitla	Santa María Huecatitla		19.725	-99.169	3328	MX
+colinas de santa cruz segunda seccion	Colinas de Santa Cruz Segunda Sección		20.624	-100.467	3326	MX
+tresserve	Tresserve		45.676	5.899	3303	FR
+san pedro pinula	San Pedro Pinula		14.663	-89.846	3302	GT
+santa rita de ibitipoca	Santa Rita de Ibitipoca		-21.563	-43.915	3301	BR
+santa tereza de goias	Santa Tereza de Goiás		-13.718	-49.016	3293	BR
+todos santos cuchumatan	Todos Santos Cuchumatán		15.508	-91.604	3289	GT
+port fairy	Port Fairy		-38.385	142.237	3285	AU
+santa teresa gallura	Santa Teresa Gallura		41.239	9.189	3283	IT
+santeny	Santeny		48.727	2.573	3266	FR
+луткун	Lutkun	Луткун	41.481	47.686	3264	RU
+slivo pole	Slivo Pole		43.942	26.205	3252	BG
+σκοτουσα	Skotoússa	Σκοτούσα	41.128	23.382	3248	GR
+σκοτουσσα	Skotoússa	Σκοτούσσα	41.128	23.382	3248	GR
+santa maria mazatla	Santa María Mazatla		19.515	-99.387	3243	MX
+plainview	Plainview		44.165	-92.172	3237	US
+fairford	Fairford		51.708	-1.781	3236	GB
+santa coloma	Santa Coloma		42.495	1.499	3236	AD
+pozo de ibarra	Pozo de Ibarra		21.866	-105.280	3233	MX
+belen atzitzimititlan	Belén Atzitzimititlán		19.347	-98.190	3232	MX
+santa ines	Santa Inês		-7.621	-38.554	3227	BR
+borgo santa maria	Borgo Santa Maria		43.876	12.802	3216	IT
+santa catarina barahona	Santa Catarina Barahona		14.551	-90.786	3214	GT
+santa rita	Santa Rita		15.619	120.870	3211	PH
+arroyo vista hermosa	Arroyo Vista Hermosa		19.338	-99.549	3208	MX
+santa ana la ladera	Santa Ana la Ladera		19.596	-99.870	3208	MX
+sant carles de peralta	Sant Carles de Peralta		39.035	1.565	3195	ES
+santo stefano bonaldo	Santo Stefano-Bonaldo		45.367	11.332	3185	IT
+sant omobono terme	Sant'Omobono Terme		45.808	9.536	3184	IT
+santa maria nepopualco	Santa María Nepopualco		19.151	-98.491	3183	MX
+santa teresa	Santa Teresa		12.252	121.113	3177	PH
+el crucero de santa maria	El Crucero de Santa María		20.383	-103.861	3175	MX
+tecoac santa maria nativitas	Tecoac (Santa María Nativitas)		19.789	-99.853	3175	MX
+san isidro vista hermosa	San Isidro Vista Hermosa		18.506	-97.400	3171	MX
+aekakpheap	Aekakpheap		14.290	104.120	3162	KH
+hermiswil	Hermiswil		46.831	7.478	3156	CH
+santiago coltzingo	Santiago Coltzingo		19.383	-98.535	3155	MX
+nova belem	Nova Belém		-18.475	-41.017	3151	BR
+fairbanks ranch	Fairbanks Ranch		32.994	-117.187	3148	US
+sant salvador de guardiola	Sant Salvador de Guardiola		41.683	1.767	3146	ES
+sant marti sarroca	Sant Martí Sarroca		41.386	1.611	3142	ES
+belen	Belén		1.595	-77.054	3131	CO
+santa maria del paramo	Santa María del Páramo		42.355	-5.752	3120	ES
+rancho santa fe	Rancho Santa Fe		33.020	-117.203	3117	US
+santiago perez	Santiago Pérez		3.398	-75.605	3115	CO
+santo nombre	Santo Nombre		18.674	-97.676	3111	MX
+santa victoria este	Santa Victoria Este		-22.274	-62.713	3101	AR
+浯屿	Wuyucun	浯屿	24.336	118.145	3100	CN
+fairview	Fairview		41.043	-73.797	3099	US
+fairport harbor	Fairport Harbor		41.750	-81.274	3096	US
+santa barbara do monte verde	Santa Bárbara do Monte Verde		-21.959	-43.702	3095	BR
+poshtove	Poshtove		44.835	33.962	3086	UA
+santa catarina loxicha	Santa Catarina Loxicha		16.069	-96.755	3081	MX
+the plains	The Plains		39.369	-82.132	3080	US
+marjamaa	Märjamaa		58.904	24.431	3063	EE
+vista hermosa	Vista Hermosa		8.527	-80.375	3063	PA
+sant anna	Sant'Anna		45.166	12.274	3062	IT
+ջրառատ	Jrarat	Ջրառատ	40.072	44.271	3057	AM
+santo tomas	Santo Tomas		8.186	125.804	3055	PH
+santo nino	Santo Niño		13.849	121.133	3054	PH
+tiburon	Tiburon		18.326	-74.396	3054	HT
+lake success	Lake Success		40.771	-73.718	3050	US
+santa maria asuncion	Santa María Asunción		20.155	-98.269	3042	MX
+santa maria del refugio	Santa María del Refugio		20.440	-100.801	3041	MX
+santa maria apparente	Santa Maria Apparente		43.297	13.692	3040	IT
+borgo hermada	Borgo Hermada		41.306	13.172	3037	IT
+santa sofia	Santa Sofia		43.947	11.909	3037	IT
+santa olalla	Santa Olalla		40.023	-4.430	3024	ES
+santiago chimaltenango	Santiago Chimaltenango		15.477	-91.697	3020	GT
+santa susanna	Santa Susanna		41.633	2.717	3019	ES
+santo domingo aztacameca	Santo Domingo Aztacameca		19.782	-98.769	3012	MX
+santa fe	Santa Fe		11.186	124.916	3010	PH
+santa cruz	Santa Cruz		16.698	-88.425	3008	BZ
+santa cruz de goias	Santa Cruz de Goiás		-17.316	-48.482	3002	BR
+polel diaoube	Polel Diaoubé		15.267	-13.000	3000	SN
+rosieres en santerre	Rosières-en-Santerre		49.814	2.701	3000	FR
+sant agata sui due golfi	Sant'Agata sui Due Golfi		40.606	14.374	3000	IT
+santo expedito	Santo Expedito		-21.851	-51.392	3000	BR
+fairview	Fairview		56.067	-118.386	2998	CA
+tronzano vercellese	Tronzano Vercellese		45.342	8.174	2997	IT
+tres algarrobos	Tres Algarrobos		-35.196	-62.774	2993	AR
+pignans	Pignans		43.301	6.226	2987	FR
+pirada	Pirada		12.663	-14.154	2980	GW
+santa ana	Santa Ana		29.031	-107.472	2978	MX
+santa maria atexcac	Santa María Atexcac		19.136	-98.497	2978	MX
+nalus	Nālūs		36.983	45.144	2973	IR
+santo nino	Santo Niño		15.334	120.626	2966	PH
+tubao	Tubao		8.334	123.855	2965	PH
+santa juliana	Santa Juliana		15.328	120.429	2962	PH
+santa mercedes	Santa Mercedes		-21.351	-51.755	2956	BR
+fairfield harbour	Fairfield Harbour		35.077	-76.964	2952	US
+santa catarina palopo	Santa Catarina Palopó		14.723	-91.134	2948	GT
+santa maria	Santa Maria		12.579	121.460	2947	PH
+biertan	Biertan		46.133	24.517	2939	RO
+vayres	Vayres		44.897	-0.319	2934	FR
+beled	Beled		47.466	17.093	2933	HU
+santa filomena	Santa Filomena		9.752	123.345	2932	PH
+shitlu	Shitlu		34.237	74.351	2926	IN
+vista santa rosa	Vista Santa Rosa		33.628	-116.218	2926	US
+итум кале	Itum-Kali	Итум-Кале	42.736	45.577	2922	RU
+tres ranchos	Três Ranchos		-18.354	-47.782	2921	BR
+vale de santarem	Vale de Santarém		39.191	-8.727	2920	PT
+santa cruz	Santa Cruz		10.634	123.082	2919	PH
+santa ana ahuehuepan	Santa Ana Ahuehuepan		20.123	-99.346	2917	MX
+aroneanu	Aroneanu		47.200	27.600	2916	RO
+santa rosa del penon	Santa Rosa del Peñón		12.801	-86.370	2913	NI
+fairfield	Fairfield		31.725	-96.165	2912	US
+santa maria del monte	Santa María del Monte		18.541	-97.200	2910	MX
+sant	Șanț		47.450	24.900	2909	RO
+malterdingen	Malterdingen		48.157	7.786	2907	DE
+tubajon	Tubajon		10.332	125.562	2906	PH
+colonia de sant jordi	Colònia de Sant Jordi		39.318	2.992	2900	ES
+santo stefano belbo	Santo Stefano Belbo		44.710	8.233	2899	IT
+dos hermanas	Dos Hermanas		-26.293	-53.756	2883	AR
+جحر الديك	Juḩr ad Dīk	جحر الديك	31.456	34.437	2880	PS
+santa maria nativitas	Santa María Nativitas		20.039	-98.297	2878	MX
+santa rosa	Santa Rosa		26.257	-97.825	2876	US
+santa monica	Santa Mónica		18.993	-99.424	2872	MX
+sant agostino	Sant'Agostino		44.792	11.385	2867	IT
+santo nino	Santo Niño		11.926	124.449	2864	PH
+oyameles de hidalgo	Oyameles de Hidalgo		19.697	-97.534	2854	MX
+villarrubia de santiago	Villarrubia de Santiago		39.986	-3.369	2852	ES
+fairmount	Fairmount		40.415	-85.651	2851	US
+santa teresita	Santa Teresita		13.866	120.981	2849	PH
+santo domingo	Santo Domingo		14.965	120.557	2846	PH
+santa cruz bombatevi	Santa Cruz Bombatevi		19.805	-99.887	2843	MX
+sector h tres	Sector H Tres		15.766	-96.147	2837	MX
+knoxville	Knoxville		40.908	-90.285	2836	US
+santa cruz do xingu	Santa Cruz Do Xingu		-10.156	-52.394	2834	BR
+sant oreste	Sant'Oreste		42.233	12.515	2830	IT
+novo santo antonio	Novo Santo Antônio		-5.288	-41.933	2827	BR
+santa cruz	Santa Cruz		17.086	120.452	2826	PH
+trescore cremasco	Trescore Cremasco		45.403	9.623	2826	IT
+fairmount	Fairmount		35.181	-85.324	2825	US
+santa rosa de goias	Santa Rosa de Goiás		-16.085	-49.494	2820	BR
+maltahohe	Maltahöhe		-24.839	16.986	2819	NA
+pol e gardan	Pol-e Gardan		36.544	53.080	2819	IR
+santa rufina	Santa Rufina		42.409	12.918	2813	IT
+grotte santo stefano	Grotte Santo Stefano		42.517	12.172	2802	IT
+santa cruz el grande	Santa Cruz el Grande		20.375	-102.864	2800	MX
+vercurago	Vercurago		45.809	9.422	2799	IT
+santo tomas la concordia	Santo Tomás la Concordia		19.229	-98.319	2798	MX
+hermanville sur mer	Hermanville-sur-Mer		49.285	-0.315	2785	FR
+tamazulapam del espiritu santo	Tamazulápam del Espíritu Santo		17.055	-96.065	2783	MX
+fairchild air force base	Fairchild Air Force Base		47.619	-117.648	2776	US
+santiago acozac	Santiago Acozac		18.957	-97.812	2775	MX
+santa maria tecuanulco	Santa María Tecuanulco		19.503	-98.763	2773	MX
+santo tomas	Santo Tomas		17.400	121.765	2772	PH
+villamayor de santiago	Villamayor de Santiago		39.731	-2.924	2766	ES
+santa maria	Santa María		2.950	-75.650	2761	CO
+santa oliva	Santa Oliva		41.254	1.551	2761	ES
+tres forquilhas	Três Forquilhas		-29.537	-50.064	2760	BR
+sant andreu de sureda	Sant Andreu de Sureda		42.552	2.971	2757	FR
+santa lucia	Santa Lucia		15.210	121.006	2748	PH
+santa fe	Santa Fe		20.527	-103.085	2744	MX
+pozos	Pozos		20.620	-100.896	2742	MX
+santa teresa	Santa Teresa		36.153	-106.679	2741	US
+plains	Plains		55.880	-3.923	2740	GB
+հովհաննավանք	Ohanavan	Հովհաննավանք	40.349	44.387	2738	AM
+warden	Warden		46.968	-119.040	2736	US
+santa rita d oeste	Santa Rita d'Oeste		-20.144	-50.830	2733	BR
+sant arsenio	Sant'Arsenio		40.471	15.484	2731	IT
+santa rosa	Santa Rosa		20.566	-100.924	2727	MX
+santa maria do tocantins	Santa Maria do Tocantins		-8.797	-47.795	2726	BR
+santo hipolito	Santo Hipólito		-18.297	-44.223	2717	BR
+belen	Belén		10.408	-85.588	2715	CR
+santa rosa	Santa Rosa		14.426	120.879	2713	PH
+plainsboro center	Plainsboro Center		40.332	-74.595	2712	US
+grignano polesine	Grignano Polesine		45.044	11.747	2711	IT
+la plaine sur mer	La Plaine-sur-Mer		47.137	-2.192	2711	FR
+fairfield	Fairfield		-45.900	170.400	2710	NZ
+santa clara huitziltepec	Santa Clara Huitziltepec		18.769	-97.881	2709	MX
+santa cruz mulua	Santa Cruz Muluá		14.582	-91.624	2706	GT
+santa rita copan	Santa Rita, Copan		14.867	-89.100	2704	HN
+santo domingo tonala	Santo Domingo Tonalá		17.675	-97.964	2704	MX
+fairmont	Fairmont		34.497	-79.114	2697	US
+santana do serido	Santana do Seridó		-6.772	-36.735	2696	BR
+howlong	Howlong		-35.982	146.632	2695	AU
+santa maria atlihuetzian	Santa María Atlihuetzian		19.377	-98.178	2691	MX
+santovenia de pisuerga	Santovenia de Pisuerga		41.695	-4.690	2691	ES
+santa rita do novo destino	Santa Rita do Novo Destino		-15.135	-49.120	2689	BR
+pozo canada	Pozo-Cañada		38.803	-1.735	2681	ES
+santimbru	Sântimbru		46.133	23.650	2679	RO
+fairview	Fairview		35.514	-82.396	2678	US
+santa teresa	Santa Teresa		18.230	-99.505	2676	MX
+santa rosa	Santa Rosa		34.939	-104.682	2675	US
+santa cruz tetela	Santa Cruz Tetela		19.293	-98.208	2668	MX
+cap sante	Cap-Santé		46.672	-71.788	2666	CA
+santo domingo	Santo Domingo		13.700	123.167	2665	PH
+basicao coastal	Basicao Coastal		13.046	123.404	2662	PH
+santa teresa	Santa Teresa		-34.433	-57.717	2657	UY
+sant francesc de formentera	Sant Francesc de Formentera		38.706	1.429	2656	ES
+fairview	Fairview		36.269	-98.480	2655	US
+santa lucia	Santa Lucia		17.117	120.453	2651	PH
+trestieni	Trestieni		44.504	25.758	2651	RO
+sao joao do polesine	São João do Polêsine		-29.614	-53.446	2649	BR
+arzakan	Arzakan		40.450	44.608	2648	AM
+ражана	Ruzhany	Ражана	52.866	24.891	2642	BY
+santo domingo	Santo Domingo		17.160	121.752	2640	PH
+santa cruz	Santa Cruz		13.865	121.189	2639	PH
+fairfield	Fairfield		44.588	-69.599	2638	US
+santa rita	Santa Rita		20.442	-102.390	2638	MX
+laguna de santa rita	Laguna de Santa Rita		22.114	-100.847	2635	MX
+santa clara	Santa Clara		20.179	-101.433	2633	MX
+santa maria aranzazu santa maria	Santa María Aranzazú (Santa María)		18.988	-99.651	2633	MX
+santa fe	Santa Fe		30.680	-115.976	2632	MX
+santiago	Santiago		7.289	126.573	2631	PH
+ixhuacan de los reyes	Ixhuacán de los Reyes		19.355	-97.118	2629	MX
+santa maria tlalmimilolpan	Santa María Tlalmimilolpan		19.392	-99.471	2628	MX
+san francisco independencia santa maria aserradero	San Francisco Independencia (Santa María Aserradero)		19.069	-97.430	2627	MX
+santa maria	Santa Maria		18.141	121.665	2623	PH
+santo andre	Santo André		-7.218	-36.633	2622	BR
+santiago capitiro	Santiago Capitiro		20.304	-101.018	2618	MX
+santa ana zegache	Santa Ana Zegache		16.838	-96.728	2617	MX
+sant angelo in formis	Sant'Angelo in Formis		41.117	14.250	2616	IT
+sant joan les fonts	Sant Joan les Fonts		42.212	2.513	2615	ES
+santiago cuaula	Santiago Cuaula		19.601	-98.649	2614	MX
+arzago d adda	Arzago d'Adda		45.481	9.564	2613	IT
+torre del bierzo	Torre del Bierzo		42.608	-6.367	2613	ES
+λιγουδιστα	Chóra	Λιγούδιστα	37.051	21.717	2609	GR
+белая речка	Belaya Rechka	Белая Речка	56.285	39.407	2603	RU
+hermalle sous argenteau	Hermalle-sous-Argenteau		50.712	5.678	2603	BE
+unidad habitacional santa teresa	Unidad Habitacional Santa Teresa		19.216	-99.552	2602	MX
+ابو الوردی	Abū ol Verdī	ابو الوردی	30.216	53.158	2601	IR
+большая речка	Bol’shaya Rechka	Большая Речка	51.954	104.734	2600	RU
+dinagat	Dinagat		9.956	125.593	2600	PH
+fairmount	Fairmount		36.585	-82.171	2600	US
+santa familia	Santa Familia		17.186	-89.074	2600	BZ
+santa clara d oeste	Santa Clara d'Oeste		-20.094	-50.926	2598	BR
+santa margarida do sul	Santa Margarida do Sul		-30.340	-54.082	2596	BR
+rilievo	Rilievo		37.916	12.541	2592	IT
+tres arroios	Três Arroios		-27.498	-52.149	2591	BR
+santa maria huiramangaro san juan tumbio	Santa María Huiramangaro (San Juan Tumbio)		19.513	-101.765	2590	MX
+santa monica	Santa Monica		10.736	122.453	2581	PH
+santiago tepeyahualco	Santiago Tepeyahualco		19.849	-98.671	2580	MX
+santau	Santău		47.517	22.517	2580	RO
+santo domingo armenta	Santo Domingo Armenta		16.332	-98.378	2577	MX
+santa teresita	Santa Teresita		18.247	121.913	2576	PH
+santa terezinha do progresso	Santa Terezinha do Progresso		-26.619	-53.202	2576	BR
+sant jordi	Sant Jordi		39.555	2.779	2562	ES
+plainfield village	Plainfield Village		41.677	-71.925	2557	US
+brazey en plaine	Brazey-en-Plaine		47.138	5.215	2555	FR
+santa maria	Santa Maria		8.033	126.162	2554	PH
+santa elena paliseca	Santa Elena Paliseca		19.998	-98.244	2553	MX
+santiago laollaga	Santiago Laollaga		16.585	-95.205	2550	MX
+santiago zacualuca	Santiago Zacualuca		19.699	-98.929	2546	MX
+zolotoye pole	Zolotoye Pole		45.128	34.991	2543	UA
+santa brigida	Santa Brigida		12.568	121.489	2541	PH
+santa cruz del astillero	Santa Cruz del Astillero		20.747	-103.643	2541	MX
+santander poblacion	Santander Poblacion		9.425	123.339	2541	PH
+santa maria chimalapa	Santa María Chimalapa		16.906	-94.683	2540	MX
+wardin	Wardin		49.992	5.791	2539	BE
+vizal santo nino	Vizal Santo Niño		15.029	120.905	2529	PH
+بش يوسقه	Panj Peykar	بِش يوسقِه	36.949	54.160	2528	IR
+analco de ponciano arriaga santa cruz analco	Analco de Ponciano Arriaga (Santa Cruz Analco)		19.264	-98.500	2521	MX
+santa cruz	Santa Cruz		38.022	-1.057	2516	ES
+santa vittoria d alba	Santa Vittoria d'Alba		44.699	7.937	2512	IT
+plainevaux	Plainevaux		50.546	5.523	2508	BE
+santa elisabetta	Santa Elisabetta		37.432	13.554	2505	IT
+fairmont city	Fairmont City		38.650	-90.093	2502	US
+santa cruz	Santa Cruz		10.007	123.414	2501	PH
+fairfax	Fairfax		41.919	-91.781	2497	US
+krajisnik	Krajišnik		45.453	20.730	2495	RS
+santa isabel	Santa Isabel		-36.230	-66.939	2493	AR
+santo antonio do caiua	Santo Antônio do Caiuá		-22.735	-52.342	2493	BR
+plaine du nord	Plaine du Nord		19.677	-72.270	2492	HT
+borgo santa maria immacolata	Borgo Santa Maria Immacolata		42.612	14.046	2491	IT
+sant onofrio	Sant'Onofrio		38.698	16.148	2491	IT
+santa rosa	Santa Rosa		16.317	-95.099	2491	MX
+santala	Sāntala		23.207	89.177	2487	BD
+santo domingo tomaltepec	Santo Domingo Tomaltepec		17.061	-96.623	2483	MX
+santo domingo huehuetlan	Santo Domingo Huehuetlán		18.739	-98.164	2477	MX
+belle plaine	Belle Plaine		41.897	-92.278	2475	US
+santa claus	Santa Claus		38.120	-86.914	2474	US
+ягуново	Yagunovo	Ягуново	55.246	86.011	2471	RU
+santacruz	Santacruz		1.521	-77.262	2469	CO
+arzana	Arzana		39.917	9.528	2465	IT
+santa tereza do tocantins	Santa Tereza do Tocantins		-10.282	-47.808	2463	BR
+fairmont	Fairmont		41.556	-88.059	2459	US
+santo domingo pueblo	Santo Domingo Pueblo		35.515	-106.366	2456	US
+santa ana	Santa Ana		9.193	125.564	2452	PH
+citta sant angelo	Città Sant'Angelo		42.513	14.062	2451	IT
+el rincon santa cruz del rincon	El Rincón (Santa Cruz del Rincón)		16.996	-98.735	2449	MX
+santa cruz	Santa Cruz		18.833	-99.983	2448	MX
+santo tomas	Santo Tomas		14.183	121.500	2446	PH
+santa rita	Santa Rita		-17.980	-63.371	2444	BO
+biere	Biere		51.974	11.654	2442	DE
+sainte hermine	Sainte-Hermine		46.556	-1.056	2435	FR
+santa barbara	Santa Bárbara		-20.917	-66.050	2434	BO
+santiago de puringla	Santiago de Puringla		14.358	-87.904	2433	HN
+sant arcangelo	Sant'Arcangelo		40.249	16.270	2432	IT
+belegis	Belegiš		45.019	20.333	2430	RS
+ban simuangngam	Ban Simuangngam		20.307	100.170	2428	LA
+santa helena	Santa Helena		-26.938	-53.619	2425	BR
+pozorice	Pozořice		49.210	16.791	2424	CZ
+santa gertrudis	Santa Gertrudis		16.786	-96.798	2422	MX
+santa maria	Santa Maria		15.644	120.426	2420	PH
+santa maria	Santa Maria		15.087	120.770	2420	PH
+santiago tepopula	Santiago Tepopula		19.143	-98.857	2418	MX
+sainte croix en plaine	Sainte-Croix-en-Plaine		48.009	7.386	2416	FR
+belem	Belem		19.634	-98.796	2408	MX
+santa maria di sala	Santa Maria di Sala		45.507	12.036	2408	IT
+hermes	Hermes		49.360	2.245	2407	FR
+santa fe	Santa Fe		11.154	123.806	2405	PH
+belen del refugio	Belén del Refugio		21.530	-102.436	2404	MX
+sant agata sul santerno	Sant'Agata sul Santerno		44.444	11.861	2404	IT
+tuban	Tuban		12.812	120.832	2402	PH
+santa maria la fossa	Santa Maria la Fossa		41.092	14.128	2397	IT
+santa apolonia	Santa Apolonia		14.790	-90.973	2396	GT
+santu lussurgiu	Santu Lussurgiu		40.141	8.655	2394	IT
+forquetinha	Forquetinha		-29.381	-52.094	2393	BR
+santo nino	Santo Niño		15.237	120.712	2390	PH
+gatbo	Gatbo		13.583	123.383	2385	PH
+santa cruz del retamar	Santa Cruz del Retamar		40.119	-4.242	2383	ES
+blomstermala	Blomstermåla		56.983	16.333	2380	SE
+велика бурімка	Velyka Burimka	Велика Бурімка	49.611	32.641	2380	UA
+hermann	Hermann		38.704	-91.437	2376	US
+santa martha	Santa Martha		22.343	-98.706	2374	MX
+santiago tejocotillos	Santiago Tejocotillos		19.433	-99.455	2372	MX
+el pla de santa maria	El Pla de Santa Maria		41.363	1.292	2371	ES
+fairlawn	Fairlawn		37.148	-80.578	2367	US
+lans en vercors	Lans-en-Vercors		45.129	5.586	2365	FR
+santiago de baney	Santiago de Baney		3.699	8.908	2365	GQ
+shitkino	Shitkino		56.370	98.354	2363	RU
+santa maria di non	Santa Maria di Non		45.513	11.854	2360	IT
+santiago tlaltepoxco	Santiago Tlaltepoxco		19.882	-99.261	2359	MX
+шаровечка	Sharovechka	Шаровечка	49.417	26.920	2359	UA
+santa fe	Santa Fe		12.157	121.994	2358	PH
+santiago temple	Santiago Temple		-31.386	-63.420	2358	AR
+mismaloya fraccionamiento pedregal de santa martha	Mismaloya (Fraccionamiento Pedregal de Santa Martha)		20.607	-103.171	2356	MX
+santa maria	Santa Maria		7.992	126.445	2354	PH
+santo expedito do sul	Santo Expedito do Sul		-27.908	-51.645	2349	BR
+fairview	Fairview		42.031	-80.255	2348	US
+santa angel	Santa Angel		11.307	122.641	2344	PH
+kamien krajenski	Kamień Krajeński		53.534	17.520	2342	PL
+sant josep de sa talaia	Sant Josep de sa Talaia		38.922	1.294	2341	ES
+santa clara de olimar	Santa Clara de Olimar		-32.923	-54.944	2341	UY
+santa caterina d este	Santa Caterina D'este		45.196	11.621	2340	IT
+vinkeveen	Vinkeveen		52.215	4.934	2340	NL
+santa nino	Santa Nino		10.689	123.788	2339	PH
+santiago	Santiago		10.590	124.307	2338	PH
+santiago tlautla	Santiago Tlautla		19.964	-99.372	2336	MX
+אחיעזר	Aẖi‘ezer	אחיעזר	31.982	34.871	2335	IL
+chailly en biere	Chailly-en-Bière		48.467	2.608	2334	FR
+santa cruz	Santa Cruz		14.117	121.283	2331	PH
+posht e pian	Posht-e Pīān		31.966	49.776	2325	IR
+poblado tres	Poblado Tres		18.290	-96.092	2322	MX
+santa maria petapa	Santa María Petapa		16.820	-95.119	2322	MX
+santa rosa	Santa Rosa		17.586	120.608	2316	PH
+santa martha	Santa Martha		19.431	-98.917	2314	MX
+hermenegildo j aldana	Hermenegildo J. Aldana		18.006	-94.612	2308	MX
+dinarabad	Dīnārābād		34.957	48.463	2300	IR
+novy zivot	Nový Život		48.113	17.469	2298	SK
+igcocolo	Igcocolo		10.690	122.319	2297	PH
+santa cruz	Santa Cruz		18.516	121.311	2295	PH
+santa rosa sur	Santa Rosa Sur		14.259	122.723	2295	PH
+santiago zula	Santiago Zula		19.219	-98.890	2292	MX
+ez efrayim	‘Ez Efrayim		32.120	35.047	2292	PS
+santa lucia	Santa Lucía		14.116	-87.114	2288	HN
+napalitan	Napalitan		8.775	124.802	2284	PH
+santa monica	Santa Monica		10.020	126.038	2284	PH
+santa	Santa		17.486	120.435	2283	PH
+hermaringen	Hermaringen		48.595	10.261	2281	DE
+santa marina del rey	Santa Marina del Rey		42.513	-5.861	2281	ES
+santa teresita	Santa Teresita		13.479	123.419	2281	PH
+santa catalina	Santa Catalina		14.121	121.342	2278	PH
+santa rita	Santa Rita		-27.519	-54.729	2273	AR
+santo tome	Santo Tomé		38.029	-3.101	2273	ES
+santec	Santec		48.704	-4.027	2272	FR
+sant pere de torello	Sant Pere de Torelló		42.076	2.295	2271	ES
+fair haven	Fair Haven		43.595	-73.266	2269	US
+fairfield bay	Fairfield Bay		35.594	-92.278	2268	US
+piraque	Piraquê		-6.774	-48.297	2265	BR
+sant andrea in casale	Sant'Andrea in Casale		43.933	12.650	2263	IT
+pirapo	Pirapó		-28.045	-55.199	2260	BR
+fort plain	Fort Plain		42.931	-74.623	2248	US
+santo nino	Santo Niño		13.702	121.095	2247	PH
+hadspen	Hadspen		-41.501	147.074	2240	AU
+cabra del santo cristo	Cabra del Santo Cristo		37.704	-3.288	2239	ES
+мала бурімка	Mala Burimka	Мала Бурімка	49.649	32.598	2239	UA
+santa maria	Santa María		4.860	-73.262	2238	CO
+santa fe	Santa Fe		15.010	120.210	2231	PH
+santa maria	Santa María		16.770	-98.391	2230	MX
+pieve santo stefano	Pieve Santo Stefano		43.671	12.041	2228	IT
+santos reyes papalo	Santos Reyes Pápalo		17.805	-96.861	2221	MX
+santa catarina villanueva	Santa Catarina Villanueva		18.999	-97.615	2220	MX
+santa isabel chalma	Santa Isabel Chalma		19.156	-98.764	2215	MX
+santiago de anaya	Santiago de Anaya		20.383	-98.964	2214	MX
+santa cecilia tepetitlan	Santa Cecilia Tepetitlán		19.193	-97.434	2208	MX
+santiago astata	Santiago Astata		15.987	-95.676	2207	MX
+sant alberto	Sant'Alberto		44.538	12.162	2205	IT
+santa fe	Santa Fe		10.238	124.772	2204	PH
+ixhuapan	Ixhuapán		18.176	-94.799	2203	MX
+santa rosa de lima	Santa Rosa de Lima		16.071	-97.623	2200	MX
+santa maria macua	Santa María Macua		20.136	-99.476	2197	MX
+guadalupe santa ana	Guadalupe Santa Ana		18.091	-98.121	2195	MX
+hermigua	Hermigua		28.168	-17.191	2195	ES
+north pole	North Pole		64.751	-147.349	2189	US
+isaac arriaga santa ana mancera	Isaac Arriaga (Santa Ana Mancera)		20.246	-101.494	2182	MX
+santa maria nuova	Santa Maria Nuova		44.200	12.194	2181	IT
+bilyarsk	Bilyarsk		54.984	50.387	2179	RU
+santa eufemia	Santa Eufemia		-33.176	-63.283	2179	AR
+bierton	Bierton		51.831	-0.787	2178	GB
+castellar de santiago	Castellar de Santiago		38.539	-3.276	2175	ES
+ramon santana	Ramón Santana		18.542	-69.180	2175	DO
+santo nino aguanaval	Santo Niño Aguanaval		25.431	-103.279	2164	MX
+santa maria tiltepec	Santa María Tiltepec		16.063	-97.170	2163	MX
+santa juana centro	Santa Juana Centro		19.425	-99.754	2158	MX
+hermitage	Hermitage		51.455	-1.268	2157	GB
+santo tomas	Santo Tomás		19.904	-98.568	2155	MX
+santo tomas atzingo	Santo Tomás Atzingo		19.172	-98.779	2151	MX
+fairlawn	Fairlawn		37.776	-79.982	2147	US
+villa santina	Villa Santina		46.414	12.924	2145	IT
+hermansverk	Hermansverk		61.185	6.850	2144	NO
+santiago	Santiago		-27.143	-56.768	2144	PY
+fairview ferndale	Fairview-Ferndale		40.780	-76.575	2139	US
+bivio santa cecilia	Bivio Santa Cecilia		40.522	15.000	2138	IT
+santo antonio dos milagres	Santo Antônio dos Milagres		-6.047	-42.710	2138	BR
+santana do garambeu	Santana do Garambéu		-21.601	-44.104	2137	BR
+santa maria quelites	Santa María Quelites		19.854	-99.348	2133	MX
+akouai santai	Akouai-Santai		5.366	-3.898	2132	CI
+centro1 santa rosa 1 baco oriental mindoro	Centro1, Santa. Rosa 1, Baco, Oriental Mindoro		13.374	121.063	2129	PH
+речки	Richky	Речки	51.122	34.494	2126	UA
+santa cruz tacache de mina	Santa Cruz Tacache de Mina		17.829	-98.153	2125	MX
+santo antonio do paraiso	Santo Antônio do Paraíso		-23.494	-50.646	2125	BR
+fairplains	Fairplains		36.198	-81.153	2120	US
+bezouce	Bezouce		43.882	4.490	2116	FR
+santa cruz da esperanca	Santa Cruz da Esperança		-21.291	-47.430	2116	BR
+valle hermoso	Valle Hermoso		9.794	124.237	2116	PH
+borgo vercelli	Borgo Vercelli		45.357	8.465	2113	IT
+sant pere de riudebitlles	Sant Pere de Riudebitlles		41.450	1.700	2113	ES
+santiago yeche	Santiago Yeche		19.707	-99.708	2111	MX
+santiago	Santiago		10.023	-84.444	2107	CR
+sant angelo dei lombardi	Sant'Angelo dei Lombardi		40.929	15.175	2104	IT
+north plains	North Plains		45.597	-122.993	2100	US
+santa maria magdalena	Santa María Magdalena		19.975	-99.373	2096	MX
+santa maria	Santa María		-26.784	-56.943	2095	PY
+saint hedwig	Saint Hedwig		29.414	-98.200	2094	US
+yhu	Yhú		-25.058	-55.923	2092	PY
+ဖခမ	Hpe Kha Me	ဖဲခမဲ	17.076	96.390	2091	MM
+santana	Santana		6.058	-73.481	2091	CO
+santo antonio do palma	Santo Antônio do Palma		-28.497	-52.025	2091	BR
+santo domingo teojomulco	Santo Domingo Teojomulco		16.590	-97.226	2091	MX
+santo stefano carraie	Santo Stefano-Carraie		44.315	12.186	2091	IT
+santo antonio do planalto	Santo Antônio do Planalto		-28.396	-52.691	2089	BR
+santa rosa de lima	Santa Rosa de Lima		-28.039	-49.128	2088	BR
+santimbru	Sântimbru		46.281	25.854	2086	RO
+castel sant elia	Castel Sant'Elia		42.251	12.370	2077	IT
+речка	Rechka	Речка	48.280	24.933	2075	UA
+bilyne	Bilyne		47.875	29.625	2074	UA
+santa barbara de la cueva	Santa Bárbara de la Cueva		20.296	-99.966	2074	MX
+santa cruz	Santa Cruz		12.876	124.057	2070	PH
+tressange	Tressange		49.403	5.981	2067	FR
+sant angelo in villa giglio	Sant'Angelo in Villa-Giglio		41.662	13.429	2063	IT
+plainview	Plainview		36.177	-83.795	2061	US
+sant agata martesana	Sant'Agata Martesana		45.522	9.384	2060	IT
+santa monica cella	Santa Monica-Cella		43.958	12.688	2060	IT
+fairdale	Fairdale		39.887	-79.968	2059	US
+santa ana	Santa Ana		-30.901	-57.932	2059	AR
+santa barbara	Santa Bárbara		21.537	-101.378	2058	MX
+santa fe	Santa Fe		25.567	-103.332	2057	MX
+seis de octubre santo nino	Seis de Octubre (Santo Niño)		25.764	-103.239	2053	MX
+tacuro santa maria tacuro	Tacuro (Santa María Tacuro)		19.857	-102.051	2050	MX
+santa paz	Santa Paz		10.267	124.783	2046	PH
+ecaillon	Écaillon		50.350	3.217	2045	FR
+santo tomas huatzindeo	Santo Tomás Huatzindeo		20.222	-100.921	2044	MX
+novo santo antonio	Novo Santo Antônio		-12.291	-50.968	2040	BR
+santo nino	Santo Niño		13.104	123.968	2040	PH
+santa eugenia de berga	Santa Eugènia de Berga		41.900	2.283	2035	ES
+belen	Belén		-30.787	-57.776	2033	UY
+seth ward	Seth Ward		34.212	-101.690	2025	US
+level plains	Level Plains		31.300	-85.778	2023	US
+santiago	Santiago		11.058	122.912	2022	PH
+sha ar efrayim	Sha‘ar Efrayim		32.290	34.997	2020	IL
+santiago huajolotitlan	Santiago Huajolotitlán		17.827	-97.732	2018	MX
+santiago mamalhuazuca	Santiago Mamalhuazuca		18.996	-98.796	2018	MX
+santa maria begona	Santa María Begoña		20.747	-100.318	2017	MX
+santa maria di lota	Santa-Maria-di-Lota		42.748	9.432	2014	FR
+melpignano	Melpignano		40.156	18.292	2012	IT
+santo nino	Santo Niño		11.063	124.562	2012	PH
+san tommaso tre archi	San Tommaso Tre Archi		43.228	13.775	2011	IT
+santa catarina	Santa Catarina		19.399	-99.494	2009	MX
+naeni	Năeni		45.100	26.483	2008	RO
+santadi	Santadi		39.094	8.713	2008	IT
+no 1 ward	No (1) Ward		18.467	94.361	2004	MM
+santa ana huista	Santa Ana Huista		15.681	-91.820	2004	GT
+santa vittoria	Santa Vittoria		44.855	10.633	2003	IT
+santiago tamazola	Santiago Tamazola		17.670	-98.220	2001	MX
+santa rosa de tastil	Santa Rosa de Tastil		-24.451	-65.952	2000	AR
+santa cruz	Santa Cruz		19.694	-99.259	1995	MX
+santa ana del valle	Santa Ana del Valle		16.995	-96.471	1993	MX
+santa juana primera seccion	Santa Juana Primera Sección		19.388	-99.749	1979	MX
+beleti	Beleţi		44.900	25.083	1974	RO
+santa ana	Santa Ana		21.059	-101.676	1974	MX
+el pozole	El Pozole		22.915	-105.913	1971	MX
+tres mezquites	Tres Mezquites		20.262	-101.627	1966	MX
+dorst	Dorst		51.590	4.857	1965	NL
+malta	Malta		48.360	-107.874	1963	US
+plain view	Plain View		35.248	-78.555	1961	US
+santa rita arriba	Santa Rita Arriba		9.333	-79.792	1960	PA
+santa rosa village	Santa Rosa Village		16.666	-88.454	1958	BZ
+santa maria centro	Santa Maria Centro		16.599	-22.904	1957	CV
+santa juana	Santa Juana		19.429	-101.562	1956	MX
+riacho de santo antonio	Riacho de Santo Antônio		-7.693	-36.157	1955	BR
+santa maria amealco	Santa María Amealco		20.237	-99.550	1955	MX
+santa marta	Santa Marta		8.523	-82.701	1952	PA
+bierghes	Bierghes		50.696	4.119	1947	BE
+sant joan de mediona	Sant Joan de Mediona		41.479	1.612	1943	ES
+santa maria nativitas	Santa María Nativitas		19.579	-99.609	1943	MX
+polesovice	Polešovice		49.034	17.341	1941	CZ
+belevi	Belevi		38.015	27.450	1938	TR
+santa maria hoe	Santa Maria Hoè		45.744	9.374	1938	IT
+tresques	Tresques		44.107	4.587	1937	FR
+santa catarina	Santa Catarina		17.549	-99.174	1936	MX
+fairchance	Fairchance		39.825	-79.754	1932	US
+fratta polesine	Fratta Polesine		45.028	11.643	1932	IT
+sant angelo romano	Sant'Angelo Romano		42.036	12.713	1931	IT
+sainte gemme la plaine	Sainte-Gemme-la-Plaine		46.484	-1.112	1928	FR
+villa de santiago chazumba	Villa de Santiago Chazumba		18.189	-97.680	1918	MX
+santa cruz pueblo	Santa Cruz Pueblo		20.334	-90.103	1908	MX
+santa ana	Santa Ana		16.341	-96.716	1906	MX
+santiago de cotagaita	Santiago de Cotagaita		-20.817	-65.661	1904	BO
+santa severina	Santa Severina		39.148	16.911	1903	IT
+santa maria batha	Santa María Batha		20.226	-99.251	1902	MX
+el cahulote de santa ana	El Cahulote de Santa Ana		19.076	-101.582	1901	MX
+santiago ixtayutla	Santiago Ixtayutla		16.566	-97.653	1901	MX
+santa isabel cholula	Santa Isabel Cholula		18.997	-98.379	1899	MX
+plainville	Plainville		39.235	-99.298	1895	US
+san teodoro	San Teodoro		40.774	9.669	1895	IT
+santa elena	Santa Elena		19.859	-100.408	1893	MX
+hermenegildo galeana 2da seccion	Hermenegildo Galeana 2da. Sección		18.171	-93.135	1881	MX
+santiago llano grande	Santiago Llano Grande		16.488	-98.290	1880	MX
+santiago yolomecatl	Santiago Yolomécatl		17.472	-97.570	1879	MX
+tresivio	Tresivio		46.176	9.943	1876	IT
+rocchetta sant antonio	Rocchetta Sant'Antonio		41.103	15.460	1870	IT
+santa lucia	Santa Lucía		12.533	-85.711	1869	NI
+santa giustina	Santa Giustina		44.068	12.485	1865	IT
+santa cruz acapa	Santa Cruz Acapa		18.406	-97.326	1859	MX
+santiago	Santiago		18.449	-95.830	1858	MX
+santa maria tonameca	Santa María Tonameca		15.747	-96.546	1850	MX
+santa maria palapa	Santa María Palapa		19.736	-98.850	1849	MX
+belle plaine	Belle Plaine		44.715	-88.666	1846	US
+santa lucia teotepec	Santa Lucía Teotepec		16.143	-97.209	1844	MX
+mcmechen	McMechen		39.988	-80.731	1842	US
+santo stefano al mare	Santo Stefano al Mare		43.839	7.897	1842	IT
+upper hammonds plains	Upper Hammonds Plains		44.754	-63.842	1840	CA
+santa cruz mextepec	Santa Cruz Mextepec		19.660	-99.953	1836	MX
+santa cruz papalutla	Santa Cruz Papalutla		16.957	-96.584	1835	MX
+stare pole	Stare Pole		54.057	19.209	1834	PL
+santa cruz	Santa Cruz		21.198	-98.493	1833	MX
+agua santa del yuna	Agua Santa del Yuna		19.151	-69.801	1830	DO
+pole ojea	Pole Ojea		17.975	-67.185	1829	PR
+pozohondo	Pozohondo		38.721	-1.912	1829	ES
+santiago jaltepec	Santiago Jaltepec		20.110	-98.711	1827	MX
+fort fairfield	Fort Fairfield		46.772	-67.834	1825	US
+santa ana de yusguare	Santa Ana de Yusguare		13.301	-87.114	1823	HN
+fairfax	Fairfax		32.959	-81.237	1822	US
+santa maria jicaltepec	Santa María Jicaltepec		16.379	-98.043	1822	MX
+saint germain du plain	Saint-Germain-du-Plain		46.699	4.985	1820	FR
+santa maria codifiume	Santa Maria Codifiume		44.664	11.651	1816	IT
+santa catarina quiane	Santa Catarina Quiané		16.880	-96.740	1813	MX
+santo domingo tepuxtepec	Santo Domingo Tepuxtepec		16.956	-96.056	1813	MX
+santo antonio do rio abaixo	Santo Antônio do Rio Abaixo		-19.228	-43.254	1808	BR
+lerin	Lerín		42.483	-1.972	1807	ES
+trestina	Trestina		43.366	12.237	1806	IT
+guasimas de belem	Guásimas (De Belem)		27.886	-110.582	1804	MX
+santa cristina	Santa Cristina		45.158	9.400	1802	IT
+santa maria pipioltepec pipioltepec	Santa María Pipioltepec (Pipioltepec)		19.241	-100.097	1802	MX
+santa maria de los banos	Santa María de los Baños		20.791	-100.313	1801	MX
+ілья	Iĺja	Ілья	54.417	27.296	1800	BY
+santo stefano	Santo Stefano		39.347	16.199	1795	IT
+hermanova hut	Heřmanova Huť		49.707	13.101	1794	CZ
+santa ana acozautla	Santa Ana Acozautla		18.956	-98.383	1791	MX
+napavine	Napavine		46.575	-122.908	1789	US
+santa margarida da coutada	Santa Margarida da Coutada		39.450	-8.317	1788	PT
+maple plain	Maple Plain		45.007	-93.656	1785	US
+santiago tlapanaloya	Santiago Tlapanaloya		19.871	-99.351	1785	MX
+plainfaing	Plainfaing		48.173	7.015	1783	FR
+bierne	Bierne		50.962	2.410	1781	FR
+santa teresa	Santa Teresa		20.638	-100.858	1781	MX
+santa maria tatetla	Santa María Tatetla		19.273	-96.713	1777	MX
+santa cruz da graciosa	Santa Cruz da Graciosa		39.086	-28.006	1776	PT
+santiago oxtempan	Santiago Oxtempan		19.788	-100.117	1772	MX
+santo domingo	Santo Domingo		7.749	-80.241	1772	PA
+santa elena	Santa Elena		22.592	-102.071	1770	MX
+colonia 28 de mayo santa rosa	Colonia 28 de Mayo (Santa Rosa)		20.166	-98.390	1769	MX
+sant agata di puglia	Sant'Agata di Puglia		41.151	15.380	1769	IT
+santiago jocotepec	Santiago Jocotepec		16.128	-97.438	1767	MX
+pey posht	Pey Posht		26.880	55.927	1766	IR
+santiago huitlapaltepec	Santiago Huitlapaltepec		19.282	-100.209	1766	MX
+santa barbara	Santa Bárbara		19.667	-98.569	1763	MX
+valle santa	Valle Santa		41.945	12.320	1763	IT
+colonia antorcha campesina santa rosa	Colonia Antorcha Campesina (Santa Rosa)		19.680	-100.526	1761	MX
+دابودشت	Dabudasht	دابودشت	36.480	52.451	1758	IR
+el pozo	El Pozo		16.920	-92.412	1758	MX
+santa maria canchesda	Santa María Canchesdá		19.859	-100.048	1758	MX
+pirapo	Pirapó		-26.858	-55.544	1756	PY
+santa adelaida	Santa Adelaida		25.853	-97.660	1754	MX
+aekapheap	Aekapheap		13.748	107.096	1752	KH
+hopital camfrout	Hôpital-Camfrout		48.329	-4.242	1751	FR
+santa ines	Santa Inês		-22.637	-51.903	1748	BR
+fairlea	Fairlea		37.781	-80.457	1747	US
+sant andrea frius	Sant'Andrea Frius		39.479	9.170	1747	IT
+bilyn	Bilyn		48.113	24.259	1746	UA
+dchira	Dchira		27.026	-13.052	1745	EH
+papozze	Papozze		44.986	12.031	1743	IT
+santa rosa	Santa Rosa		19.471	-96.465	1739	MX
+comblain fairon	Comblain-Fairon		50.446	5.545	1738	BE
+hermersberg	Hermersberg		49.317	7.633	1738	DE
+lagoa dos tres cantos	Lagoa dos Três Cantos		-28.571	-52.858	1738	BR
+santa rosa loma larga	Santa Rosa Loma Larga		18.230	-95.088	1737	MX
+santa catarina minas	Santa Catarina Minas		16.779	-96.615	1733	MX
+santiago del monte	Santiago del Monte		19.401	-99.942	1733	MX
+santa cruz das flores	Santa Cruz das Flores		39.458	-31.130	1725	PT
+santa cruz de la soledad	Santa Cruz de la Soledad		20.317	-103.159	1723	MX
+cross plains	Cross Plains		36.549	-86.696	1722	US
+arqua polesine	Arquà Polesine		45.010	11.740	1721	IT
+santa catarina	Santa Catarina		21.543	-101.067	1721	MX
+belek	Belek		39.939	53.847	1720	TM
+besh badam	Besh-Badam		41.141	72.889	1720	KG
+jose guadalupe aguilera santa lucia	José Guadalupe Aguilera (Santa Lucía)		24.454	-104.709	1719	MX
+santana 2da seccion b la palma	Santana 2da. Sección B (La Palma)		18.175	-93.432	1715	MX
+oradour sur vayres	Oradour-sur-Vayres		45.732	0.867	1713	FR
+znyats ovo	Znyats’ovo		48.484	22.515	1707	UA
+fairfax	Fairfax		39.145	-84.393	1703	US
+huetor santillan	Huétor Santillán		37.221	-3.516	1701	ES
+santa maria la asuncion	Santa María la Asunción		18.107	-96.819	1701	MX
+santa maria endare	Santa María Endare		19.726	-99.816	1700	MX
+santa rosa de lima	Santa Rosa de Lima		20.666	-99.978	1700	MX
+удачне	Udachne	Удачне	48.241	36.992	1699	UA
+удачное	Udachne	Удачное	48.241	36.992	1699	UA
+stutzerbach	Stützerbach		50.633	10.867	1698	DE
+tlaxco santiago tlaxco	Tlaxco (Santiago Tlaxco)		20.058	-97.962	1695	MX
+santa maria de los angeles	Santa María de los Ángeles		19.786	-100.199	1694	MX
+belen	Belen		38.420	40.354	1693	TR
+fairforest	Fairforest		34.957	-82.010	1693	US
+santa catarina roatina	Santa Catarina Roatina		16.279	-96.518	1689	MX
+papozze	Papozze		44.983	12.167	1687	IT
+santa maria	Santa María		-27.935	-55.407	1687	AR
+santa maria chilapa de diaz	Santa María Chilapa de Díaz		17.517	-97.683	1687	MX
+santa rita	Santa Rita		14.917	-88.217	1687	HN
+santa maria zoquitlan	Santa María Zoquitlán		16.559	-96.354	1686	MX
+el llano santa maria	El Llano Santa María		19.784	-99.086	1685	MX
+santa maria de la paz	Santa María de la Paz		21.512	-103.408	1684	MX
+шаровка	Sharivka	Шаровка	50.021	35.446	1680	UA
+santa maria	Santa María		8.114	-80.665	1679	PA
+santa cecilia do sul	Santa Cecília do Sul		-28.161	-51.931	1674	BR
+santana da ponte pensa	Santana da Ponte Pensa		-20.253	-50.797	1670	BR
+plaimpied givaudins	Plaimpied-Givaudins		46.998	2.454	1669	FR
+santa lucia	Santa Lucía		19.028	-99.388	1669	MX
+santiago de pochotitan	Santiago de Pochotitán		21.583	-104.699	1668	MX
+plailly	Plailly		49.103	2.585	1661	FR
+zmijavci	Zmijavci		43.411	17.206	1654	HR
+santiago lachiguiri	Santiago Lachiguiri		16.686	-95.532	1652	MX
+santa ana batha	Santa Ana Batha		20.380	-99.191	1651	MX
+santiago do sul	Santiago do Sul		-26.639	-52.685	1651	BR
+santiago acayutlan	Santiago Acayutlán		20.196	-99.292	1649	MX
+santa ana	Santa Ana		18.988	-99.413	1647	MX
+corneilla del vercol	Corneilla-del-Vercol		42.625	2.952	1646	FR
+santa martha hidalgo	Santa Martha Hidalgo		18.985	-98.324	1646	MX
+santa salete	Santa Salete		-20.245	-50.688	1645	BR
+aron	Aron		48.297	-0.559	1642	FR
+hermsdorf	Hermsdorf		52.187	11.476	1638	DE
+santa clara	Santa Clara		32.780	-108.150	1638	US
+sant elena	Sant'Elena		45.187	11.712	1637	IT
+fraccionamiento santa cruz	Fraccionamiento Santa Cruz		17.972	-94.895	1636	MX
+santa ana zirosto	Santa Ana Zirosto		19.535	-102.323	1634	MX
+santa cruz pueblo nuevo	Santa Cruz Pueblo Nuevo		19.099	-99.657	1634	MX
+santa cruz pueblo nuevo pueblo nuevo	Santa Cruz Pueblo Nuevo (Pueblo Nuevo)		19.100	-99.658	1634	MX
+santiago azajo	Santiago Azajo		19.708	-101.687	1634	MX
+iguena	Igüeña		42.729	-6.277	1633	ES
+pirava	Pirava		41.320	22.530	1633	MK
+saint laurent de la plaine	Saint-Laurent-de-la-Plaine		47.317	-0.803	1633	FR
+santa martha	Santa Martha		19.061	-99.383	1630	MX
+bloma	Bloma		7.806	-8.059	1625	CI
+sant elia a pianisi	Sant'Elia a Pianisi		41.620	14.875	1623	IT
+vista hermosa	Vista Hermosa		17.796	-97.757	1623	MX
+belle plaine	Belle Plaine		37.394	-97.281	1621	US
+belen	Belén		-23.470	-57.262	1621	PY
+santa anita	Santa Anita		21.018	-100.334	1620	MX
+santo domingo de morelos	Santo Domingo de Morelos		15.834	-96.667	1620	MX
+santa lucia cosamaloapan	Santa Lucía Cosamaloapan		18.884	-98.352	1617	MX
+plains	Plains		33.189	-102.828	1616	US
+seambli	Séambli		7.370	-7.342	1615	CI
+santa lucia potrerillo	Santa Lucía Potrerillo		18.969	-97.024	1609	MX
+santiago tepetitlan	Santiago Tepetitlán		19.638	-98.818	1609	MX
+bofia	Bofia		7.217	-5.237	1608	CI
+sant andrea di conza	Sant'Andrea di Conza		40.845	15.370	1608	IT
+santa cruz huitziltepec	Santa Cruz Huitziltepec		18.733	-97.876	1608	MX
+santa lucia	Santa Lucía		16.189	-96.614	1608	MX
+santa catarina	Santa Catarina		20.777	-100.452	1607	MX
+zlechov	Zlechov		49.074	17.379	1607	CZ
+pontecchio polesine	Pontecchio Polesine		45.020	11.813	1603	IT
+san germano vercellese	San Germano Vercellese		45.351	8.247	1600	IT
+santa catalina dique lujan	Santa Catalina - Dique Lujan		-34.384	-58.707	1600	AR
+santa maria papalo	Santa María Pápalo		17.784	-96.797	1593	MX
+santa cruz huitzizilapan	Santa Cruz Huitzizilapan		19.397	-99.448	1592	MX
+santa cruz lujan	Santa Cruz Luján		25.723	-103.359	1585	MX
+santo domingo	Santo Domingo		17.028	-91.417	1584	MX
+vita poshtova	Vita-Poshtova		50.319	30.381	1584	UA
+nea santa	Néa Sánta		40.841	22.922	1582	GR
+santa maria camotlan	Santa María Camotlán		17.899	-97.693	1581	MX
+santa ana de allende	Santa Ana de Allende		21.125	-98.986	1575	MX
+barruelo de santullan	Barruelo de Santullán		42.906	-4.286	1574	ES
+boal	Boal		43.432	-6.815	1571	ES
+santa clara	Santa Clara		19.699	-98.578	1571	MX
+fairmount heights	Fairmount Heights		38.901	-76.916	1570	US
+sant omero	Sant'Omero		42.790	13.789	1569	IT
+santa maria navarrese	Santa Maria Navarrese		39.990	9.684	1569	IT
+hermagor	Hermagor		46.627	13.367	1566	AT
+plainland	Plainland		-27.567	152.417	1566	AU
+plaisance	Plaisance		43.606	0.046	1560	FR
+santo tomas tamazulapam	Santo Tomás Tamazulapam		16.271	-96.582	1559	MX
+santa teresa	Santa Teresa		22.497	-104.765	1558	MX
+emilio carranza santa cruz	Emilio Carranza (Santa Cruz)		19.713	-97.653	1554	MX
+arenal santa ana	Arenal Santa Ana		17.790	-95.771	1551	MX
+cazzano sant andrea	Cazzano Sant'Andrea		45.811	9.885	1551	IT
+cambes en plaine	Cambes-en-Plaine		49.232	-0.385	1550	FR
+juan santiago	Juan Santiago		18.703	-71.590	1549	DO
+santa elena	Santa Elena		21.975	-101.508	1548	MX
+santa ana zicatecoyan	Santa Ana Zicatecoyan		18.572	-100.220	1547	MX
+santa cruz de barcenas	Santa Cruz de Bárcenas		20.669	-104.001	1546	MX
+wardsville	Wardsville		38.489	-92.174	1546	US
+sant anna arresi	Sant'Anna Arresi		39.006	8.642	1543	IT
+вітрянка	Vitrianka	Вітрянка	48.541	27.248	1542	UA
+santa pau	Santa Pau		42.144	2.571	1541	ES
+santo domingo ocotitlan	Santo Domingo Ocotitlán		19.014	-99.061	1541	MX
+ixtapa de la concepcion	Ixtapa de la Concepción		21.307	-105.157	1540	MX
+santa matilde	Santa Matilde		20.432	-100.026	1537	MX
+santa cruz xaltetela	Santa Cruz Xaltetela		19.874	-97.581	1535	MX
+sura posht	Sūrā Posht		37.800	48.930	1535	IR
+santa maria della versa	Santa Maria della Versa		44.988	9.300	1534	IT
+santa monica	Santa Mónica		19.982	-98.621	1533	MX
+santa rosa de lima	Santa Rosa de Lima		19.783	-100.103	1533	MX
+santa cruz de las flores	Santa Cruz de las Flores		20.394	-103.949	1531	MX
+santa rosa	Santa Rosa		21.552	-101.092	1527	MX
+santiago cuauhtenco	Santiago Cuauhtenco		19.148	-98.747	1520	MX
+villa hermosa las pozas	Villa Hermosa (Las Pozas)		17.634	-101.466	1519	MX
+anadolukavagı	Anadolukavağı		41.174	29.089	1517	TR
+eureka y belen	Eureka y Belén		17.560	-92.929	1517	MX
+fairlight	Fairlight		50.878	0.657	1516	GB
+sant alfio	Sant'Alfio		37.744	15.140	1512	IT
+santa maria del cedro	Santa Maria del Cedro		39.746	15.836	1512	IT
+santiago tepeticpac	Santiago Tepeticpac		19.335	-98.227	1512	MX
+santa maria yucunicoco	Santa María Yucunicoco		17.238	-97.917	1511	MX
+santa fe tepetlapa	Santa Fe Tepetlapa		18.549	-99.423	1510	MX
+santa rita	Santa Rita		20.364	-97.817	1510	MX
+sant vicenc de torello	Sant Vicenç de Torelló		42.063	2.273	1509	ES
+santa elena	Santa Elena		16.893	-91.590	1508	MX
+san tadeo	San Tadeo		21.919	-102.701	1507	MX
+santa maria la calera	Santa María la Calera		20.031	-98.717	1507	MX
+doneztebe santesteban	Doneztebe-Santesteban		43.133	-1.667	1506	ES
+santa tereza	Santa Tereza		-29.169	-51.735	1505	BR
+santa maria amajac	Santa María Amajac		20.229	-98.998	1502	MX
+друя	Druja	Друя	55.791	27.451	1500	BY
+santa fe	Santa Fé		8.658	-78.159	1499	PA
+blomberg	Blomberg		53.577	7.558	1498	DE
+santa ana atzcapotzaltongo	Santa Ana Atzcapotzaltongo		19.945	-99.385	1498	MX
+santo izidoro	Santo Izidoro		41.211	-8.142	1495	PT
+tapias de santa cruz pedro ruiz gonzalez	Tapias de Santa Cruz (Pedro Ruiz González)		23.189	-103.131	1495	MX
+hermalle sous huy	Hermalle-sous-Huy		50.559	5.364	1494	BE
+santa catalina	Santa Catalina		18.164	-95.208	1493	MX
+santo tomas	Santo Tomás		18.042	-96.514	1490	MX
+santa maria guenagati	Santa María Guenagati		16.739	-95.354	1487	MX
+santa maria visitacion	Santa María Visitación		14.717	-91.308	1487	GT
+santa teresita de don diego	Santa Teresita de Don Diego		20.880	-100.779	1487	MX
+sant angelo di brolo	Sant'Angelo di Brolo		38.115	14.884	1486	IT
+santa teresa	Santa Teresa		18.341	-100.819	1486	MX
+sant albano stura	Sant'Albano Stura		44.508	7.723	1480	IT
+santa maria chicometepec	Santa María Chicometepec		16.174	-97.965	1480	MX
+santo stefano lodigiano	Santo Stefano Lodigiano		45.119	9.735	1480	IT
+santa cristina valgardena	Santa Cristina Valgardena		46.563	11.732	1477	IT
+santa maria	Santa María		-22.153	-62.809	1475	AR
+santa catarina cuixtla	Santa Catarina Cuixtla		16.304	-96.644	1474	MX
+santa maria nativitas	Santa María Nativitas		20.092	-99.798	1474	MX
+tres garantias	Tres Garantías		25.885	-108.718	1474	MX
+santa tecla castelpagano	Santa Tecla-Castelpagano		40.674	14.918	1473	IT
+santa domenica	Santa Domenica		38.662	15.863	1472	IT
+coassolo torinese	Coassolo Torinese		45.298	7.460	1470	IT
+santa maria de guaymas	Santa María de Guaymas		28.140	-110.693	1469	MX
+santa ana coapan	Santa Ana Coapan		18.831	-97.892	1468	MX
+santiago vazquez	Santiago Vázquez		-34.790	-56.350	1468	UY
+tres estrellas	Tres Estrellas		19.587	-100.023	1467	MX
+bierset	Bierset		50.655	5.451	1465	BE
+santa catarina	Santa Catarina		21.142	-100.072	1463	MX
+sant antonio	Sant'Antonio		46.461	10.417	1462	IT
+santiago	Santiago		19.812	-97.324	1460	MX
+fair grove	Fair Grove		37.384	-93.151	1459	US
+santiago quiavicuzas	Santiago Quiavicuzas		16.863	-95.718	1459	MX
+leulumoega	Leulumoega		-13.823	-171.961	1458	WS
+santa maria amajac	Santa María Amajac		20.324	-98.742	1457	MX
+santa luzia	Santa Luzia		37.102	-7.662	1455	PT
+santiago undameo	Santiago Undameo		19.595	-101.285	1455	MX
+los santos de la humosa	Los Santos de la Humosa		40.500	-3.253	1454	ES
+santion	Sântion		47.096	21.837	1453	RO
+sant esteve d en bas	Sant Esteve d'en Bas		42.118	2.457	1451	ES
+santiago ayuquililla	Santiago Ayuquililla		17.933	-97.957	1449	MX
+santa genoveva de docordo	Santa Genoveva de Docordó		4.258	-77.365	1448	CO
+vista hermosa cuasinada	Vista Hermosa (Cuasinada)		20.369	-100.013	1448	MX
+fairmead	Fairmead		37.076	-120.193	1447	US
+santiago	Santiago		22.454	-101.459	1447	MX
+fairlie	Fairlie		55.756	-4.856	1440	GB
+santa maria acu	Santa María Acú		20.547	-90.163	1437	MX
+los pozos	Los Pozos		16.648	-92.407	1436	MX
+vinkt	Vinkt		51.009	3.479	1434	BE
+lazaro cardenas santana	Lázaro Cárdenas (Santana)		20.225	-97.593	1433	MX
+santa catarina	Santa Catarina		22.048	-100.460	1433	MX
+santa cruz	Santa Cruz		13.867	-86.633	1430	HN
+biere	Bière		46.538	6.334	1428	CH
+sant alberto	Sant'Alberto		45.613	12.135	1428	IT
+costa sant abramo	Costa Sant'Abramo		45.167	9.967	1427	IT
+santa martha chichihualtepec	Santa Martha Chichihualtepec		16.649	-96.775	1426	MX
+santa filomena	Santa Filomena		14.896	-24.489	1423	CV
+santa cruz la laguna	Santa Cruz La Laguna		14.744	-91.207	1422	GT
+santiago tapextla	Santiago Tapextla		16.341	-98.447	1422	MX
+san teodoro	San Teodoro		37.848	14.699	1421	IT
+santa eugenia	Santa Eugènia		39.624	2.839	1420	ES
+santa maria guadalupe tecola	Santa María Guadalupe Tecola		18.906	-98.196	1414	MX
+fairlands	Fairlands		51.262	-0.621	1412	GB
+كوهين	Kūhīn	كوهين	36.371	49.663	1411	IR
+santa clara	Santa Clara		9.034	-79.753	1410	PA
+ixtacapa el chico	Ixtacapa el Chico		18.490	-96.743	1409	MX
+santa anita	Santa Anita		17.426	-98.719	1408	MX
+sant angelo	Sant'Angelo		45.520	12.019	1407	IT
+santa lucia la reforma	Santa Lucia La Reforma		15.128	-91.236	1406	GT
+santa cruz cuautomatitla	Santa Cruz Cuautomatitla		18.889	-98.659	1405	MX
+santo domingo atoyatempan	Santo Domingo Atoyatempan		18.904	-98.373	1400	MX
+santa lucia di serino	Santa Lucia di Serino		40.870	14.876	1399	IT
+arzano	Arzano		47.901	-3.440	1398	FR
+sant apollinare	Sant'Apollinare		45.041	11.825	1397	IT
+santa margherita d adige	Santa Margherita d'Adige		45.212	11.558	1394	IT
+santa maria transpontina	Santa María Transpontina		21.415	-102.257	1393	MX
+lagoa santa	Lagoa Santa		-19.183	-51.400	1390	BR
+santa rita	Santa Rita		16.132	-91.975	1389	MX
+fairview park	Fairview Park		39.680	-87.418	1386	US
+santo tomas	Santo Tomás		19.845	-102.086	1386	MX
+tres de mayo	Tres de Mayo		-32.680	-68.639	1384	AR
+koh tao	Koh Tao		10.098	99.838	1382	TH
+coas	Coaș		47.540	23.586	1380	RO
+santa maria puxmetacan	Santa María Puxmetacán		17.269	-95.623	1380	MX
+santa isabel	Santa Isabel		28.343	-106.368	1378	MX
+santiaguillo	Santiaguillo		23.146	-102.650	1378	MX
+santa anita	Santa Anita		20.470	-100.815	1374	MX
+santa maria	Santa María		15.992	-95.703	1374	MX
+modbury	Modbury		50.350	-3.887	1372	GB
+bierawa	Bierawa		50.281	18.242	1370	PL
+santa maria colotepec	Santa María Colotepec		15.898	-96.938	1369	MX
+santa cruz el porvenir	Santa Cruz el Porvenir		19.332	-98.348	1368	MX
+san lorenzo vista hermosa	San Lorenzo Vista Hermosa		17.959	-98.069	1367	MX
+santibanez de la pena	Santibáñez de la Peña		42.809	-4.730	1365	ES
+santa fiora	Santa Fiora		42.831	11.585	1364	IT
+santa cruz pocitos	Santa Cruz Pocitos		19.379	-97.761	1363	MX
+santa rosalia	Santa Rosalia		5.134	-70.862	1363	CO
+santa rosa de rivas	Santa Rosa de Rivas		20.781	-101.537	1362	MX
+santa elena	Santa Elena		15.383	-88.133	1361	HN
+santiago ixcuintepec	Santiago Ixcuintepec		16.935	-95.622	1361	MX
+santa clara	Santa Clara		8.835	-82.782	1360	PA
+santa teresa	Santa Teresa		20.916	-103.892	1360	MX
+villa hermosa	Villa Hermosa		16.939	-99.330	1358	MX
+santa cruz ajajalpan	Santa Cruz Ajajalpan		18.952	-97.950	1357	MX
+ixhuapan	Ixhuapan		18.013	-94.877	1356	MX
+asigliano vercellese	Asigliano Vercellese		45.261	8.409	1355	IT
+pine plains	Pine Plains		41.980	-73.656	1353	US
+ponte a tressa	Ponte A Tressa		43.252	11.395	1353	IT
+senor del pozo	Señor del Pozo		16.296	-92.112	1353	MX
+sant angelo muxaro	Sant'Angelo Muxaro		37.480	13.546	1350	IT
+fairfax	Fairfax		36.574	-96.704	1349	US
+santiurde de toranzo	Santiurde de Toranzo		43.238	-3.939	1349	ES
+santa ana	Santa Ana		17.055	-95.086	1343	MX
+villiers en plaine	Villiers-en-Plaine		46.409	-0.537	1343	FR
+santa fe del rio	Santa Fe del Río		20.203	-101.828	1342	MX
+nidek	Nidek		49.905	19.325	1339	PL
+santa cruz mixtepec	Santa Cruz Mixtepec		16.792	-96.882	1338	MX
+bofia	Bofia		6.720	-5.006	1335	CI
+mazzarra sant andrea	Mazzarrà Sant'Andrea		38.090	15.135	1335	IT
+new fairview	New Fairview		33.099	-97.446	1334	US
+la plaine	La Plaine		15.328	-61.248	1332	DM
+santa maria de los angeles	Santa María de los Ángeles		22.284	-101.865	1332	MX
+santa ana	Santa Ana		19.582	-100.469	1331	MX
+santa clara del tule	Santa Clara del Tule		19.824	-100.827	1326	MX
+dover plains	Dover Plains		41.741	-73.577	1323	US
+gairo sant elena	Gairo Sant'Elena		39.850	9.505	1321	IT
+putlunichuchut vista hermosa	Putlunichuchut (Vista Hermosa)		20.156	-97.616	1321	MX
+santiaguito	Santiaguito		20.780	-103.724	1321	MX
+vercel villedieu le camp	Vercel-Villedieu-le-Camp		47.183	6.401	1321	FR
+santa rita	Santa Rita		22.912	-102.418	1320	MX
+речки	Richky	Речки	50.277	23.647	1319	UA
+santa casilda	Santa Casilda		19.152	-101.954	1318	MX
+santa maria	Santa María		17.352	-92.077	1317	MX
+santa cruz	Santa Cruz		21.982	-105.602	1316	MX
+ixtahuiata la legua	Ixtahuiata (La Legua)		19.844	-97.336	1311	MX
+santa caterina dello ionio marina	Santa Caterina dello Ionio Marina		38.527	16.571	1311	IT
+bad pirawarth	Bad Pirawarth		48.452	16.598	1310	AT
+los santos	Los Santos		7.170	-73.093	1310	CO
+santa maria la real de nieva	Santa María la Real de Nieva		41.070	-4.407	1310	ES
+santa cruz	Santa Cruz		17.531	-98.401	1306	MX
+santa lucia utatlan	Santa Lucía Utatlán		14.771	-91.267	1305	GT
+voetin	Voetin		45.444	27.146	1305	RO
+santo domingo chihuitan	Santo Domingo Chihuitán		16.592	-95.163	1304	MX
+alvaro obregon santa cruz	Álvaro Obregón (Santa Cruz)		18.394	-92.800	1304	MX
+مراح رباح	Marāḩ Rabbāḩ	مراح رباح	31.634	35.187	1303	PS
+plainfeld	Plainfeld		47.833	13.183	1302	AT
+legnickie pole	Legnickie Pole		51.144	16.242	1301	PL
+beshinji zobujug	Beshinji Zobujug		39.576	47.396	1300	AZ
+el triunfo de las tres maravillas	El Triunfo de las Tres Maravillas		15.647	-92.156	1300	MX
+santombe	Santombe		-30.816	29.362	1299	ZA
+santa elena de jamuz	Santa Elena de Jamuz		42.261	-5.888	1296	ES
+pozo dulce	Pozo Dulce		26.845	-109.753	1295	MX
+polenitsa	Polenitsa		41.567	23.300	1293	BG
+fairfield beach	Fairfield Beach		39.916	-82.475	1292	US
+santa gertrudis miramar	Santa Gertrudis Miramar		16.064	-95.393	1291	MX
+santa cruz de la loma tepetates	Santa Cruz de la Loma (Tepetates)		20.488	-103.550	1290	MX
+santa rosa	Santa Rosa		20.415	-103.235	1289	MX
+santa apolonia	Santa Apolonia		25.644	-97.984	1288	MX
+santa victoria	Santa Victoria		-22.251	-64.965	1288	AR
+santa maria imbaro	Santa Maria Imbaro		42.220	14.450	1287	IT
+santa maria jacatepec	Santa María Jacatepec		17.861	-96.212	1286	MX
+palazzolo vercellese	Palazzolo Vercellese		45.186	8.233	1285	IT
+santa anita	Santa Anita		32.101	-116.869	1284	MX
+santa cruz lachixolana	Santa Cruz Lachixolana		17.228	-96.856	1283	MX
+west fairview	West Fairview		40.275	-76.916	1282	US
+santillan	Santillán		20.601	-99.939	1281	MX
+sant llorenc de cerdans	Sant Llorenç de Cerdans		42.385	2.613	1278	FR
+ixhuatlan de madero	Ixhuatlán de Madero		20.689	-98.012	1275	MX
+santa barbara	Santa Bárbara		38.696	-27.339	1274	PT
+santa cruz yucucani	Santa Cruz Yucucani		17.076	-98.112	1274	MX
+ixtapangajoya	Ixtapangajoya		17.498	-93.002	1272	MX
+santa cruz escandon	Santa Cruz Escandón		20.416	-99.955	1272	MX
+santa giuletta	Santa Giuletta		45.034	9.181	1269	IT
+vayrac	Vayrac		44.953	1.703	1269	FR
+sant alessio siculo	Sant'Alessio Siculo		37.925	15.350	1265	IT
+fairton	Fairton		39.382	-75.220	1264	US
+santa maria maggiore	Santa Maria Maggiore		46.137	8.461	1264	IT
+santa maria di leuca	Santa Maria di Leuca		39.800	18.357	1263	IT
+santiago amoltepec	Santiago Amoltepec		16.643	-97.497	1263	MX
+plaine haute	Plaine-Haute		48.445	-2.855	1262	FR
+fairview	Fairview		39.626	-111.440	1261	US
+sant andrea	Sant'Andrea		44.033	12.419	1260	IT
+santa ana del pilar	Santa Ana del Pilar		25.709	-103.309	1260	MX
+santa margarita	Santa Margarita		35.390	-120.609	1259	US
+fairview	Fairview		33.019	-97.546	1258	US
+santa cruz ex hacienda	Santa Cruz Ex-Hacienda		20.398	-90.240	1255	MX
+santa sofia d epiro	Santa Sofia d'Epiro		39.546	16.328	1255	IT
+santa anita	Santa Anita		-32.174	-58.785	1254	AR
+santiago cuixtla	Santiago Cuixtla		16.062	-97.186	1254	MX
+santiago yosondua	Santiago Yosondúa		16.876	-97.576	1254	MX
+santa ursula	Santa Úrsula		20.421	-98.105	1253	MX
+san miguel ixtapan	San Miguel Ixtapan		18.807	-100.151	1251	MX
+santibanez de vidriales	Santibáñez de Vidriales		42.074	-6.015	1251	ES
+hermonville	Hermonville		49.337	3.910	1250	FR
+santa croce	Santa Croce		45.735	13.693	1248	IT
+santo domingo de las palmas	Santo Domingo de las Palmas		16.137	-91.322	1248	MX
+santa cruz del islote	Santa Cruz del Islote		9.786	-75.859	1247	CO
+sant angelo	Sant'Angelo		40.698	13.893	1245	IT
+oriente 1ra seccion santo domingo	Oriente 1ra. Sección (Santo Domingo)		18.264	-93.203	1244	MX
+santa maria coghinas	Santa Maria Coghinas		40.904	8.864	1244	IT
+santo domingo jalieza	Santo Domingo Jalieza		16.868	-96.629	1244	MX
+sant antonio	Sant'Antonio		44.366	10.836	1243	IT
+ma ale efrayim	Ma‘ale Efrayim		32.071	35.399	1241	PS
+santa monica	Santa Mónica		20.308	-98.217	1238	MX
+wemmershoek	Wemmershoek		-33.873	19.043	1238	ZA
+belesta	Bélesta		42.904	1.934	1237	FR
+roncofreddo santa paola	Roncofreddo-Santa Paola		44.043	12.315	1237	IT
+molino de santa ana	Molino de Santa Ana		20.827	-101.348	1235	MX
+santo domingo	Santo Domingo		20.600	-90.117	1234	MX
+tres capones	Tres Capones		-28.004	-55.609	1234	AR
+sidney	Sidney		40.025	-88.073	1232	US
+santiago tetepec	Santiago Tetepec		16.322	-97.748	1231	MX
+santa maria la longa	Santa Maria la Longa		45.934	13.289	1229	IT
+villa santa maria	Villa Santa Maria		41.951	14.351	1229	IT
+tres cerros	Tres Cerros		16.916	-92.473	1228	MX
+sant albino	Sant'Albino		43.071	11.807	1227	IT
+longecourt en plaine	Longecourt-en-Plaine		47.198	5.150	1226	FR
+poshteh	Poshteh		37.858	48.945	1226	IR
+jose maria morelos santa monica	José María Morelos (Santa Mónica)		23.606	-103.110	1225	MX
+sant antonio	Sant'Antonio		44.759	8.070	1224	IT
+santa lucia	Santa Lucía		14.417	-89.200	1224	HN
+trestiana	Trestiana		46.200	27.650	1223	RO
+plainview	Plainview		42.350	-97.792	1221	US
+μαζι	Polydéndri	Μάζι	38.216	23.868	1221	GR
+pozo de jarillas	Pozo de Jarillas		22.653	-102.198	1221	MX
+el pozo	El Pozo		20.637	-100.333	1220	MX
+santiago bayacora	Santiago Bayacora		23.896	-104.614	1218	MX
+santo stefano di cadore	Santo Stefano di Cadore		46.558	12.550	1218	IT
+hermanos cedillo	Hermanos Cedillo		17.253	-94.613	1217	MX
+santo domingo	Santo Domingo		8.510	-82.714	1216	PA
+santa ana nichi ejido	Santa Ana Nichi Ejido		19.584	-99.989	1213	MX
+santa cristina de la polvorosa	Santa Cristina de la Polvorosa		42.000	-5.714	1213	ES
+sant julia de cerdanyola	Sant Julià de Cerdanyola		42.224	1.893	1212	ES
+تل بومه	Tall Būmeh	تل بومه	31.526	48.925	1206	IR
+κατω διμηνιο	Káto Dhiminió	Κάτω Διμηνιό	38.025	22.733	1201	GR
+lagja e poshtme	Lagja e Poshtme		42.389	21.730	1200	RS
+san terenzo	San Terenzo		44.085	9.897	1200	IT
+valle de santa ana	Valle de Santa Ana		38.366	-6.789	1200	ES
+ejido la pitahaya santo domingo	Ejido la Pitahaya (Santo Domingo)		21.606	-100.761	1197	MX
+santa rosalia	Santa Rosalía		20.817	-104.086	1193	MX
+tubac	Tubac		31.613	-111.046	1191	US
+lomas de santa cruz	Lomas de Santa Cruz		18.924	-97.730	1190	MX
+santa cruz texmalaquilla	Santa Cruz Texmalaquilla		18.943	-97.287	1190	MX
+sant antonio di gallura	Sant'Antonio di Gallura		40.991	9.302	1187	IT
+думени	Dumeny	Думени	48.222	26.501	1186	UA
+думены	Dumeny	Думены	48.222	26.501	1186	UA
+santa cristina	Santa Cristina		45.644	12.139	1186	IT
+santiago mexquititlan barrio 4to	Santiago Mexquititlán Barrio 4to.		20.063	-100.068	1186	MX
+knox city	Knox City		33.418	-99.819	1183	US
+palazzo pignano	Palazzo Pignano		45.390	9.570	1183	IT
+tres esquinas	Tres Esquinas		3.865	-74.709	1181	CO
+aiserey	Aiserey		47.172	5.163	1180	FR
+polepy	Polepy		50.506	14.264	1178	CZ
+santa rita	Santa Rita		21.982	-99.844	1178	MX
+santo domingo shomege shomege	Santo Domingo Shomege (Shomege)		19.845	-99.902	1178	MX
+santa maria velato	Santa María Velato		16.504	-96.645	1175	MX
+napanoch	Napanoch		41.744	-74.372	1174	US
+sant elia	Sant'Elia		38.958	16.585	1174	IT
+santa cruz	Santa Cruz		13.258	-87.348	1174	HN
+santa isabel	Santa Isabel		21.162	-104.624	1174	MX
+santiago malacatepec	Santiago Malacatepec		17.016	-95.608	1173	MX
+fairfax	Fairfax		44.529	-94.721	1172	US
+santa maria acatepec	Santa María Acatepec		16.148	-97.513	1171	MX
+pedro santana	Pedro Santana		19.105	-71.695	1170	DO
+ignacio bastida santa catarina tlayca	Ignacio Bastida (Santa Catarina Tlayca)		18.940	-99.014	1164	MX
+sant andrea	Sant'Andrea		45.647	11.896	1164	IT
+santiago ixtaltepec	Santiago Ixtaltepec		16.688	-94.906	1164	MX
+miasteczko krajenskie	Miasteczko Krajeńskie		53.098	17.005	1163	PL
+hermies	Hermies		50.111	3.042	1159	FR
+hermenegildo galeana	Hermenegildo Galeana		15.553	-93.007	1158	MX
+santa ana de guerrero el cascabel	Santa Ana de Guerrero (El Cascabel)		19.276	-100.441	1158	MX
+santa eulalia	Santa Eulalia		40.567	-1.314	1158	ES
+santa isabel	Santa Isabel		20.192	-97.529	1156	MX
+santo antonio	Santo António		1.639	7.420	1156	ST
+efrain a gutierrez	Efraín A. Gutiérrez		16.344	-92.199	1153	MX
+san terenziano	San Terenziano		42.867	12.473	1153	IT
+bierzwnik	Bierzwnik		53.036	15.665	1152	PL
+malta	Malta		41.930	-88.861	1152	US
+estrella de belen	Estrella de Belén		17.387	-91.959	1151	MX
+fairhope	Fairhope		40.114	-79.840	1151	US
+rio seco 2da seccion santiaguito	Río Seco 2da. Sección (Santiaguito)		18.137	-93.276	1148	MX
+fairwinds	Fairwinds		49.276	-124.128	1147	CA
+santa ana coatepec	Santa Ana Coatepec		18.837	-98.435	1147	MX
+colonia el pirame	Colonia el Pirame		19.241	-99.472	1144	MX
+malche santa croce serroni	Malche-Santa Croce-Serroni		40.709	14.907	1144	IT
+santa barbara	Santa Bárbara		18.331	-100.640	1144	MX
+dolni zivotice	Dolní Životice		49.897	17.780	1143	CZ
+santa rosa abata	Santa Rosa Abata		18.462	-95.168	1142	MX
+arzanaq	Arzanaq		37.992	47.217	1139	IR
+مینا اباد	Mīnābād	مینا آباد	38.466	48.518	1139	IR
+santa clara	Santa Clara		18.215	-66.132	1138	PR
+santa elena	Santa Elena		-25.414	-56.798	1137	PY
+santos reyes tepejillo	Santos Reyes Tepejillo		17.438	-97.938	1136	MX
+verchnia rozhanka	Verchnia Rozhanka		48.781	23.515	1134	UA
+широкая речка	Shirokaya Rechka	Широкая Речка	56.799	60.485	1131	RU
+santa cruz acatepec	Santa Cruz Acatepec		18.164	-96.875	1127	MX
+վարաժնունիք	Tsaghkadzor	Վարաժնունիք	40.532	44.723	1127	AM
+groß santersleben	Groß Santersleben		52.191	11.455	1126	DE
+santa ana	Santa Ana		20.373	-101.112	1126	MX
+santa catarina otzolotepec	Santa Catarina Otzolotepec		18.577	-97.266	1126	MX
+santiago oxthoc	Santiago Oxthoc		20.123	-99.547	1124	MX
+santa cruz otlatla	Santa Cruz Otlatla		19.372	-98.623	1123	MX
+biercee	Biercée		50.324	4.259	1122	BE
+sant agata di esaro	Sant'Agata di Esaro		39.622	15.983	1120	IT
+niderviller	Niderviller		48.713	7.106	1119	FR
+santa cruz	Santa Cruz		20.204	-90.117	1118	MX
+santa teresa	Santa Teresa		17.694	-95.673	1118	MX
+santo tomas jalieza	Santo Tomás Jalieza		16.844	-96.671	1118	MX
+fairbank	Fairbank		42.639	-92.047	1117	US
+wardow	Wardow		53.931	12.408	1116	DE
+santa fe y la mar	Santa Fe y la Mar		17.766	-96.316	1115	MX
+el espino de santa rosa	El Espino de Santa Rosa		8.093	-80.824	1113	PA
+santa catarina	Santa Catarina		21.100	-98.381	1111	MX
+santa maria	Santa María		19.857	-99.555	1111	MX
+santiaguito santiaguito de velazquez	Santiaguito (Santiaguito de Velázquez)		20.725	-102.237	1111	MX
+los pozos	Los Pozos		23.009	-106.153	1110	MX
+santa maria texcatitlan	Santa María Texcatitlán		17.713	-97.066	1110	MX
+santiago huaxolotipac	Santiago Huaxolotipac		16.974	-97.086	1110	MX
+san lorenzo in dorsino	San Lorenzo in Dorsino		46.077	10.908	1109	IT
+uad damran	Uad Damran		27.462	-12.992	1108	EH
+santiago	Santiago		19.917	-97.154	1107	MX
+hermanivka	Hermanivka		49.994	30.561	1105	UA
+santa maria xigui	Santa María Xigui		20.461	-99.345	1104	MX
+santa maria zapotitlan	Santa María Zapotitlán		16.128	-95.852	1104	MX
+santa cruz	Santa Cruz		17.766	-98.571	1102	MX
+santandra	Santandrà		45.748	12.201	1102	IT
+santiago centro	Santiago Centro		21.205	-98.864	1101	MX
+knox	Knox		41.235	-79.537	1100	US
+santiago choapam	Santiago Choápam		17.361	-95.922	1099	MX
+wardrecques	Wardrecques		50.711	2.345	1099	FR
+早川町	Hayakawa	早川町	35.450	138.350	1098	JP
+santa corinna	Santa Corinna		45.340	9.089	1098	IT
+duzyurt	Düzyurt		39.670	41.380	1097	TR
+veinte de noviembre santa lucia	Veinte de Noviembre (Santa Lucía)		25.789	-103.151	1097	MX
+howland	Howland		45.239	-68.664	1096	US
+santa maria tepantlali	Santa María Tepantlali		16.998	-96.010	1096	MX
+santa bernardina	Santa Bernardina		-33.354	-56.525	1094	UY
+santiago jicayan	Santiago Jicayán		16.479	-98.010	1093	MX
+santa maria lachixio	Santa María Lachixío		16.727	-97.019	1091	MX
+santa cruz ozolotepec	Santa Cruz Ozolotepec		16.070	-96.302	1090	MX
+szirak	Szirák		47.831	19.531	1090	HU
+plains	Plains		37.260	-100.593	1088	US
+santa lucia di moriani	Santa-Lucia-di-Moriani		42.382	9.522	1088	FR
+verceia	Verceia		46.199	9.455	1088	IT
+tres bocas 1ra seccion	Tres Bocas 1ra. Sección		17.932	-93.874	1086	MX
+santa rosa de lima	Santa Rosa de Lima		21.072	-101.197	1085	MX
+santiago tlacochcalco	Santiago Tlacochcalco		19.269	-98.223	1082	MX
+sant andrea ionio marina	Sant'Andrea Ionio Marina		38.620	16.549	1078	IT
+santa rita	Santa Rita		23.944	-102.917	1076	MX
+kohtla nomme	Kohtla-Nõmme		59.352	27.175	1075	EE
+santa ines varela la luz	Santa Inés Varela la Luz		19.155	-97.389	1075	MX
+santa maria cortijo	Santa María Cortijo		16.451	-98.286	1075	MX
+white plains	White Plains		36.446	-80.633	1074	US
+santiago tilapa	Santiago Tilapa		17.259	-98.261	1073	MX
+bierdzany	Bierdzany		50.819	18.158	1072	PL
+santa ana necoxtla	Santa Ana Necoxtla		18.613	-98.383	1072	MX
+santa monica	Santa Mónica		22.756	-102.422	1072	MX
+santiago el pinar	Santiago el Pinar		16.941	-92.715	1072	MX
+hermenegildo galeana	Hermenegildo Galeana		16.577	-93.359	1068	MX
+santa rosa segundo	Santa Rosa Segundo		19.978	-88.263	1068	MX
+santa catalina	Santa Catalina		-33.791	-57.488	1067	UY
+santa croce scuole	Santa Croce Scuole		44.763	10.849	1066	IT
+santa isabel fraccionamiento	Santa Isabel [Fraccionamiento]		22.081	-102.268	1065	MX
+santa maria alotepec	Santa María Alotepec		17.094	-95.855	1065	MX
+santa eulalia	Santa Eulalia		43.416	-5.411	1063	ES
+santo amaro	Santo Amaro		0.366	6.689	1063	ST
+fairland	Fairland		36.751	-94.847	1062	US
+vendegies sur ecaillon	Vendegies-sur-Écaillon		50.262	3.513	1062	FR
+trespaderne	Trespaderne		42.802	-3.390	1059	ES
+santa sofia	Santa Sofía		5.709	-73.604	1058	CO
+santa barbara	Santa Bárbara		20.476	-101.349	1057	MX
+santa rita	Santa Rita		19.167	-96.260	1056	MX
+santa ana	Santa Ana		22.392	-101.475	1054	MX
+santa ana	Santa Ana		13.932	-87.271	1052	HN
+plains	Plains		47.460	-114.883	1051	US
+santa rosa el huizache	Santa Rosa (El Huizache)		21.935	-102.022	1050	MX
+yeagertown	Yeagertown		40.643	-77.581	1050	US
+hermenegildo galeana	Hermenegildo Galeana		18.257	-98.102	1047	MX
+santo domingo	Santo Domingo		22.283	-100.170	1047	MX
+santo domingo xagacia	Santo Domingo Xagacía		17.155	-96.268	1047	MX
+santa ana tlapacoyan	Santa Ana Tlapacoyan		16.743	-96.837	1046	MX
+santa mare	Santa Mare		47.608	27.345	1046	RO
+santivanez	Santiváñez		-17.546	-66.246	1046	BO
+santa maria d olo	Santa Maria d'Oló		41.867	2.033	1044	ES
+santa maria del buaraje	Santa María del Buaraje		27.303	-109.802	1044	MX
+sidney	Sidney		40.748	-95.647	1044	US
+bele	Bèlé		7.258	-7.652	1043	CI
+басовка	Basivka	Басовка	49.783	23.917	1042	UA
+noonan	Noonan		45.967	-66.532	1042	CA
+santa ana chapitiro	Santa Ana Chapitiro		19.526	-101.653	1042	MX
+santa maria xadani	Santa María Xadani		15.949	-96.073	1042	MX
+leone santa elisabetta	Leone-Santa Elisabetta		46.732	11.649	1041	IT
+santiago yancuictlalpan	Santiago Yancuictlalpan		20.061	-97.472	1041	MX
+santo stefano di rogliano	Santo Stefano di Rogliano		39.192	16.321	1041	IT
+white plains	White Plains		35.234	-81.398	1041	US
+santiago chilixtlahuaca	Santiago Chilixtlahuaca		17.906	-97.895	1040	MX
+turze pole	Turze Pole		49.663	22.005	1040	PL
+quiers sur bezonde	Quiers-sur-Bézonde		47.996	2.441	1039	FR
+gaibanella sant edigio	Gaibanella-Sant'Edigio		44.767	11.650	1038	IT
+santa cruz	Santa Cruz		31.233	-110.596	1038	MX
+mount hermon	Mount Hermon		37.051	-122.059	1037	US
+hermsdorf	Hermsdorf		50.923	13.735	1034	DE
+santa anna	Santa Anna		31.742	-99.322	1034	US
+santiago	Santiago		7.864	-72.716	1032	CO
+santa fe de la purisima	Santa Fe de la Purísima		20.496	-100.893	1030	MX
+ջրառատ	Jrarat	Ջրառատ	40.738	44.028	1029	AM
+santa domenica vittoria	Santa Domenica Vittoria		37.916	14.963	1028	IT
+santa rosa caxtlahuaca	Santa Rosa Caxtlahuaca		17.303	-98.017	1028	MX
+fairchilds	Fairchilds		29.431	-95.780	1027	US
+cervarese santa croce	Cervarese Santa Croce		45.424	11.688	1026	IT
+santa maria de la paz	Santa María de la Paz		22.388	-102.257	1026	MX
+santa ana arriba	Santa Ana Arriba		7.935	-80.364	1025	PA
+awarua plains	Awarua Plains		-46.483	168.383	1020	NZ
+santiago	Santiago		22.118	-102.337	1020	MX
+vista hermosa	Vista Hermosa		17.924	-95.061	1019	MX
+santa clara pueblo	Santa Clara Pueblo		35.966	-106.089	1018	US
+santacara	Santacara		42.375	-1.548	1017	ES
+mosso santa maria	Mosso Santa Maria		45.650	8.137	1016	IT
+santa cruz de juarez	Santa Cruz de Juárez		18.150	-96.835	1016	MX
+santa eufemia	Santa Eufemia		38.600	-4.900	1015	ES
+santa fiora	Santa Fiora		43.560	12.113	1013	IT
+santerno	Santerno		44.437	12.055	1012	IT
+tresbœuf	Tresbœuf		47.883	-1.547	1011	FR
+tressin	Tressin		50.617	3.194	1008	FR
+santa cecilia jalieza	Santa Cecilia Jalieza		16.884	-96.615	1006	MX
+santiago atzitzihuacan	Santiago Atzitzihuacán		18.825	-98.582	1006	MX
+tresnuraghes	Tresnuraghes		40.252	8.521	1004	IT
+santa catarina	Santa Catarina		19.289	-102.392	1003	MX
+santa maria de enmedio	Santa María de Enmedio		21.419	-102.222	1003	MX
+santo domingo yanhuitlan	Santo Domingo Yanhuitlán		17.529	-97.343	1002	MX
+riboque santana	Riboque Santana		0.247	6.737	1001	ST
+sant antonio	Sant'Antonio		45.404	10.356	1001	IT
+santiago pojcol	Santiago Pojcol		16.991	-91.981	1001	MX
+santa domenica talao	Santa Domenica Talao		39.819	15.854	998	IT
+santa elena	Santa Elena		38.342	-3.540	996	ES
+villa santa lucia	Villa Santa Lucia		41.512	13.769	994	IT
+santa maria de la alameda	Santa María de la Alameda		40.595	-4.258	992	ES
+santiago cacaloxtepec	Santiago Cacaloxtepec		17.720	-97.741	991	MX
+santa rita	Santa Rita		8.860	-79.880	987	PA
+sant apollinare	Sant'Apollinare		41.402	13.830	984	IT
+santamaria orlea	Sântămăria-Orlea		45.589	22.970	974	RO
+santa fe	Santa Fe		8.512	-81.078	968	PA
+santa maria temaxcalapa	Santa María Temaxcalapa		17.380	-96.161	968	MX
+ixtapan del oro	Ixtapan del Oro		19.262	-100.264	963	MX
+santas martas	Santas Martas		42.432	-5.371	958	ES
+santa maria de los angeles	Santa María de los Ángeles		22.174	-103.225	957	MX
+bubwith	Bubwith		53.819	-0.920	954	GB
+yarkoye pole	Yarkoye Pole		45.613	34.318	948	UA
+maltignano	Maltignano		42.832	13.688	945	IT
+brudzen duzy	Brudzeń Duży		52.669	19.504	939	PL
+santa ines yatzeche	Santa Inés Yatzeche		16.806	-96.757	921	MX
+santa ana jilotzingo	Santa Ana Jilotzingo		19.539	-99.397	910	MX
+sant agata feltria	Sant'Agata Feltria		43.863	12.207	909	IT
+sant orsola terme	Sant'Orsola Terme		46.109	11.302	906	IT
+santibanez el bajo	Santibáñez el Bajo		40.176	-6.224	900	ES
+sant marti de centelles	Sant Martí de Centelles		41.766	2.206	898	ES
+rocca santo stefano	Rocca Santo Stefano		41.911	13.024	889	IT
+santa barbara	Santa Bárbara		15.316	-91.633	888	GT
+santiago de calatrava	Santiago de Calatrava		37.754	-4.171	876	ES
+sant angelo d alife	Sant'Angelo d'Alife		41.361	14.261	874	IT
+santa catarina tlaltempan	Santa Catarina Tlaltempan		18.615	-98.081	874	MX
+santiago xanica	Santiago Xanica		16.010	-96.224	851	MX
+santiago textitlan	Santiago Textitlán		16.692	-97.259	850	MX
+polemi	Polémi		34.886	32.507	848	CY
+priaranza del bierzo	Priaranza del Bierzo		42.510	-6.670	844	ES
+santa magdalena de pulpis	Santa Magdalena de Pulpis		40.356	0.303	836	ES
+santo domingo ozolotepec	Santo Domingo Ozolotepec		16.150	-96.310	834	MX
+santa maria quiegolani	Santa María Quiegolani		16.277	-96.052	830	MX
+santa valburga	Santa Valburga		46.550	11.000	826	IT
+santa cristina d aspromonte	Santa Cristina d'Aspromonte		38.255	15.970	820	IT
+sant angelo lomellina	Sant'Angelo Lomellina		45.247	8.643	803	IT
+dinami	Dinami		38.531	16.145	800	IT
+sant angelo le fratte	Sant'Angelo le Fratte		40.545	15.562	796	IT
+santa elena	Santa Elena		-6.026	-74.091	785	PE
+santok	Santok		52.738	15.410	780	PL
+santo domingo albarradas	Santo Domingo Albarradas		17.068	-96.201	778	MX
+sant eusanio del sangro	Sant'Eusanio del Sangro		42.169	14.328	775	IT
+santa maria del campo rus	Santa María del Campo Rus		39.559	-2.423	771	ES
+sant andrea apostolo dello ionio	Sant'Andrea Apostolo dello Ionio		38.622	16.530	770	IT
+sant elena irpina	Sant'Elena Irpina		41.037	14.889	770	IT
+santo stefano in aspromonte	Santo Stefano in Aspromonte		38.169	15.790	766	IT
+santo tomas de los platanos	Santo Tomás de los Plátanos		19.183	-100.260	766	MX
+santa maria teopoxco	Santa María Teopoxco		18.166	-96.955	765	MX
+la raya de santa maria	La Raya de Santa María		8.166	-80.816	757	PA
+pigna	Pigna		43.932	7.661	757	IT
+santi cosma e damiano	Santi Cosma e Damiano		41.301	13.816	753	IT
+pozo de guadalajara	Pozo de Guadalajara		40.495	-3.181	752	ES
+santiuste de san juan bautista	Santiuste de San Juan Bautista		41.156	-4.572	740	ES
+santa maria guelace	Santa María Guelacé		17.001	-96.603	735	MX
+santa caterina dello ionio	Santa Caterina dello Ionio		38.533	16.522	733	IT
+roccaspinalveti santa giusta	Roccaspinalveti-Santa Giusta		41.942	14.471	732	IT
+santa ana de huaycahuacho	Santa Ana de Huaycahuacho		-14.227	-73.957	730	PE
+santo domingo	Santo Domingo		23.327	-101.736	730	MX
+santorcaz	Santorcaz		40.472	-3.235	729	ES
+sant angelo all esca	Sant'Angelo All'Esca		41.007	14.993	721	IT
+santa maria	Santa María		13.747	-86.709	720	NI
+vercana	Vercana		46.159	9.335	718	IT
+sant angelo a fasanella	Sant'Angelo A Fasanella		40.457	15.341	716	IT
+tres quebradas	Tres Quebradas		7.840	-80.407	715	PA
+santiago comaltepec	Santiago Comaltepec		17.564	-96.548	710	MX
+santiago de coyame	Santiago de Coyame		29.462	-105.095	709	MX
+motta santa lucia	Motta Santa Lucia		39.091	16.293	706	IT
+polesine parmense	Polesine Parmense		45.017	10.090	697	IT
+dicmo kraj	Dicmo Kraj		43.638	16.582	689	HR
+fairplay	Fairplay		39.225	-106.002	681	US
+marjanci	Marjanci		45.667	18.292	680	HR
+santa maria del campo	Santa María del Campo		42.133	-3.973	677	ES
+castronuovo di sant andrea	Castronuovo di Sant'Andrea		40.189	16.186	676	IT
+santiago laxopa	Santiago Laxopa		17.219	-96.313	669	MX
+torre de santa maria	Torre de Santa María		39.254	-6.116	666	ES
+santo tomas	Santo Tomás		8.397	-82.648	653	PA
+santa barbara de carhuacayan	Santa Barbara de Carhuacayan		-11.204	-76.286	647	PE
+tres	Tres		46.322	11.097	644	IT
+santa ines del monte	Santa Inés del Monte		16.926	-96.862	642	MX
+bilyayivka	Bilyayivka		49.265	36.312	640	UA
+sant jordi	Sant Jordi		40.510	0.332	637	ES
+santa cruz de los canamos	Santa Cruz de los Cáñamos		38.638	-2.866	637	ES
+santa brigida	Santa Brigida		45.985	9.621	635	IT
+sant agata del bianco	Sant'Agata del Bianco		38.092	16.083	630	IT
+santa marina salina	Santa Marina Salina		38.561	14.871	630	IT
+pignataro interamna	Pignataro Interamna		41.439	13.786	626	IT
+santa maria de la isla	Santa María de la Isla		42.355	-5.929	624	ES
+sant ambrogio sul garigliano	Sant'Ambrogio sul Garigliano		41.394	13.869	622	IT
+tovo di sant agata	Tovo di Sant'Agata		46.245	10.247	620	IT
+santa maria de chicmo	Santa Maria de Chicmo		-13.657	-73.495	618	PE
+santa margherita di staffora	Santa Margherita di Staffora		44.772	9.240	617	IT
+santa cristina gela	Santa Cristina Gela		37.985	13.327	616	IT
+santa paolina	Santa Paolina		41.022	14.846	608	IT
+santo tomas del norte	Santo Tomás del Norte		13.186	-86.923	608	NI
+santibanez de bejar	Santibáñez de Béjar		40.488	-5.611	606	ES
+boschi sant anna	Boschi Sant'Anna		45.218	11.356	603	IT
+santa croce del sannio	Santa Croce del Sannio		41.388	14.732	599	IT
+santibanez de tera	Santibáñez de Tera		41.986	-5.923	592	ES
+santo domingo roayaga	Santo Domingo Roayaga		17.338	-96.115	583	MX
+santa colomba de curueno	Santa Colomba de Curueño		42.751	-5.412	582	ES
+sant angelo a cupolo	Sant'Angelo A Cupolo		41.069	14.804	577	IT
+santa lucia	Santa Lucia		41.304	14.079	575	IT
+sant alessio con vialone	Sant'Alessio Con Vialone		45.222	9.226	570	IT
+llocnou de sant jeroni	Llocnou de Sant Jeroni		38.917	-0.283	568	ES
+sant angelo a scala	Sant'Angelo A Scala		40.975	14.740	566	IT
+santa eulalia de oscos	Santa Eulalia de Oscos		43.260	-7.019	565	ES
+sante marie	Sante Marie		42.104	13.202	558	IT
+santo tomas de pata	Santo Tomás de Pata		-13.113	-74.419	556	PE
+santa vittoria in matenano	Santa Vittoria in Matenano		43.020	13.496	552	IT
+santa maria sola	Santa María Sola		16.566	-97.013	548	MX
+santo stefano del sole	Santo Stefano del Sole		40.894	14.867	547	IT
+santiago de tuna	Santiago de Tuna		-11.984	-76.525	533	PE
+santa maria ecatepec	Santa María Ecatepec		16.285	-95.881	524	MX
+sant agapito	Sant'Agapito		41.544	14.222	523	IT
+sant ippolito	Sant'Ippolito		43.680	12.876	518	IT
+sant andrea del garigliano	Sant'Andrea del Garigliano		41.369	13.842	516	IT
+santa maria del berrocal	Santa María del Berrocal		40.508	-5.405	514	ES
+pira	Pira		-9.582	-77.708	510	PE
+santa colomba de somoza	Santa Colomba de Somoza		42.445	-6.245	510	ES
+los pozos	Los Pozos		7.788	-80.646	508	PA
+nughedu santa vittoria	Nughedu Santa Vittoria		40.101	8.952	508	IT
+santo stefano d aveto	Santo Stefano d'Aveto		44.547	9.453	508	IT
+santervas de la vega	Santervás de la Vega		42.507	-4.800	507	ES
+santiago de chocorvos	Santiago de Chocorvos		-13.825	-75.258	507	PE
+belen	Belén		-13.809	-73.758	506	PE
+santiago lalopa	Santiago Lalopa		17.418	-96.249	496	MX
+santa cruz del valle	Santa Cruz del Valle		40.252	-5.001	492	ES
+santibanez el alto	Santibáñez el Alto		40.185	-6.548	487	ES
+castel sant angelo	Castel Sant'Angelo		42.394	13.027	480	IT
+santa maria de la vega	Santa María de la Vega		42.085	-5.809	478	ES
+santiago tilantongo	Santiago Tilantongo		17.284	-97.340	474	MX
+santomenna	Santomenna		40.807	15.326	473	IT
+santiago de la puebla	Santiago de la Puebla		40.801	-5.281	472	ES
+santa marina	Santa Marina		40.105	15.542	467	IT
+hermitage	Hermitage		37.941	-93.316	458	US
+villa santo stefano	Villa Santo Stefano		41.517	13.310	451	IT
+bierbaum am auersbach	Bierbaum am Auersbach		46.829	15.792	450	AT
+sant angelo in pontano	Sant'Angelo in Pontano		43.098	13.397	449	IT
+santiago tenango	Santiago Tenango		17.325	-97.005	448	MX
+pozorrubio	Pozorrubio		39.816	-2.949	442	ES
+grohote	Grohote		43.392	16.287	440	HR
+santa maria yavesia	Santa María Yavesía		17.235	-96.430	440	MX
+tresjuncos	Tresjuncos		39.701	-2.755	438	ES
+santa maria chachoapam	Santa María Chachoápam		17.526	-97.284	435	MX
+santa maria apazco	Santa María Apazco		17.635	-97.101	432	MX
+frassinelle polesine	Frassinelle Polesine		44.995	11.699	431	IT
+santa cruz de andamarca	Santa Cruz de Andamarca		-11.195	-76.634	430	PE
+guijo de santa barbara	Guijo de Santa Bárbara		40.154	-5.654	429	ES
+santa fe de mondujar	Santa Fe de Mondújar		36.975	-2.531	429	ES
+santa catalina	Santa Catalina		-6.112	-78.061	423	PE
+sant angelo in lizzola	Sant'Angelo in Lizzola		43.827	12.801	419	IT
+colle santa lucia	Colle Santa Lucia		46.449	12.014	418	IT
+santa ana de pusa	Santa Ana de Pusa		39.762	-4.709	417	ES
+union santena	Unión Santeña		8.835	-78.649	413	PA
+berlanga del bierzo	Berlanga del Bierzo		42.731	-6.606	412	ES
+isola sant antonio	Isola Sant'Antonio		45.030	8.849	412	IT
+puerto de santa cruz	Puerto de Santa Cruz		39.316	-5.859	409	ES
+santa maria de huerta	Santa María de Huerta		41.267	-2.167	405	ES
+santiago nuyoo	Santiago Nuyoó		17.015	-97.767	403	MX
+serra sant abbondio	Serra Sant'Abbondio		43.492	12.774	403	IT
+santa luce	Santa Luce		43.471	10.563	402	IT
+dorstone	Dorstone		52.067	-3.000	401	GB
+santa croya de tera	Santa Croya de Tera		41.983	-5.977	399	ES
+torre di santa maria	Torre di Santa Maria		46.234	9.852	396	IT
+santopadre	Santopadre		41.602	13.635	395	IT
+trzydnik duzy	Trzydnik Duży		50.849	22.134	394	PL
+fairfield	Fairfield		43.347	-114.792	389	US
+rafol de salem	Ráfol de Salem		38.867	-0.400	389	ES
+santiago tillo	Santiago Tillo		17.461	-97.320	388	MX
+santa cruz	Santa Cruz		8.235	-81.913	386	PA
+santa cruz de moya	Santa Cruz de Moya		39.950	-1.267	384	ES
+santa rosa	Santa Rosa		-8.527	-78.068	380	PE
+santa cruz de paniagua	Santa Cruz de Paniagua		40.192	-6.340	379	ES
+sant anna d alfaedo	Sant'Anna d'Alfaedo		45.627	10.952	376	IT
+santiago zoochila	Santiago Zoochila		17.221	-96.242	374	MX
+succha	Succha		-9.823	-77.650	372	PE
+villa sant angelo	Villa Sant'Angelo		42.270	13.537	372	IT
+salvatierra de santiago	Salvatierra de Santiago		39.304	-6.032	369	ES
+sant angelo del pesco	Sant'Angelo del Pesco		41.882	14.254	368	IT
+hermisende	Hermisende		41.969	-6.896	367	ES
+quinto vercellese	Quinto Vercellese		45.379	8.362	367	IT
+santa cruz de bravo	Santa Cruz de Bravo		17.581	-98.224	364	MX
+santa maria de ordas	Santa María de Ordás		42.727	-5.823	364	ES
+villa sant antonio	Villa Sant'Antonio		39.859	8.902	364	IT
+santo domingo yodohino	Santo Domingo Yodohino		17.617	-97.683	363	MX
+santiurde de reinosa	Santiurde de Reinosa		43.061	-4.084	362	ES
+santa maria yalina	Santa María Yalina		17.240	-96.262	354	MX
+santovenia	Santovenia		41.879	-5.710	354	ES
+coassolo	Coassolo		45.298	7.461	353	IT
+santa maria	Santa Maria		45.991	12.230	353	IT
+pozoamargo	Pozoamargo		39.366	-2.196	351	ES
+santa maria dei sabbioni	Santa Maria dei Sabbioni		45.244	9.839	350	IT
+santiago de chilcas	Santiago de Chilcas		-10.439	-77.366	350	PE
+sant ilario dello ionio	Sant'Ilario dello Ionio		38.219	16.195	345	IT
+santa cruz nundaco	Santa Cruz Nundaco		17.172	-97.724	345	MX
+santiago millas	Santiago Millas		42.384	-6.105	340	ES
+santiago miltepec	Santiago Miltepec		17.985	-97.691	335	MX
+santa ana	Santa Ana		39.308	-5.990	333	ES
+piraino	Piraino		38.161	14.861	332	IT
+santa rosa	Santa Rosa		-14.140	-72.657	331	PE
+santa caterina albanese	Santa Caterina Albanese		39.586	16.070	329	IT
+ixtacamaxtitlan	Ixtacamaxtitlán		19.624	-97.815	328	MX
+pignone	Pignone		44.178	9.723	328	IT
+santa cesarea terme	Santa Cesarea Terme		40.036	18.455	328	IT
+santa cristina de valmadrigal	Santa Cristina de Valmadrigal		42.354	-5.309	328	ES
+pueyo de santa cruz	Pueyo de Santa Cruz		41.858	0.157	326	ES
+sant alessio in aspromonte	Sant'Alessio in Aspromonte		38.172	15.757	322	IT
+santiago del campo	Santiago del Campo		39.628	-6.364	322	ES
+santa maria del monte de cea	Santa María del Monte de Cea		42.491	-5.117	321	ES
+sant arcangelo trimonte	Sant'Arcangelo Trimonte		41.169	14.939	319	IT
+penna sant andrea	Penna Sant'Andrea		42.594	13.772	318	IT
+santa colomba de las monjas	Santa Colomba de las Monjas		41.958	-5.684	316	ES
+santa cruz de la sierra	Santa Cruz de la Sierra		39.336	-5.846	311	ES
+santino	Santino		45.956	8.519	310	IT
+sant angelo limosano	Sant'Angelo Limosano		41.693	14.603	307	IT
+trescasas	Trescasas		40.964	-4.036	305	ES
+dorsino	Dorsino		46.073	10.897	303	IT
+marjaliza	Marjaliza		39.563	-3.935	300	ES
+sant orsola	Sant'Orsola		46.109	11.302	294	IT
+pozoantiguo	Pozoantiguo		41.597	-5.437	293	ES
+cubillas de santa marta	Cubillas de Santa Marta		41.834	-4.615	292	ES
+santa barbara	Santa Bárbara		6.990	-72.907	291	CO
+santiz	Santiz		41.206	-5.897	291	ES
+santo domingo de silos	Santo Domingo de Silos		41.964	-3.417	286	ES
+albano vercellese	Albano Vercellese		45.426	8.381	281	IT
+santa catarina tayata	Santa Catarina Tayata		17.347	-97.558	277	MX
+santiago de paucaray	Santiago de Paucaray		-14.045	-73.639	275	PE
+sant eufemia a maiella	Sant'Eufemia a Maiella		42.126	14.027	274	IT
+santa cruz	Santa Cruz		8.646	-82.761	274	PA
+santa eufemia del barco	Santa Eufemia del Barco		41.678	-5.898	274	ES
+santa marta	Santa Marta		44.504	8.893	272	IT
+santa mercedes	Santa Mercedes		-1.789	-73.412	269	PE
+sant anatolia di narco	Sant'Anatolia di Narco		42.733	12.836	268	IT
+sant agata fossili	Sant'Agata Fossili		44.785	8.921	264	IT
+santoyo	Santoyo		42.215	-4.343	260	ES
+san giacomo vercellese	San Giacomo Vercellese		45.498	8.327	258	IT
+santiago del collado	Santiago del Collado		40.433	-5.356	257	ES
+santa isabel	Santa Isabel		9.539	-79.196	256	PA
+santa maria yucuhiti	Santa María Yucuhiti		17.018	-97.770	252	MX
+polenino	Poleñino		41.870	-0.310	250	ES
+santa marta de magasca	Santa Marta de Magasca		39.511	-6.099	248	ES
+bierge	Bierge		42.162	-0.083	247	ES
+escobar de polendos	Escobar de Polendos		41.091	-4.131	245	ES
+santa maria del molise	Santa Maria del Molise		41.553	14.368	245	IT
+santibanez de la sierra	Santibáñez de la Sierra		40.495	-5.916	242	ES
+sant elena sannita	Sant'Elena Sannita		41.575	14.471	236	IT
+santiago huauclilla	Santiago Huauclilla		17.451	-97.071	233	MX
+santa clara de avedillo	Santa Clara de Avedillo		41.339	-5.677	232	ES
+sant eusanio forconese	Sant'Eusanio Forconese		42.290	13.524	220	IT
+santo domingo de capillas	Santo Domingo de Capillas		-13.737	-75.243	219	PE
+santa cruz de grio	Santa Cruz de Grío		41.370	-1.430	213	ES
+santiago de pupuja	Santiago de Pupuja		-15.054	-70.277	210	PE
+santa rosa	Santa Rosa		8.603	-82.685	207	PA
+san agustin del pozo	San Agustín del Pozo		41.886	-5.594	206	ES
+santa cecilia de voltrega	Santa Cecília de Voltregà		42.000	2.233	206	ES
+santa lucia	Santa Lucía		-14.978	-74.524	200	PE
+santa maria nativitas	Santa María Nativitas		17.662	-97.335	197	MX
+santa cruz de pinares	Santa Cruz de Pinares		40.543	-4.580	196	ES
+napari village	Napari Village		3.908	-159.388	194	KI
+santiago nejapilla	Santiago Nejapilla		17.420	-97.374	192	MX
+santa maria de las hoyas	Santa María de las Hoyas		41.771	-3.142	191	ES
+santibanez de valcorba	Santibáñez de Valcorba		41.570	-4.449	190	ES
+santa catarina	Santa Catarina		21.656	-99.495	188	MX
+santa cruz	Santa Cruz		-11.060	-76.930	187	PE
+santiago apoala	Santiago Apoala		17.648	-97.136	186	MX
+ραμπι	Laimós	Ράμπι	40.836	21.141	185	GR
+santa cruz de la salceda	Santa Cruz de la Salceda		41.596	-3.593	184	ES
+santa ines	Santa Inés		42.040	-3.703	183	ES
+belena	Beleña		40.751	-5.627	177	ES
+santurdejo	Santurdejo		42.377	-2.954	177	ES
+santa gadea del cid	Santa Gadea del Cid		42.715	-3.059	168	ES
+aldeanueva de santa cruz	Aldeanueva de Santa Cruz		40.382	-5.421	166	ES
+santa cruz de la seros	Santa Cruz de la Serós		42.523	-0.675	160	ES
+fuente de santa cruz	Fuente de Santa Cruz		41.210	-4.635	159	ES
+villa santa lucia degli abruzzi	Villa Santa Lucia degli Abruzzi		42.333	13.778	159	IT
+santa maria de sando	Santa María de Sando		40.979	-6.129	158	ES
+collado hermoso	Collado Hermoso		41.039	-3.919	152	ES
+pozo de almoguera	Pozo de Almoguera		40.340	-3.026	152	ES
+santa cecilia del alcor	Santa Cecilia del Alcor		41.932	-4.655	149	ES
+santo domingo tlatayapam	Santo Domingo Tlatayápam		17.408	-97.347	147	MX
+santervas de campos	Santervás de Campos		42.218	-5.100	144	ES
+santa eufemia del arroyo	Santa Eufemia del Arroyo		41.895	-5.266	139	ES
+santa eulalia de gallego	Santa Eulalia de Gállego		42.287	-0.761	133	ES
+santa eulalia bajera	Santa Eulalia Bajera		42.210	-2.192	130	ES
+vega de santa maria	Vega de Santa María		40.836	-4.643	126	ES
+cabanas de polendos	Cabañas de Polendos		41.067	-4.110	123	ES
+hermedes de cerrato	Hérmedes de Cerrato		41.820	-4.174	123	ES
+san torcuato	San Torcuato		42.482	-2.889	122	ES
+santa coloma	Santa Coloma		42.367	-2.656	121	ES
+villar del pozo	Villar del Pozo		38.850	-3.964	121	ES
+cabezas del pozo	Cabezas del Pozo		41.001	-4.955	120	ES
+santo stefano di sessanio	Santo Stefano di Sessanio		42.343	13.645	118	IT
+santa cecilia	Santa Cecilia		42.052	-3.803	117	ES
+santa maria de los caballeros	Santa María de los Caballeros		40.389	-5.451	114	ES
+santa cruz del valle urbion	Santa Cruz del Valle Urbión		42.306	-3.221	113	ES
+santa cruz de moncayo	Santa Cruz de Moncayo		41.882	-1.756	112	ES
+santo tome de zabarcos	Santo Tomé de Zabarcos		40.787	-4.910	112	ES
+santiago nundiche	Santiago Nundiche		17.332	-97.674	108	MX
+sali vercellese	Sali Vercellese		45.310	8.329	107	IT
+piraces	Piracés		42.004	-0.318	103	ES
+pozondon	Pozondón		40.561	-1.470	100	ES
+tresana	Tresana		44.254	9.913	99	IT
+santa maria del val	Santa María del Val		40.504	-2.041	96	ES
+santa maria de valverde	Santa María de Valverde		41.935	-5.936	93	ES
+santo domingo de las posadas	Santo Domingo de las Posadas		40.812	-4.634	93	ES
+santo domingo de los olleros	Santo Domingo de Los Olleros		-12.215	-76.512	91	PE
+lastras del pozo	Lastras del Pozo		40.879	-4.347	88	ES
+monte santa maria tiberina	Monte Santa Maria Tiberina		43.437	12.162	86	IT
+santibanez de ecla	Santibáñez de Ecla		42.708	-4.373	82	ES
+santo stefano roero	Santo Stefano Roero		44.788	7.941	81	IT
+aldealengua de santa maria	Aldealengua de Santa María		41.462	-3.467	80	ES
+santa ana	Santa Ana		-13.072	-75.140	78	PE
+polentinos	Polentinos		42.939	-4.529	75	ES
+santed	Santed		41.032	-1.510	75	ES
+craco sant angelo	Craco-Sant'Angelo		40.380	16.437	73	IT
+santibanez del val	Santibáñez del Val		41.974	-3.481	72	ES
+santa maria del invierno	Santa María del Invierno		42.443	-3.438	70	ES
+knoxville	Knoxville		32.724	-83.998	69	US
+santo domingo de piron	Santo Domingo de Pirón		41.041	-3.989	65	ES
+santa cruz de yanguas	Santa Cruz de Yanguas		42.062	-2.449	63	ES
+pozos de hinojo	Pozos de Hinojo		40.913	-6.411	62	ES
+sant ferriol	Sant Ferriol		42.200	2.667	61	ES
+santa cruz tayata	Santa Cruz Tayata		17.358	-97.569	59	MX
+santa maria nduayaco	Santa María Nduayaco		17.411	-97.497	57	MX
+puebla de belena	Puebla de Beleña		40.888	-3.216	55	ES
+santa maria del rosario	Santa María del Rosario		17.352	-97.595	55	MX
+santa marta del cerro	Santa Marta del Cerro		41.218	-3.686	53	ES
+santa cruz de boedo	Santa Cruz de Boedo		42.525	-4.374	49	ES
+pozo de urama	Pozo de Urama		42.254	-4.894	45	ES
+bea	Bea		41.036	-1.147	39	ES
+santa cruz	Santa Cruz		-14.484	-75.245	39	PE
+santa olalla de bureba	Santa Olalla de Bureba		42.477	-3.441	31	ES
+santa cruz de nogueras	Santa Cruz de Nogueras		41.115	-1.089	30	ES
+santiuste	Santiuste		41.085	-2.810	23	ES
+anadon	Anadón		40.982	-0.984	19	ES

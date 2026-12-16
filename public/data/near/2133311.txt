@@ -1,0 +1,481 @@
+ATWN-NEAR	1	2133311
+Chiva	39.467	-0.717	14167	ES
+Nules	39.854	-0.156	13490	ES
+Godella	39.533	-0.417	13240	ES
+Utiel	39.567	-1.200	12420	ES
+Picanya	39.433	-0.433	11053	ES
+Benaguasil	39.600	-0.583	11011	ES
+l'Alcora	40.067	-0.200	10430	ES
+Meliana	39.533	-0.333	10395	ES
+Buñol	39.417	-0.783	9517	ES
+Tavernes Blanques	39.500	-0.367	9033	ES
+Sedaví	39.433	-0.383	8778	ES
+Segorbe	39.850	-0.483	8371	ES
+Puig	39.589	-0.303	7851	ES
+Cheste	39.483	-0.683	7255	ES
+La Pobla de Farnals	39.566	-0.284	7080	ES
+Las Pedroñeras	39.450	-2.674	6986	ES
+San Clemente	39.404	-2.428	6765	ES
+Vilamarxant	39.569	-0.625	6730	ES
+Moncofa	39.809	-0.147	6278	ES
+Rocafort	39.533	-0.400	6049	ES
+Foios	39.533	-0.350	6035	ES
+Betxí	39.933	-0.200	5902	ES
+Motilla del Palancar	39.567	-1.883	5607	ES
+Turís	39.383	-0.700	5305	ES
+Almenara	39.750	-0.217	5031	ES
+Museros	39.567	-0.350	4555	ES
+Iniesta	39.433	-1.750	4352	ES
+Borriol	40.042	-0.070	4321	ES
+Alquerías del Niño Perdido	39.895	-0.129	3866	ES
+Náquera	39.650	-0.417	3770	ES
+Canet d'En Berenguer	39.683	-0.217	3669	ES
+Villar del Arzobispo	39.733	-0.817	3626	ES
+Albalat dels Sorells	39.544	-0.346	3493	ES
+Albuixech	39.550	-0.317	3443	ES
+Villavieja	39.850	-0.183	3352	ES
+Altura	39.850	-0.517	3242	ES
+Cella	40.453	-1.288	2820	ES
+Morella	40.620	-0.099	2797	ES
+Alfara del Patriarca	39.550	-0.383	2779	ES
+Faura	39.717	-0.250	2743	ES
+El Provencio	39.377	-2.574	2668	ES
+Chilches	39.782	-0.187	2615	ES
+Godelleta	39.417	-0.683	2597	ES
+Vinalesa	39.533	-0.367	2576	ES
+Las Mesas	39.389	-2.765	2544	ES
+Pedralba	39.600	-0.717	2436	ES
+Casinos	39.700	-0.700	2382	ES
+Belmonte	39.557	-2.705	2360	ES
+Serra	39.683	-0.433	2335	ES
+Minglanilla	39.533	-1.600	2300	ES
+Villafranca del Cid	40.429	-0.258	2227	ES
+Villanueva de la Jara	39.433	-1.933	2166	ES
+Gilet	39.679	-0.325	2118	ES
+Huete	40.145	-2.690	2075	ES
+Chelva	39.749	-0.997	1986	ES
+Yátova	39.383	-0.800	1982	ES
+Benisanó	39.617	-0.567	1974	ES
+San Juan de Moró	40.060	-0.137	1947	ES
+Benifairó de les Valls	39.733	-0.267	1907	ES
+Artana	39.891	-0.258	1850	ES
+Marines	39.742	-0.531	1828	ES
+La Alberca de Záncara	39.515	-2.493	1806	ES
+Beniparrell	39.383	-0.417	1780	ES
+Sisante	39.408	-2.202	1775	ES
+Campillo de Altobuey	39.600	-1.800	1702	ES
+Sacedón	40.481	-2.733	1674	ES
+Villafamés	40.117	-0.050	1660	ES
+Honrubia	39.614	-2.281	1651	ES
+Lucena del Cid	40.133	-0.283	1545	ES
+Jérica	39.917	-0.567	1542	ES
+Venta del Moro	39.483	-1.350	1493	ES
+Mora de Rubielos	40.250	-0.752	1468	ES
+Adzaneta	40.216	-0.170	1462	ES
+Viver	39.917	-0.600	1442	ES
+Landete	39.900	-1.367	1398	ES
+Quartell	39.738	-0.265	1395	ES
+Camporrobles	39.650	-1.400	1372	ES
+Valverde de Júcar	39.719	-2.221	1372	ES
+Trillo	40.701	-2.593	1353	ES
+Soneja	39.817	-0.417	1347	ES
+Benassal	40.377	-0.140	1329	ES
+Ribesalbes	40.017	-0.267	1316	ES
+San Lorenzo de la Parrilla	39.851	-2.361	1313	ES
+El Pedernoso	39.486	-2.746	1289	ES
+Sinarcas	39.733	-1.233	1238	ES
+Siete Aguas	39.467	-0.917	1232	ES
+Tuéjar	39.767	-1.033	1212	ES
+Mira	39.717	-1.433	1208	ES
+Loriguilla	39.490	-0.571	1177	ES
+Estivella	39.717	-0.350	1164	ES
+Santa Eulalia	40.567	-1.314	1158	ES
+Villalpardo	39.467	-1.633	1153	ES
+Ademuz	40.061	-1.287	1140	ES
+Macastre	39.383	-0.783	1137	ES
+Olocau	39.700	-0.533	1127	ES
+Sierra-Engarcerán	40.269	-0.019	1068	ES
+Sarrión	40.142	-0.815	1062	ES
+Priego	40.449	-2.314	1055	ES
+Villar de Olalla	40.015	-2.196	1028	ES
+Albarracín	40.408	-1.444	1009	ES
+Castellnovo	39.867	-0.450	998	ES
+Algimia de Alfara	39.750	-0.367	959	ES
+Alborache	39.383	-0.767	948	ES
+Villarquemado	40.517	-1.265	943	ES
+Carboneras de Guadazaón	39.883	-1.800	918	ES
+Palomares del Campo	39.947	-2.598	917	ES
+Cañete	40.050	-1.650	872	ES
+Petrés	39.683	-0.300	867	ES
+Alpuente	39.867	-1.017	861	ES
+Bugarra	39.617	-0.767	860	ES
+Alfondeguilla	39.833	-0.267	858	ES
+Eslida	39.883	-0.300	856	ES
+Villarta	39.450	-1.650	831	ES
+Aliaguilla	39.741	-1.326	828	ES
+Albalat dels Tarongers	39.700	-0.333	799	ES
+Caudete de las Fuentes	39.560	-1.279	795	ES
+Alcublas	39.800	-0.700	794	ES
+Chulilla	39.650	-0.883	772	ES
+Santa María del Campo Rus	39.559	-2.423	771	ES
+Tales	39.948	-0.307	770	ES
+Cantavieja	40.526	-0.406	750	ES
+Geldo	39.833	-0.467	739	ES
+Fuenterrobles	39.583	-1.350	737	ES
+Villarejo de Fuentes	39.788	-2.697	736	ES
+Cardenete	39.767	-1.683	735	ES
+Mosqueruela	40.361	-0.449	730	ES
+Villargordo del Cabriel	39.533	-1.433	719	ES
+Gestalgar	39.600	-0.833	714	ES
+Montalbo	39.880	-2.670	694	ES
+Osa de la Vega	39.660	-2.760	680	ES
+Culla	40.337	-0.166	677	ES
+Rubielos de Mora	40.189	-0.653	662	ES
+Villalba de la Sierra	40.234	-2.089	659	ES
+Villalba del Rey	40.347	-2.639	658	ES
+Saelices	39.921	-2.805	655	ES
+Benavites	39.733	-0.250	649	ES
+Alfambra	40.546	-1.033	648	ES
+Torrejoncillo del Rey	40.008	-2.571	646	ES
+Navajas	39.883	-0.500	640	ES
+Buenache de Alarcón	39.650	-2.167	632	ES
+Villares del Saz	39.841	-2.504	630	ES
+Vara de Rey	39.426	-2.294	629	ES
+Cañamares	40.452	-2.240	623	ES
+Cañizares	40.519	-2.192	595	ES
+Orihuela del Tremedal	40.550	-1.650	590	ES
+Domeño	39.661	-0.671	568	ES
+Figueroles	40.117	-0.233	545	ES
+Titaguas	39.867	-1.083	544	ES
+Forcall	40.645	-0.200	532	ES
+Ojos Negros	40.737	-1.499	526	ES
+Chera	39.600	-0.967	525	ES
+Almonacid del Marquesado	39.823	-2.768	523	ES
+Alcalá de la Selva	40.372	-0.720	522	ES
+Higueruelas	39.783	-0.850	519	ES
+Cedrillas	40.437	-0.852	515	ES
+La Iglesuela del Cid	40.483	-0.319	513	ES
+Almodóvar del Pinar	39.717	-1.883	512	ES
+Cinctorres	40.583	-0.217	512	ES
+Villarejo-Periesteban	39.872	-2.441	511	ES
+Olivares de Júcar	39.761	-2.356	506	ES
+Sot de Ferrer	39.800	-0.400	504	ES
+Fuentes	39.967	-2.017	503	ES
+Villastar	40.281	-1.151	503	ES
+Montanejos	40.067	-0.517	499	ES
+Alfara de Algimia	39.767	-0.350	487	ES
+Villaconejos de Trabaque	40.401	-2.320	486	ES
+Pareja	40.556	-2.649	482	ES
+Villar de Cañas	39.779	-2.564	481	ES
+Losa del Obispo	39.700	-0.867	478	ES
+Buendía	40.366	-2.756	474	ES
+Chillarón de Cuenca	40.105	-2.222	474	ES
+Costur	40.120	-0.174	474	ES
+Manzanera	40.050	-0.833	460	ES
+Enguídanos	39.667	-1.600	454	ES
+Bronchales	40.512	-1.588	452	ES
+Graja de Iniesta	39.517	-1.667	444	ES
+Tresjuncos	39.701	-2.755	438	ES
+Villahermosa del Río	40.203	-0.420	432	ES
+Gea de Albarracín	40.411	-1.348	428	ES
+Vistabella del Maestrazgo	40.296	-0.294	416	ES
+Villaverde y Pasaconsol	39.771	-2.266	413	ES
+Tébar	39.500	-2.167	406	ES
+Beteta	40.572	-2.076	402	ES
+Canalejas del Arroyo	40.368	-2.494	398	ES
+Cañaveras	40.360	-2.396	397	ES
+Cortes de Arenoso	40.188	-0.542	394	ES
+Aliaga	40.674	-0.703	388	ES
+Andilla	39.833	-0.800	384	ES
+Calles	39.721	-0.971	384	ES
+Santa Cruz de Moya	39.950	-1.267	384	ES
+Sot de Chera	39.633	-0.900	381	ES
+Albalate de las Nogueras	40.366	-2.277	378	ES
+Albaladejo del Cuende	39.807	-2.229	376	ES
+Tinajas	40.325	-2.582	369	ES
+Villafranca del Campo	40.695	-1.347	365	ES
+Villel	40.235	-1.186	361	ES
+Azuébar	39.833	-0.367	357	ES
+Villar del Humo	39.867	-1.633	354	ES
+Pinarejo	39.616	-2.426	352	ES
+Checa	40.586	-1.791	349	ES
+Altarejos	39.913	-2.357	340	ES
+Chóvar	39.850	-0.317	339	ES
+Salvacañete	40.100	-1.500	337	ES
+Linares de Mora	40.322	-0.575	335	ES
+Montán	40.033	-0.550	332	ES
+Cañada del Hoyo	39.967	-1.900	321	ES
+Fuentelespino de Haro	39.689	-2.669	312	ES
+Alcocer	40.470	-2.609	311	ES
+Mariana	40.167	-2.146	306	ES
+Cirat	40.050	-0.450	304	ES
+Perales del Alfambra	40.634	-1.002	303	ES
+Villanueva de Alcorón	40.680	-2.251	296	ES
+Cervera del Llano	39.783	-2.420	294	ES
+Castielfabib	40.131	-1.304	284	ES
+Torás	39.917	-0.683	280	ES
+Alustante	40.614	-1.659	278	ES
+Fanzara	40.017	-0.317	273	ES
+Guadalaviar	40.388	-1.718	273	ES
+Puebla del Salvador	39.567	-1.667	273	ES
+Villar de Domingo García	40.237	-2.291	272	ES
+Budia	40.627	-2.758	271	ES
+Valdeolivas	40.506	-2.445	268	ES
+Algimia de Almonacid	39.917	-0.433	267	ES
+Almedíjar	39.867	-0.400	267	ES
+Orea	40.557	-1.727	263	ES
+Zarzuela	40.259	-2.110	262	ES
+Vall de Almonacid	39.900	-0.450	261	ES
+Emperador	39.550	-0.333	260	ES
+Argente	40.688	-1.162	254	ES
+Auñón	40.518	-2.792	254	ES
+La Yesa	39.883	-0.950	250	ES
+Alba	40.618	-1.347	249	ES
+Portell de Morella	40.533	-0.262	246	ES
+Henarejos	39.867	-1.483	244	ES
+Casas Bajas	40.017	-1.267	243	ES
+Moya	39.950	-1.367	242	ES
+Olba	40.133	-0.617	242	ES
+Huerta del Marquesado	40.150	-1.683	237	ES
+Nogueruelas	40.236	-0.636	230	ES
+Ejulve	40.776	-0.553	229	ES
+Ares del Maestre	40.457	-0.133	227	ES
+Ayódar	40.000	-0.367	227	ES
+Villar del Cobo	40.395	-1.673	224	ES
+Royuela	40.378	-1.513	222	ES
+Valbona	40.229	-0.811	220	ES
+Palomar de Arroyos	40.779	-0.751	218	ES
+Salmerón	40.545	-2.493	217	ES
+Villar de la Encina	39.637	-2.522	217	ES
+Castellfort	40.502	-0.191	216	ES
+Fortanete	40.505	-0.523	215	ES
+Olmeda del Rey	39.800	-2.083	215	ES
+Alcázar del Rey	40.063	-2.808	213	ES
+Villarluengo	40.648	-0.531	212	ES
+Alcudia de Veo	39.917	-0.350	206	ES
+Gaibiel	39.933	-0.483	205	ES
+La Frontera	40.402	-2.217	204	ES
+Belmontejo	39.822	-2.345	201	ES
+Ludiente	40.083	-0.367	201	ES
+Escorihuela	40.544	-0.971	200	ES
+Gabaldón	39.617	-1.933	198	ES
+Cañaveruelas	40.400	-2.637	197	ES
+Puertomingalvo	40.264	-0.458	197	ES
+Zucaina	40.117	-0.417	196	ES
+Zaorejas	40.762	-2.201	195	ES
+Castillejo de Iniesta	39.533	-1.767	194	ES
+Riodeva	40.117	-1.150	193	ES
+Terriente	40.297	-1.504	190	ES
+Vallanca	40.067	-1.333	190	ES
+Castillo de Garcimuñoz	39.659	-2.380	188	ES
+Alarcón	39.550	-2.083	187	ES
+Arañuel	40.067	-0.483	187	ES
+Villarroya de los Pinares	40.529	-0.669	187	ES
+Formiche Alto	40.324	-0.892	186	ES
+Visiedo	40.686	-1.097	186	ES
+Durón	40.625	-2.727	184	ES
+Barracas	40.017	-0.683	183	ES
+Alocén	40.575	-2.750	181	ES
+Torralba	40.303	-2.285	181	ES
+Benafigos	40.276	-0.208	180	ES
+Orrios	40.589	-0.986	178	ES
+Benagéber	39.717	-1.100	177	ES
+Montalbanejo	39.734	-2.499	176	ES
+Tejadillos	40.133	-1.633	176	ES
+Poveda de la Sierra	40.643	-2.029	173	ES
+Alconchel de la Estrella	39.720	-2.574	172	ES
+Cuevas Labradas	40.453	-1.050	170	ES
+Frías de Albarracín	40.338	-1.615	170	ES
+Zafra de Záncara	39.892	-2.558	169	ES
+Valdemoro-Sierra	40.100	-1.767	168	ES
+Alcoroches	40.627	-1.746	167	ES
+Boniches	39.983	-1.617	167	ES
+Peralejos de las Truchas	40.593	-1.910	167	ES
+Camarena de la Sierra	40.150	-1.033	166	ES
+Millana	40.507	-2.571	165	ES
+Fuentelespino de Moya	39.917	-1.467	163	ES
+Albendea	40.488	-2.417	160	ES
+Arguisuelas	39.833	-1.817	160	ES
+Huerta de la Obispalía	39.989	-2.479	160	ES
+Monteagudo de las Salinas	39.800	-1.900	160	ES
+Casas Altas	40.033	-1.267	158	ES
+Segart	39.683	-0.367	158	ES
+Tordesilos	40.671	-1.594	158	ES
+Paracuellos	39.717	-1.783	157	ES
+Puebla de Arenoso	40.100	-0.583	155	ES
+Alcalá de la Vega	40.033	-1.517	154	ES
+Camañas	40.643	-1.138	152	ES
+Hinojosa de Jarque	40.690	-0.785	152	ES
+Allepuz	40.493	-0.725	151	ES
+Gascueña	40.299	-2.519	150	ES
+Setiles	40.734	-1.617	149	ES
+Valdelinares	40.391	-0.606	149	ES
+Libros	40.163	-1.234	147	ES
+Sacañet	39.867	-0.717	147	ES
+Pina de Montalgrao	40.017	-0.650	146	ES
+Olmedilla de Alarcón	39.617	-2.100	145	ES
+Bordón	40.687	-0.322	142	ES
+Carrascosa de Haro	39.598	-2.542	141	ES
+Torres de Albarracín	40.427	-1.532	141	ES
+Griegos	40.427	-1.712	140	ES
+Uña	40.224	-1.978	138	ES
+Galve	40.656	-0.882	137	ES
+Pineda de Gigüela	40.085	-2.544	136	ES
+Tramacastilla	40.431	-1.575	136	ES
+Todolella	40.647	-0.247	133	ES
+Campillos-Paravientos	39.983	-1.550	132	ES
+Fuentes Calientes	40.700	-0.967	132	ES
+Matet	39.933	-0.467	132	ES
+Mirambel	40.587	-0.343	132	ES
+Olocau del Rey	40.638	-0.340	132	ES
+Zorita del Maestrazgo	40.728	-0.167	132	ES
+Lagunaseca	40.531	-2.020	130	ES
+Fuentes de Rubielos	40.167	-0.617	129	ES
+Graja de Campalbo	39.900	-1.267	129	ES
+Arcos de las Salinas	39.983	-1.033	126	ES
+Cabra de Mora	40.317	-0.807	126	ES
+Fuertescusa	40.476	-2.176	126	ES
+Zafrilla	40.200	-1.617	126	ES
+Huélamo	40.277	-1.810	125	ES
+Pancrudo	40.762	-1.030	125	ES
+Peñalén	40.666	-2.070	125	ES
+Valverdejo	39.617	-2.017	124	ES
+Cuevas de Almudén	40.713	-0.830	123	ES
+Berninches	40.571	-2.801	122	ES
+Rillo	40.722	-0.996	121	ES
+Argelita	40.050	-0.350	120	ES
+Chillarón del Rey	40.598	-2.691	120	ES
+Solanillos del Extremo	40.751	-2.698	120	ES
+Garaballa	39.817	-1.367	119	ES
+Henche	40.715	-2.707	119	ES
+San Agustín	40.059	-0.693	119	ES
+Mezquita de Jarque	40.721	-0.867	118	ES
+Pitarque	40.648	-0.593	118	ES
+Reíllo	39.900	-1.867	118	ES
+Masegosa	40.547	-2.026	116	ES
+Atalaya del Cañavate	39.519	-2.252	115	ES
+Barchín del Hoyo	39.667	-2.067	115	ES
+Tramacastiel	40.188	-1.241	115	ES
+Villalgordo del Marquesado	39.682	-2.509	114	ES
+Carrascosa	40.591	-2.163	113	ES
+Pajarón	39.950	-1.783	113	ES
+Castillo de Villamalefa	40.133	-0.383	111	ES
+Pozuel del Campo	40.771	-1.506	111	ES
+Arcos de la Sierra	40.347	-2.113	109	ES
+Peracense	40.641	-1.471	108	ES
+Tronchón	40.621	-0.398	108	ES
+Salinas del Manzano	40.083	-1.550	107	ES
+Villamalur	39.967	-0.400	105	ES
+Escamilla	40.550	-2.563	104	ES
+Villar del Salz	40.682	-1.500	102	ES
+Camarillas	40.612	-0.754	101	ES
+Narboneta	39.750	-1.467	101	ES
+Peralveche	40.611	-2.450	101	ES
+Portilla	40.290	-2.082	101	ES
+Pozondón	40.561	-1.470	100	ES
+Torrechiva	40.050	-0.400	100	ES
+Alcantud	40.548	-2.333	98	ES
+Hontecillas	39.700	-2.183	98	ES
+Singra	40.655	-1.312	97	ES
+Cascante del Río	40.197	-1.114	96	ES
+Fuentes de Ayódar	40.033	-0.417	96	ES
+Pajaroncillo	39.950	-1.733	96	ES
+Santa María del Val	40.504	-2.041	96	ES
+Torre de Arcas	40.751	-0.069	96	ES
+Valdemeca	40.224	-1.744	96	ES
+Beamud	40.186	-1.829	94	ES
+Huérguina	40.033	-1.600	94	ES
+Jarque de la Val	40.703	-0.801	94	ES
+Rozalén del Monte	39.991	-2.805	94	ES
+Ababuj	40.549	-0.808	92	ES
+San Pedro Palmiches	40.430	-2.406	92	ES
+Higueras	39.983	-0.500	91	ES
+Ródenas	40.641	-1.516	91	ES
+Toga	40.050	-0.367	91	ES
+San Martín de Boniches	39.900	-1.567	89	ES
+Peralejos	40.484	-1.034	87	ES
+Alobras	40.182	-1.387	86	ES
+Corbalán	40.403	-0.985	86	ES
+Fresneda de Altarejos	39.926	-2.315	85	ES
+Torrijas	40.017	-0.950	85	ES
+Alcohujate	40.418	-2.615	82	ES
+Herbés	40.721	-0.004	81	ES
+Jabaloyas	40.240	-1.409	81	ES
+Piqueras del Castillo	39.717	-2.067	81	ES
+Gúdar	40.441	-0.720	80	ES
+Valdemorillo de la Sierra	40.033	-1.783	79	ES
+Bezas	40.331	-1.325	78	ES
+Lidón	40.717	-1.113	78	ES
+Aguilar del Alfambra	40.590	-0.796	77	ES
+Campillos-Sierra	40.100	-1.700	76	ES
+Laguna del Marquesado	40.177	-1.672	74	ES
+Monreal del Llano	39.569	-2.760	74	ES
+Adobes	40.676	-1.679	73	ES
+Bueña	40.709	-1.267	73	ES
+Calomarde	40.373	-1.574	73	ES
+Fresneda de la Sierra	40.391	-2.142	73	ES
+Mantiel	40.619	-2.663	73	ES
+Monteagudo del Castillo	40.457	-0.818	69	ES
+Puebla de San Miguel	40.050	-1.133	68	ES
+Villanueva de Viver	40.050	-0.650	68	ES
+Cañada de Benatanduz	40.579	-0.537	67	ES
+Chumillas	39.767	-2.033	67	ES
+Rada de Haro	39.570	-2.621	65	ES
+Valsalobre	40.617	-2.093	65	ES
+Rubiales	40.276	-1.272	64	ES
+Piqueras	40.664	-1.722	63	ES
+Taravilla	40.697	-1.968	63	ES
+Buciegas	40.336	-2.462	62	ES
+Torralba del Pinar	39.983	-0.433	62	ES
+Armallones	40.736	-2.303	60	ES
+Arbeteta	40.670	-2.402	59	ES
+Tordellego	40.722	-1.670	59	ES
+Espadilla	40.033	-0.350	58	ES
+Monterde de Albarracín	40.497	-1.492	57	ES
+Mota de Altarejos	39.882	-2.310	57	ES
+Pavías	39.967	-0.483	57	ES
+Megina	40.639	-1.870	54	ES
+Rubielos de la Cérida	40.771	-1.213	53	ES
+Castilforte	40.557	-2.432	52	ES
+Villores	40.675	-0.200	52	ES
+Cañada Vellida	40.708	-0.915	50	ES
+Cueva del Hierro	40.583	-2.036	50	ES
+Tierzo	40.749	-1.931	50	ES
+Villar del Infantado	40.455	-2.479	50	ES
+Cubla	40.210	-1.079	49	ES
+Moscardón	40.333	-1.537	49	ES
+Valdecuenca	40.298	-1.408	48	ES
+Castillejo-Sierra	40.375	-2.140	44	ES
+Valhermoso de la Fuente	39.567	-2.017	44	ES
+Olmeda de la Cuesta	40.311	-2.476	43	ES
+Fuente la Reina	40.067	-0.600	42	ES
+Tormón	40.203	-1.354	41	ES
+Arrancacepas	40.303	-2.359	39	ES
+Torrubia del Castillo	39.659	-2.312	39	ES
+Alique	40.587	-2.644	38	ES
+Jorcas	40.543	-0.753	38	ES
+Algarra	40.000	-1.433	37	ES
+Arandilla del Arroyo	40.511	-2.384	36	ES
+Bascuñana de San Pedro	40.213	-2.228	36	ES
+Ocentejo	40.772	-2.398	36	ES
+Casas de Garcimolina	40.000	-1.417	35	ES
+Saldón	40.325	-1.428	34	ES
+Villarejo de la Peñuela	40.087	-2.410	34	ES
+Baños de Tajo	40.717	-1.967	30	ES
+Olmedilla de Eliz	40.302	-2.420	30	ES
+Vindel	40.587	-2.381	30	ES
+Palanques	40.718	-0.179	29	ES
+Terzaga	40.695	-1.904	27	ES
+Almohaja	40.605	-1.438	26	ES
+Pinilla de Molina	40.680	-1.880	26	ES
+Valacloche	40.191	-1.091	26	ES
+Yémeda	39.767	-1.717	26	ES
+Torrecuadrada de Molina	40.749	-1.807	25	ES
+Aguatón	40.672	-1.235	23	ES
+Castillo-Albaráñez	40.299	-2.393	22	ES
+Veguillas de la Sierra	40.150	-1.400	22	ES
+Anquela del Pedregal	40.743	-1.737	21	ES
+Valtablado del Río	40.714	-2.402	20	ES
+Chequilla	40.606	-1.828	19	ES
+Torremochuela	40.765	-1.842	19	ES
+Fuembellida	40.756	-1.999	14	ES

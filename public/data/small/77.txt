@@ -1,0 +1,868 @@
+ATWN-SMALL	1	119
+novi kodaky	Novi Kodaky		48.487	34.956	15000	UA
+ghitorni	Ghitorni		28.495	77.144	14893	IN
+uusikaupunki	Uusikaupunki		60.800	21.408	14750	FI
+үч коргон	Uch-Korgon	Үч-Коргон	40.229	72.059	14708	KG
+ngo	Ngo		-2.487	15.756	14606	CG
+caimbambo	Caimbambo		-13.022	14.003	14544	AO
+beernem	Beernem		51.140	3.339	14512	BE
+agua fria	Água Fria		-11.867	-38.767	14497	BR
+sao pedro da agua branca	São Pedro da Água Branca		-5.085	-48.429	14338	BR
+houdeng goegnies	Houdeng-Goegnies		50.490	4.175	14312	BE
+tarqumya	Tarqūmyā		31.576	35.012	14202	PS
+toropets	Toropets		56.500	31.639	14187	RU
+угледар	Vuhledar	Угледар	47.780	37.250	14144	UA
+orunia sw wojciech lipce	Orunia-Św. Wojciech-Lipce		54.315	18.637	14136	PL
+apollo beach	Apollo Beach		27.773	-82.408	14055	US
+aguas vermelhas	Águas Vermelhas		-15.747	-41.460	14037	BR
+te awamutu	Te Awamutu		-38.008	175.330	14000	NZ
+gaosheng	Gaosheng		29.718	105.578	13995	CN
+sun lakes	Sun Lakes		33.211	-111.875	13975	US
+arvika	Arvika		59.655	12.585	13926	SE
+aguadulce	Aguadulce		36.814	-2.572	13886	ES
+elizabethton	Elizabethton		36.349	-82.211	13772	US
+toro	Toro		4.610	-76.078	13764	CO
+thiers	Thiers		45.857	3.548	13739	FR
+ramnagar	Rāmnagar		27.085	81.406	13490	IN
+ovejas	Ovejas		9.527	-75.229	13284	CO
+novi pazar	Novi Pazar		43.350	27.200	13276	BG
+olhos de agua	Olhos de Água		37.090	-8.192	13221	PT
+monoko zohi deux	Monoko Zohi Deux		7.070	-6.845	13112	CI
+paso de los toros	Paso de los Toros		-32.817	-56.517	12985	UY
+珠洲	Suzu	珠洲	37.435	137.260	12929	JP
+лукоянов	Lukoyanov	Лукоянов	55.031	44.482	12913	RU
+αγιος δομετιος	Ágios Dométios	Άγιος Δομέτιος	35.173	33.340	12904	CY
+δημος αγιου δομετιου	Ágios Dométios	Δήμος Αγίου Δομετίου	35.173	33.340	12904	CY
+bad urach	Bad Urach		48.491	9.400	12831	DE
+golhisar	Gölhisar		37.146	29.509	12721	TR
+углегорск	Uglegorsk	Углегорск	49.080	142.069	12669	RU
+яхрома	Yakhroma	Яхрома	56.301	37.458	12666	RU
+agua boa	Água Boa		-17.996	-42.389	12589	BR
+cimislia	Cimişlia		46.526	28.765	12464	MD
+santa lucia milpas altas	Santa Lucía Milpas Altas		14.577	-90.676	12234	GT
+ալավերդի	Alaverdi	Ալավերդի	41.098	44.673	12152	AM
+ալավերտի	Alaverdi	Ալավերտի	41.098	44.673	12152	AM
+agua doce do maranhao	Água Doce do Maranhão		-2.841	-42.112	12142	BR
+宝達志水町	Hōdatsushimizu	宝達志水町	36.863	136.798	12121	JP
+agua doce do norte	Água Doce do Norte		-18.547	-40.979	12042	BR
+tarquinia	Tarquinia		42.254	11.757	11949	IT
+aguaray	Aguaray		-22.245	-63.735	11887	AR
+menfi	Menfi		37.604	12.969	11874	IT
+snaresbrook	Snaresbrook		51.584	0.019	11868	GB
+magdalena milpas altas	Magdalena Milpas Altas		14.548	-90.675	11856	GT
+torokbalint	Törökbálint		47.429	18.914	11658	HU
+veluthur	Veluthūr		10.540	76.224	11602	IN
+elizabethtown	Elizabethtown		40.153	-76.603	11586	US
+gumare	Gumare		-19.369	22.162	11572	BW
+ઓરછ	Orchha	ઓરછા	25.352	78.640	11511	IN
+ಓರಛ	Orchha	ಓರ್ಛಾ	25.352	78.640	11511	IN
+mikun	Mikun’		62.355	50.077	11502	RU
+alto alegre dos parecis	Alto Alegre dos Parecis		-12.128	-61.851	11479	BR
+las parejas	Las Parejas		-32.685	-61.516	11317	AR
+villa media agua	Villa Media Agua		-31.983	-68.425	11187	AR
+板溪乡	Banxi	板溪乡	28.734	108.817	11164	CN
+kissing	Kissing		48.304	10.971	11150	DE
+burkburnett	Burkburnett		34.098	-98.571	11043	US
+金山	Jinshan	金山	29.666	105.882	11034	CN
+parete	Parete		40.959	14.162	10989	IT
+ام کداده	Umm Kaddadah	ام کداده	13.602	26.688	10979	SD
+ямпіль	Yampil	Ямпіль	48.241	28.281	10957	UA
+agua de dios	Agua de Dios		4.376	-74.670	10742	CO
+金山	Jinshan	金山	28.931	107.104	10609	CN
+varennes vauzelles	Varennes-Vauzelles		47.017	3.140	10464	FR
+kummersbruck	Kümmersbruck		49.419	11.888	10365	DE
+telwa	Telwa		26.088	86.517	10269	IN
+بيت فوريك	Bayt Fūrīk	بيت فوريك	32.177	35.335	10108	PS
+novi travnik	Novi Travnik		44.171	17.658	10006	BA
+jadder cemetery	Jadder Cemetery		15.467	44.178	10000	YE
+луковит	Lukovit	Луковит	43.200	24.167	9792	BG
+bahay pare	Bahay Pare		15.032	120.881	9726	PH
+radekhiv	Radekhiv		50.281	24.638	9680	UA
+bee ridge	Bee Ridge		27.284	-82.481	9598	US
+toro	Toro		41.524	-5.395	9556	ES
+чамзинка	Chamzinka	Чамзинка	54.405	45.788	9500	RU
+apolinario saravia	Apolinario Saravia		-24.432	-63.996	9480	AR
+углеуральскии	Ugleural’skiy	Углеуральский	58.944	57.594	9451	RU
+japaratinga	Japaratinga		-9.088	-35.258	9443	BR
+lisbon	Lisbon		44.031	-70.105	9392	US
+luoba	Luoba		34.323	105.065	9374	CN
+agua branca	Água Branca		-7.512	-37.641	9335	BR
+вешенская	Vëshenskaya	Вёшенская	49.631	41.725	9303	RU
+τεκελι	Síndos	Τεκελί	40.670	22.805	9289	GR
+黔城	Qiancheng	黔城	27.185	109.765	9260	CN
+japan	Japan		-7.499	112.420	9197	ID
+بردية	Al Bardīyah	بردية	31.756	25.085	9149	LY
+aguas verdes	Aguas Verdes		-3.481	-80.245	9106	PE
+selfoss	Selfoss		63.933	-20.997	9000	IS
+san elizario	San Elizario		31.585	-106.273	8999	US
+novi grad	Novi Grad		45.046	16.378	8920	BA
+chrysoupolis	Chrysoúpolis		40.986	24.694	8885	GR
+cocachacra	Cocachacra		-17.088	-71.757	8799	PE
+thief river falls	Thief River Falls		48.119	-96.181	8752	US
+黑山	Heishan	黑山	28.917	107.001	8612	CN
+olho d agua do casado	Olho d'Água do Casado		-9.502	-37.834	8522	BR
+aguadulce	Aguadulce		8.241	-80.540	8501	PA
+hrushovo	Hrushovo		48.007	23.774	8500	UA
+acayuca	Acayuca		20.028	-98.841	8470	MX
+pareo	Pareo		25.558	84.802	8435	IN
+隆兴	Longxing	隆兴	33.599	105.193	8410	CN
+bohorodchany	Bohorodchany		48.808	24.537	8222	UA
+beerwah	Beerwah		34.012	74.596	8192	IN
+novi sanzhary	Novi Sanzhary		49.334	34.315	8179	UA
+neunburg vorm wald	Neunburg vorm Wald		49.348	12.386	8172	DE
+novi knezevac	Novi Kneževac		46.050	20.100	8166	RS
+ramnagar	Rāmnagar		32.807	75.311	8166	IN
+pareh sar	Pareh Sar		37.600	49.071	8016	IR
+saint apollinaire	Saint-Apollinaire		46.613	-71.513	7968	CA
+thuan thien	Thuần Thiện		18.474	105.787	7949	VN
+tonse east	Tonse East		13.396	74.722	7911	IN
+花棣棠	Ditang	花棣棠	29.605	108.217	7902	CN
+burkardroth	Burkardroth		50.271	9.992	7893	DE
+vniissok	Vniissok		55.656	37.212	7876	RU
+radeburg	Radeburg		51.215	13.728	7812	DE
+san antonio aguas calientes	San Antonio Aguas Calientes		14.547	-90.781	7811	GT
+bruck an der leitha	Bruck an der Leitha		48.024	16.776	7760	AT
+novi petrivtsi	Novi Petrivtsi		50.627	30.443	7700	UA
+agua blanca sur	Agua Blanca Sur		15.250	-87.883	7592	HN
+mikulov	Mikulov		48.806	16.638	7552	CZ
+aguas da prata	Águas da Prata		-21.937	-46.717	7470	BR
+paso de ovejas	Paso de Ovejas		19.285	-96.440	7468	MX
+agua ize	Água Izé		0.220	6.728	7445	ST
+aguas de santa barbara	Águas de Santa Bárbara		-22.881	-49.239	7407	BR
+углегорск	Vuhlehirsk	Углегорск	48.315	38.272	7294	UA
+maclovio rojas	Maclovio Rojas		32.473	-116.803	7279	MX
+la aguada	La Aguada		11.277	-67.464	7261	VE
+углегорск	Tsiolkovskiy	Углегорск	51.769	128.120	7194	RU
+углегорськ	Tsiolkovskiy	Углегорськ	51.769	128.120	7194	RU
+parempuyre	Parempuyre		44.951	-0.606	7143	FR
+entre deux	Entre-Deux		-21.233	55.467	7105	RE
+cimitile	Cimitile		40.942	14.526	7084	IT
+mikuszowice	Mikuszowice		49.781	19.053	7075	PL
+burkhardtsdorf	Burkhardtsdorf		50.733	12.917	7067	DE
+vilino	Vilino		44.846	33.672	6960	UA
+beerfelden	Beerfelden		49.569	8.974	6942	DE
+leitchfield	Leitchfield		37.480	-86.294	6873	US
+aegina	Aegina		37.747	23.427	6867	GR
+ajdovscina	Ajdovščina		45.886	13.909	6843	SI
+uta	Uta		39.292	8.952	6831	IT
+kladanj	Kladanj		44.227	18.693	6783	BA
+aguas mornas	Águas Mornas		-27.694	-48.824	6743	BR
+zarow	Żarów		50.941	16.495	6719	PL
+cimice	Čimice		50.138	14.433	6586	CZ
+thien loc	Thiên Lộc		18.504	105.769	6571	VN
+anjira	Anjira		20.826	86.034	6561	IN
+aridaia	Aridaía		40.973	22.056	6561	GR
+абагур	Abagur	Абагур	53.731	87.253	6530	RU
+agua doce	Água Doce		-26.998	-51.556	6508	BR
+kastel novi	Kaštel Novi		43.552	16.336	6507	HR
+углекаменск	Uglekamensk	Углекаменск	43.221	133.232	6461	RU
+cocalinho	Cocalinho		-14.397	-50.996	6428	BR
+cocal dos alves	Cocal dos Alves		-3.601	-41.443	6386	BR
+дульдурга	Dul’durga	Дульдурга	50.674	113.589	6382	RU
+paredes	Paredes		-8.607	14.667	6300	AO
+san bartolome milpas altas	San Bartolomé Milpas Altas		14.607	-90.678	6261	GT
+isla aguada	Isla Aguada		18.787	-91.490	6204	MX
+赤湾	Chiwan	赤湾	22.482	113.885	6203	CN
+たかもり	Takamori	たかもり	32.820	131.127	6189	JP
+san juan tuxco	San Juan Tuxco		19.259	-98.452	6170	MX
+paredon	Paredón		16.051	-93.867	6126	MX
+سيكی	Sīs	سيكی	38.200	45.813	6106	IR
+mocoreta	Mocoretá		-30.618	-57.967	6088	AR
+beerzel	Beerzel		51.058	4.671	6077	BE
+venegono inferiore	Venegono Inferiore		45.736	8.895	6065	IT
+olho d agua	Olho d'Água		-7.228	-37.751	6060	BR
+aguas de chapeco	Águas de Chapecó		-27.070	-52.987	6036	BR
+mala kladusa	Mala Kladuša		45.134	15.852	6033	BA
+saint macaire en mauges	Saint-Macaire-en-Mauges		47.124	-0.992	6033	FR
+agua dulce	Agua Dulce		20.363	-97.293	5910	MX
+santo antonio de lisboa	Santo Antônio de Lisboa		-6.981	-41.234	5839	BR
+villa ojo de agua	Villa Ojo de Agua		-29.503	-63.695	5832	AR
+salbris	Salbris		47.424	2.051	5810	FR
+ceprano	Ceprano		41.546	13.515	5740	IT
+барсово	Barsovo	Барсово	61.253	73.188	5710	RU
+novi di modena	Novi di Modena		44.890	10.900	5679	IT
+усть чарышская пристань	Ust’-Charyshskaya Pristan’	Усть-Чарышская Пристань	52.395	83.663	5647	RU
+aguacatan	Aguacatán		15.342	-91.311	5572	GT
+soriano nel cimino	Soriano nel Cimino		42.418	12.234	5553	IT
+inonu	İnönü		37.317	33.767	5552	TR
+барсуковская	Barsukovskaya	Барсуковская	44.763	41.819	5529	RU
+заиграево	Zaigrayevo	Заиграево	51.831	108.259	5512	RU
+paraiso das aguas	Paraíso das Águas		-19.017	-53.012	5510	BR
+benedito leite	Benedito Leite		-7.223	-44.558	5469	BR
+santa rosa de aguan	Santa Rosa de Aguán		15.950	-85.717	5432	HN
+mocorito	Mocorito		25.482	-107.921	5426	MX
+caimancito	Caimancito		-23.741	-64.593	5403	AR
+olhos d agua	Olhos d'Água		-17.397	-43.573	5385	BR
+bocas del toro	Bocas del Toro		9.340	-82.242	5380	PA
+horbourg wihr	Horbourg-Wihr		48.081	7.394	5358	FR
+lloseta	Lloseta		39.718	2.867	5295	ES
+saint apollinaire	Saint-Apollinaire		47.333	5.083	5211	FR
+金山	Kaneyama	金山	38.884	140.337	5205	JP
+salto de agua	Salto de Agua		17.554	-92.340	5199	MX
+paso del toro	Paso del Toro		19.031	-96.136	5197	MX
+ramnagar	Rāmnagar		22.778	88.246	5195	IN
+san jose agua azul	San José Agua Azul		20.486	-100.656	5139	MX
+太田	Ōta	太田	39.432	140.751	5134	JP
+خاجه نفس	Khājeh Nafas	خاجِه نَفَس	36.994	54.095	5129	IR
+thiells	Thiells		41.211	-74.018	5032	US
+pya tha taik	Pya Tha Taik		16.643	95.918	5014	MM
+pyatigorskiy	Pyatigorskiy		43.974	43.258	4997	RU
+parentis en born	Parentis-en-Born		44.352	-1.072	4996	FR
+bukit kayu hitam	Bukit Kayu Hitam		6.517	100.419	4983	MY
+al hulwah	Al Ḩulwah		23.439	46.788	4973	SA
+agua fria de goias	Água Fria de Goiás		-14.979	-47.782	4954	BR
+cocal de telha	Cocal de Telha		-4.559	-41.972	4911	BR
+toronto	Toronto		40.464	-80.601	4882	US
+sawgrass	Sawgrass		30.193	-81.371	4880	US
+mato leitao	Mato Leitão		-29.524	-52.129	4859	BR
+pyatnitskoye	Pyatnitskoye		50.423	37.827	4855	RU
+aguanqueterique	Aguanqueterique		13.951	-87.663	4807	HN
+dmytrivka	Dmytrivka		45.969	28.988	4806	UA
+thien cam	Thiên Cầm		18.278	106.079	4755	VN
+reana del rojale	Reana del Rojale		46.143	13.247	4726	IT
+marcos parente	Marcos Parente		-7.121	-43.891	4724	BR
+pingo d agua	Pingo-d’Água		-19.728	-42.411	4706	BR
+28 de noviembre	28 de Noviembre		-51.584	-72.214	4686	AR
+بندر لافت	Bandar-e Lāft	بندرِ لافت	26.896	55.758	4668	IR
+لافت	Bandar-e Lāft	لافت	26.896	55.758	4668	IR
+لافت نو	Bandar-e Lāft	لافتِ نُو	26.896	55.758	4668	IR
+arvidsjaur	Arvidsjaur		65.590	19.167	4655	SE
+fruta de leite	Fruta de Leite		-16.117	-42.528	4647	BR
+riboque	Riboque		0.335	6.723	4640	ST
+aguas buenas	Aguas Buenas		18.257	-66.103	4576	PR
+tonshayevo	Tonshayevo		57.736	47.012	4574	RU
+утевка	Utevka	Утевка	52.904	50.950	4556	RU
+tonshalovo	Tonshalovo		59.195	37.947	4514	RU
+japaraiba	Japaraíba		-20.141	-45.503	4506	BR
+иласхан юрт	Ilaskhan-Yurt	Иласхан-Юрт	43.279	46.102	4496	RU
+novichikha	Novichikha		52.207	81.393	4460	RU
+novi seher	Novi Šeher		44.510	18.026	4416	BA
+vizcachane	Vizcachane		-15.809	-71.201	4407	PE
+aguada de cima	Aguada de Cima		40.523	-8.427	4388	PT
+olho d agua grande	Olho d'Água Grande		-10.058	-36.817	4384	BR
+badu	Badu		26.810	119.564	4370	CN
+aguanil	Aguanil		-20.942	-45.393	4357	BR
+morbio inferiore	Morbio Inferiore		45.849	9.019	4331	CH
+pareci novo	Pareci Novo		-29.638	-51.398	4319	BR
+gumalang	Gumalang		7.208	125.404	4313	PH
+veinte de noviembre	Veinte de Noviembre		14.977	-92.265	4309	MX
+santa apolonia teacalco	Santa Apolonia Teacalco		19.242	-98.312	4261	MX
+бошчорбог	Boshchorbogh	Бошчорбог	37.520	68.128	4237	TJ
+бошчорбоғ	Boshchorbogh	Бошчорбоғ	37.520	68.128	4237	TJ
+kissamos	Kíssamos		35.495	23.654	4236	GR
+lisbon	Lisbon		41.604	-72.012	4234	US
+novi troyany	Novi Troyany		45.943	28.859	4234	UA
+puerto caimito	Puerto Caimito		8.874	-79.716	4174	PA
+шиморское	Shimorskoye	Шиморское	55.328	42.026	4147	RU
+шиморське	Shimorskoye	Шиморське	55.328	42.026	4147	RU
+fetters hot springs agua caliente	Fetters Hot Springs-Agua Caliente		38.321	-122.487	4144	US
+parecis	Parecis		-12.196	-61.601	4125	BR
+lisbon falls	Lisbon Falls		43.996	-70.061	4100	US
+dmytrivka	Dmytrivka		48.787	32.718	4070	UA
+gbazoa	Gbazoa		6.230	-6.626	4065	CI
+agua verde	Agua Verde		22.892	-105.974	4053	MX
+aguada	Aguada		18.379	-67.188	4040	PR
+aleksandro nevskiy	Aleksandro-Nevskiy		53.475	40.210	4030	RU
+novi banovci	Novi Banovci		44.957	20.281	4007	RS
+hrushivka	Hrushivka		47.584	34.015	3998	UA
+bad uberkingen	Bad Überkingen		48.600	9.796	3987	DE
+фекетич	Feketić	Фекетич	45.664	19.700	3980	RS
+radens k	Radens’k		46.549	32.928	3972	UA
+borsky mikulas	Borský Mikuláš		48.631	17.214	3942	SK
+agua santa	Água Santa		-28.177	-52.034	3912	BR
+olho d agua do borges	Olho d'Água do Borges		-5.956	-37.706	3905	BR
+santopolis do aguapei	Santópolis do Aguapeí		-21.637	-50.500	3899	BR
+deux acren	Deux-Acren		50.730	3.853	3896	BE
+occhieppo inferiore	Occhieppo Inferiore		45.550	8.021	3893	IT
+thierhaupten	Thierhaupten		48.565	10.909	3841	DE
+roche caiman	Roche Caïman		-4.640	55.469	3828	SC
+sale imoa	Sale’imoa		-13.803	-171.891	3816	WS
+lizy sur ourcq	Lizy-sur-Ourcq		49.025	3.022	3798	FR
+canhoba	Canhoba		-10.138	-36.985	3791	BR
+japan	Japan		-6.673	110.915	3782	ID
+san bartolome aguas calientes	San Bartolomé Aguas Calientes		20.496	-100.548	3781	MX
+canhas	Canhas		32.695	-17.113	3769	PT
+agua buena	Agua Buena		21.958	-99.394	3753	MX
+new bohol	New Bohol		7.523	125.836	3749	PH
+mocomoco	Mocomoco		-15.456	-68.998	3742	BO
+llosa de ranes	Llosa de Ranes		39.022	-0.538	3725	ES
+leitring	Leitring		46.780	15.559	3702	AT
+parera	Parera		-35.147	-64.502	3675	AR
+xavantina	Xavantina		-27.069	-52.342	3653	BR
+n zuasse	N'Zuassé		7.446	-3.101	3642	CI
+neufeld an der leitha	Neufeld an der Leitha		47.866	16.379	3633	AT
+ma gyi kan	Ma Gyi Kan		16.565	96.059	3608	MM
+барсуки	Bolbasovo	Барсуки	54.417	30.288	3600	BY
+elizabethtown	Elizabethtown		34.629	-78.605	3586	US
+mae d agua	Mãe d'Água		-7.259	-37.427	3583	BR
+ursberg	Ursberg		48.264	10.446	3579	DE
+mannersdorf am leithagebirge	Mannersdorf am Leithagebirge		47.967	16.600	3574	AT
+hrusovany u brna	Hrušovany u Brna		49.039	16.594	3545	CZ
+petsamo	Petsamo		61.507	23.797	3543	FI
+sosa	Sosa		19.801	-97.396	3530	MX
+thierville sur meuse	Thierville-sur-Meuse		49.170	5.353	3525	FR
+барсуки	Barsuki	Барсуки	54.265	37.487	3500	RU
+aguas claras	Aguas Claras		18.253	-65.653	3499	PR
+elizondo	Elizondo		43.148	-1.518	3456	ES
+piadena	Piadena		45.129	10.371	3432	IT
+krohon	Krohon		5.391	-6.463	3427	CI
+stari bohorodchany	Stari Bohorodchany		48.829	24.526	3426	UA
+aguacatenango	Aguacatenango		16.474	-92.409	3413	MX
+cabeza de toro	Cabeza de Toro		15.937	-93.783	3413	MX
+כפר כמא	Kafr Kammā	כפר כמא	32.722	35.440	3373	IL
+чарышское	Charyshskoye	Чарышское	51.398	83.562	3371	RU
+aguas blancas	Aguas Blancas		-22.736	-64.354	3361	AR
+kummelnas	Kummelnäs		59.350	18.283	3360	SE
+paremoremo	Paremoremo		-36.767	174.667	3360	NZ
+bełk	Bełk		50.130	18.717	3353	PL
+agua dulce	Agua Dulce		34.496	-118.326	3342	US
+ciminna	Ciminna		37.898	13.560	3340	IT
+novi vinodolski	Novi Vinodolski		45.128	14.789	3336	HR
+bohoubli	Bohoubli		6.471	-8.366	3325	CI
+hrusovany nad jevisovkou	Hrušovany nad Jevišovkou		48.830	16.403	3309	CZ
+le folgoet	Le Folgoët		48.564	-4.338	3286	FR
+zarozhany	Zarozhany		48.415	26.299	3284	UA
+tirindaro	Tiríndaro		19.771	-101.744	3256	MX
+novi bilokorovychi	Novi Bilokorovychi		51.115	28.055	3251	UA
+မရမခင	Ma Yan Chaung	မရမ်းချောင်	17.405	96.214	3217	MM
+novi slankamen	Novi Slankamen		45.126	20.239	3210	RS
+nea tirins	Néa Tírins		37.608	22.820	3207	GR
+agua fria	Agua Fría		13.469	-87.551	3196	HN
+toroguhe	Toroguhé		6.948	-6.466	3179	CI
+thiensville	Thiensville		43.238	-87.979	3174	US
+dmytrivka	Dmytrivka		47.936	38.937	3170	UA
+toro sanguei	Toro-Sanguéi		8.301	-3.116	3163	CI
+p yatypill ya	P'yatypill'ya		48.016	38.100	3158	UA
+canhaway	Canhaway		9.750	124.472	3157	PH
+луков	Lukiv	Луков	51.230	24.341	3147	UA
+dmytrivka	Dmytrivka		45.642	29.372	3144	UA
+hrustin	Hruštín		49.324	19.347	3133	SK
+khambi irze	Khambi-Irze		43.235	45.453	3130	RU
+dom vicoso	Dom Viçoso		-22.254	-45.161	3095	BR
+apold	Apold		46.117	24.817	3086	RO
+maugansville	Maugansville		39.693	-77.745	3071	US
+քաղցրաշեն	Kaghtsrashen	Քաղցրաշեն	39.981	44.625	3066	AM
+agua de pau	Água de Pau		37.721	-25.512	3058	PT
+novi karlovci	Novi Karlovci		45.076	20.179	3050	RS
+tuningen	Tuningen		48.033	8.600	3050	DE
+жана омир	Zhana-Omir	Жана-Омир	51.060	51.567	3044	KZ
+baw lel	Baw Lel		17.160	95.789	3020	MM
+արեվիկ	Arevik	Արեվիկ	40.100	44.094	3018	AM
+agua dulce	Agua Dulce		31.655	-106.139	3014	US
+phumi nipech	Phumĭ Nĭpéch		12.922	104.781	3009	KH
+burkau	Burkau		51.176	14.173	3000	DE
+ramnagar	Ramnagar		23.777	90.176	3000	BD
+שייח דנון	Esh Sheikh Dannūn	שייח' דנון	32.994	35.148	2996	IL
+углеродовсии	Uglerodovskiy	Углеродовсий	48.146	40.064	2986	RU
+углеродовскии	Uglerodovskiy	Углеродовский	48.146	40.064	2986	RU
+general elizardo aquino	General Elizardo Aquino		-24.445	-56.899	2983	PY
+thiesi	Thiesi		40.524	8.720	2973	IT
+aguada de moya	Aguada de Moya		22.547	-79.720	2967	CU
+le nouvion en thierache	Le Nouvion-en-Thiérache		50.016	3.785	2951	FR
+agua nova	Água Nova		-6.206	-38.292	2946	BR
+caimito	Caimito		8.790	-75.117	2925	CO
+viligili	Viligili		0.759	73.433	2925	MV
+веприк	Vepryk	Веприк	50.370	34.176	2916	UA
+ძეგვი	Dzegvi	ძეგვი	41.846	44.601	2911	GE
+chryston	Chryston		55.903	-4.108	2900	GB
+ramnicelu	Râmnicelu		45.364	27.111	2880	RO
+arviat	Arviat		61.109	-94.058	2864	CA
+kisszallas	Kisszállás		46.280	19.490	2846	HU
+lisbon	Lisbon		39.861	-83.635	2845	US
+aguas frias	Águas Frias		-26.880	-52.859	2839	BR
+ojo de agua de palmillas	Ojo de Agua de Palmillas		22.620	-105.604	2833	MX
+aguas de sao pedro	Águas de São Pedro		-22.599	-47.876	2829	BR
+ossa de montiel	Ossa de Montiel		38.964	-2.746	2821	ES
+нижнии уфалеи	Nizhniy Ufaley	Нижний Уфалей	55.915	59.984	2818	RU
+agua fria	Agua Fria		35.654	-106.022	2800	US
+poblado c 33 20 de noviembre	Poblado C-33 20 de Noviembre		17.968	-93.565	2779	MX
+agua blanca	Agua Blanca		14.498	-89.650	2776	GT
+vormedal	Vormedal		59.356	5.320	2774	NO
+beervelde	Beervelde		51.083	3.886	2772	BE
+καμενα βουρλα	Kaména Voúrla	Καμένα Βούρλα	38.778	22.786	2761	GR
+cocagne	Cocagne		46.335	-64.615	2757	CA
+lisbon	Lisbon		40.772	-80.768	2727	US
+луковецкии	Lukovetskiy	Луковецкий	64.296	41.921	2701	RU
+pyatovskiy	Pyatovskiy		54.689	36.056	2692	RU
+verderio inferiore	Verderio Inferiore		45.666	9.433	2691	IT
+alhuey	Alhuey		25.378	-108.130	2686	MX
+novi kozarci	Novi Kozarci		45.782	20.623	2668	RS
+paredon colorado	Paredón Colorado		27.080	-109.932	2665	MX
+xonocuautla	Xonocuautla		19.789	-97.516	2644	MX
+olho d agua do piaui	Olho d'Água do Piauí		-5.841	-42.575	2637	BR
+magyarbanhegyes	Magyarbánhegyes		46.450	20.967	2634	HU
+elizaveta	Elizaveta		47.782	28.017	2620	MD
+maugat west	Maugat West		13.861	121.283	2613	PH
+хлебодарское	Khlibodarske	Хлебодарское	46.485	30.594	2570	UA
+zaros	Zarós		35.130	24.904	2565	GR
+muzza di cornegliano laudense	Muzza di Cornegliano Laudense		45.285	9.472	2562	IT
+moconesi	Moconesi		44.421	9.210	2561	IT
+toropi	Toropi		-29.478	-54.228	2554	BR
+aguada	Aguada		12.817	123.833	2552	PH
+leith hatfield	Leith-Hatfield		39.877	-79.731	2546	US
+elizabeth hills	Elizabeth Hills		-33.899	150.848	2544	AU
+paremata	Paremata		-41.117	174.867	2540	NZ
+paraiso novillero	Paraiso Novillero		18.253	-95.936	2538	MX
+bjørnevatn	Bjørnevatn		69.667	29.987	2536	NO
+collefontana fontana liri inferiore	Collefontana-Fontana Liri Inferiore		41.612	13.549	2532	IT
+teliucu inferior	Teliucu Inferior		45.717	22.883	2527	RO
+bohodukhivka	Bohodukhivka		49.747	32.360	2521	UA
+vilia	Vília		38.167	23.337	2514	GR
+χωριστη	Choristí	Χωριστή	41.131	24.208	2512	GR
+san miguel agua bendita	San Miguel Agua Bendita		19.626	-100.083	2500	MX
+tiriolo	Tiriolo		38.941	16.510	2496	IT
+new lisbon	New Lisbon		43.879	-90.165	2486	US
+углегорскии	Uglegorskiy	Углегорский	48.243	41.253	2485	RU
+agua escondida	Agua Escondida		19.977	-99.582	2476	MX
+mikulovice	Mikulovice		50.299	17.322	2462	CZ
+camp meeker	Camp Meeker		38.425	-122.959	2461	US
+արեվաշող	Arevashogh	Արեվաշող	40.860	44.274	2460	AM
+capilla de milpillas	Capilla de Milpillas		20.664	-102.843	2449	MX
+ribolla	Ribolla		42.971	11.036	2438	IT
+bohonye	Böhönye		46.413	17.380	2437	HU
+agua de pena	Água de Pena		32.701	-16.779	2434	PT
+bussi sul tirino	Bussi sul Tirino		42.213	13.825	2432	IT
+san martin de zula	San Martín de Zula		20.409	-102.728	2428	MX
+berzo inferiore	Berzo Inferiore		45.930	10.277	2418	IT
+el paredon	El Paredón		19.867	-98.252	2413	MX
+toro kinkene	Toro-Kinkéné		8.864	-4.421	2403	CI
+tunititlan	Tunititlán		20.250	-99.245	2403	MX
+santa apolonia	Santa Apolonia		14.790	-90.973	2396	GT
+el aguajito	El Aguajito		25.959	-109.329	2383	MX
+muzzana del turgnano	Muzzana del Turgnano		45.818	13.128	2382	IT
+nueva apolonia	Nueva Apolonia		22.498	-98.631	2382	MX
+novi zednik	Novi Žednik		45.941	19.671	2381	RS
+mikulasovice	Mikulášovice		50.965	14.364	2375	CZ
+pyatikhatka	Pyatikhatka		45.323	34.255	2375	UA
+meeker	Meeker		40.037	-107.913	2362	US
+saint vallier de thiey	Saint-Vallier-de-Thiey		43.698	6.848	2358	FR
+orune	Orune		40.408	9.370	2349	IT
+bjørkelangen	Bjørkelangen		59.884	11.564	2346	NO
+gumaus	Gumaus		14.310	122.723	2346	PH
+san martino al cimino	San Martino al Cimino		42.370	12.125	2340	IT
+ojo de agua	Ojo de Agua		14.017	-86.350	2330	HN
+el toro	El Toro		39.485	2.482	2321	ES
+chihuahuita	Chihuahuita		26.155	-109.055	2306	MX
+radekan	Rādekān		35.989	49.579	2306	IR
+nova dmytrivka	Nova Dmytrivka		49.691	32.010	2305	UA
+ямпіль	Yampil’	Ямпіль	48.936	37.956	2302	UA
+thiendorf	Thiendorf		51.294	13.741	2298	DE
+aguas blancas	Aguas Blancas		17.036	-100.062	2292	MX
+novigrad	Novigrad		45.315	13.558	2292	HR
+santiago zula	Santiago Zula		19.219	-98.890	2292	MX
+ramnicelu	Râmnicelu		45.283	27.533	2286	RO
+maugeri	Maugeri		37.586	15.118	2285	IT
+paredes de nava	Paredes de Nava		42.154	-4.692	2274	ES
+hrushivka	Hrushivka		45.022	34.972	2269	UA
+ramnet	Ramnet		36.568	52.735	2265	IR
+salbert	Salbert		47.670	6.813	2262	FR
+agua azul	Agua Azul		20.603	-100.204	2258	MX
+paredoncito	Paredoncito		27.059	-109.912	2251	MX
+bonifacio moreno el aguaje	Bonifacio Moreno (El Aguaje)		18.992	-102.711	2232	MX
+staraya toropa	Staraya Toropa		56.280	31.670	2232	RU
+tiring	Tiring		10.850	122.507	2232	PH
+sosa	Sosa		50.499	12.651	2223	DE
+veinte de noviembre	Veinte de Noviembre		16.620	-92.082	2207	MX
+agua longa	Água Longa		41.250	-8.493	2207	PT
+lisbon	Lisbon		41.921	-91.385	2202	US
+radenci	Radenci		46.642	16.038	2201	SI
+стила	Styla	Стила	47.696	37.846	2199	UA
+radece	Radeče		46.066	15.182	2168	SI
+santo nino aguanaval	Santo Niño Aguanaval		25.431	-103.279	2164	MX
+noidans les vesoul	Noidans-lès-Vesoul		47.613	6.126	2163	FR
+lisbon	Lisbon		46.442	-97.681	2145	US
+житоше	Žitoše	Житоше	41.420	21.291	2131	MK
+thiersheim	Thiersheim		50.076	12.127	2117	DE
+مهجن اباد	Bahmanābād	مهجن آباد	30.339	52.190	2112	IR
+słubice	Słubice		52.369	19.939	2110	PL
+canhandugan	Canhandugan		11.135	124.780	2104	PH
+lisbjerg	Lisbjerg		56.221	10.169	2102	DK
+noville	Noville		50.064	5.761	2099	BE
+rafael yanez sosa el mezquite	Rafael Yáñez Sosa (El Mezquite)		23.328	-102.610	2085	MX
+ojo de agua	Ojo de Agua		19.215	-99.771	2083	MX
+orcenico inferiore	Orcenico Inferiore		45.950	12.765	2062	IT
+tiripetio	Tiripetío		19.550	-101.345	2050	MX
+san francisco banos de agua caliente	San Francisco (Baños de Agua Caliente)		21.074	-101.473	2044	MX
+coca	Coca		41.218	-4.521	2042	ES
+mococha	Mocochá		21.107	-89.453	2042	MX
+caimanero	Caimanero		24.954	-107.748	2041	MX
+thierachern	Thierachern		46.753	7.574	2040	CH
+ayguesvives	Ayguesvives		43.437	1.598	2030	FR
+el aguacate	El Aguacate		18.198	-94.970	2030	MX
+thieu	Thieu		50.474	4.093	2024	BE
+agua comprida	Água Comprida		-20.056	-48.109	2018	BR
+արեվաշատ	Arevashat	Արեվաշատ	40.140	44.374	2016	AM
+novi velia	Novi Velia		40.223	15.286	2013	IT
+kummerfeld	Kummerfeld		53.693	9.791	2012	DE
+capezzano inferiore	Capezzano Inferiore		40.701	14.773	2009	IT
+kissonerga	Kissonerga		34.823	32.401	2004	CY
+lavumisa	Lavumisa		-27.310	31.892	2000	SZ
+agualeguas	Agualeguas		26.314	-99.538	1995	MX
+tirila	Tirilä		61.058	28.244	1994	FI
+aguadulce	Aguadulce		37.253	-4.993	1989	ES
+valea ramnicului	Valea Râmnicului		45.364	27.042	1984	RO
+luzmela	Luzmela		43.297	-4.209	1982	ES
+pareo	Pareo		19.333	-102.452	1981	MX
+mikulcice	Mikulčice		48.816	17.051	1973	CZ
+sainte radegonde	Sainte-Radegonde		46.983	-0.250	1971	FR
+sierra de agua	Sierra de Agua		19.604	-97.202	1970	MX
+janville sur juine	Janville-sur-Juine		48.514	2.271	1962	FR
+groß kummerfeld	Groß Kummerfeld		54.049	10.076	1958	DE
+itta bena	Itta Bena		33.495	-90.320	1955	US
+bouray sur juine	Bouray-sur-Juine		48.520	2.300	1950	FR
+pyatryshki	Pyatryshki		54.069	27.218	1946	BY
+la azozuca	La Azozuca		16.821	-99.042	1924	MX
+tunica resorts	Tunica Resorts		34.836	-90.347	1910	US
+کزاز بالا	Kazzāz-e Bālā	کزاز بالا	34.003	49.438	1908	IR
+արեվշատ	Arevshat	Արեվշատ	40.653	44.044	1906	AM
+zaroko	Zaroko		6.139	-5.302	1904	CI
+vonyarcvashegy	Vonyarcvashegy		46.757	17.312	1902	HU
+ditchingham	Ditchingham		52.467	1.444	1899	GB
+novita	Nóvita		4.955	-76.607	1898	CO
+castelluccio inferiore	Castelluccio Inferiore		40.002	15.981	1896	IT
+kissenbruck	Kissenbrück		52.110	10.590	1889	DE
+ямпіль	Yampil	Ямпіль	49.962	26.239	1873	UA
+uddel	Uddel		52.259	5.781	1865	NL
+aigen im muhlkreis	Aigen im Mühlkreis		48.646	13.971	1861	AT
+urzy	Urzy		47.049	3.203	1861	FR
+agua limpa	Água Limpa		-18.074	-48.762	1858	BR
+paredones	Paredones		-34.648	-71.899	1838	CL
+agua santa del yuna	Agua Santa del Yuna		19.151	-69.801	1830	DO
+union roja	Unión Roja		15.047	-92.217	1829	MX
+ramniceni	Râmniceni		45.513	27.448	1827	RO
+milpillas	Milpillas		20.501	-102.534	1826	MX
+chrysochori	Chrysochóri		40.933	24.711	1818	GR
+novi marof	Novi Marof		46.162	16.330	1810	HR
+maugerville	Maugerville		45.872	-66.445	1808	CA
+roja	Roja		57.501	22.809	1800	LV
+ojo de agua del refugio	Ojo de Agua del Refugio		21.014	-100.317	1796	MX
+ナカトンヘツ	Nakatonbetsu	ナカトンベツ	44.974	142.293	1776	JP
+ojo de agua de ballesteros	Ojo de Agua de Ballesteros		20.228	-100.826	1764	MX
+agualote	Agualote		15.336	-88.553	1759	HN
+plan de agua prieta	Plan de Agua Prieta		16.131	-92.791	1752	MX
+noviglio	Noviglio		45.359	9.052	1751	IT
+ejido cajon ojo de agua numero dos	Ejido Cajón Ojo de Agua Número Dos		22.900	-105.971	1750	MX
+fresno de torote	Fresno de Torote		40.590	-3.410	1723	ES
+hrusica	Hrušica		46.445	14.018	1722	SI
+ramna	Ramna		45.438	21.688	1721	RO
+chiheru de jos	Chiheru de Jos		46.683	24.883	1720	RO
+luobupo	Luobupo		40.464	90.857	1713	CN
+milpas viejas	Milpas Viejas		22.365	-105.475	1712	MX
+alhuaca	Alhuaca		18.568	-97.166	1704	MX
+wimpassing an der leitha	Wimpassing an der Leitha		47.917	16.433	1704	AT
+radenthein	Radenthein		46.801	13.712	1700	AT
+hof am leithaberge	Hof am Leithaberge		47.950	16.583	1694	AT
+macho de agua	Macho de Agua		19.442	-100.241	1686	MX
+quarto inferiore	Quarto Inferiore		44.531	11.417	1685	IT
+東村	Taira	東村	26.631	128.151	1683	JP
+gotzendorf an der leitha	Götzendorf an der Leitha		48.017	16.583	1662	AT
+aguas calientes	Aguas Calientes		16.843	-99.641	1660	MX
+hrusky	Hrušky		48.793	16.974	1654	CZ
+nea apollonia	Néa Apollonía		40.626	23.441	1652	GR
+santiago acayutlan	Santiago Acayutlán		20.196	-99.292	1649	MX
+ojo de agua	Ojo de Agua		19.976	-99.445	1648	MX
+manba	Manba		36.117	138.917	1645	JP
+las aguamitas	Las Aguamitas		24.576	-107.801	1629	MX
+ямбирно	Yambirno	Ямбирно	54.123	42.091	1623	RU
+اب زمام	Āvarzamān	آب زَمام	34.266	48.512	1621	IR
+begrolles en mauges	Bégrolles-en-Mauges		47.141	-0.940	1617	FR
+entre deux guiers	Entre-Deux-Guiers		45.431	5.752	1612	FR
+torony	Torony		47.241	16.540	1611	HU
+углезаводск	Uglezavodsk	Углезаводск	47.324	142.633	1610	RU
+folgaria	Folgaria		45.915	11.168	1601	IT
+արեվիկ	Arevik	Արեվիկ	40.742	43.904	1600	AM
+apollo	Apollo		40.581	-79.566	1588	US
+dmytrivka	Dmytrivka		49.110	33.610	1588	UA
+radeni	Rădeni		47.143	26.537	1587	RO
+apollo bay	Apollo Bay		-38.759	143.672	1580	AU
+novigrad podravski	Novigrad Podravski		46.078	16.954	1577	HR
+novillars	Novillars		47.285	6.129	1574	FR
+chryso	Chrysó		41.058	23.651	1571	GR
+camelia roja	Camelia Roja		18.028	-96.208	1560	MX
+agua de oro	Agua de Oro		-31.062	-64.301	1553	AR
+novi itebej	Novi Itebej		45.559	20.700	1553	RS
+pare	Parè		45.811	9.009	1547	IT
+fraccion milpillas	Fracción Milpillas		22.228	-100.964	1546	MX
+parenti	Parenti		39.161	16.411	1546	IT
+буджак	Budzhak	Буджак	46.302	29.240	1545	UA
+radenka	Radenka		44.583	21.765	1541	RS
+agua caliente grande de gastelum	Agua Caliente Grande (De Gastélum)		26.538	-108.348	1540	MX
+cementon	Cementon		40.689	-75.508	1538	US
+tuxcacuesco	Tuxcacuesco		19.698	-103.984	1538	MX
+καλο χωριο	Kálo Chorió	Κάλο Χωριό	34.929	33.536	1534	CY
+καλον χωριον	Kálo Chorió	Κάλον Χωριόν	34.929	33.536	1534	CY
+estero de milpas	Estero de Milpas		21.254	-97.450	1529	MX
+les deux alpes	Les Deux Alpes		45.012	6.125	1520	FR
+maring noviand	Maring-Noviand		49.933	7.000	1518	DE
+burkesville	Burkesville		36.790	-85.371	1515	US
+noville	Noville		50.660	5.382	1513	BE
+caggiano	Caggiano		40.562	15.496	1512	IT
+toro canyon	Toro Canyon		34.420	-119.567	1508	US
+apoldu de jos	Apoldu de Jos		45.867	23.850	1506	RO
+caimanero	Caimanero		25.607	-108.441	1500	MX
+индура	Indura	Индура	53.461	23.882	1500	BY
+elizabeth	Elizabeth		40.269	-79.890	1499	US
+chaudron en mauges	Chaudron-en-Mauges		47.288	-0.985	1497	FR
+agua zarca	Agua Zarca		15.634	-92.145	1495	MX
+be er toviyya	Be’er Toviyya		31.735	34.724	1495	IL
+elizabethville	Elizabethville		40.549	-76.812	1493	US
+луково	Lukovo	Луково	48.320	23.210	1493	UA
+taza de agua ojo zarco	Taza de Agua Ojo Zarco		18.783	-97.202	1482	MX
+manby	Manby		53.363	0.097	1479	GB
+beerst	Beerst		51.060	2.885	1477	BE
+ditchling	Ditchling		50.921	-0.115	1476	GB
+novi broskivtsi	Novi Broskivtsi		48.220	25.705	1469	UA
+ermlitz	Ermlitz		51.392	12.159	1468	DE
+agua nueva	Agua Nueva		25.188	-101.088	1465	MX
+radesti	Rădești		46.073	27.789	1460	RO
+origny en thierache	Origny-en-Thiérache		49.893	4.016	1456	FR
+چیشین	Chīshīn	چیشین	34.746	48.553	1447	IR
+خرابه امین	Kharābeh Amīn	خرابه امین	36.505	59.352	1447	IR
+kafr abbush	Kafr ‘Abbūsh		32.224	35.085	1444	PS
+sainte radegonde	Sainte-Radegonde		44.338	2.627	1432	FR
+agua fria	Agua Fría		21.156	-99.798	1427	MX
+atina inferiore	Atina Inferiore		41.627	13.793	1426	IT
+noville les bois	Noville-les-Bois		50.557	4.985	1426	BE
+bohotin	Bohotin		46.939	27.978	1425	RO
+луково	Lukovo	Луково	41.353	20.606	1424	MK
+caja de agua	Caja de Agua		19.642	-99.359	1420	MX
+veinte de noviembre	Veinte de Noviembre		25.712	-103.329	1420	MX
+kladruby	Kladruby		49.715	12.982	1419	CZ
+monti d arena bosco caggione	Monti d'Arena-Bosco Caggione		40.355	17.364	1415	IT
+луковица	Lukovytsya	Луковица	48.202	26.077	1412	UA
+луковиця	Lukovytsya	Луковиця	48.202	26.077	1412	UA
+ojo de agua de la trinidad	Ojo de Agua de la Trinidad		20.393	-100.632	1408	MX
+zitenice	Žitenice		50.555	14.157	1407	CZ
+elizabeth	Elizabeth		39.360	-104.597	1402	US
+7lc	7LC		29.403	73.603	1400	IN
+sant apollinare	Sant'Apollinare		45.041	11.825	1397	IT
+dmytrivka	Dmytrivka		49.672	31.853	1391	UA
+apollensdorf	Apollensdorf		51.876	12.550	1386	DE
+արեվաբույր	Arevabuyr	Արեվաբույր	40.036	44.469	1383	AM
+parekklisha	Parekklisha		34.746	33.158	1382	CY
+αργασι	Argási	Αργάσι	37.763	20.924	1379	GR
+αργασιον	Argási	Αργάσιον	37.763	20.924	1379	GR
+radesti	Rădeşti		46.267	23.717	1379	RO
+be er ora	Be’er Ora		29.710	34.987	1378	IL
+ojo de agua de solano	Ojo de Agua de Solano		21.985	-100.079	1373	MX
+aygun	Aygün		38.430	41.245	1371	TR
+تشوان سفلي	Chavān-e Soflá	تشوان سفلي	37.489	46.171	1354	IR
+veinte de noviembre	Veinte de Noviembre		18.865	-96.955	1351	MX
+mramor novi	Mramor Novi		44.576	18.562	1344	BA
+saint jean les deux jumeaux	Saint-Jean-les-Deux-Jumeaux		48.951	3.020	1344	FR
+شیر کلا	Shīr Kolā	شیر کلا	36.517	52.218	1342	IR
+ojos de agua	Ojos de Agua		14.706	-88.816	1340	HN
+ramnas	Ramnäs		59.767	16.200	1333	SE
+parepa rusani	Parepa-Rușani		44.906	26.355	1331	RO
+radesti	Rădești		45.072	25.002	1325	RO
+mouilleron en pareds	Mouilleron-en-Pareds		46.676	-0.849	1324	FR
+beer	Beer		50.700	-3.100	1317	GB
+las ovejas	Las Ovejas		-36.989	-70.750	1312	AR
+radegast	Radegast		51.657	12.095	1308	DE
+agua zarca	Agua Zarca		21.218	-99.097	1306	MX
+santo domingo chihuitan	Santo Domingo Chihuitán		16.592	-95.163	1304	MX
+юшкозеро	Yushkozero	Юшкозеро	64.751	32.108	1300	RU
+ossago lodigiano	Ossago Lodigiano		45.242	9.537	1298	IT
+saint remy en mauges	Saint-Rémy-en-Mauges		47.272	-1.075	1298	FR
+wihr au val	Wihr-au-Val		48.052	7.205	1297	FR
+хлебодаровка	Khlibodarivka	Хлебодаровка	47.479	37.401	1296	UA
+san bernardino de milpillas chico	San Bernardino de Milpillas Chico		23.383	-105.151	1296	MX
+be er ganim	Be'er Ganim		31.700	34.610	1295	IL
+tuxcueca	Tuxcueca		20.154	-103.186	1295	MX
+mikulino	Mikulino		56.452	35.607	1292	RU
+santa apolonia	Santa Apolonia		25.644	-97.984	1288	MX
+yuwangala	Ýuwangala		38.445	56.500	1286	TM
+αργαλαστη	Argalastí	Αργαλαστή	39.226	23.219	1285	GR
+mezzano inferiore	Mezzano Inferiore		44.913	10.458	1285	IT
+folgoso de la ribera	Folgoso de la Ribera		42.647	-6.320	1284	ES
+косел	Kosel	Косел	41.174	20.836	1281	MK
+baignes sainte radegonde	Baignes-Sainte-Radegonde		45.385	-0.236	1279	FR
+thierstein	Thierstein		50.106	12.102	1278	DE
+colonia veinte de noviembre	Colonia Veinte de Noviembre		21.979	-100.050	1276	MX
+beers	Beers		51.726	5.828	1275	NL
+usquert	Usquert		53.403	6.611	1275	NL
+سرجزه	Sargezeh	سرجزه	37.400	46.409	1271	IR
+el aguacatal	El Aguacatal		18.213	-91.511	1270	MX
+ojo de agua de bucio	Ojo de Agua de Bucio		19.780	-100.728	1264	MX
+agua blanca serrania	Agua Blanca Serranía		17.268	-91.836	1263	MX
+leithaprodersdorf	Leithaprodersdorf		47.933	16.479	1258	AT
+north apollo	North Apollo		40.596	-79.556	1257	US
+նարեկ	Narek	Նարեկ	40.000	44.665	1250	AM
+cementeras del pital	Cementeras del Pital		20.177	-96.896	1247	MX
+novi chervyshcha	Novi Chervyshcha		51.588	25.398	1243	UA
+burk	Burk		49.133	10.479	1241	DE
+ejido ojo de agua	Ejido Ojo de Agua		32.476	-116.789	1241	MX
+gasocin	Gąsocin		52.738	20.712	1238	PL
+le pin en mauges	Le Pin-en-Mauges		47.254	-0.899	1237	FR
+siete aguas	Siete Aguas		39.467	-0.917	1232	ES
+boho	Boho		7.086	-7.353	1231	CI
+bimbaletes aguascalientes el alamo	Bimbaletes Aguascalientes (El Álamo)		22.234	-102.019	1223	MX
+radelfingen	Radelfingen		47.021	7.272	1218	CH
+baduleasa	Băduleasa		43.923	24.983	1214	RO
+ojo de agua	Ojo de Agua		22.444	-100.093	1213	MX
+ομβριακη	Omvriakí	Ομβριακή	39.101	22.271	1210	GR
+elizowka	Elizówka		51.295	22.580	1204	PL
+novikovo	Novikovo		52.622	85.964	1200	RU
+καλο χωριο	Kaló Chorió	Καλό Χωριό	35.045	26.157	1197	GR
+καλον χωριον	Kaló Chorió	Καλόν Χωρίον	35.045	26.157	1197	GR
+dmytrivka	Dmytrivka		46.632	31.739	1193	UA
+stehag	Stehag		55.902	13.396	1191	SE
+hrushivka	Hrushivka		48.180	25.967	1187	UA
+ojo de agua	Ojo de Agua		20.348	-100.035	1185	MX
+be erotayim	Be’erotayim		32.321	34.983	1179	IL
+donnici inferiore	Donnici Inferiore		39.250	16.293	1178	IT
+meeker	Meeker		35.503	-96.903	1172	US
+tirikoro	Tirikoro		8.256	-7.872	1167	CI
+paredon	Paredón		25.946	-100.935	1165	MX
+hrushivka	Hrushivka		48.025	30.935	1150	UA
+agua zarca	Agua Zarca		16.623	-98.701	1149	MX
+ojos de agua	Ojos de Agua		14.600	-87.933	1146	HN
+stehelceves	Stehelčeves		50.172	14.191	1146	CZ
+sierra de agua	Sierra de Agua		18.750	-97.242	1143	MX
+domvraina	Domvraína		38.253	22.982	1138	GR
+leitzkau	Leitzkau		52.058	11.952	1130	DE
+aguanga	Aguanga		33.443	-116.865	1128	US
+bazoges en pareds	Bazoges-en-Pareds		46.657	-0.918	1127	FR
+be eri	Be’eri		31.424	34.492	1124	IL
+agua senora	Agua Señora		22.238	-101.042	1123	MX
+medias aguas	Medias Aguas		17.668	-95.028	1123	MX
+ملک زاده	Malekzādeh	ملک زاده	38.180	45.849	1122	IR
+ojo de agua	Ojo de Agua		16.158	-91.758	1119	MX
+apollosa	Apollosa		41.092	14.696	1114	IT
+ojo de agua de moran	Ojo de Agua de Morán		20.595	-102.530	1113	MX
+kissee mills	Kissee Mills		36.684	-93.050	1109	US
+llano de agua	Llano de Agua		18.106	-96.811	1108	MX
+ojo de agua	Ojo de Agua		21.961	-99.114	1107	MX
+san miguel aguacomulican	San Miguel Aguacomulican		18.822	-98.551	1107	MX
+san luis del agua caliente	San Luis del Agua Caliente		20.382	-102.824	1106	MX
+aguas del padre	Aguas del Padre		14.581	-87.879	1104	HN
+agua del espino	Agua del Espino		16.591	-96.802	1097	MX
+veinte de noviembre santa lucia	Veinte de Noviembre (Santa Lucía)		25.789	-103.151	1097	MX
+los aguajes	Los Aguajes		21.107	-104.354	1094	MX
+morales de toro	Morales de Toro		41.537	-5.306	1094	ES
+agua blanca	Agua Blanca		19.221	-99.471	1092	MX
+ojo de agua de mendoza	Ojo de Agua de Mendoza		20.166	-100.569	1090	MX
+chihuahua	Chihuahua		16.030	-91.973	1088	MX
+agua caliente	Agua Caliente		19.900	-100.171	1081	MX
+rojas de cuauhtemoc	Rojas de Cuauhtémoc		17.006	-96.619	1080	MX
+agua azul	Agua Azul		14.917	-87.967	1079	HN
+αργακα	Argáka	Αργάκα	35.066	32.492	1078	CY
+ojo de agua de crucitas	Ojo de Agua de Crucitas		21.964	-101.952	1078	MX
+agua caliente	Agua Caliente		14.883	-88.817	1075	HN
+toro	Toro		41.573	14.762	1072	IT
+caimito	Caimito		8.547	-82.421	1066	PA
+agua azul	Agua Azul		16.814	-91.524	1064	MX
+anoia inferiore	Anoia Inferiore		38.436	16.079	1064	IT
+ayguemorte les graves	Ayguemorte-les-Graves		44.711	-0.476	1057	FR
+bohoulema	Bohouléma		8.072	-6.143	1056	CI
+radeni	Rădeni		47.512	26.892	1054	RO
+aguas blancas	Aguas Blancas		8.507	-80.308	1053	PA
+novi chobruchi	Novi Chobruchi		46.867	30.066	1052	UA
+hobscheid	Hobscheid		49.689	5.915	1051	LU
+kissie malekro	Kissié Malékro		7.436	-4.643	1050	CI
+mikusovce	Mikušovce		49.064	18.207	1048	SK
+aguas corrientes	Aguas Corrientes		-34.522	-56.394	1047	UY
+saint quentin en mauges	Saint-Quentin-en-Mauges		47.291	-0.912	1047	FR
+agua azul rancho	Agua Azul Rancho		14.900	-87.950	1043	HN
+agua caliente	Agua Caliente		20.066	-101.735	1042	MX
+radenkovic	Radenković		44.922	19.495	1040	RS
+կոնախկրան	Shirak	Կոնախկրան	40.840	43.916	1038	AM
+կոնաղկռան	Shirak	Կոնաղկռան	40.840	43.916	1038	AM
+north tunica	North Tunica		34.701	-90.378	1035	US
+caimito	Caimito		8.625	-80.239	1032	PA
+بويوک اباد	Būbūkābād	بويوک آباد	35.060	48.842	1027	IR
+kouadio kissikro	Kouadio-Kissikro		7.441	-3.022	1027	CI
+achada leitao	Achada Leitão		15.097	-23.618	1025	CV
+aguas buenas	Aguas Buenas		20.970	-101.373	1025	MX
+milpillas	Milpillas		27.205	-108.645	1025	MX
+thieusies	Thieusies		50.515	4.049	1025	BE
+agua gorda	Agua Gorda		22.107	-101.922	1023	MX
+chrysochorafa	Chrysochórafa		41.181	23.236	1023	GR
+mazieres en mauges	Mazières-en-Mauges		47.046	-0.817	1023	FR
+veinte de noviembre	Veinte de Noviembre		17.847	-92.589	1022	MX
+στυψη	Stýpsi	Στύψη	39.311	26.221	1020	GR
+arville	Arville		50.032	5.317	1019	BE
+thiers sur theve	Thiers-sur-Thève		49.153	2.571	1019	FR
+chrysavgi	Chrysavgí		40.765	23.081	1017	GR
+el agua dulcita	El Agua Dulcita		14.700	-87.750	1017	HN
+paredes	Paredes		22.150	-102.483	1017	MX
+agua buena	Agua Buena		7.837	-80.400	1012	PA
+san ignacio de rivera ojo de agua	San Ignacio de Rivera (Ojo de Agua)		20.559	-101.461	1012	MX
+san martin ojo de agua	San Martín Ojo de Agua		19.012	-97.392	1011	MX
+sosandra	Sosándra		40.999	22.033	1008	GR
+novi martynovychi	Novi Martynovychi		50.377	32.437	1005	UA
+saint paul en pareds	Saint-Paul-en-Pareds		46.824	-0.986	1005	FR
+novi borovychi	Novi Borovychi		51.935	31.865	1001	UA
+riboque santana	Riboque Santana		0.247	6.737	1001	ST
+sant apollinare	Sant'Apollinare		41.402	13.830	984	IT
+tunica	Tunica		34.685	-90.383	981	US
+au am leithaberge	Au am Leithaberge		47.923	16.558	964	AT
+usquil	Usquil		-7.816	-78.419	961	PE
+spigno saturnia inferiore	Spigno Saturnia Inferiore		41.311	13.737	954	IT
+trautmannsdorf an der leitha	Trautmannsdorf an der Leitha		48.024	16.633	944	AT
+san jose de pare	San José de Pare		6.017	-73.547	941	CO
+el cocal	El Cocal		7.738	-80.279	926	PA
+radecznica	Radecznica		50.752	22.830	920	PL
+ruvo del monte	Ruvo del Monte		40.850	15.542	920	IT
+tonstad	Tonstad		58.663	6.717	874	NO
+elizabeth	Elizabeth		39.063	-81.395	839	US
+port elizabeth	Port Elizabeth		13.011	-61.235	839	VC
+caimito	Caimito		8.816	-79.947	836	PA
+aguaron	Aguarón		41.339	-1.271	795	ES
+sankt radegund bei graz	Sankt Radegund bei Graz		47.182	15.492	782	AT
+cocachacra	Cocachacra		-11.911	-76.540	763	PE
+elizabethtown	Elizabethtown		44.216	-73.591	754	US
+leitersdorf im raabtal	Leitersdorf im Raabtal		46.942	15.934	753	AT
+arvier	Arvier		45.702	7.163	738	IT
+canistro inferiore	Canistro Inferiore		41.941	13.412	726	IT
+aguaviva	Aguaviva		40.822	-0.195	668	ES
+novillas	Novillas		41.933	-1.394	664	ES
+leitzersdorf	Leitzersdorf		48.419	16.245	610	AT
+burke	Burke		43.182	-99.292	589	US
+loa	Loa		38.403	-111.643	588	US
+murias de paredes	Murias de Paredes		42.850	-6.192	568	ES
+bohonal de ibor	Bohonal de Ibor		39.785	-5.485	546	ES
+cimina	Ciminà		38.246	16.140	507	IT
+pareja	Pareja		40.556	-2.649	482	ES
+novigrad	Novigrad		44.184	15.554	481	HR
+muzzano	Muzzano		45.561	7.989	472	IT
+salbertrand	Salbertrand		45.074	6.887	467	IT
+agua blanca	Agua Blanca		-7.046	-79.061	466	PE
+dos aguas	Dos Aguas		39.283	-0.800	441	ES
+parella	Parella		45.430	7.791	410	IT
+bohoyo	Bohoyo		40.316	-5.443	402	ES
+aigen im ennstal	Aigen im Ennstal		47.521	14.142	389	AT
+milpuc	Milpuc		-6.494	-77.435	386	PE
+toro	Toro		-15.264	-72.929	364	PE
+pinilla de toro	Pinilla de Toro		41.628	-5.364	334	ES
+elizabethtown	Elizabethtown		37.446	-88.305	287	US
+villaveza del agua	Villaveza del Agua		41.919	-5.679	262	ES
+sankt aegidi	Sankt Aegidi		48.479	13.737	257	AT
+tubilla del agua	Tubilla del Agua		42.709	-3.801	232	ES
+noviercas	Noviercas		41.712	-2.034	212	ES
+paredon arriba	Paredón Arriba		8.455	-81.194	207	PA
+ossana	Ossana		46.307	10.738	202	IT
+segura de toro	Segura de Toro		40.224	-5.948	194	ES
+novi golubovec	Novi Golubovec		46.173	15.981	192	HR
+torralba de ribota	Torralba de Ribota		41.418	-1.684	184	ES
+el toro	El Toro		7.753	-80.869	176	PA
+μεγαλο χωριο	Megálo Chorió	Μεγάλο Χωριό	37.458	26.973	168	GR
+cocas	Cocas		-13.276	-75.373	158	PE
+san miguel de aguayo	San Miguel de Aguayo		43.054	-4.026	148	ES
+pareto	Pareto		44.516	8.382	126	IT
+coca de alba	Coca de Alba		40.878	-5.365	124	ES
+paredes de escalona	Paredes de Escalona		40.205	-4.431	107	ES
+badules	Badules		41.139	-1.254	105	ES
+clares de ribota	Clarés de Ribota		41.530	-1.838	99	ES
+arvigo	Arvigo		46.302	9.113	92	CH
+paredes	Paredes		40.066	-2.854	81	ES
+rojas	Rojas		42.578	-3.442	81	ES
+muro de aguas	Muro de Aguas		42.134	-2.112	59	ES
+vizcainos	Vizcaínos		42.104	-3.267	54	ES
+ribota	Ribota		41.365	-3.430	50	ES
+paredes de siguenza	Paredes de Sigüenza		41.243	-2.734	42	ES
+loazzolo	Loazzolo		44.669	8.258	35	IT
+olmedilla de eliz	Olmedilla de Eliz		40.302	-2.420	30	ES
+aguasal	Aguasal		41.275	-4.653	24	ES
+aguaton	Aguatón		40.672	-1.235	23	ES
+ribordone	Ribordone		45.433	7.502	15	IT

@@ -1,0 +1,860 @@
+ATWN-SMALL	1	47
+fort saskatchewan	Fort Saskatchewan		53.698	-113.214	14957	CA
+heixi	Heixi		29.621	108.541	14810	CN
+santa cruz del valle	Santa Cruz del Valle		20.533	-103.433	14637	MX
+daulatpur	Daulatpur		26.502	67.971	14574	PK
+gandhigram	Gandhigram		23.892	91.282	14572	IN
+lenyenye	Lenyenye		-23.971	30.270	14496	ZA
+马湾	Ma Wan	马湾	22.352	114.060	14409	HK
+bemban	Bemban		2.268	102.375	14329	MY
+bansgaon	Bānsgāon		26.550	83.345	14282	IN
+pegnitz	Pegnitz		49.752	11.542	14279	DE
+ban su ngai pa di	Ban Su-ngai Pa Di		6.072	101.872	14274	TH
+lopatinskiy	Lopatinskiy		55.341	38.724	14219	RU
+brejo do cruz	Brejo do Cruz		-6.349	-37.498	14206	BR
+mukasi pidariyur	Mukāsi Pidāriyūr		11.196	77.603	14143	IN
+normandia	Normandia		3.881	-59.623	13986	BR
+gandi	Gandi		12.964	5.743	13940	NG
+பலனனறவ	Polonnaruwa	பொலன்னறுவை	7.940	81.003	13900	LK
+barod	Barod		23.789	75.812	13834	IN
+bansud	Bansud		12.865	121.456	13758	PH
+lopatino	Lopatino		55.528	37.647	13687	RU
+ban sam chuk	Ban Sam Chuk		14.742	100.095	13438	TH
+złocieniec	Złocieniec		53.533	16.011	13337	PL
+gandai	Gandai		21.667	81.100	13278	IN
+селенгинск	Selenginsk	Селенгинск	52.006	106.865	13187	RU
+селенгинськ	Selenginsk	Селенгинськ	52.006	106.865	13187	RU
+селенгінск	Selenginsk	Селенгінск	52.006	106.865	13187	RU
+holywood	Holywood		54.639	-5.825	13109	GB
+wantage	Wantage		51.588	-1.426	13106	GB
+ningthoukhong	Ningthoukhong		24.572	93.764	13078	IN
+daulatpur	Daulatpur		32.267	75.633	12988	IN
+san julian	San Julián		21.010	-102.180	12949	MX
+drug mulla	Drug Mulla		34.485	74.287	12930	IN
+珠洲市	Suzu	珠洲市	37.435	137.260	12929	JP
+alpen	Alpen		51.583	6.517	12908	DE
+aratoko	Aratokō		38.184	140.093	12890	JP
+alpedrete	Alpedrete		40.659	-4.025	12797	ES
+ka mhinga	Ka-Mhinga		-22.758	30.900	12609	ZA
+gandhinagar	Gandhinagar		16.707	74.300	12601	IN
+la julia	La Julia		18.467	-69.933	12575	DO
+betio village	Betio Village		1.358	172.921	12509	KI
+ban siphom	Ban Siphôm		19.563	100.774	12479	LA
+boudenib	Boudenib		31.952	-3.606	12419	MA
+baronissi	Baronissi		40.748	14.774	12383	IT
+gandorhun	Gandorhun		7.555	-11.693	12288	SL
+gandorhun	Gandorhun		7.494	-11.831	12288	SL
+santa cruz	Santa Cruz		10.261	-85.585	12281	CR
+mafra	Mafra		38.938	-9.328	12259	PT
+rothenbach an der pegnitz	Röthenbach an der Pegnitz		49.483	11.241	12224	DE
+ghadames	Ghadames		30.134	9.501	12096	LY
+ղամլուղ ներքին կարանլուխ ներքին կարանլուղ ներքին ղարալըղ ներքին ղարանլըխ ներքին ղարանլըղ ներքին ղարանլուխ ներքին ղարանլուղ	Martuni	Ղամլուղ  Ներքին Կարանլուխ  Ներքին Կարանլուղ  Ներքին Ղարալըղ  Ներքին Ղարանլըխ  Ներքին Ղարանլըղ  Ներքին Ղարանլուխ  Ներքին Ղարանլուղ	40.140	45.302	12034	AM
+north wantagh	North Wantagh		40.693	-73.508	11960	US
+gander	Gander		48.956	-54.616	11880	CA
+daultala	Daultala		33.193	73.141	11814	PK
+cruz grande	Cruz Grande		16.723	-99.124	11783	MX
+vadakkumbagam	Vadakkumbāgam		10.142	76.417	11727	IN
+barotac nuevo	Barotac Nuevo		10.894	122.704	11641	PH
+cruzeiro do sul	Cruzeiro do Sul		-29.513	-51.985	11600	BR
+ross betio	Ross-Bétio		16.273	-16.138	11588	SN
+vadapadam	Vadapādam		10.267	76.267	11573	IN
+santa cruz da baixa verde	Santa Cruz da Baixa Verde		-7.821	-38.153	11567	BR
+holyhead	Holyhead		53.306	-4.632	11431	GB
+diofior	Diofior		14.190	-16.661	11312	SN
+santa cruz de bezana	Santa Cruz de Bezana		43.444	-3.903	11279	ES
+mineiros do tiete	Mineiros do Tietê		-22.409	-48.451	11230	BR
+aratuba	Aratuba		-4.418	-39.045	11224	BR
+santa cruz de las flores	Santa Cruz de las Flores		20.481	-103.503	11204	MX
+banskhoh	Bānskhoh		26.831	76.152	11150	IN
+bad gandersheim	Bad Gandersheim		51.872	10.025	11099	DE
+nowe miasto lubawskie	Nowe Miasto Lubawskie		53.421	19.595	10997	PL
+miastko	Miastko		54.003	16.983	10954	PL
+خان ببین	Khān Bebīn	خان ببین	37.012	54.988	10878	IR
+семаіашка	Samashki	СемаІашка	43.289	45.298	10848	RU
+vera cruz	Vera Cruz		-6.044	-35.428	10735	BR
+puranattukara	Puranattukara		10.545	76.152	10655	IN
+rahimabad	Raḩīmābād		37.032	50.326	10571	IR
+bansho	Banshō		36.000	139.300	10540	JP
+dobre miasto	Dobre Miasto		53.987	20.397	10514	PL
+pedras de maria da cruz	Pedras de Maria da Cruz		-15.607	-44.391	10433	BR
+زنده جان	Zindah Jān	زنده جان	34.343	61.747	10418	AF
+vadakkumkara	Vadakkumkara		10.304	76.219	10407	IN
+arateh	Araţeh		36.491	52.951	10327	IR
+kassere	Kasséré		9.827	-6.217	10255	CI
+veternik	Veternik		45.254	19.759	10226	RS
+las matas de santa cruz	Las Matas de Santa Cruz		19.671	-71.505	10218	DO
+arataca	Arataca		-15.263	-39.414	10191	BR
+vera cruz	Vera Cruz		-22.220	-49.819	10176	BR
+alpena	Alpena		45.062	-83.433	10175	US
+میمند	Meymand	میمند	28.869	52.750	10120	IR
+santa cruz amilpas	Santa Cruz Amilpas		17.058	-96.683	10120	MX
+saint julien en genevois	Saint-Julien-en-Genevois		46.144	6.083	10108	FR
+bembibre	Bembibre		42.618	-6.415	10071	ES
+daulatabad	Daulatābād		19.936	75.221	10000	IN
+cross lanes	Cross Lanes		38.420	-81.791	9995	US
+kargahia purab	Kargahiā Purab		26.789	84.530	9995	IN
+holywell	Holywell		51.647	-0.425	9900	GB
+barobo	Barobo		8.535	126.121	9893	PH
+santa cruz	Santa Cruz		13.476	122.028	9863	PH
+santa cruz	Santa Cruz		13.074	120.723	9826	PH
+voorthuizen	Voorthuizen		52.187	5.606	9710	NL
+san roque dau first	San Roque Dau First		14.977	120.577	9621	PH
+ifs	Ifs		49.140	-0.349	9617	FR
+campos de julio	Campos de Júlio		-13.899	-59.148	9608	BR
+guerin kouka	Guérin-Kouka		9.691	0.611	9570	TG
+wan tsui estate	Wan Tsui Estate		22.261	114.237	9532	HK
+bansang	Bansang		13.433	-14.650	9528	GM
+miasskoye	Miasskoye		55.282	61.893	9524	RU
+santa cruz	Santa Cruz		15.134	-23.559	9488	CV
+banska stiavnica	Banská Štiavnica		48.449	18.910	9426	SK
+tazarka	Tazarka		36.554	10.839	9388	TN
+kirdimi	Kirdimi		18.152	18.538	9345	TD
+bansko	Bansko		41.836	23.487	9232	BG
+vadakkankulam	Vadakkankulam		8.259	77.608	9220	IN
+gandhinagar	Gandhinagar		12.955	79.141	9114	IN
+dunafoldvar	Dunaföldvár		46.807	18.928	9073	HU
+stare miasto	Stare Miasto		51.110	17.037	8883	PL
+isle of normandy	Isle of Normandy		25.853	-80.135	8841	US
+niebull	Niebüll		54.787	8.829	8752	DE
+la cruz	La Cruz		1.602	-76.971	8751	CO
+cruz	Cruz		-2.921	-40.176	8723	BR
+lesnoy	Lesnoy		56.067	37.917	8689	RU
+aratuipe	Aratuípe		-13.079	-39.002	8677	BR
+bouderbala	Bouderbala		33.817	-5.276	8634	MA
+santa cruz de monte castelo	Santa Cruz de Monte Castelo		-22.953	-53.297	8613	BR
+barotac viejo	Barotac Viejo		11.042	122.852	8611	PH
+cuyapo	Cuyapo		15.782	120.665	8595	PH
+la cruz	La Cruz		-29.176	-56.643	8591	AR
+juli	Juli		-16.217	-69.450	8566	PE
+alpendurada	Alpendurada		41.089	-8.246	8485	PT
+康坪乡	Kangping	康坪乡	30.978	109.245	8481	CN
+fino mornasco	Fino Mornasco		45.743	9.050	8398	IT
+大河	Dahe	大河	31.503	109.621	8341	CN
+dunavarsany	Dunavarsány		47.279	19.066	8341	HU
+santa cruz	Santa Cruz		18.053	-77.698	8217	JM
+vera cruz do oeste	Vera Cruz do Oeste		-25.058	-53.877	8215	BR
+ban sam moun	Bản Sam Moun		21.267	103.017	8183	VN
+barop	Barop		51.482	7.432	8170	DE
+santa cruz de minas	Santa Cruz de Minas		-21.120	-44.223	8109	BR
+la negreta	La Negreta		20.527	-100.451	8100	MX
+santa cruz atizapan	Santa Cruz Atizapán		19.177	-99.488	8062	MX
+sant julia de loria	Sant Julià de Lòria		42.464	1.491	8022	AD
+ban sai khao	Ban Sai Khao		8.057	100.205	8011	TH
+cruzeta	Cruzeta		-6.412	-36.790	8005	BR
+پاریز	Pārīz	پاریز	29.872	55.750	8005	IR
+boudai	Boudaï		34.061	36.061	8000	LB
+tafuna	Tāfuna		-14.336	-170.720	7988	AS
+dunajska luzna	Dunajská Lužná		48.083	17.261	7955	SK
+santa cruz balanya	Santa Cruz Balanyá		14.685	-90.919	7825	GT
+عامری	Zargān-e Karāneh	عامری	31.366	48.760	7744	IR
+san julian	San Julian		-17.783	-62.867	7706	BO
+nyergesujfalu	Nyergesújfalu		47.760	18.557	7667	HU
+boudepe	Boudépé		5.984	-3.987	7662	CI
+mukawa	Mukawa		42.572	141.926	7651	JP
+cfi baroko	Cfi-Baroko		5.721	-5.172	7650	CI
+daulatpur	Daulatpur		25.326	88.330	7620	IN
+bansoa	Bansoa		5.448	10.314	7560	CM
+santa cruz cuauhtenco	Santa Cruz Cuauhtenco		19.248	-99.729	7460	MX
+santa cruz do arari	Santa Cruz do Arari		-0.663	-49.175	7445	BR
+kot fatah	Kot Fatah		30.113	75.087	7412	IN
+bixad	Bixad		47.933	23.400	7369	RO
+სადახლო	Sadakhlo	სადახლო	41.240	44.789	7337	GE
+lesnoy	Lesnoy		54.212	40.471	7335	RU
+gandhisagar colony	Gandhīsāgar Colony		24.690	75.567	7178	IN
+ivanka pri dunaji	Ivanka pri Dunaji		48.187	17.255	7175	SK
+lesneven	Lesneven		48.572	-4.317	7144	FR
+alpestre	Alpestre		-27.249	-53.035	7117	BR
+santa cruz	Santa Cruz		14.017	-88.383	7089	HN
+holywell	Holywell		53.275	-3.229	6969	GB
+dunay	Dunay		42.879	132.335	6967	RU
+pura	Pura		15.625	120.648	6928	PH
+potiragua	Potiraguá		-15.595	-39.877	6916	BR
+lesnoy	Lesnoy		59.781	52.128	6915	RU
+iwye	Iwye		53.932	25.776	6906	BY
+alpercata	Alpercata		-18.990	-41.990	6903	BR
+zaodrou	Zaodrou		7.158	-7.185	6865	CI
+cruz alta	Cruz Alta		-33.008	-61.808	6862	AR
+默勒	Mole	默勒	37.690	100.726	6843	CN
+اخند	Akhand	اخند	27.436	52.750	6775	IR
+saint julien de concelles	Saint-Julien-de-Concelles		47.254	-1.386	6758	FR
+ikaalinen	Ikaalinen		61.770	23.066	6713	FI
+watford city	Watford City		47.802	-103.283	6708	US
+santa cruz del monte	Santa Cruz del Monte		19.767	-99.229	6703	MX
+phumi kouk kong	Phumĭ Koŭk Kóng		11.729	105.583	6676	KH
+normandy park	Normandy Park		47.436	-122.341	6668	US
+irvington	Irvington		41.039	-73.868	6607	US
+saint julien les villas	Saint-Julien-les-Villas		48.271	4.099	6542	FR
+johnson lane	Johnson Lane		39.048	-119.722	6490	US
+aratiba	Aratiba		-27.394	-52.300	6483	BR
+julis	Jūlis		32.943	35.183	6465	IL
+lanett	Lanett		32.869	-85.191	6452	US
+bab taza	Bab Taza		35.062	-5.198	6448	MA
+aderbissinat	Adérbissinat		15.627	7.894	6323	NE
+gandoman	Gandomān		31.866	51.154	6291	IR
+belem do brejo do cruz	Belém do Brejo do Cruz		-6.189	-37.536	6268	BR
+santa cruz naranjo	Santa Cruz Naranjo		14.388	-90.370	6254	GT
+santa cruz do bispo	Santa Cruz do Bispo		41.215	-8.674	6230	PT
+catral	Catral		38.161	-0.802	6147	ES
+puerto san julian	Puerto San Julián		-49.307	-67.730	6143	AR
+potiretama	Potiretama		-5.724	-38.156	6129	BR
+kasson	Kasson		44.030	-92.751	6123	US
+gandipuram	Gandipuram		8.180	77.445	6106	IN
+ningchegu	Ningchegu		39.159	117.662	6074	CN
+gandra	Gandra		41.201	-8.434	6034	PT
+irobo	Irobo		5.294	-4.796	6026	CI
+sao juliao	São Julião		-7.085	-40.826	6025	BR
+santa cruz	Santa Cruz		32.688	-16.794	6010	PT
+santa cruz	Santa Cruz		-6.533	-38.062	5947	BR
+tenente laurentino cruz	Tenente Laurentino Cruz		-6.148	-36.719	5891	BR
+lielvarde	Lielvārde		56.721	24.807	5873	LV
+lesnikovo	Lesnikovo		55.282	65.317	5864	RU
+santa cruz verapaz	Santa Cruz Verapaz		15.373	-90.429	5843	GT
+santa cruz do piaui	Santa Cruz do Piauí		-7.185	-41.767	5831	BR
+granjas ampliacion santa rosa	Granjas Ampliación Santa Rosa		19.593	-98.967	5821	MX
+میمنت اباد	Meymanatābād	میمنت اباد	35.499	51.162	5821	IR
+эдиссия	Edissiya	Эдиссия	44.051	44.541	5775	RU
+la wantzenau	La Wantzenau		48.658	7.831	5765	FR
+unidad minera 11 de julio	Unidad Minera 11 de Julio		20.105	-98.723	5692	MX
+tazacorte	Tazacorte		28.642	-17.934	5670	ES
+խլի ղարաքիլիսա	Azatan	Խլի-Ղարաքիլիսա	40.720	43.827	5655	AM
+փոքր ղարաքիլիսա	Azatan	Փոքր Ղարաքիլիսա	40.720	43.827	5655	AM
+іспас	Ispas	Іспас	48.299	25.269	5625	UA
+leader	Leader		23.033	-82.250	5612	CU
+fuping	Fuping		30.772	107.880	5577	CN
+santa cruz de rosales	Santa Cruz de Rosales		28.187	-105.556	5570	MX
+عورتا	‘Awartā	عورتا	32.161	35.284	5563	PS
+gandino	Gandino		45.811	9.898	5541	IT
+hlybokyi potik	Hlybokyi Potik		48.058	23.896	5531	UA
+skuodas	Skuodas		56.271	21.532	5508	LT
+kouk trab	Kouk Trab		11.405	104.846	5464	KH
+bansatarkheda	Bānsātārkheda		23.792	79.339	5458	IN
+nueve de julio	Nueve de Julio		-31.669	-68.390	5444	AR
+питерка	Piterka	Питерка	50.679	47.444	5437	RU
+чухлома	Chukhloma	Чухлома	58.753	42.686	5430	RU
+theix	Theix		47.629	-2.651	5402	FR
+puerto santa cruz	Puerto Santa Cruz		-50.019	-68.524	5390	AR
+julio borges	Júlio Borges		-10.327	-44.239	5388	BR
+amplepuis	Amplepuis		45.973	4.330	5261	FR
+koukoguhe	Koukoguhé		6.911	-6.566	5226	CI
+猴屿乡	Houyu	猴屿乡	26.060	119.535	5180	CN
+laneuveville devant nancy	Laneuveville-devant-Nancy		48.657	6.227	5168	FR
+kassiri	Kassiri		8.938	-13.115	5161	SL
+cruz	Cruz		41.167	-8.583	5123	PT
+desvres	Desvres		50.669	1.835	5109	FR
+stalpeni	Stâlpeni		45.050	24.967	5088	RO
+holytown	Holytown		55.820	-3.973	5080	GB
+lake norman of catawba	Lake Norman of Catawba		35.587	-80.960	5075	US
+ningchang	Ningchang		31.482	109.640	5068	CN
+lesnoy gorodok	Lesnoy Gorodok		55.639	37.208	5056	RU
+sinilian first	Sinilian First		15.693	120.459	5040	PH
+cuyamel	Cuyamel		15.665	-88.195	5022	HN
+morro da cruz	Morro da Cruz		-27.585	-48.536	5000	BR
+muringur vadakummuri	Muringur Vadakummuri		10.289	76.339	4981	IN
+normandy	Normandy		38.721	-90.297	4978	US
+santa cruz ayotuzco	Santa Cruz Ayotuzco		19.382	-99.371	4952	MX
+акшатау	Aqshataū	Акшатау	47.989	74.058	4899	KZ
+boudry	Boudry		46.950	6.838	4886	CH
+santa teresa first	Santa Teresa First		14.927	120.558	4881	PH
+կարբի	Karbi	Կարբի	40.331	44.378	4851	AM
+santa cruz tlaxcala	Santa Cruz Tlaxcala		19.355	-98.151	4848	MX
+santa cruz de mudela	Santa Cruz de Mudela		38.642	-3.466	4825	ES
+daulatpur	Daulatpur		31.789	75.992	4810	IN
+santa cruz de la zarza	Santa Cruz de la Zarza		39.981	-3.188	4755	ES
+santa cruz	Santa Cruz		9.535	123.105	4731	PH
+erfelden	Erfelden		49.836	8.468	4700	DE
+santa cruz da vitoria	Santa Cruz da Vitória		-14.961	-39.812	4681	BR
+lesnica	Lešnica		44.653	19.310	4678	RS
+santa cruz do escalvado	Santa Cruz do Escalvado		-20.236	-42.814	4673	BR
+voorhout	Voorhout		52.222	4.485	4670	NL
+santa cruz de succhabamba	Santa Cruz De Succhabamba		-6.625	-78.946	4660	PE
+holysov	Holýšov		49.594	13.101	4659	CZ
+lesna	Leśna		51.024	15.264	4648	PL
+bir ganduz	Bir Ganduz		21.603	-16.450	4625	EH
+селезни	Selezni	Селезни	52.804	41.240	4603	RU
+varallo pombia	Varallo Pombia		45.668	8.629	4531	IT
+cruzeiro do sul	Cruzeiro do Sul		-22.962	-52.161	4494	BR
+bansdih	Bānsdih		25.979	85.925	4464	IN
+santa cruz quilehtla	Santa Cruz Quilehtla		19.215	-98.222	4455	MX
+بندر دلوار	Delvār	بندر دلوار	28.763	51.070	4442	IR
+دلوار	Delvār	دلوار	28.763	51.070	4442	IR
+دل واز	Delvār	دِل واز	28.763	51.070	4442	IR
+остгаим	Boykivske	Остгайм	47.410	38.025	4423	UA
+puravachcheri	Puravachcheri		10.757	79.822	4422	IN
+lopatari	Lopătari		45.483	26.583	4385	RO
+santa cruz	Santa Cruz		10.651	124.339	4339	PH
+la cruz	La Cruz		11.074	-85.633	4319	CR
+lopatino	Lopatino		52.619	45.812	4318	RU
+santa cruz da conceicao	Santa Cruz da Conceição		-22.140	-47.452	4277	BR
+julio mesquita	Júlio Mesquita		-22.009	-49.787	4254	BR
+dunavecse	Dunavecse		46.915	18.971	4201	HU
+biały dunajec	Biały Dunajec		49.374	20.009	4200	PL
+cruzeiro do iguacu	Cruzeiro do Iguaçu		-25.616	-53.128	4133	BR
+يساقی	Yesāqī	يساقی	36.829	54.242	4093	IR
+ovan	Ovan		0.311	12.182	4064	GA
+kassiongo koura	Kassiongo-Koura		10.020	-5.572	4006	CI
+sukosd	Sükösd		46.282	18.995	3987	HU
+daulatdihi	Daulatdihi		23.233	89.173	3986	BD
+gandara	Gandara		12.013	124.812	3982	PH
+stalham	Stalham		52.771	1.518	3971	GB
+niebla	Niebla		37.362	-6.679	3962	ES
+axente sever	Axente Sever		46.100	24.217	3960	RO
+акша	Aksha	Акша	50.281	113.287	3950	RU
+سر جييه	Sarjū’īyeh	سَر جُّئِيِه	27.437	57.240	3938	IR
+pu ohala village	Pū‘ōhala Village		21.408	-157.796	3921	US
+santa cruz de salinas	Santa Cruz de Salinas		-16.098	-41.746	3910	BR
+santa cruz	Santa Cruz		20.709	-100.303	3902	MX
+santa cruz aquiahuac	Santa Cruz Aquiahuac		19.239	-98.282	3896	MX
+еркы	Yerky	Еркы	48.986	30.996	3893	UA
+barora	Barora		23.792	86.229	3890	IN
+santa cruz xitla	Santa Cruz Xitla		16.322	-96.673	3857	MX
+nowe miasto nad pilica	Nowe Miasto nad Pilicą		51.618	20.576	3856	PL
+duruca	Duruca		37.093	41.310	3846	TR
+podkowa lesna	Podkowa Leśna		52.122	20.727	3844	PL
+sao juliao do tojal	São Julião do Tojal		38.860	-9.128	3837	PT
+gandzak	Gandzak		40.323	45.110	3810	AM
+barrio santa cruz	Barrio Santa Cruz		19.351	-99.663	3757	MX
+manzana tercera de santa cruz tepexpan	Manzana Tercera de Santa Cruz Tepexpan		19.569	-99.704	3753	MX
+catrilo	Catriló		-36.407	-63.423	3743	AR
+vadastrita	Vădăstriţa		43.850	24.333	3715	RO
+lesnyye polyany	Lesnyye Polyany		55.967	37.867	3695	RU
+castel gandolfo	Castel Gandolfo		41.749	12.650	3694	IT
+pruchnik	Pruchnik		49.906	22.516	3694	PL
+dunapataj	Dunapataj		46.644	18.996	3693	HU
+月形町	Tsukigata	月形町	43.335	141.669	3691	JP
+bembridge	Bembridge		50.686	-1.083	3688	GB
+ninghe	Ninghe		39.462	117.763	3683	CN
+тэрны	Terny	Тэрны	50.989	33.971	3661	UA
+vadastra	Vădastra		43.867	24.367	3631	RO
+зыранка	Zyryanka	Зыранка	65.735	150.894	3627	RU
+lopare	Lopare		44.635	18.843	3614	BA
+barong barong	Barong Barong		8.854	117.894	3604	PH
+erfelek	Erfelek		41.879	34.918	3596	TR
+czarny dunajec	Czarny Dunajec		49.437	19.852	3594	PL
+daulatpur	Daulatpur		32.056	76.261	3591	IN
+gandzakar	Gandzakar		40.843	45.161	3563	AM
+лазо	Lazo	Лазо	43.383	133.904	3551	RU
+cruzeiro da fortaleza	Cruzeiro da Fortaleza		-18.946	-46.674	3521	BR
+اوجاكسر	Ojāksar	اوجاكسر	36.688	52.611	3511	IR
+اوجاک سر	Ojāksar	اوجاک سر	36.688	52.611	3511	IR
+les noes pres troyes	Les Noës-près-Troyes		48.304	4.046	3502	FR
+kroscienko nad dunajcem	Krościenko nad Dunajcem		49.441	20.426	3500	PL
+la neuveville	La Neuveville		47.066	7.097	3495	CH
+norma	Norma		41.586	12.971	3473	IT
+oravska lesna	Oravská Lesná		49.368	19.184	3461	SK
+puracic	Puračić		44.546	18.479	3461	BA
+vada	Vada		43.353	10.456	3461	IT
+ah hpyauk	Ah Hpyauk		16.616	96.047	3458	MM
+селещина	Seleshchyna	Селещина	49.459	34.835	3458	UA
+złoczew	Złoczew		51.417	18.604	3439	PL
+odzi	Odzi		-18.962	32.406	3438	ZW
+santa cruz dos milagres	Santa Cruz dos Milagres		-5.800	-41.959	3435	BR
+santa cruz	Santa Cruz		41.760	-7.468	3430	PT
+rancho nuevo de la cruz	Rancho Nuevo de la Cruz		20.651	-101.518	3420	MX
+lopatyn	Lopatyn		50.220	24.847	3418	UA
+santa cruz	Santa Cruz		15.308	120.853	3394	PH
+triunfo potiguar	Triunfo Potiguar		-5.867	-37.189	3376	BR
+dunavtsi	Dunavtsi		43.921	22.821	3371	BG
+rahimabad	Raḩīmābād		30.593	56.802	3365	IR
+yguazu	Yguazú		-25.461	-55.005	3363	PY
+veternigo	Veternigo		45.518	12.058	3356	IT
+colinas de santa cruz segunda seccion	Colinas de Santa Cruz Segunda Sección		20.624	-100.467	3326	MX
+မအ	Ma Au	မအူ	16.965	96.358	3323	MM
+colonia baron	Colonia Barón		-36.154	-63.855	3317	AR
+dedinka pri dunaji	Dedinka pri Dunaji		48.182	17.352	3309	SK
+大澳	Tai O	大澳	22.255	113.863	3300	HK
+sainte julienne	Sainte-Julienne		45.967	-73.716	3263	CA
+лазо	Lazo	Лазо	45.870	133.646	3240	RU
+palguyod	Palguyod		16.123	120.520	3230	PH
+saint julien les metz	Saint-Julien-lès-Metz		49.133	6.202	3228	FR
+baroy	Baroy		8.027	123.778	3195	PH
+saint julien	Saint Julien		-20.208	57.676	3188	MU
+holywell green	Holywell Green		53.674	-1.867	3178	GB
+stalpu	Stâlpu		45.083	26.717	3175	RO
+cruz de huanacaxtle	Cruz de Huanacaxtle		20.754	-105.377	3171	MX
+drugovo	Drugovo		41.485	20.926	3149	MK
+хамби ирзе	Khambi-Irze	Хамби-Ирзе	43.235	45.453	3130	RU
+хамби ирзи	Khambi-Irze	Хамби-Ирзи	43.235	45.453	3130	RU
+dubovyy umyot	Dubovyy Umyot		52.976	50.286	3105	RU
+wuyucun	Wuyucun		24.336	118.145	3100	CN
+субботцы	Subottsi	Субботцы	48.655	32.520	3095	UA
+diahouin	Diahouin		6.844	-7.408	3094	CI
+san julian	San Julian		11.754	125.456	3069	PH
+dunabogdany	Dunabogdány		47.791	19.041	3059	HU
+lanesborough	Lanesborough		42.517	-73.228	3042	US
+aratashen	Aratashen		40.128	44.228	3031	AM
+santa cruz	Santa Cruz		16.698	-88.425	3008	BZ
+santa cruz de goias	Santa Cruz de Goiás		-17.316	-48.482	3002	BR
+lead	Lead		44.352	-103.765	2999	US
+julita	Julita		10.975	124.962	2997	PH
+san gabriel first	San Gabriel First		15.767	120.457	2992	PH
+barongis	Barongis		7.261	124.564	2987	PH
+lo pagan	Lo Pagán		37.818	-0.788	2986	ES
+sukosan	Sukošan		44.050	15.317	2980	HR
+neuhaus an der pegnitz	Neuhaus an der Pegnitz		49.628	11.551	2974	DE
+santa juliana	Santa Juliana		15.328	120.429	2962	PH
+gandesa	Gandesa		41.054	0.439	2957	ES
+bolcske	Bölcske		46.741	18.967	2946	HU
+stallavena lugo	Stallavena-Lugo		45.563	10.997	2936	IT
+veteli	Veteli		63.478	23.783	2931	FI
+kassita	Kassita		34.890	-3.727	2921	MA
+santa cruz	Santa Cruz		10.634	123.082	2919	PH
+baro	Baro		15.999	120.674	2906	PH
+cogon cruz	Cogon Cruz		10.509	123.970	2901	PH
+lesnica	Leśnica		50.431	18.187	2897	PL
+neyvo rudyanka	Neyvo-Rudyanka		57.344	60.134	2895	RU
+cruzmaltina	Cruzmaltina		-23.994	-51.444	2892	BR
+santa cruz bombatevi	Santa Cruz Bombatevi		19.805	-99.887	2843	MX
+santa cruz do xingu	Santa Cruz Do Xingu		-10.156	-52.394	2834	BR
+voorheesville	Voorheesville		42.654	-73.929	2832	US
+santa cruz	Santa Cruz		17.086	120.452	2826	PH
+nowe miasteczko	Nowe Miasteczko		51.691	15.732	2825	PL
+firsanovka	Firsanovka		55.954	37.241	2824	RU
+აგარა	Agara	აგარა	42.038	43.824	2803	GE
+santa cruz el grande	Santa Cruz el Grande		20.375	-102.864	2800	MX
+ղարաղալա	Artsvaberd	Ղարաղալա	40.839	45.470	2797	AM
+ղարաղայա	Artsvaberd	Ղարաղայա	40.839	45.470	2797	AM
+ղարաղոյլու	Artsvaberd	Ղարաղոյլու	40.839	45.470	2797	AM
+durusu	Durusu		41.301	28.677	2782	TR
+kassandreia	Kassándreia		40.048	23.414	2775	GR
+rudy	Rudy		50.190	18.453	2768	PL
+casali san potito	Casali-San Potito		40.764	14.675	2761	IT
+cruz bay	Cruz Bay		18.331	-64.794	2743	VI
+elsipogtog first nation	Elsipogtog First Nation		46.585	-64.986	2736	CA
+normandin	Normandin		48.833	-72.532	2728	CA
+vetel	Veţel		45.900	22.817	2722	RO
+santa cruz mulua	Santa Cruz Muluá		14.582	-91.624	2706	GT
+riacho da cruz	Riacho da Cruz		-5.936	-37.946	2701	BR
+saint julien les rosiers	Saint-Julien-les-Rosiers		44.174	4.108	2681	FR
+музиковка	Muzykivka	Музиковка	46.751	32.563	2672	UA
+музиківка	Muzykivka	Музиківка	46.751	32.563	2672	UA
+nueve de julio	Nueve de Julio		-28.841	-58.830	2671	AR
+santa cruz tetela	Santa Cruz Tetela		19.293	-98.208	2668	MX
+ivry la bataille	Ivry-la-Bataille		48.883	1.459	2661	FR
+dixon lane meadow creek	Dixon Lane-Meadow Creek		37.386	-118.415	2645	US
+leadville	Leadville		39.251	-106.293	2644	US
+santa cruz	Santa Cruz		13.865	121.189	2639	PH
+dunaszentgyorgy	Dunaszentgyörgy		46.529	18.818	2624	HU
+porto da cruz	Porto da Cruz		32.767	-16.833	2597	PT
+بندر عامری	‘Āmerī	بندر عامری	28.508	51.100	2581	IR
+عامری	‘Āmerī	عامری	28.508	51.100	2581	IR
+селендума	Selenduma	Селендума	50.913	106.241	2562	RU
+santa cruz del astillero	Santa Cruz del Astillero		20.747	-103.643	2541	MX
+kassiguie	Kassiguié		5.679	-4.248	2534	CI
+analco de ponciano arriaga santa cruz analco	Analco de Ponciano Arriaga (Santa Cruz Analco)		19.264	-98.500	2521	MX
+santa cruz	Santa Cruz		38.022	-1.057	2516	ES
+gandrange	Gandrange		49.271	6.125	2502	FR
+santa cruz	Santa Cruz		10.007	123.414	2501	PH
+собачии остров	Krasnaya Gorka	Собачий Остров	55.387	46.109	2500	RU
+niebieszczany	Niebieszczany		49.503	22.157	2500	PL
+buis les baronnies	Buis-les-Baronnies		44.276	5.272	2497	FR
+stallion springs	Stallion Springs		35.089	-118.643	2488	US
+ninguno centro de readaptacion social de atlacholoaya	Ninguno [Centro de Readaptación Social de Atlacholoaya]		18.758	-99.229	2487	MX
+lesnovka	Lesnovka		45.154	33.619	2476	UA
+bansdih	Bānsdih		25.878	84.873	2473	IN
+holyrood	Holyrood		47.383	-53.131	2471	CA
+bansin	Bansin		53.971	14.143	2465	DE
+el rincon santa cruz del rincon	El Rincón (Santa Cruz del Rincón)		16.996	-98.735	2449	MX
+santa cruz	Santa Cruz		18.833	-99.983	2448	MX
+pruchna	Pruchna		49.865	18.682	2446	PL
+huriel	Huriel		46.373	2.477	2445	FR
+селезнівка	Seleznivka	Селезнівка	48.393	38.788	2438	UA
+ban simuangngam	Ban Simuangngam		20.307	100.170	2428	LA
+dunayivtsi	Dunayivtsi		49.021	26.841	2417	UA
+irvine	Irvine		37.701	-83.974	2416	US
+bansko	Bansko		41.384	22.744	2414	MK
+stalbridge	Stalbridge		50.958	-2.375	2396	GB
+julian grajales	Julián Grajales		16.487	-92.969	2394	MX
+barong	Barong		18.058	120.734	2392	PH
+saint julien du sault	Saint-Julien-du-Sault		48.032	3.296	2391	FR
+santa cruz del retamar	Santa Cruz del Retamar		40.119	-4.242	2383	ES
+hacienda la cruz fraccionamiento	Hacienda la Cruz [Fraccionamiento]		20.633	-100.263	2373	MX
+new durham	New Durham		43.437	-71.172	2364	US
+zolotyi potik	Zolotyi Potik		48.907	25.342	2363	UA
+jadranska lesnica	Jadranska Lešnica		44.586	19.347	2355	RS
+пителино	Pitelino	Пителино	54.578	41.810	2355	RU
+bouda	Bouda		28.003	-0.424	2349	DZ
+theilheim	Theilheim		49.754	10.031	2337	DE
+nueve de julio kilometro 20	Nueve de Julio Kilómetro 20		-26.415	-54.496	2333	AR
+santa cruz	Santa Cruz		14.117	121.283	2331	PH
+alpera	Alpera		38.959	-1.231	2328	ES
+nepantla de sor juana ines de la cruz	Nepantla de Sor Juana Inés de la Cruz		18.980	-98.841	2324	MX
+purac	Purac		15.252	120.017	2305	PH
+santa cruz	Santa Cruz		18.516	121.311	2295	PH
+miserey salines	Miserey-Salines		47.286	5.974	2252	FR
+holyoke	Holyoke		40.584	-102.302	2251	US
+kampong baroe	Kampong Baroe		5.750	-55.400	2248	SR
+geiersthal	Geiersthal		49.046	12.982	2236	DE
+ղարադաղ	Sevkar	Ղարադաղ	41.016	45.142	2234	AM
+catrine	Catrine		55.504	-4.330	2210	GB
+el triunfo de la cruz	El Triunfo de la Cruz		15.767	-87.433	2190	HN
+lugrin	Lugrin		46.402	6.653	2164	FR
+gandho	Gandho		20.545	-99.688	2159	MX
+lesna	Lešná		49.521	17.930	2159	CZ
+dunaszekcso	Dunaszekcső		46.087	18.759	2151	HU
+մեծ արխվալի	Mets Mantash	Մեծ Արխվալի	40.644	44.057	2147	AM
+koto ganda	Koto-Ganda		7.587	-3.234	2146	CI
+kassiongokro	Kassiongokro		10.107	-5.726	2144	CI
+ninguie	Ninguié		5.489	-3.136	2125	CI
+santa cruz tacache de mina	Santa Cruz Tacache de Mina		17.829	-98.153	2125	MX
+kassine	Kassiné		8.117	-4.933	2118	CI
+glodenii gandului	Glodenii Gândului		46.952	27.299	2117	RO
+santa cruz da esperanca	Santa Cruz da Esperança		-21.291	-47.430	2116	BR
+cruzalia	Cruzália		-22.736	-50.794	2108	BR
+nenciulesti	Nenciulești		44.035	25.201	2104	RO
+stalnivtsi	Stalnivtsi		48.304	26.553	2104	UA
+aratoca	Aratoca		6.694	-73.019	2101	CO
+лазорки	Lazirky	Лазорки	50.085	32.649	2098	UA
+lesna	Leśna		49.670	19.128	2093	PL
+cruz del milagro	Cruz del Milagro		17.908	-95.011	2082	MX
+santa cruz	Santa Cruz		12.876	124.057	2070	PH
+փոքր արխվալի	Pokr Mantash	Փոքր Արխվալի	40.640	44.047	2068	AM
+官渡镇	Guandu	官渡镇	28.568	106.103	2064	CN
+gandy	Gandy		27.869	-82.616	2031	US
+dunai	Dunāi		27.892	77.952	2021	IN
+taszar	Taszár		46.375	17.906	2013	HU
+ninguno cereso	Ninguno [CERESO]		28.610	-105.940	2010	MX
+սոլակ	Solak	Սոլակ	40.463	44.707	2002	AM
+lesnoye	Lesnoye		52.469	85.255	2000	RU
+nowe miasto	Nowe Miasto		52.657	20.628	2000	PL
+laneffe	Laneffe		50.279	4.493	1999	BE
+ղարահամզալու	Burastan	Ղարահամզալու	39.989	44.498	1996	AM
+santa cruz	Santa Cruz		19.694	-99.259	1995	MX
+baro kunda	Baro Kunda		13.483	-15.267	1991	GM
+ungra	Ungra		45.983	25.267	1983	RO
+theißen	Theißen		51.087	12.107	1977	DE
+miserieux	Misérieux		45.974	4.813	1965	FR
+manu bans grunt	Manu Bans Grunt		29.990	77.935	1962	IN
+julian blanco dos caminos	Julián Blanco (Dos Caminos)		17.219	-99.525	1955	MX
+le theil bocage	Le Theil-Bocage		48.883	-0.717	1955	FR
+lopandino	Lopandino		52.469	34.817	1938	RU
+pombia	Pombia		45.656	8.628	1926	IT
+cruz blanca	Cruz Blanca		19.637	-97.167	1922	MX
+saskylakh	Saskylakh		71.963	114.092	1920	RU
+دير قديس	Dayr Qiddīs	دير قديس	31.949	35.044	1916	PS
+ασσος	Ássos	Άσσος	37.940	22.822	1916	GR
+bozyurt	Bozyurt		37.940	28.345	1914	TR
+dolny stal	Dolný Štál		47.933	17.717	1911	SK
+la cruz de loreto	La Cruz de Loreto		20.008	-105.455	1908	MX
+santa cruz pueblo	Santa Cruz Pueblo		20.334	-90.103	1908	MX
+punuare	Punuare		14.733	-85.967	1905	HN
+saint julien chapteuil	Saint-Julien-Chapteuil		45.035	4.061	1905	FR
+new denham	New Denham		51.554	-0.489	1900	GB
+ostra vetere	Ostra Vetere		43.603	13.062	1898	IT
+saint julien	Saint-Julien		48.452	-2.815	1897	FR
+المجد	Al Majd	المجد	31.481	34.951	1896	PS
+real de gandia	Real de Gandía		38.948	-0.192	1892	ES
+lesnoye	Lesnoye		58.286	35.524	1887	RU
+dunakiliti	Dunakiliti		47.965	17.287	1862	HU
+santa cruz acapa	Santa Cruz Acapa		18.406	-97.326	1859	MX
+ampliacion la hincada	Ampliación la Hincada		22.215	-99.236	1850	MX
+santa cruz mextepec	Santa Cruz Mextepec		19.660	-99.953	1836	MX
+santa cruz papalutla	Santa Cruz Papalutla		16.957	-96.584	1835	MX
+santa cruz	Santa Cruz		21.198	-98.493	1833	MX
+kouk thlok	Kouk Thlok		10.903	105.033	1827	KH
+bansont	Bānsont		25.526	60.300	1824	IR
+barooga	Barooga		-35.906	145.696	1811	AU
+bixad	Bixad		46.100	25.867	1799	RO
+julimes	Julimes		28.424	-105.428	1795	MX
+ղարալ	Katnajur	Ղարալ	40.823	44.141	1794	AM
+ղարալա	Katnajur	Ղարալա	40.823	44.141	1794	AM
+leadville north	Leadville North		39.258	-106.301	1794	US
+زنده جان	Zendeh Jān	زنده جان	35.253	58.406	1786	IR
+santa cruz da graciosa	Santa Cruz da Graciosa		39.086	-28.006	1776	PT
+staletti	Staletti		38.764	16.539	1776	IT
+cruz de los milagros	Cruz de los Milagros		-28.836	-59.006	1768	AR
+irvinestown	Irvinestown		54.467	-7.633	1765	GB
+селеуш	Seleuš	Селеуш	45.128	20.915	1765	RS
+cruzton	Cruztón		16.762	-92.579	1756	MX
+la cruz	La Cruz		20.457	-100.796	1756	MX
+cirey sur vezouze	Cirey-sur-Vezouze		48.581	6.946	1741	FR
+potigny	Potigny		48.969	-0.242	1740	FR
+lesnyye polyany	Lesnyye Polyany		59.003	52.418	1731	RU
+santa cruz das flores	Santa Cruz das Flores		39.458	-31.130	1725	PT
+گرو	Garū	گرو	37.031	59.687	1724	IR
+santa cruz de la soledad	Santa Cruz de la Soledad		20.317	-103.159	1723	MX
+la cruz	La Cruz		20.176	-99.242	1718	MX
+веино	Veyno	Вейно	53.833	30.383	1717	BY
+dolni dunajovice	Dolní Dunajovice		48.854	16.593	1715	CZ
+sao jose do brejo do cruz	São José do Brejo do Cruz		-6.213	-37.352	1699	BR
+cruz quemada	Cruz Quemada		16.997	-99.179	1694	MX
+cruzesti	Cruzeşti		47.080	28.973	1683	MD
+la cruz	La Cruz		26.993	-101.497	1672	MX
+la cruz	La Cruz		27.863	-105.197	1671	MX
+stallarholmen	Stallarholmen		59.367	17.200	1671	SE
+la cruz de rio grande	La Cruz de Río Grande		13.113	-84.186	1669	NI
+alpenrod	Alpenrod		50.633	7.867	1664	DE
+palma de gandia	Palma de Gandía		38.927	-0.220	1655	ES
+dunareni	Dunăreni		44.205	27.791	1649	RO
+llano de la cruz	LLano de La Cruz		13.125	-86.009	1643	NI
+fraccionamiento santa cruz	Fraccionamiento Santa Cruz		17.972	-94.895	1636	MX
+cruzaltense	Cruzaltense		-27.668	-52.648	1635	BR
+saint julien	Saint-Julien		43.691	5.907	1635	FR
+santa cruz pueblo nuevo	Santa Cruz Pueblo Nuevo		19.099	-99.657	1634	MX
+santa cruz pueblo nuevo pueblo nuevo	Santa Cruz Pueblo Nuevo (Pueblo Nuevo)		19.100	-99.658	1634	MX
+gobernador cruz	Gobernador Cruz		18.434	-92.873	1629	MX
+wantouqiao	Wantouqiao		26.841	110.619	1620	CN
+santa cruz huitziltepec	Santa Cruz Huitziltepec		18.733	-97.876	1608	MX
+kassam	Kassam		7.530	-3.100	1604	CI
+whately	Whately		42.440	-72.635	1600	US
+santa cruz huitzizilapan	Santa Cruz Huitzizilapan		19.397	-99.448	1592	MX
+normanville	Normanville		-35.446	138.321	1589	AU
+santa cruz lujan	Santa Cruz Luján		25.723	-103.359	1585	MX
+kasseedorf	Kasseedorf		54.166	10.721	1581	DE
+gandrup	Gandrup		57.057	10.181	1573	DK
+cuyali	Cuyalí		13.883	-86.550	1572	HN
+normandy	Normandy		51.258	-0.675	1563	GB
+porto vera cruz	Porto Vera Cruz		-27.736	-54.901	1560	BR
+nea potidhaia	Néa Potídhaia		40.194	23.329	1559	GR
+betie	Bétié		7.702	-3.968	1555	CI
+first mesa	First Mesa		35.837	-110.382	1555	US
+normanton	Normanton		-17.672	141.077	1555	AU
+emilio carranza santa cruz	Emilio Carranza (Santa Cruz)		19.713	-97.653	1554	MX
+stare miasto	Stare Miasto		50.289	22.429	1551	PL
+santa cruz de barcenas	Santa Cruz de Bárcenas		20.669	-104.001	1546	MX
+nowe miasto nad warta	Nowe Miasto nad Wartą		52.090	17.411	1543	PL
+ninguno cereso	Ninguno [CERESO]		20.674	-100.360	1539	MX
+watford	Watford		42.950	-81.883	1536	CA
+santa cruz xaltetela	Santa Cruz Xaltetela		19.874	-97.581	1535	MX
+hurigny	Hurigny		46.347	4.797	1533	FR
+santa cruz de las flores	Santa Cruz de las Flores		20.394	-103.949	1531	MX
+kostomłoty drugie	Kostomłoty Drugie		50.927	20.565	1522	PL
+bognankro	Bognankro		7.010	-4.901	1521	CI
+n dakro	N'Dakro		6.429	-5.238	1521	CI
+les deux alpes	Les Deux Alpes		45.012	6.125	1520	FR
+nova lesna	Nová Lesná		49.123	20.267	1520	SK
+el durazno	El Durazno		19.653	-101.171	1518	MX
+voorhees	Voorhees		40.480	-74.491	1517	US
+klitten	Klitten		51.351	14.605	1510	DE
+holytsya	Holytsya		45.749	28.986	1506	UA
+sukow	Sukow		53.544	11.562	1505	DE
+voorst	Voorst		52.170	6.142	1505	NL
+julian	Julian		33.079	-116.602	1502	US
+low ackworth	Low Ackworth		53.650	-1.323	1500	GB
+stare miasto	Stare Miasto		52.180	18.215	1500	PL
+cotofenii din fata	Coțofenii din Față		44.460	23.657	1499	RO
+tapias de santa cruz pedro ruiz gonzalez	Tapias de Santa Cruz (Pedro Ruiz González)		23.189	-103.131	1495	MX
+kassiapleu	Kassiapleu		7.360	-7.624	1488	CI
+norte 1ra seccion san julian	Norte 1ra. Sección (San Julián)		18.301	-93.209	1488	MX
+taza de agua ojo zarco	Taza de Agua Ojo Zarco		18.783	-97.202	1482	MX
+dunaalmas	Dunaalmás		47.729	18.322	1479	HU
+niebocko	Niebocko		49.678	22.105	1479	PL
+dunasziget	Dunasziget		47.940	17.353	1477	HU
+sadrabad	Şadrābād		32.067	54.104	1475	IR
+dziekanow lesny	Dziekanów Leśny		52.352	20.851	1466	PL
+mbutuy	Mbutuý		-24.975	-56.309	1466	PY
+potigrafu	Potigrafu		44.785	26.100	1462	RO
+lanesborough	Lanesborough		53.667	-7.983	1454	IE
+saint julien en born	Saint-Julien-en-Born		44.063	-1.226	1444	FR
+mirabel aux baronnies	Mirabel-aux-Baronnies		44.310	5.100	1439	FR
+seyne les alpes	Seyne-les-Alpes		44.350	6.356	1438	FR
+بيت قاد	Bayt Qād	بيت قاد	32.470	35.356	1430	PS
+santa cruz	Santa Cruz		13.867	-86.633	1430	HN
+pombas	Pombas		17.150	-25.020	1429	CV
+santa cruz la laguna	Santa Cruz La Laguna		14.744	-91.207	1422	GT
+four lanes	Four Lanes		50.202	-5.240	1416	GB
+gandomineh	Gandomīneh		33.354	49.895	1407	IR
+santa cruz cuautomatitla	Santa Cruz Cuautomatitla		18.889	-98.659	1405	MX
+jouy le potier	Jouy-le-Potier		47.746	1.811	1404	FR
+aratichanguio	Aratichanguio		18.480	-101.361	1401	MX
+селезян	Selezyan	Селезян	54.906	61.824	1400	RU
+چشام	Cheshām	چشام	36.164	57.040	1395	IR
+dunaegyhaza	Dunaegyháza		46.838	18.954	1389	HU
+duruelo de la sierra	Duruelo de la Sierra		41.954	-2.931	1384	ES
+stallwang	Stallwang		48.558	12.231	1382	DE
+las tazas	Las Tazas		16.757	-91.615	1381	MX
+san julian	San Julián		19.254	-96.264	1374	MX
+santa cruz el porvenir	Santa Cruz el Porvenir		19.332	-98.348	1368	MX
+toodyay	Toodyay		-31.550	116.467	1365	AU
+santa cruz pocitos	Santa Cruz Pocitos		19.379	-97.761	1363	MX
+芦ヶ久保	Ashigakubo	芦ヶ久保	35.977	139.136	1362	JP
+vezon	Vezon		50.569	3.505	1360	BE
+lido di pomposa lido degli scacchi	Lido di Pomposa-Lido degli Scacchi		44.707	12.236	1357	IT
+santa cruz ajajalpan	Santa Cruz Ajajalpan		18.952	-97.950	1357	MX
+frymburk	Frymburk		48.661	14.166	1355	CZ
+opoj	Opoj		48.302	17.644	1349	SK
+betigogoua	Bétigogoua		6.430	-6.593	1346	CI
+theillay	Theillay		47.314	2.040	1346	FR
+voorde	Voorde		50.823	3.949	1342	BE
+santa cruz mixtepec	Santa Cruz Mixtepec		16.792	-96.882	1338	MX
+normanville	Normanville		49.079	1.159	1331	FR
+gandra	Gandra		41.522	-8.762	1323	PT
+molnytsya	Molnytsya		48.198	26.228	1318	UA
+santa cruz	Santa Cruz		21.982	-105.602	1316	MX
+julian villagran	Julián Villagrán		20.397	-99.104	1314	MX
+stallhofen	Stallhofen		47.050	15.217	1312	AT
+santa cruz	Santa Cruz		17.531	-98.401	1306	MX
+тэрнуватэ	Ternuvate	Тэрнуватэ	47.830	36.130	1306	UA
+vadan	Vādān		35.595	52.145	1305	IR
+alvaro obregon santa cruz	Álvaro Obregón (Santa Cruz)		18.394	-92.800	1304	MX
+banado de ovanta	Bañado de Ovanta		-28.106	-65.318	1300	AR
+klitmøller	Klitmøller		57.041	8.491	1298	DK
+mukarov	Mukařov		49.991	14.742	1297	CZ
+dhuizon	Dhuizon		47.587	1.658	1294	FR
+julian grajales	Julián Grajales		16.429	-93.714	1293	MX
+santa cruz de la loma tepetates	Santa Cruz de la Loma (Tepetates)		20.488	-103.550	1290	MX
+berre les alpes	Berre-les-Alpes		43.831	7.329	1284	FR
+santa cruz lachixolana	Santa Cruz Lachixolana		17.228	-96.856	1283	MX
+colonia 3 de mayo la cruz	Colonia 3 de Mayo (La Cruz)		19.981	-99.164	1279	MX
+saint julien	Saint-Julien		47.400	5.142	1278	FR
+santa cruz yucucani	Santa Cruz Yucucani		17.076	-98.112	1274	MX
+santa cruz escandon	Santa Cruz Escandón		20.416	-99.955	1272	MX
+purani	Purani		43.980	25.437	1261	RO
+theisseil	Theisseil		49.690	12.227	1261	DE
+sankt julian	Sankt Julian		49.617	7.517	1260	DE
+santa cruz ex hacienda	Santa Cruz Ex-Hacienda		20.398	-90.240	1255	MX
+tieton	Tieton		46.702	-120.755	1253	US
+santa cruz del islote	Santa Cruz del Islote		9.786	-75.859	1247	CO
+le theil de bretagne	Le Theil-de-Bretagne		47.920	-1.430	1237	FR
+leadwood	Leadwood		37.867	-90.593	1236	US
+stalden	Stalden		46.233	7.873	1232	CH
+sant julia de cerdanyola	Sant Julià de Cerdanyola		42.224	1.893	1212	ES
+saint julien de peyrolas	Saint-Julien-de-Peyrolas		44.288	4.565	1206	FR
+arata	Arata		-35.639	-64.356	1202	AR
+gohl	Göhl		54.284	10.941	1202	DE
+kobrenyoa	Kobrényoa		6.041	-5.946	1201	CI
+kozacha lopan	Kozacha Lopan		50.332	36.198	1200	UA
+lesnica	Leśnica		49.401	20.060	1200	PL
+pławno	Pławno		50.978	19.455	1200	PL
+banska bela	Banská Belá		48.475	18.934	1194	SK
+lomas de santa cruz	Lomas de Santa Cruz		18.924	-97.730	1190	MX
+santa cruz texmalaquilla	Santa Cruz Texmalaquilla		18.943	-97.287	1190	MX
+st alban s	St. Alban's		47.867	-55.848	1189	CA
+irvington	Irvington		37.880	-86.284	1184	US
+saint julien des landes	Saint-Julien-des-Landes		46.641	-1.714	1179	FR
+new dundee	New Dundee		43.351	-80.537	1174	CA
+santa cruz	Santa Cruz		13.258	-87.348	1174	HN
+ղըփչաղ	Harich	Ղըփչաղ	40.609	44.003	1171	AM
+el durazno	El Durazno		17.528	-99.291	1170	MX
+bet ezra	Bet ‘Ezra		31.736	34.656	1167	IL
+miasteczko krajenskie	Miasteczko Krajeńskie		53.098	17.005	1163	PL
+kobrinskoye	Kobrinskoye		59.422	30.124	1158	RU
+saint julien molin molette	Saint-Julien-Molin-Molette		45.321	4.617	1152	FR
+מגל	Maggal	מגל	32.385	35.034	1139	IL
+san potito sannitico	San Potito Sannitico		41.337	14.392	1136	IT
+vaulx vraucourt	Vaulx-Vraucourt		50.149	2.908	1133	FR
+lopadea noua	Lopadea Nouă		46.291	23.819	1132	RO
+san jose cuyachapa	San José Cuyachapa		18.855	-97.314	1129	MX
+fino del monte	Fino del Monte		45.893	9.994	1127	IT
+santa cruz acatepec	Santa Cruz Acatepec		18.164	-96.875	1127	MX
+stal noye	Stal’noye		45.708	34.562	1125	UA
+long whatton	Long Whatton		52.806	-1.285	1124	GB
+santa cruz otlatla	Santa Cruz Otlatla		19.372	-98.623	1123	MX
+san marcos de la cruz	San Marcos de la Cruz		19.187	-99.653	1121	MX
+santa cruz	Santa Cruz		20.204	-90.117	1118	MX
+gandab	Gandāb		33.051	47.264	1116	IR
+فقیه اباد	Faqīhābād	فقیه آباد	36.722	51.031	1110	IR
+tazaquil	Tazaquil		21.491	-98.940	1110	MX
+theize	Theizé		45.940	4.616	1110	FR
+kass wollof	Kass Wollof		13.783	-14.933	1109	GM
+lopar	Lopar		44.833	14.730	1107	HR
+santa cruz	Santa Cruz		17.766	-98.571	1102	MX
+רמת השופט	Ramat HaShofet	רָמַת הַשּׁוֹפֵט	32.611	35.096	1101	IL
+ampliacion tezoyuca	Ampliación Tezoyuca		19.583	-98.925	1100	MX
+fałkow	Fałków		51.136	20.106	1100	PL
+gandie	Gandié		7.616	-7.442	1092	CI
+stalis	Stalís		35.293	25.433	1092	GR
+zdziechowice drugie	Zdziechowice Drugie		50.785	22.110	1091	PL
+santa cruz ozolotepec	Santa Cruz Ozolotepec		16.070	-96.302	1090	MX
+molnbo	Mölnbo		59.050	17.417	1089	SE
+թուրքի ղարաքիլիսա	Akhurik	Թուրքի Ղարաքիլիսա	40.742	43.777	1080	AM
+saint julien en saint alban	Saint-Julien-en-Saint-Alban		44.754	4.697	1078	FR
+barone	Barone		38.852	16.639	1077	IT
+san miguel zoapan	San Miguel Zoapan		19.084	-97.354	1077	MX
+chornyi potik	Chornyi Potik		48.183	22.902	1074	UA
+stallingborough	Stallingborough		53.587	-0.185	1073	GB
+normanby	Normanby		-39.533	174.283	1070	NZ
+pura	Pura		45.986	8.869	1069	CH
+irvillac	Irvillac		48.370	-4.213	1064	FR
+kasseligue	Kasséligué		9.936	-6.020	1057	CI
+uny lelant	Uny Lelant		50.183	-5.440	1056	GB
+san potito ultra	San Potito Ultra		40.928	14.871	1055	IT
+castanar de ibor	Castañar de Ibor		39.628	-5.417	1053	ES
+kprako	Kprako		6.795	-4.648	1053	CI
+ղարաքիլիսա	Lernahovit	Ղարաքիլիսա	41.162	44.370	1049	AM
+ղարաքլիս	Lernahovit	Ղարաքլիս	41.162	44.370	1049	AM
+ռուսաց ղարաքիլիսա	Lernahovit	Ռուսաց Ղարաքիլիսա	41.162	44.370	1049	AM
+փոքր ղարաքիլիսա	Lernahovit	Փոքր Ղարաքիլիսա	41.162	44.370	1049	AM
+san julio	San Julio		25.936	-103.421	1046	MX
+el durazno	El Durazno		25.469	-106.929	1044	MX
+saint quentin de baron	Saint-Quentin-de-Baron		44.818	-0.287	1043	FR
+собатин	Sobatyn	Собатин	48.324	22.997	1041	UA
+santa cruz	Santa Cruz		31.233	-110.596	1038	MX
+anihar	Anihar		31.147	75.849	1030	IN
+misentea	Misentea		46.327	25.895	1029	RO
+norman wells	Norman Wells		65.282	-126.833	1027	CA
+cerrito de la cruz	Cerrito de la Cruz		22.657	-102.272	1021	MX
+santa cruz de juarez	Santa Cruz de Juárez		18.150	-96.835	1016	MX
+la cruz y carrizal	La Cruz y Carrizal		19.827	-99.418	1015	MX
+chornyi potik	Chornyi Potik		48.403	22.997	1013	UA
+nyrkiv	Nyrkiv		48.814	25.599	1013	UA
+цупівка	Tsupivka	Цупівка	50.270	36.182	1010	UA
+la cruz del palmar	La Cruz del Palmar		20.968	-100.844	1009	MX
+скосаровка	Skosarivka	Скосаровка	47.444	30.526	1007	UA
+скосарівка	Skosarivka	Скосарівка	47.444	30.526	1007	UA
+cruz verde	Cruz Verde		19.137	-97.109	1005	MX
+bolcek	Bölcek		39.183	27.425	1004	TR
+cerro de la cruz	Cerro de la Cruz		20.815	-100.501	1003	MX
+cruz blanca	Cruz Blanca		25.670	-108.374	1003	MX
+tejeda de tietar	Tejeda de Tiétar		40.018	-5.870	979	ES
+san sossio baronia	San Sossio Baronia		41.071	15.201	938	IT
+lopatinec	Lopatinec		46.433	16.383	906	HR
+lesna podlaska	Leśna Podlaska		52.133	23.028	900	PL
+nieborow	Nieborów		52.078	20.069	900	PL
+castel baronia	Castel Baronia		41.048	15.189	861	IT
+mazo cruz	Mazo Cruz		-16.742	-69.716	829	PE
+purani	Purani		44.361	25.425	801	RO
+san nicola baronia	San Nicola Baronia		41.058	15.200	668	IT
+santa cruz de los canamos	Santa Cruz de los Cáñamos		38.638	-2.866	637	ES
+miastkow koscielny	Miastków Kościelny		51.884	21.825	630	PL
+niebylec	Niebylec		49.857	21.903	594	PL
+barone canavese	Barone Canavese		45.326	7.873	547	IT
+bohonal de ibor	Bohonal de Ibor		39.785	-5.485	546	ES
+stallhof	Stallhof		46.883	15.283	541	AT
+cuccaro vetere	Cuccaro Vetere		40.164	15.307	539	IT
+gandosso	Gandosso		45.659	9.889	496	IT
+santa cruz del valle	Santa Cruz del Valle		40.252	-5.001	492	ES
+stall	Stall		46.891	13.037	471	AT
+gandellino	Gandellino		45.991	9.946	464	IT
+navalvillar de ibor	Navalvillar de Ibor		39.584	-5.413	430	ES
+santa cruz de andamarca	Santa Cruz de Andamarca		-11.195	-76.634	430	PE
+barolo	Barolo		44.611	7.943	428	IT
+puerto de santa cruz	Puerto de Santa Cruz		39.316	-5.859	409	ES
+miasino	Miasino		45.802	8.430	398	IT
+santa cruz	Santa Cruz		8.235	-81.913	386	PA
+santa cruz de moya	Santa Cruz de Moya		39.950	-1.267	384	ES
+santa cruz de paniagua	Santa Cruz de Paniagua		40.192	-6.340	379	ES
+lugros	Lugros		37.229	-3.241	366	ES
+santa cruz de bravo	Santa Cruz de Bravo		17.581	-98.224	364	MX
+σεριφος	Sérifos	Σέριφος	37.154	24.506	364	GR
+fresnedoso de ibor	Fresnedoso de Ibor		39.684	-5.509	349	ES
+santa cruz nundaco	Santa Cruz Nundaco		17.172	-97.724	345	MX
+pueyo de santa cruz	Pueyo de Santa Cruz		41.858	0.157	326	ES
+santa cruz de la sierra	Santa Cruz de la Sierra		39.336	-5.846	311	ES
+stallehr	Stallehr		47.140	9.856	293	AT
+santa cruz	Santa Cruz		8.646	-82.761	274	PA
+alpette	Alpette		45.409	7.578	239	IT
+aderklaa	Aderklaa		48.283	16.533	220	AT
+magliano vetere	Magliano Vetere		40.347	15.237	214	IT
+santa cruz de grio	Santa Cruz de Grío		41.370	-1.430	213	ES
+mesas de ibor	Mesas de Ibor		39.756	-5.546	206	ES
+orpi	Orpí		41.519	1.575	202	ES
+santa cruz de pinares	Santa Cruz de Pinares		40.543	-4.580	196	ES
+llano de la cruz	Llano de La Cruz		7.956	-80.641	188	PA
+santa cruz	Santa Cruz		-11.060	-76.930	187	PE
+santa cruz de la salceda	Santa Cruz de la Salceda		41.596	-3.593	184	ES
+ganda	Ganda		46.555	10.780	183	IT
+aldeanueva de santa cruz	Aldeanueva de Santa Cruz		40.382	-5.421	166	ES
+cuya	Cuya		-19.161	-70.180	166	CL
+santa cruz de la seros	Santa Cruz de la Serós		42.523	-0.675	160	ES
+fuente de santa cruz	Fuente de Santa Cruz		41.210	-4.635	159	ES
+duruelo	Duruelo		41.236	-3.649	140	ES
+cervillego de la cruz	Cervillego de la Cruz		41.188	-4.950	137	ES
+santa cruz del valle urbion	Santa Cruz del Valle Urbión		42.306	-3.221	113	ES
+santa cruz de moncayo	Santa Cruz de Moncayo		41.882	-1.756	112	ES
+santa cruz de yanguas	Santa Cruz de Yanguas		42.062	-2.449	63	ES
+puras	Puras		41.183	-4.650	62	ES
+santa cruz tayata	Santa Cruz Tayata		17.358	-97.569	59	MX
+santa cruz de boedo	Santa Cruz de Boedo		42.525	-4.374	49	ES
+santa cruz	Santa Cruz		-14.484	-75.245	39	PE
+santa cruz de nogueras	Santa Cruz de Nogueras		41.115	-1.089	30	ES
+alpenes	Alpeñés		40.800	-1.066	26	ES

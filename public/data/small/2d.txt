@@ -1,0 +1,591 @@
+ATWN-SMALL	1	45
+at bashi	At-Bashi		41.170	75.801	14655	KG
+progreso	Progreso		18.880	-99.153	14525	MX
+worthington	Worthington		40.093	-83.018	14498	US
+ahrensfelde	Ahrensfelde		52.577	13.580	14464	DE
+hyannis	Hyannis		41.653	-70.283	14120	US
+aiuaba	Aiuaba		-6.574	-40.124	14076	BR
+khaznah tabah	Khaznah Tabah		36.363	43.358	14075	IQ
+contumil	Contumil		41.166	-8.580	14000	PT
+loudaya	Loudaya		31.633	-8.249	13775	MA
+nibaliw central	Nibaliw Central		16.128	120.403	13631	PH
+pinos puente	Pinos Puente		37.251	-3.750	13515	ES
+laxmidevipally	Laxmidevipally		17.570	80.622	13442	IN
+university heights	University Heights		41.498	-81.537	13202	US
+worthington	Worthington		43.620	-95.596	13090	US
+wurno	Wurno		13.290	5.424	13087	NG
+wu king	Wu King		22.376	113.965	13070	HK
+worthi	Worthi		21.240	79.644	13058	IN
+δημος αγιου δομετιου	Ágios Dométios	Δήμος Αγίου Δομετίου	35.173	33.340	12904	CY
+mundi	Mundi		22.067	76.493	12889	IN
+rio de contas	Rio de Contas		-13.585	-41.816	12878	BR
+tati	Tāti		23.377	85.438	12878	IN
+kettering	Kettering		38.885	-76.815	12790	US
+santa maria do suacui	Santa Maria do Suaçuí		-18.190	-42.414	12788	BR
+성내리	Sŏngnae-ri	성내리	42.812	130.154	12650	KP
+puente nacional	Puente Nacional		5.877	-73.678	12586	CO
+progreso	Progreso		32.582	-115.584	12557	MX
+puente tocinos	Puente Tocinos		37.993	-1.102	12529	ES
+progresso	Progresso		44.569	11.364	12441	IT
+tati siding	Tati Siding		-21.273	27.490	12404	BW
+mundali	Mundāli		28.870	77.827	12287	IN
+haro	Haro		42.576	-2.848	12261	ES
+ravapara	Ravapara		22.796	70.826	12206	IN
+winfield	Winfield		37.240	-96.996	12204	US
+ravanusa	Ravanusa		37.267	13.968	12051	IT
+vom	Vom		9.729	8.791	12000	NG
+mundemba	Mundemba		4.948	8.872	11912	CM
+ivybridge	Ivybridge		50.390	-3.919	11851	GB
+pymble	Pymble		-33.744	151.142	11775	AU
+puente de hierro	Puente de Hierro		-32.866	-68.674	11683	AR
+santana do mundau	Santana do Mundaú		-9.168	-36.222	11568	BR
+progreso industrial	Progreso Industrial		19.634	-99.356	11289	MX
+平内町	Hiranai	平内町	40.920	140.956	10800	JP
+worth	Worth		41.690	-87.797	10784	US
+loudeac	Loudéac		48.178	-2.756	10552	FR
+lasht e nesha	Lasht-e Neshā		37.361	49.861	10539	IR
+broudoukou kpenda	Broudoukou-Kpenda		5.523	-5.514	10408	CI
+nuevo progreso	Nuevo Progreso		26.054	-97.951	10272	MX
+кањижа	Kanjiža	Кањижа	46.067	20.050	10200	RS
+沙鱼镇	Shayu	沙鱼镇	30.243	106.367	10117	CN
+راسک	Rāsak	راسک	26.237	61.399	10115	IR
+маиданпек	Majdanpek	Майданпек	44.428	21.946	10071	RS
+elon	Elon		36.103	-79.507	10024	US
+progress	Progress		49.745	129.672	9820	RU
+mussomeli	Mussomeli		37.581	13.752	9818	IT
+progress	Progress		40.285	-76.831	9765	US
+kur	Kur		40.906	46.185	9700	AZ
+winfield	Winfield		41.862	-88.161	9657	US
+almhult	Älmhult		56.551	14.138	9495	SE
+ներքին գետաշեն	Nerkin Getashen	Ներքին Գետաշեն	40.142	45.271	9410	AM
+juraqan	Jūraqān		34.885	48.554	9234	IR
+dodong ri	Dodong-ri		37.495	130.904	9169	KR
+kecel	Kecel		46.525	19.252	9155	HU
+thi tran binh minh	Thị Trấn Bình Minh		19.991	106.063	9040	VN
+mpraeso	Mpraeso		6.593	-0.735	9007	GH
+puente viru	Puente Viru		-8.425	-78.781	8995	PE
+conthey	Conthey		46.224	7.303	8792	CH
+шатки	Shatki	Шатки	55.188	44.121	8773	RU
+سربیشه	Sarbīsheh	سربیشه	32.576	59.798	8715	IR
+u minh	U Minh		9.413	104.974	8696	VN
+ahrensbok	Ahrensbök		54.009	10.574	8643	DE
+kolvi	Kolvi		23.942	75.599	8584	IN
+loudun	Loudun		47.008	0.083	8510	FR
+rava ruska	Rava-Ruska		50.232	23.622	8494	UA
+mundo nuevo	Mundo Nuevo		18.088	-94.389	8420	MX
+نوشين	Nūshīn	نوشين	37.735	45.051	8380	IR
+δημος γεροσκηπου	Geroskipou	Δήμος Γεροσκήπου	34.761	32.448	8355	CY
+dryanovo	Dryanovo		42.979	25.479	8346	BG
+sogod	Sogod		10.385	124.981	8303	PH
+արարատ	Ararat village	Արարատ	39.832	44.705	8287	AM
+چابکسر	Chāboksar	چابکسر	36.974	50.570	8224	IR
+union y progreso	Unión y Progreso		18.873	-97.119	8181	MX
+aq qayeh	Āq Qāyeh		37.275	55.159	8148	IR
+nuevo progreso	Nuevo Progreso		14.792	-91.919	8113	GT
+wenzenbach	Wenzenbach		49.076	12.200	8101	DE
+thi tran yen minh	Thị Trấn Yên Minh		23.118	105.142	8085	VN
+zwolen	Zwoleń		51.355	21.588	8048	PL
+osiek	Osiek		49.951	19.264	8000	PL
+dom aquino	Dom Aquino		-15.810	-54.921	7915	BR
+los aquijes	Los Aquijes		-14.097	-75.691	7848	PE
+juranda	Juranda		-24.420	-52.843	7771	BR
+ちょうなん	Chōnan	ちょうなん	35.397	140.235	7743	JP
+mundathikod	Mundathikōd		10.645	76.195	7672	IN
+вършец	Varshets	Вършец	43.194	23.287	7512	BG
+kolvanaq	Kolvānaq		38.100	46.989	7465	IR
+کلوانق	Kolvānaq	کلوانق	38.100	46.989	7465	IR
+tatishchevo	Tatishchevo		51.673	45.592	7377	RU
+monticello conte otto	Monticello Conte Otto		45.598	11.572	7361	IT
+el progreso	El Progreso		14.356	-89.849	7350	GT
+musselkanaal	Musselkanaal		52.932	7.015	7350	NL
+nykvarn	Nykvarn		59.177	17.432	7327	SE
+guyom	Gūyom		29.823	52.395	7297	IR
+hoi lok court	Hoi Lok Court		22.328	114.149	7247	HK
+里仁乡	Liren	里仁乡	28.683	109.180	7245	CN
+dodoni	Dodóni		39.543	20.773	7199	GR
+lashkarabad	Lashkarābād		35.855	50.746	7198	IR
+skanor med falsterbo	Skanör med Falsterbo		55.400	12.850	7077	SE
+jurancon	Jurançon		43.288	-0.387	7041	FR
+holm seppensen	Holm-Seppensen		53.287	9.870	6903	DE
+tufts university	Tufts University		42.407	-71.119	6877	US
+contes	Contes		43.813	7.314	6864	FR
+saint zotique	Saint-Zotique		45.250	-74.249	6773	CA
+osmania university	Osmania University		17.413	78.526	6762	IN
+sao tomas de aquino	São Tomás de Aquino		-20.784	-47.098	6740	BR
+aquia harbour	Aquia Harbour		38.463	-77.389	6727	US
+spirovo	Spirovo		57.420	34.981	6640	RU
+got	Got		28.851	78.836	6599	IN
+novo mundo	Novo Mundo		-9.950	-55.198	6444	BR
+salvador do mundo	Salvador do Mundo		15.530	73.836	6373	IN
+ajuchitlan del progreso	Ajuchitlán del Progreso		18.152	-100.484	6329	MX
+tamnag	Tamnag		6.573	124.880	6302	PH
+munduk	Munduk		-8.269	115.079	6200	ID
+mundo novo	Mundo Novo		-13.776	-50.281	6189	BR
+tenkanidiyur	Tenkanidiyūr		13.369	74.710	6188	IN
+nykvarn	Nykvarn		59.800	18.300	6032	SE
+progreso	Progreso		26.092	-97.957	5922	US
+provaglio d iseo	Provaglio d'Iseo		45.635	10.045	5885	IT
+mundybash	Mundybash		53.211	87.298	5870	RU
+contulmo	Contulmo		-38.016	-73.230	5838	CL
+san miguel contla	San Miguel Contla		19.361	-98.132	5761	MX
+loudon	Loudon		35.733	-84.334	5731	US
+aquitania	Aquitania		5.519	-72.884	5718	CO
+شاه جهان اباد	Rūḩābād	شاه جهان اباد	30.806	56.521	5708	IR
+bhowali	Bhowali		29.390	79.505	5685	IN
+chatel guyon	Châtel-Guyon		45.923	3.064	5681	FR
+puente grande	Puente Grande		20.568	-103.156	5664	MX
+ဒမဆမ	Dimawso	ဒီးမော့ဆိုမြို့	19.550	97.156	5621	MM
+villa progreso	Villa Progreso		20.642	-99.836	5604	MX
+mundolsheim	Mundolsheim		48.642	7.714	5572	FR
+spirano	Spirano		45.581	9.669	5549	IT
+піонерське	Pionerskoye	Піонерське	44.881	34.202	5534	UA
+nikfer	Nikfer		37.405	29.137	5474	TR
+winfield	Winfield		41.405	-87.275	5406	US
+progress village	Progress Village		27.900	-82.365	5392	US
+contra costa centre	Contra Costa Centre		37.928	-122.058	5364	US
+progresso	Progresso		-29.244	-52.312	5340	BR
+iseo	Iseo		45.659	10.050	5311	IT
+las higueras	Las Higueras		-33.094	-64.288	5282	AR
+niba	Niba		34.458	103.085	5251	CN
+aquin	Aquin		18.280	-73.394	5246	HT
+munderkingen	Munderkingen		48.236	9.644	5156	DE
+ota	Ōta		39.432	140.751	5134	JP
+sao pedro do suacui	São Pedro do Suaçuí		-18.366	-42.602	5103	BR
+funagata	Funagata		38.689	140.319	5101	JP
+brikama ba	Brikama Ba		13.533	-14.933	5086	GM
+contwig	Contwig		49.250	7.433	5029	DE
+tamazulapam villa del progreso	Tamazulapam Villa del Progreso		17.677	-97.573	5028	MX
+spirit lake	Spirit Lake		43.422	-95.102	5018	US
+azinhaga	Azinhaga		39.050	-9.350	5001	PT
+worth am main	Wörth am Main		49.797	9.154	4983	DE
+jadowniki	Jadowniki		49.959	20.644	4975	PL
+borghetto santo spirito	Borghetto Santo Spirito		44.112	8.241	4904	IT
+odda	Odda		60.069	6.546	4876	NO
+contuboel	Contuboel		12.391	-14.571	4871	GW
+asgaran	‘Asgarān		32.865	50.853	4858	IR
+nuevo progreso	Nuevo Progreso		18.622	-92.292	4851	MX
+lake worth	Lake Worth		32.805	-97.445	4822	US
+motlamogale	Motlamogale		-24.697	30.999	4702	ZA
+lohsa	Lohsa		51.383	14.400	4641	DE
+aquiles serdan san fernando	Aquiles Serdán (San Fernando)		17.806	-92.490	4613	MX
+铁买克	Temeke	铁买克	47.222	89.743	4600	CN
+tsidje	Tsidjé		-11.701	43.271	4600	KM
+worthsee	Wörthsee		48.072	11.202	4589	DE
+winfield	Winfield		33.929	-87.817	4570	US
+worth	Wörth		48.245	11.902	4559	DE
+worth an der donau	Wörth an der Donau		49.001	12.405	4524	DE
+վերին գետաշեն	Verin Getashen	Վերին Գետաշեն	40.131	45.253	4498	AM
+ornago	Ornago		45.600	9.421	4466	IT
+okauchee lake	Okauchee Lake		43.123	-88.441	4422	US
+kings worthy	Kings Worthy		51.089	-1.298	4388	GB
+spiridonovka	Spiridonovka		53.092	50.646	4387	RU
+san felipe del progreso	San Felipe del Progreso		19.713	-99.953	4350	MX
+contendas do sincora	Contendas do Sincorá		-13.763	-41.041	4333	BR
+el progreso	El Progreso		9.257	-79.115	4292	PA
+ravarino	Ravarino		44.725	11.096	4291	IT
+aquiles serdan	Aquiles Serdán		17.783	-92.283	4277	MX
+mundamarai	Mundamarai		19.639	84.601	4253	IN
+ornans	Ornans		47.107	6.143	4235	FR
+university gardens	University Gardens		40.777	-73.723	4226	US
+musson	Musson		49.558	5.705	4225	BE
+university park	University Park		32.283	-106.753	4192	US
+upala	Upala		10.899	-85.014	4185	CR
+contepec	Contepec		19.955	-100.163	4184	MX
+contrexeville	Contrexéville		48.184	5.896	4181	FR
+loudwater	Loudwater		51.611	-0.702	4170	GB
+aoki	Aoki		36.369	138.126	4121	JP
+kettenis	Kettenis		50.648	6.047	4116	BE
+san jose del progreso	San José del Progreso		16.096	-97.697	4110	MX
+osiek nad notecia	Osiek nad Notecią		53.120	17.291	4000	PL
+sao bras do suacui	São Brás do Suaçuí		-20.625	-43.949	3989	BR
+гнездычев	Hnizdychiv	Гнездычев	49.338	24.107	3983	UA
+las huertas	Las Huertas		19.972	-99.556	3931	MX
+osielsko	Osielsko		53.185	18.084	3930	PL
+シカヘ	Shikabe	シカベ	42.030	140.823	3920	JP
+coye la foret	Coye-la-Forêt		49.142	2.470	3914	FR
+santa cruz aquiahuac	Santa Cruz Aquiahuac		19.239	-98.282	3896	MX
+san marcos contla	San Marcos Contla		19.199	-98.200	3875	MX
+hipadpad	Hipadpad		12.286	125.236	3797	PH
+juramento	Juramento		-16.848	-43.587	3768	BR
+contesti	Conţeşti		43.800	25.483	3754	RO
+kecerovce	Kecerovce		48.825	21.415	3736	SK
+khazar	Khazar		41.997	48.333	3736	RU
+aquino	Aquino		41.494	13.705	3735	IT
+revigny sur ornain	Revigny-sur-Ornain		48.830	4.986	3720	FR
+λεχαινα	Lechainá	Λεχαινά	37.933	21.267	3714	GR
+fazilpur	Fāzilpur		28.988	77.053	3692	IN
+loudoun valley estates	Loudoun Valley Estates		38.981	-77.508	3656	US
+tamna	Tâmna		44.567	23.017	3656	RO
+contrecoeur	Contrecoeur		45.850	-73.232	3587	CA
+university center	University Center		39.057	-77.444	3586	US
+contratacion	Contratación		6.290	-73.474	3505	CO
+contres	Contres		47.418	1.428	3406	FR
+zotirpada	Zotirpada		18.585	73.097	3389	IN
+قاضی جهان	Qāẕī Jahān	قاضی جهان	37.776	45.941	3359	IR
+mckail	McKail		-34.985	117.830	3358	AU
+დიდი ლილო	Didi Lilo	დიდი ლილო	41.736	44.965	3349	GE
+kettig	Kettig		50.400	7.467	3325	DE
+une	Une		4.403	-74.025	3208	CO
+puente nuevo	Puente Nuevo		43.349	-7.195	3199	ES
+mundelsheim	Mundelsheim		49.001	9.208	3191	DE
+mussolente	Mussolente		45.779	11.806	3166	IT
+san aquilino	San Aquilino		12.597	121.487	3151	PH
+munda	Munda		-8.328	157.267	3144	SB
+el control	El Control		25.961	-97.812	3136	MX
+funabashi	Funabashi		36.705	137.311	3132	JP
+corral falso	Corral Falso		18.245	-100.560	3123	MX
+progreso	Progreso		13.908	122.091	3097	PH
+ornavasso	Ornavasso		45.968	8.416	3056	IT
+плавни	Plavni	Плавни	45.396	28.582	3029	UA
+плавні	Plavni	Плавні	45.396	28.582	3029	UA
+lashky	Lashky		49.105	33.468	3000	UA
+osielec	Osielec		49.681	19.782	3000	PL
+mussidan	Mussidan		45.035	0.365	2993	FR
+general elizardo aquino	General Elizardo Aquino		-24.445	-56.899	2983	PY
+sogod	Sogod		10.751	123.995	2968	PH
+sogod	Sogod		13.833	123.317	2960	PH
+asgardstrand	Åsgårdstrand		59.349	10.469	2959	NO
+aquileia	Aquileia		45.768	13.368	2939	IT
+funadhoo	Funadhoo		6.151	73.290	2900	MV
+osieciny	Osięciny		52.629	18.722	2845	PL
+san jose del progreso	San José del Progreso		16.687	-96.685	2833	MX
+vresina	Vřesina		49.824	18.126	2819	CZ
+puentecillas	Puentecillas		20.932	-101.279	2799	MX
+tiarei	Tiarei		-17.533	-149.333	2795	PF
+funagoshi	Funagoshi		36.105	133.009	2788	JP
+contralmirante cordero	Contralmirante Cordero		-38.756	-68.100	2782	AR
+mundesley	Mundesley		52.878	1.430	2755	GB
+portschach am worthersee	Pörtschach am Wörthersee		46.636	14.146	2751	AT
+tolga	Tolga		-17.186	145.477	2746	AU
+el progreso	El Progreso		16.877	-93.222	2704	MX
+colonia progreso	Colonia Progreso		16.801	-95.080	2703	MX
+terzo d aquileia	Terzo d'Aquileia		45.800	13.342	2679	IT
+λεχαιο	Lékhaio	Λέχαιο	37.933	22.850	2672	GR
+λεχαιον	Lékhaio	Λέχαιον	37.933	22.850	2672	GR
+paseo puente viejo	Paseo Puente Viejo		20.569	-103.191	2668	MX
+university park	University Park		38.970	-76.942	2665	US
+falset	Falset		41.146	0.820	2662	ES
+mussotto	Mussotto		44.718	8.034	2640	IT
+la guyonniere	La Guyonnière		46.965	-1.251	2629	FR
+loudonville	Loudonville		40.635	-82.233	2625	US
+biviers	Biviers		45.233	5.800	2622	FR
+aquino	Aquino		11.822	122.109	2607	PH
+mad	Mád		48.194	21.282	2589	HU
+osgoode	Osgoode		45.149	-75.598	2578	CA
+puente la reina	Puente la Reina		42.673	-1.814	2577	ES
+santa terezinha do progresso	Santa Terezinha do Progresso		-26.619	-53.202	2576	BR
+el viso	El Viso		38.483	-4.950	2568	ES
+puente viesgo	Puente Viesgo		43.298	-3.968	2558	ES
+osie	Osie		53.599	18.344	2520	PL
+osiedle nowiny	Osiedle-Nowiny		50.818	20.541	2492	PL
+corcoue sur logne	Corcoué-sur-Logne		46.967	-1.583	2480	FR
+progreso de zaragoza	Progreso de Zaragoza		20.275	-97.712	2474	MX
+տարոնիկ	Taronik	Տարոնիկ	40.134	44.200	2470	AM
+δημος πεγειας	Pégeia	Δήμος Πέγειας	34.884	32.382	2462	CY
+progreso	Progreso		20.020	-99.239	2460	MX
+nuevo progreso	Nuevo Progreso		20.617	-97.507	2443	MX
+velden am worther see	Velden am Wörther See		46.613	14.041	2428	AT
+اخی جهان	Ākhī Jahān	آخی جهان	37.789	45.944	2424	IR
+اخي جهان	Ākhī Jahān	أخي جهان	37.789	45.944	2424	IR
+اخى جهان	Ākhī Jahān	اخى جهان	37.789	45.944	2424	IR
+доњи милановац	Donji Milanovac	Доњи Милановац	44.466	22.152	2410	RS
+san miguel del progreso	San Miguel del Progreso		19.990	-97.667	2408	MX
+worth an der isar	Wörth an der Isar		48.623	12.339	2400	DE
+գետափ	Getap	Գետափ	39.764	45.308	2373	AM
+winfield	Winfield		38.533	-81.893	2354	US
+jurado	Juradó		7.104	-77.762	2351	CO
+тартики	Tartiki	Тартики	37.582	68.133	2342	TJ
+gheboaia	Gheboaia		44.802	25.749	2336	RO
+villa del conte	Villa del Conte		45.585	11.859	2320	IT
+cuetzala del progreso	Cuetzala del Progreso		18.134	-99.832	2319	MX
+hipasngo	Hipasngo		10.662	124.808	2314	PH
+kfar naoranim	Kfar NaOranim		31.920	35.037	2314	IL
+nurensdorf	Nürensdorf		47.448	8.649	2310	CH
+puente jula	Puente Jula		19.201	-96.349	2306	MX
+puente de camotlan	Puente de Camotlán		21.699	-104.080	2255	MX
+feapleu	Féapleu		7.136	-7.946	2250	CI
+manuel maria contreras	Manuel María Contreras		20.445	-97.484	2235	MX
+գետաշեն	Getashen	Գետաշեն	40.044	43.942	2233	AM
+contigliano	Contigliano		42.411	12.772	2230	IT
+intampilan	Intampilan		11.481	122.743	2226	PH
+sogod	Sogod		12.376	122.664	2221	PH
+general calixto contreras	General Calixto Contreras		24.430	-104.046	2213	MX
+progreso	Progreso		8.447	-82.839	2211	PA
+գետահովիտ	Getahovit	Գետահովիտ	40.895	45.136	2196	AM
+tz aquiviljok	Tz'Aquiviljok		16.855	-92.460	2176	MX
+motlamogatsane	Motlamogatsane		-24.638	31.022	2169	ZA
+spiro	Spiro		35.241	-94.620	2167	US
+μεθωνη	Methóni	Μεθώνη	36.820	21.705	2157	GR
+progreso	Progreso		22.228	-100.128	2144	MX
+las higuerillas	Las Higuerillas		25.262	-97.436	2139	MX
+bivio santa cecilia	Bivio Santa Cecilia		40.522	15.000	2138	IT
+بيت عمرة	Bayt ‘Amrah	بيت عمرة	31.450	35.050	2133	PS
+osieczna	Osieczna		51.904	16.679	2132	PL
+aquismon	Aquismón		21.622	-99.020	2127	MX
+boigny sur bionne	Boigny-sur-Bionne		47.933	2.017	2107	FR
+գետազատ	Getazat	Գետազատ	40.038	44.564	2103	AM
+saint contest	Saint-Contest		49.214	-0.402	2101	FR
+bom progresso	Bom Progresso		-27.544	-53.866	2096	BR
+nesbyen	Nesbyen		60.568	9.103	2086	NO
+spirit lake	Spirit Lake		47.966	-116.869	2086	US
+el contadero de matamoros	El Contadero de Matamoros		19.236	-99.810	2082	MX
+wortegem	Wortegem		50.854	3.510	2070	BE
+маиданецкое	Maydanetske	Майданецкое	48.817	30.703	2069	UA
+маиданецьке	Maydanetske	Майданецьке	48.817	30.703	2069	UA
+puente de genave	Puente de Génave		38.355	-2.803	2064	ES
+izdebnik	Izdebnik		49.872	19.768	2054	PL
+contrada	Contrada		40.868	14.777	2041	IT
+l isle en dodon	L'Isle-en-Dodon		43.382	0.835	2034	FR
+osiek	Osiek		50.520	21.442	2031	PL
+progreso de juarez	Progreso de Juárez		18.962	-97.756	2004	MX
+բուրաստան	Burastan	Բուրաստան	39.989	44.498	1996	AM
+ភម កណតលក	Kaoh Kaev	ភូមិ កណ្តាលកោះ	11.440	105.226	1995	KH
+prosecco contovello	Prosecco-Contovello		45.708	13.734	1994	IT
+el viso de san juan	El Viso de San Juan		40.142	-3.918	1992	ES
+dodokoi	Dodokoi		6.212	-4.008	1983	CI
+verkhnyaya inta	Verkhnyaya Inta		65.981	60.309	1975	RU
+serra de conti	Serra de' Conti		43.542	13.036	1973	IT
+zwolle	Zwolle		31.632	-93.644	1972	US
+œting	Œting		49.173	6.915	1941	FR
+כפר שמריהו	Kfar Shmaryahu	כפר שמריהו	32.185	34.821	1938	IL
+purisima del progreso	Purísima del Progreso		20.793	-101.330	1932	MX
+ketton	Ketton		52.628	-0.555	1926	GB
+mundaka	Mundaka		43.408	-2.699	1893	ES
+ولوجا	Valūjā	ولوجا	36.783	53.180	1882	IR
+al funaytis	Al Funayţīs		29.225	48.102	1878	KW
+contursi terme	Contursi Terme		40.650	15.242	1865	IT
+fraccionamiento universo	Fraccionamiento Universo		18.962	-99.186	1862	MX
+puentecillas	Puentecillas		20.023	-99.963	1851	MX
+avize	Avize		48.974	4.014	1848	FR
+skarbimierz osiedle	Skarbimierz Osiedle		50.846	17.419	1845	PL
+mundford	Mundford		52.509	0.650	1835	GB
+wortel	Wortel		51.398	4.795	1832	BE
+funama	Funama		43.290	140.601	1831	JP
+puente de domingo florez	Puente de Domingo Flórez		42.412	-6.821	1829	ES
+san jose del puente	San José del Puente		19.721	-99.197	1820	MX
+ryton on dunsmore	Ryton on Dunsmore		52.367	-1.433	1813	GB
+tatinghem	Tatinghem		50.743	2.207	1791	FR
+маидан	Maidan	Майдан	48.601	23.473	1789	UA
+ترسياب	Tarsīāb	ترسياب	36.594	52.281	1773	IR
+bivio di capanelle	Bivio di Capanelle		42.120	12.594	1767	IT
+kettenkamp	Kettenkamp		52.585	7.828	1760	DE
+contessa entellina	Contessa Entellina		37.730	13.184	1754	IT
+kettershausen	Kettershausen		48.183	10.267	1753	DE
+sekule	Sekule		48.601	17.004	1745	SK
+aquila	Aquila		18.599	-103.504	1740	MX
+imues	Imués		1.055	-77.497	1736	CO
+lashma	Lashma		54.932	41.144	1736	RU
+conty	Conty		49.741	2.151	1727	FR
+cuasso al piano	Cuasso al Piano		45.895	8.880	1727	IT
+tyolohokaha	Tyolohokaha		9.217	-5.500	1717	CI
+aquilonia	Aquilonia		40.987	15.475	1695	IT
+mussy la ville	Mussy-la-Ville		49.570	5.662	1694	BE
+vieira do minho	Vieira do Minho		41.633	-8.143	1687	PT
+vresina	Vřesina		49.946	18.190	1674	CZ
+mundys corner	Mundys Corner		40.445	-78.841	1651	US
+lashkivka	Lashkivka		48.417	25.783	1643	UA
+worthington	Worthington		38.316	-85.562	1643	US
+zwolfaxing	Zwölfaxing		48.110	16.463	1639	AT
+contamine sur arve	Contamine-sur-Arve		46.142	6.332	1634	FR
+contesti	Conțești		47.310	26.656	1622	RO
+azinhaga	Azinhaga		39.349	-8.530	1620	PT
+vrsi	Vrsi		44.265	15.232	1613	HR
+osgood	Osgood		39.129	-85.292	1610	US
+spiru haret	Spiru Haret		44.867	27.745	1606	RO
+villanova del ghebbo canton	Villanova del Ghebbo Canton		45.059	11.643	1604	IT
+contadero	Contadero		0.908	-77.548	1603	CO
+osieczany	Osieczany		49.843	19.982	1600	PL
+gheboieni	Gheboieni		44.987	25.307	1597	RO
+kettle falls	Kettle Falls		48.611	-118.056	1597	US
+saint medard de mussidan	Saint-Médard-de-Mussidan		45.044	0.346	1590	FR
+progresu	Progresu		44.359	26.461	1584	RO
+worthington	Worthington		38.548	-82.724	1577	US
+progetto case bazzano	Progetto Case Bazzano		42.336	13.444	1575	IT
+coscomate del progreso	Coscomate del Progreso		19.934	-99.519	1547	MX
+գետափնյա	Getapnya	Գետափնյա	40.138	44.428	1541	AM
+winfield	Winfield		40.643	-74.285	1514	US
+геранены	Hyeranyony	Геранены	54.116	25.577	1500	BY
+sherwood content	Sherwood Content		18.391	-77.628	1499	JM
+aquiles serdan	Aquiles Serdán		20.004	-102.216	1498	MX
+worthington hills	Worthington Hills		38.309	-85.527	1496	US
+elvins	Elvins		37.837	-90.533	1480	US
+biongouine	Biongouiné		7.162	-7.802	1479	CI
+el puente del arzobispo	El Puente del Arzobispo		39.802	-5.172	1478	ES
+aquiles serdan 1ra seccion	Aquiles Serdán 1ra. Sección		17.825	-92.740	1473	MX
+jurat ash sham ah	Jūrat ash Sham‘ah		31.651	35.170	1472	PS
+vaadhoo	Vaadhoo		0.227	73.273	1471	MV
+kolvereid	Kolvereid		64.865	11.605	1467	NO
+contesti	Conțești		44.985	25.010	1464	RO
+kfar haro e	Kfar HaRo’e		32.392	34.912	1460	IL
+ejido de coscomate del progreso	Ejido de Coscomate del Progreso		19.934	-99.547	1452	MX
+vista hermosa cuasinada	Vista Hermosa (Cuasinada)		20.369	-100.013	1448	MX
+san mango d aquino	San Mango d'Aquino		39.060	16.192	1447	IT
+contoocook	Contoocook		43.222	-71.714	1444	US
+wort	Wört		49.030	10.272	1444	DE
+aquiles serdan	Aquiles Serdán		21.871	-98.151	1442	MX
+kettleman city	Kettleman City		36.008	-119.962	1439	US
+funagatoge	Funagatōge		32.917	132.833	1437	JP
+winfield	Winfield		38.997	-90.738	1434	US
+августовка	Avhustivka	Августовка	46.640	30.649	1432	UA
+августівка	Avhustivka	Августівка	46.640	30.649	1432	UA
+progar	Progar		44.717	20.160	1428	RS
+worthington	Worthington		39.125	-86.979	1428	US
+ahetze	Ahetze		43.406	-1.571	1422	FR
+arcelia del progreso	Arcelia del Progreso		16.736	-98.645	1419	MX
+munderfing	Munderfing		48.070	13.182	1417	AT
+gizzeria	Gizzeria		38.980	16.207	1416	IT
+małdyty	Małdyty		53.920	19.744	1410	PL
+osiek	Osiek		50.244	19.600	1405	PL
+progresso	Progresso		18.231	-88.411	1403	BZ
+las higueras de los natoches	Las Higueras de los Natoches		25.956	-108.977	1402	MX
+el progreso	El Progreso		16.116	-91.860	1399	MX
+bione	Bione		45.673	10.339	1386	IT
+contesti	Conțești		44.685	25.639	1384	RO
+dodougnoa	Dodougnoa		6.019	-5.801	1350	CI
+mundubbera	Mundubbera		-25.593	151.302	1345	AU
+munday	Munday		33.449	-99.623	1339	US
+flaurling	Flaurling		47.291	11.123	1330	AT
+el puente	El Puente		13.283	-87.117	1325	HN
+гарненьке	Vozdvyzhivka	Гарненьке	47.752	36.080	1324	UA
+corral falso	Corral Falso		17.173	-100.460	1322	MX
+progreso	Progreso		19.488	-97.677	1313	MX
+mussy sur seine	Mussy-sur-Seine		47.978	4.497	1308	FR
+el progreso	El Progreso		20.019	-97.365	1305	MX
+progetto case coppito 3	Progetto Case Coppito 3		42.370	13.320	1294	IT
+ota	Ota		39.112	-8.991	1289	PT
+old river winfree	Old River-Winfree		29.868	-94.833	1288	US
+sogo	Sogo		9.653	-6.293	1285	CI
+patria nueva san jose el contento	Patria Nueva (San José el Contento)		16.928	-92.114	1282	MX
+las higueras	Las Higueras		20.037	-96.622	1280	MX
+brikcha	Brikcha		34.967	-5.573	1274	MA
+wenzendorf	Wenzendorf		53.349	9.772	1262	DE
+riviere bleue	Riviere-Bleue		47.434	-69.043	1261	CA
+colonia aquiles cordoba moran	Colonia Aquiles Córdoba Morán		19.707	-100.535	1255	MX
+las huertas tercera seccion	Las Huertas Tercera Sección		20.653	-101.393	1251	MX
+loma de sogotegoyo	Loma de Sogotegoyo		18.219	-94.974	1245	MX
+elon	Elon		33.063	35.220	1242	IL
+cunnamulla	Cunnamulla		-28.068	145.684	1235	AU
+rio seco puente de doria	Río Seco Puente de Doria		20.211	-98.501	1215	MX
+puente de piedra	Puente de Piedra		20.607	-97.197	1207	MX
+jadow	Jadów		52.478	21.632	1200	PL
+el vicario	El Vicario		20.582	-100.671	1189	MX
+טל אל	Tal El	טַל-אֵל	32.928	35.181	1186	IL
+agrate conturbia	Agrate Conturbia		45.675	8.560	1184	IT
+fond bassin bleu	Fond Bassin Bleu		19.794	-72.799	1184	HT
+bivio san polo	Bivio San Polo		41.974	12.830	1183	IT
+progetto case sassa nsi	Progetto Case Sassa Nsi		42.366	13.315	1180	IT
+progreso campo 47	Progreso (Campo 47)		27.340	-110.094	1170	MX
+winford	Winford		51.383	-2.661	1165	GB
+spirit river	Spirit River		55.783	-118.836	1157	CA
+pojatno	Pojatno		45.905	15.801	1154	HR
+fraccionamiento colinas universidad	Fraccionamiento Colinas Universidad		20.018	-102.737	1152	MX
+mussig	Mussig		48.230	7.520	1150	FR
+mad	Mād		25.343	73.973	1149	IN
+ornaisons	Ornaisons		43.181	2.837	1146	FR
+winfield	Winfield		41.123	-91.441	1142	US
+el progreso	El Progreso		25.432	-108.592	1137	MX
+aquiles serdan	Aquiles Serdán		14.940	-92.514	1135	MX
+les contamines montjoie	Les Contamines-Montjoie		45.822	6.729	1127	FR
+progreso	Progreso		18.037	-98.311	1121	MX
+continental	Continental		41.100	-84.266	1119	US
+university heights	University Heights		41.655	-91.557	1119	US
+osiek	Osiek		51.367	16.234	1117	PL
+fontaine la guyon	Fontaine-la-Guyon		48.473	1.314	1100	FR
+łyszkowice	Łyszkowice		51.986	19.907	1100	PL
+el progreso	El Progreso		20.114	-97.014	1094	MX
+brikama nding	Brikama Nding		13.533	-14.933	1092	GM
+haro	Haro		18.444	-90.791	1092	MX
+scandolara ravara	Scandolara Ravara		45.053	10.302	1088	IT
+colonia fraccionamiento el puente	Colonia Fraccionamiento el Puente		20.524	-100.897	1087	MX
+contern	Contern		49.582	6.227	1083	LU
+ornas	Ornäs		60.509	15.541	1083	SE
+san bartolo del progreso	San Bartolo del Progreso		19.107	-99.409	1076	MX
+აძიუბჟა	Adzyubzha	აძიუბჟა	42.841	41.179	1072	GE
+noertzange	Noertzange		49.509	6.056	1072	LU
+progreso	Progreso		17.045	-97.570	1070	MX
+newtown cunningham	Newtown Cunningham		54.996	-7.519	1067	IE
+osiek	Osiek		52.926	18.808	1064	PL
+controguerra	Controguerra		42.854	13.818	1063	IT
+oxbow	Oxbow		49.233	-102.168	1058	CA
+el progreso	El Progreso		18.560	-97.858	1053	MX
+aquiles serdan	Aquiles Serdán		18.413	-93.013	1046	MX
+miðvagur	Miðvágur		62.051	-7.194	1040	FO
+san jose del progreso	San José del Progreso		18.934	-99.791	1039	MX
+гарнастаипіль	Hornostaypil	Гарнастайпіль	51.069	30.251	1033	UA
+جهان اباد	Jahānābād	جهان آباد	35.774	50.124	1032	IR
+puentecillas tercera manzana de zirahuato	Puentecillas (Tercera Manzana de Zirahuato)		19.505	-100.405	1032	MX
+lydiard millicent	Lydiard Millicent		51.571	-1.863	1029	GB
+wortham	Wortham		31.788	-96.462	1028	US
+barrio de puentecillas	Barrio de Puentecillas		19.536	-99.985	1027	MX
+abgharkhuki	Abgharkhuki		43.116	40.705	1024	GE
+aquiles serdan	Aquiles Serdán		21.382	-104.889	1024	MX
+tating	Tating		54.326	8.708	1022	DE
+августиновка	Avhustynivka	Августиновка	48.037	35.032	1017	UA
+августинівка	Avhustynivka	Августинівка	48.037	35.032	1017	UA
+san antonio del puente	San Antonio del Puente		19.418	-99.618	1017	MX
+matlahuacales aquiles serdan	Matlahuacales Aquiles Serdán		19.762	-98.054	1016	MX
+motley	Motley		37.070	-79.341	1015	US
+san pietro mussolino	San Pietro Mussolino		45.584	11.259	1014	IT
+osiek	Osiek		53.722	18.491	1012	PL
+el progreso hidalgo	El Progreso Hidalgo		18.846	-99.614	1010	MX
+musso	Musso		46.113	9.274	1009	IT
+el progreso	El Progreso		16.303	-91.927	1007	MX
+ewyas harold	Ewyas Harold		51.954	-2.893	1007	GB
+jadowniki mokre	Jadowniki Mokre		50.165	20.728	1004	PL
+osieck	Osieck		51.967	21.419	954	PL
+elvington	Elvington		53.921	-0.935	933	GB
+aquixtla	Aquixtla		19.796	-97.936	901	MX
+villabuena del puente	Villabuena del Puente		41.381	-5.408	874	ES
+obsza	Obsza		50.315	22.957	861	PL
+casas de haro	Casas de Haro		39.334	-2.273	837	ES
+aquia	Aquia		-10.075	-77.145	809	PE
+progreso	Progreso		27.428	-100.989	796	MX
+motta de conti	Motta Dè Conti		45.194	8.521	774	IT
+aquila	Aquila		18.796	-97.308	754	MX
+umamarca	Umamarca		-14.053	-73.566	730	PE
+roperuelos del paramo	Roperuelos del Páramo		42.238	-5.782	725	ES
+progreso	Progreso		-14.072	-72.477	708	PE
+osiek jasielski	Osiek Jasielski		49.638	21.488	680	PL
+controne	Controne		40.510	15.204	666	IT
+tolga	Tolga		62.409	10.999	646	NO
+osiek mały	Osiek Mały		52.276	18.602	630	PL
+worton	Worton		51.316	-2.041	624	GB
+santibanez de bejar	Santibáñez de Béjar		40.488	-5.611	606	ES
+bivio mortola	Bivio Mortola		41.396	13.897	567	IT
+fuentes de ropel	Fuentes de Ropel		42.004	-5.545	563	ES
+worterberg	Wörterberg		47.217	16.100	532	AT
+cuasso al monte	Cuasso al Monte		45.915	8.879	524	IT
+las huacas del quije	Las Huacas del Quije		8.467	-80.751	451	PA
+castejon del puente	Castejón del Puente		41.962	0.159	447	ES
+puerto de bejar	Puerto de Béjar		40.351	-5.838	424	ES
+ravascletto	Ravascletto		46.525	12.921	361	IT
+worth an der lafnitz	Wörth an der Lafnitz		47.214	16.081	361	AT
+nureci	Nureci		39.823	8.975	318	IT
+fuentelespino de haro	Fuentelespino de Haro		39.689	-2.669	312	ES
+fuentes de bejar	Fuentes de Béjar		40.508	-5.693	289	ES
+bulkington	Bulkington		51.324	-2.084	285	GB
+puente del congosto	Puente del Congosto		40.490	-5.526	270	ES
+bulkowo	Bulkowo		52.541	20.119	266	PL
+puente la reina de jaca	Puente la Reina de Jaca		42.559	-0.788	263	ES
+contadora	Contadora		8.625	-79.037	253	PA
+collado de contreras	Collado de Contreras		40.887	-4.931	249	ES
+quintana del puente	Quintana del Puente		42.085	-4.206	243	ES
+hyannis	Hyannis		42.001	-101.762	192	US
+las huacas	Las Huacas		7.903	-81.140	180	PA
+selva di progno	Selva di Progno		45.611	11.138	179	IT
+san francisco de ravacayco	San Francisco de Ravacayco		-14.997	-73.351	174	PE
+laguna de contreras	Laguna de Contreras		41.495	-4.029	154	ES
+seppiana	Seppiana		46.058	8.217	145	IT
+carrascosa de haro	Carrascosa de Haro		39.598	-2.542	141	ES
+maria worth	Maria Wörth		46.616	14.163	131	AT
+zael	Zael		42.106	-3.826	126	ES
+aquila di arroscia	Aquila di Arroscia		44.086	8.005	118	IT
+puentedura	Puentedura		42.041	-3.582	116	ES
+nava de bejar	Nava de Béjar		40.475	-5.679	111	ES
+contreras	Contreras		42.020	-3.411	98	ES
+rada de haro	Rada de Haro		39.570	-2.621	65	ES
+navalmoral de bejar	Navalmoral de Béjar		40.423	-5.783	63	ES
+san bartolome de bejar	San Bartolomé de Béjar		40.408	-5.663	52	ES
+contamina	Contamina		41.305	-1.917	47	ES
+bionaz	Bionaz		45.874	7.423	27	IT
+الخانق	Al Khāniq	الخانق	15.503	44.182	2	YE

@@ -1,0 +1,613 @@
+ATWN-SMALL	1	164
+lukolela	Lukolela		-1.060	17.182	15000	CD
+guiljungan	Guiljungan		9.980	122.674	14876	PH
+severinia	Severínia		-20.809	-48.803	14576	BR
+dandu	Dandu		29.837	107.146	14497	CN
+llantwit major	Llantwit Major		51.411	-3.486	14384	GB
+hunters creek	Hunters Creek		28.361	-81.422	14321	US
+bhanumukkala	Bhānumukkala		15.312	78.228	14307	IN
+madayikonam	Madayikonam		10.372	76.225	14155	IN
+weehawken	Weehawken		40.770	-74.020	14104	US
+kuragino	Kuragino		53.888	92.682	14076	RU
+wezep	Wezep		52.462	5.999	13885	NL
+emanzimtoti	eManzimtoti		-30.052	30.885	13813	ZA
+bois guillaume	Bois-Guillaume		49.460	1.122	13711	FR
+ชยวาร	Chai Wari	ชัยวารี	16.328	103.770	13671	TH
+စဘတင	Sar Bu Taung	စာဘူးတောင်း	17.213	96.230	13649	MM
+田代	Tashiro	田代	40.390	141.536	13496	JP
+gines	Gines		37.386	-6.077	13471	ES
+ospitaletto	Ospitaletto		45.552	10.076	13450	IT
+wah kwai	Wah Kwai		22.251	114.140	13309	HK
+wezembeek oppem	Wezembeek-Oppem		50.840	4.494	13245	BE
+chak one hundred thirty eight nine left	Chak One Hundred Thirty-eight Nine Left		30.560	72.967	13089	PK
+madanpur	Madanpur		23.006	88.492	12959	IN
+fulton	Fulton		38.847	-91.948	12939	US
+madagali	Madagali		10.889	13.628	12919	NG
+lukoyanov	Lukoyanov		55.031	44.482	12913	RU
+kurara	Kurāra		25.980	79.990	12730	IN
+ou ruessei	Ou Ruessei		12.498	106.038	12709	KH
+amboise	Amboise		47.412	0.983	12685	FR
+half moon bay	Half Moon Bay		37.464	-122.429	12657	US
+signa	Signa		43.794	11.104	12602	IT
+madanayakahalli	Madanayakahalli		13.059	77.462	12563	IN
+piquete	Piquete		-22.614	-45.176	12490	BR
+konosha	Konosha		60.973	40.263	12383	RU
+centro do guilherme	Centro do Guilherme		-2.451	-46.039	12342	BR
+ambohimahasoa	Ambohimahasoa		-21.117	47.217	12291	MG
+โพธทอง	Pho Thong	โพธิ์ทอง	14.666	100.409	12200	TH
+kuhsan	Kuhsān		34.654	61.198	12087	AF
+yeroham	Yeroẖam		30.988	34.932	11989	IL
+kurattissery	Kurattissery		9.319	76.528	11849	IN
+madala	Madala		9.104	7.213	11771	NG
+cavan	Cavan		53.991	-7.361	11741	IE
+seven hills	Seven Hills		41.395	-81.676	11690	US
+pieve emanuele	Pieve Emanuele		45.351	9.203	11680	IT
+titron	Titron		29.668	77.324	11569	IN
+signal hill	Signal Hill		33.804	-118.168	11565	US
+fulton	Fulton		43.323	-76.417	11552	US
+lastra a signa	Lastra a Signa		43.770	11.113	11504	IT
+mercato san severino	Mercato San Severino		40.785	14.754	11473	IT
+国梁镇	Guoliang	国梁镇	29.766	105.922	11392	CN
+guilherand granges	Guilherand-Granges		44.933	4.874	11365	FR
+dassel	Dassel		51.802	9.689	11287	DE
+qiryat eqron	Qiryat ‘Eqron		31.861	34.823	11283	IL
+huntington	Huntington		38.792	-77.071	11267	US
+guillena	Guillena		37.543	-6.056	11109	ES
+kezilexilike	Kezilexilike		46.178	89.927	11077	CN
+横山	Hengshan	横山	29.113	106.672	11063	CN
+lentate sul seveso	Lentate sul Seveso		45.676	9.118	10981	IT
+kuhsar	Kuhsar		35.965	50.791	10940	IR
+wietmarschen	Wietmarschen		52.518	7.134	10903	DE
+bhankarpur	Bhankarpur		30.606	76.836	10768	IN
+kınık	Kınık		39.087	27.383	10753	TR
+sirugamani	Sirugamani		10.895	78.530	10743	IN
+halfway	Halfway		39.621	-77.759	10701	US
+al ubaydiyah	Al ‘Ubaydīyah		31.717	35.290	10618	PS
+обухово	Obukhovo	Обухово	55.833	38.273	10616	RU
+bayt fajjar	Bayt Fajjār		31.624	35.155	10579	PS
+santa maria madalena	Santa Maria Madalena		-21.955	-42.008	10579	BR
+madalena	Madalena		41.102	-8.648	10551	PT
+yagtyyol	Ýagtyýol		37.803	62.023	10488	TM
+safapur	Safāpūr		34.261	74.664	10471	IN
+konobeyevo	Konobeyevo		55.408	38.663	10434	RU
+brobo	Brobo		7.640	-4.825	10382	CI
+ingeniero guillermo n juarez	Ingeniero Guillermo N. Juárez		-23.899	-61.855	10357	AR
+шахь гириин эвла	Staryye Atagi	Шахь-Гирийн-Эвла	43.120	45.741	10183	RU
+шахьгири эвл	Staryye Atagi	Шахьгири-Эвл	43.120	45.741	10183	RU
+denham springs	Denham Springs		30.487	-90.958	10125	US
+nguyen du	Nguyễn Du		21.017	105.850	10078	VN
+madara	Madara		11.780	10.448	10015	NG
+ambodivoara	Ambodivoara		-14.333	49.983	10000	MG
+amlame	Amlamé		7.467	0.900	9870	TG
+lukovit	Lukovit		43.200	24.167	9792	BG
+isri	Isri		23.987	86.029	9749	IN
+alto piquiri	Alto Piquiri		-24.028	-53.441	9727	BR
+eight mile rock	Eight Mile Rock		26.517	-78.783	9640	BS
+madalena	Madalena		41.216	-8.335	9618	PT
+velyka dymerka	Velyka Dymerka		50.591	30.901	9606	UA
+пластуновская	Plastunovskaya	Пластуновская	45.294	39.265	9604	RU
+cavalcante	Cavalcante		-13.797	-47.458	9583	BR
+kura	Kura		11.772	8.426	9537	NG
+chak ninety eight nine left	Chak Ninety-eight -Nine Left		30.595	73.113	9500	PK
+sopiste	Sopište		41.956	21.429	9460	MK
+south huntington	South Huntington		40.824	-73.399	9422	US
+wah kwai estate	Wah Kwai Estate		22.250	114.140	9321	HK
+seven corners	Seven Corners		38.872	-77.155	9255	US
+bhanur	Bhānūr		17.490	78.177	9203	IN
+обуховка	Obukhivka	Обуховка	48.549	34.854	9178	UA
+обухівка	Obukhivka	Обухівка	48.549	34.854	9178	UA
+fultondale	Fultondale		33.605	-86.794	9048	US
+toppenish	Toppenish		46.377	-120.309	8995	US
+vicuna mackenna	Vicuña Mackenna		-33.918	-64.391	8994	AR
+cavarzere	Cavarzere		45.135	12.085	8992	IT
+dandi	Dandi		19.798	72.765	8942	IN
+qarchi gak	Qarchī Gak		37.040	66.789	8942	AF
+blairgowrie and rattray	Blairgowrie and Rattray		56.592	-3.340	8890	GB
+huntly	Huntly		-37.558	175.160	8850	NZ
+south amboy	South Amboy		40.478	-74.291	8846	US
+san guillermo	San Guillermo		-30.359	-61.917	8691	AR
+san severino marche	San Severino Marche		43.230	13.180	8655	IT
+al madam	Al Madam		24.974	55.778	8652	AE
+moape	Moapé		6.189	-3.804	8580	CI
+signal mountain	Signal Mountain		35.123	-85.344	8528	US
+riacho dos cavalos	Riacho dos Cavalos		-6.438	-37.651	8493	BR
+cogliate	Cogliate		45.646	9.079	8450	IT
+арлоу	Orlov	Арлоў	58.539	48.892	8400	RU
+halfeli	Halfeli		39.888	43.989	8365	TR
+half moon	Half Moon		34.826	-77.459	8352	US
+emanzana	eManzana		-25.954	30.563	8293	ZA
+wietze	Wietze		52.651	9.845	8216	DE
+bhanupratappur	Bhānupratāppur		20.310	81.073	8125	IN
+sirukkaveripakkam	Sirukkāveripākkam		12.853	79.677	8032	IN
+ambohitrandriamanitra	Ambohitrandriamanitra		-19.083	47.783	8000	MG
+cavallino	Cavallino		40.310	18.202	7959	IT
+chak one hundred eighty six nine left	Chak One Hundred Eighty-six Nine Left		30.587	72.953	7942	PK
+ده كهنه	Shabānkāreh	ده كهنه	29.472	50.995	7900	IR
+بيت لقيا	Bayt Liqyā	بيت لقيا	31.870	35.065	7795	PS
+sha ab	Sha‘ab		32.890	35.239	7789	IL
+dandedih	Dāndedih		24.163	86.327	7769	IN
+severnyy	Severnyy		50.675	36.559	7752	RU
+chak one hundred eighty five a nine left	Chak One Hundred Eighty-five A Nine Left		30.564	72.929	7743	PK
+irymple	Irymple		-34.235	142.171	7700	AU
+җebek җoly	Zhibek Zholy	Җebek Җoly	41.476	69.365	7537	KZ
+konokovo	Konokovo		44.862	41.327	7507	RU
+dagotiere	Dagotière		-20.245	57.562	7468	MU
+major vieira	Major Vieira		-26.368	-50.328	7425	BR
+gotamara	Gotamara		20.858	85.203	7420	IN
+dass	Dass		10.001	9.516	7417	NG
+guilers	Guilers		48.427	-4.560	7328	FR
+chak one hundred eighty seven nine left	Chak One Hundred Eighty-seven Nine Left		30.606	72.957	7224	PK
+joia	Jóia		-28.647	-54.122	7184	BR
+united townships of dysart dudley harcourt guilford harburn bruton havelock eyre and clyde	United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde		45.200	-78.417	7182	CA
+gwio kura	Gwio Kura		12.675	11.067	7091	NG
+severo vostotchnyi bank	Severo-Vostotchnyi Bank		39.411	49.248	7075	AZ
+reusel	Reusel		51.362	5.165	7055	NL
+doutor severiano	Doutor Severiano		-6.094	-38.375	7044	BR
+huntingdon	Huntingdon		40.485	-78.010	7029	US
+guillermo zuniga	Guillermo Zúñiga		24.020	-99.193	6961	MX
+гаврилов посад	Gavrilov Posad	Гаврилов Посад	56.559	40.120	6948	RU
+moapa valley	Moapa Valley		36.581	-114.470	6924	US
+ambo	Ambo		-10.131	-76.205	6865	PE
+nizhniy kuranakh	Nizhniy Kuranakh		58.824	125.523	6798	RU
+chak one hundred eight nine left	Chak One Hundred Eight -Nine Left		30.560	73.093	6690	PK
+thi tran nguyen binh	Thị Trấn Nguyên Bình		22.650	105.960	6586	VN
+macedo de cavaleiros	Macedo de Cavaleiros		41.538	-6.961	6566	PT
+severo yeniseyskiy	Severo-Yeniseyskiy		60.376	93.030	6564	RU
+chak one hundred three seven right	Chak One Hundred Three Seven Right		30.617	72.845	6540	PK
+guilmaro	Guilmaro		10.566	1.724	6516	BJ
+metelen	Metelen		52.144	7.213	6490	DE
+half moon bay	Half Moon Bay		19.297	-81.151	6408	KY
+huntington woods	Huntington Woods		42.481	-83.167	6340	US
+foz do sousa	Foz do Sousa		41.097	-8.502	6315	PT
+chak one hundred eighteen nine left	Chak One Hundred Eighteen Nine Left		30.478	73.056	6314	PK
+thanh nguyen	Thanh Nguyên		20.415	105.926	6300	VN
+elm grove	Elm Grove		43.043	-88.079	6172	US
+amboli	Amboli		21.289	72.951	6137	IN
+madalena	Madalena		38.536	-28.527	6136	PT
+dotlingen	Dötlingen		52.936	8.382	6122	DE
+sirukalathur	Sirukalathur		12.982	80.055	6117	IN
+shahrak e madani	Shahrak-e Madanī		30.547	49.259	6089	IR
+ginebra	Ginebra		3.725	-76.267	6088	CO
+пластун	Plastun	Пластун	44.760	136.284	6082	RU
+castel madama	Castel Madama		41.974	12.868	6037	IT
+huntingburg	Huntingburg		38.299	-86.955	6035	US
+dassun	Dassun		17.745	121.711	6030	PH
+ambohitseheno	Ambohitseheno		-18.783	47.800	6000	MG
+corcova	Corcova		44.700	23.050	5946	RO
+hablah	Ḩablah		32.165	34.977	5945	PS
+half way pond	Half Way Pond		19.287	-81.372	5927	KY
+corcolle	Corcolle		41.904	12.737	5788	IT
+cavalaire sur mer	Cavalaire-sur-Mer		43.173	6.530	5670	FR
+madang	Madang		35.324	102.785	5662	CN
+madan	Madan		41.499	24.940	5661	BG
+cavaria con premezzo	Cavaria Con Premezzo		45.692	8.803	5639	IT
+dymer	Dymer		50.786	30.304	5624	UA
+chak sixty eight four right	Chak Sixty-eight-Four Right		30.752	73.203	5589	PK
+corcoran	Corcoran		45.095	-93.547	5552	US
+bhattarai danda	Bhattarai Danda		27.883	83.933	5510	NP
+canal fulton	Canal Fulton		40.890	-81.598	5487	US
+severiano melo	Severiano Melo		-5.777	-37.958	5487	BR
+善感	Shangan	善感	29.083	108.355	5410	CN
+yerofey pavlovich	Yerofey Pavlovich		53.961	121.958	5409	RU
+huntertown	Huntertown		41.228	-85.172	5387	US
+severnoye	Severnoye		56.350	78.365	5373	RU
+kryoneri	Kryonéri		38.137	23.831	5318	GR
+chak eighty eight six right	Chak Eighty-eight -Six Right		30.717	73.082	5288	PK
+опішня	Opishnya	Опішня	49.959	34.606	5278	UA
+hirtshals	Hirtshals		57.588	9.959	5265	DK
+csenger	Csenger		47.836	22.681	5225	HU
+chak one hundred seventeen nine left	Chak One Hundred Seventeen Nine Left		30.498	73.080	5198	PK
+chak one hundred eighty eight nine a left	Chak One Hundred Eighty-eight Nine A Left		30.622	72.960	5163	PK
+rattvik	Rättvik		60.886	15.118	5160	SE
+bucecea	Bucecea		47.767	26.433	5143	RO
+montorio al vomano	Montorio al Vomano		42.581	13.637	5107	IT
+舟形	Funagata	舟形	38.689	140.319	5101	JP
+san gines de la jara	San Ginés de la Jara		37.641	-0.823	5081	ES
+bhandardaha	Bhandārdaha		22.615	88.192	5079	IN
+今金	Imagane	今金	42.423	140.009	5072	JP
+konoha	Konoha		32.919	130.627	5045	JP
+sevenum	Sevenum		51.413	6.037	5035	NL
+al madakisha	Al Madakisha		13.237	44.406	5000	YE
+tickhill	Tickhill		53.432	-1.109	4992	GB
+foz do jordao	Foz do Jordão		-25.737	-52.118	4926	BR
+fegersheim	Fegersheim		48.490	7.681	4919	FR
+saint sever	Saint-Sever		43.757	-0.572	4913	FR
+dom cavati	Dom Cavati		-19.374	-42.106	4904	BR
+seven lakes	Seven Lakes		35.278	-79.564	4888	US
+toppushi	Toppushi		44.089	143.807	4875	JP
+jasienica	Jasienica		49.813	18.922	4872	PL
+bor	Bor		49.712	12.775	4824	CZ
+chak one hundred four seven right	Chak One Hundred Four Seven Right		30.619	72.824	4765	PK
+helbra	Helbra		51.550	11.500	4723	DE
+bucesti	Bucești		45.653	27.530	4715	RO
+severnoye	Severnoye		54.093	52.542	4695	RU
+عمیره	Jangīyeh	عمیره	31.240	48.623	4644	IR
+amlabad	Amlabad		23.687	86.377	4636	IN
+bucelas	Bucelas		38.902	-9.119	4614	PT
+bhandra	Bhandra		23.879	86.104	4606	IN
+gozon	Gozon		6.893	-7.469	4603	CI
+铁买克乡	Temeke	铁买克乡	47.222	89.743	4600	CN
+пласница	Plasnica	Пласница	41.468	21.123	4574	MK
+konolfingen	Konolfingen		46.879	7.620	4562	CH
+huntly	Huntly		57.447	-2.786	4550	GB
+rattelsdorf	Rattelsdorf		50.015	10.889	4550	DE
+clamecy	Clamecy		47.460	3.519	4531	FR
+شورین	Shūrīn	شورین	34.807	48.570	4473	IR
+لالا ٹاکیرکوسٹ	Lake Lalla Takerkoust	لالا ٹاکیرکوسٹ	31.362	-8.134	4455	MA
+wezemaal	Wezemaal		50.948	4.755	4436	BE
+jasien	Jasień		51.751	15.014	4398	PL
+sevelen	Sevelen		47.122	9.486	4392	CH
+san pablo guila	San Pablo Guilá		16.803	-96.440	4303	MX
+madattumpadi	Madattumpadi		10.199	76.270	4294	IN
+madarpakkam	Mādarpākkam		13.447	80.005	4250	IN
+safakulevo	Safakulevo		54.989	62.540	4189	RU
+новыи уоян	Novyy Uoyan	Новый Уоян	56.157	111.706	4184	RU
+тарбагатаи	Tarbagatay	Тарбагатай	51.481	107.364	4175	RU
+lorvao	Lorvão		40.259	-8.317	4158	PT
+cavallermaggiore	Cavallermaggiore		44.706	7.687	4121	IT
+kampung sirusa	Kampung Sirusa		2.496	101.841	4112	MY
+wietzendorf	Wietzendorf		52.921	9.977	4105	DE
+fulton	Fulton		34.274	-88.409	4077	US
+macduff	Macduff		57.670	-2.497	4030	GB
+dandougou	Dandougou		8.384	-5.901	4001	CI
+severomuysk	Severomuysk		56.177	113.570	3962	RU
+axente sever	Axente Sever		46.100	24.217	3960	RO
+huntingdon	Huntingdon		36.001	-88.428	3926	US
+имени цюрупы	Imeni Tsyurupy	Имени Цюрупы	55.496	38.651	3926	RU
+san guillermo	San Guillermo		16.725	121.810	3926	PH
+major sales	Major Sales		-6.406	-38.324	3924	BR
+meteren	Meteren		51.865	5.283	3855	NL
+castelnuovo vomano	Castelnuovo Vomano		42.629	13.850	3833	IT
+ubay	Ubay		10.056	124.473	3799	PH
+severnyy	Severnyy		56.733	37.650	3796	RU
+haut madawaska	Haut-Madawaska		47.261	-68.637	3720	CA
+khlong khuean	Khlong Khuean		13.790	101.164	3703	TH
+severance	Severance		40.524	-104.851	3697	US
+saint columb major	Saint Columb Major		50.432	-4.943	3679	GB
+severnoye	Severnoye		44.832	42.858	3607	RU
+cavadinesti	Cavadineşti		46.067	28.017	3547	RO
+cava manara	Cava Manara		45.140	9.108	3526	IT
+cavajon veronese	Cavajon Veronese		45.540	10.770	3502	IT
+madalena	Madalena		39.571	-8.446	3466	PT
+falze signoressa	Falzè-Signoressa		45.750	12.107	3417	IT
+severiano de almeida	Severiano de Almeida		-27.433	-52.116	3406	BR
+saint andre de corcy	Saint-André-de-Corcy		45.926	4.952	3373	FR
+fulton	Fulton		41.867	-90.160	3369	US
+kurakh	Kurakh		41.585	47.782	3364	RU
+saint cast le guildo	Saint-Cast-le-Guildo		48.630	-2.259	3363	FR
+severka	Severka		56.869	60.301	3325	RU
+huntingtown town center	Huntingtown Town Center		38.621	-76.616	3311	US
+piquerobi	Piquerobi		-21.889	-51.731	3264	BR
+halfeti	Halfeti		37.245	37.869	3261	TR
+madaras	Madaras		46.059	19.261	3246	HU
+dassow	Dassow		53.911	10.976	3242	DE
+cava cuculera nobile	Cava-Cuculera Nobile		38.894	16.622	3226	IT
+major gercino	Major Gercino		-27.417	-48.952	3214	BR
+shaami yurt	Shaami-Yurt		43.226	45.388	3209	RU
+zapponeta	Zapponeta		41.457	15.956	3206	IT
+guilvinec	Guilvinec		47.797	-4.285	3201	FR
+прикубанскии	Prikubanskiy	Прикубанский	45.002	41.179	3168	RU
+dassendorf	Dassendorf		53.495	10.360	3148	DE
+severomorsk 3	Severomorsk-3		68.879	33.726	3125	RU
+corcagnano	Corcagnano		44.721	10.303	3115	IT
+metes	Meteş		46.100	23.417	3114	RO
+cavalese	Cavalese		46.290	11.459	3107	IT
+broby	Broby		56.255	14.078	3104	SE
+daia	Daia		44.000	25.983	3090	RO
+fexhe le haut clocher	Fexhe-le-Haut-Clocher		50.665	5.400	3082	BE
+daia romana	Daia Română		46.017	23.667	3057	RO
+kaczyce	Kaczyce		49.828	18.592	3056	PL
+kuranda	Kuranda		-16.820	145.638	3010	AU
+madawaska	Madawaska		47.355	-68.322	2967	US
+madawaska	Madawaska		46.884	-67.947	2967	US
+madaras	Mădăraş		46.833	21.683	2964	RO
+رابا	Rābā	رابا	32.387	35.383	2951	PS
+jasien	Jasień		49.970	20.572	2934	PL
+dandridge	Dandridge		36.015	-83.415	2924	US
+vnorovy	Vnorovy		48.931	17.351	2914	CZ
+kaczory	Kaczory		53.103	16.882	2911	PL
+konopiska	Konopiska		50.727	19.008	2901	PL
+yatma	Yatmā		32.109	35.269	2897	PS
+cavallasca	Cavallasca		45.810	9.033	2883	IT
+cavallino	Cavallino		45.475	12.549	2881	IT
+halfway house	Halfway House		40.282	-75.643	2881	US
+guiling	Guiling		15.843	120.615	2873	PH
+拉仁关	Larenguan	拉仁关	34.531	102.636	2870	CN
+huntingdon	Huntingdon		45.083	-74.166	2865	CA
+corchiano	Corchiano		42.345	12.357	2861	IT
+edinburgh of the seven seas	Edinburgh of the Seven Seas		-37.068	-12.312	2860	SH
+kuh sefid	Kūh Sefīd		29.276	56.801	2850	IR
+seven fields	Seven Fields		40.692	-80.063	2846	US
+گری دوجی	Gerī Dowjī	گری دوجی	37.080	54.726	2826	IR
+signau	Signau		46.919	7.724	2821	CH
+мар янаука	Maryanivka	Мар'янаўка	50.453	24.801	2807	UA
+маряновка	Maryanivka	Маряновка	50.453	24.801	2807	UA
+мар янівка	Maryanivka	Мар’янівка	50.453	24.801	2807	UA
+halfmoon bay	Halfmoon Bay		49.513	-123.909	2800	CA
+danderhall	Danderhall		55.914	-3.111	2770	GB
+josselin	Josselin		47.956	-2.548	2756	FR
+halfing	Halfing		47.952	12.275	2754	DE
+puy guillaume	Puy-Guillaume		45.960	3.474	2754	FR
+ospina	Ospina		1.060	-77.566	2747	CO
+sille le guillaume	Sillé-le-Guillaume		48.183	-0.129	2747	FR
+cavaglia	Cavaglià		45.406	8.092	2741	IT
+dagohoy	Dagohoy		9.900	124.283	2741	PH
+denholme	Denholme		53.802	-1.895	2715	GB
+lukovetskiy	Lukovetskiy		64.296	41.921	2701	RU
+гавриловка вторая	Gavrilovka Vtoraya	Гавриловка Вторая	52.877	42.771	2699	RU
+seven miles	Seven Miles		19.334	-81.381	2691	KY
+madagh	Madagh		35.010	-2.337	2677	MA
+cavaso del tomba	Cavaso del Tomba		45.861	11.898	2675	IT
+persico dosimo	Persico Dosimo		45.186	10.105	2657	IT
+silk grass	Silk Grass		16.883	-88.333	2627	BZ
+saint brice en cogles	Saint-Brice-en-Coglès		48.411	-1.367	2617	FR
+halfweg	Halfweg		52.383	4.754	2610	NL
+kurakhivka	Kurakhivka		48.031	37.372	2600	UA
+guilford center	Guilford Center		41.282	-72.676	2597	US
+жальбівка	Orilske	Жальбівка	48.586	34.814	2591	UA
+huntingtown	Huntingtown		38.616	-76.613	2587	US
+nullagine	Nullagine		-21.890	120.111	2587	AU
+metepec	Metepec		18.879	-98.747	2581	MX
+gunib	Gunib		42.387	46.961	2576	RU
+hirtenberg	Hirtenberg		47.931	16.179	2571	AT
+severac le chateau	Sévérac-le-Château		44.322	3.071	2565	FR
+cavalcaselle	Cavalcaselle		45.437	10.727	2557	IT
+klokot	Klokot		42.371	21.374	2551	XK
+приколотне	Prykolotne	Приколотне	50.163	37.345	2499	UA
+приколотное	Prykolotne	Приколотное	50.163	37.345	2499	UA
+bor	Bor		56.053	90.326	2496	RU
+мар янівка	Mar’yanovka	Мар’янівка	45.446	34.295	2494	UA
+corcoue sur logne	Corcoué-sur-Logne		46.967	-1.583	2480	FR
+gines patay	Gines-Patay		10.936	122.493	2476	PH
+тарбагатаи	Tarbagatay	Тарбагатай	51.176	109.097	2412	RU
+guillestre	Guillestre		44.660	6.649	2409	FR
+huntsville	Huntsville		36.086	-93.741	2378	US
+βωλακας	Vólakas	Βώλακας	41.317	24.002	2378	GR
+βωλαξ	Vólakas	Βώλαξ	41.317	24.002	2378	GR
+per	Pér		47.612	17.806	2372	HU
+amboy	Amboy		41.714	-89.329	2356	US
+buces	Buceş		46.183	22.933	2355	RO
+fexhe slins	Fexhe-Slins		50.720	5.570	2354	BE
+halfweg	Halfweg		52.524	4.928	2330	NL
+huntly	Huntly		-36.665	144.334	2321	AU
+bor	Bor		61.601	90.018	2300	RU
+meteti	Metetí		8.499	-77.979	2298	PA
+madaras	Mădăraș		46.495	25.747	2297	RO
+اندراب	Andarāb	اندراب	37.886	47.518	2296	IR
+csengod	Csengőd		46.715	19.268	2291	HU
+klokocov	Klokočov		48.814	22.030	2287	SK
+лютіж	Liutizh	Лютіж	50.684	30.393	2282	UA
+cavagnolo	Cavagnolo		45.152	8.049	2281	IT
+imlili	Imlili		23.234	-16.080	2269	MA
+south fulton	South Fulton		36.501	-88.875	2261	US
+fulton	Fulton		36.504	-88.874	2235	US
+shooli bazar	Shooli Bazar		25.568	62.144	2219	PK
+siruela	Siruela		38.977	-5.050	2218	ES
+severnyy kospashskiy	Severnyy-Kospashskiy		59.090	57.804	2212	RU
+рибари	Ribari	Рибари	44.710	19.425	2206	RS
+wietzen	Wietzen		52.711	9.076	2205	DE
+signes	Signes		43.291	5.863	2202	FR
+chak eighty three twelve l	Chak Eighty Three Twelve L		30.281	72.502	2197	PK
+los cavazos	Los Cavazos		26.147	-98.346	2187	MX
+severn beach	Severn Beach		51.560	-2.663	2182	GB
+calsib	Calsib		15.847	120.264	2157	PH
+huntington	Huntington		31.278	-94.577	2140	US
+guilford	Guilford		39.915	-77.601	2138	US
+la gineta	La Gineta		39.115	-1.996	2137	ES
+madalag	Madalag		10.899	122.983	2133	PH
+tretiy severnyy	Tretiy Severnyy		60.209	59.961	2128	RU
+seven sisters	Seven Sisters		51.767	-3.717	2123	GB
+toppenstedt	Toppenstedt		53.264	10.115	2122	DE
+hnaberd	Hnaberd		40.637	44.141	2120	AM
+meteren	Méteren		50.733	2.700	2116	FR
+hunter	Hunter		39.493	-84.290	2100	US
+jasienica rosielna	Jasienica Rosielna		49.751	21.942	2100	PL
+обуховское	Obukhovskoye	Обуховское	56.834	62.612	2100	RU
+ошихлебы	Oshykhliby	Ошихлебы	48.423	25.705	2092	UA
+ошихліби	Oshykhliby	Ошихліби	48.423	25.705	2092	UA
+metepec	Metepec		20.238	-98.319	2090	MX
+chak seventy five five right	Chak Seventy-five - Five Right		30.726	73.250	2081	PK
+fulton	Fulton		39.151	-76.923	2049	US
+sha ar efrayim	Sha‘ar Efrayim		32.290	34.997	2020	IL
+csengele	Csengele		46.542	19.864	2004	HU
+huntington	Huntington		39.327	-110.965	2004	US
+dandot rs	Dandot RS		32.642	72.975	2000	PK
+jasienica	Jasienica		52.414	21.412	2000	PL
+yeyskoye ukrepleniye	Yeyskoye Ukrepleniye		46.707	38.613	2000	RU
+guilford	Guilford		39.335	-76.618	1990	US
+sha alvim	Sha‘alvim		31.870	34.987	1987	IL
+villaggio del pino le ginestre	Villaggio del Pino-Le Ginestre		37.583	15.004	1980	IT
+saint germain en cogles	Saint-Germain-en-Coglès		48.406	-1.264	1957	FR
+arden on the severn	Arden on the Severn		39.066	-76.579	1953	US
+san polo dei cavalieri	San Polo dei Cavalieri		42.010	12.840	1953	IT
+corcubion	Corcubión		42.944	-9.193	1941	ES
+guilford siding	Guilford Siding		39.865	-77.612	1939	US
+sahoua	Sahoua		6.322	-5.175	1939	CI
+santa severina	Santa Severina		39.148	16.911	1903	IT
+new denham	New Denham		51.554	-0.489	1900	GB
+sha abjereh	Sha‘abjereh		31.047	56.207	1883	IR
+le thuit signol	Le Thuit-Signol		49.265	0.939	1873	FR
+upton upon severn	Upton upon Severn		52.063	-2.218	1861	GB
+ကလအင	Kywe Lu Aing	ကျွဲလူးအိုင်	16.635	96.124	1858	MM
+madam	Madam		7.966	-3.538	1856	CI
+hunter	Hunter		36.372	-82.159	1854	US
+rattenberg	Rattenberg		49.086	12.749	1841	DE
+den ham	Den Ham		52.466	6.496	1830	NL
+зноб новгородське	Znob Novhorodske	Зноб Новгородське	52.263	33.602	1830	UA
+знобь новгородское	Znob Novhorodske	Знобь-Новгородское	52.263	33.602	1830	UA
+يرين	Īrīn	يرين	35.578	51.214	1822	IR
+konossou	Konossou		7.716	-4.506	1821	CI
+nismes	Nismes		50.075	4.548	1807	BE
+rehden	Rehden		52.610	8.481	1790	DE
+lukov	Lukov		49.290	17.730	1768	CZ
+dassoungboho	Dassoungboho		9.389	-5.786	1764	CI
+silkstone	Silkstone		53.548	-1.564	1764	GB
+madama	Mādamā		32.186	35.231	1735	PS
+tickton	Tickton		53.862	-0.383	1731	GB
+cavallina	Cavallina		43.984	11.231	1729	IT
+kuraneh	Kūrāneh		36.276	50.124	1709	IR
+konoplyane	Konoplyane		47.046	30.478	1707	UA
+severka	Severka		52.133	79.283	1701	RU
+hunter	Hunter		36.362	-84.140	1697	US
+ambo village	Ambo Village		1.353	173.043	1688	KI
+icoren	İçören		37.557	41.096	1677	TR
+cava d aliga	Cava d'Aliga		36.730	14.690	1663	IT
+corcieux	Corcieux		48.172	6.881	1662	FR
+рибаківка	Rybakivka	Рибаківка	46.623	31.365	1640	UA
+pieve al toppo	Pieve al Toppo		43.408	11.797	1635	IT
+skrwilno	Skrwilno		53.016	19.624	1624	PL
+ozouer le voulgis	Ozouer-le-Voulgis		48.660	2.774	1617	FR
+اندرور	Andarvar	اندرور	36.582	51.735	1611	IR
+amboy	Amboy		45.910	-122.446	1608	US
+zlazne	Zlazne		50.932	26.216	1593	UA
+zappendorf	Zappendorf		51.510	11.795	1592	DE
+كلی چال	Kordīchāl	كُلی چال	36.530	51.229	1566	IR
+saint etienne en cogles	Saint-Étienne-en-Coglès		48.402	-1.328	1562	FR
+cavoni ginestreto	Cavoni-Ginestreto		39.452	16.263	1558	IT
+madar soleyman	Mādar Soleymān		30.191	53.175	1546	IR
+عين عريك	‘Ayn ‘Arīk	عين عريك	31.906	35.143	1546	PS
+fulton	Fulton		28.061	-97.041	1541	US
+corcovado	Corcovado		18.459	-66.776	1527	PR
+huntsville	Huntsville		39.441	-92.545	1524	US
+cavazzona	Cavazzona		44.573	11.119	1522	IT
+jasienica	Jasienica		49.823	19.842	1500	PL
+lukovo	Lukovo		48.320	23.210	1493	UA
+corcovado	Corcovado		22.395	-100.693	1490	MX
+ginestra fiorentina	Ginestra Fiorentina		43.709	11.074	1489	IT
+saint sever calvados	Saint-Sever-Calvados		48.840	-1.048	1486	FR
+safa manois	Safa-Manois		5.134	-6.035	1484	CI
+wonck	Wonck		50.767	5.636	1468	BE
+guilden sutton	Guilden Sutton		53.208	-2.830	1467	GB
+pianura vomano	Pianura Vomano		42.630	13.915	1465	IT
+guilliers	Guilliers		48.043	-2.405	1453	FR
+majomut	Majomut		16.849	-92.659	1450	MX
+seven points	Seven Points		32.320	-96.213	1447	US
+nørre broby	Nørre Broby		55.252	10.230	1442	DK
+dassel	Dassel		45.082	-94.307	1437	US
+kimpton	Kimpton		51.851	-0.300	1436	GB
+emanzoukro	Emanzoukro		6.885	-3.268	1433	CI
+denham	Denham		51.567	-0.500	1432	GB
+frampton on severn	Frampton on Severn		51.771	-2.364	1432	GB
+huntington bay	Huntington Bay		40.900	-73.415	1430	US
+lukovo	Lukovo		41.353	20.606	1424	MK
+گپو شوركی	Shūrekī	گِپو شورَكی	28.834	51.201	1415	IR
+рибаче	Rybach'e	Рибаче	44.773	34.596	1414	UA
+lukovytsya	Lukovytsya		48.202	26.077	1412	UA
+rattiszell	Rattiszell		49.026	12.659	1412	DE
+konotop	Konotop		51.932	15.904	1400	PL
+اق بولاق	Āq Bolāgh-e Āqdāgh	آق بولاق	35.612	48.442	1400	IR
+kurametsi	Kurametsi		-23.400	27.067	1397	BW
+маряновка	Marazliyivka	Маряновка	46.096	30.049	1397	UA
+saint majorique de grantham	Saint-Majorique-de-Grantham		45.932	-72.584	1384	CA
+αγιο πνευμα	Ágio Pnévma	Άγιο Πνεύμα	41.101	23.680	1353	GR
+αγιον πνευμα	Ágio Pnévma	Άγιον Πνεύμα	41.101	23.680	1353	GR
+ambon	Ambon		47.554	-2.557	1341	FR
+foz do arelho	Foz do Arelho		39.437	-9.214	1339	PT
+sevegliano	Sevegliano		45.887	13.305	1336	IT
+seven mile beach	Seven Mile Beach		-42.859	147.505	1332	AU
+denhy	Denhy		49.604	32.161	1326	UA
+hunting ridge	Hunting Ridge		39.293	-76.702	1326	US
+gunindi	Günindi		40.205	43.258	1313	TR
+цапари	Capari	Цапари	41.057	21.179	1311	MK
+nasum	Näsum		56.177	14.497	1307	SE
+мар янівка	Maryanivka	Мар'янівка	47.444	30.150	1301	UA
+маряновка	Maryanivka	Маряновка	47.444	30.150	1301	UA
+jasionow	Jasionów		49.658	21.977	1300	PL
+cavasso nuovo	Cavasso Nuovo		46.194	12.772	1295	IT
+el corcovado	El Corcovado		19.846	-104.285	1295	MX
+sevetin	Ševětín		49.100	14.572	1294	CZ
+emangbo	Emangbo		5.466	-4.578	1289	CI
+severac	Sévérac		47.550	-2.076	1288	FR
+signy le petit	Signy-le-Petit		49.903	4.280	1287	FR
+madaras	Mădăraș		46.605	24.434	1282	RO
+cavaglio d agogna	Cavaglio D'Agogna		45.613	8.486	1275	IT
+metepec primero	Metepec Primero		20.142	-98.432	1270	MX
+bor	Bor		57.117	14.167	1263	SE
+atsmon segev	‘Atsmon Segev		32.866	35.252	1259	IL
+kimpinen	Kimpinen		61.063	28.200	1248	FI
+cavalier	Cavalier		48.794	-97.622	1244	US
+hirtzbach	Hirtzbach		47.598	7.222	1239	FR
+moy	Moy		54.450	-6.667	1234	GB
+huntsville	Huntsville		36.410	-84.490	1233	US
+guilsfield	Guilsfield		52.696	-3.157	1220	GB
+جاسک كهنه	Jāsk-e Kohneh	جاسک كهنه	25.743	57.773	1202	IR
+սառչապետ	Sarchapet	Սառչապետ	41.196	44.384	1201	AM
+cavan	Cavan		48.672	-3.346	1184	FR
+alt meteln	Alt Meteln		53.747	11.341	1179	DE
+guillac	Guillac		47.911	-2.467	1170	FR
+piquillin	Piquillín		-31.301	-63.758	1170	AR
+guillermo prieto	Guillermo Prieto		18.160	-94.277	1163	MX
+half way ground	Half Way Ground		19.721	-79.822	1153	KY
+cavanagh	Cavanagh		-33.478	-62.339	1150	AR
+val di cava	Val di Cava		43.638	10.649	1146	IT
+van meter	Van Meter		41.532	-93.954	1142	US
+huntspill	Huntspill		51.206	-2.987	1133	GB
+ginestas	Ginestas		43.268	2.872	1129	FR
+αψαλος	Ápsalos	Άψαλος	40.892	22.057	1121	GR
+cavallirio	Cavallirio		45.662	8.397	1115	IT
+jasieniec	Jasieniec		51.821	20.941	1109	PL
+eight ash green	Eight Ash Green		51.896	0.823	1106	GB
+cut and shoot	Cut and Shoot		30.333	-95.358	1105	US
+huntley	Huntley		51.872	-2.401	1105	GB
+гоцк	Hotsk	Гоцк	52.522	27.139	1100	BY
+teapleu cavally	Téapleu-Cavally		7.260	-8.071	1090	CI
+saint josse	Saint-Josse		50.468	1.662	1088	FR
+гаврилівка	Havrylivka	Гаврилівка	47.071	34.708	1086	UA
+باوله	Bāvaleh	باوله	34.891	47.717	1080	IR
+half berebi	Half Berebi		4.559	-7.028	1072	CI
+dulverton	Dulverton		51.040	-3.550	1052	GB
+la cavalerie	La Cavalerie		44.010	3.158	1048	FR
+emancipacion quetzalapa	Emancipación Quetzalapa		19.173	-97.392	1042	MX
+tutnjevac	Tutnjevac		44.719	18.939	1042	BA
+madaras	Mădăras		47.684	22.866	1038	RO
+half tree hollow	Half Tree Hollow		-15.937	-5.720	1034	SH
+bhangarmona	Bhangarmona		22.917	90.382	1032	BD
+old erowal bay	Old Erowal Bay		-35.085	150.646	1031	AU
+hirtzfelden	Hirtzfelden		47.911	7.446	1030	FR
+san ginesio	San Ginesio		43.108	13.321	1027	IT
+cavareno	Cavareno		46.408	11.139	1026	IT
+moapa town	Moapa Town		36.682	-114.594	1025	US
+cavaillon	Cavaillon		18.300	-73.655	1023	HT
+six shooter canyon	Six Shooter Canyon		33.367	-110.775	1019	US
+doctor miguel silva san guillermo	Doctor Miguel Silva (San Guillermo)		19.966	-101.174	1014	MX
+tjuvkil	Tjuvkil		57.900	11.733	1013	SE
+gota	Göta		58.106	12.153	1002	SE
+ginestar	Ginestar		41.042	0.633	963	ES
+san bartolomeo val cavargna	San Bartolomeo Val Cavargna		46.083	9.149	943	IT
+madarjac	Mădârjac		47.050	27.262	884	RO
+rasquera	Rasquera		41.003	0.600	868	ES
+acedera	Acedera		39.077	-5.574	844	ES
+dosimo	Dosimo		45.185	10.104	834	IT
+corciano	Corciano		43.128	12.287	806	IT
+cavacurta	Cavacurta		45.190	9.742	791	IT
+san severino lucano	San Severino Lucano		40.020	16.139	730	IT
+ginestra	Ginestra		40.931	15.735	707	IT
+cavazzo carnico	Cavazzo Carnico		46.368	13.041	706	IT
+osiek jasielski	Osiek Jasielski		49.638	21.488	680	PL
+daiano	Daiano		46.302	11.449	674	IT
+wietrzychowice	Wietrzychowice		50.191	20.765	658	PL
+amlach	Amlach		46.816	12.764	529	AT
+gosdorf	Gosdorf		46.728	15.793	527	AT
+cavallerleone	Cavallerleone		44.740	7.664	485	IT
+ginestra degli schiavoni	Ginestra degli Schiavoni		41.280	15.044	468	IT
+severin	Severin		45.841	16.968	449	HR
+rattenberg	Rattenberg		47.439	11.894	446	AT
+guilmi	Guilmi		41.997	14.479	432	IT
+lukovica pri domzalah	Lukovica pri Domžalah		46.170	14.692	419	SI
+cavaglietto	Cavaglietto		45.602	8.502	320	IT
+cavaglio spoccia	Cavaglio-Spoccia		46.071	8.631	309	IT
+corculla	Corculla		-15.262	-73.200	303	PE
+san nazzaro val cavargna	San Nazzaro Val Cavargna		46.089	9.127	286	IT
+dandalo	Dandalo		41.645	42.102	284	GE
+corcos	Corcos		41.809	-4.693	264	ES
+guildhall	Guildhall		44.565	-71.560	256	US
+la ginebrosa	La Ginebrosa		40.870	-0.135	236	ES
+cavargna	Cavargna		46.091	9.112	232	IT
+ospitale di cadore	Ospitale di Cadore		46.328	12.323	202	IT
+gotarrendura	Gotarrendura		40.827	-4.741	189	ES
+adios	Adiós		42.686	-1.735	161	ES
+ripe san ginesio	Ripe San Ginesio		43.142	13.367	161	IT
+piqueras del castillo	Piqueras del Castillo		39.717	-2.067	81	ES
+piqueras	Piqueras		40.664	-1.722	63	ES
+cavatore	Cavatore		44.631	8.453	58	IT
+بني العوام	Banī al ‘Awwām	بني العوام	15.581	43.587	41	YE

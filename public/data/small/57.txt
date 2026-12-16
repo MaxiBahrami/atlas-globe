@@ -1,0 +1,530 @@
+ATWN-SMALL	1	87
+tizapan el alto	Tizapán el Alto		20.159	-103.045	14877	MX
+喀拉苏	Kalasu	喀拉苏	38.306	77.505	14756	CN
+pedro afonso	Pedro Afonso		-8.967	-48.175	14731	BR
+murray bridge	Murray Bridge		-35.120	139.273	14491	AU
+murrhardt	Murrhardt		48.982	9.570	14331	DE
+murraysville	Murraysville		34.296	-77.847	14215	US
+太子町	Taishi	太子町	34.520	135.636	13634	JP
+hatoyama	Hatoyama		35.981	139.334	13560	JP
+гола пристань	Hola Prystan	Гола Пристань	46.530	32.524	13544	UA
+голая пристань	Hola Prystan	Голая Пристань	46.530	32.524	13544	UA
+doboka	Doboka		26.116	92.864	13118	IN
+sainte luce sur loire	Sainte-Luce-sur-Loire		47.255	-1.483	13056	FR
+ga kgapane	Ga-Kgapane		-23.644	30.223	13000	ZA
+lariano	Lariano		41.718	12.829	12893	IT
+tsuruta	Tsuruta		40.752	140.432	12870	JP
+ilinge	Ilinge		-31.977	27.043	12806	ZA
+оисунгур	Oyskhara	Ойсунгур	43.264	46.248	12795	RU
+пробиштип	Probishtip	Пробиштип	42.003	22.179	12702	MK
+螺蛳店	Wenhua	螺蛳店	30.814	107.774	12435	CN
+plymouth	Plymouth		41.672	-73.053	12284	US
+大周镇	Dazhou	大周镇	30.879	108.498	12184	CN
+la rinconada ana maria la rinconada	La Rinconada Ana Maria (La Rinconada)		-14.634	-69.447	12183	PE
+natathara	Natathara		10.509	76.259	11969	IN
+todmorden	Todmorden		53.714	-2.097	11690	GB
+cosne cours sur loire	Cosne-Cours-sur-Loire		47.411	2.925	11613	FR
+el arenal	El Arenal		20.776	-103.694	11610	MX
+municipio hato corozal	Municipio Hato Corozal		6.157	-71.764	11431	CO
+kakching khunou	Kakching Khunou		24.405	93.900	11379	IN
+steinheim an der murr	Steinheim an der Murr		48.968	9.277	11374	DE
+allipur	Allipur		17.676	77.629	11276	IN
+osio sotto	Osio Sotto		45.616	9.589	11181	IT
+खवजवल	Khawzawl	खव्ज्वाल	23.518	93.189	11022	IN
+ထနတပငမ	Htantabin	ထန်းတပင်မြို့	17.133	95.917	10977	MM
+afonso bezerra	Afonso Bezerra		-5.498	-36.506	10839	BR
+la riviera	La Riviera		38.567	-121.357	10802	US
+vidalia	Vidalia		32.218	-82.413	10679	US
+feliz natal	Feliz Natal		-12.386	-54.920	10564	BR
+kfar yasif	Kfar Yasif		32.955	35.162	10526	IL
+hatod	Hātod		22.794	75.739	10425	IN
+hatoudo	Hatoudo		-9.119	125.592	10299	TL
+mandello del lario	Mandello del Lario		45.922	9.320	10255	IT
+montlouis sur loire	Montlouis-sur-Loire		47.388	0.832	10137	FR
+comstock park	Comstock Park		43.039	-85.670	10088	US
+rung	Rung		11.735	106.214	10039	KH
+plymouth	Plymouth		41.344	-86.310	10035	US
+allipura	Allipura		13.488	77.459	9930	IN
+ii	Ii		65.317	25.373	9800	FI
+zinkiv	Zinkiv		50.210	34.360	9514	UA
+браслав	Braslav	Браслав	55.644	27.057	9338	BY
+браслау	Braslav	Браслаў	55.644	27.057	9338	BY
+jaborandi	Jaborandi		-13.620	-44.470	9275	BR
+werlte	Werlte		52.851	7.675	9255	DE
+красн горбатка	Krasnaya Gorbatka	Красн.Горбатка	55.877	41.755	9225	RU
+красная горбатка	Krasnaya Gorbatka	Красная Горбатка	55.877	41.755	9225	RU
+suochi	Suochi		33.646	105.514	9113	CN
+comendador levy gasparian	Comendador Levy Gasparian		-22.029	-43.205	9044	BR
+zlicin	Zlíčín		50.062	14.290	9042	CZ
+la riche	La Riche		47.390	0.671	8934	FR
+kim song truong	Kim Song Trường		18.463	105.687	8905	VN
+plymouth	Plymouth		42.371	-83.470	8905	US
+plympton	Plympton		50.391	-4.060	8892	GB
+bellerive sur allier	Bellerive-sur-Allier		46.117	3.404	8841	FR
+илларионово	Yavornytske	Илларионово	48.405	35.279	8836	UA
+løkken	Løkken		57.370	9.715	8828	DK
+truong son	Trường Sơn		18.383	105.733	8757	VN
+le teil	Le Teil		44.545	4.682	8620	FR
+alliance	Alliance		42.102	-102.872	8522	US
+plymouth	Plymouth		43.749	-87.977	8505	US
+castelfranco di sotto	Castelfranco di Sotto		43.704	10.746	8291	IT
+il inskiy	Il’inskiy		55.619	38.118	8284	RU
+سعد اباد	Sa‘dābād	سعد آباد	29.384	51.115	8248	IR
+olovyannaya	Olovyannaya		50.946	115.576	8247	RU
+اق قايه	Āq Qāyeh	آق قايِه	37.275	55.159	8148	IR
+vehicle factory area jabalpur	Vehicle Factory Area Jabalpur		23.227	79.977	8087	IN
+monistrol sur loire	Monistrol-sur-Loire		45.293	4.172	8049	FR
+la ricamarie	La Ricamarie		45.405	4.369	7997	FR
+jaijepur	Jaijepur		21.831	82.816	7946	IN
+vidauban	Vidauban		43.427	6.432	7931	FR
+raufoss	Raufoss		60.726	10.613	7839	NO
+леваши	Levashi	Леваши	42.432	47.324	7817	RU
+七星	Qixing	七星	30.680	107.482	7804	CN
+grand ledge	Grand Ledge		42.753	-84.746	7791	US
+la ribera	La Ribera		20.348	-102.279	7780	MX
+nata	Nata		-20.217	26.183	7779	BW
+coronel vidal	Coronel Vidal		-37.447	-57.729	7575	AR
+горбунки	Gorbunki	Горбунки	59.813	29.985	7566	RU
+murrells inlet	Murrells Inlet		33.551	-79.041	7547	US
+kilbirnie	Kilbirnie		55.751	-4.688	7520	GB
+plymouth	Plymouth		41.958	-70.667	7494	US
+chateauneuf sur loire	Châteauneuf-sur-Loire		47.866	2.219	7446	FR
+єди кую	Yedy-Kuyu	Єди-Кую	45.299	35.777	7426	UA
+castelnovo di sotto	Castelnovo di Sotto		44.813	10.567	7401	IT
+usui	Usui		35.733	140.183	7385	JP
+thouare sur loire	Thouaré-sur-Loire		47.270	-1.444	7172	FR
+anbar alum	Anbār Ālūm		37.133	54.620	7003	IR
+قيرة	Qīrah	قيرة	27.586	14.354	6997	LY
+niafunke	Niafunké		15.932	-3.991	6901	ML
+رحیم اباد پرندک	Parandak	رحیم آباد پرندک	35.362	50.682	6886	IR
+پرندک	Parandak	پرندک	35.362	50.682	6886	IR
+allieres et risset	Allières-et-Risset		45.099	5.679	6815	FR
+дмитриевка	Dmitriyevka	Дмитриевка	52.881	40.790	6695	RU
+meung sur loire	Meung-sur-Loire		47.831	1.696	6659	FR
+rishton	Rishton		53.768	-2.414	6625	GB
+tochtepec	Tochtepec		18.839	-97.823	6615	MX
+kfar habad	Kfar H̱abad		31.990	34.850	6598	IL
+vida mejor i	Vida Mejor I		14.870	-92.308	6460	MX
+il inka	Il’inka		46.238	47.901	6427	RU
+ҷирғатол	Vahdat	Ҷирғатол	39.220	71.192	6400	TJ
+lemhaya	Lemhaya		33.977	-5.251	6354	MA
+na tau	Nà Tấu		21.506	103.118	6333	VN
+sully sur loire	Sully-sur-Loire		47.764	2.372	6285	FR
+trissino	Trissino		45.560	11.377	6255	IT
+bonate sotto	Bonate Sotto		45.668	9.559	6236	IT
+jaborandi	Jaborandi		-20.688	-48.413	6221	BR
+vidal ramos	Vidal Ramos		-27.392	-49.356	6189	BR
+plymouth meeting	Plymouth Meeting		40.102	-75.274	6177	US
+дмитриев	Dmitriyev	Дмитриев	52.126	35.075	6171	RU
+дмитриев льговскии	Dmitriyev	Дмитриев-Льговский	52.126	35.075	6171	RU
+afonso cunha	Afonso Cunha		-4.133	-43.324	6144	BR
+sottrum	Sottrum		53.114	9.232	6131	DE
+san esteban tizatlan	San Esteban Tizatlán		19.339	-98.214	6114	MX
+murraysburg	Murraysburg		-31.960	23.762	6073	ZA
+murr	Murr		48.962	9.259	6063	DE
+tsur itshak	Tsur Itshak		32.240	34.998	6044	IL
+mota natava	Mota Natava		23.174	74.045	6001	IN
+知名町	China	知名町	27.333	128.567	5976	JP
+chalonnes sur loire	Chalonnes-sur-Loire		47.351	-0.764	5950	FR
+tsuruhashi	Tsuruhashi		34.665	135.530	5897	JP
+zacharo	Zacháro		37.483	21.650	5894	GR
+kfar kila	Kfar Kila		33.277	35.552	5878	LB
+obolo eke 1	Obolo-Eke (1)		6.883	7.633	5842	NG
+plymouth	Plymouth		41.240	-75.945	5832	US
+anbaran	‘Anbarān		38.487	48.432	5757	IR
+shahrak e qamsar	Shahrak-e Qamşar		35.508	51.402	5717	IR
+zhushan	Zhushan		30.718	107.575	5648	CN
+文家坝	Zhushan	文家坝	30.718	107.575	5648	CN
+rio hato	Río Hato		8.379	-80.166	5615	PA
+waseda tsurumakicho	Waseda-tsurumakichō		35.707	139.725	5614	JP
+rungis	Rungis		48.746	2.353	5583	FR
+chateau du loir	Château-du-Loir		47.694	0.418	5567	FR
+kilburn	Kilburn		53.006	-1.439	5552	GB
+kfar vradim	Kfar Vradim		32.994	35.278	5534	IL
+lake murray of richland	Lake Murray of Richland		34.120	-81.264	5484	US
+nata	Natá		8.336	-80.521	5470	PA
+sulzbach an der murr	Sulzbach an der Murr		49.003	9.500	5469	DE
+la charite sur loire	La Charité-sur-Loire		47.183	3.017	5460	FR
+comstock northwest	Comstock Northwest		42.322	-85.518	5455	US
+lyneham	Lyneham		51.517	-1.967	5437	GB
+jaboti	Jaboti		-23.743	-50.076	5427	BR
+barf anbar	Barf Anbār		33.003	50.194	5382	IR
+anhchanh rung	Anhchanh Rung		12.352	104.426	5322	KH
+larim	Lārīm		36.719	52.938	5300	IR
+vidago	Vidago		41.640	-7.572	5300	PT
+obolensk	Obolensk		54.977	37.224	5264	RU
+aurec sur loire	Aurec-sur-Loire		45.369	4.202	5226	FR
+umkirch	Umkirch		48.033	7.767	5208	DE
+дмитровка	Dmitrovsk	Дмитровка	52.505	35.146	5177	RU
+дмитровск	Dmitrovsk	Дмитровск	52.505	35.146	5177	RU
+дмитровск орловскии	Dmitrovsk	Дмитровск-Орловский	52.505	35.146	5177	RU
+yue on court	Yue On Court		22.243	114.157	5175	HK
+larino	Larino		41.804	14.918	5164	IT
+tufanbeyli	Tufanbeyli		38.263	36.221	5158	TR
+xom ben cui	Xóm Bến Củi		11.267	106.350	5150	VN
+بندر سیریک	Sīrīk	بندر سیریک	26.514	57.103	5137	IR
+سیریک	Sīrīk	سیریک	26.514	57.103	5137	IR
+nong truong tran phu	Nông Trường Trần Phú		21.482	104.729	5132	VN
+аджи кал	Chisten’koye	Аджи́-Кал	44.882	34.047	5126	UA
+semur en auxois	Semur-en-Auxois		47.483	4.333	5124	FR
+obolon	Obolon		49.604	32.874	5063	UA
+شهرك پرندك	Parandak	شَهرَكِ پَرَندَك	35.512	51.053	5038	IR
+پرندك	Parandak	پرندك	35.512	51.053	5038	IR
+m tsangamouji	M'Tsangamouji		-12.759	45.084	5028	YT
+prigrevica	Prigrevica		45.676	19.088	5026	RS
+pokrovo prigorodnoye	Pokrovo-Prigorodnoye		52.683	41.423	5012	RU
+prigorodnoye	Prigorodnoye		43.256	45.759	4863	RU
+kilbirnie	Kilbirnie		-41.318	174.795	4860	NZ
+almino afonso	Almino Afonso		-6.152	-37.766	4806	BR
+дмитровка	Dmytrivka	Дмитровка	45.969	28.988	4806	UA
+дмитрівка	Dmytrivka	Дмитрівка	45.969	28.988	4806	UA
+west kilbride	West Kilbride		55.690	-4.858	4760	GB
+truong xa noi	Trương Xá Nội		19.917	105.917	4750	VN
+tsur hadassa	Tsur Hadassa		31.719	35.097	4700	IL
+баабушкин хото	Babushkin	Баабушкин хото	51.712	105.865	4578	RU
+uttenreuth	Uttenreuth		49.597	11.072	4545	DE
+alliste	Alliste		39.948	18.090	4543	IT
+saint zacharie	Saint-Zacharie		43.385	5.708	4506	FR
+taman kota sarang semut	Taman Kota Sarang Semut		5.979	100.400	4479	MY
+doboz	Doboz		46.733	21.250	4466	HU
+plymouth	Plymouth		43.757	-71.688	4456	US
+vouneuil sous biard	Vouneuil-sous-Biard		46.573	0.270	4391	FR
+il inskoye	Il’inskoye		55.249	37.958	4320	RU
+morhange	Morhange		48.924	6.642	4316	FR
+varennes sur allier	Varennes-sur-Allier		46.313	3.401	4314	FR
+jabora	Jaborá		-27.176	-51.734	4310	BR
+kfar tavor	Kfar Tavor		32.688	35.420	4276	IL
+prigonrieux	Prigonrieux		44.855	0.403	4218	FR
+il inka	Il’inka		52.119	107.271	4200	RU
+montoire sur le loir	Montoire-sur-le-Loir		47.753	0.865	4177	FR
+sainte gemmes sur loire	Sainte-Gemmes-sur-Loire		47.423	-0.557	4157	FR
+la rinconada	La Rinconada		20.043	-102.288	4155	MX
+vidalia	Vidalia		31.565	-91.426	4112	US
+дмитрівка	Delzhyler	Дмитрівка	45.840	29.487	4071	UA
+дмитровка	Dmytrivka	Дмитровка	48.787	32.718	4070	UA
+дмитрівка	Dmytrivka	Дмитрівка	48.787	32.718	4070	UA
+mount plymouth	Mount Plymouth		28.808	-81.533	4011	US
+il inskiy pogost	Il’inskiy Pogost		55.478	38.909	4000	RU
+tocha	Tocha		40.313	-8.753	3992	PT
+pleyben	Pleyben		48.226	-3.970	3938	FR
+korzhevskiy	Korzhevskiy		45.194	37.719	3927	RU
+qamsar	Qamşar		33.750	51.432	3877	IR
+syamzha	Syamzha		60.016	41.061	3856	RU
+дмитриевка	Dmitriyevka	Дмитриевка	54.750	55.333	3796	RU
+jaboticaba	Jaboticaba		-27.631	-53.277	3779	BR
+uttenweiler	Uttenweiler		48.150	9.617	3770	DE
+yaffo abongoua	Yaffo-Abongoua		6.587	-4.031	3739	CI
+san luis ayucan	San Luis Ayucan		19.496	-99.363	3693	MX
+левашово	Levashovo	Левашово	60.104	30.207	3665	RU
+plymouth	Plymouth		35.867	-76.749	3658	US
+tigveni	Tigveni		45.133	24.583	3634	RO
+north plymouth	North Plymouth		41.971	-70.683	3600	US
+kirchberg an der murr	Kirchberg an der Murr		48.943	9.341	3593	DE
+biar	Biar		38.631	-0.765	3592	ES
+kilbarchan	Kilbarchan		55.836	-4.554	3580	GB
+prigorodnoye	Prigorodnoye		49.692	75.584	3563	KZ
+il inskoye khovanskoye	Il’inskoye-Khovanskoye		56.973	39.766	3562	RU
+natalyne	Natalyne		49.347	35.477	3552	UA
+prignano sulla secchia	Prignano sulla Secchia		44.438	10.692	3551	IT
+spraitbach	Spraitbach		48.881	9.762	3550	DE
+natalandia	Natalândia		-16.504	-46.493	3520	BR
+prigoria	Prigoria		45.067	23.683	3481	RO
+горбатовка	Gorbatovka	Горбатовка	56.257	43.746	3476	RU
+дмитриевская	Dmitriyevskoye	Дмитриевская	45.805	41.897	3442	RU
+дмитриевское	Dmitriyevskoye	Дмитриевское	45.805	41.897	3442	RU
+semut	Semut		6.664	122.219	3423	PH
+дмитриевская	Dmitriyevskaya	Дмитриевская	45.656	40.765	3412	RU
+allinges	Allinges		46.335	6.463	3355	FR
+аджи булат	Uglovoye	Аджи́-Була́т	44.821	33.605	3334	UA
+an ba	An Bá		14.983	108.850	3333	VN
+zachepylivka	Zachepylivka		49.200	35.237	3317	UA
+olovo	Olovo		44.128	18.581	3305	BA
+sotto il monte giovanni xxiii	Sotto il Monte Giovanni XXIII		45.706	9.503	3305	IT
+vaini	Vainī		-21.193	-175.177	3295	TO
+рябово	Ryabovo	Рябово	59.400	31.133	3292	RU
+tochimilco	Tochimilco		18.891	-98.572	3289	MX
+alling	Alling		48.140	11.301	3286	DE
+hemlock farms	Hemlock Farms		41.327	-75.037	3271	US
+солуно дмитриевское	Soluno-Dmitriyevskoye	Солуно-Дмитриевское	44.407	42.724	3270	RU
+jabonga	Jabonga		9.343	125.516	3245	PH
+qaqortoq	Qaqortoq		60.718	-46.036	3224	GL
+prigorodnyy	Prigorodnyy		51.766	55.266	3222	RU
+do boneh	Do Boneh		28.574	57.792	3217	IR
+afonino	Afonino		56.262	44.095	3182	RU
+saint georges sur loire	Saint-Georges-sur-Loire		47.408	-0.763	3177	FR
+дмитровка	Dmytrivka	Дмитровка	47.936	38.937	3170	UA
+дмитрівка	Dmytrivka	Дмитрівка	47.936	38.937	3170	UA
+natalungan	Natalungan		7.532	125.024	3165	PH
+квиток	Kvitok	Квиток	56.072	98.481	3155	RU
+murrumbateman	Murrumbateman		-34.972	149.030	3154	AU
+дмитровка	Dmytrivka	Дмитровка	45.642	29.372	3144	UA
+дмитрівка	Dmytrivka	Дмитрівка	45.642	29.372	3144	UA
+la riviere de corps	La Rivière-de-Corps		48.288	4.019	3140	FR
+prigorodka	Prigorodka		52.064	39.708	3140	RU
+ejby	Ejby		55.486	12.082	3131	DK
+szynwałd	Szynwałd		49.968	21.123	3114	PL
+nueva vida sur	Nueva Vida Sur		9.785	124.174	3058	PH
+womon	Womon		10.131	-6.375	3032	CI
+larion alto	Larion Alto		17.631	121.761	3010	PH
+natalbany	Natalbany		30.546	-90.486	2984	US
+il insko podomskoye	Il’insko-Podomskoye		61.120	47.976	2973	RU
+горбова	Horbova	Горбова	48.200	26.167	2969	UA
+erzin	Erzin		50.260	95.162	2952	RU
+دزک	Dezak	دزک	32.081	50.964	2942	IR
+el arenal	El Arenal		20.224	-98.909	2933	MX
+dzegvi	Dzegvi		41.846	44.601	2911	GE
+do borji	Do Borjī		28.307	55.193	2907	IR
+el aroussa	El Aroussa		36.383	9.450	2905	TN
+nijkerkerveen	Nijkerkerveen		52.195	5.467	2905	NL
+pleyber christ	Pleyber-Christ		48.505	-3.876	2903	FR
+prigor	Prigor		44.938	22.113	2880	RO
+bad hofgastein	Bad Hofgastein		47.173	13.099	2879	AT
+le rughe	Le Rughe		42.069	12.376	2879	IT
+lotenhulle	Lotenhulle		51.050	3.462	2801	BE
+kampung ulu tris	Kampung Ulu Tris		2.668	101.668	2800	MY
+montjean sur loire	Montjean-sur-Loire		47.388	-0.859	2796	FR
+tsur moshe	Tsur Moshe		32.298	34.912	2769	IL
+cloyes sur le loir	Cloyes-sur-le-Loir		47.997	1.237	2741	FR
+petralia sottana	Petralia Sottana		37.809	14.093	2738	IT
+pleystein	Pleystein		49.649	12.406	2730	DE
+residence cogneau larivot	Résidence Cogneau-Larivot		4.894	-52.341	2730	GF
+dyeliso	Dyéliso		8.789	-6.503	2726	CI
+cenate di sotto	Cenate di Sotto		45.699	9.826	2687	IT
+rishiri town	Rishiri Town		45.159	141.196	2684	JP
+plympton	Plympton		41.953	-70.814	2683	US
+ouzouer sur loire	Ouzouer-sur-Loire		47.766	2.480	2676	FR
+ha ateiho	Ha'ateiho		-21.178	-175.233	2627	TO
+abbadia lariana	Abbadia Lariana		45.899	9.335	2610	IT
+mauves sur loire	Mauves-sur-Loire		47.297	-1.391	2579	FR
+tsurui	Tsurui		43.250	144.296	2558	JP
+seiches sur le loir	Seiches-sur-le-Loir		47.574	-0.356	2537	FR
+matrei in osttirol	Matrei in Osttirol		47.000	12.533	2531	AT
+vidardo	Vidardo		45.257	9.402	2496	IT
+truong loc	Trường Lộc		18.466	105.693	2493	VN
+ladce	Ladce		49.040	18.287	2462	SK
+الباذان	Al Bādhān	الباذان	32.259	35.332	2458	PS
+janovice nad uhlavou	Janovice nad Úhlavou		49.345	13.218	2455	CZ
+hato candal	Hato Candal		18.374	-65.787	2453	PR
+juigne sur loire	Juigné sur Loire		47.407	-0.476	2412	FR
+les rosiers sur loire	Les Rosiers-sur-Loire		47.352	-0.225	2365	FR
+saint mathurin sur loire	Saint-Mathurin-sur-Loire		47.412	-0.320	2356	FR
+kfar naoranim	Kfar NaOranim		31.920	35.037	2314	IL
+нова дмитрівка	Nova Dmytrivka	Нова Дмитрівка	49.691	32.010	2305	UA
+սիսավան	Sisavan	Սիսավան	39.908	44.667	2281	AM
+natalio	Natalio		-26.757	-55.138	2252	PY
+loire sur rhone	Loire-sur-Rhône		45.550	4.800	2244	FR
+nataga	Nátaga		2.544	-75.809	2232	CO
+korzhovka golubovka	Korzhovka-Golubovka		52.767	32.354	2224	RU
+հին գորիս	Verishen	Հին Գորիս	39.531	46.318	2224	AM
+loiri porto san paolo	Loiri Porto San Paolo		40.843	9.498	2214	IT
+la richardais	La Richardais		48.607	-2.036	2207	FR
+chouze sur loire	Chouzé-sur-Loire		47.237	0.124	2191	FR
+zachenberg	Zachenberg		48.967	13.000	2173	DE
+biars sur cere	Biars-sur-Cère		44.928	1.847	2165	FR
+itzstedt	Itzstedt		53.808	10.158	2151	DE
+affeltrangen	Affeltrangen		47.526	9.033	2135	CH
+zhushi	Zhushi		27.088	110.677	2130	CN
+امتلر	Ommatlar	امتلر	35.437	48.967	2126	IR
+дмитровскии погост	Dmitrovskiy Pogost	Дмитровский Погост	55.313	39.834	2100	RU
+жадаука	Zhadovka	Жадаўка	53.575	46.950	2098	RU
+rochefort sur loire	Rochefort-sur-Loire		47.357	-0.656	2090	FR
+la ribera	La Ribera		23.596	-109.586	2050	MX
+bonny sur loire	Bonny-sur-Loire		47.562	2.839	2025	FR
+doboua	Doboua		6.863	-6.532	2018	CI
+cosne d allier	Cosne-d'Allier		46.475	2.831	2006	FR
+ejby	Ejby		55.430	9.930	1996	DK
+ejby	Ejby		55.689	11.847	1978	DK
+saint benoit sur loire	Saint-Benoît-sur-Loire		47.806	2.313	1975	FR
+varennes sur loire	Varennes-sur-Loire		47.239	0.053	1954	FR
+kfar shmaryahu	Kfar Shmaryahu		32.185	34.821	1938	IL
+горбатов	Gorbatov	Горбатов	56.131	43.064	1934	RU
+βετρινα	Néo Petrítsi	Βέτρινα	41.275	23.294	1932	GR
+wrotham	Wrotham		51.309	0.309	1921	GB
+tsurib	Tsurib		42.238	46.834	1915	RU
+lynemouth	Lynemouth		55.213	-1.542	1873	GB
+yamkino	Yamkino		55.921	38.404	1865	RU
+szpetal gorny	Szpetal Górny		52.681	19.100	1856	PL
+allingabro	Allingåbro		56.464	10.320	1842	DK
+el arco	El Arco		19.225	-100.132	1826	MX
+natalicio talavera	Natalicio Talavera		-25.654	-56.309	1809	PY
+plymouth	Plymouth		40.996	-82.667	1802	US
+alligator pond	Alligator Pond		17.869	-77.568	1793	JM
+uttendorf	Uttendorf		47.283	12.567	1778	AT
+yaffo attie	Yaffo-Attié		6.540	-3.934	1777	CI
+ящикове	Yashchykove	Ящикове	48.403	38.738	1766	UA
+alsdorf	Alsdorf		50.777	7.886	1765	DE
+avully	Avully		46.170	6.005	1755	CH
+pouilly sur loire	Pouilly-sur-Loire		47.284	2.954	1753	FR
+deylaman	Deylamān		36.889	49.906	1729	IR
+yaffo agni	Yaffo-Agni		6.553	-3.935	1726	CI
+korzenna	Korzenna		49.686	20.844	1700	PL
+valea teilor	Valea Teilor		45.111	28.488	1679	RO
+biard	Biard		46.577	0.306	1676	FR
+la riviere saint sauveur	La Rivière-Saint-Sauveur		49.408	0.270	1664	FR
+krakowiec gorki zachodnie	Krakowiec-Górki Zachodnie		54.361	18.751	1661	PL
+орман аджи	Kalinino	Орма́н-Аджи́	45.743	33.777	1640	UA
+castiraga vidardo	Castiraga Vidardo		45.257	9.405	1633	IT
+la chartre sur le loir	La Chartre-sur-le-Loir		47.729	0.574	1633	FR
+سالی كنده	Sālī Kandeh	سالی كنده	36.773	54.077	1623	IR
+سالیکنده	Sālī Kandeh	سالیکنده	36.773	54.077	1623	IR
+olovi	Oloví		50.251	12.559	1618	CZ
+champtoce sur loire	Champtocé-sur-Loire		47.413	-0.866	1610	FR
+tizab	Tīzāb		28.728	54.407	1609	IR
+il inskoye	Il’inskoye		56.967	37.183	1607	RU
+sermoise sur loire	Sermoise-sur-Loire		46.950	3.183	1595	FR
+kfar hess	Kfar Hess		32.247	34.936	1593	IL
+дмитровка	Dmytrivka	Дмитровка	49.110	33.610	1588	UA
+дмитрівка	Dmytrivka	Дмитрівка	49.110	33.610	1588	UA
+يكه توت	Yekeh Tūt	يكه توت	36.826	53.302	1578	IR
+doboko	Doboko		5.697	-6.231	1554	CI
+عين عريك	‘Ayn ‘Arīk	عين عريك	31.906	35.143	1546	PS
+el arador	El Arador		16.541	-97.182	1533	MX
+la chapelle sur loire	La Chapelle-sur-Loire		47.251	0.219	1529	FR
+belmont de la loire	Belmont-de-la-Loire		46.166	4.347	1528	FR
+semussac	Semussac		45.600	-0.913	1518	FR
+cadelbosco di sotto	Cadelbosco di Sotto		44.801	10.616	1505	IT
+new plymouth	New Plymouth		43.970	-116.819	1503	US
+tristach	Tristach		46.816	12.790	1494	AT
+natalia	Natalia		29.190	-98.863	1490	US
+كهق	Kahaq	كهق	37.482	46.224	1489	IR
+брасина	Brasina	Брасина	44.465	19.157	1479	RS
+cussac sur loire	Cussac-sur-Loire		44.988	3.884	1469	FR
+hemlock	Hemlock		43.415	-84.231	1466	US
+kfar haro e	Kfar HaRo’e		32.392	34.912	1460	IL
+rishpon	Rishpon		32.201	34.824	1458	IL
+san juan tizahuapan	San Juan Tizahuapan		20.051	-98.666	1457	MX
+allinge	Allinge		55.276	14.802	1446	DK
+kfar sirkin	Kfar Sirkin		32.077	34.925	1439	IL
+le teilleul	Le Teilleul		48.538	-0.873	1422	FR
+حسن اباد وسطی	Ḩasanābād-e Vosţá	حسن آباد وسطی	32.789	50.955	1421	IR
+горб	Horb	Горб	48.445	23.697	1418	UA
+bessay sur allier	Bessay-sur-Allier		46.442	3.363	1414	FR
+doboseni	Doboșeni		46.124	25.593	1409	RO
+el tizate	El Tizate		21.802	-105.117	1408	MX
+teille	Teillé		47.462	-1.278	1407	FR
+el arenal	El Arenal		20.268	-97.593	1406	MX
+uttendorf	Uttendorf		48.159	13.122	1406	AT
+afferden	Afferden		51.880	5.635	1405	NL
+el aranado	El Arañado		-31.743	-62.890	1395	AR
+sprancenata	Sprâncenata		44.083	24.633	1393	RO
+дмитровка	Dmytrivka	Дмитровка	49.672	31.853	1391	UA
+дмитрівка	Dmytrivka	Дмитрівка	49.672	31.853	1391	UA
+neuvy sur loire	Neuvy-sur-Loire		47.523	2.883	1371	FR
+ruille sur loir	Ruillé-sur-Loir		47.751	0.621	1368	FR
+kfar menahem	Kfar Menaẖem		31.731	34.835	1366	IL
+gruffy	Gruffy		45.789	6.056	1365	FR
+kfar rosh haniqra	Kfar Rosh HaNiqra		33.086	35.116	1363	IL
+meounes les montrieux	Méounes-lès-Montrieux		43.281	5.970	1353	FR
+triscina	Triscina		37.587	12.789	1353	IT
+natalivka	Natalivka		50.614	27.585	1344	UA
+loiron	Loiron		48.060	-0.935	1342	FR
+prigorje brdovecko	Prigorje Brdovečko		45.879	15.738	1340	HR
+оисул	Ostanino	Ойсу́л	45.327	35.913	1327	UA
+los lotes	Los Lotes		9.125	-79.291	1323	PA
+ထနတပင	Htan Ta Pin	ထန်းတပင်	16.492	96.206	1319	MM
+villefranche d allier	Villefranche-d'Allier		46.397	2.857	1319	FR
+kilb	Kilb		48.101	15.409	1318	AT
+larimore	Larimore		47.907	-97.627	1313	US
+sprakensehl	Sprakensehl		52.767	10.492	1313	DE
+plymouth	Plymouth		44.767	-69.210	1307	US
+perignat sur allier	Pérignat-sur-Allier		45.728	3.232	1302	FR
+ribeira afonso	Ribeira Afonso		0.196	6.701	1300	ST
+بير الباشا	Bīr al Bāshā	بير الباشا	32.420	35.230	1291	PS
+kilbeggan	Kilbeggan		53.369	-7.503	1288	IE
+аджи ахмат	Tabachnoye	Аджи́-Ахма́т	45.613	34.615	1287	UA
+saint saturnin sur loire	Saint-Saturnin-sur-Loire		47.394	-0.436	1273	FR
+villiers le morhier	Villiers-le-Morhier		48.620	1.563	1271	FR
+baa	Baa		-10.726	123.049	1263	ID
+kfar bilu	Kfar Bilu		31.877	34.821	1258	IL
+hato montana	Hato Montaña		8.919	-79.739	1239	PA
+sottevast	Sottevast		49.524	-1.592	1232	FR
+جاته	Jāteh	جاته	32.374	48.349	1227	IR
+villiers sur loir	Villiers-sur-Loir		47.805	0.998	1215	FR
+левашово	Levashevo	Левашово	57.645	40.524	1204	RU
+muides sur loire	Muides-sur-Loire		47.670	1.527	1203	FR
+larimna	Lárimna		38.566	23.285	1201	GR
+jabor	Jabor		5.921	169.643	1200	MH
+kfar warburg	Kfar Warburg		31.719	34.724	1199	IL
+bazouges sur le loir	Bazouges-sur-le-Loir		47.689	-0.169	1197	FR
+дмитровка	Dmytrivka	Дмитровка	46.632	31.739	1193	UA
+дмитрівка	Dmytrivka	Дмитрівка	46.632	31.739	1193	UA
+kfar netter	Kfar Netter		32.273	34.874	1193	IL
+kfar hittim	Kfar H̱ittim		32.800	35.503	1190	IL
+alli meria	Álli Meriá		39.370	22.983	1188	GR
+tochylove	Tochylove		47.771	29.749	1181	UA
+murra	Murra		13.758	-86.018	1179	NI
+faggeto lario	Faggeto Lario		45.859	9.159	1173	IT
+el arenal	El Arenal		15.173	-92.699	1157	MX
+vidais	Vidais		39.369	-9.049	1155	PT
+jaboncillo	Jaboncillo		25.747	-103.267	1152	MX
+la tiza	La Tiza		7.753	-80.288	1150	PA
+spratton	Spratton		52.324	-0.954	1150	GB
+moggio di sotto	Moggio di Sotto		46.407	13.195	1142	IT
+قيرة	Qīrah	قيرة	32.122	35.172	1131	PS
+tsuri el	Tsuri’el		33.007	35.314	1130	IL
+solignac sur loire	Solignac-sur-Loire		44.968	3.886	1108	FR
+aumont aubrac	Aumont-Aubrac		44.722	3.284	1106	FR
+toulon sur allier	Toulon-sur-Allier		46.518	3.360	1106	FR
+belleville sur loire	Belleville-sur-Loire		47.500	2.850	1094	FR
+saint dye sur loire	Saint-Dyé-sur-Loire		47.656	1.488	1089	FR
+san felipe tizapa	San Felipe Tizapa		15.277	-92.613	1087	MX
+vidalengo	Vidalengo		45.522	9.641	1083	IT
+la rinconada	La Rinconada		15.593	-92.268	1078	MX
+saint brisson sur loire	Saint-Brisson-sur-Loire		47.647	2.682	1077	FR
+tri sekery	Tři Sekery		49.942	12.617	1071	CZ
+eanjum	Eanjum		53.375	6.127	1065	NL
+chaumont sur loire	Chaumont-sur-Loire		47.481	1.189	1063	FR
+runge	Runge		28.883	-97.713	1062	US
+saint pere sur loire	Saint-Père-sur-Loire		47.767	2.367	1062	FR
+tsandi	Tsandi		-17.743	14.886	1056	NA
+uhland	Uhland		29.958	-97.786	1052	US
+natalivka	Natalivka		47.836	35.343	1041	UA
+saint georges sur allier	Saint-Georges-sur-Allier		45.710	3.243	1038	FR
+левадки	Levadki	Левадки	44.871	34.043	1036	UA
+kfar pines	Kfar Pines		32.483	35.003	1034	IL
+lari	Lari		43.566	10.592	1033	IT
+murrurundi	Murrurundi		-31.764	150.836	1031	AU
+slepce	Slepče		41.233	21.175	1031	MK
+pianello del lario	Pianello del Lario		46.103	9.277	1030	IT
+allison	Allison		42.753	-92.795	1029	US
+el arenal	El Arenal		24.060	-104.431	1015	MX
+sottoselva	Sottoselva		45.911	13.324	1008	IT
+mezzane di sotto	Mezzane di Sotto		45.482	11.127	973	IT
+дмитровка	Dmitrovka	Дмитровка	45.484	35.059	947	UA
+дмитрівка	Dmitrovka	Дмитрівка	45.484	35.059	947	UA
+prignano cilento	Prignano Cilento		40.333	15.067	914	IT
+sottocastello	Sottocastello		45.667	10.394	889	IT
+tufara	Tufara		41.482	14.947	845	IT
+etxalar	Etxalar		43.234	-1.637	813	ES
+vandoies di sotto	Vandoies di Sotto		46.816	11.722	780	IT
+pognana lario	Pognana Lario		45.880	9.158	764	IT
+esino lario	Esino Lario		45.994	9.334	698	IT
+iscos	Iscos		-12.098	-75.293	695	PE
+ixpantepec nieves	Ixpantepec Nieves		17.506	-98.043	687	MX
+gera lario	Gera Lario		46.170	9.367	667	IT
+hato chami	Hato Chamí		8.449	-81.770	641	PA
+motta d affermo	Motta d'Affermo		37.981	14.303	619	IT
+квитневое	Kvitneve	Квитневое	49.992	29.517	609	UA
+prignano	Prignano		44.438	10.691	604	IT
+forni di sotto	Forni di Sotto		46.394	12.672	602	IT
+hato	Hato		6.543	-73.308	600	CO
+capitan luis angel vidal	Capitán Luis Ángel Vidal		15.601	-92.628	563	MX
+atafu village	Atafu Village		-8.542	-172.516	524	TK
+puerto vidal	Puerto Vidal		8.049	-81.605	506	PA
+laria	Laria		-12.561	-75.037	496	PE
+ha atu a	Ha'atu'a		-21.377	-174.955	489	TO
+quarna sotto	Quarna Sotto		45.869	8.363	420	IT
+utira	Utirá		7.975	-81.217	312	PA
+hato corotu	Hato Corotú		8.335	-81.970	303	PA
+bene lario	Bene Lario		46.029	9.184	293	IT
+trisobbio	Trisobbio		44.661	8.586	280	IT
+frabosa sottana	Frabosa Sottana		44.302	7.798	262	IT
+prigglitz	Prigglitz		47.703	15.928	258	AT
+χωρα σφακιων	Chóra Sfakíon	Χώρα Σφακίων	35.202	24.137	243	GR
+sottens	Sottens		46.655	6.742	209	CH
+el hato	El Hato		7.796	-80.383	204	PA
+tramonti di sotto	Tramonti di Sotto		46.285	12.796	198	IT
+sauris di sotto	Sauris di Sotto		46.466	12.709	161	IT
+sottunga	Sottunga		60.130	20.667	144	AX
+vidayanes	Vidayanes		41.910	-5.574	100	ES
+pleyne	Pleyne		44.581	7.017	12	IT

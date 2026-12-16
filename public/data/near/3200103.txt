@@ -1,0 +1,794 @@
+ATWN-NEAR	1	3200103
+Körmend	47.011	16.606	12368	HU
+Knittelfeld	47.217	14.817	11718	AT
+Neunkirchen	47.721	16.081	11549	AT
+Kőszeg	47.389	16.541	11500	HU
+Murska Sobota	46.663	16.166	11107	SI
+Sankt Veit an der Glan	46.768	14.360	10477	AT
+Weiz	47.217	15.617	9803	AT
+Leibnitz	46.782	15.538	9620	AT
+Voitsberg	47.044	15.153	9517	AT
+Viktring	46.592	14.269	9407	AT
+Bruck an der Mur	47.406	15.258	8918	AT
+Szentgotthárd	46.953	16.274	8862	HU
+Deutschlandsberg	46.816	15.215	8452	AT
+Šentilj v Slov. Goricah	46.682	15.648	8452	SI
+Lenti	46.624	16.539	8399	HU
+Leoben	47.379	15.094	8311	AT
+Seiersberg	47.000	15.400	8255	AT
+Judenburg	47.167	14.667	7874	AT
+Oberwart	47.290	16.206	7799	AT
+Trofaiach	47.425	15.007	7556	AT
+Ternitz	47.716	16.036	7357	AT
+Slovenj Gradec	46.511	15.084	7249	SI
+Ravne na Koroškem	46.543	14.971	6979	SI
+Gleisdorf	47.106	15.710	6830	AT
+Gratkorn	47.133	15.350	6806	AT
+Mattersburg	47.733	16.400	6749	AT
+Fürstenfeld	47.050	16.083	6652	AT
+Liezen	47.567	14.233	6494	AT
+Kalsdorf bei Graz	46.965	15.480	6471	AT
+Gfangen	47.382	16.101	5779	AT
+Hart bei Graz	47.043	15.515	5570	AT
+Deuchendorf	47.466	15.322	5553	AT
+Pinkafeld	47.371	16.124	5543	AT
+Kindberg	47.505	15.451	5511	AT
+Mürzzuschlag	47.607	15.672	5408	AT
+Wölfnitz	46.666	14.258	5316	AT
+Gloggnitz	47.675	15.939	5044	AT
+Neudörfl	47.797	16.298	5016	AT
+Feldbach	46.953	15.888	4960	AT
+Vasoldsberg	47.016	15.558	4858	AT
+Pottschach	47.699	16.007	4838	AT
+Völkermarkt	46.662	14.634	4683	AT
+Prevalje	46.547	14.920	4643	SI
+Vasvár	47.049	16.800	4613	HU
+Ferlach	46.527	14.302	4608	AT
+Letenye	46.433	16.726	4527	HU
+Ruše	46.540	15.518	4503	SI
+Bärnbach	47.071	15.128	4430	AT
+Zeltweg	47.183	14.750	4346	AT
+Hartberg	47.283	15.967	4247	AT
+Spielberg bei Knittelfeld	47.217	14.783	4228	AT
+Köflach	47.067	15.083	4105	AT
+Bleiburg/Pliberk	46.590	14.799	4072	AT
+Lieboch	46.974	15.338	3944	AT
+Miklavž na Dravskem Polju	46.506	15.697	3854	SI
+Sankt Stefan im Rosental	46.904	15.710	3791	AT
+Gratwein	47.117	15.317	3711	AT
+Leitring	46.780	15.559	3702	AT
+Althofen	46.873	14.474	3679	AT
+Pichling bei Köflach	47.048	15.071	3631	AT
+Ljutomer	46.518	16.198	3460	SI
+Vép	47.230	16.722	3460	HU
+Hausmannstätten	46.991	15.511	3433	AT
+Krumpendorf	46.625	14.217	3395	AT
+Fertőd	47.622	16.871	3360	HU
+Mursko Središće	46.512	16.439	3321	HR
+Dravograd	46.588	15.019	3289	SI
+Lenart v Slovenskih Goricah	46.577	15.832	3285	SI
+Eisenerz	47.543	14.887	3280	AT
+Mežica	46.520	14.853	3254	SI
+Csepreg	47.401	16.709	3241	HU
+Frohnleiten	47.267	15.317	3227	AT
+Krieglach	47.547	15.562	3195	AT
+Zalalövő	46.848	16.587	3195	HU
+Langenwang	47.567	15.617	3182	AT
+Bük	47.385	16.751	3174	HU
+Gornja Radgona	46.673	15.992	3159	SI
+Lendava	46.565	16.451	3129	SI
+Fernitz	46.974	15.501	3128	AT
+Pöttsching	47.804	16.371	3036	AT
+Rechnitz	47.305	16.441	3014	AT
+Gralla	46.814	15.555	2996	AT
+Katzelsdorf	47.781	16.270	2992	AT
+Werndorf	46.924	15.491	2973	AT
+Siegendorf im Burgenland	47.781	16.542	2963	AT
+Priel	46.828	14.833	2962	AT
+Feldkirchen in Kärnten	46.724	14.096	2953	AT
+Lassnitzhöhe	47.067	15.583	2890	AT
+Gössendorf	46.998	15.486	2856	AT
+Wagnitz	46.983	15.467	2847	AT
+Kapfenberg	47.445	15.293	2844	AT
+Reding	46.817	14.850	2837	AT
+Raaba	47.033	15.500	2822	AT
+Radlje ob Dravi	46.615	15.225	2811	SI
+Forchtenstein	47.712	16.345	2797	AT
+Deutschkreutz	47.600	16.633	2786	AT
+Pörtschach am Wörthersee	46.636	14.146	2751	AT
+Wiesen	47.738	16.338	2751	AT
+Fohnsdorf	47.208	14.676	2748	AT
+Stegersbach	47.167	16.167	2746	AT
+Bad Erlach	47.727	16.214	2741	AT
+Grosspetersdorf	47.239	16.318	2724	AT
+Sankt Margarethen im Burgenland	47.803	16.609	2705	AT
+Puchberg am Schneeberg	47.787	15.914	2696	AT
+Rače	46.452	15.681	2693	SI
+Rohrbach bei Mattersburg	47.705	16.430	2687	AT
+Unterpremstätten	46.965	15.404	2609	AT
+Wildon	46.888	15.515	2604	AT
+Güssing	47.059	16.324	2596	AT
+Sankt Lorenzen im Mürztal	47.483	15.367	2586	AT
+Gencsapáti	47.285	16.596	2580	HU
+Thal	47.076	15.361	2579	AT
+Berndorf	47.423	15.270	2571	AT
+Spodnje Hoče	46.500	15.649	2555	SI
+Pirka	46.996	15.390	2521	AT
+Wagna	46.767	15.559	2443	AT
+Hörtendorf	46.633	14.400	2437	AT
+Kaindorf an der Sulm	46.792	15.539	2432	AT
+Črna na Koroškem	46.470	14.850	2409	SI
+Dietersdorf	47.208	14.663	2402	AT
+Deutschfeistritz	47.199	15.336	2399	AT
+Trieben	47.486	14.487	2397	AT
+Beltinci	46.605	16.241	2394	SI
+Bad Sauerbrunn	47.774	16.328	2387	AT
+Jennersdorf	46.938	16.142	2378	AT
+Windischgarsten	47.722	14.328	2352	AT
+Táplánszentkereszt	47.195	16.696	2342	HU
+Schattendorf	47.710	16.510	2334	AT
+Krumbach Markt	47.522	16.194	2316	AT
+Niklasdorf	47.394	15.152	2312	AT
+Ják	47.142	16.581	2310	HU
+Illmitz	47.761	16.800	2308	AT
+Muta	46.612	15.166	2300	SI
+Peggau	47.200	15.350	2270	AT
+Becsehely	46.448	16.777	2255	HU
+Pitten	47.717	16.183	2211	AT
+Radenci	46.642	16.038	2201	SI
+Fertőrákos	47.720	16.650	2179	HU
+Ormož	46.412	16.152	2174	SI
+Mörbisch am See	47.750	16.667	2163	AT
+Koroška Bela	46.449	14.111	2160	SI
+Eggersdorf bei Graz	47.123	15.601	2156	AT
+Oberpullendorf	47.504	16.504	2130	AT
+Admont	47.575	14.461	2085	AT
+Marz	47.717	16.417	2049	AT
+Murau	47.111	14.169	2042	AT
+Limbuš	46.554	15.584	2040	SI
+Pöllau	47.300	15.833	2013	AT
+Slovenski Javornik	46.426	14.087	2002	SI
+Rottenmann	47.525	14.357	1993	AT
+Tillmitsch	46.812	15.517	1989	AT
+Mühldorf bei Feldbach	46.939	15.908	1981	AT
+Lovrenc na Pohorju	46.541	15.392	1977	SI
+Ágfalva	47.690	16.517	1971	HU
+Abtissendorf	46.996	15.456	1959	AT
+Wartberg	47.527	15.481	1958	AT
+Friesach	46.955	14.406	1944	AT
+Wulkaprodersdorf	47.798	16.504	1919	AT
+Rust	47.801	16.672	1918	AT
+Mitterdorf im Mürztal	47.533	15.517	1916	AT
+Grambach	47.015	15.504	1907	AT
+Bad Sankt Leonhard im Lavanttal	46.963	14.792	1904	AT
+Stainz	46.894	15.267	1903	AT
+Mislinja	46.441	15.200	1862	SI
+Nagycenk	47.604	16.697	1856	HU
+Kirchberg am Wechsel	47.607	15.991	1844	AT
+Zgornji Duplek	46.514	15.721	1824	SI
+Aspang Markt	47.550	16.083	1804	AT
+Stainach	47.533	14.109	1799	AT
+Kleinedling	46.814	14.828	1790	AT
+Bak	46.730	16.846	1784	HU
+Fehring	46.936	16.012	1777	AT
+Rudersdorf	47.051	16.120	1777	AT
+Liesingtal	47.346	15.014	1772	AT
+Pischelsdorf in der Steiermark	47.174	15.806	1769	AT
+Kumberg	47.164	15.533	1762	AT
+Birkfeld	47.350	15.683	1737	AT
+Hall bei Admont	47.587	14.464	1736	AT
+Sankt Stefan	46.807	14.852	1729	AT
+Apetlon	47.744	16.830	1728	AT
+Feldkirchen bei Graz	47.017	15.450	1704	AT
+Neumarkt in Steiermark	47.074	14.427	1700	AT
+Maria Lankowitz	47.062	15.065	1698	AT
+Radizel	46.474	15.656	1698	SI
+Spodnji Duplek	46.504	15.745	1689	SI
+Judendorf	47.117	15.350	1675	AT
+Riedlingsdorf	47.350	16.133	1664	AT
+Sankt Paul im Lavanttal	46.701	14.876	1662	AT
+Hegykő	47.619	16.797	1661	HU
+Rosental an der Kainach	47.052	15.122	1661	AT
+Straß in Steiermark	46.727	15.624	1656	AT
+Odranci	46.586	16.280	1641	SI
+Kamnica	46.574	15.614	1638	SI
+Grosssulz	46.946	15.490	1619	AT
+Torony	47.241	16.540	1611	HU
+Wimpassing im Schwarzatale	47.703	16.033	1603	AT
+Bad Gleichenberg	46.876	15.909	1593	AT
+Vuzenica	46.597	15.163	1580	SI
+Schwarzau am Steinfeld	47.732	16.171	1570	AT
+Obdach	47.069	14.694	1566	AT
+Rakičan	46.652	16.204	1560	SI
+Kemeten	47.249	16.152	1559	AT
+Kühnsdorf	46.622	14.636	1559	AT
+Breitenau	47.734	16.143	1555	AT
+Harka	47.633	16.600	1553	HU
+Wiesmath	47.617	16.283	1548	AT
+Heiligenkreuz am Waasen	46.956	15.588	1537	AT
+Markt Allhau	47.283	16.083	1526	AT
+Passail	47.283	15.517	1525	AT
+Sankt Marein im Mürztal	47.467	15.367	1524	AT
+Gamlitz	46.720	15.553	1523	AT
+Neckenmarkt	47.600	16.547	1521	AT
+Hartmannsdorf	47.055	15.839	1519	AT
+Kainbach	47.083	15.517	1519	AT
+Pekre	46.547	15.596	1517	SI
+Hönigsberg	47.581	15.636	1516	AT
+Spital am Pyhrn	47.665	14.340	1515	AT
+Wolfau	47.250	16.100	1514	AT
+Turnišče	46.626	16.314	1509	SI
+Mureck	46.708	15.775	1501	AT
+Bad Radkersburg	46.688	15.988	1500	AT
+Brückl	46.752	14.537	1499	AT
+Ebenthal	46.608	14.364	1497	AT
+Bakovci	46.619	16.150	1491	SI
+Olbendorf	47.183	16.200	1481	AT
+Oberpremstätten	46.974	15.404	1475	AT
+Kirchschlag in der Buckligen Welt	47.503	16.297	1473	AT
+Lannach	46.946	15.337	1458	AT
+Domašinec	46.432	16.600	1456	HR
+Grünbach am Schneeberg	47.797	15.988	1452	AT
+Neutillmitsch	46.817	15.533	1451	AT
+Sankt Ruprecht an der Raab	47.153	15.663	1446	AT
+Albersdorf	47.122	15.698	1398	AT
+Rogoza	46.500	15.683	1390	SI
+Weitendorf	46.896	15.467	1382	AT
+Haderswörth	47.737	16.223	1381	AT
+Pinggau	47.442	16.067	1380	AT
+Bresternica	46.570	15.575	1377	SI
+Stoob	47.528	16.478	1374	AT
+Bistrica ob Dravi	46.554	15.549	1368	SI
+Razvanje	46.514	15.636	1357	SI
+Selnica ob Dravi	46.552	15.493	1348	SI
+Vorau	47.405	15.888	1345	AT
+Hotinja Vas	46.467	15.667	1344	SI
+Nádasd	46.968	16.611	1342	HU
+Eibiswald	46.687	15.247	1334	AT
+Pameče	46.534	15.079	1333	SI
+Pöls	47.217	14.583	1332	AT
+Sankt Andrä	46.768	14.820	1331	AT
+Horitschon	47.587	16.547	1329	AT
+Niederschöckl	47.150	15.500	1327	AT
+Podturen	46.465	16.543	1323	HR
+Novo Selo Rok	46.428	16.462	1320	HR
+Schwanberg	46.758	15.208	1318	AT
+Stallhofen	47.050	15.217	1312	AT
+Sankt Margarethen an der Raab	47.050	15.750	1306	AT
+Ortgraben	47.450	16.050	1305	AT
+Neudau	47.176	16.102	1303	AT
+Winzendorf	47.812	16.113	1291	AT
+Loipersbach im Burgenland	47.697	16.479	1286	AT
+Semriach	47.217	15.400	1282	AT
+Freidorf an der Laßnitz	46.817	15.250	1278	AT
+Černelavci	46.667	16.133	1272	SI
+Launsdorf	46.771	14.452	1271	AT
+Großlobming	47.183	14.800	1269	AT
+Dornava	46.436	15.953	1267	SI
+Drassburg	47.746	16.487	1264	AT
+Göttelsberg	47.217	15.600	1258	AT
+Gries	46.832	14.851	1250	AT
+Reichenau an der Rax	47.695	15.846	1250	AT
+Sankt Lambrecht	47.067	14.300	1250	AT
+Šmartno pri Slovenj Gradcu	46.489	15.107	1250	SI
+Sieggraben	47.651	16.380	1239	AT
+Sankt Gallen	47.690	14.618	1224	AT
+Mačkovec	46.421	16.433	1222	HR
+Eberndorf	46.591	14.644	1218	AT
+Weißkirchen in Steiermark	47.154	14.739	1218	AT
+Farrach	47.183	14.733	1209	AT
+Kaindorf	47.225	15.911	1209	AT
+Zgornja Polskava	46.426	15.612	1208	SI
+Frohsdorf	47.751	16.264	1204	AT
+Kleinsöding	47.000	15.283	1203	AT
+Weißenbach bei Liezen	47.573	14.205	1200	AT
+Ilz	47.086	15.927	1199	AT
+Klingenbach	47.752	16.541	1196	AT
+Deutsch Kaltenbrunn	47.089	16.107	1194	AT
+Stinatz	47.203	16.133	1188	AT
+Grafendorf bei Hartberg	47.340	15.991	1178	AT
+Črenšovci	46.558	16.304	1178	SI
+Straßburg-Stadt	46.894	14.329	1173	AT
+Zagersdorf	47.765	16.514	1169	AT
+Höf	47.134	15.491	1168	AT
+Sigless	47.775	16.395	1161	AT
+Kobersdorf	47.596	16.392	1158	AT
+Mariazell	47.773	15.316	1158	AT
+Oberschützen	47.351	16.207	1156	AT
+Sé	47.243	16.556	1156	HU
+Krottendorf bei Ligist	47.010	15.214	1155	AT
+Vratišinec	46.478	16.458	1155	HR
+Vogau	46.732	15.608	1151	AT
+Parschlug	47.481	15.286	1146	AT
+Neutal	47.545	16.446	1145	AT
+Payerbach	47.692	15.863	1145	AT
+Moosburg	46.657	14.175	1143	AT
+Ehrenhausen	46.724	15.587	1137	AT
+Litzelsdorf	47.208	16.172	1137	AT
+Krog	46.638	16.141	1132	SI
+Waiern	46.730	14.082	1130	AT
+Hirm	47.787	16.455	1127	AT
+Maria Saal	46.681	14.349	1127	AT
+Deutsch Schützen-Eisenberg	47.167	16.450	1126	AT
+Lackenbach	47.590	16.465	1125	AT
+Allerheiligen bei Wildon	46.914	15.554	1124	AT
+Utschtal	47.400	15.200	1123	AT
+Krumegg	47.021	15.631	1119	AT
+Schachen bei Vorau	47.380	15.858	1113	AT
+Bad Waltersdorf	47.170	16.009	1111	AT
+Mautern in Steiermark	47.400	14.833	1108	AT
+Mariahof	47.100	14.400	1105	AT
+Weikersdorf am Steinfelde	47.806	16.144	1103	AT
+Kraubath an der Mur	47.300	14.933	1102	AT
+Lockenhaus	47.408	16.416	1101	AT
+Lipovci	46.628	16.228	1097	SI
+Ravne	46.414	15.061	1092	SI
+Maria Rain	46.554	14.296	1090	AT
+Hautzendorf	46.983	15.400	1087	AT
+Kirchberg an der Raab	46.986	15.767	1084	AT
+Selnica ob Muri	46.683	15.700	1078	SI
+Übelbach	47.225	15.236	1078	AT
+Aflenz Kurort	47.542	15.239	1075	AT
+Peklenica	46.497	16.473	1072	HR
+Hochtregist	47.100	15.133	1071	AT
+Grafenstein	46.614	14.467	1069	AT
+Niederdorf	46.617	14.400	1068	AT
+Rain	46.605	14.386	1067	AT
+Sankt Kathrein am Offenegg	47.301	15.578	1067	AT
+Weppersdorf	47.580	16.427	1066	AT
+Burgau	47.143	16.096	1064	AT
+Sankt Johann	46.817	14.867	1057	AT
+Proleb	47.400	15.133	1056	AT
+Würflach	47.776	16.055	1055	AT
+Hitzendorf	47.033	15.300	1052	AT
+Heimschuh	46.760	15.493	1051	AT
+Gniebing	46.963	15.856	1047	AT
+Falkenburg	47.500	14.083	1042	AT
+Sankt Jakob-Breitenau	47.392	15.430	1039	AT
+Lebern	47.000	15.450	1037	AT
+Hinterberg	47.361	15.070	1033	AT
+Morje	46.444	15.621	1032	SI
+Brunn	46.729	15.300	1030	AT
+Loipersdorf im Burgenland	47.333	16.083	1029	AT
+Gančani	46.633	16.251	1027	SI
+Edelschrott	47.022	15.053	1026	AT
+Kotlje	46.521	14.987	1026	SI
+Legen	46.507	15.144	1026	SI
+Fram	46.456	15.630	1024	SI
+Reichenfels	47.007	14.744	1022	AT
+Ungerdorf	47.083	15.667	1022	AT
+Sinabelkirchen	47.102	15.828	1017	AT
+Lebring	46.852	15.538	1015	AT
+Paldau	46.942	15.796	1014	AT
+Mürzhofen	47.483	15.383	1013	AT
+Gleinstätten	46.754	15.370	1012	AT
+Gschwendt	47.178	15.572	1012	AT
+Hetzendorf	47.183	14.683	1007	AT
+Lafnitz	47.368	16.011	1007	AT
+Sankt Stefan ob Leoben	47.317	14.978	1001	AT
+Seebenstein	47.699	16.145	1000	AT
+Sankt Peter-Freienstein	47.396	15.032	998	AT
+Feistritz im Rosental	46.523	14.168	992	AT
+Grafenschachen	47.363	16.066	992	AT
+Groß Sankt Florian	46.824	15.319	988	AT
+Sankt Johann in der Haide	47.281	16.026	978	AT
+Scheifling	47.150	14.413	977	AT
+Klein Sankt Paul	46.836	14.541	976	AT
+Dobrovnik	46.651	16.352	972	SI
+Rotenturm an der Pinka	47.250	16.250	966	AT
+Grimmenstein	47.616	16.127	962	AT
+Bairisch Kölldorf	46.867	15.933	959	AT
+Oberdorf im Burgenland	47.217	16.217	959	AT
+Ollersdorf im Burgenland	47.183	16.167	959	AT
+Benedikt	46.607	15.891	955	SI
+Kammern im Liesingtal	47.392	14.904	955	AT
+Sankt Michael in Obersteiermark	47.338	15.018	949	AT
+Selnica	46.493	16.389	949	HR
+Obervogau	46.745	15.585	948	AT
+Bernstein	47.406	16.261	946	AT
+Eisbach	47.117	15.267	946	AT
+Sankt Stefan ob Stainz	46.929	15.259	946	AT
+Poggersdorf	46.650	14.450	943	AT
+Strallegg	47.412	15.725	940	AT
+Neuberg im Burgenland	47.169	16.261	935	AT
+Turnau	47.558	15.337	935	AT
+Rohrbach an der Lafnitz	47.383	16.000	932	AT
+Preding	46.859	15.410	930	AT
+Edlitz	47.598	16.141	928	AT
+Guttaring	46.885	14.511	928	AT
+Vordernberg	47.488	14.994	923	AT
+Nestelbach bei Graz	47.061	15.611	922	AT
+Raiding	47.566	16.531	920	AT
+Irdning	47.505	14.102	918	AT
+Schwarzenbach	47.635	16.351	915	AT
+Ritzing	47.613	16.495	914	AT
+Pesnica	46.607	15.677	913	SI
+Lopatinec	46.433	16.383	906	HR
+Veržej	46.583	16.164	903	SI
+Ardning	47.591	14.364	889	AT
+Selzthal	47.550	14.312	886	AT
+Kohfidisch	47.175	16.357	884	AT
+Krottendorf	47.200	15.633	870	AT
+Velika Polana	46.572	16.347	870	SI
+Kalwang	47.427	14.754	869	AT
+Ebersdorf	47.199	15.962	868	AT
+Kirchbach in Steiermark	46.932	15.662	868	AT
+Hochwolkersdorf	47.661	16.281	865	AT
+Lanzenkirchen	47.742	16.241	864	AT
+Schiefling am See	46.604	14.098	864	AT
+Feistritz am Wechsel	47.600	16.050	858	AT
+Sankt Margarethen bei Knittelfeld	47.217	14.867	858	AT
+Fischbach	47.442	15.650	855	AT
+Heiligenkreuz im Lafnitztal	46.989	16.261	849	AT
+Spital am Semmering	47.613	15.751	849	AT
+Sankt Veit am Vogau	46.747	15.626	846	AT
+Baierdorf-Umgebung	47.285	15.710	845	AT
+Antau	47.774	16.480	842	AT
+Güttenbach	47.157	16.292	834	AT
+Anger	47.274	15.691	833	AT
+Köttmannsdorf	46.561	14.234	829	AT
+Neustift an der Lafnitz	47.367	16.033	829	AT
+Piringsdorf	47.448	16.415	829	AT
+Wiesfleck	47.385	16.146	829	AT
+Wolfsberg	46.841	14.844	826	AT
+Oberloisdorf	47.447	16.508	824	AT
+Walpersbach	47.717	16.233	823	AT
+Wörschach	47.550	14.150	809	AT
+Liebenfels	46.738	14.287	807	AT
+Hatzendorf	46.977	16.001	805	AT
+Wundschuh	46.926	15.451	804	AT
+Starše	46.466	15.767	803	SI
+Gurk	46.874	14.292	802	AT
+Bocksdorf	47.143	16.178	800	AT
+Markt Sankt Martin	47.562	16.425	800	AT
+Gnas	46.873	15.825	797	AT
+Nitscha	47.128	15.749	795	AT
+Kobenz	47.250	14.850	794	AT
+Gorišnica	46.415	16.014	788	SI
+Arnfels	46.676	15.403	785	AT
+Sankt Michael im Burgenland	47.129	16.271	783	AT
+Sankt Radegund bei Graz	47.182	15.492	782	AT
+Königsdorf	47.002	16.168	781	AT
+Griffen	46.704	14.733	780	AT
+Fladnitz im Raabtal	46.992	15.785	778	AT
+Bad Tatzmannsdorf	47.331	16.231	774	AT
+Sebersdorf	47.187	15.994	774	AT
+Hartl	47.183	15.917	770	AT
+Söchau	47.033	16.017	766	AT
+Pertlstein	46.941	15.962	765	AT
+Dienersdorf	47.240	15.901	760	AT
+Pöttelsdorf	47.754	16.439	760	AT
+Trautmannsdorf in Oststeiermark	46.875	15.885	759	AT
+Sankt Oswald bei Plankenwarth	47.087	15.277	754	AT
+Sankt Peter am Ottersbach	46.798	15.759	754	AT
+Sv. Trojica v Slov. Goricah	46.577	15.877	754	SI
+Södingberg	47.107	15.172	754	AT
+Unterwart	47.264	16.229	754	AT
+Leitersdorf im Raabtal	46.942	15.934	753	AT
+Enzenreith	47.668	15.952	746	AT
+Übersbach	47.023	16.055	740	AT
+Dekanovec	46.449	16.585	739	HR
+Sankt Nikolai ob Draßling	46.808	15.661	737	AT
+Jabing	47.239	16.277	735	AT
+Moravske Toplice	46.683	16.221	735	SI
+Loipersdorf bei Fürstenfeld	47.000	16.100	733	AT
+Altenmarkt bei Sankt Gallen	47.723	14.648	728	AT
+Teufenbach	47.129	14.359	728	AT
+Kukmirn	47.075	16.210	724	AT
+Nikitsch	47.536	16.660	714	AT
+Sankt Josef (Weststeiermark)	46.909	15.336	710	AT
+Stadtschlaining	47.322	16.274	709	AT
+Ligist	46.994	15.211	708	AT
+Mellach	46.933	15.517	706	AT
+Pernegg an der Mur	47.360	15.342	706	AT
+Spielfeld	46.706	15.637	702	AT
+Sankt Ulrich am Waasen	46.933	15.533	700	AT
+Stubenberg	47.245	15.800	695	AT
+Zöbern	47.515	16.131	694	AT
+Grad	46.798	16.098	686	SI
+Willendorf am Steinfelde	47.789	16.057	684	AT
+Stiwoll	47.100	15.217	683	AT
+Eberstein	46.808	14.560	682	AT
+Micheldorf	46.914	14.431	682	AT
+Schottwien	47.657	15.873	677	AT
+Edelsbach bei Feldbach	46.989	15.837	676	AT
+Mooskirchen	46.982	15.279	669	AT
+Edelsgrub	47.033	15.600	667	AT
+Feistritz bei Knittelfeld	47.268	14.893	666	AT
+Strem	47.045	16.414	653	AT
+Dechantskirchen	47.417	16.017	652	AT
+Riegersburg	47.000	15.930	652	AT
+Großklein	46.737	15.442	651	AT
+Oberhaag	46.687	15.332	650	AT
+Hirnsdorf	47.192	15.829	649	AT
+Mogersdorf	46.948	16.232	643	AT
+Unterlamm	46.977	16.064	641	AT
+Unterfrauenhaid	47.571	16.499	638	AT
+Puconci	46.705	16.157	633	SI
+Gossendorf	46.911	15.930	632	AT
+Lackendorf	47.590	16.504	632	AT
+Sankt Peter am Kammersberg	47.187	14.185	632	AT
+Ratschendorf	46.742	15.816	627	AT
+Krensdorf	47.786	16.415	624	AT
+Puch bei Weiz	47.224	15.725	623	AT
+Wolfsberg im Schwarzautal	46.844	15.659	619	AT
+Niederwölz	47.151	14.375	616	AT
+Mönichkirchen	47.511	16.034	615	AT
+Bad Gams	46.871	15.225	612	AT
+Nestelbach im Ilztal	47.093	15.879	611	AT
+Oberzeiring	47.250	14.483	611	AT
+Pirching am Traubenberg	46.950	15.600	611	AT
+Raabau	46.963	15.912	607	AT
+Gersdorf an der Feistritz	47.162	15.854	603	AT
+Altenmarkt bei Fürstenfeld	47.066	16.048	601	AT
+Pistorf	46.767	15.367	601	AT
+Kaisersdorf	47.537	16.392	599	AT
+Ranten	47.159	14.083	598	AT
+Lutzmannsburg	47.464	16.637	596	AT
+Warth	47.650	16.124	595	AT
+Wettmannstätten	46.831	15.387	591	AT
+Halbenrain	46.722	15.947	589	AT
+Rabenwald	47.400	15.900	586	AT
+Reichendorf	47.189	15.762	586	AT
+Sankt Martin an der Raab	46.920	16.134	584	AT
+Göstling an der Ybbs	47.807	14.938	583	AT
+Mannersdorf an der Rabnitz	47.428	16.527	580	AT
+Sankt Georgen an der Stiefing	46.873	15.580	579	AT
+Hofstätten an der Raab	47.075	15.745	576	AT
+Oberaich	47.400	15.217	575	AT
+Seckau	47.274	14.786	574	AT
+Pilgersdorf	47.441	16.349	570	AT
+Mettersdorf am Saßbach	46.806	15.711	567	AT
+Hollenstein an der Ybbs	47.803	14.773	551	AT
+Seggauberg	46.767	15.517	547	AT
+Otterthal	47.617	15.933	545	AT
+Sankt Peter im Sulmtal	46.756	15.252	544	AT
+Semmering	47.633	15.830	544	AT
+Apače	46.698	15.909	543	SI
+Kobilje	46.685	16.394	542	SI
+Stallhof	46.883	15.283	541	AT
+Wartmannstetten	47.694	16.075	540	AT
+Eltendorf	47.009	16.202	535	AT
+Zgornja Kungota	46.639	15.615	535	SI
+Empersdorf	46.999	15.600	533	AT
+Sankt Lorenzen bei Knittelfeld	47.251	14.895	532	AT
+Wörterberg	47.217	16.100	532	AT
+Rettenegg	47.527	15.781	528	AT
+Gosdorf	46.728	15.793	527	AT
+Bad Blumau	47.117	16.050	523	AT
+Leutschach	46.667	15.469	522	AT
+Weitensfeld	46.847	14.192	520	AT
+Trattenbach	47.600	15.867	518	AT
+Sankt Bartholomä	47.055	15.259	517	AT
+Raning	46.850	15.817	511	AT
+Markt Neuhodis	47.296	16.396	510	AT
+Sankt Lorenzen am Wechsel	47.442	15.955	507	AT
+Zettling	46.952	15.434	504	AT
+Traboch	47.377	14.986	501	AT
+Bad Schönau	47.495	16.234	498	AT
+Mischendorf	47.193	16.314	498	AT
+Sankt Kathrein am Hauenstein	47.489	15.694	496	AT
+Sankt Blasen	47.083	14.300	495	AT
+Wald am Schoberpaß	47.449	14.676	495	AT
+Hollenthon	47.589	16.261	493	AT
+Oberweg	47.150	14.633	493	AT
+Hieflau	47.606	14.745	490	AT
+Križevci pri Ljutomeru	46.568	16.139	490	SI
+Arzberg	47.250	15.517	475	AT
+Gams bei Hieflau	47.667	14.783	471	AT
+Schäffern	47.478	16.110	469	AT
+Neuhaus am Klausenbach	46.867	16.033	467	AT
+Metnitz	46.981	14.217	464	AT
+Stein	46.998	16.087	455	AT
+Studenzen	47.006	15.754	454	AT
+Sveti Martin na Muri	46.525	16.363	452	HR
+Bierbaum am Auersbach	46.829	15.792	450	AT
+Hohenau an der Raab	47.300	15.550	448	AT
+Cankova	46.720	16.022	446	SI
+Oberdorf am Hochegg	46.979	15.722	445	AT
+Attendorf	47.004	15.339	443	AT
+Aibl	46.681	15.226	441	AT
+Greisdorf	46.926	15.219	440	AT
+Štrigova	46.502	16.288	436	HR
+Floing	47.264	15.746	434	AT
+Kainach bei Voitsberg	47.136	15.095	434	AT
+Keutschach am See	46.593	14.189	434	AT
+Neustift bei Güssing	47.025	16.260	432	AT
+Mariasdorf	47.366	16.231	431	AT
+Wildalpen	47.650	14.983	431	AT
+Šalovci	46.824	16.298	426	SI
+Pusterwald	47.306	14.376	425	AT
+Eichberg	47.382	15.974	420	AT
+Oberwölz Stadt	47.201	14.283	420	AT
+Gornji Petrovci	46.804	16.219	419	SI
+Labuch	47.071	15.679	415	AT
+Schachendorf	47.266	16.434	415	AT
+Hannersdorf	47.229	16.383	412	AT
+Ragnitz	46.837	15.593	412	AT
+Tišina	46.654	16.094	412	SI
+Sankt Johann im Saggautal	46.701	15.399	408	AT
+Edelstauden	46.983	15.617	407	AT
+Ribnica na Pohorju	46.535	15.273	404	SI
+Kapfenstein	46.886	15.972	403	AT
+Schöder	47.183	14.100	403	AT
+Kapellen	47.648	15.629	402	AT
+Kappel am Krappfeld	46.839	14.486	400	AT
+Pack	46.979	14.984	397	AT
+Sankt Corona am Wechsel	47.583	16.000	395	AT
+Thomasberg	47.567	16.133	392	AT
+Aigen im Ennstal	47.521	14.142	389	AT
+Gabersdorf	46.777	15.584	389	AT
+Klöch	46.765	15.966	388	AT
+Diex	46.744	14.617	386	AT
+Jurovski Dol	46.607	15.785	385	SI
+Eberau	47.108	16.460	383	AT
+Hackerberg	47.198	16.106	383	AT
+Juršinci	46.486	15.968	381	SI
+Sankt Georgen ob Judenburg	47.207	14.497	381	AT
+Mühlgraben	46.887	16.039	376	AT
+Kuzma	46.835	16.081	375	SI
+Breitenfeld an der Rittschein	47.030	15.958	367	AT
+Merkendorf	46.857	15.904	367	AT
+Trnovska Vas	46.520	15.887	367	SI
+Kaibing	47.200	15.833	364	AT
+Zerlach	46.946	15.651	364	AT
+Wies	46.720	15.272	362	AT
+Wörth an der Lafnitz	47.214	16.081	361	AT
+Dietersdorf am Gnasbach	46.809	15.812	360	AT
+Auersbach	47.017	15.867	359	AT
+Rohr im Burgenland	47.117	16.167	358	AT
+Moschendorf	47.058	16.477	357	AT
+Palfau	47.700	14.800	357	AT
+Deutsch Goritz	46.751	15.829	354	AT
+Sankt Peter ob Judenburg	47.184	14.586	350	AT
+Deutsch Griffen	46.856	14.075	349	AT
+Jagerberg	46.854	15.738	347	AT
+Kleinlobming	47.150	14.849	347	AT
+Sankt Marein bei Neumarkt	47.066	14.429	346	AT
+Veitsch	47.578	15.495	346	AT
+Sankt Johann bei Herberstein	47.200	15.800	344	AT
+Friedberg	47.433	16.050	343	AT
+Podvelka	46.588	15.328	343	SI
+Rassach	46.860	15.270	343	AT
+Weingraben	47.514	16.364	343	AT
+Glödnitz	46.874	14.119	336	AT
+Schandorf	47.242	16.423	331	AT
+Unterfladnitz	47.183	15.667	331	AT
+Vitomarci	46.528	15.939	329	SI
+Hof bei Straden	46.800	15.933	328	AT
+Inzenhof	47.017	16.317	328	AT
+Eichfeld	46.725	15.768	327	AT
+Weinburg am Saßbach	46.754	15.721	326	AT
+Treglwang	47.475	14.591	324	AT
+Sankt Georgen ob Murau	47.105	14.101	323	AT
+Sankt Lorenzen bei Scheifling	47.146	14.406	322	AT
+Perlsdorf	46.914	15.814	321	AT
+Grabersdorf	46.843	15.825	318	AT
+Gallizien	46.550	14.517	316	AT
+Lichtenegg	47.600	16.200	314	AT
+Sankt Nikolai im Sausal	46.821	15.452	313	AT
+Schwarzau im Schwarzautal	46.879	15.664	313	AT
+Bromberg	47.665	16.210	312	AT
+Ratsch an der Weinstraße	46.689	15.571	308	AT
+Winklern bei Oberwölz	47.200	14.233	307	AT
+Sankt Marein bei Knittelfeld	47.274	14.861	306	AT
+Lavamünd	46.640	14.947	303	AT
+Rachau	47.217	14.900	300	AT
+Bretstein	47.333	14.417	299	AT
+Schrems bei Frohnleiten	47.280	15.362	299	AT
+Blaindorf	47.175	15.868	298	AT
+Retznei	46.733	15.567	298	AT
+Hohentauern	47.433	14.483	296	AT
+Tobaj	47.083	16.300	296	AT
+Mühlen	47.031	14.508	294	AT
+Perchau am Sattel	47.100	14.450	294	AT
+Feistritz ob Bleiburg	46.561	14.762	291	AT
+Kohlberg	46.900	15.783	290	AT
+Hainersdorf	47.115	15.944	289	AT
+Siegersdorf bei Herberstein	47.214	15.784	289	AT
+Sankt Oswald ob Eibiswald	46.708	15.147	288	AT
+Donnersbach	47.461	14.130	287	AT
+Stambach	47.333	15.933	285	AT
+Sveti Tomaž	46.484	16.079	284	SI
+Badersdorf	47.196	16.375	283	AT
+Eppenstein	47.128	14.738	281	AT
+Gundersdorf	46.950	15.233	277	AT
+Hüttenberg	46.941	14.550	276	AT
+Oberrettenbach	47.150	15.800	276	AT
+Sankt Katharein an der Laming	47.471	15.163	276	AT
+Straden	46.809	15.868	274	AT
+Tieschen	46.786	15.942	274	AT
+Gressenberg	46.800	15.117	272	AT
+Kulm am Zirbitz	47.058	14.487	271	AT
+Unterbergla	46.807	15.315	267	AT
+Buchbach	47.696	15.984	263	AT
+Poppendorf	46.856	15.856	259	AT
+Prigglitz	47.703	15.928	258	AT
+Globasnitz	46.557	14.703	256	AT
+Sankt Margareten im Rosental	46.544	14.424	256	AT
+Preitenegg	46.940	14.926	255	AT
+Rogašovci	46.798	16.036	254	SI
+Soboth	46.681	15.078	254	AT
+Trössing	46.817	15.817	254	AT
+Razkrižje	46.522	16.279	252	SI
+Krusdorf	46.839	15.861	243	AT
+Sankt Ilgen	47.550	15.167	241	AT
+Hengsberg	46.869	15.450	239	AT
+Stainz bei Straden	46.824	15.892	238	AT
+Glanegg	46.723	14.199	237	AT
+Gornji Mihaljevec	46.430	16.326	233	HR
+Mitterlabill	46.889	15.636	233	AT
+Naas	47.254	15.601	232	AT
+Unterauersbach	46.866	15.770	231	AT
+Hodoš	46.822	16.326	228	SI
+Salla	47.100	14.967	224	AT
+Dürnstein in der Steiermark	46.988	14.392	223	AT
+Kohlschwarz	47.117	15.117	222	AT
+Mitterdorf an der Raab	47.167	15.600	222	AT
+Heiligenbrunn	47.027	16.417	221	AT
+Kleinmürbisch	47.033	16.324	221	AT
+Thörl	47.520	15.223	221	AT
+Heugraben	47.118	16.190	220	AT
+Unterkohlstätten	47.376	16.325	220	AT
+Geistthal	47.167	15.167	217	AT
+Ruden	46.658	14.776	214	AT
+Solčava	46.420	14.694	214	SI
+Stenzengreith	47.200	15.517	214	AT
+Oppenberg	47.483	14.267	212	AT
+Mölbling	46.850	14.433	211	AT
+Sveti Jurij	46.569	16.023	209	SI
+Altendorf	47.650	16.017	207	AT
+Frannach	46.913	15.634	207	AT
+Flatschach	47.217	14.750	205	AT
+Breitenfeld am Tannenriegel	46.850	15.633	201	AT
+Zeutschach	47.067	14.367	201	AT
+Hollenegg	46.791	15.213	199	AT
+Lang	46.838	15.505	199	AT
+Röthelstein	47.317	15.367	199	AT
+Apfelberg	47.200	14.833	198	AT
+Baumgarten bei Gnas	46.917	15.767	191	AT
+Modriach	46.950	15.050	189	AT
+Ludmannsdorf	46.541	14.134	186	AT
+Mortantsch	47.208	15.580	186	AT
+Schwarzau im Gebirge	47.812	15.706	182	AT
+Trahütten	46.825	15.157	182	AT
+Gallmannsegg	47.183	15.067	176	AT
+Raach am Hochgebirge	47.642	15.930	173	AT
+Destrnik	46.493	15.879	172	SI
+Sittersdorf	46.544	14.606	168	AT
+Steuerberg	46.788	14.113	165	AT
+Garanas	46.767	15.117	163	AT
+St. Georgen am Längsee	46.781	14.430	162	AT
+Freiland bei Deutschlandsberg	46.833	15.133	156	AT
+Sv. Ana v Slov. Goricah	46.649	15.844	155	SI
+Piberegg	47.094	15.117	154	AT
+Wernersdorf	46.716	15.207	154	AT
+Oberstorcha	46.967	15.800	152	AT
+Pitschgau	46.703	15.285	151	AT
+Johnsbach	47.533	14.583	142	AT
+Cerkvenjak	46.568	15.944	135	SI
+Gasen	47.383	15.567	132	AT
+Maria Wörth	46.616	14.163	131	AT
+Maierdorf	46.892	15.850	128	AT
+Osterwitz	46.859	15.090	128	AT
+Triebendorf	47.117	14.233	123	AT
+Weichselbaum	46.942	16.187	118	AT
+Hainsdorf im Schwarzautal	46.836	15.641	116	AT
+Gaal	47.273	14.670	115	AT
+Sulztal an der Weinstraße	46.676	15.549	114	AT
+Neuhaus	46.633	14.883	113	AT
+Weiden bei Rechnitz	47.300	16.350	113	AT
+Ganz	47.582	15.683	112	AT
+Kloster	46.883	15.083	111	AT
+Oberkurzheim	47.233	14.583	107	AT
+Mürzsteg	47.676	15.491	106	AT
+Frauenberg	47.429	15.342	85	AT
+Seitenberg	46.748	14.088	79	AT
+Tschanigraben	47.006	16.315	69	AT
+Mautbrücken	46.720	14.194	61	AT
+Reifling	47.133	14.667	57	AT
+Schrattenbach	47.779	15.991	45	AT
+Glojach	46.867	15.667	33	AT
+Tiefenbach	47.535	16.213	20	AT
+Draschen	46.769	14.068	8	AT
+Frauenstein	46.814	14.294	8	AT

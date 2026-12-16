@@ -1,0 +1,626 @@
+ATWN-NEAR	1	21020
+Armenia	13.744	-89.499	14997	SV
+Guajiquiro	14.117	-87.833	14959	HN
+Santo Tomás	12.069	-85.091	14809	NI
+La Entrada	15.064	-88.746	14739	HN
+San Manuel de Colohete	14.450	-88.667	14583	HN
+Santo Tomás	13.641	-89.133	14581	SV
+Limón	15.867	-85.500	14421	HN
+Goascorán	13.583	-87.617	14342	HN
+Piraera	14.067	-88.467	14124	HN
+Nacaome	13.539	-87.489	13929	HN
+Intibucá	14.312	-88.176	13741	HN
+San Andrés	14.217	-88.550	13585	HN
+Monjas	14.503	-89.872	13541	GT
+Talanga	14.400	-87.083	13492	HN
+Minas de Oro	14.796	-87.347	13341	HN
+Ciudad Darío	12.731	-86.124	13318	NI
+Santa Rosa de Lima	13.625	-87.894	13249	SV
+Brus Laguna	15.750	-84.483	13224	HN
+Ticuantepe	12.023	-86.205	13209	NI
+Guayape	14.717	-86.833	12907	HN
+Guaimaca	14.533	-86.817	12899	HN
+Santa Rita	15.167	-87.283	12869	HN
+Amapala	13.292	-87.654	12743	HN
+Meámbar	14.783	-87.767	12522	HN
+Yocón	15.017	-86.700	12182	HN
+Petoa	15.269	-88.289	12135	HN
+La Guata	15.083	-86.383	12084	HN
+Senahú	15.416	-89.822	12084	GT
+El Sauce	12.887	-86.539	11898	NI
+Turín	13.966	-89.766	11829	SV
+Zaragoza	13.589	-89.289	11749	SV
+Sensenti	14.494	-88.938	11668	HN
+Manto	14.917	-86.383	11641	HN
+Gualcince	14.117	-88.550	11564	HN
+Atescatempa	14.175	-89.742	11543	GT
+Ajuterique	14.383	-87.710	11356	HN
+Berlín	13.500	-88.533	11313	SV
+Morazán	15.317	-87.600	11076	HN
+Condega	13.365	-86.398	11000	NI
+Guazapa	13.877	-89.173	10995	SV
+San Sebastián	14.250	-88.500	10857	HN
+Santa Catarina Mita	14.451	-89.743	10817	GT
+Villa de San Francisco	14.167	-86.967	10816	HN
+Esquipulas del Norte	15.300	-86.533	10781	HN
+Santa María del Real	14.767	-85.950	10767	HN
+Liure	13.536	-87.092	10760	HN
+Talgua	14.700	-88.700	10744	HN
+Dolores	16.512	-89.417	10604	GT
+Jucuapa	13.517	-88.383	10601	SV
+Acoyapa	11.970	-85.171	10563	NI
+San Pedro Zacapa	14.757	-88.114	10535	HN
+Matiguás	12.837	-85.462	10523	NI
+San Agustín Acasaguastlán	14.945	-89.970	10335	GT
+Diriomo	11.876	-86.052	10113	NI
+Ciudad Arce	13.840	-89.447	10095	SV
+Marcala	14.157	-88.035	10054	HN
+Nueva Concepción	14.133	-89.300	9990	SV
+Juayúa	13.841	-89.746	9936	SV
+San Francisco del Valle	14.435	-88.956	9839	HN
+La Labor	14.486	-89.003	9838	HN
+San Francisco de Coray	13.661	-87.533	9742	HN
+San Juan de Opoa	14.779	-88.696	9709	HN
+Jocón	15.283	-86.967	9659	HN
+Trujillo	15.917	-85.953	9646	HN
+Santa Ana	16.806	-89.827	9523	GT
+Santiago Nonualco	13.517	-88.950	9490	SV
+El Tránsito	13.350	-88.350	9485	SV
+Atiquizaya	13.977	-89.752	9476	SV
+Alauca	13.850	-86.683	9273	HN
+Baracoa	15.776	-87.853	9202	HN
+Yarula	14.117	-88.083	9185	HN
+San Francisco	14.117	-88.367	9146	HN
+Sinuapa	14.443	-89.186	9145	HN
+San Antonio del Monte	13.716	-89.738	9135	SV
+Jiquilisco	13.317	-88.583	9129	SV
+Concepción del Norte	15.167	-88.133	8989	HN
+Estanzuela	14.998	-89.573	8937	GT
+El Congo	13.909	-89.496	8905	SV
+San Marcos de Colón	13.433	-86.800	8821	HN
+Güinope	13.883	-86.933	8794	HN
+Nueva Ocotepeque	14.434	-89.183	8780	HN
+Telica	12.522	-86.859	8776	NI
+Pimienta Vieja	15.233	-87.967	8761	HN
+San Lorenzo	12.378	-85.666	8694	NI
+Chinameca	13.500	-88.350	8646	SV
+Guarita	14.183	-88.817	8509	HN
+Ciudad Barrios	13.767	-88.267	8491	SV
+Jocotán	14.821	-89.390	8387	GT
+Chinacla	14.167	-88.000	8096	HN
+Nuevo Celilac	14.983	-88.333	8086	HN
+South End	12.170	-83.041	8011	NI
+Gracias	14.591	-88.586	7909	HN
+Bocana de Paiwas	12.786	-85.123	7872	NI
+San José de Comayagua	14.733	-88.033	7856	HN
+Las Praderas	13.348	-85.944	7836	NI
+Villa Sandino	12.048	-84.994	7799	NI
+Concepción de Ataco	13.870	-89.849	7797	SV
+San Juan del Sur	11.253	-85.870	7790	NI
+Niquinohomo	11.905	-86.094	7732	NI
+Larreynaga	12.676	-86.571	7703	NI
+Puerto Morazán	12.851	-87.172	7671	NI
+Agua Blanca Sur	15.250	-87.883	7592	HN
+Opatoro	14.083	-87.900	7572	HN
+Coxen Hole	16.316	-86.540	7514	HN
+Las Vegas, Santa Barbara	14.876	-88.075	7487	HN
+Chahal	15.791	-89.605	7465	GT
+Nahuizalco	13.777	-89.737	7358	SV
+El Progreso	14.356	-89.849	7350	GT
+San Sebastián	13.733	-88.833	7333	SV
+El Triunfo	13.117	-87.000	7182	HN
+Aramecina	13.742	-87.710	7173	HN
+San Pedro de Tutule	14.251	-87.854	7165	HN
+San Jorge	11.456	-85.803	7158	NI
+San Juan Opico	13.876	-89.360	7127	SV
+Lamaní	14.196	-87.621	7117	HN
+Santa Cruz	14.017	-88.383	7089	HN
+Nindirí	12.003	-86.121	7073	NI
+Dolores	11.856	-86.216	7065	NI
+Trinidad de Copán	14.946	-88.742	7031	HN
+San Francisco de Ojuera	14.750	-88.183	7000	HN
+Jesús de Otoro	14.488	-87.982	6988	HN
+Wiwilí	13.627	-85.825	6955	NI
+La Concepción	11.937	-86.190	6946	NI
+Nandasmo	11.924	-86.121	6934	NI
+La Alianza	13.512	-87.724	6923	HN
+Camasca	13.997	-88.380	6873	HN
+Maraita	13.884	-87.040	6809	HN
+Pearl City	12.343	-83.671	6809	NI
+San Luis	16.199	-89.440	6776	GT
+Monjarás	13.201	-87.374	6772	HN
+Panchimalco	13.613	-89.180	6764	SV
+Dolores	14.875	-88.816	6652	HN
+Campamento	14.550	-86.650	6560	HN
+Waslala	13.335	-85.370	6498	NI
+Tomalá	14.226	-88.784	6495	HN
+Nuevo Cuscatlán	13.649	-89.265	6469	SV
+Teculután	14.989	-89.719	6407	GT
+Posoltega	12.544	-86.980	6403	NI
+Waspán	14.742	-83.972	6403	NI
+Chirilagua	13.220	-88.139	6393	SV
+San Manuel	15.331	-87.921	6389	HN
+Copán Ruinas	14.839	-89.156	6336	HN
+Mezapa	15.583	-87.650	6324	HN
+Olocuilta	13.570	-89.117	6324	SV
+Bonanza	14.030	-84.597	6315	NI
+Candelaria de La Frontera	14.117	-89.650	6301	SV
+Bella Vista	16.509	-88.532	6259	BZ
+Las Trojes	14.067	-85.983	6253	HN
+Tonacatepeque	13.781	-89.119	6245	SV
+El Realejo	12.543	-87.165	6208	NI
+Oropolí	13.817	-86.817	6013	HN
+Lucerna	14.558	-88.934	6009	HN
+Río Hondo	15.045	-89.585	5997	GT
+Azacualpa	15.344	-88.552	5949	HN
+Santa Elena	13.383	-88.417	5887	SV
+Santo Domingo	12.264	-85.082	5827	NI
+Nueva Guadalupe	13.533	-88.350	5798	SV
+Apastepeque	13.667	-88.783	5785	SV
+Lejamaní	14.367	-87.707	5781	HN
+Coatepeque	13.929	-89.504	5773	SV
+San Juan Pueblo	15.583	-87.233	5735	HN
+Suchitoto	13.938	-89.028	5735	SV
+Quilalí	13.567	-86.026	5625	NI
+El Rosario	13.498	-89.030	5620	SV
+Alubarén	13.796	-87.469	5558	HN
+Guanaja	16.442	-85.887	5538	HN
+Morolica	13.567	-86.900	5472	HN
+San Rafael del Norte	13.212	-86.111	5458	NI
+Santa Rosa de Aguán	15.950	-85.717	5432	HN
+Belén	11.503	-85.889	5415	NI
+San Francisco de la Paz	14.900	-86.200	5411	HN
+Los Copeles	12.209	-85.312	5406	NI
+Punta Gorda	16.098	-88.810	5406	BZ
+San Marcos	14.408	-88.955	5346	HN
+Florida	15.027	-88.836	5340	HN
+La Esperanza	14.302	-88.167	5318	HN
+Ipala	14.620	-89.619	5283	GT
+Guatajiagua	13.667	-88.200	5273	SV
+Potosí	11.494	-85.857	5222	NI
+Villa El Carmen	11.980	-86.506	5219	NI
+Tisma	12.082	-86.017	5182	NI
+Rosario de Mora	13.575	-89.209	5178	SV
+San Alejo	13.431	-87.963	5149	SV
+Tacuba	13.901	-89.930	5055	SV
+Cuyamel	15.665	-88.195	5022	HN
+Masachapa	11.787	-86.514	5000	NI
+Puerto Lempira	15.266	-83.774	5000	HN
+San Juan de Limay	13.176	-86.612	4997	NI
+Usumatlán	14.948	-89.777	4987	GT
+Santa Isabel	13.382	-81.369	4927	CO
+Independence and Mango Creek	16.534	-88.419	4878	BZ
+Muy Muy	12.762	-85.629	4839	NI
+Aguanqueterique	13.951	-87.663	4807	HN
+Chinda	15.117	-88.200	4702	HN
+Cabañas	14.933	-89.800	4678	GT
+La Libertad	14.758	-87.608	4673	HN
+Cahabón	15.607	-89.812	4671	GT
+Taulabé	14.693	-87.965	4660	HN
+Valle de Ángeles	14.158	-87.043	4649	HN
+Pueblo Nuevo	13.380	-86.481	4608	NI
+San Sebastián de Yalí	13.305	-86.186	4514	NI
+Jerez	14.091	-89.751	4421	GT
+Puerto Sandino	12.196	-86.760	4371	NI
+Mapulaca	14.033	-88.617	4314	HN
+Placencia	16.514	-88.366	4300	BZ
+Jocoro	13.617	-88.017	4298	SV
+Teustepe	12.420	-85.798	4287	NI
+Trinidad	15.142	-88.233	4276	HN
+El Jícaro	14.913	-89.897	4242	GT
+Poneloya	12.378	-87.042	4232	NI
+La Jutosa	15.642	-87.992	4183	HN
+San Miguelito	11.403	-84.900	4181	NI
+Tras Cerros	15.300	-88.667	4174	HN
+Ozatlán	13.383	-88.500	4171	SV
+Jiquilillo	12.746	-87.452	4142	NI
+Quezaltepeque	14.636	-89.442	4126	GT
+La Masica	15.617	-87.117	4022	HN
+Dolores	14.533	-89.117	3997	HN
+Naco	15.391	-88.183	3966	HN
+San Francisco	16.798	-89.935	3954	GT
+Moyogalpa	11.540	-85.698	3940	NI
+Caridad	13.827	-87.693	3927	HN
+San Marcos	15.302	-88.416	3923	HN
+San Dionisio	12.760	-85.850	3910	NI
+Diriá	11.884	-86.055	3903	NI
+San Fernando	13.678	-86.315	3899	NI
+Zambrano	14.267	-87.400	3873	HN
+Cane	14.279	-87.658	3859	HN
+San Juan de Río Coco	13.545	-86.165	3820	NI
+Naranjito	14.953	-88.683	3813	HN
+Pinalejo	15.387	-88.392	3767	HN
+Valladolid	14.150	-88.733	3747	HN
+Bonito Oriental	15.748	-85.736	3732	HN
+La Unión	14.967	-89.290	3682	GT
+Palacagüina	13.456	-86.406	3678	NI
+San Vicente Centenario	14.890	-88.285	3601	HN
+Dulce Nombre	14.848	-88.832	3589	HN
+Muelle de los Bueyes	12.070	-84.535	3587	NI
+Jutiquile	14.717	-86.083	3585	HN
+Santa Ana	15.650	-87.067	3579	HN
+Pueblo Nuevo	15.347	-87.990	3556	HN
+Peña Blanca	15.533	-88.050	3552	HN
+Intipucá	13.197	-88.054	3540	SV
+San Nicolás	14.942	-88.328	3522	HN
+Duyure	13.633	-86.817	3519	HN
+Río Lindo	15.046	-87.986	3479	HN
+San Esteban	15.212	-85.770	3439	HN
+Los Amates	15.256	-89.097	3417	GT
+San Pedro Pinula	14.663	-89.846	3302	GT
+Achuapa	13.054	-86.590	3299	NI
+Concepción Batres	13.350	-88.367	3286	SV
+Agua Fría	13.469	-87.551	3196	HN
+Pespire	13.592	-87.362	3172	HN
+Corinto	13.811	-87.971	3160	SV
+Chapeltique	13.633	-88.267	3159	SV
+El Porvenir	13.762	-87.346	3153	HN
+La Libertad	12.216	-85.166	3127	NI
+Momotombo	12.405	-86.615	3103	NI
+Elíxir	15.483	-86.300	3079	HN
+Yarumela	14.336	-87.646	3059	HN
+La Unión	14.814	-88.408	3054	HN
+Casa Quemada	15.117	-88.083	3036	HN
+Conchagua	13.308	-87.865	3034	SV
+San Pablo Tacachico	13.976	-89.340	3033	SV
+Yupiltepeque	14.197	-89.793	3028	GT
+Lauterique	13.854	-87.661	3021	HN
+Flores	14.294	-87.571	3018	HN
+Las Lajas	14.783	-87.750	3011	HN
+Santa Cruz	16.698	-88.425	3008	BZ
+El Pino	15.700	-86.933	3004	HN
+Zamora	15.633	-86.067	2999	HN
+El Rosario	11.778	-86.374	2991	NI
+Armenta	15.500	-88.050	2989	HN
+El Ciruelo	15.294	-88.508	2980	HN
+El Porvenir	15.833	-87.933	2940	HN
+Arada	14.846	-88.301	2913	HN
+Santa Rosa del Peñón	12.801	-86.370	2913	NI
+Victoria	15.504	-87.826	2884	HN
+Corocito	15.750	-85.783	2855	HN
+San Ramón	12.923	-85.839	2827	NI
+Salamá	14.833	-86.583	2820	HN
+Jutiapa	15.767	-86.517	2815	HN
+San Francisco	15.650	-87.050	2806	HN
+Ojojona	13.934	-87.296	2790	HN
+Tecoluca	13.789	-89.005	2781	SV
+Agua Blanca	14.498	-89.650	2776	GT
+Altagracia	11.566	-85.578	2771	NI
+Barra Patuca	15.800	-84.283	2758	HN
+Quebrada de Arena	15.767	-85.917	2723	HN
+Huité	14.928	-89.716	2712	GT
+Santa Rita, Copan	14.867	-89.100	2704	HN
+French Harbor	16.350	-86.433	2698	HN
+La Mina	15.317	-87.833	2690	HN
+Támara	14.169	-87.341	2683	HN
+El Almendro	11.679	-84.703	2681	NI
+San Juan Guarita	14.183	-88.817	2678	HN
+Anamorós	13.741	-87.874	2655	SV
+Lolotique	13.550	-88.350	2654	SV
+San Pedro Masahuat	13.544	-89.039	2654	SV
+Tola	11.439	-85.939	2638	NI
+San Manuel Chaparrón	14.520	-89.769	2624	GT
+Jacaleapa	14.017	-86.667	2578	HN
+El Rosario	14.800	-87.767	2575	HN
+Virginia	14.017	-88.567	2574	HN
+Sambo Creek	15.817	-86.683	2532	HN
+Toyós	15.550	-87.650	2530	HN
+Cacaopera	13.767	-88.083	2528	SV
+Nueva Esparta	13.784	-87.839	2528	SV
+La Guacamaya	15.250	-87.800	2525	HN
+El Zapotal del Norte	15.517	-88.050	2508	HN
+Sula	15.248	-88.560	2502	HN
+La Ermita	14.467	-87.067	2495	HN
+El Níspero	14.767	-88.333	2474	HN
+Río Blanquito	15.728	-87.902	2458	HN
+La Paz de Carazo	11.823	-86.128	2454	NI
+Santiago de Puringla	14.358	-87.904	2433	HN
+San Francisco de Becerra	14.633	-86.100	2411	HN
+The Mountain	13.374	-81.361	2404	CO
+Texistepeque	14.133	-89.500	2401	SV
+San Francisco de Cuapa	12.269	-85.382	2400	NI
+La Unión	15.717	-87.000	2382	HN
+San Jerónimo	13.177	-87.136	2381	HN
+Yuscarán	13.944	-86.852	2371	HN
+San José de Bocay	13.542	-85.539	2367	NI
+Jericó	15.950	-85.967	2364	HN
+San José La Arada	14.723	-89.586	2361	GT
+Orica	14.700	-86.950	2342	HN
+El Adelanto	14.171	-89.827	2341	GT
+Mozonte	13.660	-86.438	2338	NI
+Ojo de Agua	14.017	-86.350	2330	HN
+San Ignacio	14.650	-87.033	2330	HN
+Catarina	11.912	-86.074	2327	NI
+Red Bank Village	16.616	-88.559	2323	BZ
+Guaimitas	15.500	-87.717	2321	HN
+Villa Nueva	14.032	-87.141	2295	HN
+Santa Lucía	14.116	-87.114	2288	HN
+El Porvenir	15.750	-86.933	2269	HN
+Totogalpa	13.563	-86.493	2265	NI
+Yalagüina	13.484	-86.493	2265	NI
+Corozal	15.800	-86.717	2261	HN
+La Concordia	13.195	-86.167	2249	NI
+Quebrada Seca	15.661	-87.949	2248	HN
+Monterrey	15.589	-87.881	2234	HN
+San Nicolás	15.003	-88.752	2231	HN
+Valle San Francisco	12.525	-86.289	2219	NI
+San Roman Village	16.653	-88.474	2195	BZ
+El Triunfo de la Cruz	15.767	-87.433	2190	HN
+La Sarrosa	15.233	-87.833	2188	HN
+El Plan	15.326	-87.950	2176	HN
+San Cristóbal Acasaguastlán	14.925	-89.874	2171	GT
+Pasaquina	13.584	-87.841	2149	SV
+San Agustín	13.433	-88.600	2149	SV
+Moncagua	13.533	-88.250	2148	SV
+Cañaveral	14.984	-88.025	2137	HN
+La Flecha	15.292	-88.490	2136	HN
+Nueva Esperanza	15.267	-87.600	2120	HN
+San José de los Remates	12.598	-85.762	2115	NI
+San Juan de Oriente	11.906	-86.073	2111	NI
+Protección	15.028	-88.647	2101	HN
+Nuevo Chamelecón	15.383	-88.017	2098	HN
+Lepaterique	14.067	-87.467	2090	HN
+Río Abajo	14.169	-87.205	2055	HN
+Telpaneca	13.532	-86.287	2037	NI
+El Suyatal	14.517	-87.217	2027	HN
+Victoria	13.950	-88.633	2023	SV
+Jujutla	13.787	-89.857	2022	SV
+La Esperanza	15.633	-85.767	2014	HN
+Chalmeca	15.096	-88.680	2008	HN
+Lanquín	15.576	-89.981	2006	GT
+Vallecillo	14.517	-87.400	1986	HN
+La Concepción	14.700	-86.233	1985	HN
+Quezalguaque	12.507	-86.903	1974	NI
+San Luis	14.749	-87.408	1967	HN
+Santa Rosa Village	16.666	-88.454	1958	BZ
+El Mochito	14.867	-88.083	1950	HN
+El Tular	13.466	-87.515	1927	HN
+El Llano	15.179	-87.880	1923	HN
+El Milagro	15.400	-87.967	1917	HN
+El Ocote	15.417	-86.567	1908	HN
+Punuare	14.733	-85.967	1905	HN
+Terrabona	12.730	-85.965	1902	NI
+San José	15.317	-87.167	1897	HN
+Seine Bight Village	16.569	-88.365	1895	BZ
+Santa Lucía	12.533	-85.711	1869	NI
+Antigua Ocotepeque	14.401	-89.200	1862	HN
+El Marañón	15.395	-88.054	1836	HN
+Santa Ana de Yusguare	13.301	-87.114	1823	HN
+Arimís	14.783	-86.000	1817	HN
+El Guapinol	13.767	-87.467	1817	HN
+Ilama	15.068	-88.223	1811	HN
+Namasigüe	13.205	-87.139	1804	HN
+San Jerónimo	14.627	-87.607	1789	HN
+San José	14.902	-88.721	1789	HN
+Ciudad Antigua	13.641	-86.308	1787	NI
+Atenas de San Cristóbal	15.683	-87.317	1783	HN
+San Agustín	14.820	-88.936	1777	HN
+Sociedad	13.700	-88.017	1770	SV
+Hopkins	16.863	-88.284	1767	BZ
+Agualote	15.336	-88.553	1759	HN
+El Bálsamo	15.067	-87.467	1741	HN
+Salamá	15.750	-85.967	1737	HN
+Trio Village	16.515	-88.636	1726	BZ
+Arenal	15.350	-86.833	1722	HN
+San Antonio	15.333	-87.150	1711	HN
+El Obraje	14.000	-86.433	1703	HN
+Ocote Paulino	15.417	-87.600	1697	HN
+Buenos Aires	11.469	-85.817	1692	NI
+Olopa	14.692	-89.350	1690	GT
+Santa Rita	14.917	-88.217	1687	HN
+Los Naranjos	14.944	-88.037	1684	HN
+El Chichicaste	14.067	-86.300	1671	HN
+La Cruz de Río Grande	13.113	-84.186	1669	NI
+La Estancia	15.283	-87.550	1668	HN
+Orocuina	13.482	-87.105	1655	HN
+El Pedernal	14.700	-87.117	1648	HN
+Jucuarán	13.254	-88.248	1643	SV
+LLano de La Cruz	13.125	-86.009	1643	NI
+El Paisnal	13.974	-89.219	1641	SV
+Tepusteca	15.417	-86.317	1638	HN
+San José de Tarros	15.300	-88.700	1634	HN
+San Juan Ermita	14.765	-89.430	1623	GT
+Zapotitlán	14.139	-89.826	1617	GT
+Camotán	14.820	-89.372	1597	GT
+Cowpen	16.567	-88.533	1582	BZ
+Cuyalí	13.883	-86.550	1572	HN
+Chotepe	15.417	-87.983	1564	HN
+Ayapa	15.112	-87.176	1559	HN
+La Rosa	15.350	-87.067	1552	HN
+Lomitas	15.100	-87.217	1552	HN
+La Sabana	15.374	-87.932	1524	HN
+Marale	14.883	-87.150	1523	HN
+El Rincón	14.578	-87.928	1522	HN
+Iralaya	15.000	-83.233	1520	HN
+San Jacinto	14.677	-89.503	1519	GT
+Guaymango	13.750	-89.842	1517	SV
+La Estancia	15.050	-86.350	1508	HN
+Auas	15.483	-84.333	1505	HN
+Mojimán	15.281	-87.587	1498	HN
+Comapa	14.113	-89.915	1493	GT
+Armenia	15.467	-86.367	1488	HN
+La Encarnación	14.667	-89.088	1484	HN
+Rancho Grande	14.689	-87.495	1484	HN
+Wawina	15.417	-84.433	1481	HN
+San Sebastián	14.246	-87.640	1471	HN
+Concepción de Guasistagua	14.608	-87.655	1470	HN
+Bálsamo Oriental	15.483	-86.333	1465	HN
+San José	14.248	-87.960	1463	HN
+Laguna Verde	15.200	-88.167	1460	HN
+San Pedro	16.272	-88.954	1454	BZ
+San Buenaventura	15.024	-87.994	1452	HN
+Tornabé	15.750	-87.550	1452	HN
+Yaguacire	14.016	-87.216	1449	HN
+San Antonio	16.244	-89.024	1447	BZ
+El Jicaral	12.727	-86.381	1446	NI
+La Libertad	14.811	-88.587	1444	HN
+Cusuna	15.850	-85.233	1441	HN
+El Lolo	14.134	-87.254	1438	HN
+El Tigre	14.933	-87.983	1435	HN
+Gualjoco	14.960	-88.237	1432	HN
+San José del Boquerón	15.519	-87.898	1432	HN
+Santa Cruz	13.867	-86.633	1430	HN
+Los Tangos	15.146	-88.679	1424	HN
+San José de Cusmapa	13.288	-86.655	1419	NI
+Quebradas	14.500	-87.350	1405	HN
+Río Chiquito	15.634	-88.241	1405	HN
+El Guayabito	14.833	-86.033	1404	HN
+Punta Ocote	15.200	-87.283	1399	HN
+Nueva Armenia	15.796	-86.498	1392	HN
+Sesori	13.717	-88.367	1390	SV
+El Sauce	14.528	-87.666	1389	HN
+Puerto Alto	15.700	-87.867	1385	HN
+Jícaro Galán	13.532	-87.439	1370	HN
+Yauyupe	13.743	-87.060	1363	HN
+Subirana	15.200	-87.450	1362	HN
+Santa Elena	15.383	-88.133	1361	HN
+Morrito	11.621	-85.081	1360	NI
+Ojos de Agua	14.706	-88.816	1340	HN
+El Porvenir	14.588	-87.893	1337	HN
+Potrerillos	14.551	-87.877	1334	HN
+Oropéndolas	15.017	-87.933	1333	HN
+Francia	15.850	-85.583	1331	HN
+El Puente	13.283	-87.117	1325	HN
+Los Planes	14.050	-88.017	1320	HN
+Camalote	15.333	-88.333	1319	HN
+Humuya	14.250	-87.667	1319	HN
+La Virtud	14.061	-88.695	1315	HN
+La Trinidad	15.100	-87.200	1314	HN
+San Nicolás	14.550	-86.250	1313	HN
+Las Vegas	15.017	-87.450	1308	HN
+San Lucas	13.733	-86.950	1307	HN
+San Diego	14.050	-86.467	1306	HN
+Cofradía	14.224	-87.180	1301	HN
+Guarizama	14.917	-86.333	1300	HN
+Zopilotepe	14.600	-86.267	1300	HN
+Concepción Las Minas	14.522	-89.457	1295	GT
+El Tortuguero	12.822	-84.196	1292	NI
+El Cubolero	13.467	-87.667	1286	HN
+El Juncal	15.501	-86.431	1286	HN
+La Playona	15.118	-88.982	1285	HN
+Travesía	15.863	-87.905	1283	HN
+El Olivar	15.083	-87.883	1279	HN
+Bejuco	15.133	-87.933	1276	HN
+Comalapa	12.283	-85.511	1272	NI
+Concordia	14.617	-86.650	1272	HN
+Taujica	15.700	-85.917	1271	HN
+Mangulile	15.067	-86.800	1263	HN
+Las Sabanas	13.343	-86.622	1257	NI
+Auka	14.941	-83.832	1254	HN
+San Matías	13.983	-86.633	1251	HN
+Guacamaya	15.020	-88.150	1250	HN
+Nombre de Jesús	15.350	-86.683	1250	HN
+Jiquinlaca	14.006	-88.352	1248	HN
+Paujiles	15.100	-87.350	1244	HN
+La Guama	14.886	-87.937	1242	HN
+Ceguaca	14.802	-88.204	1239	HN
+Paptalaya	15.500	-84.317	1227	HN
+Santa Lucía	14.417	-89.200	1224	HN
+El Guantillo	14.600	-87.300	1223	HN
+Puerto Castilla	16.017	-85.967	1220	HN
+Quebrada Larga	14.100	-86.367	1217	HN
+El Achiotal	14.083	-88.750	1210	HN
+Río Esteban	15.833	-86.300	1208	HN
+Joconal	15.355	-88.633	1206	HN
+Corpus	13.289	-87.035	1199	HN
+El Corpús	14.698	-88.909	1193	HN
+Punta Piedra	15.900	-85.283	1188	HN
+El Escanito	14.667	-87.100	1184	HN
+Murra	13.758	-86.018	1179	NI
+Santa Cruz	13.258	-87.348	1174	HN
+El Obraje	13.154	-87.131	1172	HN
+Cerro Blanco	14.663	-87.785	1169	HN
+Correderos	15.418	-88.455	1162	HN
+Araulí	13.973	-86.545	1160	HN
+Jutiapa	13.983	-86.400	1153	HN
+Mata de Plátano	14.600	-87.283	1151	HN
+San Antonio	15.600	-87.150	1151	HN
+Los Caminos	14.950	-87.975	1146	HN
+Ojos de Agua	14.600	-87.933	1146	HN
+El Chimbo	14.136	-87.119	1145	HN
+Coyoles Central	15.400	-86.667	1144	HN
+El Perico	15.083	-88.100	1141	HN
+Las Tejeras	14.804	-88.595	1140	HN
+La Bueso	15.617	-87.857	1139	HN
+Buenos Aires	15.033	-88.967	1131	HN
+Laguna Seca	14.700	-86.100	1131	HN
+San Joaquín	15.061	-88.912	1130	HN
+El Tablón	14.033	-87.167	1121	HN
+Las Ánimas	14.250	-86.567	1117	HN
+Teguajinal	15.367	-86.600	1117	HN
+Quezailica	14.877	-88.727	1115	HN
+Silca	14.833	-86.533	1112	HN
+Mercedes de Oriente	13.910	-87.776	1111	HN
+San Luis de Planes	14.976	-88.125	1111	HN
+Jamalteca	14.696	-87.579	1107	HN
+Yaruchel	14.528	-88.816	1105	HN
+Aguas del Padre	14.581	-87.879	1104	HN
+Prieta	15.581	-86.137	1103	HN
+Carbajales	15.517	-86.350	1102	HN
+Potrerillos	15.633	-88.300	1102	HN
+El Benque	14.033	-86.467	1101	HN
+El Rancho	15.667	-87.950	1101	HN
+Valle de Ángeles	14.499	-87.640	1101	HN
+Nueva Jalapa	14.917	-88.333	1094	HN
+Reitoca	13.826	-87.465	1094	HN
+Cerro Grande	13.817	-87.250	1093	HN
+El Socorro	14.627	-87.905	1092	HN
+San José del Potrero	14.840	-87.284	1091	HN
+El Terrero	14.064	-87.066	1087	HN
+La Zumbadora	15.014	-88.901	1086	HN
+San José de Las Conchas	13.325	-87.396	1084	HN
+El Guante	14.550	-87.100	1082	HN
+Agua Azul	14.917	-87.967	1079	HN
+Agua Caliente	14.883	-88.817	1075	HN
+Sandy Bay	16.329	-86.564	1072	HN
+San José de Río Tinto	14.933	-85.700	1071	HN
+Trojas	15.350	-86.700	1068	HN
+Loma Alta	15.398	-88.563	1067	HN
+San Francisco de Cones	14.517	-88.900	1066	HN
+Baja Mar	15.889	-87.855	1064	HN
+Mangrove Bight	16.467	-85.883	1060	HN
+La Brea	15.800	-85.967	1055	HN
+Río Bonito	14.767	-87.883	1054	HN
+Pueblo Nuevo	15.000	-88.750	1053	HN
+Santa Ana	13.932	-87.271	1052	HN
+Berlín	14.843	-88.495	1050	HN
+Concepción del Sur	14.800	-88.167	1049	HN
+San Juan de Planes	14.933	-88.783	1048	HN
+San Jerónimo	14.967	-88.867	1046	HN
+Veracruz	14.917	-88.783	1045	HN
+Agua Azul Rancho	14.900	-87.950	1043	HN
+Taragual	14.750	-88.483	1043	HN
+Cedros	14.600	-87.117	1041	HN
+Los Llanitos	13.287	-87.334	1040	HN
+Tepanguare	14.333	-87.750	1040	HN
+El Corozal	15.067	-88.617	1039	HN
+San Juan	16.562	-88.515	1039	BZ
+El Ocotón	15.033	-88.883	1038	HN
+Callejones	15.167	-88.650	1033	HN
+San Antonio de la Cuesta	14.643	-87.602	1033	HN
+Savannah Bight	16.485	-85.845	1031	HN
+Casa Quemada	15.267	-88.550	1030	HN
+Agalteca	14.450	-87.267	1029	HN
+El Escaño de Tepale	14.750	-87.067	1026	HN
+San Fernando	14.683	-89.117	1026	HN
+El Tránsito	14.383	-88.917	1025	HN
+Nuevo Renacer	12.482	-86.478	1024	NI
+Mateo	14.077	-87.317	1021	HN
+Chivana	15.750	-87.983	1018	HN
+El Agua Dulcita	14.700	-87.750	1017	HN
+El Rusio	14.467	-86.367	1016	HN
+Cololaca	14.300	-88.883	1014	HN
+Concepción de la Barranca	15.167	-88.717	1014	HN
+Texíguat	13.650	-87.022	1012	HN
+Tenancingo	13.833	-88.983	1011	SV
+San Antonio del Norte	13.884	-87.703	1002	HN
+La Criba	13.454	-87.413	1001	HN
+La Conquista	11.734	-86.193	919	NI
+San Lucas	13.414	-86.611	910	NI
+Cinco Pinos	13.230	-86.868	784	NI
+Santa María	13.747	-86.709	720	NI
+Santo Tomás del Norte	13.186	-86.923	608	NI
+San Diego	14.790	-89.776	557	GT
+Dipilto	13.721	-86.506	467	NI
+Prinzapolka	13.407	-83.565	394	NI
+Macuelizo	13.653	-86.613	374	NI

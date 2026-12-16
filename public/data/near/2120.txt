@@ -1,0 +1,1160 @@
+ATWN-NEAR	1	2120
+Jamaica	22.976	-82.169	15000	CU
+San Nicolás de Bari	22.784	-81.913	14914	CU
+Villa Rica	33.732	-84.919	14904	US
+Marco	25.973	-81.729	14879	US
+Englewood	26.962	-82.353	14863	US
+Ozark	31.459	-85.640	14719	US
+Alexander City	32.944	-85.954	14718	US
+Lady Lake	28.917	-81.923	14717	US
+Niceville	30.517	-86.482	14714	US
+Zephyrhills	28.234	-82.181	14611	US
+College Park	33.653	-84.449	14601	US
+Warrington	30.384	-87.275	14531	US
+Miami Springs	25.822	-80.290	14490	US
+Scott Lake	25.941	-80.232	14425	US
+Callaway	30.153	-85.570	14405	US
+Sarasota Springs	27.309	-82.480	14395	US
+Moultrie	31.180	-83.789	14377	US
+Hunters Creek	28.361	-81.422	14321	US
+Gibsonton	27.854	-82.383	14234	US
+Oldsmar	28.034	-82.665	14170	US
+Fish Hawk	27.851	-82.211	14087	US
+Longwood	28.703	-81.338	14085	US
+Apollo Beach	27.773	-82.408	14055	US
+Waycross	31.214	-82.356	14053	US
+Horizon West	28.434	-81.623	14000	US
+Elfers	28.217	-82.722	13986	US
+Fairburn	33.567	-84.581	13967	US
+Upper Grand Lagoon	30.163	-85.741	13963	US
+South Venice	27.053	-82.424	13949	US
+Covington	33.597	-83.860	13916	US
+Saint Simon Mills	31.171	-81.407	13915	US
+Saraland	30.821	-88.071	13906	US
+Forest City	28.667	-81.443	13854	US
+Batabanó	22.717	-82.290	13832	CU
+Homosassa Springs	28.804	-82.576	13791	US
+Ladson	32.986	-80.110	13790	US
+Gardendale	33.660	-86.813	13711	US
+Moss Point	30.412	-88.534	13654	US
+Pell City	33.586	-86.286	13646	US
+Destin	30.394	-86.496	13523	US
+Mount Dora	28.802	-81.645	13519	US
+Naranja	25.518	-80.423	13509	US
+Palmetto Estates	25.621	-80.362	13498	US
+Olympia Heights	25.727	-80.355	13488	US
+Conway	28.503	-81.331	13467	US
+Orangeburg	33.492	-80.856	13460	US
+Martí	22.947	-80.919	13439	CU
+Bellair-Meadowbrook Terrace	30.179	-81.743	13343	US
+Beaufort	32.432	-80.670	13306	US
+Citrus Ridge	28.334	-81.642	13285	US
+Gonzalez	30.582	-87.291	13273	US
+Palmetto	27.521	-82.572	13249	US
+Fruitville	27.330	-82.458	13224	US
+Calera	33.103	-86.754	13213	US
+Carriere	30.617	-89.653	13198	US
+Atlantic Beach	30.334	-81.399	13193	US
+Grovetown	33.450	-82.198	13093	US
+Florida City	25.448	-80.479	13085	US
+Lockhart	28.619	-81.443	13060	US
+Thonotosassa	28.061	-82.302	13014	US
+Middleburg	30.069	-81.860	13008	US
+Saint Simons Island	31.151	-81.370	13000	US
+Key Biscayne	25.694	-80.163	12990	US
+Saint Augustine	29.895	-81.315	12975	US
+Quivicán	22.823	-82.356	12919	CU
+Quemado de Güines	22.788	-80.253	12736	CU
+West End	26.687	-78.977	12724	BS
+Belle Chasse	29.855	-89.991	12679	US
+Candelaria	22.739	-82.960	12675	CU
+On Top of the World	29.115	-82.291	12668	US
+Sylacauga	33.173	-86.252	12657	US
+Panama City Beach	30.177	-85.805	12624	US
+Eufaula	31.891	-85.145	12596	US
+Moody	33.591	-86.491	12593	US
+South Daytona	29.166	-81.004	12584	US
+Azalea Park	28.541	-81.301	12556	US
+Bainbridge	30.904	-84.575	12507	US
+Los Arabos	22.730	-80.721	12504	CU
+Irondale	33.538	-86.707	12423	US
+Wilton Manors	26.160	-80.139	12385	US
+Fernandina Beach	30.670	-81.463	12339	US
+Gulfport	27.748	-82.703	12322	US
+Port Saint John	28.477	-80.789	12267	US
+South Miami	25.708	-80.293	12242	US
+Kings Point	26.445	-80.140	12201	US
+Lake City	30.190	-82.639	12161	US
+Hudson	28.364	-82.693	12158	US
+Port Royal	32.379	-80.693	12122	US
+Chelsea	33.340	-86.630	12059	US
+Goldenrod	28.610	-81.289	12039	US
+North Palm Beach	26.818	-80.082	12015	US
+Holly Hill	29.244	-81.038	11943	US
+Leeds	33.548	-86.544	11936	US
+Richmond Hill	31.938	-81.303	11935	US
+Bogalusa	30.791	-89.849	11933	US
+Cypress Lake	26.538	-81.899	11846	US
+Westwood Lake	25.729	-80.373	11838	US
+Georgetown	31.983	-81.227	11823	US
+Douglas	31.509	-82.850	11718	US
+Jensen Beach	27.254	-80.230	11707	US
+Cocoa Beach	28.321	-80.609	11595	US
+Villas	26.550	-81.869	11569	US
+Gladeview	25.839	-80.236	11535	US
+Groveland	28.558	-81.851	11528	US
+Shady Hills	28.410	-82.543	11523	US
+Hobe Sound	27.059	-80.136	11521	US
+Yulee	30.632	-81.606	11491	US
+Goulds	25.563	-80.382	11446	US
+Lakes by the Bay	25.572	-80.325	11422	US
+D'Iberville	30.426	-88.891	11400	US
+Lakewood Park	27.543	-80.402	11323	US
+Mango	27.980	-82.306	11313	US
+Cusseta	32.305	-84.773	11267	US
+Orange City	28.949	-81.299	11210	US
+Lantana	26.587	-80.052	11136	US
+Gulf Shores	30.246	-87.701	11131	US
+Lighthouse Point	26.276	-80.087	11104	US
+East Milton	30.615	-87.022	11074	US
+Lakeland Highlands	27.960	-81.950	11056	US
+West Point	33.608	-88.650	10990	US
+Doctor Phillips	28.449	-81.492	10981	US
+Cordele	31.964	-83.782	10943	US
+Gulf Gate Estates	27.252	-82.515	10911	US
+Fairfield	33.486	-86.912	10907	US
+Trinity	28.181	-82.682	10907	US
+Highland City	27.965	-81.878	10834	US
+Miami Shores	25.863	-80.193	10831	US
+Pine Castle	28.466	-81.369	10805	US
+Viera East	28.262	-80.714	10757	US
+Saks	33.699	-85.840	10744	US
+Minneola	28.574	-81.746	10735	US
+Cheval	28.149	-82.515	10702	US
+Petal	31.347	-89.260	10701	US
+Vidalia	32.218	-82.413	10679	US
+Picayune	30.526	-89.678	10675	US
+Satellite Beach	28.176	-80.590	10633	US
+West Perrine	25.606	-80.363	10602	US
+Sebring	27.496	-81.441	10497	US
+Calabazar de Sagua	22.646	-79.896	10455	CU
+Key Largo	25.087	-80.447	10433	US
+Palatka	29.649	-81.638	10390	US
+Silver Springs	29.217	-82.058	10334	US
+Pleasant Grove	33.491	-86.970	10260	US
+Fairview Shores	28.591	-81.394	10239	US
+Forestdale	33.570	-86.896	10162	US
+Port Salerno	27.144	-80.201	10091	US
+Avon Park	27.596	-81.506	10086	US
+North Andrews Gardens	26.191	-80.144	10056	US
+Atmore	31.024	-87.494	10049	US
+New Port Richey East	28.260	-82.693	10036	US
+Cape Canaveral	28.406	-80.605	9912	US
+Andover	25.968	-80.213	9877	US
+Moncks Corner	33.196	-80.014	9873	US
+Rincon	32.296	-81.235	9843	US
+Union Park	28.568	-81.286	9765	US
+Alachua	29.752	-82.425	9757	US
+Cairo	30.878	-84.202	9752	US
+Panthersville	33.707	-84.272	9749	US
+Clay	33.703	-86.600	9655	US
+Westview	25.882	-80.242	9650	US
+Eight Mile Rock	26.517	-78.783	9640	BS
+Jesup	31.608	-81.886	9633	US
+Milton	30.632	-87.040	9628	US
+Bee Ridge	27.284	-82.481	9598	US
+Pine Ridge	28.938	-82.473	9598	US
+Gifford	27.675	-80.409	9590	US
+Valley	32.819	-85.179	9464	US
+Springfield	30.153	-85.611	9442	US
+Saint Pete Beach	27.725	-82.741	9346	US
+Bay Saint Louis	30.309	-89.330	9260	US
+Garden City	33.593	-79.009	9209	US
+Bay Minette	30.883	-87.773	9118	US
+Marianna	30.774	-85.227	9100	US
+Andalusia	31.308	-86.482	9063	US
+Georgetown	33.377	-79.294	9062	US
+Hernando	28.900	-82.375	9054	US
+Micco	27.881	-80.500	9052	US
+Winston	28.032	-82.015	9050	US
+Fultondale	33.605	-86.794	9048	US
+Lake Lucerne	25.965	-80.241	9044	US
+Thomaston	32.888	-84.327	9032	US
+Fitzgerald	31.715	-83.253	9013	US
+Garden City	32.114	-81.154	8999	US
+Cypress Gardens	27.994	-81.690	8917	US
+Medulla	27.968	-81.973	8892	US
+Clanton	32.839	-86.629	8844	US
+Isle of Normandy	25.853	-80.135	8841	US
+Tuskegee	32.424	-85.691	8817	US
+Meadowbrook	33.402	-86.697	8769	US
+Rotonda West	26.884	-82.290	8759	US
+Fuller Heights	27.909	-81.998	8758	US
+Marathon	24.714	-81.090	8750	US
+Orange Park	30.166	-81.706	8702	US
+Asbury Lake	30.049	-81.821	8700	US
+Lacombe	30.314	-89.943	8679	US
+Citrus Springs	28.997	-82.471	8622	US
+Palm Beach	26.706	-80.036	8612	US
+Fort Valley	32.554	-83.887	8597	US
+Country Club Estates	31.213	-81.464	8545	US
+Richmond Heights	25.631	-80.369	8541	US
+Lake Park	26.800	-80.066	8538	US
+North Weeki Wachee	28.550	-82.559	8524	US
+Indian Harbour Beach	28.149	-80.588	8471	US
+Beverly Hills	28.917	-82.458	8445	US
+Cooper’s Town	26.871	-77.511	8413	BS
+Gateway	26.578	-81.750	8401	US
+Skidaway Island	31.935	-81.047	8341	US
+North Bay Village	25.846	-80.154	8302	US
+Sugarmill Woods	28.732	-82.506	8287	US
+Pike Road	32.284	-86.103	8274	US
+Campo Florido	22.812	-81.002	8269	CU
+Bithlo	28.555	-81.106	8268	US
+Sangaree	33.035	-80.128	8220	US
+Laurel	27.144	-82.462	8171	US
+Diamondhead	30.395	-89.364	8132	US
+Spanish Fort	30.675	-87.915	8065	US
+Wetumpka	32.544	-86.212	7994	US
+West Gate	26.703	-80.098	7975	US
+Holly Springs	31.316	-89.978	7901	US
+Lake Purdy	33.430	-86.681	7857	US
+Brooksville	28.556	-82.390	7854	US
+Southwest Ranches	26.059	-80.337	7852	US
+Arcadia	27.216	-81.858	7851	US
+Memphis	27.536	-82.561	7848	US
+Greenville	31.830	-86.618	7845	US
+Quincy	30.587	-84.583	7830	US
+San Andros	25.067	-78.050	7800	BS
+Saint Martin	30.438	-88.868	7730	US
+Dock Junction	31.202	-81.517	7721	US
+Fern Park	28.649	-81.351	7704	US
+Williamsburg	28.414	-81.443	7646	US
+Port Wentworth	32.149	-81.163	7637	US
+Pebble Creek	28.148	-82.346	7622	US
+Seffner	27.984	-82.276	7579	US
+Centerville	32.630	-83.690	7575	US
+Pasadena Hills	28.280	-82.224	7570	US
+Murrells Inlet	33.551	-79.041	7547	US
+Clewiston	26.754	-80.934	7505	US
+Melrose Park	26.113	-80.193	7492	US
+Swainsboro	32.597	-82.334	7471	US
+Citrus Hills	28.888	-82.433	7470	US
+Irondale	33.481	-84.359	7446	US
+Pinson	33.689	-86.683	7438	US
+Gresham Park	33.703	-84.314	7432	US
+Celebration	28.325	-81.533	7427	US
+McGregor	26.561	-81.915	7406	US
+Ormond-by-the-Sea	29.349	-81.066	7406	US
+Philadelphia	32.772	-89.117	7391	US
+Hampton	33.387	-84.283	7372	US
+Saint Augustine Shores	29.811	-81.310	7359	US
+Morrow	33.583	-84.339	7338	US
+George Town	23.516	-75.787	7314	BS
+Green Cove Springs	29.992	-81.678	7277	US
+Neptune Beach	30.312	-81.396	7269	US
+Odessa	28.194	-82.592	7267	US
+Longboat Key	27.413	-82.659	7266	US
+Sanibel	26.449	-82.022	7236	US
+Inverness	28.836	-82.330	7233	US
+Beacon Square	28.209	-82.755	7224	US
+Soroa	22.798	-83.013	7205	CU
+Tyrone	33.471	-84.597	7194	US
+Pompano Beach Highlands	26.283	-80.107	7192	US
+Kosciusko	33.058	-89.590	7187	US
+Southgate	27.308	-82.510	7173	US
+East Perrine	25.609	-80.339	7156	US
+Demopolis	32.518	-87.836	7148	US
+Gulf Hills	30.430	-88.842	7144	US
+West Vero Corridor	27.638	-80.486	7138	US
+Islamorada	24.924	-80.628	7131	US
+Broadview Park	26.100	-80.209	7125	US
+Venice Gardens	27.073	-82.408	7104	US
+Mims	28.665	-80.845	7058	US
+Perry	30.118	-83.583	7055	US
+Eden Isle	30.229	-89.799	7041	US
+Lake Lorraine	30.442	-86.565	7010	US
+Eglin Village	30.463	-86.539	7000	US
+Playa Baracoa	23.046	-82.567	7000	CU
+Fort Myers Beach	26.453	-81.950	6983	US
+North Sarasota	27.374	-82.518	6982	US
+Burton	32.436	-80.724	6976	US
+Dade City	28.365	-82.196	6955	US
+Live Oak	30.295	-82.984	6931	US
+Treasure Island	27.769	-82.769	6887	US
+Whitemarsh Island	32.029	-81.017	6792	US
+Bolondrón	22.763	-81.448	6778	CU
+Brook Highland	33.436	-86.674	6746	US
+Willow Oak	27.916	-82.018	6732	US
+Wedgefield	28.488	-81.077	6705	US
+Belle Isle	28.458	-81.359	6689	US
+Thomson	33.471	-82.505	6689	US
+Opp	31.283	-86.256	6658	US
+Hapeville	33.660	-84.410	6650	US
+Montevallo	33.101	-86.864	6648	US
+Viera West	28.245	-80.734	6641	US
+Barnesville	33.055	-84.156	6625	US
+Wildwood	28.865	-82.041	6590	US
+Siesta Key	27.268	-82.545	6565	US
+Southeast Arcadia	27.186	-81.852	6554	US
+Inverness Highlands South	28.801	-82.337	6542	US
+Silver Springs Shores	29.104	-82.021	6539	US
+Lincoln	33.613	-86.118	6524	US
+Eatonton	33.327	-83.388	6520	US
+Boyette	27.818	-82.223	6518	US
+Lovejoy	33.436	-84.314	6487	US
+Macclenny	30.282	-82.122	6487	US
+Fort Pierce North	27.474	-80.359	6474	US
+Lauderdale-by-the-Sea	26.192	-80.096	6460	US
+Lanett	32.869	-85.191	6452	US
+Inwood	28.037	-81.765	6403	US
+Waveland	30.287	-89.376	6391	US
+Wimauma	27.713	-82.299	6373	US
+Bremen	33.721	-85.145	6355	US
+Pelican Bay	26.231	-81.806	6346	US
+Pembroke Park	25.988	-80.175	6333	US
+Kathleen	28.121	-82.023	6332	US
+Gulf Breeze	30.357	-87.164	6323	US
+Louisville	33.124	-89.055	6314	US
+Ave Maria	26.337	-81.438	6242	US
+Columbia	31.252	-89.838	6229	US
+Conley	33.645	-84.326	6228	US
+Indian River Estates	27.364	-80.310	6220	US
+Tarrant	33.583	-86.773	6210	US
+Satsuma	30.853	-88.056	6182	US
+Saint Augustine Beach	29.851	-81.265	6176	US
+Sky Lake	28.457	-81.391	6153	US
+Miramar Beach	30.374	-86.359	6146	US
+Theodore	30.548	-88.175	6130	US
+Orlovista	28.538	-81.460	6123	US
+Monroeville	31.528	-87.325	6110	US
+Osprey	27.196	-82.490	6100	US
+Indiantown	27.027	-80.486	6083	US
+Latimer	30.535	-88.867	6079	US
+Pahokee	26.820	-80.665	6071	US
+Sylvester	31.531	-83.837	6049	US
+Bay Harbor Islands	25.888	-80.131	6036	US
+Surfside	25.878	-80.126	6024	US
+Roanoke	33.151	-85.372	6005	US
+James Island	32.724	-79.963	6000	US
+Fort Meade	27.752	-81.802	5975	US
+Naples Park	26.262	-81.809	5967	US
+West Miami	25.763	-80.296	5965	US
+Chickasaw	30.764	-88.075	5954	US
+Cocoa West	28.359	-80.771	5925	US
+West Hattiesburg	31.319	-89.375	5909	US
+Heathrow	28.763	-81.372	5896	US
+Cabañas	22.979	-82.922	5894	CU
+Robertsdale	30.554	-87.712	5894	US
+Laurel Bay	32.450	-80.785	5891	US
+Vancleave	30.540	-88.688	5886	US
+Lecanto	28.852	-82.488	5882	US
+South Patrick Shores	28.202	-80.609	5875	US
+Zephyrhills West	28.231	-82.206	5865	US
+Orange Beach	30.294	-87.574	5850	US
+Alacranes	22.767	-81.568	5843	CU
+High Springs	29.827	-82.597	5831	US
+Meraux	29.930	-89.916	5816	US
+DeFuniak Springs	30.721	-86.115	5795	US
+Belvedere	33.531	-81.945	5792	US
+Locust Grove	33.346	-84.109	5790	US
+Sandersville	32.982	-82.810	5752	US
+McRae	32.068	-82.901	5740	US
+Grayson Valley	33.648	-86.639	5736	US
+Citra	29.412	-82.110	5732	US
+South Apopka	28.662	-81.510	5728	US
+Gulf Park Estates	30.392	-88.761	5719	US
+Waynesboro	33.090	-82.016	5704	US
+Forest	32.365	-89.474	5695	US
+South Gate Ridge	27.286	-82.497	5688	US
+Tequesta	26.959	-80.088	5629	US
+Leader	23.033	-82.250	5612	CU
+Okeechobee	27.244	-80.830	5608	US
+West Samoset	27.469	-82.557	5583	US
+Combee Settlement	28.058	-81.905	5577	US
+Jan-Phyl Village	28.018	-81.770	5573	US
+Newberry	29.646	-82.606	5564	US
+Naples Manor	26.089	-81.726	5562	US
+Fussels Corner	28.054	-81.861	5561	US
+Ocean City	30.441	-86.614	5550	US
+Crystal Lake	28.036	-81.908	5514	US
+Fellsmere	27.768	-80.601	5514	US
+Pass Christian	30.316	-89.248	5498	US
+Fort Myers Shores	26.709	-81.746	5487	US
+Lake Alfred	28.092	-81.723	5475	US
+Mascotte	28.578	-81.887	5473	US
+Hawkinsville	32.284	-83.472	5471	US
+Brewton	31.105	-87.072	5434	US
+Starke	29.944	-82.110	5397	US
+Progress Village	27.900	-82.365	5392	US
+Timber Pines	28.470	-82.603	5386	US
+Nassau Village-Ratliff	30.511	-81.809	5337	US
+Adel	31.137	-83.424	5316	US
+Marsh Harbour	26.541	-77.064	5314	BS
+Hardeeville	32.287	-81.081	5301	US
+Smiths Station	32.540	-85.099	5300	US
+Centerville	32.996	-80.170	5288	US
+Cahaba Heights	33.464	-86.732	5287	US
+Eastman	32.198	-83.178	5285	US
+Walterboro	32.905	-80.667	5278	US
+Zephyrhills South	28.215	-82.189	5276	US
+Palm Springs North	25.935	-80.334	5253	US
+Folkston	30.831	-82.011	5247	US
+Midfield	33.462	-86.909	5222	US
+River Park	27.314	-80.347	5222	US
+Pine Island Ridge	26.095	-80.274	5218	US
+Floral City	28.750	-82.297	5217	US
+Hutchinson Island South	27.299	-80.220	5201	US
+South Highpoint	27.917	-82.713	5195	US
+Daleville	31.310	-85.713	5141	US
+La Casualidad	23.000	-82.217	5110	CU
+Byron	32.654	-83.760	5105	US
+South Bay	26.664	-80.716	5101	US
+Wahneta	27.953	-81.727	5091	US
+Camilla	31.231	-84.210	5089	US
+Guanabo	23.168	-82.137	5087	CU
+Glennville	31.937	-81.928	5086	US
+South Pasadena	27.755	-82.738	5081	US
+Boiling Springs	33.135	-81.431	5076	US
+Kenneth City	27.816	-82.720	5072	US
+Fort Pierce South	27.410	-80.355	5062	US
+Warm Mineral Springs	27.060	-82.260	5061	US
+Samsula-Spruce Creek	29.049	-81.062	5047	US
+Childersburg	33.278	-86.355	5046	US
+Valparaiso	30.509	-86.503	5023	US
+Saint Augustine South	29.842	-81.314	4998	US
+Jackson	33.295	-83.966	4983	US
+Waynesboro	31.675	-88.646	4975	US
+Violet	29.896	-89.898	4973	US
+Jackson	31.509	-87.894	4967	US
+Hollywood	32.734	-80.242	4962	US
+Butler Beach	29.798	-81.267	4951	US
+South Sarasota	27.286	-82.533	4950	US
+Wauchula	27.547	-81.811	4935	US
+Fort Stewart	31.872	-81.610	4924	US
+Plantation	27.068	-82.373	4919	US
+Carthage	32.733	-89.536	4899	US
+Brent	32.937	-87.165	4898	US
+Bay Hill	28.468	-81.516	4884	US
+Sawgrass	30.193	-81.371	4880	US
+Brookdale	33.507	-80.823	4873	US
+Blakely	31.378	-84.934	4871	US
+Flagler Beach	29.475	-81.127	4869	US
+Nashville	31.207	-83.250	4854	US
+Ridge Wood Heights	27.287	-82.513	4795	US
+Tallassee	32.536	-85.893	4778	US
+Belleview	29.055	-82.062	4765	US
+Villages of Oriole	26.462	-80.153	4755	US
+LaBelle	26.762	-81.438	4753	US
+Jonesboro	33.522	-84.354	4746	US
+Headland	31.351	-85.342	4736	US
+Palmetto	33.518	-84.670	4733	US
+Vamo	27.222	-82.498	4727	US
+Lake Sarasota	27.293	-82.438	4679	US
+Whiskey Creek	26.573	-81.890	4655	US
+Lely Resort	26.081	-81.698	4646	US
+Fort Novosel	31.343	-85.715	4636	US
+Forestbrook	33.722	-78.958	4612	US
+Parker	30.131	-85.603	4603	US
+Barnwell	33.245	-81.359	4592	US
+Ellisville	31.604	-89.196	4573	US
+Gibsonia	28.115	-81.974	4571	US
+Margaret	33.686	-86.475	4554	US
+Wiggins	30.858	-89.135	4550	US
+Rancho Veloz	22.881	-80.391	4549	CU
+Nocatee	27.160	-81.882	4524	US
+Nocatee	30.083	-81.403	4524	US
+Montgomery	31.940	-81.122	4523	US
+Ridge Manor	28.508	-82.170	4513	US
+Tarará	23.175	-82.207	4512	CU
+Fayette	33.685	-87.831	4490	US
+Fruitland Park	28.861	-81.906	4483	US
+Tice	26.675	-81.815	4470	US
+Geneva	31.033	-85.864	4460	US
+Baxley	31.778	-82.348	4440	US
+Winona	33.482	-89.728	4439	US
+Brookridge	28.551	-82.492	4420	US
+Jefferson	33.449	-83.312	4411	US
+Orangetree	26.293	-81.588	4406	US
+Adamsville	33.601	-86.956	4400	US
+Daytona Beach Shores	29.176	-80.983	4389	US
+Suncoast Estates	26.712	-81.869	4384	US
+Social Circle	33.656	-83.718	4383	US
+Madeira Beach	27.798	-82.797	4380	US
+Lyons	32.204	-82.322	4375	US
+Clearwater	33.497	-81.892	4370	US
+Magee	31.874	-89.734	4368	US
+Cochran	32.387	-83.355	4363	US
+Dawson	31.774	-84.448	4353	US
+Taylor Creek	27.217	-80.790	4348	US
+Youngstown	30.364	-85.438	4324	US
+Temple	33.737	-85.032	4313	US
+Surfside Beach	33.606	-78.973	4280	US
+Ellenton	27.522	-82.528	4275	US
+Big Pine Key	24.670	-81.354	4252	US
+Cortez	27.469	-82.686	4241	US
+Mary Esther	30.410	-86.665	4238	US
+Lochmoor Waterway Estates	26.644	-81.910	4204	US
+Holmes Beach	27.495	-82.711	4199	US
+Hazlehurst	31.870	-82.594	4196	US
+West Bradenton	27.503	-82.614	4192	US
+Alturas	27.872	-81.715	4185	US
+Pine Level	32.584	-86.466	4183	US
+Columbiana	33.178	-86.607	4168	US
+Indian River Shores	27.717	-80.384	4156	US
+Jasper	30.518	-82.948	4155	US
+Isle of Palms	32.787	-79.795	4133	US
+Indian Rocks Beach	27.875	-82.851	4113	US
+Metter	32.397	-82.060	4111	US
+Goulding	30.443	-87.222	4102	US
+Holtville	32.636	-86.327	4096	US
+Manchester	32.860	-84.620	4095	US
+June Park	28.072	-80.680	4094	US
+Dundee	28.023	-81.619	4090	US
+Bunche Park	25.921	-80.237	4080	US
+Mount Olive	33.671	-86.856	4079	US
+Boca Pointe	26.333	-80.159	4073	US
+Senoia	33.302	-84.554	4073	US
+Argo	33.688	-86.501	4071	US
+Grant-Valkaria	27.940	-80.571	4056	US
+Thomasville	31.913	-87.736	4051	US
+Manning	33.695	-80.211	4037	US
+Buckingham	26.675	-81.732	4036	US
+Madison	33.596	-83.468	4026	US
+Forsyth	33.034	-83.938	4013	US
+Mount Plymouth	28.808	-81.533	4011	US
+South Brooksville	28.536	-82.384	4007	US
+Ridgeland	32.481	-80.980	3999	US
+The Meadows	27.362	-82.469	3994	US
+Belleair	27.936	-82.806	3992	US
+Washington	33.737	-82.739	3981	US
+Mulberry	27.895	-81.973	3976	US
+Walthourville	31.774	-81.633	3974	US
+Hephzibah	33.314	-82.097	3936	US
+Laguna Beach	30.240	-85.924	3932	US
+Hardwick	33.068	-83.223	3930	US
+Highland Lakes	33.398	-86.651	3926	US
+Stock Island	24.567	-81.738	3919	US
+Union Springs	32.144	-85.715	3919	US
+Elba	31.415	-86.068	3903	US
+Chalkville	33.653	-86.648	3901	US
+Kensington Park	27.359	-82.496	3901	US
+Citronelle	31.091	-88.228	3887	US
+Semmes	30.778	-88.259	3886	US
+Lower Grand Lagoon	30.144	-85.751	3881	US
+Quitman	30.785	-83.560	3871	US
+Samoset	27.469	-82.541	3854	US
+Valley Grande	32.509	-86.987	3849	US
+Ashburn	31.706	-83.653	3820	US
+Saint James City	26.498	-82.078	3784	US
+Broward Estates	26.126	-80.193	3777	US
+Vienna	32.092	-83.795	3777	US
+Evergreen	31.433	-86.957	3774	US
+Bagdad	30.599	-87.032	3761	US
+High Rock	26.627	-78.282	3744	BS
+Highland Beach	26.400	-80.066	3729	US
+West Point	32.878	-85.183	3728	US
+Escatawpa	30.487	-88.552	3722	US
+Tierra Verde	27.692	-82.723	3721	US
+White City	27.374	-80.334	3719	US
+Placid Lakes	27.241	-81.407	3716	US
+Charlotte Harbor	26.958	-82.067	3714	US
+Pelham	31.128	-84.153	3708	US
+Crawfordville	30.176	-84.375	3702	US
+Dover	27.994	-82.220	3702	US
+Umatilla	28.929	-81.666	3702	US
+Odenville	33.677	-86.397	3695	US
+High Point	28.547	-82.525	3686	US
+Holden Heights	28.497	-81.388	3679	US
+Grand Bay	30.476	-88.342	3672	US
+Cuthbert	31.771	-84.789	3670	US
+Unadilla	32.262	-83.737	3666	US
+Desoto Lakes	27.371	-82.490	3646	US
+Wrightsville	32.729	-82.720	3642	US
+Holt	33.234	-87.484	3638	US
+Pearl River	32.783	-89.228	3601	US
+Three Oaks	26.470	-81.794	3592	US
+Blackshear	31.306	-82.242	3581	US
+Chipley	30.782	-85.539	3565	US
+Lake Clarke Shores	26.645	-80.076	3552	US
+Lake Panasoffkee	28.777	-82.120	3551	US
+North Brooksville	28.573	-82.408	3544	US
+Alma	31.539	-82.462	3536	US
+West DeLand	29.016	-81.333	3535	US
+Davenport	28.161	-81.602	3534	US
+Port LaBelle	26.756	-81.405	3530	US
+South Beach	27.591	-80.344	3501	US
+Heflin	33.649	-85.587	3499	US
+Juno Beach	26.880	-80.053	3474	US
+West End-Cobb Town	33.653	-85.874	3465	US
+Lely	26.101	-81.728	3451	US
+Marion	32.632	-87.319	3447	US
+Port Saint Joe	29.812	-85.303	3445	US
+Morton	32.354	-89.655	3439	US
+Pine Manor	26.573	-81.878	3428	US
+Feather Sound	27.901	-82.673	3420	US
+Livingston	32.584	-88.187	3414	US
+Sharpes	28.432	-80.760	3411	US
+Greensboro	33.576	-83.182	3403	US
+Cedar Grove	30.171	-85.625	3397	US
+Loxahatchee Groves	26.684	-80.280	3397	US
+Ocilla	31.594	-83.251	3387	US
+Bamberg	33.297	-81.035	3383	US
+Oakwood	33.548	-83.974	3379	US
+Vineyards	26.224	-81.728	3375	US
+Newton	32.321	-89.163	3356	US
+Montura	26.636	-81.100	3343	US
+Lake Belvedere Estates	26.689	-80.133	3334	US
+Nicholls	31.517	-82.635	3331	US
+Puerto Esperanza	22.769	-83.732	3331	CU
+Alamo	32.147	-82.778	3330	US
+Lakeland	31.041	-83.075	3322	US
+Denmark	33.323	-81.142	3315	US
+Hannahs Mill	32.933	-84.349	3298	US
+Midway	30.495	-84.454	3276	US
+Gray	33.010	-83.534	3269	US
+Windermere	28.496	-81.535	3249	US
+West Point	32.793	-83.807	3238	US
+Melbourne Beach	28.068	-80.560	3219	US
+Biscayne Park	25.883	-80.181	3216	US
+Flagler Estates	29.646	-81.457	3215	US
+Pretty Bayou	30.197	-85.697	3206	US
+New Hope	33.468	-88.327	3193	US
+Montezuma	32.305	-84.027	3189	US
+Isabela de Sagua	22.939	-80.012	3187	CU
+Grantville	33.235	-84.836	3183	US
+Kingstree	33.668	-79.831	3183	US
+Tallapoosa	33.745	-85.288	3171	US
+Nokomis	27.119	-82.444	3167	US
+Ponce Inlet	29.096	-80.937	3157	US
+Manguito	22.587	-80.914	3155	CU
+Hilliard	30.691	-81.917	3154	US
+Dadeville	32.831	-85.764	3150	US
+Chattahoochee	30.705	-84.846	3144	US
+Ladonia	32.468	-85.079	3142	US
+Freetown	24.779	-76.277	3137	BS
+Bonanza	33.466	-84.337	3135	US
+Frostproof	27.746	-81.531	3134	US
+Allendale	33.008	-81.308	3126	US
+Dade City North	28.383	-82.194	3113	US
+Hogansville	33.173	-84.915	3110	US
+Hickory Hills	30.457	-88.639	3107	US
+Tybee Island	32.000	-80.846	3102	US
+Nicholson	30.477	-89.694	3092	US
+Tiger Point	30.379	-87.056	3090	US
+Crystal River	28.902	-82.593	3089	US
+Soperton	32.377	-82.592	3087	US
+North River Shores	27.218	-80.270	3079	US
+Rock Island	26.155	-80.177	3076	US
+Kendall Green	26.254	-80.124	3048	US
+Island Walk	26.251	-81.711	3035	US
+Williston	33.403	-81.420	3028	US
+Royal Palm Estates	26.681	-80.133	3025	US
+Lucedale	30.925	-88.590	3011	US
+Lafayette	32.900	-85.401	3003	US
+Bushnell	28.665	-82.113	2995	US
+Tyndall Air Force Base	30.085	-85.607	2994	US
+Point Baker	30.690	-87.054	2991	US
+Clarcona	28.613	-81.499	2990	US
+Cleveland	26.962	-81.984	2990	US
+Harbour Heights	26.991	-82.002	2987	US
+Poplarville	30.840	-89.534	2985	US
+Leesburg	31.732	-84.171	2983	US
+Woodville	30.314	-84.247	2978	US
+Aguada de Moya	22.547	-79.720	2967	CU
+Harlem	33.415	-82.313	2967	US
+Geneva	28.740	-81.115	2940	US
+Malabar	28.004	-80.566	2936	US
+Bay Pines	27.814	-82.778	2931	US
+Clayton	31.878	-85.450	2925	US
+Millen	32.804	-81.949	2925	US
+Bowling Green	27.638	-81.824	2919	US
+Terra Mar	26.216	-80.095	2909	US
+Hahira	30.991	-83.373	2899	US
+Putney	31.470	-84.118	2898	US
+Experiment	33.265	-84.282	2894	US
+Springfield	32.372	-81.311	2889	US
+Andrews	33.451	-79.561	2888	US
+Helena	32.074	-82.915	2883	US
+Whitfield	27.412	-82.566	2882	US
+Madison	30.469	-83.413	2880	US
+Bal Harbour	25.892	-80.127	2877	US
+Tangerine	28.765	-81.631	2865	US
+Brighton	33.434	-86.947	2862	US
+Harbor Bluffs	27.909	-82.828	2860	US
+Indialantic	28.089	-80.566	2837	US
+Luverne	31.717	-86.264	2834	US
+Gloverville	33.526	-81.830	2831	US
+Oakland	28.555	-81.633	2829	US
+Watertown	30.192	-82.615	2829	US
+Bunnell	29.466	-81.258	2828	US
+Shell Point	32.789	-80.107	2817	US
+Zellwood	28.731	-81.601	2817	US
+Abbeville	31.992	-83.307	2815	US
+Choccolocco	33.659	-85.704	2804	US
+Edgewood	28.486	-81.372	2795	US
+Folly Beach	32.655	-79.940	2774	US
+Eutaw	32.841	-87.888	2766	US
+Bloomingdale	32.132	-81.299	2764	US
+Port Richey	28.272	-82.720	2761	US
+Williston	29.387	-82.447	2746	US
+Carrabelle	29.853	-84.664	2729	US
+Lake City	33.606	-84.335	2727	US
+Bonifay	30.792	-85.680	2726	US
+Wellborn	30.231	-82.820	2724	US
+Hypoluxo	26.566	-80.053	2719	US
+Saint George	28.056	-82.728	2709	US
+Centreville	32.946	-87.117	2704	US
+Lakeview Estates	33.707	-84.032	2695	US
+Chattahoochee Hills	33.551	-84.760	2690	US
+Lake Helen	28.981	-81.233	2687	US
+Loughman	28.242	-81.567	2680	US
+Villano Beach	29.939	-81.302	2678	US
+Donalsonville	31.040	-84.879	2675	US
+Burnettown	33.511	-81.852	2673	US
+Aberdeen	26.551	-80.149	2672	US
+Selmont-West Selmont	32.378	-87.007	2671	US
+Hampton	32.878	-81.128	2664	US
+Harlem	26.738	-80.951	2658	US
+Hartford	31.102	-85.697	2647	US
+Thunderbolt	32.034	-81.050	2622	US
+Bayou La Batre	30.404	-88.249	2621	US
+Seminole Manor	26.584	-80.100	2621	US
+Abbeville	31.572	-85.250	2620	US
+Jemison	32.960	-86.747	2619	US
+Macon	33.105	-88.561	2616	US
+Reidsville	32.087	-82.118	2616	US
+Monticello	33.305	-83.683	2615	US
+De Leon Springs	29.120	-81.353	2614	US
+Graniteville	33.564	-81.808	2614	US
+Ravenel	32.763	-80.250	2600	US
+Zephyrhills North	28.252	-82.166	2600	US
+Alva	26.716	-81.610	2596	US
+Glencoe	29.026	-80.972	2582	US
+Homosassa	28.781	-82.615	2578	US
+Collins	31.645	-89.555	2570	US
+Emerald Mountain	32.448	-86.094	2561	US
+Edisto	33.477	-80.899	2559	US
+Ridgecrest	27.898	-82.805	2558	US
+Huguley	32.835	-85.230	2540	US
+Sylvania	32.750	-81.637	2538	US
+Sterling	31.272	-81.561	2534	US
+Pearl River	30.376	-89.748	2530	US
+Indian Springs Village	33.355	-86.754	2523	US
+Greenbriar	28.011	-82.753	2502	US
+Blountstown	30.444	-85.047	2497	US
+Wilkinson Heights	33.490	-80.832	2493	US
+El Portal	25.855	-80.193	2491	US
+Mendenhall	31.962	-89.870	2488	US
+Virginia Gardens	25.810	-80.302	2487	US
+Durant	33.075	-89.855	2486	US
+Chuluota	28.642	-81.123	2483	US
+Homerville	31.037	-82.747	2480	US
+Campbell	28.259	-81.456	2479	US
+Eagle Lake	27.978	-81.756	2474	US
+Moundville	32.998	-87.630	2460	US
+Big Coppitt Key	24.597	-81.660	2458	US
+Roosevelt Gardens	26.141	-80.180	2456	US
+Andros Town	24.705	-77.769	2455	BS
+Pembroke	32.136	-81.623	2445	US
+Meadow Oaks	28.346	-82.603	2442	US
+East Brewton	31.093	-87.063	2419	US
+Uniontown	32.450	-87.514	2415	US
+Indian Springs	33.243	-83.921	2413	US
+Monticello	30.545	-83.871	2411	US
+Isle of Hope	31.982	-81.061	2402	US
+Taylor	31.165	-85.468	2402	US
+Inverness Highlands North	28.864	-82.377	2401	US
+York	32.486	-88.296	2399	US
+East Dublin	32.548	-82.872	2392	US
+Greensboro	32.704	-87.596	2387	US
+Midland City	31.319	-85.494	2386	US
+Aliceville	33.130	-88.151	2381	US
+Louisville	33.002	-82.411	2358	US
+Poydras	29.869	-89.889	2351	US
+Eastpoint	29.737	-84.879	2337	US
+Shell Point	32.384	-80.736	2336	US
+Purvis	31.143	-89.410	2335	US
+Claxton	32.162	-81.904	2334	US
+Charlotte Park	26.910	-82.054	2325	US
+Lineville	33.311	-85.754	2319	US
+Riverside	33.606	-86.204	2300	US
+West Warrenton	33.412	-82.675	2300	US
+Hernando Beach	28.469	-82.659	2299	US
+Tedder	26.284	-80.122	2299	US
+Blackville	33.358	-81.271	2295	US
+Apalachicola	29.726	-84.986	2281	US
+Luis Arcos Bergnes	22.504	-79.815	2279	CU
+Mount Vernon	32.179	-82.595	2276	US
+Williston Highlands	29.341	-82.541	2275	US
+Eglin Air Force Base	30.459	-86.550	2274	US
+Eatonville	28.615	-81.381	2271	US
+Manatee Road	29.513	-82.914	2244	US
+Kiln	30.409	-89.435	2238	US
+Tangelo Park	28.456	-81.446	2231	US
+Lumberton	31.001	-89.452	2223	US
+Graceville	30.957	-85.517	2222	US
+Chiefland	29.475	-82.860	2218	US
+Quitman	32.040	-88.728	2209	US
+Buena Vista	32.319	-84.517	2206	US
+Redington Shores	27.826	-82.829	2205	US
+Taft	28.430	-81.365	2205	US
+Kinsey	31.299	-85.344	2197	US
+Oxford	33.619	-83.867	2197	US
+Lake Placid	27.298	-81.371	2164	US
+Ashford	31.183	-85.236	2158	US
+Lipscomb	33.426	-86.927	2155	US
+Sewall's Point	27.199	-80.202	2149	US
+Deenwood	31.235	-82.375	2146	US
+Malone	30.958	-85.162	2145	US
+Heritage Pines	28.425	-82.621	2136	US
+Tavernier	25.012	-80.515	2136	US
+Point Clear	30.474	-87.919	2125	US
+New Ellenton	33.422	-81.686	2121	US
+Vincent	33.385	-86.412	2120	US
+Connerton	28.314	-82.475	2116	US
+Lake View	33.281	-87.138	2114	US
+Pearson	31.298	-82.852	2112	US
+Firing Range	33.438	-82.691	2110	US
+Atlantis	26.591	-80.101	2106	US
+Eupora	33.541	-89.267	2106	US
+Graysville	33.621	-86.971	2096	US
+Belleair Bluffs	27.921	-82.817	2095	US
+Saint George	33.186	-80.576	2084	US
+Ludowici	31.708	-81.742	2081	US
+Twin Lakes	26.181	-80.160	2073	US
+Bowdon	33.538	-85.253	2072	US
+Varnville	32.850	-81.079	2067	US
+Winter Beach	27.719	-80.421	2067	US
+Trenton	29.613	-82.818	2066	US
+Freeport	30.498	-86.136	2052	US
+Wrens	33.208	-82.392	2051	US
+Thorsby	32.916	-86.716	2044	US
+Gandy	27.869	-82.616	2031	US
+Wadley	32.867	-82.404	2031	US
+Haverhill	26.691	-80.120	2025	US
+Linden	32.306	-87.798	2025	US
+Level Plains	31.300	-85.778	2023	US
+Lithonia	33.712	-84.105	2022	US
+Saint Matthews	33.665	-80.778	2021	US
+Midway	31.806	-81.431	2007	US
+Sparks	31.167	-83.437	2007	US
+Hillsboro Beach	26.294	-80.079	2004	US
+Plateau	30.736	-88.061	2000	US
+Seaside	30.321	-86.142	2000	US
+Wewahitchka	30.113	-85.200	1995	US
+Brundidge	31.720	-85.816	1989	US
+Cowarts	31.200	-85.305	1988	US
+Union	32.572	-89.121	1987	US
+Davisboro	32.979	-82.608	1986	US
+Ashland	33.274	-85.836	1983	US
+Wilsonville	33.234	-86.484	1980	US
+Mangonia Park	26.760	-80.074	1979	US
+Harlem Heights	26.516	-81.928	1975	US
+Florala	31.005	-86.328	1973	US
+Slocomb	31.108	-85.594	1972	US
+Dora	33.729	-87.090	1960	US
+Gordon	32.882	-83.332	1956	US
+Creola	30.892	-88.040	1955	US
+Olga	26.719	-81.712	1952	US
+Estill	32.755	-81.242	1950	US
+Collinsville	32.498	-88.846	1948	US
+Taylor	31.975	-86.233	1946	US
+East Bronson	29.459	-82.590	1945	US
+Belmont	31.569	-88.484	1941	US
+Hill 'n Dale	28.520	-82.299	1934	US
+Morris	33.748	-86.809	1934	US
+Camden	31.991	-87.291	1930	US
+Bonneau Beach	33.320	-80.000	1929	US
+Samson	31.113	-86.046	1928	US
+Pine Ridge	26.231	-81.796	1918	US
+Astatula	28.710	-81.733	1917	US
+Gotha	28.528	-81.523	1915	US
+Polk City	28.183	-81.824	1907	US
+Ocean Ridge	26.527	-80.048	1904	US
+Colquitt	31.171	-84.733	1886	US
+Butler	32.557	-84.238	1885	US
+Plantation	24.976	-80.552	1885	US
+Sunshine Ranches	26.046	-80.329	1884	US
+Ellaville	32.238	-84.309	1879	US
+Silver Lake	28.842	-81.798	1879	US
+Hide-A-Way Lake	30.565	-89.640	1859	US
+Darien	31.370	-81.434	1858	US
+Guyton	32.336	-81.391	1856	US
+Pine Island Center	26.614	-82.118	1854	US
+Wabasso Beach	27.765	-80.399	1853	US
+Morgan	31.538	-84.599	1849	US
+Oak Hill	28.864	-80.855	1846	US
+Lake Butler	30.023	-82.340	1845	US
+Unionville	31.435	-83.510	1845	US
+Seabrook Island	32.577	-80.171	1844	US
+Concord	33.468	-87.031	1837	US
+Ridgeville	33.096	-80.315	1836	US
+Brookwood	33.256	-87.321	1822	US
+Fairfax	32.959	-81.237	1822	US
+Warrenton	33.407	-82.662	1812	US
+Grove City	26.914	-82.327	1804	US
+Zolfo Springs	27.493	-81.796	1803	US
+Butler	32.090	-88.222	1798	US
+Decatur	32.439	-89.108	1797	US
+Bynum	33.613	-85.961	1795	US
+Moore Haven	26.833	-81.093	1794	US
+Burnt Store Marina	26.765	-82.051	1793	US
+Estates of Fort Lauderdale (historical)	26.052	-80.179	1791	US
+Sullivans Island	32.763	-79.837	1791	US
+Loxley	30.618	-87.753	1785	US
+Wallace	30.677	-87.180	1785	US
+Woodlawn Beach	30.388	-86.991	1785	US
+Verona Walk	26.084	-81.680	1782	US
+Bokeelia	26.706	-82.159	1780	US
+Dunnellon	29.049	-82.461	1777	US
+Kings Bay Base	30.798	-81.566	1777	US
+Sneads	30.708	-84.926	1776	US
+Tennille	32.936	-82.812	1773	US
+Pierson	29.239	-81.466	1772	US
+Stewartville	33.079	-86.244	1767	US
+Cudjoe Key	24.672	-81.498	1763	US
+Century	30.973	-87.264	1762	US
+Jackson	33.325	-81.788	1762	US
+Port Sulphur	29.480	-89.694	1760	US
+Sparks	33.088	-82.738	1760	US
+Key Vista	28.195	-82.770	1757	US
+Clarence Town	23.100	-74.983	1752	BS
+Punta Rassa	26.488	-82.012	1750	US
+Kiawah Island	32.608	-80.085	1749	US
+Bay Springs	31.979	-89.287	1738	US
+Mount Zion	33.634	-85.187	1737	US
+Dunmore Town	25.502	-76.636	1726	BS
+Crooked Lake Park	27.829	-81.584	1722	US
+Arnold Line	31.335	-89.373	1719	US
+Lacoochee	28.466	-82.172	1714	US
+Sumrall	31.417	-89.542	1711	US
+Union Point	33.616	-83.075	1709	US
+Cross City	29.635	-83.127	1707	US
+Midway	28.790	-81.231	1705	US
+Palm Aire	26.206	-80.192	1702	US
+Saint Stephen	33.404	-79.922	1697	US
+Havana	30.624	-84.415	1688	US
+Gordo	33.320	-87.903	1687	US
+Ragland	33.745	-86.156	1682	US
+Harpersville	33.344	-86.438	1681	US
+Twin City	32.583	-82.155	1674	US
+Washington Park	26.133	-80.181	1672	US
+Anna Maria	27.531	-82.733	1669	US
+Georgiana	31.637	-86.742	1667	US
+Glendale	31.365	-89.306	1657	US
+East Palatka	29.658	-81.598	1654	US
+Shannon	33.405	-84.468	1654	US
+Elberta	30.414	-87.598	1652	US
+Coaling	33.159	-87.341	1648	US
+Henderson	32.008	-81.259	1647	US
+San Diego de Los Baños	22.647	-83.368	1643	CU
+Reform	33.378	-88.015	1632	US
+Holley	30.447	-86.907	1630	US
+Inverness	32.015	-85.746	1621	US
+Walnut Grove	32.590	-89.458	1619	US
+Belleair Beach	27.923	-82.843	1609	US
+Coldwater	32.715	-89.214	1608	US
+Montverde	28.600	-81.674	1607	US
+Marion	32.417	-88.648	1574	US
+Chester	32.394	-83.153	1568	US
+Astor	29.162	-81.525	1556	US
+Hurley	30.661	-88.494	1551	US
+Woodstock	33.207	-87.150	1547	US
+Crescent City	29.430	-81.511	1540	US
+Clio	31.709	-85.611	1529	US
+Sylvan Springs	33.516	-87.015	1524	US
+Mount Vernon	31.085	-88.013	1518	US
+Mount Zion	33.361	-83.008	1514	US
+Vance	33.174	-87.234	1513	US
+Spanish Wells	25.547	-76.764	1500	BS
+Richland	32.088	-84.667	1496	US
+Grove Hill	31.709	-87.777	1494	US
+Hawthorne	29.592	-82.087	1492	US
+Porterdale	33.575	-83.894	1483	US
+Ackerman	33.310	-89.173	1482	US
+Edison	31.558	-84.738	1478	US
+Hawthorne	28.761	-81.871	1475	US
+Westover	33.350	-86.536	1473	US
+Newton	31.335	-85.605	1472	US
+Roseland	27.836	-80.493	1472	US
+Redington Beach	27.809	-82.811	1471	US
+Indian Shores	27.863	-82.848	1470	US
+North Redington Beach	27.816	-82.821	1463	US
+Balm	27.759	-82.261	1457	US
+Brooklet	32.380	-81.663	1457	US
+Rock Creek	33.477	-87.080	1456	US
+Baldwin	30.303	-81.975	1453	US
+East Griffin	33.244	-84.229	1451	US
+Buckhead Ridge	27.130	-80.894	1450	US
+North DeLand	29.049	-81.298	1450	US
+Rehobeth	31.123	-85.453	1449	US
+Langley	33.518	-81.844	1447	US
+Malvern	31.139	-85.519	1446	US
+Murphys Estates	33.601	-81.944	1441	US
+Keystone Heights	29.786	-82.031	1433	US
+Raleigh	32.033	-89.522	1427	US
+San Francisco de Paula	23.063	-82.296	1425	CU
+South Palm Beach	26.589	-80.039	1424	US
+Oriole Beach	30.374	-87.091	1420	US
+Marbury	32.701	-86.471	1418	US
+Nellieburg	32.407	-88.777	1414	US
+Webb	31.260	-85.273	1413	US
+Flomaton	31.000	-87.261	1411	US
+Arlington	31.440	-84.725	1406	US
+Sharon	31.790	-89.099	1406	US
+Shoal Creek	33.431	-86.611	1400	US
+Grand Isle	29.237	-89.987	1399	US
+Willacoochee	31.341	-83.046	1393	US
+Gretna	30.617	-84.660	1386	US
+Jack	31.574	-86.000	1379	US
+Walnut Grove	33.743	-83.852	1378	US
+Columbus Air Force Base	33.632	-88.452	1373	US
+Awendaw	33.038	-79.613	1371	US
+Yalaha	28.739	-81.809	1364	US
+Pine Mountain	32.865	-84.854	1358	US
+Babson Park	27.832	-81.522	1356	US
+Pelahatchie	32.313	-89.798	1356	US
+Interlachen	29.624	-81.893	1355	US
+Lake Hamilton	28.044	-81.628	1346	US
+Goodwater	33.066	-86.053	1343	US
+Conehatta	32.451	-89.285	1342	US
+Saucier	30.636	-89.135	1342	US
+Blue Ridge	32.493	-86.191	1341	US
+Saint Leo	28.337	-82.258	1340	US
+Marshallville	32.456	-83.940	1333	US
+Pearlington	30.247	-89.611	1332	US
+Goodman	32.970	-89.912	1330	US
+Lillian	30.413	-87.437	1330	US
+Brookside	33.638	-86.917	1329	US
+Crystal Springs	28.181	-82.158	1327	US
+Boston	30.792	-83.790	1323	US
+East Newnan	33.351	-84.777	1321	US
+Meggett	32.718	-80.239	1315	US
+Inglis	29.030	-82.669	1311	US
+San Antonio	28.336	-82.275	1308	US
+Sunnyside	31.239	-82.342	1303	US
+Taylorsville	31.830	-89.428	1302	US
+Enigma	31.413	-83.329	1293	US
+Sparta	33.276	-82.976	1293	US
+Woodbine	30.964	-81.724	1285	US
+Fayetteville	33.146	-86.406	1284	US
+Lyman	30.495	-89.126	1277	US
+Molino	30.724	-87.314	1277	US
+Boulevard Gardens	26.123	-80.180	1274	US
+Elmore	32.539	-86.315	1271	US
+Five Points	30.209	-82.637	1265	US
+Cottonwood	31.049	-85.305	1264	US
+West Blocton	33.118	-87.125	1261	US
+Munford	33.530	-85.951	1259	US
+Lumber City	31.929	-82.680	1254	US
+Rawls Springs	31.381	-89.371	1254	US
+Dauphin Island	30.255	-88.110	1251	US
+North Key Largo	25.267	-80.323	1244	US
+Coosada	32.498	-86.331	1240	US
+Fort Deposit	31.985	-86.579	1240	US
+Chatom	31.465	-88.254	1237	US
+Holly Hill	33.323	-80.414	1237	US
+Mayo	30.053	-83.175	1237	US
+Warrenville	33.551	-81.804	1233	US
+Omega	31.341	-83.594	1230	US
+Manasota Key	26.925	-82.352	1229	US
+Sardis	32.797	-84.639	1229	US
+Frisco City	31.433	-87.401	1223	US
+Cypress Quarters	27.252	-80.814	1215	US
+Paradise Heights	28.624	-81.544	1215	US
+Lincolnville	33.007	-80.155	1211	US
+Oglethorpe	32.294	-84.061	1211	US
+Duck Hill	33.633	-89.711	1210	US
+Pine Mountain	33.676	-84.115	1210	US
+Palm Beach Shores	26.778	-80.036	1208	US
+Center Hill	28.650	-81.993	1194	US
+Broxton	31.625	-82.887	1190	US
+Treasure Cay	26.677	-77.286	1187	BS
+Callahan	30.562	-81.831	1185	US
+Helena	30.495	-88.496	1184	US
+Arthur’s Town	24.622	-75.672	1175	BS
+Archer	29.530	-82.519	1173	US
+Brooksville	33.235	-88.582	1173	US
+Bradenton Beach	27.468	-82.698	1171	US
+Robins Air Force Base	32.609	-83.584	1170	US
+Belle Glade Camp	26.658	-80.683	1167	US
+Mexico Beach	29.948	-85.420	1167	US
+New Brockton	31.386	-85.929	1159	US
+Hamilton	32.758	-84.875	1158	US
+Deatsville	32.608	-86.396	1157	US
+Zebulon	33.102	-84.343	1153	US
+De Lisle	30.379	-89.264	1147	US
+Christmas	28.536	-81.018	1146	US
+Palmona Park	26.686	-81.896	1146	US
+Weeki Wachee Gardens	28.534	-82.630	1146	US
+Vandiver	33.471	-86.513	1135	US
+Hillsboro	32.459	-89.511	1130	US
+Fort Gaines	31.609	-85.049	1129	US
+Summerdale	30.488	-87.700	1128	US
+Remerton	30.844	-83.310	1127	US
+Rochelle	31.951	-83.456	1120	US
+Schall Circle	26.716	-80.115	1117	US
+Berry	33.660	-87.600	1113	US
+Bronson	29.448	-82.642	1110	US
+Hiland Park	30.201	-85.627	1105	US
+Black Diamond	28.912	-82.486	1101	US
+Howey-in-the-Hills	28.717	-81.773	1098	US
+Minor	33.537	-86.941	1094	US
+Lumpkin	32.051	-84.799	1093	US
+Meridian Station	32.550	-88.618	1090	US
+Pickens	32.884	-89.971	1075	US
+Wade	30.642	-88.570	1074	US
+Richton	31.349	-88.940	1066	US
+Vega Alta	22.550	-79.819	1061	CU
+Nahunta	31.204	-81.981	1060	US
+De Kalb	32.768	-88.651	1057	US
+Ray City	31.075	-83.199	1053	US
+De Land Southwest	29.008	-81.311	1052	US
+Jeffersonville	32.688	-83.347	1050	US
+Steinhatchee	29.671	-83.388	1047	US
+Shelby	33.110	-86.584	1044	US
+Masaryktown	28.442	-82.457	1040	US
+Quail Ridge	28.349	-82.555	1040	US
+Statenville	30.703	-83.028	1040	US
+Stonewall	32.132	-88.793	1031	US
+Meigs	31.072	-84.089	1030	US
+Waldo	29.790	-82.167	1030	US
+Eclectic	32.635	-86.034	1029	US
+Reynolds	32.560	-84.096	1026	US
+Caledonia	33.683	-88.324	1017	US
+Limestone Creek	26.943	-80.141	1014	US
+North Bibb	33.204	-87.153	1013	US
+Lake Mack-Forest Hills	29.001	-81.424	1010	US
+Prentiss	31.599	-89.867	1002	US
+Carrollton	33.262	-88.095	988	US
+Bristol	30.432	-84.977	976	US
+Georgetown	31.885	-85.107	973	US
+Franklin	33.278	-85.098	969	US
+Rock Sound	24.866	-76.160	961	BS
+Alice Town	25.728	-79.297	949	BS
+Talbotton	32.678	-84.539	887	US
+Leakesville	31.156	-88.558	880	US
+Greenville	33.029	-84.713	862	US
+Hayneville	32.184	-86.580	862	US
+Cockburn Town	24.052	-74.531	831	BS
+Wedowee	33.309	-85.485	809	US
+Gibson	33.233	-82.595	657	US
+New Augusta	31.203	-89.037	641	US
+Newton	31.313	-84.336	594	US
+Irwinton	32.811	-83.173	562	US
+Sandy Point	26.021	-77.390	547	BS
+Crawfordville	33.554	-82.896	508	US
+Hope Town	26.539	-76.957	458	BS
+Rockford	32.890	-86.220	449	US
+Preston	32.066	-84.537	419	US
+Black Point	24.090	-76.391	414	BS
+Grand Cay	27.220	-78.328	383	BS
+Bullocks Harbour	25.752	-77.869	342	BS
+Kemps Bay	24.027	-77.533	273	BS
+Colonel Hill	22.755	-74.204	240	BS
+Upper Bogue	25.450	-76.667	190	BS
+Carrollton	33.508	-89.920	182	US
+Walthall	33.607	-89.277	139	US
+Port Nelson	23.650	-74.842	91	BS
+Knoxville	32.724	-83.998	69	US

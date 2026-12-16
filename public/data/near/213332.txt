@@ -1,0 +1,303 @@
+ATWN-NEAR	1	213332
+Mos	43.161	-7.543	14650	ES
+Cangas del Narcea	43.183	-6.550	14589	ES
+Sada	43.356	-8.258	14487	ES
+Vilalba	43.298	-7.681	14226	ES
+Fene	43.450	-8.150	14165	ES
+Lugones	43.403	-5.812	14000	ES
+Llanera	43.440	-5.851	13948	ES
+O Carballiño	42.432	-8.079	13939	ES
+Cambados	42.512	-8.813	13708	ES
+Betanzos	43.280	-8.215	13680	ES
+Sarria	42.781	-7.414	13508	ES
+O Barco de Valdeorras	42.416	-6.990	13463	ES
+Ordes	43.077	-8.409	12632	ES
+Pola de Siero	43.392	-5.663	12615	ES
+Bueu	42.325	-8.785	12331	ES
+Astorga	42.459	-6.056	12078	ES
+Rianxo	42.650	-8.818	11769	ES
+As Pontes de García Rodríguez	43.453	-7.852	11431	ES
+Laracha	43.254	-8.585	11302	ES
+Tineo	43.338	-6.415	11146	ES
+Pola de Lena	43.161	-5.829	11086	ES
+La Bañeza	42.300	-5.898	11057	ES
+Vilanova de Arousa	42.564	-8.828	10719	ES
+O Grove	42.494	-8.865	10700	ES
+Santa Comba	43.033	-8.809	10487	ES
+Luanco	43.615	-5.793	10427	ES
+Bembibre	42.618	-6.415	10071	ES
+Caldas de Reis	42.605	-8.642	10036	ES
+Muros	42.776	-9.060	9999	ES
+Grado	43.388	-6.074	9839	ES
+Foz	43.569	-7.254	9642	ES
+Porto do Son	42.725	-9.005	9613	ES
+Piedras Blancas	43.559	-5.976	9510	ES
+A Pobra do Caramiñal	42.603	-8.938	9440	ES
+Ribadeo	43.537	-7.041	9343	ES
+Chantada	42.609	-7.771	9339	ES
+Padrón	42.739	-8.661	9039	ES
+Silleda	42.696	-8.247	9018	ES
+Navia	43.535	-6.719	9006	ES
+Villablino	42.939	-6.319	8919	ES
+Burela de Cabo	43.662	-7.367	8338	ES
+Outes	42.851	-8.926	7902	ES
+Coristanco	43.200	-8.750	7674	ES
+Santa Marta de Ortigueira	43.683	-7.850	7663	ES
+Cee	42.955	-9.188	7576	ES
+Cedeira	43.660	-8.057	7455	ES
+L'Entregu/El Entrego	43.288	-5.638	7400	ES
+Candás	43.589	-5.767	7193	ES
+Negreira	42.904	-8.743	6877	ES
+Valdoviño	43.600	-8.133	6838	ES
+Malpica	43.323	-8.811	6832	ES
+Arzúa	42.933	-8.150	6597	ES
+Bergondo	43.317	-8.233	6446	ES
+Camariñas	43.131	-9.182	6440	ES
+Oroso	42.983	-8.433	6378	ES
+Salas	43.412	-6.260	6350	ES
+Valga	42.698	-8.640	6143	ES
+Guitiriz	43.182	-7.897	6033	ES
+Castro	42.767	-7.583	5822	ES
+Castro de Rei	43.209	-7.400	5685	ES
+Riañu	43.328	-5.718	5600	ES
+Carral	43.229	-8.355	5525	ES
+Mazaricos	42.940	-8.972	5523	ES
+Mugardos	43.460	-8.255	5514	ES
+Meaño	42.447	-8.781	5505	ES
+Abegondo	43.217	-8.283	5454	ES
+Pereiro de Aguiar	42.345	-7.800	5443	ES
+Cuntis	42.634	-8.563	5398	ES
+Allariz	42.190	-7.802	5392	ES
+Ares	43.430	-8.243	5342	ES
+Mondariz	42.231	-8.458	5259	ES
+Carnota	42.823	-9.089	5171	ES
+Fabero	42.768	-6.627	5150	ES
+Cacabelos	42.600	-6.724	5120	ES
+Miño	43.350	-8.200	5092	ES
+Cudillero	43.562	-6.146	5078	ES
+Ribadumia	42.517	-8.750	5069	ES
+Vedra	42.778	-8.476	5069	ES
+Ribadavia	42.288	-8.144	5028	ES
+Illa de Arousa	42.564	-8.873	5020	ES
+Fisterra	42.905	-9.263	5005	ES
+Outeiro de Rei	43.102	-7.615	5001	ES
+Fonsagrada	43.124	-7.068	4999	ES
+Meis	42.500	-8.750	4976	ES
+A Rúa	42.400	-7.103	4975	ES
+Cervo	43.670	-7.410	4908	ES
+Mondoñedo	43.400	-7.400	4884	ES
+Cariño	43.741	-7.867	4779	ES
+Mugia	43.104	-9.218	4736	ES
+Valverde de la Virgen	42.568	-5.685	4732	ES
+La Robla	42.803	-5.629	4656	ES
+Noreña	43.394	-5.707	4647	ES
+Outeiro	43.145	-7.292	4601	ES
+Touro	42.868	-8.308	4574	ES
+Friol	43.032	-7.795	4522	ES
+Vegadeo	43.468	-7.054	4427	ES
+Corgo	42.944	-7.431	4312	ES
+Moraña	42.550	-8.583	4272	ES
+La Pola de Gordón	42.857	-5.668	4241	ES
+Monterroso	42.792	-7.834	4238	ES
+Quiroga	42.477	-7.275	4122	ES
+Soto del Barco	43.533	-6.070	4108	ES
+Dumbría	43.008	-9.113	4062	ES
+Lousame	42.765	-8.849	3862	ES
+El Franco	43.555	-6.866	3830	ES
+Taboada	42.699	-7.823	3818	ES
+Tapia de Casariego	43.570	-6.944	3795	ES
+Villafranca del Bierzo	42.606	-6.811	3733	ES
+Covelo	42.232	-8.363	3710	ES
+Begonte	43.151	-7.686	3675	ES
+Toreno	42.700	-6.512	3661	ES
+Trazo	43.017	-8.533	3592	ES
+Sariegos	42.650	-5.633	3589	ES
+Catoira	42.667	-8.723	3519	ES
+A Baña	42.962	-8.758	3505	ES
+Camponaraya	42.578	-6.667	3500	ES
+Carracedelo	42.556	-6.733	3481	ES
+Pastoriza	43.333	-8.467	3449	ES
+Coaña	43.514	-6.755	3440	ES
+Becerreá	42.856	-7.164	3403	ES
+Rodeiro	42.652	-7.955	3376	ES
+Villarejo de Órbigo	42.446	-5.905	3280	ES
+Maceda	42.270	-7.651	3232	ES
+Castroverde	43.030	-7.324	3218	ES
+Puente Nuevo	43.349	-7.195	3199	ES
+Abadín	43.367	-7.483	3193	ES
+Mesia	43.100	-8.267	3189	ES
+Portas	42.585	-8.656	3177	ES
+Pantón	42.517	-7.600	3166	ES
+Baralla	42.892	-7.255	3146	ES
+Láncara	42.864	-7.337	3121	ES
+Santa María del Páramo	42.355	-5.752	3120	ES
+Maside	42.410	-8.026	3081	ES
+Castandiello	43.280	-5.892	3072	ES
+Coles	42.401	-7.835	3049	ES
+Lada	43.302	-5.707	3000	ES
+Sober	42.461	-7.586	2983	ES
+Cea	42.475	-7.987	2960	ES
+Benavides	42.504	-5.894	2885	ES
+Laxe	43.220	-9.006	2883	ES
+Lama	42.400	-8.433	2864	ES
+Avión	42.375	-8.251	2753	ES
+Vega de Espinareda	42.725	-6.654	2647	ES
+Cartelle	42.251	-8.071	2643	ES
+Torre del Bierzo	42.608	-6.367	2613	ES
+Toén	42.318	-7.954	2611	ES
+Carrizo de la Ribera	42.584	-5.829	2581	ES
+Lobios	42.407	-7.532	2512	ES
+Boimorto	43.000	-8.133	2470	ES
+Monfero	43.333	-8.017	2440	ES
+Cesuras	43.173	-8.201	2422	ES
+A Pobra do Brollon	42.556	-7.391	2372	ES
+Paradela	42.767	-7.567	2356	ES
+Amoeiro	42.417	-7.950	2354	ES
+Sobrado	43.039	-8.028	2327	ES
+O Incio	42.633	-7.350	2317	ES
+Boborás	42.433	-8.144	2299	ES
+Santa Marina del Rey	42.513	-5.861	2281	ES
+Aranga	43.235	-8.017	2246	ES
+Pola de Allande	43.273	-6.622	2223	ES
+Portonovo	42.394	-8.826	2198	ES
+Pobra de Trives	42.339	-7.253	2191	ES
+Villadecanes	42.580	-6.760	2124	ES
+San Justo de la Vega	42.457	-6.018	2077	ES
+Fornelos de Montes	42.341	-8.453	2063	ES
+Dozón	42.583	-8.017	2041	ES
+Castrelo de Miño	42.285	-8.106	2033	ES
+La Plaza	43.164	-6.099	2029	ES
+Belmonte	43.282	-6.218	2011	ES
+Nogueira de Ramuín	42.417	-7.750	2011	ES
+Baños de Molgas	42.241	-7.672	1992	ES
+San Román	42.869	-7.063	1987	ES
+Chozas de Abajo	42.507	-5.687	1976	ES
+Corcubión	42.944	-9.193	1941	ES
+San Antolín	43.038	-6.874	1925	ES
+Soto de la Vega	42.332	-5.882	1923	ES
+Palmeira	42.583	-8.950	1894	ES
+O Páramo	42.947	-7.296	1892	ES
+Ambía	42.206	-7.737	1885	ES
+Samos	42.731	-7.326	1860	ES
+Sobradelo	42.583	-8.783	1856	ES
+Muros de Nalón	43.543	-6.103	1846	ES
+Castropodame	42.579	-6.468	1829	ES
+Puente de Domingo Flórez	42.412	-6.821	1829	ES
+Cuadros	42.712	-5.638	1810	ES
+Vilaión	43.449	-6.705	1795	ES
+Combarro	42.432	-8.706	1786	ES
+Meira	43.213	-7.294	1775	ES
+Ranón	43.554	-6.065	1722	ES
+Ríotorto	43.343	-7.261	1693	ES
+Coirós	43.250	-8.167	1689	ES
+Taboadela	42.242	-7.827	1680	ES
+Navia de Suarna	42.967	-7.000	1669	ES
+Congosto	42.618	-6.520	1656	ES
+Rábade	43.117	-7.617	1635	ES
+Igüeña	42.729	-6.277	1633	ES
+Bustillo del Páramo	42.441	-5.793	1630	ES
+Boal	43.432	-6.815	1571	ES
+Melón	42.260	-8.214	1569	ES
+Cenlle	42.342	-8.090	1555	ES
+Vilasantar	43.071	-8.122	1546	ES
+Cerdido	43.621	-8.000	1535	ES
+Trabada	43.445	-7.195	1528	ES
+Pola de Somiedo	43.093	-6.256	1512	ES
+Bárzana	43.157	-5.973	1480	ES
+Moeche	43.550	-8.017	1445	ES
+San Juan de la Arena	43.559	-6.074	1445	ES
+Cubillos del Sil	42.625	-6.564	1431	ES
+Somozas	43.533	-7.933	1382	ES
+San Amaro	42.374	-8.073	1354	ES
+Vilaxoán	42.584	-8.794	1354	ES
+Palacios del Sil	42.876	-6.431	1343	ES
+Laguna de Negrillos	42.239	-5.661	1340	ES
+Ourol	42.870	-7.614	1328	ES
+Carballeda de Avia	42.321	-8.165	1317	ES
+Santa Elena de Jamuz	42.261	-5.888	1296	ES
+Esgos	42.325	-7.697	1294	ES
+Folgoso de la Ribera	42.647	-6.320	1284	ES
+Luintra	42.410	-7.727	1283	ES
+Degaña	42.940	-6.569	1270	ES
+Castro Caldelas	42.374	-7.426	1224	ES
+Castrocalbón	42.197	-5.982	1221	ES
+Grandas de Salime	43.216	-6.876	1203	ES
+Turcia	42.534	-5.878	1194	ES
+Manzaneda	42.310	-7.232	1139	ES
+Corullón	42.579	-6.819	1130	ES
+Villamanín	42.939	-5.657	1129	ES
+Petín	42.382	-7.129	1088	ES
+Llamas de la Ribera	42.635	-5.825	1084	ES
+Hospital de Órbigo	42.464	-5.886	1060	ES
+Olloniego	43.299	-5.824	1039	ES
+Villadangos del Páramo	42.517	-5.767	1035	ES
+Illas	43.497	-5.975	1022	ES
+Quintana del Castillo	42.660	-6.050	1018	ES
+Riego de la Vega	42.391	-5.981	993	ES
+Soto y Amío	42.775	-5.887	980	ES
+Cabrillanes	42.953	-6.148	966	ES
+Villamontán de la Valduerna	42.310	-5.997	962	ES
+Encinedo	42.270	-6.594	949	ES
+Muras	43.467	-7.724	943	ES
+San Cristóbal de la Polantera	42.390	-5.907	939	ES
+Villazala	42.361	-5.856	928	ES
+Cimanes del Tejar	42.618	-5.805	872	ES
+Luyego	42.367	-6.233	865	ES
+Villamejil	42.562	-6.025	862	ES
+Arganza	42.641	-6.686	861	ES
+Laguna Dalga	42.332	-5.752	845	ES
+Priaranza del Bierzo	42.510	-6.670	844	ES
+Villares de Órbigo	42.470	-5.910	843	ES
+Taramundi	43.360	-7.108	828	ES
+Vega de Valcarce	42.661	-6.938	802	ES
+Proaza	43.252	-6.016	789	ES
+San Emiliano	42.972	-6.001	762	ES
+Páramo del Sil	42.821	-6.487	754	ES
+Bercianos del Páramo	42.380	-5.708	742	ES
+Molinaseca	42.538	-6.520	735	ES
+Roperuelos del Páramo	42.238	-5.782	725	ES
+Montederramo	42.276	-7.501	722	ES
+Benuza	42.399	-6.710	719	ES
+Destriana	42.327	-6.096	712	ES
+Mondariz-Balneario	42.227	-8.467	712	ES
+Villagatón	42.634	-6.162	701	ES
+Quintana y Congosto	42.256	-6.036	673	ES
+Val de San Lorenzo	42.418	-6.124	659	ES
+Villaobispo de Otero	42.501	-6.058	649	ES
+Truchas	42.261	-6.436	647	ES
+Carucedo	42.490	-6.766	639	ES
+Cebrones del Río	42.257	-5.826	633	ES
+Santa María de la Isla	42.355	-5.929	624	ES
+Urdiales del Páramo	42.370	-5.773	593	ES
+Oencia	42.548	-6.969	579	ES
+Beade	42.331	-8.130	576	ES
+Zotes del Páramo	42.273	-5.736	572	ES
+Murias de Paredes	42.850	-6.192	568	ES
+Valderrey	42.394	-6.022	567	ES
+Illano	43.334	-6.866	565	ES
+Santa Eulalia de Oscos	43.260	-7.019	565	ES
+Carrocera	42.796	-5.744	559	ES
+Pobladura de Pelayo García	42.306	-5.686	532	ES
+Santa Colomba de Somoza	42.445	-6.245	510	ES
+Quintana del Marco	42.207	-5.850	503	ES
+Palacios de la Valduerna	42.328	-5.938	485	ES
+San Martín de Oscos	43.266	-6.962	471	ES
+Borrenes	42.490	-6.723	452	ES
+Magaz de Cepeda	42.540	-6.072	448	ES
+Sena de Luna	42.929	-5.953	436	ES
+Berlanga del Bierzo	42.731	-6.606	412	ES
+Villanueva de Oscos	43.311	-6.986	411	ES
+Balboa	42.706	-6.922	395	ES
+Candín	42.817	-6.728	394	ES
+Valdefuentes del Páramo	42.324	-5.831	377	ES
+Santa María de Ordás	42.727	-5.823	364	ES
+Regueras de Arriba	42.294	-5.860	358	ES
+Barjas	42.612	-6.980	355	ES
+Santiago Millas	42.384	-6.105	340	ES
+San Pedro Bercianos	42.391	-5.713	337	ES
+Peranzanes	42.877	-6.634	331	ES
+Brazuelo	42.497	-6.157	328	ES
+Pesoz	43.250	-6.867	214	ES
+Valdesamario	42.721	-5.951	211	ES
+Castrillo de la Valduerna	42.324	-6.135	188	ES
+Castrillo de Cabrera	42.340	-6.545	156	ES

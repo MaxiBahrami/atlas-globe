@@ -1,0 +1,157 @@
+ATWN-NEAR	1	2030
+Coto De Caza	33.604	-117.587	14866	US
+Valle Vista	33.748	-116.893	14578	US
+Alpine	32.835	-116.766	14236	US
+Villa del Campo	32.508	-116.738	13906	MX
+Solana Beach	32.991	-117.271	13449	US
+Guerrero Negro	27.960	-114.056	13054	MX
+Sonoyta	31.863	-112.850	12849	MX
+Progreso	32.582	-115.584	12557	MX
+Bonita	32.658	-117.030	12538	US
+Turtle Rock	33.643	-117.810	12288	US
+Lakeland Village	33.639	-117.344	11541	US
+Vicente Guerrero	30.731	-115.989	11455	MX
+Canyon Lake	33.685	-117.273	11080	US
+Camp Pendleton South	33.228	-117.379	10616	US
+San Diego Country Estates	33.007	-116.784	10109	US
+Valley Center	33.218	-117.034	9277	US
+El Niño	32.508	-116.792	8999	MX
+El Sauzal de Rodríguez	31.895	-116.693	8832	MX
+Camalú	30.844	-116.062	8621	MX
+Mecca	33.572	-116.078	8577	US
+San Luis	32.432	-116.954	8571	MX
+Doctor Alberto Oviedo Mota	32.228	-115.168	8064	MX
+San Luis	28.433	-113.750	7872	MX
+Ciudad Coahuila	32.194	-115.000	7596	MX
+Calipatria	33.126	-115.514	7424	US
+Bermuda Dunes	33.743	-116.289	7282	US
+Maclovio Rojas	32.473	-116.803	7279	MX
+Villa Alberto Andrés Alvarado Arámburo	27.644	-113.385	6902	MX
+Oasis	33.466	-116.099	6890	US
+Lomas de Santa Anita	32.543	-116.651	6604	MX
+Benito García (El Zorrillo)	31.671	-116.511	6598	MX
+Holtville	32.811	-115.380	6404	US
+Jamul	32.717	-116.876	6163	US
+Colonia Venustiano Carranza	32.230	-115.168	6098	MX
+Las Flores	33.588	-117.627	5971	US
+Homeland	33.743	-117.109	5969	US
+Emiliano Zapata	30.754	-116.003	5756	MX
+Quinta del Cedro	32.438	-117.066	5704	MX
+Ciudad Coahuila (Kilómetro Cincuenta y Siete)	32.196	-115.002	5617	MX
+Eucalyptus Hills	32.880	-116.947	5313	US
+Indian Wells	33.718	-116.343	5289	US
+Tecolotes	32.567	-114.983	5259	MX
+Camp Pendleton North	33.315	-117.316	5200	US
+Delta	32.355	-115.196	5180	MX
+Ejido Hermosillo	32.512	-114.923	5101	MX
+Primo Tapia	32.221	-116.916	4921	MX
+Los Algodones	32.700	-114.733	4874	MX
+San Quintín	30.572	-115.946	4777	MX
+San Vicente	31.326	-116.248	4362	MX
+Del Mar	32.959	-117.265	4351	US
+Cereso del Hongo	32.484	-116.251	4278	MX
+Heber	32.731	-115.530	4275	US
+Avenue B and C	32.719	-114.660	4176	US
+Benito Juárez	32.568	-114.996	4167	MX
+Bonsall	33.289	-117.226	3982	US
+Golfo de Santa Clara	31.689	-114.495	3967	MX
+Idyllwild-Pine Cove	33.744	-116.726	3874	US
+Harbison Canyon	32.820	-116.830	3841	US
+Colonia Lomas de San Ramón (Triquis)	30.702	-116.003	3805	MX
+Avalon	33.343	-118.328	3799	US
+Salton City	33.299	-115.956	3763	US
+Plutarco Elías Calles (La Y Griega)	30.802	-112.718	3725	MX
+Nuevo León	32.410	-115.189	3655	MX
+Quartzsite	33.664	-114.230	3626	US
+Idyllwild	33.740	-116.719	3583	US
+Hidden Meadows	33.225	-117.113	3485	US
+Borrego Springs	33.256	-116.375	3429	US
+Ajo	32.372	-112.861	3304	US
+Colonia Nueva Era	30.507	-115.922	3256	MX
+Meadowbrook	33.726	-117.285	3185	US
+Sedco Hills	33.642	-117.291	3158	US
+Fairbanks Ranch	32.994	-117.187	3148	US
+Los Valles	32.392	-116.955	3135	MX
+Rancho Santa Fe	33.020	-117.203	3117	US
+Michoacán de Ocampo	32.466	-115.308	3086	MX
+Granite Hills	32.803	-116.905	3035	US
+Anza	33.555	-116.674	3014	US
+Trabuco Canyon	33.663	-117.590	3000	US
+Wellton	32.673	-114.147	2936	US
+Vista Santa Rosa	33.628	-116.218	2926	US
+Thermal	33.640	-116.139	2865	US
+La Libertad	29.913	-112.692	2782	MX
+Rancho Verde	31.916	-116.588	2758	MX
+Campo	32.606	-116.469	2684	US
+Bahía Tortugas	27.691	-114.895	2671	MX
+Francisco Zarco	32.095	-116.572	2664	MX
+Santa Fe	30.680	-115.976	2632	MX
+Crest	32.807	-116.868	2593	US
+Winchester	33.707	-117.084	2534	US
+Viñas del Sol	32.627	-115.547	2509	MX
+Ejido Sinaloa	32.546	-115.271	2505	MX
+Ejido Lázaro Cárdenas	32.606	-115.020	2463	MX
+Ejido Javier Rojo Gómez	32.494	-116.822	2408	MX
+Poblado Lázaro Cárdenas (La Veintiocho)	32.373	-115.065	2388	MX
+Ejido Quintana Roo	32.469	-115.084	2311	MX
+Luis Rodríguez (El Vergel)	30.407	-115.887	2281	MX
+Westmorland	33.037	-115.621	2267	US
+San Francisco	27.645	-113.419	2152	MX
+Ciudad Morelos	32.344	-117.011	2040	MX
+Gila Bend	32.948	-112.717	2025	US
+Islas Agrarias Grupo A	32.611	-115.331	1979	MX
+Hacienda Tecate	32.565	-116.525	1871	MX
+La Rumorosa	32.526	-116.055	1836	MX
+Rainbow	33.410	-117.148	1832	US
+Islita	32.385	-114.867	1825	MX
+Green Acres	33.738	-117.076	1805	US
+Buenos Aires	32.423	-116.941	1761	MX
+Seeley	32.793	-115.691	1739	US
+El Rosario de Arriba	30.060	-115.724	1704	MX
+Ejido Jiquilpan	32.501	-115.064	1681	MX
+Ejido Plan de Ayala	32.220	-115.032	1654	MX
+Ejido Yucatán	32.605	-115.093	1628	MX
+Las Margaritas	27.618	-113.454	1595	MX
+Ejido Durango	32.248	-115.252	1593	MX
+Ejido Saltillo	32.424	-115.125	1560	MX
+Salvador Rosas Magallón	31.901	-116.548	1520	MX
+Ejido Pátzcuaro	32.351	-115.066	1513	MX
+Pine Valley	32.821	-116.529	1510	US
+Donovan Estates	32.709	-114.678	1508	US
+Ejido Sonora	32.287	-115.232	1507	MX
+Julian	33.079	-116.602	1502	US
+Bahía Asunción	27.142	-114.296	1484	MX
+Ehrenberg	33.604	-114.525	1470	US
+Ejido Vicente Guerrero	32.396	-115.141	1463	MX
+Poblado Chulavista (El Chorizo)	30.747	-116.003	1442	MX
+Nuevo Michoacán (Estación Riíto)	32.166	-114.962	1425	MX
+Descanso	32.853	-116.616	1423	US
+El Porvenir	32.077	-116.625	1416	MX
+Licenciado Gustavo Díaz Ordaz	30.975	-116.156	1394	MX
+El Diamante (La Retranca)	30.846	-112.640	1374	MX
+Colonia Gómez Morín	31.882	-116.544	1362	MX
+Colinas del Sol	32.403	-117.031	1361	MX
+El Coyote	30.829	-112.615	1337	MX
+Santa Anita	32.101	-116.869	1284	MX
+La Providencia	30.969	-116.159	1253	MX
+Ejido Ojo de Agua	32.476	-116.789	1241	MX
+Maclovio Herrera (Colonia Aviación)	32.542	-116.636	1219	MX
+El Silencio	27.468	-113.300	1190	MX
+Alfonso Garzón [Granjas Familiares]	32.547	-116.617	1188	MX
+Ejido General Leandro Valle	30.622	-115.966	1174	MX
+La Esperanza [Granjas Familiares]	32.463	-117.105	1173	MX
+Aguanga	33.443	-116.865	1128	US
+Desert Shores	33.404	-116.040	1104	US
+Lomas de Tlatelolco	32.483	-116.802	1086	MX
+Las Brisas	30.961	-116.164	1078	MX
+Ejido Netzahualcóyotl	32.624	-115.062	1064	MX
+Ejido Toluca	32.430	-115.083	1060	MX
+Islas Agrarias Grupo B	32.600	-115.271	1054	MX
+Fraccionamiento del Valle	31.911	-116.261	1052	MX
+Estación Pescaderos	32.311	-115.138	1051	MX
+Ejido Tabasco	32.562	-114.926	1029	MX
+Pueblo Benito García	30.516	-115.933	1028	MX
+Mesa Verde	33.606	-114.731	1023	US
+Lagunitas	32.320	-114.896	1019	MX
+Ejido Doctor Alberto Oviedo Mota (El Indiviso)	32.024	-114.984	1009	MX
+Niland	33.240	-115.519	1006	US

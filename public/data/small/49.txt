@@ -1,0 +1,932 @@
+ATWN-SMALL	1	73
+tizapan el alto	Tizapán el Alto		20.159	-103.045	14877	MX
+alto parana	Alto Paraná		-23.129	-52.319	14859	BR
+akcadag	Akçadağ		38.339	37.970	14788	TR
+azpeitia	Azpeitia		43.182	-2.267	14786	ES
+मठड मरवड	Meethari Marwar	मीठड़ी मारवाड़	27.576	74.687	14760	IN
+spiesen elversberg	Spiesen-Elversberg		49.317	7.133	14570	DE
+tengampudur	Tengampudūr		8.116	77.458	14538	IN
+junqan	Jūnqān		32.151	50.688	14433	IR
+pueblo rico	Pueblo Rico		5.222	-76.030	14429	CO
+schriesheim	Schriesheim		49.474	8.664	14379	DE
+alto longa	Alto Longá		-5.251	-42.210	14339	BR
+pueblo yaqui	Pueblo Yaqui		27.355	-110.034	14234	MX
+barro alto	Barro Alto		-11.761	-41.912	14172	BR
+alto santo	Alto Santo		-5.521	-38.272	14155	BR
+mindelheim	Mindelheim		48.046	10.492	14122	DE
+san jose el alto	San José el Alto		20.653	-100.382	14094	MX
+santa brigida	Santa Brígida		-9.736	-38.128	14063	BR
+kawaida	Kawaida		-1.146	36.760	14038	KE
+negril	Negril		18.268	-78.348	13779	JM
+bettola zeloforomagno	Bettola-Zeloforomagno		45.431	9.309	13761	IT
+la joya	La Joya		18.891	-99.125	13715	MX
+alto garcas	Alto Garças		-16.944	-53.528	13707	BR
+boerne	Boerne		29.795	-98.732	13674	US
+monroe	Monroe		33.795	-83.713	13641	US
+negresti oas	Negreşti-Oaş		47.867	23.433	13456	RO
+monroe	Monroe		39.440	-84.362	13393	US
+uruzgan	Uruzgān		32.928	66.633	13388	AF
+kawatana	Kawatana		33.067	129.867	13377	JP
+eppstein	Eppstein		50.143	8.392	13374	DE
+wolfhagen	Wolfhagen		51.326	9.170	13266	DE
+жашков	Zhashkiv	Жашков	49.246	30.099	13242	UA
+жашків	Zhashkiv	Жашків	49.246	30.099	13242	UA
+bolton upon dearne	Bolton upon Dearne		53.517	-1.317	13236	GB
+brus laguna	Brus Laguna		15.750	-84.483	13224	HN
+khavar shahr	Khāvar Shahr		35.556	51.559	13203	IR
+la joya	La Joya		18.667	-99.467	13158	MX
+guerrero negro	Guerrero Negro		27.960	-114.056	13054	MX
+campos altos	Campos Altos		-19.696	-46.171	12979	BR
+west monroe	West Monroe		32.518	-92.148	12966	US
+altotting	Altötting		48.225	12.677	12902	DE
+minden	Minden		32.615	-93.287	12690	US
+ak dovurak	Ak-Dovurak		51.175	90.598	12593	RU
+elverum	Elverum		60.882	11.562	12490	NO
+alto do rodrigues	Alto do Rodrigues		-5.288	-36.762	12484	BR
+pueblo nuevo	Pueblo Nuevo		-5.717	-79.883	12471	PE
+el tambo	El Tambo		1.408	-77.392	12457	CO
+brignais	Brignais		45.674	4.754	12427	FR
+पचमढ	Pachmarhi	पचमढ़ी	22.468	78.433	12062	IN
+પચમઢ	Pachmarhi	પંચમઢી	22.468	78.433	12062	IN
+berwick upon tweed	Berwick-Upon-Tweed		55.769	-2.005	12043	GB
+traun	Traun		48.221	14.238	11929	AT
+penarroya pueblonuevo	Peñarroya-Pueblonuevo		38.300	-5.267	11883	ES
+la puebla del rio	La Puebla del Río		37.268	-6.063	11879	ES
+zschopau	Zschopau		50.748	13.077	11705	DE
+luiz alves	Luiz Alves		-26.721	-48.933	11684	BR
+capela do alto alegre	Capela do Alto Alegre		-11.668	-39.838	11616	BR
+alto taquari	Alto Taquari		-17.836	-53.282	11571	BR
+alto alegre dos parecis	Alto Alegre dos Parecis		-12.128	-61.851	11479	BR
+batu kawan	Batu Kawan		5.258	100.429	11409	MY
+ust donetskiy	Ust’-Donetskiy		47.644	40.872	11357	RU
+тацинская	Tatsinskaya	Тацинская	48.194	41.280	11258	RU
+тацинскии	Tatsinskaya	Тацинский	48.194	41.280	11258	RU
+тацинська	Tatsinskaya	Тацинська	48.194	41.280	11258	RU
+munhall	Munhall		40.392	-79.900	11247	US
+gemona	Gemona		46.274	13.122	11141	IT
+alto parnaiba	Alto Parnaíba		-9.111	-45.930	11109	BR
+keciborlu	Keçiborlu		37.943	30.302	11083	TR
+barton upon humber	Barton upon Humber		53.689	-0.444	11066	GB
+lajosmizse	Lajosmizse		47.021	19.562	11034	HU
+la puebla de cazalla	La Puebla de Cazalla		37.222	-5.312	11033	ES
+kawake	Kawake		37.660	80.080	10992	CN
+alto rio doce	Alto Rio Doce		-21.026	-43.411	10891	BR
+monroe	Monroe		42.601	-89.638	10796	US
+بشت	Bāsht	بَشت	30.361	51.157	10764	IR
+riorges	Riorges		46.044	4.043	10763	FR
+vista hermosa de negrete	Vista Hermosa de Negrete		20.273	-102.474	10752	MX
+r kiz	R'kiz		16.915	-15.237	10688	MR
+โกสมพสย	Kosum Phisai	โกสุมพิสัย	16.249	103.067	10672	TH
+kawara	Kawara		33.669	130.843	10657	JP
+debschwitz	Debschwitz		50.856	12.072	10540	DE
+mindif	Mindif		10.398	14.436	10538	CM
+alto paraiso de goias	Alto Paraíso de Goiás		-14.136	-47.522	10306	BR
+al kawa	Al Kawa		13.746	32.500	10167	SD
+ban ko kaeo	Ban Ko Kaeo		7.936	98.397	10136	TH
+prokhorovka	Prokhorovka		51.036	36.731	10136	RU
+zyrya	Zyrya		40.366	50.292	10099	AZ
+negresti	Negreşti		46.833	27.433	10043	RO
+pueblo nuevo	Pueblo Nuevo		17.160	-92.899	10043	MX
+kingston upon thames	Kingston upon Thames		51.413	-0.297	10001	GB
+cap negro ii	Cap Negro II		35.660	-5.285	10000	MA
+san lucas pueblo nuevo de colan	San Lucas ( Pueblo Nuevo de Colan)		-4.909	-81.057	9874	PE
+naka kawabe	Naka-kawabe		35.483	137.067	9860	JP
+κιατο	Kiáto	Κιάτο	38.013	22.748	9812	GR
+torre santa susanna	Torre Santa Susanna		40.468	17.739	9810	IT
+alto piquiri	Alto Piquiri		-24.028	-53.441	9727	BR
+忍野村	Oshino	忍野村	35.459	138.859	9710	JP
+bairro alto	Bairro Alto		38.712	-9.144	9658	PT
+ախուրյան	Akhuryan	Ախուրյան	40.781	43.900	9619	AM
+wolfersheim	Wölfersheim		50.400	8.817	9610	DE
+alfaro	Alfaro		42.180	-1.750	9574	ES
+kawant	Kawānt		22.093	74.051	9553	IN
+tyuratam	Tyuratam		45.650	63.312	9548	KZ
+tambura	Tambura		5.600	27.467	9500	SS
+kawai	Kawāi		24.756	76.735	9487	IN
+flossmoor	Flossmoor		41.543	-87.685	9478	US
+altopascio	Altopascio		43.816	10.677	9413	IT
+negrete	Negrete		-37.587	-72.528	9394	CL
+el alto	El Alto		-4.269	-81.217	9303	PE
+гермачиг	Germenchuk	Гермачиг	43.186	45.921	9285	RU
+гермачик	Germenchuk	Гермачик	43.186	45.921	9285	RU
+герменчук	Germenchuk	Герменчук	43.186	45.921	9285	RU
+гермчига	Germenchuk	Гермчига	43.186	45.921	9285	RU
+mindresti	Mîndreşti		47.505	28.277	9280	MD
+al mindak	Al Mindak		20.159	41.283	9218	SA
+brigantine	Brigantine		39.410	-74.365	9204	US
+coronel du graty	Coronel Du Graty		-27.682	-60.904	9140	AR
+montes altos	Montes Altos		-5.833	-47.067	9106	BR
+pueblo nuevo	Pueblo Nuevo		8.241	-74.958	9075	CO
+wolfurt	Wolfurt		47.467	9.750	9025	AT
+bor ondor	Bor-Öndör		46.267	109.438	8897	MN
+as susah	As Sūsah		34.534	40.958	8797	SY
+piedras negras	Piedras Negras		18.769	-96.173	8767	MX
+san gavino monreale	San Gavino Monreale		39.550	8.791	8647	IT
+kawasaki	Kawasaki		38.173	140.637	8637	JP
+monroe	Monroe		41.331	-74.187	8632	US
+ndiago	Ndiago		16.168	-16.510	8440	MR
+los altos hills	Los Altos Hills		37.380	-122.137	8419	US
+alto jequitiba	Alto Jequitibá		-20.428	-41.965	8397	BR
+delyatyn	Delyatyn		48.525	24.626	8276	UA
+jena	Jena		23.676	86.018	8143	IN
+vista alegre do alto	Vista Alegre do Alto		-21.171	-48.629	8109	BR
+la negreta	La Negreta		20.527	-100.451	8100	MX
+zwanenburg	Zwanenburg		52.380	4.746	8095	NL
+brightlingsea	Brightlingsea		51.812	1.023	8076	GB
+zelow	Zelów		51.465	19.220	8003	PL
+sao sebastiao do alto	São Sebastião do Alto		-21.957	-42.135	7999	BR
+verkhnyaya khava	Verkhnyaya Khava		51.842	39.938	7870	RU
+tambovka	Tambovka		50.099	128.058	7834	RU
+alto paraguai	Alto Paraguai		-14.514	-56.483	7717	BR
+weissach	Weissach		48.847	8.928	7712	DE
+la puebla de montalban	La Puebla de Montalbán		39.863	-4.359	7695	ES
+tamborine mountain	Tamborine Mountain		-27.970	153.199	7675	AU
+barro alto	Barro Alto		-14.971	-48.916	7633	BR
+brighton	Brighton		42.529	-83.780	7609	US
+serra negra do norte	Serra Negra do Norte		-6.666	-37.397	7597	BR
+fazeley	Fazeley		52.614	-1.698	7522	GB
+ndiagne	Ndiagne		15.409	-16.071	7496	SN
+tambulig	Tambulig		8.070	123.535	7488	PH
+munhoz	Munhoz		-22.613	-46.361	7451	BR
+alto rio novo	Alto Rio Novo		-19.056	-41.017	7434	BR
+جلین علیا	Jelīn	جلین علیا	36.854	54.538	7417	IR
+kawaguchi	Kawaguchi		33.802	134.468	7367	JP
+mindarie	Mindarie		-31.689	115.707	7326	AU
+altoona	Altoona		44.805	-91.443	7321	US
+sao luiz	São Luiz		1.010	-60.043	7315	BR
+vielsalm	Vielsalm		50.284	5.915	7291	BE
+susah	Sūsah		32.897	21.966	7285	LY
+huanchaquito alto	Huanchaquito Alto		-8.088	-79.097	7282	PE
+altomunster	Altomünster		48.388	11.257	7275	DE
+tateishi	Tateishi		38.983	141.117	7252	JP
+dukhan	Dukhān		25.425	50.782	7250	QA
+mindszent	Mindszent		46.524	20.190	7243	HU
+united townships of dysart dudley harcourt guilford harburn bruton havelock eyre and clyde	United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde		45.200	-78.417	7182	CA
+ndiamakouta	Ndiamakouta		13.317	-15.633	7179	SN
+панінка	Poninka	Панінка	50.184	27.528	7120	UA
+altofonte	Altofonte		38.043	13.294	7087	IT
+governador luiz rocha	Governador Luiz Rocha		-5.469	-44.074	7036	BR
+pasong kawayan primero	Pasong Kawayan Primero		14.343	120.882	7031	PH
+jenah	Jenāḩ		27.020	54.284	6910	IR
+negreira	Negreira		42.904	-8.743	6877	ES
+kawazu ikadaba	Kawazu-ikadaba		34.772	138.966	6870	JP
+schriever	Schriever		29.742	-90.810	6853	US
+gratkorn	Gratkorn		47.133	15.350	6806	AT
+brigg	Brigg		53.552	-0.492	6787	GB
+kawasugaya	Kawasugaya		35.366	140.343	6760	JP
+قرق علیا	Qoroq	قرق علیا	36.890	54.713	6701	IR
+luiziana	Luiziana		-24.286	-52.276	6690	BR
+negrelos	Negrelos		41.349	-8.401	6664	PT
+fazendas de almeirim	Fazendas de Almeirim		39.176	-8.569	6635	PT
+ka wai chuen	Ka Wai Chuen		22.308	114.186	6634	HK
+pouso alto	Pouso Alto		-22.194	-44.972	6566	BR
+north brighton	North Brighton		42.358	-71.138	6531	US
+aquem	Aquem		15.258	73.986	6511	IN
+nejime kawaminan	Nejime-kawaminan		31.211	130.778	6481	JP
+new brighton	New Brighton		-43.517	172.733	6480	NZ
+louhans	Louhans		46.626	5.225	6466	FR
+negrar	Negrar		45.529	10.939	6464	IT
+fetsund	Fetsund		59.925	11.157	6441	NO
+south monroe	South Monroe		41.896	-83.418	6433	US
+kawahara	Kawahara		32.807	130.897	6426	JP
+el tambo	El Tambo		2.452	-76.810	6355	CO
+dukhnah	Dukhnah		25.356	43.623	6354	SA
+weiskirchen	Weiskirchen		49.550	6.817	6316	DE
+zuni pueblo	Zuni Pueblo		35.073	-108.851	6302	US
+zyryanskoye	Zyryanskoye		56.832	86.629	6285	RU
+apra	Apra		31.086	75.879	6258	IN
+kawahigashi	Kawahigashi		31.372	131.007	6237	JP
+خومه زار علیا	Khūmeh Zār	خومه زار علیا	30.009	51.578	6220	IR
+nuriootpa	Nuriootpa		-34.468	138.998	6213	AU
+east alton	East Alton		38.880	-90.111	6176	US
+zelo buon persico	Zelo Buon Persico		45.412	9.432	6140	IT
+weisendorf	Weisendorf		49.623	10.825	6118	DE
+monroeville	Monroeville		31.528	-87.325	6110	US
+wolfschlugen	Wolfschlugen		48.650	9.283	6108	DE
+irajuba	Irajuba		-13.251	-40.084	6101	BR
+schrozberg	Schrozberg		49.345	9.979	6082	DE
+alto horizonte	Alto Horizonte		-14.196	-49.339	6072	BR
+prokudskoye	Prokudskoye		55.009	82.457	6043	RU
+wolfach	Wolfach		48.293	8.216	5998	DE
+hulha negra	Hulha Negra		-31.404	-53.869	5976	BR
+ижморская	Izhmorskiy	Ижморская	56.192	86.642	5950	RU
+ижморскии	Izhmorskiy	Ижморский	56.192	86.642	5950	RU
+zschorlau	Zschorlau		50.567	12.650	5944	DE
+dukhovnitskoye	Dukhovnitskoye		52.479	48.209	5943	RU
+brignano gera d adda	Brignano Gera d'Adda		45.543	9.644	5920	IT
+new brighton	New Brighton		40.730	-80.310	5891	US
+fazenda nova	Fazenda Nova		-16.183	-50.780	5877	BR
+alto boa vista	Alto Boa Vista		-11.674	-51.379	5875	BR
+agacoren	Ağaçören		38.875	33.917	5822	TR
+alto caparao	Alto Caparaó		-20.444	-41.871	5795	BR
+kibworth harcourt	Kibworth Harcourt		52.544	-0.995	5790	GB
+pueblo nuevo	Pueblo Nuevo		-7.188	-79.515	5766	PE
+رونیز علیا	Rūnīz	رونیز علیا	29.192	53.769	5760	IR
+san juan pueblo	San Juan Pueblo		15.583	-87.233	5735	HN
+kosh agach	Kosh-Agach		49.993	88.676	5732	RU
+bright	Bright		39.218	-84.856	5693	US
+la puebla de almoradiel	La Puebla de Almoradiel		39.599	-3.118	5629	ES
+los altos	Los Altos		-28.045	-65.498	5609	AR
+chlumec nad cidlinou	Chlumec nad Cidlinou		50.154	15.460	5606	CZ
+puebla de la calzada	Puebla de la Calzada		38.894	-6.626	5604	ES
+susa	Susa		45.137	7.058	5596	IT
+negru voda	Negru Vodă		43.817	28.200	5585	RO
+brusturi	Brusturi		47.283	26.383	5554	RO
+nurillo	Nurillo		26.267	-98.121	5547	US
+alton north historical	Alton North (historical)		26.295	-98.304	5541	US
+gratiesti	Grătieşti		47.099	28.825	5508	MD
+elverta	Elverta		38.714	-121.463	5492	US
+brush	Brush		40.259	-103.624	5459	US
+سريين	Sara'eyn	سَرَئِين	38.150	48.071	5459	IR
+palo alto	Palo Alto		21.917	-101.963	5399	MX
+vielha	Vielha		42.702	0.796	5385	ES
+pueblorrico	Pueblorrico		5.792	-75.841	5327	CO
+weiser	Weiser		44.251	-116.969	5317	US
+wolfnitz	Wölfnitz		46.666	14.258	5316	AT
+creve coeur	Creve Coeur		40.647	-89.591	5272	US
+altos del rosario	Altos del Rosario		8.792	-74.166	5220	CO
+barrow upon soar	Barrow upon Soar		52.752	-1.146	5196	GB
+brusaporto	Brusaporto		45.671	9.760	5182	IT
+pampa de tate	Pampa de Tate		-14.145	-75.692	5180	PE
+montrose ghent	Montrose-Ghent		41.154	-81.644	5177	US
+فیروز اباد علیا	Fīrūzān	فیروز آباد علیا	34.361	48.115	5173	IR
+tuglie	Tuglie		40.073	18.099	5100	IT
+aparecida do rio negro	Aparecida do Rio Negro		-9.952	-47.972	5067	BR
+schriek	Schriek		51.028	4.694	5062	BE
+sain alto	Sain Alto		23.580	-103.248	5037	MX
+alto del carmen	Alto del Carmen		-28.759	-70.487	5034	CL
+tambo	Tambo		-14.798	-73.924	5032	PE
+yuquanying	Yuquanying		38.138	105.985	5030	CN
+alto salaverry	Alto Salaverry		-8.187	-78.986	5014	PE
+brig	Brig		46.317	7.983	5000	CH
+weisi science technology garden	Weisi Science & Technology Garden		22.685	113.782	5000	CN
+sees	Sées		48.604	0.172	4985	FR
+barao do monte alto	Barão do Monte Alto		-21.245	-42.236	4964	BR
+alfacar	Alfacar		37.237	-3.568	4949	ES
+minador do negrao	Minador do Negrão		-9.305	-36.865	4938	BR
+kawaharada	Kawaharada		37.127	140.350	4885	JP
+tamboara	Tamboara		-23.200	-52.500	4880	BR
+saint hilaire du harcouet	Saint-Hilaire-du-Harcouët		48.577	-1.090	4846	FR
+rio negro	Rio Negro		-19.449	-54.987	4841	BR
+weismain	Weismain		50.085	11.240	4840	DE
+ndiandane	Ndiandane		16.592	-14.992	4839	SN
+sao luiz do norte	São Luiz do Norte		-14.863	-49.329	4837	BR
+huejuquilla el alto	Huejuquilla el Alto		22.628	-103.893	4811	MX
+espigao alto do iguacu	Espigão Alto do Iguaçu		-25.425	-52.840	4797	BR
+los altos	Los Altos		21.513	-97.755	4771	MX
+uni	Uni		57.755	51.489	4767	RU
+altos	Altos		-25.263	-57.254	4763	PY
+alto da maia	Alto da Maia		41.211	-8.566	4762	PT
+monreal	Monreal		12.644	123.665	4759	PH
+alto boquete	Alto Boquete		8.736	-82.433	4746	PA
+tambilil	Tambilil		5.962	124.670	4740	PH
+brusy	Brusy		53.884	17.718	4728	PL
+ayia napa	Ayia Napa		34.982	34.002	4717	CY
+san pedro el alto	San Pedro el Alto		19.584	-99.880	4708	MX
+brusyliv	Brusyliv		50.282	29.520	4707	UA
+luiziania	Luiziânia		-21.676	-50.327	4701	BR
+brightons	Brightons		55.980	-3.716	4700	GB
+alto lucero	Alto Lucero		19.624	-96.734	4693	MX
+tengen	Tengen		47.821	8.661	4670	DE
+teuva	Teuva		62.482	21.742	4628	FI
+pueblo nuevo	Pueblo Nuevo		13.380	-86.481	4608	NI
+luizi calugara	Luizi-Călugăra		46.533	26.833	4596	RO
+iba	Iba		15.454	120.410	4574	PH
+хвастовичи	Khvastovichi	Хвастовичи	53.468	35.093	4545	RU
+تمرقره قوزی علیا	Tamer-e Qarah Qūzī	تمرقره قوزی علیا	37.498	55.500	4535	IR
+حلبا	Halba	حلبا	34.543	36.080	4500	LB
+dukhovshchina	Dukhovshchina		55.192	32.411	4494	RU
+edjambo	Edjambo		5.198	-2.962	4481	CI
+tambach dietharz	Tambach-Dietharz		50.792	10.616	4474	DE
+pueblo nuevo	Pueblo Nuevo		19.937	-99.915	4422	MX
+cazzago san martino calino	Cazzago San Martino-Calino		45.584	10.023	4390	IT
+ten boer	Ten Boer		53.276	6.694	4355	NL
+mbos ndiamb	Mbos Ndiamb		14.468	-16.067	4347	SN
+brusturi	Brusturi		47.150	22.250	4295	RO
+fazenda vilanova	Fazenda Vilanova		-29.589	-51.825	4291	BR
+la joya	La Joya		26.247	-98.481	4291	US
+flayosc	Flayosc		43.534	6.397	4290	FR
+minderhout	Minderhout		51.417	4.763	4264	BE
+ajirlu	Ajīrlū		39.621	47.918	4259	IR
+shahrak e shahid mohammad nuri	Shahrak-e Shahīd Moḩammad Nūrī		32.006	48.830	4256	IR
+wolfforth	Wolfforth		33.506	-102.009	4249	US
+brena baja	Breña Baja		28.630	-17.790	4245	ES
+ten gushevo	Ten’gushevo		54.769	42.720	4231	RU
+cazzago ex polo	Cazzago-Ex Polo		45.442	12.074	4226	IT
+altona	Altona		49.105	-97.560	4212	CA
+pueblo nuevo vinas	Pueblo Nuevo Viñas		14.226	-90.476	4211	GT
+wolfville	Wolfville		45.083	-64.365	4195	CA
+pueblo viejo	Pueblo Viejo		18.400	-70.768	4192	DO
+allston brighton	Allston/Brighton		42.356	-71.142	4185	US
+sant antonino di susa	Sant'Antonino di Susa		45.108	7.273	4156	IT
+герменчик	Germenchik	Герменчик	43.594	43.766	4129	RU
+el verano	El Verano		38.298	-122.492	4123	US
+wolf lake	Wolf Lake		43.255	-86.110	4104	US
+sankt wolfgang	Sankt Wolfgang		48.217	12.133	4102	DE
+chicxulub pueblo	Chicxulub Pueblo		21.137	-89.516	4080	MX
+wolfisheim	Wolfisheim		48.587	7.667	4035	FR
+stadl traun	Stadl-Traun		48.080	13.861	4001	AT
+schruns	Schruns		47.080	9.919	3989	AT
+pueblo libertador	Pueblo Libertador		-30.220	-59.390	3973	AR
+susanino	Susanino		58.150	41.594	3961	RU
+munhoz de melo	Munhoz de Melo		-23.148	-51.774	3951	BR
+pueblo nuevo	Pueblo Nuevo		19.674	-99.617	3940	MX
+los altos	Los Altos		19.446	-97.202	3934	MX
+alto alegre	Alto Alegre		-21.581	-50.164	3883	BR
+bajadero	Bajadero		18.427	-66.683	3877	PR
+susani	Şuşani		44.583	24.100	3875	RO
+ban don kaeo	Ban Don Kaeo		19.223	100.322	3874	TH
+wolfskehlen	Wolfskehlen		49.853	8.500	3850	DE
+nazelles negron	Nazelles-Négron		47.433	0.950	3831	FR
+гарболово	Garbolovo	Гарболово	60.341	30.496	3830	RU
+elven	Elven		47.732	-2.591	3824	FR
+رمین	Ramīn	رمین	25.273	60.757	3821	IR
+քյոսա մահմադ քյոսա մահմատ քյոսամանմեդ քյոսա մամադ քյոսա մամեդ քյոսա մուհամեդ	Gandzak	Քյոսա Մահմադ  Քյոսա Մահմատ  Քյոսամանմեդ  Քյոսա Մամադ  Քյոսա Մամեդ  Քյոսա Մուհամեդ	40.323	45.110	3810	AM
+la joya	La Joya		19.276	-99.759	3800	MX
+bulgarograsso	Bulgarograsso		45.747	9.006	3794	IT
+rio negro	Río Negro		-40.796	-73.215	3779	CL
+kawailoa	Kawailoa		21.623	-158.080	3768	US
+zschadrass	Zschadrass		51.138	12.818	3763	DE
+zhaishi miaozu dongzuxiang	Zhaishi Miaozu Dongzuxiang		26.501	110.044	3750	CN
+nurio	Nurio		19.656	-102.129	3749	MX
+minduri	Minduri		-21.682	-44.604	3741	BR
+pueblo nuevo	Pueblo Nuevo		20.526	-101.372	3741	MX
+san esteban san miguel tateposco	San Esteban (San Miguel Tateposco)		20.799	-103.374	3726	MX
+pueblo hidalgo	Pueblo Hidalgo		16.952	-98.656	3716	MX
+negrepelisse	Nègrepelisse		44.075	1.521	3714	FR
+gratwein	Gratwein		47.117	15.317	3711	AT
+susami	Susami		33.550	135.500	3685	JP
+wolfenkop	Wolfenkop		-25.521	28.992	3660	ZA
+drymos	Drymós		40.781	22.959	3659	GR
+huejucar	Huejúcar		22.359	-103.211	3647	MX
+zyryanka	Zyryanka		65.735	150.894	3627	RU
+brusperk	Brušperk		49.700	18.222	3620	CZ
+赵家乡	Zhaojia	赵家乡	29.266	107.550	3616	CN
+силікатнии	Silikatnyy	Силікатний	53.990	48.327	3614	RU
+weischlitz	Weischlitz		50.450	12.067	3614	DE
+monticelli brusati	Monticelli Brusati		45.635	10.100	3610	IT
+bulgakovo	Bulgakovo		54.497	55.884	3591	RU
+lunel viel	Lunel-Viel		43.679	4.093	3578	FR
+pueblo nuevo	Pueblo Nuevo		15.347	-87.990	3556	HN
+osii	Osii		48.356	23.108	3555	UA
+puebla de alfinden	Puebla de Alfindén		41.632	-0.752	3552	ES
+tambaca	Tambaca		21.961	-99.301	3550	MX
+roluos	Roluos		11.442	104.867	3541	KH
+tambovka	Tambovka		47.315	47.378	3528	RU
+telchac pueblo	Telchac Pueblo		21.203	-89.269	3517	MX
+west monroe	West Monroe		41.914	-83.432	3503	US
+mindelo	Mindelo		41.315	-8.721	3491	PT
+leende	Leende		51.351	5.554	3490	NL
+brusturoasa	Brusturoasa		46.517	26.200	3479	RO
+гарбатаука	Gorbatovka	Гарбатаўка	56.257	43.746	3476	RU
+brighton	Brighton		-35.018	138.524	3465	AU
+βελβεντος	Velventós	Βελβεντός	40.255	22.075	3448	GR
+wolfegg	Wolfegg		47.820	9.795	3440	DE
+mindupok	Mindupok		6.091	124.423	3437	PH
+jena	Jena		31.683	-92.134	3417	US
+южна ломуватка	Yuzhna Lomuvatka	Южна Ломуватка	48.438	38.531	3408	UA
+gratentour	Gratentour		43.724	1.432	3406	FR
+علی اباد	‘Alīābād	علی آباد	36.367	59.668	3404	IR
+zschepplin	Zschepplin		51.500	12.600	3373	DE
+le bourg d oisans	Le Bourg-d'Oisans		45.055	6.034	3352	FR
+schrecksbach	Schrecksbach		50.833	9.283	3343	DE
+alfarras	Alfarràs		41.817	0.583	3335	ES
+kawamoto	Kawamoto		34.983	132.500	3331	JP
+cerro negro	Cerro Negro		-27.795	-50.876	3317	BR
+el brus	El’brus		43.258	42.644	3300	RU
+minde	Minde		39.516	-8.688	3293	PT
+brusyanka	Brusyanka		53.985	38.036	3277	RU
+leeu gamka	Leeu-Gamka		-32.774	21.979	3267	ZA
+al fandaqumiyah	Al Fandaqūmīyah		32.321	35.203	3266	PS
+علی اباد گونه	‘Alīābād Gūneh	علی آباد گونه	35.757	50.879	3256	IR
+tambo	Tambo		13.547	123.036	3254	PH
+tambo	Tambo		9.895	123.056	3196	PH
+schrems	Schrems		48.793	15.070	3161	AT
+kvitok	Kvitok		56.072	98.481	3155	RU
+puebla de guzman	Puebla de Guzmán		37.614	-7.249	3142	ES
+laxa	Laxå		58.986	14.619	3125	SE
+pueblo nuevo	Pueblo Nuevo		14.647	-91.539	3116	GT
+negri	Negri		46.700	26.967	3101	RO
+creve coeur	Crève Coeur		-20.193	57.563	3097	MU
+brightwaters	Brightwaters		40.721	-73.267	3088	US
+alto feliz	Alto Feliz		-29.392	-51.312	3072	BR
+terskaya	Terskaya		43.724	44.724	3069	RU
+alto paraiso	Alto Paraíso		-23.508	-53.728	3055	BR
+los negros	Los Negros		-17.733	-63.433	3046	BO
+kawara	Kawara		35.474	139.273	3038	JP
+santa susanna	Santa Susanna		41.633	2.717	3019	ES
+la puebla de los infantes	La Puebla de los Infantes		37.781	-5.388	3013	ES
+larion alto	Larion Alto		17.631	121.761	3010	PH
+briga novarese	Briga Novarese		45.729	8.456	3009	IT
+minden	Minden		40.499	-98.948	3006	US
+minden	Minden		38.954	-119.766	3001	US
+brighton	Brighton		35.484	-89.725	2996	US
+gratia	Gratia		44.433	25.450	2996	RO
+recz	Recz		53.260	15.547	2992	PL
+tambo	Tambo		13.255	123.291	2989	PH
+liuzikou	Liuzikou		39.870	117.347	2986	CN
+cuarta brigada	Cuarta Brigada		20.622	-101.280	2973	MX
+tuglui	Ţuglui		44.183	23.817	2969	RO
+mindyak	Mindyak		54.023	58.789	2955	RU
+tambalisa	Tambalisa		11.270	123.165	2950	PH
+tamboril do piaui	Tamboril do Piauí		-8.400	-42.914	2949	BR
+zschornewitz	Zschornewitz		51.716	12.400	2936	DE
+apra harbor	Apra Harbor		13.428	144.653	2930	GU
+دیزج علیا	Dīzaj-e ‘Olyā	دیزج علیا	38.400	45.779	2925	IR
+wolframs eschenbach	Wolframs-Eschenbach		49.227	10.728	2911	DE
+wolfdale	Wolfdale		40.193	-80.288	2888	US
+brighton	Brighton		33.434	-86.947	2862	US
+seeshaupt	Seeshaupt		47.825	11.302	2862	DE
+puebla de sancho perez	Puebla de Sancho Pérez		38.400	-6.400	2861	ES
+wolf point	Wolf Point		48.091	-105.641	2850	US
+wolfeboro	Wolfeboro		43.584	-71.207	2838	US
+barrow upon humber	Barrow upon Humber		53.675	-0.381	2820	GB
+negrasi	Negraşi		44.600	25.117	2811	RO
+brusly	Brusly		30.394	-91.254	2785	US
+alfara del patriarca	Alfara del Patriarca		39.550	-0.383	2779	ES
+sankt wolfgang im salzkammergut	Sankt Wolfgang im Salzkammergut		47.739	13.447	2770	AT
+زنجیره علیا	Zanjīreh-ye ‘Olyā	زنجیره علیا	33.809	46.567	2724	IR
+weisenbach	Weisenbach		48.728	8.354	2720	DE
+tolkmicko	Tolkmicko		54.320	19.527	2700	PL
+brustem	Brustem		50.805	5.223	2693	BE
+tambac	Tambac		11.671	122.411	2690	PH
+brussegem	Brussegem		50.926	4.267	2685	BE
+gemonio	Gemonio		45.879	8.675	2661	IT
+brush prairie	Brush Prairie		45.733	-122.546	2652	US
+san simon el alto	San Simón el Alto		18.995	-99.504	2643	MX
+tambongon	Tambongon		10.968	123.924	2643	PH
+таицы	Taytsy	Тайцы	59.664	30.115	2631	RU
+таиці	Taytsy	Тайці	59.664	30.115	2631	RU
+capao alto	Capão Alto		-27.937	-50.512	2625	BR
+bright	Bright		-36.730	146.960	2620	AU
+alfajayucan	Alfajayucan		20.753	-100.220	2617	MX
+علی اباد	‘Alīābād	علی آباد	27.200	60.722	2616	IR
+wolfern	Wolfern		48.083	14.372	2583	AT
+costache negri	Costache Negri		45.700	27.717	2582	RO
+pueblo mayo	Pueblo Mayo		27.204	-109.555	2568	MX
+tampico alto	Tampico Alto		22.112	-97.802	2564	MX
+gemozac	Gémozac		45.569	-0.675	2542	FR
+santa brigida	Santa Brigida		12.568	121.489	2541	PH
+puerto bahia negra	Puerto Bahía Negra		-20.230	-58.169	2537	PY
+west terschelling	West-Terschelling		53.359	5.215	2525	NL
+el vegil	El Vegil		20.431	-100.350	2521	MX
+susanj	Šušanj		42.116	19.088	2521	ME
+tambong	Tambong		12.964	121.485	2510	PH
+achada fazenda	Achada Fazenda		15.119	-23.519	2498	CV
+weistrach	Weistrach		48.050	14.583	2484	AT
+pueblo juarez la magdalena	Pueblo Juárez (La Magdalena)		19.167	-103.931	2477	MX
+brusewitz	Brüsewitz		53.676	11.244	2466	DE
+santo domingo pueblo	Santo Domingo Pueblo		35.515	-106.366	2456	US
+monroe city	Monroe City		39.654	-91.735	2446	US
+tengelic	Tengelic		46.529	18.711	2445	HU
+aquebogue	Aquebogue		40.945	-72.627	2438	US
+padang tengku	Padang Tengku		4.232	101.990	2432	MY
+tolkamer	Tolkamer		51.855	6.103	2430	NL
+sway	Sway		50.787	-1.603	2421	GB
+zschortau	Zschortau		51.479	12.359	2412	DE
+burton upon stather	Burton upon Stather		53.649	-0.685	2410	GB
+pueblillo	Pueblillo		20.255	-97.257	2409	MX
+san felipe pueblo	San Felipe Pueblo		35.434	-106.447	2404	US
+wolfhausen	Wolfhausen		47.256	8.799	2402	CH
+palo alto	Palo Alto		20.541	-100.221	2399	MX
+rio rufino	Rio Rufino		-27.861	-49.779	2397	BR
+brightwater	Brightwater		-41.383	173.117	2390	NZ
+monreal del campo	Monreal del Campo		40.788	-1.355	2383	ES
+tio pujio	Tío Pujio		-32.288	-63.355	2383	AR
+alfaro	Alfaro		21.147	-101.607	2381	MX
+tambo	Tambo		7.157	125.699	2378	PH
+lajoskomarom	Lajoskomárom		46.842	18.338	2365	HU
+negreiros	Negreiros		41.436	-8.614	2364	PT
+elversele	Elversele		51.118	4.149	2360	BE
+jenaqerd	Jenāqerd		38.297	48.124	2348	IR
+negreadji	Négréadji		5.447	-6.509	2339	CI
+brussow	Brüssow		53.400	14.125	2338	DE
+mindiloglion	Mindilóglion		38.184	21.701	2331	GR
+brighton	Brighton		35.080	-86.439	2328	US
+wolfersdorf	Wolfersdorf		48.479	11.709	2327	DE
+ախուրի	Akori	Ախուրի	41.090	44.617	2314	AM
+monroe	Monroe		38.630	-112.121	2293	US
+pueblos unidos	Pueblos Unidos		24.293	-107.151	2287	MX
+zomba	Zomba		46.411	18.566	2286	HU
+outlook	Outlook		51.488	-107.056	2279	CA
+alto de la sierra	Alto de la Sierra		-22.742	-62.498	2263	AR
+tambak	Tambak		6.725	124.623	2258	PH
+արբաթ	Arbat	Արբաթ	40.139	44.403	2257	AM
+el vergel	El Vergel		25.638	-103.520	2257	MX
+lajong	Lajong		12.833	123.967	2253	PH
+wolfsbach	Wolfsbach		48.079	14.670	2246	AT
+weissach	Weissach		47.571	12.163	2245	AT
+شادباد علیا	Shādbād-e ‘Olyā	شادباد علیا	37.982	46.421	2229	IR
+brighton	Brighton		39.040	-90.141	2198	US
+xalitzintla	Xalitzintla		19.082	-98.516	2196	MX
+brusno	Brusno		48.792	19.382	2188	SK
+san juan pueblo nuevo	San Juan Pueblo Nuevo		19.776	-99.019	2186	MX
+negrilesti	Negrilești		45.937	26.706	2166	RO
+tambalan	Tambalan		9.909	123.090	2162	PH
+нова гута	Novaya Huta	Нова Гута	52.103	30.984	2159	BY
+новая гута	Novaya Huta	Новая Гута	52.103	30.984	2159	BY
+kawayan	Kawayan		7.538	122.873	2154	PH
+trausdorf an der wulka	Trausdorf an der Wulka		47.813	16.558	2142	AT
+centro1 santa rosa 1 baco oriental mindoro	Centro1, Santa. Rosa 1, Baco, Oriental Mindoro		13.374	121.063	2129	PH
+las delicias	Las Delicias		15.969	-91.863	2121	MX
+weisweil	Weisweil		48.199	7.677	2114	DE
+akcaova	Akçaova		37.503	28.027	2105	TR
+brusno	Brusno		48.772	18.725	2105	SK
+la pueblanueva	La Pueblanueva		39.912	-4.679	2097	ES
+san pedro el alto	San Pedro el Alto		19.911	-99.964	2095	MX
+brusnytsia	Brusnytsia		48.356	25.613	2088	UA
+wolfenschiessen	Wolfenschiessen		46.903	8.394	2080	CH
+wolfwil	Wolfwil		47.269	7.797	2079	CH
+wolfstein	Wolfstein		49.584	7.605	2060	DE
+altomonte	Altomonte		39.699	16.130	2041	IT
+ondoy	Ondoy		11.819	122.126	2041	PH
+bishops lydeard	Bishops Lydeard		51.059	-3.188	2040	GB
+akcakoy	Akçaköy		37.964	28.022	2035	TR
+altos de chipion	Altos de Chipión		-30.957	-62.338	2032	AR
+bulgurca	Bulgurca		38.216	27.227	2024	TR
+puebla de obando	Puebla de Obando		39.176	-6.628	2017	ES
+au an der traun	Au an der Traun		48.180	14.112	2001	AT
+tersa	Tersa		52.087	47.539	2000	RU
+harchegan	Harchegān		32.459	50.714	1996	IR
+خیر رود کنار	Kheyr Rūd Kenār	خیر رود کنار	36.613	51.560	1996	IR
+valle huejucar fraccionamiento popular fraccionamiento	Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]		21.831	-102.750	1991	MX
+agsungot	Agsungot		10.434	123.906	1981	PH
+el obraje	El Obraje		22.179	-101.590	1980	MX
+weisslingen	Weisslingen		47.431	8.768	1975	CH
+מדרשת בן גוריון	Midreshet Ben-Gurion	מדרשת בן גוריון	30.852	34.783	1972	IL
+brusnengo	Brusnengo		45.590	8.252	1971	IT
+laguna chica pueblo nuevo	Laguna Chica (Pueblo Nuevo)		18.543	-96.733	1947	MX
+el vellon	El Vellón		40.765	-3.580	1942	ES
+гарбатау	Gorbatov	Гарбатаў	56.131	43.064	1934	RU
+monte alto	Monte Alto		26.373	-97.972	1924	US
+harchies	Harchies		50.480	3.693	1918	BE
+alfatar	Alfatar		43.947	27.286	1916	BG
+thury harcourt	Thury-Harcourt		48.984	-0.475	1909	FR
+santa cruz pueblo	Santa Cruz Pueblo		20.334	-90.103	1908	MX
+ablain saint nazaire	Ablain-Saint-Nazaire		50.393	2.709	1891	FR
+toa baja	Toa Baja		18.444	-66.260	1889	PR
+sacre coeur	Sacré-Coeur		48.230	-69.801	1881	CA
+مسجد علیا	Masjed-e ‘Olyā	مسجد علیا	35.543	48.264	1873	IR
+upton upon severn	Upton upon Severn		52.063	-2.218	1861	GB
+borgone susa	Borgone Susa		45.123	7.236	1857	IT
+alto bela vista	Alto Bela Vista		-27.457	-51.879	1856	BR
+alfajarin	Alfajarín		41.614	-0.704	1855	ES
+negreni	Negreni		46.954	22.763	1855	RO
+wolfertschwenden	Wolfertschwenden		47.894	10.267	1852	DE
+zscherndorf	Zscherndorf		51.611	12.268	1852	DE
+pueblo nuevo tlalmimilolpan	Pueblo Nuevo Tlalmimilolpan		19.392	-99.502	1848	MX
+terskol	Terskol		43.257	42.515	1835	RU
+monroe	Monroe		41.522	-93.102	1831	US
+la joya	La Joya		23.837	-103.999	1826	MX
+san felipe pueblo nuevo	San Felipe Pueblo Nuevo		19.768	-99.758	1816	MX
+l ajoupa bouillon	L'Ajoupa-Bouillon		14.821	-61.117	1815	MQ
+wolfsgraben	Wolfsgraben		48.159	16.121	1815	AT
+akcakonak	Akçakonak		37.700	27.367	1814	TR
+alto alegre	Alto Alegre		-28.774	-52.991	1800	BR
+шамшове	Novopokrovka	Шамшове	48.058	34.608	1796	UA
+jemez pueblo	Jemez Pueblo		35.614	-106.728	1788	US
+santa maria tatetla	Santa María Tatetla		19.273	-96.713	1777	MX
+pueblo nuevo de las raices	Pueblo Nuevo de las Raíces		17.845	-92.878	1773	MX
+bulgarus	Bulgăruș		45.919	20.822	1754	RO
+huejonapan	Huejonapan		18.470	-97.921	1753	MX
+ropice	Ropice		49.705	18.613	1752	CZ
+elverdinge	Elverdinge		50.885	2.817	1751	BE
+flossenburg	Flossenbürg		49.733	12.350	1747	DE
+brusartsi	Brusartsi		43.663	23.067	1734	BG
+mont alto	Mont Alto		39.844	-77.558	1733	US
+гута	Huta	Гута	51.629	24.126	1732	UA
+سردشت بشاکرد	Sardasht	سردشت بشاکرد	26.456	57.903	1725	IR
+traunkirchen	Traunkirchen		47.845	13.789	1724	AT
+pueblo nuevo	Pueblo Nuevo		23.991	-106.956	1709	MX
+akcaova	Akçaova		37.235	28.297	1708	TR
+graton	Graton		38.436	-122.870	1707	US
+el obraje	El Obraje		14.000	-86.433	1703	HN
+campillo de altobuey	Campillo de Altobuey		39.600	-1.800	1702	ES
+alto rio senguer	Alto Río Senguer		-45.042	-70.823	1700	AR
+gratacasolo	Gratacasolo		45.829	10.129	1692	IT
+palestina de los altos	Palestina de los Altos		14.933	-91.694	1691	GT
+akcakale	Akçakale		38.090	39.700	1676	TR
+leens	Leens		53.360	6.379	1675	NL
+monroe north	Monroe North		47.882	-121.987	1666	US
+wolfis	Wölfis		50.808	10.779	1662	DE
+el negro	El Negro		18.037	-65.851	1656	PR
+pueblo viejo	Pueblo Viejo		25.614	-108.416	1649	MX
+santa cruz pueblo nuevo	Santa Cruz Pueblo Nuevo		19.099	-99.657	1634	MX
+santa cruz pueblo nuevo pueblo nuevo	Santa Cruz Pueblo Nuevo (Pueblo Nuevo)		19.100	-99.658	1634	MX
+helio garcia alfaro	Helio García Alfaro		17.260	-94.288	1633	MX
+negresti	Negrești		47.029	26.380	1624	RO
+weissport east	Weissport East		40.837	-75.686	1624	US
+akcatekir	Akçatekir		37.380	34.808	1622	TR
+el venado	El Venado		20.065	-98.759	1618	MX
+puebla de sanabria	Puebla de Sanabria		42.054	-6.633	1615	ES
+susa	Susa		5.452	-73.814	1608	CO
+zscherben	Zscherben		51.467	11.871	1600	DE
+brighton	Brighton		-45.950	170.333	1580	NZ
+tambores	Tambores		-31.877	-56.244	1561	UY
+cazzano sant andrea	Cazzano Sant'Andrea		45.811	9.885	1551	IT
+ried im traunkreis	Ried im Traunkreis		48.026	14.075	1540	AT
+pueblo viejo	Pueblo Viejo		17.097	-99.988	1539	MX
+negrilesti	Negrilești		45.957	27.481	1530	RO
+bulgunnyakhtakh	Bulgunnyakhtakh		61.300	128.651	1529	RU
+pueblo nuevo	Pueblo Nuevo		24.594	-107.353	1527	MX
+alfamen	Alfamén		41.439	-1.245	1523	ES
+علی اباد	Zībā Kenār	علی آباد	37.434	49.875	1522	IR
+la loma de los negritos	La Loma de los Negritos		21.871	-102.350	1519	MX
+wolfau	Wolfau		47.250	16.100	1514	AT
+alfajayucan	Alfajayucan		20.409	-99.349	1507	MX
+wolfsegg	Wolfsegg		49.107	11.978	1506	DE
+wolfheze	Wolfheze		52.003	5.790	1505	NL
+kawakawa	Kawakawa		-35.383	174.067	1500	NZ
+شبیلو علیا	Shabīlū-ye ‘Olyā	شبیلو علیا	37.004	46.150	1494	IR
+شیبلو علیا	Shabīlū-ye ‘Olyā	شیبلو علیا	37.004	46.150	1494	IR
+gemonde	Gemonde		51.618	5.357	1490	NL
+pueblito del rio	Pueblito del Rio		18.228	-65.863	1481	PR
+abla	Abla		37.142	-2.778	1480	ES
+terschuur	Terschuur		52.165	5.517	1480	NL
+cuevas bajas	Cuevas Bajas		37.235	-4.487	1476	ES
+логовское	Logovskoye	Логовское	53.494	84.202	1473	RU
+negrilesti	Negrilești		47.271	24.049	1466	RO
+el torrico altorricon	el Torricó / Altorricon		41.803	0.414	1462	ES
+zelo surrigone	Zelo Surrigone		45.388	8.985	1441	IT
+alfarelos	Alfarelos		40.151	-8.653	1439	PT
+san vicente el alto	San Vicente el Alto		20.568	-100.165	1438	MX
+bulgneville	Bulgnéville		48.207	5.834	1433	FR
+monrovia	Monrovia		39.579	-86.482	1427	US
+negrone	Negrone		45.710	9.758	1427	IT
+grattersdorf	Grattersdorf		48.804	13.154	1424	DE
+iraj	Īraj		37.124	57.406	1421	IR
+alfarnate	Alfarnate		36.994	-4.259	1420	ES
+chrenovec brusno	Chrenovec-Brusno		48.779	18.727	1420	SK
+bajandas	Bajandas		18.158	-65.782	1418	PR
+wolfe city	Wolfe City		33.371	-96.069	1416	US
+akcagoze	Akçagöze		37.260	37.302	1408	TR
+pueblo viejo	Pueblo Viejo		17.908	-96.057	1406	MX
+bet hilqiyya	Bet H̱ilqiyya		31.793	34.810	1403	IL
+palo alto	Palo Alto		20.867	-100.401	1402	MX
+маразлиевка	Marazliyivka	Маразлиевка	46.096	30.049	1397	UA
+маразліівка	Marazliyivka	Маразліївка	46.096	30.049	1397	UA
+la joya	La Joya		18.973	-99.653	1396	MX
+negreni	Negreni		44.568	24.595	1387	RO
+uru	Uru		-21.784	-49.281	1387	BR
+canada de negros	Cañada de Negros		20.927	-101.921	1385	MX
+puerto alto	Puerto Alto		15.700	-87.867	1385	HN
+mount wolf	Mount Wolf		40.063	-76.704	1382	US
+pueblito de allende	Pueblito de Allende		26.989	-105.327	1381	MX
+علی اباد	‘Alīābād	علی آباد	34.099	51.385	1375	IR
+علی اباد کویر	‘Alīābād	علی آباد کویر	34.099	51.385	1375	IR
+monroeville	Monroeville		41.244	-82.696	1370	US
+alfarp	Alfarp		39.283	-0.550	1369	ES
+el venado	El Venado		21.944	-105.002	1367	MX
+la joya	La Joya		19.610	-97.026	1360	MX
+pueblo nuevo	Pueblo Nuevo		18.948	-99.584	1359	MX
+brigstock	Brigstock		52.458	-0.608	1357	GB
+schraplau	Schraplau		51.438	11.668	1357	DE
+xalitla	Xalitla		17.999	-99.542	1350	MX
+trautskirchen	Trautskirchen		49.458	10.594	1348	DE
+سورخ	Sārūq	سورَخ	34.412	49.504	1345	IR
+sea bright	Sea Bright		40.361	-73.974	1344	US
+laguna de negrillos	Laguna de Negrillos		42.239	-5.661	1340	ES
+ahuatepec pueblo	Ahuatepec Pueblo		17.606	-98.591	1337	MX
+wolf creek	Wolf Creek		41.333	-111.827	1336	US
+monroeville	Monroeville		40.975	-84.868	1324	US
+altona	Altona		18.339	-64.949	1316	VI
+elverson	Elverson		40.157	-75.833	1314	US
+akcay	Akçay		36.602	29.746	1309	TR
+liborio negron torres	Liborio Negron Torres		18.043	-66.942	1303	PR
+hognoul	Hognoul		50.682	5.454	1298	BE
+hofkirchen im traunkreis	Hofkirchen im Traunkreis		48.143	14.378	1293	AT
+wolferode	Wolferode		51.507	11.513	1292	DE
+ابراهیم اباد علیا	Ebrāhīmābād-e ‘Olyā	ابراهیم آباد علیا	36.415	55.724	1284	IR
+ingeniero giagnoni	Ingeniero Giagnoni		-33.124	-68.412	1283	AR
+уманскии	Umanskiy	Уманский	46.236	39.267	1275	RU
+уманськии	Umanskiy	Уманський	46.236	39.267	1275	RU
+wolfsthal	Wolfsthal		48.133	17.000	1275	AT
+alfarrasi	Alfarrasí		38.900	-0.500	1272	ES
+логоварди	Logovardi	Логоварди	41.031	21.410	1272	MK
+alton	Alton		42.987	-96.011	1264	US
+el verde	El Verde		23.364	-106.135	1263	MX
+pueblo nuevo	Pueblo Nuevo		25.486	-99.762	1253	MX
+pueblo nuevo	Pueblo Nuevo		20.459	-99.160	1250	MX
+cracaul negru	Cracăul Negru		47.094	26.241	1246	RO
+puebla	Puebla		16.916	-92.504	1245	MX
+puebla de don rodrigo	Puebla de Don Rodrigo		39.086	-4.620	1242	ES
+wolfhurst	Wolfhurst		40.069	-80.784	1239	US
+alton downs	Alton Downs		-23.300	150.350	1233	AU
+pueblo nuevo de morelos	Pueblo Nuevo de Morelos		19.762	-99.054	1231	MX
+weissenbach am lech	Weissenbach am Lech		47.442	10.641	1230	AT
+el obraje	El Obraje		19.723	-99.963	1224	MX
+alto	Alto		31.650	-95.073	1223	US
+rio rita	Río Rita		9.309	-79.791	1222	PA
+libice nad cidlinou	Libice nad Cidlinou		50.127	15.178	1219	CZ
+la joya de calvillo	La Joya de Calvillo		20.748	-101.608	1215	MX
+minden	Minden		-27.560	152.545	1212	AU
+mon repos	Mon Repos		13.860	-60.902	1212	LC
+nesna	Nesna		66.198	13.018	1211	NO
+гута	Huta	Гута	48.653	24.215	1210	UA
+susacon	Susacón		6.230	-72.690	1207	CO
+کرف علیا	Karf-e ‘Olyā	کرف علیا	31.521	50.712	1198	IR
+owmal	Owmāl		36.619	53.281	1198	IR
+brush fork	Brush Fork		37.281	-81.256	1197	US
+puebla de alcocer	Puebla de Alcocer		38.986	-5.256	1188	ES
+մեծ ախուրյան	Basen	Մեծ Ախուրյան	40.758	43.993	1186	AM
+el veladero	El Veladero		18.964	-97.483	1186	MX
+la puebla	La Puebla		35.989	-105.996	1186	US
+piedras negras	Piedras Negras		20.430	-101.391	1184	MX
+pueblo hidalgo	Pueblo Hidalgo		21.114	-98.678	1183	MX
+el vergel	El Vergel		16.580	-92.081	1177	MX
+kawai	Kawai		34.247	135.859	1176	JP
+el obraje	El Obraje		13.154	-87.131	1172	HN
+alto	Alto		34.467	-83.574	1167	US
+大寺镇	Dasi	大寺镇	39.018	117.238	1167	CN
+altorf	Altorf		48.522	7.528	1165	FR
+علی اباد	‘Alīābād-e Kenār Shahr	علی آباد	36.898	54.521	1163	IR
+علی اباد کنار شهر	‘Alīābād-e Kenār Shahr	علی آباد کنار شهر	36.898	54.521	1163	IR
+brusasco	Brusasco		45.155	8.061	1161	IT
+weisel	Weisel		50.117	7.800	1161	DE
+brussels	Brussels		43.743	-81.250	1158	CA
+brighstone	Brighstone		50.643	-1.395	1157	GB
+wenvoe	Wenvoe		51.448	-3.264	1155	GB
+brusio	Brusio		46.260	10.124	1152	CH
+pueblo viejo	Pueblo Viejo		17.539	-100.118	1152	MX
+ayia trias	Ayía Triás		37.637	22.805	1151	GR
+el pueblito	El Pueblito		21.800	-98.457	1150	MX
+pueblo sequeira	Pueblo Sequeira		-30.989	-56.870	1149	UY
+pueblo nuevo	Pueblo Nuevo		18.701	-99.153	1147	MX
+akcakaya	Akçakaya		39.576	27.867	1141	TR
+תראבין א צאנע	Tirabin al-Sana	תראבין א-צאנע	31.345	34.739	1139	IL
+תרבין א צאנע יישוב	Tirabin al-Sana	תרבין א-צאנע (יישוב)	31.345	34.739	1139	IL
+pueblo centenario	Pueblo Centenario		-32.867	-56.467	1136	UY
+san jose piedras negras	San José Piedras Negras		15.836	-96.591	1135	MX
+taos pueblo	Taos Pueblo		36.439	-105.544	1135	US
+چوان علیا	Chavān-e ‘Olyā	چوان علیا	37.510	46.191	1134	IR
+αγιος θωμας	Áyios Thomás	Άγιος Θωμάς	38.277	23.589	1131	GR
+jenaz	Jenaz		46.929	9.713	1130	CH
+huejotitan	Huejotitán		20.354	-103.489	1129	MX
+montana monarca punta altozano	Montaña Monarca (Punta Altozano)		19.661	-101.166	1128	MX
+agaceli	Ağaçeli		38.983	40.700	1127	TR
+علی اباد قشلاق	‘Alīābād-e Qeshlāq	علی آباد قشلاق	37.232	46.069	1118	IR
+wolferstadt	Wolferstadt		48.904	10.781	1113	DE
+vielmur sur agout	Vielmur-sur-Agout		43.617	2.100	1112	FR
+brusenky	Brusenky		48.264	25.534	1110	UA
+brussels	Brussels		44.736	-87.621	1110	US
+pueblo nuevo	Pueblo Nuevo		8.881	-82.224	1109	PA
+zelocotitlan	Zelocotitlán		17.448	-99.108	1109	MX
+prokopi	Prokópi		38.734	23.491	1108	GR
+quamila	Quamila		20.166	-97.919	1107	MX
+schrick	Schrick		48.500	16.617	1106	AT
+celle di bulgheria	Celle di Bulgheria		40.095	15.403	1105	IT
+германовка	Hermanivka	Германовка	49.994	30.561	1105	UA
+германівка	Hermanivka	Германівка	49.994	30.561	1105	UA
+jajinci	Jajinci		44.741	20.486	1105	RS
+pueblo viejo	Pueblo Viejo		18.201	-93.086	1105	MX
+weisen	Weisen		53.025	11.787	1103	DE
+alfano	Alfano		40.177	15.425	1097	IT
+tolk	Tolk		54.580	9.638	1097	DE
+el pueblito garbanzal	El Pueblito (Garbanzal)		19.594	-96.924	1090	MX
+negrileasa	Negrileasa		47.423	25.816	1090	RO
+bochojbo alto	Bochojbo Alto		16.736	-92.717	1088	MX
+mitspe aviv	Mitspe Aviv		32.839	35.199	1088	IL
+vielle saint girons	Vielle-Saint-Girons		43.950	-1.300	1087	FR
+alto de la estancia	Alto de La Estancia		8.592	-80.176	1081	PA
+weisskirchen an der traun	Weisskirchen an der Traun		48.162	14.124	1081	AT
+ախուրիկ	Akhurik	Ախուրիկ	40.742	43.777	1080	AM
+palos altos	Palos Altos		20.872	-103.153	1080	MX
+tierra negra	Tierra Negra		20.243	-97.957	1079	MX
+aflenz kurort	Aflenz Kurort		47.542	15.239	1075	AT
+bet alfa	Bet Alfa		32.516	35.431	1075	IL
+al fasayil	Al Faşāyil		32.025	35.444	1064	PS
+baja mar	Baja Mar		15.889	-87.855	1064	HN
+kangkar sedili kecil	Kangkar Sedili Kecil		1.750	104.150	1058	MY
+کنرک علیا	Konarak-e ‘Olyā	کنرک علیا	31.799	51.149	1058	IR
+guadalupe de tambula	Guadalupe de Támbula		20.866	-100.576	1056	MX
+pueblo nuevo	Pueblo Nuevo		15.000	-88.750	1053	HN
+alto	Alto		43.677	-88.795	1048	US
+negritas	Negritas		22.794	-100.160	1048	MX
+bulgorello	Bulgorello		45.724	9.055	1045	IT
+brigueuil	Brigueuil		45.953	0.860	1044	FR
+pueblo viejo	Pueblo Viejo		19.776	-100.815	1044	MX
+pueblo viejo	Pueblo Viejo		8.251	-81.663	1042	PA
+hyriavi iskivtsi	Hyriavi Iskivtsi		50.426	33.310	1040	UA
+ferrera erbognone	Ferrera Erbognone		45.115	8.865	1039	IT
+schreiber	Schreiber		48.813	-87.265	1039	CA
+pueblo madero el playon	Pueblo Madero (El Playón)		17.126	-99.672	1031	MX
+pueblo benito garcia	Pueblo Benito García		30.516	-115.933	1028	MX
+tenguecho	Tengüecho		19.838	-102.343	1028	MX
+miguel negrete	Miguel Negrete		18.952	-97.829	1022	MX
+alto alegre	Alto Alegre		-32.345	-62.883	1021	AR
+trausnitz	Trausnitz		49.521	12.262	1021	DE
+santa clara pueblo	Santa Clara Pueblo		35.966	-106.089	1018	US
+tersefanou	Tersefánou		34.854	33.547	1018	CY
+صردا	Surdā	صردا	31.937	35.203	1017	PS
+pueblo nuevo	Pueblo Nuevo		19.141	-99.426	1013	MX
+khaveh	Khāveh		35.207	51.728	1012	IR
+wolfgantzen	Wolfgantzen		48.028	7.500	1012	FR
+palo alto	Palo Alto		40.687	-76.172	1009	US
+linton upon ouse	Linton upon Ouse		54.046	-1.249	1008	GB
+la joya	La Joya		19.480	-90.673	1007	MX
+λουτρα ωραιας ελενης	Loutrá Oraías Elénis	Λουτρά Ωραίας Ελένης	37.865	22.996	1005	GR
+alto mira	Alto Mira		17.100	-25.217	1003	CV
+le brusquet	Le Brusquet		44.161	6.309	1003	FR
+velyki prokhody	Velyki Prokhody		50.202	36.333	1003	UA
+brightwood	Brightwood		38.422	-78.194	1001	US
+wolfsegg am hausruck	Wolfsegg am Hausruck		48.107	13.673	972	AT
+algimia de alfara	Algimia de Alfara		39.750	-0.367	959	ES
+brusimpiano	Brusimpiano		45.945	8.890	956	IT
+puebla del principe	Puebla del Príncipe		38.568	-2.926	953	ES
+trautmannsdorf an der leitha	Trautmannsdorf an der Leitha		48.024	16.633	944	AT
+puebla de la reina	Puebla de la Reina		38.665	-6.102	928	ES
+weissenbach an der triesting	Weissenbach an der Triesting		47.982	16.039	923	AT
+wolflinswil	Wölflinswil		47.461	7.998	910	CH
+san nicola dell alto	San Nicola dell'Alto		39.291	16.972	898	IT
+steinerkirchen an der traun	Steinerkirchen an der Traun		48.079	13.958	894	AT
+alton	Alton		36.694	-91.399	877	US
+ondores	Ondores		-11.084	-76.147	872	PE
+cazzano di tramigna	Cazzano di Tramigna		45.473	11.203	851	IT
+gratteri	Gratteri		37.966	13.973	840	IT
+schrattenberg	Schrattenberg		48.724	16.722	835	AT
+chongos alto	Chongos Alto		-12.311	-75.289	828	PE
+wolfsberg	Wolfsberg		46.841	14.844	826	AT
+susanino	Susanino		45.499	33.699	800	UA
+puebla del maestre	Puebla del Maestre		38.083	-6.083	799	ES
+cazzago brabbia	Cazzago Brabbia		45.796	8.735	772	IT
+trautmannsdorf in oststeiermark	Trautmannsdorf in Oststeiermark		46.875	15.885	759	AT
+wigmore	Wigmore		52.315	-2.858	757	GB
+weiswampach	Weiswampach		50.137	6.075	691	LU
+reczno	Ręczno		51.190	19.854	690	PL
+puebla de lillo	Puebla de Lillo		43.007	-5.274	673	ES
+meana di susa	Meana di Susa		45.122	7.065	666	IT
+alfambra	Alfambra		40.546	-1.033	648	ES
+sanet y negrals	Sanet y Negrals		38.820	-0.034	642	ES
+kviteseid	Kviteseid		59.402	8.493	640	NO
+santa brigida	Santa Brigida		45.985	9.621	635	IT
+poggiridenti alto	Poggiridenti Alto		46.175	9.926	620	IT
+wolfpassing	Wolfpassing		48.078	15.065	619	AT
+wolfsberg im schwarzautal	Wolfsberg im Schwarzautal		46.844	15.659	619	AT
+pirching am traubenberg	Pirching am Traubenberg		46.950	15.600	611	AT
+kvitneve	Kvitneve		49.992	29.517	609	UA
+sutton upon derwent	Sutton upon Derwent		53.913	-0.925	594	GB
+zotes del paramo	Zotes del Páramo		42.273	-5.736	572	ES
+giaglione	Giaglione		45.139	7.015	563	IT
+puebla del prior	Puebla del Prior		38.570	-6.196	557	ES
+ojos negros	Ojos Negros		40.737	-1.499	526	ES
+øksfjord	Øksfjord		70.239	22.351	515	NO
+alfara de algimia	Alfara de Algimia		39.767	-0.350	487	ES
+santibanez el alto	Santibáñez el Alto		40.185	-6.548	487	ES
+puebla de almenara	Puebla de Almenara		39.784	-2.814	473	ES
+santiago de la puebla	Santiago de la Puebla		40.801	-5.281	472	ES
+tambre	Tambre		46.126	12.419	445	IT
+alfafara	Alfafara		38.773	-0.556	437	ES
+susapaya	Susapaya		-17.354	-70.133	420	PE
+brusson	Brusson		45.759	7.729	418	IT
+cerete alto	Cerete Alto		45.867	9.995	412	IT
+alfarnatejo	Alfarnatejo		36.996	-4.261	397	ES
+tate de la capilla	Tate de La Capilla		-14.153	-75.718	392	PE
+alfauir	Alfauir		38.933	-0.250	381	ES
+sant anna d alfaedo	Sant'Anna d'Alfaedo		45.627	10.952	376	IT
+monreal	Monreal		42.704	-1.508	369	ES
+alto de jesus	Alto de Jesús		8.262	-81.484	361	PA
+tambo quemado	Tambo Quemado		-14.728	-74.670	338	PE
+san vicente nunu	San Vicente Nuñú		17.456	-97.443	334	MX
+schrattenthal	Schrattenthal		48.718	15.909	330	AT
+monroyo	Monroyo		40.788	-0.035	316	ES
+torre de negri	Torre de' Negri		45.150	9.335	315	IT
+bad traunstein	Bad Traunstein		48.438	15.117	309	AT
+hysham	Hysham		46.293	-107.234	304	US
+perales del alfambra	Perales del Alfambra		40.634	-1.002	303	ES
+schrems bei frohnleiten	Schrems bei Frohnleiten		47.280	15.362	299	AT
+puebla del salvador	Puebla del Salvador		39.567	-1.667	273	ES
+pueblica de valverde	Pueblica de Valverde		41.918	-5.900	267	ES
+puebla de azaba	Puebla de Azaba		40.447	-6.746	253	ES
+bajardo	Bajardo		43.904	7.725	250	IT
+monreal de ariza	Monreal de Ariza		41.292	-2.105	248	ES
+casas bajas	Casas Bajas		40.017	-1.267	243	ES
+huejotitan	Huejotitán		27.056	-106.178	243	MX
+brignano	Brignano		44.815	9.040	220	IT
+puebla de yeltes	Puebla de Yeltes		40.625	-6.181	217	ES
+schrocken	Schröcken		47.258	10.092	216	AT
+tambillo	Tambillo		-13.195	-74.111	192	PE
+formiche alto	Formiche Alto		40.324	-0.892	186	ES
+salas bajas	Salas Bajas		42.100	0.083	160	ES
+puebla de arenoso	Puebla de Arenoso		40.100	-0.583	155	ES
+puebla de alborton	Puebla de Albortón		41.385	-0.856	150	ES
+ablanque	Ablanque		40.898	-2.225	138	ES
+albero alto	Albero Alto		42.050	-0.337	119	ES
+negrilla de palencia	Negrilla de Palencia		41.092	-5.592	118	ES
+alfantega	Alfántega		41.828	0.148	117	ES
+falcade alto	Falcade Alto		46.355	11.857	117	IT
+torre los negros	Torre los Negros		40.853	-1.098	97	ES
+alto	Alto		44.109	8.002	91	IT
+puebla de pedraza	Puebla de Pedraza		41.206	-3.914	90	ES
+trausella	Trausella		45.490	7.763	86	IT
+el alto	El Alto		8.512	-81.036	85	PA
+aguilar del alfambra	Aguilar del Alfambra		40.590	-0.796	77	ES
+monreal del llano	Monreal del Llano		39.569	-2.760	74	ES
+puebla de san miguel	Puebla de San Miguel		40.050	-1.133	68	ES
+briga alta	Briga Alta		44.083	7.749	62	IT
+cengio alto	Cengio Alto		44.384	8.198	58	IT
+puebla de belena	Puebla de Beleña		40.888	-3.216	55	ES
+villaquiran de la puebla	Villaquirán de la Puebla		42.283	-4.100	54	ES
+puebla de san medel	Puebla de San Medel		40.511	-5.737	53	ES
+schrattenbach	Schrattenbach		47.779	15.991	45	AT
+veliki prokop	Veliki Prokop		45.635	16.841	25	HR
+negredo	Negredo		41.027	-2.859	21	ES

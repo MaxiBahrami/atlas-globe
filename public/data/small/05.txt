@@ -1,0 +1,828 @@
+ATWN-SMALL	1	5
+ribeira do amparo	Ribeira do Amparo		-11.047	-38.433	14612	BR
+tonya	Tonya		40.884	39.285	14544	TR
+mykolayiv	Mykolayiv		49.526	23.978	14498	UA
+radomir	Radomir		42.546	22.966	14494	BG
+सलन	Salon	सलोन	26.029	81.454	14312	IN
+సలన	Salon	సలోన్	26.029	81.454	14312	IN
+mykolaivka	Mykolaivka		48.862	37.768	14210	UA
+torello	Torelló		42.046	2.267	14172	ES
+iluppur	Iluppūr		10.513	78.624	14127	IN
+waycross	Waycross		31.214	-82.356	14053	US
+maumee	Maumee		41.563	-83.654	13940	US
+ollioules	Ollioules		43.140	5.848	13916	FR
+serra branca	Serra Branca		-7.483	-36.665	13754	BR
+muqui	Muqui		-20.952	-41.346	13745	BR
+bura tana	Bura Tana		-1.193	39.840	13650	KE
+清升	Qingsheng	清升	29.318	105.511	13636	CN
+лиховскои	Likhovskoy	Лиховской	48.152	40.179	13617	RU
+serrolandia	Serrolândia		-11.416	-40.302	13446	BR
+baixa grande do ribeiro	Baixa Grande do Ribeiro		-7.850	-45.214	13272	BR
+chiang klang	Chiang Klang		19.294	100.862	13244	TH
+pe de serra	Pé de Serra		-11.834	-39.612	13243	BR
+pianezza	Pianezza		45.104	7.550	13242	IT
+xihai	Xihai		36.875	100.961	13161	CN
+serra do mel	Serra do Mel		-5.170	-37.029	13091	BR
+ribeirao do pinhal	Ribeirão do Pinhal		-23.407	-50.357	12948	BR
+志村	Shimura	志村	35.776	139.690	12853	JP
+causeway bay	Causeway Bay		22.282	114.185	12777	HK
+serra azul	Serra Azul		-21.311	-47.566	12746	BR
+magsaysay	Magsaysay		9.386	118.513	12603	PH
+hobyo	Hobyo		5.351	48.527	12564	SO
+piano di sorrento	Piano di Sorrento		40.628	14.417	12317	IT
+лихославль	Likhoslavl’	Лихославль	57.127	35.464	12290	RU
+سنجان	Senjān	سنجان	34.053	49.621	12249	IR
+barra do ribeiro	Barra do Ribeiro		-30.291	-51.301	12225	BR
+tepalcingo	Tepalcingo		18.595	-98.844	12053	MX
+colva	Colva		15.280	73.923	12000	IN
+serra do salitre	Serra do Salitre		-19.111	-46.690	11801	BR
+belaya kholunitsa	Belaya Kholunitsa		58.840	50.839	11658	RU
+gaoyan	Gaoyan		31.936	108.620	11655	CN
+paro	Paro		27.430	89.413	11448	BT
+পডবযল	Puduvayal	পুড়ুবায়াল	10.103	78.846	11284	IN
+sao joao do manhuacu	São João do Manhuaçu		-20.394	-42.151	11246	BR
+spencer	Spencer		43.141	-95.144	11212	US
+cucujaes	Cucujães		40.874	-8.507	11087	PT
+tepatepec	Tepatepec		20.245	-99.091	11084	MX
+jalpan de serra	Jalpan de Serra		21.217	-99.472	11010	MX
+giffoni valle piana	Giffoni Valle Piana		40.718	14.942	10992	IT
+uhrineves	Uhříněves		50.029	14.599	10992	CZ
+ribeirao bonito	Ribeirão Bonito		-22.067	-48.176	10989	BR
+ramdasdi	Rāmdāsdi		23.198	90.649	10895	BD
+sao jeronimo da serra	São Jerônimo da Serra		-23.716	-50.741	10830	BR
+mykonos	Mykonos		37.445	25.329	10704	GR
+ponte serrada	Ponte Serrada		-26.872	-52.016	10649	BR
+ribeirao claro	Ribeirão Claro		-23.194	-49.758	10645	BR
+пудож	Pudozh	Пудож	61.804	36.528	10605	RU
+pianbai	Pianbai		29.031	109.092	10460	CN
+бреди	Bredy	Бреди	52.420	60.337	10450	RU
+бреды	Bredy	Бреды	52.420	60.337	10450	RU
+muquem do sao francisco	Muquém do São Francisco		-12.066	-43.549	10443	BR
+ayntap	Ayntap		40.097	44.465	10433	AM
+ribeirao cascalheira	Ribeirão Cascalheira		-12.942	-51.824	10431	BR
+san agustin acasaguastlan	San Agustín Acasaguastlán		14.945	-89.970	10335	GT
+alatri	Alatri		41.732	13.341	10308	IT
+барышевка	Baryshivka	Барышевка	50.359	31.320	10294	UA
+चचल	Chichli	चिच्ली	22.834	78.826	10225	IN
+serrano do maranhao	Serrano do Maranhão		-1.856	-45.123	10202	BR
+bohemia	Bohemia		40.769	-73.115	10180	US
+serra caiada	Serra Caiada		-6.104	-35.711	10125	BR
+chibia	Chibia		-15.183	13.699	10000	AO
+cockington	Cockington		50.463	-3.557	10000	GB
+ribeirao do largo	Ribeirão do Largo		-15.459	-40.741	9740	BR
+bom jesus da serra	Bom Jesus da Serra		-14.374	-40.505	9730	BR
+межгорье	Mizhhirya	Межгорье	48.524	23.501	9567	UA
+magsaysay	Magsaysay		12.333	121.150	9407	PH
+maua da serra	Mauá da Serra		-23.901	-51.229	9383	BR
+なかおた	Nagaoda	ながおだ	33.000	130.603	9342	JP
+tonyrefail	Tonyrefail		51.584	-3.430	9317	GB
+serravalle	Serravalle		43.969	12.482	9258	SM
+mirante da serra	Mirante da Serra		-11.030	-62.675	9235	BR
+brewer	Brewer		44.797	-68.761	9232	US
+sutton	Sutton		42.150	-71.763	9215	US
+golbaf	Golbāf		29.885	57.730	9205	IR
+иршава	Irshava	Иршава	48.312	23.041	9163	UA
+cockermouth	Cockermouth		54.662	-3.361	9146	GB
+чарск	Shar	Чарск	49.587	81.049	9087	KZ
+iquira	Íquira		2.649	-75.635	9064	CO
+magstadt	Magstadt		48.745	8.967	9058	DE
+santana do manhuacu	Santana do Manhuaçu		-20.108	-41.925	8987	BR
+burayevo	Burayevo		55.841	55.408	8963	RU
+lishui	Lishui		29.830	108.644	8896	CN
+serra branca	Serra Branca		-6.533	-38.267	8765	BR
+ribeirao	Ribeirão		41.361	-8.568	8735	PT
+sellersburg	Sellersburg		38.398	-85.755	8659	US
+العيينة	Al ‘Uyaynah	العيينة	24.907	46.385	8649	SA
+บางนำเปรยว	Bang Nam Priao	บางน้ำเปรี้ยว	13.848	101.054	8642	TH
+ハツタイ	Hatsudai	ハツダイ	35.677	139.686	8629	JP
+golbey	Golbey		48.198	6.440	8623	FR
+serramanna	Serramanna		39.423	8.922	8608	IT
+dachne	Dachne		46.582	30.547	8549	UA
+radotin	Radotín		49.990	14.366	8462	CZ
+ploermel	Ploërmel		47.932	-2.397	8422	FR
+ribe	Ribe		55.331	8.770	8403	DK
+tanjung piandang	Tanjung Piandang		5.072	100.381	8352	MY
+pianoro	Pianoro		44.389	11.343	8257	IT
+datu piang	Datu Piang		7.028	124.502	8178	PH
+połaniec	Połaniec		50.433	21.281	8158	PL
+manhasset	Manhasset		40.798	-73.700	8080	US
+santiago de la ribera	Santiago de la Ribera		37.797	-0.805	8058	ES
+serranopolis	Serranópolis		-18.306	-51.962	8027	BR
+sorø	Sorø		55.432	11.555	7999	DK
+vizille	Vizille		45.078	5.771	7962	FR
+segarcea	Segarcea		44.100	23.750	7944	RO
+serra ricco	Serra Riccò		44.511	8.938	7879	IT
+ban thung klang	Ban Thung Klang		19.020	100.935	7857	TH
+мучкапскии	Muchkapskiy	Мучкапский	51.851	42.476	7814	RU
+parol	Parol		32.346	75.434	7800	IN
+la ribera	La Ribera		20.348	-102.279	7780	MX
+manhush	Manhush		47.056	37.312	7731	UA
+bagnolo in piano	Bagnolo in Piano		44.764	10.674	7663	IT
+баиганин	Bayganin	Байганин	48.690	55.875	7657	KZ
+vega de alatorre	Vega de Alatorre		20.028	-96.648	7653	MX
+arinj	Arinj		40.234	44.582	7626	AM
+serrania	Serrania		-21.548	-46.040	7621	BR
+el paujil	El Paujíl		1.570	-75.329	7618	CO
+serra negra do norte	Serra Negra do Norte		-6.666	-37.397	7597	BR
+chibougamau	Chibougamau		49.917	-74.366	7563	CA
+oress krobou	Oress-Krobou		5.732	-4.395	7526	CI
+ribeirao grande	Ribeirão Grande		-24.099	-48.365	7450	BR
+manhattan	Manhattan		41.423	-87.986	7400	US
+colico piano	Colico Piano		46.132	9.377	7204	IT
+kafr sawm	Kafr Sawm		32.685	35.801	7152	JO
+小竹	Kotake	小竹	33.691	130.712	7151	JP
+xihai town	Xihai Town		36.955	100.900	7100	CN
+los serranos	Los Serranos		33.973	-117.708	7099	US
+natividade da serra	Natividade da Serra		-23.376	-45.442	6999	BR
+puerto serrano	Puerto Serrano		36.922	-5.543	6996	ES
+psedakh	Psedakh		43.467	44.569	6964	RU
+serra dos aimores	Serra dos Aimorés		-17.782	-40.248	6944	BR
+галашки	Galashki	Галашки	43.117	44.991	6928	RU
+δρομολαξια	Dhromolaxia	Δρομολαξιά	34.876	33.587	6866	CY
+serra redonda	Serra Redonda		-7.178	-35.675	6828	BR
+cleja	Cleja		46.417	26.900	6816	RO
+ကငကန	Kyaung Kone	ကျောင်းကုန်း	17.001	96.083	6809	MM
+vizinga	Vizinga		61.073	50.078	6788	RU
+burabay	Būrabay		53.084	70.314	6500	KZ
+bura	Bura		-1.094	39.942	6496	KE
+novyye burasy	Novyye Burasy		52.130	46.076	6469	RU
+serrinha	Serrinha		-6.276	-35.499	6436	BR
+ram das	Rām Dās		31.967	74.909	6398	IN
+иршанськ	Irshansk	Иршанськ	50.753	28.721	6346	UA
+caussade	Caussade		44.161	1.537	6333	FR
+好梯	Haoti	好梯	33.974	104.762	6308	CN
+viziru	Viziru		45.017	27.700	6305	RO
+tuncurry	Tuncurry		-32.174	152.499	6277	AU
+красныя барыкады	Krasnyye Barrikady	Красныя Барыкады	46.205	47.853	6275	RU
+serra san bruno	Serra San Bruno		38.575	16.326	6202	IT
+pianiga	Pianiga		45.457	12.008	6169	IT
+ribeiro goncalves	Ribeiro Gonçalves		-7.558	-45.242	6164	BR
+mayor buratovich	Mayor Buratovich		-39.261	-62.615	6162	AR
+bugry	Bugry		60.071	30.392	6154	RU
+zarech ye	Zarech’ye		55.687	37.392	6144	RU
+krasnyy kholm	Krasnyy Kholm		58.062	37.120	6120	RU
+lishu	Lishu		30.664	108.748	6116	CN
+sao joao da serra	São João da Serra		-5.514	-41.899	6114	BR
+cadorago caslino al piano	Cadorago-Caslino al Piano		45.727	9.038	6112	IT
+radovljica	Radovljica		46.343	14.175	5940	SI
+ribeira brava	Ribeira Brava		32.675	-17.063	5932	PT
+san juan tepa	San Juan Tepa		20.216	-99.066	5932	MX
+le pian medoc	Le Pian-Médoc		44.955	-0.670	5897	FR
+ribeira de pena	Ribeira de Pena		41.521	-7.802	5887	PT
+visnjevac	Višnjevac		45.569	18.614	5870	HR
+san giorgio di piano	San Giorgio di Piano		44.647	11.374	5850	IT
+מצפה רמון	Mitzpe Ramon	מצפה רמון	30.609	34.801	5843	IL
+elburn	Elburn		41.892	-88.472	5748	US
+कदगनहलल	Kodigenahalli	कोदिगेनाहल्ली	13.721	77.386	5727	IN
+dachuan	Dachuan		33.716	104.436	5723	CN
+serra de sao bento	Serra de São Bento		-6.417	-35.704	5703	BR
+spencer	Spencer		42.244	-71.992	5700	US
+sutton	Sutton		53.389	-6.111	5680	IE
+serravalle scrivia	Serravalle Scrivia		44.723	8.856	5672	IT
+cockenzie	Cockenzie		55.968	-2.966	5660	GB
+piana degli albanesi	Piana degli Albanesi		37.994	13.285	5651	IT
+serradifalco	Serradifalco		37.454	13.880	5642	IT
+испас	Ispas	Испас	48.299	25.269	5625	UA
+зоря	Zorya	Зоря	45.991	29.692	5528	UA
+قره چپق	Qarah Chopoq	قره چپق	37.315	46.021	5456	IR
+brewton	Brewton		31.105	-87.072	5434	US
+uhrichsville	Uhrichsville		40.393	-81.347	5404	US
+roveredo in piano	Roveredo in Piano		46.008	12.619	5323	IT
+paros	Páros		37.083	25.150	5289	GR
+santa maria da serra	Santa Maria da Serra		-22.567	-48.161	5243	BR
+gasekhaolelo	GaSekhaolelo		-23.955	28.983	5232	ZA
+chiba	Chiba		33.647	104.782	5230	CN
+petyonara	Pétyonara		8.431	-5.114	5225	CI
+ribeira grande	Ribeira Grande		38.517	-28.700	5198	PT
+sawmills	Sawmills		35.825	-81.475	5104	US
+mocesti	Moceşti		45.050	26.250	5100	RO
+olenino	Olenino		56.209	33.489	5079	RU
+radovanu	Radovanu		44.200	26.517	5065	RO
+el burgo de osma	El Burgo de Osma		41.586	-3.065	5054	ES
+saint genis les ollieres	Saint-Genis-les-Ollières		45.757	4.726	5029	FR
+burang	Burang		30.296	81.175	5026	CN
+барышево	Baryshevo	Барышево	54.956	83.182	5024	RU
+serranopolis do iguacu	Serranópolis do Iguaçu		-25.380	-54.052	5007	BR
+барыбино	Barybino	Барыбино	55.268	37.893	5000	RU
+serra do navio	Serra do Navio		0.896	-52.002	4986	BR
+cividate al piano	Cividate al Piano		45.555	9.830	4985	IT
+ribeauville	Ribeauvillé		48.195	7.319	4961	FR
+selles sur cher	Selles-sur-Cher		47.279	1.554	4933	FR
+vilches	Vilches		38.207	-3.510	4929	ES
+ramon magsaysay	Ramon Magsaysay		8.002	123.509	4892	PH
+serraria	Serraria		-6.833	-35.625	4885	BR
+manheim	Manheim		40.163	-76.395	4870	US
+serrenti	Serrenti		39.493	8.977	4819	IT
+nipoa	Nipoã		-20.913	-49.778	4750	BR
+hearst	Hearst		49.684	-83.667	4746	CA
+piano	Piano		40.821	14.760	4745	IT
+krong klang	Krông Klang		16.689	106.887	4732	VN
+colville	Colville		48.547	-117.906	4719	US
+urshel skiy	Urshel’skiy		55.678	40.217	4683	RU
+pui	Pui		45.517	23.100	4680	RO
+ribeirao do sul	Ribeirão do Sul		-22.784	-49.934	4677	BR
+serrinha dos pintos	Serrinha dos Pintos		-6.110	-37.956	4659	BR
+serravalle sesia	Serravalle Sesia		45.685	8.309	4656	IT
+dachswald	Dachswald		48.745	9.118	4645	DE
+long sutton	Long Sutton		51.220	-0.943	4633	GB
+toreboda	Töreboda		58.707	14.126	4626	SE
+ribeirao corrente	Ribeirão Corrente		-20.457	-47.590	4608	BR
+emmingen liptingen	Emmingen-Liptingen		47.933	8.883	4580	DE
+dachnoye	Dachnoye		43.085	44.736	4579	RU
+magsingal	Magsingal		17.685	120.424	4571	PH
+pehe zarabaon	Péhê-Zarabaon		6.929	-7.763	4553	CI
+paron	Paron		48.179	3.251	4543	FR
+amparo do serra	Amparo do Serra		-20.507	-42.803	4541	BR
+olenivka	Olenivka		47.827	37.660	4513	UA
+redencao da serra	Redenção da Serra		-23.282	-45.533	4494	BR
+chibombo	Chibombo		-14.657	28.071	4477	ZM
+mykolaivka	Mykolaivka		50.941	34.374	4457	UA
+hearne	Hearne		30.879	-96.593	4456	US
+aindling	Aindling		48.514	10.953	4451	DE
+mocejon	Mocejón		39.939	-3.917	4449	ES
+kholmogory	Kholmogory		64.228	41.651	4417	RU
+santa catarina da serra	Santa Catarina da Serra		39.680	-8.687	4405	PT
+serranopolis de minas	Serranópolis de Minas		-15.811	-42.871	4399	BR
+torelli torrette	Torelli-Torrette		40.908	14.752	4380	IT
+flor da serra do sul	Flor da Serra do Sul		-26.260	-53.304	4364	BR
+吾塔木	Wutamu	吾塔木	39.022	88.133	4360	CN
+kveda chkhorots q u	Kveda Chkhorots’q’u		42.492	42.111	4357	GE
+ploegsteert	Ploegsteert		50.727	2.880	4352	BE
+riberac	Ribérac		45.248	0.338	4333	FR
+заболоття	Zabolottya	Заболоття	51.630	24.253	4333	UA
+mocenok	Močenok		48.228	17.931	4316	SK
+ophain bois seigneur isaac	Ophain-Bois-Seigneur-Isaac		50.666	4.349	4255	BE
+ploeren	Ploeren		47.656	-2.866	4245	FR
+kholm	Kholm		59.267	32.850	4228	RU
+burago di molgora	Burago di Molgora		45.596	9.382	4221	IT
+sellersville	Sellersville		40.354	-75.305	4212	US
+sega	Sega		0.254	34.228	4179	KE
+roe volciano	Roè Volciano		45.612	10.489	4177	IT
+cucuyulapa	Cucuyulapa		17.991	-93.256	4120	MX
+ribeirao vermelho	Ribeirão Vermelho		-21.191	-45.062	4080	BR
+krobia	Krobia		51.774	16.982	4060	PL
+ribeira do piaui	Ribeira do Piauí		-7.692	-42.713	4055	BR
+bugre	Bugre		-19.426	-42.244	4041	BR
+brewerton	Brewerton		43.238	-76.141	4029	US
+spencer	Spencer		35.523	-97.377	4027	US
+bom jardim da serra	Bom Jardim da Serra		-28.337	-49.625	4026	BR
+magsaysay	Magsaysay		7.397	125.635	4001	PH
+kholm	Kholm		57.149	31.182	4000	RU
+заболотов	Zabolotiv	Заболотов	48.467	25.285	3998	UA
+заболотів	Zabolotiv	Заболотів	48.467	25.285	3998	UA
+radomiresti	Radomireşti		44.117	24.683	3995	RO
+ribeira grande	Ribeira Grande		37.822	-25.521	3968	PT
+eton	Eton		-17.750	168.550	3966	VU
+el burrion	El Burrión		25.540	-108.410	3942	MX
+sutton	Sutton		45.100	-72.616	3906	CA
+sutton bridge	Sutton Bridge		52.770	0.185	3882	GB
+sellia marina	Sellia Marina		38.886	16.749	3867	IT
+santiago tepatlaxco	Santiago Tepatlaxco		19.476	-99.344	3864	MX
+buray	Buray		10.715	122.459	3863	PH
+sutton	Sutton		52.388	0.119	3816	GB
+de klinge	De Klinge		51.256	4.090	3796	BE
+serra azul de minas	Serra Azul de Minas		-18.363	-43.170	3792	BR
+kampung baharu paroi	Kampung Baharu Paroi		2.724	102.001	3782	MY
+ораовица	Oraovica	Ораовица	41.626	22.513	3776	MK
+အရအရတင	Ah Shey Ah Yoe Taung	အရှေ့အရိုးတောင်	16.631	95.969	3769	MM
+segarcea vale	Segarcea Vale		43.817	24.800	3768	RO
+łeba	Łeba		54.761	17.555	3744	PL
+kholm zhirkovskiy	Kholm-Zhirkovskiy		55.511	33.487	3726	RU
+ain dourij	Ain Dourij		34.614	-5.287	3706	MA
+lloyd harbor	Lloyd Harbor		40.903	-73.460	3690	US
+כפר ברא	Kafr Barā	כַּפְר בַּרָא	32.131	34.971	3678	IL
+toreno	Toreno		42.700	-6.512	3661	ES
+west menlo park	West Menlo Park		37.434	-122.203	3659	US
+serracapriola	Serracapriola		41.809	15.161	3652	IT
+toreo bajo el toreo bajo	Toreo Bajo (El Toreo Bajo)		19.445	-102.004	3642	MX
+vista serrana	Vista Serrana		-6.738	-37.567	3641	BR
+bad steben	Bad Steben		50.366	11.644	3640	DE
+达麦	Damai	达麦	35.200	102.664	3633	CN
+mykolayivka	Mykolayivka		47.539	30.760	3629	UA
+manhasset hills	Manhasset Hills		40.759	-73.680	3592	US
+spencerport	Spencerport		43.186	-77.804	3589	US
+sao pedro da serra	São Pedro da Serra		-29.421	-51.513	3548	BR
+pian camuno	Pian Camuno		45.842	10.142	3541	IT
+сазоново	Sazonovo	Сазоново	59.092	35.227	3509	RU
+castel del piano	Castel del Piano		42.892	11.539	3507	IT
+tepango	Tepango		20.003	-97.797	3461	MX
+piano di coreglia ghivizzano	Piano di Coreglia-Ghivizzano		44.033	10.517	3447	IT
+albalat de la ribera	Albalat de la Ribera		39.200	-0.383	3444	ES
+hetang	Hetang		26.663	119.111	3430	CN
+clejani	Clejani		44.320	25.699	3414	RO
+radoszyce	Radoszyce		51.074	20.258	3400	PL
+santa rosa da serra	Santa Rosa da Serra		-19.530	-45.966	3382	BR
+stebliv	Stebliv		49.402	31.096	3350	UA
+aze	Azé		47.822	-0.683	3336	FR
+מיעיליא	Mi‘ilyā	מיעיליא	33.028	35.256	3323	IL
+pianu de sus	Pianu de Sus		45.900	23.483	3308	RO
+заболотовка	Zabolotovka	Заболотовка	50.278	39.314	3308	RU
+serra alta	Serra Alta		-26.729	-53.042	3303	BR
+ribera del fresno	Ribera del Fresno		38.552	-6.238	3291	ES
+spencer	Spencer		35.692	-80.435	3291	US
+pehe	Péhé		6.563	-8.304	3290	CI
+serres castet	Serres-Castet		43.386	-0.355	3290	FR
+planalto da serra	Planalto da Serra		-14.663	-54.776	3287	BR
+campestre da serra	Campestre da Serra		-28.795	-51.093	3242	BR
+serramazzoni	Serramazzoni		44.427	10.791	3232	IT
+cava cuculera nobile	Cava-Cuculera Nobile		38.894	16.622	3226	IT
+olen	Olen		51.144	4.860	3209	BE
+zeytindag	Zeytindağ		38.967	27.072	3192	TR
+sellye	Sellye		45.872	17.847	3184	HU
+piancastagnaio	Piancastagnaio		42.851	11.690	3158	IT
+kholmy	Kholmy		51.871	32.597	3146	UA
+manhattan hill	Manhattan Hill		22.335	114.142	3140	HK
+ribeira	Ribeira		-24.657	-49.009	3132	BR
+manhay	Manhay		50.292	5.676	3128	BE
+suttsu	Suttsu		42.788	140.226	3113	JP
+parona	Parona		45.479	10.944	3110	IT
+лихои	Likhoy	Лихой	48.127	40.206	3102	RU
+serra da raiz	Serra da Raiz		-6.687	-35.444	3094	BR
+zarechnyy	Zarechnyy		53.731	39.594	3069	RU
+kocsord	Kocsord		47.939	22.383	3054	HU
+eton	Eton		51.488	-0.609	3025	GB
+emmitsburg	Emmitsburg		39.705	-77.327	3021	US
+ribeira grande	Ribeira Grande		17.183	-25.065	3000	CV
+soskut	Sóskút		47.407	18.822	2998	HU
+radomysl wielki	Radomyśl Wielki		50.197	21.277	2992	PL
+visnove	Višňové		49.161	18.784	2951	SK
+ribeira seca	Ribeira Seca		37.817	-25.533	2950	PT
+pianella	Pianella		42.399	14.048	2946	IT
+serra grande	Serra Grande		-7.215	-38.370	2942	BR
+parowan	Parowan		37.842	-112.828	2926	US
+iquinuapa	Iquinuapa		18.196	-93.121	2915	MX
+boheimkirchen	Böheimkirchen		48.198	15.762	2908	AT
+sutter	Sutter		39.160	-121.753	2904	US
+ramsau am dachstein	Ramsau am Dachstein		47.422	13.655	2872	AT
+sao martinho da serra	São Martinho da Serra		-29.534	-53.854	2860	BR
+kholqabad	Kholqābād		36.393	59.635	2857	IR
+kholmske	Kholmske		45.759	29.228	2856	UA
+ribeira brava	Ribeira Brava		16.616	-24.298	2851	CV
+radolista	Radolista		41.164	20.623	2814	MK
+olenguruone	Olenguruone		-0.586	35.688	2787	KE
+piano di follo	Piano di Follo		44.164	9.862	2783	IT
+cagmanaba	Cagmanaba		13.055	123.297	2773	PH
+zeytinliova	Zeytinliova		38.991	27.676	2750	TR
+thio	Thio		-21.617	166.217	2748	NC
+tepanco	Tepanco		18.557	-97.561	2747	MX
+groß twulpstedt	Groß Twülpstedt		52.374	10.919	2729	DE
+serranillos del valle	Serranillos del Valle		40.202	-3.882	2710	ES
+cruce de arinaga	Cruce de Arinaga		27.877	-15.428	2700	ES
+ده صحرا	Deh Şaḩrā	ده صحرا	31.510	51.111	2697	IR
+ribeiraozinho	Ribeirãozinho		-16.489	-52.694	2697	BR
+tsa kholo	Tsa Kholo		-29.669	27.152	2688	LS
+ribeirinha	Ribeirinha		38.662	-27.181	2684	PT
+serrano	Serrano		-34.472	-63.538	2670	AR
+burano	Burano		45.485	12.417	2658	IT
+kocs	Kocs		47.608	18.215	2655	HU
+dachne	Dachne		44.884	34.983	2628	UA
+brewood	Brewood		52.677	-2.174	2614	GB
+lajeado do bugre	Lajeado do Bugre		-27.689	-53.182	2601	BR
+alata	Alata		41.976	8.742	2584	FR
+kholodna balka	Kholodna Balka		46.606	30.584	2582	UA
+carrizo de la ribera	Carrizo de la Ribera		42.584	-5.829	2581	ES
+tuncingo	Tuncingo		16.851	-99.789	2570	MX
+magsaysay	Magsaysay		14.339	121.034	2569	PH
+comuna radomiresti	Comuna Radomireşti		44.083	24.683	2568	RO
+pianengo	Pianengo		45.402	9.695	2548	IT
+kholbon	Kholbon		51.900	116.250	2537	RU
+inaja	Inajá		-22.749	-52.198	2536	BR
+serris	Serris		48.845	2.786	2530	FR
+sells	Sells		31.912	-111.881	2495	US
+sutter creek	Sutter Creek		38.393	-120.802	2488	US
+sutton	Sutton		-35.167	149.250	2482	AU
+la grande paroisse	La Grande-Paroisse		48.387	2.902	2474	FR
+sutton courtenay	Sutton Courtenay		51.641	-1.277	2467	GB
+thiotte	Thiotte		18.244	-71.842	2461	HT
+piano di mommio	Piano di Mommio		43.910	10.274	2457	IT
+deurle	Deurle		51.004	3.615	2454	BE
+מצפה יריחו	Miẕpé Yeriẖo	מִצְפֵּה יְרִיחוֹ	31.817	35.394	2453	IL
+el burgo de ebro	El Burgo de Ebro		41.572	-0.741	2432	ES
+piano dei geli	Piano dei Geli		38.099	13.275	2428	IT
+east brewton	East Brewton		31.093	-87.063	2419	US
+magsalangi	Magsalangi		12.183	123.567	2399	PH
+francisco serrato san bartolo	Francisco Serrato (San Bartolo)		19.507	-100.260	2396	MX
+piangipane	Piangipane		44.422	12.091	2391	IT
+قره چال	Qareh Chāl	قره چال	37.120	46.126	2391	IR
+derwood	Derwood		39.117	-77.161	2381	US
+كفر ناسج	Kafr Nāsij	كفر ناسج	33.151	36.039	2381	SY
+sellin	Sellin		54.378	13.694	2358	DE
+brewster	Brewster		48.096	-119.781	2354	US
+pian di sco	Pian di Scò		43.642	11.545	2351	IT
+bic	Bîc		46.965	28.937	2341	MD
+ploemel	Ploemel		47.652	-3.072	2340	FR
+serra	Serra		39.683	-0.433	2335	ES
+szepietowo	Szepietowo		52.870	22.544	2335	PL
+brewster	Brewster		41.397	-73.617	2332	US
+posht e pian	Posht-e Pīān		31.966	49.776	2325	IR
+buracan	Buracan		13.600	123.500	2309	PH
+cucuieti	Cucuieți		46.327	26.555	2296	RO
+serrezuela	Serrezuela		-30.640	-65.387	2291	AR
+بزبز	Bozbāz	بُزبُز	27.467	52.721	2286	IR
+burabod	Burabod		13.269	123.416	2286	PH
+caigangan	Caigangan		13.258	121.934	2283	PH
+bohechio	Bohechío		18.775	-70.989	2281	DO
+южныи коспашскии	Yuzhnyy-Kospashskiy	Южный Коспашский	58.972	57.759	2275	RU
+sant pere de torello	Sant Pere de Torelló		42.076	2.295	2271	ES
+spencer	Spencer		39.287	-86.763	2271	US
+olenyok	Olenyok		68.505	112.448	2265	RU
+passo di mirabella pianopantano	Passo di Mirabella-Pianopantano		41.055	15.016	2260	IT
+alozaina	Alozaina		36.727	-4.858	2251	ES
+pinhal da serra	Pinhal da Serra		-27.875	-51.172	2248	BR
+połajewo	Połajewo		52.799	16.733	2237	PL
+kholmovka	Kholmovka		44.658	33.755	2234	UA
+steblivka	Steblivka		48.090	23.424	2231	UA
+causwagan	Causwagan		8.447	125.840	2225	PH
+северныи коспашскии	Severnyy-Kospashskiy	Северный-Коспашский	59.090	57.804	2212	RU
+spencerville	Spencerville		40.709	-84.354	2200	US
+spencer	Spencer		38.802	-81.351	2195	US
+комиш зоря	Komysh-Zorya	Комиш-Зоря	47.331	36.696	2188	UA
+deurne	Deurne		51.039	5.097	2182	BE
+el romereno infonavit	El Romereño (INFONAVIT)		20.381	-102.949	2182	MX
+san cristobal acasaguastlan	San Cristóbal Acasaguastlán		14.925	-89.874	2171	GT
+brewster	Brewster		40.707	-81.598	2169	US
+pianopoli	Pianopoli		38.952	16.389	2159	IT
+qey araq	Qey‘araq		38.064	47.229	2155	IR
+spentrup	Spentrup		56.537	10.038	2155	DK
+pianello vallesina	Pianello Vallesina		43.488	13.162	2154	IT
+buraydij	Buraydīj		35.387	36.461	2153	SY
+causapscal	Causapscal		48.364	-67.233	2147	CA
+pratola serra	Pratola Serra		40.987	14.851	2146	IT
+куцуруб	Kutsurub	Куцуруб	46.653	31.618	2136	UA
+mykolaivka	Mykolaivka		48.590	39.522	2135	UA
+ribemont	Ribemont		49.795	3.459	2135	FR
+zitose	Žitoše		41.420	21.291	2131	MK
+kings sutton	Kings Sutton		52.023	-1.276	2116	GB
+лисови гринивци	Lisovi Hrynivtsi	Лисови Гринивци	49.481	27.021	2108	UA
+лісові гринівці	Lisovi Hrynivtsi	Лісові Гринівці	49.481	27.021	2108	UA
+kocser	Kocsér		47.002	19.921	2096	HU
+soskovo	Soskovo		52.748	35.383	2094	RU
+brewster hill	Brewster Hill		41.424	-73.604	2089	US
+piano maglio blandino	Piano Maglio-Blandino		38.058	13.309	2076	IT
+serre	Serre		40.583	15.186	2075	IT
+cambronne les ribecourt	Cambronne-lès-Ribécourt		49.507	2.898	2064	FR
+tepakan	Tepakan		21.049	-89.039	2064	MX
+arino	Arino		45.439	12.054	2063	IT
+јурумлери	Јурумлери		41.967	21.557	2061	MK
+la ribera	La Ribera		23.596	-109.586	2050	MX
+ribeira da barca	Ribeira da Barca		15.137	-23.759	2048	CV
+causip	Causip		13.516	123.283	2033	PH
+ribes de freser	Ribes de Freser		42.304	2.168	2033	ES
+visnjicevo	Višnjićevo		44.967	19.290	2030	RS
+eton wick	Eton Wick		51.497	-0.634	2029	GB
+krobopa	Krobopa		6.333	-5.961	2027	CI
+ribeirao dos indios	Ribeirão dos Índios		-21.838	-51.602	2025	BR
+طبقده	Ţabaqdeh	طبقده	36.761	53.204	2023	IR
+zarechnoye	Zarechnoye		44.850	34.264	2022	UA
+alattyan	Alattyán		47.427	20.042	2004	HU
+san rafael tepatlaxco	San Rafael Tepatlaxco		19.298	-98.120	2003	MX
+brewster	Brewster		41.760	-70.083	2000	US
+sutto	Süttő		47.759	18.449	1998	HU
+radocza	Radocza		49.918	19.475	1997	PL
+burastan	Burastan		39.989	44.498	1996	AM
+serranos	Serranos		-21.890	-44.510	1990	BR
+зоря	Afiny	Зоря	47.296	37.611	1979	UA
+serra de conti	Serra de' Conti		43.542	13.036	1973	IT
+анопино	Anopino	Анопино	55.698	40.667	1972	RU
+piana san raffaele	Piana San Raffaele		45.153	7.850	1971	IT
+piano di conca	Piano di Conca		43.894	10.295	1970	IT
+oitti	Oitti		60.783	25.033	1963	FI
+лиховка	Lykhivka	Лиховка	48.677	33.932	1960	UA
+klangbolabli	Klangbolabli		7.533	-7.238	1952	CI
+cucutilla	Cucutilla		7.539	-72.772	1950	CO
+чоя	Choya	Чоя	52.011	86.548	1930	RU
+cucuron	Cucuron		43.773	5.439	1927	FR
+spencer	Spencer		44.758	-90.297	1921	US
+manners sutton	Manners Sutton		45.689	-67.040	1920	CA
+ізумрудне	Izumrudne	Ізумрудне	45.737	34.413	1905	UA
+serra nova dourada	Serra Nova Dourada		-12.091	-51.400	1901	BR
+ydra	Ýdra		37.350	23.466	1900	GR
+tepakan	Tepakán		20.397	-90.041	1895	MX
+radovitskiy	Radovitskiy		55.128	39.796	1887	RU
+ophasselt	Ophasselt		50.817	3.893	1882	BE
+sellingen	Sellingen		52.946	7.151	1880	NL
+radojevo	Radojevo		45.746	20.789	1872	RS
+pianello val tidone	Pianello Val Tidone		44.947	9.405	1856	IT
+chibed	Chibed		46.533	24.962	1854	RO
+litta parodi cascinagrossa	Litta Parodi-Cascinagrossa		44.873	8.712	1839	IT
+zarechnoye	Zarechnoye		45.736	34.483	1820	UA
+serradilla	Serradilla		39.829	-6.140	1816	ES
+dachsbach	Dachsbach		49.641	10.707	1815	DE
+visniovca	Vişniovca		46.333	28.448	1800	MD
+tepalcatepec	Tepalcatepec		18.936	-99.599	1790	MX
+галавынэ	Holovyne	Галавынэ	50.471	28.825	1785	UA
+serra san quirico	Serra San Quirico		43.446	13.023	1780	IT
+parona	Parona		45.282	8.751	1776	IT
+piansano	Piansano		42.524	11.830	1775	IT
+vishnyakovskiye dachi	Vishnyakovskiye Dachi		55.765	38.133	1773	RU
+ladoix serrigny	Ladoix-Serrigny		47.067	4.883	1772	FR
+gironico al piano	Gironico al Piano		45.801	9.003	1760	IT
+milzano	Milzano		45.274	10.199	1748	IT
+serravalle	Serravalle		44.965	12.047	1738	IT
+cuasso al piano	Cuasso al Piano		45.895	8.880	1727	IT
+oakura	Oakura		-39.117	173.950	1720	NZ
+segarcea deal	Segarcea-Deal		43.825	24.840	1716	RO
+radosovce	Radošovce		48.772	17.281	1711	SK
+canby	Canby		44.709	-96.276	1709	US
+brakne hoby	Bräkne-Hoby		56.233	15.117	1708	SE
+зоря	Zarya	Зоря	52.597	85.176	1700	RU
+cucunuba	Cucunubá		5.250	-73.766	1699	CO
+serrara fontana	Serrara Fontana		40.715	13.896	1697	IT
+boguty pianki	Boguty-Pianki		52.717	22.415	1690	PL
+rurange les thionville	Rurange-lès-Thionville		49.276	6.232	1680	FR
+mykolayivka	Mykolayivka		46.373	29.405	1678	UA
+radomlje	Radomlje		46.174	14.612	1674	SI
+шевляково	Shevlyakovo	Шевляково	56.397	36.860	1664	RU
+vilcha	Vilcha		50.246	36.942	1658	UA
+los tepames	Los Tepames		19.094	-103.623	1655	MX
+sutton	Sutton		43.334	-71.951	1644	US
+рыбаковка	Rybakivka	Рыбаковка	46.623	31.365	1640	UA
+оус	Ous	Оус	60.906	61.519	1639	RU
+spencer	Spencer		35.747	-85.467	1634	US
+manhattan	Manhattan		45.857	-111.332	1631	US
+takpalakaha	Takpalakaha		9.160	-5.129	1628	CI
+kholodnaia rech ka	Kholodnaia-Rech’ka		43.359	40.152	1624	GE
+sant elia a pianisi	Sant'Elia a Pianisi		41.620	14.875	1623	IT
+l govskoye	L’govskoye		45.098	34.958	1605	UA
+dachwig	Dachwig		51.078	10.855	1594	DE
+spencerville	Spencerville		39.114	-76.978	1594	US
+tepazolco	Tepazolco		18.700	-97.696	1593	MX
+crecy sur serre	Crécy-sur-Serre		49.696	3.625	1581	FR
+piandimeleto	Piandimeleto		43.723	12.409	1580	IT
+serrig	Serrig		49.575	6.575	1580	DE
+belvedere piano tavola	Belvedere-Piano Tavola		37.530	14.988	1574	IT
+piane di montegiorgio	Piane di Montegiorgio		43.116	13.567	1568	IT
+serre les sapins	Serre-les-Sapins		47.250	5.933	1565	FR
+radostowice	Radostowice		50.003	18.881	1559	PL
+piangaiano	Piangaiano		45.789	9.995	1556	IT
+east spencer	East Spencer		35.682	-80.432	1549	US
+maizieres la grande paroisse	Maizières-la-Grande-Paroisse		48.510	3.786	1549	FR
+jochberg	Jochberg		47.379	12.418	1543	AT
+chernaya kholunitsa	Chërnaya Kholunitsa		58.851	51.715	1539	RU
+ollignies	Ollignies		50.688	3.862	1539	BE
+carifi torello priscoli	Carifi-Torello-Priscoli		40.791	14.732	1538	IT
+cockfield	Cockfield		54.614	-1.809	1531	GB
+δομοκος	Domokós	Δομοκός	39.127	22.300	1531	GR
+preserje pri radomljah	Preserje pri Radomljah		46.169	14.597	1531	SI
+radola	Radoľa		49.294	18.792	1522	SK
+mykolayivka	Mykolayivka		45.907	30.222	1516	UA
+lok	Lok		45.216	20.212	1509	RS
+sant vicenc de torello	Sant Vicenç de Torelló		42.063	2.273	1509	ES
+piane	Piane		43.097	13.495	1503	IT
+teeriniemi	Teeriniemi		63.097	21.696	1500	FI
+serre di rapolano	Serre di Rapolano		43.257	11.617	1492	IT
+aldeadavila de la ribera	Aldeadávila de la Ribera		41.218	-6.618	1490	ES
+sikirevci	Sikirevci		45.109	18.464	1490	HR
+colville	Colville		-36.633	175.467	1485	NZ
+muquen	Muquén		16.806	-92.610	1480	MX
+dachsen	Dachsen		47.665	8.618	1470	CH
+guilden sutton	Guilden Sutton		53.208	-2.830	1467	GB
+pianura vomano	Pianura Vomano		42.630	13.915	1465	IT
+ponterio pian di porto	Ponterio-Pian di Porto		42.808	12.410	1460	IT
+ձագիձոր	Tumanyan	Ձագիձոր	41.002	44.649	1456	AM
+vilce	Vilce		56.420	23.548	1455	LV
+cucuteni	Cucuteni		47.283	26.933	1454	RO
+mykolaivka	Mykolaivka		46.305	30.332	1448	UA
+molino del piano	Molino del Piano		43.811	11.400	1447	IT
+sutton alpine	Sutton-Alpine		61.710	-148.894	1447	US
+cucuruzu	Cucuruzu		44.080	25.732	1443	RO
+olenevka	Olenevka		45.383	32.533	1441	UA
+sutton	Sutton		40.606	-97.859	1440	US
+ирша	Irsha	Ирша	55.927	94.800	1436	RU
+долно српци	Dolno Srpci	Долно Српци	41.175	21.365	1433	MK
+kholodne	Kholodne		48.030	38.064	1423	UA
+mykolayivka	Mykolayivka		47.537	30.246	1423	UA
+баигельды	Trudovoye	Байгельды́	45.238	33.758	1423	UA
+arinsal	Arinsal		42.572	1.485	1419	AD
+рыбачье	Rybach'e	Рыбачье	44.773	34.596	1414	UA
+pianico	Pianico		45.810	10.043	1405	IT
+serra de el rei	Serra de El-Rei		39.333	-9.268	1401	PT
+ploerdut	Ploërdut		48.087	-3.287	1400	FR
+zeytinbeli	Zeytinbeli		36.812	35.740	1398	TR
+pampilhosa da serra	Pampilhosa da Serra		40.046	-7.952	1389	PT
+piana di monte verna	Piana di Monte Verna		41.167	14.334	1386	IT
+kholopenichi	Kholopenichi		54.517	28.956	1385	BY
+aputzio de juarez	Aputzio de Juárez		19.341	-100.348	1383	MX
+sutterton	Sutterton		52.903	-0.092	1368	GB
+cucuieti	Cucuieți		46.590	26.529	1363	RO
+shybalyn	Shybalyn		49.440	25.000	1359	UA
+gbapolkaha	Gbapolkaha		9.240	-5.668	1353	CI
+sao marcos da serra	São Marcos da Serra		37.361	-8.378	1352	PT
+βερδικουσσα	Verdikoússa	Βερδικούσσα	39.782	21.977	1350	GR
+sellrain	Sellrain		47.217	11.217	1349	AT
+visnova	Višňová		50.967	15.025	1344	CZ
+dachstein	Dachstein		48.561	7.532	1339	FR
+zeytinli	Zeytinli		36.993	35.134	1336	TR
+tepapayeca	Tepapayeca		18.670	-98.529	1335	MX
+zarechnyy	Zarechnyy		57.469	42.284	1335	RU
+orud yevo	Orud’yevo		56.433	37.533	1334	RU
+serrano	Serrano		40.184	18.352	1334	IT
+грузько зорянське	Hruzko-Zorianske	Грузько-Зорянське	47.944	38.087	1333	UA
+piane di morro	Piane di Morro		42.823	13.653	1331	IT
+steborice	Stěbořice		49.937	17.805	1330	CZ
+radomysl	Radomyšl		49.316	13.930	1329	CZ
+valea arini	Valea Arini		47.127	26.294	1326	RO
+la selle la forge	La Selle-la-Forge		48.733	-0.541	1320	FR
+nova dacha	Nova Dacha		48.557	36.216	1319	UA
+ribesalbes	Ribesalbes		40.017	-0.267	1316	ES
+tepatlaxco	Tepatlaxco		19.069	-96.845	1314	MX
+tepache	Tepache		29.532	-109.531	1305	MX
+masi torello	Masi-Torello		44.795	11.802	1303	IT
+cucuchucho	Cucuchucho		19.583	-101.631	1302	MX
+ribeira afonso	Ribeira Afonso		0.196	6.701	1300	ST
+biburg	Biburg		48.791	11.857	1297	DE
+arini	Arini		46.350	27.183	1295	RO
+serres	Serres		44.428	5.715	1291	FR
+folgoso de la ribera	Folgoso de la Ribera		42.647	-6.320	1284	ES
+valea arinilor	Valea Arinilor		46.498	26.509	1276	RO
+arinthod	Arinthod		46.393	5.566	1273	FR
+piana battolla	Piana Battolla		44.193	9.853	1269	IT
+mykolaivka	Mykolaivka		47.753	32.847	1264	UA
+agua blanca serrania	Agua Blanca Serranía		17.268	-91.836	1263	MX
+כפר בילו	Kfar Bilu	כְּפַר בִּילוּ	31.877	34.821	1258	IL
+spencerville	Spencerville		36.820	-108.058	1258	US
+kholodnyy	Kholodnyy		62.713	147.910	1247	RU
+רמת הכובש	Ramat HaKovesh	רָמַת הַכּוֹבֵשׁ	32.217	34.938	1246	IL
+paujiles	Paujiles		15.100	-87.350	1244	HN
+piane crati	Piane Crati		39.235	16.323	1242	IT
+selles saint denis	Selles-Saint-Denis		47.387	1.923	1242	FR
+piantedo	Piantedo		46.137	9.428	1236	IT
+serrano	Serrano		20.778	-101.395	1236	MX
+ploezal	Ploëzal		48.717	-3.203	1230	FR
+mykolayivka novorosiyska	Mykolayivka-Novorosiyska		46.134	29.904	1218	UA
+sutton bonington	Sutton Bonington		52.821	-1.250	1218	GB
+alqueidao da serra	Alqueidão da Serra		39.615	-8.783	1208	PT
+pianfei	Pianfei		44.372	7.711	1204	IT
+radowo małe	Radowo Małe		53.666	15.448	1200	PL
+dorna arini	Dorna-Arini		47.338	25.407	1194	RO
+bishop sutton	Bishop Sutton		51.334	-2.595	1193	GB
+arinis	Ariniş		47.500	23.233	1192	RO
+fraccionamiento riberas de san jeronimo	Fraccionamiento Riberas de San Jerónimo		17.113	-96.777	1191	MX
+radonice	Radonice		50.298	13.285	1190	CZ
+ריחניה	Riẖaniya	רִיחָנִיָּה	33.049	35.488	1188	IL
+salhany	Salhany		46.153	30.343	1186	UA
+kholmok	Kholmok		48.566	22.265	1179	UA
+pianola	Pianola		42.323	13.404	1178	IT
+yevhenivka	Yevhenivka		47.087	32.903	1176	UA
+բրուն	Akner	Բրուն	39.535	46.307	1174	AM
+gaoya	Gaoya		7.092	-7.406	1174	CI
+pian di mugnone	Pian di Mugnone		43.818	11.296	1172	IT
+serrieres	Serrières		45.318	4.763	1171	FR
+sutton on trent	Sutton on Trent		53.184	-0.811	1171	GB
+uniao da serra	União da Serra		-28.795	-52.037	1170	BR
+radomir	Radomir		44.121	24.168	1159	RO
+radonice	Radonice		50.143	14.610	1159	CZ
+voghiera	Voghiera		44.756	11.752	1158	IT
+ramdaspara	Rāmdāspara		25.807	88.446	1155	BD
+brewarrina	Brewarrina		-29.961	146.860	1152	AU
+poggiridenti piano	Poggiridenti Piano		46.170	9.927	1149	IT
+klana	Klana		45.447	14.377	1147	HR
+piano molini d isola	Piano-Molini d'Isola		44.832	8.181	1146	IT
+al attarah	Al ‘Aţţārah		32.326	35.164	1145	PS
+malche santa croce serroni	Malche-Santa Croce-Serroni		40.709	14.907	1144	IT
+serrieres de briord	Serrières-de-Briord		45.807	5.448	1143	FR
+pianu de jos	Pianu de Jos		45.935	23.489	1142	RO
+segariu	Segariu		39.564	8.982	1139	IT
+visnove	Višňové		48.982	16.150	1138	CZ
+serrada	Serrada		41.457	-4.863	1133	ES
+cucuruzeni	Cucuruzeni		47.488	28.726	1131	MD
+radoboj	Radoboj		46.166	15.924	1131	HR
+барын	Stal’noye	Бары́н	45.708	34.562	1125	UA
+sywell	Sywell		52.299	-0.797	1117	GB
+nointot	Nointot		49.598	0.477	1113	FR
+saes	Șaeș		46.156	24.769	1112	RO
+saygecit	Saygeçit		37.250	35.626	1111	TR
+gaoyi	Gaoyi		26.959	110.016	1110	CN
+ribeira seca	Ribeira Seca		37.722	-25.418	1106	PT
+general alatriste san joaquin	General Alatriste (San Joaquín)		18.840	-96.794	1104	MX
+רמת השופט	Ramat HaShofet	רָמַת הַשּׁוֹפֵט	32.611	35.096	1101	IL
+rozoy sur serre	Rozoy-sur-Serre		49.710	4.129	1101	FR
+santa maria tepantlali	Santa María Tepantlali		16.998	-96.010	1096	MX
+milz	Milz		50.378	10.538	1091	DE
+radoiesti deal	Rădoiești-Deal		44.150	25.133	1090	RO
+מצפה אביב	Mitspe Aviv	מִצְפֵּה אָבִיב	32.839	35.199	1088	IL
+מצפה אבי ב	Mitspe Aviv	מצפה אבי’’ב	32.839	35.199	1088	IL
+מצפה אברהם יעקב ברור	Mitspe Aviv	מצפה אברהם יעקב ברור	32.839	35.199	1088	IL
+ribeirao manuel	Ribeirao Manuel		15.108	-23.705	1086	CV
+llamas de la ribera	Llamas de la Ribera		42.635	-5.825	1084	ES
+cerquotti madonna del piano	Cerquotti-Madonna del Piano		41.642	13.213	1082	IT
+pianoconte	Pianoconte		38.474	14.929	1082	IT
+سدین یک	sedeyen-e Yek	سدین یک	31.362	48.818	1082	IR
+torekov	Torekov		56.425	12.633	1078	SE
+sunflower	Sunflower		33.543	-90.537	1075	US
+unidad grajales infonavit	Unidad Grajales INFONAVIT		19.241	-97.811	1074	MX
+full sutton	Full Sutton		53.989	-0.868	1072	GB
+aidar mykolaivka	Aidar-Mykolaivka		48.975	38.969	1067	UA
+ribeirao chiqueiro	Ribeirão Chiqueiro		15.006	-23.524	1064	CV
+radovnica	Radovnica		42.434	22.229	1062	RS
+dachsenhausen	Dachsenhausen		50.254	7.727	1059	DE
+olenyne	Olenyne		51.537	25.310	1057	UA
+tore	Töre		65.912	22.651	1051	SE
+bexon	Bexon		13.953	-60.978	1049	LC
+radovan	Radovan		44.167	23.617	1048	RO
+la vaupaliere	La Vaupalière		49.488	0.996	1045	FR
+sutton benger	Sutton Benger		51.507	-2.080	1045	GB
+kaptol	Kaptol		45.435	17.726	1040	HR
+kholtoson	Kholtoson		50.298	103.310	1040	RU
+tepanguare	Tepanguare		14.333	-87.750	1040	HN
+jesus tepactepec	Jesús Tepactepec		19.229	-98.314	1035	MX
+radon	Radon		48.502	0.103	1035	FR
+nevytske	Nevytske		48.675	22.388	1032	UA
+pianello del lario	Pianello del Lario		46.103	9.277	1030	IT
+valea cucului	Valea Cucului		45.065	26.228	1030	RO
+מצפה נטופה	Mitspe Netofa	מִצְפֵּה נְטוֹפָה	32.802	35.387	1029	IL
+el escano de tepale	El Escaño de Tepale		14.750	-87.067	1026	HN
+ribeira seca	Ribeira Seca		38.600	-27.983	1025	PT
+stara mykolayivka	Stara Mykolayivka		50.221	25.768	1024	UA
+buran	Buran		48.300	39.615	1023	UA
+aze	Azé		47.851	0.998	1022	FR
+сазоновка	Sazonivka	Сазоновка	49.857	32.446	1019	UA
+сазонівка	Sazonivka	Сазонівка	49.857	32.446	1019	UA
+pianello	Pianello		43.626	13.131	1014	IT
+zarech ye	Zarech’ye		53.731	35.632	1013	RU
+radomin	Radomin		53.087	19.194	1012	PL
+cucueti	Cucueți		44.184	24.948	1010	RO
+ribeira da prata	Ribeira da Prata		15.229	-23.745	1009	CV
+mykolayivske	Mykolayivske		46.929	32.126	1006	UA
+pehe kanhouebli	Péhé Kanhouébli		6.475	-8.474	1004	CI
+vilcabamba	Vilcabamba		-14.078	-72.625	991	PE
+sellero	Sellero		46.051	10.348	987	IT
+sutton	Sutton		38.665	-80.710	984	US
+serra pedace	Serra Pedace		39.279	16.346	972	IT
+serrata	Serrata		38.513	16.101	914	IT
+arino	Ariño		41.030	-0.592	902	ES
+wysmierzyce	Wyśmierzyce		51.625	20.814	858	PL
+torella dei lombardi	Torella dei Lombardi		40.937	15.108	852	IT
+serrastretta	Serrastretta		39.013	16.416	835	IT
+cockburn town	Cockburn Town		24.052	-74.531	831	BS
+piana crixia	Piana Crixia		44.485	8.308	816	IT
+radomysl	Radomyśl		50.681	21.944	808	PL
+serri	Serri		39.702	9.145	676	IT
+visnjan visignano	Višnjan - Visignano		45.276	13.721	664	HR
+serrone	Serrone		41.842	13.095	658	IT
+sella	Sella		38.609	-0.273	643	ES
+torella del sannio	Torella del Sannio		41.639	14.520	642	IT
+gries im sellrain	Gries im Sellrain		47.196	11.156	633	AT
+sotillo de la ribera	Sotillo de la Ribera		41.777	-3.825	602	ES
+sutton upon derwent	Sutton upon Derwent		53.913	-0.925	594	GB
+cucurpe	Cucurpe		30.331	-110.705	588	MX
+alatoz	Alatoz		39.095	-1.361	585	ES
+pians	Pians		47.135	10.512	584	AT
+pianezze	Pianezze		45.741	11.627	564	IT
+serravalle a po	Serravalle a Po		45.066	11.082	552	IT
+parobamba	Parobamba		-8.696	-77.430	543	PE
+parolise	Parolise		40.930	14.882	538	IT
+cucunati	Cucunatí		8.579	-78.256	537	PA
+klanjec	Klanjec		46.050	15.744	506	HR
+serrejon	Serrejón		39.817	-5.803	490	ES
+sellia	Sellia		38.982	16.631	480	IT
+kasten bei boheimkirchen	Kasten bei Böheimkirchen		48.153	15.779	478	AT
+sellent	Sellent		39.032	-0.588	468	ES
+fossato serralta	Fossato Serralta		38.996	16.580	463	IT
+serravalle di chienti	Serravalle di Chienti		43.072	12.952	457	IT
+serra d aiello	Serra d'Aiello		39.090	16.126	450	IT
+acas	Acas		-10.458	-77.327	449	PE
+alatskivi	Alatskivi		58.598	27.134	430	EE
+fresno de la ribera	Fresno de la Ribera		41.529	-5.567	416	ES
+kveda makhuntseti	Kveda Makhuntseti		41.566	41.834	406	GE
+serra sant abbondio	Serra Sant'Abbondio		43.492	12.774	403	IT
+vilcanchos	Vilcanchos		-13.612	-74.532	388	PE
+serradilla del arroyo	Serradilla del Arroyo		40.521	-6.360	387	ES
+piano	Piano		44.317	8.166	386	IT
+isola del piano	Isola del Piano		43.738	12.784	379	IT
+serramonacesca	Serramonacesca		42.248	14.093	372	IT
+san miguel de la ribera	San Miguel de la Ribera		41.333	-5.577	371	ES
+iquipi	Iquipi		-15.940	-73.131	362	PE
+serranillos	Serranillos		40.336	-4.912	359	ES
+vilca	Vilca		-12.477	-75.183	293	PE
+serra di maiolo	Serra di Maiolo		43.873	12.311	273	IT
+vizinada	Vižinada		45.329	13.759	269	HR
+serravalle pistoiese	Serravalle Pistoiese		43.906	10.833	258	IT
+sellano	Sellano		42.887	12.923	247	IT
+aguilar de segarra	Aguilar de Segarra		41.748	1.629	235	ES
+paracuellos de la ribera	Paracuellos de la Ribera		41.423	-1.562	223	ES
+serradilla del llano	Serradilla del Llano		40.500	-6.357	217	ES
+serrapetrona	Serrapetrona		43.177	13.190	212	IT
+serramezzana	Serramezzana		40.245	15.032	204	IT
+montejo de la vega de la serrezuela	Montejo de la Vega de la Serrezuela		41.550	-3.654	183	ES
+serra de daro	Serra de Daró		42.029	3.072	179	ES
+serrungarina	Serrungarina		43.747	12.875	178	IT
+san miguel de serrezuela	San Miguel de Serrezuela		40.671	-5.289	174	ES
+serralunga d alba	Serralunga d'Alba		44.610	7.999	165	IT
+serravalle langhe	Serravalle Langhe		44.560	8.059	160	IT
+zeytinlik	Zeytinlik		41.118	41.856	159	TR
+segart	Segart		39.683	-0.367	158	ES
+villardiegua de la ribera	Villardiegua de la Ribera		41.535	-6.183	158	ES
+vaglio serra	Vaglio Serra		44.796	8.339	151	IT
+montegrosso pian latte	Montegrosso Pian Latte		44.066	7.816	140	IT
+parodi ligure	Parodi Ligure		44.670	8.759	136	IT
+gasen	Gasen		47.383	15.567	132	AT
+zapardiel de la ribera	Zapardiel de la Ribera		40.356	-5.328	123	ES
+serralunga di crea	Serralunga di Crea		45.101	8.281	112	IT
+sanchon de la ribera	Sanchón de la Ribera		41.088	-6.413	110	ES
+abezames	Abezames		41.626	-5.426	94	ES
+riberos de la cueza	Riberos de la Cueza		42.279	-4.725	88	ES
+paroldo	Paroldo		44.432	8.072	70	IT
+pianazzo	Pianazzo		46.428	9.344	69	IT
+brewster	Brewster		41.939	-99.865	18	US
+serre	Serre		44.540	7.090	11	IT

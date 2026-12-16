@@ -1,0 +1,852 @@
+ATWN-SMALL	1	141
+daira din panah	Daira Din Panah		30.571	70.937	14878	PK
+choi hung	Choi Hung		22.335	114.206	14773	HK
+lalig	Lalig		13.983	121.326	14729	PH
+loreto	Loreto		26.012	-111.349	14724	MX
+peshkopi	Peshkopi		41.685	20.429	14710	AL
+owosso	Owosso		42.998	-84.177	14699	US
+gernsbach	Gernsbach		48.770	8.343	14649	DE
+las nazarenas	Las Nazarenas		-13.155	-74.216	14316	PE
+williams lake	Williams Lake		52.142	-122.145	14168	CA
+ахты	Akhty	Ахты	41.459	47.732	14080	RU
+сяло ахты	Akhty	Сяло Ахты	41.459	47.732	14080	RU
+willowick	Willowick		41.633	-81.469	13957	US
+daireaux	Daireaux		-36.600	-61.750	13914	AR
+жовква	Zhovkva	Жовква	50.058	23.973	13852	UA
+sharonville	Sharonville		39.268	-84.413	13774	US
+hung hom	Hung Hom		22.307	114.185	13762	HK
+sharon	Sharon		41.233	-80.493	13562	US
+אל פרידיס	Furaydis	אל פרידיס	32.597	34.953	13548	IL
+атакент	Atakent	Атакент	40.848	68.506	12895	KZ
+ampil pram daeum	Ampil Pram Daeum		13.260	102.770	12822	KH
+as	Aš		50.224	12.195	12683	CZ
+lubwe	Lubwe		-11.117	29.646	12643	ZM
+ак довурак	Ak-Dovurak	Ак-Довурак	51.175	90.598	12593	RU
+беляевка	Bilyayivka	Беляевка	46.484	30.209	12477	UA
+boxmeer	Boxmeer		51.647	5.947	12407	NL
+loreto	Loreto		-7.084	-45.141	12214	BR
+сиверскии	Siverskiy	Сиверский	59.354	30.078	12076	RU
+一戸町	Ichinohe	一戸町	40.220	141.290	12053	JP
+курская	Kurskaya	Курская	44.043	44.455	12036	RU
+joaquim tavora	Joaquim Távora		-23.499	-49.926	12009	BR
+雅江	Yajiang	雅江	28.459	109.178	11936	CN
+honmachi	Honmachi		43.911	144.667	11897	JP
+utete	Utete		-7.986	38.758	11888	TZ
+bagnolo mella	Bagnolo Mella		45.428	10.186	11871	IT
+hung shui kiu	Hung Shui Kiu		22.432	113.988	11851	HK
+gbetogo	Gbétogo		8.126	-6.944	11828	CI
+jilotepec de molina enriquez	Jilotepec de Molina Enríquez		19.952	-99.533	11828	MX
+trophy club	Trophy Club		32.998	-97.184	11759	US
+sharafat	Sharāfat		32.088	48.768	11757	IR
+tsrar sharif	Tsrār Sharīf		33.863	74.765	11533	IN
+titay	Titay		7.812	122.534	11468	PH
+दलम	Dalmau	दल्मौ	26.065	81.030	11432	IN
+దలమ	Dalmau	దాల్మౌ	26.065	81.030	11432	IN
+madridejos	Madridejos		39.468	-3.532	11404	ES
+emtfuntini	Emtfuntini		-25.684	31.637	11323	ZA
+টৱ	Tawang Town	টাৱাং	27.574	91.795	11202	IN
+sierra madre	Sierra Madre		34.162	-118.053	11163	US
+bahsuma	Bahsūma		29.201	77.972	11157	IN
+курсавка	Kursavka	Курсавка	44.462	42.504	11043	RU
+nazareth	Nazareth		50.957	3.594	10890	BE
+μυκονος	Mykonos	Μύκονος	37.445	25.329	10704	GR
+gernsheim	Gernsheim		49.753	8.489	10685	DE
+atilio vivacqua	Atilio Vivacqua		-20.914	-41.198	10540	BR
+راس زبيب	Rhar el Melah	رأس زبيب	37.169	10.191	10530	TN
+san lorenzo	San Lorenzo		-4.817	-76.600	10500	PE
+haludpukhur	Haludpukhur		22.601	86.138	10485	IN
+nazaria	Nazária		-5.349	-42.820	10262	BR
+boshof	Boshof		-28.539	25.240	10194	ZA
+мајданпек	Majdanpek	Мајданпек	44.428	21.946	10071	RS
+μουδανια	Néa Moudhaniá	Μουδανιά	40.244	23.285	10042	GR
+νεα μουδανια	Néa Moudhaniá	Νέα Μουδανιά	40.244	23.285	10042	GR
+羊市	Yangshi	羊市	30.814	109.046	10027	CN
+nazaret	Nazaret		29.038	-13.564	10000	ES
+residencia moacir pu5bhv	Residencia Moacir PU5BHV		-26.910	-49.365	10000	BR
+dubove	Dubove		48.175	23.887	9938	UA
+san martin jilotepeque	San Martín Jilotepeque		14.780	-90.793	9846	GT
+панковка	Pankovka	Панковка	58.500	31.200	9828	RU
+панкоука	Pankovka	Панкоўка	58.500	31.200	9828	RU
+jaszapati	Jászapáti		47.517	20.150	9806	HU
+arpajon	Arpajon		48.589	2.247	9742	FR
+borgo san lorenzo	Borgo San Lorenzo		43.955	11.386	9716	IT
+aban	Aban		56.677	96.065	9670	RU
+elze	Elze		52.123	9.736	9582	DE
+зымоһирья	Zymohirya	Зымоһирья	48.585	38.938	9557	UA
+marine corps base hawaii mcbh	Marine Corps Base Hawaii - MCBH		21.443	-157.750	9517	US
+గరఘడ	Gharghoda	గర్ఘోడ	22.174	83.352	9455	IN
+bagni di tivoli	Bagni di Tivoli		41.950	12.717	9418	IT
+general la madrid	General La Madrid		-37.247	-61.263	9400	AR
+willoughby hills	Willoughby Hills		41.598	-81.418	9382	US
+san lorenzo	San Lorenzo		18.189	-65.961	9373	PR
+topchikha	Topchikha		52.822	83.121	9301	RU
+ban i loet	Ban I Loet		17.003	101.245	9238	TH
+willowmore	Willowmore		-33.293	23.490	9199	ZA
+shar	Shar		49.587	81.049	9087	KZ
+willstatt	Willstätt		48.541	7.893	9061	DE
+nazare	Nazaré		39.603	-9.068	8993	PT
+bagneres de bigorre	Bagnères-de-Bigorre		43.065	0.149	8967	FR
+винсады	Vinsady	Винсады	44.081	42.965	8949	RU
+dubovka	Dubovka		53.952	38.063	8946	RU
+чечерск	Chachersk	Чечерск	52.916	30.918	8926	BY
+чечерськ	Chachersk	Чечерськ	52.916	30.918	8926	BY
+cavriago	Cavriago		44.695	10.526	8912	IT
+launceston	Launceston		50.637	-4.360	8910	GB
+sharifabad	Sharīfābād		35.427	51.785	8870	IR
+hungduan	Hungduan		16.836	121.005	8866	PH
+willebadessen	Willebadessen		51.626	9.037	8821	DE
+saint germain les arpajon	Saint-Germain-lès-Arpajon		48.597	2.265	8695	FR
+san lorenzo	San Lorenzo		12.378	-85.666	8694	NI
+nazarathpettai	Nazarathpettai		13.047	80.080	8660	IN
+sint willebrord	Sint Willebrord		51.548	4.589	8655	NL
+la libertad	La Libertad		16.788	-90.117	8646	GT
+willowbrook	Willowbrook		41.770	-87.936	8613	US
+mosman park	Mosman Park		-32.005	115.764	8566	AU
+bagnacavallo	Bagnacavallo		44.414	11.978	8550	IT
+country club estates	Country Club Estates		31.213	-81.464	8545	US
+kwamhlanga	Kwamhlanga		-25.430	28.712	8535	ZA
+jilotzingo	Jilotzingo		19.869	-99.062	8523	MX
+bagnara calabra	Bagnara Calabra		38.288	15.806	8505	IT
+bagnan	Bāgnān		22.933	88.139	8494	IN
+utrecht	Utrecht		-27.659	30.322	8486	ZA
+jilong	Jilong		29.723	108.005	8470	CN
+дряново	Dryanovo	Дряново	42.979	25.479	8346	BG
+san lorenzo	San Lorenzo		10.223	-63.925	8343	VE
+williston	Williston		44.438	-73.068	8314	US
+каркаралинск	Qarqaraly	Каркаралинск	49.412	75.472	8195	KZ
+nazario	Nazário		-16.582	-49.882	8189	BR
+nazareno	Nazareno		-21.216	-44.611	8179	BR
+jaszarokszallas	Jászárokszállás		47.642	19.980	8107	HU
+sharlyk	Sharlyk		52.926	54.741	8072	RU
+vijaypur	Vijaypur		32.565	75.019	8044	IN
+тимовське	Tymovskoye	Тимовське	50.848	142.663	8030	RU
+ejido san lorenzo cuauhtenco	Ejido San Lorenzo Cuauhtenco		19.301	-99.750	8024	MX
+dubovskoye	Dubovskoye		47.410	42.766	8019	RU
+as	Ås		59.665	10.795	7961	NO
+dairy farm	Dairy Farm		1.366	103.774	7860	SG
+titabar	Titābar		26.601	94.204	7836	IN
+juarez tavora	Juarez Távora		-7.172	-35.583	7796	BR
+sharingol	Sharïngol		49.237	106.430	7795	MN
+willisau	Willisau		47.122	7.994	7780	CH
+vylkove	Vylkove		45.403	29.587	7712	UA
+bagnolo in piano	Bagnolo in Piano		44.764	10.674	7663	IT
+williamsburg	Williamsburg		28.414	-81.443	7646	US
+dubois	DuBois		41.119	-78.760	7597	US
+willow street	Willow Street		39.979	-76.276	7578	US
+মলদ	Malaudh	মালৌদ	30.633	75.936	7567	IN
+san lorenzo tlacotepec	San Lorenzo Tlacotepec		19.812	-99.912	7566	MX
+country club estates	Country Club Estates		33.989	-83.410	7555	US
+nazareno	Nazareno		25.399	-103.420	7515	MX
+sharur city	Sharur City		39.553	44.980	7500	AZ
+sidi senoussi سيدي سنوسي	Sidi Senoussi سيدي سنوسي		34.997	-1.094	7500	DZ
+san lorenzo chiautzingo	San Lorenzo Chiautzingo		19.204	-98.467	7477	MX
+zarah sharan	Zaṟah Sharan		33.146	68.792	7366	AF
+san lorenzo cacaotepec	San Lorenzo Cacaotepec		17.128	-96.802	7351	MX
+williston park	Williston Park		40.756	-73.645	7331	US
+arpacbahsis	Arpaçbahşiş		36.646	34.351	7285	TR
+as	As		51.008	5.585	7250	BE
+vijayapuri	Vijayapuri		11.245	77.501	7222	IN
+loreto	Loreto		43.436	13.612	7212	IT
+nazarezinho	Nazarezinho		-6.916	-38.325	7203	BR
+тоцкое	Totskoye	Тоцкое	52.528	52.746	7161	RU
+чечен аул	Chechen-Aul	Чечен-Аул	43.200	45.789	7134	RU
+sharhorod	Sharhorod		48.736	28.085	7067	UA
+dairo	Dairo		5.661	-5.474	7005	CI
+انبار الوم	Anbār Ālūm	انبار آلوم	37.133	54.620	7003	IR
+大石田	Ōishida	大石田	38.597	140.374	6945	JP
+canicattini bagni	Canicattini Bagni		37.032	15.064	6893	IT
+kauswagan	Kauswagan		8.192	124.085	6851	PH
+santa ana nopalucan	Santa Ana Nopalucan		19.298	-98.333	6848	MX
+titahi bay	Titahi Bay		-41.100	174.833	6810	NZ
+nopalucan	Nopalucán		19.218	-97.823	6789	MX
+вінницькі хутори	Vinnytski Khutory	Вінницькі Хутори	49.207	28.555	6770	UA
+hung hom estate	Hung Hom Estate		22.308	114.189	6744	HK
+felda gugusan adela	Felda Gugusan Adela		1.479	104.177	6736	MY
+willow oak	Willow Oak		27.916	-82.018	6732	US
+sharanga	Sharanga		57.177	46.538	6709	RU
+nazare do piaui	Nazaré do Piauí		-6.973	-42.672	6665	BR
+madras	Madras		44.633	-121.129	6662	US
+тея	Teya	Тея	60.372	92.630	6649	RU
+odolena voda	Odolena Voda		50.233	14.411	6639	CZ
+madras a	Madras A		-24.991	31.148	6635	ZA
+willington	Willington		54.717	-1.700	6633	GB
+bagnes	Bagnes		46.083	7.217	6626	CH
+santa ana jilotzingo	Santa Ana Jilotzingo		19.455	-99.489	6625	MX
+faverges	Faverges		45.751	6.292	6580	FR
+sharkan	Sharkan		57.299	53.871	6523	RU
+лиозно	Liozno	Лиозно	55.020	30.797	6515	BY
+abanilla	Abanilla		38.205	-1.042	6510	ES
+la libertad	La Libertad		15.514	-91.869	6439	GT
+la lira	La Lira		20.476	-100.163	6394	MX
+madridejos	Madridejos		9.791	123.346	6387	PH
+бижбуляк	Bizhbulyak	Бижбуляк	53.695	54.264	6385	RU
+willis	Willis		30.425	-95.480	6313	US
+нагорныи	Nagornyy	Нагорный	52.796	83.550	6308	RU
+south williamsport	South Williamsport		41.232	-76.999	6281	US
+jaszladany	Jászladány		47.367	20.167	6215	HU
+baudour	Baudour		50.483	3.833	6137	BE
+topchanchi	Topchānchi		23.904	86.198	6082	IN
+vijayanagar	Vijayanagar		23.997	73.286	6078	IN
+willows	Willows		39.524	-122.194	6069	US
+willard	Willard		41.053	-82.726	6063	US
+sharkovshchina	Sharkovshchina		55.368	27.470	5945	BY
+pol e sharqi	Pol-e Sharqī		27.009	55.739	5943	IR
+uzungecit	Uzungeçit		37.494	42.993	5916	TR
+lorengau	Lorengau		-2.034	147.272	5806	PG
+san lorenzo oyamel	San Lorenzo Oyamel		19.431	-99.576	5753	MX
+arpajon sur cere	Arpajon-sur-Cère		44.904	2.457	5744	FR
+jaszkiser	Jászkisér		47.450	20.217	5741	HU
+loreto	Loreto		8.187	125.853	5730	PH
+bitou	Bitou		22.784	113.808	5721	CN
+sharon hill	Sharon Hill		39.907	-75.272	5702	US
+bairro do loreto	Bairro do Loreto		40.233	-8.450	5699	PT
+launaguet	Launaguet		43.678	1.456	5699	FR
+willow springs	Willow Springs		41.741	-87.860	5695	US
+nazareth	Nazareth		40.740	-75.310	5681	US
+oreland	Oreland		40.118	-75.178	5678	US
+willingen	Willingen		51.294	8.609	5672	DE
+sharon	Sharon		42.124	-71.179	5658	US
+la lima	La Lima		17.911	-92.934	5638	MX
+ащисаи	Ashchysay	Ащисай	43.554	68.898	5635	KZ
+la libertad	La Libertad		10.027	123.234	5632	PH
+саади хутор	Goy-Chu	Саади-Хутор	43.056	45.607	5559	RU
+పరన	Pernem	పర్నం	15.723	73.795	5555	IN
+sharan	Sharan		54.821	53.992	5555	RU
+uzundere	Uzundere		40.532	41.538	5555	TR
+dairago	Dairago		45.566	8.863	5519	IT
+williamston	Williamston		35.855	-77.056	5508	US
+willard	Willard		37.305	-93.429	5454	US
+williamson	Williamson		34.690	-112.541	5438	US
+soyung	Soyung		16.700	121.665	5418	PH
+دبدو	Debdou	دبدو	33.982	-3.043	5416	MA
+leu	Leu		44.183	24.000	5404	RO
+loreto	Loreto		10.364	125.573	5397	PH
+san lorenzo tlalmimilolpan	San Lorenzo Tlalmimilolpan		19.668	-98.873	5386	MX
+willingshausen	Willingshausen		50.850	9.200	5385	DE
+برف انبار	Barf Anbār	برف انبار	33.003	50.194	5382	IR
+la libertad	La Libertad		7.480	125.647	5324	PH
+jilove	Jílové		50.761	14.104	5307	CZ
+williamsburg	Williamsburg		36.743	-84.160	5293	US
+jilove u prahy	Jílové u Prahy		49.895	14.493	5262	CZ
+williamsville	Williamsville		42.964	-78.738	5254	US
+nossa senhora de nazare	Nossa Senhora de Nazaré		-4.633	-42.172	5228	BR
+la union	La Union		6.704	126.088	5221	PH
+хутор михаиловскии	Khutir-Mykhaylivskyi	Хутор-Михайловский	52.048	33.945	5220	UA
+baud	Baud		47.876	-3.019	5206	FR
+santos reyes nopala	Santos Reyes Nopala		16.107	-97.144	5201	MX
+williams	Williams		39.155	-122.149	5196	US
+madre de deus de minas	Madre de Deus de Minas		-21.483	-44.330	5191	BR
+панкрушиха	Pankrushikha	Панкрушиха	53.829	80.349	5160	RU
+pulyny	Pulyny		50.467	28.270	5141	UA
+bagno a ripoli	Bagno a Ripoli		43.751	11.323	5121	IT
+беляевка	Belyayevka	Беляевка	51.397	56.407	5110	RU
+hungerford	Hungerford		51.415	-1.516	5100	GB
+sok kwu wan	Sok Kwu Wan		22.205	114.132	5100	HK
+dairy flat	Dairy Flat		-36.667	174.650	5090	NZ
+srbica	Srbica		42.747	20.789	5089	XK
+novaya tavolzhanka	Novaya Tavolzhanka		50.351	36.830	5053	RU
+bani zayd ash sharqiyah	Banī Zayd ash Shārqīyah		32.049	35.166	5015	PS
+san lorenzo axocomanitla	San Lorenzo Axocomanitla		19.224	-98.249	5007	MX
+بيلند	Bīland	بيلند	34.392	58.701	5004	IR
+enebyberg	Enebyberg		59.433	18.050	5000	SE
+سيدي بو سعيد	Sidi Bou Said	سيدي بو سعيد	36.869	10.342	4988	TN
+нагорск	Nagorsk	Нагорск	59.319	50.806	4982	RU
+чечельник	Chechelnyk	Чечельник	48.216	29.365	4978	UA
+odolanow	Odolanów		51.574	17.674	4960	PL
+willow park	Willow Park		32.763	-97.651	4922	US
+sharabian	Sharabīān		37.882	47.101	4877	IR
+صرفة	Şarfā	صرفة	31.330	35.654	4873	JO
+willits	Willits		39.410	-123.356	4861	US
+la union	La Unión		26.820	-109.608	4812	MX
+brejinho de nazare	Brejinho de Nazaré		-11.000	-48.566	4796	BR
+la union	La Unión		-9.827	-76.802	4788	PE
+la union	La Union		9.086	125.536	4758	PH
+castro daire	Castro Daire		40.898	-7.934	4744	PT
+нижние серогозы	Nyzhni Sirohozy	Нижние Серогозы	46.846	34.375	4700	UA
+la libertad	La Libertad		14.758	-87.608	4673	HN
+nazare	Nazaré		-6.372	-47.664	4660	BR
+orel izumrud	Orël-Izumrud		43.460	39.924	4614	RU
+madrigueras	Madrigueras		39.233	-1.800	4606	ES
+bagnolo cremasco	Bagnolo Cremasco		45.361	9.613	4592	IT
+hungen	Hungen		50.474	8.893	4588	DE
+салтыковка	Saltykovka	Салтыковка	55.767	37.935	4573	RU
+la libertad	La Libertad		14.592	-92.193	4500	MX
+nova nazare	Nova Nazaré		-13.990	-51.799	4467	BR
+khu vuc hai	Khu Vực Hai		10.098	105.714	4448	VN
+al mazra ah ash sharqiyah	Al Mazra‘ah ash Sharqīyah		32.000	35.282	4435	PS
+bealeton	Bealeton		38.572	-77.764	4435	US
+la union	La Unión		8.850	-75.279	4427	CO
+тея	Vershina Tei	Тёя	53.269	89.560	4417	RU
+σωροβιγλι	Strátos	Σωροβίγλι	38.667	21.315	4369	GR
+williamstown	Williamstown		42.712	-73.204	4325	US
+kithii	Kithii		-1.399	37.314	4304	KE
+izoplit	Izoplit		56.626	36.222	4299	RU
+teplicka nad vahom	Teplička nad Váhom		49.224	18.800	4296	SK
+kfar tavor	Kfar Tavor		32.688	35.420	4276	IL
+sharpsville	Sharpsville		41.259	-80.472	4271	US
+sharafkhaneh	Sharafkhāneh		38.177	45.488	4244	IR
+μυστρας	Mystrás	Μυστράς	37.069	22.372	4238	GR
+boshchorbogh	Boshchorbogh		37.520	68.128	4237	TJ
+duleek	Duleek		53.657	-6.419	4219	IE
+willsbach	Willsbach		49.136	9.356	4200	DE
+生山	Shōyama	生山	35.167	133.317	4196	JP
+szatymaz	Szatymaz		46.343	20.040	4187	HU
+baqah ash sharqiyah	Bāqah ash Sharqīyah		32.410	35.071	4165	PS
+barta ah ash sharqiyah	Barţa‘ah ash Sharqīyah		32.473	35.094	4126	PS
+williamston	Williamston		34.618	-82.478	4124	US
+старо нагоричане	Старо Нагоричане		42.198	21.829	4112	MK
+南木曽町	Nagiso	南木曽町	35.609	137.611	4111	JP
+kaustinen	Kaustinen		63.549	23.688	4098	FI
+sharlston	Sharlston		53.670	-1.413	4028	GB
+willingham	Willingham		52.314	0.058	4015	GB
+loreggia	Loreggia		45.597	11.948	4010	IT
+madridejos	Madridejos		11.298	123.734	3998	PH
+pramaggiore	Pramaggiore		45.815	12.739	3985	IT
+san lorenzo	San Lorenzo		19.527	-102.110	3971	MX
+興部	Okoppe	興部	44.469	143.120	3963	JP
+abana	Abana		41.979	34.011	3956	TR
+gernrode	Gernrode		51.726	11.139	3947	DE
+williamstown	Williamstown		38.638	-84.561	3943	US
+loreto aprutino	Loreto Aprutino		42.431	13.981	3930	IT
+しかへ	Shikabe	しかべ	42.030	140.823	3920	JP
+рогизка чечельницкая	Olhopil	Рогизка Чечельницкая	48.180	29.489	3897	UA
+zbysov	Zbýšov		49.155	16.350	3890	CZ
+williamston	Williamston		42.689	-84.283	3883	US
+jilotepec	Jilotepec		19.612	-96.952	3871	MX
+crittenden	Crittenden		38.783	-84.605	3848	US
+สงคม	Sangkhom	สังคม	18.064	102.274	3846	TH
+la union del cuatro	La Unión del Cuatro		20.530	-103.370	3841	MX
+lesignano de bagni	Lesignano de'Bagni		44.643	10.300	3825	IT
+fulga de sus	Fulga de Sus		44.898	26.448	3819	RO
+vic fezensac	Vic-Fezensac		43.759	0.303	3799	FR
+madrid	Madrid		19.084	-103.870	3790	MX
+jaszalsoszentgyorgy	Jászalsószentgyörgy		47.367	20.100	3777	HU
+стар салтов	Staryi Saltiv	Стар.Салтов	50.072	36.785	3776	UA
+старии салтів	Staryi Saltiv	Старий Салтів	50.072	36.785	3776	UA
+старыи салтов	Staryi Saltiv	Старый Салтов	50.072	36.785	3776	UA
+nazarlu	Naz̧arlū		38.180	45.913	3773	IR
+snells beach	Snells Beach		-36.408	174.720	3760	NZ
+shark river hills	Shark River Hills		40.194	-74.049	3697	US
+la union	La Unión		14.967	-89.290	3682	GT
+c 41 licenciado carlos a madrazo	C-41 (Licenciado Carlos A. Madrazo)		17.923	-93.448	3680	MX
+san lorenzo tlacoyucan	San Lorenzo Tlacoyucan		19.176	-99.032	3676	MX
+srbinovo	Srbinovo		41.706	20.959	3629	MK
+nazas	Nazas		25.225	-104.113	3622	MX
+el ton	El’ton		49.127	46.847	3600	RU
+peshkovo	Peshkovo		47.017	39.392	3596	RU
+bagnatica	Bagnatica		45.661	9.781	3578	IT
+willcox	Willcox		32.253	-109.832	3552	US
+дагбаш	Zandak	Дагбаш	43.057	46.456	3549	RU
+wills point	Wills Point		32.709	-96.008	3547	US
+willingham	Willingham		53.350	-0.683	3513	GB
+a bana	A Baña		42.962	-8.758	3505	ES
+cults	Cults		57.117	-2.167	3500	GB
+akaszto	Akasztó		46.692	19.204	3480	HU
+nopaltepec	Nopaltepec		19.779	-98.710	3467	MX
+падеи	Padej	Падей	45.828	20.163	3465	RS
+waiʻalae nui country club	Waiʻalae Nui-Country Club		21.273	-157.780	3447	US
+kwambonambi	KwaMbonambi		-28.598	32.089	3441	ZA
+peshtigo	Peshtigo		45.054	-87.749	3430	US
+فقوعة	Faqqū‘ah	فقوعة	32.490	35.402	3426	PS
+sharpes	Sharpes		28.432	-80.760	3411	US
+cappelle sul tavo	Cappelle sul Tavo		42.477	14.107	3406	IT
+μουδρος	Moúdhros	Μούδρος	39.875	25.271	3398	GR
+sharpsburg	Sharpsburg		40.495	-79.926	3398	US
+jeziorany	Jeziorany		53.976	20.746	3382	PL
+bagneres de luchon	Bagnères-de-Luchon		42.791	0.593	3380	FR
+uzunovo	Uzunovo		54.539	38.617	3371	RU
+williston	Williston		-31.340	20.915	3368	ZA
+willand	Willand		50.883	-3.367	3360	GB
+sint huibrechts lille	Sint-Huibrechts-Lille		51.223	5.494	3354	BE
+柳津町	Yanaizu	柳津町	37.524	139.722	3304	JP
+san lorenzo toxico	San Lorenzo Toxico		19.509	-99.763	3302	MX
+willaston	Willaston		-34.586	138.741	3292	AU
+saint fulgent	Saint-Fulgent		46.853	-1.178	3271	FR
+苫前町	Tomamae	苫前町	44.305	141.654	3261	JP
+нурма	Nurma	Нурма	59.550	31.017	3256	RU
+san lorenzo malacota	San Lorenzo Malacota		19.650	-99.614	3255	MX
+williamsfield	Williamsfield		18.067	-77.467	3255	JM
+sugi	Sugi		33.753	133.662	3252	JP
+σαλισατι	Avlónas	Σαλισάτι	38.251	23.696	3244	GR
+la union	La Unión		17.983	-101.806	3241	MX
+mugongomanga	Mugongomanga		-3.469	29.545	3227	BI
+san lorenzo cuauhtenco	San Lorenzo Cuauhtenco		19.195	-99.631	3220	MX
+кузино	Kuzino	Кузино	57.022	59.441	3213	RU
+san piero in bagno	San Piero in Bagno		43.858	11.977	3210	IT
+lorette	Lorette		49.739	-96.872	3208	CA
+lorette	Lorette		45.511	4.582	3202	FR
+williamsburg	Williamsburg		41.661	-92.009	3195	US
+orellana la vieja	Orellana la Vieja		39.006	-5.534	3193	ES
+jelsava	Jelšava		48.629	20.241	3168	SK
+lalinde	Lalinde		44.837	0.738	3152	FR
+la riviere de corps	La Rivière-de-Corps		48.288	4.019	3140	FR
+ilfeld	Ilfeld		51.576	10.785	3134	DE
+la libertad	La Libertad		12.216	-85.166	3127	NI
+nopaltepec	Nopaltepec		18.277	-95.999	3127	MX
+jaszkarajeno	Jászkarajenő		47.050	20.067	3125	HU
+williams	Williams		35.249	-112.191	3122	US
+madrid	Madrid		9.262	125.964	3119	PH
+kurrajong	Kurrajong		-33.555	150.670	3113	AU
+dubovyy umyot	Dubovyy Umyot		52.976	50.286	3105	RU
+honmura	Honmura		34.461	133.997	3103	JP
+bagni di lucca	Bagni di Lucca		44.005	10.553	3090	IT
+jaszjakohalma	Jászjákóhalma		47.520	19.991	3088	HU
+baud	Baud		11.211	123.703	3059	PH
+la union	La Unión		14.814	-88.408	3054	HN
+kaznejov	Kaznějov		49.893	13.383	3053	CZ
+akasaka nakano	Akasaka-nakano		37.047	140.502	3049	JP
+sharga	Sharga		49.042	102.089	3048	MN
+williston	Williston		33.403	-81.420	3028	US
+willowvale	Willowvale		-32.266	28.507	3021	ZA
+new madrid	New Madrid		36.586	-89.528	3011	US
+williamson	Williamson		37.674	-82.277	3003	US
+愛別	Aibetsu	愛別	43.907	142.577	2992	JP
+uzunbag	Uzunbağ		36.140	36.036	2984	TR
+тимошівка	Tymoshivka	Тимошівка	47.183	35.108	2975	UA
+la libertad	La Libertad		19.756	-97.607	2973	MX
+williamstown	Williamstown		39.401	-81.448	2965	US
+la roche de glun	La Roche-de-Glun		45.013	4.845	2956	FR
+bagnoli irpino	Bagnoli Irpino		40.831	15.072	2953	IT
+kauswagan	Kauswagan		8.517	125.750	2939	PH
+madronera	Madroñera		39.425	-5.756	2929	ES
+kithimani	Kithimani		-1.185	37.447	2923	KE
+elze	Elze		52.582	9.735	2904	DE
+քեաֆթարլու	Panik	Քեաֆթարլու	40.664	43.971	2883	AM
+loreto	Loreto		-27.768	-57.275	2856	AR
+willems	Willems		50.632	3.238	2855	FR
+jesus nazareno	Jesús Nazareno		18.877	-97.623	2821	MX
+سيدي الهاني	Sidi el Hani	سيدي الهاني	35.671	10.316	2820	TN
+willaston	Willaston		53.295	-2.997	2813	GB
+la libertad	La Libertad		29.913	-112.692	2782	MX
+williston	Williston		29.387	-82.447	2746	US
+la broque	La Broque		48.473	7.216	2738	FR
+arpasu de jos	Arpaşu de Jos		45.783	24.617	2733	RO
+hindustan paper corporation ltd township	Hindustan Paper Corporation Ltd. Township		24.861	92.601	2732	IN
+san lorenzo tlalmimilolpan	San Lorenzo Tlalmimilolpan		19.220	-98.805	2725	MX
+ichigaya honmuracho	Ichigaya-honmurachō		35.694	139.729	2705	JP
+bagnolo piemonte	Bagnolo Piemonte		44.760	7.314	2704	IT
+williamsville	Williamsville		44.238	-76.499	2695	CA
+trnovec nad vahom	Trnovec nad Váhom		48.149	17.931	2692	SK
+williamstown	Williamstown		-34.672	138.891	2689	AU
+dayr sharaf	Dayr Sharaf		32.253	35.189	2681	PS
+corps nuds	Corps-Nuds		47.978	-1.587	2679	FR
+nazar aqa	Naz̧ar Āqā		29.377	51.182	2649	IR
+williton	Williton		51.162	-3.322	2644	GB
+taxe cheya azadiye	Taxe Cheya Azadiye		37.048	43.360	2643	IQ
+kha laung ywa ma	Kha Laung Ywa Ma		16.602	95.905	2641	MM
+jaszszentandras	Jászszentandrás		47.583	20.183	2640	HU
+loreto	Loreto		23.850	-103.011	2637	MX
+bosham	Bosham		50.831	-0.854	2623	GB
+saint elzear	Saint-Elzéar		46.410	-71.059	2623	CA
+нагорное	Nahirne	Нагорное	45.430	28.449	2611	UA
+saint nazaire	Saint-Nazaire		42.667	2.991	2611	FR
+lyford	Lyford		26.412	-97.790	2607	US
+ryczow	Ryczów		49.981	19.550	2605	PL
+jaszszentlaszlo	Jászszentlászló		46.567	19.761	2602	HU
+williams bay	Williams Bay		42.578	-88.541	2600	US
+pramaggiore blessaglia	Pramaggiore Blessaglia		45.805	12.725	2591	IT
+madrid	Madrid		41.877	-93.823	2588	US
+sankt lorenzen im murztal	Sankt Lorenzen im Mürztal		47.483	15.367	2586	AT
+east williston	East Williston		40.758	-73.635	2578	US
+ភម លវ	Lvea	ភូមិ ល្វា	13.485	103.714	2570	KH
+gavmishabad e sharqi	Gāvmīshābād-e Sharqī		32.365	48.371	2569	IR
+absdorf	Absdorf		48.400	15.979	2556	AT
+πεταλιδι	Petalídi	Πεταλίδι	36.958	21.927	2555	GR
+πεταλιδιον	Petalídi	Πεταλίδιον	36.958	21.927	2555	GR
+williamsburg	Williamsburg		39.054	-84.053	2549	US
+willaston	Willaston		53.067	-2.483	2540	GB
+san lorenzo querendaro	San Lorenzo Queréndaro		19.668	-100.489	2537	MX
+saint nazaire les eymes	Saint-Nazaire-les-Eymes		45.249	5.853	2531	FR
+tychowo	Tychowo		53.928	16.258	2507	PL
+nazar yevo	Nazar'yevo		55.674	37.040	2500	RU
+san lorenzo	San Lorenzo		15.486	119.962	2498	PH
+loreo	Loreo		45.062	12.188	2497	IT
+williamson	Williamson		43.224	-77.186	2495	US
+kywe da yut	Kywe Da Yut		16.890	95.927	2478	MM
+huglfing	Huglfing		47.767	11.167	2476	DE
+jibert	Jibert		46.000	25.067	2469	RO
+панка	Panka	Панка	48.174	25.648	2469	UA
+williamsburg	Williamsburg		42.393	-72.730	2469	US
+la chapelle launay	La Chapelle-Launay		47.372	-1.972	2467	FR
+bagnoles de l orne	Bagnoles-de-l'Orne		48.557	-0.414	2454	FR
+country club village	Country Club Village		39.832	-94.822	2449	US
+al lubban ash sharqiyah	Al Lubban ash Sharqīyah		32.070	35.240	2439	PS
+bahsis	Bahşiş		36.823	34.888	2422	TR
+madrasa	Madrasa		40.613	48.562	2400	AZ
+bitoon	Bitoon		10.080	123.459	2395	PH
+san lorenzo del vallo	San Lorenzo del Vallo		39.667	16.299	2386	IT
+la union	La Unión		15.717	-87.000	2382	HN
+cavriana	Cavriana		45.348	10.596	2362	IT
+sharovechka	Sharovechka		49.417	26.920	2359	UA
+ubajay	Ubajay		-31.795	-58.315	2334	AR
+bagnoregio	Bagnoregio		42.628	12.090	2326	IT
+नमच बजर	Namche Bazaar	नाम्चे बजार	27.805	86.711	2324	NP
+didable	Didablé		6.430	-4.820	2321	CI
+el toro	El Toro		39.485	2.482	2321	ES
+pine mountain club	Pine Mountain Club		34.846	-119.150	2315	US
+san lorenzo in campo	San Lorenzo in Campo		43.601	12.944	2311	IT
+west sharyland	West Sharyland		26.273	-98.329	2309	US
+san lorenzo sayula	San Lorenzo Sayula		19.989	-98.297	2300	MX
+teavaro	Teavaro		-17.500	-149.767	2289	PF
+icoana	Icoana		44.417	24.717	2281	RO
+williston highlands	Williston Highlands		29.341	-82.541	2275	US
+moacsa	Moacşa		45.867	25.967	2274	RO
+willunga	Willunga		-35.271	138.554	2269	AU
+kauswagan	Kauswagan		8.790	124.776	2268	PH
+arpacay	Arpaçay		40.845	43.327	2264	TR
+oulx	Oulx		45.036	6.834	2256	IT
+dida	Dida		6.902	-4.468	2243	CI
+topchyno	Topchyno		48.041	23.825	2235	UA
+jaszdozsa	Jászdózsa		47.566	20.015	2225	HU
+kauswagan	Kauswagan		7.866	123.397	2223	PH
+abangay	Abangay		10.967	122.650	2207	PH
+agios tychon	Ágios Týchon		34.726	33.139	2204	CY
+sharan	Sharan		33.176	68.730	2200	AF
+cavriglia monastero	Cavriglia-Monastero		43.520	11.487	2195	IT
+nuevo paso nazareno chichicazapa	Nuevo Paso Nazareno (Chichicazapa)		18.297	-96.347	2193	MX
+willmering	Willmering		49.250	12.667	2193	DE
+san lorenzo	San Lorenzo		18.132	120.630	2177	PH
+san lorenzo	San Lorenzo		14.486	-91.513	2165	GT
+williamsport	Williamsport		39.601	-77.821	2162	US
+el toboso	El Toboso		39.513	-2.997	2156	ES
+willow springs	Willow Springs		36.992	-91.970	2150	US
+didakouadiokro	Didakouadiokro		6.400	-4.821	2123	CI
+nigbaoa	Nigbaoa		6.067	-6.329	2120	CI
+nazareth	Nazareth		-29.400	27.804	2108	LS
+willamina	Willamina		45.079	-123.486	2106	US
+willow	Willow		61.747	-150.037	2102	US
+san lorenzo huehuetitlan	San Lorenzo Huehuetitlán		19.134	-99.482	2100	MX
+madrigalejo	Madrigalejo		39.139	-5.627	2093	ES
+san lorenzo	San Lorenzo		16.394	-97.874	2079	MX
+дивізія	Dyviziya	Дивізія	45.944	29.965	2078	UA
+willowbrook	Willowbrook		41.458	-87.536	2076	US
+nopalapan	Nopalapan		18.112	-95.331	2073	MX
+μπροστα	Pánormos	Μπροστά	36.972	26.937	2069	GR
+saint fulgence	Saint-Fulgence		48.450	-70.899	2061	CA
+lorenz park	Lorenz Park		42.264	-73.768	2053	US
+arøysund	Årøysund		59.183	10.457	2052	NO
+нагольно тарасовка	Naholno-Tarasivka	Нагольно-Тарасовка	48.001	39.477	2049	UA
+нагольно тарасівка	Naholno-Tarasivka	Нагольно-Тарасівка	48.001	39.477	2049	UA
+la libertad	La Libertad		17.687	-91.721	2032	MX
+tychero	Tycheró		41.029	26.295	2029	GR
+odolo	Odolo		45.645	10.383	2026	IT
+трикрати	Trykraty	Трикрати	47.717	31.406	2009	UA
+трикраты	Trykraty	Трикраты	47.717	31.406	2009	UA
+san lorenzo nenamicoyan	San Lorenzo Nenamicoyan		20.138	-99.637	2008	MX
+sharpsburg	Sharpsburg		35.867	-77.829	2003	US
+castel san lorenzo	Castel San Lorenzo		40.420	15.225	2001	IT
+colonia san lorenzo	Colonia San Lorenzo		-26.493	-54.800	2000	PY
+puerto williams	Puerto Williams		-54.934	-67.610	2000	CL
+ryczywoł	Ryczywół		52.813	16.831	2000	PL
+bagnolo san vito	Bagnolo San Vito		45.089	10.877	1991	IT
+pea	Pea		-21.172	-175.235	1991	TO
+san lorenzo tlaxipehuala	San Lorenzo Tlaxipehuala		20.130	-97.974	1966	MX
+чечелеве	Checheleve	Чечелеве	49.017	33.394	1958	UA
+πετα	Péta	Πέτα	39.167	21.035	1952	GR
+gunzwil	Gunzwil		47.211	8.179	1925	CH
+macine borgo loreto	Macine-Borgo Loreto		43.486	13.087	1923	IT
+san lorenzo nuovo	San Lorenzo Nuovo		42.686	11.907	1921	IT
+la cruz de loreto	La Cruz de Loreto		20.008	-105.455	1908	MX
+jaszfelsoszentgyorgy	Jászfelsőszentgyörgy		47.507	19.784	1905	HU
+el nopal	El Nopal		16.912	-92.845	1903	MX
+ablain saint nazaire	Ablain-Saint-Nazaire		50.393	2.709	1891	FR
+arpaia	Arpaia		41.037	14.552	1886	IT
+bagnolo del salento	Bagnolo del Salento		40.149	18.352	1879	IT
+bagnarola	Bagnarola		45.867	12.859	1875	IT
+bagno roselle	Bagno Roselle		42.811	11.139	1869	IT
+kywe lu aing	Kywe Lu Aing		16.635	96.124	1858	MM
+суккозеро	Sukkozero	Суккозеро	63.170	32.344	1854	RU
+ភម លវសរល	Lvea Sa	ភូមិ ល្វាសរលើ	11.455	105.190	1849	KH
+saint nazaire d aude	Saint-Nazaire-d'Aude		43.245	2.894	1849	FR
+williamsport	Williamsport		40.288	-87.294	1848	US
+san lorenzo maggiore	San Lorenzo Maggiore		41.249	14.624	1834	IT
+arpara	Arpāra		23.762	89.021	1825	BD
+carlos a madrazo	Carlos A. Madrazo		18.502	-88.525	1825	MX
+kralova nad vahom	Kráľová nad Váhom		48.169	17.842	1824	SK
+fulga de jos	Fulga de Jos		44.882	26.443	1823	RO
+bagnols en foret	Bagnols-en-Forêt		43.538	6.698	1810	FR
+mecoacan 2da seccion san lorenzo	Mecoacán 2da. Sección (San Lorenzo)		18.278	-93.091	1807	MX
+duboka	Duboka		44.523	21.760	1804	RS
+madrigal de las altas torres	Madrigal de las Altas Torres		41.090	-4.999	1803	ES
+sharnbrook	Sharnbrook		52.226	-0.544	1795	GB
+bagnara di romagna	Bagnara di Romagna		44.389	11.827	1790	IT
+willard	Willard		41.409	-112.036	1787	US
+didayaokro	Didayaokro		6.415	-4.818	1778	CI
+hrymailiv	Hrymailiv		49.330	26.014	1778	UA
+fraccionamiento y club de golf los encinos	Fraccionamiento y Club de Golf los Encinos		19.289	-99.480	1769	MX
+smarje pri jelsah	Šmarje pri Jelšah		46.227	15.519	1755	SI
+jelsa	Jelsa		43.161	16.693	1753	HR
+zutkerque	Zutkerque		50.853	2.068	1749	FR
+loretto	Loretto		35.078	-87.440	1747	US
+san lorenzo achiotepec	San Lorenzo Achiotepec		20.598	-98.069	1746	MX
+bagnoli di sopra	Bagnoli di Sopra		45.187	11.884	1745	IT
+lorena	Lorena		31.387	-97.216	1737	US
+battaglione bagnara	Battaglione-Bagnara		45.116	10.067	1723	IT
+madrigal de la vera	Madrigal de la Vera		40.148	-5.368	1722	ES
+bagno	Bagno		44.655	10.759	1714	IT
+willow creek	Willow Creek		40.940	-123.631	1710	US
+сукко	Sukko	Сукко	44.799	37.421	1700	RU
+dozule	Dozulé		49.231	-0.045	1689	FR
+vsenory	Všenory		49.929	14.304	1684	CZ
+gernrode	Gernrode		51.400	10.400	1680	DE
+sharivka	Sharivka		50.021	35.446	1680	UA
+sankt lorenz	Sankt Lorenz		47.832	13.348	1679	AT
+willemeau	Willemeau		50.574	3.350	1667	BE
+lu bagnu	Lu Bagnu		40.902	8.686	1664	IT
+snellegem	Snellegem		51.168	3.119	1661	BE
+uzunu	Uzunu		44.147	25.967	1657	RO
+fibis	Fibiș		45.973	21.424	1630	RO
+la union	La Unión		-2.850	-78.783	1622	EC
+la union	La Unión		20.262	-97.871	1622	MX
+san lorenzo joya de rodriguez	San Lorenzo Joya de Rodríguez		19.054	-97.853	1618	MX
+улькон сасик тогун	Botiieve	Улькон-Сасик-Тогун	46.682	35.838	1615	UA
+жебрияны	Prymors’ke	Жебрияны	45.518	29.605	1612	UA
+жебріяни	Prymors’ke	Жебріяни	45.518	29.605	1612	UA
+gunzgen	Gunzgen		47.314	7.831	1604	CH
+sharalday	Sharalday		51.024	107.645	1600	RU
+bagnarola	Bagnarola		44.162	12.343	1599	IT
+san lorenzo	San Lorenzo		19.989	-101.646	1598	MX
+san lorenzo	San Lorenzo		25.723	-103.153	1593	MX
+longpre les corps saints	Longpré-les-Corps-Saints		50.012	1.993	1591	FR
+willanzheim	Willanzheim		49.680	10.232	1590	DE
+sharakpur	Sharakpur		31.141	75.508	1587	IN
+sharon	Sharon		42.503	-88.729	1586	US
+la libertad	La Libertad		21.592	-105.174	1581	MX
+la lima	La Lima		21.927	-99.103	1579	MX
+belvedere piano tavola	Belvedere-Piano Tavola		37.530	14.988	1574	IT
+as	Ås		63.250	14.567	1572	SE
+south willard	South Willard		41.363	-112.036	1571	US
+bagneaux sur loing	Bagneaux-sur-Loing		48.233	2.707	1569	FR
+bagnac sur cele	Bagnac-sur-Célé		44.667	2.167	1562	FR
+مادر سلیمان	Mādar Soleymān	مادر سلیمان	30.191	53.175	1546	IR
+san lorenzo isontino	San Lorenzo Isontino		45.930	13.525	1546	IT
+san ignacio nopala	San Ignacio Nopala		19.835	-99.346	1534	MX
+srbica	Srbica		41.587	21.030	1533	MK
+cugy	Cugy		46.815	6.889	1523	CH
+gunzach	Günzach		47.825	10.435	1522	DE
+jilotlan de los dolores	Jilotlán de los Dolores		19.371	-103.019	1519	MX
+la limouziniere	La Limouzinière		46.993	-1.597	1518	FR
+san lorenzo albarradas	San Lorenzo Albarradas		16.907	-96.259	1512	MX
+akasahebpet	Akasahebpet		17.505	82.566	1500	IN
+an nazlah ash sharqiyah	An Nazlah ash Sharqīyah		32.411	35.109	1500	PS
+wolka pełkinska	Wólka Pełkińska		50.096	22.623	1500	PL
+williamsville	Williamsville		39.954	-89.549	1496	US
+corpo reno	Corpo Reno		44.756	11.308	1494	IT
+laliiekro	Laliiékro		6.491	-5.117	1494	CI
+boshnyakovo	Boshnyakovo		49.651	142.176	1491	RU
+navas del madrono	Navas del Madroño		39.623	-6.653	1491	ES
+la libertad	La Libertad		18.570	-90.513	1462	MX
+el torrico altorricon	el Torricó / Altorricon		41.803	0.414	1462	ES
+gruaro bagnara	Gruaro-Bagnara		45.842	12.851	1452	IT
+la linea	La Línea		16.131	-94.036	1452	MX
+la libertad	La Libertad		14.811	-88.587	1444	HN
+la union	La Unión		17.848	-92.496	1442	MX
+студенок	Studenok	Студенок	49.089	37.490	1440	UA
+jilotzingo	Jilotzingo		20.032	-97.903	1427	MX
+кузино	Kuzino	Кузино	59.777	38.310	1423	RU
+sharon	Sharon		31.790	-89.099	1406	US
+sharbot lake	Sharbot Lake		44.774	-76.687	1400	CA
+faxon	Faxon		41.248	-76.977	1395	US
+willacoochee	Willacoochee		31.341	-83.046	1393	US
+corpus christi	Corpus Christi		-24.080	-54.939	1387	PY
+la libertad	La Libertad		23.791	-99.191	1381	MX
+san lorenzo di rovetta	San Lorenzo di Rovetta		45.880	9.975	1381	IT
+los lorenzos	Los Lorenzos		21.072	-101.376	1380	MX
+loretto	Loretto		40.503	-78.630	1376	US
+williamstown	Williamstown		40.580	-76.618	1375	US
+san lorenzo vista hermosa	San Lorenzo Vista Hermosa		17.959	-98.069	1367	MX
+fertilizer corporation of india township	Fertilizer Corporation of India Township		20.907	85.172	1359	IN
+самчики	Samchyky	Самчики	49.762	27.394	1359	UA
+new sharon	New Sharon		44.639	-70.016	1348	US
+вовчанські хуторі	Vovchanski Khutori	Вовчанські Хуторі	50.299	37.033	1340	UA
+волчанские хутора	Vovchanski Khutori	Волчанские Хутора	50.299	37.033	1340	UA
+corpolo	Corpolò		44.019	12.453	1338	IT
+kurrajong heights	Kurrajong Heights		-33.528	150.629	1327	AU
+san lorenzo al mare	San Lorenzo al Mare		43.854	7.964	1321	IT
+beale air force base	Beale Air Force Base		39.109	-121.354	1319	US
+san lorenzo de la parrilla	San Lorenzo de la Parrilla		39.851	-2.361	1313	ES
+jelsi	Jelsi		41.517	14.798	1310	IT
+loreggiola	Loreggiola		45.609	11.919	1306	IT
+sharon	Sharon		-24.876	152.270	1305	AU
+la libertad	La Libertad		20.053	-96.972	1301	MX
+ryczywoł	Ryczywół		51.691	21.422	1300	PL
+loreto stazione	Loreto Stazione		43.448	13.620	1298	IT
+la union ejido mexcaltepec	La Unión Ejido Mexcaltepec		19.608	-97.711	1295	MX
+el tortuguero	El Tortuguero		12.822	-84.196	1292	NI
+new sharon	New Sharon		41.470	-92.651	1291	US
+llano del beal	Llano del Beal		37.624	-0.836	1289	ES
+lakewood club	Lakewood Club		43.371	-86.260	1288	US
+arpasu de sus	Arpașu de Sus		45.734	24.619	1283	RO
+zavat e sharq	Z̄avāt-e Sharq		36.627	51.381	1276	IR
+country club hills	Country Club Hills		38.721	-90.275	1272	US
+launsdorf	Launsdorf		46.771	14.452	1271	AT
+willikies	Willikies		17.087	-61.709	1270	AG
+la union	La Unión		20.892	-97.665	1268	MX
+el loreto occidental	El Loreto Occidental		20.343	-102.470	1266	MX
+willerwald	Willerwald		49.025	7.037	1262	FR
+gbetontigouine	Gbétontigouiné		7.213	-7.584	1252	CI
+prambachkirchen	Prambachkirchen		48.317	13.904	1247	AT
+faverolles sur cher	Faverolles-sur-Cher		47.317	1.190	1240	FR
+kacice	Kačice		50.163	13.988	1226	CZ
+saint nazaire	Saint-Nazaire		44.198	4.624	1222	FR
+williamsburg	Williamsburg		40.462	-78.200	1222	US
+san lorenzo di sebato	San Lorenzo di Sebato		46.785	11.908	1221	IT
+zuoz	Zuoz		46.602	9.960	1209	CH
+duboistown	Duboistown		41.223	-77.037	1208	US
+dubova	Dubová		48.367	17.340	1207	SK
+gbeta	Gbéta		7.421	-8.378	1206	CI
+zell an der pram	Zell an der Pram		48.316	13.629	1205	AT
+курское	Kurskoye	Курское	45.029	34.936	1204	UA
+курське	Kurskoye	Курське	45.029	34.936	1204	UA
+loreto	Loreto		-27.332	-55.525	1201	AR
+беляши	Belyashi	Беляши	49.709	87.423	1200	RU
+corpus	Corpus		13.289	-87.035	1199	HN
+baudenbach	Baudenbach		49.625	10.536	1195	DE
+faverges de la tour	Faverges-de-la-Tour		45.591	5.521	1195	FR
+αρχοντοχωρι	Archontochóri	Αρχοντοχώρι	38.701	21.039	1194	GR
+αρχοντοχωριον	Archontochóri	Αρχοντοχώριον	38.701	21.039	1194	GR
+el corpus	El Corpús		14.698	-88.909	1193	HN
+san lorenzo	San Lorenzo		17.583	-95.777	1191	MX
+akasso	Akasso		7.255	-3.209	1188	CI
+gbetitapea	Gbétitapéa		6.790	-6.451	1188	CI
+bahsılar	Bahşılar		38.242	40.024	1186	TR
+skalka nad vahom	Skalka nad Váhom		48.926	18.070	1177	SK
+san lorenzo	San Lorenzo		20.467	-100.720	1173	MX
+lorenzo	Lorenzo		33.671	-101.535	1171	US
+cultus lake	Cultus Lake		49.067	-121.967	1164	CA
+launac	Launac		43.744	1.182	1163	FR
+williamstown	Williamstown		44.122	-72.541	1162	US
+bagnolo	Bagnolo		45.272	10.891	1159	IT
+boshindo	Boshindó		19.919	-99.842	1153	MX
+high legh	High Legh		53.351	-2.454	1145	GB
+томина балка	Tomyna Balka	Томина Балка	46.624	32.308	1145	UA
+san lorenzo itzicuaro	San Lorenzo Itzícuaro		19.677	-101.281	1143	MX
+nazareno	Nazareno		-22.510	-65.103	1142	AR
+fulgencio yegros	Fulgencio Yegros		-26.456	-56.404	1140	PY
+pramanta	Prámanta		39.523	21.101	1137	GR
+la unidad huitzizilapan	La Unidad Huitzizilapan		19.425	-99.395	1132	MX
+elton	Elton		30.481	-92.696	1127	US
+нижніи студении	Nyzhnii Studenyi	Нижній Студений	48.701	23.364	1124	UA
+nyzhnii dubovets	Nyzhnii Dubovets		48.158	23.900	1121	UA
+el bellote miguel de la madrid	El Bellote (Miguel de la Madrid)		18.425	-93.151	1113	MX
+madrano canzolino	Madrano-Canzolino		46.084	11.217	1113	IT
+port williams	Port Williams		45.100	-64.415	1110	CA
+capitan loreto	Capitan Loreto		43.017	12.648	1109	IT
+san lorenzo in dorsino	San Lorenzo in Dorsino		46.077	10.908	1109	IT
+la union	La Union		31.951	-106.662	1106	US
+bouille loretz	Bouillé-Loretz		47.079	-0.272	1103	FR
+ver sur launette	Ver-sur-Launette		49.105	2.684	1103	FR
+soyugbulag	Soyugbulag		41.323	45.270	1100	AZ
+la union	La Union		17.899	-88.881	1099	MX
+as	Ås		63.367	16.583	1097	SE
+sauze d oulx	Sauze d'Oulx		45.027	6.861	1096	IT
+dubovany	Dubovany		48.528	17.733	1095	SK
+san lorenzo	San Lorenzo		20.351	-97.936	1095	MX
+nopalera	Nopalera		16.943	-97.778	1092	MX
+carriage club	Carriage Club		39.532	-104.901	1090	US
+san lorenzo	San Lorenzo		18.272	-100.611	1089	MX
+odabası	Odabaşı		37.026	30.681	1080	TR
+san lorenzo	San Lorenzo		40.754	14.590	1077	IT
+dubova	Dubova		44.617	22.267	1073	RO
+la broquerie	La Broquerie		49.517	-96.500	1073	CA
+tavo	Tavo		45.501	11.861	1072	IT
+williams	Williams		42.219	-123.274	1072	US
+fulgatore torretta	Fulgatore-Torretta		37.950	12.693	1069	IT
+nopala de villagran	Nopala de Villagrán		20.252	-99.645	1065	MX
+baudette	Baudette		48.712	-94.600	1063	US
+peshki	Peshki		56.133	37.067	1063	RU
+saint baudelle	Saint-Baudelle		48.281	-0.640	1062	FR
+willow valley	Willow Valley		34.912	-114.607	1062	US
+dida n glossou	Dida-N'Glossou		6.442	-4.749	1057	CI
+saint elzear	Saint-Elzéar		45.603	-73.727	1057	CA
+bize minervois	Bize-Minervois		43.318	2.871	1055	FR
+williamsport	Williamsport		39.586	-83.120	1051	US
+dubova driloni	Dubova (Driloni)		42.712	20.370	1050	XK
+faverney	Faverney		47.767	6.104	1050	FR
+corpeau	Corpeau		46.929	4.752	1049	FR
+za hung	Za Hung		15.892	107.677	1048	VN
+laliki	Laliki		49.534	19.005	1039	PL
+la union paso largo	La Unión Paso Largo		20.143	-96.999	1038	MX
+san lorenzo tenochtitlan	San Lorenzo Tenochtitlán		17.755	-94.760	1037	MX
+icoana	Icoana		44.493	25.746	1032	RO
+sharpness	Sharpness		51.720	-2.478	1029	GB
+san lorenzo	San Lorenzo		8.309	-82.103	1025	PA
+san lorenzo soltepec	San Lorenzo Sóltepec		19.604	-98.314	1019	MX
+uzunkavak	Uzunkavak		36.352	36.420	1013	TR
+san lorenzo xaltelulco	San Lorenzo Xaltelulco		19.341	-98.106	1012	MX
+мотижин	Motyzhyn	Мотижин	50.388	29.924	1011	UA
+skosarivka	Skosarivka		47.444	30.526	1007	UA
+łubianka	Łubianka		53.139	18.481	953	PL
+san lorenzo	San Lorenzo		15.031	-91.735	945	GT
+bagnasco	Bagnasco		44.304	8.045	936	IT
+santa ana jilotzingo	Santa Ana Jilotzingo		19.539	-99.397	910	MX
+nazarje	Nazarje		46.319	14.950	872	SI
+taxenbach	Taxenbach		47.291	12.962	855	AT
+jeziorzany	Jeziorzany		51.602	22.277	780	PL
+lorentzweiler	Lorentzweiler		49.701	6.142	772	LU
+san lorenzo cuaunecuiltitla	San Lorenzo Cuaunecuiltitla		18.207	-96.913	771	MX
+sharon springs	Sharon Springs		38.898	-101.752	761	US
+san lorenzello	San Lorenzello		41.276	14.542	759	IT
+willington	Willington		52.134	-0.372	751	GB
+san nazario	San Nazario		45.840	11.689	737	IT
+faver	Faver		46.181	11.237	733	IT
+bagnaria arsa	Bagnaria Arsa		45.884	13.286	727	IT
+tavoleto	Tavoleto		43.844	12.594	707	IT
+sobienie jeziory	Sobienie Jeziory		51.933	21.303	700	PL
+madrigal	Madrigal		-15.608	-71.808	690	PE
+willendorf am steinfelde	Willendorf am Steinfelde		47.789	16.057	684	AT
+val de san lorenzo	Val de San Lorenzo		42.418	-6.124	659	ES
+onida	Onida		44.708	-100.060	658	US
+bagnone	Bagnone		44.315	9.995	648	IT
+pram	Pram		48.235	13.606	629	AT
+san lorenzo bellizzi	San Lorenzo Bellizzi		39.889	16.330	618	IT
+san juan juquila vijanos	San Juan Juquila Vijanos		17.355	-96.303	610	MX
+atil	Átil		30.844	-111.584	609	MX
+bagn	Bagn		60.822	9.552	607	NO
+dubois	Dubois		44.176	-112.231	606	US
+corpanqui	Corpanqui		-10.285	-77.199	597	PE
+bagnoli del trigno	Bagnoli del Trigno		41.702	14.459	590	IT
+jeziora wielkie	Jeziora Wielkie		52.530	18.268	560	PL
+lorenzago di cadore	Lorenzago di Cadore		46.480	12.460	553	IT
+corpa	Corpa		40.423	-3.260	547	ES
+loretto	Loretto		47.916	16.518	545	AT
+titaguas	Titaguas		39.867	-1.083	544	ES
+bagnolo di po	Bagnolo di Po		45.015	11.501	532	IT
+sankt lorenzen bei knittelfeld	Sankt Lorenzen bei Knittelfeld		47.251	14.895	532	AT
+san casciano dei bagni	San Casciano dei Bagni		42.870	11.877	530	IT
+madridanos	Madridanos		41.480	-5.605	529	ES
+фiлатiвка	Filatovka	Фiлатiвка	46.082	33.785	516	UA
+paracuellos de jiloca	Paracuellos de Jiloca		41.314	-1.640	514	ES
+sankt lorenzen am wechsel	Sankt Lorenzen am Wechsel		47.442	15.955	507	AT
+san lorenzo victoria	San Lorenzo Victoria		17.669	-98.120	506	MX
+arpaise	Arpaise		41.030	14.744	474	IT
+san lorenzo	San Lorenzo		28.154	-106.477	441	MX
+pramet	Pramet		48.143	13.488	433	AT
+sclafani bagni	Sclafani Bagni		37.822	13.855	396	IT
+poggio san lorenzo	Poggio San Lorenzo		42.252	12.843	382	IT
+san lorenzo	San Lorenzo		44.173	8.244	366	IT
+lonya chico	Lonya Chico		-6.229	-77.955	345	PE
+lorenzana	Lorenzana		43.535	10.535	329	IT
+sankt lorenzen bei scheifling	Sankt Lorenzen bei Scheifling		47.146	14.406	322	AT
+fuentes de jiloca	Fuentes de Jiloca		41.229	-1.536	300	ES
+morata de jiloca	Morata de Jiloca		41.248	-1.587	296	ES
+san lorenzo	San Lorenzo		38.011	15.834	281	IT
+san lorenzo de calatrava	San Lorenzo de Calatrava		38.477	-3.826	277	ES
+san lorenzo	San Lorenzo		-11.454	-69.322	263	PE
+pramollo	Pramollo		44.908	7.191	258	IT
+king william	King William		37.687	-77.014	252	US
+bagnaria	Bagnaria		44.827	9.123	247	IT
+madrigal del monte	Madrigal del Monte		42.145	-3.676	220	ES
+madrigalejo del monte	Madrigalejo del Monte		42.124	-3.725	212	ES
+el toro	El Toro		7.753	-80.869	176	PA
+madronal	Madroñal		40.464	-6.063	160	ES
+abanto	Abanto		41.138	-1.698	152	ES
+loreglia	Loreglia		45.907	8.371	130	IT
+velilla de jiloca	Velilla de Jiloca		41.275	-1.604	111	ES
+robledo de corpes	Robledo de Corpes		41.118	-2.950	107	ES
+abanades	Abánades		40.893	-2.485	106	ES
+san lorenzo	San Lorenzo		46.127	8.201	85	IT
+villanueva de jiloca	Villanueva de Jiloca		41.076	-1.390	80	ES
+san lorenzo de tormes	San Lorenzo de Tormes		40.370	-5.488	58	ES
+nazar	Nazar		42.637	-2.280	57	ES
+corporales	Corporales		42.432	-2.995	48	ES

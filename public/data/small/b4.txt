@@ -1,0 +1,772 @@
+ATWN-SMALL	1	180
+le plateau	Le Plateau		45.435	-75.780	15000	CA
+balneario pinhal	Balneário Pinhal		-30.259	-50.239	14955	BR
+meethari marwar	Meethari Marwar		27.576	74.687	14760	IN
+আমলহ	Amloh	আমলোহ	30.608	76.232	14696	IN
+ಆಮಲಹ	Amloh	ಆಮ್ಲೋಹ್	30.608	76.232	14696	IN
+роза	Roza	Роза	54.916	61.459	14491	RU
+和気	Wake	和気	34.812	134.143	14191	JP
+rocky point	Rocky Point		40.953	-72.925	14014	US
+villa de zaachila	Villa de Zaachila		16.950	-96.749	13959	MX
+joaima	Joaíma		-16.654	-41.031	13888	BR
+nova trento	Nova Trento		-27.286	-48.930	13727	BR
+bikapur	Bīkāpur		26.595	82.133	13177	IN
+jhinkpani	Jhinkpani		22.422	85.746	13068	IN
+شهر هرات	Herāt	شهر هرات	30.054	54.373	13032	IR
+هرات	Herāt	هرات	30.054	54.373	13032	IR
+malibu	Malibu		34.026	-118.780	12965	US
+ribeirao do pinhal	Ribeirão do Pinhal		-23.407	-50.357	12948	BR
+luming	Luming		29.449	108.082	12800	CN
+tandarei	Ţăndărei		44.641	27.656	12761	RO
+ตำบลดงพระราม	Ban Dong Phra Ram	ตำบลดงพระราม	14.067	101.400	12703	TH
+karema	Karema		-6.821	30.439	12630	TZ
+platteville	Platteville		42.734	-90.478	12572	US
+anna regina	Anna Regina		7.266	-58.483	12448	GY
+plattling	Plattling		48.779	12.875	12390	DE
+благавешчанка	Blagoveshchenka	Благавешчанка	52.834	79.875	12319	RU
+благовещенка	Blagoveshchenka	Благовещенка	52.834	79.875	12319	RU
+благовіщенка	Blagoveshchenka	Благовіщенка	52.834	79.875	12319	RU
+turtle rock	Turtle Rock		33.643	-117.810	12288	US
+trenton	Trenton		39.481	-84.458	12281	US
+pinhou	Pinhou		6.921	-7.758	12149	CI
+further ground	Further Ground		19.341	-81.199	12028	KY
+marwar junction	Marwar Junction		25.725	73.603	12004	IN
+glen rock	Glen Rock		40.963	-74.133	11999	US
+sailana	Sailāna		23.462	74.923	11989	IN
+sidsar	Sidsar		21.719	72.111	11795	IN
+ngcobo	Ngcobo		-31.675	27.997	11783	ZA
+shiida	Shiida		33.653	131.058	11737	JP
+platnirovskaya	Platnirovskaya		45.395	39.384	11710	RU
+kudwa	Kudwā		21.478	80.186	11549	IN
+bin yauri	Bin Yauri		10.782	4.811	11501	NG
+lebon regis	Lebon Régis		-26.929	-50.695	11472	BR
+шагонар	Shagonar	Шагонар	51.534	92.932	11415	RU
+san ignacio	San Ignacio		-27.259	-55.539	11378	AR
+ตำบลบานไมเขด	Mai Khet	ตำบลบ้านไม้เข็ด	14.109	101.327	11342	TH
+門別本町	Monbetsu-honchō	門別本町	42.479	142.071	11279	JP
+pinheiro machado	Pinheiro Machado		-31.578	-53.381	11214	BR
+aylestone	Aylestone		52.604	-1.146	11151	GB
+san isidro de curuguaty	San Isidro de Curuguaty		-24.472	-55.692	11095	PY
+platon sanchez	Platón Sánchez		21.272	-98.375	10758	MX
+အငတင	Inn Taing	အင်းတိုင်	17.115	96.323	10675	MM
+贾川	Jiachuan	贾川	34.702	105.930	10587	CN
+rockport	Rockport		28.021	-97.056	10490	US
+castell platja d aro	Castell-Platja d'Aro		41.818	3.067	10376	ES
+dvubratskiy	Dvubratskiy		45.239	39.805	10272	RU
+биюк онлар	Biyuk-Onlar	Бию́к-Онла́р	45.289	34.135	10244	UA
+san ignacio de moxo	San Ignacio de Moxo		-14.995	-65.641	10054	BO
+tra que vegetable village	Tra Que Vegetable Village		15.902	108.339	10000	VN
+venda do pinheiro	Venda do Pinheiro		38.924	-9.232	10000	PT
+flat rock	Flat Rock		42.096	-83.292	9914	US
+east rockaway	East Rockaway		40.642	-73.670	9894	US
+黄溪镇	Huangxi	黄溪镇	29.768	108.600	9862	CN
+rafraf	Rafrāf		37.190	10.184	9850	TN
+kiato	Kiáto		38.013	22.748	9812	GR
+san ignacio cerro gordo	San Ignacio Cerro Gordo		20.743	-102.537	9774	MX
+благодатное	Gekhi	Благодатное	43.164	45.472	9714	RU
+ตำบลดงขเหลก	Dong Khilek	ตำบลดงขี้เหล็ก	14.084	101.427	9640	TH
+eight mile rock	Eight Mile Rock		26.517	-78.783	9640	BS
+picture rocks	Picture Rocks		32.346	-111.246	9563	US
+зимогорье	Zymohirya	Зимогорье	48.585	38.938	9557	UA
+зимогір я	Zymohirya	Зимогір’я	48.585	38.938	9557	UA
+ігрім	Igrim	Ігрім	63.191	64.416	9545	RU
+碾坝	Nianba	碾坝	33.306	105.469	9431	CN
+forlimpopoli	Forlimpopoli		44.191	12.129	9392	IT
+melmoth	Melmoth		-28.587	31.398	9362	ZA
+rockcreek	Rockcreek		45.550	-122.877	9316	US
+gnagboya	Gnagboya		6.079	-6.931	9279	CI
+rockingham	Rockingham		34.939	-79.774	9220	US
+la plata	La Plata		38.529	-76.975	9125	US
+san isidro	San Isidro		9.917	123.883	9125	PH
+rock falls	Rock Falls		41.780	-89.689	9087	US
+locate di triulzi	Locate di Triulzi		45.357	9.225	9010	IT
+deputado irapuan pinheiro	Deputado Irapuan Pinheiro		-5.917	-39.268	8932	BR
+waihee waiehu	Waihee-Waiehu		20.930	-156.505	8841	US
+malinovka	Malinovka		53.417	87.278	8835	RU
+koolimuttam	Koolimuttam		10.286	76.136	8823	IN
+dake onsen	Dake-onsen		37.606	140.355	8781	JP
+san isidro buen suceso	San Isidro Buen Suceso		19.155	-98.105	8769	MX
+jarny	Jarny		49.159	5.876	8704	FR
+ветка	Vyetka	Ветка	52.554	31.181	8580	BY
+dornstadt	Dornstadt		48.467	9.944	8502	DE
+quinns rocks	Quinns Rocks		-31.674	115.704	8442	AU
+toyako onsemmachi	Tōyako-onsemmachi		42.567	140.817	8442	JP
+бурынь	Buryn	Бурынь	51.199	33.833	8359	UA
+олов янна	Olovyannaya	Олов'янна	50.946	115.576	8247	RU
+gomez plata	Gómez Plata		6.682	-75.219	8235	CO
+шипковица	Šipkovica	Шипковица	42.035	20.916	8228	MK
+renfrew	Renfrew		45.467	-76.683	8223	CA
+dornstetten	Dornstetten		48.472	8.498	8215	DE
+lidzbark	Lidzbark		53.263	19.827	8177	PL
+sanivarapupeta	Sanivārapupeta		16.730	81.078	8142	IN
+san isidro	San Isidro		18.392	-65.885	8071	PR
+malinalco	Malinalco		18.949	-99.497	8045	MX
+тымовское	Tymovskoye	Тымовское	50.848	142.663	8030	RU
+platy	Platý		40.642	22.535	7978	GR
+sen monorom	Sen Monorom		12.456	107.188	7944	KH
+san ignacio	San Ignacio		-5.146	-79.001	7912	PE
+ставрово	Stavrovo	Ставрово	56.133	40.013	7822	RU
+furze platt	Furze Platt		51.540	-0.737	7800	GB
+san ignacio rio muerto	San Ignacio Río Muerto		27.416	-110.245	7718	MX
+reginopolis	Reginópolis		-21.888	-49.225	7662	BR
+malinao ilaya	Malinao Ilaya		13.996	121.836	7528	PH
+rockton	Rockton		42.453	-89.072	7525	US
+radcliffe on trent	Radcliffe on Trent		52.948	-1.039	7510	GB
+rockville	Rockville		41.867	-72.450	7474	US
+青光	Qingguang	青光	39.199	117.033	7448	CN
+marwad	Marwad		20.438	72.832	7443	IN
+basford stoke on trent	Basford, Stoke-on-Trent		53.016	-2.212	7321	GB
+ville platte	Ville Platte		30.688	-92.272	7264	US
+dornapal	Dornapal		18.155	81.509	7238	IN
+rockland	Rockland		44.104	-69.109	7237	US
+sanibel	Sanibel		26.449	-82.022	7236	US
+八丈町	Hachijō	八丈町	33.103	139.779	7211	JP
+platykampos	Platýkampos		39.617	22.533	7207	GR
+bi kah	Bī Kāh		27.355	57.178	7190	IR
+rybnaya sloboda	Rybnaya Sloboda		55.462	50.144	7190	RU
+lomo de arico	Lomo de Arico		28.167	-16.483	7189	ES
+lumina	Lumina		44.283	28.567	7168	RO
+malini	Mălini		47.467	26.083	7163	RO
+santo antonio do pinhal	Santo Antônio do Pinhal		-22.827	-45.663	7133	BR
+ecatzingo de hidalgo	Ecatzingo de Hidalgo		18.955	-98.752	7058	MX
+noosa heads	Noosa Heads		-26.394	153.090	7041	AU
+alcester	Alcester		52.217	-1.867	6939	GB
+تلابت	Thelepte	تلابت	34.978	8.593	6932	TN
+pinheiro manso	Pinheiro Manso		41.162	-8.652	6900	PT
+щасливе	Shchaslyve	Щасливе	50.378	30.791	6800	UA
+kareli	Kareli		42.022	43.896	6746	GE
+fouillard	Fouillard		48.158	-1.579	6737	FR
+unsworth heights	Unsworth Heights		-36.754	174.721	6620	NZ
+pinhalao	Pinhalão		-23.793	-50.056	6566	BR
+довге	Dovhe	Довге	48.367	23.281	6541	UA
+indre arna	Indre Arna		60.418	5.471	6536	NO
+rocky mountain house	Rocky Mountain House		52.367	-114.919	6527	CA
+rockaway	Rockaway		40.901	-74.514	6494	US
+loddekopinge	Löddeköpinge		55.767	13.017	6481	SE
+plattsmouth	Plattsmouth		41.011	-95.882	6462	US
+dornach	Dornach		47.480	7.616	6449	CH
+abie	Abié		5.866	-3.926	6305	CI
+san ignacio	San Ignacio		7.119	126.488	6300	PH
+tago	Tago		9.021	126.232	6300	PH
+mali	Mali		12.079	-12.298	6293	GN
+大町	Ōmachi	大町	33.219	130.120	6293	JP
+posusje	Posušje		43.473	17.326	6267	BA
+fernandes pinheiro	Fernandes Pinheiro		-25.413	-50.547	6255	BR
+ave maria	Ave Maria		26.337	-81.438	6242	US
+ben lomond	Ben Lomond		37.089	-122.086	6234	US
+malicboy	Malicboy		13.982	121.789	6224	PH
+dornhan	Dornhan		48.350	8.509	6157	DE
+rockford	Rockford		43.120	-85.560	6134	US
+san isidro	San Isidro		15.021	120.820	6093	PH
+ставище	Stavyshche	Ставище	49.392	30.191	6056	UA
+благовещенское	Blahovishchenske	Благовещенское	48.328	30.236	6051	UA
+благовіщенське	Blahovishchenske	Благовіщенське	48.328	30.236	6051	UA
+jarna	Järna		59.092	17.566	6038	SE
+mckees rocks	McKees Rocks		40.466	-80.066	6010	US
+koolbaai	Koolbaai		18.040	-63.084	6000	SX
+kareedouw	Kareedouw		-33.953	24.291	5972	ZA
+trenton	Trenton		40.079	-93.617	5896	US
+alt sanitz	Alt-Sanitz		53.814	13.588	5889	DE
+pedro regis	Pedro Régis		-6.640	-35.276	5766	BR
+trendelburg	Trendelburg		51.574	9.421	5749	DE
+rockenhausen	Rockenhausen		49.630	7.821	5744	DE
+white rock	White Rock		35.828	-106.204	5725	US
+tiksi	Tiksi		71.691	128.865	5700	RU
+расшеватская	Rasshevatskaya	Расшеватская	45.575	41.035	5686	RU
+pinhao	Pinhão		-10.567	-37.723	5677	BR
+taiacu	Taiaçu		-21.144	-48.513	5677	BR
+sanica	Sanica		44.614	16.641	5666	BA
+مرغان	Morghān	مرغان	29.562	52.650	5660	IR
+grou	Grou		53.095	5.837	5655	NL
+звeздныи городок	Zvëzdnyy Gorodok	Звëздный Городок	55.878	38.113	5622	RU
+rockdale	Rockdale		30.655	-97.001	5609	US
+luminarias	Luminárias		-21.511	-44.903	5586	BR
+mali losinj	Mali Lošinj		44.531	14.469	5561	HR
+high rock	High Rock		19.295	-81.132	5500	KY
+high rock estates	High Rock Estates		19.299	-81.147	5500	KY
+haokou	Haokou		29.093	107.831	5475	CN
+san ildefonso	San Ildefonso		40.902	-4.007	5426	ES
+rockwood	Rockwood		35.866	-84.685	5425	US
+regidor	Regidor		8.666	-73.822	5335	CO
+emkhuze	eMkhuze		-27.621	32.034	5288	ZA
+above rocks	Above Rocks		18.107	-76.876	5261	JM
+尼巴乡	Niba	尼巴乡	34.458	103.085	5251	CN
+благодатное	Blagodatnoye	Благодатное	45.400	42.587	5230	RU
+malicherla	Malicherla		18.071	83.400	5229	IN
+rockingham	Rockingham		43.188	-72.489	5198	US
+trenzano	Trenzano		45.477	10.011	5189	IT
+dornheim	Dornheim		49.878	8.484	5150	DE
+欧拉乡	Oula	欧拉乡	34.077	101.722	5142	CN
+craon	Craon		47.848	-0.950	5130	FR
+оленино	Olenino	Оленино	56.209	33.489	5079	RU
+sanislau	Sanislău		47.633	22.333	5072	RO
+тужа	Tuzha	Тужа	57.606	47.935	5002	RU
+east flat rock	East Flat Rock		35.280	-82.422	4995	US
+tagondaing	Tagondaing		16.067	97.907	4994	MM
+malino	Malino		15.127	120.674	4979	PH
+ocean bluff brant rock	Ocean Bluff-Brant Rock		42.102	-70.657	4970	US
+летняя ставка	Letnyaya Stavka	Летняя Ставка	45.428	43.444	4969	RU
+rockport	Rockport		42.656	-70.620	4966	US
+arosio	Arosio		45.719	9.208	4960	IT
+fagagna	Fagagna		46.107	13.094	4942	IT
+esfahlan	Esfahlān		37.993	46.110	4939	IR
+dowlatabad e esfandaqeh	Dowlatābād-e Esfandaqeh		28.716	57.142	4930	IR
+plateros	Plateros		23.229	-102.841	4902	MX
+нины	Niny	Нины	44.488	43.949	4894	RU
+san isidro	San Isidro		11.406	124.352	4865	PH
+colinas de plata	Colinas de Plata		20.078	-98.727	4852	MX
+south west rocks	South West Rocks		-30.886	153.041	4847	AU
+platte city	Platte City		39.370	-94.782	4833	US
+олтинтопкан	Oltintopkan	Олтинтопкан	40.654	69.598	4823	TJ
+ဂတကအင	Gway Tauk Aing	ဂွေးတောက်အိုင်	17.294	96.191	4814	MM
+gnagbodougnoa	Gnagbodougnoa		5.966	-5.843	4808	CI
+rocky mount	Rocky Mount		36.998	-79.892	4799	US
+dornum	Dornum		53.646	7.430	4796	DE
+pero pinheiro	Pero Pinheiro		38.858	-9.324	4792	PT
+white rock	White Rock		-16.974	145.763	4771	AU
+ตำบลทางาม	Ban Tha Ngam	ตำบลท่างาม	14.034	101.414	4720	TH
+zuekokore	Zuékokoré		6.568	-4.289	4718	CI
+lyme regis	Lyme Regis		50.727	-2.935	4712	GB
+liu anzhuang	Liu’anzhuang		39.239	117.198	4698	CN
+благодатне	Blahodatne	Благодатне	50.664	24.249	4652	UA
+dorna candrenilor	Dorna Cândrenilor		47.350	25.250	4650	RO
+rock hill	Rock Hill		38.608	-90.378	4646	US
+rockwood	Rockwood		43.619	-80.144	4629	CA
+waihi	Waihi		-37.383	175.833	4619	NZ
+santa justina ecatepec	Santa Justina Ecatepec		19.311	-98.355	4616	MX
+omu	Ōmu		44.578	142.961	4596	JP
+malishka	Malishka		39.738	45.391	4585	AM
+jhinghipahari	Jhinghipahari		23.815	86.303	4550	IN
+aylesford	Aylesford		51.304	0.479	4548	GB
+san ignacio	San Ignacio		23.940	-106.425	4543	MX
+pinheirinho do vale	Pinheirinho do Vale		-27.210	-53.612	4540	BR
+payuhan	Payuhan		5.942	120.901	4519	PH
+оленовка	Olenivka	Оленовка	47.827	37.660	4513	UA
+оленівка	Olenivka	Оленівка	47.827	37.660	4513	UA
+gdow	Gdów		49.908	20.199	4500	PL
+jarnac	Jarnac		45.682	-0.173	4486	FR
+dorno	Dorno		45.154	8.951	4479	IT
+malisbeng	Malisbeng		6.120	124.355	4452	PH
+sanivarsante	Sanivārsante		12.728	75.887	4432	IN
+san ildefonso	San Ildefonso		19.997	-99.370	4423	MX
+esfahanak	Eşfahānak		32.566	51.750	4414	IR
+dorneyville	Dorneyville		40.575	-75.520	4406	US
+verkhniy lomov	Verkhniy Lomov		53.468	43.551	4390	RU
+dornesti	Dorneşti		47.872	26.004	4371	RO
+san ildefonso	San Ildefonso		19.561	-99.786	4371	MX
+rockford	Rockford		45.088	-93.734	4358	US
+malia	Mália		35.284	25.463	4343	GR
+la fouillouse	La Fouillouse		45.505	4.315	4335	FR
+malino	Malino		55.112	38.174	4327	RU
+malikisi	Malikisi		0.677	34.422	4319	KE
+saru dornei	Şaru Dornei		47.283	25.350	4301	RO
+rockmart	Rockmart		34.003	-85.042	4300	US
+schnapper rock	Schnapper Rock		-36.755	174.695	4300	NZ
+maligaya	Maligaya		15.675	120.889	4275	PH
+san isidro	San Isidro		8.258	124.593	4270	PH
+malinao	Malinao		7.560	124.708	4264	PH
+plataresti	Plătăreşti		44.350	26.367	4260	RO
+malinovo	Malinovo		48.154	17.297	4201	SK
+trent woods	Trent Woods		35.082	-77.086	4189	US
+regis breitingen	Regis-Breitingen		51.089	12.438	4185	DE
+trenton	Trenton		35.981	-88.941	4134	US
+san isidro	San Isidro		15.443	120.726	4121	PH
+indian rocks beach	Indian Rocks Beach		27.875	-82.851	4113	US
+locate varesino	Locate Varesino		45.690	8.930	4113	IT
+malinovoye ozero	Malinovoye Ozero		51.675	79.782	4101	RU
+umm batin	Umm Batin		31.277	34.882	4093	IL
+rockenberg	Rockenberg		50.431	8.737	4075	DE
+san isidro	San Isidro		15.235	120.641	4061	PH
+plattenburg	Plattenburg		52.959	12.030	4049	DE
+sailly sur la lys	Sailly-sur-la-Lys		50.658	2.769	4004	FR
+яреськи	Yaresky	Яреськи	49.838	33.913	3958	UA
+trencianske teplice	Trenčianske Teplice		48.911	18.167	3931	SK
+battle ground	Battle Ground		19.377	-81.395	3920	KY
+water ground	Water Ground		19.376	-81.400	3920	KY
+indre	Indre		47.200	-1.667	3897	FR
+jankowice rybnickie	Jankowice Rybnickie		50.045	18.547	3895	PL
+leo cedarville	Leo-Cedarville		41.213	-85.017	3842	US
+eaunes	Eaunes		43.425	1.353	3831	FR
+rocky ford	Rocky Ford		38.053	-103.720	3827	US
+sailauf	Sailauf		50.025	9.259	3811	DE
+san isidro miranda	San Isidro Miranda		20.569	-100.323	3810	MX
+pinhal grande	Pinhal Grande		-29.346	-53.307	3805	BR
+aylesham	Aylesham		51.225	1.202	3793	GB
+rockwell	Rockwell		34.464	-93.134	3780	US
+platonovka	Platonovka		52.711	41.952	3761	RU
+high rock	High Rock		26.627	-78.282	3744	BS
+κιουρκα	Afidnés	Κιούρκα	38.203	23.840	3739	GR
+east rockingham	East Rockingham		34.918	-79.763	3736	US
+maliq	Maliq		40.706	20.700	3735	AL
+loch lomond	Loch Lomond		38.786	-77.478	3701	US
+rock valley	Rock Valley		43.205	-96.295	3693	US
+plate	Plate		53.551	11.509	3686	DE
+san isidro mazatepec	San Isidro Mazatepec		20.522	-103.613	3655	MX
+novy malin	Nový Malín		49.943	17.032	3637	CZ
+duzduzan	Dūzdūzān		37.950	47.120	3627	IR
+slippery rock	Slippery Rock		41.064	-80.056	3613	US
+plataies	Plataiés		38.214	23.267	3602	GR
+loddon	Loddon		52.533	1.482	3552	GB
+esfanjan	Esfanjān		37.903	46.174	3544	IR
+tandayag	Tandayag		9.455	123.230	3533	PH
+trencianska turna	Trenčianska Turná		48.851	18.020	3519	SK
+благадатнэ	Blahodatne	Благадатнэ	47.881	38.484	3512	UA
+благодатне	Blahodatne	Благодатне	47.881	38.484	3512	UA
+благодатни	Blahodatne	Благодатни	47.881	38.484	3512	UA
+благодатное	Blahodatne	Благодатное	47.881	38.484	3512	UA
+zogouine	Zogouiné		7.096	-7.980	3494	CI
+sandy ground	Sandy Ground		18.059	-63.099	3493	MF
+eleousa	Eleoúsa		39.706	20.793	3484	GR
+san isidro	San Isidro		31.547	-106.280	3483	MX
+pinheiro preto	Pinheiro Preto		-27.051	-51.231	3473	BR
+san isidro	San Isidro		13.633	122.243	3469	PH
+οροκλινη	Voróklini	Ορόκλινη	34.981	33.656	3446	CY
+coana	Coaña		43.514	-6.755	3440	ES
+trenel	Trenel		-35.698	-64.133	3426	AR
+suveren	Suveren		39.805	44.062	3414	TR
+trencianske stankovce	Trenčianske Stankovce		48.840	17.985	3402	SK
+san isidro	San Isidro		14.034	121.109	3375	PH
+malinta	Malinta		12.312	123.558	3374	PH
+san andres payuca	San Andrés Payuca		19.526	-97.618	3372	MX
+san biagio platani	San Biagio Platani		37.509	13.528	3370	IT
+kohila	Kohila		59.168	24.758	3355	EE
+rockport	Rockport		44.185	-69.076	3336	US
+благодатне	Blahodatne	Благодатне	49.556	32.098	3331	UA
+flat rock	Flat Rock		35.271	-82.442	3313	US
+esfandabad	Esfandābād		35.638	50.938	3311	IR
+rockfish	Rockfish		34.993	-79.066	3298	US
+tione di trento	Tione di Trento		46.035	10.727	3281	IT
+ակնալիճ	Aknalich	Ակնալիճ	40.147	44.167	3265	AM
+hilgertshausen tandern	Hilgertshausen-Tandern		48.430	11.354	3258	DE
+koolkerke	Koolkerke		51.239	3.247	3236	BE
+любытино	Lyubytino	Любытино	58.814	33.392	3225	RU
+kuzino	Kuzino		57.022	59.441	3213	RU
+san isidro	San Isidro		14.209	121.398	3205	PH
+san ildefonso tultepec	San Ildefonso Tultepec		20.144	-99.958	3204	MX
+rockwood	Rockwood		42.071	-83.247	3199	US
+malinaw	Malinaw		8.825	125.193	3196	PH
+tandoc	Tandoc		15.959	120.329	3192	PH
+欧拉秀玛	Oula Xiuma	欧拉秀玛	34.243	101.120	3183	CN
+欧拉秀玛乡	Oula Xiuma	欧拉秀玛乡	34.243	101.120	3183	CN
+lomovka	Lomovka		53.919	58.367	3178	RU
+san isidro vista hermosa	San Isidro Vista Hermosa		18.506	-97.400	3171	MX
+rocky point	Rocky Point		17.774	-77.261	3152	JM
+epigmenio gonzalez	Epigmenio González		20.551	-100.165	3151	MX
+malitbog	Malitbog		8.534	124.883	3151	PH
+malitbog	Malitbog		12.752	121.466	3125	PH
+tandragee	Tandragee		54.355	-6.414	3122	GB
+malibago	Malibago		13.278	122.023	3087	PH
+malissard	Malissard		44.900	4.954	3078	FR
+rock island	Rock Island		26.155	-80.177	3076	US
+san ignacio	San Ignacio		9.799	-84.162	3072	CR
+san isidro	San Isidro		12.974	123.857	3054	PH
+dorndorf	Dorndorf		50.835	10.089	3045	DE
+platina	Platina		-22.638	-50.204	3025	BR
+renfengzhuang	Renfengzhuang		39.311	117.662	3006	CN
+smetowo graniczne	Smętowo Graniczne		53.746	18.686	3000	PL
+san ignacio	San Ignacio		-36.800	-72.032	2990	CL
+san isidro	San Isidro		13.769	121.231	2980	PH
+лозница	Loznitsa	Лозница	43.367	26.600	2971	BG
+green rock	Green Rock		41.473	-90.358	2970	US
+pinhal	Pinhal		-27.511	-53.215	2959	BR
+благовещенка	Blahovishchenka	Благовещенка	47.456	34.828	2941	UA
+благовіщенка	Blahovishchenka	Благовіщенка	47.456	34.828	2941	UA
+լամբալո	Bagratashen	Լամբալո	41.244	44.817	2940	AM
+լամբալու	Bagratashen	Լամբալու	41.244	44.817	2940	AM
+ตำบลวดโบสถ	Ban Wat Bot	ตำบลวัดโบสถ์	14.036	101.335	2922	TH
+saint genest malifaux	Saint-Genest-Malifaux		45.341	4.417	2905	FR
+kafr malik	Kafr Mālik		31.988	35.309	2903	PS
+chatillon sur indre	Châtillon-sur-Indre		46.987	1.172	2873	FR
+maliig	Maliig		13.846	120.150	2837	PH
+platicevo	Platičevo		44.822	19.795	2812	RS
+ayebo	Ayébo		5.442	-3.264	2810	CI
+malitbog	Malitbog		10.160	125.001	2800	PH
+گرێ حسێن مەلحەم	Taxa Cheya	گرێ حسێن مەلحەم	37.035	43.761	2790	IQ
+pinhal de sao bento	Pinhal de São Bento		-26.030	-53.483	2761	BR
+notre dame de sanilhac	Notre-Dame-de-Sanilhac		45.121	0.717	2748	FR
+san isidro	San Isidro		10.963	124.430	2735	PH
+tando mitha khan	Tando Mitha Khan		25.996	69.203	2723	PK
+window rock	Window Rock		35.681	-109.053	2712	US
+tagonai	Tagonai		39.183	140.650	2704	JP
+luminis	Luminiș		46.813	26.453	2689	RO
+malinovskiy	Malinovskiy		61.196	62.806	2672	RU
+waihi beach	Waihi Beach		-37.400	175.933	2670	NZ
+trenton	Trenton		38.606	-89.682	2667	US
+malingin	Malingin		11.050	123.983	2650	PH
+ndebo	Ndébo		6.989	-5.279	2644	CI
+כפר הנוער ניצנים	Niẕẕan	כפר הנוער ניצנים	31.739	34.630	2634	IL
+hopton	Hopton		52.533	1.733	2626	GB
+conflans en jarnisy	Conflans-en-Jarnisy		49.167	5.855	2619	FR
+platteville	Platteville		40.215	-104.823	2619	US
+rock rapids	Rock Rapids		43.427	-96.176	2602	US
+dabao anzhen	Dabao’anzhen		39.899	117.476	2600	CN
+tagob	Tagob		38.838	68.898	2565	TJ
+san isidro boxipe	San Isidro Boxipe		19.601	-99.891	2563	MX
+raoul	Raoul		34.450	-83.594	2558	US
+rybno	Rybno		53.383	19.932	2558	PL
+dorndorf steudnitz	Dorndorf-Steudnitz		51.008	11.681	2550	DE
+rockville	Rockville		39.763	-87.229	2545	US
+rockledge	Rockledge		40.081	-75.090	2541	US
+dro	Dro		45.961	10.912	2535	IT
+גבעת ברנר	Giv‘at Brenner	גִּבְעַת בְּרֶנֶר	31.867	34.801	2518	IL
+rockville	Rockville		45.472	-94.341	2514	US
+lumil	Lumil		14.181	121.010	2512	PH
+san isidro	San Isidro		19.796	-97.384	2512	MX
+благоев	Blagoyevo	Благоев	63.423	47.965	2510	RU
+благоева	Blagoyevo	Благоева	63.423	47.965	2510	RU
+благоево	Blagoyevo	Благоево	63.423	47.965	2510	RU
+platagata	Platagata		11.303	123.157	2504	PH
+umm bab	Umm Bāb		25.214	50.807	2500	QA
+embsen	Embsen		53.176	10.346	2496	DE
+abiehou	Abiéhou		5.554	-4.531	2492	CI
+благодатное	Blagodatnoye	Благодатное	44.323	132.092	2443	RU
+san isidro	San Isidro		10.551	123.734	2440	PH
+bezruky	Bezruky		50.174	36.120	2436	UA
+wadi maliz	Wadi Maliz		36.468	8.550	2417	TN
+san isidro	San Isidro		9.771	124.253	2416	PH
+trenton	Trenton		45.615	-62.637	2407	CA
+san ildefonso	San Ildefonso		20.567	-100.172	2406	MX
+kampung kuala besut	Kampung Kuala Besut		5.833	102.551	2400	MY
+kuala besut	Kuala Besut		5.833	102.555	2400	MY
+villedieu sur indre	Villedieu-sur-Indre		46.846	1.540	2400	FR
+malilinao	Malilinao		11.107	124.501	2397	PH
+abiera	Abiera		11.575	122.090	2394	PH
+papradno	Papradno		49.230	18.412	2373	SK
+anayazı	Anayazı		36.321	36.191	2365	TR
+herpen	Herpen		51.772	5.642	2360	NL
+malim	Malim		7.452	123.431	2356	PH
+چناقرود	Jenāqerd	چناقرود	38.297	48.124	2348	IR
+san isidro gallinero el gallinero	San Isidro Gallinero (El Gallinero)		16.881	-99.714	2347	MX
+maklar	Maklár		47.800	20.417	2340	HU
+san ignacio	San Ignacio		14.650	-87.033	2330	HN
+war yon sun	War Yon Sun		17.085	96.340	2330	MM
+malibong east	Malibong East		15.847	120.327	2313	PH
+malinao	Malinao		6.659	125.287	2308	PH
+arosa	Arosa		46.778	9.676	2307	CH
+malidong	Malidong		13.013	123.460	2301	PH
+malisevo	Mališevo		42.482	20.746	2300	XK
+гродовка	Hrodivka	Гродовка	48.261	37.383	2299	UA
+гродівка	Hrodivka	Гродівка	48.261	37.383	2299	UA
+биюк ламбат	Malyi Mayak	Бию́к-Ламба́т	44.614	34.365	2298	UA
+plattsburg	Plattsburg		39.566	-94.448	2291	US
+artannes sur indre	Artannes-sur-Indre		47.275	0.600	2283	FR
+el platanal	El Platanal		20.064	-102.578	2282	MX
+оленьок	Olenyok	Оленьок	68.505	112.448	2265	RU
+оленек	Olenyok	Оленёк	68.505	112.448	2265	RU
+pinhal da serra	Pinhal da Serra		-27.875	-51.172	2248	BR
+malie	Malie		-13.800	-171.847	2247	WS
+koolskamp	Koolskamp		51.002	3.210	2246	BE
+malitubog	Malitubog		7.316	124.638	2241	PH
+trenton	Trenton		34.872	-85.509	2238	US
+rockport	Rockport		37.883	-87.049	2223	US
+bil loca	Bil-Loca		18.087	120.569	2219	PH
+santiago de anaya	Santiago de Anaya		20.383	-98.964	2214	MX
+north rock springs	North Rock Springs		41.644	-109.266	2207	US
+la jarne	La Jarne		46.128	-1.072	2206	FR
+jerzmanowo jarnołtow strachowice osiniec	Jerzmanowo-Jarnołtów-Strachowice-Osiniec		51.123	16.863	2202	PL
+san ignacio de hidalgo	San Ignacio de Hidalgo		20.912	-101.861	2199	MX
+castle rock	Castle Rock		46.275	-122.908	2184	US
+san isidro	San Isidro		18.891	-97.126	2168	MX
+ставчани	Stavchany	Ставчани	48.511	25.679	2168	UA
+ставчаны	Stavchany	Ставчаны	48.511	25.679	2168	UA
+aston on trent	Aston-on-Trent		52.862	-1.386	2160	GB
+mali kopani	Mali Kopani		46.436	32.725	2159	UA
+malin	Malin		26.455	110.642	2150	CN
+rockwell	Rockwell		35.551	-80.406	2144	US
+tandzut	Tandzut		40.070	44.078	2142	AM
+rockwell city	Rockwell City		42.395	-94.634	2141	US
+carlisle rockledge	Carlisle-Rockledge		34.114	-86.124	2137	US
+suvereto	Suvereto		43.077	10.677	2117	IT
+tagoytoy	Tagoytoy		13.416	123.678	2106	PH
+aberdeen proving ground	Aberdeen Proving Ground		39.467	-76.131	2093	US
+san isidro el reservado	San Isidro (El Reservado)		19.307	-99.779	2088	MX
+rockport	Rockport		39.881	-87.279	2085	US
+plati	Platì		38.221	16.045	2076	IT
+sailly labourse	Sailly-Labourse		50.501	2.697	2067	FR
+ejido ohuira	Ejido Ohuira		25.717	-108.978	2066	MX
+trenton	Trenton		29.613	-82.818	2066	US
+san ignacio	San Ignacio		25.736	-103.090	2062	MX
+forlev	Forlev		55.374	11.260	2058	DK
+the rocks	The Rocks		-33.859	151.208	2054	AU
+glen rock	Glen Rock		39.793	-76.730	2031	US
+lumijoki	Lumijoki		64.837	25.186	2016	FI
+san isidro de la concepcion	San Isidro de la Concepción		20.628	-100.785	2012	MX
+plateau	Plateau		30.736	-88.061	2000	US
+san juan de los platanos	San Juan De Los Platanos		19.137	-102.439	2000	MX
+los platanos	Los Plátanos		17.006	-92.743	1992	MX
+ак мечеть	Prybuzhzhya	Ак-Мечеть	47.673	31.234	1989	UA
+акмечетка	Prybuzhzhya	Акмечетка	47.673	31.234	1989	UA
+azmanabad	Āzmanābād		27.252	60.939	1959	IR
+porech ye rybnoye	Porech’ye-Rybnoye		57.098	39.384	1949	RU
+rockdale	Rockdale		41.506	-88.115	1948	US
+tekik de regil	Tekik de Regil		20.817	-89.561	1938	MX
+կոտիքենդ	Koti	Կոտիքենդ	41.132	45.130	1922	AM
+malicorne sur sarthe	Malicorne-sur-Sarthe		47.814	-0.084	1920	FR
+esfarjan	Esfarjān		31.666	51.916	1904	IR
+rockcliffe park	Rockcliffe Park		45.450	-75.683	1888	CA
+ανω βαθυ	Vathý	Άνω Βαθύ	37.747	26.983	1888	GR
+toaca	Toaca		46.800	24.964	1871	RO
+fagatogo	Fagatogo		-14.283	-170.690	1868	AS
+солы	Soly	Солы	54.513	26.194	1840	BY
+tagoura	Tagoura		6.927	-6.458	1821	CI
+pejelagartero 1ra seccion plataforma	Pejelagartero 1ra. Sección (Plataforma)		18.055	-93.825	1817	MX
+sailly lez lannoy	Sailly-lez-Lannoy		50.650	3.217	1804	FR
+caylı	Çaylı		38.153	28.144	1802	TR
+ko olina	Ko Olina		21.340	-158.126	1799	US
+platanillo	Platanillo		17.065	-99.911	1783	MX
+rocky top	Rocky Top		36.218	-84.155	1781	US
+duson	Duson		30.236	-92.185	1775	US
+saint lumine de coutais	Saint-Lumine-de-Coutais		47.055	-1.727	1770	FR
+rybnoye	Rybnoye		56.413	37.622	1765	RU
+platanos	Plátanos		37.667	21.611	1764	GR
+san isidro alta huerta	San Isidro Alta Huerta		19.725	-100.639	1758	MX
+красная роза	Krymskaya Roza	Кра́сная Ро́за	45.058	34.356	1755	UA
+кримська роза	Krymskaya Roza	Кримська Роза	45.058	34.356	1755	UA
+крымская роза	Krymskaya Roza	Крымская Роза	45.058	34.356	1755	UA
+благодатне	Blahodatne	Благодатне	47.993	31.140	1746	UA
+благодатное	Blahodatne	Благодатное	47.993	31.140	1746	UA
+rock hill	Rock Hill		41.626	-74.598	1742	US
+malijai	Malijai		44.046	6.030	1741	FR
+calico rock	Calico Rock		36.120	-92.136	1734	US
+ставчани	Stavchany	Ставчани	48.390	26.403	1731	UA
+ставчаны	Stavchany	Ставчаны	48.390	26.403	1731	UA
+jarna	Järna		60.533	14.367	1725	SE
+ball ground	Ball Ground		34.338	-84.377	1720	US
+благоєве	Velykyi Buialyk	Благоєве	46.939	30.650	1694	UA
+аибар	Voykovo	Айба́р	45.512	33.875	1694	UA
+ակնաշեն	Aknashen	Ակնաշեն	40.093	44.292	1688	AM
+locara	Locara		45.412	11.333	1684	IT
+embsay	Embsay		53.977	-1.993	1679	GB
+lomo	Lomo		7.878	-3.015	1677	CI
+san isidro de los sauces	San Isidro de los Sauces		21.021	-101.537	1675	MX
+tandjouare	Tandjouaré		10.656	0.195	1671	TG
+биюк каралез	Krasnyi Mak	Бию́к-Карале́з	44.642	33.781	1663	UA
+regina	Régina		4.313	-52.131	1657	GF
+san isidro	San Isidro		8.534	-82.831	1648	PA
+south rockwood	South Rockwood		42.064	-83.261	1642	US
+dornach	Dornach		48.150	11.684	1640	DE
+биюк сюрень	Tankovoye	Бию́к-Сюре́нь	44.658	33.809	1639	UA
+boavista dos pinheiros	Boavista dos Pinheiros		37.581	-8.664	1633	PT
+regina beach	Regina Beach		50.791	-104.980	1629	CA
+san isidro	San Isidro		15.744	-93.353	1626	MX
+ставне	Stavne	Ставне	48.993	22.699	1623	UA
+jhingra	Jhingra		22.699	88.108	1606	IN
+san isidro	San Isidro		25.977	-109.251	1606	MX
+шипка	Shipka	Шипка	42.712	25.335	1604	BG
+rocky point	Rocky Point		34.435	-77.888	1602	US
+rock creek	Rock Creek		45.757	-92.962	1600	US
+saillon	Saillon		46.170	7.188	1598	CH
+smethport	Smethport		41.811	-78.445	1595	US
+nyoiseau	Nyoiseau		47.717	-0.917	1588	FR
+san isidro	San Isidro		19.482	-96.379	1588	MX
+san isidro buenavista	San Isidro Buenavista		20.788	-100.449	1584	MX
+san isidro monjas	San Isidro Monjas		17.002	-96.749	1584	MX
+ανω βολοβοτ	Néa Sánta	Άνω Βολοβότ	40.841	22.922	1582	GR
+karellas	Karellás		37.934	23.865	1579	GR
+onset	Onset		41.742	-70.658	1573	US
+rocky point	Rocky Point		47.593	-122.668	1564	US
+flat rock	Flat Rock		36.512	-80.570	1556	US
+kohimon	Kohimon		8.338	-6.886	1555	CI
+caylus	Caylus		44.236	1.771	1550	FR
+general pedro maria anaya	General Pedro María Anaya		20.155	-99.348	1548	MX
+colonia pedro maria anaya	Colonia Pedro María Anaya		20.526	-100.878	1543	MX
+paprotnia	Paprotnia		52.205	20.423	1539	PL
+san ignacio nopala	San Ignacio Nopala		19.835	-99.346	1534	MX
+bikassi	Bikassi		8.491	-6.059	1525	CI
+уус куига	Ust-Kuyga	Уус Куйга	70.002	135.549	1517	RU
+pilot rock	Pilot Rock		45.483	-118.830	1513	US
+san isidro	San Isidro		19.739	-102.298	1513	MX
+pinheiro	Pinheiro		-29.792	-52.741	1511	BR
+lidzava	Lidzava		43.178	40.362	1506	GE
+gorna malina	Gorna Malina		42.693	23.707	1501	BG
+trentinara	Trentinara		40.400	15.115	1491	IT
+malim nawar	Malim Nawar		4.351	101.119	1477	MY
+san isidro	San Isidro		19.965	-97.226	1476	MX
+battle ground	Battle Ground		40.508	-86.842	1474	US
+ohuilapam	Ohuilapam		18.402	-95.263	1474	MX
+yaurel	Yaurel		18.027	-66.057	1468	PR
+point of rocks	Point of Rocks		39.276	-77.539	1466	US
+akobakabo	Akobakabo		6.703	-4.400	1463	CI
+щасливцеве	Shchaslyvtseve	Щасливцеве	46.033	34.834	1461	UA
+rock creek	Rock Creek		33.477	-87.080	1456	US
+saint regis park	Saint Regis Park		38.227	-85.617	1454	US
+saint martin du fouilloux	Saint-Martin-du-Fouilloux		47.431	-0.705	1454	FR
+saint lumine de clisson	Saint-Lumine-de-Clisson		47.083	-1.337	1451	FR
+лорино	Lorino	Лорино	65.503	-171.704	1450	RU
+lumigny nesles ormeaux	Lumigny-Nesles-Ormeaux		48.733	2.950	1448	FR
+san isidro	San Isidro		20.791	-103.351	1446	MX
+оленевка	Olenevka	Оленевка	45.383	32.533	1441	UA
+dornoch	Dornoch		57.880	-4.029	1430	GB
+san ignacio de tupile	San Ignacio de Tupile		9.295	-78.155	1429	PA
+trenton	Trenton		44.439	-68.370	1424	US
+kuzino	Kuzino		59.777	38.310	1423	RU
+san isidro huilotepec	San Isidro Huilotepec		18.881	-98.383	1408	MX
+san isidro monterrosas	San Isidro Monterrosas		18.857	-97.575	1405	MX
+malinec	Málinec		48.498	19.682	1396	SK
+mali pozarevac	Mali Požarevac		44.563	20.654	1391	RS
+saniob	Sâniob		47.265	22.128	1391	RO
+new rockford	New Rockford		47.680	-99.138	1390	US
+malinga	Malinga		-2.418	12.223	1382	GA
+tandzumadz	Tandzumadz		21.565	-98.980	1377	MX
+plattsville	Plattsville		43.308	-80.616	1366	CA
+plattsburgh west	Plattsburgh West		44.683	-73.503	1364	US
+san ignacio	San Ignacio		21.892	-102.340	1360	MX
+slamannan	Slamannan		55.937	-3.833	1360	GB
+sant angelo muxaro	Sant'Angelo Muxaro		37.480	13.546	1350	IT
+malilla	Målilla		57.388	15.807	1348	SE
+rockaway beach	Rockaway Beach		45.613	-123.943	1347	US
+ons en bray	Ons-en-Bray		49.416	1.923	1340	FR
+la plata	La Plata		40.023	-92.492	1336	US
+هراتم	Harātom	هراتم	32.429	51.572	1335	IR
+هراتمه	Harātom	هراتمه	32.429	51.572	1335	IR
+san pedro ecatepec	San Pedro Ecatepec		19.522	-98.155	1335	MX
+smooth rock falls	Smooth Rock Falls		49.283	-81.633	1330	CA
+black rock	Black Rock		35.088	-108.791	1323	US
+shell rock	Shell Rock		42.710	-92.583	1323	US
+skabrnje	Škabrnje		44.091	15.454	1320	HR
+مزگا	Mazgā	مزگا	36.612	51.605	1319	IR
+michałow reginow	Michałów-Reginów		52.417	20.966	1318	PL
+vigy	Vigy		49.204	6.299	1317	FR
+maliotenam	Maliotenam		50.211	-66.182	1316	CA
+san ildefonso villa alta	San Ildefonso Villa Alta		17.338	-96.153	1309	MX
+san isidro las banderas	San Isidro las Banderas		17.230	-93.060	1309	MX
+bere regis	Bere Regis		50.754	-2.216	1304	GB
+rock hall	Rock Hall		39.138	-76.235	1303	US
+blowing rock	Blowing Rock		36.135	-81.678	1292	US
+little rock air force base	Little Rock Air Force Base		34.891	-92.160	1291	US
+ניצני עוז	Nitsane ‘Oz	ניצני עוז	32.306	35.004	1288	IL
+papraqan	Papraqan		42.553	20.331	1288	XK
+rockanje	Rockanje		51.872	4.071	1275	NL
+san juan de los platanos	San Juan de los Plátanos		19.136	-102.439	1268	MX
+dornava	Dornava		46.436	15.953	1267	SI
+platte	Platte		43.387	-98.845	1266	US
+благодатне	Blahodatne	Благодатне	47.700	37.419	1263	UA
+благодатни	Blahodatne	Благодатни	47.700	37.419	1263	UA
+благодатное	Blahodatne	Благодатное	47.700	37.419	1263	UA
+plattekill	Plattekill		41.618	-74.076	1260	US
+chambourg sur indre	Chambourg-sur-Indre		47.182	0.969	1257	FR
+san isidro xoteapan san isidro texcaltitan	San Isidro Xoteapan (San Isidro Texcaltitán)		18.468	-95.238	1256	MX
+porabka uszewska	Porąbka Uszewska		49.943	20.691	1255	PL
+san ignacio de san jose parangueo	San Ignacio de San José Parangueo		20.414	-101.298	1246	MX
+trencianske jastrabie	Trenčianske Jastrabie		48.801	18.109	1242	SK
+rock port	Rock Port		40.411	-95.517	1232	US
+smetlede	Smetlede		50.966	3.928	1232	BE
+довгопілля	Dovhopillya	Довгопілля	48.072	24.980	1227	UA
+dornes	Dornes		46.716	3.353	1220	FR
+rybne	Rybne		48.353	25.281	1219	UA
+san isidro el berro	San Isidro el Berro		18.927	-97.206	1219	MX
+elkader	Elkader		42.854	-91.405	1213	US
+little rock	Little Rock		47.868	-95.111	1208	US
+the rock	The Rock		-35.273	147.114	1207	AU
+san ignacio	San Ignacio		21.282	-100.537	1206	MX
+rock	Rock		50.550	-4.905	1203	GB
+dorna arini	Dorna-Arini		47.338	25.407	1194	RO
+lumino	Lumino		46.230	9.064	1190	CH
+malinaltepec	Malinaltepec		17.244	-98.670	1187	MX
+ставрове	Stavrove	Ставрове	47.616	29.556	1181	UA
+san ildefonso	San Ildefonso		19.349	-100.138	1178	MX
+κιουπκιοι	Próti	Κιούπκιοϊ	40.944	24.001	1176	GR
+san isidro	San Isidro		19.788	-98.591	1171	MX
+sutton on trent	Sutton on Trent		53.184	-0.811	1171	GB
+ставки	Stavky	Ставки	50.416	29.223	1170	UA
+big rock	Big Rock		41.764	-88.547	1165	US
+nuevo cereso regional de altamira	Nuevo Cereso Regional de Altamira		22.461	-98.008	1158	MX
+half way ground	Half Way Ground		19.721	-79.822	1153	KY
+ndebo	Ndébo		7.696	-5.579	1152	CI
+san isidro	San Isidro		23.866	-100.775	1152	MX
+mata de platano	Mata de Plátano		14.600	-87.283	1151	HN
+лозно александровка	Lozno-Oleksandrivka	Лозно-Александровка	49.840	38.741	1149	UA
+лозно олександрівка	Lozno-Oleksandrivka	Лозно-Олександрівка	49.840	38.741	1149	UA
+aros	Åros		59.706	10.511	1142	NO
+san ignacio	San Ignacio		30.697	-110.922	1140	MX
+ucon	Ucon		43.596	-111.964	1132	US
+san isidro de gamboa	San Isidro de Gamboa		20.395	-100.527	1131	MX
+λιατανη	Áyios Thomás	Λιάτανη	38.277	23.589	1131	GR
+church rock	Church Rock		35.534	-108.600	1128	US
+san isidro	San Isidro		19.768	-100.204	1126	MX
+reignac sur indre	Reignac-sur-Indre		47.227	0.916	1124	FR
+rocksprings	Rocksprings		30.016	-100.205	1116	US
+trentham	Trentham		-37.389	144.322	1110	AU
+rockford	Rockford		40.688	-84.647	1107	US
+plateliai	Plateliai		56.047	21.816	1100	LT
+rockford	Rockford		40.477	-81.308	1100	US
+la fouillade	La Fouillade		44.231	2.042	1099	FR
+благодатне	Blahodatne	Благодатне	46.236	33.145	1094	UA
+eel ground	Eel Ground		46.965	-65.629	1094	CA
+eleousa	Eleoúsa		39.153	20.962	1093	GR
+san isidro palotal	San Isidro Palotal		18.944	-96.966	1077	MX
+de smet	De Smet		44.387	-97.550	1072	US
+щасливе	Shchaslyve	Щасливе	46.906	31.474	1067	UA
+malintrat	Malintrat		45.815	3.186	1057	FR
+оленине	Olenyne	Оленине	51.537	25.310	1057	UA
+bildeston	Bildeston		52.107	0.909	1054	GB
+san isidro de la estacada	San Isidro de la Estacada		21.147	-100.685	1054	MX
+pinheiro grande	Pinheiro Grande		39.392	-8.434	1051	PT
+bear rocks	Bear Rocks		40.123	-79.462	1048	US
+олтинемел	Altynemel	Олтинемел	44.336	78.448	1040	KZ
+loddin	Loddin		54.023	14.008	1037	DE
+maliyivka	Maliyivka		47.485	32.732	1032	UA
+san isidro apango	San Isidro Apango		15.810	-96.359	1030	MX
+esfahran	Esfahrān		32.519	51.475	1026	IR
+ставкове	Stavkove	Ставкове	47.180	30.635	1026	UA
+دهلر	Dehlor	دهلر	34.409	47.885	1023	IR
+rockwell	Rockwell		42.985	-93.192	1019	US
+lumignano	Lumignano		45.460	11.588	1018	IT
+san ignacio de rivera ojo de agua	San Ignacio de Rivera (Ojo de Agua)		20.559	-101.461	1012	MX
+sanikiluaq	Sanikiluaq		56.541	-79.226	1010	CA
+sail sous couzan	Sail-sous-Couzan		45.735	3.969	1009	FR
+lumio	Lumio		42.579	8.834	1008	FR
+vals platz	Vals Platz		46.616	9.180	1006	CH
+sailly flibeaucourt	Sailly-Flibeaucourt		50.184	1.772	1005	FR
+plaster rock	Plaster Rock		46.907	-67.390	1002	CA
+rowley regis	Rowley Regis		52.483	-2.044	1001	GB
+platonesti	Platonești		44.607	27.697	995	RO
+rock sound	Rock Sound		24.866	-76.160	961	BS
+san vito di fagagna	San Vito di Fagagna		46.091	13.066	959	IT
+trinidad zaachila	Trinidad Zaachila		16.921	-96.764	934	MX
+platania	Platania		39.006	16.322	921	IT
+trenta	Trenta		39.285	16.321	900	IT
+san ildefonso amatlan	San Ildefonso Amatlán		16.334	-96.492	883	MX
+zerbolo	Zerbolò		45.207	9.014	861	IT
+bildstein	Bildstein		47.450	9.767	841	AT
+campo di trens	Campo di Trens		46.874	11.486	833	IT
+malinska	Malinska		45.124	14.528	816	HR
+биюк бузав	Susanino	Бию́к-Буза́в	45.499	33.699	800	UA
+acquaviva platani	Acquaviva Platani		37.572	13.702	795	IT
+goizueta	Goizueta		43.172	-1.864	782	ES
+santo tomas de los platanos	Santo Tomás de los Plátanos		19.183	-100.260	766	MX
+plataci	Plataci		39.900	16.433	752	IT
+locana	Locana		45.414	7.457	740	IT
+locatello	Locatello		45.835	9.534	740	IT
+jubrique	Jubrique		36.565	-5.216	729	ES
+mali bukovec	Mali Bukovec		46.283	16.739	616	HR
+rybno	Rybno		52.243	20.103	607	PL
+trenton	Trenton		40.176	-101.013	561	US
+plateria	Platería		-15.949	-69.833	554	PE
+malito	Malito		39.158	16.247	543	IT
+płuznica	Płużnica		53.297	18.777	543	PL
+forli del sannio	Forlì del Sannio		41.696	14.180	525	IT
+santa maria ecatepec	Santa María Ecatepec		16.285	-95.881	524	MX
+regimin	Regimin		52.942	20.553	523	PL
+yaurisque	Yaurisque		-13.661	-71.923	492	PE
+el plateado de joaquin amaro	El Plateado de Joaquín Amaro		21.936	-103.092	486	MX
+san bartolome de las abiertas	San Bartolomé de las Abiertas		39.830	-4.719	458	ES
+ailuk	Ailuk		10.220	169.980	451	MH
+rockford	Rockford		32.890	-86.220	449	US
+zerbo	Zerbo		45.110	9.396	435	IT
+cotton ground	Cotton Ground		17.167	-62.617	381	KN
+abiego	Abiego		42.121	-0.069	290	ES
+trenton	Trenton		35.067	-77.353	287	US
+anaya de alba	Anaya de Alba		40.728	-5.493	277	ES
+sandy ground village	Sandy Ground Village		18.201	-63.090	274	AI
+paint rock	Paint Rock		31.508	-99.920	266	US
+maliuc	Maliuc		45.177	29.113	238	RO
+paprotnia	Paprotnia		52.301	22.468	184	PL
+cerro plata	Cerro Plata		8.477	-81.546	162	PA
+anaya	Anaya		40.992	-4.309	137	ES
+arosemena	Arosemena		8.973	-79.965	127	PA
+ave maria	Ave María		7.325	-80.454	120	PA
+tandel	Tandel		49.898	6.183	89	LU
+lobera de onsella	Lobera de Onsella		42.478	-1.022	66	ES
+zerba	Zerba		44.666	9.288	60	IT
+mali zvornik	Mali Zvornik		44.373	19.107	4	RS

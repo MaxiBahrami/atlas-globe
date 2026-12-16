@@ -1,0 +1,690 @@
+ATWN-SMALL	1	208
+regenstauf	Regenstauf		49.120	12.130	14999	DE
+senaki	Senaki		42.271	42.063	14991	GE
+ceska trebova	Česká Třebová		49.904	16.444	14982	CZ
+bazre	Bazré		6.724	-5.483	14767	CI
+senador la rocque	Senador La Rocque		-5.442	-47.291	14700	BR
+vennandur	Vennandur		11.515	78.091	14568	IN
+pindorama	Pindorama		-21.186	-48.907	14542	BR
+fray luis a beltran	Fray Luis A. Beltrán		-32.791	-60.728	14390	AR
+engenheiro beltrao	Engenheiro Beltrão		-23.797	-52.269	13981	BR
+沼袋	Numabukuro	沼袋	35.722	139.666	13829	JP
+homosassa springs	Homosassa Springs		28.804	-82.576	13791	US
+cromwell	Cromwell		41.595	-72.645	13750	US
+karikad	Karikād		10.701	76.068	13656	IN
+st georgen im schwarzwald	St. Georgen im Schwarzwald		48.127	8.335	13636	DE
+skanderborg	Skanderborg		56.034	9.932	13543	DK
+karimangalam	Kārimangalam		12.309	78.203	13511	IN
+тальне	Talne	Тальне	48.889	30.697	13318	UA
+тальное	Talne	Тальное	48.889	30.697	13318	UA
+woolton	Woolton		53.374	-2.870	12921	GB
+karivali	Karivali		19.292	73.038	12907	IN
+trebur	Trebur		49.926	8.407	12897	DE
+epinay sous senart	Épinay-sous-Sénart		48.690	2.512	12826	FR
+vennesla	Vennesla		58.269	7.973	12816	NO
+文化	Wenhua	文化	30.814	107.774	12435	CN
+мандалгови	Mandalgovi	Мандалгови	45.763	106.271	12339	MN
+мандалговь	Mandalgovi	Мандалговь	45.763	106.271	12339	MN
+kariho	Karīho		26.121	86.649	12306	IN
+regen	Regen		48.972	13.128	12296	DE
+بمپور	Bampūr	بمپور	27.194	60.456	12217	IR
+castello d empuries	Castelló d'Empúries		42.257	3.074	12111	ES
+senahu	Senahú		15.416	-89.822	12084	GT
+skhira	Skhira		34.299	10.070	11944	TN
+georgetown	Georgetown		31.983	-81.227	11823	US
+ลอง	Long	ลอง	18.074	99.831	11802	TH
+givat zeev	Givat Zeev		31.861	35.169	11764	PS
+oguzeli	Oğuzeli		36.966	37.513	11527	TR
+tai mong tsai	Tai Mong Tsai		22.400	114.302	11526	HK
+riesi	Riesi		37.281	14.083	11503	IT
+senador jose porfirio	Senador José Porfírio		-2.591	-51.954	11480	BR
+waupun	Waupun		43.633	-88.730	11343	US
+malesice	Malešice		50.085	14.509	11237	CZ
+vinzili	Vinzili		56.959	65.771	11219	RU
+ивангород	Ivangorod	Ивангород	59.372	28.216	11074	RU
+bilha	Bilha		21.950	82.050	11048	IN
+наволоки	Navoloki	Наволоки	57.466	41.963	10951	RU
+el trebol	El Trébol		-32.199	-61.702	10871	AR
+malente	Malente		54.172	10.560	10817	DE
+sedro woolley	Sedro-Woolley		48.504	-122.236	10815	US
+tekkumbagam	Tekkumbāgam		10.123	76.417	10798	IN
+gora kalwaria	Góra Kalwaria		51.977	21.215	10777	PL
+abou deia	Abou Déïa		11.448	19.279	10749	TD
+яива	Yayva	Яйва	59.335	57.259	10615	RU
+rhar el melah	Rhar el Melah		37.169	10.191	10530	TN
+kari	Kāri		24.837	78.867	10409	IN
+王场	Wangchang	王场	30.324	108.182	10297	CN
+太平场	Taipingchang	太平场	29.449	106.974	10208	CN
+senador alexandre costa	Senador Alexandre Costa		-5.256	-44.056	10207	BR
+keila	Keila		59.304	24.413	10068	EE
+bussy saint georges	Bussy-Saint-Georges		48.841	2.702	10043	FR
+lodhikheda	Lodhīkheda		21.582	78.859	9994	IN
+иванков	Ivankiv	Иванков	50.940	29.902	9993	UA
+homocea	Homocea		46.133	27.233	9869	RO
+san enrique	San Enrique		10.416	122.850	9818	PH
+ивановская	Ivanovskaya	Ивановская	45.276	38.464	9729	RU
+mhasla	Mhasla		18.133	73.112	9679	IN
+karimpur	Karīmpur		23.976	88.619	9565	IN
+tanhuato de guerrero	Tanhuato de Guerrero		20.285	-102.328	9546	MX
+fort george g mead junction	Fort George G Mead Junction		39.126	-76.789	9505	US
+moravska trebova	Moravská Třebová		49.758	16.664	9418	CZ
+pirpirituba	Pirpirituba		-6.780	-35.499	9340	BR
+太平场	Qinglong	太平场	30.167	107.785	9327	CN
+owani	Ōwani		40.520	140.569	9322	JP
+σινδος	Síndos	Σίνδος	40.670	22.805	9289	GR
+جروقان	Jūraqān	جَروقان	34.885	48.554	9234	IR
+trebbin	Trebbin		52.217	13.225	9199	DE
+georgetown	Georgetown		33.377	-79.294	9062	US
+san elizario	San Elizario		31.585	-106.273	8999	US
+eagle point	Eagle Point		42.473	-122.803	8902	US
+mhasal	Mhāsāl		20.750	78.636	8883	IN
+karis	Karis		60.072	23.662	8853	FI
+cromer	Cromer		52.931	1.299	8801	GB
+fouesnant	Fouesnant		47.893	-4.012	8722	FR
+san nicolo a trebbia	San Nicolò a Trebbia		45.057	9.605	8497	IT
+trebisacce	Trebisacce		39.871	16.534	8465	IT
+homoine	Homoíne		-23.884	35.151	8447	MZ
+tyn nad vltavou	Týn nad Vltavou		49.223	14.421	8296	CZ
+trebon	Třeboň		49.004	14.771	8249	CZ
+kalaat es senam	Kalaat es Senam		35.768	8.342	8145	TN
+枝幸	Esashi	枝幸	41.863	140.127	8117	JP
+st george parish	St. George Parish		17.117	-61.796	8055	AG
+empuriabrava	Empuriabrava		42.247	3.121	8000	ES
+georgia avenue walter reed	Georgia Avenue / Walter Reed		38.983	-77.026	7996	US
+senatobia	Senatobia		34.618	-89.969	7963	US
+trebaseleghe	Trebaseleghe		45.593	12.044	7901	IT
+eaglescliffe	Eaglescliffe		54.525	-1.350	7900	GB
+malem hodar	Malèm Hodar		14.089	-15.292	7879	SN
+georgenthal	Georgenthal		50.832	10.663	7824	DE
+fray luis beltran	Fray Luis Beltrán		-33.007	-68.657	7813	AR
+quincy sous senart	Quincy-sous-Sénart		48.673	2.534	7808	FR
+мәртөк	Martuk	Мәртөк	50.747	56.506	7756	KZ
+beltangadi	Beltangadi		12.979	75.270	7746	IN
+დიოკნისი	Diok’nisi	დიოკნისი	41.629	42.392	7725	GE
+senador firmino	Senador Firmino		-20.912	-43.097	7716	BR
+isale	Isale		-3.349	29.484	7701	BI
+beltangadi	Beltangadi		13.983	75.300	7676	IN
+anaurilandia	Anaurilândia		-22.188	-52.718	7653	BR
+belthangady	Belthangady		12.988	75.282	7635	IN
+cee	Cee		42.955	-9.188	7576	ES
+regensdorf	Regensdorf		47.434	8.469	7531	CH
+karie	Karié		5.437	-7.339	7412	CI
+муслюмово	Muslyumovo	Муслюмово	55.307	53.189	7406	RU
+ивановка	Ivanivka	Ивановка	48.243	38.945	7333	UA
+george town	George Town		23.516	-75.787	7314	BS
+ayenoua	Ayénoua		5.367	-3.318	7293	CI
+senador sa	Senador Sá		-3.351	-40.463	7262	BR
+ndende	Ndendé		-2.401	11.358	7238	GA
+latnaya	Latnaya		51.650	38.899	7232	RU
+malemort sur correze	Malemort-sur-Corrèze		45.171	1.564	7124	FR
+village saint george	Village Saint George		30.362	-91.067	7104	US
+poltavka	Poltavka		54.363	71.762	7103	RU
+skanor med falsterbo	Skanör med Falsterbo		55.400	12.850	7077	SE
+georgetown	Georgetown		38.690	-75.385	7051	US
+maraja do sena	Marajá do Sena		-4.624	-45.452	7027	BR
+eagle mountain	Eagle Mountain		32.893	-97.444	7003	US
+ивановское	Ivanovskoye	Ивановское	44.580	41.876	7003	RU
+karibib	Karibib		-21.936	15.857	6898	NA
+nawu	Nawu		34.954	102.913	6853	CN
+trebujena	Trebujena		36.871	-6.176	6806	ES
+saint georges sur meuse	Saint-Georges-sur-Meuse		50.600	5.357	6803	BE
+nappanee	Nappanee		41.443	-86.001	6787	US
+rudnik nad sanem	Rudnik nad Sanem		50.442	22.249	6770	PL
+քասախ	Kasakh	Քասախ	40.236	44.452	6756	AM
+анджиевски	Andzhiyevskiy	Анджиевски	44.239	43.086	6755	RU
+анджиевскии	Andzhiyevskiy	Анджиевский	44.239	43.086	6755	RU
+chemille melay	Chemillé-Melay		47.215	-0.725	6683	FR
+eagle	Eagle		39.655	-106.829	6678	US
+teya	Teya		60.372	92.630	6649	RU
+oguz	Oğuz		41.071	47.465	6600	AZ
+shields	Shields		43.415	-84.056	6587	US
+georgensgmund	Georgensgmünd		49.190	11.017	6582	DE
+خرمدشت	Khoramdasht	خرمدشت	35.927	49.515	6554	IR
+mount ayliff	Mount Ayliff		-30.808	29.366	6431	ZA
+oguzhan	Oguzhan		37.318	61.086	6430	TM
+la verriere	La Verrière		48.752	1.946	6427	FR
+kariyannur	Kariyannūr		10.681	76.163	6363	IN
+malesherbes	Malesherbes		48.296	2.409	6335	FR
+fray luis beltran	Fray Luis Beltrán		-39.314	-65.760	6313	AR
+nemsova	Nemšová		48.967	18.119	6266	SK
+sivunipalli	Sivunipalli		17.844	79.382	6242	IN
+ивано франково	Ivano-Frankove	Ивано-Франково	49.922	23.725	6223	UA
+trebukhiv	Trebukhiv		50.484	30.903	6207	UA
+senador amaral	Senador Amaral		-22.587	-46.177	6206	BR
+քասախ	Aparan	Քասախ	40.593	44.359	6167	AM
+ивантеевка	Ivanteyevka	Ивантеевка	52.268	49.105	6127	RU
+san esteban tizatlan	San Esteban Tizatlán		19.339	-98.214	6114	MX
+sanegourifla	Sanégourifla		6.655	-5.800	6073	CI
+senas	Sénas		43.744	5.078	6062	FR
+waupaca	Waupaca		44.358	-89.086	6014	US
+trebes	Trèbes		43.210	2.442	5972	FR
+senador eloi de souza	Senador Elói de Souza		-6.036	-35.693	5965	BR
+پل شرقی	Pol-e Sharqī	پُلِ شَرقی	27.009	55.739	5943	IR
+kariat arkmane	Kariat Arkmane		35.107	-2.747	5882	MA
+kario ghanwar	Kario Ghanwar		24.808	68.605	5685	PK
+hluboka nad vltavou	Hluboká nad Vltavou		49.052	14.434	5679	CZ
+полски тръмбеш	Polski Trambesh	Полски Тръмбеш	43.372	25.635	5663	BG
+st george s parish	St George's Parish		32.372	-64.698	5659	BM
+trebechovice pod orebem	Třebechovice pod Orebem		50.201	15.992	5611	CZ
+georgiyevskaya	Georgiyevskaya		44.111	43.492	5610	RU
+woolgoolga	Woolgoolga		-30.111	153.201	5495	AU
+хельдихирои	Alkhazurovo	Хельдихирой	43.064	45.651	5452	RU
+saint georges de didonne	Saint-Georges-de-Didonne		45.605	-1.000	5406	FR
+навобод	Novobod	Навобод	39.011	70.151	5352	TJ
+nogueira da regedoura	Nogueira da Regedoura		41.005	-8.592	5328	PT
+beltran	Beltrán		-27.827	-64.058	5321	AR
+азово	Azovo	Азово	54.705	73.024	5311	RU
+nuits saint georges	Nuits-Saint-Georges		47.137	4.949	5300	FR
+德隆	Delong	德隆	28.912	107.261	5279	CN
+zlynka	Zlynka		52.427	31.739	5260	RU
+norberto de la riestra	Norberto de la Riestra		-35.273	-59.776	5206	AR
+下松本	Shimomatsumoto	下松本	37.253	140.242	5194	JP
+poltar	Poltár		48.431	19.794	5178	SK
+cromwell	Cromwell		-45.038	169.200	5160	NZ
+sane gaze	Sané-Gazé		6.459	-5.802	5145	CI
+索罟湾	Sok Kwu Wan	索罟湾	22.205	114.132	5100	HK
+pindushi	Pindushi		62.915	34.580	5053	RU
+eagleton village	Eagleton Village		35.795	-83.932	5052	US
+georgetown	Georgetown		-7.929	-14.412	5012	SH
+chak pindi	Chak Pindi		32.597	73.973	5000	PK
+اسلام چمگر	Islām Chumgar	اسلام چمگر	37.301	66.462	5000	AF
+karian	Karīān		26.958	57.217	5000	IR
+samsung renjia	Samsung Renjia		22.571	113.883	5000	CN
+mayville	Mayville		43.494	-88.545	4989	US
+zlynka	Zlynka		48.484	31.538	4981	UA
+agios georgis	Agios Georgis		39.724	19.700	4958	GR
+kuzeytepe	Kuzeytepe		36.265	36.154	4889	TR
+had beni chiker	Had Beni Chiker		35.277	-3.015	4852	MA
+βραχναιικα	Vrachnaíika	Βραχναίικα	38.107	21.479	4834	GR
+sane	Sane		19.216	93.732	4821	MM
+дмытрыука	Dmytrivka	Дмытрыўка	45.969	28.988	4806	UA
+eagleville	Eagleville		40.160	-75.408	4800	US
+pindrai	Pindrai		22.521	80.038	4755	IN
+kuzeh kanan	Kūzeh Kanān		38.191	45.580	4730	IR
+georgetown	Georgetown		40.741	-86.505	4705	US
+צור הדסה	Tsur Hadassa	צור הדסה	31.719	35.097	4700	IL
+kariyangala	Kariyangala		12.936	74.962	4698	IN
+boostedt	Boostedt		54.011	10.024	4630	DE
+trinidad de viguera	Trinidad de Viguera		17.131	-96.750	4608	MX
+pindorama do tocantins	Pindorama do Tocantins		-11.139	-47.579	4596	BR
+kariwa	Kariwa		37.430	138.619	4578	JP
+biecz	Biecz		49.736	21.263	4564	PL
+alcinopolis	Alcinópolis		-18.324	-53.706	4537	BR
+муслюмово	Muslyumovo	Муслюмово	55.613	61.626	4500	RU
+georgetown	Georgetown		41.729	-86.228	4497	US
+хиславичи	Khislavichi	Хиславичи	54.187	32.158	4496	RU
+poiana cracaoani	Poiana Crăcăoani		47.067	26.317	4490	RO
+king george	King George		38.268	-77.184	4457	US
+دو کوهک	Do Kūhak	دو کوهک	29.792	52.416	4453	IR
+georgetown	Georgetown		38.865	-83.904	4447	US
+kalwaria zebrzydowska	Kalwaria Zebrzydowska		49.868	19.677	4429	PL
+иванивка	Ivanivka	Иванивка	46.713	34.550	4410	UA
+ивановка	Ivanivka	Ивановка	46.713	34.550	4410	UA
+belton	Belton		34.523	-82.494	4336	US
+craciunelu de jos	Crăciunelu de Jos		46.173	23.833	4297	RO
+craciunesti	Crăciuneşti		46.479	24.582	4283	RO
+george town	George Town		-41.106	146.826	4257	AU
+trebsen	Trebsen		51.289	12.755	4244	DE
+пішанка	Pishchanka	Пішанка	48.612	35.330	4228	UA
+malesina	Malesína		38.622	23.234	4200	GR
+locmiquelic	Locmiquélic		47.725	-3.341	4181	FR
+malelane	Malelane		-25.495	31.509	4176	ZA
+sankt georgen an der gusen	Sankt Georgen an der Gusen		48.272	14.450	4149	AT
+pindangan centro	Pindangan Centro		15.861	120.551	4100	PH
+иванов	Ivaniv	Иванов	49.488	28.345	4087	UA
+santa lucia del mela	Santa Lucia del Mela		38.144	15.281	4084	IT
+staraya poltavka	Staraya Poltavka		50.477	46.483	4068	RU
+senador georgino avelino	Senador Georgino Avelino		-6.163	-35.123	4065	BR
+waidhofen an der thaya	Waidhofen an der Thaya		48.817	15.283	4056	AT
+senador modestino goncalves	Senador Modestino Gonçalves		-17.948	-43.223	4008	BR
+زفره	Zafreh	زفره	32.504	51.497	4000	IR
+saint georges de reneins	Saint-Georges-de-Reneins		46.062	4.722	3999	FR
+locmine	Locminé		47.887	-2.836	3976	FR
+zerniki	Żerniki		51.123	16.920	3961	PL
+азовская	Azovskaya	Азовская	44.791	38.626	3960	RU
+isalnita	Işalniţa		44.400	23.733	3955	RO
+чупа	Chupa	Чупа	66.270	33.055	3954	RU
+poltsamaa	Põltsamaa		58.653	25.971	3933	EE
+crominia	Cromínia		-17.287	-49.381	3883	BR
+maletto	Maletto		37.829	14.864	3877	IT
+akono	Akono		3.500	11.333	3821	CM
+घग	Ghoga	घोगा	25.217	87.157	3766	IN
+ঘগ	Ghoga	ঘোগা	25.217	87.157	3766	IN
+malesici	Malešići		44.738	18.273	3764	BA
+voljevac	Voljevac		43.879	17.659	3764	BA
+n denoukro	N'Dénoukro		6.901	-5.846	3745	CI
+cujmir	Cujmir		44.207	22.927	3733	RO
+san esteban san miguel tateposco	San Esteban (San Miguel Tateposco)		20.799	-103.374	3726	MX
+ometepec	Ometepec		18.854	-97.853	3724	MX
+san eugenio	San Eugenio		16.360	120.357	3719	PH
+maleny	Maleny		-26.760	152.849	3696	AU
+im telmana posyolok	Im. Telmana Posyolok		55.564	38.039	3673	RU
+george enescu	George Enescu		48.033	26.483	3667	RO
+азовское	Azovske	Азовское	45.586	34.567	3656	UA
+азовське	Azovske	Азовське	45.586	34.567	3656	UA
+eagle lake	Eagle Lake		29.590	-96.334	3650	US
+waidhofen an der ybbs	Waidhofen an der Ybbs		47.960	14.774	3644	AT
+georgiyevka	Georgiyevka		53.274	50.998	3638	RU
+trebeurden	Trébeurden		48.769	-3.568	3617	FR
+la verrie	La Verrie		46.961	-0.995	3613	FR
+βραχατης	Vrakháti	Βραχάτης	37.959	22.806	3603	GR
+βραχατι	Vrakháti	Βραχάτι	37.959	22.806	3603	GR
+βραχατιον	Vrakháti	Βραχάτιον	37.959	22.806	3603	GR
+saint georges de montaigu	Saint-Georges-de-Montaigu		46.947	-1.293	3598	FR
+չարխիչի	Haghartsin	Չարխիչի	40.776	44.968	3586	AM
+libcice nad vltavou	Libčice nad Vltavou		50.198	14.364	3575	CZ
+осии	Osii	Осий	48.356	23.108	3555	UA
+georgetown	Georgetown		42.140	-89.829	3493	US
+ayene	Ayene		1.856	10.690	3482	GQ
+trebnje	Trebnje		45.904	15.022	3477	SI
+notzingen	Notzingen		48.671	9.457	3475	DE
+kuzedeyevo	Kuzedeyevo		53.331	87.202	3448	RU
+san esteban	San Esteban		15.212	-85.770	3439	HN
+eagle grove	Eagle Grove		42.664	-93.904	3419	US
+zernica	Żernica		50.248	18.615	3400	PL
+riese pio x	Riese Pio X		45.729	11.918	3389	IT
+saint georges sur baulche	Saint-Georges-sur-Baulche		47.800	3.531	3379	FR
+pace del mela	Pace del Mela		38.180	15.306	3376	IT
+georgetown	Georgetown		39.975	-87.636	3363	US
+saint georges les baillargeaux	Saint-Georges-lès-Baillargeaux		46.671	0.398	3363	FR
+东湖镇	Donghu	东湖镇	26.235	119.514	3360	CN
+sankt georgen im attergau	Sankt Georgen im Attergau		47.936	13.483	3360	AT
+skanninge	Skänninge		58.394	15.087	3358	SE
+saint georges des groseillers	Saint-Georges-des-Groseillers		48.770	-0.568	3357	FR
+had bouhssoussen	Had Bouhssoussen		33.149	-6.080	3329	MA
+ои кую	Vladislavovka	Ой-Кую́	45.167	35.373	3324	UA
+ellhofen	Ellhofen		49.147	9.322	3321	DE
+cumhuriyet	Cumhuriyet		41.203	36.688	3298	TR
+san esteban de gormaz	San Esteban de Gormaz		41.574	-3.204	3268	ES
+st george	St. George		43.245	-80.251	3255	CA
+ивановцы	Ivanivtsi	Ивановцы	48.489	27.034	3253	UA
+ayent	Ayent		46.282	7.410	3243	CH
+skanninge	Skänninge		59.933	18.483	3242	SE
+crach	Crach		47.617	-3.002	3241	FR
+ndenou	Ndénou		6.170	-5.030	3239	CI
+pinda	Pinda		7.899	-2.835	3235	CI
+beltiug	Beltiug		47.550	22.850	3233	RO
+الرماضين	Ar Ramāḑīn	الرماضين	31.380	34.912	3232	PS
+łuzna	Łużna		49.713	21.046	3221	PL
+georgetown	Georgetown		38.295	-85.976	3210	US
+rieste	Rieste		52.485	8.011	3196	DE
+saint georges sur loire	Saint-Georges-sur-Loire		47.408	-0.763	3177	FR
+eaglesham	Eaglesham		55.741	-4.275	3150	GB
+oum dreyga	Oum Dreyga		24.101	-13.296	3146	EH
+сентяновка	Sentyanivka	Сентяновка	48.670	38.754	3140	UA
+сентянівка	Sentyanivka	Сентянівка	48.670	38.754	3140	UA
+montfort le gesnois	Montfort-le-Gesnois		48.048	0.403	3034	FR
+boos	Boos		49.388	1.203	3028	FR
+now deh e malek	Now Deh-e Malek		36.883	54.652	3026	IR
+la foret fouesnant	La Forêt-Fouesnant		47.909	-3.979	2955	FR
+иванополь	Ivanopil	Иванополь	49.861	28.216	2937	UA
+բենթոնիտ կոմբինատի ավան	Azatamut	Բենթոնիտ կոմբինատի ավան	40.988	45.207	2923	AM
+woolwich	Woolwich		43.919	-69.801	2922	US
+karizak e nagahani	Kārīzak-e Nāgahānī		35.307	59.393	2920	IR
+te anau	Te Anau		-45.417	167.717	2910	NZ
+tagcatong	Tagcatong		9.002	125.257	2907	PH
+viguzzolo	Viguzzolo		44.906	8.920	2892	IT
+maleo	Maleo		45.166	9.762	2868	IT
+曲奥	Qu’ao	曲奥	35.394	102.924	2868	CN
+eagle lake	Eagle Lake		44.165	-93.881	2841	US
+σκαλα	Skála	Σκάλα	36.850	22.667	2817	GR
+st georges basin	St. Georges Basin		-35.090	150.598	2814	AU
+georgiyevskoye	Georgiyevskoye		58.732	45.026	2800	RU
+fonds verrettes	Fonds Verrettes		18.396	-71.856	2789	HT
+pindoba	Pindoba		-9.475	-36.290	2786	BR
+قزانچی	Qazānchī	قزانچی	34.442	47.024	2755	IR
+saint georges	Saint-Georges		3.889	-51.802	2742	GF
+webaso	Wébaso		8.252	-7.160	2726	CI
+wool	Wool		50.680	-2.219	2724	GB
+electra	Electra		34.029	-98.919	2711	US
+saint george	Saint George		28.056	-82.728	2709	US
+georgioupolis	Georgioupolis		35.362	24.260	2708	GR
+vrane nad vltavou	Vrané nad Vltavou		49.936	14.377	2704	CZ
+saint george	Saint George		44.016	-69.199	2682	US
+maleyevsk	Maleyevsk		49.814	84.291	2678	KZ
+malestroit	Malestroit		47.810	-2.384	2675	FR
+senador salgado filho	Senador Salgado Filho		-28.027	-54.544	2673	BR
+stueng chhay	Stueng Chhay		10.942	103.797	2649	KH
+منجيل اباد	Manjīlābād	منجيل آباد	35.544	51.060	2648	IR
+דחן	Niẕẕan	דחן	31.739	34.630	2634	IL
+george west	George West		28.332	-98.118	2631	US
+san enrique	San Enrique		11.071	122.656	2620	PH
+karibetsu	Karibetsu		45.248	142.126	2611	JP
+sainghin en melantois	Sainghin-en-Mélantois		50.588	3.166	2606	FR
+ulestraten	Ulestraten		50.906	5.782	2595	NL
+mopodji	Mopodji		5.727	-3.606	2584	CI
+homosassa	Homosassa		28.781	-82.615	2578	US
+βραχνεικα	Vrachnaíika	Βραχνέικα	38.163	21.667	2571	GR
+βραχναιικα	Vrachnaíika	Βραχναίικα	38.163	21.667	2571	GR
+گاومیش اباد شرقی	Gāvmīshābād-e Sharqī	گاومیش آباد شرقی	32.365	48.371	2569	IR
+rieseby	Rieseby		54.541	9.817	2561	DE
+saint georges sur eure	Saint-Georges-sur-Eure		48.419	1.355	2553	FR
+sucre	Sucre		2.038	-76.924	2552	CO
+malekabad	Mālekābād		34.087	49.877	2536	IR
+el vegil	El Vegil		20.431	-100.350	2521	MX
+giv at brenner	Giv‘at Brenner		31.867	34.801	2518	IL
+belton	Belton		53.550	-0.817	2503	GB
+karinaisten kirkonkyla	Karinaisten Kirkonkylä		60.671	22.773	2497	FI
+mesto touskov	Město Touškov		49.776	13.251	2495	CZ
+sanem	Sanem		49.548	5.929	2489	LU
+verres	Verres		45.667	7.689	2488	IT
+crombach	Crombach		50.260	6.067	2480	BE
+eagle lake	Eagle Lake		27.978	-81.756	2474	US
+skaneateles	Skaneateles		42.947	-76.429	2474	US
+азовское	Azovs'ke	Азовское	46.804	36.679	2473	UA
+азовське	Azovs'ke	Азовське	46.804	36.679	2473	UA
+shieldhill	Shieldhill		55.973	-3.768	2470	GB
+mal e khalifeh	Māl-e Khalīfeh		29.598	50.497	2463	IR
+karise	Karise		55.307	12.197	2431	DK
+иванивка	Ivanivka	Иванивка	46.975	30.469	2424	UA
+ивановка	Ivanivka	Ивановка	46.975	30.469	2424	UA
+ayeneux	Ayeneux		50.608	5.716	2419	BE
+робітниче селище імені степана разіна	Imeni Stepana Razina	Робітниче селище імені Степана Разіна	54.893	44.296	2415	RU
+beltinci	Beltinci		46.605	16.241	2394	SI
+trebbo	Trebbo		44.556	11.319	2379	IT
+saint georges de mons	Saint-Georges-de-Mons		45.939	2.839	2378	FR
+georgetown	Georgetown		38.907	-120.839	2367	US
+homorod	Homorod		46.050	25.267	2344	RO
+malekhiv	Malekhiv		49.883	24.067	2336	UA
+иванино	Ivanino	Иванино	51.645	35.575	2333	RU
+ивановка	Ivanivka	Ивановка	47.478	34.760	2329	UA
+esperance trebuchet	Espérance Trébuchet		-20.070	57.642	2323	MU
+nionle kpampleu	Nionlé Kpampleu		7.155	-7.778	2295	CI
+crompond	Crompond		41.288	-73.848	2292	US
+gnakoragui	Gnakoragui		5.717	-6.631	2281	CI
+ebmatingen	Ebmatingen		47.350	8.640	2278	CH
+gragnano trebbiense	Gragnano Trebbiense		45.012	9.571	2274	IT
+азовське	Azovske	Азовське	46.264	34.864	2263	UA
+skhidnytsia	Skhidnytsia		49.224	23.352	2259	UA
+saint georges sur cher	Saint-Georges-sur-Cher		47.330	1.133	2243	FR
+senador cortes	Senador Cortes		-21.801	-42.946	2240	BR
+polinya de xuquer	Polinyà de Xúquer		39.200	-0.367	2231	ES
+rieschweiler muhlbach	Rieschweiler-Mühlbach		49.233	7.500	2201	DE
+san elias	San Elías		20.634	-100.841	2200	MX
+saint georges des coteaux	Saint-Georges-des-Coteaux		45.764	-0.711	2198	FR
+chlum u trebone	Chlum u Třeboně		48.962	14.928	2183	CZ
+ивановка	Ivanovka	Ивановка	43.968	132.482	2170	RU
+łekawica	Łękawica		49.722	19.265	2169	PL
+san eduardo	San Eduardo		12.168	125.450	2164	PH
+waidhofen	Waidhofen		48.577	11.335	2152	DE
+иваниши	Ivanishchi	Иваниши	55.774	40.427	2149	RU
+иванищи	Ivanishchi	Иванищи	55.774	40.427	2149	RU
+lahrud	Lāhrūd		38.509	47.832	2149	IR
+toussieu	Toussieu		45.654	4.985	2128	FR
+new eagle	New Eagle		40.208	-79.947	2126	US
+waidhaus	Waidhaus		49.642	12.495	2121	DE
+san estevan	San Estevan		18.154	-88.511	2115	BZ
+woolavington	Woolavington		51.165	-2.938	2115	GB
+kirchheim am ries	Kirchheim am Ries		48.879	10.400	2113	DE
+borsov nad vltavou	Boršov nad Vltavou		48.924	14.435	2105	CZ
+cracaoani	Crăcăoani		47.098	26.311	2092	RO
+tan hiep	Tân Hiệp		15.950	108.500	2091	VN
+waidring	Waidring		47.583	12.567	2089	AT
+saint george	Saint George		33.186	-80.576	2084	US
+malem niani	Malèm Niani		13.933	-14.300	2080	SN
+beltheim	Beltheim		50.106	7.462	2075	DE
+cromford	Cromford		53.108	-1.560	2073	GB
+senador jose bento	Senador José Bento		-22.164	-46.179	2068	BR
+prince george	Prince George		37.220	-77.288	2066	US
+ивановка	Ivanovka	Ивановка	45.072	33.661	2055	UA
+saint melaine sur aubance	Saint-Melaine-sur-Aubance		47.370	-0.495	2052	FR
+giv at avni	Giv‘at Avni		32.775	35.438	2049	IL
+agios georgios	Ágios Geórgios		38.393	22.932	2045	GR
+homoraciu	Homorâciu		45.269	26.016	2031	RO
+cifuentes	Cifuentes		40.786	-2.622	2026	ES
+locmayan	Locmayan		10.473	122.519	2024	PH
+ալափարս	Alapars	Ալափարս	40.422	44.633	2021	AM
+homorodu de jos	Homorodu de Jos		47.666	23.083	2019	RO
+новая ивановка	Nova Ivanivka	Новая Ивановка	45.916	29.081	2018	UA
+verrebroek	Verrebroek		51.255	4.189	2013	BE
+malegno	Malegno		45.951	10.274	2006	IT
+san filippo del mela	San Filippo del Mela		38.170	15.273	2002	IT
+shahrak e nahal va bazr	Shahrak-e Nahāl Va Baz̄r		35.790	50.950	2001	IR
+թամամլը	Burastan	Թամամլը	39.989	44.498	1996	AM
+թամամլու	Burastan	Թամամլու	39.989	44.498	1996	AM
+saint georges de commiers	Saint-Georges-de-Commiers		45.045	5.706	1996	FR
+clohars fouesnant	Clohars-Fouesnant		47.898	-4.068	1994	FR
+wooler	Wooler		55.548	-2.012	1983	GB
+мяунджа	Myaundzha	Мяунджа	63.044	147.182	1977	RU
+teya	Teya		21.051	-89.073	1975	MX
+eagle	Eagle		42.879	-88.474	1974	US
+giv at ela	Giv‘at Ela		32.723	35.245	1964	IL
+ивановка	Ivanivka	Ивановка	48.725	34.577	1957	UA
+kuzemyn	Kuzemyn		50.144	34.652	1954	UA
+north eagle butte	North Eagle Butte		45.004	-101.234	1954	US
+boos	Boos		48.075	10.195	1946	DE
+poltavka	Poltavka		45.351	34.184	1937	UA
+san esteban	San Esteban		20.544	-98.060	1923	MX
+محموداباد غار شرقی	Maḩmūdābād	مَحمودابادِ غارِ شَرقی	35.551	51.547	1917	IR
+tykocin	Tykocin		53.206	22.775	1907	PL
+bagh malek	Bāgh Malek		32.396	51.597	1901	IR
+saint george	Saint George		32.382	-64.678	1896	BM
+ully saint georges	Ully-Saint-Georges		49.279	2.281	1894	FR
+male levare	Malé Leváre		48.500	16.983	1875	SK
+male	Malè		46.354	10.912	1872	IT
+san esteban cuecuecuautitla	San Esteban Cuecuecuautitla		19.014	-98.844	1869	MX
+borghetto melara	Borghetto-Melara		44.099	9.991	1868	IT
+ilychyovo	Ilychyovo		45.283	35.739	1858	UA
+saint georges du bois	Saint-Georges-du-Bois		47.973	0.100	1847	FR
+karitsa	Karítsa		40.187	22.482	1843	GR
+saint georges de reintembault	Saint-Georges-de-Reintembault		48.509	-1.243	1841	FR
+akoye ndenou	Akoye Ndénou		7.238	-5.071	1831	CI
+saint georges les bains	Saint-Georges-les-Bains		44.861	4.809	1830	FR
+mayville	Mayville		47.498	-97.325	1829	US
+jarbo	Järbo		60.717	16.600	1813	SE
+georgetown	Georgetown		41.256	-73.435	1805	US
+borgo melano	Borgo Melano		45.016	7.577	1797	IT
+wragby	Wragby		53.283	-0.300	1768	GB
+on	On		50.172	5.289	1767	BE
+agios georgios	Ágios Geórgios		40.602	22.194	1767	GR
+georgenberg	Georgenberg		47.633	13.150	1765	AT
+verrieres	Verrières		48.233	4.149	1755	FR
+woolpit	Woolpit		52.225	0.888	1753	GB
+زفره	Zefreh	زفره	32.904	52.287	1750	IR
+σκαλα	Skála	Σκάλα	37.322	26.543	1747	GR
+ивановское	Ivanivs'ke	Ивановское	48.572	37.917	1732	UA
+trebarwith	Trebarwith		50.641	-4.750	1725	GB
+trebenice	Třebenice		50.476	13.990	1723	CZ
+beltiglio san giovanni	Beltiglio-San Giovanni		41.062	14.753	1712	IT
+lucay le male	Luçay-le-Mâle		47.130	1.442	1712	FR
+senath	Senath		36.134	-90.160	1711	US
+trebgast	Trebgast		50.067	11.550	1704	DE
+zernien	Zernien		53.068	10.883	1695	DE
+андриево ивановка	Andriyevo-Ivanivka	Андриево-Ивановка	47.503	30.462	1692	UA
+kampung batang melaka ulu	Kampung Batang Melaka Ulu		2.459	102.414	1692	MY
+georgetown	Georgetown		13.281	-61.118	1680	VC
+woolde	Woolde		52.272	6.759	1670	NL
+mayville	Mayville		42.254	-79.504	1669	US
+plaimpied givaudins	Plaimpied-Givaudins		46.998	2.454	1669	FR
+orchamps vennes	Orchamps-Vennes		47.130	6.525	1668	FR
+georgiana	Georgiana		31.637	-86.742	1667	US
+бурчак	Burchak	Бурчак	47.377	35.309	1644	UA
+eagleview	Eagleview		40.059	-75.681	1644	US
+karinskoye	Karinskoye		55.710	36.689	1643	RU
+бузовица	Buzovytsya	Бузовица	48.499	26.932	1642	UA
+бузовиця	Buzovytsya	Бузовиця	48.499	26.932	1642	UA
+georgetown	Georgetown		41.227	-75.869	1640	US
+یتظہر	Yiẕhar	یتظہر	32.167	35.239	1635	PS
+lumellogno	Lumellogno		45.408	8.588	1633	IT
+اب زمام	Āvarzamān	آب زَمام	34.266	48.512	1621	IR
+peosta	Peosta		42.451	-90.850	1618	US
+كمانگر كلا	Kamāngar Kolā	كمانگر كلا	36.498	52.382	1615	IR
+male svatonovice	Malé Svatoňovice		50.534	16.050	1596	CZ
+велика иванка	Velika Ivanča	Велика-Иванка	44.426	20.580	1585	RS
+st george	St. George		45.127	-66.831	1579	CA
+saint georges du bois	Saint-Georges-du-Bois		46.142	-0.735	1570	FR
+malekabad	Malekābād		35.140	59.393	1569	IR
+иванове	Ivanove	Иванове	46.677	30.885	1560	UA
+amden	Amden		47.149	9.142	1557	CH
+malen koye	Malen’koye		45.076	33.999	1546	UA
+homokmegy	Homokmégy		46.490	19.073	1544	HU
+melagouin	Mélagouin		7.365	-7.805	1534	CI
+riestedt	Riestedt		51.495	11.360	1526	DE
+craciunesti	Crăciunești		47.956	23.983	1525	RO
+luzec nad vltavou	Lužec nad Vltavou		50.321	14.400	1520	CZ
+melay	Melay		47.183	-0.694	1517	FR
+trebotov	Třebotov		49.972	14.291	1516	CZ
+georgenberg	Georgenberg		49.703	12.421	1507	DE
+mopoyem	Mopoyem		5.319	-4.465	1506	CI
+lazne tousen	Lázně Toušeň		50.169	14.717	1500	CZ
+ивановка	Ivanivka	Ивановка	51.376	31.290	1487	UA
+verrua savoia	Verrua Savoia		45.157	8.092	1477	IT
+saint georges buttavent	Saint-Georges-Buttavent		48.311	-0.694	1470	FR
+locmariaquer	Locmariaquer		47.569	-2.945	1468	FR
+pos yet	Pos’yet		42.654	130.805	1468	RU
+иванопилля	Ivanopillya	Иванопилля	48.473	37.763	1466	UA
+karimabad	Karīmābād		34.963	48.357	1452	IR
+conjunto habitacional el trebol	Conjunto Habitacional el Trébol		19.767	-101.155	1441	MX
+σκαλα ορωπου	Skála Oropoú	Σκάλα Όρωπού	38.320	23.788	1430	GR
+ابشينه	Ābshīneh	آبشينِه	34.780	48.613	1429	IR
+zerniki wrocławskie	Żerniki Wrocławskie		51.033	17.057	1427	PL
+phumi youl toung	Phumĭ Yoŭl Toŭng		12.883	105.861	1426	KH
+arc et senans	Arc-et-Senans		47.031	5.770	1417	FR
+anau	Anau		-16.501	-151.721	1412	PF
+senales	Senales		46.706	10.908	1394	IT
+иванковцы	Ivankivtsi	Иванковцы	48.453	25.673	1388	UA
+melapleu	Mélapleu		7.548	-7.652	1388	CI
+cumhuriyet	Cumhuriyet		38.072	26.921	1386	TR
+alcantera de xuquer	Alcàntera de Xúquer		39.067	-0.550	1380	ES
+vennecy	Vennecy		47.955	2.055	1377	FR
+خرم دشت	Qūrchī Bāshī	خرم دشت	33.675	49.878	1374	IR
+tanhasso	Tanhasso		9.597	-7.303	1374	CI
+belturbet	Belturbet		54.100	-7.450	1369	IE
+trebitz	Trebitz		51.586	11.920	1368	DE
+eagle river	Eagle River		45.917	-89.244	1363	US
+saint georges de luzencon	Saint-Georges-de-Luzençon		44.065	2.985	1357	FR
+ивановка	Ivanivka	Ивановка	46.654	31.665	1341	UA
+saint george	Saint George		38.537	-90.315	1337	US
+trebatice	Trebatice		48.597	17.752	1331	SK
+eagle butte	Eagle Butte		45.002	-101.233	1318	US
+梅田	Umeda	梅田	34.703	135.498	1316	JP
+georgsdorf	Georgsdorf		52.567	7.083	1312	DE
+labastide saint georges	Labastide-Saint-Georges		43.700	1.846	1312	FR
+dlouha trebova	Dlouhá Třebová		49.940	16.423	1310	CZ
+verrua po	Verrua Po		45.107	9.175	1304	IT
+sankt georgen am ybbsfelde	Sankt Georgen am Ybbsfelde		48.129	14.954	1302	AT
+melara	Melara		45.064	11.201	1294	IT
+malesco	Malesco		46.128	8.498	1287	IT
+beltrum	Beltrum		52.067	6.564	1285	NL
+giv at hayyim ihud	Giv‘at H̱ayyim Iẖud		32.400	34.933	1283	IL
+malemort du comtat	Malemort-du-Comtat		44.021	5.160	1278	FR
+wartberg ob der aist	Wartberg ob der Aist		48.348	14.508	1276	AT
+giv at ye arim	Giv‘at Ye‘arim		31.787	35.092	1271	IL
+tanhuixco	Tanhuixco		19.821	-97.467	1270	MX
+giv ati	Giv‘ati		31.733	34.680	1261	IL
+mahalleh ye kafi ol malek	Maḩalleh-ye Kāfī ol Malek		38.139	45.571	1251	IR
+cracaul negru	Cracăul Negru		47.094	26.241	1246	RO
+malec	Malec		49.921	19.245	1239	PL
+lumes	Lumes		49.735	4.786	1235	FR
+ивановцы	Ivanivtsi	Ивановцы	48.471	22.647	1222	UA
+saint georges de pointindoux	Saint-Georges-de-Pointindoux		46.645	-1.623	1214	FR
+dvira	Dvira		31.412	34.825	1197	IL
+осівці	Osivtsi	Осівці	51.676	24.905	1196	UA
+eagle lake	Eagle Lake		42.707	-88.128	1192	US
+karia	Karia		35.467	-5.797	1191	MA
+allomanou ahagnino	Allomanou Ahagnino		7.968	-4.838	1187	CI
+niznyaya poltavka	Niznyaya Poltavka		49.713	128.244	1183	RU
+boosbeck	Boosbeck		54.543	-0.981	1168	GB
+verrone	Verrone		45.508	8.115	1167	IT
+el saneal	El Saneal		26.911	-109.388	1164	MX
+vacquiers	Vacquiers		43.777	1.481	1161	FR
+saint georges haute ville	Saint-Georges-Haute-Ville		45.557	4.098	1159	FR
+san esteban de abajo	San Esteban de Abajo		25.708	-103.000	1158	MX
+roz landrieux	Roz-Landrieux		48.543	-1.816	1151	FR
+shurak e maleki	Shūrak-e Malekī		36.070	60.224	1151	IR
+дуба ивано франковская область	Duba	Дуба (Ивано-Франковская Область)	48.847	24.156	1150	UA
+ивановка	Ivanovka	Ивановка	53.347	34.219	1150	RU
+st george s	St. George's		48.429	-58.482	1139	CA
+neu feffernitz	Neu-Feffernitz		46.688	13.679	1137	AT
+karijoki	Karijoki		62.309	21.709	1136	FI
+ndenou	Ndénou		6.970	-5.257	1136	CI
+vacqueyras	Vacqueyras		44.138	4.983	1135	FR
+melano	Melano		45.922	8.984	1133	CH
+villiers saint georges	Villiers-Saint-Georges		48.650	3.408	1128	FR
+malekzadeh	Malekzādeh		38.180	45.849	1122	IR
+uftrungen	Uftrungen		51.499	10.981	1122	DE
+марто ивановка	Marto-Ivanivka	Марто-Ивановка	48.642	33.099	1117	UA
+auvers saint georges	Auvers-Saint-Georges		48.493	2.220	1116	FR
+tous	Tous		39.140	-0.588	1114	ES
+poltavka	Poltavka		47.718	36.483	1113	UA
+trebendorf	Trebendorf		51.528	14.573	1106	DE
+bay st george south	Bay St. George South		48.228	-58.842	1103	CA
+sucre	Sucre		5.918	-73.791	1095	CO
+krasna hora nad vltavou	Krásná Hora nad Vltavou		49.605	14.277	1091	CZ
+ивановка	Ivanivka	Ивановка	49.139	34.369	1090	UA
+hlapesti	Hlăpești		47.038	26.598	1066	RO
+regesbostel	Regesbostel		53.381	9.649	1063	DE
+george	George		43.344	-96.002	1055	US
+zernez	Zernez		46.699	10.093	1053	CH
+san enrique de guadiaro	San Enrique de Guadiaro		36.305	-5.291	1051	ES
+craciunei	Crăciunei		44.146	24.663	1050	RO
+kissie malekro	Kissié Malékro		7.436	-4.643	1050	CI
+georgetown	Georgetown		39.706	-105.698	1049	US
+eagle	Eagle		40.817	-96.430	1047	US
+tekkekoy	Tekkeköy		36.617	29.870	1041	TR
+malem	Malem		5.286	163.026	1039	FM
+saint georges sur allier	Saint-Georges-sur-Allier		45.710	3.243	1038	FR
+eagle point	Eagle Point		-37.900	147.683	1034	AU
+hsu ka lat	Hsu Ka Lat		16.454	95.959	1033	MM
+иванов	Ivanovo	Иванов	43.686	25.956	1031	BG
+иваново	Ivanovo	Иваново	43.686	25.956	1031	BG
+oguz	Oğuz		37.179	40.955	1029	TR
+zernovoye	Zernovoye		45.324	34.481	1023	UA
+georgetown	Georgetown		39.938	-76.083	1022	US
+albrechtice nad vltavou	Albrechtice nad Vltavou		49.253	14.303	1021	CZ
+riesel	Riesel		31.475	-96.923	1019	US
+youlgreave	Youlgreave		53.174	-1.690	1018	GB
+klimankro ndenou	Klimankro Ndénou		7.507	-4.567	1017	CI
+electric city	Electric City		47.932	-119.038	1012	US
+σκαλανιον	Skalánion	Σκαλάνιον	35.283	25.187	1012	GR
+иванковци	Ivankovci	Иванковци	41.849	21.820	1009	MK
+giv at hayyim me uhad	Giv‘at H̱ayyim Me’uẖad		32.392	34.930	1006	IL
+georgetown	Georgetown		31.885	-85.107	973	US
+nalda	Nalda		42.335	-2.487	960	ES
+zernovoye	Zernovoye		45.288	33.864	944	UA
+kalwang	Kalwang		47.427	14.754	869	AT
+san esteban del valle	San Esteban del Valle		40.275	-4.982	855	ES
+echsenbach	Echsenbach		48.717	15.217	769	AT
+san emiliano	San Emiliano		42.972	-6.001	762	ES
+faicchio	Faicchio		41.278	14.477	733	IT
+łeka opatowska	Łęka Opatowska		51.212	18.107	727	PL
+deia	Deià		39.748	2.648	656	ES
+sanet y negrals	Sanet y Negrals		38.820	-0.034	642	ES
+sucre	Sucre		-8.962	-77.843	626	PE
+ruda maleniecka	Ruda Maleniecka		51.146	20.224	610	PL
+sankt georgen an der stiefing	Sankt Georgen an der Stiefing		46.873	15.580	579	AT
+san eduardo	San Eduardo		5.224	-73.077	524	CO
+aistersheim	Aistersheim		48.187	13.742	503	AT
+san esteban atatlahuca	San Esteban Atatlahuca		17.067	-97.678	489	MX
+sankt georgen an der leys	Sankt Georgen an der Leys		48.031	15.227	468	AT
+sena de luna	Sena de Luna		42.929	-5.953	436	ES
+viguera	Viguera		42.309	-2.533	416	ES
+san esteban de la sierra	San Esteban de la Sierra		40.507	-5.906	415	ES
+ивановка	Ivanovka	Ивановка	45.374	34.720	400	UA
+waidmannsfeld	Waidmannsfeld		47.870	15.981	383	AT
+sankt georgen ob judenburg	Sankt Georgen ob Judenburg		47.207	14.497	381	AT
+woolley	Woolley		53.613	-1.515	365	GB
+san esteban de nogales	San Esteban de Nogales		42.160	-5.931	351	ES
+trebbio	Trebbio		45.713	10.461	349	IT
+verretto	Verretto		45.040	9.113	342	IT
+sankt georgen ob murau	Sankt Georgen ob Murau		47.105	14.101	323	AT
+regencos	Regencós		41.953	3.170	316	ES
+beltran	Beltrán		4.802	-74.742	296	CO
+malejan	Maleján		41.828	-1.549	284	ES
+melazzo	Melazzo		44.644	8.425	276	IT
+vinzaglio	Vinzaglio		45.323	8.520	229	IT
+rhemes saint georges	Rhemes-Saint-Georges		45.652	7.154	195	IT
+san esteban del molar	San Esteban del Molar		41.937	-5.552	168	ES
+trebesing	Trebesing		46.886	13.510	165	AT
+st georgen am langsee	St. Georgen am Längsee		46.781	14.430	162	AT
+verrayes	Verrayes		45.763	7.535	158	IT
+trebbio	Trebbio		43.037	13.154	152	IT
+sankt georgen bei obernberg am inn	Sankt Georgen bei Obernberg am Inn		48.292	13.333	120	AT
+vigui	Viguí		8.340	-81.498	110	PA
+sankt georgen am fillmannsbach	Sankt Georgen am Fillmannsbach		48.126	13.008	96	AT
+craco sant angelo	Craco-Sant'Angelo		40.380	16.437	73	IT
+eagle river	Eagle River		47.414	-88.296	71	US
+senale	Senale		46.511	11.110	68	IT
+oguzkoy	Oğuzköy		39.523	38.836	63	TR
+san esteban de los patos	San Esteban de los Patos		40.747	-4.624	36	ES
+meladeia	Meládeia		34.988	32.507	20	CY

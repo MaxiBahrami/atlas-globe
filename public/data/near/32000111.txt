@@ -1,0 +1,467 @@
+ATWN-NEAR	1	32000111
+Gussago	45.584	10.157	14502	IT
+Bovolone	45.261	11.118	14036	IT
+Sant'Antonio	45.196	10.794	13596	IT
+Piazza	45.587	10.155	13507	IT
+Ospitaletto	45.552	10.076	13450	IT
+Sarezzo	45.661	10.197	13295	IT
+Cerea	45.189	11.217	12869	IT
+Travagliato	45.524	10.080	12828	IT
+Rezzato	45.512	10.317	12779	IT
+Rovato	45.563	10.002	12239	IT
+Manerbio	45.354	10.138	12228	IT
+Zevio	45.372	11.129	12035	IT
+Bagnolo Mella	45.428	10.186	11871	IT
+San Martino Buon Albergo	45.421	11.096	11818	IT
+Pescantina	45.485	10.868	11743	IT
+Carpenedolo	45.362	10.431	11589	IT
+Concesio	45.605	10.217	11262	IT
+Nave	45.585	10.279	10848	IT
+Castel Mella	45.499	10.146	10725	IT
+Villa Carcina	45.633	10.196	10695	IT
+Salò	45.607	10.521	10576	IT
+Beccacivetta	45.357	10.957	10402	IT
+Sant'Ambrogio di Valpolicella	45.521	10.836	10384	IT
+Leno	45.369	10.217	10172	IT
+Gardone Val Trompia	45.691	10.186	10113	IT
+Orzinuovi	45.402	9.923	9973	IT
+Castel Goffredo	45.294	10.473	9871	IT
+Botticino	45.530	10.311	9837	IT
+Castelli Calepio	45.613	9.885	9459	IT
+Bedizzole	45.510	10.423	9320	IT
+Roncadelle	45.527	10.154	8892	IT
+Ca' di David	45.381	10.998	8890	IT
+Capriolo	45.633	9.932	8817	IT
+Soresina	45.288	9.859	8700	IT
+Valeggio sul Mincio	45.353	10.736	8641	IT
+Calcinato	45.457	10.409	8471	IT
+Borgosatollo	45.477	10.240	8455	IT
+Lugagnano	45.433	10.884	8383	IT
+Piazza	45.509	10.424	8378	IT
+Isola della Scala	45.269	11.008	8348	IT
+Gavardo-Sopraponte	45.589	10.443	8323	IT
+Molinetto	45.494	10.359	8296	IT
+Castenedolo	45.474	10.291	8264	IT
+Lonato	45.461	10.477	8186	IT
+Coccaglio	45.564	9.972	8135	IT
+Mottella	45.164	10.844	8019	IT
+Ponte Cingoli	45.598	10.107	7872	IT
+Peschiera del Garda	45.439	10.686	7733	IT
+Castegnato	45.561	10.114	7664	IT
+Rodengo-Saiano	45.600	10.107	7507	IT
+Bovezzo	45.590	10.242	7469	IT
+Villongo	45.669	9.931	7436	IT
+Flero	45.483	10.177	7389	IT
+Cerese	45.118	10.789	7368	IT
+Sommacampagna	45.405	10.844	7258	IT
+Cologne	45.579	9.942	7032	IT
+Toscolano Maderno	45.640	10.608	7025	IT
+Nogara	45.181	11.060	7003	IT
+Asola	45.220	10.412	6959	IT
+Pontevico	45.273	10.092	6931	IT
+Vigasio	45.318	10.944	6918	IT
+Sirmione	45.497	10.605	6818	IT
+Verolanuova	45.328	10.079	6714	IT
+Castrezzato	45.511	9.981	6486	IT
+Prevalle	45.551	10.422	6476	IT
+Negrar	45.529	10.939	6464	IT
+Corte Franca	45.630	9.988	6282	IT
+Grumello del Monte	45.635	9.875	6233	IT
+Castelcovati	45.502	9.946	6224	IT
+Sarnico	45.671	9.962	6177	IT
+Torbole Casaglia	45.513	10.117	6174	IT
+Pontoglio	45.569	9.853	6153	IT
+San Pietro in Cariano	45.518	10.886	6119	IT
+Povegliano Veronese	45.347	10.881	6113	IT
+Dossobuono	45.393	10.911	6087	IT
+Quinzano d'Oglio	45.314	10.008	6062	IT
+Lavagno	45.439	11.134	5964	IT
+Provaglio d'Iseo	45.635	10.045	5885	IT
+Caldiero	45.414	11.177	5743	IT
+Ostiglia	45.070	11.135	5648	IT
+Goito	45.251	10.661	5538	IT
+Adro	45.621	9.962	5535	IT
+Passirano	45.597	10.070	5495	IT
+Rudiano	45.490	9.886	5445	IT
+Chiuduno	45.651	9.849	5434	IT
+Soncino	45.400	9.868	5416	IT
+Vobarno	45.642	10.499	5395	IT
+Castelnuovo del Garda	45.439	10.760	5341	IT
+Montorio	45.458	11.066	5330	IT
+San Benedetto Po	45.046	10.934	5312	IT
+Iseo	45.659	10.050	5311	IT
+Marmirolo	45.219	10.756	5276	IT
+Eremo	45.131	10.743	5232	IT
+Trenzano	45.477	10.011	5189	IT
+Arbizzano-Santa Maria	45.495	10.938	5148	IT
+Villanuova sul Clisi	45.599	10.453	5067	IT
+Soave	45.420	11.246	5035	IT
+Casaleone	45.168	11.194	4943	IT
+Montirone	45.446	10.229	4896	IT
+Bardolino	45.541	10.733	4873	IT
+Fontane-Zurane-Gresine	45.633	10.047	4806	IT
+Caselle	45.413	10.896	4791	IT
+Grezzana	45.523	11.017	4784	IT
+Guidizzolo	45.321	10.578	4782	IT
+Poncarale	45.461	10.180	4774	IT
+Calcio	45.508	9.849	4772	IT
+Telgate	45.628	9.849	4720	IT
+Sona	45.433	10.840	4697	IT
+Strà-Montanara-Pieve	45.424	11.157	4514	IT
+Volta Mantovana	45.322	10.659	4491	IT
+San Zeno Naviglio	45.493	10.218	4490	IT
+Calvisano	45.345	10.343	4477	IT
+Gottolengo	45.293	10.269	4456	IT
+Colombaro-Timoline	45.644	9.994	4416	IT
+Mozzecane	45.308	10.816	4394	IT
+Cazzago San Martino-Calino	45.584	10.023	4390	IT
+Paratico	45.659	9.958	4365	IT
+Collebeato	45.581	10.210	4305	IT
+Castelvetro Piacentino	45.102	9.990	4293	IT
+Capriano del Colle	45.475	10.132	4275	IT
+Buttapietra	45.341	10.999	4199	IT
+Roè Volciano	45.612	10.489	4177	IT
+Lunetta-Frassino	45.160	10.821	4138	IT
+Gambara	45.254	10.294	4099	IT
+Roè	45.626	10.500	4058	IT
+Bozzolo	45.103	10.480	4049	IT
+Vago	45.420	11.130	4000	IT
+Canneto sull'Oglio	45.152	10.383	3992	IT
+Castel d'Ario	45.188	10.974	3931	IT
+Roverbella	45.267	10.770	3864	IT
+Raldon	45.349	11.038	3830	IT
+Padenghe sul Garda	45.508	10.519	3801	IT
+Manerba del Garda	45.550	10.552	3761	IT
+Vescovato	45.174	10.165	3750	IT
+Borgo San Giacomo	45.348	9.968	3737	IT
+Quistello	45.008	10.984	3720	IT
+Sanguinetto	45.186	11.144	3697	IT
+Casalbuttano	45.252	9.962	3650	IT
+Caprino Veronese	45.605	10.795	3629	IT
+Solarolo	45.550	10.555	3614	IT
+Garda	45.579	10.718	3611	IT
+Monticelli Brusati	45.635	10.100	3610	IT
+Tregnago	45.514	11.164	3601	IT
+San Paolo	45.372	10.024	3593	IT
+Isorella	45.309	10.323	3561	IT
+Medole	45.326	10.514	3522	IT
+Cellatica	45.582	10.180	3515	IT
+Urago d'Oglio	45.516	9.870	3506	IT
+Cavajon Veronese	45.540	10.770	3502	IT
+Sant'Eufemia della Fonte	45.521	10.283	3500	IT
+Nuvolento	45.546	10.388	3491	IT
+Verolavecchia	45.329	10.055	3489	IT
+Offlaga	45.385	10.117	3487	IT
+Cizzago-Comezzano	45.469	9.958	3465	IT
+Monticelli d'Ongina	45.089	9.934	3443	IT
+Piadena	45.129	10.371	3432	IT
+Paderno Franciacorta	45.587	10.080	3423	IT
+San Vigilio	45.608	10.194	3380	IT
+Levata	45.125	10.768	3377	IT
+Caorso	45.049	9.875	3368	IT
+Nuvolera	45.532	10.369	3365	IT
+Ronco All'Adige	45.336	11.237	3360	IT
+Parmezzana Calzana	45.633	10.095	3341	IT
+Lograto	45.485	10.057	3333	IT
+Castellucchio	45.150	10.649	3326	IT
+Pompiano	45.431	9.989	3307	IT
+Dello	45.419	10.076	3259	IT
+Roccafranca	45.464	9.913	3239	IT
+Sabbio Chiese	45.656	10.422	3231	IT
+Pedemonte	45.503	10.919	3111	IT
+Parona	45.479	10.944	3110	IT
+Sospiro	45.108	10.159	3094	IT
+Vallese	45.328	11.086	3091	IT
+San Felice del Benaco	45.583	10.554	3081	IT
+Chiesa	45.690	9.913	3057	IT
+Lazise	45.505	10.739	3049	IT
+Bornato	45.594	10.041	3035	IT
+Illasi	45.467	11.182	3029	IT
+Remedello	45.278	10.372	3006	IT
+Monzambano	45.385	10.693	2986	IT
+Stallavena-Lugo	45.563	10.997	2936	IT
+Castelverde	45.188	9.997	2903	IT
+Erbusco	45.599	9.972	2860	IT
+Azzano Mella	45.455	10.117	2854	IT
+Roncoferraro	45.138	10.942	2854	IT
+Foresto Sparso	45.691	9.920	2847	IT
+Ostiano	45.223	10.255	2808	IT
+Sesto ed Uniti	45.176	9.914	2808	IT
+Vighizzolo	45.435	10.355	2798	IT
+Pralboino	45.267	10.218	2795	IT
+Gussola	45.012	10.349	2789	IT
+Puegnago sul Garda	45.567	10.510	2776	IT
+Ome	45.627	10.121	2761	IT
+Gazoldo degli Ippoliti	45.200	10.578	2738	IT
+Pavone del Mella	45.301	10.210	2684	IT
+San Pietro	45.442	11.130	2667	IT
+Persico Dosimo	45.186	10.105	2657	IT
+Oppeano	45.303	11.180	2653	IT
+San Giovanni Ilarione	45.519	11.237	2604	IT
+Cavalcaselle	45.437	10.727	2557	IT
+Fumane	45.542	10.885	2557	IT
+Mazzano	45.520	10.354	2548	IT
+Castelbelforte	45.212	10.892	2513	IT
+Pozzolengo	45.405	10.630	2477	IT
+Torri del Benaco	45.610	10.687	2453	IT
+Villa Pedergnano	45.585	9.994	2418	IT
+Ponte San Marco	45.477	10.413	2417	IT
+Magugnano	45.701	10.762	2390	IT
+Isola Rizza	45.292	11.199	2387	IT
+Cavriana	45.348	10.596	2362	IT
+Brenzone	45.700	10.761	2358	IT
+Orzivecchi	45.421	9.963	2358	IT
+Moniga del Garda	45.527	10.537	2356	IT
+Remedello di Sopra	45.279	10.371	2336	IT
+Acquanegra sul Chiese	45.164	10.433	2327	IT
+Alfianello	45.267	10.148	2318	IT
+Belfiore	45.382	11.211	2318	IT
+Colognola ai Colli	45.434	11.184	2308	IT
+San Gervasio Bresciano	45.308	10.147	2288	IT
+Credaro	45.661	9.931	2250	IT
+Gargnano	45.686	10.659	2221	IT
+Sandrà	45.461	10.787	2219	IT
+Clusane	45.662	10.000	2196	IT
+Serle	45.561	10.368	2154	IT
+Revere	45.052	11.131	2142	IT
+Bassano Bresciano	45.328	10.129	2138	IT
+Alpo	45.377	10.920	2106	IT
+Zandobbio	45.686	9.858	2089	IT
+Robecco d'Oglio	45.259	10.077	2087	IT
+Gardone Riviera	45.624	10.567	2059	IT
+Rivarolo Mantovano	45.073	10.437	2059	IT
+Caino	45.609	10.313	2051	IT
+Muscoline	45.562	10.462	2043	IT
+Casaloldo	45.254	10.477	2026	IT
+Odolo	45.645	10.383	2026	IT
+Polaveno	45.661	10.124	2007	IT
+San Floriano	45.518	10.908	2000	IT
+Mairano	45.448	10.080	1992	IT
+Bagnolo San Vito	45.089	10.877	1991	IT
+Cerro Veronese	45.574	11.042	1978	IT
+Casalmoro	45.261	10.411	1959	IT
+Pastrengo	45.496	10.799	1954	IT
+Malavicina	45.299	10.787	1952	IT
+Buffalora-Bettole	45.497	10.275	1928	IT
+Roncanova	45.143	11.103	1904	IT
+Paitone	45.552	10.402	1875	IT
+Martignana di Po	45.011	10.380	1864	IT
+Montanara	45.135	10.719	1853	IT
+Predore	45.681	10.013	1845	IT
+Poiano	45.470	11.019	1833	IT
+San Giovanni in Croce	45.074	10.373	1829	IT
+Campagnola	45.358	11.050	1804	IT
+Barbariga	45.405	10.054	1796	IT
+Campitello	45.087	10.606	1795	IT
+Boschetto	45.166	10.027	1768	IT
+Solferino	45.372	10.566	1767	IT
+San Biagio	45.099	10.847	1762	IT
+Marchesino-Bovo	45.367	11.000	1754	IT
+Sesto Cremonese	45.176	9.914	1753	IT
+Milzano	45.274	10.199	1748	IT
+Visano	45.317	10.371	1744	IT
+Affi	45.553	10.786	1733	IT
+Battaglione-Bagnara	45.116	10.067	1723	IT
+San Martino della Battaglia	45.438	10.601	1701	IT
+Asparetto	45.220	11.183	1688	IT
+Corrubbio	45.487	10.904	1685	IT
+Badia Calavena	45.565	11.152	1678	IT
+Buscoldo	45.094	10.696	1659	IT
+Berlingo	45.503	10.034	1656	IT
+Basson	45.451	10.894	1653	IT
+Salizzole	45.240	11.095	1653	IT
+Settimo	45.479	10.909	1642	IT
+Adrara San Martino	45.702	9.949	1636	IT
+Gadesco-Pieve Delmona	45.158	10.116	1634	IT
+Villa Poma	45.002	11.114	1621	IT
+Quaderni	45.329	10.790	1618	IT
+Sulzano	45.687	10.100	1614	IT
+Casalmorano	45.288	9.899	1610	IT
+Soiano	45.528	10.513	1605	IT
+San Martino Dall'Argine	45.097	10.518	1595	IT
+Fiesse	45.232	10.324	1585	IT
+Cappelletta	45.105	10.778	1560	IT
+Rodigo	45.199	10.625	1555	IT
+Castelletto	45.331	10.233	1550	IT
+Erbè	45.242	10.971	1540	IT
+Cigole	45.308	10.190	1533	IT
+Folzano	45.496	10.207	1529	IT
+Spinadesco	45.149	9.926	1529	IT
+Ceresara	45.262	10.570	1522	IT
+Ronco	45.596	10.135	1508	IT
+Annicco	45.243	9.879	1499	IT
+Maccacari	45.143	11.135	1488	IT
+Raffa	45.570	10.530	1481	IT
+Preseglie	45.668	10.397	1477	IT
+Brandico	45.454	10.053	1476	IT
+Acquafredda	45.307	10.413	1461	IT
+Polpenazze del Garda	45.551	10.505	1449	IT
+Grumello Cremonese	45.194	9.864	1447	IT
+Bonavicina	45.244	11.184	1435	IT
+Castelnuovo Bocca d'Adda	45.111	9.864	1433	IT
+Costa Sant'Abramo	45.167	9.967	1427	IT
+Villimpenta	45.141	11.032	1426	IT
+Cerlongo	45.279	10.650	1418	IT
+Lodetto	45.551	10.032	1413	IT
+Cunettone-Villa	45.588	10.518	1412	IT
+Brentino Belluno	45.657	10.894	1400	IT
+San Giorgio in Salici	45.427	10.789	1396	IT
+Pieve San Giacomo	45.132	10.188	1391	IT
+Roverchiara	45.268	11.245	1390	IT
+Bione	45.673	10.339	1386	IT
+Nigoline-Bonomelli	45.629	9.987	1381	IT
+San Vito al Mantico	45.472	10.892	1380	IT
+Maclodio	45.478	10.042	1378	IT
+Soave	45.195	10.724	1373	IT
+Roccabianca	45.008	10.218	1365	IT
+Ca' degli Oppi	45.295	11.130	1349	IT
+San Pietro di Morubio	45.242	11.227	1332	IT
+Bonferraro	45.184	11.012	1323	IT
+Novagli	45.387	10.439	1322	IT
+Monticelli-Fontana	45.430	11.137	1321	IT
+Costa-Barco	45.583	10.039	1319	IT
+Melara	45.064	11.201	1294	IT
+Bosco Chiesanuova	45.621	11.032	1289	IT
+Salionze	45.405	10.723	1288	IT
+Bonemerse	45.114	10.077	1282	IT
+Trevenzuolo	45.270	10.934	1262	IT
+Rivarolo del Re	45.031	10.473	1259	IT
+Fantasina	45.573	10.178	1255	IT
+Pumenengo	45.480	9.868	1252	IT
+Sustinente	45.071	11.022	1250	IT
+Pievedizio	45.461	10.088	1244	IT
+San Zeno di Montagna	45.637	10.732	1243	IT
+Bosco Ex Parmigiano	45.107	10.039	1241	IT
+Agnosine	45.650	10.353	1238	IT
+Seniga	45.245	10.178	1234	IT
+Volargne	45.537	10.818	1230	IT
+Rosegaferro	45.344	10.809	1229	IT
+San Felice	45.143	10.074	1229	IT
+Corte de' Frati	45.218	10.102	1224	IT
+Ponti sul Mincio	45.412	10.685	1219	IT
+Castello	45.570	10.509	1215	IT
+Calvatone	45.127	10.441	1211	IT
+Cellore	45.486	11.178	1207	IT
+Pozzaglio ed Uniti	45.200	10.051	1202	IT
+Valgatara	45.535	10.912	1186	IT
+Isola Dovarese	45.173	10.309	1176	IT
+Provezze	45.631	10.073	1165	IT
+Pescarolo	45.194	10.186	1164	IT
+Bagnolo	45.272	10.891	1159	IT
+Carzago Riviera	45.524	10.461	1159	IT
+Viadana	45.372	10.336	1157	IT
+Ludriano	45.448	9.933	1154	IT
+Vallio Terme	45.610	10.397	1148	IT
+Pradelle	45.283	10.871	1143	IT
+San Daniele Po	45.067	10.176	1141	IT
+Caldierino-Rota	45.416	11.157	1126	IT
+Ardole San Marino	45.156	10.105	1121	IT
+Fane	45.579	10.964	1112	IT
+Colà	45.474	10.743	1107	IT
+Magnacavallo	45.006	11.183	1095	IT
+Scandolara Ravara	45.053	10.302	1088	IT
+Molino-Mozzi-Bittarelli	45.613	11.235	1086	IT
+Duomo	45.532	10.021	1075	IT
+Villachiara	45.354	9.931	1068	IT
+Stradella	45.172	10.873	1067	IT
+Forette	45.342	10.945	1065	IT
+Genivolta	45.333	9.877	1065	IT
+San Zeno	45.634	10.730	1063	IT
+Torre Pallavicina	45.446	9.877	1063	IT
+Belforte	45.081	10.562	1061	IT
+Casalromano	45.198	10.366	1054	IT
+Borgoforte	45.052	10.750	1048	IT
+Ospedaletto	45.505	10.842	1043	IT
+San Giacomo	45.594	10.477	1035	IT
+Torre de' Picenardi	45.143	10.288	1021	IT
+Calmasino	45.521	10.752	1011	IT
+Case Nuove	45.610	10.394	1006	IT
+Sant'Antonio	45.404	10.356	1001	IT
+Villanova	45.026	9.999	1000	IT
+Gazzuolo	45.062	10.572	997	IT
+Stagno Lombardo	45.075	10.089	997	IT
+Corte de' Cortesi con Cignone	45.273	10.008	993	IT
+Mezzane di Sotto	45.482	11.127	973	IT
+Carbonara di Po	45.035	11.229	937	IT
+Cicognolo	45.168	10.194	933	IT
+Grontardo	45.201	10.152	929	IT
+Quingentole	45.038	11.046	927	IT
+Olmeneta	45.235	10.023	920	IT
+Provaglio Val Sabbia	45.689	10.434	919	IT
+Chiesa	45.564	10.462	918	IT
+Pieve d'Olmi	45.090	10.124	914	IT
+Palù	45.325	11.156	912	IT
+Zibello	45.018	10.130	910	IT
+Pieve di Coriano	45.034	11.108	895	IT
+Pozzaglio	45.200	10.053	894	IT
+Costermano	45.586	10.739	889	IT
+Sottocastello	45.667	10.394	889	IT
+Paderno Ponchielli	45.238	9.929	886	IT
+Commessaggio	45.038	10.545	872	IT
+Barghe	45.678	10.408	867	IT
+Marcaria	45.122	10.533	863	IT
+Malagnino	45.135	10.115	858	IT
+Cazzano di Tramigna	45.473	11.203	851	IT
+Piubega	45.227	10.532	835	IT
+Dosimo	45.185	10.104	834	IT
+Redondesco	45.166	10.512	834	IT
+Solarolo Rainerio	45.081	10.357	831	IT
+Viadanica	45.685	9.961	816	IT
+Cingia de' Botti	45.085	10.275	799	IT
+Motteggiana	45.033	10.763	767	IT
+Capitello	45.208	11.140	750	IT
+Casto	45.695	10.321	732	IT
+Calvagese della Riviera	45.539	10.446	728	IT
+Acquanegra Cremonese	45.169	9.891	726	IT
+Corzano	45.444	10.007	724	IT
+Polesine Parmense	45.017	10.090	697	IT
+Vestenanova	45.574	11.229	695	IT
+Motta Baluffi	45.056	10.259	690	IT
+Azzanello	45.313	9.920	675	IT
+Gazzo	45.180	10.897	666	IT
+Mariana Mantovana	45.193	10.487	657	IT
+Nogarole Rocca	45.290	10.883	638	IT
+Rivoli Veronese	45.572	10.812	626	IT
+Bordolano	45.292	9.987	621	IT
+Torricella del Pizzo	45.020	10.295	596	IT
+Longhena	45.438	10.060	586	IT
+Scandolara Ripa d'Oglio	45.222	10.157	563	IT
+Serravalle a Po	45.066	11.082	552	IT
+Sorgà	45.213	10.980	552	IT
+Brione	45.642	10.148	546	IT
+Crotta d'Adda	45.159	9.857	545	IT
+Rivalta	45.657	10.893	538	IT
+Volongo	45.212	10.302	537	IT
+Casteldidone	45.071	10.406	532	IT
+Spineda	45.061	10.512	532	IT
+Dolcè	45.601	10.852	504	IT
+Gandosso	45.659	9.889	496	IT
+Villanuova	45.442	9.867	495	IT
+Crespadoro	45.620	11.226	475	IT
+San Zenone	45.642	10.147	427	IT
+Borgofranco sul Po	45.047	11.209	420	IT
+Gabbioneta	45.216	10.220	409	IT
+Corte de' Cortesi	45.273	10.007	408	IT
+Sant'Anna d'Alfaedo	45.627	10.952	376	IT
+Drizzona	45.142	10.350	371	IT
+San Martino del Lago	45.072	10.316	323	IT
+Pessina Cremonese	45.185	10.248	315	IT
+Castelvisconti	45.305	9.941	299	IT
+Marano di Valpolicella	45.556	10.916	293	IT
+Cappella de' Picenardi	45.159	10.230	286	IT
+Roverè Veronese	45.593	11.070	281	IT
+San Pietro in Cerro	45.021	9.950	254	IT
+Cedessano	45.689	10.434	251	IT
+Velo Veronese	45.607	11.095	245	IT
+Erbezzo	45.640	11.001	236	IT
+San Mauro di Saline	45.565	11.112	223	IT
+Tornata	45.104	10.431	222	IT
+Ca' d'Andrea	45.120	10.277	216	IT
+Piazza	45.216	11.142	211	IT
+Cella Dati	45.095	10.221	203	IT
+Selva di Progno	45.611	11.138	179	IT
+Voltido	45.112	10.333	176	IT
+Derovere	45.110	10.248	109	IT
+Ferrara di Monte Baldo	45.674	10.859	89	IT
+Gerre de' Caprioli	45.090	10.051	44	IT
+Maccastorna	45.147	9.855	26	IT

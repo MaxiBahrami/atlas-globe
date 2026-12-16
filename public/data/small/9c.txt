@@ -1,0 +1,714 @@
+ATWN-SMALL	1	156
+la punta	La Punta		-33.184	-66.313	15000	AR
+punta gorda	Punta Gorda		10.334	-71.414	14855	VE
+zehdenick	Zehdenick		52.979	13.332	14809	DE
+landau an der isar	Landau an der Isar		48.672	12.693	14801	DE
+punta umbria	Punta Umbría		37.182	-6.966	14708	ES
+landen	Landen		50.753	5.082	14458	BE
+九華徑	Kau Wa Keng	九華徑	22.346	114.137	14283	HK
+genappe	Genappe		50.612	4.452	14266	BE
+сремска каменица	Sremska Kamenica	Сремска Каменица	45.223	19.843	14205	RS
+сремська камениця	Sremska Kamenica	Сремська Камениця	45.223	19.843	14205	RS
+new barnet	New Barnet		51.650	-0.175	14000	GB
+камешково	Kameshkovo	Камешково	56.349	40.999	13935	RU
+miarinarivo	Miarinarivo		-18.959	46.906	13883	MG
+修齐镇	Xiuqi	修齐镇	31.877	108.782	13874	CN
+arauco	Arauco		-28.581	-66.793	13720	AR
+丰盛	Fengsheng	丰盛	29.531	106.933	13649	CN
+катышка	Golyshmanovo	Катышка	56.399	68.376	13424	RU
+kirensk	Kirensk		57.776	108.115	13308	RU
+bolbec	Bolbec		49.573	0.473	13133	FR
+genas	Genas		45.731	5.002	12878	FR
+kuz molovskiy	Kuz’molovskiy		60.109	30.491	12794	RU
+landeh	Landeh		30.982	50.421	12772	IR
+finneytown	Finneytown		39.200	-84.520	12741	US
+channel land	Channel Land		19.344	-81.218	12623	KY
+olmue	Olmué		-32.996	-71.191	12499	CL
+wołow	Wołów		51.337	16.644	12276	PL
+каменоломни	Kamenolomni	Каменоломни	47.668	40.205	12262	RU
+каменка днепровская	Kamyanka-Dniprovska	Каменка-Днепровская	47.496	34.410	12117	UA
+suknah	Sūknah		29.069	15.783	12077	LY
+stamboliyski	Stamboliyski		42.133	24.533	12070	BG
+马鹿	Malu	马鹿	34.911	106.455	11922	CN
+barnham	Barnham		50.831	-0.638	11881	GB
+trophy club	Trophy Club		32.998	-97.184	11759	US
+landenberg	Landenberg		39.777	-75.771	11757	US
+cinisi	Cinisi		38.161	13.101	11704	IT
+east bethel	East Bethel		45.319	-93.202	11692	US
+mitai	Mitai		32.700	131.300	11642	JP
+kafarati	Kafarati		10.383	11.096	11535	NG
+каменка	Kamyanka	Каменка	49.040	32.102	11501	UA
+камень рыболов	Kamen’-Rybolov	Камень-Рыболов	44.740	132.042	11489	RU
+san clemente del tuyu	San Clemente del Tuyú		-36.354	-56.726	11174	AR
+central 14th street wmata northern bus barn	Central 14th Street / WMATA Northern Bus Barn		38.945	-77.033	11147	US
+pego	Pego		38.843	-0.117	11133	ES
+tuyum	Tuyum		9.977	122.558	11117	PH
+donzdorf	Donzdorf		48.685	9.811	11051	DE
+камень каширскии	Kamin-Kashyrskyi	Камень-Каширский	51.625	24.963	11042	UA
+budha theh	Budha Thēh		31.518	75.301	10979	IN
+acıpayam	Acıpayam		37.424	29.349	10924	TR
+santa catarina mita	Santa Catarina Mita		14.451	-89.743	10817	GT
+sidi rahhal	Sidi Rahhal		31.650	-7.473	10817	MA
+neo psychiko	Néo Psychikó		38.006	23.784	10671	GR
+паселак імя марозава	Imeni Morozova	Пасёлак імя Марозава	59.976	31.038	10623	RU
+المحويت	Al Maḩwīt	المحويت	15.470	43.545	10593	YE
+المحویت	Al Maḩwīt	المحویت	15.470	43.545	10593	YE
+landsmeer	Landsmeer		52.431	4.915	10438	NL
+barnoldswick	Barnoldswick		53.917	-2.187	10435	GB
+bethamangala	Bethamangala		13.008	78.328	10413	IN
+каменка бугская	Kamyanka-Buzka	Каменка-Бугская	50.107	24.345	10397	UA
+bethanie	Bethanie		-26.500	17.160	10363	NA
+chah akrami	Chāh Akramī		31.864	54.403	10311	IR
+баришівка	Baryshivka	Баришівка	50.359	31.320	10294	UA
+دلگان	Galmūrtī	دلگان	27.482	59.447	10292	IR
+sao vicente do serido	São Vicente do Seridó		-6.934	-36.402	10291	BR
+alwarkurichchi	Ālwārkurichchi		8.784	77.395	10045	IN
+tieupleu	Tieupleu		7.041	-8.153	10033	CI
+al wafrah	Al Wafrah		28.639	47.931	10017	KW
+barnsbury	Barnsbury		51.541	-0.117	10000	GB
+arauquita	Arauquita		7.029	-71.428	9950	CO
+araua	Arauá		-11.262	-37.620	9947	BR
+al kiremit al arakiyyin	Al Kiremit al ‘Arakiyyīn		14.348	32.944	9775	SD
+hale barns	Hale Barns		53.369	-2.313	9736	GB
+li punti san giovanni	Li Punti-San Giovanni		40.763	8.489	9681	IT
+bethel	Bethel		41.371	-73.414	9549	US
+psychiko	Psychikó		38.013	23.772	9529	GR
+taft	Taft		35.142	-119.457	9495	US
+kruszwica	Kruszwica		52.676	18.331	9494	PL
+каменка	Kamenka	Каменка	51.322	42.768	9450	RU
+bethalto	Bethalto		38.909	-90.041	9349	US
+паселак бязлюдаука	Bezliudivka	Пасёлак Бязлюдаўка	49.868	36.283	9296	UA
+alwa tirunagari	Alwa Tirunagari		8.606	77.940	9289	IN
+punta del este	Punta del Este		-34.947	-54.934	9277	UY
+bogorodskoye	Bogorodskoye		56.550	37.883	9275	RU
+bethlehem	Bethlehem		-37.695	176.109	9270	NZ
+landazuri	Landázuri		6.218	-73.811	9238	CO
+катыр юрт	Katyr-Yurt	Катыр-Юрт	43.172	45.370	9202	RU
+bogorodskoye	Bogorodskoye		56.500	38.183	9200	RU
+araujos	Araújos		-19.948	-45.166	9199	BR
+ganeshpur	Ganeshpur		21.150	79.644	9192	IN
+ihsaniye	İhsaniye		40.691	29.835	9186	TR
+ally land	Ally Land		19.341	-81.119	9140	KY
+osternienburger land	Osternienburger Land		51.800	12.017	9115	DE
+bogo	Bogo		9.857	123.564	9019	PH
+welkenraedt	Welkenraedt		50.660	5.970	9006	BE
+landstuhl	Landstuhl		49.413	7.570	8989	DE
+krushnanandapur	Krushnanandapur		20.359	86.261	8974	IN
+zhezkent	Zhezkent		50.931	81.362	8896	KZ
+landquart	Landquart		46.950	9.567	8886	CH
+kaade	Kaadé		6.569	-7.714	8883	CI
+landvetter	Landvetter		57.687	12.212	8839	SE
+նոր խարբերդ	Nor Kharberd	Նոր Խարբերդ	40.092	44.481	8766	AM
+landivisiau	Landivisiau		48.509	-4.069	8747	FR
+σητεια	Sitia	Σητεία	35.208	26.105	8707	GR
+uedem	Uedem		51.665	6.274	8619	DE
+каменка	Kamenka	Каменка	50.714	39.425	8594	RU
+清水	Seisui	清水	28.137	129.331	8546	JP
+saint jacques de la lande	Saint-Jacques-de-la-Lande		48.065	-1.721	8505	FR
+albro lake	Albro Lake		44.684	-63.581	8503	CA
+molochnoye	Molochnoye		59.292	39.679	8421	RU
+ungsang nodongjagu	Ungsang-nodongjagu		42.358	130.462	8410	KP
+bogota	Bogota		40.876	-74.030	8400	US
+al wadi ah	Al Wadī‘ah		17.058	47.089	8365	SA
+双江	Shuangjiang	双江	26.155	109.714	8320	CN
+kups	Küps		50.193	11.276	8282	DE
+каменка	Kamenka	Каменка	60.446	29.083	8212	RU
+каменец	Kamenets	Каменец	52.400	23.810	8114	BY
+македонска каменица	Makedonska Kamenica	Македонска Каменица	42.021	22.590	8114	MK
+sao vicente do sul	São Vicente do Sul		-29.692	-54.679	8097	BR
+湯澤町	Yuzawa	湯澤町	36.938	138.813	7926	JP
+orichi	Orichi		58.401	49.060	7805	RU
+مهر	Mohr	مهر	27.552	52.882	7784	IR
+bethulie	Bethulie		-30.499	25.975	7783	ZA
+landeck	Landeck		47.140	10.566	7766	AT
+lander	Lander		42.833	-108.731	7686	US
+cınarcık	Çınarcık		40.645	29.125	7629	TR
+molodyozhnoye	Molodyozhnoye		45.004	34.056	7597	UA
+каменномостскии	Kamennomostskiy	Каменномостский	44.289	40.188	7585	RU
+roßwein	Roßwein		51.066	13.183	7568	DE
+tropical gardens	Tropical Gardens		19.291	-81.349	7534	KY
+waziers	Waziers		50.387	3.115	7498	FR
+koujiang	Koujiang		26.043	108.862	7477	CN
+vratimov	Vratimov		49.770	18.310	7469	CZ
+akranes	Akranes		64.322	-22.075	7411	IS
+المحبس	Al Mahbas	المحبس	27.414	-9.048	7334	EH
+akradio	Akradio		5.437	-4.364	7198	CI
+bethoncourt	Bethoncourt		47.535	6.805	7182	FR
+بردستان	Bardestān	بردستان	27.873	51.961	7112	IR
+barnard castle	Barnard Castle		54.541	-1.919	7040	GB
+каменка	Tasqala	Каменка	51.111	50.295	6980	KZ
+san bernardo del tuyu	San Bernardo del Tuyú		-36.697	-56.683	6966	AR
+viagrande	Viagrande		37.610	15.098	6880	IT
+каменка	Kamyanka	Каменка	48.028	25.900	6847	UA
+sao vicente de minas	São Vicente de Minas		-21.712	-44.444	6804	BR
+каменка	Bilmak	Каменка	47.359	36.653	6802	UA
+genadendal	Genadendal		-34.038	19.562	6784	ZA
+landen	Landen		39.312	-84.283	6782	US
+krustpils	Krustpils		56.511	25.861	6680	LV
+barnesville	Barnesville		33.055	-84.156	6625	US
+νοβα σελ	Asvestochóri	Νόβα Σελ	40.641	23.025	6551	GR
+кубеи	Kubey	Кубей	45.791	28.745	6544	UA
+tropea	Tropea		38.674	15.895	6489	IT
+bethel	Bethel		60.792	-161.756	6450	US
+landing	Landing		40.905	-74.665	6436	US
+le soler	Le Soler		42.682	2.793	6377	FR
+punta de bombon	Punta de Bombón		-17.172	-71.792	6336	PE
+каменномостское	Kamennomostskoye	Каменномостское	43.737	43.051	6316	RU
+sao vicente	São Vicente		-6.217	-36.684	6310	BR
+каменск	Kamensk	Каменск	51.983	106.585	6308	RU
+красні барикади	Krasnyye Barrikady	Красні Барикади	46.205	47.853	6275	RU
+eckbolsheim	Eckbolsheim		48.581	7.688	6253	FR
+diogountourou	Diogountourou		14.770	-12.251	6226	MR
+каменногорск	Kamennogorsk	Каменногорск	60.955	29.134	6208	RU
+каменногорськ	Kamennogorsk	Каменногорськ	60.955	29.134	6208	RU
+каменогорск	Kamennogorsk	Каменогорск	60.955	29.134	6208	RU
+немешаево	Nemishayeve	Немешаево	50.559	30.087	6178	UA
+طاقانك	Ţāqānak	طاقانك	32.224	50.839	6170	IR
+molochansk	Molochansk		47.204	35.598	6099	UA
+sao vicente	São Vicente		32.797	-17.043	6063	PT
+pegomas	Pégomas		43.597	6.932	6052	FR
+barnstorf	Barnstorf		52.710	8.503	6050	DE
+betheny	Bétheny		49.285	4.055	6002	FR
+ciudad de cuetzalan	Ciudad de Cuetzalan		20.019	-97.521	5957	MX
+saint tropez	Saint-Tropez		43.268	6.640	5939	FR
+janze	Janzé		47.960	-1.499	5927	FR
+tumiritinga	Tumiritinga		-18.979	-41.645	5886	BR
+kunmadaras	Kunmadaras		47.433	20.800	5826	HU
+lesogorsk	Lesogorsk		56.046	99.514	5809	RU
+punta santiago	Punta Santiago		18.166	-65.748	5803	PR
+cuetzalan	Cuetzalan		20.018	-97.523	5785	MX
+гарадскі паселак ушачы	Ushachi	Гарадскі пасёлак Ушачы	55.176	28.619	5773	BY
+ihsaniye	İhsaniye		39.029	30.416	5767	TR
+фатеж	Fatezh	Фатеж	52.090	35.859	5722	RU
+koivukyla	Koivukylä		60.322	25.059	5702	FI
+barnhart	Barnhart		38.344	-90.393	5682	US
+上坪乡	Shangping	上坪乡	34.176	104.862	5667	CN
+بيت كاحل	Bayt Kāḩil	بيت كاحل	31.570	35.065	5663	PS
+ಬಮ ಜಸಸ ಬಸಲಕ ಮತತತರ ಚರಚ ಗಳ	Goa Velha	ಬಾಮ್ ಜೀಸಸ್ ಬೆಸಿಲಿಕಾ ಮತ್ತಿತರ ಚರ್ಚ್‌ಗಳು	15.444	73.886	5656	IN
+гарадскі паселак карэлічы	Korelichi	Гарадскі пасёлак Карэлічы	53.565	26.141	5546	BY
+old bethpage	Old Bethpage		40.763	-73.453	5523	US
+清水	Qingquan	清水	28.799	108.386	5459	CN
+скоропусковскии	Skoropuskovskiy	Скоропусковский	56.367	38.167	5434	RU
+паселак ерафеи паулавіч	Yerofey Pavlovich	Пасёлак Ерафей Паўлавіч	53.961	121.958	5409	RU
+punta gorda	Punta Gorda		16.098	-88.810	5406	BZ
+barnt green	Barnt Green		52.359	-2.007	5366	GB
+dorongan punta	Dorongan Punta		15.815	120.323	5336	PH
+boueni	Bouéni		-12.902	45.076	5334	YT
+molochnyy	Molochnyy		68.854	33.020	5308	RU
+costa de araujo	Costa de Araujo		-32.758	-68.401	5306	AR
+русскии камешкир	Russkiy Kameshkir	Русский Камешкир	52.860	46.089	5305	RU
+barntrup	Barntrup		51.990	9.116	5270	DE
+eraan	Eraan		9.063	117.702	5262	PH
+landri sales	Landri Sales		-7.266	-43.930	5213	BR
+krusevo	Krusevo		41.369	21.249	5211	MK
+upper land	Upper Land		19.363	-81.387	5195	KY
+白土乡	Baitu	白土乡	29.380	108.642	5188	CN
+quintin arauz	Quintín Arauz		18.367	-93.214	5178	MX
+سرو اباد	Sarvābād	سرو آباد	35.313	46.367	5121	IR
+барич	Barič	Барич	44.651	20.259	5033	RS
+атласово	Atlasovo	Атласово	55.606	159.643	5000	RU
+landriano	Landriano		45.312	9.260	4998	IT
+گشت	Gosht	گشت	27.787	61.955	4992	IR
+камено	Kameno	Камено	42.571	27.299	4952	BG
+хамамат юрт	Khamamatyurt	Хамамат-Юрт	43.608	46.501	4935	RU
+хамаматюрт	Khamamatyurt	Хамаматюрт	43.608	46.501	4935	RU
+dbarwa	Dbarwa		15.097	38.833	4902	ER
+la punta	La Punta		20.569	-103.209	4889	MX
+santa ninfa	Santa Ninfa		37.770	12.877	4856	IT
+puntilla aldama	Puntilla Aldama		20.190	-96.908	4855	MX
+albrighton	Albrighton		52.636	-2.280	4829	GB
+landiougou	Landiougou		9.784	-6.294	4743	CI
+bethesda	Bethesda		53.181	-4.058	4735	GB
+genay	Genay		45.897	4.841	4729	FR
+wazin	Wāzin		31.942	10.665	4715	LY
+donzere	Donzère		44.442	4.711	4700	FR
+onga	Onga		48.117	20.917	4697	HU
+pegognaga	Pegognaga		44.995	10.860	4676	IT
+bobingen an der rems	Böbingen an der Rems		48.820	9.921	4655	DE
+bogoslovka	Bogoslovka		53.208	44.801	4636	RU
+genazzano	Genazzano		41.828	12.972	4599	IT
+barnwell	Barnwell		33.245	-81.359	4592	US
+barnstead	Barnstead		43.334	-71.293	4572	US
+landsberg	Landsberg		51.527	12.161	4563	DE
+cvikov	Cvikov		50.777	14.633	4534	CZ
+пасечная	Pasichna	Пасечная	48.570	24.415	4530	UA
+الجيب	Al Jīb	الجيب	31.852	35.185	4505	PS
+barnbach	Bärnbach		47.071	15.128	4430	AT
+taft	Taft		11.901	125.419	4421	PH
+الجيزة	Al Jīzah	الجيزة	31.699	35.955	4397	JO
+bad zurzach	Bad Zurzach		47.588	8.294	4344	CH
+cwmbach	Cwmbach		51.706	-3.409	4330	GB
+newent	Newent		51.934	-2.408	4322	GB
+rogoredo valaperta rimoldo	Rogoredo-Valaperta-Rimoldo		45.677	9.333	4322	IT
+片品村	Katashina	片品村	36.839	139.263	4314	JP
+jevnaker	Jevnaker		60.240	10.387	4308	NO
+le landeron	Le Landeron		47.057	7.071	4278	CH
+akrata	Akráta		38.155	22.318	4247	GR
+ganeasa	Găneasa		44.492	26.286	4240	RO
+bethlehem	Bethlehem		35.826	-81.307	4214	US
+han pijesak	Han Pijesak		44.082	18.953	4206	BA
+liempde	Liempde		51.569	5.372	4170	NL
+dakshinpara	Dakshinpāra		20.757	92.333	4128	BD
+barnesville	Barnesville		39.988	-81.177	4125	US
+каменка	Kamenka	Каменка	57.392	41.794	4124	RU
+bogolyubovo	Bogolyubovo		56.191	40.523	4121	RU
+bogorodskoye	Bogorodskoye		52.374	140.436	4108	RU
+دوبيره	Doveyreh	دُوبِيرِه	29.073	51.070	4096	IR
+paes landim	Paes Landim		-7.778	-42.256	4088	BR
+subachoque	Subachoque		4.926	-74.173	4088	CO
+ganeasa	Găneasa		44.417	24.283	4074	RO
+landrecies	Landrecies		50.125	3.692	4015	FR
+chipping ongar	Chipping Ongar		51.704	0.245	3967	GB
+la bouexiere	La Bouëxière		48.184	-1.438	3960	FR
+oiba	Oiba		6.264	-73.299	3959	CO
+barnova	Bârnova		47.067	27.617	3925	RO
+punta	Punta		8.990	125.340	3909	PH
+finnsnes	Finnsnes		69.230	17.981	3907	NO
+catskill	Catskill		42.217	-73.865	3874	US
+νεμεα	Neméa	Νεμέα	37.821	22.661	3853	GR
+molodiia	Molodiia		48.223	26.023	3851	UA
+albrechtice	Albrechtice		49.786	18.524	3782	CZ
+glenwood landing	Glenwood Landing		40.831	-73.639	3779	US
+ganesti	Găneşti		46.333	24.350	3775	RO
+chateau landon	Château-Landon		48.147	2.698	3764	FR
+bethel	Bethel		47.494	-122.631	3713	US
+diai	Diai		6.517	-8.340	3712	CI
+vratnica	Vratnica		42.143	21.117	3678	MK
+скородное	Skorodnoye	Скородное	51.071	37.228	3677	RU
+каменни потоки	Kamiani Potoky	Каменни Потоки	48.979	33.527	3662	UA
+каменные потоки	Kamiani Potoky	Каменные Потоки	48.979	33.527	3662	UA
+mesto albrechtice	Město Albrechtice		50.163	17.575	3638	CZ
+bogouayo	Bogouayo		6.079	-6.306	3636	CI
+каменскии	Kamenskiy	Каменский	50.885	45.488	3617	RU
+punta silum	Punta Silum		8.382	124.269	3613	PH
+bolbasovo	Bolbasovo		54.417	30.288	3600	BY
+finnentrop	Finnentrop		51.174	7.966	3575	DE
+landmark	Landmark		34.611	-92.320	3555	US
+diogo de vasconcelos	Diogo de Vasconcelos		-20.488	-43.198	3549	BR
+rotz	Rötz		49.343	12.530	3548	DE
+landang laum	Landang Laum		6.969	122.249	3542	PH
+new edinburgh	New Edinburgh		45.441	-75.688	3539	CA
+stamford bridge	Stamford Bridge		53.989	-0.915	3528	GB
+finningley	Finningley		53.487	-0.991	3525	GB
+каменка	Kamenka	Каменка	43.533	43.517	3525	RU
+temyasovo	Temyasovo		52.993	58.101	3524	RU
+атлашево	Atlashevo	Атлашево	56.012	47.556	3515	RU
+molonou	Molonou		7.158	-5.367	3511	CI
+bogopenfla	Bogopenfla		7.294	-5.997	3500	CI
+নওলমর	Nowlamary	নওলামারী	23.673	88.989	3500	BD
+stammham	Stammham		48.296	11.870	3487	DE
+каменка	Kam'yanka	Каменка	45.564	28.882	3478	UA
+barnau	Bärnau		49.811	12.433	3475	DE
+durtal	Durtal		47.672	-0.234	3423	FR
+landegem	Landegem		51.055	3.577	3422	BE
+мизоч	Mizoch	Мизоч	50.400	26.142	3365	UA
+stamullin	Stamullin		53.629	-6.268	3361	IE
+genaro estrada	Genaro Estrada		25.936	-108.396	3355	MX
+стэбліу	Stebliv	Стэбліў	49.402	31.096	3350	UA
+περιβολια	Perivólia	Περιβόλια	35.485	23.994	3320	GR
+sadska	Sadská		50.136	14.986	3301	CZ
+velykyi kliuchiv	Velykyi Kliuchiv		48.464	24.942	3290	UA
+bolbosi	Bolboşi		44.750	23.217	3286	RO
+atecucario de la constitucion atecuario	Atecucario de la Constitución (Atecuario)		20.064	-102.239	3283	MX
+lesoumaso	Lèsoumaso		8.716	-6.271	3274	CI
+bethisy saint pierre	Béthisy-Saint-Pierre		49.305	2.796	3272	FR
+punta marina	Punta Marina		44.443	12.291	3264	IT
+sao valentim	São Valentim		-27.558	-52.524	3264	BR
+каменка	Kamenka	Каменка	65.883	44.127	3258	RU
+скороходове	Skorokhodove	Скороходове	49.774	35.074	3238	UA
+скороходово	Skorokhodove	Скороходово	49.774	35.074	3238	UA
+lesogorskiy	Lesogorskiy		61.045	28.929	3208	RU
+kasrik	Kasrik		37.402	42.179	3204	TR
+bogouine	Bogouiné		7.258	-7.596	3200	CI
+hoceni	Hoceni		46.539	28.007	3192	RO
+landa	Landa		43.379	-2.957	3190	ES
+miaray	Miaray		7.575	125.044	3190	PH
+αρμενοι	Arménoi	Αρμένοι	35.429	24.158	3159	GR
+bethany	Bethany		40.268	-94.028	3149	US
+bogorodskoye	Bogorodskoye		57.829	50.752	3123	RU
+каменни	Kamyane	Каменни	48.168	39.165	3116	UA
+каменное	Kamyane	Каменное	48.168	39.165	3116	UA
+landis	Landis		35.546	-80.611	3116	US
+bethel acres	Bethel Acres		35.309	-97.026	3101	US
+taft	Taft		27.979	-97.399	3091	US
+landeda	Landéda		48.587	-4.572	3082	FR
+molokovo	Molokovo		55.562	37.865	3080	RU
+bouenneu	Bouénneu		6.925	-8.227	3067	CI
+bogoboua	Bogoboua		6.027	-5.693	3050	CI
+bouedianfla	Bouedianfla		7.511	-5.845	3028	CI
+清水	Shimizu	清水	38.704	140.226	3028	JP
+the hideout	The Hideout		41.427	-75.353	3013	US
+bethausen	Bethausen		45.833	21.953	3012	RO
+bogorodskoye	Bogorodskoye		57.047	41.014	2998	RU
+landesbergen	Landesbergen		52.556	9.125	2996	DE
+صيدا	Şaydā	صيدا	32.385	35.119	2988	PS
+stamford	Stamford		32.945	-99.803	2973	US
+suba	Suba		10.825	121.007	2966	PH
+genarp	Genarp		55.599	13.398	2962	SE
+ihsangazi	İhsangazi		41.204	33.555	2957	TR
+каменная	Kamyana	Каменная	48.233	25.850	2956	UA
+punta	Punta		12.244	122.010	2934	PH
+sao vicente do paul	São Vicente do Paul		39.349	-8.622	2917	PT
+stamata	Stamáta		38.125	23.880	2901	GR
+mogbwemo	Mogbwemo		7.762	-12.309	2900	SL
+molodizhne	Molodizhne		46.312	30.616	2897	UA
+giao liem	Giáo Liêm		16.850	107.150	2871	VN
+newel	Newel		49.812	6.583	2849	DE
+sadsadan	Sadsadan		16.933	120.867	2842	PH
+bar nunn	Bar Nunn		42.914	-106.343	2820	US
+barnegat	Barnegat		39.753	-74.223	2817	US
+пасегово	Pasegovo	Пасегово	58.506	49.514	2807	RU
+غیزانیه	Gheyzānīyeh	غیزانیه	31.222	49.177	2794	IR
+غیزانیه بزرگ	Gheyzānīyeh	غیزانیه بزرگ	31.222	49.177	2794	IR
+каменецкии	Kamenetskiy	Каменецкий	54.014	38.221	2788	RU
+jacinto arauz	Jacinto Aráuz		-38.085	-63.430	2773	AR
+bethel	Bethel		38.964	-84.081	2771	US
+каменское	Kamyanske	Каменское	45.819	29.259	2739	UA
+ongandjera	Ongandjera		-17.878	15.070	2719	NA
+diogo	Diogo		9.430	-6.681	2707	CI
+биківня	Bykivnia	Биківня	50.473	30.671	2700	UA
+le landreau	Le Landreau		47.204	-1.305	2674	FR
+ekongo	Ekongo		-17.567	17.217	2650	NA
+niechobrz	Niechobrz		49.995	21.878	2644	PL
+ibos	Ibos		43.233	0.001	2643	FR
+molochio	Molochio		38.308	16.031	2643	IT
+remsenburg speonk	Remsenburg-Speonk		40.826	-72.697	2642	US
+kliucharky	Kliucharky		48.419	22.643	2632	UA
+finneu	Finneu		6.997	-8.153	2627	CI
+stammbach	Stammbach		50.146	11.691	2623	DE
+bethlehem	Bethlehem		39.392	-80.281	2588	US
+barnesville	Barnesville		46.652	-96.420	2577	US
+punta	Punta		14.291	121.307	2577	PH
+vendin les bethune	Vendin-lès-Béthune		50.540	2.600	2575	FR
+p rimorsk oe	P’rimorsk’oe		43.092	40.697	2573	GE
+the hills	The Hills		30.348	-97.985	2573	US
+каменское	Kamyanske	Каменское	47.618	34.428	2563	UA
+molong	Molong		-33.092	148.870	2560	AU
+spodnje hoce	Spodnje Hoče		46.500	15.649	2555	SI
+landenne	Landenne		50.515	5.067	2543	BE
+sao valerio do sul	São Valério do Sul		-27.787	-53.937	2543	BR
+barnesboro	Barnesboro		40.663	-78.780	2534	US
+bethel	Bethel		39.730	-83.394	2530	US
+new egypt	New Egypt		40.068	-74.531	2512	US
+bethel	Bethel		44.404	-70.791	2507	US
+stambruges	Stambruges		50.509	3.716	2506	BE
+barnwood	Barnwood		51.864	-2.201	2500	GB
+landrum	Landrum		35.175	-82.189	2493	US
+bethel heights	Bethel Heights		36.214	-94.129	2490	US
+molokovo	Molokovo		58.169	36.766	2490	RU
+ganei modi in	Ganei Modi'in		31.929	35.017	2488	PS
+куца бердянка	Azovs'ke	Куца Бердянка	46.804	36.679	2473	UA
+guepsa	Güepsa		6.025	-73.573	2471	CO
+ceahlau	Ceahlău		47.050	25.967	2458	RO
+bolboc	Bolboc		14.021	120.756	2437	PH
+pego	Pego		39.461	-8.150	2431	PT
+bethlehem	Bethlehem		40.044	-80.691	2425	US
+figanieres	Figanières		43.569	6.497	2424	FR
+bethel town	Bethel Town		18.295	-77.951	2416	JM
+la punta	La Punta		22.323	-102.293	2416	MX
+barnum island	Barnum Island		40.605	-73.644	2414	US
+yug	Yug		57.729	56.172	2412	RU
+saint lambert la potherie	Saint-Lambert-la-Potherie		47.483	-0.678	2405	FR
+rion des landes	Rion-des-Landes		43.934	-0.924	2401	FR
+вилавче	Korytne	Вилавче	48.335	25.389	2396	UA
+puntallana	Puntallana		28.733	-17.733	2394	ES
+gus zheleznyy	Gus’-Zheleznyy		55.058	41.166	2381	RU
+περισταση	Perístasi	Περίσταση	40.274	22.542	2367	GR
+περιστασις	Perístasi	Περίστασις	40.274	22.542	2367	GR
+sao vicente	São Vicente		37.818	-25.666	2361	PT
+каменныи брод	Kamyanyi Brid	Каменный Брод	50.416	27.840	2355	UA
+orica	Orica		14.700	-86.950	2342	HN
+kaongkod	Kaongkod		11.250	123.756	2329	PH
+bogovarovo	Bogovarovo		58.976	47.021	2327	RU
+insch	Insch		57.343	-2.613	2320	GB
+cuetzala del progreso	Cuetzala del Progreso		18.134	-99.832	2319	MX
+poiana stampei	Poiana Stampei		47.317	25.133	2315	RO
+bogojevo	Bogojevo		45.530	19.130	2312	RS
+barneville plage	Barneville-Plage		49.368	-1.765	2308	FR
+landas	Landas		50.473	3.304	2308	FR
+stampriet	Stampriet		-24.345	18.405	2307	NA
+corral del risco punta de mita	Corral del Risco (Punta de Mita)		20.774	-105.517	2304	MX
+niechanowo	Niechanowo		52.465	17.678	2300	PL
+barneville carteret	Barneville-Carteret		49.383	-1.750	2282	FR
+donzenac	Donzenac		45.227	1.524	2277	FR
+akraifnia	Akraifnía		38.457	23.221	2276	GR
+stamsried	Stamsried		49.268	12.531	2276	DE
+sadsalan	Sadsalan		6.829	124.609	2275	PH
+landevant	Landévant		47.765	-3.122	2270	FR
+gilwern	Gilwern		51.825	-3.094	2263	GB
+sao vendelino	São Vendelino		-29.369	-51.377	2251	BR
+landi kotal	Landi Kotal		34.099	71.141	2223	PK
+tropaia	Trópaia		37.732	21.959	2217	GR
+sao valentim do sul	São Valentim do Sul		-29.051	-51.768	2207	BR
+taft	Taft		28.430	-81.365	2205	US
+περιστερωνα	Peristeróna	Περιστερώνα	35.129	33.079	2190	CY
+molochne	Molochne		45.200	33.222	2174	UA
+south taft	South Taft		35.135	-119.456	2169	US
+poth	Poth		29.070	-98.082	2167	US
+bet hashmonay	Bet H̱ashmonay		31.889	34.917	2153	IL
+les landes genusson	Les Landes-Genusson		46.964	-1.119	2138	FR
+bethel island	Bethel Island		38.015	-121.641	2137	US
+տումանյան	Dsegh	Տումանյան	40.962	44.650	2137	AM
+mays landing	Mays Landing		39.452	-74.728	2135	US
+durtol	Durtol		45.796	3.052	2127	FR
+new eagle	New Eagle		40.208	-79.947	2126	US
+ida grove	Ida Grove		42.345	-95.472	2122	US
+new ellenton	New Ellenton		33.422	-81.686	2121	US
+buawan	Buawan		8.317	124.303	2120	PH
+erfde	Erfde		54.309	9.319	2118	DE
+kasrineh	Kasrīneh		35.258	58.400	2105	IR
+landscheid	Landscheid		49.983	6.767	2067	DE
+puente de genave	Puente de Génave		38.355	-2.803	2064	ES
+mexy	Mexy		49.501	5.781	2056	FR
+stamate	Stamate		47.606	26.517	2056	RO
+ateca	Ateca		41.331	-1.794	2055	ES
+moloro	Moloro		-24.612	30.980	2053	ZA
+vieux genappe	Vieux-Genappe		50.608	4.441	2048	BE
+moloha	Moloha		46.217	30.231	2046	UA
+la lande de fronsac	La Lande-de-Fronsac		44.980	-0.381	2036	FR
+новии биків	Novyi Bykiv	Новий Биків	50.601	31.672	2024	UA
+bethlehem village	Bethlehem Village		41.640	-73.203	2021	US
+verkhniy landekh	Verkhniy Landekh		56.840	42.597	2009	RU
+le sourn	Le Sourn		48.043	-2.989	2008	FR
+ulfborg	Ulfborg		56.267	8.322	1994	DK
+molos	Mólos		38.810	22.645	1974	GR
+remse	Remse		50.850	12.567	1956	DE
+taft heights	Taft Heights		35.135	-119.473	1949	US
+landeronde	Landeronde		46.658	-1.571	1946	FR
+kaanapali landing	Kaanapali Landing		20.931	-156.688	1943	US
+moloacan	Moloacán		17.985	-94.347	1938	MX
+kyi tan	Kyi Tan		16.757	96.019	1928	MM
+vrata	Vrata		44.192	22.849	1928	RO
+barnburgh	Barnburgh		53.524	-1.273	1924	GB
+биківка	Bykivka	Биківка	50.293	27.983	1911	UA
+landisville	Landisville		40.095	-76.410	1893	US
+каменица	Kamianytsia	Каменица	48.693	22.396	1886	UA
+περιβολια	Perivólia	Περιβόλια	34.829	33.583	1876	CY
+rimoc	Rimóc		48.037	19.530	1874	HU
+shawnee land	Shawnee Land		39.191	-78.346	1873	US
+баираки	Bayraky	Байраки	48.115	26.130	1868	UA
+bethania	Bethania		17.919	-96.005	1866	MX
+nieu bethesda	Nieu-Bethesda		-31.867	24.555	1845	ZA
+گشت	Gasht	گشت	37.182	49.284	1840	IR
+landin	Landín		20.754	-100.906	1839	MX
+vesanto	Vesanto		62.933	26.417	1828	FI
+cap skirring	Cap Skirring		12.350	-16.717	1822	SN
+ανδανια	Andanía	Ανδανία	37.266	21.985	1820	GR
+cınarlı	Çınarlı		40.053	26.390	1817	TR
+червоная каменка	Chervona Kamianka	Червоная Каменка	48.648	33.446	1815	UA
+landover hills	Landover Hills		38.943	-76.892	1811	US
+каменоломня	Kamenolomnia	Каменоломня	45.248	33.421	1804	UA
+la lande patry	La Lande-Patry		48.762	-0.599	1804	FR
+паселак афрыканда	Afrikanda	Пасёлак Афрыканда	67.443	32.783	1800	RU
+banraeaba village	Banraeaba Village		1.345	173.035	1789	KI
+landser	Landser		47.685	7.390	1785	FR
+notre dame des landes	Notre-Dame-des-Landes		47.381	-1.709	1773	FR
+zezra	Zézra		7.691	-6.506	1755	CI
+huapacal 2da seccion punta brava	Huapacal 2da. Sección (Punta Brava)		18.197	-93.172	1750	MX
+punta rassa	Punta Rassa		26.488	-82.012	1750	US
+мыс каменныи	Mys-Kamennyy	Мыс-Каменный	68.460	73.590	1745	RU
+barnetby le wold	Barnetby le Wold		53.575	-0.406	1741	GB
+катынь	Katyn'	Катынь	54.775	31.690	1737	RU
+ihsaniye	İhsaniye		41.251	28.360	1728	TR
+krushari	Krushari		43.817	27.756	1722	BG
+peuerbach	Peuerbach		48.345	13.772	1717	AT
+nakusp	Nakusp		50.250	-117.802	1706	CA
+αρμενι	Arméni	Αρμένι	39.488	22.698	1701	GR
+αρμενιο	Arméni	Αρμένιο	39.488	22.698	1701	GR
+αρμενιον	Arméni	Αρμένιον	39.488	22.698	1701	GR
+барит	Ursk	Барит	54.454	85.400	1700	RU
+каменка	Kamenka	Каменка	44.457	136.014	1693	RU
+donzy	Donzy		47.371	3.125	1687	FR
+la forest landerneau	La Forest-Landerneau		48.428	-4.316	1686	FR
+finningen	Finningen		48.655	10.499	1681	DE
+მანგლისი	Manglisi	მანგლისი	41.697	44.385	1673	GE
+αγιος λουκας	Ágios Loukás	Άγιος Λουκάς	40.718	22.295	1665	GR
+puntagorda	Puntagorda		28.775	-17.977	1659	ES
+somzee	Somzée		50.295	4.482	1657	BE
+pothe	Pothé		19.474	-99.603	1656	MX
+landiras	Landiras		44.567	-0.415	1642	FR
+remsen	Remsen		42.815	-95.973	1632	US
+bethel	Bethel		35.807	-77.379	1620	US
+landa de matamoros	Landa de Matamoros		21.184	-99.321	1609	MX
+l govskoye	L’govskoye		45.098	34.958	1605	UA
+stams	Stams		47.276	10.983	1600	AT
+molodezhnoye	Molodezhnoye		60.198	29.516	1587	RU
+cınarlık	Çınarlık		41.241	36.550	1570	TR
+cerro punta	Cerro Punta		8.852	-82.574	1568	PA
+landemont	Landemont		47.265	-1.240	1568	FR
+landrevarzec	Landrévarzec		48.090	-4.062	1567	FR
+kafa	Kafa		9.596	-5.776	1554	CI
+stamps	Stamps		33.365	-93.495	1551	US
+les ormes	Les Ormes		46.972	0.606	1537	FR
+каменныи мост	Kamyanyy Mist	Каменный Мост	47.908	30.789	1535	UA
+barna	Bârna		45.717	22.050	1531	RO
+krusa	Kruså		54.851	9.401	1528	DK
+dakshin magura	Dakshin Māgura		23.778	89.008	1522	BD
+bouebly	Bouébly		7.213	-7.211	1512	CI
+west barnstable	West Barnstable		41.706	-70.374	1508	US
+עין שריד	Ein Sarid	עֵין שָׂרִיד	32.274	34.934	1504	IL
+bogolo	Bogolo		7.794	-6.445	1502	CI
+каменные лавы	Kamyennyya Lavy	Каменные Лавы	54.090	30.296	1500	BY
+каменныя лавы	Kamyennyya Lavy	Каменныя Лавы	54.090	30.296	1500	BY
+помары	Pomary	Помары	55.968	48.351	1500	RU
+puntas de valdez	Puntas de Valdéz		-34.586	-56.701	1491	UY
+разъезд белкуль	Belköl	Разъезд Белкуль	44.814	65.588	1486	KZ
+subası	Subaşı		41.227	28.459	1483	TR
+genaro codina	Genaro Codina		22.487	-102.456	1479	MX
+περιγιαλι	Periyiáli	Περιγιάλι	37.940	22.839	1474	GR
+περιγιαλιον	Periyiáli	Περιγιάλιον	37.940	22.839	1474	GR
+bet hashitta	Bet HaShitta		32.552	35.439	1468	IL
+taft southwest historical	Taft Southwest (historical)		27.974	-97.403	1460	US
+αγκαθια	Agkathiá	Αγκαθιά	40.555	22.471	1459	GR
+liljendal	Liljendal		60.573	26.053	1455	FI
+landunvez	Landunvez		48.533	-4.727	1442	FR
+figari	Figari		41.488	9.130	1438	FR
+landsbro	Landsbro		57.367	14.900	1438	SE
+каменка	Kamyanka	Каменка	46.817	31.673	1436	UA
+landaul	Landaul		47.748	-3.077	1434	FR
+atecax	Atecax		19.699	-97.367	1433	MX
+saint vincent des landes	Saint-Vincent-des-Landes		47.656	-1.495	1424	FR
+اكند	Ākand	آكند	36.695	53.080	1416	IR
+saint barnabe	Saint-Barnabé		48.137	-2.704	1414	FR
+kireshi	Kireshi		48.185	23.343	1404	UA
+rimogne	Rimogne		49.841	4.539	1404	FR
+bet hilqiyya	Bet H̱ilqiyya		31.793	34.810	1403	IL
+wadi rahhal	Wādī Raḩḩāl		31.665	35.167	1401	PS
+punta ocote	Punta Ocote		15.200	-87.283	1399	HN
+landete	Landete		39.900	-1.367	1398	ES
+daumeray	Daumeray		47.701	-0.361	1387	FR
+puntledge	Puntledge		49.673	-125.029	1387	CA
+saint barnabe sud	Saint-Barnabé-Sud		45.730	-72.922	1387	CA
+landsberied	Landsberied		48.167	11.167	1384	DE
+subashi	Sūbāshī		35.164	48.240	1384	IR
+newell	Newell		40.618	-80.604	1376	US
+قورچی	Qūrchī Bāshī	قورچی	33.675	49.878	1374	IR
+قورچی باشی	Qūrchī Bāshī	قورچی باشی	33.675	49.878	1374	IR
+punta arena	Punta Arena		17.746	-92.059	1365	MX
+bolbaite	Bolbaite		39.060	-0.675	1347	ES
+pegolotte	Pegolotte		45.192	12.038	1346	IT
+landivy	Landivy		48.480	-1.034	1344	FR
+rozier en donzy	Rozier-en-Donzy		45.801	4.277	1335	FR
+wołowice	Wołowice		49.989	19.726	1334	PL
+cınaraltı	Çınaraltı		37.385	40.860	1334	TR
+адаргин немецкии	Muskatnoye	Адарги́н Неме́цкий	45.466	34.543	1333	UA
+περιβολακι	Perivolákion	Περιβολάκι	40.744	23.036	1331	GR
+bethany	Bethany		39.646	-88.738	1322	US
+landean	Landéan		48.413	-1.153	1314	FR
+ترک كلا	Tork Kolā	ترک كلا	36.429	52.356	1312	IR
+ninfield	Ninfield		50.886	0.425	1307	GB
+taftea	Täfteå		63.840	20.479	1305	SE
+boue	Boué		50.011	3.696	1300	FR
+gornje vratno	Gornje Vratno		46.358	16.146	1297	HR
+περιβολι	Perivóli	Περιβόλι	39.419	20.015	1297	GR
+περιβολιον	Perivóli	Περιβόλιον	39.419	20.015	1297	GR
+landmark	Landmark		49.672	-96.822	1292	CA
+landounou	Landounou		7.394	-4.820	1292	CI
+nicolas bravo 5ta seccion punta brava	Nicolás Bravo 5ta. Sección (Punta Brava)		18.278	-93.129	1289	MX
+krusopek	Krušopek		41.997	21.344	1277	MK
+bogouine ii	Bogouiné II		7.358	-7.642	1270	CI
+скородистик	Skorodystyk	Скородистик	49.535	32.313	1269	UA
+saint martin de landelles	Saint-Martin-de-Landelles		48.545	-1.172	1260	FR
+cinik	Çinik		41.190	36.470	1260	TR
+bethesda	Bethesda		40.016	-81.073	1245	US
+saint sauveur des landes	Saint-Sauveur-des-Landes		48.342	-1.313	1244	FR
+eyendorf	Eyendorf		53.204	10.156	1239	DE
+barneveld	Barneveld		43.016	-89.895	1232	US
+barnstadt	Barnstädt		51.344	11.637	1230	DE
+bogomila	Bogomila		41.593	21.472	1223	MK
+barnsdall	Barnsdall		36.562	-96.162	1209	US
+landudec	Landudec		48.000	-4.337	1209	FR
+albrechts	Albrechts		50.619	10.642	1206	DE
+каменюки	Kamyanyuki	Каменюки	52.558	23.805	1200	BY
+puerto bogota	Puerto Bogotá		5.200	-74.727	1200	CO
+пасека	Pasika	Пасека	48.530	22.906	1193	UA
+bogosavac	Bogosavac		44.718	19.595	1191	RS
+כפר חטים	Kfar H̱ittim	כפר חטים	32.800	35.503	1190	IL
+каменное	Kamyane	Каменное	47.875	35.397	1188	UA
+landolfshausen	Landolfshausen		51.533	10.100	1188	DE
+punta piedra	Punta Piedra		15.900	-85.283	1188	HN
+punta pena	Punta Peña		8.917	-82.185	1187	PA
+gliaca	Gliaca		38.163	14.848	1185	IT
+σικυων	Sikyón	Σικυών	37.982	22.725	1185	GR
+σικυωνα	Sikyón	Σικυώνα	37.982	22.725	1185	GR
+bethisy saint martin	Béthisy-Saint-Martin		49.295	2.817	1184	FR
+fouquieres les bethune	Fouquières-lès-Béthune		50.515	2.610	1182	FR
+saint julien des landes	Saint-Julien-des-Landes		46.641	-1.714	1179	FR
+velke albrechtice	Velké Albrechtice		49.750	18.044	1179	CZ
+landelies	Landelies		50.380	4.351	1174	BE
+molodizhne	Molodizhne		48.175	32.656	1172	UA
+high ongar	High Ongar		51.710	0.262	1171	GB
+bethany beach	Bethany Beach		38.540	-75.055	1170	US
+landedougou	Landédougou		8.706	-4.555	1164	CI
+la boissiere des landes	La Boissière-des-Landes		46.564	-1.459	1162	FR
+λουκισια	Loukísia	Λουκίσια	38.479	23.448	1161	GR
+arauli	Araulí		13.973	-86.545	1160	HN
+adesse	Adessé		5.168	-4.699	1157	CI
+lande	Landé		8.437	-3.482	1155	CI
+stampersgat	Stampersgat		51.613	4.444	1155	NL
+vratisinec	Vratišinec		46.478	16.458	1155	HR
+landero y coss	Landero y Coss		19.735	-96.852	1154	MX
+roz landrieux	Roz-Landrieux		48.543	-1.816	1151	FR
+bet hagaddi	Bet HaGaddi		31.425	34.606	1146	IL
+foam lake	Foam Lake		51.650	-103.534	1138	CA
+onga	Onga		-0.760	14.306	1137	GA
+montana monarca punta altozano	Montaña Monarca (Punta Altozano)		19.661	-101.166	1128	MX
+saint paul des landes	Saint-Paul-des-Landes		44.944	2.314	1124	FR
+donzella	Donzella		44.930	12.331	1119	IT
+landrake	Landrake		50.423	-4.290	1115	GB
+landegg	Landegg		47.900	16.400	1108	AT
+punta de mujeres	Punta de Mujeres		29.147	-13.448	1107	ES
+bogove	Bogovë		40.571	20.150	1098	AL
+lestelle betharram	Lestelle-Bétharram		43.130	-0.209	1094	FR
+barnes lake millers lake	Barnes Lake-Millers Lake		43.180	-83.312	1093	US
+betheln	Betheln		52.114	9.794	1093	DE
+norlina	Norlina		36.446	-78.198	1081	US
+cınarkoy	Çınarköy		37.634	40.102	1080	TR
+newellton	Newellton		32.073	-91.241	1074	US
+stamford	Stamford		42.407	-74.614	1071	US
+ban rahman	Bān Raḩmān		33.161	46.356	1070	IR
+баирачки	Bairachky	Байрачки	48.392	38.602	1065	UA
+albrechtice nad orlici	Albrechtice nad Orlicí		50.140	16.064	1063	CZ
+pocono ranch lands	Pocono Ranch Lands		41.165	-74.952	1062	US
+ganesti	Gănești		46.090	27.993	1061	RO
+de land southwest	De Land Southwest		29.008	-81.311	1052	US
+stammham	Stammham		48.250	12.883	1044	DE
+pont ecrepin	Pont-Écrepin		48.764	-0.245	1032	FR
+bethany	Bethany		40.206	-80.557	1029	US
+landeleau	Landeleau		48.228	-3.729	1029	FR
+putanges pont ecrepin	Putanges-Pont-Écrepin		48.766	-0.245	1029	FR
+landehen	Landéhen		48.430	-2.540	1028	FR
+caselle landi	Caselle Landi		45.103	9.796	1027	IT
+albrechtice nad vltavou	Albrechtice nad Vltavou		49.253	14.303	1021	CZ
+каменныи брод	Kamyanyi Brid	Каменный Брод	49.263	30.683	1021	UA
+landres	Landres		49.320	5.801	1021	FR
+bethencourt sur mer	Béthencourt-sur-Mer		50.078	1.503	1020	FR
+figaro	Figaró		41.721	2.273	1020	ES
+molochne	Molochne		46.746	35.369	1004	UA
+bogogno	Bogogno		45.663	8.535	978	IT
+bogoria	Bogoria		50.652	21.260	930	PL
+tyrawa wołoska	Tyrawa Wołoska		49.577	22.370	900	PL
+acıpınar	Acıpınar		38.527	33.852	785	TR
+монаи немецкии	Kovyl’noye	Мона́й Неме́цкий	45.690	33.528	783	UA
+barnack	Barnack		52.632	-0.408	752	GB
+каменское	Kamenskoye	Каменское	62.468	166.207	678	RU
+cinigiano	Cinigiano		42.891	11.392	645	IT
+genave	Génave		38.431	-2.733	592	ES
+stanz bei landeck	Stanz bei Landeck		47.148	10.553	588	AT
+barni	Barni		45.911	9.266	578	IT
+landiona	Landiona		45.497	8.422	575	IT
+genalguacil	Genalguacil		36.545	-5.236	551	ES
+rotzo	Rotzo		45.862	11.396	503	IT
+oricola	Oricola		42.049	13.039	417	IT
+palfau	Palfau		47.700	14.800	357	AT
+arauzo de miel	Arauzo de Miel		41.859	-3.388	354	ES
+barnkopf	Bärnkopf		48.390	15.005	331	AT
+bolbeno	Bolbeno		46.033	10.738	326	IT
+stambach	Stambach		47.333	15.933	285	AT
+krusdorf	Krusdorf		46.839	15.861	243	AT
+punta robalo	Punta Róbalo		9.038	-82.248	149	PA
+arauzo de torre	Arauzo de Torre		41.798	-3.423	106	ES
+arauzo de salce	Arauzo de Salce		41.819	-3.412	76	ES
+barnizal	Barnizal		8.405	-80.778	74	PA
+kirec	Kireç		39.555	28.365	72	TR
+punta laurel	Punta Laurel		9.141	-82.127	69	PA

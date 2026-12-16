@@ -1,0 +1,56 @@
+ATWN-NEAR	1	32002012
+Knokke	51.351	3.287	14449	BE
+Heist	51.339	3.239	12951	BE
+Goedereede	51.818	3.981	11597	NL
+Monster	52.026	4.175	11580	NL
+Zierikzee	51.650	3.919	10483	NL
+Oost-Souburg	51.463	3.604	10370	NL
+Hoek van Holland	51.977	4.133	9400	NL
+Kapelle	51.486	3.958	8670	NL
+Yerseke	51.492	4.050	6541	NL
+Ouddorp	51.812	3.935	5930	NL
+Arnemuiden	51.502	3.675	5075	NL
+Maasdijk	51.959	4.214	5000	NL
+Oostvoorne	51.913	4.099	4635	NL
+Dirksland	51.749	4.100	4500	NL
+Breskens	51.396	3.556	4335	NL
+Zeebrugge	51.329	3.182	3865	BE
+Bruinisse	51.662	4.094	3100	NL
+Koudekerke	51.482	3.554	2880	NL
+Wemeldinge	51.518	3.997	2855	NL
+Brielle	51.902	4.162	2765	NL
+Westkapelle	51.529	3.440	2515	NL
+Oud-Vossemeer	51.571	4.199	2400	NL
+Nieuwerkerk	51.651	4.001	2275	NL
+Sint Philipsland	51.617	4.165	2095	NL
+Oosterland	51.650	4.036	2060	NL
+Nieuw-Vossemeer	51.590	4.218	1975	NL
+Haamstede	51.697	3.743	1885	NL
+West-Souburg	51.464	3.592	1790	NL
+Veere	51.548	3.667	1640	NL
+Kamperland	51.572	3.704	1610	NL
+Scherpenisse	51.547	4.106	1605	NL
+Serooskerke	51.548	3.594	1605	NL
+Kloetinge	51.498	3.915	1595	NL
+Wolphaartsdijk	51.532	3.819	1595	NL
+Oostkapelle	51.567	3.551	1505	NL
+Stavenisse	51.587	4.013	1505	NL
+Colijnsplaat	51.599	3.849	1485	NL
+Domburg	51.563	3.496	1435	NL
+Zoutelande	51.502	3.485	1315	NL
+Schoondijke	51.354	3.556	1280	NL
+Brouwershaven	51.727	3.913	1275	NL
+Rockanje	51.872	4.071	1275	NL
+Aagtekerke	51.547	3.510	1245	NL
+Meliskerke	51.514	3.510	1225	NL
+Poortvliet	51.544	4.143	1220	NL
+Vierpolders	51.879	4.179	1215	NL
+Lammerenburg	51.467	3.558	1200	NL
+Nieuw- en Sint Joosland	51.483	3.657	1140	NL
+Nieuwenhoorn	51.854	4.143	1130	NL
+Scharendijke	51.736	3.843	1105	NL
+Renesse	51.733	3.775	1095	NL
+Waarde	51.417	4.068	1080	NL
+Grijpskerke	51.534	3.561	1040	NL
+Wissenkerke	51.585	3.747	1040	NL
+Sint Laurens	51.528	3.603	1005	NL

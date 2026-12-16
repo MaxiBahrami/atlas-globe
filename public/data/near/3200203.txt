@@ -1,0 +1,233 @@
+ATWN-NEAR	1	3200203
+Breukelen	52.174	5.001	14498	NL
+Oudorp	52.633	4.774	13995	NL
+Aalsmeer	52.259	4.760	13730	NL
+Uitgeest	52.529	4.710	13489	NL
+Wormer	52.495	4.806	13175	NL
+Franeker	53.185	5.541	12996	NL
+Blaricum	52.273	5.242	12940	NL
+Reeuwijk	52.047	4.725	12817	NL
+Lunteren	52.085	5.622	12510	NL
+Noordwijkerhout	52.262	4.493	11875	NL
+Laren	52.257	5.228	11547	NL
+Koog aan de Zaan	52.460	4.805	11306	NL
+Woudenberg	52.081	5.417	11305	NL
+Hoogland	52.182	5.374	10587	NL
+Oosteinde	52.279	4.796	10495	NL
+Landsmeer	52.431	4.915	10438	NL
+Doorn	52.033	5.346	10330	NL
+Ermelo	52.298	5.622	10255	NL
+Bovenkarspel	52.697	5.240	10122	NL
+Bolsward	53.066	5.532	9960	NL
+Grootebroek	52.697	5.217	9891	NL
+Hoevelaken	52.175	5.458	9800	NL
+Oostzaan	52.439	4.876	9778	NL
+Voorthuizen	52.187	5.606	9710	NL
+Ter Aar	52.166	4.707	9630	NL
+Veldhuizen	52.075	5.012	9460	NL
+Loosdrecht	52.207	5.071	9410	NL
+Kudelstaart	52.234	4.751	9235	NL
+De Bilt	52.110	5.181	8945	NL
+Zaandijk	52.475	4.807	8868	NL
+Ouderkerk aan de Amstel	52.295	4.907	8860	NL
+Anna Paulowna	52.861	4.836	8845	NL
+Scherpenzeel	52.080	5.489	8820	NL
+Hoogkarspel	52.695	5.181	8705	NL
+Medemblik	52.772	5.106	8655	NL
+Harmelen	52.090	4.961	8374	NL
+Loenen aan de Vecht	52.210	5.022	8222	NL
+Zwanenburg	52.380	4.746	8095	NL
+Rijnsburg	52.190	4.442	7990	NL
+Limmen	52.569	4.694	7790	NL
+Soesterberg	52.118	5.286	7535	NL
+Andijk	52.747	5.222	7410	NL
+Edam	52.512	5.048	7380	NL
+Muiden	52.330	5.069	7325	NL
+Santpoort-Noord	52.434	4.642	7260	NL
+Vleuten	52.106	5.015	6945	NL
+Abcoude	52.273	4.969	6920	NL
+Zuid-Scharwoude	52.687	4.808	6880	NL
+Bloemendaal	52.403	4.622	6705	NL
+Kortenhoef	52.239	5.107	6570	NL
+Warmenhuizen	52.722	4.737	6495	NL
+Den Burg	53.054	4.797	6485	NL
+Wervershoof	52.730	5.158	6345	NL
+Bunnik	52.067	5.199	6315	NL
+Wognum	52.683	5.022	6315	NL
+Wieringerwerf	52.851	5.026	6305	NL
+Schoorl	52.702	4.697	6195	NL
+Broek op Langedijk	52.674	4.806	6165	NL
+Obdam	52.676	4.907	6095	NL
+Noord-Scharwoude	52.698	4.811	6085	NL
+Middenbeemster	52.549	4.912	6070	NL
+Nieuw-Loosdrecht	52.199	5.139	5970	NL
+Katwijk aan den Rijn	52.194	4.422	5940	NL
+Sint Pancras	52.660	4.783	5870	NL
+Wilnis	52.197	4.897	5715	NL
+Duivendrecht	52.329	4.940	5665	NL
+Montfoort	52.046	4.953	5500	NL
+Odijk	52.053	5.236	5480	NL
+Bennebroek	52.321	4.599	5410	NL
+Doornsteeg	52.230	5.454	5400	NL
+Nederhorst den Berg	52.263	5.044	5390	NL
+Akersloot	52.561	4.733	5340	NL
+Leusden-Zuid	52.117	5.406	5210	NL
+Hippolytushoef	52.907	4.963	5135	NL
+Westzaan	52.464	4.772	5131	NL
+Draai	52.663	4.867	5005	NL
+Spanbroek	52.698	4.961	5005	NL
+Maartensdijk	52.155	5.175	4925	NL
+Aerdenhout	52.362	4.597	4815	NL
+Soestdijk	52.191	5.285	4780	NL
+Middenmeer	52.807	4.999	4690	NL
+Workum	52.980	5.447	4680	NL
+Voorhout	52.222	4.485	4670	NL
+Maarn	52.064	5.371	4618	NL
+Zuidoostbeemster	52.517	4.946	4520	NL
+Overveen	52.392	4.614	4465	NL
+Den Dolder	52.139	5.239	4420	NL
+Rijsenhout	52.258	4.714	4400	NL
+Vijfhuizen	52.351	4.678	4385	NL
+Spakenburg	52.254	5.379	4375	NL
+Balk	52.898	5.580	4360	NL
+Venhuizen	52.663	5.203	4290	NL
+Warmond	52.197	4.503	4275	NL
+De Rijp	52.557	4.846	4245	NL
+Zoeterwoude-Dorp	52.120	4.496	4230	NL
+Bakkum	52.559	4.657	3985	NL
+Breezand	52.890	4.804	3940	NL
+Valkenburg	52.180	4.432	3925	NL
+Velsen-Zuid	52.460	4.650	3885	NL
+De Goorn	52.626	4.947	3870	NL
+Tuitjenhorn	52.737	4.750	3865	NL
+Oudkarspel	52.714	4.804	3845	NL
+Oosthuizen	52.572	4.996	3775	NL
+De Kwakel	52.239	4.793	3770	NL
+Hoogwoud	52.716	4.939	3700	NL
+De Noord	52.708	4.851	3695	NL
+Winkel	52.754	4.903	3610	NL
+Spaarndam	52.413	4.683	3560	NL
+Linschoten	52.062	4.915	3435	NL
+Renswoude	52.073	5.540	3420	NL
+Avenhorn	52.617	4.951	3415	NL
+Santpoort-Zuid	52.421	4.631	3390	NL
+Egmond aan den Hoef	52.623	4.653	3360	NL
+Lisserbroek	52.257	4.572	3355	NL
+Makkum	53.055	5.402	3285	NL
+Nieuwe Niedorp	52.740	4.899	3265	NL
+Broek in Waterland	52.434	4.996	3150	NL
+Ederveen	52.063	5.578	3100	NL
+Oude Wetering	52.214	4.644	3055	NL
+Bunschoten	52.243	5.379	3015	NL
+Ursem	52.627	4.893	3010	NL
+Berkhout	52.641	5.001	2945	NL
+Nijkerkerveen	52.195	5.467	2905	NL
+IJlst	53.010	5.623	2880	NL
+Almere Duin	52.342	5.141	2875	NL
+Koudum	52.916	5.448	2820	NL
+'t Zand	52.837	4.756	2775	NL
+Roelofarendsveen	52.203	4.633	2710	NL
+Egmond-Binnen	52.596	4.656	2700	NL
+Waarland	52.727	4.832	2695	NL
+Achterveld	52.136	5.497	2652	NL
+Halfweg	52.383	4.754	2610	NL
+Nibbixwoud	52.692	5.060	2575	NL
+West-Terschelling	53.359	5.215	2525	NL
+Egmond aan Zee	52.620	4.627	2505	NL
+Midwoud	52.717	5.075	2500	NL
+Cruquius	52.336	4.635	2455	NL
+Callantsoog	52.840	4.696	2420	NL
+Opmeer	52.707	4.944	2405	NL
+Wommels	53.109	5.587	2395	NL
+Wieringerwaard	52.836	4.865	2360	NL
+Zegveld	52.115	4.836	2348	NL
+Vinkeveen	52.215	4.934	2340	NL
+Halfweg	52.524	4.928	2330	NL
+Zwaanshoek	52.312	4.617	2295	NL
+Schagerbrug	52.803	4.758	2275	NL
+t Veld	52.740	4.857	2275	NL
+Slootdorp	52.843	4.972	2255	NL
+Heeg	52.969	5.611	2240	NL
+Lutjebroek	52.697	5.204	2205	NL
+Zevenhoven	52.182	4.779	2200	NL
+Vogelenzang	52.319	4.578	2160	NL
+Wijk aan Zee	52.494	4.594	2155	NL
+Den Oever	52.934	5.031	2145	NL
+Stompetoren	52.613	4.821	2090	NL
+Abbekerk	52.732	5.018	2070	NL
+Opperdoes	52.759	5.075	2035	NL
+Oud-Loosdrecht	52.207	5.081	2035	NL
+Monnickendam	52.458	5.037	2015	NL
+Broekhorn	52.672	4.821	1995	NL
+Sint Maarten	52.773	4.746	1955	NL
+Onderdijk	52.743	5.138	1885	NL
+Marken	52.458	5.103	1846	NL
+Ilpendam	52.463	4.950	1835	NL
+Witmarsum	53.105	5.469	1810	NL
+Nieuwerbrug aan den Rijn	52.078	4.814	1790	NL
+Sexbierum	53.218	5.484	1755	NL
+Hensbroek	52.658	4.885	1745	NL
+Minnertsga	53.251	5.595	1745	NL
+Muiderberg	52.326	5.121	1730	NL
+Wijdewormer	52.500	4.892	1730	NL
+Langenoord	52.188	5.380	1695	NL
+Dirkshorn	52.750	4.775	1690	NL
+Driemond	52.306	5.017	1680	NL
+Bosch en Duin	52.117	5.242	1675	NL
+Sint Jacobiparochie	53.273	5.604	1630	NL
+Vreeland	52.230	5.032	1625	NL
+Nederwoud	52.101	5.571	1610	NL
+Rijpwetering	52.193	4.583	1605	NL
+Spierdijk	52.651	4.943	1600	NL
+Hem	52.661	5.183	1595	NL
+Oosterblokker	52.669	5.118	1595	NL
+Petten	52.767	4.661	1570	NL
+Groenekan	52.123	5.153	1565	NL
+Nollen	52.648	4.781	1540	NL
+Wijdenes	52.635	5.157	1525	NL
+Groet	52.722	4.668	1520	NL
+Ankeveen	52.265	5.099	1505	NL
+Driebruggen	52.044	4.800	1485	NL
+Hoogmade	52.169	4.582	1480	NL
+Terschuur	52.165	5.517	1480	NL
+Gouwsluis	52.119	4.669	1470	NL
+Austerlitz	52.080	5.315	1440	NL
+Bangert	52.736	5.180	1435	NL
+Nieuwkoop	52.151	4.776	1410	NL
+Oudemirdum	52.850	5.535	1405	NL
+Nigtevecht	52.274	5.028	1395	NL
+Tzummarum	53.237	5.546	1390	NL
+`s-Graveland	52.238	5.122	1390	NL
+Zwaagdijk-Oost	52.708	5.140	1380	NL
+Overberg	52.040	5.494	1379	NL
+Weijpoort	52.082	4.803	1370	NL
+Waarder	52.061	4.821	1330	NL
+Westwoud	52.685	5.135	1330	NL
+Hollandsche Rading	52.175	5.178	1325	NL
+Nieuwveen	52.197	4.757	1325	NL
+De Kieviet	52.123	4.358	1300	NL
+Huis ter Heide	52.112	5.256	1285	NL
+Schermerhorn	52.601	4.892	1275	NL
+Midsland	53.382	5.285	1255	NL
+Driehuis	52.447	4.638	1210	NL
+Duin en Bosch	52.559	4.648	1210	NL
+Oost-Vlieland	53.297	5.074	1202	NL
+Westbroek	52.150	5.125	1197	NL
+Langeheit	52.492	4.758	1195	NL
+Oudeschild	53.039	4.847	1170	NL
+Papenveer	52.185	4.725	1135	NL
+Rijnsaterwoude	52.196	4.671	1130	NL
+Tzum	53.159	5.563	1105	NL
+Weerestein	52.304	4.589	1105	NL
+Kolhorn	52.794	4.889	1100	NL
+Woubrugge	52.170	4.636	1060	NL
+Doesburg	52.067	5.617	1050	NL
+Kerkehout	52.110	4.380	1045	NL
+Twisk	52.741	5.053	1045	NL
+Arum	53.130	5.476	1040	NL
+De Koog	53.097	4.761	1040	NL
+Bakhuizen	52.870	5.459	1035	NL
+Leimuiden	52.224	4.669	1035	NL
+Abbenes	52.235	4.592	1015	NL
+Baambrugge	52.246	4.989	1010	NL
+Bentveld	52.365	4.572	1010	NL

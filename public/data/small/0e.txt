@@ -1,0 +1,648 @@
+ATWN-SMALL	1	14
+rive de gier	Rive-de-Gier		45.528	4.616	14852	FR
+костюковичи	Kostyukovichi	Костюковичи	53.355	32.051	14757	BY
+bollene	Bollène		44.281	4.749	14703	FR
+buayan	Buayan		6.116	125.235	14607	PH
+lanja	Lānja		16.861	73.550	14377	IN
+鰍沢	Kajikazawa	鰍沢	35.550	138.450	14219	JP
+rescaldina	Rescaldina		45.620	8.949	14211	IT
+bollullos par del condado	Bollullos par del Condado		37.341	-6.540	14114	ES
+ephrata	Ephrata		40.180	-76.179	13861	US
+heiwadai	Heiwadai		35.758	139.660	13768	JP
+angical	Angical		-12.007	-44.694	13732	BR
+bollnas	Bollnäs		61.348	16.395	13716	SE
+поморие	Pomorie	Поморие	42.563	27.630	13714	BG
+поморије	Pomorie	Поморије	42.563	27.630	13714	BG
+поморіє	Pomorie	Поморіє	42.563	27.630	13714	BG
+julfa	Julfa		38.954	45.630	13700	AZ
+pell city	Pell City		33.586	-86.286	13646	US
+kirk sandall	Kirk Sandall		53.562	-1.069	13572	GB
+lanji	Lānjī		21.502	80.541	13558	IN
+hockessin	Hockessin		39.788	-75.697	13527	US
+ikang	Ikang		4.790	8.532	13305	NG
+vadnais heights	Vadnais Heights		45.057	-93.074	13266	US
+питкяранта	Pitkyaranta	Питкяранта	61.574	31.479	13090	RU
+pellaro	Pellaro		38.017	15.650	13000	IT
+new kensington	New Kensington		40.570	-79.765	12713	US
+bolla tau	Bolla-Tau		-24.633	31.131	12703	ZA
+могоча	Mogocha	Могоча	53.740	119.769	12647	RU
+ziama mansouria	Ziama Mansouria		36.673	5.481	12642	DZ
+maxcanu	Maxcanú		20.586	-90.002	12621	MX
+костинброд	Kostinbrod	Костинброд	42.817	23.217	12175	BG
+new kingman butler	New Kingman-Butler		35.265	-114.032	12134	US
+el quetzal	El Quetzal		14.769	-91.818	12122	GT
+bemmel	Bemmel		51.892	5.899	12020	NL
+heroica villa de san blas atempa	Heroica Villa de San Blas Atempa		16.326	-95.227	11959	MX
+bogalusa	Bogalusa		30.791	-89.849	11933	US
+kiklah	Kiklah		32.083	12.700	11776	LY
+zhetybay	Zhetybay		43.589	52.103	11731	KZ
+salpara molandubi pt i	Salpara Molandubi Pt.-I		26.028	90.673	11709	IN
+west henrietta	West Henrietta		43.040	-77.662	11691	US
+lenvik	Lenvik		69.443	18.156	11679	NO
+angicos	Angicos		-5.666	-36.601	11632	BR
+костянтинівка	Kostyantynivka	Костянтинівка	46.818	35.424	11540	UA
+ciudad gustavo diaz ordaz	Ciudad Gustavo Díaz Ordaz		26.232	-98.596	11523	MX
+les avirons	Les Avirons		-21.241	55.337	11434	RE
+syeverne	Syeverne		48.096	38.684	11314	UA
+ganki un	Ganki Un		16.214	-13.240	11250	MR
+ତୱଙଗ	Tawang Town	ତୱାଙ୍ଗ	27.574	91.795	11202	IN
+villarrubia de los ojos	Villarrubia de los Ojos		39.221	-3.608	11191	ES
+akropong	Akropong		5.975	-0.085	11096	GH
+од спассонь веле	Novospasskoye	Од Спассонь веле	53.151	47.748	10941	RU
+sant andreu de llavaneres	Sant Andreu de Llavaneres		41.567	2.483	10877	ES
+ninheira	Ninheira		-15.321	-41.754	10588	BR
+костюковка	Kastsyukowka	Костюковка	52.539	30.917	10552	BY
+范坝镇	Fanba	范坝镇	32.728	105.115	10542	CN
+غارالملح	Rhar el Melah	غارالملح	37.169	10.191	10530	TN
+loc ninh	Lộc Ninh		11.845	106.591	10504	VN
+moglingen	Möglingen		48.887	9.127	10405	DE
+pella	Pella		41.408	-92.916	10363	US
+kirkel	Kirkel		49.283	7.233	10330	DE
+el quebrachal	El Quebrachal		-25.283	-64.067	10243	AR
+kirkwood	Kirkwood		-33.398	25.443	10148	ZA
+norbiton	Norbiton		51.412	-0.284	10107	GB
+taman ikan emas	Taman Ikan Emas		3.116	101.720	10046	MY
+dunn	Dunn		35.306	-78.609	9723	US
+palhano	Palhano		-4.745	-37.959	9671	BR
+les andelys	Les Andelys		49.246	1.412	9655	FR
+bu ayna nujaydat	Bu'ayna-Nujaydat		32.810	35.370	9645	IL
+ao luek	Ao Luek		8.378	98.721	9628	TH
+bogandinskiy	Bogandinskiy		56.894	65.894	9586	RU
+rifle	Rifle		39.535	-107.783	9563	US
+smoline	Smoline		48.601	31.313	9547	UA
+north kensington	North Kensington		39.039	-77.071	9514	US
+scalby	Scalby		53.767	-0.717	9462	GB
+smolenskoye	Smolenskoye		52.304	85.076	9431	RU
+kyun ka lay	Kyun Ka Lay		17.085	96.198	9411	MM
+костерево	Kosterevo	Костерево	55.930	39.614	9349	RU
+scalea	Scalea		39.806	15.796	9344	IT
+bala cynwyd	Bala Cynwyd		40.008	-75.234	9299	US
+लहरद	Loharda	लोहर्दा	22.592	76.596	9202	IN
+লহরদ	Loharda	লোহারদা	22.592	76.596	9202	IN
+aliquippa	Aliquippa		40.637	-80.240	9197	US
+opuwo	Opuwo		-18.061	13.840	9075	NA
+bogadi	Bogādi		12.303	76.598	9041	IN
+molalla	Molalla		45.147	-122.577	8972	US
+аксаи	Aksay	Аксай	43.373	46.445	8924	RU
+airmont	Airmont		41.101	-74.116	8891	US
+molasur	Molasūr		12.939	79.884	8887	IN
+julfa	Julfa		38.938	45.633	8810	IR
+dunn loring	Dunn Loring		38.893	-77.222	8803	US
+помошная	Pomichna	Помошная	48.240	31.409	8750	UA
+בענה	Al-Bi‘na	בענה	32.930	35.271	8714	IL
+岩湾	Yanwan	岩湾	31.196	109.530	8682	CN
+el molar	El Molar		40.732	-3.580	8666	ES
+спасск рязанскии	Spassk-Ryazanskiy	Спасск-Рязанский	54.408	40.377	8655	RU
+кричим	Krichim	Кричим	42.050	24.467	8580	BG
+south kensington	South Kensington		39.013	-77.071	8462	US
+kensington	Kensington		41.635	-72.769	8459	US
+el quebachal	El Quebachal		-25.333	-64.018	8445	AR
+могоитуи	Mogoytuy	Могойтуй	51.288	114.932	8420	RU
+isola della scala	Isola della Scala		45.269	11.008	8348	IT
+les angles	Les Angles		43.955	4.766	8318	FR
+bolluca	Bolluca		41.199	28.768	8274	TR
+les anglais	Les Anglais		18.305	-74.220	8247	HT
+smolenskaya	Smolenskaya		44.786	38.803	8130	RU
+ephrata	Ephrata		47.318	-119.554	8047	US
+tan ninh	Tân Ninh		10.334	106.445	8000	VN
+taznakht	Taznakht		30.578	-7.203	7950	MA
+kirkham	Kirkham		53.782	-2.872	7883	GB
+ponte cingoli	Ponte Cingoli		45.598	10.107	7872	IT
+nurmijarven kirkonkyla	Nurmijärven kirkonkylä		60.460	24.806	7841	FI
+さとはた	Satohata	さとはた	38.432	141.022	7813	JP
+里畑	Satohata	里畑	38.432	141.022	7813	JP
+kirkland lake	Kirkland Lake		48.145	-80.038	7775	CA
+ruyan	Rūyān		36.569	51.963	7731	IR
+rottenburg an der laaber	Rottenburg an der Laaber		48.702	12.027	7702	DE
+tasuj	Tasūj		38.316	45.360	7522	IR
+sipilou	Sipilou		7.864	-8.101	7395	CI
+tumgaon	Tumgaon		21.191	82.123	7394	IN
+південне	Pivdenne	Південне	49.881	36.068	7319	UA
+bogatic	Bogatić		44.837	19.481	7225	RS
+東安堵	Higashiando	東安堵	34.609	135.757	7225	JP
+bogatyye saby	Bogatyye Saby		56.009	50.447	7209	RU
+degerfors	Degerfors		59.238	14.431	7190	SE
+спасск	Spassk	Спасск	53.926	43.184	7175	RU
+kirkwall	Kirkwall		58.985	-2.959	7150	GB
+genova	Génova		4.317	-75.767	7140	CO
+аксаково	Aksakovo	Аксаково	43.259	27.818	7132	BG
+община аксаково	Aksakovo	Община Аксаково	43.259	27.818	7132	BG
+նոր գեղի	Nor Geghi	Նոր Գեղի	40.317	44.578	7048	AM
+kirkleatham	Kirkleatham		54.588	-1.082	7045	GB
+большая мурта	Bol’shaya Murta	Большая Мурта	56.904	93.152	7041	RU
+bollington	Bollington		53.294	-2.110	7033	GB
+nougoua	Nougoua		5.342	-2.777	6974	CI
+koudougou	Koudougou		6.935	-5.666	6924	CI
+latina scalo	Latina Scalo		41.532	12.946	6883	IT
+hurfeish	Ḥurfeish		33.018	35.348	6877	IL
+ephraim	Ephraim		39.360	-111.586	6857	US
+angical do piaui	Angical do Piauí		-6.086	-42.739	6827	BR
+purne	Purne		19.259	73.027	6588	IN
+zaokskiy	Zaokskiy		54.730	37.397	6480	RU
+atempan	Atempan		19.839	-97.459	6457	MX
+bogatoye	Bogatoye		53.061	51.329	6391	RU
+mnisek pod brdy	Mníšek pod Brdy		49.867	14.262	6377	CZ
+east leake	East Leake		52.830	-1.181	6337	GB
+niemodlin	Niemodlin		50.642	17.619	6315	PL
+gieres	Gières		45.180	5.789	6299	FR
+diaguily	Diaguily		14.848	-12.393	6278	MR
+pellegrini	Pellegrini		-36.267	-63.165	6213	AR
+tvedestrand	Tvedestrand		58.622	8.931	6115	NO
+bolligen	Bolligen		46.975	7.497	6086	CH
+zimmern ob rottweil	Zimmern ob Rottweil		48.167	8.594	6061	DE
+спасское	Spasskoye	Спасское	44.612	132.799	6038	RU
+dunningen	Dunningen		48.212	8.506	6032	DE
+спас клепики	Spas-Klepiki	Спас-Клепики	55.138	40.180	5942	RU
+спас клепікі	Spas-Klepiki	Спас-Клепікі	55.138	40.180	5942	RU
+les arcs	Les Arcs		43.463	6.479	5910	FR
+dunnville	Dunnville		42.900	-79.616	5907	CA
+urechesti	Urecheşti		45.600	27.067	5855	RO
+aachar leak	Aachar Leak		12.726	104.894	5805	KH
+henryetta	Henryetta		35.440	-95.982	5765	US
+gustine	Gustine		37.258	-120.999	5756	US
+les avanchets	Les Avanchets		46.222	6.108	5730	CH
+la llave	La Llave		20.466	-99.994	5497	MX
+atemajac de brizuela	Atemajac de Brizuela		20.141	-103.728	5457	MX
+pommelsbrunn	Pommelsbrunn		49.504	11.511	5432	DE
+rottgen	Röttgen		50.678	7.071	5320	DE
+boll	Boll		48.644	9.613	5296	DE
+smolyaninovo	Smolyaninovo		43.287	132.455	5277	RU
+ninhue	Ninhue		-36.394	-72.399	5268	CL
+rottendorf	Rottendorf		49.792	10.026	5234	DE
+buayan	Buayan		7.261	124.529	5216	PH
+norberto de la riestra	Norberto de la Riestra		-35.273	-59.776	5206	AR
+genoa	Genoa		42.097	-88.693	5196	US
+rotthalmunster	Rotthalmünster		48.358	13.202	5115	DE
+спас деменск	Spas-Demensk	Спас-Деменск	54.412	34.023	5114	RU
+спас дземенск	Spas-Demensk	Спас-Дземенск	54.412	34.023	5114	RU
+rottach egern	Rottach-Egern		47.690	11.771	5106	DE
+kensington	Kensington		37.910	-122.280	5077	US
+znamyanka druha	Znamyanka Druha		48.712	32.597	5038	UA
+saint henri	Saint-Henri		46.693	-71.069	5023	CA
+narni scalo	Narni Scalo		42.536	12.517	5010	IT
+九祥岭	Jiuxiangling	九祥岭	22.588	113.951	5001	CN
+bogazkent	Boğazkent		36.853	31.164	5000	TR
+свеча	Svecha	Свеча	58.278	47.512	4971	RU
+angier	Angier		35.507	-78.739	4970	US
+bogati	Bogaţi		44.867	25.133	4936	RO
+憨班	Hanban	憨班	33.873	104.184	4907	CN
+nova siri scalo	Nova Siri Scalo		40.132	16.636	4862	IT
+משמר השלושה	Yavne’el	משמר השלושה	32.706	35.504	4801	IL
+hockinson	Hockinson		45.738	-122.487	4771	US
+pegau	Pegau		51.167	12.251	4759	DE
+kirkliston	Kirkliston		55.954	-3.403	4740	GB
+bouko	Bouko		8.875	-7.790	4732	CI
+شىينگەتتىي قالاسى	Chingueṭṭi	شىينگەتتىي قالاسى	20.463	-12.362	4711	MR
+les avenieres	Les Avenières		45.636	5.561	4710	FR
+kirkville	Kirkville		43.075	-75.952	4685	US
+чехов	Chekhov	Чехов	47.450	141.992	4653	RU
+norberg	Norberg		60.065	15.924	4653	SE
+rottenbach	Röttenbach		49.664	10.926	4649	DE
+ignacio de la llave	Ignacio de la Llave		18.726	-95.987	4646	MX
+jantetelco	Jantetelco		18.716	-98.777	4645	MX
+mount ephraim	Mount Ephraim		39.878	-75.093	4639	US
+koudouyou	Koudouyou		5.764	-6.512	4556	CI
+tasuj	Ţasūj		29.267	52.699	4555	IR
+تيمياوين	Timiaouine	تيمياوين	20.441	1.806	4493	DZ
+gierle	Gierle		51.269	4.867	4488	BE
+kirchberg an der jagst	Kirchberg an der Jagst		49.201	9.982	4476	DE
+ريحان اباد	Reyḩānābād	ريحان آباد	35.379	51.639	4439	IR
+rot	Rot		47.923	9.105	4402	DE
+torretta scalzapecora	Torretta-Scalzapecora		40.910	14.135	4383	IT
+晒经	Shaijing	晒经	33.993	105.543	4361	CN
+buaysiacobe	Buaysiacobe		27.069	-109.686	4356	MX
+ଥୟଗ	Theog	ଥିୟୋଗ	31.122	77.358	4353	IN
+ιστιαια	Istiaía	Ιστιαία	38.955	23.152	4339	GR
+opoeteren	Opoeteren		51.069	5.656	4331	BE
+kirke hvalsø	Kirke Hvalsø		55.592	11.863	4294	DK
+capaccio scalo	Capaccio Scalo		40.455	15.009	4243	IT
+gusten	Güsten		51.796	11.612	4218	DE
+hesel	Hesel		53.306	7.593	4202	DE
+pegasus	Pegasus		-43.308	172.690	4170	NZ
+le pellerin	Le Pellerin		47.199	-1.755	4147	FR
+костек	Kostek	Костек	43.344	46.854	4137	RU
+jagstfeld	Jagstfeld		49.236	9.195	4122	DE
+стэпань	Stepan	Стэпань	51.133	26.306	4081	UA
+chiusi scalo	Chiusi Scalo		42.996	11.954	4061	IT
+atemar	Atemar		54.181	45.409	4052	RU
+костиловка	Kostylivka	Костиловка	47.993	24.201	4049	UA
+костилівка	Kostylivka	Костилівка	47.993	24.201	4049	UA
+torre pellice	Torre Pellice		44.821	7.217	4043	IT
+спасское	Spasskoye	Спасское	55.858	45.696	4023	RU
+urecheni	Urecheni		47.167	26.517	4007	RO
+mbagne	Mbagne		16.145	-13.793	4004	MR
+новыи костек	Novyy Kostek	Новый Костек	43.335	46.825	4000	RU
+phu ninh	Phù Ninh		21.083	105.950	4000	VN
+urechesti	Urecheşti		46.133	27.083	3999	RO
+akron	Akron		40.157	-76.202	3993	US
+la pommeraye	La Pommeraye		47.355	-0.860	3982	FR
+mitocu dragomirnei	Mitocu Dragomirnei		47.733	26.250	3976	RO
+kyun bet	Kyun Bet		16.648	95.852	3960	MM
+molango de escamilla	Molango de Escamilla		20.788	-98.730	3929	MX
+moglia	Moglia		44.936	10.915	3918	IT
+kensington park	Kensington Park		27.359	-82.496	3901	US
+bolladello peveranza	Bolladello-Peveranza		45.686	8.845	3885	IT
+bollebygd	Bollebygd		57.669	12.573	3870	SE
+niemene	Niéméné		8.457	-4.688	3855	CI
+比布町	Pippu	比布町	43.869	142.474	3845	JP
+san pellegrino terme	San Pellegrino Terme		45.834	9.668	3828	IT
+genoenhuis	Genoenhuis		51.409	5.539	3815	NL
+روجيب	Rūjayb	روجيب	32.191	35.293	3805	PS
+degersheim	Degersheim		47.374	9.200	3802	CH
+kirkburton	Kirkburton		53.610	-1.703	3786	GB
+razhan	Rāzhān		37.383	44.867	3783	IR
+bogashevo	Bogashevo		56.368	85.144	3773	RU
+lanjaron	Lanjarón		36.919	-3.482	3773	ES
+ruyan	Rūyān		36.350	55.002	3770	IR
+gierałtowice	Gierałtowice		50.225	18.734	3752	PL
+hegyeshalom	Hegyeshalom		47.913	17.154	3750	HU
+genova	Génova		14.622	-91.836	3744	GT
+pell lake	Pell Lake		42.538	-88.351	3722	US
+გლდანი	Gldani	გლდანი	41.822	44.830	3669	GE
+dauchingen	Dauchingen		48.090	8.550	3665	DE
+日之影町	Hinokage	日之影町	32.650	131.400	3656	JP
+manoppello scalo	Manoppello Scalo		42.308	14.054	3641	IT
+rott	Rott		47.920	12.088	3616	DE
+сатинка	Satinka	Сатинка	52.375	41.672	3599	RU
+bollwiller	Bollwiller		47.858	7.262	3592	FR
+lai on estate	Lai On Estate		22.331	114.159	3534	HK
+kirkenes	Kirkenes		69.727	30.046	3529	NO
+sasd	Sásd		46.255	18.108	3500	HU
+костино	Kostino	Костино	58.910	53.269	3466	RU
+костичани	Kostychany	Костичани	48.226	26.515	3450	UA
+костичаны	Kostychany	Костичаны	48.226	26.515	3450	UA
+cingoli	Cingoli		43.376	13.208	3427	IT
+מפשטה	Fassūta	מפשטה	33.049	35.309	3426	IL
+akroufra	Akroufra		6.340	-5.491	3385	CI
+учкент	Uchkent	Учкент	43.114	47.083	3380	RU
+kirkcudbright	Kirkcudbright		54.838	-4.049	3350	GB
+аксараискии	Aksarayskiy	Аксарайский	46.792	48.012	3323	RU
+dezra	Dézra		7.544	-6.362	3310	CI
+urechcha	Urechcha		52.948	27.893	3300	BY
+colonia gustavo baz prada	Colonia Gustavo Baz Prada		19.421	-99.014	3291	MX
+orte scalo	Orte Scalo		42.435	12.408	3251	IT
+smolenice	Smolenice		48.505	17.431	3240	SK
+ရက	Yae Kyaw	ရေကျော်	16.780	96.009	3237	MM
+henrykow	Henryków		50.653	17.010	3200	PL
+pello	Pello		66.774	23.963	3182	FI
+аксаково	Aksakovo	Аксаково	54.033	54.150	3179	RU
+niemce	Niemce		51.362	22.639	3161	PL
+hockendorf	Höckendorf		51.224	13.909	3156	DE
+таісівка	Sentyanivka	Таїсівка	48.670	38.754	3140	UA
+вилок	Vylok	Вилок	48.110	22.839	3136	UA
+ရက	Yae Kyaw	ရေကျော်	16.701	96.342	3126	MM
+akroidokikro	Akroidokikro		7.317	-3.140	3118	CI
+niemcza	Niemcza		50.720	16.836	3110	PL
+мирскои	Mirskoy	Мирской	45.544	40.400	3095	RU
+pegalajar	Pegalajar		37.740	-3.649	3095	ES
+subottsi	Subottsi		48.655	32.520	3095	UA
+суботці	Subottsi	Суботці	48.655	32.520	3095	UA
+сатис	Satis	Сатис	54.923	43.230	3039	RU
+genoa city	Genoa City		42.498	-88.328	3029	US
+idaiseval	Idaiseval		9.088	77.809	3024	IN
+molaoi	Moláoi		36.808	22.851	3018	GR
+спасское	Spaske	Спасское	48.658	35.050	3017	UA
+спаське	Spaske	Спаське	48.658	35.050	3017	UA
+idogaya kamimachi	Idogaya-kamimachi		35.431	139.599	3016	JP
+henrietta	Henrietta		33.817	-98.195	3014	US
+костино	Kostino	Костино	56.033	37.917	3000	RU
+dunnington	Dunnington		53.950	-0.250	2987	GB
+спас	Spas	Спас	48.887	24.063	2976	UA
+boukebo	Boukébo		7.755	-5.325	2964	CI
+smolenka	Smolenka		52.141	113.507	2933	RU
+les abrets	Les Abrets		45.545	5.580	2924	FR
+angico	Angico		-6.389	-47.864	2918	BR
+rottenbach	Röttenbach		49.150	11.033	2890	DE
+degelis	Dégelis		47.547	-68.643	2884	CA
+koudekerke	Koudekerke		51.482	3.554	2880	NL
+donnemarie dontilly	Donnemarie-Dontilly		48.477	3.132	2879	FR
+tel qatsir	Tel Qatsir		32.705	35.618	2878	IL
+pommersfelden	Pommersfelden		49.767	10.817	2874	DE
+amexhe	Amexhe		20.552	-100.585	2869	MX
+sezze scalo	Sezze Scalo		41.497	13.043	2865	IT
+hrtkovci	Hrtkovci		44.882	19.764	2855	RS
+akron	Akron		43.021	-78.495	2845	US
+los molares	Los Molares		37.157	-5.718	2838	ES
+koudum	Koudum		52.916	5.448	2820	NL
+mogliano	Mogliano		43.188	13.491	2809	IT
+smolec	Smolec		51.073	16.882	2795	PL
+le molay littry	Le Molay-Littry		49.243	-0.872	2790	FR
+велика костромка	Velyka Dolyna	Велика Костромка	47.534	33.720	2784	UA
+kryve ozero druhe	Kryve Ozero Druhe		47.930	30.349	2766	UA
+kirkbymoorside	Kirkbymoorside		54.270	-0.932	2751	GB
+lesaka	Lesaka		43.250	-1.700	2741	ES
+pommeuse	Pommeuse		48.817	3.017	2739	FR
+кричово	Krychovo	Кричово	48.191	23.571	2723	UA
+subok	Subok		4.893	114.966	2681	BN
+palhaca	Palhaça		40.526	-8.600	2664	PT
+pellestrina	Pellestrina		45.277	12.302	2651	IT
+henri chapelle	Henri-Chapelle		50.677	5.930	2640	BE
+кострижевка	Kostryzhivka	Кострижевка	48.655	25.709	2606	UA
+кострижовка	Kostryzhivka	Кострижовка	48.655	25.709	2606	UA
+кострижівка	Kostryzhivka	Кострижівка	48.655	25.709	2606	UA
+кострово	Kostrovo	Кострово	55.894	36.695	2600	RU
+scaletta zanclea	Scaletta Zanclea		38.048	15.468	2578	IT
+аксарка	Aksarka	Аксарка	66.561	67.797	2576	RU
+bayt maqdum	Bayt Maqdum		31.535	34.972	2568	PS
+genoves	Genovés		38.989	-0.470	2567	ES
+bouko	Bouko		9.479	-3.173	2530	CI
+pommeroeul	Pommeroeul		50.462	3.713	2526	BE
+karinaisten kirkonkyla	Karinaisten Kirkonkylä		60.671	22.773	2497	FI
+smolino	Smolino		56.275	43.091	2481	RU
+pella	Pélla		40.762	22.526	2476	GR
+jagstzell	Jagstzell		49.031	10.098	2470	DE
+kuala pegang	Kuala Pegang		5.636	100.809	2466	MY
+castellina scalo	Castellina Scalo		43.405	11.209	2437	IT
+jardim de angicos	Jardim de Angicos		-5.654	-35.969	2437	BR
+saint henry	Saint Henry		40.418	-84.640	2427	US
+осора	Ossora	Осора	59.250	163.072	2420	RU
+kirkop	Kirkop		35.842	14.486	2397	MT
+rottne	Rottne		57.017	14.900	2395	SE
+biquinhas	Biquinhas		-18.783	-45.502	2383	BR
+вилояти новатси	Novaci	Вилояти Новатси	41.042	21.459	2357	MK
+pellouailles les vignes	Pellouailles-les-Vignes		47.522	-0.440	2333	FR
+niemegk	Niemegk		52.074	12.689	2332	DE
+genoa	Genoa		40.783	-81.467	2331	US
+kensington	Kensington		39.026	-77.076	2330	US
+henry	Henry		41.111	-89.356	2327	US
+jantianon	Jantianon		9.444	123.166	2322	PH
+genoa	Genoa		41.518	-83.359	2306	US
+orvieto scalo	Orvieto Scalo		42.721	12.134	2285	IT
+ulma	Ulma		47.883	25.300	2285	RO
+pellenberg	Pellenberg		50.872	4.794	2283	BE
+newkirk	Newkirk		36.882	-97.053	2253	US
+bollschweil	Bollschweil		47.921	7.790	2247	DE
+ازوندره	Ozūndarreh	ازوندره	35.540	48.345	2245	IR
+ازون دره	Ozūndarreh	اُزون دَرِّه	35.540	48.345	2245	IR
+муртино	Murtino	Муртино	41.415	22.726	2202	MK
+smolenshchina	Smolenshchina		52.256	104.123	2200	RU
+rottenacker	Rottenacker		48.235	9.690	2192	DE
+genola	Genola		44.591	7.661	2186	IT
+palhi	Palhi		10.650	124.806	2185	PH
+noidans les vesoul	Noidans-lès-Vesoul		47.613	6.126	2163	FR
+小沙江	Xiaoshajiang	小沙江	27.521	110.748	2160	CN
+костянтинівка	Kostyantynivka	Костянтинівка	47.831	31.152	2142	UA
+lanjaghbyur	Lanjaghbyur		40.269	45.144	2140	AM
+aua	Aūa		-14.270	-170.665	2124	AS
+bogacs	Bogács		47.900	20.533	2112	HU
+ongojou	Ongojou		-12.839	45.160	2111	YT
+bording kirkeby	Bording Kirkeby		56.169	9.244	2104	DK
+kirkconnel	Kirkconnel		55.386	-3.998	2070	GB
+san buenaventura atempan	San Buenaventura Atempan		19.327	-98.222	2068	MX
+vilar de figos	Vilar de Figos		41.476	-8.654	2066	PT
+ongoni	Ongoni		-12.170	44.507	2058	KM
+гузіівка	Huziyivka	Гузіївка	49.128	38.605	2052	UA
+lesa	Lesa		45.821	8.560	2037	IT
+rottenbach	Rottenbach		50.688	11.167	2036	DE
+الجلمة	Al Jalamah	الجلمة	32.508	35.313	2035	PS
+mitoc	Mitoc		48.100	27.033	2023	RO
+kensington	Kensington		42.927	-70.944	2016	US
+les allues	Les Allues		45.433	6.556	2015	FR
+molas	Molas		20.816	-89.630	2014	MX
+pella wc	Pella WC		-33.540	18.521	2014	ZA
+nurzec stacja	Nurzec-Stacja		52.462	23.086	2000	PL
+kuncice pod ondrejnikem	Kunčice pod Ondřejníkem		49.551	18.261	1995	CZ
+rottenmann	Rottenmann		47.525	14.357	1993	AT
+nocera scalo	Nocera Scalo		39.016	16.120	1992	IT
+løjt kirkeby	Løjt Kirkeby		55.090	9.461	1975	DK
+caleras de amexhe	Caleras de Amexhe		20.562	-100.560	1967	MX
+saint sulpice de pommeray	Saint-Sulpice-de-Pommeray		47.600	1.267	1962	FR
+kirknewton	Kirknewton		55.888	-3.419	1950	GB
+pommiers	Pommiers		45.955	4.693	1934	FR
+костогризове	Kostohryzove	Костогризове	46.499	32.859	1931	UA
+костогризово	Kostohryzove	Костогризово	46.499	32.859	1931	UA
+pellana	Pellána		37.206	22.321	1931	GR
+niempurgue	Niempurgué		9.217	-6.550	1925	CI
+les aix d angillon	Les Aix-d'Angillon		47.197	2.565	1920	FR
+yasenove druhe	Yasenove Druhe		47.899	30.012	1919	UA
+bogata	Bogata		46.456	24.118	1915	RO
+gusterath	Gusterath		49.700	6.717	1909	DE
+henryville	Henryville		38.542	-85.768	1905	US
+bollstabruk	Bollstabruk		62.998	17.673	1883	SE
+pellerd	Pellérd		46.034	18.154	1881	HU
+rottofreno	Rottofreno		45.055	9.550	1869	IT
+urecho	Urecho		20.654	-100.074	1856	MX
+kyun kone	Kyun Kone		17.075	96.264	1851	MM
+les attaques	Les Attaques		50.910	1.930	1851	FR
+henrichemont	Henrichemont		47.303	2.525	1847	FR
+kirkby lonsdale	Kirkby Lonsdale		54.203	-2.598	1843	GB
+նոր գյուղ	Nor Gyugh	Նոր Գյուղ	40.265	44.655	1836	AM
+kafolo	Kafolo		9.583	-4.300	1821	CI
+les ancizes	Les Ancizes		45.925	2.813	1819	FR
+pommerit le vicomte	Pommerit-le-Vicomte		48.620	-3.089	1810	FR
+mitoc	Mitoc		47.387	28.784	1800	MD
+pommeret	Pommeret		48.463	-2.627	1796	FR
+dunnellon	Dunnellon		29.049	-82.461	1777	US
+فارغان	Fāreghān	فارغان	28.009	56.253	1773	IR
+rottenbuch	Rottenbuch		47.733	10.967	1771	DE
+gankoro	Gankoro		8.207	-3.019	1768	CI
+mala subotica	Mala Subotica		46.376	16.529	1766	HR
+la rotta	La Rotta		43.658	10.678	1754	IT
+kirkland	Kirkland		42.093	-88.851	1734	US
+el quelite	El Quelite		23.559	-106.468	1733	MX
+akron	Akron		40.161	-103.214	1724	US
+rottingen	Röttingen		49.510	9.971	1679	DE
+molare	Molare		44.618	8.600	1676	IT
+akrou	Akrou		5.208	-4.357	1670	CI
+hegyko	Hegykő		47.619	16.797	1661	HU
+kafoshan	Kāfoshān		32.576	51.499	1655	IR
+kensett	Kensett		35.232	-91.668	1651	US
+falerna scalo	Falerna Scalo		38.973	16.153	1645	IT
+kensington	Kensington		46.433	-63.649	1619	CA
+fabro scalo	Fabro Scalo		42.876	12.046	1614	IT
+moio della civitella pellare	Moio della Civitella-Pellare		40.247	15.269	1611	IT
+hockley heath	Hockley Heath		52.353	-1.778	1604	GB
+angicourt	Angicourt		49.312	2.504	1601	FR
+rottleberode	Rottleberode		51.516	10.947	1599	DE
+nea pella	Néa Pélla		40.765	22.492	1595	GR
+דולב	Dolev	דולב	31.926	35.134	1593	IL
+گره	Jereh	گره	29.246	51.978	1589	IR
+scarlino scalo	Scarlino Scalo		42.940	10.838	1582	IT
+ojo seco	Ojo Seco		20.386	-100.796	1571	MX
+angiari	Angiari		45.223	11.277	1565	IT
+kyun ka lay	Kyun Ka Lay		16.781	96.082	1560	MM
+спаск	Spassk	Спаск	52.747	87.754	1556	RU
+спасск	Spassk	Спасск	52.747	87.754	1556	RU
+спаськ	Spassk	Спаськ	52.747	87.754	1556	RU
+спас заулок	Spas-Zaulok	Спас-Заулок	56.483	36.567	1553	RU
+bollendorf	Bollendorf		49.853	6.358	1552	DE
+colonia doctor gustavo baz	Colonia Doctor Gustavo Baz		19.411	-99.922	1548	MX
+vilminore di scalve	Vilminore di Scalve		45.998	10.094	1547	IT
+orbetello scalo	Orbetello Scalo		42.448	11.248	1532	IT
+scalenghe	Scalenghe		44.890	7.494	1525	IT
+kirkby stephen	Kirkby Stephen		54.472	-2.349	1522	GB
+palma pegada	Palma Pegada		22.710	-101.792	1516	MX
+bogahakumbura	Bogahakumbura		7.087	81.022	1500	LK
+jagsthausen	Jagsthausen		49.311	9.468	1500	DE
+genolier	Genolier		46.435	6.218	1498	CH
+henryville	Henryville		45.133	-73.182	1497	CA
+niemberg	Niemberg		51.550	12.091	1492	DE
+пекло	Velykotsk	Пекло	49.348	40.033	1492	UA
+lanjazat	Lanjazat		40.061	44.575	1476	AM
+ro	Ro		44.947	11.760	1473	IT
+stacy	Stacy		45.398	-92.987	1470	US
+eine	Eine		50.867	3.618	1466	BE
+koudebo dan	Koudébo Dan		7.740	-5.527	1462	CI
+βλυχαδα	Vlycháda	Βλυχάδα	38.027	23.437	1462	GR
+kensworth	Kensworth		51.852	-0.504	1455	GB
+костянтинівка	Kostyantynivka	Костянтинівка	46.827	33.869	1455	UA
+宮下	Miyashita	宮下	37.471	139.642	1452	JP
+akron	Akron		42.829	-96.559	1450	US
+stare bogaczowice	Stare Bogaczowice		50.848	16.193	1450	PL
+santa genoveva de docordo	Santa Genoveva de Docordó		4.258	-77.365	1448	CO
+bollingstedt	Bollingstedt		54.592	9.417	1445	DE
+la scala	La Scala		43.692	10.867	1420	IT
+genola	Genola		39.996	-111.843	1419	US
+ceramida pellegrina	Ceramida-Pellegrina		38.297	15.826	1418	IT
+dunnigan	Dunnigan		38.885	-121.970	1416	US
+rottevalle	Rottevalle		53.145	6.104	1415	NL
+спасское лутовиново	Spasskoye-Lutovinovo	Спасское-Лутовиново	53.370	36.623	1411	RU
+південне	Pivdenne	Південне	48.356	37.926	1404	UA
+akrolimni	Akrolímni		40.680	22.265	1398	GR
+licenciado gustavo diaz ordaz	Licenciado Gustavo Díaz Ordaz		30.975	-116.156	1394	MX
+bogata	Bogata		47.408	26.187	1393	RO
+сатис	Satis	Сатис	55.023	43.815	1386	RU
+saint ephrem de beauce	Saint-Éphrem-de-Beauce		46.067	-70.949	1385	CA
+nougoussi	Nougoussi		5.297	-3.704	1384	CI
+bollezeele	Bollezeele		50.867	2.348	1376	FR
+dunnstown	Dunnstown		41.146	-77.421	1360	US
+lesage	Lesage		38.506	-82.298	1358	US
+костянтинівка	Konstantinovka	Костянтинівка	44.855	34.121	1354	UA
+genova	Génova		1.644	-77.019	1348	CO
+les alluets le roi	Les Alluets-le-Roi		48.914	1.918	1344	FR
+ojos de agua	Ojos de Agua		14.706	-88.816	1340	HN
+fraccionamiento villas de la llave	Fraccionamiento Villas de la Llave		18.916	-96.991	1334	MX
+degeberga	Degeberga		55.833	14.083	1328	SE
+nuevo urecho	Nuevo Urecho		19.166	-101.868	1325	MX
+el quiteno	El Quiteño		8.470	-82.394	1324	PA
+bogazoren	Boğazören		37.527	43.009	1323	TR
+маџарово	Madzharovo	Маџарово	41.635	25.864	1319	BG
+scaltenigo	Scaltenigo		45.471	12.081	1311	IT
+giera	Giera		45.407	20.992	1310	RO
+san gustavo	San Gustavo		-30.690	-59.399	1307	AR
+buhren	Bühren		52.806	8.219	1300	DE
+חירות	H̱erut	חירות	32.240	34.915	1298	IL
+виловатово	Vilovatovo	Виловатово	56.172	46.601	1288	RU
+bollengo	Bollengo		45.472	7.941	1280	IT
+rotta	Rotta		45.162	9.146	1278	IT
+поморяни	Pomoriany	Поморяни	49.642	24.935	1272	UA
+поморяны	Pomoriany	Поморяны	49.642	24.935	1272	UA
+משמר העמק	Mishmar Ha‘Emeq	מִשְׁמַר הָעֵמֶק	32.610	35.143	1271	IL
+သရကတ	Tha Yet Taw	သရက်တော	16.506	96.263	1267	MM
+frotey les vesoul	Frotey-lès-Vesoul		47.621	6.188	1260	FR
+gierałtowice	Gierałtowice		49.944	19.391	1252	PL
+saint norbert d arthabaska	Saint-Norbert-d'Arthabaska		46.092	-71.769	1247	CA
+les abricots	Les Abricots		18.649	-74.308	1245	HT
+костинцы	Kostyntsi	Костинцы	48.280	25.636	1244	UA
+костинці	Kostyntsi	Костинці	48.280	25.636	1244	UA
+pellezzano	Pellezzano		40.725	14.757	1243	IT
+arugot	‘Arugot		31.735	34.770	1243	IL
+old leake	Old Leake		53.031	0.099	1242	GB
+licenciado gustavo diaz ordaz 18 de marzo	Licenciado Gustavo Díaz Ordaz (18 de Marzo)		18.632	-91.003	1239	MX
+henry fork	Henry Fork		36.966	-79.870	1234	US
+kirkenær	Kirkenær		60.458	12.059	1231	NO
+gustav adolf	Gustav Adolf		56.017	14.250	1224	SE
+stachy	Stachy		49.102	13.667	1222	CZ
+castiglione del genovesi	Castiglione del Genovesi		40.724	14.848	1216	IT
+guster	Güster		53.539	10.676	1216	DE
+les ageux	Les Ageux		49.317	2.600	1211	FR
+pisignano	Pisignano		44.238	12.268	1208	IT
+molagavita	Molagavita		6.673	-72.809	1205	CO
+les authieux sur le port saint ouen	Les Authieux-sur-le-Port-Saint-Ouen		49.341	1.135	1203	FR
+san giorgio la molara	San Giorgio la Molara		41.277	14.931	1199	IT
+buayums	Buayums		26.863	-109.434	1198	MX
+hockwold cum wilton	Hockwold cum Wilton		52.464	0.546	1195	GB
+gustavo diaz ordaz	Gustavo Díaz Ordaz		25.267	-108.096	1193	MX
+kuncina	Kunčina		49.795	16.628	1191	CZ
+kirke esbønderup	Kirke-Esbønderup		56.050	12.346	1190	DK
+markt einersheim	Markt Einersheim		49.687	10.292	1190	DE
+giersleben	Giersleben		51.767	11.567	1187	DE
+pommerit jaudy	Pommerit-Jaudy		48.732	-3.244	1187	FR
+kensington	Kensington		40.793	-73.722	1185	US
+чехоград	Chekhohrad	Чехоград	46.827	35.119	1180	UA
+cupuan del rio	Cupuán del Río		18.778	-102.188	1167	MX
+don	Don		50.549	2.918	1164	FR
+welelokaha	Wélélokaha		8.844	-5.795	1161	CI
+רמות מנשה	Ramot Menashe	רָמוֹת מְנַשֶּׁה	32.597	35.057	1159	IL
+pellworm	Pellworm		54.516	8.645	1152	DE
+scalo di baragiano	Scalo di Baragiano		40.695	15.575	1150	IT
+kafoudougou	Kafoudougou		8.467	-4.400	1149	CI
+port henry	Port Henry		44.048	-73.460	1148	US
+ojos de agua	Ojos de Agua		14.600	-87.933	1146	HN
+العطارة	Al ‘Aţţārah	العطارة	32.326	35.164	1145	PS
+kuhmalahden kirkonkyla	Kuhmalahden Kirkonkylä		61.505	24.560	1143	FI
+bogarra	Bogarra		38.581	-2.213	1140	ES
+вилор	Illinka	Вило́р	45.818	33.795	1140	UA
+scala	Scala		40.657	14.608	1139	IT
+akron	Akron		41.038	-86.028	1133	US
+omoha	Omoha		14.838	-92.227	1131	MX
+նոր գետիկ	Gosh	Նոր Գետիկ	40.731	45.000	1123	AM
+egchel	Egchel		51.314	5.972	1115	NL
+norbello	Norbello		40.135	8.832	1115	IT
+bogata	Bogata		33.471	-95.214	1111	US
+holving	Holving		49.012	6.966	1109	FR
+scalloway	Scalloway		60.138	-1.277	1100	GB
+bogatyr	Bogatyr’		53.429	49.960	1098	RU
+вилово	Vilovo	Вилово	45.249	20.155	1089	RS
+gliouieu	Gliouieu		6.631	-8.305	1088	CI
+colonia doctor gustavo baz	Colonia Doctor Gustavo Baz		19.013	-99.397	1077	MX
+pellegrue	Pellegrue		44.743	0.075	1075	FR
+hvozdavka druha	Hvozdavka Druha		47.890	30.088	1074	UA
+molac	Molac		47.730	-2.435	1072	FR
+les artigues de lussac	Les Artigues-de-Lussac		44.972	-0.140	1060	FR
+משמרת	Mishmeret	מִשְׁמֶרֶת	32.227	34.919	1059	IL
+saint norbert	Saint-Norbert		46.169	-73.315	1059	CA
+pisignano	Pisignano		40.305	18.272	1047	IT
+rottanova	Rottanova		45.144	12.018	1046	IT
+bogart	Bogart		33.949	-83.535	1042	US
+pellingen	Pellingen		49.676	6.671	1027	DE
+משמרות	Mishmarot	מִשְׁמָרוֹת	32.488	34.986	1024	IL
+krasnyy bogatyr	Krasnyy Bogatyr’		56.015	41.130	1019	RU
+le sappey en chartreuse	Le Sappey-en-Chartreuse		45.262	5.775	1007	FR
+la pommeraie sur sevre	La Pommeraie-sur-Sèvre		46.835	-0.778	1005	FR
+משמר הנגב	Mishmar HaNegev	מִשְׁמַר הַנֶּגֶב‎	31.364	34.719	1005	IL
+pellio intelvi	Pellio Intelvi		45.980	9.059	999	IT
+bogatoye	Bogatoye		45.029	34.767	973	UA
+scaldasole	Scaldasole		45.125	8.910	937	IT
+scala coeli	Scala Coeli		39.448	16.887	906	IT
+косточковка	Kostochkovka	Косточковка	45.317	34.674	892	UA
+genoni	Genoni		39.794	9.008	884	IT
+leakesville	Leakesville		31.156	-88.558	880	US
+laion	Laion		46.608	11.566	865	IT
+hockliffe	Hockliffe		51.931	-0.587	823	GB
+villanueva de bogas	Villanueva de Bogas		39.723	-3.657	816	ES
+villar pellice	Villar Pellice		44.809	7.160	809	IT
+cingia de botti	Cingia de' Botti		45.085	10.275	799	IT
+airmyn	Airmyn		53.721	-0.900	768	GB
+kirkovo	Kirkovo		41.327	25.364	700	BG
+francavilla angitola	Francavilla Angitola		38.780	16.272	696	IT
+gierzwałd	Gierzwałd		53.541	20.089	638	PL
+pellizzano	Pellizzano		46.310	10.758	601	IT
+ojos	Ojós		38.147	-1.343	597	ES
+sant angelo a scala	Sant'Angelo A Scala		40.975	14.740	566	IT
+ojos negros	Ojos Negros		40.737	-1.499	526	ES
+pella	Pella		45.797	8.384	508	IT
+settimo rottaro	Settimo Rottaro		45.408	7.994	473	IT
+leakey	Leakey		29.729	-99.761	424	US
+pellegrino parmense	Pellegrino Parmense		44.730	9.932	420	IT
+bobbio pellice	Bobbio Pellice		44.809	7.117	409	IT
+cervatos de la cueza	Cervatos de la Cueza		42.291	-4.769	334	ES
+sipi	Sipí		4.653	-76.643	332	CO
+molacillos	Molacillos		41.583	-5.660	290	ES
+don	Don		46.389	11.136	248	IT
+new kent	New Kent		37.518	-76.979	239	US
+ongoy	Ongoy		-13.404	-73.670	230	PE
+don	Don		46.221	11.956	221	IT
+bogajo	Bogajo		40.907	-6.531	194	ES
+san esteban del molar	San Esteban del Molar		41.937	-5.552	168	ES
+molazzana	Molazzana		44.072	10.418	110	IT
+riberos de la cueza	Riberos de la Cueza		42.279	-4.725	88	ES
+quintanilla del molar	Quintanilla del Molar		41.989	-5.449	86	ES
+rimasco	Rimasco		45.860	8.064	85	IT
+villamuera de la cueza	Villamuera de la Cueza		42.258	-4.689	61	ES
+ojos albos	Ojos-Albos		40.706	-4.516	58	ES
+alcocero de mola	Alcocero de Mola		42.472	-3.358	53	ES
+alique	Alique		40.587	-2.644	38	ES
+rima	Rima		45.885	7.999	33	IT
+kirkja	Kirkja		62.319	-6.316	31	FO
+scalo romagnano al monte	Scalo Romagnano al Monte		40.610	15.448	11	IT

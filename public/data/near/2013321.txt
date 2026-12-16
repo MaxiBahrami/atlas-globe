@@ -1,0 +1,485 @@
+ATWN-NEAR	1	2013321
+Tihuatlan	20.714	-97.533	14417	MX
+Gutiérrez Zamora	20.453	-97.086	13651	MX
+Jalacingo	19.803	-97.308	13310	MX
+Filomeno Mata	20.200	-97.704	13304	MX
+Villa Lázaro Cárdenas	20.462	-97.700	12253	MX
+Plan de Ayala	20.547	-97.475	11657	MX
+Chinautla	19.820	-97.389	11096	MX
+Tlatlauquitepec	19.848	-97.497	9720	MX
+Ciudad de Tlatlauquitepec	19.853	-97.495	9047	MX
+Villa Avila Camacho	20.386	-97.880	8780	MX
+Santiago de la Peña	20.945	-97.407	8657	MX
+Coyutla	20.247	-97.658	8413	MX
+Zacapoaxtla	19.873	-97.589	8384	MX
+Necaxa	20.213	-98.012	8375	MX
+San Juan Xiutetelco	19.796	-97.326	8251	MX
+Nuevo Necaxa	20.210	-98.007	8203	MX
+Totolapa	20.556	-97.476	8060	MX
+Vega de Alatorre	20.028	-96.648	7653	MX
+Tenango de las Flores	20.206	-97.988	7334	MX
+San Rafael	20.189	-96.867	6515	MX
+Atempan	19.839	-97.459	6457	MX
+Jaltepec	20.115	-98.418	6431	MX
+Venustiano Carranza	20.507	-97.668	6263	MX
+Hueyapán	19.883	-97.445	6227	MX
+Javier Rojo Gómez	20.070	-98.418	6186	MX
+Parque Urbano Napateco	20.143	-98.341	6172	MX
+Ciudad de Cuetzalan	20.019	-97.521	5957	MX
+Agua Dulce	20.363	-97.293	5910	MX
+Cuetzalan	20.018	-97.523	5785	MX
+Villa Emilio Carranza	19.970	-96.612	5727	MX
+Santa Ana Hueytlalpan	20.171	-98.310	5705	MX
+Hueytamalco	19.940	-97.288	5335	MX
+Atoluca	19.855	-97.354	5187	MX
+Mecatlán	20.211	-97.682	5181	MX
+Puntilla Aldama	20.190	-96.908	4855	MX
+Tepepa	20.126	-98.179	4830	MX
+Almoloya	19.704	-98.404	4802	MX
+Tecolutla	20.480	-97.013	4591	MX
+Chicontepec	20.972	-98.172	4519	MX
+Potrero del Llano	21.073	-97.733	4498	MX
+Yaonahuac	19.871	-97.466	4489	MX
+San Acateno	19.875	-97.367	4481	MX
+Teteles de Avila Castillo	19.857	-97.457	4471	MX
+Xalacapan de Lucke	19.904	-97.590	4398	MX
+Castillo de Teayo	20.749	-97.630	4297	MX
+Tatoxcac	19.869	-97.573	4297	MX
+Zongozotla	19.979	-97.728	4266	MX
+Cazones de Herrera	20.704	-97.310	4260	MX
+Tacopan	19.837	-97.431	4248	MX
+Tetela de Ocampo	19.818	-97.807	4234	MX
+San Miguel Tenextatiloyan	19.710	-97.598	4209	MX
+Santa Teresa	20.889	-98.383	4178	MX
+Coxquihui	20.184	-97.586	4160	MX
+Santa Ana Tzacuala	20.197	-98.203	4156	MX
+El Chote	20.402	-97.344	4124	MX
+Acaxochitlán	20.159	-98.201	4026	MX
+Zacate Colorado	20.498	-97.525	3952	MX
+San Sebastián	19.855	-97.371	3942	MX
+Metlaltoyuca	20.736	-97.852	3934	MX
+La Palmilla	20.019	-97.146	3927	MX
+Los Reyes	20.155	-98.164	3910	MX
+Felipe Carrillo Puerto	20.137	-96.952	3877	MX
+Estero del Ídolo	20.890	-97.659	3833	MX
+Xaltepuxtla	20.175	-97.972	3761	MX
+Huautla	21.031	-98.287	3755	MX
+Huitzilan	19.968	-97.694	3567	MX
+Sosa	19.801	-97.396	3530	MX
+La Isla Km 10	20.607	-97.499	3500	MX
+Pahuatlán de Valle	20.278	-98.150	3490	MX
+Tepango	20.003	-97.797	3461	MX
+Caxhuacán	20.064	-97.607	3383	MX
+San Francisco	20.552	-98.002	3353	MX
+San José Acateno	20.131	-97.210	3352	MX
+Atzingo (La Cumbre)	19.980	-97.969	3336	MX
+Unidades Habitacionales	20.064	-98.421	3333	MX
+Chiconcuautla	20.095	-97.939	3332	MX
+Entabladero	20.276	-97.549	3316	MX
+Chicontla	20.244	-97.831	3305	MX
+Ixtepec	20.025	-97.646	3276	MX
+Las Lomas	19.824	-97.612	3268	MX
+Arroyo del Maíz Uno	20.537	-97.415	3257	MX
+Las Colonias de Hidalgo	20.196	-97.977	3243	MX
+Miahuatlán	19.708	-96.871	3240	MX
+Comaltepec	19.859	-97.599	3236	MX
+Zozocolco de Hidalgo	20.140	-97.576	3221	MX
+San Pablito	20.301	-98.162	3178	MX
+Jicolapa	19.966	-97.973	3151	MX
+Coahuitlán	20.260	-97.730	3145	MX
+Palma Sola	19.772	-96.432	3144	MX
+Chiconquiaco	19.742	-96.819	3143	MX
+Mecapalapa	20.527	-97.856	3104	MX
+San Francisco	19.777	-97.328	3054	MX
+Cuacuila	20.172	-98.031	3050	MX
+Yecuatla	19.866	-96.778	3048	MX
+Santa María Asunción	20.155	-98.269	3042	MX
+Nautla	20.208	-96.773	3040	MX
+Xoloateno	19.831	-97.369	3022	MX
+La Libertad	19.756	-97.607	2973	MX
+Rincones de la Hacienda	20.120	-98.402	2967	MX
+Tzinacapan	20.029	-97.540	2939	MX
+Acatlán	19.697	-96.842	2929	MX
+Plan de Arroyos	19.893	-97.110	2915	MX
+Ayotoxco de Guerrero	20.096	-97.410	2911	MX
+Santa María Nativitas	20.039	-98.297	2878	MX
+Oyameles de Hidalgo	19.697	-97.534	2854	MX
+Colonias Pedernales	20.046	-97.051	2848	MX
+Ixtlahuaca Barrio	19.839	-98.014	2835	MX
+Huehuetla	20.461	-98.077	2821	MX
+Ocotlán de Betancourt	19.798	-97.537	2806	MX
+Juan Marcos (San José Buenavista)	19.729	-97.197	2777	MX
+Xolotla	20.258	-98.133	2770	MX
+Juchique de Ferrer	19.840	-96.695	2766	MX
+El Pedregal de San José	20.066	-98.410	2753	MX
+Espinal	20.258	-97.400	2676	MX
+Chapopote Núñez	20.932	-97.684	2675	MX
+Almoloya	20.023	-98.317	2659	MX
+San Juan Tahitic	19.936	-97.551	2644	MX
+Xonocuautla	19.789	-97.516	2644	MX
+Chicahuaxtla	20.142	-97.946	2640	MX
+Ahueyahualco	19.720	-97.262	2639	MX
+El Mirador	19.825	-97.516	2590	MX
+Xaltepec	20.165	-98.001	2583	MX
+San Bartolo Tutotepec	20.398	-98.201	2568	MX
+Coahuixco	19.806	-97.410	2566	MX
+Zoatecpan	19.934	-97.620	2556	MX
+Tlacotepec (San Mateo)	20.060	-97.849	2554	MX
+Santa Elena Paliseca	19.998	-98.244	2553	MX
+Amixtlán	20.048	-97.799	2518	MX
+San Isidro	19.796	-97.384	2512	MX
+Cala Sur	19.833	-97.421	2511	MX
+Colipa	19.923	-96.727	2489	MX
+Atlapexco	21.020	-98.346	2484	MX
+Guadalupe Victoria	20.167	-96.915	2481	MX
+Ricardo Flores Magón	20.514	-97.495	2475	MX
+Progreso de Zaragoza	20.275	-97.712	2474	MX
+Huahuaxtla	19.916	-97.637	2471	MX
+Tuxtla	20.000	-97.655	2466	MX
+Ocotepec	19.807	-97.274	2453	MX
+Nuevo Progreso	20.617	-97.507	2443	MX
+Tenango de Doria	20.339	-98.227	2433	MX
+Coronel Tito Hernández	20.456	-97.736	2432	MX
+El Paredón	19.867	-98.252	2413	MX
+Pueblillo	20.255	-97.257	2409	MX
+San Miguel del Progreso	19.990	-97.667	2408	MX
+Hueytepec	20.327	-97.027	2395	MX
+Mixquiapan	19.700	-97.279	2395	MX
+San Salvador (Naranjillo)	19.831	-97.315	2371	MX
+Xochinanacatlán	20.195	-97.898	2365	MX
+Camotepec	20.047	-98.068	2364	MX
+Ahuazotepec	20.045	-98.163	2351	MX
+El Pital	20.157	-96.898	2346	MX
+El Volador	20.643	-97.249	2343	MX
+Beristain	20.094	-98.133	2335	MX
+Ignacio Zaragoza	19.712	-97.225	2329	MX
+Tlacolula	21.091	-97.960	2328	MX
+Pisaflores	20.609	-97.928	2324	MX
+San Lorenzo Sayula	19.989	-98.297	2300	MX
+San Andrés	19.790	-97.339	2299	MX
+San Antonio el Grande	20.457	-98.035	2284	MX
+Manuel María Contreras	20.445	-97.484	2235	MX
+San Mateo	20.183	-98.247	2222	MX
+Casitas	20.255	-96.800	2221	MX
+San Miguel Tlalpoalán	19.740	-97.227	2205	MX
+Plan de las Hayas	19.761	-96.676	2199	MX
+San Miguel Mecatepec	20.530	-97.487	2197	MX
+Guadalupe Victoria	20.033	-98.267	2194	MX
+Tlatempa	19.945	-97.935	2189	MX
+Arroyo Hondo	20.023	-96.875	2178	MX
+Atla	20.275	-98.125	2172	MX
+La Camelia	20.897	-97.773	2153	MX
+Ohuatipa	20.893	-98.261	2130	MX
+Tlalchiyahualica	20.972	-98.399	2122	MX
+Xonalpu	20.128	-97.611	2100	MX
+San Francisco Zacapexpan	19.880	-97.596	2095	MX
+Metepec	20.238	-98.319	2090	MX
+Apapantilla	20.404	-97.847	2061	MX
+Papatlazolco	20.177	-97.992	2048	MX
+Colonia Felipe Ángeles	20.054	-98.419	2045	MX
+San Diego	19.857	-97.361	2026	MX
+Hueytlalpan	20.027	-97.697	2023	MX
+Carrizal	20.596	-97.257	2019	MX
+Pantepec	20.522	-97.939	2009	MX
+Chimalapa	20.188	-98.160	2008	MX
+Xoxonacatla	20.008	-97.941	2007	MX
+Tomatlán	19.894	-97.973	2006	MX
+Tatauzoquico	19.828	-97.527	1970	MX
+San José	19.803	-97.334	1969	MX
+San Lorenzo Tlaxipehuala	20.130	-97.974	1966	MX
+Emiliano Zapata	20.548	-97.525	1965	MX
+Tlaxcalantongo	20.314	-97.872	1948	MX
+Atzalan	19.789	-97.242	1940	MX
+El Jobo	20.015	-97.164	1939	MX
+Tlamanca de Hernández	19.956	-97.815	1937	MX
+Tlacomulco	20.153	-98.120	1932	MX
+San Esteban	20.544	-98.060	1923	MX
+Tenochtitlán	19.809	-96.916	1911	MX
+Leacaman	20.099	-97.643	1897	MX
+San Pedro Tlachichilco	20.161	-98.263	1896	MX
+Cinco de Mayo	20.132	-97.630	1893	MX
+Olintla	20.102	-97.684	1889	MX
+Ahuehuetitla	20.084	-98.417	1878	MX
+Zozocolco de Guerrero	20.104	-97.569	1873	MX
+Ayotuxtla	20.649	-98.303	1866	MX
+Mexcalcuautla	19.867	-97.392	1861	MX
+Ahuacatlán	20.137	-98.007	1860	MX
+Texcaltepec	20.030	-98.324	1843	MX
+Macedonio Alonso	20.274	-97.692	1840	MX
+Tezhuatepec	19.812	-97.463	1829	MX
+Adolfo Ruíz Cortines	20.596	-97.306	1828	MX
+Las Lomas	20.260	-97.616	1811	MX
+Gutiérrez Zamora	19.724	-97.215	1809	MX
+San Pedro Atmatla	19.911	-97.968	1809	MX
+Mecatlán	20.936	-98.403	1803	MX
+Jopala	20.164	-97.693	1789	MX
+Colonia 28 de Mayo (Santa Rosa)	20.166	-98.390	1769	MX
+Huehuetla	20.106	-97.625	1764	MX
+Fraccionamiento la Florida	20.587	-97.428	1757	MX
+Tlaltepango	20.145	-97.877	1756	MX
+María de la Torre	20.129	-96.995	1755	MX
+Piedra Pinta	19.994	-97.191	1755	MX
+Temapache	21.065	-97.642	1751	MX
+Zapotitlán	20.002	-97.714	1747	MX
+San Lorenzo Achiotepec	20.598	-98.069	1746	MX
+Papaloctipan	20.424	-97.955	1745	MX
+Otatitlán	20.636	-98.140	1727	MX
+Tanamacoyan	19.891	-97.430	1727	MX
+Chumatlán	20.206	-97.594	1724	MX
+Buenos Aires	20.153	-97.748	1711	MX
+Tuzamapan	20.066	-97.575	1702	MX
+Apatauyan	19.799	-97.444	1700	MX
+Tlaxco (Santiago Tlaxco)	20.058	-97.962	1695	MX
+Acontitla	20.682	-97.385	1691	MX
+Naupan	20.231	-98.109	1691	MX
+Calichar Palma Sola	20.442	-97.551	1689	MX
+Villa de las Flores	20.576	-97.434	1687	MX
+Tlacuilotepec	20.326	-98.069	1685	MX
+La Victoria (La Peñita)	20.937	-97.373	1677	MX
+Carrillo Puerto	20.419	-97.179	1673	MX
+Ricardo Flores Magón	20.192	-97.620	1642	MX
+Gilberto Camacho	20.374	-97.885	1633	MX
+La Unión	20.262	-97.871	1622	MX
+San Marcos Atesquilapan	19.690	-96.885	1616	MX
+Gómez Poniente	19.773	-97.487	1614	MX
+Caristay	20.645	-97.306	1610	MX
+El Tepeyac	20.051	-98.311	1602	MX
+Tierra Blanca Booxter	20.994	-97.718	1602	MX
+Los Romeros	20.030	-98.416	1601	MX
+Mazatepec	20.017	-97.419	1587	MX
+Huilacapixtla	20.212	-98.082	1580	MX
+Ahuacatán	19.784	-97.298	1579	MX
+San Francisco Atotonilco	20.195	-98.152	1573	MX
+La Magdalena	20.257	-98.275	1568	MX
+San Martín	19.782	-97.340	1568	MX
+Pahactla	20.974	-98.359	1561	MX
+Los Cristales (Talican)	19.872	-97.594	1560	MX
+Atlequizayan	20.012	-97.624	1554	MX
+Emilio Carranza (Santa Cruz)	19.713	-97.653	1554	MX
+Ixticpan	19.814	-97.345	1551	MX
+El Capulín	20.008	-98.276	1550	MX
+Zempoala	20.087	-97.999	1550	MX
+Colatlán	20.817	-98.100	1545	MX
+El Huérfano	19.740	-96.745	1544	MX
+Ahuacatlán	19.883	-97.545	1540	MX
+La Defensa	20.105	-96.961	1540	MX
+Santa Cruz Xaltetela	19.874	-97.581	1535	MX
+Úrsulo Galván	20.602	-97.440	1534	MX
+Xochiatipan	20.835	-98.286	1532	MX
+Toxtla	20.066	-97.947	1529	MX
+Venta Grande	20.119	-98.099	1528	MX
+Atalpan	19.844	-97.560	1510	MX
+Santa Rita	20.364	-97.817	1510	MX
+Mequetla	20.796	-97.689	1507	MX
+Emiliano Zapata	20.379	-97.184	1501	MX
+San Antonio	19.756	-97.357	1490	MX
+Vicente Guerrero	20.123	-97.654	1486	MX
+Lipuntahuaca	20.091	-97.630	1484	MX
+San Isidro	19.965	-97.226	1476	MX
+La Concepción	20.650	-97.403	1474	MX
+El Molino	19.813	-97.580	1466	MX
+Xochicuautla	20.054	-97.889	1464	MX
+El Zapote Bravo	20.662	-97.999	1463	MX
+Santiago	19.812	-97.324	1460	MX
+San Pedro Petlacotla	20.412	-97.914	1444	MX
+Estación de Apulco	20.286	-98.347	1438	MX
+San Jerónimo Coaltepec	20.004	-97.866	1438	MX
+Atecax	19.699	-97.367	1433	MX
+Lázaro Cárdenas (Santana)	20.225	-97.593	1433	MX
+Tlaxpanaloya	20.226	-98.120	1429	MX
+Jilotzingo	20.032	-97.903	1427	MX
+Cuaxoxpan	19.808	-97.346	1421	MX
+Xochitlaxco (San Baltazar)	19.941	-97.864	1414	MX
+Adolfo Moreno	19.725	-97.238	1413	MX
+Camocuautla	20.038	-97.759	1412	MX
+Emiliano Zapata	20.863	-97.721	1411	MX
+Cuauhtamingo	19.765	-97.314	1409	MX
+Morelos	19.755	-97.578	1409	MX
+Copila	20.273	-98.083	1406	MX
+El Arenal	20.268	-97.593	1406	MX
+Tlaola	20.139	-97.923	1406	MX
+Veintiuno de Agosto	19.725	-97.272	1401	MX
+Yahualica	20.954	-98.380	1398	MX
+Benito Juárez	20.886	-98.206	1393	MX
+La Palma	20.180	-97.068	1392	MX
+Xilocuautla	20.139	-98.023	1390	MX
+Tlachichilco	20.621	-98.199	1386	MX
+Chila de Juárez	20.281	-98.209	1385	MX
+Atzalán	19.825	-97.444	1377	MX
+Tepeteno de Iturbide	19.796	-97.497	1377	MX
+Pezmatlán	19.847	-97.485	1375	MX
+Tecacahuaco	20.942	-98.339	1371	MX
+Icxotitla	20.243	-98.101	1369	MX
+San Nicolás	20.322	-98.187	1368	MX
+Arroyo del Potrero	20.145	-97.066	1367	MX
+Congregación el Tajín	20.430	-97.382	1363	MX
+Cala Norte	19.848	-97.423	1357	MX
+La Colonia Guadalupe	20.344	-97.622	1356	MX
+Llano de Enmedio	20.783	-98.014	1355	MX
+Buena Vista	20.128	-97.454	1353	MX
+El Mirador	21.012	-97.944	1353	MX
+San Gregorio	20.497	-98.018	1351	MX
+Teayo	20.744	-97.680	1349	MX
+Michac	19.852	-98.051	1348	MX
+Paxtepec	20.053	-98.431	1347	MX
+Zoquitipán	20.909	-98.432	1346	MX
+San Juan Hueyapan	20.030	-98.282	1343	MX
+Benito Juárez	19.817	-97.791	1335	MX
+Xochimilco	20.862	-98.070	1334	MX
+Corralillos	20.483	-97.525	1328	MX
+Ozelonacaxtla	20.047	-97.614	1326	MX
+Putlunichuchut (Vista Hermosa)	20.156	-97.616	1321	MX
+Tlayehualancingo	20.033	-97.827	1320	MX
+Zacacuautla	20.216	-98.229	1317	MX
+Fraccionamiento del Magisterio Tulancinguense	20.076	-98.400	1316	MX
+Residencial Tajín	20.598	-97.417	1314	MX
+Banderas	20.991	-97.394	1312	MX
+Ixtahuiata (La Legua)	19.844	-97.336	1311	MX
+Tepetitán Reyeshogpan de Hidalgo	20.084	-97.494	1309	MX
+El Progreso	20.019	-97.365	1305	MX
+La Libertad	20.053	-96.972	1301	MX
+Tonalixco	19.981	-97.839	1293	MX
+Las Higueras	20.037	-96.622	1280	MX
+Ixhuatlán de Madero	20.689	-98.012	1275	MX
+Tenantitla	20.770	-98.145	1273	MX
+Tlaxco	20.423	-98.029	1272	MX
+Metepec Primero	20.142	-98.432	1270	MX
+Tanhuixco	19.821	-97.467	1270	MX
+La Unión	20.892	-97.665	1268	MX
+San Miguel Tenango	19.909	-97.935	1263	MX
+Sección 23	19.788	-97.379	1258	MX
+Vegas de la Soledad y Soledad Dos	20.945	-97.833	1258	MX
+Zoyatitla	19.823	-97.818	1257	MX
+La Guadalupe	20.373	-96.919	1255	MX
+Santa Úrsula	20.421	-98.105	1253	MX
+Cementeras del Pital	20.177	-96.896	1247	MX
+La Guadalupe	20.698	-97.640	1246	MX
+Cerro Grande	20.239	-97.682	1245	MX
+Tonalixco	20.232	-98.255	1245	MX
+El Panorama	20.289	-97.635	1244	MX
+Hidalgo Amajac	20.905	-97.629	1241	MX
+Tomaquilapa	19.756	-97.322	1240	MX
+Doctor Montes de Oca	20.935	-97.556	1238	MX
+Santa Mónica	20.308	-98.217	1238	MX
+Vicente Herrera	20.577	-97.349	1233	MX
+Loma Alta	19.797	-98.027	1226	MX
+El Remolino	20.389	-97.212	1225	MX
+La Pahua	20.612	-97.854	1222	MX
+Oxeloco	20.919	-98.326	1217	MX
+Paso del Correo	20.315	-97.272	1217	MX
+San Antonio Matlahuacales	19.755	-98.082	1217	MX
+Xalticpac	19.843	-97.596	1214	MX
+Miguel Hidalgo	19.758	-97.282	1212	MX
+Tepexco	20.029	-97.958	1212	MX
+El Chacal	20.222	-97.460	1211	MX
+Tierra Nueva	19.939	-97.016	1210	MX
+Puente de Piedra	20.607	-97.197	1207	MX
+Nauzontla	19.960	-97.603	1204	MX
+Pahua Hueca	19.962	-97.056	1202	MX
+Xoxolpa	20.876	-98.424	1197	MX
+Paso de Valencia	20.271	-97.335	1193	MX
+Villa Cuauhtémoc	19.778	-98.097	1193	MX
+El Mollejon	20.542	-97.411	1190	MX
+Huitzilac	20.607	-97.742	1188	MX
+Nanacatlán	20.004	-97.676	1183	MX
+Manlio Fabio Altamirano	20.748	-97.321	1178	MX
+Tepetitla	20.961	-98.384	1176	MX
+Ignacio Allende (Concepción)	20.011	-97.634	1175	MX
+Tepetzintla	19.967	-97.841	1170	MX
+Bienvenido	20.122	-97.744	1165	MX
+Tierra Blanca	20.875	-97.460	1165	MX
+Rancho Nuevo	20.672	-97.206	1164	MX
+Tincontlán	20.822	-97.691	1162	MX
+Pochálcatl	20.003	-97.854	1160	MX
+Pachiquitla	20.846	-98.334	1158	MX
+Santa Isabel	20.192	-97.529	1156	MX
+El Águila	20.630	-97.456	1155	MX
+Landero y Coss	19.735	-96.852	1154	MX
+Polutla	20.528	-97.259	1152	MX
+Ventoquipa	20.034	-98.338	1150	MX
+La Isla (Kilómetro 10)	20.608	-97.501	1149	MX
+Chipahuatlán	20.061	-97.689	1148	MX
+San Juan Tezongo	19.845	-97.364	1144	MX
+Chachahuantla	20.202	-98.133	1140	MX
+Ahuacatlán	20.006	-97.859	1139	MX
+La Concepción	20.863	-97.679	1134	MX
+San Andrés	20.503	-98.096	1132	MX
+Honey	20.239	-98.212	1131	MX
+Xiloxochico de Rafael Ávila Camacho	20.046	-97.491	1131	MX
+Ameluca	20.563	-97.826	1126	MX
+Melchor Ocampo	20.343	-97.535	1126	MX
+San Nicolás el Chico	20.096	-98.390	1126	MX
+Zihuateutla	20.251	-97.888	1124	MX
+Tzicatlán	20.675	-98.235	1122	MX
+Lacapan Camallagne	20.129	-97.653	1120	MX
+Nexticapan	19.827	-97.554	1119	MX
+Ojite Rancho Nuevo	20.969	-97.528	1116	MX
+Texcatepec	20.585	-98.365	1114	MX
+San Marcos Eloxochitlán	20.025	-97.872	1113	MX
+Barra de Cazones	20.723	-97.203	1111	MX
+Sabanas de Xalostoc	20.222	-97.535	1109	MX
+Tenampulco	20.170	-97.405	1109	MX
+Cuauhtamazaco	20.025	-97.487	1107	MX
+Quamila	20.166	-97.919	1107	MX
+Santiago	19.917	-97.154	1107	MX
+Xococapa	20.809	-98.351	1105	MX
+Miguel Hidalgo	20.553	-97.502	1101	MX
+San José Corral Blanco	19.909	-98.178	1099	MX
+Ahuaxintitla	20.253	-97.896	1096	MX
+Nexpan	19.884	-97.423	1095	MX
+San Lorenzo	20.351	-97.936	1095	MX
+Cuautempan	19.914	-97.795	1094	MX
+El Progreso	20.114	-97.014	1094	MX
+La Bóveda	20.125	-98.128	1091	MX
+Chicualoque	20.383	-97.662	1085	MX
+Jonotla	20.030	-97.575	1084	MX
+San Antonio Ocopetlatlán	20.247	-97.946	1082	MX
+San Pedro Itztla	20.275	-97.934	1081	MX
+Melchor Ocampo	19.840	-97.307	1079	MX
+Tierra Negra	20.243	-97.957	1079	MX
+San Cristóbal Xochimilpa	20.066	-97.907	1077	MX
+Huexotitla	20.769	-98.089	1072	MX
+Monte Verde Chivería	19.703	-96.696	1072	MX
+Acuaco	19.762	-97.564	1071	MX
+Manantiales	20.173	-97.111	1070	MX
+Xochiapulco	19.821	-97.659	1066	MX
+Zoyotla	19.928	-97.694	1066	MX
+Rancho Alegre	20.207	-97.639	1065	MX
+Ixtlahuaca	19.823	-97.335	1063	MX
+Patla	20.248	-97.853	1060	MX
+Ixtolco de Morelos	19.906	-97.818	1058	MX
+Escolín de Olarte	20.498	-97.423	1055	MX
+San Pablo el Grande	20.360	-98.160	1053	MX
+Sasaltitla	20.935	-98.197	1049	MX
+Salvador Díaz Mirón	19.787	-96.873	1045	MX
+Yopi	19.827	-97.380	1045	MX
+Tetzacual	20.773	-98.268	1044	MX
+Ahuateno	21.002	-98.150	1043	MX
+Buenos Aires (San Isidro)	20.840	-97.601	1042	MX
+La Sombra	19.750	-96.713	1042	MX
+Santiago Yancuictlalpan	20.061	-97.472	1041	MX
+Texocoyohuac	19.778	-97.590	1040	MX
+La Unión Paso Largo	20.143	-96.999	1038	MX
+Acatepec	20.953	-98.274	1028	MX
+Jaltocan	20.620	-97.818	1026	MX
+Las Lajas	19.998	-98.073	1018	MX
+Cuautotola	20.068	-97.798	1016	MX
+Fraccionamiento Carlos Salinas de Gortari	20.110	-98.430	1016	MX
+Matlahuacales Aquiles Serdán	19.762	-98.054	1016	MX
+Zoquiopan	20.009	-97.596	1012	MX
+Barrio Aztlán	20.466	-98.086	1010	MX
+San Leoncio Jamaya	20.313	-97.579	1010	MX
+Xoampolco	19.761	-97.230	1009	MX
+Tlacpac	20.149	-98.217	1008	MX
+Tlamaya Grande	20.147	-97.803	1008	MX
+La Isla de Chapachapa	20.122	-96.882	1004	MX
+Laguna de Farfán	19.803	-96.643	1004	MX
+San Pedro Tlaolantongo	20.231	-97.802	1004	MX
+San Pedro Tlapacoyan	20.058	-97.098	1003	MX
+La Guásima	20.540	-97.251	1002	MX
+Tatatila	19.693	-97.112	960	MX
+Aquixtla	19.796	-97.936	901	MX
+Zontecomatlán de López y Fuentes	20.762	-98.343	672	MX
+Zacualpan	20.433	-98.348	633	MX
+Zautla	19.715	-97.671	614	MX
+Las Minas	19.691	-97.146	235	MX

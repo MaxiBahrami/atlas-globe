@@ -1,0 +1,682 @@
+ATWN-SMALL	1	189
+banissa	Banissa		3.941	40.342	14974	KE
+north new hyde park	North New Hyde Park		40.743	-73.693	14899	US
+sadhaura	Sādhaura		30.385	77.222	14818	IN
+somampalaiyam	Somāmpālaiyam		11.048	76.897	14787	IN
+neustadt an der donau	Neustadt an der Donau		48.807	11.770	14778	DE
+omu aran	Omu-Aran		8.134	5.100	14477	NG
+渣甸山	Jardine's Lookout	渣甸山	22.269	114.193	14459	HK
+breisach am rhein	Breisach am Rhein		48.033	7.583	14367	DE
+loberia	Lobería		-38.163	-58.782	14215	AR
+hankey	Hankey		-33.833	24.884	14091	ZA
+עין מהל	‘Ein Māhil	עֵין מָהִל	32.723	35.353	14029	IL
+עין מאהל	‘Ein Māhil	עין מאהל	32.723	35.353	14029	IL
+molteno	Molteno		-31.397	26.362	13840	ZA
+tryavna	Tryavna		42.867	25.500	13818	BG
+збараж	Zbarazh	Збараж	49.662	25.779	13746	UA
+ban i let	Ban I Let		10.382	99.237	13684	TH
+henghe	Henghe		30.531	108.754	13606	CN
+kasin	Kasin		16.887	96.082	13349	MM
+albino	Albino		45.764	9.799	13263	IT
+saint gilles	Saint-Gilles		43.677	4.430	13231	FR
+eldorado	Eldorado		24.324	-107.367	13197	MX
+eldorado	Eldorado		-24.520	-48.108	13069	BR
+qia erbage	Qia'erbage		38.342	77.305	12972	CN
+sint gillis bij dendermonde	Sint-Gillis-bij-Dendermonde		51.019	4.111	12953	BE
+el dorado	El Dorado		37.817	-96.862	12931	US
+sao miguel	São Miguel		-5.467	-35.367	12838	BR
+hurstpierpoint	Hurstpierpoint		50.934	-0.180	12730	GB
+ertil	Ertil’		51.838	40.802	12622	RU
+广鹿岛镇	Guanglu	广鹿岛镇	39.175	122.378	12449	CN
+somain	Somain		50.360	3.281	12310	FR
+sao miguel do tocantins	São Miguel do Tocantins		-5.552	-47.578	12294	BR
+kuala sungai baru	Kuala Sungai Baru		2.359	102.035	12269	MY
+affoltern am albis	Affoltern am Albis		47.277	8.451	12226	CH
+shitab diara	Shitāb Diāra		25.756	84.613	11800	IN
+sao miguel das matas	São Miguel das Matas		-13.048	-39.456	11704	BR
+azle	Azle		32.895	-97.546	11693	US
+neuenburg am rhein	Neuenburg am Rhein		47.814	7.560	11682	DE
+bandar baru enstek	Bandar Baru Enstek		2.751	101.765	11591	MY
+lencois	Lençóis		-12.563	-41.390	11499	BR
+shchastya	Shchastya		48.738	39.230	11411	UA
+eldorado	Eldorado		-23.787	-54.284	11386	BR
+bobosso tienigbe	Bobosso-Tiénigbé		8.452	-5.787	11319	CI
+baruari	Baruāri		26.030	86.596	11160	IN
+hengshan	Hengshan		29.113	106.672	11063	CN
+rheinau	Rheinau		48.666	7.937	10997	DE
+плесецк	Plesetsk	Плесецк	62.712	40.291	10870	RU
+diarabana	Diarabana		8.187	-6.609	10815	CI
+rheinfelden	Rheinfelden		47.554	7.794	10733	CH
+shcholkine	Shcholkine		45.430	35.822	10593	UA
+norwell	Norwell		42.162	-70.794	10581	US
+mitzic	Mitzic		0.782	11.549	10522	GA
+umm al aranib	Umm al Arānib		26.134	14.737	10493	LY
+profesor carlos hank gonzalez	Profesor Carlos Hank González		19.372	-98.939	10416	MX
+dona ines	Dona Inês		-6.604	-35.627	10413	BR
+bandar baru ayer itam	Bandar Baru Ayer Itam		5.389	100.282	10290	MY
+شاهپورجان	Shāpūr Jān	شاهپورجان	29.532	52.467	10280	IR
+sao miguel do gostoso	São Miguel do Gostoso		-5.123	-35.637	10221	BR
+norwalk	Norwalk		41.476	-93.679	10135	US
+opopeo	Opopeo		19.412	-101.607	10055	MX
+sidi bou othmane	Sidi Bou Othmane		31.902	-7.942	10025	MA
+hanko	Hanko		59.833	22.950	9962	FI
+rudesheim am rhein	Rüdesheim am Rhein		49.979	7.924	9921	DE
+aranzazu	Aranzazu		5.271	-75.490	9854	CO
+new hyde park	New Hyde Park		40.735	-73.688	9811	US
+tieningboue	Tiéningboué		8.178	-5.721	9692	CI
+potsdam	Potsdam		44.670	-74.981	9688	US
+kasinagar	Kasinagar		18.857	83.881	9684	IN
+albisola superiore	Albisola Superiore		44.339	8.510	9635	IT
+zav yalovo	Zav’yalovo		52.838	80.919	9500	RU
+oberhausen rheinhausen	Oberhausen-Rheinhausen		49.274	8.472	9420	DE
+ban i loet	Ban I Loet		17.003	101.245	9238	TH
+wuyo	Wuyo		10.385	11.697	9189	NG
+bani bangou	Bani Bangou		15.042	2.704	9187	NE
+sint lievens houtem	Sint-Lievens-Houtem		50.920	3.862	9146	BE
+klingenthal	Klingenthal		50.360	12.465	9132	DE
+rheinsberg	Rheinsberg		53.100	12.899	9113	DE
+kasipalaiyam	Kāsipālaiyam		11.456	77.331	9093	IN
+vuong loc	Vượng Lộc		18.481	105.734	8866	VN
+gillingham	Gillingham		51.038	-2.276	8822	GB
+cathcart	Cathcart		-32.298	27.144	8818	ZA
+al bi na	Al-Bi‘na		32.930	35.271	8714	IL
+sao miguel dos milagres	São Miguel dos Milagres		-9.266	-35.373	8687	BR
+岩湾乡	Yanwan	岩湾乡	31.196	109.530	8682	CN
+baruwali	Baruwāli		30.538	74.654	8668	IN
+aransas pass	Aransas Pass		27.909	-97.150	8530	US
+santa barbara do leste	Santa Bárbara do Leste		-19.978	-42.143	8458	BR
+bijeraghogarh	Bijeraghogarh		23.996	80.607	8371	IN
+albion	Albion		42.243	-84.753	8229	US
+ふゆき	Fuyugi	ふゆぎ	36.096	139.745	8093	JP
+klina	Klina		42.622	20.578	8050	XK
+ban i toeng	Ban I Toeng		17.000	103.917	8046	TH
+shchuch ye	Shchuch’ye		55.364	66.093	8026	RU
+mammoth lakes	Mammoth Lakes		37.649	-118.972	7946	US
+el dovio	El Dovio		4.508	-76.236	7942	CO
+iesolo	Iesolo		45.533	12.645	7875	IT
+stavrovo	Stavrovo		56.133	40.013	7822	RU
+la almunia de dona godina	La Almunia de Doña Godina		41.477	-1.375	7819	ES
+donaldsonville	Donaldsonville		30.101	-90.994	7792	US
+arandas	Arandas		20.725	-101.373	7722	MX
+epalinges	Epalinges		46.549	6.668	7706	CH
+ilvesheim	Ilvesheim		49.474	8.567	7667	DE
+алхан чурт	Alkhan-Churt	Алхан-Чурт	43.352	44.787	7666	RU
+алхан чуртскии	Alkhan-Churt	Алхан-Чуртский	43.352	44.787	7666	RU
+sant egidio del monte albino	Sant'Egidio del Monte Albino		40.739	14.595	7564	IT
+hengersberg	Hengersberg		48.773	13.055	7551	DE
+potsdam west	Potsdam West		52.388	13.023	7546	DE
+veszto	Vésztő		46.917	21.267	7494	HU
+ban i pat	Ban I Pat		12.543	102.305	7493	TH
+kegaon	Kegaon		18.896	72.913	7485	IN
+sao mamede	São Mamede		-6.927	-37.096	7470	BR
+donabate	Donabate		53.487	-6.152	7443	IE
+татищево	Tatishchevo	Татищево	51.673	45.592	7377	RU
+donaghadee	Donaghadee		54.641	-5.536	7369	GB
+postbauer heng	Postbauer-Heng		49.305	11.357	7358	DE
+annweiler am trifels	Annweiler am Trifels		49.206	7.975	7316	DE
+saint gilles croix de vie	Saint-Gilles-Croix-de-Vie		46.700	-1.946	7280	FR
+cajvana	Cajvana		47.700	25.967	7236	RO
+баилар сабасы	Bogatyye Saby	Байлар Сабасы	56.009	50.447	7209	RU
+les trois bassins	Les Trois-Bassins		-21.100	55.300	7114	RE
+بردبستان	Bardestān	بردبستان	27.873	51.961	7112	IR
+vohburg an der donau	Vohburg an der Donau		48.770	11.618	7101	DE
+28 may	28 May		40.458	49.644	7100	AZ
+sao miguel de taipu	São Miguel de Taipu		-7.250	-35.210	7066	BR
+sao miguel das missoes	São Miguel das Missões		-28.563	-54.554	7056	BR
+hainburg an der donau	Hainburg an der Donau		48.146	16.945	7055	AT
+arandu	Arandu		-23.134	-49.054	7050	BR
+कट	Konta	कोंटा	17.805	81.387	7038	IN
+es somaa	Es Somaa		36.544	10.781	7019	TN
+langnau am albis	Langnau am Albis		47.289	8.541	7000	CH
+norwich	Norwich		42.531	-75.524	6968	US
+bijepur	Bijepur		21.189	83.461	6922	IN
+بنه علوان	Boneh-ye ‘Alvān	بنه علوان	32.112	48.459	6860	IR
+san donaci	San Donaci		40.449	17.923	6840	IT
+杉洋	Shanyang	杉洋	26.670	119.205	6810	CN
+albion park rail	Albion Park Rail		-34.566	150.792	6809	AU
+shchaslyve	Shchaslyve		50.378	30.791	6800	UA
+hochstadt an der donau	Höchstädt an der Donau		48.611	10.568	6795	DE
+osmania university	Osmania University		17.413	78.526	6762	IN
+aran	Aran		40.625	46.976	6724	AZ
+barugo	Barugo		11.324	124.738	6655	PH
+stavelot	Stavelot		50.395	5.931	6646	BE
+barro duro	Barro Duro		-5.817	-42.513	6640	BR
+カミホンヘツ	Kamihonbetsu	カミホンベツ	43.144	143.612	6618	JP
+gilleleje	Gilleleje		56.122	12.311	6598	DK
+松崎	Matsuzaki	松崎	34.753	138.776	6563	JP
+łochow	Łochów		52.531	21.682	6486	PL
+ungheni	Ungheni		46.483	24.467	6449	RO
+sao miguel do anta	São Miguel do Anta		-20.707	-42.719	6334	BR
+ivot	Ivot		53.675	34.189	6294	RU
+klingenberg am main	Klingenberg am Main		49.785	9.180	6294	DE
+la salvetat saint gilles	La Salvetat-Saint-Gilles		43.576	1.272	6289	FR
+kemajuan tanah lok heng barat	Kemajuan Tanah Lok Heng Barat		1.722	104.091	6262	MY
+roßleben	Roßleben		51.299	11.434	6216	DE
+albiate	Albiate		45.655	9.250	6158	IT
+ara nova	Ara Nova		41.933	12.240	6158	IT
+βαρθολομιο	Vartholomió	Βαρθολομιό	37.862	21.206	6145	GR
+βαρθολομιον	Vartholomió	Βαρθολομιόν	37.862	21.206	6145	GR
+eldorado at santa fe	Eldorado at Santa Fe		35.526	-105.935	6130	US
+arandis	Arandis		-22.417	14.974	6127	NA
+offenbach an der queich	Offenbach an der Queich		49.195	8.198	6097	DE
+rowlands gill	Rowlands Gill		54.919	-1.745	6096	GB
+dona euzebia	Dona Euzébia		-21.316	-42.811	6093	BR
+stavyshche	Stavyshche		49.392	30.191	6056	UA
+linz am rhein	Linz am Rhein		50.569	7.284	6008	DE
+մրգաշատ	Mrgashat	Մրգաշատ	40.123	44.066	6004	AM
+albion	Albion		43.246	-78.194	5998	US
+شاهپور اباد	Shāhpūrābād	شاهپور آباد	32.843	51.743	5915	IR
+stavern	Stavern		59.000	10.033	5902	NO
+norwood	Norwood		39.892	-75.300	5898	US
+norwood	Norwood		40.998	-73.962	5869	US
+mitzpe ramon	Mitzpe Ramon		30.609	34.801	5843	IL
+norway house	Norway House		53.982	-97.833	5753	CA
+banisilan	Banisilan		7.491	124.724	5749	PH
+stockstadt am rhein	Stockstadt am Rhein		49.809	8.473	5741	DE
+genzano di lucania	Genzano di Lucania		40.846	16.031	5736	IT
+shchyrets	Shchyrets		49.653	23.858	5733	UA
+ham	Ham		49.747	3.073	5698	FR
+stavnsholt	Stavnsholt		55.815	12.405	5658	DK
+les trois ilets	Les Trois-Îlets		14.539	-61.034	5657	MQ
+onze lieve vrouw waver	Onze-Lieve-Vrouw-Waver		51.063	4.579	5621	BE
+سود جان	Sūd Jān	سود جان	32.522	50.399	5581	IR
+bad lobenstein	Bad Lobenstein		50.452	11.639	5523	DE
+ertingen	Ertingen		48.100	9.467	5516	DE
+bidokht	Bīdokht		34.347	58.757	5501	IR
+sao martinho	São Martinho		-27.707	-53.969	5481	BR
+barua bari gaon	Barua Bari Gaon		26.118	91.966	5444	IN
+bani zayd	Banī Zayd		32.039	35.103	5441	PS
+sao miguel do couto	São Miguel do Couto		41.332	-8.462	5416	PT
+lolobo	Lolobo		6.959	-5.266	5361	CI
+albissola marina	Albissola Marina		44.329	8.503	5314	IT
+muye	Muye		29.256	108.988	5275	CN
+albizzate	Albizzate		45.727	8.803	5251	IT
+janagdong	Janagdong		13.903	121.513	5174	PH
+იფნარი	Ipnari	იფნარი	43.228	40.333	5166	GE
+rot am see	Rot am See		49.250	10.017	5166	DE
+kasipet	Kasipet		19.027	79.438	5133	IN
+south molton	South Molton		51.017	-3.833	5108	GB
+wannweil	Wannweil		48.517	9.150	5092	DE
+el burgo de osma	El Burgo de Osma		41.586	-3.065	5054	ES
+barun	Bārun		24.080	90.561	5045	BD
+hengoed	Hengoed		51.651	-3.232	5044	GB
+sainte catherine de la jacques cartier	Sainte Catherine de la Jacques Cartier		46.852	-71.621	5021	CA
+dona mencia	Doña Mencía		37.553	-4.356	5019	ES
+bani zayd ash sharqiyah	Banī Zayd ash Shārqīyah		32.049	35.166	5015	PS
+lenchwe le tau	Lenchwe Le Tau		-24.383	25.850	4992	BW
+letnyaya stavka	Letnyaya Stavka		45.428	43.444	4969	RU
+mogyorod	Mogyoród		47.597	19.241	4949	HU
+desloge	Desloge		37.871	-90.527	4939	US
+sao miguel de rio torto	São Miguel de Rio Torto		39.433	-8.217	4881	PT
+fontane zurane gresine	Fontane-Zurane-Gresine		45.633	10.047	4806	IT
+kasinayakkampatti	Kasināyakkampatti		12.483	78.534	4779	IN
+bual	Bual		6.796	124.911	4742	PH
+zurawica	Żurawica		49.823	22.789	4702	PL
+уршельскии	Urshel’skiy	Уршельский	55.678	40.217	4683	RU
+offenbeek	Offenbeek		51.282	6.095	4660	NL
+gornyy shchit	Gornyy Shchit		56.688	60.519	4648	RU
+eldon	Eldon		38.348	-92.582	4632	US
+rheinzabern	Rheinzabern		49.118	8.278	4620	DE
+kemajuan tanah tembangau	Kemajuan Tanah Tembangau		3.032	102.523	4617	MY
+шумячи	Shumyachi	Шумячи	53.858	32.426	4607	RU
+saint catherine	Saint Catherine		28.562	33.949	4603	EG
+rheinbreitbach	Rheinbreitbach		50.617	7.233	4598	DE
+albinea	Albinea		44.629	10.610	4540	IT
+mammendorf	Mammendorf		48.208	11.163	4540	DE
+worth an der donau	Wörth an der Donau		49.001	12.405	4524	DE
+sidi ben nour	Sidi Ben Nour		35.533	10.917	4520	TN
+hengelo	Hengelo		52.051	6.310	4510	NL
+baruth	Baruth		52.045	13.503	4505	DE
+atexcatzingo	Atexcatzingo		19.469	-98.147	4504	MX
+llacao	Llacao		-2.867	-78.883	4501	EC
+hankensbuttel	Hankensbüttel		52.729	10.606	4487	DE
+aranas sur	Aranas Sur		11.563	122.390	4479	PH
+hankasalmi	Hankasalmi		62.383	26.433	4468	FI
+san donato di lecce	San Donato di Lecce		40.267	18.183	4458	IT
+لالا ٹاکیرکوسٹ	Lake Lalla Takerkoust	لالا ٹاکیرکوسٹ	31.362	-8.134	4455	MA
+ybbs an der donau	Ybbs an der Donau		48.167	15.083	4426	AT
+hyde park	Hyde Park		41.799	-111.819	4375	US
+aranos	Aranos		-24.141	19.118	4365	NA
+hurstbourne	Hurstbourne		38.238	-85.588	4359	US
+hank	Hank		51.735	4.897	4323	NL
+whangamata	Whangamata		-37.200	175.867	4270	NZ
+baruq	Bārūq		36.958	46.325	4225	IR
+dona emma	Dona Emma		-26.987	-49.723	4221	BR
+rheinbollen	Rheinböllen		50.011	7.672	4218	DE
+santo antonio do leste	Santo Antônio do Leste		-14.802	-53.610	4212	BR
+сокырниця	Sokyrnytsia	Сокырниця	48.122	23.400	4207	UA
+оbrоsynе	Obroshyne	Оbrоšynе	49.784	23.872	4186	UA
+offemont	Offemont		47.663	6.878	4163	FR
+eldorado	Eldorado		37.814	-88.438	4064	US
+banilad	Banilad		14.067	120.735	4031	PH
+rheinbrohl	Rheinbrohl		50.500	7.333	4017	DE
+baniocha	Baniocha		52.017	21.140	4000	PL
+kangkar baru	Kangkar Baru		1.989	103.083	4000	MY
+bogtong	Bogtong		15.755	120.329	3999	PH
+albina	Albina		5.498	-54.055	3985	SR
+betschdorf	Betschdorf		48.898	7.902	3961	FR
+port aransas	Port Aransas		27.834	-97.061	3955	US
+tienko	Tienko		10.225	-7.482	3952	CI
+lestrem	Lestrem		50.620	2.686	3925	FR
+arani	Arani		-17.569	-65.769	3906	BO
+muyezerskiy	Muyezerskiy		63.958	31.987	3901	RU
+banihal	Banihāl		33.436	75.197	3900	IN
+lolo	Lolo		46.759	-114.081	3892	US
+shcherbynivka	Shcherbynivka		48.395	37.791	3868	UA
+albia	Albia		41.027	-92.806	3829	US
+mosoc llacta	Mosoc Llacta		-14.120	-71.473	3802	PE
+el jebel	El Jebel		39.395	-107.090	3801	US
+saint gilles	Saint-Gilles		48.153	-1.826	3797	FR
+de klinge	De Klinge		51.256	4.090	3796	BE
+whangaparaoa	Whangaparaoa		-36.633	174.767	3786	NZ
+upper klinan	Upper Klinan		6.227	125.121	3768	PH
+magura ilvei	Măgura Ilvei		47.383	24.800	3767	RO
+qarawat bani hasan	Qarāwat Banī Ḩasan		32.126	35.101	3761	PS
+sao mateus	São Mateus		38.656	-27.269	3757	PT
+сабаліука	Sobolivka	Сабаліўка	48.615	29.488	3752	UA
+donaustauf	Donaustauf		49.033	12.205	3745	DE
+gibbstown	Gibbstown		39.825	-75.284	3739	US
+tien loc	Tiến Lộc		18.429	105.796	3732	VN
+tien oula	Tién Oula		6.742	-7.041	3688	CI
+чур тогіе	Petropavlovskaya	Чур-ТогІе	43.380	45.828	3686	RU
+чурттогіе	Petropavlovskaya	ЧурттогІе	43.380	45.828	3686	RU
+чурттогіи	Petropavlovskaya	ЧурттогІи	43.380	45.828	3686	RU
+ungheni	Ungheni		44.500	24.967	3678	RO
+norwood young america	Norwood Young America		44.774	-93.922	3677	US
+stavros	Stavrós		40.665	23.700	3672	GR
+janahyr	Janahyr		38.973	56.227	3664	TM
+pelym	Pelym		61.016	61.988	3647	RU
+boly	Bóly		45.967	18.518	3642	HU
+muhlheim an der donau	Mühlheim an der Donau		48.031	8.884	3622	DE
+dona eugenia	Dona Eugénia		0.140	6.611	3605	ST
+лосиновка	Losynivka	Лосиновка	50.844	31.918	3583	UA
+лосинівка	Losynivka	Лосинівка	50.844	31.918	3583	UA
+dezghingea	Dezghingea		46.422	28.618	3582	MD
+el dorado springs	El Dorado Springs		37.877	-94.021	3564	US
+stavtrup	Stavtrup		56.131	10.120	3519	DK
+bijela	Bijela		43.609	17.951	3484	BA
+bualan	Bualan		7.750	124.267	3471	PH
+dona remedios trinidad	Doña Remedios Trinidad		15.000	121.083	3463	PH
+shchebetovka	Shchebetovka		44.938	35.158	3442	UA
+sao miguel do aleixo	São Miguel do Aleixo		-10.388	-37.381	3434	BR
+saint mammes	Saint-Mammès		48.385	2.816	3429	FR
+sao martinho	São Martinho		-28.165	-48.979	3405	BR
+au am rhein	Au am Rhein		48.950	8.233	3365	DE
+offenberg	Offenberg		48.862	12.863	3364	DE
+lake cathie	Lake Cathie		-31.552	152.855	3342	AU
+thesprotiko	Thesprotikó		39.251	20.785	3341	GR
+rheineck	Rheineck		47.466	9.590	3298	CH
+меденица	Medenychi	Меденица	49.427	23.750	3292	UA
+меденичи	Medenychi	Меденичи	49.427	23.750	3292	UA
+меденичі	Medenychi	Меденичі	49.427	23.750	3292	UA
+fridingen an der donau	Fridingen an der Donau		48.020	8.923	3276	DE
+lunca ilvei	Lunca Ilvei		47.367	24.983	3275	RO
+albion	Albion		-20.208	57.408	3254	MU
+hausen am albis hausen dorf	Hausen am Albis / Hausen (Dorf)		47.245	8.533	3253	CH
+stein am rhein	Stein am Rhein		47.659	8.860	3224	CH
+gillespie	Gillespie		39.130	-89.820	3176	US
+tie n diekro	Tié-N'Diékro		7.428	-4.766	3166	CI
+donakakaha	Donakakaha		9.632	-5.469	3130	CI
+tafolo	Tafolo		8.267	-4.994	3125	CI
+trokpadrou	Trokpadrou		7.322	-7.471	3124	CI
+trokolimpleu	Trokolimpleu		7.369	-8.126	3108	CI
+lexy	Lexy		49.500	5.730	3107	FR
+sainte catherine	Sainte-Catherine		50.308	2.764	3102	FR
+aranda	Aranda		10.236	122.947	3100	PH
+shcheglovo	Shcheglovo		60.028	30.753	3095	RU
+tien	Tien		11.440	104.846	3085	KH
+dona francisca	Dona Francisca		-29.622	-53.357	3079	BR
+klingnau	Klingnau		47.584	8.249	3069	CH
+bani	Bani		15.582	119.933	3066	PH
+shchelkun	Shchelkun		56.303	60.948	3044	RU
+ویزنه	Vīznah	ویزنه	38.259	48.878	3022	IR
+barucboc norte	Barucboc Norte		17.259	121.606	3020	PH
+klinan	Klinan		6.187	125.137	3017	PH
+baru mic	Baru Mic		45.467	23.150	3014	RO
+bualan	Bualan		7.448	124.267	3007	PH
+eglise catholique centrale giko	Eglise Catholique, Centrale GIKO		-1.937	29.806	3000	RW
+barurao	Barurao		6.898	124.597	2990	PH
+santa maria atexcac	Santa María Atexcac		19.136	-98.497	2978	MX
+l estartit	l'Estartit		42.053	3.198	2962	ES
+mamming	Mamming		48.652	12.608	2948	DE
+albinia	Albinia		42.503	11.210	2926	IT
+diaraoula	Diaraoula		5.774	-7.391	2924	CI
+albigowa	Albigowa		50.014	22.224	2923	PL
+arantina	Arantina		-21.911	-44.256	2915	BR
+sao martinho do porto	São Martinho do Porto		39.514	-9.131	2868	PT
+sao martinho da serra	São Martinho da Serra		-29.534	-53.854	2860	BR
+bual	Bual		7.183	124.506	2857	PH
+sao miguel do fidalgo	São Miguel do Fidalgo		-7.584	-42.371	2829	BR
+albigny sur saone	Albigny-sur-Saône		45.867	4.833	2814	FR
+kharbatha bani harith	Kharbathā Banī Ḩārith		31.945	35.072	2808	PS
+kasina wielka	Kasina Wielka		49.730	20.136	2800	PL
+norway	Norway		45.787	-87.904	2798	US
+gibbons	Gibbons		53.833	-113.335	2790	CA
+плес	Plyos	Плес	57.459	41.516	2790	RU
+somaglia	Somaglia		45.149	9.633	2771	IT
+百崎	Baiqi	百崎	24.882	118.709	2760	CN
+rotava	Rotava		50.296	12.573	2753	CZ
+norway	Norway		44.214	-70.545	2748	US
+offenau	Offenau		49.246	9.161	2748	DE
+gilly sur isere	Gilly-sur-Isère		45.659	6.351	2736	FR
+east norwich	East Norwich		40.847	-73.535	2709	US
+arantepacua	Arantepacua		19.595	-101.969	2707	MX
+eldora	Eldora		42.361	-93.100	2702	US
+buala	Buala		-8.145	159.592	2700	SB
+banilad	Banilad		9.279	123.294	2690	PH
+klein offenseth sparrieshoop	Klein Offenseth-Sparrieshoop		53.797	9.687	2687	DE
+donalsonville	Donalsonville		31.040	-84.879	2675	US
+taherabad	Ţāherābād		34.045	51.350	2674	IR
+qarawat bani zayd	Qarāwat Banī Zayd		32.055	35.129	2673	PS
+lolotique	Lolotique		13.550	-88.350	2654	SV
+albignano	Albignano		45.501	9.493	2635	IT
+bozcaada	Bozcaada		39.835	26.070	2635	TR
+santa maria aranzazu santa maria	Santa María Aranzazú (Santa María)		18.988	-99.651	2633	MX
+san gillio	San Gillio		45.141	7.533	2631	IT
+banino	Banino		54.392	18.406	2593	PL
+a tieng	A Tiêng		15.906	107.491	2587	VN
+albias	Albias		44.090	1.449	2528	FR
+hyde park	Hyde Park		40.377	-75.925	2528	US
+molteno	Molteno		45.778	9.304	2518	IT
+albiolo	Albiolo		45.806	8.939	2508	IT
+մրգավետ	Mrgavet	Մրգավետ	40.028	44.483	2502	AM
+baruny	Baruny		54.317	26.138	2500	BY
+stavros	Stavrós		38.896	22.371	2489	GR
+baruj	Bārūj		38.503	45.695	2481	IR
+punolu	Punolu		7.050	124.583	2468	PH
+cathcart	Cathcart		47.848	-122.099	2458	US
+klingenmunster	Klingenmünster		49.141	8.019	2432	DE
+betsiamites	Betsiamites		48.941	-68.646	2428	CA
+kasivobara	Kasivobara		50.673	156.124	2422	RU
+lolol	Lolol		-34.737	-71.611	2419	CL
+wanna	Wanna		53.742	8.808	2419	DE
+echarri aranaz	Echarri-Aranaz		42.908	-2.065	2417	ES
+حوزة	Haouza	حوزة	27.100	-11.010	2400	EH
+lencloitre	Lencloître		46.814	0.328	2397	FR
+bijela	Bijela		42.453	18.656	2395	ME
+norwood	Norwood		35.220	-80.119	2394	US
+banisor	Bănişor		47.104	22.837	2385	RO
+roßla	Roßla		51.463	11.076	2378	DE
+donaji	Donaji		17.230	-95.053	2362	MX
+lobejun	Löbejün		51.635	11.901	2335	DE
+albion	Albion		41.396	-85.424	2325	US
+մրգաշեն	Mrgashen	Մրգաշեն	40.286	44.544	2325	AM
+tieny seably	Tiény-Séably		7.378	-7.454	2310	CI
+sao miguel da baixa grande	São Miguel da Baixa Grande		-5.865	-42.187	2269	BR
+othmarsingen	Othmarsingen		47.401	8.214	2267	CH
+giacciano con baruchella	Giacciano con Baruchella		45.067	11.450	2255	IT
+llwynypia	Llwynypia		51.633	-3.450	2253	GB
+orth an der donau	Orth an der Donau		48.145	16.701	2253	AT
+roa	Roa		41.697	-3.928	2251	ES
+tienguedougou	Tienguédougou		8.392	-4.748	2251	CI
+aranga	Aranga		43.235	-8.017	2246	ES
+gibbsboro	Gibbsboro		39.838	-74.965	2244	US
+mammola	Mammola		38.363	16.239	2225	IT
+tembleque	Tembleque		39.695	-3.504	2202	ES
+лосиныи	Losinyy	Лосиный	57.139	61.067	2189	RU
+hespe	Hespe		52.330	9.108	2188	DE
+sao martinho pequeno	São Martinho Pequeno		14.945	-23.563	2178	CV
+lobethal	Lobethal		-34.905	138.875	2174	AU
+stavchany	Stavchany		48.511	25.679	2168	UA
+holcomb	Holcomb		37.986	-100.989	2163	US
+aranyosapati	Aranyosapáti		48.206	22.259	2142	HU
+sao manoel do parana	São Manoel do Paraná		-23.396	-52.647	2138	BR
+hankoy	Hanköy		36.951	40.199	2123	TR
+majdal bani fadil	Majdal Banī Fāḑil		32.084	35.364	2122	PS
+tienkouakrou	Tienkouakrou		7.219	-3.065	2116	CI
+les touches	Les Touches		47.442	-1.431	2111	FR
+firing range	Firing Range		33.438	-82.691	2110	US
+ban i lup	Ban I Lup		15.072	99.479	2086	TH
+σελερο	Sélero	Σέλερο	41.134	24.994	2059	GR
+σελερον	Sélero	Σέλερον	41.134	24.994	2059	GR
+koimbani	Koimbani		-11.623	43.357	2054	KM
+paradiso degli aranci	Paradiso degli Aranci		37.430	15.086	2049	IT
+sint lievens esse	Sint-Lievens-Esse		50.857	3.888	2040	BE
+albion	Albion		44.532	-69.443	2023	US
+celles sur durolle	Celles-sur-Durolle		45.858	3.635	2011	FR
+golfo aranci	Golfo Aranci		40.983	9.633	2006	IT
+banian	Banian		32.618	73.992	2000	PK
+janamuato	Janamuato		20.100	-101.585	1992	MX
+holca	Holcá		20.757	-88.928	1988	MX
+المضو	Al Madu	المضو	13.857	44.818	1986	YE
+donaghcloney	Donaghcloney		54.419	-6.258	1977	GB
+diaradougou	Diaradougou		8.055	-4.513	1976	CI
+viry noureuil	Viry-Noureuil		49.632	3.243	1972	FR
+banie	Banie		53.100	14.662	1967	PL
+horni jiretin	Horní Jiřetín		50.573	13.547	1963	CZ
+лихівка	Lykhivka	Лихівка	48.677	33.932	1960	UA
+zurabad	Zūrābād		36.735	57.342	1946	IR
+shcherbani	Shcherbani		47.520	31.749	1944	UA
+bania	Bănia		44.896	22.045	1939	RO
+hesperange	Hesperange		49.568	6.151	1937	LU
+albion	Albion		38.378	-88.056	1932	US
+aschach an der donau	Aschach an der Donau		48.365	14.020	1920	AT
+hyde park	Hyde Park		41.785	-73.933	1908	US
+albiano magra	Albiano Magra		44.176	9.916	1907	IT
+hinsdale	Hinsdale		42.439	-73.125	1905	US
+մրգավան	Mrgavan	Մրգավան	39.973	44.536	1896	AM
+el lencero	El Lencero		19.489	-96.816	1887	MX
+aranza	Aranza		19.663	-102.024	1881	MX
+gibbon	Gibbon		40.748	-98.845	1879	US
+kruhlyk	Kruhlyk		48.371	26.449	1879	UA
+hurstbourne acres	Hurstbourne Acres		38.221	-85.589	1874	US
+shcherbani	Shcherbani		49.535	34.538	1864	UA
+san donato	San Donato		43.703	10.788	1827	IT
+eldorado	Eldorado		30.860	-100.601	1810	US
+klinca sela	Klinča Sela		45.690	15.741	1809	HR
+a vuong	A Vương		15.965	107.549	1806	VN
+saint remy sur durolle	Saint-Rémy-sur-Durolle		45.888	3.593	1805	FR
+noank	Noank		41.328	-71.991	1796	US
+stavsnas	Stavsnäs		59.283	18.683	1784	SE
+barum	Barum		53.348	10.411	1782	DE
+sao miguel da boa vista	São Miguel da Boa Vista		-26.690	-53.251	1781	BR
+manuel avila camacho ponte duro	Manuel Ávila Camacho (Ponte Duro)		15.810	-93.589	1778	MX
+နရခင	Na Ywe Chaung	နရွဲချောင်	16.573	96.509	1756	MM
+janan lu	Jānān Lū		39.121	46.882	1742	IR
+stavchany	Stavchany		48.390	26.403	1731	UA
+albisheim	Albisheim		49.649	8.094	1717	DE
+acaxtlahuacan de albino zertuche	Acaxtlahuacán de Albino Zertuche		18.017	-98.540	1707	MX
+урское	Ursk	Урское	54.454	85.400	1700	RU
+albia	Albia		25.666	-103.362	1694	MX
+lester prairie	Lester Prairie		44.884	-94.042	1686	US
+albig	Albig		49.774	8.121	1672	DE
+zavydovo	Zavydovo		48.394	22.904	1647	UA
+poiana ilvei	Poiana Ilvei		47.357	24.741	1634	RO
+la lobera	La Lobera		20.359	-101.541	1631	MX
+ixonia	Ixonia		43.144	-88.597	1624	US
+moltrasio	Moltrasio		45.860	9.098	1624	IT
+stavne	Stavne		48.993	22.699	1623	UA
+yuxarı aran	Yuxarı Aran		39.734	47.655	1623	AZ
+offenhausen	Offenhausen		49.450	11.413	1616	DE
+lachapelle aux pots	Lachapelle-aux-Pots		49.449	1.902	1614	FR
+norwood	Norwood		44.751	-74.994	1614	US
+scey sur saone et saint albin	Scey-sur-Saône-et-Saint-Albin		47.664	5.975	1614	FR
+niangourala tiene	Niangourala-Tiéné		8.265	-5.820	1611	CI
+hengbanqiao	Hengbanqiao		27.172	110.865	1610	CN
+har gillo	Har Gillo		31.721	35.172	1590	PS
+los arana	Los Arana		19.709	-99.502	1590	MX
+albion	Albion		41.691	-98.004	1589	US
+kampung baru	Kampung Baru		3.165	101.704	1587	MY
+vroenhoven	Vroenhoven		50.826	5.640	1584	BE
+دنگيزک	Dangīzak	دنگيزک	35.930	50.638	1583	IR
+aranguren	Aranguren		-32.243	-60.161	1581	AR
+loloiasca	Loloiasca		44.968	26.291	1575	RO
+henggart	Henggart		47.563	8.682	1574	CH
+bretteville sur laize	Bretteville-sur-Laize		49.045	-0.326	1572	FR
+stavraki	Stavráki		39.656	20.818	1563	GR
+albiano d ivrea	Albiano d'Ivrea		45.434	7.948	1559	IT
+luftenberg an der donau	Luftenberg an der Donau		48.275	14.413	1556	AT
+albion	Albion		40.959	-78.947	1553	US
+hinsdale	Hinsdale		42.786	-72.486	1548	US
+tienvolokaha	Tienvolokaha		8.762	-6.387	1547	CI
+stavros	Stavrós		40.589	22.309	1529	GR
+bijelo brdo	Bijelo Brdo		45.517	18.871	1517	HR
+hengevelde	Hengevelde		52.199	6.636	1510	NL
+اب طويل	Āb Ţavīl	آب طويل	29.101	51.121	1507	IR
+offenheim	Offenheim		48.632	7.617	1505	FR
+stavenisse	Stavenisse		51.587	4.013	1505	NL
+banie mazurskie	Banie Mazurskie		54.247	22.036	1500	PL
+gillenfeld	Gillenfeld		50.128	6.904	1493	DE
+albiano	Albiano		46.145	11.195	1492	IT
+guekpe	Guékpé		7.202	-7.394	1492	CI
+klintehamn	Klintehamn		57.387	18.204	1490	SE
+mammoth	Mammoth		32.723	-110.641	1487	US
+santa tecla castelpagano	Santa Tecla-Castelpagano		40.674	14.918	1473	IT
+donald	Donald		-36.369	142.981	1469	AU
+angel albino corzo guadalupe	Ángel Albino Corzo (Guadalupe)		17.126	-93.275	1469	MX
+albion	Albion		41.891	-80.366	1468	US
+shchaslyvtseve	Shchaslyvtseve		46.033	34.834	1461	UA
+agkathia	Agkathiá		40.555	22.471	1459	GR
+вартиковцы	Vartykivtsi	Вартиковцы	48.434	26.793	1457	UA
+вартиківці	Vartykivtsi	Вартиківці	48.434	26.793	1457	UA
+eldorado	Eldorado		43.825	-88.622	1445	US
+banica	Bánica		19.082	-71.705	1443	DO
+rotan	Rotan		32.852	-100.466	1442	US
+el lolo	El Lolo		14.134	-87.254	1438	HN
+西粟倉村	Nishiawakura	西粟倉村	35.179	134.350	1437	JP
+thespies	Thespiés		38.303	23.150	1437	GR
+shcherbanka	Shcherbanka		46.695	30.189	1436	UA
+saint jouvent	Saint-Jouvent		45.957	1.205	1427	FR
+saint donan	Saint-Donan		48.470	-2.885	1421	FR
+koimisi	Koímisi		41.213	23.300	1414	GR
+roa	Roa		5.298	-3.330	1414	CI
+acıkdere	Açıkdere		36.219	36.260	1408	TR
+lencze	Leńcze		49.899	19.735	1408	PL
+villa rotaria	Villa Rotaria		17.194	-100.669	1404	MX
+kasina	Kašina		45.911	16.124	1402	HR
+hyde	Hyde		41.003	-78.463	1399	US
+hyde park	Hyde Park		-19.277	146.797	1399	AU
+el aranado	El Arañado		-31.743	-62.890	1395	AR
+albidona	Albidona		39.923	16.472	1391	IT
+gill	Gill		42.640	-72.500	1387	US
+staveley	Staveley		54.377	-2.818	1384	GB
+norwood	Norwood		44.383	-77.983	1380	CA
+lake catherine	Lake Catherine		42.479	-88.133	1379	US
+bolyarovo	Bolyarovo		42.149	26.810	1368	BG
+kruhloozerka	Kruhloozerka		46.131	32.393	1368	UA
+mineralni bani	Mineralni Bani		41.917	25.350	1367	BG
+sukuta	Sukuta		13.617	-14.917	1364	GM
+holcomb	Holcomb		42.902	-77.420	1361	US
+pely	Pély		47.483	20.350	1359	HU
+diarratiedougou	Diarratiédougou		10.007	-5.252	1355	CI
+gillett	Gillett		44.890	-88.307	1353	US
+banita	Băniţa		45.450	23.267	1352	RO
+montigny lencoup	Montigny-Lencoup		48.452	3.065	1352	FR
+sao marcos da serra	São Marcos da Serra		37.361	-8.378	1352	PT
+hurst	Hurst		51.458	-0.852	1351	GB
+agios spyridon	Ágios Spyrídon		40.208	22.443	1337	GR
+baru	Baru		45.472	23.163	1333	RO
+albitreccia	Albitreccia		41.863	8.943	1322	FR
+gilley	Gilley		47.047	6.483	1310	FR
+offenbach hundheim	Offenbach-Hundheim		49.617	7.551	1310	DE
+valence d albigeois	Valence-d'Albigeois		44.020	2.404	1295	FR
+mitziton	Mitzitón		16.646	-92.543	1293	MX
+banite	Banite		41.617	25.017	1279	BG
+barumini	Barumini		39.702	9.003	1257	IT
+aran	Aran		37.448	40.748	1256	TR
+san donato val di comino	San Donato Val di Comino		41.707	13.812	1256	IT
+loberod	Löberöd		55.776	13.524	1251	SE
+obeliai	Obeliai		55.969	25.156	1247	LT
+zurawiczki	Żurawiczki		50.014	22.499	1247	PL
+lestina	Leština		49.869	16.927	1246	CZ
+janambo	Janambo		20.207	-101.526	1245	MX
+potstat	Potštát		49.637	17.652	1241	CZ
+hydesville	Hydesville		40.548	-124.097	1237	US
+muckendorf an der donau	Muckendorf an der Donau		48.332	16.155	1228	AT
+sant albino	Sant'Albino		43.071	11.807	1227	IT
+thesee	Thésée		47.323	1.309	1225	FR
+νεα σελευκεια	Néa Seléfkeia	Νέα Σελεύκεια	39.525	20.255	1213	GR
+saint donat de montcalm	Saint-Donat-de-Montcalm		46.319	-74.222	1213	CA
+dona ana	Doña Ana		32.390	-106.814	1211	US
+manta rota	Manta Rota		37.168	-7.518	1200	PT
+klingenbach	Klingenbach		47.752	16.541	1196	AT
+stavrove	Stavrove		47.616	29.556	1181	UA
+donaciano ojeda	Donaciano Ojeda		19.491	-100.284	1180	MX
+haag rheintal	Haag (Rheintal)		47.210	9.489	1180	CH
+lughignano	Lughignano		45.625	12.325	1180	IT
+thessalon	Thessalon		46.250	-83.567	1175	CA
+kruhliakivka	Kruhliakivka		49.529	37.715	1173	UA
+gblonle	Gblonlé		7.115	-7.580	1171	CI
+stavky	Stavky		50.416	29.223	1170	UA
+taher gurab	Ţāher Gūrāb		37.383	49.227	1168	IR
+karo gblobo	Karo-Gblobo		7.797	-4.962	1161	CI
+klink	Klink		53.478	12.621	1160	DE
+banivka	Banivka		46.751	36.378	1144	UA
+lolobo	Lolobo		7.722	-5.396	1143	CI
+rota greca	Rota Greca		39.467	16.114	1143	IT
+хетин	Hetin	Хетин	45.662	20.791	1139	RS
+մրգաստան	Mrgastan	Մրգաստան	40.200	44.278	1139	AM
+لالان	Lālān	لالان	35.993	51.578	1135	IR
+верхня рожанка	Verchnia Rozhanka	Верхня Рожанка	48.781	23.515	1134	UA
+верхняя рожанка	Verchnia Rozhanka	Верхняя Рожанка	48.781	23.515	1134	UA
+caldierino rota	Caldierino-Rota		45.416	11.157	1126	IT
+mammari	Mámmari		35.176	33.204	1122	CY
+villefranche d albigeois	Villefranche-d'Albigeois		43.896	2.330	1098	FR
+loberitz	Löberitz		51.654	12.147	1096	DE
+lestelle betharram	Lestelle-Bétharram		43.130	-0.209	1094	FR
+feldkirchen an der donau	Feldkirchen an der Donau		48.345	14.051	1093	AT
+offenhausen	Offenhausen		48.150	13.833	1091	AT
+laiz	Laiz		46.251	4.890	1090	FR
+polje bijela	Polje-Bijela		43.633	17.972	1078	BA
+lestans	Lestans		46.158	12.889	1075	IT
+sankt kathrein am offenegg	Sankt Kathrein am Offenegg		47.301	15.578	1067	AT
+shchaslyve	Shchaslyve		46.906	31.474	1067	UA
+albis	Albiș		47.390	22.245	1059	RO
+groß rheide	Groß Rheide		54.442	9.435	1056	DE
+mammelzen	Mammelzen		50.700	7.667	1056	DE
+кизил чонрав	Krasnaya Polyana	Кизи́л-Чонра́в	45.482	32.938	1048	UA
+hyde heath	Hyde Heath		51.693	-0.654	1047	GB
+ruyton xi towns	Ruyton-XI-Towns		52.796	-2.903	1040	GB
+tienray	Tienray		51.495	6.093	1040	NL
+stavkove	Stavkove		47.180	30.635	1026	UA
+stavaru	Stăvaru		43.864	24.259	1026	RO
+el dorado	El Dorado		17.883	-93.368	1025	MX
+gillonnay	Gillonnay		45.393	5.294	1024	FR
+el dorado	El Dorado		2.774	-72.868	1011	CO
+kunvald	Kunvald		50.129	16.500	1009	CZ
+gillam	Gillam		56.347	-94.708	1007	CA
+donald	Donald		45.222	-122.839	1001	US
+baruchella	Baruchella		45.066	11.452	961	IT
+єрмакове	Yermakovo	Єрмакове	45.854	34.486	909	UA
+lestizza	Lestizza		45.957	13.142	882	IT
+rota d imagna	Rota d'Imagna		45.831	9.512	856	IT
+pieve albignola	Pieve Albignola		45.113	8.960	848	IT
+osmate	Osmate		45.789	8.655	771	IT
+albi	Albi		39.025	16.597	758	IT
+emmersdorf an der donau	Emmersdorf an der Donau		48.241	15.337	753	AT
+llacllin	Llacllin		-10.069	-77.621	723	PE
+lolotla	Lolotla		20.841	-98.717	703	MX
+lestijarvi	Lestijärvi		63.533	24.650	653	FI
+llacanora	Llacanora		-7.194	-78.427	648	PE
+don alvaro	Don Álvaro		38.848	-6.275	625	ES
+san donato di ninea	San Donato di Ninea		39.712	16.047	556	IT
+cathlamet	Cathlamet		46.203	-123.383	532	US
+hyde park	Hyde Park		44.594	-72.617	492	US
+llaclla	Llaclla		-10.299	-77.146	487	PE
+arandiga	Arándiga		41.509	-1.501	481	ES
+baruchowo	Baruchowo		52.494	19.265	434	PL
+kirchberg ob der donau	Kirchberg ob der Donau		48.444	13.938	399	AT
+arancay	Arancay		-9.172	-76.749	394	PE
+aranzueque	Aranzueque		40.491	-3.074	394	ES
+donato	Donato		45.526	7.910	387	IT
+eisgarn	Eisgarn		48.917	15.103	369	AT
+genzone	Genzone		45.180	9.348	358	IT
+hyden	Hyden		37.161	-83.373	351	US
+mannsdorf an der donau	Mannsdorf an der Donau		48.152	16.665	340	AT
+albiztur	Albiztur		43.129	-2.136	299	ES
+marbach an der donau	Marbach an der Donau		48.217	15.150	295	AT
+duronia	Duronia		41.658	14.460	284	IT
+hengsberg	Hengsberg		46.869	15.450	239	AT
+aranda de moncayo	Aranda de Moncayo		41.577	-1.792	214	ES
+somano	Somano		44.535	8.008	213	IT
+albillos	Albillos		42.277	-3.789	212	ES
+arandilla	Arandilla		41.738	-3.429	188	ES
+aranuel	Arañuel		40.067	-0.483	187	ES
+campillo de aranda	Campillo de Aranda		41.610	-3.730	186	ES
+duron	Durón		40.625	-2.727	184	ES
+bidoni	Bidonì		40.113	8.936	159	IT
+arancon	Arancón		41.800	-2.281	108	ES
+aranarache	Aranarache		42.780	-2.229	82	ES
+lobera de onsella	Lobera de Onsella		42.478	-1.022	66	ES
+bani al awwam	Banī al ‘Awwām		15.581	43.587	41	YE
+arandilla del arroyo	Arandilla del Arroyo		40.511	-2.384	36	ES

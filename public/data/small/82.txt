@@ -1,0 +1,612 @@
+ATWN-SMALL	1	130
+amudat	Amudat		1.950	34.950	15000	UG
+кулешовка	Kuleshovka	Кулешовка	47.079	39.555	14668	RU
+codogno	Codogno		45.162	9.702	14583	IT
+гаиворонське поселення	Hayvoron	Гайворонське поселення	48.343	29.866	14523	UA
+korablino	Korablino		53.927	40.024	14469	RU
+hattin	Hattīn		28.042	77.240	14421	IN
+afourer	Afourer		32.207	-6.538	14397	MA
+суходол	Sukhodol	Суходол	53.901	51.212	14296	RU
+cadaval	Cadaval		39.243	-9.103	14228	PT
+由良宿	Yura	由良宿	35.483	133.750	14228	JP
+черниговка	Chernigovka	Черниговка	44.342	132.569	13969	RU
+diego de almagro	Diego de Almagro		-26.390	-70.046	13925	CL
+棚倉町	Tanagura	棚倉町	37.030	140.383	13827	JP
+hatten	Hatten		53.050	8.383	13499	DE
+mouvaux	Mouvaux		50.699	3.134	13285	FR
+मझल	Majholi	मझोली	23.501	79.924	13210	IN
+tholey	Tholey		49.484	7.037	13157	DE
+muri	Muri		46.931	7.487	13054	CH
+اليزي	Illizi	إليزي	26.483	8.467	13029	DZ
+vysoke myto	Vysoké Mýto		49.953	16.162	12849	CZ
+muri	Muri		23.371	85.862	12744	IN
+مركز فكيك	Figuig	مركز فكيك	32.109	-1.229	12516	MA
+yuet wu	Yuet Wu		22.375	113.968	12513	HK
+чернышевск	Chernyshevsk	Чернышевск	52.522	117.017	12466	RU
+kukdeshwar	Kukdeshwar		24.483	75.268	11956	IN
+چهار برج	Chahār Burj	چهار برج	34.245	62.192	11935	AF
+hattian bala	Hattiān Bāla		34.170	73.734	11880	PK
+hattem	Hattem		52.475	6.064	11876	NL
+जयनपर	Jainpur	जियानपुर	26.154	83.335	11674	IN
+জযনপর	Jainpur	জিয়নপুর	26.154	83.335	11674	IN
+morsbach	Morsbach		50.867	7.728	11630	DE
+الارد چهار دانگ	Ālārd	الارد چهار دانگ	35.513	51.060	11616	IR
+hattane	Hattane		32.841	-6.800	11594	MA
+ea po	Ea Pô		12.700	107.883	11575	VN
+ebikon	Ebikon		47.079	8.340	11471	CH
+石滩镇	Shitan	石滩镇	29.176	106.885	11295	CN
+вырица	Vyritsa	Вырица	59.408	30.348	11107	RU
+gucheng	Gucheng		34.481	105.165	11096	CN
+черноморское	Chornomorske	Черноморское	45.507	32.698	11039	UA
+ขามสะแกแสง	Kham Sakae Saeng	ขามสะแกแสง	15.332	102.173	11018	TH
+октябрьскии	Oktyabr’skiy	Октябрьский	55.608	37.977	11000	RU
+agrolandia	Agrolândia		-27.412	-49.826	10990	BR
+vysokyi	Vysokyi		49.894	36.124	10988	UA
+yampil	Yampil		48.241	28.281	10957	UA
+soata	Soatá		6.334	-72.683	10945	CO
+рощинскии	Roschinskiy	Рощинский	53.051	50.497	10903	RU
+vysokovsk	Vysokovsk		56.317	36.550	10772	RU
+јужно сухокумск	Yuzhno-Sukhokumsk	Јужно-Сухокумск	44.660	45.648	10665	RU
+кaнтaр сухокумск	Yuzhno-Sukhokumsk	Кăнтăр Сухокумск	44.660	45.648	10665	RU
+кьибле сухокумск	Yuzhno-Sukhokumsk	Кьибле-Сухокумск	44.660	45.648	10665	RU
+южно сухокумск	Yuzhno-Sukhokumsk	Южно-Сухокумск	44.660	45.648	10665	RU
+южно сухокумск балһсн	Yuzhno-Sukhokumsk	Южно-Сухокумск балһсн	44.660	45.648	10665	RU
+южно сухокумськ	Yuzhno-Sukhokumsk	Южно-Сухокумськ	44.660	45.648	10665	RU
+поселок имени морозова	Imeni Morozova	Посёлок имени Морозова	59.976	31.038	10623	RU
+soto la marina	Soto la Marina		23.769	-98.205	10620	MX
+satai	Satai		24.722	79.631	10592	IN
+lai tsui court	Lai Tsui Court		22.334	114.155	10438	HK
+باغ بهادران	Bāgh-e Bahādorān	باغ بهادران	32.377	51.188	10279	IR
+октябрське	Biyuk-Onlar	Октябрське	45.289	34.135	10244	UA
+октябрьское	Biyuk-Onlar	Октябрьское	45.289	34.135	10244	UA
+san diego country estates	San Diego Country Estates		33.007	-116.784	10109	US
+tsui chuk garden	Tsui Chuk Garden		22.346	114.188	10071	HK
+красныи октябрь	Krasnyy Oktyabr’	Красный Октябрь	56.117	38.883	9999	RU
+revda	Revda		67.937	34.561	9780	RU
+деражня	Derazhnya	Деражня	49.269	27.429	9772	UA
+romodanovo	Romodanovo		54.420	45.340	9646	RU
+wan tsui estate	Wan Tsui Estate		22.261	114.237	9532	HK
+घरघड	Gharghoda	घरघोड़ा	22.174	83.352	9455	IN
+ઘરઘડ	Gharghoda	ઘરઘોડા	22.174	83.352	9455	IN
+چهار برج قدیم	Chahār Borj	چهار برج قدیم	37.125	45.978	9406	IR
+рощино	Roshchino	Рощино	60.252	29.608	9346	RU
+черняхов	Cherniakhiv	Черняхов	50.454	28.667	9214	UA
+черняхів	Cherniakhiv	Черняхів	50.454	28.667	9214	UA
+поселок имени свердлова	Imeni Sverdlova	Посёлок имени Свердлова	59.796	30.666	9151	RU
+nykøbing mors	Nykøbing Mors		56.793	8.853	9033	DK
+октябрьскии	Oktyabr’skiy	Октябрьский	61.089	43.172	9008	RU
+октябрьскии	Oktyabr’skiy	Октябрьский	56.517	57.205	8990	RU
+чернобаевкæ	Chornobaivka	Чернобаевкæ	46.696	32.545	8954	UA
+чернобаевка	Chornobaivka	Чернобаевка	46.696	32.545	8954	UA
+流顺	Liushun	流顺	34.649	103.541	8876	CN
+sotomayor	Sotomayor		1.495	-77.521	8703	CO
+soto del real	Soto del Real		40.753	-3.780	8694	ES
+монастирище	Monastyryshche	Монастирище	48.995	29.810	8647	UA
+монастырище	Monastyryshche	Монастырище	48.995	29.810	8647	UA
+октябрьскии	Oktyabr’skiy	Октябрьский	50.445	36.361	8471	RU
+черноморскии	Chernomorskiy	Черноморский	44.851	38.494	8454	RU
+yeed	Yeed		4.550	43.033	8429	SO
+zirl	Zirl		47.274	11.240	8291	AT
+vysokaya gora	Vysokaya Gora		55.910	49.313	8013	RU
+tacima	Tacima		-6.488	-35.637	8010	BR
+черныи яр	Chyorny Yar	Черный Яр	48.062	46.109	8006	RU
+auxonne	Auxonne		47.193	5.387	7958	FR
+надтеречное	Nadterechnoje	Надтеречное	43.623	45.340	7877	RU
+верхняя хава	Verkhnyaya Khava	Верхняя Хава	51.842	39.938	7870	RU
+muribeca	Muribeca		-10.427	-36.959	7822	BR
+olombo	Olombo		-1.265	15.900	7821	CG
+1 decembrie	1 Decembrie		44.291	26.058	7817	RO
+miory	Miory		55.622	27.628	7756	BY
+larreynaga	Larreynaga		12.676	-86.571	7703	NI
+pebble creek	Pebble Creek		28.148	-82.346	7622	US
+scobinti	Scobinţi		47.402	26.912	7618	RO
+laje do muriae	Laje do Muriaé		-21.206	-42.123	7584	BR
+поварово	Povarovo	Поварово	56.067	37.050	7539	RU
+черняевка	Zhibek Zholy	Черняевка	41.476	69.365	7537	KZ
+tholen	Tholen		51.532	4.221	7475	NL
+tholur	Tholur		10.572	76.129	7454	IN
+murillo colonia	Murillo Colonia		26.256	-98.113	7344	US
+ayy	‘Ayy		31.134	35.644	7340	JO
+villa de soto	Villa de Soto		-30.855	-64.985	7303	AR
+桑科乡	Sangke	桑科乡	35.112	102.427	7236	CN
+yampil	Yampil’		51.948	33.788	7200	UA
+октябрьскии	Aktsyabrski	Октябрьский	52.648	28.880	7167	BY
+чернобаи	Chornobay	Чернобай	49.671	32.324	7162	UA
+san diego de la union	San Diego de la Unión		21.468	-100.873	7116	MX
+іслям терек	Islyam-Terek	Іслям-Терек	45.230	35.200	7064	UA
+murino	Murino		60.048	30.452	7023	RU
+ebikro ndakro	Ebikro-Ndakro		5.725	-3.111	6966	CI
+merry pebble stream	Merry Pebble Stream		-24.766	31.219	6905	ZA
+vysokiy	Vysokiy		68.136	33.419	6860	RU
+allieres et risset	Allières-et-Risset		45.099	5.679	6815	FR
+tesechoacan	Tesechoacan		18.137	-95.658	6783	MX
+jaworze	Jaworze		49.794	18.948	6723	PL
+чернь	Chern’	Чернь	53.452	36.912	6689	RU
+困牛坪	Longsheng	困牛坪	30.775	107.550	6576	CN
+lemsahl mellingstedt	Lemsahl-Mellingstedt		53.690	10.096	6554	DE
+vysokiy mys	Vysokiy Mys		61.227	72.137	6522	RU
+de soto	De Soto		38.139	-90.555	6495	US
+zukowo	Żukowo		54.342	18.365	6494	PL
+muri	Muri		47.274	8.339	6463	CH
+koradacheri	Koradacheri		10.770	79.492	6450	IN
+kora	Kōra		35.204	136.261	6362	JP
+افس	Afis	افس	35.907	36.804	6338	SY
+koradi	Korādi		21.248	79.106	6321	IN
+tsui wan estate	Tsui Wan Estate		22.268	114.240	6288	HK
+чернишовка	Chervonohryhorivka	Чернишовка	47.619	34.538	6270	UA
+taciba	Taciba		-22.390	-51.285	6260	BR
+чингарлау	Shyngyrlau	Чингарлау	51.100	54.084	6218	KZ
+чингирлау	Shyngyrlau	Чингирлау	51.100	54.084	6218	KZ
+larroque	Larroque		-33.035	-59.000	6200	AR
+mufumbwe	Mufumbwe		-13.683	24.800	6155	ZM
+демьяново	Dem’yanovo	Демьяново	60.351	47.084	6148	RU
+buqei a	Buqei‘a		32.978	35.334	6114	IL
+الزيتونية	Az Zaytūnīyah	الزيتونية	31.954	35.162	6107	PS
+truth or consequences	Truth or Consequences		33.128	-107.253	6079	US
+de soto	De Soto		38.979	-94.969	6074	US
+октябрьскии	Oktyabr’skiy	Октябрьский	54.227	38.894	6067	RU
+agronomica	Agronômica		-27.265	-49.711	6055	BR
+октябрьскии	Oktyabr’skiy	Октябрьский	49.057	140.255	6037	RU
+arcman	Arçman		38.543	57.157	6014	TM
+iizakamachi	Iizakamachi		37.833	140.450	5977	JP
+сухобезводное	Sukhobezvodnoye	Сухобезводное	57.049	44.889	5970	RU
+satan	Satan		42.482	130.143	5961	KP
+west hattiesburg	West Hattiesburg		31.319	-89.375	5909	US
+черниговка	Chernihivka	Черниговка	47.195	36.216	5813	UA
+чернігівка	Chernihivka	Чернігівка	47.195	36.216	5813	UA
+чернухино	Chornukhyne	Чернухино	48.323	38.517	5703	UA
+چهارده	Dībāj	چهارده	36.427	54.224	5647	IR
+монастириська	Monastyryska	Монастириська	49.091	25.171	5618	UA
+монастыриска	Monastyryska	Монастыриска	49.091	25.171	5618	UA
+korand	Korand		37.959	55.517	5616	IR
+patrocinio do muriae	Patrocínio do Muriaé		-21.152	-42.215	5576	BR
+morshyn	Morshyn		49.155	23.871	5562	UA
+usurbil	Usurbil		43.272	-2.049	5559	ES
+urkarakh	Urkarakh		42.163	47.630	5548	RU
+rancho murieta	Rancho Murieta		38.502	-121.095	5488	US
+ماه نشان	Māhneshān	ماه نشان	36.744	47.672	5487	IR
+чернышковскии	Chernyshkovskiy	Чернышковский	48.424	42.229	5458	RU
+muriaro	Muriāro		25.821	85.903	5457	IN
+чернолесское	Chernolesskoye	Чернолесское	44.716	43.713	5386	RU
+cadale	Cadale		2.760	46.322	5385	SO
+ミナミタ	Minamida	ミナミダ	40.215	141.418	5378	JP
+san diego de alejandria	San Diego de Alejandría		20.993	-101.993	5312	MX
+romont	Romont		46.697	6.919	5276	CH
+jaworzyna slaska	Jaworzyna Śląska		50.913	16.432	5242	PL
+san dieguito xochimanca	San Dieguito Xochimanca		19.491	-98.825	5239	MX
+поселок лугомелиоративнои станции	LMS	Поселок ЛугоМелиоративной станции	55.314	37.185	5238	RU
+улкен нарын	Ulken Naryn	Улкен Нарын	49.212	84.508	5236	KZ
+рощино	Roshchino	Рощино	55.310	61.264	5231	RU
+江盘	Jiangpan	江盘	33.779	104.365	5149	CN
+чернышевскии	Chernyshevskiy	Чернышевский	63.016	112.469	5137	RU
+semur en auxois	Semur-en-Auxois		47.483	4.333	5124	FR
+stara vyzhivka	Stara Vyzhivka		51.437	24.440	5058	UA
+diegem	Diegem		50.897	4.434	5001	BE
+muringur vadakummuri	Muringur Vadakummuri		10.289	76.339	4981	IN
+satakha	Satakha		25.925	94.436	4964	IN
+korangarapadi	Korangarapādi		13.310	74.761	4944	IN
+vysokaye	Vysokaye		52.371	23.371	4940	BY
+cadaujac	Cadaujac		44.755	-0.530	4826	FR
+нехаевская	Nekhayevskaya	Нехаевская	50.408	41.749	4714	RU
+нехаевски	Nekhayevskaya	Нехаевски	50.408	41.749	4714	RU
+нехаевскии	Nekhayevskaya	Нехаевский	50.408	41.749	4714	RU
+нехаєвська	Nekhayevskaya	Нехаєвська	50.408	41.749	4714	RU
+russko vysotskoye	Russko-Vysotskoye		59.700	29.944	4711	RU
+satama sokoura	Satama-Sokoura		7.900	-4.364	4679	CI
+وایقان	Vāyqān	وایقان	38.129	45.713	4678	IR
+сакмара	Sakmara	Сакмара	51.984	55.334	4594	RU
+баабушкин хото	Babushkin	Баабушкин хото	51.712	105.865	4578	RU
+ツナキ	Tsunagi	ツナギ	32.236	130.476	4574	JP
+хотов	Khotiv	Хотов	50.331	30.468	4569	UA
+сухобузимское	Sukhobuzimskoye	Сухобузимское	56.501	93.273	4550	RU
+چهار برج	Chahār Borj	چهار برج	36.462	59.482	4524	IR
+монастырщина	Monastyrshchina	Монастырщина	54.350	31.841	4501	RU
+hattorf	Hattorf		51.650	10.237	4456	DE
+сухоіванівка	Stepnohirsk	Сухоіванівка	47.590	35.364	4420	UA
+tera kora	Tera Kora		12.224	-69.029	4388	CW
+san diego	San Diego		27.764	-98.239	4368	US
+نوبا	Nūbā	نوبا	31.609	35.035	4328	PS
+слов яногірськ	Svyatohirsk	Слов'яногірськ	49.041	37.572	4309	UA
+saint sebastien de morsent	Saint-Sébastien-de-Morsent		49.011	1.087	4297	FR
+satama sokoro	Satama-Sokoro		7.898	-4.530	4268	CI
+sedeh	Sedeh		34.829	59.890	4258	IR
+seeheilbad graal muritz	Seeheilbad Graal-Müritz		54.251	12.251	4242	DE
+roxton pond	Roxton Pond		45.483	-72.666	4224	CA
+монастырище	Monastyrishche	Монастырище	44.195	132.498	4192	RU
+asopos	Asopós		36.730	22.855	4164	GR
+soto del barco	Soto del Barco		43.533	-6.070	4108	ES
+монаишы	Munayshy	Монайшы	43.500	52.097	4085	KZ
+красныи октябрь	Krasnyy Oktyabr’	Красный Октябрь	55.657	64.813	4084	RU
+satan	Satan		6.863	124.409	4068	PH
+کاظم اباد	Kāz̧emābād	کاظم آباد	30.567	56.845	4060	IR
+черное	Chornoye	Черное	55.746	38.069	4047	RU
+vysokopillya	Vysokopillya		47.489	33.531	4035	UA
+satao	Sátão		40.742	-7.733	4034	PT
+кулевча	Kulevcha	Кулевча	46.033	29.940	4032	UA
+vyzhnytsya	Vyzhnytsya		48.245	25.181	3976	UA
+vysokogornyy	Vysokogornyy		50.099	139.123	3926	RU
+santokhpur unwan	Santokhpur Unwan		26.949	79.114	3900	IN
+черноерковская	Chernoyerkovskaya	Черноерковская	45.433	37.769	3856	RU
+agronom	Agronom		45.140	39.195	3820	RU
+vysoke tatry	Vysoké Tatry		49.136	20.244	3810	SK
+черніів	Cherniiv	Черніїв	48.856	24.716	3801	UA
+syava	Syava		58.015	46.322	3776	RU
+san diego alcala	San Diego Alcalá		19.451	-99.621	3766	MX
+murighiol	Murighiol		45.033	29.167	3761	RO
+seden	Seden		55.426	10.443	3743	DK
+поселок имени тельмана	Im. Telmana Posyolok	Поселок имени Тельмана	55.564	38.039	3673	RU
+tesedikovo	Tešedíkovo		48.106	17.852	3656	SK
+черноисточинск	Chernoistochinsk	Черноисточинск	57.736	59.872	3646	RU
+кызыл октябрь	Kyzyl-Oktyabr’	Кызыл-Октябрь	41.102	72.793	3641	KG
+خابوز	Jābūz	خابوز	35.234	58.083	3639	IR
+quipot	Quipot		13.956	121.319	3616	PH
+суховоля	Sukhovolya	Суховоля	49.824	23.838	3612	UA
+orscholz	Orscholz		49.506	6.525	3609	DE
+кызыл октябрьскии	Kyzyl-Oktyabr’skiy	Кызыл-Октябрьский	43.826	41.786	3603	RU
+болбасoвo	Bolbasovo	Болбасoвo	54.417	30.288	3600	BY
+quipama	Quípama		5.519	-74.178	3571	CO
+sare yoba diega	Saré Yoba Diéga		12.766	-15.107	3551	SN
+rincon de soto	Rincón de Soto		42.235	-1.852	3544	ES
+huxley	Huxley		41.895	-93.601	3536	US
+rodhitsa	Rodhítsa		38.888	22.464	3509	GR
+чернеча мотовилівка	Motovylivka	Чернеча Мотовилівка	50.158	30.074	3499	UA
+morschwil	Mörschwil		47.471	9.423	3496	CH
+октябрьскии	Oktyabr’skiy	Октябрьский	48.655	43.804	3489	RU
+muricilandia	Muricilândia		-7.146	-48.610	3485	BR
+luwangsangbam	Luwangsangbam		24.870	93.922	3458	IN
+san diego	San Diego		14.042	120.626	3451	PH
+чернуха	Chernukha	Чернуха	55.597	43.756	3448	RU
+hoosick falls	Hoosick Falls		42.901	-73.352	3432	US
+koran	Koran		43.810	18.570	3395	BA
+ostojicevo	Ostojićevo		45.889	20.166	3395	RS
+kai tsui court	Kai Tsui Court		22.262	114.251	3379	HK
+чернянка	Chornianka	Чернянка	46.652	33.360	3363	UA
+famienkro	Famienkro		7.863	-3.986	3357	CI
+اولاد السعيد	Oulad Saïd	أولاد السعيد	29.421	0.239	3357	DZ
+чернышевка	Chernyshëvka	Чернышевка	44.201	133.137	3319	RU
+красн октябрь	Krasnyy Oktyabr’	Красн.Октябрь	51.540	45.704	3303	RU
+красныи октябрь	Krasnyy Oktyabr’	Красный Октябрь	51.540	45.704	3303	RU
+yunquera	Yunquera		36.733	-4.921	3298	ES
+entlebuch	Entlebuch		46.996	8.064	3293	CH
+zrnovnica	Žrnovnica		43.521	16.559	3279	HR
+саджавка	Sadzhavka	Саджавка	48.567	24.800	3278	UA
+san diego los padres cuexcontitlan seccion 5 b	San Diego los Padres Cuexcontitlán Sección 5 B		19.376	-99.612	3242	MX
+zrnovci	Zrnovci		41.855	22.445	3236	MK
+korampallam	Korampallam		8.775	78.092	3228	IN
+zhitnevo	Zhitnevo		55.342	37.915	3193	RU
+yoboki	Yoboki		11.511	42.106	3147	DJ
+jaworzynka	Jaworzynka		49.540	18.870	3109	PL
+کاظم اباد	Kāz̧emābād	کاظم آباد	36.373	59.639	3102	IR
+کاظم اباد پنجشنبه	Kāz̧emābād	کاظم آباد پنجشنبه	36.373	59.639	3102	IR
+vysokoye	Vysokoye		43.463	39.967	3090	RU
+vysotskoye	Vysotskoye		45.025	42.906	3078	RU
+поселки	Poselki	Поселки	53.132	46.503	3069	RU
+marina di fuscaldo	Marina di Fuscaldo		39.424	16.007	3064	IT
+чернятин	Cherniatyn	Чернятин	48.660	25.448	3046	UA
+dapdapan	Dapdapan		11.494	122.631	3040	PH
+likavka	Likavka		49.093	19.312	3031	SK
+yobouessou	Yobouessou		6.927	-4.045	3015	CI
+yaxcaba	Yaxcabá		20.547	-88.827	3007	MX
+vysoka nad kysucou	Vysoká nad Kysucou		49.379	18.544	2984	SK
+hattenhofen	Hattenhofen		48.666	9.575	2964	DE
+черницыно	Chernichenskiye Dvory	Черницыно	51.507	36.051	2959	RU
+черниченские дворы	Chernichenskiye Dvory	Черниченские Дворы	51.507	36.051	2959	RU
+san diego linares	San Diego Linares		19.386	-99.637	2914	MX
+morsum	Morsum		52.953	9.080	2912	DE
+cadaques	Cadaqués		42.289	3.277	2894	ES
+аликово	Alikovo	Аликово	55.738	46.755	2886	RU
+quipot	Quipot		11.283	123.000	2883	PH
+mgarr	Mġarr		36.025	14.295	2868	MT
+codogne	Codognè		45.860	12.413	2840	IT
+romos	Romos		45.833	23.283	2824	RO
+jawornik	Jawornik		49.856	19.893	2822	PL
+romodan	Romodan		49.991	33.326	2771	UA
+quipot	Quipot		13.779	121.397	2764	PH
+morschwiller le bas	Morschwiller-le-Bas		47.736	7.270	2754	FR
+շխլար	Lusarat	Շխլար	39.874	44.587	2738	AM
+sede nova	Sede Nova		-27.635	-53.946	2704	BR
+vaiusu	Vaiusu		-13.827	-171.793	2686	WS
+черневцы	Chernivtsi	Черневцы	48.541	28.125	2672	UA
+черновцы	Chernivtsi	Черновцы	48.541	28.125	2672	UA
+чернівці	Chernivtsi	Чернівці	48.541	28.125	2672	UA
+campo tizzoro	Campo Tizzoro		44.040	10.852	2655	IT
+ружаны	Ruzhany	Ружаны	52.866	24.891	2642	BY
+santa familia	Santa Familia		17.186	-89.074	2600	BZ
+inicbulan	Inicbulan		13.820	120.983	2570	PH
+morsbach	Morsbach		49.168	6.872	2541	FR
+san diego la huerta	San Diego la Huerta		19.145	-99.633	2540	MX
+creixell	Creixell		41.166	1.440	2510	ES
+поселок назарьево	Nazar'yevo	посёлок Назарьево	55.674	37.040	2500	RU
+чернухи	Chornukhy	Чернухи	50.268	32.936	2491	UA
+san diego	San Diego		14.187	121.487	2488	PH
+sagrada familia	Sagrada Família		-27.707	-53.136	2480	BR
+хохлово	Khokhlovo	Хохлово	59.149	37.400	2478	RU
+неполоковцы	Nepolokivtsi	Неполоковцы	48.388	25.635	2471	UA
+неполоківці	Nepolokivtsi	Неполоківці	48.388	25.635	2471	UA
+باغ بهزاد	Bāgh-e Behzād	باغ بهزاد	31.450	51.170	2454	IR
+naz sciaves natz schabs	Naz-Sciaves - Natz-Schabs		46.769	11.666	2430	IT
+yunquera de henares	Yunquera de Henares		40.751	-3.163	2420	ES
+hattstedt	Hattstedt		54.528	9.022	2416	DE
+san diego del cerrito	San Diego del Cerrito		19.509	-100.007	2402	MX
+ciezkowice	Ciężkowice		49.786	20.973	2395	PL
+morske	Morske		44.826	34.803	2394	UA
+le tholonet	Le Tholonet		43.522	5.511	2383	FR
+чернавчицы	Charnawchytsy	Чернавчицы	52.219	23.740	2372	BY
+murindo	Murindó		6.981	-76.821	2372	CO
+چهار روستايی	Chahār Rūstā’ī	چهار روستائی	29.548	50.782	2365	IR
+черновка	Chornivka	Черновка	48.418	26.012	2364	UA
+larrainzar	Larráinzar		16.884	-92.713	2364	MX
+ostoros	Ostoros		47.867	20.433	2362	HU
+sataniv	Sataniv		49.255	26.254	2352	UA
+yampil	Yampil’		48.936	37.956	2302	UA
+lacın	Laçın		39.637	46.550	2300	AZ
+октябрьскии	Октябрьский		54.041	28.198	2300	BY
+tesero	Tesero		46.292	11.509	2281	IT
+mehkerek	Méhkerék		46.783	21.450	2274	HU
+bobbio	Bobbio		44.768	9.384	2260	IT
+нікіта	Nikita	Нікіта	44.513	34.235	2257	UA
+kiebitzreihe	Kiebitzreihe		53.782	9.615	2256	DE
+miorcani	Miorcani		48.202	26.853	2248	RO
+dorp soto	Dorp Soto		12.277	-69.112	2233	CW
+dapdap	Dapdap		12.062	125.488	2223	PH
+cadagmayan norte	Cadagmayan Norte		10.817	122.500	2212	PH
+vysoka pri morave	Vysoká pri Morave		48.329	16.912	2212	SK
+черноморец	Chernomorets	Черноморец	42.444	27.639	2194	BG
+hattieville	Hattieville		17.448	-88.394	2184	BZ
+sagrada familia	Sagrada Familia		13.269	123.398	2176	PH
+feuerthalen	Feuerthalen		47.691	8.644	2165	CH
+թումանյան	Dsegh	Թումանյան	40.962	44.650	2137	AM
+hatting	Hatting		55.853	9.769	2132	DK
+κατω κλεστινα	Káto Kleinés	Κάτω Κλέστινα	40.849	21.397	2132	GR
+черна	Cherna	Черна	48.138	23.193	2131	UA
+błazowa	Błażowa		49.885	22.100	2129	PL
+dapdap	Dapdap		12.216	123.766	2127	PH
+la codosera	La Codosera		39.209	-7.173	2119	ES
+rissing	Rissing		16.875	120.434	2117	PH
+поселок им воровского	Imeni Vorovskogo	Посёлок им. Воровского	55.724	41.119	2110	RU
+akirkeby	Åkirkeby		55.071	14.920	2109	DK
+codognan	Codognan		43.732	4.220	2100	FR
+пуксоозеро	Puksoozero	Пуксоозеро	62.590	40.607	2086	RU
+ustronie morskie	Ustronie Morskie		54.215	15.756	2081	PL
+tzeltal	Tzeltal		16.939	-92.478	2068	MX
+aduard	Aduard		53.257	6.460	2030	NL
+san diego	San Diego		19.857	-97.361	2026	MX
+hatton	Hatton		52.300	-1.633	2020	GB
+октябрьскии	Oktyabr’skiy	Октябрьский	56.219	42.041	2017	RU
+asopas	Āsopās		30.643	52.400	2016	IR
+поселок восход	Posëlok Voskhod	Посёлок Восход	53.777	30.350	2000	BY
+vysoky ujezd	Vysoký Újezd		49.992	14.206	1995	CZ
+san diego el organal	San Diego el Organal		18.731	-98.517	1982	MX
+soto de vinuelas	Soto de Viñuelas		40.610	-3.689	1976	ES
+lysice	Lysice		49.452	16.537	1966	CZ
+hatten	Hatten		48.901	7.980	1965	FR
+satapuala	Satapuala		-13.835	-171.980	1963	WS
+larraga	Larraga		42.558	-1.850	1959	ES
+vysokinichi	Vysokinichi		54.909	36.931	1931	RU
+soto de la vega	Soto de la Vega		42.332	-5.882	1923	ES
+tacir	Tacir		40.526	29.740	1915	TR
+quipile	Quipile		4.745	-74.534	1896	CO
+монастирець	Monastyrets	Монастирець	48.294	23.427	1891	UA
+san juan bautista lo de soto	San Juan Bautista Lo de Soto		16.512	-98.348	1890	MX
+драница	Dranytsya	Драница	48.227	26.533	1886	UA
+драниця	Dranytsya	Драниця	48.227	26.533	1886	UA
+суховерхов	Sukhoverkhiv	Суховерхов	48.462	25.754	1881	UA
+суховерхів	Sukhoverkhiv	Суховерхів	48.462	25.754	1881	UA
+vysotsk	Vysotsk		60.625	28.568	1873	RU
+yampil	Yampil		49.962	26.239	1873	UA
+чернишове	Chernyshevo	Чернишове	45.782	33.428	1866	UA
+чернышево	Chernyshevo	Чернышево	45.782	33.428	1866	UA
+murillo	Murillo		4.874	-75.172	1860	CO
+дымка	Dymka	Дымка	48.094	25.968	1855	UA
+καριτσα	Karítsa	Καρίτσα	40.187	22.482	1843	GR
+san diego huehuecalco	San Diego Huehuecalco		19.092	-98.764	1824	MX
+запсонь	Zapson	Запсонь	48.280	22.475	1799	UA
+san pedro ozumacin	San Pedro Ozumacín		17.679	-96.226	1783	MX
+hattert	Hattert		50.667	7.767	1767	DE
+ostopovice	Ostopovice		49.161	16.545	1751	CZ
+чернетчина	Chernechchyna	Чернетчина	50.304	34.809	1746	UA
+чернеччина	Chernechchyna	Чернеччина	50.304	34.809	1746	UA
+vysotsk	Vysotsk		51.724	26.660	1746	UA
+yoboueagui	Yobouéagui		5.301	-6.649	1744	CI
+fuschl am see	Fuschl am See		47.800	13.300	1733	AT
+bobbau	Bobbau		51.687	12.273	1697	DE
+creil	Creil		52.764	5.660	1695	NL
+teseyeh	Teseyeh		37.371	49.688	1688	IR
+cadafais	Cadafais		39.005	-9.004	1687	PT
+ταλα	Tála	Τάλα	34.836	32.431	1655	CY
+ամասիա	Amasia	Ամասիա	40.956	43.784	1651	AM
+san diego de los banos	San Diego de Los Baños		22.647	-83.368	1643	CU
+n gapye	N’gapyé		9.588	-6.832	1642	CI
+diegten	Diegten		47.414	7.811	1633	CH
+bernardo larroude	Bernardo Larroudé		-35.026	-63.582	1619	AR
+le tholy	Le Tholy		48.082	6.744	1592	FR
+de soto	De Soto		37.818	-89.228	1575	US
+gofabo	Gofabo		6.824	-5.090	1572	CI
+creissels	Creissels		44.086	3.062	1569	FR
+vidzy	Vidzy		55.396	26.632	1546	BY
+zadverice rakova	Zádveřice-Raková		49.216	17.805	1546	CZ
+черная холуница	Chërnaya Kholunitsa	Черная Холуница	58.851	51.715	1539	RU
+чернелиця	Chernelytsia	Чернелиця	48.813	25.427	1533	UA
+aillant sur tholon	Aillant-sur-Tholon		47.874	3.350	1530	FR
+san jose ozumba	San José Ozumba		19.233	-97.728	1528	MX
+поселок пансионат клязьминское водохранилище	Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"	Поселок Пансионат «Клязьминское водохранилище»	55.995	37.672	1520	RU
+поселок туристического пансионата клязьминское водохранилище	Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"	Посёлок Туристического пансионата «Клязьминское водохранилище»	55.995	37.672	1520	RU
+hatton vale	Hatton Vale		-27.567	152.467	1510	AU
+کاظم اباد	Kāz̧emābād	کاظم آباد	36.430	59.475	1501	IR
+поселок марьино	Posëlok Mar’ino	Посёлок Марьино	55.550	37.320	1500	RU
+santa teresita de don diego	Santa Teresita de Don Diego		20.880	-100.779	1487	MX
+rabla	Rablà		46.670	11.065	1480	IT
+минковци	Mynkivtsi	Минковци	48.854	27.109	1479	UA
+минківці	Mynkivtsi	Минківці	48.854	27.109	1479	UA
+morsano	Morsano		45.860	12.928	1478	IT
+кустолово суходилка	Kustolovo-Sukhodilka	Кустолово-Суходилка	49.381	34.733	1467	UA
+кустолово суходілка	Kustolovo-Sukhodilka	Кустолово-Суходілка	49.381	34.733	1467	UA
+san diego	San Diego		19.008	-99.654	1463	MX
+шебутинци	Shebutyntsi	Шебутинци	48.519	27.171	1463	UA
+шебутинці	Shebutyntsi	Шебутинці	48.519	27.171	1463	UA
+велика чернігівка	Velyka Chernihivka	Велика Чернігівка	48.962	39.420	1460	UA
+թումանյան	Tumanyan	Թումանյան	41.002	44.649	1456	AM
+vigneulles les hattonchatel	Vigneulles-lès-Hattonchâtel		48.982	5.705	1453	FR
+pouilly en auxois	Pouilly-en-Auxois		47.262	4.556	1429	FR
+tacicuaro	Tacícuaro		19.670	-101.359	1428	MX
+larressore	Larressore		43.370	-1.439	1426	FR
+evessen	Evessen		52.189	10.711	1422	DE
+hatting	Hatting		47.279	11.168	1418	AT
+hattenhofen	Hattenhofen		48.222	11.116	1415	DE
+октябрське	Oktyabr'skoye	Октябрське	45.362	36.368	1415	UA
+октябрьское	Oktyabr'skoye	Октябрьское	45.362	36.368	1415	UA
+tsau	Tsau		-20.165	22.456	1409	BW
+san diego el grande	San Diego el Grande		20.888	-101.410	1407	MX
+zrnovo	Žrnovo		42.945	17.110	1401	HR
+asopia	Asopía		38.299	23.502	1375	GR
+vysoke nad jizerou	Vysoké nad Jizerou		50.686	15.402	1363	CZ
+san diego	San Diego		19.889	-102.833	1361	MX
+el potrero de sataya	El Potrero de Sataya		24.690	-107.709	1351	MX
+tesetice	Těšetice		49.593	17.126	1350	CZ
+krynica morska	Krynica Morska		54.381	19.444	1339	PL
+kalınkoz	Kalınkoz		37.132	29.320	1338	TR
+поселок опытно показательного хозяиства ермолино	Yermolino	Посёлок Опытно-Показательного Хозяйства Ермолино	56.149	37.491	1334	RU
+yoboue n zue	Yoboué-N'Zué		7.591	-5.480	1331	CI
+аликеч	Okhotskoye	Алике́ч	45.486	34.864	1328	UA
+barrio san diego	Barrio San Diego		17.279	-97.674	1317	MX
+бендзари	Bendzary	Бендзари	47.929	29.677	1316	UA
+бендзары	Bendzary	Бендзары	47.929	29.677	1316	UA
+san diego	San Diego		14.050	-86.467	1306	HN
+поселок совхоза петровскии	Petrovskiy	Посёлок Совхоза Петровский	52.242	40.650	1304	RU
+jerxheim	Jerxheim		52.082	10.898	1279	DE
+koramanlar	Koramanlar		41.414	32.191	1278	TR
+kalos agros	Kalós Agrós		41.105	24.086	1275	GR
+cadalen	Cadalen		43.850	1.981	1266	FR
+zadvorsko	Zadvorsko		45.720	15.909	1260	HR
+чернополье	Chernopolye	Чернополье	45.044	34.639	1251	UA
+likarstvenne	Likarstvenne		44.942	33.822	1241	UA
+san diego	San Diego		24.382	-107.331	1240	MX
+patlicha	Patlicha		17.439	-98.722	1235	MX
+murillo de rio leza	Murillo de Río Leza		42.401	-2.325	1231	ES
+an nuway imah	An Nuway‘imah		31.892	35.435	1229	PS
+creighton	Creighton		54.750	-101.901	1203	CA
+agronomos mexicanos	Agrónomos Mexicanos		16.350	-93.530	1202	MX
+mavarz	Mavarz		32.154	50.103	1201	IR
+jawornik	Jawornik		49.846	21.894	1200	PL
+нехачево	Nyakhachava	Нехачево	52.644	25.203	1200	BY
+γριζανο	Grizáno	Γριζάνο	39.632	22.053	1192	GR
+γριζανον	Grizáno	Γριζάνον	39.632	22.053	1192	GR
+νεα ροδα	Néa Róda	Νέα Ρόδα	40.381	23.924	1192	GR
+октябрське	Oktyabr’skoye	Октябрське	45.655	33.949	1192	UA
+октябрьское	Oktyabr’skoye	Октябрьское	45.655	33.949	1192	UA
+красныи октябрь	Krasnyy Oktyabr’	Красный Октябрь	56.103	41.384	1189	RU
+alfonso garzon granjas familiares	Alfonso Garzón [Granjas Familiares]		32.547	-116.617	1188	MX
+naima	Naima		34.603	-2.218	1188	MA
+dorp tera kora	Dorp Tera Kora		12.137	-68.260	1186	BQ
+шебунино	Shebunino	Шебунино	46.428	141.858	1177	RU
+джеирах	Dzhayrakh	Джейрах	42.824	44.677	1174	RU
+la esperanza granjas familiares	La Esperanza [Granjas Familiares]		32.463	-117.105	1173	MX
+sedegliano	Sedegliano		46.014	12.977	1169	IT
+korace	Koraće		45.067	17.935	1165	BA
+rynhach	Rynhach		48.310	26.244	1165	UA
+lemsid	Lemsid		26.539	-13.839	1161	EH
+թումանյանի սովխոզին կից ավան	Haghtanak	Թումանյանի սովխոզին կից ավան	41.217	44.914	1149	AM
+yaxcopoil	Yaxcopoil		20.745	-89.722	1149	MX
+zetrozon	Zétrozon		7.049	-7.170	1149	CI
+las mercedes agropecuaria	Las Mercedes [Agropecuaria]		29.364	-110.952	1147	MX
+fami	Famī		33.743	51.967	1142	IR
+san diego de alcala	San Diego de Alcalá		20.030	-100.864	1140	MX
+satanta	Satanta		37.437	-100.972	1133	US
+auxon dessous	Auxon-Dessous		47.300	5.950	1131	FR
+muriwai beach	Muriwai Beach		-36.837	174.433	1130	NZ
+сухолужжя	Sukholuzhzhia	Сухолужжя	46.217	30.264	1127	UA
+jawornik polski	Jawornik Polski		49.891	22.289	1122	PL
+անկեղակոթ	Angeghakot	Անկեղակոթ	39.570	45.945	1121	AM
+creighton	Creighton		42.467	-97.906	1120	US
+zetrud lumay	Zétrud-Lumay		50.757	4.887	1119	BE
+creissan	Creissan		43.375	3.011	1103	FR
+октябрське	Kermenchyk	Октябрське	47.710	36.940	1100	UA
+morsum	Morsum		54.870	8.439	1100	DE
+korang	Korang		37.222	55.769	1094	IR
+roxton	Roxton		45.551	-72.515	1093	CA
+decebal	Decebal		47.766	22.756	1092	RO
+afoumvassou	Afoumvassou		7.863	-4.964	1091	CI
+ejido san diego	Ejido San Diego		19.413	-99.825	1091	MX
+de soto	De Soto		41.532	-94.010	1089	US
+fuscaldo	Fuscaldo		39.414	16.028	1086	IT
+поселок зеленыи гаи	Posëlok Zelënyy Gay	Посёлок Зелёный Гай	52.955	40.396	1084	RU
+sedeyen e yek	sedeyen-e Yek		31.362	48.818	1082	IR
+абрикосовка	Abrykosivka	Абрикосовка	45.108	35.101	1079	UA
+абрикосівка	Abrykosivka	Абрикосівка	45.108	35.101	1079	UA
+selnica ob muri	Selnica ob Muri		46.683	15.700	1078	SI
+чернетчина	Chernechchyna	Чернетчина	49.122	34.769	1077	UA
+чернеччина	Chernechchyna	Чернеччина	49.122	34.769	1077	UA
+larringes	Larringes		46.369	6.571	1077	FR
+ամասիա	Amasia	Ամասիա	40.083	43.967	1069	AM
+ადიგენი	Adigeni	ადიგენი	41.676	42.703	1068	GE
+san diego	San Diego		21.917	-100.101	1065	MX
+patla	Patla		20.248	-97.853	1060	MX
+چهار چنار	Chahār Chenār	چهار چنار	36.908	54.553	1055	IR
+pukiv	Pukiv		49.395	24.696	1052	UA
+нехаики	Nekhaiky	Нехайки	49.999	31.945	1051	UA
+orschwihr	Orschwihr		47.935	7.233	1046	FR
+don diego	Don Diego		20.698	-100.902	1040	MX
+scobey	Scobey		48.793	-105.421	1033	US
+vysoke	Vysoke		46.920	33.096	1030	UA
+hattemerbroek	Hattemerbroek		52.474	6.022	1025	NL
+union agropecuarios lazaro cardenas del norte	Unión Agropecuarios Lázaro Cárdenas del Norte		25.832	-100.384	1014	MX
+sata	Sáta		48.183	20.400	1013	HU
+potrero de san diego	Potrero de San Diego		19.486	-100.082	1006	MX
+чернорудка	Chornorudka	Чернорудка	49.843	29.061	1005	UA
+чернече	Cherneche	Чернече	48.065	29.593	1002	UA
+черняховка	Chernyakhivka	Черняховка	50.219	31.931	1002	UA
+vyzhenka	Vyzhenka		48.211	25.182	1001	UA
+soto y amio	Soto y Amío		42.775	-5.887	980	ES
+черно кош	Dmitrovka	Чёрно-Кош	45.484	35.059	947	UA
+рощине	Roshchino	Рощине	45.609	34.380	928	UA
+рощино	Roshchino	Рощино	45.609	34.380	928	UA
+эски аликеч	Alekseyevka	Эски́-Алике́ч	45.582	33.630	913	UA
+октябрьское	Shakhove	Октя́брьское	48.460	37.350	899	UA
+октябрське	Shakhove	Октябрське	48.460	37.350	899	UA
+codogna cardano	Codogna-Cardano		46.028	9.210	892	IT
+murialdo	Murialdo		44.317	8.168	871	IT
+октябрьдорф	Pshenichnoye	Октябрьдо́рф	45.646	34.838	868	UA
+eslida	Eslida		39.883	-0.300	856	ES
+чернове	Chernovo	Чернове	45.508	33.934	843	UA
+черново	Chernovo	Черново	45.508	33.934	843	UA
+октябрьдорф	Serebryanka	Октябрьдо́рф	45.639	33.496	833	UA
+черноземное	Chernozemnoye	Чернозёмное	45.408	34.820	801	UA
+монаи немецкии	Kovyl’noye	Мона́й Неме́цкий	45.690	33.528	783	UA
+olombrada	Olombrada		41.415	-4.161	781	ES
+абрикосове	Abrikosovo	Абрикосове	45.692	34.102	778	UA
+абрикосово	Abrikosovo	Абрикосово	45.692	34.102	778	UA
+murisengo	Murisengo		45.082	8.136	753	IT
+murillo el fruto	Murillo el Fruto		42.393	-1.460	747	ES
+sotoserrano	Sotoserrano		40.435	-6.033	715	ES
+wislica	Wiślica		50.349	20.674	680	PL
+murilo	Murilo		8.692	152.339	607	FM
+murias de paredes	Murias de Paredes		42.850	-6.192	568	ES
+san diego	San Diego		14.790	-89.776	557	GT
+cadalso	Cadalso		40.237	-6.541	553	ES
+forza d agro	Forza d'Agrò		37.915	15.334	516	IT
+codorniz	Codorniz		41.067	-4.600	456	ES
+sveti martin na muri	Sveti Martin na Muri		46.525	16.363	452	HR
+morsasco	Morsasco		44.665	8.551	435	IT
+bobbio pellice	Bobbio Pellice		44.809	7.117	409	IT
+giungano	Giungano		40.395	15.108	399	IT
+tizzano val parma	Tizzano Val Parma		44.519	10.198	367	IT
+roxton	Roxton		52.178	-0.316	348	GB
+agron	Agrón		37.030	-3.829	300	ES
+zadvarje	Zadvarje		43.431	16.890	289	HR
+larrodrigo	Larrodrigo		40.737	-5.449	277	ES
+codos	Codos		41.293	-1.374	273	ES
+murieta	Murieta		42.656	-2.155	272	ES
+ciricito de los sotos	Ciricito de Los Sotos		8.976	-80.093	250	PA
+calzada de don diego	Calzada de Don Diego		40.905	-5.903	221	ES
+ca d andrea	Ca' d'Andrea		45.120	10.277	216	IT
+soto de cerrato	Soto de Cerrato		41.953	-4.430	207	ES
+aldeanueva del codonal	Aldeanueva del Codonal		41.082	-4.544	189	ES
+larraul	Larraul		43.188	-2.102	184	ES
+sotobanado y priorato	Sotobañado y Priorato		42.590	-4.442	175	ES
+soto en cameros	Soto en Cameros		42.286	-2.426	174	ES
+larraona	Larraona		42.780	-2.257	140	ES
+sotosalbos	Sotosalbos		41.035	-3.941	118	ES
+muriel de la fuente	Muriel de la Fuente		41.723	-2.860	97	ES
+giuncugnano	Giuncugnano		44.211	10.247	91	IT
+muriel viejo	Muriel Viejo		41.783	-2.915	67	ES
+sotodosos	Sotodosos		40.921	-2.392	67	ES

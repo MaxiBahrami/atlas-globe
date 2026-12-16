@@ -1,0 +1,793 @@
+ATWN-NEAR	1	3200121
+Perchtoldsdorf	48.119	16.266	14904	AT
+Korneuburg	48.350	16.333	13790	AT
+Bohunice	49.167	16.578	13671	CZ
+Český Krumlov	48.811	14.315	12658	CZ
+Tulln	48.328	16.059	12421	AT
+Gänserndorf	48.339	16.720	12348	AT
+Strasshof an der Nordbahn	48.317	16.667	12324	AT
+Traun	48.221	14.238	11929	AT
+Brunn am Gebirge	48.107	16.285	11864	AT
+Kohoutovice	49.194	16.541	11597	CZ
+Starý Lískovec	49.164	16.561	11538	CZ
+Vinohrady	49.207	16.663	11202	CZ
+Eisenstadt	47.846	16.523	10492	AT
+Purkersdorf	48.208	16.175	9931	AT
+Ivančice	49.101	16.378	9898	CZ
+Marchtrenk	48.190	14.109	9774	AT
+Wiener Neudorf	48.083	16.314	9647	AT
+Nový Lískovec	49.183	16.561	9622	CZ
+Enns	48.213	14.476	9621	AT
+Gerasdorf bei Wien	48.294	16.468	9442	AT
+Guntramsdorf	48.047	16.314	9441	AT
+Deutsch-Wagram	48.300	16.567	9389	AT
+Sankt Valentin	48.167	14.517	9291	AT
+Neu-Guntramsdorf	48.064	16.316	9071	AT
+Slatina	49.176	16.688	9052	CZ
+Maria Enzersdorf	48.100	16.283	8910	AT
+Neusiedl am See	47.949	16.842	8867	AT
+Berndorf	47.946	16.110	8815	AT
+Haid	48.205	14.251	8542	AT
+Bad Vöslau	47.965	16.214	8276	AT
+Třeboň	49.004	14.771	8249	CZ
+Langenzersdorf	48.304	16.361	8197	AT
+Bruck an der Leitha	48.024	16.776	7760	AT
+Freistadt	48.511	14.505	7702	AT
+Vösendorf	48.121	16.340	7663	AT
+Hollabrunn	48.550	16.083	7600	AT
+Brno-jih	49.175	16.623	7594	CZ
+Mikulov	48.806	16.638	7552	CZ
+Kaplice	48.739	14.494	7531	CZ
+Vodňany	49.148	14.175	7464	CZ
+Kottingbrunn	47.951	16.227	7380	AT
+Groß-Enzersdorf	48.203	16.551	7171	AT
+Dačice	49.082	15.437	7157	CZ
+Šlapanice	49.169	16.727	7109	CZ
+Moravské Budějovice	49.052	15.809	7079	CZ
+Kremsmünster	48.053	14.129	7039	AT
+Mistelbach	48.570	16.577	6959	AT
+Neuhofen an der Krems	48.139	14.228	6915	AT
+Perg	48.250	14.633	6841	AT
+Rosice	49.182	16.388	6825	CZ
+Gallneukirchen	48.354	14.416	6708	AT
+Černovice	49.182	16.637	6692	CZ
+Wilhelmsburg	48.106	15.605	6624	AT
+Traiskirchen	48.015	16.293	6612	AT
+Pressbaum	48.183	16.083	6582	AT
+Veselí nad Lužnicí	49.184	14.697	6534	CZ
+Hustopeče	48.941	16.738	6391	CZ
+Pohořelice	48.981	16.524	6126	CZ
+Haag	48.114	14.568	5977	AT
+Breitenfurt bei Wien	48.133	16.150	5956	AT
+Bad Hall	48.038	14.208	5899	AT
+Himberg	48.083	16.433	5857	AT
+Micheldorf in Oberösterreich	47.878	14.134	5854	AT
+Hart	48.265	14.257	5784	AT
+Modřice	49.119	16.604	5755	CZ
+Fischamend	48.118	16.612	5734	AT
+Hluboká nad Vltavou	49.052	14.434	5679	CZ
+Moravský Krumlov	49.049	16.312	5667	CZ
+Žebětín	49.207	16.488	5646	CZ
+Ebreichsdorf	47.956	16.407	5601	AT
+Leopoldsdorf	48.116	16.391	5585	AT
+Sollenau	47.898	16.248	5481	AT
+Horn	48.663	15.657	5480	AT
+Leobersdorf	47.928	16.217	5363	AT
+Haag	48.271	14.269	5354	AT
+Oberwaltersdorf	47.976	16.322	5353	AT
+Parndorf	48.000	16.860	5345	AT
+Gablitz	48.229	16.154	5195	AT
+Pottendorf	47.900	16.383	5126	AT
+Eggendorf	47.858	16.322	5110	AT
+Telč	49.184	15.453	5105	CZ
+Tuřany	49.148	16.668	5084	CZ
+Kirchdorf an der Krems	47.906	14.122	5027	AT
+Wieselburg	48.133	15.133	4950	AT
+Oslavany	49.123	16.337	4873	CZ
+Laa an der Thaya	48.717	16.383	4780	AT
+Protivín	49.199	14.217	4760	CZ
+Langenlois	48.467	15.667	4758	AT
+Náměšť nad Oslavou	49.207	16.158	4738	CZ
+Trhové Sviny	48.842	14.639	4705	CZ
+Leonding	48.280	14.253	4687	AT
+Felixdorf	47.882	16.242	4557	AT
+Wolkersdorf im Weinviertel	48.383	16.517	4555	AT
+Möllersdorf	48.026	16.305	4447	AT
+Ybbs an der Donau	48.167	15.083	4426	AT
+Gmünd	48.768	14.981	4423	AT
+Jundrov	49.209	16.553	4379	CZ
+Jemnice	49.019	15.570	4311	CZ
+Sierning	48.043	14.309	4298	AT
+Melk	48.227	15.332	4276	AT
+Walding	48.352	14.158	4266	AT
+Theresienfeld	47.850	16.233	4259	AT
+Bisamberg	48.331	16.361	4241	AT
+Scheibbs	48.005	15.168	4197	AT
+Borovany	48.899	14.642	4184	CZ
+Asten	48.219	14.418	4181	AT
+Sankt Georgen an der Gusen	48.272	14.450	4149	AT
+Rajhrad	49.090	16.604	4113	CZ
+Jaroměřice nad Rokytnou	49.094	15.893	4087	CZ
+Waidhofen an der Thaya	48.817	15.283	4056	AT
+Gumpoldskirchen	48.045	16.277	4051	AT
+Schwertberg	48.273	14.585	4035	AT
+Velešín	48.829	14.463	4023	CZ
+Lišov	49.016	14.608	3989	CZ
+Neulengbach	48.197	15.902	3989	AT
+Zwettl Stadt	48.607	15.167	3900	AT
+Zbýšov	49.155	16.350	3890	CZ
+Větřní	48.774	14.286	3870	CZ
+Trumau	47.993	16.343	3714	AT
+Haidershofen	48.076	14.461	3706	AT
+Ober-Grafendorf	48.150	15.545	3668	AT
+Židlochovice	49.040	16.619	3662	CZ
+Suchdol nad Lužnicí	48.890	14.877	3659	CZ
+Tribuswinkel	48.006	16.271	3655	AT
+Waidhofen an der Ybbs	47.960	14.774	3644	AT
+Gramatneusiedl	48.030	16.489	3643	AT
+Neufeld an der Leitha	47.866	16.379	3633	AT
+Ebergassing	48.046	16.517	3628	AT
+Pöchlarn	48.210	15.213	3604	AT
+Mannersdorf am Leithagebirge	47.967	16.600	3574	AT
+Valtice	48.741	16.755	3568	CZ
+Moravany	49.148	16.580	3554	CZ
+Hrušovany u Brna	49.039	16.594	3545	CZ
+Wördern	48.334	16.210	3495	AT
+Unterwaltersdorf	47.961	16.430	3490	AT
+České Velenice	48.769	14.964	3479	CZ
+Ternberg	47.945	14.359	3437	AT
+Traisen	48.040	15.609	3429	AT
+Zliv	49.066	14.366	3426	CZ
+Pfaffstätten	48.017	16.264	3419	AT
+Seitenstetten Markt	48.033	14.650	3394	AT
+Újezd u Brna	49.105	16.756	3375	CZ
+Nová Bystřice	49.019	15.103	3371	CZ
+Sankt Florian	48.206	14.378	3362	AT
+Ennsdorf	48.212	14.503	3331	AT
+Mauerbach	48.245	16.168	3331	AT
+Hornstein	47.880	16.444	3329	AT
+Ottensheim	48.332	14.174	3325	AT
+Hrušovany nad Jevišovkou	48.830	16.403	3309	CZ
+Kaltenleutgeben	48.116	16.200	3304	AT
+Hinterbrühl	48.086	16.248	3299	AT
+Pregarten	48.355	14.532	3296	AT
+Střelice	49.152	16.504	3283	CZ
+Weidling	48.291	16.309	3280	AT
+Münchendorf	48.033	16.383	3247	AT
+Herzogenburg	48.281	15.694	3243	AT
+Loosdorf	48.200	15.400	3172	AT
+Biedermannsdorf	48.084	16.345	3166	AT
+Schrems	48.793	15.070	3161	AT
+Mitterndorf an der Fischa	47.997	16.474	3155	AT
+Kierling	48.310	16.276	3143	AT
+Purbach am Neusiedler See	47.913	16.696	3128	AT
+Weyer	47.857	14.664	3125	AT
+Chrlice	49.132	16.654	3121	CZ
+Rannersdorf	48.128	16.464	3121	AT
+Leobendorf	48.383	16.317	3101	AT
+Laxenburg	48.068	16.356	3090	AT
+Kapellerfeld	48.317	16.500	3084	AT
+Steyregg	48.285	14.370	3081	AT
+Doppl	48.248	14.254	3080	AT
+Velké Pavlovice	48.905	16.816	3078	CZ
+Wienersdorf	48.008	16.292	3054	AT
+Eggenburg	48.639	15.819	3050	AT
+Miroslav	48.948	16.313	3017	CZ
+Srubec	48.948	14.541	2998	CZ
+Křemže	48.905	14.306	2989	CZ
+Oberndorf an der Melk	48.063	15.219	2980	AT
+Steinbrunn	47.833	16.417	2971	AT
+Lichtenwörth	47.828	16.299	2969	AT
+Traismauer	48.350	15.733	2961	AT
+Zistersdorf	48.543	16.761	2943	AT
+Podivín	48.826	16.848	2938	CZ
+Mautern	48.393	15.578	2917	AT
+Böheimkirchen	48.198	15.762	2908	AT
+Wöllersdorf	47.865	16.171	2837	AT
+Waldhausen im Strudengau	48.274	14.947	2828	AT
+Euratsfeld	48.082	14.932	2827	AT
+Bruckneudorf	48.020	16.778	2810	AT
+Pasching	48.259	14.204	2794	AT
+Litvínovice	48.962	14.451	2793	CZ
+Weigelsdorf	47.950	16.400	2723	AT
+Poysdorf	48.667	16.633	2707	AT
+Slavonice	48.998	15.352	2706	CZ
+Kamenný Újezd	48.898	14.446	2694	CZ
+Purgstall	48.058	15.135	2687	AT
+Puchenau	48.312	14.236	2680	AT
+Spillern	48.383	16.250	2676	AT
+Dobrá Voda u Českých Budějovic	48.972	14.533	2652	CZ
+Kritzendorf	48.329	16.300	2644	AT
+Vyšší Brod	48.616	14.312	2628	CZ
+Kematen an der Ybbs	48.025	14.765	2625	AT
+Leopoldsdorf im Marchfelde	48.223	16.689	2615	AT
+Lassee	48.225	16.822	2605	AT
+Pottenstein	47.958	16.095	2605	AT
+Nové Hrady	48.790	14.778	2590	CZ
+Wolfern	48.083	14.372	2583	AT
+Hirtenberg	47.931	16.179	2571	AT
+Ebenfurth	47.877	16.367	2567	AT
+Weiden am See	47.925	16.869	2560	AT
+Absdorf	48.400	15.979	2556	AT
+Ledenice	48.933	14.619	2544	CZ
+Königstetten	48.302	16.145	2517	AT
+Zastávka	49.188	16.363	2495	CZ
+Netolice	49.049	14.197	2494	CZ
+Weistrach	48.050	14.583	2484	AT
+Klobouky u Brna	48.996	16.863	2476	CZ
+Blindenmarkt	48.127	14.986	2465	AT
+Studená	49.185	15.287	2464	CZ
+Vranovice	48.966	16.607	2460	CZ
+Pernitz	47.898	15.960	2450	AT
+Molln	47.887	14.258	2448	AT
+Gießhübl	48.098	16.235	2440	AT
+Schwadorf	48.069	16.580	2439	AT
+Hörsching	48.226	14.178	2433	AT
+Pozořice	49.210	16.791	2424	CZ
+Bosonohy	49.175	16.527	2422	CZ
+Dolní Kounice	49.070	16.465	2403	CZ
+Oberhausen	48.177	16.585	2403	AT
+Mauer bei Amstetten	48.096	14.801	2391	AT
+Retz	48.757	15.955	2388	AT
+Heidenreichstein	48.867	15.117	2386	AT
+Rudolfov	48.993	14.542	2384	CZ
+Ořechov	49.111	16.523	2368	CZ
+Markt Piesting	47.874	16.125	2364	AT
+Nussbach	47.972	14.164	2360	AT
+Gföhl	48.517	15.483	2351	AT
+Biberbach	48.030	14.708	2348	AT
+Bad Fischau	47.831	16.167	2302	AT
+Sommerein	47.983	16.650	2279	AT
+Ernsthofen	48.129	14.481	2278	AT
+Ansfelden	48.210	14.290	2270	AT
+Maria Lanzendorf	48.099	16.420	2270	AT
+Rakvice	48.858	16.813	2267	CZ
+Orth an der Donau	48.145	16.701	2253	AT
+Schafwiesen	48.172	14.071	2249	AT
+Steinabrückl	47.871	16.203	2249	AT
+Včelná	48.924	14.454	2247	CZ
+Wolfsbach	48.079	14.670	2246	AT
+Adlwang	47.992	14.217	2231	AT
+Dobšice	48.848	16.082	2225	CZ
+Kardašova Řečice	49.185	14.853	2221	CZ
+Allhartsberg	48.026	14.790	2213	AT
+Garsten	48.022	14.407	2207	AT
+Wallsee	48.167	14.717	2199	AT
+Chlum u Třeboně	48.962	14.928	2183	CZ
+Mank	48.110	15.339	2178	AT
+Enzersdorf an der Fischa	48.085	16.608	2174	AT
+Lednice	48.800	16.803	2170	CZ
+Mannswörth	48.145	16.514	2153	AT
+Sieghartskirchen	48.255	16.012	2144	AT
+Trausdorf an der Wulka	47.813	16.558	2142	AT
+Podersdorf am See	47.854	16.837	2129	AT
+Lhenice	48.995	14.150	2127	CZ
+Rohrendorf bei Krems	48.419	15.658	2127	AT
+Syrovice	49.080	16.546	2126	CZ
+Šitbořice	49.014	16.780	2126	CZ
+Grein	48.229	14.859	2113	AT
+Boršov nad Vltavou	48.924	14.435	2105	CZ
+Říčany	49.215	16.394	2088	CZ
+Grosshöflein	47.836	16.480	2078	AT
+Leonstein	47.897	14.231	2068	AT
+Auersthal	48.374	16.636	2062	AT
+Strassham	48.283	14.145	2043	AT
+Matzen	48.400	16.700	2042	AT
+Blučina	49.055	16.645	2040	CZ
+Oberndorf in der Ebene	48.270	15.690	2034	AT
+Schönkirchen-Reyersdorf	48.355	16.691	2033	AT
+Hagenbrunn	48.333	16.400	2031	AT
+Hainfeld	48.034	15.774	2005	AT
+Au an der Traun	48.180	14.112	2001	AT
+Lanzendorf	48.111	16.445	1987	AT
+Penz	48.033	14.483	1987	AT
+Hausmening	48.071	14.814	1967	AT
+Loučovice	48.620	14.257	1955	CZ
+Sankt Peter in der Au Markt	48.044	14.622	1955	AT
+Breitenbrunn	47.945	16.731	1938	AT
+Blumau	47.916	16.289	1934	AT
+Neurisshof	47.927	16.303	1934	AT
+Großweikersdorf	48.471	15.983	1930	AT
+Zeillern	48.130	14.808	1929	AT
+Gaming	47.929	15.088	1915	AT
+Sankt Pantaleon	48.211	14.568	1913	AT
+Bergland	48.156	15.186	1897	AT
+Teesdorf	47.950	16.283	1897	AT
+Neufurth	48.079	14.812	1896	AT
+Velké Němčice	48.992	16.672	1886	CZ
+Hagenberg im Mühlkreis	48.368	14.517	1884	AT
+Kematen an der Krems	48.111	14.194	1875	AT
+Schlierbach	47.936	14.120	1872	AT
+Nový Šaldorf-Sedlešovice	48.830	16.061	1871	CZ
+Gars am Kamp	48.598	15.661	1870	AT
+Kájov	48.811	14.259	1870	CZ
+Ferschnitz	48.094	14.985	1867	AT
+Frankenfels	47.982	15.326	1859	AT
+Záhorská Ves	48.381	16.849	1858	SK
+Donnerskirchen	47.894	16.646	1856	AT
+Burgfried	48.520	14.296	1855	AT
+Groß-Siegharts	48.792	15.404	1842	AT
+Matzendorf	47.891	16.214	1834	AT
+Troubsko	49.170	16.511	1822	CZ
+Wolfsgraben	48.159	16.121	1815	AT
+Velm	48.033	16.433	1814	AT
+Pucking	48.189	14.188	1806	AT
+Moosbrunn	48.017	16.450	1802	AT
+Hrotovice	49.108	16.061	1784	CZ
+Obersiebenbrunn	48.265	16.711	1774	AT
+Sokolnice	49.114	16.722	1761	CZ
+Untersiebenbrunn	48.257	16.745	1761	AT
+Seyring	48.333	16.483	1757	AT
+Lunz am See	47.861	15.030	1753	AT
+Ostopovice	49.161	16.545	1751	CZ
+Günselsdorf	47.944	16.261	1744	AT
+Oggau	47.833	16.667	1739	AT
+Křenovice	49.142	16.829	1738	CZ
+Achau	48.080	16.386	1736	AT
+Dürnkrut	48.473	16.851	1736	AT
+Aschach an der Steyr	48.013	14.335	1734	AT
+Furth bei Göttweig	48.374	15.614	1734	AT
+Aschbach Markt	48.072	14.754	1726	AT
+Sankt Andrä vor dem Hagenthale	48.322	16.207	1726	AT
+Reisenberg	47.994	16.520	1721	AT
+Dolní Dunajovice	48.854	16.593	1715	CZ
+Wimpassing an der Leitha	47.917	16.433	1704	AT
+Prinzersdorf	48.200	15.517	1702	AT
+Klausen-Leopoldsdorf	48.088	16.017	1701	AT
+Windhag	47.979	14.802	1701	AT
+Losenstein	47.924	14.437	1695	AT
+Hof am Leithaberge	47.950	16.583	1694	AT
+Jois	47.962	16.796	1693	AT
+Tullnerbach-Lawies	48.189	16.091	1682	AT
+Hellmonsödt	48.433	14.300	1680	AT
+Strass	48.467	15.733	1678	AT
+Drnholec	48.857	16.486	1676	CZ
+Ernstbrunn	48.528	16.362	1676	AT
+Sankt Oswald bei Freistadt	48.500	14.583	1674	AT
+Telnice	49.102	16.718	1670	CZ
+Fels am Wagram	48.433	15.817	1666	AT
+Žabčice	49.012	16.603	1664	CZ
+Götzendorf an der Leitha	48.017	16.583	1662	AT
+Lomnice nad Lužnicí	49.085	14.717	1660	CZ
+Měnín	49.082	16.694	1657	CZ
+Gresten	47.985	15.026	1650	AT
+Hodonice	48.837	16.163	1648	CZ
+Petzenkirchen	48.147	15.155	1648	AT
+Maria Neustift	47.933	14.600	1642	AT
+Zwölfaxing	48.110	16.463	1639	AT
+Gaweinstal	48.480	16.588	1632	AT
+Kronstorf	48.143	14.463	1627	AT
+Sankt Leonhard am Forst	48.142	15.285	1626	AT
+Hadersdorf am Kamp	48.458	15.721	1615	AT
+Gaaden	48.054	16.200	1606	AT
+Alland	48.058	16.079	1593	AT
+Gramastetten	48.380	14.192	1593	AT
+Ybbsitz	47.947	14.892	1588	AT
+Sankt Ulrich bei Steyr	48.021	14.437	1587	AT
+Ziersdorf	48.530	15.927	1585	AT
+Rajhradice	49.092	16.629	1579	CZ
+Sankt Marien	48.148	14.278	1579	AT
+Šakvice	48.897	16.714	1574	CZ
+Želetava	49.142	15.673	1573	CZ
+Zaječí	48.873	16.766	1567	CZ
+Margarethen am Moos	48.033	16.600	1565	AT
+Naarn im Machlande	48.226	14.608	1563	AT
+Horní Stropnice	48.761	14.735	1560	CZ
+Hrdějovice	49.019	14.479	1560	CZ
+Harland	48.162	15.638	1559	AT
+Pixendorf	48.288	15.977	1558	AT
+Luftenberg an der Donau	48.275	14.413	1556	AT
+Tragwein	48.333	14.622	1555	AT
+Maria-Anzbach	48.190	15.932	1548	AT
+Weitra	48.700	14.883	1548	AT
+Ried im Traunkreis	48.026	14.075	1540	AT
+Březí	48.819	16.567	1539	CZ
+Stařeč	49.198	15.828	1539	CZ
+Göllersdorf	48.494	16.119	1535	AT
+Sierndorf	48.430	16.167	1535	AT
+Müllendorf	47.839	16.463	1529	AT
+Ufer	48.248	14.500	1526	AT
+Hausleiten	48.383	16.100	1522	AT
+Hart	48.153	15.616	1518	AT
+Winklarn	48.091	14.848	1514	AT
+Hennersdorf	48.112	16.363	1513	AT
+Tattendorf	47.956	16.302	1509	AT
+Schönau an der Triesting	47.935	16.254	1506	AT
+Zell-Arzberg	47.952	14.793	1503	AT
+Nöstlbach	48.167	14.246	1499	AT
+Alkoven	48.288	14.107	1498	AT
+Angern an der March	48.378	16.828	1497	AT
+Kirchberg am Wagram	48.432	15.897	1496	AT
+Berg	48.293	14.248	1491	AT
+Hostěradice	48.950	16.259	1488	CZ
+Grafenwörth	48.408	15.778	1486	AT
+Hutten	48.179	15.986	1484	AT
+Kunžak	49.121	15.190	1484	CZ
+Groß-Engersdorf	48.359	16.566	1478	AT
+Heiligeneich	48.300	15.894	1474	AT
+Dolní Bukovsko	49.171	14.581	1473	CZ
+Dietach	48.090	14.416	1472	AT
+Erpersdorf	48.342	15.917	1467	AT
+Katsdorf	48.318	14.474	1465	AT
+Karlstetten	48.259	15.565	1460	AT
+Langenlebarn-Oberaigen	48.330	16.111	1457	AT
+Schützen am Gebirge	47.852	16.623	1453	AT
+Rufling	48.278	14.217	1450	AT
+Schweinbach	48.340	14.422	1442	AT
+Neumarkt an der Ybbs	48.141	15.058	1438	AT
+Božice	48.837	16.289	1436	CZ
+Markersdorf an der Pielach	48.183	15.500	1433	AT
+Langenrohr	48.305	16.010	1431	AT
+Holasice	49.076	16.608	1422	CZ
+Prottes	48.387	16.739	1421	AT
+Podolí	49.190	16.721	1418	CZ
+Otnice	49.086	16.814	1411	CZ
+Wartberg an der Krems	47.989	14.119	1405	AT
+Michelhausen	48.291	15.939	1403	AT
+Bavorov	49.122	14.079	1401	CZ
+Lengenfeld	48.472	15.599	1399	AT
+Strmilov	49.158	15.199	1399	CZ
+Dřiteň	49.143	14.346	1392	CZ
+Groß-Schweinbarth	48.415	16.632	1389	AT
+Tausendblum	48.189	15.868	1385	AT
+Mohelno	49.114	16.190	1383	CZ
+Bad Zell	48.349	14.669	1381	AT
+Viničné Šumice	49.214	16.825	1381	CZ
+Zeiselmauer	48.329	16.176	1381	AT
+Dietachdorf	48.084	14.429	1377	AT
+Nosislav	49.014	16.654	1375	CZ
+Winden am See	47.950	16.756	1373	AT
+Stetten	48.367	16.383	1371	AT
+Staré Hodějovice	48.946	14.521	1370	CZ
+Türnitz	47.931	15.493	1367	AT
+Hevlín	48.752	16.381	1366	CZ
+Hinterleiten	48.165	15.967	1365	AT
+Ried in der Riedmark	48.271	14.528	1358	AT
+Frymburk	48.661	14.166	1355	CZ
+Ladendorf	48.533	16.483	1351	AT
+Hlohovec	48.774	16.762	1336	CZ
+Mittertreffling	48.339	14.365	1336	AT
+Kilb	48.101	15.409	1318	AT
+Bad Pirawarth	48.452	16.598	1310	AT
+Langenstein	48.252	14.477	1309	AT
+Altlichtenberg	48.360	14.258	1308	AT
+Křepice	49.000	16.720	1305	CZ
+Bergern	48.168	14.112	1303	AT
+Oslip	47.829	16.620	1303	AT
+Sankt Georgen am Ybbsfelde	48.129	14.954	1302	AT
+Bořetice	48.913	16.853	1297	CZ
+Vitis	48.760	15.183	1297	AT
+Ševětín	49.100	14.572	1294	CZ
+Hofkirchen im Traunkreis	48.143	14.378	1293	AT
+Allentsteig	48.697	15.328	1291	AT
+Persenbeug	48.187	15.088	1286	AT
+Želešice	49.117	16.581	1284	CZ
+Waldneukirchen	47.999	14.259	1283	AT
+Eggendorf	48.131	15.620	1278	AT
+Wartberg ob der Aist	48.348	14.508	1276	AT
+Neumarkt im Mühlkreis	48.428	14.484	1270	AT
+Jaroslavice	48.757	16.234	1267	CZ
+Bockfließ	48.360	16.604	1265	AT
+Bergham	48.282	14.231	1263	AT
+Ladná	48.805	16.872	1261	CZ
+Brunn an der Schneebergbahn	47.824	16.159	1260	AT
+Benešov nad Černou	48.729	14.627	1259	CZ
+Kirchberg an der Pielach	48.027	15.429	1259	AT
+Leithaprodersdorf	47.933	16.479	1258	AT
+Petronell-Carnuntum	48.113	16.866	1256	AT
+Schönering	48.298	14.161	1255	AT
+Šanov	48.801	16.379	1253	CZ
+Litschau	48.944	15.045	1252	AT
+Rohr im Kremstal	48.069	14.193	1251	AT
+Ertl	47.977	14.631	1250	AT
+Sankt Aegyd am Neuwalde	47.854	15.570	1245	AT
+Chvalšiny	48.854	14.211	1244	CZ
+Höflein	48.067	16.783	1243	AT
+Blížkovice	49.000	15.835	1235	CZ
+Dolní Dvořiště	48.656	14.452	1235	CZ
+Pillichsdorf	48.350	16.533	1235	AT
+Laussa	47.950	14.450	1233	AT
+Muckendorf an der Donau	48.332	16.155	1228	AT
+Vladislav	49.210	15.988	1225	CZ
+Tasovice	48.836	16.156	1221	CZ
+Sedlice	48.774	14.391	1220	CZ
+Rouchovany	49.070	16.108	1210	CZ
+Königswiesen	48.405	14.838	1209	AT
+Oberneukirchen	48.464	14.223	1209	AT
+Velešovice	49.179	16.849	1209	CZ
+Zillingdorf	47.850	16.333	1205	AT
+Oehling	48.100	14.800	1200	AT
+Šatov	48.793	16.010	1200	CZ
+Pyhra	48.159	15.686	1197	AT
+Neuhofen an der Ybbs	48.058	14.855	1195	AT
+Schenkenfelden	48.503	14.362	1194	AT
+Altlengbach	48.154	15.926	1191	AT
+Oeynhausen	47.985	16.292	1190	AT
+Vojkovice	49.051	16.608	1190	CZ
+Rohrbach an der Gölsen	48.047	15.742	1178	AT
+Gugging	48.314	16.249	1173	AT
+Inzersdorf im Kremstal	47.928	14.081	1166	AT
+Abwinden	48.259	14.426	1165	AT
+Gutau	48.417	14.613	1164	AT
+Hofstetten	48.097	15.511	1164	AT
+Sammersdorf	48.181	14.167	1163	AT
+Jevišovice	48.987	15.990	1162	CZ
+Novosedly	48.837	16.493	1162	CZ
+Rosenau am Sonntagberg	48.008	14.739	1159	AT
+Tvarožná	49.192	16.771	1159	CZ
+Borek	49.023	14.501	1157	CZ
+Groß-Gerungs	48.574	14.958	1157	AT
+Těšany	49.040	16.770	1155	CZ
+Ysper	48.289	15.061	1149	AT
+Etsdorf am Kamp	48.445	15.741	1145	AT
+Lasberg	48.471	14.540	1144	AT
+Münzbach	48.267	14.710	1142	AT
+Dubné	48.976	14.360	1141	CZ
+Sankt Oswald	48.267	15.033	1141	AT
+Zellerndorf	48.697	15.958	1141	AT
+Moutnice	49.049	16.737	1139	CZ
+Oberwölbling	48.317	15.592	1138	AT
+Spitz	48.366	15.414	1138	AT
+Višňové	48.982	16.150	1138	CZ
+Krumnussbaum	48.209	15.162	1135	AT
+Malonty	48.686	14.577	1135	CZ
+Wilfleinsdorf	48.017	16.717	1135	AT
+Weikendorf	48.344	16.767	1134	AT
+Asparn an der Zaya	48.583	16.500	1127	AT
+Großebersdorf	48.364	16.471	1125	AT
+Kirnberg an der Mank	48.072	15.322	1122	AT
+Uherčice	48.968	16.653	1120	CZ
+Weichstetten	48.121	14.321	1120	AT
+Wilfersdorf	48.583	16.633	1116	AT
+Landegg	47.900	16.400	1108	AT
+Schrick	48.500	16.617	1106	AT
+Vrbovec	48.800	16.101	1103	CZ
+Maria Ellend	48.111	16.682	1102	AT
+Altenberg bei Linz	48.373	14.350	1101	AT
+Neusiedl an der Zaya	48.599	16.780	1100	AT
+Tulbing	48.293	16.122	1098	AT
+Grossraming	47.883	14.550	1095	AT
+Sivice	49.204	16.783	1094	CZ
+Únanov	48.901	16.064	1093	CZ
+Rebešovice	49.105	16.635	1092	CZ
+Enzersfeld	48.363	16.424	1089	AT
+Laab im Walde	48.155	16.174	1087	AT
+Weisskirchen an der Traun	48.162	14.124	1081	AT
+Stephanshart	48.150	14.817	1079	AT
+Ulrichskirchen	48.400	16.483	1079	AT
+Blažovice	49.166	16.786	1076	CZ
+Reidling	48.319	15.818	1073	AT
+Bošovice	49.054	16.837	1071	CZ
+Hartheim	48.281	14.114	1071	AT
+Stollhofen	48.352	15.760	1070	AT
+Jarošov nad Nežárkou	49.190	15.067	1067	CZ
+Sooss	47.985	16.217	1065	AT
+Ruprechtshofen	48.136	15.277	1061	AT
+Klein-Pöchlarn	48.217	15.217	1058	AT
+Neusiedl	47.888	15.963	1056	AT
+Zillingtal	47.814	16.409	1052	AT
+Olbramovice	48.985	16.402	1048	CZ
+Neudorf im Weinviertel	48.721	16.491	1046	AT
+Schleinbach	48.420	16.478	1040	AT
+Brloh	48.930	14.219	1039	CZ
+Niederneukirchen	48.161	14.340	1039	AT
+Zwentendorf	48.345	15.910	1039	AT
+Rainbach im Mühlkreis	48.558	14.474	1037	AT
+Schöngrabern	48.600	16.050	1034	AT
+Katzelsdorf	48.285	16.108	1033	AT
+Großkrut	48.644	16.724	1021	AT
+Grünburg	47.972	14.265	1010	AT
+Kralice nad Oslavou	49.199	16.202	1010	CZ
+Suchohrdly	48.868	16.095	1010	CZ
+Ardagger Stift	48.150	14.833	1008	AT
+Popice	48.927	16.667	1008	CZ
+Raffelstetten	48.238	14.403	1007	AT
+Sankt Peter am Wimberg	48.502	14.078	1007	AT
+Großrußbach	48.474	16.416	1005	AT
+Haag	48.190	15.901	1005	AT
+Český Rudolec	49.068	15.324	1004	CZ
+Böhlerwerk	47.985	14.748	1003	AT
+Sankt Martin am Ybbsfelde	48.164	15.021	1002	AT
+Droß	48.464	15.576	1000	AT
+Reichraming	47.883	14.450	990	AT
+Spannberg	48.464	16.736	990	AT
+Reichenthal	48.543	14.385	984	AT
+Senftenberg	48.452	15.545	965	AT
+Au am Leithaberge	47.923	16.558	964	AT
+Hoheneich	48.772	15.029	963	AT
+Erlauf	48.183	15.183	961	AT
+Pulkau	48.705	15.860	952	AT
+Hohenruppersdorf	48.464	16.652	945	AT
+Trautmannsdorf an der Leitha	48.024	16.633	944	AT
+Eidenberg	48.394	14.233	933	AT
+Markgrafneusiedl	48.267	16.633	933	AT
+Maissau	48.573	15.830	931	AT
+Paudorf	48.354	15.619	930	AT
+Herrnbaumgarten	48.696	16.683	925	AT
+Weissenbach an der Triesting	47.982	16.039	923	AT
+Hausbrunn	48.626	16.828	922	AT
+Pöggstall	48.317	15.204	921	AT
+Klein-Neusiedl	48.094	16.607	910	AT
+Steinakirchen am Forst	48.070	15.048	910	AT
+Zwettl an der Rodl	48.466	14.271	906	AT
+Pfarrkirchen bei Bad Hall	48.030	14.199	904	AT
+Ebenthal	48.433	16.783	901	AT
+Weißenkirchen in der Wachau	48.398	15.469	887	AT
+Hürm	48.156	15.413	880	AT
+Haugsdorf	48.708	16.077	878	AT
+Stratzing	48.450	15.600	877	AT
+Reichenau im Mühlkreis	48.457	14.349	860	AT
+Kirchschlag bei Linz	48.411	14.277	856	AT
+Stotzing	47.907	16.546	839	AT
+Schrattenberg	48.724	16.722	835	AT
+Guntersdorf	48.650	16.050	834	AT
+Wullersdorf	48.628	16.101	827	AT
+Rabenstein an der Pielach	48.065	15.468	823	AT
+Hohenberg	47.907	15.620	813	AT
+Schwarzenau	48.744	15.258	813	AT
+Kirchstetten	48.183	15.817	804	AT
+Rauchenwarth	48.083	16.528	803	AT
+Bernhardsthal	48.692	16.870	802	AT
+Raabs an der Thaya	48.850	15.500	801	AT
+Würmla	48.255	15.860	789	AT
+Alberndorf in der Riedmark	48.406	14.414	784	AT
+Weinburg	48.114	15.533	783	AT
+Ottenschlag	48.424	15.219	773	AT
+Allhaming	48.152	14.170	771	AT
+Echsenbach	48.717	15.217	769	AT
+Bad Leonfelden	48.520	14.295	766	AT
+Gaflenz	47.895	14.725	764	AT
+Bad Kreuzen	48.267	14.806	763	AT
+Schweiggers	48.667	15.067	761	AT
+Leiben	48.246	15.275	760	AT
+Göpfritz an der Wild	48.725	15.402	755	AT
+Emmersdorf an der Donau	48.241	15.337	753	AT
+Sankt Veit an der Gölsen	48.043	15.669	749	AT
+Röschitz	48.666	15.887	740	AT
+Altlichtenwarth	48.644	16.797	736	AT
+Thaya	48.855	15.289	731	AT
+Asperhofen	48.246	15.926	728	AT
+Goldwörth	48.327	14.101	724	AT
+Gerersdorf	48.201	15.556	722	AT
+Sigmundsherberg	48.683	15.750	706	AT
+Engerwitzdorf	48.345	14.442	705	AT
+Dobersberg	48.915	15.322	699	AT
+Niederleis	48.550	16.400	695	AT
+Atzenbrugg	48.291	15.906	694	AT
+Raasdorf	48.247	16.565	694	AT
+Bischofstetten	48.122	15.469	691	AT
+Holzhausen	48.223	14.097	683	AT
+Ravelsbach	48.550	15.850	682	AT
+Hadres	48.710	16.130	677	AT
+Niederhollabrunn	48.449	16.301	675	AT
+Jedenspeigen	48.498	16.872	674	AT
+Kaumberg	48.024	15.898	672	AT
+Nöchling	48.224	14.981	672	AT
+Windhaag bei Perg	48.286	14.681	670	AT
+Kleinzell	47.980	15.736	664	AT
+Arbesbach	48.493	14.953	657	AT
+Sitzendorf an der Schmida	48.598	15.943	656	AT
+Haringsee	48.193	16.787	652	AT
+Weitersfeld	48.781	15.813	640	AT
+Stronsdorf	48.652	16.299	639	AT
+Strengberg	48.143	14.652	637	AT
+Harmannsdorf	48.397	16.372	631	AT
+Miesenbach	47.840	15.982	630	AT
+Langau	48.832	15.716	628	AT
+Hauskirchen	48.613	16.759	624	AT
+Wolfpassing	48.078	15.065	619	AT
+Seibersdorf	47.959	16.518	617	AT
+Leitzersdorf	48.419	16.245	610	AT
+Langschlag	48.574	14.885	609	AT
+Sankt Margarethen an der Sierning	48.159	15.491	609	AT
+Ramsau	48.003	15.803	600	AT
+Kautzen	48.930	15.239	592	AT
+Wang	48.045	15.027	578	AT
+Drasenhofen	48.750	16.650	571	AT
+Eschenau	48.048	15.567	567	AT
+Heiligenkreuz	48.056	16.125	567	AT
+Großmugl	48.499	16.231	565	AT
+Altenmarkt an der Triesting	48.016	15.997	564	AT
+Unterstinkenbrunn	48.668	16.346	557	AT
+Mailberg	48.674	16.181	551	AT
+Falkenstein	48.717	16.583	548	AT
+Loretto	47.916	16.518	545	AT
+Sonntagberg	47.996	14.761	537	AT
+Windhaag bei Freistadt	48.588	14.562	527	AT
+Stetteldorf am Wagram	48.408	16.019	524	AT
+Hirschbach	48.743	15.125	520	AT
+Großriedenthal	48.483	15.867	509	AT
+Eckartsau	48.145	16.797	502	AT
+Herzogsdorf	48.430	14.113	502	AT
+Kirchberg am Walde	48.725	15.088	495	AT
+Rohrau	48.067	16.850	486	AT
+Rastenfeld	48.573	15.332	481	AT
+Waldkirchen an der Thaya	48.933	15.350	481	AT
+Hernstein	47.895	16.106	479	AT
+Kasten bei Böheimkirchen	48.153	15.779	478	AT
+Reinsberg	47.986	15.071	471	AT
+Altenburg	48.648	15.593	468	AT
+Hofamt Priel	48.196	15.077	468	AT
+Sankt Georgen an der Leys	48.031	15.227	468	AT
+Eggern	48.908	15.149	465	AT
+Martinsberg	48.375	15.150	465	AT
+Großharras	48.664	16.246	445	AT
+Scharndorf	48.094	16.799	443	AT
+Gedersdorf	48.433	15.689	437	AT
+Pabneukirchen	48.324	14.817	431	AT
+Geras	48.797	15.673	426	AT
+Gutenbrunn	48.365	15.119	422	AT
+Gaubitsch	48.650	16.383	418	AT
+Rohr im Gebirge	47.895	15.736	418	AT
+Ottenthal	48.761	16.579	412	AT
+Hafnerbach	48.217	15.488	410	AT
+Weiten	48.291	15.265	405	AT
+Allerheiligen im Mühlkreis	48.302	14.651	403	AT
+Haunoldstein	48.200	15.450	394	AT
+Aggsbach	48.294	15.404	391	AT
+Waldenstein	48.728	15.014	384	AT
+Waidmannsfeld	47.870	15.981	383	AT
+Grafenschlag	48.500	15.167	380	AT
+Jaidhof	48.533	15.483	376	AT
+Sallingberg	48.467	15.233	372	AT
+Waldegg	47.869	16.052	370	AT
+Eisgarn	48.917	15.103	369	AT
+Glinzendorf	48.246	16.641	366	AT
+Weitersfelden	48.477	14.725	363	AT
+Lilienfeld	48.013	15.597	359	AT
+Sankt Leonhard am Hornerwald	48.600	15.533	353	AT
+Muggendorf	47.911	15.935	346	AT
+Randegg	48.012	14.973	345	AT
+Brunn an der Wild	48.694	15.520	343	AT
+Schwarzenbach an der Pielach	47.933	15.383	341	AT
+Mannsdorf an der Donau	48.152	16.665	340	AT
+Pernersdorf	48.700	16.017	340	AT
+Gastern	48.894	15.220	335	AT
+Rappottenstein	48.522	15.079	332	AT
+Bärnkopf	48.390	15.005	331	AT
+Gutenstein	47.876	15.889	331	AT
+Schrattenthal	48.718	15.909	330	AT
+Sankt Gotthard im Mühlkreis	48.380	14.132	322	AT
+Kapelln	48.258	15.757	316	AT
+Windigsteig	48.767	15.283	314	AT
+Bad Traunstein	48.438	15.117	309	AT
+Mühldorf	48.374	15.347	303	AT
+Raxendorf	48.341	15.277	301	AT
+Altmelon	48.462	14.966	299	AT
+Dürnstein	48.396	15.520	295	AT
+Marbach an der Donau	48.217	15.150	295	AT
+Statzendorf	48.308	15.641	291	AT
+Maria Taferl	48.227	15.160	285	AT
+Pierbach	48.348	14.756	279	AT
+Furth an der Triesting	47.973	15.973	276	AT
+Stössing	48.123	15.814	272	AT
+Maria Laach am Jauerling	48.304	15.345	269	AT
+Gerolding	48.250	15.417	263	AT
+Haugschlag	48.997	15.058	253	AT
+Eichgraben	48.172	15.984	251	AT
+Kirchschlag	48.393	15.223	248	AT
+Schönbach	48.450	15.033	248	AT
+Gnadendorf	48.617	16.400	242	AT
+Krumau am Kamp	48.589	15.449	239	AT
+Weinzierl am Walde	48.432	15.432	236	AT
+Japons	48.792	15.568	234	AT
+Aderklaa	48.283	16.533	220	AT
+Loich	47.996	15.402	206	AT
+Pernegg	48.737	15.629	204	AT
+Ottenschlag im Mühlkreis	48.466	14.385	201	AT
+Waldhausen	48.522	15.262	196	AT
+Reingers	48.967	15.133	184	AT
+Mitterkirchen im Machland	48.188	14.696	179	AT
+Parbasdorf	48.283	16.600	175	AT
+Fallbach	48.650	16.417	167	AT
+Puchenstuben	47.928	15.287	158	AT
+Röhrenbach	48.650	15.500	158	AT
+Andlersdorf	48.183	16.667	155	AT
+Ahorn	48.524	14.174	118	AT
+Neidling	48.236	15.555	118	AT
+Doppl	48.282	14.569	116	AT
+Großhofen	48.258	16.619	114	AT
+Hardegg	48.850	15.850	82	AT
+Haibach im Mühlkreis	48.444	14.344	70	AT
+Höfling	48.054	15.037	11	AT
+Unterjosefstal	48.292	14.575	6	AT

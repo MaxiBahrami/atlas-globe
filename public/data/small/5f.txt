@@ -1,0 +1,545 @@
+ATWN-SMALL	1	95
+चरहट	Churhat	चुरहट	24.427	81.669	14962	IN
+ilkley	Ilkley		53.924	-1.823	14809	GB
+panisagar	Panisagar		24.255	92.149	14758	IN
+ozark	Ozark		31.459	-85.640	14719	US
+thuin	Thuin		50.339	4.286	14682	BE
+freyming merlebach	Freyming-Merlebach		49.150	6.783	14507	FR
+enniskillen	Enniskillen		54.346	-7.641	14472	GB
+saint just saint rambert	Saint-Just-Saint-Rambert		45.500	4.241	14313	FR
+neunkirchen	Neunkirchen		50.800	8.000	14225	DE
+корюковка	Koryukivka	Корюковка	51.775	32.247	14215	UA
+корюківка	Koryukivka	Корюківка	51.775	32.247	14215	UA
+cardano al campo	Cardano al Campo		45.649	8.769	14124	IT
+baley	Baley		51.582	116.634	13404	RU
+cardoso moreira	Cardoso Moreira		-21.488	-41.616	13403	BR
+phai sali	Phai Sali		15.600	100.649	13088	TH
+justice	Justice		41.744	-87.838	12968	US
+阿木去乎	Amuquhu	阿木去乎	34.811	102.687	12623	CN
+bedigoazon	Bédigoazon		6.564	-7.777	12477	CI
+zaspa rozstaje	Zaspa-Rozstaje		54.397	18.613	12446	PL
+zaspa młyniec	Zaspa-Młyniec		54.391	18.598	12376	PL
+双龙场乡	Shuanglongchang	双龙场乡	30.132	107.721	12372	CN
+villa lazaro cardenas	Villa Lázaro Cárdenas		20.462	-97.700	12253	MX
+bershad	Bershad		48.364	29.515	12205	UA
+西屋	Nishiya	西屋	35.167	133.883	12062	JP
+ayaou sokpa	Ayaou-Sokpa		7.421	-5.614	11933	CI
+nushabad	Nūshābād		34.080	51.437	11838	IR
+अकडय	Akodia	अकोडिया	23.380	76.599	11652	IN
+atlit	Atlit		32.689	34.942	11611	IL
+neunkirchen	Neunkirchen		47.721	16.081	11549	AT
+田上町	Tagami	田上町	37.711	139.072	11481	JP
+шипуново	Shipunovo	Шипуново	52.217	82.267	11431	RU
+щастя	Shchastya	Щастя	48.738	39.230	11411	UA
+cardoso	Cardoso		-20.082	-49.914	11345	BR
+箱根町	Hakone	箱根町	35.189	139.026	11293	JP
+antonio cardoso	Antônio Cardoso		-12.435	-39.120	11146	BR
+erico cardoso	Érico Cardoso		-13.418	-42.140	10604	BR
+farkhar	Farkhār		36.573	69.858	10480	AF
+bumbesti jiu	Bumbeşti-Jiu		45.167	23.400	10445	RO
+жидачов	Zhydachiv	Жидачов	49.383	24.139	10353	UA
+жидачів	Zhydachiv	Жидачів	49.383	24.139	10353	UA
+ах борзе	Assinovskaya	Ах-Борзе	43.242	45.182	10270	RU
+аьхкинчу борзе	Assinovskaya	Аьхкинчу-Борзе	43.242	45.182	10270	RU
+эха борзе	Assinovskaya	Эха-Борзе	43.242	45.182	10270	RU
+enniscorthy	Enniscorthy		52.501	-6.558	9709	IE
+justo daract	Justo Daract		-33.861	-65.182	9680	AR
+nowra	Nowra		-34.884	150.600	9598	AU
+vatakemuri	Vatakemuri		10.418	76.154	9585	IN
+vedene	Vedène		43.977	4.904	9538	FR
+el haouaria	El Haouaria		37.050	11.014	9508	TN
+борзна	Borzna	Борзна	51.253	32.427	9454	UA
+kampong tajar	Kampong Tajar		6.100	100.417	9441	MY
+bedizzole	Bedizzole		45.510	10.423	9320	IT
+huetor tajar	Huétor-Tájar		37.198	-4.047	9105	ES
+cardonal	Cardonal		20.061	-99.232	9090	MX
+krivodanovka	Krivodanovka		55.088	82.655	9006	RU
+matias cardoso	Matias Cardoso		-14.855	-43.922	8895	BR
+ransart	Ransart		50.462	4.476	8813	BE
+lazaro cardenas	Lázaro Cárdenas		28.390	-105.624	8704	MX
+юца	Yutsa	Юца	43.956	43.013	8702	RU
+balete	Balete		14.020	121.095	8662	PH
+spassk ryazanskiy	Spassk-Ryazanskiy		54.408	40.377	8655	RU
+balete	Balete		13.019	124.032	8588	PH
+freystadt	Freystadt		49.200	11.330	8555	DE
+мылдiн	Troitsko-Pechorsk	Мылдiн	62.719	56.172	8414	RU
+五福乡	Wufu	五福乡	29.122	109.117	8410	CN
+nushin	Nūshīn		37.735	45.051	8380	IR
+الوديعة	Al Wadī‘ah	الوديعة	17.058	47.089	8365	SA
+cardeal da silva	Cardeal da Silva		-11.942	-37.949	8365	BR
+atouguia da baleia	Atouguia da Baleia		39.338	-9.326	8313	PT
+neunkirchen am brand	Neunkirchen am Brand		49.612	11.130	8243	DE
+ozarow mazowiecki	Ożarów Mazowiecki		52.210	20.797	8237	PL
+baleni sarbi	Băleni Sârbi		44.817	25.633	8231	RO
+neunburg vorm wald	Neunburg vorm Wald		49.348	12.386	8172	DE
+bersenbruck	Bersenbrück		52.550	7.948	7958	DE
+thuir	Thuir		42.632	2.756	7933	FR
+neunkirchen am main	Neunkirchen am Main		49.923	11.648	7784	DE
+ide	Ide		34.800	135.812	7661	JP
+elhayi	Elhāyī		31.654	48.595	7651	IR
+freyre	Freyre		-31.165	-62.096	7630	AR
+shediac	Shediac		46.220	-64.541	7535	CA
+lapovo	Lapovo		44.184	21.097	7422	RS
+jakhal	Jākhal		29.796	75.824	7411	IN
+justiniano posse	Justiniano Posse		-32.883	-62.680	7406	AR
+石碇	Shiding	石碇	24.993	121.655	7370	TW
+balesti	Băleşti		45.017	23.217	7333	RO
+ransbach baumbach	Ransbach-Baumbach		50.465	7.728	7327	DE
+panitian	Panitian		9.097	118.086	7258	PH
+кельменцы	Kelmentsi	Кельменцы	48.466	26.833	7211	UA
+кельменці	Kelmentsi	Кельменці	48.466	26.833	7211	UA
+panino	Panino		51.654	40.131	7164	RU
+la pobla de farnals	La Pobla de Farnals		39.566	-0.284	7080	ES
+freyung	Freyung		48.810	13.548	6987	DE
+bormes les mimosas	Bormes-les-Mimosas		43.152	6.342	6857	FR
+penuelas	Peñuelas		18.056	-66.722	6847	PR
+геджух	Gedzhukh	Геджух	42.128	48.065	6816	RU
+ake eze	Ake-Eze		5.917	7.676	6537	NG
+ahizabre	Ahizabré		6.049	-6.100	6499	CI
+balele	Balele		14.065	121.094	6496	PH
+el hamma djerid	El-Hamma-Djerid		34.012	8.153	6467	TN
+baleko	Baléko		5.434	-6.026	6443	CI
+copan ruinas	Copán Ruinas		14.839	-89.156	6336	HN
+شعث	Chaat	شعث	34.142	36.231	6322	LB
+mimon	Mimoň		50.659	14.725	6321	CZ
+παραλια κατερινης	Paralía	Παραλία Κατερίνης	40.267	22.596	6228	GR
+justicia	Justicia		-24.880	31.413	6221	ZA
+orotina	Orotina		9.912	-84.523	6135	CR
+akko	Akko		10.289	10.973	6129	NG
+vityazevo	Vityazevo		45.001	37.282	6104	RU
+krivosheino	Krivosheino		57.343	83.924	6010	RU
+balerno	Balerno		55.884	-3.340	6000	GB
+atliaca	Atliaca		17.652	-99.375	5997	MX
+du quoin	Du Quoin		38.011	-89.236	5949	US
+balestrate	Balestrate		38.051	13.007	5916	IT
+krivogashtani	Krivogashtani		41.336	21.333	5899	MK
+aznalcollar	Aznalcóllar		37.519	-6.270	5839	ES
+gracho cardoso	Gracho Cardoso		-10.227	-37.198	5834	BR
+vedea	Vedea		43.783	25.783	5785	RO
+emamzadeh abdollah	Emāmzādeh ‘Abdollāh		36.406	52.309	5768	IR
+saint just en chaussee	Saint-Just-en-Chaussée		49.505	2.433	5756	FR
+santa justina	Santa Justina		13.397	123.473	5712	PH
+san miguel panixtlahuaca	San Miguel Panixtlahuaca		16.260	-97.377	5682	MX
+ансалта	Ansalta	Ансалта	42.689	46.118	5654	RU
+abdolabad	‘Abdolābād		35.068	58.796	5618	IR
+аромашево	Aromashevo	Аромашево	56.868	68.645	5573	RU
+panindicuaro	Panindícuaro		19.984	-101.761	5565	MX
+chudniv	Chudniv		50.053	28.121	5448	UA
+چم گلک	Cham Golak	چم گلک	32.445	48.442	5446	IR
+penuela	Peñuela		18.864	-96.894	5421	MX
+aznav	Aznāv		34.300	48.858	5411	IR
+مير باچاه كوت	Mīr Bachah Kōṯ	مير باچاه كوت	34.750	69.119	5405	AF
+tajao	Tajao		10.315	123.584	5394	PH
+mugnano del cardinale	Mugnano del Cardinale		40.942	14.636	5312	IT
+cardigan	Cardigan		52.084	-4.662	5301	GB
+chudei	Chudei		48.051	25.622	5265	UA
+cardona	Cardona		41.914	1.679	5226	ES
+вълчедръм	Valchedram	Вълчедръм	43.693	23.445	5207	BG
+la poveda	La Poveda		40.300	-3.467	5183	ES
+ryazanskaya	Ryazanskaya		44.955	39.589	5157	RU
+panitan	Panitan		11.466	122.772	5156	PH
+опалиха	Opalikha	Опалиха	55.826	37.253	5081	RU
+aouabo	Aouabo		6.240	-3.792	5080	CI
+ranstadt	Ranstadt		50.357	8.984	5042	DE
+boipelo	Boipelo		-27.565	24.185	5010	ZA
+ranson	Ranson		39.295	-77.861	4941	US
+cardenden	Cardenden		56.143	-3.257	4913	GB
+prechistoye	Prechistoye		58.424	40.328	4894	RU
+neunkirchen am sand	Neunkirchen am Sand		49.525	11.320	4758	DE
+audhan	Audhan		20.848	74.766	4732	IN
+ozarow	Ożarów		50.888	21.667	4689	PL
+ðurđevo	Ðurđevo		45.326	20.065	4668	RS
+taulabe	Taulabé		14.693	-87.965	4660	HN
+jakhri	Jākhri		31.490	77.697	4655	IN
+santa justina ecatepec	Santa Justina Ecatepec		19.311	-98.355	4616	MX
+cardona	Cardona		-33.870	-57.370	4600	UY
+myasnikyan	Myasnikyan		40.180	43.919	4582	AM
+la pocatiere	La Pocatière		47.367	-70.035	4575	CA
+general lazaro cardenas	General Lázaro Cárdenas		20.562	-100.245	4572	MX
+paatan	Paatan		7.120	124.924	4526	PH
+uhersky ostroh	Uherský Ostroh		48.986	17.390	4526	CZ
+ni lin	Ni‘līn		31.947	35.020	4512	PS
+la pobla llarga	La Pobla Llarga		39.083	-0.467	4482	ES
+doutor mauricio cardoso	Doutor Maurício Cardoso		-27.506	-54.361	4470	BR
+freyburg	Freyburg		51.214	11.768	4451	DE
+paniqui	Paniqui		12.453	123.382	4375	PH
+general lazaro cardenas el colorado	General Lázaro Cárdenas (El Colorado)		20.564	-100.244	4315	MX
+akkol	Akkol’		48.774	53.182	4245	KZ
+vedea	Vedea		44.783	24.617	4243	RO
+la pola de gordon	La Pola de Gordón		42.857	-5.668	4241	ES
+vata de jos	Vaţa de Jos		46.183	22.600	4239	RO
+biharkeresztes	Biharkeresztes		47.133	21.717	4237	HU
+борзе	Borzoy	Борзе	42.841	45.627	4218	RU
+борзои	Borzoy	Борзой	42.841	45.627	4218	RU
+san antonio cardenas	San Antonio Cárdenas		18.615	-92.224	4206	MX
+skala podilska	Skala-Podilska		48.850	26.201	4174	UA
+inzing	Inzing		47.274	11.198	4169	AT
+baleng	Baleng		33.607	104.513	4141	CN
+saint just malmont	Saint-Just-Malmont		45.339	4.313	4132	FR
+geyer	Geyer		50.626	12.921	4118	DE
+long bedian	Long Bedian		3.800	114.733	4107	MY
+micesti	Miceşti		44.950	24.867	4061	RO
+hutschenhausen	Hütschenhausen		49.417	7.483	4039	DE
+chudleigh	Chudleigh		50.605	-3.600	4011	GB
+la pommeraye	La Pommeraye		47.355	-0.860	3982	FR
+farkhad	Farkhad		36.431	59.648	3977	IR
+vedelago	Vedelago		45.687	12.019	3939	IT
+babolna	Bábolna		47.644	17.978	3885	HU
+lazaro cardenas rancho grande	Lázaro Cárdenas (Rancho Grande)		23.451	-102.963	3857	MX
+totutla	Totutla		19.212	-96.961	3802	MX
+ah shey ah yoe taung	Ah Shey Ah Yoe Taung		16.631	95.969	3769	MM
+baleno	Baleno		12.474	123.498	3741	PH
+anse vata	Anse-Vata		-22.300	166.443	3729	NC
+melnytsya podilska	Melnytsya-Podilska		48.608	26.167	3716	UA
+ide	Ide		37.293	140.984	3710	JP
+lazaro cardenas	Lázaro Cárdenas		16.116	-91.834	3699	MX
+вълчидол	Valchidol	Вълчидол	43.400	27.550	3697	BG
+unadilla	Unadilla		32.262	-83.737	3666	US
+krivodol	Krivodol		43.374	23.484	3651	BG
+aznalcazar	Aznalcázar		37.304	-6.250	3647	ES
+balegem	Balegem		50.926	3.791	3622	BE
+lapolapo	Lapolapo		13.834	121.138	3621	PH
+اسفدن	Esfeden	اسفدن	33.646	59.777	3598	IR
+اسفدن نو سازی	Esfeden	اسفدن نو سازی	33.646	59.777	3598	IR
+taulov	Taulov		55.546	9.616	3593	DK
+ozark	Ozark		35.487	-93.828	3590	US
+cardston	Cardston		49.200	-113.302	3585	CA
+ransang	Ransang		8.960	117.583	3548	PH
+بكتاش	Bagtāsh	بَكتاش	37.077	46.014	3523	IR
+coxhoe	Coxhoe		54.715	-1.504	3522	GB
+biharia	Biharia		47.150	21.917	3493	RO
+bershet	Bershet’		57.731	56.378	3489	RU
+balerna	Balerna		45.846	9.007	3456	CH
+justin	Justin		33.085	-97.296	3437	US
+la popular	La Popular		25.679	-103.466	3406	MX
+atlixtac	Atlixtac		17.564	-98.934	3352	MX
+colonia lazaro cardenas los hornos	Colonia Lázaro Cárdenas (Los Hornos)		19.632	-99.153	3337	MX
+dyshne vedeno	Dyshne-Vedeno		42.964	46.116	3330	RU
+mimongo	Mimongo		-1.620	11.607	3307	GA
+baborigame	Baborigame		26.430	-107.268	3294	MX
+agricola lazaro cardenas	Agrícola Lázaro Cárdenas		18.814	-97.198	3273	MX
+precy sur oise	Précy-sur-Oise		49.208	2.373	3261	FR
+bumbuna	Bumbuna		9.045	-11.746	3222	SL
+shedok	Shedok		44.218	40.849	3142	RU
+paniko	Paniko		8.520	-5.980	3139	CI
+baborow	Baborów		50.158	17.985	3114	PL
+vedea	Vedea		44.092	25.065	3108	RO
+abdol khan e pa in	‘Abdol Khān-e Pā'īn		31.874	48.342	3061	IR
+олыка	Olyka	Олыка	50.723	25.812	3060	UA
+lazaro cardenas	Lázaro Cárdenas		16.604	-93.791	3002	MX
+inzigkofen	Inzigkofen		48.070	9.180	2961	DE
+tjæreborg	Tjæreborg		55.465	8.580	2959	DK
+taule	Taulé		48.604	-3.900	2941	FR
+puerto de buenavista lazaro cardenas	Puerto de Buenavista (Lázaro Cárdenas)		19.688	-101.127	2940	MX
+podivin	Podivín		48.826	16.848	2938	CZ
+biharnagybajom	Biharnagybajom		47.217	21.233	2936	HU
+tomnatic	Tomnatic		45.989	20.662	2927	RO
+aqkand	Āqkand		37.258	48.065	2902	IR
+cardenas	Cárdenas		20.630	-101.220	2885	MX
+panik	Panik		40.664	43.971	2883	AM
+panikian	Panikian		7.011	126.024	2878	PH
+крчедин	Krčedin	Крчедин	45.139	20.133	2877	RS
+panissieres	Panissières		45.792	4.342	2850	FR
+podiagouine	Podiagouiné		7.150	-7.746	2844	CI
+saint just	Saint-Just		43.658	4.115	2804	FR
+vatasa	Vataša		41.417	22.019	2802	MK
+justvik	Justvik		58.197	8.031	2770	NO
+ਪਰਤਬਪਰ	Partābpura	ਪ੍ਰਤਾਬਪੁਰਾ	31.044	75.711	2770	IN
+precigne	Précigné		47.766	-0.325	2768	FR
+staryy nadym	Staryy Nadym		65.612	72.684	2766	RU
+ezbaran	Ezbārān		36.650	52.489	2719	IR
+baleni	Băleni		45.817	27.833	2696	RO
+santa maria atlihuetzian	Santa María Atlihuetzian		19.377	-98.178	2691	MX
+panique	Panique		12.480	122.015	2690	PH
+yakimovo	Yakimovo		43.635	23.354	2665	BG
+pokthinnyo	Pokthinnyo		17.322	96.136	2660	MM
+ruinen	Ruinen		52.763	6.354	2610	NL
+nowruzan	Nowrūzān		29.205	52.749	2607	IR
+akkol	Akkol		51.994	70.947	2605	KZ
+неиво шаитанскии	Neyvo-Shaytanskiy	Нейво-Шайтанский	57.729	61.250	2602	RU
+abdon batista	Abdon Batista		-27.611	-51.023	2598	BR
+cardona	Cardona		15.572	120.590	2594	PH
+orotukan	Orotukan		62.264	151.670	2560	RU
+akkoy	Akköy		37.957	29.078	2520	TR
+geyen	Geyen		50.983	6.785	2489	DE
+ruinerwold	Ruinerwold		52.723	6.249	2485	NL
+lapo	Lapo		5.933	-4.105	2483	CI
+dualla	Dualla		8.124	-6.541	2482	CI
+ejido lazaro cardenas	Ejido Lázaro Cárdenas		32.606	-115.020	2463	MX
+laporte	Laporte		40.626	-105.139	2450	US
+paattinen	Paattinen		60.601	22.390	2430	FI
+paatogo	Paatogo		9.093	-6.595	2425	CI
+panikihan	Panikihan		13.908	122.131	2424	PH
+saint just chaleyssin	Saint-Just-Chaleyssin		45.594	4.999	2422	FR
+panik	Panik		39.983	44.054	2401	TR
+lazaro cardenas	Lázaro Cárdenas		19.538	-97.982	2389	MX
+poblado lazaro cardenas la veintiocho	Poblado Lázaro Cárdenas (La Veintiocho)		32.373	-115.065	2388	MX
+lazaro cardenas	Lázaro Cárdenas		19.640	-98.472	2381	MX
+ranshofen	Ranshofen		48.233	13.016	2336	AT
+coxheath	Coxheath		46.117	-60.232	2333	CA
+dualing	Dualing		7.152	124.568	2323	PH
+ðurđenovac	Ðurđenovac		45.543	18.046	2318	HR
+neundorf	Neundorf		51.821	11.575	2315	DE
+tuoro sul trasimeno	Tuoro sul Trasimeno		43.207	12.075	2306	IT
+paniowki	Paniówki		50.231	18.781	2297	PL
+la porte city	La Porte City		42.315	-92.192	2290	US
+neunkirch	Neunkirch		47.690	8.500	2289	CH
+nili	Nili		31.964	35.049	2262	IL
+juan gil preciado	Juan Gil Preciado		20.373	-103.728	2258	MX
+la possonniere	La Possonnière		47.374	-0.688	2252	FR
+سر چاهان جنوبي	Sar Chāhān-e Janūbī	سر چاهان جنوبي	28.062	55.878	2250	IR
+draganesti de vede	Drăgăneşti de Vede		44.133	25.050	2237	RO
+lapoutroie	Lapoutroie		48.154	7.167	2221	FR
+lazaro cardenas	Lázaro Cárdenas		26.049	-108.798	2215	MX
+balesti	Băleşti		45.433	27.233	2214	RO
+نراب	Narāb	نراب	37.015	55.591	2187	IR
+bersee	Bersée		50.480	3.148	2178	FR
+la pobla de claramunt	La Pobla de Claramunt		41.554	1.677	2177	ES
+sang e tajan	Sang-e Tajan		36.625	51.494	2148	IR
+san antonio de penuelas	San Antonio de Peñuelas		21.675	-102.297	2147	MX
+orotelli	Orotelli		40.307	9.121	2146	IT
+sale balekro	Salé-Balékro		7.122	-4.434	2136	CI
+cardross	Cardross		55.962	-4.653	2130	GB
+san pedro tlaquilpan	San Pedro Tlaquilpan		19.944	-98.753	2126	MX
+drasov	Drásov		49.332	16.478	2103	CZ
+panikian	Panikian		9.329	125.934	2103	PH
+vatava	Vătava		46.967	24.767	2099	RO
+nowra hill	Nowra Hill		-34.928	150.572	2091	AU
+san justo de la vega	San Justo de la Vega		42.457	-6.018	2077	ES
+panigokro	Panigokro		7.441	-4.013	2071	CI
+krivtsovo	Krivtsovo		56.150	36.883	2063	RU
+cardington	Cardington		40.501	-82.894	2047	US
+podio	Podio		4.876	-6.496	2013	CI
+saint just le martel	Saint-Just-le-Martel		45.863	1.387	2013	FR
+berstett	Berstett		48.679	7.657	1998	FR
+thuillies	Thuillies		50.299	4.333	1996	BE
+birinci asıqlı	Birinci Aşıqlı		39.819	47.679	1981	AZ
+vatan	Vatan		47.074	1.810	1970	FR
+lazaro cardenas	Lázaro Cárdenas		19.490	-100.485	1965	MX
+thuine	Thuine		52.498	7.490	1962	DE
+st just	St Just		50.124	-5.681	1957	GB
+زور اباد	Zūrābād	زور آباد	36.735	57.342	1946	IR
+waay hoek	Waay Hoek		-28.533	30.100	1944	ZA
+general lazaro cardenas	General Lázaro Cárdenas		25.294	-103.998	1927	MX
+hta min ma sar	Hta Min Ma Sar		13.117	98.637	1924	MM
+lazaro cardenas	Lázaro Cárdenas		20.225	-99.095	1894	MX
+farkaslyuk	Farkaslyuk		48.183	20.317	1890	HU
+enniskerry	Enniskerry		53.193	-6.169	1889	IE
+قرية اللك	Qaryat al Lakk	قرية اللك	36.302	43.263	1889	IQ
+sha abjereh	Sha‘abjereh		31.047	56.207	1883	IR
+babocsa	Babócsa		46.042	17.343	1877	HU
+cardinale	Cardinale		38.654	16.387	1877	IT
+le thuit signol	Le Thuit-Signol		49.265	0.939	1873	FR
+dizy	Dizy		49.067	3.967	1857	FR
+colonia lazaro cardenas	Colonia Lázaro Cárdenas		19.513	-98.920	1822	MX
+baboszewo	Baboszewo		52.681	20.255	1800	PL
+neunkirchen	Neunkirchen		49.387	9.011	1795	DE
+jakhaly	Jakhaly		13.550	-14.967	1793	GM
+cardena	Cardeña		38.270	-4.324	1786	ES
+ароматне	Aromatne	Ароматне	45.037	34.399	1772	UA
+ароматное	Aromatne	Ароматное	45.037	34.399	1772	UA
+lake ozark	Lake Ozark		38.199	-92.639	1761	US
+sexbierum	Sexbierum		53.218	5.484	1755	NL
+berstadt	Berstadt		50.426	8.866	1740	DE
+бруартци	Brusartsi	Бруартци	43.663	23.067	1734	BG
+罗布泊	Luobupo	罗布泊	40.464	90.857	1713	CN
+cardaklı	Çardaklı		38.338	40.370	1706	TR
+lezuza	Lezuza		38.950	-2.354	1696	ES
+мансбург	Oleksiivka	Мансбург	46.121	30.062	1695	UA
+el habillal	El Habillal		18.007	-102.372	1691	MX
+taulignan	Taulignan		44.444	4.971	1685	FR
+uhersko	Uhersko		49.301	23.906	1683	UA
+orota	Orota		42.659	46.538	1679	RU
+penuelas el cienegal	Peñuelas (El Cienegal)		21.723	-102.276	1670	MX
+void vacon	Void-Vacon		48.683	5.617	1670	FR
+farkazdin	Farkaždin		45.192	20.472	1662	RS
+berson	Berson		45.108	-0.587	1658	FR
+saint just luzac	Saint-Just-Luzac		45.800	-1.033	1653	FR
+porspoder	Porspoder		48.509	-4.765	1651	FR
+el refugio de penuelas	El Refugio de Peñuelas		21.717	-102.289	1624	MX
+garphyttan	Garphyttan		59.304	14.946	1613	SE
+cardwell	Cardwell		-18.267	146.028	1606	AU
+lazaro cardenas	Lázaro Cárdenas		22.172	-102.026	1583	MX
+haßbergen	Haßbergen		52.729	9.234	1563	DE
+bihain	Bihain		50.239	5.808	1562	BE
+tziscao	Tziscao		16.082	-91.666	1562	MX
+lazaro cardenas	Lázaro Cárdenas		20.703	-99.342	1544	MX
+ozarowice	Ożarowice		50.462	19.043	1532	PL
+lazaro cardenas	Lázaro Cárdenas		15.173	-92.552	1531	MX
+lazaro cardenas el empalme	Lázaro Cárdenas (El Empalme)		18.932	-99.025	1507	MX
+la poueze	La Pouëze		47.554	-0.809	1499	FR
+جوبن	Jūben	جوبن	36.872	49.485	1478	IR
+villa san justo	Villa San Justo		-32.446	-58.435	1473	AR
+waswanipi	Waswanipi		49.733	-76.166	1473	CA
+vedeno	Vedeno		42.971	46.097	1472	RU
+lapos	Lăpoș		46.394	26.462	1455	RO
+hoang sa	Hoàng Sa		16.667	112.725	1443	VN
+三沙市	Sansha	三沙市	16.839	112.341	1443	CN
+penuelas	Peñuelas		20.717	-101.297	1438	MX
+saint just la pendue	Saint-Just-la-Pendue		45.894	4.241	1436	FR
+lazaro cardenas santana	Lázaro Cárdenas (Santana)		20.225	-97.593	1433	MX
+viva cardenas	Viva Cárdenas		16.836	-93.193	1431	MX
+sabden	Sabden		53.834	-2.337	1422	GB
+saint just sauvage	Saint-Just-Sauvage		48.555	3.784	1422	FR
+micesti	Micești		46.101	23.556	1420	RO
+ransomville	Ransomville		43.239	-78.910	1419	US
+afration	Afrátion		38.452	23.688	1405	GR
+xohuayan	Xohuayan		20.188	-89.383	1405	MX
+la pobla de mafumet	la Pobla de Mafumet		41.183	1.217	1405	ES
+uherce mineralne	Uherce Mineralne		49.465	22.398	1400	PL
+saint just	Saint-Just		49.109	1.441	1391	FR
+dolmativka	Dolmativka		46.215	32.465	1390	UA
+justo sierra	Justo Sierra		16.542	-92.057	1386	MX
+lazaro cardenas	Lázaro Cárdenas		16.728	-94.860	1375	MX
+lazaro cardenas	Lázaro Cárdenas		20.946	-103.022	1373	MX
+abdollahabad	‘Abdollāhābād		36.502	52.127	1365	IR
+uldum	Uldum		55.847	9.590	1364	DK
+ranskill	Ranskill		53.383	-1.014	1362	GB
+farkhah	Farkhah		32.069	35.153	1351	PS
+lazaro cardenas la purisima	Lázaro Cárdenas (La Purísima)		19.870	-101.023	1348	MX
+saint just en chevalet	Saint-Just-en-Chevalet		45.915	3.842	1347	FR
+krivaya ruda	Krivaya Ruda		49.200	33.717	1345	UA
+λιανοβεργι	Lianovérgi	Λιανοβέργι	40.635	22.508	1345	GR
+λιανοβεργιον	Lianovérgi	Λιανοβέργιον	40.635	22.508	1345	GR
+saint jean du cardonnay	Saint-Jean-du-Cardonnay		49.505	1.011	1328	FR
+el hatito	El Hatito		19.277	-96.394	1324	MX
+justice	Justice		36.293	-95.567	1324	US
+lazaro cardenas	Lázaro Cárdenas		15.718	-92.255	1321	MX
+cardedu	Cardedu		39.797	9.627	1319	IT
+ивашков	Ivashkiv	Ивашков	48.126	29.204	1319	UA
+porschdorf	Porschdorf		50.942	14.127	1317	DE
+מכמורת	Mikhmoret	מכמורת	32.405	34.873	1314	IL
+tlaquiltepec	Tlaquiltepec		17.732	-98.547	1307	MX
+aouan	Aouan		7.519	-3.667	1296	CI
+krivaja	Krivaja		44.550	19.592	1296	RS
+ervedosa do douro	Ervedosa do Douro		41.166	-7.473	1294	PT
+sfaranda	Sfaranda		38.058	14.831	1294	IT
+cardal	Cardal		-34.291	-56.389	1291	UY
+gulzow	Gülzow		53.442	10.491	1289	DE
+apaj	Apaj		47.113	19.088	1287	HU
+գլըճքենտ	Sarigyugh	Գլըճքենտ	41.035	45.145	1276	AM
+la pointe	La Pointe		13.846	-60.902	1274	LC
+micestii de campie	Miceştii de Câmpie		46.867	24.317	1270	RO
+mimosa poggio verde nuova comunita	Mimosa-Poggio Verde-Nuova Comunità		41.539	14.669	1268	IT
+drassburg	Drassburg		47.746	16.487	1264	AT
+yinnon	Yinnon		31.742	34.782	1255	IL
+micevec	Mičevec		45.752	16.058	1251	HR
+lazaro cardenas	Lázaro Cárdenas		19.359	-97.988	1242	MX
+saint just d ardeche	Saint-Just-d'Ardèche		44.304	4.611	1238	FR
+penuelas	Peñuelas		20.880	-101.854	1237	MX
+blaincourt les precy	Blaincourt-lès-Précy		49.233	2.350	1229	FR
+γενναδι	Gennadi	Γεννάδι	36.024	27.923	1224	GR
+γενναδιον	Gennadi	Γεννάδιον	36.024	27.923	1224	GR
+kadja gnanzoukro	Kadja-Gnanzoukro		5.166	-2.746	1219	CI
+дністрівка	Dnistrivka	Дністрівка	48.537	26.927	1208	UA
+cardenas	Cárdenas		11.196	-85.509	1204	NI
+veselyi podil	Veselyi Podil		49.596	33.259	1196	UA
+panighina	Panighina		44.172	12.163	1195	IT
+precenicco	Precenicco		45.797	13.076	1190	IT
+lazaro cardenas	Lázaro Cárdenas		19.143	-97.401	1186	MX
+podishor	Podishor		48.043	23.867	1183	UA
+akkonak	Akkonak		38.524	30.894	1178	TR
+lazaro cardenas chilil	Lázaro Cárdenas (Chilil)		16.676	-92.489	1177	MX
+shediac bridge shediac river	Shediac Bridge-Shediac River		46.269	-64.600	1177	CA
+lazaro cardenas	Lázaro Cárdenas		16.288	-93.978	1172	MX
+سمل جنوبی	Samal-e Jonūbī	سمل جنوبی	29.101	51.227	1172	IR
+cardaklı	Çardaklı		37.232	42.584	1171	TR
+babot	Babót		47.576	17.074	1168	HU
+castagneto carducci	Castagneto Carducci		43.161	10.611	1160	IT
+bedihost	Bedihošť		49.448	17.166	1153	CZ
+neung sur beuvron	Neung-sur-Beuvron		47.535	1.805	1152	FR
+lazaro cardenas	Lázaro Cárdenas		17.198	-92.381	1151	MX
+neunkhausen	Neunkhausen		50.707	7.903	1148	DE
+金竹	Jinzhu	金竹	29.961	108.459	1145	CN
+el habal	El Habal		23.350	-106.418	1144	MX
+peipin	Peipin		44.138	5.957	1144	FR
+el triunfo 1ra seccion cardona	El Triunfo 1ra. Sección (Cardona)		17.608	-93.233	1141	MX
+полдневое	Poldnëvoye	Полдневое	45.856	47.952	1134	RU
+parcelas penuelas	Parcelas Peñuelas		17.999	-66.341	1132	PR
+ransom canyon	Ransom Canyon		33.533	-101.680	1131	US
+sfarcea	Sfârcea		44.486	23.547	1130	RO
+chulum cardenas	Chulum Cárdenas		17.384	-92.574	1126	MX
+chudleigh knighton	Chudleigh Knighton		50.585	-3.632	1125	GB
+saint just de claix	Saint-Just-de-Claix		45.076	5.283	1122	FR
+uhercice	Uherčice		48.968	16.653	1120	CZ
+hoani	Hoani		-12.251	43.675	1114	KM
+torre cardela	Torre-Cardela		37.505	-3.356	1107	ES
+aq kahrizak	Āq Kahrīzak		37.147	58.587	1106	IR
+san baltazar atlimeyaya	San Baltazar Atlimeyaya		18.987	-98.481	1104	MX
+akkoy	Akköy		37.491	27.269	1103	TR
+prechac	Préchac		44.400	-0.354	1103	FR
+cerritos de cardenas	Cerritos de Cárdenas		19.969	-100.022	1099	MX
+خانکوک	Khānkūk	خانکوک	34.031	58.110	1099	IR
+babokoon appolo	Babokoon-Appolo		5.544	-5.331	1096	CI
+unadilla	Unadilla		42.325	-75.312	1088	US
+aouakamissi	Aouakamissi		7.440	-3.551	1079	CI
+ubelbach	Übelbach		47.225	15.236	1078	AT
+ջոթուր	Saramej	Ջոթուր	40.775	44.222	1076	AM
+lazaro cardenas	Lázaro Cárdenas		22.971	-100.053	1075	MX
+chłapowo	Chłapowo		54.804	18.374	1069	PL
+ennistimon	Ennistimon		52.945	-9.292	1045	IE
+гиряви искивци	Hyriavi Iskivtsi	Гиряви Искивци	50.426	33.310	1040	UA
+гиряві ісківці	Hyriavi Iskivtsi	Гиряві Ісківці	50.426	33.310	1040	UA
+agimont	Agimont		50.166	4.796	1039	BE
+saint just	Saint-Just		47.765	-1.961	1020	FR
+jalmolonga la hacienda	Jalmolonga (La Hacienda)		18.918	-99.494	1019	MX
+montecchio precalcino	Montecchio Precalcino		45.666	11.564	1019	IT
+union agropecuarios lazaro cardenas del norte	Unión Agropecuarios Lázaro Cárdenas del Norte		25.832	-100.384	1014	MX
+ozarow	Ożarów		51.145	18.511	1013	PL
+precieux	Précieux		45.587	4.152	1013	FR
+abd ol mow men	‘Abd ol Mow’men		35.432	48.349	1008	IR
+la pommeraie sur sevre	La Pommeraie-sur-Sèvre		46.835	-0.778	1005	FR
+bale	Bale		45.041	13.784	973	HR
+lapos	Lapoș		45.152	26.419	964	RO
+iwierzyce	Iwierzyce		50.030	21.754	940	PL
+codogna cardano	Codogna-Cardano		46.028	9.210	892	IT
+ароматне	Aromatne	Ароматне	44.804	33.870	872	UA
+ароматное	Aromatne	Ароматное	44.804	33.870	872	UA
+baierdorf umgebung	Baierdorf-Umgebung		47.285	15.710	845	AT
+carde	Cardè		44.744	7.478	786	IT
+tlaquilpa	Tlaquilpa		18.610	-97.119	775	MX
+balestrand	Balestrand		61.210	6.536	769	NO
+la thuile	La Thuile		45.714	6.951	762	IT
+el cardo	El Cardo		-16.603	-72.727	744	PE
+erve	Erve		45.822	9.453	740	IT
+cardenete	Cardenete		39.767	-1.683	735	ES
+paniza	Paniza		41.284	-1.212	728	ES
+ruinas	Ruinas		39.906	8.897	717	IT
+cardenadijo	Cardeñadijo		42.302	-3.668	685	ES
+dualchi	Dualchi		40.229	8.897	667	IT
+cardonal	Cardonal		20.614	-99.117	659	MX
+cardenajimeno	Cardeñajimeno		42.330	-3.621	650	ES
+drasenhofen	Drasenhofen		48.750	16.650	571	AT
+micereces de tera	Micereces de Tera		41.989	-5.871	571	ES
+sveti ðurđ	Sveti Ðurđ		46.284	16.604	556	HR
+cardenosa	Cardeñosa		40.742	-4.746	532	ES
+panicale	Panicale		43.028	12.100	510	IT
+cardeto	Cardeto		38.084	15.766	472	IT
+cardano	Cardano		46.493	11.393	442	IT
+podington	Podington		52.254	-0.625	435	GB
+balestrino	Balestrino		44.124	8.171	387	IT
+santa cruz de paniagua	Santa Cruz de Paniagua		40.192	-6.340	379	ES
+barastii de vede	Bărăștii de Vede		44.716	24.659	370	RO
+chovar	Chóvar		39.850	-0.317	339	ES
+san justo	San Justo		42.133	-6.624	328	ES
+laporte	Laporte		41.424	-76.494	307	US
+preci	Preci		42.881	13.037	292	IT
+bersone	Bersone		45.944	10.633	288	IT
+cardington	Cardington		52.117	-0.413	288	GB
+farkasevac	Farkaševac		45.879	16.641	287	HR
+sorzano	Sorzano		42.343	-2.529	252	ES
+cardiel de los montes	Cardiel de los Montes		40.063	-4.655	236	ES
+ervenik	Ervenik		44.109	15.941	227	HR
+una de quintana	Uña de Quintana		42.087	-6.145	210	ES
+el hato	El Hato		7.796	-80.383	204	PA
+vedeseta	Vedeseta		45.891	9.539	190	IT
+cardenas	Cárdenas		42.375	-2.767	186	ES
+lapoblacion	Lapoblación		42.605	-2.460	170	ES
+justel	Justel		42.149	-6.296	148	ES
+bersezio	Bersezio		44.380	6.969	65	IT
+cardenosa de volpejera	Cardeñosa de Volpejera		42.232	-4.702	51	ES
+tajahuerce	Tajahuerce		41.740	-2.151	37	ES
+taulaga	Taulaga		-11.055	-171.088	37	AS
+villarejo de la penuela	Villarejo de la Peñuela		40.087	-2.410	34	ES
+ruino	Ruino		44.911	9.276	24	IT
+draschen	Draschen		46.769	14.068	8	AT

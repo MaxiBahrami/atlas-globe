@@ -1,0 +1,903 @@
+ATWN-SMALL	1	7
+フシサキ	Fujisaki	フジサキ	40.653	140.500	14921	JP
+nuevo arraijan	Nuevo Arraiján		8.926	-79.720	14920	PA
+nuevo san juan parangaricutiro	Nuevo San Juan Parangaricutiro		19.418	-102.131	14772	MX
+市川大門	Ichikawadaimon	市川大門	35.567	138.500	14700	JP
+بوسالم	Bou Salem	بوسالم	36.607	8.970	14571	TN
+iaciara	Iaciara		-14.096	-46.632	14082	BR
+new cassel	New Cassel		40.759	-73.570	14059	US
+avrig	Avrig		45.717	24.383	14032	RO
+bulihan	Bulihan		14.278	120.995	13979	PH
+bovenden	Bovenden		51.588	9.922	13964	DE
+grand falls windsor	Grand Falls-Windsor		48.933	-55.665	13853	CA
+altayskoye	Altayskoye		51.952	85.337	13852	RU
+san jose de jachal	San José de Jáchal		-30.242	-68.747	13810	AR
+erbach	Erbach		49.661	8.994	13771	DE
+ibateguara	Ibateguara		-8.973	-35.939	13731	BR
+avrille	Avrillé		47.507	-0.590	13723	FR
+pa daet	Pa Daet		19.505	99.992	13624	TH
+upanema	Upanema		-5.642	-37.258	13577	BR
+o barco de valdeorras	O Barco de Valdeorras		42.416	-6.990	13463	ES
+oatfield	Oatfield		45.414	-122.600	13415	US
+板柳	Itayanagi	板柳	40.695	140.455	13332	JP
+板柳町	Itayanagi	板柳町	40.695	140.455	13332	JP
+erbach	Erbach		48.328	9.888	13331	DE
+աղիվարդ	Yeghvard	Աղիվարդ	40.323	44.484	13238	AM
+windham	Windham		42.801	-71.304	13091	US
+qia erbage	Qia'erbage		38.342	77.305	12972	CN
+মনদ	Mundi	মুন্দী	22.067	76.493	12889	IN
+nueva esperanza	Nueva Esperanza		-24.508	-54.855	12717	PY
+saint orens de gameville	Saint-Orens-de-Gameville		43.552	1.534	12576	FR
+windsor locks	Windsor Locks		41.929	-72.627	12498	US
+pueblo nuevo	Pueblo Nuevo		-5.717	-79.883	12471	PE
+cassano delle murge	Cassano delle Murge		40.891	16.765	12321	IT
+cervignano del friuli	Cervignano del Friuli		45.821	13.339	12275	IT
+north merrick	North Merrick		40.691	-73.563	12272	US
+santa lucia milpas altas	Santa Lucía Milpas Altas		14.577	-90.676	12234	GT
+vega alta	Vega Alta		18.412	-66.331	12036	PR
+bad windsheim	Bad Windsheim		49.503	10.415	12022	DE
+guymon	Guymon		36.683	-101.482	11921	US
+teningen	Teningen		48.130	7.812	11887	DE
+magdalena milpas altas	Magdalena Milpas Altas		14.548	-90.675	11856	GT
+சர	Cherrapunjee	சோரா	25.301	91.696	11722	IN
+barotac nuevo	Barotac Nuevo		10.894	122.704	11641	PH
+वरगनर	Veeraganur	वीरागनुर	11.477	78.735	11624	IN
+cassano all ionio	Cassano All'Ionio		39.781	16.327	11560	IT
+zwonitz	Zwönitz		50.630	12.810	11547	DE
+cachoeira alta	Cachoeira Alta		-18.763	-50.942	11513	BR
+merriam	Merriam		39.024	-94.694	11288	US
+pedro de toledo	Pedro de Toledo		-24.275	-47.233	11281	BR
+雷王	Leiwang	雷王	34.051	105.144	11143	CN
+nueva concepcion	Nueva Concepción		14.200	-91.300	11121	GT
+laja	Laja		-37.284	-72.711	11113	CL
+cassina de pecchi	Cassina de' Pecchi		45.516	9.360	11042	IT
+nuevo ideal	Nuevo Ideal		24.888	-105.075	10876	MX
+паселак імя марозава	Imeni Morozova	Пасёлак імя Марозава	59.976	31.038	10623	RU
+nueva palestina	Nueva Palestina		16.817	-91.260	10588	MX
+terra alta	Terra Alta		-1.041	-47.907	10400	BR
+鵜殿村	Udono	鵜殿村	33.737	136.011	10321	JP
+nahuatzen	Nahuatzen		19.654	-101.917	10283	MX
+бяла слатина	Byala Slatina	Бяла Слатина	43.467	23.933	10282	BG
+nuevo progreso	Nuevo Progreso		26.054	-97.951	10272	MX
+nueva santa rosa	Nueva Santa Rosa		14.381	-90.276	10130	GT
+altavilla vicentina	Altavilla Vicentina		45.513	11.469	10128	IT
+bovenkarspel	Bovenkarspel		52.697	5.240	10122	NL
+nueva helvecia	Nueva Helvecia		-34.300	-57.233	10054	UY
+pueblo nuevo	Pueblo Nuevo		17.160	-92.899	10043	MX
+koltushi	Koltushi		59.930	30.645	10000	RU
+nuevo leon	Nuevo León		15.794	-91.092	10000	GT
+nueva concepcion	Nueva Concepción		14.133	-89.300	9990	SV
+kol tsovo	Kol’tsovo		54.942	83.192	9976	RU
+لستك	Bastak	لَستَك	27.199	54.367	9959	IR
+san lucas pueblo nuevo de colan	San Lucas ( Pueblo Nuevo de Colan)		-4.909	-81.057	9874	PE
+nueva palmira	Nueva Palmira		-33.870	-58.412	9857	UY
+alfonsine	Alfonsine		44.508	12.037	9838	IT
+ronda alta	Ronda Alta		-27.767	-52.802	9777	BR
+merrydale	Merrydale		30.501	-91.108	9772	US
+flawil	Flawil		47.413	9.183	9739	CH
+ondarroa	Ondarroa		43.317	-2.417	9546	ES
+buliisa	Buliisa		2.118	31.412	9500	UG
+alfonso	Alfonso		14.141	120.854	9446	PH
+huedin	Huedin		46.867	23.050	9395	RO
+barros cassal	Barros Cassal		-29.093	-52.583	9296	BR
+cividale del friuli	Cividale del Friuli		46.090	13.429	9290	IT
+alta	Älta		59.267	18.183	9274	SE
+merrill	Merrill		45.181	-89.683	9233	US
+altamirano	Altamirano		16.734	-92.039	9200	MX
+pueblo nuevo	Pueblo Nuevo		8.241	-74.958	9075	CO
+usmate velate	Usmate-Velate		45.648	9.362	9059	IT
+las juntas	Las Juntas		20.700	-105.243	9035	MX
+new windsor	New Windsor		41.477	-74.024	8922	US
+liutang	Liutang		29.932	108.277	8788	CN
+nueva ocotepeque	Nueva Ocotepeque		14.434	-89.183	8780	HN
+vaafla	Vaafla		7.418	-6.649	8677	CI
+le beausset	Le Beausset		43.198	5.803	8568	FR
+alfonso castaneda	Alfonso Castañeda		15.801	121.305	8539	PH
+cassa de la selva	Cassà de la Selva		41.888	2.875	8504	ES
+pho chau	Phố Châu		18.513	105.424	8481	VN
+mundo nuevo	Mundo Nuevo		18.088	-94.389	8420	MX
+harmelen	Harmelen		52.090	4.961	8374	NL
+horacio zeballos gamez	Horacio Zeballos Gamez		-16.492	-71.507	8365	PE
+cassis	Cassis		43.216	5.539	8361	FR
+pimpalgaon	Pimpalgaon		20.413	78.128	8317	IN
+nuevo necaxa	Nuevo Necaxa		20.210	-98.007	8203	MX
+mahtomedi	Mahtomedi		45.070	-92.952	8116	US
+nuevo progreso	Nuevo Progreso		14.792	-91.919	8113	GT
+nuevo celilac	Nuevo Celilac		14.983	-88.333	8086	HN
+ban i toeng	Ban I Toeng		17.000	103.917	8046	TH
+zalesovo	Zalesovo		53.993	84.744	7936	RU
+altar	Altar		30.716	-111.838	7927	MX
+ponte alta do tocantins	Ponte Alta do Tocantins		-10.744	-47.536	7842	BR
+paide	Paide		58.888	25.540	7793	EE
+windermere	Windermere		54.381	-2.907	7765	GB
+bovezzo	Bovezzo		45.590	10.242	7469	IT
+nahuizalco	Nahuizalco		13.777	-89.737	7358	SV
+usmajac	Usmajac		19.875	-103.541	7269	MX
+kljuc	Ključ		44.533	16.777	7245	BA
+toledo	Toledo		-22.743	-46.372	7214	BR
+united townships of dysart dudley harcourt guilford harburn bruton havelock eyre and clyde	United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde		45.200	-78.417	7182	CA
+old windsor	Old Windsor		51.458	-0.587	7168	GB
+altach	Altach		47.354	9.652	7159	AT
+merritt	Merritt		50.112	-120.794	7139	CA
+nuevo baztan	Nuevo Baztán		40.367	-3.241	7126	ES
+トミオカ	Tomioka	トミオカ	32.519	130.036	7114	JP
+brena alta	Breña Alta		28.650	-17.783	7092	ES
+boves	Boves		44.330	7.547	7089	IT
+alta sierra	Alta Sierra		35.731	-118.554	7047	US
+tyonle	Tyonlé		7.056	-7.666	7009	CI
+もとな	Motona	もとな	35.148	139.836	6993	JP
+بندر طاهری	Bandar-e Sīraf	بندر طاهری	27.666	52.346	6992	IR
+طاهری	Bandar-e Sīraf	طاهری	27.666	52.346	6992	IR
+бақанас	Bakanas	Бақанас	44.806	76.275	6965	KZ
+alta sierra	Alta Sierra		39.142	-121.054	6911	US
+merry pebble stream	Merry Pebble Stream		-24.766	31.219	6905	ZA
+casserengue	Casserengue		-6.782	-35.818	6889	BR
+cruz alta	Cruz Alta		-33.008	-61.808	6862	AR
+puelay	Puelay		15.887	120.574	6854	PH
+велика маячка	Nova Mayachka	Велика Маячка	46.599	33.224	6811	UA
+нова маячка	Nova Mayachka	Нова Маячка	46.599	33.224	6811	UA
+новая маячка	Nova Mayachka	Новая Маячка	46.599	33.224	6811	UA
+san nicolas tolentino	San Nicolás Tolentino		19.359	-99.572	6798	MX
+altaneira	Altaneira		-7.002	-39.741	6782	BR
+veparala	Veparāla		14.857	78.348	6712	IN
+san daniele del friuli	San Daniele del Friuli		46.157	13.007	6700	IT
+harmony garden	Harmony Garden		22.266	114.249	6697	HK
+windisch	Windisch		47.479	8.218	6689	CH
+cassolnovo	Cassolnovo		45.361	8.812	6673	IT
+altamirano	Altamirano		16.883	-92.150	6672	MX
+santa maria la alta	Santa María la Alta		18.600	-97.658	6626	MX
+нова прага	Nova Praha	Нова Прага	48.569	32.904	6593	UA
+новая прага	Nova Praha	Новая Прага	48.569	32.904	6593	UA
+слатине	Slatyne	Слатине	50.210	36.154	6544	UA
+слатино	Slatyne	Слатино	50.210	36.154	6544	UA
+слатынэ	Slatyne	Слатынэ	50.210	36.154	6544	UA
+ayios konstandinos	Áyios Konstandínos		38.633	21.399	6534	GR
+kalsdorf bei graz	Kalsdorf bei Graz		46.965	15.480	6471	AT
+nuevo cuscatlan	Nuevo Cuscatlán		13.649	-89.265	6469	SV
+altamira do maranhao	Altamira do Maranhão		-4.166	-45.465	6447	BR
+nuevo	Nuevo		33.801	-117.146	6447	US
+sevilla la nueva	Sevilla La Nueva		40.348	-4.027	6445	ES
+zhagulu	Zhagulu		34.653	103.185	6369	CN
+石家乡	Shijia	石家乡	30.287	108.325	6312	CN
+arbuzynka	Arbuzynka		47.908	31.317	6266	UA
+las jarretaderas	Las Jarretaderas		20.692	-105.274	6262	MX
+san bartolome milpas altas	San Bartolomé Milpas Altas		14.607	-90.678	6261	GT
+clyde	Clyde		41.304	-82.975	6260	US
+merrimac	Merrimac		42.831	-71.002	6245	US
+windsbach	Windsbach		49.248	10.827	6235	DE
+bajos del ejido	Bajos del Ejido		16.961	-99.971	6165	MX
+munford	Munford		35.449	-89.815	6108	US
+strellc i eperm	Strellc i Epërm		42.578	20.294	6100	XK
+villa alta	Villa Alta		19.293	-98.401	5974	MX
+цементныи	Tsementnyy	Цементный	57.469	60.154	5972	RU
+zalegoshch	Zalegoshch’		52.899	36.890	5925	RU
+tiapoum	Tiapoum		5.136	-3.023	5920	CI
+toledo	Toledo		7.310	-72.483	5911	CO
+ablon sur seine	Ablon-sur-Seine		48.727	2.427	5906	FR
+海洋	Haiyang	海洋	39.059	123.170	5906	CN
+templeuve en pevele	Templeuve-en-Pévèle		50.523	3.178	5901	FR
+arbus	Arbus		39.526	8.600	5892	IT
+иылаиыр	Zilair	Йылайыр	52.233	57.442	5872	RU
+onda	Onda		15.556	74.058	5863	IN
+maasim	Maasim		5.857	125.006	5847	PH
+nueva guadalupe	Nueva Guadalupe		13.533	-88.350	5798	SV
+ondara	Ondara		38.828	0.017	5798	ES
+windcrest	Windcrest		29.516	-98.380	5794	US
+gfangen	Gfangen		47.382	16.101	5779	AT
+pueblo nuevo	Pueblo Nuevo		-7.188	-79.515	5766	PE
+ondangwa east	Ondangwa East		-17.930	16.017	5742	NA
+pimpalgaon	Pimpalgaon		20.145	74.241	5741	IN
+شاه جهان اباد	Rūḩābād	شاه جهان اباد	30.806	56.521	5708	IR
+lomas de altavista	Lomas de Altavista		19.361	-98.945	5704	MX
+ibo	Ibo		-12.343	40.586	5701	MZ
+maasbracht	Maasbracht		51.139	5.886	5680	NL
+windischeschenbach	Windischeschenbach		49.801	12.157	5659	DE
+pevely	Pevely		38.283	-90.395	5652	US
+esbly	Esbly		48.905	2.812	5609	FR
+convoy place	Convoy Place		44.668	-63.614	5581	CA
+hart bei graz	Hart bei Graz		47.043	15.515	5570	AT
+nueva carteya	Nueva-Carteya		37.586	-4.468	5561	ES
+apron pronou	Apron-Pronou		7.001	-3.360	5543	CI
+nueva villa de padilla	Nueva Villa de Padilla		24.048	-98.901	5517	MX
+nuevo sullana	Nuevo Sullana		-4.921	-80.727	5484	PE
+catas altas	Catas Altas		-20.075	-43.407	5473	BR
+nueve de julio	Nueve de Julio		-31.669	-68.390	5444	AR
+موسی اباد	Mūsáābād	موسی آباد	31.934	51.752	5437	IR
+bajos de chila	Bajos de Chila		15.923	-97.121	5425	MX
+windsor	Windsor		45.567	-71.999	5408	CA
+voat angk khang tboung	Voat Angk Khang Tboung		10.721	104.530	5393	KH
+grazzanise	Grazzanise		41.090	14.099	5378	IT
+harmonia	Harmonia		-29.548	-51.426	5378	BR
+海洋	Haiyang	海洋	28.736	109.124	5352	CN
+wind lake	Wind Lake		42.829	-88.159	5342	US
+voat angk khang cheung	Voat Angk Khang Cheung		10.743	104.518	5306	KH
+manlio fabio altamirano	Manlio Fabio Altamirano		19.094	-96.334	5283	MX
+lasjan	Lasjan		34.042	74.870	5281	IN
+epernon	Épernon		48.610	1.672	5266	FR
+tierra nueva	Tierra Nueva		21.669	-100.573	5261	MX
+zelarino	Zelarino		45.515	12.208	5260	IT
+lajas	Lajas		18.050	-67.059	5255	PR
+гумрак	Gumrak	Гумрак	48.783	44.382	5227	RU
+hejiabao	Hejiabao		34.037	104.316	5210	CN
+fonyod	Fonyód		46.743	17.558	5199	HU
+altavilla milicia	Altavilla Milicia		38.038	13.549	5151	IT
+kolt	Kolt		56.108	10.070	5061	DK
+maasbree	Maasbree		51.358	6.049	5045	NL
+naubaisa goan	Naubaisa Goan		26.796	94.216	5015	IN
+am altamir	Ām Ālṭamīr		31.250	48.555	5004	IR
+maasdijk	Maasdijk		51.959	4.214	5000	NL
+xeraco	Xeraco		39.033	-0.217	5000	ES
+nueva santa rosa	Nueva Santa Rosa		19.590	-98.960	4990	MX
+zalec	Žalec		46.252	15.165	4943	SI
+north windham	North Windham		43.834	-70.438	4904	US
+lurago d erba	Lurago d'Erba		45.751	9.218	4892	IT
+قصر ابو هادى	Qasr Abu Hadi	قصر ابو هادى	31.059	16.659	4890	LY
+windsor heights	Windsor Heights		41.598	-93.708	4889	US
+bulihan	Bulihan		14.876	120.896	4869	PH
+nuevo progreso	Nuevo Progreso		18.622	-92.292	4851	MX
+pevek	Pevek		69.703	170.307	4837	RU
+агуша	Akusha	Агуша	42.275	47.345	4810	RU
+gameleiras	Gameleiras		-15.082	-43.124	4793	BR
+cordilheira alta	Cordilheira Alta		-26.984	-52.603	4781	BR
+onda verde	Onda Verde		-20.608	-49.295	4771	BR
+bovey tracey	Bovey Tracey		50.593	-3.675	4729	GB
+кузњечноје	Kuznechnoye	Кузњечноје	61.115	29.875	4714	RU
+las lajas	Las Lajas		-38.524	-70.365	4673	AR
+arsago seprio	Arsago Seprio		45.688	8.735	4667	IT
+azilda	Azilda		46.550	-81.100	4663	CA
+porotto cassama	Porotto-Cassama		44.850	11.550	4618	IT
+campo alegre do fidalgo	Campo Alegre do Fidalgo		-8.377	-41.837	4616	BR
+risør	Risør		58.721	9.234	4609	NO
+pueblo nuevo	Pueblo Nuevo		13.380	-86.481	4608	NI
+міусинськ	Miusynsk	Міусинськ	48.078	38.904	4603	UA
+baliuag nuevo	Baliuag Nuevo		13.521	123.202	4601	PH
+proenca a nova	Proença-a-Nova		39.752	-7.924	4590	PT
+cassibile	Cassibile		36.979	15.201	4573	IT
+altamira	Altamira		19.677	-70.844	4563	DO
+windom	Windom		43.866	-95.117	4550	US
+maasland	Maasland		51.934	4.272	4545	NL
+flawinne	Flawinne		50.458	4.810	4541	BE
+ipotesti	Ipoteşti		47.617	26.283	4521	RO
+boven hardinxveld	Boven-Hardinxveld		51.823	4.882	4500	NL
+toa alta	Toa Alta		18.388	-66.248	4483	PR
+paraje nuevo	Paraje Nuevo		18.879	-96.863	4465	MX
+ruhen	Rühen		52.486	10.886	4452	DE
+pont du casse	Pont-du-Casse		44.230	0.677	4449	FR
+ponte alta	Ponte Alta		-27.484	-50.380	4437	BR
+windhagen	Windhagen		50.641	7.354	4433	DE
+delwara	Delwāra		24.776	73.746	4429	IN
+pueblo nuevo	Pueblo Nuevo		19.937	-99.915	4422	MX
+lebedyn	Lebedyn		48.963	31.526	4402	UA
+loma alta	Loma Alta		19.691	-99.449	4402	MX
+toledo	Toledo		-34.738	-56.095	4397	UY
+tlacote el bajo	Tlacote el Bajo		20.663	-100.507	4396	MX
+naubasta	Naubasta		24.564	81.185	4358	IN
+obara	Obara		35.083	132.583	4355	JP
+harman	Hărman		45.717	25.683	4321	RO
+nueva ciudad guerrero	Nueva Ciudad Guerrero		26.564	-99.226	4312	MX
+cassago brianza	Cassago Brianza		45.738	9.293	4311	IT
+ponte alta do bom jesus	Ponte Alta do Bom Jesus		-12.091	-46.479	4295	BR
+شهرک شهيد محمد نوری	Shahrak-e Shahīd Moḩammad Nūrī	شهرک شهيد محمد نوری	32.006	48.830	4256	IR
+ابو موسی	Abū Mūsá	ابو موسیٰ	25.867	55.024	4213	AE
+pueblo nuevo vinas	Pueblo Nuevo Viñas		14.226	-90.476	4211	GT
+east merrimack	East Merrimack		42.868	-71.483	4197	US
+windlesham	Windlesham		51.365	-0.655	4194	GB
+tiaple	Tiaplé		10.098	-5.389	4175	CI
+albese con cassano	Albese Con Cassano		45.795	9.164	4127	IT
+ita ibate	Itá Ibaté		-27.426	-57.338	4115	AR
+хыров	Khyriv	Хыров	49.535	22.853	4104	UA
+east windsor	East Windsor		41.912	-72.545	4069	US
+nueva esperanza	Nueva Esperanza		17.247	-92.455	4059	MX
+zacisze zalesie szczytniki	Zacisze-Zalesie-Szczytniki		51.114	17.074	4059	PL
+wolhusen	Wolhusen		47.060	8.074	4050	CH
+lago puelo	Lago Puelo		-42.067	-71.604	4046	AR
+windsor park	Windsor Park		-36.740	174.742	4000	NZ
+altafulla	Altafulla		41.143	1.373	3975	ES
+windber	Windber		40.240	-78.835	3974	US
+gamewell	Gamewell		35.869	-81.596	3957	US
+hatfield peverel	Hatfield Peverel		51.776	0.595	3950	GB
+pueblo nuevo	Pueblo Nuevo		19.674	-99.617	3940	MX
+bolladello peveranza	Bolladello-Peveranza		45.686	8.845	3885	IT
+windsor	Windsor		44.983	-64.132	3864	CA
+koltubanovskiy	Koltubanovskiy		52.941	52.027	3831	RU
+alford	Alford		53.259	0.176	3830	GB
+cassola	Cassola		45.734	11.799	3825	IT
+windsor	Windsor		35.998	-76.946	3785	US
+clyde	Clyde		32.406	-99.494	3771	US
+nuevo ixcatlan	Nuevo Ixcatlán		17.641	-95.438	3770	MX
+hauho	Hauho		61.173	24.563	3755	FI
+pueblo nuevo	Pueblo Nuevo		20.526	-101.372	3741	MX
+buliok	Buliok		7.017	124.700	3713	PH
+nuevo leon	Nuevo León		32.410	-115.189	3655	MX
+toreo bajo el toreo bajo	Toreo Bajo (El Toreo Bajo)		19.445	-102.004	3642	MX
+dalsjofors	Dalsjöfors		57.717	13.083	3606	SE
+ижма	Izhma	Ижма	65.008	53.911	3599	RU
+altamira do parana	Altamira do Paraná		-24.797	-52.713	3590	BR
+colonias nuevo mexico	Colonias Nuevo México		20.985	-101.484	3585	MX
+maasim	Maasim		14.996	121.031	3577	PH
+windsor	Windsor		43.218	-89.342	3573	US
+giswil	Giswil		46.833	8.181	3563	CH
+leknes	Leknes		68.147	13.612	3556	NO
+pueblo nuevo	Pueblo Nuevo		15.347	-87.990	3556	HN
+urutai	Urutaí		-17.464	-48.202	3553	BR
+velika obarska	Velika Obarska		44.805	19.162	3549	BA
+nueva gorgona	Nueva Gorgona		8.555	-79.874	3530	PA
+maasin	Maasin		10.893	122.435	3514	PH
+циблі	Tsybli	Циблі	49.994	31.562	3512	UA
+toledo	Toledo		44.622	-123.938	3511	US
+маячныи	Mayachnyy	Маячный	52.684	55.685	3506	RU
+bacame nuevo	Bacame Nuevo		27.159	-109.592	3501	MX
+حسن اباد یاسوکند	Yāsūkand	حسن آباد یاسوکند	36.284	47.746	3490	IR
+یاسوکند	Yāsūkand	یاسوکند	36.284	47.746	3490	IR
+altair	Altair		-20.524	-49.059	3479	BR
+buliran segundo	Buliran Segundo		15.267	120.867	3476	PH
+nueva palestina	Nueva Palestina		15.805	-92.752	3475	MX
+altavista	Altavista		37.112	-79.286	3474	US
+alfonso g calderon poblado siete	Alfonso G. Calderón (Poblado Siete)		26.065	-109.020	3456	MX
+gameleira de goias	Gameleira de Goiás		-16.487	-48.646	3456	BR
+cassanayan	Cassanayan		11.517	123.051	3453	PH
+windach	Windach		48.067	11.033	3449	DE
+buttigliera alta	Buttigliera Alta		45.068	7.433	3443	IT
+liutenka	Liutenka		50.211	34.030	3437	UA
+hacienda nueva	Hacienda Nueva		22.825	-102.608	3429	MX
+ayios nikolaos	Áyios Nikólaos		38.421	23.648	3426	GR
+слатино	Slatino	Слатино	42.068	21.039	3422	MK
+rancho nuevo de la cruz	Rancho Nuevo de la Cruz		20.651	-101.518	3420	MX
+tatkavaklı	Tatkavaklı		40.033	28.367	3415	TR
+tuzuapan	Tuzuapan		18.901	-97.667	3404	MX
+briis sous forges	Briis-sous-Forges		48.624	2.121	3391	FR
+san alfonso	San Alfonso		7.780	126.420	3386	PH
+bulihan	Bulihan		13.809	121.249	3371	PH
+sad	Sad		25.613	78.245	3340	IN
+corral nuevo	Corral Nuevo		18.115	-95.115	3335	MX
+nuevo tampaon	Nuevo Tampaón		22.062	-98.565	3321	MX
+cassville	Cassville		36.677	-93.869	3306	US
+serra alta	Serra Alta		-26.729	-53.042	3303	BR
+altavilla irpina	Altavilla Irpina		41.006	14.781	3302	IT
+las lajas	Las Lajas		8.553	-79.933	3291	PA
+lebel sur quevillon	Lebel-sur-Quévillon		49.050	-76.983	3289	CA
+seyitgazi	Seyitgazi		39.445	30.695	3284	TR
+colonia nueva era	Colonia Nueva Era		30.507	-115.922	3256	MX
+windermere	Windermere		28.496	-81.535	3249	US
+clyde hill	Clyde Hill		47.632	-122.218	3230	US
+javali nuevo	Javalí Nuevo		37.986	-1.217	3230	ES
+lebeny	Lébény		47.736	17.391	3221	HU
+ponte alta do norte	Ponte Alta do Norte		-27.158	-50.464	3210	BR
+puente nuevo	Puente Nuevo		43.349	-7.195	3199	ES
+ловченац	Lovćenac	Ловченац	45.682	19.692	3161	RS
+ловченаць	Lovćenac	Ловченаць	45.682	19.692	3161	RS
+simeprodeso colectivo nuevo	Simeprodeso (Colectivo Nuevo)		25.853	-100.292	3160	MX
+pevensey	Pevensey		50.820	0.340	3152	GB
+wamuran	Wamuran		-27.039	152.865	3137	AU
+pueblo nuevo	Pueblo Nuevo		14.647	-91.539	3116	GT
+catas altas da noruega	Catas Altas da Noruega		-20.690	-43.498	3110	BR
+zalesie gorne	Zalesie Górne		52.028	21.037	3099	PL
+grazhdanskoye	Grazhdanskoye		44.230	42.770	3097	RU
+presidente echeverria laja tendida	Presidente Echeverría (Laja Tendida)		16.336	-92.669	3084	MX
+casselman	Casselman		45.317	-75.083	3074	CA
+la laja	La Laja		20.580	-103.122	3069	MX
+nueva vida sur	Nueva Vida Sur		9.785	124.174	3058	PH
+toledo	Toledo		-31.554	-64.007	3046	AR
+arbuckle	Arbuckle		39.017	-122.058	3028	US
+nuevo san miguel	Nuevo San Miguel		25.963	-109.054	3025	MX
+nuevo mexico	Nuevo México		16.469	-93.438	3014	MX
+las lajas	Las Lajas		14.783	-87.750	3011	HN
+san genesio ed uniti	San Genesio ed Uniti		45.234	9.180	3003	IT
+eperlecques	Éperlecques		50.806	2.152	2964	FR
+ayios konstandinos	Áyios Konstandínos		38.756	22.858	2952	GR
+sinpon	Sinpon		16.954	96.199	2911	MM
+nuevo vicente guerrero	Nuevo Vicente Guerrero		16.039	-92.976	2906	MX
+юр івка	Yurivka	Юр’ївка	48.505	38.978	2893	UA
+pevensey bay	Pevensey Bay		50.812	0.349	2864	GB
+san nicolas tolentino	San Nicolás Tolentino		18.551	-98.504	2862	MX
+la jarrie	La Jarrie		46.129	-1.010	2855	FR
+conversion	Conversion		15.898	121.128	2853	PH
+coatecas altas	Coatecas Altas		16.538	-96.668	2851	MX
+merredin	Merredin		-31.481	118.274	2851	AU
+nueva italia	Nueva Italia		-25.611	-57.466	2841	PY
+sao miguel do fidalgo	São Miguel do Fidalgo		-7.584	-42.371	2829	BR
+boves	Boves		49.846	2.396	2826	FR
+cassacco	Cassacco		46.173	13.192	2819	IT
+sesto ed uniti	Sesto ed Uniti		45.176	9.914	2808	IT
+windsor	Windsor		38.532	-93.522	2808	US
+rancho nuevo	Rancho Nuevo		22.222	-100.923	2807	MX
+cassia dos coqueiros	Cássia dos Coqueiros		-21.283	-47.170	2799	BR
+colonia nueva coneta	Colonia Nueva Coneta		-28.579	-65.836	2797	AR
+tole	Tolé		8.243	-81.670	2794	PA
+nuevo leon	Nuevo León		16.486	-92.571	2782	MX
+altagracia	Altagracia		11.566	-85.578	2771	NI
+sepreus	Șepreuș		46.571	21.734	2759	RO
+buliran	Buliran		15.546	120.960	2753	PH
+san felipe los alzati colonia nueva	San Felipe los Alzati (Colonia Nueva)		19.490	-100.374	2747	MX
+kemmerer	Kemmerer		41.792	-110.538	2739	US
+麻績村	Omi	麻績村	36.450	138.050	2738	JP
+san pedro tenango el nuevo	San Pedro Tenango el Nuevo		20.531	-100.672	2738	MX
+altavas	Altavas		11.538	122.487	2736	PH
+маглич	Maglić	Маглич	45.362	19.532	2733	RS
+window rock	Window Rock		35.681	-109.053	2712	US
+wind gap	Wind Gap		40.848	-75.292	2701	US
+torvaianica alta	Torvaianica Alta		41.632	12.498	2694	IT
+nueva valencia	Nueva Valencia		10.511	122.531	2681	PH
+altayskiy	Altayskiy		50.246	82.363	2678	KZ
+طاهر اباد	Ţāherābād	طاهر آباد	34.045	51.350	2674	IR
+pacho nuevo	Pacho Nuevo		19.475	-96.878	2673	MX
+nueve de julio	Nueve de Julio		-28.841	-58.830	2671	AR
+windsor	Windsor		36.808	-76.744	2671	US
+εξαμιλια	Examília	Εξαμίλια	37.897	22.928	2670	GR
+harmaneasa	Hărmăneasa		47.200	26.867	2652	RO
+kemmern	Kemmern		49.955	10.878	2639	DE
+tugbong	Tugbong		11.017	124.600	2636	PH
+windang	Windang		-34.533	150.867	2626	AU
+toen	Toén		42.318	-7.954	2611	ES
+civitanova alta	Civitanova Alta		43.316	13.680	2608	IT
+peveragno	Peveragno		44.321	7.619	2604	IT
+cassina rizzardi	Cassina Rizzardi		45.752	9.025	2565	IT
+osigo	Osigo		45.875	9.296	2561	IT
+jose maria pino suarez nuevo nahuapa	José María Pino Suárez (Nuevo Nahuapa)		19.949	-105.328	2554	MX
+la ermita nueva jerusalen	La Ermita (Nueva Jerusalén)		19.074	-101.507	2533	MX
+nueva esparta	Nueva Esparta		13.784	-87.839	2528	SV
+casselton	Casselton		46.901	-97.211	2521	US
+bulihan	Bulihan		14.156	120.644	2499	PH
+casseneuil	Casseneuil		44.443	0.621	2476	FR
+unity	Unity		52.450	-109.168	2475	CA
+atotonilco el bajo	Atotonilco el Bajo		20.352	-103.675	2466	MX
+tyongofolokaha	Tyongofolokaha		9.633	-5.430	2464	CI
+nuevo berlin	Nuevo Berlín		-32.980	-58.059	2450	UY
+nuevo progreso	Nuevo Progreso		20.617	-97.507	2443	MX
+cassel	Cassel		50.801	2.485	2438	FR
+windy hills	Windy Hills		38.274	-85.634	2428	US
+rio laja	Río Laja		21.203	-100.923	2416	MX
+nueva apolonia	Nueva Apolonia		22.498	-98.631	2382	MX
+buliwao	Buliwao		16.483	121.233	2380	PH
+ejido nuevo	Ejido Nuevo		16.974	-99.737	2372	MX
+tierras nuevas poniente	Tierras Nuevas Poniente		18.462	-66.489	2366	PR
+cass city	Cass City		43.601	-83.175	2357	US
+windischgarsten	Windischgarsten		47.722	14.328	2352	AT
+rio lajas	Río Lajas		18.395	-66.268	2349	PR
+sad	Sad		50.880	34.712	2348	UA
+monte das gameleiras	Monte das Gameleiras		-6.440	-35.787	2343	BR
+fearrington village	Fearrington Village		35.804	-79.090	2339	US
+nueve de julio kilometro 20	Nueve de Julio Kilómetro 20		-26.415	-54.496	2333	AR
+altamont	Altamont		39.062	-88.748	2308	US
+ag ambulong	Ag-ambulong		11.368	122.509	2300	PH
+zalesie	Zálesie		48.166	17.275	2297	SK
+villa nueva	Villa Nueva		14.032	-87.141	2295	HN
+windsor	Windsor		44.311	-69.581	2291	US
+alford	Alford		57.233	-2.703	2290	GB
+liutizh	Liutizh		50.684	30.393	2282	UA
+suso	Suso		17.359	120.461	2280	PH
+tamlang	Tamlang		10.825	123.454	2275	PH
+bajo boquete	Bajo Boquete		8.771	-82.433	2257	PA
+windischleuba	Windischleuba		51.016	12.469	2254	DE
+yaldhurst	Yaldhurst		-43.517	172.517	2250	NZ
+jachymov	Jáchymov		50.358	12.935	2248	CZ
+boven leeuwen	Boven-Leeuwen		51.885	5.553	2245	NL
+tallaboa alta	Tallaboa Alta		18.051	-66.700	2243	PR
+zalesie	Zálesie		49.326	20.387	2243	SK
+nuevo zirosto	Nuevo Zirosto		19.549	-102.348	2239	MX
+nuevo morelos	Nuevo Morelos		22.536	-99.218	2234	MX
+bulit	Bulit		7.115	124.789	2219	PH
+la jarne	La Jarne		46.128	-1.072	2206	FR
+windham	Windham		41.235	-81.049	2205	US
+centro de readaptacion social nuevo	Centro de Readaptación Social Nuevo		31.184	-110.968	2203	MX
+toledo	Toledo		41.996	-92.577	2202	US
+gameren	Gameren		51.801	5.204	2200	NL
+aiello del friuli	Aiello del Friuli		45.873	13.360	2199	IT
+palaio tsifliki	Palaió Tsiflíki		40.905	24.351	2195	GR
+nuevo paso nazareno chichicazapa	Nuevo Paso Nazareno (Chichicazapa)		18.297	-96.347	2193	MX
+юр івка	Yuryivka	Юр’ївка	48.743	36.017	2193	UA
+windsor	Windsor		35.553	-77.361	2192	US
+nueva fuerza	Nueva Fuerza		9.846	124.167	2191	PH
+wamunyu	Wamunyu		-1.410	37.564	2190	KE
+san juan pueblo nuevo	San Juan Pueblo Nuevo		19.776	-99.019	2186	MX
+ypaja	Ypäjä		60.800	23.283	2185	FI
+colonia morelos el nueve	Colonia Morelos (El Nueve)		20.225	-99.141	2172	MX
+portillo de toledo	Portillo de Toledo		40.064	-4.228	2171	ES
+nuevo vigia	Nuevo Vigía		9.244	-79.609	2163	PA
+grazalema	Grazalema		36.760	-5.368	2160	ES
+eggersdorf bei graz	Eggersdorf bei Graz		47.123	15.601	2156	AT
+san jose de la laja	San José de la Laja		20.618	-99.976	2156	MX
+tenixtepec	Tenixtepec		19.019	-97.148	2155	MX
+soignolles en brie	Soignolles-en-Brie		48.654	2.700	2138	FR
+dochia	Dochia		46.907	26.568	2135	RO
+цементнозаводскии	Tsementnozavodskiy	Цементнозаводский	67.628	64.090	2135	RU
+merrimac	Merrimac		37.190	-80.426	2133	US
+נוף איילון	Nof Ayalon	נוף איילון	31.871	34.991	2128	IL
+evjen	Evjen		68.267	13.733	2127	NO
+sitborice	Šitbořice		49.014	16.780	2126	CZ
+altamira	Altamira		2.063	-75.787	2123	CO
+nueva esperanza	Nueva Esperanza		15.267	-87.600	2120	HN
+zalewo	Zalewo		53.845	19.605	2112	PL
+nuevo sitala	Nuevo Sitalá		17.139	-92.483	2101	MX
+mons en pevele	Mons-en-Pévèle		50.479	3.098	2099	FR
+nuevo chamelecon	Nuevo Chamelecón		15.383	-88.017	2098	HN
+nuevo vicente guerrero el chichonal	Nuevo Vicente Guerrero (El Chichonal)		16.485	-92.871	2088	MX
+la laja	La Laja		20.529	-100.762	2075	MX
+altare	Altare		44.336	8.334	2068	IT
+barrio de nuevo leon	Barrio de Nuevo León		19.089	-98.290	2067	MX
+windsor	Windsor		43.480	-72.385	2066	US
+pedras altas	Pedras Altas		-31.717	-53.588	2061	BR
+san cassiano	San Cassiano		40.056	18.334	2053	IT
+liuta	Liuta		48.899	22.774	2031	UA
+clyde	Clyde		43.084	-76.869	2006	US
+nuevo emperador	Nuevo Emperador		9.003	-79.730	2003	PA
+altata	Altata		24.632	-107.930	2001	MX
+nueva independencia	Nueva Independencia		15.783	-92.209	2001	MX
+yeyskoye ukrepleniye	Yeyskoye Ukrepleniye		46.707	38.613	2000	RU
+cappelle en pevele	Cappelle-en-Pévèle		50.510	3.171	1997	FR
+merriott	Merriott		50.913	-2.795	1979	GB
+windischholzhausen	Windischholzhausen		50.947	11.093	1976	DE
+nuevo limar	Nuevo Limar		17.455	-92.399	1974	MX
+cassine	Cassine		44.752	8.529	1963	IT
+hoingen	Höingen		50.719	8.920	1954	DE
+windesheim	Windesheim		49.900	7.817	1951	DE
+laguna chica pueblo nuevo	Laguna Chica (Pueblo Nuevo)		18.543	-96.733	1947	MX
+ayioi apostoloi	Áyioi Apóstoloi		38.292	23.910	1904	GR
+la biolle	La Biolle		45.758	5.929	1896	FR
+windygates	Windygates		56.195	-3.053	1890	GB
+merrionette park	Merrionette Park		41.684	-87.700	1886	US
+alta	Alta		42.674	-95.291	1883	US
+savarna conventello	Savarna-Conventello		44.507	12.106	1850	IT
+pueblo nuevo tlalmimilolpan	Pueblo Nuevo Tlalmimilolpan		19.392	-99.502	1848	MX
+rector	Rector		36.263	-90.293	1840	US
+cassinetta di lugagnano	Cassinetta di Lugagnano		45.422	8.906	1835	IT
+маромица	Maromitsa	Маромица	59.868	48.012	1832	RU
+nuevo tantoan	Nuevo Tantoán		22.427	-98.571	1830	MX
+san felipe pueblo nuevo	San Felipe Pueblo Nuevo		19.768	-99.758	1816	MX
+koes	Koës		-25.931	19.128	1813	NA
+madrigal de las altas torres	Madrigal de las Altas Torres		41.090	-4.999	1803	ES
+fontenay les briis	Fontenay-lès-Briis		48.620	2.153	1797	FR
+nuevo milenio valdivia	Nuevo Milenio Valdivia		15.503	-92.949	1789	MX
+merrimac	Merrimac		38.453	-78.079	1785	US
+pueblo nuevo de las raices	Pueblo Nuevo de las Raíces		17.845	-92.878	1773	MX
+loma alta taxhimay	Loma Alta Taxhimay		19.842	-99.408	1772	MX
+merriam woods	Merriam Woods		36.714	-93.162	1763	US
+merriwa	Merriwa		-32.139	150.356	1759	AU
+san isidro alta huerta	San Isidro Alta Huerta		19.725	-100.639	1758	MX
+nuevo mexico	Nuevo México		19.455	-97.618	1756	MX
+patria nueva	Patria Nueva		20.370	-99.053	1752	MX
+tenino	Tenino		46.857	-122.853	1749	US
+sant andrea frius	Sant'Andrea Frius		39.479	9.170	1747	IT
+fonte umano san martino alta	Fonte Umano-San Martino Alta		42.521	14.108	1743	IT
+cassopolis	Cassopolis		41.912	-86.010	1729	US
+barrio nuevo	Barrio Nuevo		17.720	-101.636	1726	MX
+nuevo san carlitos	Nuevo San Carlitos		8.462	-82.442	1724	PA
+altamont	Altamont		42.701	-74.034	1720	US
+barrio bordo nuevo	Barrio Bordo Nuevo		19.379	-99.673	1718	MX
+musquodoboit harbour	Musquodoboit Harbour		44.783	-63.149	1714	CA
+nuevo balsas	Nuevo Balsas		18.033	-99.759	1711	MX
+wind point	Wind Point		42.784	-87.766	1710	US
+piedimonte san germano alta	Piedimonte San Germano Alta		41.504	13.749	1709	IT
+pueblo nuevo	Pueblo Nuevo		23.991	-106.956	1709	MX
+burguillos de toledo	Burguillos de Toledo		39.796	-3.993	1708	ES
+la nueva victoria	La Nueva Victoria		18.656	-95.258	1705	MX
+feldkirchen bei graz	Feldkirchen bei Graz		47.017	15.450	1704	AT
+windhag	Windhag		47.979	14.802	1701	AT
+gameza	Gámeza		5.803	-72.806	1690	CO
+nuevo san juan chamula	Nuevo San Juan Chamula		16.144	-91.444	1684	MX
+pozzuolo del friuli	Pozzuolo del Friuli		45.985	13.197	1684	IT
+capriva del friuli	Capriva del Friuli		45.941	13.514	1679	IT
+nuevo centro de poblacion agricola el chacon	Nuevo Centro de Población Agrícola el Chacón		20.070	-98.739	1655	MX
+cassano spinola	Cassano Spinola		44.766	8.862	1648	IT
+west unity	West Unity		41.586	-84.435	1645	US
+munfordville	Munfordville		37.272	-85.891	1640	US
+nueva tenochtitlan rizo de oro	Nueva Tenochtitlán (Rizo de Oro)		16.476	-94.081	1640	MX
+santa cruz pueblo nuevo	Santa Cruz Pueblo Nuevo		19.099	-99.657	1634	MX
+santa cruz pueblo nuevo pueblo nuevo	Santa Cruz Pueblo Nuevo (Pueblo Nuevo)		19.100	-99.658	1634	MX
+bovec	Bovec		46.338	13.552	1631	SI
+unity	Unity		43.294	-72.260	1630	US
+le grazie	Le Grazie		44.067	9.834	1628	IT
+parcelas nuevas	Parcelas Nuevas		18.140	-66.172	1628	PR
+noria nueva	Noria Nueva		20.556	-100.125	1627	MX
+biola	Biola		36.802	-120.016	1623	US
+las jicamas	Las Jícamas		20.277	-101.360	1623	MX
+seyitler	Seyitler		41.196	41.838	1617	TR
+nueva division del bayo guatemala	Nueva División del Bayo (Guatemala)		17.840	-92.489	1615	MX
+vasles	Vasles		46.576	-0.025	1615	FR
+maaskantje	Maaskantje		51.658	5.371	1610	NL
+camphin en pevele	Camphin-en-Pévèle		50.596	3.261	1605	FR
+windsor forest	Windsor Forest		6.846	-58.235	1602	GY
+nuevo juan del grijalva	Nuevo Juan del Grijalva		17.427	-93.372	1598	MX
+bajot	Bajót		47.728	18.556	1597	HU
+caslino d erba	Caslino d'Erba		45.839	9.226	1595	IT
+nuevo amatenango	Nuevo Amatenango		15.509	-92.110	1594	MX
+blewbury	Blewbury		51.569	-1.233	1581	GB
+casa nueva	Casa Nueva		19.833	-99.209	1578	MX
+tsiflikopoulo	Tsiflikópoulo		39.656	20.839	1571	GR
+nueva colombia	Nueva Colombia		15.697	-92.721	1568	MX
+liutenski budyshcha	Liutenski Budyshcha		50.185	34.237	1562	UA
+castilla la nueva	Castilla La Nueva		3.827	-73.688	1543	CO
+las junturas	Las Junturas		-31.832	-63.451	1541	AR
+mechelen bovelingen	Mechelen-Bovelingen		50.741	5.263	1537	BE
+pueblo nuevo	Pueblo Nuevo		24.594	-107.353	1527	MX
+altamira	Altamira		23.382	-102.986	1526	MX
+convoy	Convoy		54.861	-7.666	1526	IE
+ipotesti	Ipotești		44.325	24.401	1519	RO
+nuevo torno largo	Nuevo Torno Largo		18.432	-93.164	1511	MX
+дисна	Dzisna	Дисна	55.568	28.211	1500	BY
+lluka e eperme	Lluka e Eperme		42.545	20.308	1500	XK
+nueva jarilla	Nueva Jarilla		36.758	-6.031	1496	ES
+nuevo san juan	Nuevo San Juan		9.226	-79.666	1494	PA
+alforja	Alforja		41.211	0.975	1493	ES
+terra alta	Terra Alta		39.446	-79.546	1493	US
+daya nueva	Daya Nueva		38.113	-0.760	1490	ES
+alta italia	Alta Italia		-35.334	-64.117	1481	AR
+windsor	Windsor		39.916	-76.584	1480	US
+epervans	Épervans		46.752	4.899	1478	FR
+վերին կարմիր աղբյուր	Verin Karmiraghbyur	Վերին Կարմիր աղբյուր	40.880	45.442	1471	AM
+lebec	Lebec		34.842	-118.865	1468	US
+san pedro nuevo	San Pedro Nuevo		27.021	-109.632	1466	MX
+agua nueva	Agua Nueva		25.188	-101.088	1465	MX
+rancho nuevo	Rancho Nuevo		22.408	-102.349	1460	MX
+nuevo leon	Nuevo León		25.719	-103.295	1456	MX
+vall alta	Vall'Alta		45.761	9.826	1436	IT
+casson	Casson		47.386	-1.558	1432	FR
+nuevo pumpuapa cereso	Nuevo Pumpuapa (Cereso)		14.926	-92.365	1431	MX
+laroche saint cydroine	Laroche-Saint-Cydroine		47.968	3.485	1429	FR
+nuevo michoacan estacion riito	Nuevo Michoacán (Estación Riíto)		32.166	-114.962	1425	MX
+south windham	South Windham		41.680	-72.170	1421	US
+nuevo francisco leon	Nuevo Francisco León		17.030	-91.322	1420	MX
+cunlhat	Cunlhat		45.632	3.559	1418	FR
+grazhdanka	Grazhdanka		44.214	133.175	1418	RU
+nuevo guerrero	Nuevo Guerrero		18.226	-100.526	1411	MX
+dals langed	Dals Långed		58.926	12.309	1407	SE
+ignacio manuel altamirano	Ignacio Manuel Altamirano		19.367	-98.583	1406	MX
+rancho nuevo de morelos de guadalupe	Rancho Nuevo de Morelos (De Guadalupe)		22.341	-101.785	1406	MX
+la amistad	La Amistad		20.008	-99.320	1401	MX
+new windsor	New Windsor		39.542	-77.108	1400	US
+okawville	Okawville		38.434	-89.550	1399	US
+san nicolas tolentino	San Nicolás Tolentino		19.185	-100.241	1399	MX
+altavilla silentina	Altavilla Silentina		40.530	15.132	1397	IT
+rancho nuevo	Rancho Nuevo		18.581	-97.225	1395	MX
+nuevo xochimilco	Nuevo Xochimilco		17.454	-93.369	1393	MX
+san francisco oztutla	San Francisco Oztutla		17.961	-98.985	1393	MX
+nueva armenia	Nueva Armenia		15.796	-86.498	1392	HN
+tenikro	Ténikro		6.949	-5.375	1384	CI
+south windham	South Windham		43.736	-70.424	1374	US
+winden am see	Winden am See		47.950	16.756	1373	AT
+san cassiano	San Cassiano		46.277	9.397	1370	IT
+yalding	Yalding		51.224	0.429	1365	GB
+zangarro zangarro nuevo	Zangarro (Zangarro Nuevo)		20.858	-101.273	1360	MX
+pueblo nuevo	Pueblo Nuevo		18.948	-99.584	1359	MX
+grandola ed uniti	Grandola ed Uniti		46.025	9.213	1358	IT
+nuevo nicapa	Nuevo Nicapa		17.635	-93.072	1346	MX
+maasbommel	Maasbommel		51.822	5.536	1345	NL
+biol	Biol		45.491	5.386	1343	FR
+bovegno	Bovegno		45.791	10.270	1338	IT
+kepie zaleszanskie	Kępie Żaleszańskie		50.640	21.881	1334	PL
+rancho nuevo	Rancho Nuevo		18.073	-93.071	1330	MX
+nueva libertad	Nueva Libertad		15.757	-92.201	1329	MX
+nuevo urecho	Nuevo Urecho		19.166	-101.868	1325	MX
+meson nuevo canada de la magdalena	Mesón Nuevo (Cañada de la Magdalena)		19.815	-101.166	1324	MX
+la cassa	La Cassa		45.180	7.516	1312	IT
+san ildefonso villa alta	San Ildefonso Villa Alta		17.338	-96.153	1309	MX
+nuevo vallarta	Nuevo Vallarta		20.702	-105.294	1302	MX
+sampford peverell	Sampford Peverell		50.919	-3.381	1302	GB
+wola jachowa	Wola Jachowa		50.845	20.858	1300	PL
+luitre	Luitré		48.283	-1.119	1298	FR
+plaza nueva	Plaza Nueva		18.929	-99.434	1292	MX
+dalston	Dalston		54.842	-2.985	1285	GB
+nueva independencia	Nueva Independencia		15.673	-92.576	1283	MX
+patria nueva san jose el contento	Patria Nueva (San José el Contento)		16.928	-92.114	1282	MX
+cassville	Cassville		42.946	-75.254	1279	US
+el olivar	El Olivar		15.083	-87.883	1279	HN
+nueva primavera	Nueva Primavera		21.913	-98.858	1278	MX
+cavaglio d agogna	Cavaglio D'Agogna		45.613	8.486	1275	IT
+aprozi	Aprozi		44.266	26.502	1264	RO
+mariano del friuli	Mariano del Friuli		45.915	13.459	1264	IT
+munford	Munford		33.530	-85.951	1259	US
+насілава	Nasilava	Насілава	54.304	26.782	1259	BY
+kolta	Kolta		48.017	18.412	1257	SK
+merritt park	Merritt Park		41.538	-73.872	1256	US
+dikbıyık	Dikbıyık		41.221	36.615	1254	TR
+jenoi	Jenoi		13.483	-15.567	1254	GM
+pueblo nuevo	Pueblo Nuevo		25.486	-99.762	1253	MX
+pueblo nuevo	Pueblo Nuevo		20.459	-99.160	1250	MX
+san jose el nuevo	San José el Nuevo		20.444	-100.772	1250	MX
+zelazkow	Żelazków		51.854	18.174	1250	PL
+clyde	Clyde		35.533	-82.911	1243	US
+ястребиново	Yastrubynove	Ястребиново	47.506	31.393	1243	UA
+яструбинове	Yastrubynove	Яструбинове	47.506	31.393	1243	UA
+sabi sand game reserve	Sabi-Sand Game Reserve		-24.799	31.499	1242	ZA
+rem	Rém		46.247	19.141	1233	HU
+unitedville	Unitedville		17.210	-88.934	1232	BZ
+converse	Converse		40.578	-85.873	1231	US
+pueblo nuevo de morelos	Pueblo Nuevo de Morelos		19.762	-99.054	1231	MX
+arroyo chical nuevo arroyo chicali	Arroyo Chical (Nuevo Arroyo Chicali)		18.216	-96.337	1230	MX
+cereso nuevo	CERESO Nuevo		25.891	-109.042	1227	MX
+loma alta	Loma Alta		19.797	-98.027	1226	MX
+گجوان	Gajvān	گجوان	36.579	59.516	1222	IR
+toledo	Toledo		39.274	-88.244	1221	US
+colonia patria nueva	Colonia Patria Nueva		20.528	-100.879	1214	MX
+lebedinyy	Lebedinyy		58.488	125.494	1213	RU
+tenistoye	Tenistoye		44.743	33.668	1211	UA
+tierra nueva	Tierra Nueva		19.939	-97.016	1210	MX
+aulhausen	Aulhausen		49.994	7.892	1208	DE
+erpolzheim	Erpolzheim		49.489	8.225	1208	DE
+colonia nueva germania	Colonia Nueva Germania		-23.911	-56.701	1206	PY
+fontaneto d agogna	Fontaneto D'Agogna		45.643	8.479	1204	IT
+patria nueva	Patria Nueva		20.632	-100.477	1202	MX
+pozzaglio ed uniti	Pozzaglio ed Uniti		45.200	10.051	1202	IT
+kup	Kup		50.807	17.884	1200	PL
+yuzvyn	Yuzvyn		49.203	28.221	1200	UA
+windsor junction	Windsor Junction		44.789	-63.642	1199	CA
+cuesta de laja	Cuesta de Laja		18.293	-95.221	1195	MX
+nuevo san martin	Nuevo San Martín		17.580	-95.523	1195	MX
+tacuba nueva	Tacuba Nueva		17.090	-92.370	1189	MX
+alfonso garzon granjas familiares	Alfonso Garzón [Granjas Familiares]		32.547	-116.617	1188	MX
+faclia	Făclia		44.280	28.106	1188	RO
+olsbrucken	Olsbrücken		49.539	7.659	1187	DE
+nuevo san jose independencia	Nuevo San José Independencia		18.389	-96.061	1183	MX
+nueva libertad el colorado	Nueva Libertad (El Colorado)		15.899	-92.059	1182	MX
+clyde river	Clyde River		70.472	-68.590	1181	CA
+manlio fabio altamirano	Manlio Fabio Altamirano		20.748	-97.321	1178	MX
+san jose de rancho nuevo los arrieros	San José de Rancho Nuevo (Los Arrieros)		21.596	-101.004	1172	MX
+barrio nuevo de los muertos	Barrio Nuevo de los Muertos		16.893	-99.544	1171	MX
+zalesie	Zalesie		50.012	22.533	1171	PL
+طاهر گوراب	Ţāher Gūrāb	طاهر گوراب	37.383	49.227	1168	IR
+rancho nuevo	Rancho Nuevo		20.672	-97.206	1164	MX
+nuevo volcan chichonal	Nuevo Volcán Chichonal		17.773	-93.110	1162	MX
+windsor	Windsor		39.441	-88.595	1162	US
+اجان	Ayjān	اِجان	34.284	49.298	1161	IR
+soledad nueva	Soledad Nueva		21.280	-100.922	1161	MX
+grazra	Grazra		7.517	-5.931	1160	CI
+tierra nueva	Tierra Nueva		18.210	-95.021	1159	MX
+nuevo cereso regional de altamira	Nuevo Cereso Regional de Altamira		22.461	-98.008	1158	MX
+kemmel	Kemmel		50.783	2.827	1157	BE
+la laja	La Laja		20.574	-99.979	1150	MX
+pueblo nuevo	Pueblo Nuevo		18.701	-99.153	1147	MX
+pimpalkhuta	Pimpalkhuta		20.015	76.500	1144	IN
+kawolo sobara	Kawolo-Sobara		8.300	-4.517	1139	CI
+lug	Lug		44.987	17.871	1139	BA
+ayios thomas	Áyios Thomás		38.277	23.589	1131	GR
+nuevo xcan	Nuevo Xcán		20.869	-87.603	1130	MX
+хмільове	Berlyn	Хмільове	50.120	25.076	1128	UA
+harmanestii vechi	Hărmăneștii Vechi		47.277	26.814	1124	RO
+canton rancho nuevo	Cantón Rancho Nuevo		15.064	-92.527	1123	MX
+nuevo naranjo	Nuevo Naranjo		17.154	-93.433	1119	MX
+nueva palestina	Nueva Palestina		16.493	-93.634	1116	MX
+ojite rancho nuevo	Ojite Rancho Nuevo		20.969	-97.528	1116	MX
+merryville	Merryville		30.754	-93.540	1115	US
+windhausen	Windhausen		51.785	10.212	1113	DE
+pimperne	Pimperne		50.884	-2.136	1109	GB
+pueblo nuevo	Pueblo Nuevo		8.881	-82.224	1109	PA
+arbus	Arbus		43.333	-0.506	1107	FR
+jolsibaquil	Jolsibaquil		17.260	-92.482	1103	MX
+windeby	Windeby		54.460	9.785	1103	DE
+مازوبن سفلى	Māzūbon-e Soflá	مازوبن سفلى	36.734	50.945	1095	IR
+ablon	Ablon		49.392	0.296	1094	FR
+altana	Alțâna		45.933	24.467	1094	RO
+nueva jalapa	Nueva Jalapa		14.917	-88.333	1094	HN
+kilometro noventa y nueve	Kilómetro Noventa y Nueve		28.127	-105.580	1092	MX
+la boveda	La Bóveda		20.125	-98.128	1091	MX
+sain bajo	Saín Bajo		23.616	-103.174	1088	MX
+rancho viejo rancho nuevo de la democracia	Rancho Viejo (Rancho Nuevo de la Democracia)		17.033	-98.224	1087	MX
+azille	Azille		43.278	2.659	1086	FR
+گاماسب	Famast	گاماسب	34.039	48.463	1081	IR
+گاماسب	Gamasb	گاماسب	34.038	48.462	1081	IR
+گاماسپ	Gamasb	گاماسپ	34.038	48.462	1081	IR
+ayios adhrianos	Áyios Adhrianós		37.600	22.846	1080	GR
+nueva frontera	Nueva Frontera		16.888	-99.816	1077	MX
+avrille	Avrillé		46.469	-1.493	1075	FR
+el capulin la nueva pochota	El Capulín (La Nueva Pochota)		18.230	-96.278	1073	MX
+castello d agogna	Castello d'Agogna		45.235	8.687	1068	IT
+convoy	Convoy		40.917	-84.703	1068	US
+rancho nuevo	Rancho Nuevo		18.543	-96.778	1068	MX
+loma alta	Loma Alta		15.398	-88.563	1067	HN
+zalesye	Zalesye		44.887	34.102	1063	UA
+el olvera	El Olvera		20.270	-99.026	1062	MX
+la nueva era	La Nueva Era		17.699	-95.808	1061	MX
+vega alta	Vega Alta		22.550	-79.819	1061	CU
+nahunta	Nahunta		31.204	-81.981	1060	US
+windberg	Windberg		48.943	12.746	1059	DE
+nueva america	Nueva América		15.922	-92.306	1057	MX
+winden	Winden		49.098	8.117	1054	DE
+pueblo nuevo	Pueblo Nuevo		15.000	-88.750	1053	HN
+tierra larga campo nuevo	Tierra Larga (Campo Nuevo)		18.864	-98.948	1052	MX
+saint cassien	Saint-Cassien		45.357	5.548	1051	FR
+cassino d alberi	Cassino d'Alberi		45.392	9.391	1048	IT
+altamont	Altamont		37.190	-95.297	1047	US
+mielen boven aalst	Mielen-boven-Aalst		50.756	5.214	1047	BE
+kawolo dioulasso	Kawolo-Dioulasso		8.268	-4.480	1043	CI
+sde hemed	Sde H̱emed		32.160	34.943	1042	IL
+altamira de zinaparo	Altamira de Zináparo		18.581	-90.256	1040	MX
+lebern	Lebern		47.000	15.450	1037	AT
+windelsbach	Windelsbach		49.400	10.300	1037	DE
+windemere	Windemere		30.459	-97.661	1037	US
+ndiorekro	Ndiorékro		7.495	-4.287	1035	CI
+cassagnes begonhes	Cassagnes-Bégonhès		44.169	2.530	1032	FR
+laxolo	Laxolo		45.809	9.600	1032	IT
+nueva morelia	Nueva Morelia		15.618	-92.145	1032	MX
+altamont	Altamont		35.430	-85.723	1027	US
+kosyno	Kosyno		48.513	22.793	1026	UA
+bovenau	Bovenau		54.330	9.825	1025	DE
+colonia nueva revolucion	Colonia Nueva Revolución		16.898	-99.806	1025	MX
+rancho nuevo de la luz	Rancho Nuevo de la Luz		20.964	-101.645	1025	MX
+ayios vasilios	Áyios Vasílios		37.798	22.797	1025	GR
+lasjerd	Lāsjerd		35.406	53.085	1024	IR
+nuevo renacer	Nuevo Renacer		12.482	-86.478	1024	NI
+alfonso moguel	Alfonso Moguel		16.668	-93.506	1022	MX
+bovekerke	Bovekerke		51.054	2.963	1021	BE
+toledougou	Tolédougou		8.264	-4.582	1021	CI
+nuevo pacayal	Nuevo Pacayal		15.661	-92.315	1019	MX
+las lajas	Las Lajas		19.998	-98.073	1018	MX
+pueblo nuevo	Pueblo Nuevo		19.141	-99.426	1013	MX
+kosy	Kosy		47.679	29.498	1012	UA
+las lajas	Las Lajas		8.245	-81.870	1012	PA
+teninderi	Ténindéri		8.768	-5.591	1012	CI
+nuevo carmen tonapac	Nuevo Carmen Tonapac		16.697	-92.956	1010	MX
+nuevo crucitas	Nuevo Crucitas		22.108	-99.204	1008	MX
+nueva libertad	Nueva Libertad		16.090	-92.809	1005	MX
+rancho nuevo del llanito	Rancho Nuevo del Llanito		20.824	-101.369	1004	MX
+nuevo refugio de afuera nuevo refugio	Nuevo Refugio de Afuera (Nuevo Refugio)		20.549	-102.707	1003	MX
+nueva ameyalco	Nueva Ameyalco		19.298	-99.505	1002	MX
+santiago pojcol	Santiago Pojcol		16.991	-91.981	1001	MX
+zaleszany	Zaleszany		50.648	21.891	1000	PL
+fontanars dels alforins	Fontanars dels Alforins		38.784	-0.787	996	ES
+sacsamarca	Sacsamarca		-13.943	-74.313	977	PE
+nestelbach bei graz	Nestelbach bei Graz		47.061	15.611	922	AT
+vaprio d agogna	Vaprio D'Agogna		45.603	8.554	901	IT
+santibanez el bajo	Santibáñez el Bajo		40.176	-6.224	900	ES
+la jagua del pilar	La Jagua del Pilar		10.510	-73.072	894	CO
+nuevo colon	Nuevo Colón		5.354	-73.457	863	CO
+alfondeguilla	Alfondeguilla		39.833	-0.267	858	ES
+noepoli	Noepoli		40.087	16.328	823	IT
+obarsia de camp	Obârșia de Câmp		44.172	22.980	797	RO
+cassaro	Cassaro		37.106	14.947	782	IT
+sankt radegund bei graz	Sankt Radegund bei Graz		47.182	15.492	782	AT
+forgaria nel friuli	Forgaria nel Friuli		46.220	12.975	776	IT
+villamiel de toledo	Villamiel de Toledo		39.965	-4.126	725	ES
+convent	Convent		30.021	-90.830	711	US
+pont casse	Pont Cassé		15.367	-61.350	702	DM
+kol tsovo	Kol’tsovo		45.328	33.450	697	UA
+lajatico	Lajatico		43.475	10.728	696	IT
+windhaag bei perg	Windhaag bei Perg		48.286	14.681	670	AT
+santiago laxopa	Santiago Laxopa		17.219	-96.313	669	MX
+san nicolas tolentino	San Nicolás Tolentino		22.249	-100.552	659	MX
+harmannsdorf	Harmannsdorf		48.397	16.372	631	AT
+pertica alta	Pertica Alta		45.742	10.344	608	IT
+entrin bajo	Entrín Bajo		38.719	-6.713	591	ES
+windhaag bei freistadt	Windhaag bei Freistadt		48.588	14.562	527	AT
+altanbulag	Altanbulag		50.316	106.499	500	MN
+cassano irpino	Cassano Irpino		40.870	15.026	483	IT
+grazzano badoglio	Grazzano Badoglio		45.040	8.311	458	IT
+cassina valsassina	Cassina Valsassina		45.932	9.479	451	IT
+mixtla de altamirano	Mixtla de Altamirano		18.596	-96.993	446	MX
+san pablo nuevo	San Pablo Nuevo		8.428	-82.500	435	PA
+cassinelle concentrico	Cassinelle-Concentrico		44.602	8.563	425	IT
+nuevo chagres	Nuevo Chagres		9.240	-80.083	410	PA
+cassano valcuvia	Cassano Valcuvia		45.932	8.768	405	IT
+nueva villa de las torres	Nueva Villa de las Torres		41.268	-5.057	386	ES
+nuevalos	Nuévalos		41.212	-1.790	384	ES
+la laja	La Laja		7.734	-80.251	383	PA
+salas altas	Salas Altas		42.114	0.068	357	ES
+lajas adentro	Lajas Adentro		8.249	-81.880	342	PA
+altarejos	Altarejos		39.913	-2.357	340	ES
+aldehuela de la boveda	Aldehuela de la Bóveda		40.851	-6.053	336	ES
+west ilsley	West Ilsley		51.540	-1.324	332	GB
+lajamina	Lajamina		7.590	-80.132	330	PA
+altaussee	Altaussee		47.638	13.763	322	AT
+windigsteig	Windigsteig		48.767	15.283	314	AT
+boveda del rio almar	Bóveda del Río Almar		40.857	-5.210	290	ES
+osiglia	Osiglia		44.281	8.201	287	IT
+nueva arenosa	Nueva Arenosa		8.870	-79.997	283	PA
+altavilla monferrato	Altavilla Monferrato		44.994	8.376	275	IT
+san martin del pimpollar	San Martín del Pimpollar		40.368	-5.054	274	ES
+gema	Gema		41.419	-5.649	271	ES
+cassinasco	Cassinasco		44.690	8.303	248	IT
+lajas de tole	Lajas de Tolé		8.170	-81.697	235	PA
+oltressenda alta	Oltressenda Alta		45.915	9.945	194	IT
+bajo corral	Bajo Corral		7.606	-80.259	192	PA
+herreros de suso	Herreros de Suso		40.804	-5.039	191	ES
+san baltazar yatzachi el bajo	San Baltazar Yatzachi el Bajo		17.227	-96.221	170	MX
+casas altas	Casas Altas		40.033	-1.267	158	ES
+gerola alta	Gerola Alta		46.060	9.550	152	IT
+cassiglio	Cassiglio		45.967	9.612	100	IT
+albero bajo	Albero Bajo		42.024	-0.380	89	ES
+fresneda de altarejos	Fresneda de Altarejos		39.926	-2.315	85	ES
+villagomez la nueva	Villagómez la Nueva		42.156	-5.142	85	ES
+alforque	Alforque		41.329	-0.385	82	ES
+ruanes	Ruanes		39.328	-6.013	80	ES
+briga alta	Briga Alta		44.083	7.749	62	IT
+altable	Altable		42.603	-3.077	60	ES
+mota de altarejos	Mota de Altarejos		39.882	-2.310	57	ES

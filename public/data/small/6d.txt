@@ -1,0 +1,1575 @@
+ATWN-SMALL	1	109
+san juan	San Juan		14.564	121.134	135535	PH
+san jose village	San Jose Village		14.968	145.620	15000	MP
+darfo boario terme	Darfo Boario Terme		45.892	10.189	14932	IT
+бурштин	Burshtyn	Бурштин	49.252	24.633	14737	UA
+бурштын	Burshtyn	Бурштын	49.252	24.633	14737	UA
+santa marta de tormes	Santa Marta de Tormes		40.951	-5.627	14630	ES
+groveton	Groveton		38.767	-77.085	14598	US
+beech grove	Beech Grove		39.722	-86.090	14548	US
+taglio	Taglio		45.022	12.211	14441	IT
+hershey	Hershey		40.286	-76.650	14257	US
+blossom park	Blossom Park		45.349	-75.627	14190	CA
+ocean grove	Ocean Grove		-38.258	144.519	14165	AU
+shijak	Shijak		41.346	19.567	14138	AL
+san jose el alto	San José el Alto		20.653	-100.382	14094	MX
+hloubetin	Hloubětín		50.106	14.537	14074	CZ
+tho tang	Thổ Tăng		21.255	105.489	14049	VN
+baofeng	Baofeng		29.281	105.706	14007	CN
+martinho campos	Martinho Campos		-19.332	-45.237	14003	BR
+san jose del rincon	San José del Rincón		-31.604	-60.568	13996	AR
+martinlaakso	Martinlaakso		60.274	24.851	13992	FI
+xinsheng	Xinsheng		29.105	106.633	13872	CN
+san jacinto amilpas	San Jacinto Amilpas		17.102	-96.762	13860	MX
+tanghe	Tanghe		28.957	106.051	13813	CN
+san jose de jachal	San José de Jáchal		-30.242	-68.747	13810	AR
+xiannushan	Xiannüshan		29.422	107.761	13808	CN
+shijiba	Shijiba		33.067	104.453	13791	CN
+strombeek bever	Strombeek-Bever		50.910	4.356	13727	BE
+tremelo	Tremelo		50.992	4.708	13721	BE
+tremestieri etneo	Tremestieri Etneo		37.565	15.079	13657	IT
+martinsville	Martinsville		36.692	-79.873	13645	US
+grover beach	Grover Beach		35.122	-120.621	13600	US
+waikanae	Waikanae		-40.883	175.067	13600	NZ
+herselt	Herselt		51.052	4.882	13493	BE
+рузæ	Ruza	Рузæ	55.702	36.193	13480	RU
+marti	Martí		22.947	-80.919	13439	CU
+avenal	Avenal		36.004	-120.129	13301	US
+syas stroy	Syas’stroy		60.137	32.569	13300	RU
+tangara	Tangará		-6.199	-35.802	13281	BR
+san juan chamelco	San Juan Chamelco		15.424	-90.330	13264	GT
+san jeronimo	San Jerónimo		6.443	-75.728	13158	CO
+grovetown	Grovetown		33.450	-82.198	13093	US
+rochester	Rochester		42.681	-83.134	12993	US
+san julian	San Julián		21.010	-102.180	12949	MX
+سوف	Sūf	سوف	32.314	35.837	12942	JO
+rochor	Rochor		1.304	103.852	12920	SG
+tang krasang	Tăng Krâsăng		12.567	105.046	12895	KH
+san javier	San Javier		-27.874	-55.135	12859	AR
+san juan	San Juan		-1.667	-79.767	12819	EC
+san martin de las piramides	San Martín de las Pirámides		19.705	-98.835	12812	MX
+san juan	San Juan		-15.365	-75.162	12795	PE
+san jose	San José		-28.388	-65.701	12700	AR
+san vito al tagliamento	San Vito al Tagliamento		45.917	12.859	12599	IT
+mayyil	Mayyīl		11.985	75.438	12490	IN
+cedar grove	Cedar Grove		40.852	-74.229	12457	US
+saint martin boulogne	Saint-Martin-Boulogne		50.727	1.619	12414	FR
+hersbruck	Hersbruck		49.511	11.432	12404	DE
+villa tulumaya	Villa Tulumaya		-32.721	-68.596	12373	AR
+san juan de las huertas	San Juan de las Huertas		19.246	-99.757	12253	MX
+bayt ummar	Bayt Ūmmar		31.623	35.104	12238	PS
+san josecito	San Josecito		10.013	-84.108	12195	CR
+martuni	Martuni		40.140	45.302	12034	AM
+martinsville	Martinsville		40.601	-74.559	11980	US
+rochefort	Rochefort		50.163	5.222	11978	BE
+coamo	Coamo		18.080	-66.358	11940	PR
+roquebrune cap martin	Roquebrune-Cap-Martin		43.764	7.482	11834	FR
+san juan tezompa	San Juan Tezompa		19.207	-98.961	11819	MX
+san martino buon albergo	San Martino Buon Albergo		45.421	11.096	11818	IT
+umm as sahik	Umm as Sāhik		26.654	49.916	11813	SA
+san juan bautista	San Juan Bautista		7.965	-80.416	11798	PA
+martinsville	Martinsville		39.428	-86.428	11690	US
+colonia general alfredo stroessner	Colonia General Alfredo Stroessner		-25.364	-55.707	11558	PY
+saint martin de crau	Saint-Martin-de-Crau		43.640	4.813	11555	FR
+san pedro martir	San Pedro Mártir		20.618	-100.470	11552	MX
+groveland	Groveland		28.558	-81.851	11528	US
+chateauneuf les martigues	Châteauneuf-les-Martigues		43.384	5.164	11496	FR
+شيررود	Shīrūd	شيررود	36.850	50.803	11377	IR
+зимна вода	Zymna Voda	Зимна Вода	49.826	23.882	11365	UA
+martinopole	Martinópole		-3.226	-40.697	11321	BR
+sainte marthe sur le lac	Sainte-Marthe-sur-le-Lac		45.533	-73.933	11311	CA
+venadillo	Venadillo		4.719	-74.929	11310	CO
+lake grove	Lake Grove		40.853	-73.115	11235	US
+каварна	Kavarna	Каварна	43.436	28.340	11205	BG
+sanjiaocheng	Sanjiaocheng		36.891	101.000	11196	CN
+san jose de feliciano	San José de Feliciano		-30.385	-58.750	11137	AR
+san juan cotzal	San Juan Cotzal		15.434	-91.035	11046	GT
+new grove	New Grove		-20.409	57.614	11023	MU
+купавна	Kupavna	Купавна	55.746	38.131	11000	RU
+martin	Martin		36.343	-88.850	10959	US
+san martino di lupari	San Martino di Lupari		45.651	11.860	10931	IT
+koton karfe	Koton-Karfe		8.088	6.799	10709	NG
+o grove	O Grove		42.494	-8.865	10700	ES
+sanjwal	Sanjwal		33.761	72.433	10657	PK
+san juanito	San Juanito		27.972	-107.601	10535	MX
+san jacinto	San Jacinto		16.073	120.438	10529	PH
+tangalle	Tangalle		6.023	80.797	10497	LK
+umm al aranib	Umm al Arānib		26.134	14.737	10493	LY
+daheli	Daheli		20.270	72.879	10475	IN
+santiago tangamandapio	Santiago Tangamandapio		19.956	-102.435	10463	MX
+san juan de abajo	San Juan de Abajo		20.815	-105.193	10442	MX
+tra mhor	Trá Mhór		52.162	-7.152	10381	IE
+навбаҳор	Avzikent	Навбаҳор	37.803	69.277	10373	TJ
+roche la moliere	Roche-la-Molière		45.431	4.328	10372	FR
+vila nova dos martirios	Vila Nova dos Martírios		-5.184	-48.140	10362	BR
+martinsicuro	Martinsicuro		42.880	13.913	10317	IT
+oak grove	Oak Grove		33.981	-81.143	10291	US
+kratovo	Kratovo		42.079	22.182	10288	MK
+通桥镇	Tongqiao	通桥镇	29.522	105.767	10276	CN
+pleasant grove	Pleasant Grove		33.491	-86.970	10260	US
+river grove	River Grove		41.926	-87.836	10219	US
+al jazirah al hamra	Al Jazīrah al Ḩamrā’		25.709	55.808	10190	AE
+mel nikovo	Mel’nikovo		56.557	84.081	10157	RU
+east stroudsburg	East Stroudsburg		41.000	-75.181	10140	US
+bilga	Bilga		31.050	75.654	10125	IN
+dießen am ammersee	Dießen am Ammersee		47.951	11.103	10050	DE
+la roche sur foron	La Roche-sur-Foron		46.071	6.304	10026	FR
+de pinte	De Pinte		50.993	3.647	10020	BE
+herrsching am ammersee	Herrsching am Ammersee		47.999	11.177	10000	DE
+pearsall	Pearsall		28.892	-99.095	9980	US
+makow mazowiecki	Maków Mazowiecki		52.865	21.101	9978	PL
+cottage grove	Cottage Grove		43.798	-123.060	9969	US
+tangermunde	Tangermünde		52.545	11.976	9912	DE
+tangdhar	Tangdhār		34.398	73.860	9904	IN
+san jose de las matas	San José de Las Matas		19.339	-70.938	9853	DO
+san martin jilotepeque	San Martín Jilotepeque		14.780	-90.793	9846	GT
+stropkov	Stropkov		49.202	21.652	9835	SK
+кордаи	Korday	Кордай	43.039	74.713	9821	KZ
+walnut grove	Walnut Grove		45.668	-122.599	9790	US
+ariano irpino martiri	Ariano Irpino-Martiri		41.160	15.106	9779	IT
+marten	Marten		51.513	7.377	9755	DE
+sanjian	Sanjian		29.805	107.864	9713	CN
+san juan de opoa	San Juan de Opoa		14.779	-88.696	9709	HN
+inacio martins	Inácio Martins		-25.571	-51.079	9670	BR
+martensville	Martensville		52.283	-106.668	9645	CA
+shijia	Shijia		29.237	108.612	9629	CN
+san juan de la vega	San Juan de la Vega		20.624	-100.761	9597	MX
+tulunan	Tulunan		6.834	124.877	9584	PH
+san jose de gracia	San José de Gracia		19.990	-103.021	9537	MX
+sugar grove	Sugar Grove		41.761	-88.444	9512	US
+loc binh	Lộc Bình		21.759	106.923	9427	VN
+venafro	Venafro		41.483	14.048	9384	IT
+martubah	Martūbah		32.574	22.764	9357	LY
+shijiang	Shijiang		27.082	110.793	9330	CN
+martano	Martano		40.202	18.302	9320	IT
+rochelle	Rochelle		41.924	-89.069	9309	US
+tangwani	Tangwani		28.279	68.998	9255	PK
+san juan de betulia	San Juan de Betulia		9.273	-75.241	9092	CO
+庆隆	Qinglong	庆隆	29.778	106.137	9087	CN
+herseaux	Herseaux		50.717	3.217	9048	BE
+mem martins	Mem Martins		38.794	-9.343	9000	PT
+martinengo	Martinengo		45.572	9.768	8922	IT
+mont tremblant	Mont-Tremblant		46.213	-74.584	8892	CA
+myrtle grove	Myrtle Grove		34.135	-77.882	8875	US
+sanji	Sanji		33.517	126.533	8866	KR
+sint martens lennik	Sint-Martens-Lennik		50.812	4.170	8818	BE
+shijialiang	Shijialiang		29.788	106.472	8773	CN
+san jeronimo de tunan	San Jeronimo De Tunan		-11.956	-75.284	8772	PE
+umm ar rizam	Umm ar Rizam		32.533	23.009	8742	LY
+al jafr	Al Jafr		25.377	49.722	8715	SA
+marte r gomez tobarito	Marte R. Gómez (Tobarito)		27.368	-109.886	8700	MX
+san jose ixtapa barrio viejo	San José Ixtapa (Barrio Viejo)		17.702	-101.619	8698	MX
+mont saint martin	Mont-Saint-Martin		49.544	5.783	8509	FR
+dormont	Dormont		40.396	-80.033	8465	US
+oak grove	Oak Grove		45.341	-93.327	8439	US
+col san martino	Col San Martino		45.900	12.116	8425	IT
+san juan tilapa	San Juan Tilapa		19.222	-99.660	8420	MX
+רמה	Rama	רָמָה	32.939	35.366	8405	IL
+dahedian	Dahedian		33.653	106.050	8403	CN
+martins soares	Martins Soares		-20.257	-41.877	8396	BR
+dahe	Dahe		31.503	109.621	8341	CN
+grove	Grove		51.610	-1.422	8336	GB
+sint martens latem	Sint-Martens-Latem		51.015	3.638	8303	BE
+san juan xiutetelco	San Juan Xiutetelco		19.796	-97.326	8251	MX
+san juan tepulco	San Juan Tepulco		19.117	-97.988	8232	MX
+tremonton	Tremonton		41.712	-112.166	8227	US
+grove city	Grove City		41.158	-80.089	8193	US
+oak grove	Oak Grove		33.778	-80.967	8183	US
+martins	Martins		-6.088	-37.911	8179	BR
+kelvin grove	Kelvin Grove		-40.329	175.645	8170	NZ
+long grove	Long Grove		42.178	-87.998	8166	US
+tangara	Tangará		-27.105	-51.247	8143	BR
+san jeronimo	San Jerónimo		15.060	-90.240	8093	GT
+san martin hidalgo	San Martín Hidalgo		20.435	-103.929	8092	MX
+georgia avenue walter reed	Georgia Avenue / Walter Reed		38.983	-77.026	7996	US
+oak grove	Oak Grove		37.344	-86.755	7989	US
+oak grove	Oak Grove		39.005	-94.129	7937	US
+vigliano biellese	Vigliano Biellese		45.563	8.105	7898	IT
+san juan nepomuceno	San Juan Nepomuceno		-26.112	-55.939	7893	PY
+san jose de comayagua	San José de Comayagua		14.733	-88.033	7856	HN
+san juan del sur	San Juan del Sur		11.253	-85.870	7790	NI
+kelvin grove	Kelvin Grove		-27.448	153.013	7766	AU
+martuk	Martuk		50.747	56.506	7756	KZ
+saint martin	Saint Martin		30.438	-88.868	7730	US
+san juan	San Juan		10.102	-84.317	7729	CR
+san julian	San Julian		-17.783	-62.867	7706	BO
+tangapur	Tangapur		16.396	78.627	7704	IN
+santa marta de ortigueira	Santa Marta de Ortigueira		43.683	-7.850	7663	ES
+herscheid	Herscheid		51.179	7.744	7658	DE
+san jacinto	San Jacinto		12.568	123.734	7637	PH
+tulucesti	Tuluceşti		45.567	28.033	7503	RO
+pinkneys green	Pinkneys Green		51.533	-0.761	7500	GB
+san jose	San Jose		15.033	120.783	7461	PH
+sanjeli	Sanjeli		23.058	73.970	7448	IN
+oak grove	Oak Grove		36.665	-87.443	7444	US
+san jose	San José		-6.738	-79.828	7434	PE
+mart q opi	Mart’q’opi		41.787	45.023	7397	GE
+al jaradiyah	Al Jarādīyah		16.579	42.912	7396	SA
+lataha	Lataha		9.567	-5.591	7379	CI
+jennings lodge	Jennings Lodge		45.391	-122.613	7315	US
+am mellensee	Am Mellensee		52.183	13.400	7269	DE
+xianyi	Xianyi		31.689	108.654	7232	CN
+martellago	Martellago		45.544	12.164	7224	IT
+san jeronimo de juarez	San Jerónimo de Juárez		17.137	-100.469	7200	MX
+stromstad	Strömstad		58.939	11.171	7176	SE
+san jorge	San Jorge		11.456	-85.803	7158	NI
+san juan opico	San Juan Opico		13.876	-89.360	7127	SV
+governador luiz rocha	Governador Luiz Rocha		-5.469	-44.074	7036	BR
+lakes of the four seasons	Lakes of the Four Seasons		41.410	-87.213	7033	US
+san martin	San Martin		37.085	-121.610	7027	US
+元名	Motona	元名	35.148	139.836	6993	JP
+sennoy	Sennoy		52.151	46.963	6979	RU
+senno	Senno		54.812	29.701	6974	BY
+san juan cosala	San Juan Cosalá		20.288	-103.341	6973	MX
+slanic	Slănic		45.250	25.933	6967	RO
+san martin de valdeiglesias	San Martín de Valdeiglesias		40.362	-4.398	6965	ES
+slangerup	Slangerup		55.850	12.183	6953	DK
+tremseh	Tremseh		35.272	36.504	6927	SY
+zongolica	Zongolica		18.667	-96.997	6874	MX
+san juan bautista	San Juan Bautista		-14.011	-75.736	6871	PE
+sennori	Sennori		40.788	8.593	6855	IT
+cottage grove	Cottage Grove		43.076	-89.200	6854	US
+taglio di po	Taglio di Po		45.002	12.214	6848	IT
+rochlitz	Rochlitz		51.050	12.798	6847	DE
+san juan del puerto	San Juan del Puerto		37.317	-6.841	6834	ES
+san jeronimito	San Jeronimito		17.567	-101.345	6830	MX
+pearl city	Pearl City		12.343	-83.671	6809	NI
+dor marunt	Dor Mărunt		44.450	26.917	6806	RO
+martignas sur jalle	Martignas-sur-Jalle		44.845	-0.783	6803	FR
+kratovo	Kratovo		55.597	38.177	6799	RU
+mayya	Mayya		61.738	130.282	6794	RU
+la talaudiere	La Talaudière		45.476	4.426	6791	FR
+martins ferry	Martins Ferry		40.096	-80.725	6786	US
+san joaquin coapango	San Joaquín Coapango		19.541	-98.830	6774	MX
+cos cob	Cos Cob		41.033	-73.600	6770	US
+lerwick	Lerwick		60.153	-1.144	6760	GB
+grove	Grove		36.594	-94.769	6751	US
+san juan tehuixtitlan	San Juan Tehuixtitlán		19.055	-98.770	6743	MX
+гиреи	Girey	Гирей	45.401	40.659	6712	RU
+santa maria de cayon	Santa María de Cayón		43.308	-3.837	6710	ES
+umm dafog	Umm Dafog		10.463	23.317	6700	SD
+san juan huactzinco	San Juan Huactzinco		19.233	-98.253	6687	MX
+east rochester	East Rochester		43.109	-77.487	6666	US
+pea ridge	Pea Ridge		38.414	-82.320	6650	US
+pingree grove	Pingree Grove		42.069	-88.413	6648	US
+san jeronimo coyula	San Jerónimo Coyula		18.894	-98.517	6622	MX
+hersin coupigny	Hersin-Coupigny		50.448	2.649	6609	FR
+stromyn	Stromyn’		56.043	38.483	6593	RU
+antonio martins	Antônio Martins		-6.213	-37.906	6577	BR
+san jose de sisa	San Jose De Sisa		-6.614	-76.693	6546	PE
+seaside	Seaside		45.993	-123.923	6540	US
+san jeronimo amanalco	San Jerónimo Amanalco		19.518	-98.762	6519	MX
+san jose	San José		-27.769	-55.780	6452	AR
+лозоватка	Lozuvatka	Лозоватка	48.060	33.281	6412	UA
+gouesnou	Gouesnou		48.453	-4.465	6388	FR
+san jose acatempa	San José Acatempa		14.265	-90.127	6367	GT
+san jose	San Jose		7.737	125.070	6345	PH
+san juan cancuc	San Juan Cancuc		16.893	-92.370	6327	MX
+shijia	Shijia		30.287	108.325	6312	CN
+rochefort du gard	Rochefort-du-Gard		43.975	4.690	6303	FR
+zhympity	Zhympity		50.256	52.597	6262	KZ
+baqer tangeh	Bāqer Tangeh		36.704	52.703	6213	IR
+stronie slaskie	Stronie Śląskie		50.296	16.874	6192	PL
+elm grove	Elm Grove		43.043	-88.079	6172	US
+san juan tuxco	San Juan Tuxco		19.259	-98.452	6170	MX
+амма	Amga	Амма	60.899	131.982	6151	RU
+groveland	Groveland		42.760	-71.031	6143	US
+saint martinville	Saint Martinville		30.125	-91.833	6114	US
+san martino in rio	San Martino in Rio		44.734	10.785	6093	IT
+san jose	San Jose		9.801	118.757	6079	PH
+martin kertvaros	Martin Kertváros		48.092	20.814	6077	HU
+rochester	Rochester		41.065	-86.216	6065	US
+tangerhutte	Tangerhütte		52.434	11.809	6039	DE
+san jose poaquil	San José Poaquil		14.818	-90.912	5987	GT
+tangwei	Tangwei		22.704	113.804	5982	CN
+puerto aventuras	Puerto Aventuras		20.501	-87.226	5979	MX
+elelim	Elelim		-3.759	139.708	5946	ID
+tangstedt	Tangstedt		53.733	10.087	5937	DE
+san juan tepa	San Juan Tepa		20.216	-99.066	5932	MX
+nuahata	Nūāhatā		20.836	85.234	5920	IN
+san jose	San Jose		17.150	121.600	5905	PH
+tanglewilde	Tanglewilde		47.051	-122.782	5892	US
+tanglewilde thompson place	Tanglewilde-Thompson Place		47.051	-122.781	5892	US
+san jose tetel	San José Tetel		19.433	-98.159	5884	MX
+gioiosa ionica	Gioiosa Ionica		38.327	16.304	5849	IT
+san jose temascatio	San José Temascatío		20.692	-101.260	5839	MX
+locust grove	Locust Grove		33.346	-84.109	5790	US
+barra do rocha	Barra do Rocha		-14.206	-39.605	5775	BR
+san jose xicohtencatl	San José Xicohténcatl		19.354	-97.831	5761	MX
+vine grove	Vine Grove		37.810	-85.981	5760	US
+marina di gioiosa ionica	Marina di Gioiosa Ionica		38.302	16.331	5756	IT
+makow podhalanski	Maków Podhalański		49.730	19.677	5746	PL
+venado	Venado		22.930	-101.095	5743	MX
+marton	Marton		-40.069	175.378	5740	NZ
+groveport	Groveport		39.878	-82.884	5737	US
+san juan pueblo	San Juan Pueblo		15.583	-87.233	5735	HN
+roches noire	Roches Noire		-20.111	57.712	5733	MU
+san jose de la dormida	San José de la Dormida		-30.356	-63.950	5727	AR
+spring grove	Spring Grove		42.444	-88.236	5711	US
+bielou carrefour	Bielou-carrefour		8.541	-6.201	5710	CI
+san jose de maipo	San José de Maipo		-33.639	-70.353	5675	CL
+পৰচন গৱ	Goa Velha	প্ৰাচীন গোৱা	15.444	73.886	5656	IN
+tremp	Tremp		42.167	0.895	5639	ES
+wotton under edge	Wotton-under-Edge		51.632	-2.345	5627	GB
+san jeronimo	San Jerónimo		-13.651	-73.364	5609	PE
+saint martin le vinoux	Saint-Martin-le-Vinoux		45.203	5.716	5589	FR
+san juan colorado	San Juan Colorado		16.461	-97.954	5561	MX
+waikowhai	Waikowhai		-43.450	169.883	5550	NZ
+pinkafeld	Pinkafeld		47.371	16.124	5543	AT
+rochelle park	Rochelle Park		40.907	-74.075	5518	US
+san juan bautista valle nacional	San Juan Bautista Valle Nacional		17.775	-96.304	5488	MX
+sao martinho	São Martinho		-27.707	-53.969	5481	BR
+saint roch de l achigan	Saint-Roch-de-l'Achigan		45.859	-73.590	5453	CA
+stroudsburg	Stroudsburg		40.987	-75.195	5444	US
+howraghat	Howraghat		26.109	93.033	5443	IN
+sageata	Săgeata		45.100	26.983	5427	RO
+大樹	Taiki	大樹	42.502	143.272	5420	JP
+pearston	Pearston		-32.582	25.138	5410	ZA
+martan chu	Martan-Chu		43.064	45.562	5385	RU
+san jose teacalco	San José Teacalco		19.336	-98.065	5381	MX
+isaccea	Isaccea		45.267	28.467	5375	RO
+san juanito de escobedo	San Juanito de Escobedo		20.798	-104.002	5373	MX
+sanjali	Sanjali		21.548	72.990	5344	IN
+san jose de lourdes	San Jose de Lourdes		23.276	-103.010	5339	MX
+luster	Luster		61.443	7.460	5302	NO
+renedo	Renedo		43.353	-3.950	5283	ES
+grove hall	Grove Hall		42.311	-71.075	5245	US
+pea ridge	Pea Ridge		36.454	-94.115	5242	US
+fundy st martins	Fundy-St. Martins		45.408	-65.439	5225	CA
+хуцір мыхаиліускі	Khutir-Mykhaylivskyi	Хуцір-Мыхайліўскі	52.048	33.945	5220	UA
+new martinsville	New Martinsville		39.645	-80.858	5218	US
+lone grove	Lone Grove		34.175	-97.263	5213	US
+san jose el vidrio	San José el Vidrio		19.653	-99.384	5204	MX
+rochedo	Rochedo		-19.953	-54.892	5199	BR
+san jose de gracia	San José de Gracia		20.675	-102.570	5190	MX
+prairie grove	Prairie Grove		35.976	-94.318	5186	US
+martonvasar	Martonvásár		47.316	18.790	5166	HU
+pennsylvania avenue se	Pennsylvania Avenue SE		38.868	-76.958	5151	US
+poplar grove	Poplar Grove		42.368	-88.822	5139	US
+san jose agua azul	San José Agua Azul		20.486	-100.656	5139	MX
+san juan coajomulco	San Juan Coajomulco		19.753	-99.969	5137	MX
+kusel	Kusel		49.538	7.405	5134	DE
+san jose de los arroyos	San José de los Arroyos		-25.533	-56.732	5117	PY
+goueda	Gouéda		6.214	-5.691	5116	CI
+与論町	Chabana	与論町	27.049	128.418	5115	JP
+pont saint martin	Pont-Saint-Martin		47.124	-1.585	5114	FR
+giddings	Giddings		30.183	-96.936	5064	US
+tremosna	Třemošná		49.816	13.395	5052	CZ
+martignacco	Martignacco		46.093	13.140	5050	IT
+pozzuolo martesana	Pozzuolo Martesana		45.514	9.456	5050	IT
+san juan	San Juan		15.290	120.065	5034	PH
+saint martin des champs	Saint-Martin-des-Champs		48.577	-3.845	5033	FR
+русская лозовая	Ruska Lozova	Русская Лозовая	50.142	36.286	5018	UA
+руська лозова	Ruska Lozova	Руська Лозова	50.142	36.286	5018	UA
+ludesti	Ludeşti		44.867	25.233	5011	RO
+san juan de la rambla	San Juan de la Rambla		28.393	-16.650	5007	ES
+san martin caltenco	San Martín Caltenco		18.885	-97.819	5003	MX
+san juan de limay	San Juan de Limay		13.176	-86.612	4997	NI
+la tremblade	La Tremblade		45.770	-1.142	4970	FR
+田子	Takko	田子	40.334	141.150	4968	JP
+slanic moldova	Slănic-Moldova		46.223	26.474	4955	RO
+penns grove	Penns Grove		39.730	-75.468	4945	US
+san jose de gracia	San José de Gracia		22.147	-102.415	4927	MX
+san juan ixcaquixtla	San Juan Ixcaquixtla		18.461	-97.831	4922	MX
+tangbian	Tangbian		22.616	113.840	4912	CN
+san jose del golfo	San José del Golfo		14.764	-90.372	4908	GT
+san joaquin	San Joaquin		10.588	122.140	4893	PH
+union grove	Union Grove		42.688	-88.051	4891	US
+san jose el cuartel	San José el Cuartel		18.960	-99.577	4855	MX
+san pedro martir	San Pedro Mártir		17.979	-94.609	4855	MX
+san jeronimo acazulco	San Jerónimo Acazulco		19.265	-99.415	4827	MX
+саиқын	Saykhin	Сайқын	48.856	46.834	4825	KZ
+san jose chiapa	San José Chiapa		19.241	-97.766	4821	MX
+san jeronimo ocotitla	San Jerónimo Ocotitla		19.031	-97.964	4809	MX
+димитровка	Dmytrivka	Димитровка	45.969	28.988	4806	UA
+waikoloa	Waikoloa		19.939	-155.789	4806	US
+leura	Leura		-33.717	150.333	4802	AU
+sennwald	Sennwald		47.261	9.503	4768	CH
+ludersdorf	Lüdersdorf		53.868	11.749	4764	DE
+димитрове	Oleksandriyske	Димитрове	48.604	32.989	4718	UA
+димитрово	Oleksandriyske	Димитрово	48.604	32.989	4718	UA
+اسرم	Asram	اسرم	36.606	53.239	4712	IR
+les avenieres	Les Avenières		45.636	5.561	4710	FR
+archer lodge	Archer Lodge		35.694	-78.376	4708	US
+saint martin de valgalgues	Saint-Martin-de-Valgalgues		44.163	4.082	4696	FR
+stantsionno oyashinskiy	Stantsionno-Oyashinskiy		55.466	83.825	4689	RU
+fox river grove	Fox River Grove		42.201	-88.215	4686	US
+lustosa	Lustosa		41.341	-8.317	4686	PT
+mountain grove	Mountain Grove		37.131	-92.263	4685	US
+san martino bassa	San Martino Bassa		42.518	14.130	4678	IT
+rochester	Rochester		41.732	-70.820	4661	US
+park avenue	Park Avenue		22.316	114.163	4651	HK
+san felipe coamango	San Felipe Coamango		19.859	-99.607	4638	MX
+tagliacozzo	Tagliacozzo		42.069	13.255	4637	IT
+montbonnot saint martin	Montbonnot-Saint-Martin		45.225	5.802	4632	FR
+san juan la laguna	San Juan La Laguna		14.695	-91.287	4608	GT
+taibach	Taibach		51.583	-3.767	4582	GB
+zerarda	Zerarda		33.970	-4.380	4573	MA
+rochling hohe	Röchling-Höhe		49.271	6.835	4550	DE
+حاجی قوشان	Ḩājjī Qūshān	حاجی قوشان	37.428	55.361	4546	IR
+حاجی قوشن	Ḩājjī Qūshān	حاجی قوشن	37.428	55.361	4546	IR
+san jose	San Jose		17.893	121.871	4533	PH
+martock	Martock		50.974	-2.767	4522	GB
+san juan de abajo	San Juan de Abajo		21.056	-101.634	4514	MX
+dirksland	Dirksland		51.749	4.100	4500	NL
+san joaquin	San Joaquin		12.167	124.430	4497	PH
+tangi	Tāngi		19.933	85.400	4471	IN
+le lude	Le Lude		47.646	0.157	4465	FR
+san jose vista hermosa	San José Vista Hermosa		18.655	-99.266	4447	MX
+herserange	Herserange		49.520	5.790	4438	FR
+san jorge tezoquipan	San Jorge Tezoquipan		19.321	-98.313	4438	MX
+oak grove	Oak Grove		36.412	-82.425	4425	US
+san martin zapotitlan	San Martín Zapotitlán		14.608	-91.606	4419	GT
+valle martella	Valle Martella		41.878	12.747	4410	IT
+cazzago san martino calino	Cazzago San Martino-Calino		45.584	10.023	4390	IT
+cherry grove	Cherry Grove		39.073	-84.322	4378	US
+eliseu martins	Eliseu Martins		-8.097	-43.664	4377	BR
+san juan yautepec	San Juan Yautepec		19.348	-99.342	4374	MX
+saint martin de seignanx	Saint-Martin-de-Seignanx		43.543	-1.387	4345	FR
+ery makouguie ii	Ery-Makouguié II		5.905	-4.171	4340	CI
+saint andre de la roche	Saint-André-de-la-Roche		43.733	7.283	4336	FR
+le ban saint martin	Le Ban Saint-Martin		49.123	6.151	4332	FR
+san jose de bacum	San José de Bácum		27.515	-110.144	4318	MX
+san martino in pensilis	San Martino in Pensilis		41.878	15.018	4293	IT
+deining	Deining		49.226	11.540	4289	DE
+san juan guichicovi	San Juan Guichicovi		16.962	-95.094	4284	MX
+zongozotla	Zongozotla		19.979	-97.728	4266	MX
+san juan tuxtepec	San Juan Tuxtepec		19.858	-99.632	4251	MX
+gouekangouine	Gouékangouiné		7.241	-7.654	4246	CI
+rozmital pod tremsinem	Rožmitál pod Třemšínem		49.602	13.864	4244	CZ
+fizankoro	Fizankoro		8.464	-6.199	4237	CI
+san juan cacahuatepec	San Juan Cacahuatepec		16.615	-98.155	4236	MX
+umm al qittayn	Umm al Qiţţayn		32.314	36.628	4225	JO
+plaines des roches	Plaines des Roches		-20.118	57.696	4218	MU
+ussana	Ussana		39.394	9.075	4216	IT
+la roche en ardenne	La Roche-en-Ardenne		50.184	5.575	4200	BE
+gouetile	Gouétilé		7.012	-7.709	4193	CI
+черкаська лозова	Cherkaska Lozova	Черкаська Лозова	50.110	36.221	4186	UA
+china grove	China Grove		35.569	-80.582	4182	US
+santa marta	Santa Marta		38.614	-6.628	4177	ES
+avenue b and c	Avenue B and C		32.719	-114.660	4176	US
+inning am ammersee	Inning am Ammersee		48.076	11.152	4111	DE
+martyush	Martyush		56.400	61.882	4110	RU
+san jose del progreso	San José del Progreso		16.096	-97.697	4110	MX
+anhumas	Anhumas		-22.295	-51.387	4108	BR
+san martino siccomario	San Martino Siccomario		45.163	9.141	4072	IT
+sennfeld	Sennfeld		50.039	10.260	4054	DE
+san juan evangelista	San Juan Evangelista		17.886	-95.140	4044	MX
+san joaquin	San Joaquin		36.607	-120.189	4022	US
+shijing	Shijing		24.620	118.424	4000	CN
+tangkou	Tangkou		26.954	119.013	4000	CN
+saint georges de reneins	Saint-Georges-de-Reneins		46.062	4.722	3999	FR
+utting am ammersee	Utting am Ammersee		48.026	11.086	3983	DE
+martvili	Martvili		42.414	42.379	3966	GE
+san juan amecac	San Juan Amecac		18.835	-98.659	3956	MX
+venansault	Venansault		46.686	-1.514	3955	FR
+san jacinto	San Jacinto		-34.545	-55.872	3954	UY
+st martin	St Martin		49.220	-2.051	3948	JE
+san jose	San José		-26.802	-66.067	3923	AR
+livorno ferraris	Livorno Ferraris		45.283	8.078	3919	IT
+ανω αρχανες	Ano Arhanes	Άνω Αρχάνες	35.233	25.167	3913	GR
+jasper park lodge	Jasper Park Lodge		52.886	-118.056	3907	CA
+san juan de las manzanas	San Juan de las Manzanas		19.551	-99.838	3887	MX
+saint martin au laert	Saint-Martin-au-Laërt		50.752	2.241	3881	FR
+schondorf am ammersee	Schondorf am Ammersee		48.053	11.091	3877	DE
+rochechouart	Rochechouart		45.823	0.821	3868	FR
+strongoli	Strongoli		39.266	17.054	3857	IT
+sewickley	Sewickley		40.536	-80.184	3829	US
+pont saint martin	Pont-Saint-Martin		45.595	7.795	3828	IT
+roche caiman	Roche Caïman		-4.640	55.469	3828	SC
+san juan de rio coco	San Juan de Río Coco		13.545	-86.165	3820	NI
+gouelegui beoue	Gouélégui Béoué		6.102	-7.489	3809	CI
+barton under needwood	Barton under Needwood		52.763	-1.724	3796	GB
+san juan tepecoculco	San Juan Tepecoculco		18.983	-98.787	3790	MX
+etruria	Etruria		-32.939	-63.247	3788	AR
+rochester	Rochester		39.749	-89.532	3779	US
+san jose	San Jose		10.770	122.534	3771	PH
+rochester	Rochester		42.741	-88.224	3765	US
+ludesch	Ludesch		47.200	9.783	3755	AT
+san jose	San Jose		10.989	125.035	3744	PH
+san michele al tagliamento	San Michele al Tagliamento		45.764	12.995	3735	IT
+san jose de llanos	San José de Llanos		20.855	-101.310	3732	MX
+san juan del llanito	San Juan del Llanito		20.513	-100.541	3729	MX
+melnytsya podilska	Melnytsya-Podilska		48.608	26.167	3716	UA
+san juan del surutu	San Juan del Surutú		-17.483	-63.700	3707	BO
+վարտնավ	Jrashen	Վարտնավ	40.790	44.187	3706	AM
+campo san martino	Campo San Martino		45.549	11.828	3703	IT
+sible hedingham	Sible Hedingham		51.978	0.593	3702	GB
+san juan cotzocon	San Juan Cotzocón		17.164	-95.783	3700	MX
+stromsund	Strömsund		63.852	15.556	3690	SE
+ion roata	Ion Roată		44.667	26.767	3689	RO
+saint martin en haut	Saint-Martin-en-Haut		45.660	4.562	3689	FR
+la tour de treme	La Tour-de-Trême		46.611	7.065	3686	CH
+san martin sacatepequez	San Martín Sacatepéquez		14.824	-91.642	3658	GT
+vrigne aux bois	Vrigne-aux-Bois		49.737	4.856	3645	FR
+san juan raboso	San Juan Raboso		18.572	-98.440	3637	MX
+slangrivier	Slangrivier		-34.137	20.862	3607	ZA
+pearl river	Pearl River		32.783	-89.228	3601	US
+rochester	Rochester		40.702	-80.286	3569	US
+al jafr	Al Jafr		30.318	36.178	3557	JO
+san jose atlan	San José Atlán		20.339	-99.671	3557	MX
+san jose tzal	San José Tzal		20.823	-89.661	3543	MX
+xixin	Xixin		29.919	108.395	3541	CN
+tangke	Tangke		10.255	123.865	3537	PH
+san juan xochiaca	San Juan Xochiaca		19.012	-99.540	3536	MX
+la dormida	La Dormida		-33.347	-67.917	3533	AR
+gobernador juan e martinez	Gobernador Juan E. Martínez		-28.912	-58.936	3529	AR
+san juan	San Juan		15.023	120.677	3514	PH
+stromberg	Stromberg		49.944	7.773	3500	DE
+san jose	San Jose		18.196	-88.571	3499	BZ
+san joaquin	San Joaquin		14.047	121.219	3498	PH
+san jeronimo zacualpan	San Jerónimo Zacualpan		19.241	-98.261	3485	MX
+saint martin la plaine	Saint-Martin-la-Plaine		45.546	4.597	3482	FR
+trembleur	Trembleur		50.695	5.726	3465	BE
+san jose chiltepec	San José Chiltepec		17.947	-96.169	3457	MX
+san jeronimo ixtapantongo	San Jerónimo Ixtapantongo		19.540	-99.769	3449	MX
+حاجی اباد	Ḩājjīābād	حاجی آباد	32.652	51.252	3448	IR
+venarey les laumes	Venarey-les-Laumes		47.542	4.460	3447	FR
+san martin	San Martin		8.561	124.771	3434	PH
+la rochefoucauld	La Rochefoucauld		45.741	0.386	3426	FR
+eagle grove	Eagle Grove		42.664	-93.904	3419	US
+avenhorn	Avenhorn		52.617	4.951	3415	NL
+huevar del aljarafe	Huévar del Aljarafe		37.355	-6.277	3406	ES
+la rochette	La Rochette		45.458	6.114	3405	FR
+martham	Martham		52.705	1.636	3405	GB
+sao martinho	São Martinho		-28.165	-48.979	3405	BR
+cedar grove	Cedar Grove		30.171	-85.625	3397	US
+loxahatchee groves	Loxahatchee Groves		26.684	-80.280	3397	US
+san jose huipana	San José Huipana		20.279	-101.469	3396	MX
+butschwil	Bütschwil		47.360	9.072	3393	CH
+الريحية	Ar Rīḩīyah	الريحية	31.470	35.078	3369	PS
+ussac	Ussac		45.194	1.513	3365	FR
+san martino in strada	San Martino in Strada		45.275	9.526	3360	IT
+saint venant	Saint-Venant		50.620	2.539	3356	FR
+san juan tetla	San Juan Tetla		19.215	-98.505	3355	MX
+boardman	Boardman		45.840	-119.701	3354	US
+onzain	Onzain		47.500	1.177	3354	FR
+san jose acateno	San José Acateno		20.131	-97.210	3352	MX
+tangua	Tangua		1.095	-77.395	3348	CO
+ocean grove	Ocean Grove		40.212	-74.007	3342	US
+strogonovka	Strogonovka		44.950	34.179	3337	UA
+tangal	Tangal		13.845	120.101	3337	PH
+xianlong	Xianlong		33.814	106.245	3313	CN
+groot ammers	Groot-Ammers		51.923	4.824	3305	NL
+lustadt	Lustadt		49.245	8.274	3291	DE
+чемал	Chemal	Чемал	51.422	85.991	3284	RU
+san jose	San José		18.398	-66.256	3278	PR
+ebbs	Ebbs		47.633	12.217	3277	AT
+tremosnice	Třemošnice		49.869	15.580	3273	CZ
+howards grove	Howards Grove		43.834	-87.820	3271	US
+tangmere	Tangmere		50.851	-0.716	3269	GB
+marta	Marta		42.533	11.924	3253	IT
+underwood petersville	Underwood-Petersville		34.877	-87.697	3247	US
+gioiosa marea	Gioiosa Marea		38.174	14.899	3238	IT
+jarmen	Jarmen		53.924	13.340	3238	DE
+tanganhuato	Tanganhuato		18.286	-100.611	3236	MX
+fuensanta de martos	Fuensanta de Martos		37.648	-3.908	3231	ES
+underberg	Underberg		-29.791	29.494	3227	ZA
+အလယခင	Ale Gyaung	အလယ်ချောင်း	16.589	95.868	3226	MM
+stromberg	Stromberg		50.458	7.600	3221	DE
+bielany wrocławskie	Bielany Wrocławskie		51.036	16.968	3219	PL
+san juan	San Juan		14.057	121.229	3212	PH
+novi slankamen	Novi Slankamen		45.126	20.239	3210	RS
+saint martin de belleville	Saint-Martin-de-Belleville		45.382	6.505	3203	FR
+roche terre	Roche Terre		-20.019	57.645	3199	MU
+south blooming grove	South Blooming Grove		41.373	-74.178	3188	US
+dormans	Dormans		49.074	3.638	3177	FR
+san juan	San Juan		17.742	120.458	3148	PH
+strobl	Strobl		47.717	13.483	3144	AT
+sant marti sarroca	Sant Martí Sarroca		41.386	1.611	3142	ES
+ماركان	Mārgown	ماركان	30.992	51.083	3135	IR
+pont aven	Pont-Aven		47.855	-3.748	3129	FR
+rochecorbon	Rochecorbon		47.417	0.755	3124	FR
+gouenoufla	Gouénoufla		7.241	-6.198	3113	CI
+tangob	Tangob		13.887	121.253	3101	PH
+san jose poliutla	San José Poliutla		18.273	-100.391	3088	MX
+san jeronimo	San Jerónimo		22.654	-102.493	3080	MX
+χλοη	Chlói	Χλόη	40.539	21.259	3079	GR
+stroesti	Stroeşti		45.083	23.900	3076	RO
+velky biel	Veľký Biel		48.213	17.361	3074	SK
+san julian	San Julian		11.754	125.456	3069	PH
+la rochette	La Rochette		48.509	2.664	3067	FR
+felda taib andak	FELDA Taib Andak		1.734	103.645	3058	MY
+golden grove	Golden Grove		17.934	-76.273	3058	JM
+قلی حاجی	Polī Ḩājjī	قلی حاجی	37.267	55.190	3055	IR
+پلی حاجی	Polī Ḩājjī	پلی حاجی	37.267	55.190	3055	IR
+la roche blanche	La Roche-Blanche		45.701	3.126	3051	FR
+ammerzoden	Ammerzoden		51.749	5.221	3040	NL
+pinki	Piņķi		56.942	23.914	3033	LV
+san juan xoconusco	San Juan Xoconusco		19.312	-100.258	3022	MX
+tanglang	Tanglang		22.591	113.984	3013	CN
+trementines	Trémentines		47.123	-0.787	3009	FR
+san juan guelavia	San Juan Guelavía		16.955	-96.544	3002	MX
+hersilia	Hersilia		-30.004	-61.839	3000	AR
+sennecey le grand	Sennecey-le-Grand		46.641	4.867	2987	FR
+rochester	Rochester		-36.364	144.701	2971	AU
+san juan teacalco	San Juan Teacalco		19.804	-98.853	2970	MX
+martinis	Mărtiniş		46.233	25.383	2968	RO
+deer lodge	Deer Lodge		46.396	-112.730	2965	US
+waikapu	Waikapū		20.858	-156.507	2965	US
+san juan	San Juan		19.249	-100.033	2962	MX
+la roche de glun	La Roche-de-Glun		45.013	4.845	2956	FR
+حاجی خادم	Ḩājjī Khādemī	حاجّی خادِم	27.231	57.045	2955	IR
+حاجی خادمی	Ḩājjī Khādemī	حاجی خادمی	27.231	57.045	2955	IR
+groveville	Groveville		40.170	-74.672	2945	US
+san martin chalchicuautla	San Martín Chalchicuautla		21.370	-98.657	2922	MX
+dirkiesdorp	Dirkiesdorp		-27.174	30.405	2913	ZA
+san juan del rio del centauro del norte	San Juan del Rio del Centauro del Norte		24.778	-104.458	2912	MX
+xianxi	Xianxi		26.335	109.643	2910	CN
+san juan de otates	San Juan de Otates		21.112	-101.560	2905	MX
+stroza	Stróża		49.796	19.924	2900	PL
+gouetifla	Gouétifla		7.607	-6.290	2895	CI
+san juan	San Juan		10.386	122.865	2894	PH
+seaside heights	Seaside Heights		39.944	-74.073	2892	US
+shipton under wychwood	Shipton under Wychwood		51.860	-1.598	2892	GB
+martorell	Martorell		18.076	-65.898	2884	PR
+pea ridge	Pea Ridge		33.921	-91.337	2879	US
+fontaines saint martin	Fontaines-Saint-Martin		45.844	4.853	2873	FR
+tangnan	Tangnan		9.607	123.774	2870	PH
+sao martinho do porto	São Martinho do Porto		39.514	-9.131	2868	PT
+martfeld	Martfeld		52.876	9.061	2867	DE
+san juan pan de arriba	San Juan Pan de Arriba		21.472	-100.919	2867	MX
+san martin coapaxtongo	San Martín Coapaxtongo		18.994	-99.570	2865	MX
+tangerine	Tangerine		28.765	-81.631	2865	US
+edinburgh of the seven seas	Edinburgh of the Seven Seas		-37.068	-12.312	2860	SH
+sao martinho da serra	São Martinho da Serra		-29.534	-53.854	2860	BR
+west grove	West Grove		39.822	-75.827	2859	US
+frei martinho	Frei Martinho		-6.403	-36.456	2846	BR
+general san martin	General San Martín		-37.979	-63.603	2846	AR
+лозово	Lozovo	Лозово	41.784	21.906	2836	MK
+hedingen	Hedingen		47.298	8.448	2835	CH
+san jose del progreso	San José del Progreso		16.687	-96.685	2833	MX
+pearl beach	Pearl Beach		42.627	-82.598	2829	US
+nyzy	Nyzy		50.783	34.784	2819	UA
+san jose de la montana	San José de la Montaña		6.850	-75.683	2819	CO
+blossvale	Blossvale		43.280	-75.644	2816	US
+saint martin de re	Saint-Martin-de-Ré		46.203	-1.367	2812	FR
+ocean grove	Ocean Grove		41.729	-71.209	2811	US
+san jose de buan	San Jose de Buan		12.053	125.025	2811	PH
+san jose	San Jose		13.246	123.371	2792	PH
+juan martin	Juan Martín		20.469	-100.749	2791	MX
+martin de la jara	Martín de la Jara		37.109	-4.963	2783	ES
+la roche chalais	La Roche-Chalais		45.152	0.008	2780	FR
+san martino di lota	San-Martino-di-Lota		42.732	9.440	2780	FR
+tangga an	Tangga’an		35.143	102.850	2774	CN
+san jacinto	San Jacinto		15.545	120.670	2771	PH
+al jaghbub	Al Jaghbūb		29.743	24.517	2768	LY
+stroud	Stroud		35.749	-96.658	2767	US
+umm an nasr	Umm an Naşr		31.561	34.519	2763	PS
+avenches	Avenches		46.880	7.041	2758	CH
+shnogh	Shnogh		41.147	44.840	2758	AM
+san martin toltepec	San Martín Toltepec		19.352	-99.706	2753	MX
+coamiles	Coamiles		21.923	-105.253	2741	MX
+nionle gouepleu	Nionlé Gouépleu		7.161	-7.790	2740	CI
+stroine	Stroine		48.524	23.038	2726	UA
+san jose el saladillo el saladillo	San José el Saladillo (El Saladillo)		22.685	-102.038	2718	MX
+sint martens bodegem	Sint-Martens-Bodegem		50.862	4.213	2715	BE
+deinneu	Déinneu		6.976	-8.281	2713	CI
+市谷本村町	Ichigaya-honmurachō	市谷本村町	35.694	139.729	2705	JP
+waikerie	Waikerie		-34.182	139.986	2701	AU
+combe martin	Combe Martin		51.199	-4.023	2687	GB
+teynham	Teynham		51.330	0.805	2687	GB
+san juan bautista	San Juan Bautista		14.423	-91.179	2680	GT
+pearisburg	Pearisburg		37.327	-80.737	2678	US
+san juan guarita	San Juan Guarita		14.183	-88.817	2678	HN
+წინანდალი	Ts’inandali	წინანდალი	41.893	45.571	2675	GE
+san juan jalpa centro	San Juan Jalpa Centro		19.698	-99.930	2667	MX
+san martino in campo	San Martino in Campo		43.036	12.403	2662	IT
+martinniemi	Martinniemi		65.212	25.309	2654	FI
+martynivske	Martynivske		47.471	31.277	2654	UA
+san martino valle caudina	San Martino Valle Caudina		41.028	14.664	2650	IT
+san juan tahitic	San Juan Tahitic		19.936	-97.551	2644	MX
+san juan	San Juan		13.523	122.581	2642	PH
+san martino di venezze	San Martino di Venezze		45.125	11.870	2641	IT
+san juan de arama	San Juan de Arama		3.370	-73.873	2636	CO
+san juan tilcuautla	San Juan Tilcuautla		20.157	-98.801	2630	MX
+martigne ferchaud	Martigné-Ferchaud		47.829	-1.318	2619	FR
+dormelletto	Dormelletto		45.736	8.567	2613	IT
+san juan benito juarez san juan tararameo	San Juan Benito Juárez (San Juan Tararameo)		19.917	-101.129	2613	MX
+bielsk	Bielsk		52.672	19.805	2600	PL
+saint martin le beau	Saint-Martin-le-Beau		47.356	0.910	2594	FR
+san jose aztatla	San José Aztatla		19.310	-98.127	2586	MX
+san jose tejamanil	San José Tejamanil		19.431	-99.359	2578	MX
+san martino	San Martino		44.778	11.588	2565	IT
+łeknica	Łęknica		51.541	14.736	2565	PL
+san jeronimo bonchete	San Jerónimo Bonchete		19.631	-99.949	2564	MX
+san jeronimo de los jarros	San Jerónimo de los Jarros		19.879	-99.923	2555	MX
+dormansland	Dormansland		51.160	0.006	2550	GB
+tanganu	Tânganu		44.406	26.313	2547	RO
+san juan teitipac	San Juan Teitipac		16.930	-96.606	2545	MX
+sainte martine	Sainte-Martine		45.250	-73.799	2535	CA
+san juan ixcoy	San Juan Ixcoy		15.600	-91.446	2535	GT
+san juan del estado	San Juan del Estado		17.274	-96.799	2531	MX
+pearl river	Pearl River		30.376	-89.748	2530	US
+undenheim	Undenheim		49.838	8.219	2525	DE
+roche	Roche		50.408	-4.834	2517	GB
+san juan	San Juan		17.406	121.747	2517	PH
+pearce	Pearce		-31.667	116.017	2511	AU
+waikiwi	Waikiwi		-46.383	168.333	2510	NZ
+san jose de guanajuato	San José de Guanajuato		20.556	-100.893	2500	MX
+villa grove	Villa Grove		39.863	-88.162	2495	US
+saint martin du tertre	Saint-Martin-du-Tertre		49.107	2.345	2493	FR
+stromness	Stromness		58.965	-3.296	2490	GB
+san jeronimo almoloya	San Jerónimo Almoloya		18.941	-98.011	2482	MX
+biely kostol	Biely Kostol		48.368	17.530	2477	SK
+san jeronimo	San Jerónimo		19.243	-100.022	2472	MX
+stromma	Strömma		59.283	18.533	2468	SE
+golden grove	Golden Grove		34.734	-82.444	2467	US
+san jose de mendoza	San José de Mendoza		20.689	-101.214	2445	MX
+pau	Pau		15.028	120.724	2428	PH
+san martin de zula	San Martín de Zula		20.409	-102.728	2428	MX
+san jose soccoths	San Jose Soccoths		17.085	-89.130	2424	BZ
+sanjukyusen	Sanjūkyūsen		44.033	143.000	2421	JP
+stroiesti	Stroiești		47.617	26.133	2414	RO
+san jose el idolo	San José El Ídolo		14.450	-91.422	2412	GT
+san juan de los jarros	San Juan de los Jarros		19.862	-99.916	2411	MX
+rocheserviere	Rocheservière		46.939	-1.510	2404	FR
+san jose teneria teneria	San José Tenería (Tenería)		18.950	-99.543	2402	MX
+gouesnach	Gouesnach		47.911	-4.115	2396	FR
+san juan bautista la raya	San Juan Bautista la Raya		16.986	-96.725	2395	MX
+san jose del palmar	San José del Palmar		4.896	-76.234	2392	CO
+rochester	Rochester		46.822	-123.096	2388	US
+san jeronimo	San Jerónimo		13.177	-87.136	2381	HN
+sennecey les dijon	Sennecey-lès-Dijon		47.290	5.105	2375	FR
+santa martha	Santa Martha		22.343	-98.706	2374	MX
+san jose de bocay	San José de Bocay		13.542	-85.539	2367	NI
+san jose de raices	San José de Raíces		24.570	-100.240	2365	MX
+rochegda	Rochegda		62.668	43.413	2362	RU
+san jose la arada	San José La Arada		14.723	-89.586	2361	GT
+ina	Ina		38.151	-88.904	2360	US
+mismaloya fraccionamiento pedregal de santa martha	Mismaloya (Fraccionamiento Pedregal de Santa Martha)		20.607	-103.171	2356	MX
+san jacinto	San Jacinto		22.349	-102.234	2356	MX
+puolanka	Puolanka		64.867	27.667	2348	FI
+san martino al cimino	San Martino al Cimino		42.370	12.125	2340	IT
+stroncone	Stroncone		42.512	12.648	2332	IT
+san juan totolcintla	San Juan Totolcintla		17.907	-99.327	2326	MX
+san juan ahuehueyo	San Juan Ahuehueyo		18.715	-98.933	2325	MX
+lustenice	Luštěnice		50.323	14.937	2318	CZ
+san jose carpinteros	San José Carpinteros		18.995	-97.912	2316	MX
+santa martha	Santa Martha		19.431	-98.917	2314	MX
+san jose	San Jose		13.852	120.950	2311	PH
+san jeronimo tlacochahuaya	San Jerónimo Tlacochahuaya		17.008	-96.582	2302	MX
+nil saint vincent saint martin	Nil-Saint-Vincent-Saint-Martin		50.643	4.682	2300	BE
+вита литовская	Vita-Lytovska	Вита-Литовская	50.326	30.551	2300	UA
+rochedo de minas	Rochedo de Minas		-21.630	-43.020	2291	BR
+saint martin du var	Saint-Martin-du-Var		43.818	7.191	2283	FR
+san martin de bolanos	San Martín de Bolaños		21.683	-103.814	2282	MX
+san jose buenavista el grande	San José Buenavista el Grande		19.411	-99.580	2279	MX
+albaida del aljarafe	Albaida del Aljarafe		37.424	-6.167	2268	ES
+deinste	Deinste		53.529	9.444	2258	DE
+san jacinto	San Jacinto		19.362	-99.324	2252	MX
+san martin	San Martín		20.215	-101.616	2249	MX
+stromsnasbruk	Strömsnäsbruk		56.550	13.717	2246	SE
+san juan la isla	San Juan la Isla		19.129	-99.570	2244	MX
+senneterre	Senneterre		48.393	-77.240	2239	CA
+tangelo park	Tangelo Park		28.456	-81.446	2231	US
+red lodge	Red Lodge		45.186	-109.247	2222	US
+valea vinului	Valea Vinului		47.717	23.183	2221	RO
+pine grove	Pine Grove		38.413	-120.659	2219	US
+four seasons	Four Seasons		38.198	-92.711	2217	US
+san juan tecuaco	San Juan Tecuaco		14.084	-90.266	2210	GT
+tangamourou	Tangamourou		7.833	-3.217	2210	CI
+goueupouta	Goueupouta		7.490	-8.199	2205	CI
+fizanlouma	Fizanlouma		8.032	-6.085	2197	CI
+νεα λαμψακος	Néa Lámpsakos	Νέα Λάμψακος	38.437	23.628	2196	GR
+san jose buenavista	San José Buenavista		18.660	-97.579	2196	MX
+san juan pueblo nuevo	San Juan Pueblo Nuevo		19.776	-99.019	2186	MX
+martillac	Martillac		44.711	-0.537	2185	FR
+sao martinho pequeno	São Martinho Pequeno		14.945	-23.563	2178	CV
+tz aquiviljok	Tz'Aquiviljok		16.855	-92.460	2176	MX
+tremont	Tremont		40.528	-89.493	2175	US
+csokmo	Csökmő		47.033	21.300	2170	HU
+xixi	Xixi		27.694	110.953	2170	CN
+renescure	Renescure		50.728	2.368	2169	FR
+spring grove	Spring Grove		39.875	-76.866	2168	US
+saint martin des champs	Saint-Martin-des-Champs		48.668	-1.334	2163	FR
+san jose de la laja	San José de la Laja		20.618	-99.976	2156	MX
+xiancun	Xiancun		26.939	119.360	2150	CN
+saint martin des noyers	Saint-Martin-des-Noyers		46.722	-1.179	2148	FR
+san jose palmar	San Jose Palmar		18.062	-88.564	2146	BZ
+coal grove	Coal Grove		38.503	-82.647	2143	US
+pine grove	Pine Grove		40.548	-76.385	2142	US
+gouema	Gouéma		7.729	-6.053	2140	CI
+tango	Tañgo		5.881	125.222	2140	PH
+san martin cachihuapan	San Martín Cachihuapan		19.714	-99.429	2126	MX
+marttila	Marttila		60.583	22.900	2125	FI
+tremeven	Tréméven		47.898	-3.532	2125	FR
+saint martin d auxigny	Saint-Martin-d'Auxigny		47.204	2.416	2124	FR
+ida grove	Ida Grove		42.345	-95.472	2122	US
+saint martin de londres	Saint-Martin-de-Londres		43.791	3.731	2121	FR
+clive	Clive		-39.583	176.917	2120	NZ
+san juan quiahue	San Juan Quiahue		16.302	-97.317	2120	MX
+san juan epatlan	San Juan Epatlán		18.643	-98.373	2118	MX
+stroeder	Stroeder		-40.186	-62.620	2117	AR
+мезиновскии	Mezinovskiy	Мезиновский	55.504	40.359	2116	RU
+san jose de los remates	San José de los Remates		12.598	-85.762	2115	NI
+грозинцы	Hrozyntsi	Грозинцы	48.425	26.149	2113	UA
+грозинці	Hrozyntsi	Грозинці	48.425	26.149	2113	UA
+cedar grove	Cedar Grove		43.570	-87.823	2112	US
+pearson	Pearson		31.298	-82.852	2112	US
+san juan de oriente	San Juan de Oriente		11.906	-86.073	2111	NI
+san jose monte chiquito	San José Monte Chiquito		18.496	-97.438	2103	MX
+ammerndorf	Ammerndorf		49.423	10.850	2099	DE
+gioia dei marsi	Gioia dei Marsi		41.957	13.691	2099	IT
+pink	Pink		35.261	-97.120	2095	US
+san juan achichilco	San Juan Achichilco		20.179	-99.313	2095	MX
+hopwood	Hopwood		39.877	-79.702	2090	US
+rochefort sur loire	Rochefort-sur-Loire		47.357	-0.656	2090	FR
+tagliaferro	Tagliaferro		44.978	7.664	2089	IT
+lustin	Lustin		50.379	4.899	2087	BE
+council grove	Council Grove		38.661	-96.492	2086	US
+san jose tilapa	San José Tilapa		18.164	-97.101	2081	MX
+san justo de la vega	San Justo de la Vega		42.457	-6.018	2077	ES
+deiningen	Deiningen		48.867	10.567	2070	DE
+san jose casas caidas	San José Casas Caídas		20.421	-102.441	2067	MX
+coronel martins	Coronel Martins		-26.512	-52.669	2065	BR
+columbus grove	Columbus Grove		40.919	-84.057	2063	US
+sant agata martesana	Sant'Agata Martesana		45.522	9.384	2060	IT
+san jose chapayal	San José Chapayal		17.301	-92.890	2059	MX
+san juan	San Juan		11.001	124.539	2056	PH
+bubikon	Bubikon		47.267	8.818	2052	CH
+roche lez beaupre	Roche-lez-Beaupré		47.283	6.117	2051	FR
+martinborough	Martinborough		-41.208	175.430	2050	NZ
+san juanito itzicuaro	San Juanito Itzícuaro		19.672	-101.254	2044	MX
+san jose chacalapa	San José Chacalapa		15.830	-96.464	2041	MX
+al jalamah	Al Jalamah		32.508	35.313	2035	PS
+silveira martins	Silveira Martins		-29.642	-53.586	2028	BR
+khirbat abu tulul	Khirbat Abu Tulūl		31.142	34.914	2023	IL
+uitbergen	Uitbergen		51.022	3.955	2018	BE
+ammerthal	Ammerthal		49.441	11.762	2017	DE
+jarmina	Jarmina		45.318	18.729	2016	HR
+saint just le martel	Saint-Just-le-Martel		45.863	1.387	2013	FR
+san jose	San José		19.008	-99.663	2013	MX
+ammerschwihr	Ammerschwihr		48.125	7.283	2009	FR
+san juan atzingo	San Juan Atzingo		18.299	-97.386	2008	MX
+san juan de los platanos	San Juan De Los Platanos		19.137	-102.439	2000	MX
+seaside	Seaside		30.321	-86.142	2000	US
+san jose del cerrito de camargo	San José del Cerrito de Camargo		20.419	-101.042	1998	MX
+nuxco	Nuxco		17.209	-100.756	1993	MX
+rochemaure	Rochemaure		44.587	4.704	1989	FR
+medicine lodge	Medicine Lodge		37.281	-98.580	1988	US
+san joaquin	San Joaquín		20.916	-99.565	1985	MX
+san jose de vinedo	San José de Viñedo		25.649	-103.401	1984	MX
+san juan atenco	San Juan Atenco		19.087	-97.541	1977	MX
+soto de vinuelas	Soto de Viñuelas		40.610	-3.689	1976	ES
+avanne aveney	Avanne-Aveney		47.200	5.967	1975	FR
+mkukwini	Mkukwini		-31.971	27.434	1970	ZA
+san jose	San José		19.803	-97.334	1969	MX
+les roches de condrieu	Les Roches-de-Condrieu		45.453	4.767	1968	FR
+dormitz	Dormitz		49.598	11.118	1966	DE
+saint martin de fontenay	Saint-Martin-de-Fontenay		49.115	-0.374	1962	FR
+san juan bautista	San Juan Bautista		36.846	-121.538	1961	US
+san juan cuauhtemoc	San Juan Cuauhtémoc		19.388	-98.598	1961	MX
+san jeronimo de araceo	San Jerónimo de Araceo		20.326	-101.182	1960	MX
+san jose comalco	San José Comalco		19.469	-99.626	1955	MX
+petit rocher	Petit-Rocher		47.783	-65.717	1954	CA
+san jose tenejapa	San José Tenejapa		19.016	-96.843	1954	MX
+hadmersleben	Hadmersleben		51.993	11.303	1953	DE
+les martres d artiere	Les Martres-d'Artière		45.833	3.267	1953	FR
+santa marta	Santa Marta		8.523	-82.701	1952	PA
+полюшко	Polyushko	Полюшко	44.742	33.589	1951	UA
+san juan tecomatlan	San Juan Tecomatlán		20.328	-103.101	1950	MX
+san juan de moro	San Juan de Moró		40.060	-0.137	1947	ES
+gouedie	Gouédié		7.532	-7.750	1943	CI
+san martin tuchicuitlapilco	San Martín Tuchicuitlapilco		20.093	-99.646	1942	MX
+san jose	San José		-8.335	-74.596	1939	PE
+saint martin bellevue	Saint-Martin-Bellevue		45.963	6.158	1938	FR
+aldeamayor de san martin	Aldeamayor de San Martín		41.513	-4.640	1932	ES
+martres tolosane	Martres-Tolosane		43.199	1.011	1927	FR
+accettura	Accettura		40.491	16.158	1926	IT
+tangoumassou	Tangoumassou		6.736	-4.672	1926	CI
+ابکنار	Ābkenār	آبکنار	37.460	49.332	1926	IR
+san juan jicayan	San Juan Jicayán		16.476	-98.013	1925	MX
+avensan	Avensan		45.036	-0.758	1911	FR
+martinsburg	Martinsburg		40.311	-78.324	1911	US
+mart	Mart		31.542	-96.834	1910	US
+san juan atitan	San Juan Atitán		15.429	-91.624	1910	GT
+bieliny	Bieliny		50.849	20.941	1900	PL
+san jose	San José		15.317	-87.167	1897	HN
+rose lodge	Rose Lodge		45.010	-123.880	1894	US
+sint martens lierde	Sint-Martens-Lierde		50.804	3.825	1892	BE
+tremsbuttel	Tremsbüttel		53.744	10.310	1891	DE
+san juan bautista lo de soto	San Juan Bautista Lo de Soto		16.512	-98.348	1890	MX
+лозове	Lozove	Лозове	44.901	34.160	1889	UA
+la martella	La Martella		40.663	16.536	1888	IT
+wlen	Wleń		51.016	15.675	1888	PL
+szilvasvarad	Szilvásvárad		48.100	20.400	1885	HU
+martigne briand	Martigné-Briand		47.234	-0.429	1883	FR
+senna comasco	Senna Comasco		45.763	9.111	1880	IT
+sankt martin	Sankt Martin		49.300	8.105	1872	DE
+san javier	San Javier		20.752	-99.717	1871	MX
+prairie grove	Prairie Grove		42.279	-88.261	1869	US
+martignana di po	Martignana di Po		45.011	10.380	1864	IT
+san jose rio manzo	San José Río Manzo		17.670	-95.879	1862	MX
+san jeronimo tulija	San Jerónimo Tulijá		17.224	-91.790	1859	MX
+biele	Biélé		7.583	-7.623	1857	CI
+senningerberg	Senningerberg		49.649	6.226	1856	LU
+forotic	Forotic		45.230	21.587	1855	RO
+kpoleu	Kpoleu		7.524	-8.326	1855	CI
+神津島村	Kōzushima	神津島村	34.200	139.133	1855	JP
+saint alban de roche	Saint-Alban-de-Roche		45.595	5.226	1855	FR
+san jorge nuchita	San Jorge Nuchita		17.657	-98.103	1852	MX
+san martin ejido	San Martín Ejido		20.074	-99.698	1852	MX
+foros	Foros		44.393	33.788	1844	UA
+beaulieu sous la roche	Beaulieu-sous-la-Roche		46.677	-1.611	1843	FR
+tangstedt	Tangstedt		53.677	9.849	1829	DE
+saint martin en bresse	Saint-Martin-en-Bresse		46.817	5.060	1825	FR
+san martin toxpalan	San Martín Toxpalan		18.101	-97.058	1825	MX
+makobeng	Makobeng		-22.996	27.668	1822	BW
+san jose del puente	San José del Puente		19.721	-99.197	1820	MX
+ဘဘ	Boe Ba	ဘိုးဘ	16.576	96.516	1818	MM
+san juan coxtocan	San Juan Coxtocan		19.139	-98.847	1810	MX
+san jose yocnajab	San José Yocnajab		16.254	-92.087	1809	MX
+grove city	Grove City		26.914	-82.327	1804	US
+tangiteroria	Tangiteroria		-35.817	174.050	1800	NZ
+xiangyun	Xiangyun		24.971	118.160	1800	CN
+san jeronimo purenchecuaro	San Jerónimo Purenchécuaro		19.679	-101.612	1798	MX
+la roche maurice	La Roche-Maurice		48.473	-4.204	1791	FR
+san jeronimo	San Jerónimo		14.627	-87.607	1789	HN
+san jose	San José		14.902	-88.721	1789	HN
+san juan mazatlan	San Juan Mazatlán		17.030	-95.446	1787	MX
+san martino in passiria	San Martino in Passiria		46.784	11.227	1783	IT
+coamilpa de juarez	Coamilpa de Juárez		19.198	-99.444	1782	MX
+san giorgio al tagliamento pozzi	San Giorgio al Tagliamento-Pozzi		45.796	12.964	1782	IT
+san javier	San Javier		-32.665	-58.133	1781	UY
+oak grove	Oak Grove		38.984	-77.404	1777	US
+حاجی اباد	Ḩājjīābād	حاجی آباد	29.991	52.922	1777	IR
+san jose	San José		1.697	-78.245	1772	CO
+taibon agordino	Taibon Agordino		46.298	12.013	1772	IT
+tremuson	Trémuson		48.524	-2.850	1763	FR
+san jeronimo yahuiche	San Jerónimo Yahuiche		17.109	-96.770	1762	MX
+martinshohe	Martinshöhe		49.367	7.483	1757	DE
+seascale	Seascale		54.398	-3.480	1754	GB
+kiawah island	Kiawah Island		32.608	-80.085	1749	US
+san joaquin	San Joaquín		-25.029	-56.043	1745	PY
+fonte umano san martino alta	Fonte Umano-San Martino Alta		42.521	14.108	1743	IT
+pleasant grove	Pleasant Grove		39.952	-81.959	1742	US
+san jose toxi	San José Toxi		19.868	-99.934	1735	MX
+martigny combe	Martigny-Combe		46.078	7.051	1731	CH
+san martin tilcajete	San Martín Tilcajete		16.860	-96.695	1730	MX
+san jose de tapia	San José de Tapia		18.847	-96.954	1725	MX
+san jose del jaguey	San José del Jagüey		20.737	-99.924	1725	MX
+san juan volador	San Juan Volador		18.263	-94.651	1725	MX
+san jose	San José		5.081	-75.792	1724	CO
+martynivka	Martynivka		49.516	35.290	1722	UA
+martinon	Martínon		38.568	23.215	1722	GR
+waikawa	Waikawa		-41.267	174.050	1720	NZ
+san jacinto	San Jacinto		20.397	-103.058	1717	MX
+tremont	Tremont		40.628	-76.387	1716	US
+palaia epidavros	Palaiá Epídavros		37.638	23.156	1713	GR
+san juan de guadalupe	San Juan de Guadalupe		24.632	-102.781	1712	MX
+makov	Makov		49.371	18.480	1710	SK
+san jose la hacienda	San José la Hacienda		16.979	-99.067	1706	MX
+san martino	San Martino		38.362	15.976	1704	IT
+san juan solis	San Juan Solís		20.157	-98.931	1701	MX
+san martino della battaglia	San Martino della Battaglia		45.438	10.601	1701	IT
+san jose neria	San José Neria		18.993	-96.999	1698	MX
+martignano	Martignano		40.238	18.256	1697	IT
+dirkshorn	Dirkshorn		52.750	4.775	1690	NL
+san jeronimo taviche	San Jerónimo Taviche		16.714	-96.594	1688	MX
+strozanac donji	Strožanac - Donji		43.499	16.537	1687	HR
+san jose suchil	San José Súchil		18.888	-97.237	1684	MX
+sennewitz	Sennewitz		51.543	11.952	1684	DE
+roche	Roche		45.587	5.162	1679	FR
+есень	Esen	Есень	48.392	22.273	1677	UA
+san pedro martir	San Pedro Mártir		16.744	-96.711	1674	MX
+san jose atoyatenco	San José Atoyatenco		19.251	-98.355	1672	MX
+san jose del tapanco	San José del Tapanco		21.771	-99.908	1670	MX
+łabunie	Łabunie		50.655	23.366	1670	PL
+san juan juquila mixes	San Juan Juquila Mixes		16.936	-95.918	1668	MX
+san jose de castellanos	San José de Castellanos		22.110	-101.553	1667	MX
+san juan de los arcos	San Juan de los Arcos		20.605	-103.719	1665	MX
+assika kpolessou	Assika-Kpolessou		6.894	-4.368	1664	CI
+oak grove	Oak Grove		32.861	-91.388	1662	US
+roche a bateau	Roche-à-Bateau		18.182	-74.003	1662	HT
+san martin totolan	San Martín Totolán		19.986	-102.680	1662	MX
+san jacinto	San Jacinto		25.480	-103.738	1661	MX
+mecseknadasd	Mecseknádasd		46.225	18.471	1660	HU
+honey grove	Honey Grove		33.583	-95.910	1656	US
+chezard saint martin	Chézard-Saint-Martin		47.066	6.933	1655	CH
+εγρη μπουτζακ	Néa Apollonía	Εγρή Μπουτζάκ	40.626	23.441	1652	GR
+san martin ahuatepec	San Martín Ahuatepec		19.681	-98.728	1651	MX
+la motte saint martin	La Motte-Saint-Martin		44.951	5.718	1647	FR
+valea leurzii	Valea Leurzii		45.162	25.485	1647	RO
+каваліука	Kovalivka	Каваліўка	49.982	30.013	1646	UA
+san juan de los reyes luis valenzuela	San Juan de los Reyes (Luis Valenzuela)		18.518	-95.449	1646	MX
+santa martha hidalgo	Santa Martha Hidalgo		18.985	-98.324	1646	MX
+راس كركر	Rās Karkar	راس كركر	31.942	35.108	1641	PS
+san jose del rincon centro	San José del Rincón Centro		19.661	-100.152	1638	MX
+san venanzio	San Venanzio		44.745	11.437	1637	IT
+adrara san martino	Adrara San Martino		45.702	9.949	1636	IT
+san martin tlamapa	San Martín Tlamapa		18.977	-98.397	1636	MX
+san jose de tarros	San José de Tarros		15.300	-88.700	1634	HN
+øystese	Øystese		60.388	6.193	1634	NO
+santa martha	Santa Martha		19.061	-99.383	1630	MX
+san jose de cervera	San José de Cervera		20.968	-101.302	1629	MX
+san juan ermita	San Juan Ermita		14.765	-89.430	1623	GT
+walnut grove	Walnut Grove		32.590	-89.458	1619	US
+el venado	El Venado		20.065	-98.759	1618	MX
+san martino	San Martino		45.908	12.341	1616	IT
+martel	Martel		44.937	1.609	1615	FR
+trempealeau	Trempealeau		44.006	-91.442	1615	US
+clivio	Clivio		45.863	8.931	1607	IT
+great marton	Great Marton		53.812	-3.023	1603	GB
+roches premarie andille	Roches-Prémarie-Andillé		46.485	0.370	1602	FR
+makow	Maków		51.947	20.052	1600	PL
+шуньга	Shun’ga	Шуньга	62.594	34.946	1600	RU
+حاجی بهزاد	Ḩājjī Behzād	حاجی بهزاد	37.021	46.093	1597	IR
+san martino dall argine	San Martino Dall'Argine		45.097	10.518	1595	IT
+vinuela	Viñuela		36.863	-4.141	1591	ES
+fokto	Foktő		46.528	18.919	1590	HU
+tremont	Tremont		44.254	-68.351	1590	US
+mountain lodge park	Mountain Lodge Park		41.388	-74.142	1588	US
+san jose itho	San José Ithó		20.164	-100.127	1587	MX
+san juan cabeza del rio	San Juan Cabeza del Río		16.753	-97.882	1586	MX
+gouetimba	Gouétimba		7.500	-7.461	1584	CI
+вита почтовая	Vita-Poshtova	Вита-Почтовая	50.319	30.381	1584	UA
+san jose la garzona	San José la Garzona		16.680	-96.639	1583	MX
+san jose del potrero	San José del Potrero		21.128	-101.598	1581	MX
+san martino in trignano	San Martino in Trignano		42.741	12.668	1581	IT
+ammerstol	Ammerstol		51.928	4.808	1580	NL
+martinez dominguez	Martínez Domínguez		22.748	-102.481	1574	MX
+ohrobec	Ohrobec		49.942	14.432	1571	CZ
+tremblay	Tremblay		48.422	-1.476	1571	FR
+san martin	San Martín		19.782	-97.340	1568	MX
+marthalen	Marthalen		47.629	8.653	1567	CH
+san jose del tunal	San José del Tunal		19.791	-99.840	1567	MX
+twin grove	Twin Grove		40.493	-89.080	1564	US
+makoberi	Makobéri		6.100	-5.686	1562	CI
+horni stropnice	Horní Stropnice		48.761	14.735	1560	CZ
+san juan de la virgen	San Juan de la Virgen		-3.627	-80.431	1559	PE
+herscher	Herscher		41.049	-88.098	1554	US
+martonosha	Martonosha		48.763	31.790	1554	UA
+san jose buenavista	San José Buenavista		20.735	-100.410	1554	MX
+benito juarez ii san martin	Benito Juárez II (San Martín)		18.141	-96.461	1553	MX
+la roche posay	La Roche-Posay		46.786	0.812	1553	FR
+blossom	Blossom		33.661	-95.386	1551	US
+seaside park	Seaside Park		39.927	-74.077	1551	US
+лозове	Lozove	Лозове	49.294	27.302	1548	UA
+лозовое	Lozove	Лозовое	49.294	27.302	1548	UA
+coscomate del progreso	Coscomate del Progreso		19.934	-99.519	1547	MX
+stroyntsi	Stroyntsi		48.246	26.256	1547	UA
+csokonyavisonta	Csokonyavisonta		46.077	17.444	1546	HU
+san jose de mojarras	San José de Mojarras		21.425	-104.609	1544	MX
+walnut grove	Walnut Grove		38.242	-121.512	1542	US
+zongopleu	Zongopleu		7.116	-8.277	1540	CI
+saint martin de boscherville	Saint-Martin-de-Boscherville		49.444	0.963	1539	FR
+san juan ahuehueco	San Juan Ahuehueco		21.042	-98.907	1535	MX
+san jacopo al girone	San Jacopo al Girone		43.770	11.340	1531	IT
+saint martin du vivier	Saint-Martin-du-Vivier		49.467	1.167	1530	FR
+flavy le martel	Flavy-le-Martel		49.713	3.192	1529	FR
+san joaquin	San Joaquin		18.353	-88.442	1528	BZ
+san jose ozumba	San José Ozumba		19.233	-97.728	1528	MX
+san juan	San Juan		-8.323	-74.604	1528	PE
+leland grove	Leland Grove		39.777	-89.679	1523	US
+san jacinto	San Jacinto		14.677	-89.503	1519	GT
+blossburg	Blossburg		41.680	-77.064	1516	US
+မဝန	Ma Wun	မဝန်း	16.848	95.982	1515	MM
+melnyky	Melnyky		49.547	32.243	1515	UA
+san joaquin del monte	San Joaquín del Monte		19.417	-99.904	1514	MX
+fara san martino	Fara San Martino		42.092	14.209	1506	IT
+cofradia de navolato cofradia de los rocha	Cofradía de Navolato (Cofradía de los Rocha)		24.768	-107.648	1503	MX
+pine grove mills	Pine Grove Mills		40.734	-77.886	1502	US
+martinhagen	Martinhagen		51.287	9.286	1500	DE
+weißenborn luderode	Weißenborn-Lüderode		51.532	10.419	1495	DE
+grove hill	Grove Hill		31.709	-87.777	1494	US
+rochfortbridge	Rochfortbridge		53.414	-7.296	1494	IE
+saint martin du tertre	Saint-Martin-du-Tertre		48.217	3.262	1492	FR
+san juan del parana	San Juan del Paraná		-27.303	-55.964	1492	PY
+мыхальча	Mykhalcha	Мыхальча	48.248	25.852	1490	UA
+san martin obispo san martin san pedro	San Martín Obispo (San Martín San Pedro)		19.319	-100.075	1483	MX
+san juan atepec	San Juan Atepec		17.427	-96.539	1479	MX
+san juan	San Juan		25.542	-99.841	1478	MX
+saint martin longueau	Saint-Martin-Longueau		49.343	2.603	1476	FR
+san juan pancoac	San Juan Pancoac		19.149	-98.442	1476	MX
+san jose lachiguiri	San José Lachiguiri		16.378	-96.336	1474	MX
+san jeronimo el grande	San Jerónimo el Grande		18.212	-100.502	1472	MX
+san juan totolapan	San Juan Totolapan		19.530	-98.727	1467	MX
+ash grove	Ash Grove		37.315	-93.585	1466	US
+gouegole	Gouégolé		7.235	-7.692	1466	CI
+san juan de los cues	San Juan de los Cués		18.047	-97.060	1464	MX
+san jose	San José		14.248	-87.960	1463	HN
+san jose cuaro	San José Cuaro		19.988	-101.252	1463	MX
+san javier	San Javier		20.668	-101.429	1462	MX
+san jose tlacotitlan	San José Tlacotitlán		18.986	-98.806	1462	MX
+san juan bautista jayacatlan	San Juan Bautista Jayacatlán		17.423	-96.823	1462	MX
+vrigstad	Vrigstad		57.350	14.467	1461	SE
+saint martin du manoir	Saint-Martin-du-Manoir		49.532	0.238	1460	FR
+fair grove	Fair Grove		37.384	-93.151	1459	US
+san juan tizahuapan	San Juan Tizahuapan		20.051	-98.666	1457	MX
+san juan de dios naranjas de dios	San Juan de Dios (Naranjas de Dios)		18.550	-99.556	1457	MX
+san juan atezcapan	San Juan Atezcapan		19.168	-100.186	1456	MX
+san jose pathe	San José Pathé		19.435	-99.631	1455	MX
+saint martin du fouilloux	Saint-Martin-du-Fouilloux		47.431	-0.705	1454	FR
+jose de san martin	José de San Martín		-44.051	-70.470	1453	AR
+ejido de coscomate del progreso	Ejido de Coscomate del Progreso		19.934	-99.547	1452	MX
+tangjiafang	Tangjiafang		26.840	110.365	1450	CN
+san jose las lomas	San José las Lomas		19.479	-99.671	1448	MX
+san juan lagunas	San Juan Lagunas		16.997	-97.931	1446	MX
+san juan de la arena	San Juan de la Arena		43.559	-6.074	1445	ES
+san jose	San José		8.535	-79.924	1444	PA
+san jose villarreal	San José Villarreal		19.533	-97.897	1444	MX
+san juan chilateca	San Juan Chilateca		16.830	-96.669	1442	MX
+martelange	Martelange		49.832	5.737	1440	BE
+san jeronimo coaltepec	San Jerónimo Coaltepec		20.004	-97.866	1438	MX
+saint martin du mont	Saint-Martin-du-Mont		46.103	5.328	1433	FR
+san jose del boqueron	San José del Boquerón		15.519	-87.898	1432	HN
+borgo san martino	Borgo San Martino		45.093	8.524	1430	IT
+general enrique martinez	General Enrique Martínez		-33.204	-53.805	1430	UY
+san martin	San Martín		20.723	-99.975	1430	MX
+boara pisani	Boara Pisani		45.108	11.783	1429	IT
+santa martha chichihualtepec	Santa Martha Chichihualtepec		16.649	-96.775	1426	MX
+los tangos	Los Tangos		15.146	-88.679	1424	HN
+san jose de cusmapa	San José de Cusmapa		13.288	-86.655	1419	NI
+san jose de ayala	San José de Ayala		20.387	-101.442	1415	MX
+san juan de sabinas	San Juan de Sabinas		27.929	-101.304	1415	MX
+san martin tlapala	San Martín Tlapala		18.967	-98.459	1415	MX
+foro foro	Foro Foro		7.984	-5.059	1414	CI
+sint martens	Sint-Martens		50.839	4.924	1414	BE
+wymore	Wymore		40.122	-96.663	1414	US
+livonia	Livonia		30.559	-91.556	1410	US
+locust grove	Locust Grove		36.200	-95.168	1406	US
+la roche	La Roche		46.696	7.137	1405	CH
+groß ammensleben	Groß Ammensleben		52.233	11.522	1400	DE
+martynovo	Martynovo		53.267	85.883	1400	RU
+martignat	Martignat		46.210	5.610	1399	FR
+stoney point pointe aux roches	Stoney Point/Pointe-aux-Roches		42.305	-82.549	1394	CA
+حاجیلار	Ḩājjīlār	حاجیلار	38.866	45.094	1394	IR
+marthod	Marthod		45.727	6.403	1393	FR
+onzaga	Onzaga		6.344	-72.817	1393	CO
+la roche vineuse	La Roche-Vineuse		46.345	4.720	1392	FR
+los martinez	Los Martínez		37.818	-1.079	1392	ES
+khallat al mayyah	Khallat al Mayyah		31.442	35.143	1391	PS
+kpolessou	Kpolessou		7.310	-4.950	1389	CI
+saint martin sur oust	Saint-Martin-sur-Oust		47.746	-2.254	1384	FR
+san jeronimo totoltepec	San Jerónimo Totoltepec		19.315	-100.203	1383	MX
+martin eglise	Martin-Église		49.902	1.141	1381	FR
+deiniolen	Deiniolen		53.148	-4.132	1379	GB
+san jose de abajo	San José de Abajo		18.776	-96.777	1379	MX
+san jose del sitio	San José del Sitio		19.603	-99.669	1378	MX
+walnut grove	Walnut Grove		33.743	-83.852	1378	US
+goueleu	Gouéleu		7.467	-8.303	1377	CI
+saint martin de valamas	Saint-Martin-de-Valamas		44.937	4.369	1377	FR
+san julian	San Julián		19.254	-96.264	1374	MX
+soccher paiane casan arsie	Soccher-Paiane-Casan-Arsie		46.181	12.310	1371	IT
+ti rocher	Ti Rocher		13.817	-60.930	1371	LC
+martigne sur mayenne	Martigné-sur-Mayenne		48.200	-0.667	1370	FR
+slane	Slane		53.710	-6.543	1369	IE
+herschweiler pettersheim	Herschweiler-Pettersheim		49.483	7.350	1368	DE
+el venado	El Venado		21.944	-105.002	1367	MX
+coronel martinez	Coronel Martínez		-25.759	-56.616	1359	PY
+san juan huiluco	San Juan Huiluco		18.789	-98.449	1358	MX
+san jose villa de allende	San José Villa de Allende		19.375	-100.149	1354	MX
+livonia	Livonia		42.821	-77.669	1351	US
+bila tremesna	Bílá Třemešná		50.445	15.741	1345	CZ
+oulai taibli	Oulaï-Taibli		6.360	-8.124	1345	CI
+saint martin vesubie	Saint-Martin-Vésubie		44.069	7.256	1345	FR
+san juan colon	San Juan Colón		18.577	-98.558	1345	MX
+ματαραγκα	Mataránga	Ματαράγκα	38.524	21.473	1344	GR
+san juan bautista	San Juan Bautista		22.145	-105.097	1344	MX
+san juan hueyapan	San Juan Hueyapan		20.030	-98.282	1343	MX
+rocherath	Rocherath		50.437	6.300	1340	BE
+san juan quiotepec	San Juan Quiotepec		17.601	-96.588	1338	MX
+orange grove	Orange Grove		27.957	-97.937	1334	US
+san jose el llanito	San José el Llanito		19.302	-99.479	1333	MX
+zarnestii de slanic	Zărneștii de Slănic		45.277	26.755	1333	RO
+pearlington	Pearlington		30.247	-89.611	1332	US
+waikouaiti	Waikouaiti		-45.588	170.650	1330	NZ
+lomas de san martin	Lomas de San Martín		25.747	-100.120	1329	MX
+san jose viborillas	San José Viborillas		20.568	-100.634	1325	MX
+rochegude	Rochegude		44.244	4.827	1322	FR
+san jose de zaragoza	San José de Zaragoza		25.227	-103.468	1321	MX
+san juan tomasquillo herradura	San Juan Tomasquillo Herradura		19.172	-99.404	1315	MX
+san martin	San Martin		23.671	-103.750	1313	MX
+san juan tabaa	San Juan Tabaá		17.305	-96.207	1312	MX
+foro	Foro		9.411	-5.714	1309	CI
+strong	Strong		44.808	-70.221	1309	US
+sankt martin im muhlkreis	Sankt Martin im Mühlkreis		48.416	14.038	1300	AT
+embajador martini	Embajador Martini		-35.387	-64.283	1298	AR
+באר גנים	Be'er Ganim	באר גנים	31.700	34.610	1295	IL
+luder	Lüder		52.809	10.666	1293	DE
+spring grove	Spring Grove		43.561	-91.636	1293	US
+china grove	China Grove		29.389	-98.349	1291	US
+gnadenhutten	Gnadenhutten		40.358	-81.434	1289	US
+la bazoche gouet	La Bazoche-Gouet		48.140	0.982	1286	FR
+saint antoine du rocher	Saint-Antoine-du-Rocher		47.497	0.630	1280	FR
+les ponts de martel	Les Ponts-de-Martel		46.997	6.731	1278	CH
+san martin itunyoso	San Martín Itunyoso		17.228	-97.881	1276	MX
+san jose ojetenan	San José Ojetenán		15.217	-91.967	1269	GT
+san juan de los platanos	San Juan de los Plátanos		19.136	-102.439	1268	MX
+شمسی	Shamsī	شمسی	32.099	54.110	1267	IR
+marte r gomez	Marte R. Gómez		14.927	-92.444	1263	MX
+san martino al tagliamento	San Martino al Tagliamento		46.017	12.870	1263	IT
+san juan quetzalcoapan	San Juan Quetzalcoapan		19.379	-98.071	1262	MX
+saint martin de landelles	Saint-Martin-de-Landelles		48.545	-1.172	1260	FR
+san juan metaltepec	San Juan Metaltepec		17.176	-95.912	1259	MX
+san martin de elines	San Martín de Elines		42.829	-3.869	1258	ES
+san jose de gracia	San José de Gracia		24.475	-104.741	1256	MX
+κριθια	Krithiá	Κριθιά	40.842	22.983	1253	GR
+san jose de la era	San José de la Era		22.851	-102.422	1253	MX
+arturo martinez adame	Arturo Martínez Adame		25.832	-103.385	1251	MX
+san jose el nuevo	San José el Nuevo		20.444	-100.772	1250	MX
+pearly beach	Pearly Beach		-34.663	19.496	1248	ZA
+stroppiana	Stroppiana		45.230	8.455	1248	IT
+tremezzo	Tremezzo		45.984	9.216	1247	IT
+san juan cuautla	San Juan Cuautla		18.244	-96.957	1244	MX
+san juan bautista cacalote	San Juan Bautista Cacalote		20.348	-100.788	1241	MX
+san juan sautla	San Juan Sautla		17.858	-96.674	1239	MX
+san jose cuamantzingo	San José Cuamantzingo		19.516	-98.254	1237	MX
+san juan seco de valencia	San Juan Seco de Valencia		18.309	-95.155	1237	MX
+san jose de abajo unidad habitacional	San José de Abajo [Unidad Habitacional]		18.920	-96.964	1236	MX
+senna lodigiana	Senna Lodigiana		45.150	9.594	1236	IT
+san juan del rio	San Juan del Río		16.883	-96.161	1231	MX
+pedro martinez	Pedro Martínez		37.503	-3.231	1229	ES
+san joaquin	San Joaquín		20.506	-99.775	1228	MX
+venasca	Venasca		44.561	7.397	1227	IT
+saint martin sur ocre	Saint-Martin-sur-Ocre		47.659	2.658	1225	FR
+san jose de gracia	San José de Gracia		18.643	-97.847	1225	MX
+san juan cote ejido	San Juan Cote Ejido		19.605	-99.959	1224	MX
+tremignon	Tremignon		45.521	11.806	1224	IT
+تسابيت	Tsabit	تسابيت	28.350	-0.224	1224	DZ
+martelli laganosa	Martelli-Laganosa		38.679	16.535	1223	IT
+la tabaquera	La Tabaquera		18.336	-96.451	1222	MX
+san jose de la montana	San José de la Montaña		20.600	-101.073	1222	MX
+san juan diuxi	San Juan Diuxi		17.282	-97.373	1222	MX
+massa martana	Massa Martana		42.773	12.526	1221	IT
+tangent	Tangent		44.541	-123.108	1220	US
+san jose boqui	San José Boqui		19.702	-99.729	1219	MX
+san jose de aura	San José de Aura		27.588	-101.373	1219	MX
+tournon saint martin	Tournon-Saint-Martin		46.734	0.955	1217	FR
+martindale	Martindale		29.846	-97.841	1216	US
+san jose de los reynoso	San José de los Reynoso		21.073	-102.285	1213	MX
+san juan coatzospam	San Juan Coatzospam		18.050	-96.763	1212	MX
+բազարխանա	Dzithankov	Բազարխանա	40.508	43.821	1210	AM
+բազարխանե	Dzithankov	Բազարխանե	40.508	43.821	1210	AM
+բազարկանա	Dzithankov	Բազարկանա	40.508	43.821	1210	AM
+strovelstorp	Strövelstorp		56.170	12.839	1207	SE
+san jose	San José		16.983	-89.900	1201	GT
+san jose de bernalejo el guayabo	San José de Bernalejo (El Guayabo)		20.640	-101.401	1200	MX
+stronie	Stronie		49.831	19.675	1200	PL
+gouegueni	Gouéguéni		10.343	-6.795	1199	CI
+karf e olya	Karf-e ‘Olyā		31.521	50.712	1198	IR
+san jose solis	San José Solís		20.000	-100.054	1197	MX
+saint martin lacaussade	Saint-Martin-Lacaussade		45.147	-0.643	1196	FR
+nuevo san martin	Nuevo San Martín		17.580	-95.523	1195	MX
+san juan lachao	San Juan Lachao		16.159	-97.124	1195	MX
+cayonu	Cayönü		38.136	41.503	1194	TR
+luderitz	Lüderitz		52.509	11.743	1194	DE
+rochetaillee sur saone	Rochetaillée-sur-Saône		45.850	4.850	1194	FR
+san juan tlacotompa tlacotompa	San Juan Tlacotompa (Tlacotompa)		18.941	-98.791	1193	MX
+la tardiere	La Tardière		46.661	-0.733	1192	FR
+saint martin de nigelles	Saint-Martin-de-Nigelles		48.612	1.609	1192	FR
+stroesti	Stroești		45.130	24.794	1190	RO
+san jose de duran los troncoso	San José de Durán (Los Troncoso)		21.063	-101.674	1188	MX
+san martin	San Martín		17.463	-99.294	1185	MX
+bethisy saint martin	Béthisy-Saint-Martin		49.295	2.817	1184	FR
+san martino in freddana monsagrati	San Martino in Freddana-Monsagrati		43.909	10.438	1182	IT
+ronco biellese	Ronco Biellese		45.578	8.091	1181	IT
+strobeck	Ströbeck		51.914	10.944	1181	DE
+san juan del rio	San Juan del Río		17.493	-95.760	1177	MX
+saint martin sous mouzeuil	Saint-Martin sous Mouzeuil		46.460	-0.988	1175	FR
+saint martin belle roche	Saint-Martin-Belle-Roche		46.383	4.855	1174	FR
+marti	Marti		43.655	10.741	1173	IT
+san juan jaripeo	San Juan Jaripeo		20.005	-100.761	1173	MX
+san martino in argine	San Martino in Argine		44.589	11.607	1173	IT
+san jose de rancho nuevo los arrieros	San José de Rancho Nuevo (Los Arrieros)		21.596	-101.004	1172	MX
+tremery	Trémery		49.246	6.224	1172	FR
+san jose de las flores	San José de las Flores		20.648	-102.967	1166	MX
+la gouesniere	La Gouesnière		48.604	-1.895	1164	FR
+san jeronimo xayacatlan	San Jerónimo Xayacatlán		18.220	-97.913	1163	MX
+san jose chalmita	San José Chalmita		18.859	-99.548	1163	MX
+san juan texcalpan	San Juan Texcalpan		18.936	-98.929	1162	MX
+villa tulumba	Villa Tulumba		-30.395	-64.122	1161	AR
+san martino dei mulini	San Martino dei Mulini		44.032	12.464	1153	IT
+marthasville	Marthasville		38.628	-91.058	1152	US
+martinvast	Martinvast		49.596	-1.664	1152	FR
+saint martin du frene	Saint-Martin-du-Frêne		46.136	5.550	1149	FR
+san jose del torreon	San José del Torreón		21.474	-101.471	1149	MX
+san martin esperilla	San Martín Esperilla		18.732	-97.547	1149	MX
+al janiyah	Al Jāniyah		31.938	35.121	1147	PS
+san juan tezongo	San Juan Tezongo		19.845	-97.364	1144	MX
+лозоватка	Lozuvatka	Лозоватка	48.466	33.884	1142	UA
+san martin pachivia pachivia	San Martín Pachivia (Pachivia)		18.409	-99.788	1141	MX
+saint martins	Saint Martins		38.594	-92.337	1140	US
+աղզիպիր	Lchap	Աղզիպիր	40.456	45.075	1138	AM
+san jose del caliche el caliche	San José del Caliche (El Caliche)		21.125	-101.930	1138	MX
+andre da rocha	André da Rocha		-28.631	-51.572	1135	BR
+martinsville	Martinsville		39.336	-87.882	1135	US
+martires	Mártires		-27.423	-55.377	1135	AR
+saint martin de la place	Saint-Martin-de-la-Place		47.317	-0.148	1135	FR
+san jose piedras negras	San José Piedras Negras		15.836	-96.591	1135	MX
+stromsburg	Stromsburg		41.114	-97.599	1132	US
+grovesend	Grovesend		51.685	-4.038	1131	GB
+herstmonceux	Herstmonceux		50.890	0.323	1130	GB
+san joaquin	San Joaquín		15.061	-88.912	1130	HN
+waikuku beach	Waikuku Beach		-43.283	172.717	1130	NZ
+san jose cuyachapa	San José Cuyachapa		18.855	-97.314	1129	MX
+san jose	San José		21.069	-98.594	1126	MX
+kusey	Kusey		52.582	11.096	1123	DE
+حاجی اباد	Ḩājjīābād	حاجی آباد	30.361	52.217	1121	IR
+rochelle	Rochelle		31.951	-83.456	1120	US
+silver grove	Silver Grove		39.035	-84.390	1120	US
+groveton	Groveton		44.599	-71.511	1118	US
+san juan jaltepec	San Juan Jaltepec		17.353	-95.662	1118	MX
+marto ivanivka	Marto-Ivanivka		48.642	33.099	1117	UA
+حاجی یار	Ḩājjī Yār	حاجی یار	35.258	59.241	1117	IR
+saint martin de hinx	Saint-Martin-de-Hinx		43.582	-1.271	1115	FR
+slanic	Slănic		45.231	24.894	1114	RO
+san jose del rodeo	San José del Rodeo		20.921	-101.216	1113	MX
+san jose yashitinin	San José Yashitinín		16.655	-92.445	1109	MX
+san jose de la paz	San José de la Paz		20.550	-102.059	1107	MX
+san juan bautista coixtlahuaca	San Juan Bautista Coixtlahuaca		17.725	-97.324	1107	MX
+saint martin des besaces	Saint-Martin-des-Besaces		49.011	-0.845	1105	FR
+san juan bautista tlacoatzintepec	San Juan Bautista Tlacoatzintepec		17.860	-96.586	1103	MX
+isacova	Isacova		47.369	28.720	1102	MD
+dormettingen	Dormettingen		48.237	8.773	1101	DE
+bilgi	Bilgi		38.096	43.261	1100	TR
+xiantan	Xiantan		28.819	106.193	1100	CN
+san jose corral blanco	San José Corral Blanco		19.909	-98.178	1099	MX
+san jose tenango	San José Tenango		18.151	-96.717	1097	MX
+neaufles saint martin	Neaufles-Saint-Martin		49.276	1.728	1096	FR
+san jose de miranda	San José de Miranda		6.659	-72.733	1096	CO
+renesse	Renesse		51.733	3.775	1095	NL
+san jose del potrero	San José del Potrero		14.840	-87.284	1091	HN
+venarotta	Venarotta		42.883	13.492	1091	IT
+san juan daxthi	San Juan Daxthi		20.098	-99.526	1089	MX
+sint martens leerne	Sint-Martens-Leerne		51.016	3.581	1089	BE
+မဝန	Ma Wun	မဝန်း	16.542	96.144	1088	MM
+san jeronimo axochitlan	San Jerónimo Axochitlán		18.278	-97.263	1088	MX
+san jose manzanitos	San José Manzanitos		19.261	-97.215	1088	MX
+san jose de guaymas	San José de Guaymas		27.987	-110.880	1088	MX
+արչուտ	Arjut	Արչուտ	40.861	44.376	1086	AM
+gouessesso	Gouessesso		7.761	-7.653	1086	CI
+san jose de las conchas	San José de Las Conchas		13.325	-87.396	1084	HN
+st martin of tennengebirge	St. Martin of Tennengebirge		47.465	13.378	1083	AT
+martinez	Martinez		22.068	-99.625	1081	MX
+san jose las chicharras	San José las Chicharras		15.643	-92.207	1080	MX
+san juanico sector uno	San Juanico Sector Uno		19.937	-99.768	1080	MX
+gouegouine	Gouégouiné		7.187	-7.689	1078	CI
+ludersfeld	Lüdersfeld		52.360	9.254	1078	DE
+san juan lachigalla	San Juan Lachigalla		16.592	-96.548	1077	MX
+san juan de la vaqueria	San Juan de la Vaquería		25.254	-101.217	1077	MX
+san martin mazateopan	San Martín Mazateopan		18.453	-96.816	1077	MX
+san jose tepeyahualco	San José Tepeyahualco		19.599	-98.269	1074	MX
+san jose buena vista	San José Buena Vista		18.405	-97.268	1073	MX
+adzyubzha	Adzyubzha		42.841	41.179	1072	GE
+rinconadas del venado i	Rinconadas del Venado I		20.064	-98.763	1072	MX
+san jose de rio tinto	San José de Río Tinto		14.933	-85.700	1071	HN
+martensrade	Martensrade		54.280	10.394	1069	DE
+san juan zapotitlan	San Juan Zapotitlán		17.805	-96.606	1068	MX
+san martin lachila	San Martín Lachila		16.612	-96.849	1066	MX
+castle hedingham	Castle Hedingham		51.990	0.599	1063	GB
+la roche derrien	La Roche-Derrien		48.747	-3.261	1063	FR
+martinsheim	Martinsheim		49.623	10.149	1062	DE
+martizay	Martizay		46.808	1.043	1062	FR
+վարտաբլուր	Vardablur	Վարտաբլուր	40.971	44.509	1062	AM
+վարտապլուր	Vardablur	Վարտապլուր	40.971	44.509	1062	AM
+bieliny	Bieliny		50.442	22.305	1061	PL
+martin	Martin		43.172	-101.733	1061	US
+saint martin osmonville	Saint-Martin-Osmonville		49.639	1.300	1058	FR
+san jose independencia	San José Independencia		18.756	-96.945	1053	MX
+чуике	Chaykyne	Чуйке́	45.082	34.087	1051	UA
+san juan de planes	San Juan de Planes		14.933	-88.783	1048	HN
+depingo	Dépingo		8.551	-3.570	1047	CI
+руч і	Ruchyi	Руч’ї	45.786	33.661	1047	UA
+san jeronimo	San Jerónimo		14.967	-88.867	1046	HN
+san julio	San Julio		25.936	-103.421	1046	MX
+daru rilwan	Daru Rilwan		13.550	-15.983	1045	GM
+san jose tepuzas	San José Tepuzas		20.354	-100.375	1045	MX
+zeravice	Žeravice		49.023	17.237	1043	CZ
+san jose ocotillos	San José Ocotillos		20.208	-98.614	1040	MX
+san jose del progreso	San José del Progreso		18.934	-99.791	1039	MX
+san juan	San Juan		16.562	-88.515	1039	BZ
+san martin tequesquipan tequesquipan	San Martín Tequesquipan (Tequesquipan)		19.058	-99.947	1039	MX
+san jose de las flores	San José de las Flores		17.350	-95.399	1038	MX
+gouezepleu	Gouézépleu		7.166	-7.940	1037	CI
+san jose boxay	San José Boxay		20.262	-99.101	1037	MX
+san jose de gracia	San José de Gracia		22.481	-105.378	1037	MX
+martinesti	Mărtineşti		45.817	23.133	1035	RO
+gouezec	Gouézec		48.169	-3.973	1033	FR
+san juan de vina	San Juan de Viña		19.344	-101.479	1033	MX
+venasque	Venasque		43.996	5.147	1033	FR
+avening	Avening		51.680	-2.169	1031	GB
+xianrenwan	Xianrenwan		27.754	110.330	1030	CN
+saint martin en campagne	Saint-Martin-en-Campagne		49.956	1.222	1029	FR
+plum grove	Plum Grove		32.196	-96.989	1027	US
+san juan grande	San Juan Grande		20.376	-101.527	1027	MX
+san juan tejaluca	San Juan Tejaluca		18.899	-98.405	1027	MX
+saint martin lalande	Saint-Martin-Lalande		43.300	2.018	1026	FR
+la roche des arnauds	La Roche-des-Arnauds		44.562	5.955	1025	FR
+groveton	Groveton		31.055	-95.126	1024	US
+herschdorf	Herschdorf		50.712	11.537	1022	DE
+vinuesa	Vinuesa		41.910	-2.765	1022	ES
+deinum	Deinum		53.192	5.724	1020	NL
+san joaquin zorrillos	San Joaquín Zorrillos		20.621	-103.017	1020	MX
+san martin florida	San Martín Florida		20.757	-99.825	1017	MX
+san jose mezapa seccion i	San José Mezapa Sección I		19.163	-99.455	1016	MX
+san jose tlacuitlapan	San José Tlacuitlapan		18.708	-97.625	1016	MX
+san jose	San José		36.760	-2.109	1012	ES
+san martin ojo de agua	San Martín Ojo de Agua		19.012	-97.392	1011	MX
+san jose de las pilas	San José de las Pilas		20.652	-101.045	1010	MX
+san jose barbabosa	San José Barbabosa		19.276	-99.720	1009	MX
+saint martin de queyrieres	Saint-Martin-de-Queyrières		44.823	6.579	1007	FR
+stroiesti	Stroiești		47.610	26.966	1007	RO
+makoba	Makoba		-23.483	27.117	1006	BW
+novi martynovychi	Novi Martynovychi		50.377	32.437	1005	UA
+avenel	Avenel		-36.901	145.234	1004	AU
+dahaneh sar e shijan	Dahaneh Sar-e Shījān		37.428	49.575	1004	IR
+ellgau	Ellgau		48.600	10.867	1004	DE
+vigano san martino	Vigano San Martino		45.726	9.896	1004	IT
+sankt martin am ybbsfelde	Sankt Martin am Ybbsfelde		48.164	15.021	1002	AT
+porto martins	Porto Martins		38.681	-27.058	1001	PT
+san juan de iris	San Juan de Iris		-11.683	-76.525	998	PE
+san venanzo	San Venanzo		42.869	12.269	980	IT
+rotenturm an der pinka	Rotenturm an der Pinka		47.250	16.250	966	AT
+san martin de trevejo	San Martín de Trevejo		40.212	-6.795	965	ES
+san jeronimo coatlan	San Jerónimo Coatlán		16.232	-96.869	961	MX
+san jose estancia grande	San José Estancia Grande		16.365	-98.251	960	MX
+santas martas	Santas Martas		42.432	-5.371	958	ES
+san jose ayuquila	San José Ayuquila		17.942	-97.969	952	MX
+sankt martin bei lofer	Sankt Martin bei Lofer		47.567	12.700	942	AT
+san jose de pare	San José de Pare		6.017	-73.547	941	CO
+tagliolo monferrato	Tagliolo Monferrato		44.638	8.666	926	IT
+русаковка	Rusakovka	Русаковка	45.124	34.475	918	UA
+русаківка	Rusakovka	Русаківка	45.124	34.475	918	UA
+stromiec	Stromiec		51.647	21.092	909	PL
+san juan	San Juan		-7.292	-78.498	908	PE
+venaus	Venaus		45.157	7.011	905	IT
+san jeronimo silacayoapilla	San Jerónimo Silacayoapilla		17.811	-97.845	903	MX
+sant marti de centelles	Sant Martí de Centelles		41.766	2.206	898	ES
+san juan atzompa	San Juan Atzompa		18.745	-98.025	872	MX
+san jeronimo tecoatl	San Jerónimo Tecóatl		18.167	-96.913	869	MX
+san juan petlapa	San Juan Petlapa		17.469	-96.036	867	MX
+gnadenwald	Gnadenwald		47.317	11.567	866	AT
+san joaquin	San Joaquín		6.430	-72.868	844	CO
+san jose chacaya	San José Chacayá		14.771	-91.216	839	GT
+heroica san martin de los cansecos	Heroica San Martín de los Cansecos		16.656	-96.729	816	MX
+gioia sannitica	Gioia Sannitica		41.300	14.444	814	IT
+san juan yaee	San Juan Yaeé		17.430	-96.284	812	MX
+markt sankt martin	Markt Sankt Martin		47.562	16.425	800	AT
+san martin de pusa	San Martín de Pusa		39.784	-4.633	790	ES
+cayon	Cayon		17.350	-62.733	788	KN
+martiniana po	Martiniana Po		44.627	7.363	781	IT
+strozza	Strozza		45.773	9.579	755	IT
+san pedro martir quiechapa	San Pedro Mártir Quiechapa		16.415	-96.246	753	MX
+mel nichnoye	Mel’nichnoye		45.199	34.420	746	UA
+san martin de montalban	San Martín de Montalbán		39.702	-4.388	745	ES
+camino al tagliamento	Camino al Tagliamento		45.928	12.945	730	IT
+san juan bautista tlachichilco	San Juan Bautista Tlachichilco		17.622	-98.343	725	MX
+san juan	San Juan		-14.660	-74.202	712	PE
+gioi	Gioi		40.290	15.218	696	IT
+stronsdorf	Stronsdorf		48.652	16.299	639	AT
+martirano lombardo	Martirano Lombardo		39.075	16.232	628	IT
+san juan de la nava	San Juan de la Nava		40.479	-4.682	626	ES
+san jose de secce	San José de Secce		-12.766	-74.253	625	PE
+bielawy	Bielawy		52.075	19.656	620	PL
+san juan ozolotepec	San Juan Ozolotepec		16.133	-96.259	615	MX
+san pedro de latarce	San Pedro de Latarce		41.736	-5.326	611	ES
+san juan juquila vijanos	San Juan Juquila Vijanos		17.355	-96.303	610	MX
+ussassai	Ussassai		39.810	9.395	599	IT
+san juan de chacna	San Juan de Chacña		-13.924	-73.182	593	PE
+martirano	Martirano		39.081	16.248	591	IT
+orihuela del tremedal	Orihuela del Tremedal		40.550	-1.650	590	ES
+sankt martin an der raab	Sankt Martin an der Raab		46.920	16.134	584	AT
+san juan de huirpacancha	San Juan de Huirpacancha		-13.956	-75.239	583	PE
+slano	Slano		42.786	17.892	577	HR
+bielice	Bielice		53.200	14.728	560	PL
+lata	Lata		-10.725	165.797	553	SB
+ussaramanna	Ussaramanna		39.693	8.909	553	IT
+martone	Martone		38.354	16.288	551	IT
+san martino d agri	San Martino d'Agri		40.239	16.052	542	IT
+martinska ves	Martinska Ves		45.586	16.370	540	HR
+clive	Clive		52.813	-2.723	530	GB
+san jose	San José		7.677	-80.243	523	PA
+san juan yucuita	San Juan Yucuita		17.512	-97.270	517	MX
+martin de yeltes	Martín de Yeltes		40.776	-6.292	515	ES
+martis	Martis		40.778	8.809	511	IT
+compton martin	Compton Martin		51.311	-2.655	508	GB
+san juan sayultepec	San Juan Sayultepec		17.453	-97.285	501	MX
+san martino sulla marrucina	San Martino sulla Marrucina		42.224	14.216	501	IT
+san martino canavese	San Martino Canavese		45.395	7.816	481	IT
+martin del rio	Martín del Río		40.845	-0.895	472	ES
+san martin de oscos	San Martín de Oscos		43.266	-6.962	471	ES
+martinsberg	Martinsberg		48.375	15.150	465	AT
+bielsa	Bielsa		42.633	0.219	462	ES
+san javier	San Javier		28.596	-109.740	457	MX
+san martino di finita	San Martino di Finita		39.490	16.110	453	IT
+sveti martin na muri	Sveti Martin na Muri		46.525	16.363	452	HR
+pau	Pau		42.316	3.116	446	ES
+san martin de unx	San Martín de Unx		42.525	-1.561	431	ES
+pinzano al tagliamento	Pinzano al Tagliamento		46.182	12.944	430	IT
+san juan yatzona	San Juan Yatzona		17.402	-96.169	428	MX
+martin munoz de las posadas	Martín Muñoz de las Posadas		40.995	-4.597	420	ES
+san juan ihualtepec	San Juan Ihualtepec		17.740	-98.289	408	MX
+san juan de dios	San Juan de Dios		8.551	-80.226	400	PA
+sala biellese	Sala Biellese		45.509	7.958	399	IT
+san juan de enova	San Juan de Énova		39.071	-0.487	386	ES
+san jose de quero	San José de Quero		-12.085	-75.536	383	PE
+isole tremiti	Isole Tremiti		42.121	15.504	367	IT
+martiago	Martiago		40.454	-6.490	361	ES
+san martino in badia	San Martino in Badia		46.682	11.898	360	IT
+martijanec	Martijanec		46.266	16.540	347	HR
+san justo	San Justo		42.133	-6.624	328	ES
+san martino del lago	San Martino del Lago		45.072	10.316	323	IT
+san juan de tantaranche	San Juan de Tantaranche		-12.113	-76.183	319	PE
+castillejo de martin viejo	Castillejo de Martín Viejo		40.697	-6.638	315	ES
+san juan del molinillo	San Juan del Molinillo		40.459	-4.817	315	ES
+san martino	San Martino		46.811	12.227	315	IT
+san martino alfieri	San Martino Alfieri		44.818	8.110	306	IT
+pau	Pau		39.792	8.802	299	IT
+san martino sannita	San Martino Sannita		41.065	14.835	298	IT
+san pablo cuatro venados	San Pablo Cuatro Venados		16.982	-96.891	295	MX
+cubillas de santa marta	Cubillas de Santa Marta		41.834	-4.615	292	ES
+san pedro martir yucuxaco	San Pedro Mártir Yucuxaco		17.432	-97.610	276	MX
+monte san martino	Monte San Martino		43.032	13.440	275	IT
+san martin del pimpollar	San Martín del Pimpollar		40.368	-5.054	274	ES
+san martin del castanar	San Martín del Castañar		40.523	-6.064	272	ES
+santa marta	Santa Marta		44.504	8.893	272	IT
+lustra	Lustra		40.288	15.068	268	IT
+san joaquin	San Joaquín		-12.284	-76.146	260	PE
+renedo de la vega	Renedo de la Vega		42.453	-4.703	256	ES
+san martin del rio	San Martín del Río		41.066	-1.387	248	ES
+santa marta de magasca	Santa Marta de Magasca		39.511	-6.099	248	ES
+san martin de la vega del alberche	San Martín de la Vega del Alberche		40.431	-5.155	243	ES
+gnadendorf	Gnadendorf		48.617	16.400	242	AT
+livo	Livo		46.405	11.019	231	IT
+sankt martin am grimming	Sankt Martin am Grimming		47.489	13.981	228	AT
+makole	Makole		46.316	15.666	221	SI
+biel	Biel		42.388	-0.942	215	ES
+san juan numi	San Juan Ñumí		17.398	-97.706	214	MX
+san martin de rubiales	San Martín de Rubiales		41.642	-3.991	212	ES
+livo	Livo		46.168	9.304	208	IT
+martiherrero	Martiherrero		40.674	-4.782	202	ES
+san juan	San Juan		8.303	-81.013	193	PA
+martinez	Martínez		40.630	-5.348	187	ES
+martin munoz de la dehesa	Martín Muñoz de la Dehesa		41.067	-4.687	186	ES
+san juan de salinas	San Juan de Salinas		-14.991	-70.106	181	PE
+martin miguel	Martín Miguel		40.952	-4.272	178	ES
+tremenico	Tremenico		46.076	9.366	176	IT
+sennariolo	Sennariolo		40.212	8.556	173	IT
+bielany	Bielany		52.342	22.249	168	PL
+san juan del monte	San Juan del Monte		41.683	-3.523	168	ES
+san juan	San Juan		-13.203	-75.635	146	PE
+san juan achiutla	San Juan Achiutla		17.344	-97.509	146	MX
+coscurita	Coscurita		41.435	-2.476	127	ES
+san jose de ushua	San José de Ushua		-15.225	-73.227	127	PE
+san juan de la encinilla	San Juan de la Encinilla		40.830	-4.840	121	ES
+vinuelas	Viñuelas		40.792	-3.340	117	ES
+san juan de lanca	San Juan de Lanca		-11.875	-76.545	114	PE
+san martin huamelulpam	San Martín Huamelúlpam		17.397	-97.602	113	MX
+san martin de valveni	San Martín de Valvení		41.753	-4.567	108	ES
+stroppo	Stroppo		44.507	7.127	108	IT
+san jeronimo sosola	San Jerónimo Sosola		17.367	-97.033	95	MX
+bubierca	Bubierca		41.315	-1.854	91	ES
+san martin de boniches	San Martín de Boniches		39.900	-1.567	89	ES
+san jose	San José		8.466	-80.804	84	PA
+vivel del rio martin	Vivel del Río Martín		40.871	-0.939	84	ES
+val de san martin	Val de San Martín		41.058	-1.449	83	ES
+villanova biellese	Villanova Biellese		45.482	8.194	81	IT
+san javier de alpabamba	San Javier de Alpabamba		-15.057	-73.322	80	PE
+acceglio	Acceglio		44.475	6.991	68	IT
+martinamor	Martinamor		40.807	-5.599	68	ES
+renera	Renera		40.490	-3.014	65	ES
+santa marta del cerro	Santa Marta del Cerro		41.218	-3.686	53	ES
+tremedal de tormes	Tremedal de Tormes		41.074	-6.182	36	ES
+tanggul	Tanggul		-8.165	113.453	3	ID

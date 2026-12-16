@@ -1,3 +1,4 @@
+import type { Streets } from './streets';
 import { pageJson } from './i18n';
 
 /**
@@ -14,6 +15,8 @@ export interface Place {
   live: boolean;
   places?: number;
   url?: string;
+  /** Its stories cover the whole country (Luxembourg): every town there opens this card. */
+  wholeCountry?: boolean;
 }
 
 interface Config {
@@ -21,6 +24,10 @@ interface Config {
   base?: string;
   /** Close-up pictures: an address with {layer} (day, night), {z}, {row}, {col}. Default: NASA GIBS itself. */
   tiles?: string;
+  /** Yesterday's clouds: an address with {sat} (NOAA20, NOAA21), {date} and {width}. Default: NASA GIBS itself. */
+  clouds?: string;
+  /** A street map to zoom into (streets.ts). None: the globe's closest view is the end. */
+  streets?: Streets;
   places?: Place[];
 }
 
@@ -28,10 +35,12 @@ const given: Config = pageJson('globe-config', {});
 
 export const BASE = given.base ?? import.meta.env.BASE_URL;
 export const TILES = given.tiles ?? null;
+export const CLOUDS = given.clouds ?? null;
+export const STREETS = given.streets ?? null;
 
 export const PLACES: Place[] = given.places ?? [
   { id: 'stockholm', name: 'Stockholm', code: 'SE', country: 'Sweden', lat: 59.3293, lon: 18.0686, live: true, places: 100, url: 'https://biruni.pro/atlas?city=stockholm' },
-  { id: 'luxembourg', name: 'Luxembourg', code: 'LU', country: 'Luxembourg', lat: 49.6116, lon: 6.1319, live: true, places: 100, url: 'https://biruni.pro/atlas?city=luxembourg' },
+  { id: 'luxembourg', name: 'Luxembourg', code: 'LU', country: 'Luxembourg', lat: 49.6116, lon: 6.1319, live: true, places: 100, url: 'https://biruni.pro/atlas?city=luxembourg', wholeCountry: true },
   { id: 'gothenburg', name: 'Gothenburg', code: 'SE', country: 'Sweden', lat: 57.7089, lon: 11.9746, live: false },
   { id: 'paris', name: 'Paris', code: 'FR', country: 'France', lat: 48.8566, lon: 2.3522, live: false },
   { id: 'berlin', name: 'Berlin', code: 'DE', country: 'Germany', lat: 52.52, lon: 13.405, live: false },

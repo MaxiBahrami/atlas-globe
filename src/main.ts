@@ -5,7 +5,11 @@ import { countriesOf, focusOf, type Country } from './topo';
 import { subsolarPoint, sunElevation } from './sun';
 import { blockAround, levelFor, setTileSource, stitch } from './tiles';
 import { countryOf, findTowns, latOf, lonOf, peopleText, readLocalNames, readTowns, type Towns } from './towns';
-import { BASE, PLACES, TILES, type Place } from './config';
+import { fileFor, findSmall, readSmall, type SmallTown } from './small';
+import { areasInView, fileOf, readNear, readNearIndex, type NearTown } from './near';
+import { BASE, CLOUDS, PLACES, STREETS, TILES, type Place } from './config';
+import { overshoot, PUSH, streetsAddress } from './streets';
+import { loadClouds } from './clouds';
 import { countryName, lang, list, num, tr } from './i18n';
 
 if (TILES) setTileSource(TILES);
@@ -42,6 +46,12 @@ let hourOffset = 0;
 let countries: Country[] = [];
 
 // ---- loading ----
+// Yesterday's real clouds, once the Earth is showing (two pictures of 0.5–2 MB, read in about a tenth of a second).
+function loadSky() {
+  const go = () => loadClouds(CLOUDS, `${BASE}textures/day-4k.jpg`, small ? 2048 : 4096)
+    .then((map) => { if (map) globe.setClouds(map); }).catch(() => { /* the drawn clouds stay */ });
+  if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 2000 }); else setTimeout(go, 500);
+}
 const small = globe.maxTexture < 8192 || Math.min(screen.width, screen.height) < 700;
 const earth = (k: number) => globe.loadImages(`${BASE}textures/day-${k}k.jpg`, `${BASE}textures/night-${k}k.jpg`);
 status.textContent = tr('Loading the Earth…');
@@ -56,7 +66,7 @@ Promise.all([
       for (const c of countries) { c.code = c.iso ? codes[c.iso] : undefined; c.name = countryName(c.code, c.english); }
     }).catch(() => { /* English names stay */ });
   }),
-]).then(() => { status.textContent = ''; document.body.classList.add('ready'); loadTowns(); })
+]).then(() => { status.textContent = ''; document.body.classList.add('ready'); loadTowns(); loadSky(); })
   .catch(() => { status.textContent = tr('The Earth did not load. Check the connection and reload.'); });
 
 // ---- every town on Earth (GeoNames, built by pipeline/build_towns.py), fetched once the globe shows ----
@@ -89,9 +99,30 @@ function loadLocalNames() {
     .catch(() => { localNamesAsked = false; /* English names still work; try again on the next search */ });
 }
 
+// The smaller towns (1,000 to 15,000 people, src/small.ts): only searched, so each file comes when a search needs it.
+const smallFiles = new Map<string, SmallTown[] | 'loading'>();
+function smallFor(query: string): SmallTown[] {
+  const file = fileFor(query);
+  if (!file) return [];
+  const got = smallFiles.get(file);
+  if (Array.isArray(got)) return got;
+  if (!got) {
+    smallFiles.set(file, 'loading');
+    fetch(`${BASE}data/${file}`).then((r) => (r.ok ? r.text() : Promise.reject(r.status))).then((text) => {
+      smallFiles.set(file, readSmall(text));
+      if (fileFor(search.value) === file) search.dispatchEvent(new Event('input')); // the list may now find more
+    }).catch(() => smallFiles.delete(file)); // tried again with the next letter
+  }
+  return [];
+}
+
 /** The pinned city (with stories, or coming soon) that this town is, if any: it already has its own pin and card. */
-const placeAt = (t: Towns, i: number) =>
-  PLACES.find((p) => Math.abs(p.lat - latOf(t, i)) < 0.2 && Math.abs(p.lon - lonOf(t, i)) < 0.3);
+const placeNear = (lat: number, lon: number) => PLACES.find((p) => Math.abs(p.lat - lat) < 0.2 && Math.abs(p.lon - lon) < 0.3);
+const placeAt = (t: Towns, i: number) => placeNear(latOf(t, i), lonOf(t, i));
+/** The card a town opens: the city it is, or the country whose stories cover it all (Diekirch is Luxembourg's). */
+const placeFor = (lat: number, lon: number, code: string) =>
+  placeNear(lat, lon) ?? PLACES.find((p) => p.live && p.wholeCountry && p.code === code);
+const placeOfTown = (t: Towns, i: number) => placeFor(latOf(t, i), lonOf(t, i), t.countries[t.country[i]].code);
 
 // ---- city lights on top: HTML, so they are sharp, readable and can be tapped ----
 const pins = PLACES.map((p) => {
@@ -132,18 +163,24 @@ function openPlace(p: Place) {
 }
 
 function openTown(t: Towns, i: number) {
-  const at = { lat: latOf(t, i), lon: lonOf(t, i) };
+  openTownAt(t.names[i], { lat: latOf(t, i), lon: lonOf(t, i) }, countryOf(t, i), t.population[i]);
+}
+
+/** A town's card, big or small: where it is, day or night there, how many people, no stories yet. */
+function openTownAt(name: string, at: { lat: number; lon: number }, country: string, population: number) {
   flyTo({ ...at, alt: 0.05 });
   selected = globe.countryAt(at.lat, at.lon);
   card.hidden = false;
   card.innerHTML = '';
   const kicker = el('p', 'kicker', '');
-  const country = countryOf(t, i);
   cardSun = () => { kicker.textContent = sunLine(country, at); };
   cardSun();
-  card.append(kicker, el('h2', '', t.names[i]), el('p', 'body', tr('{0}. No stories here yet: the fog is still whole.', peopleText(t.population[i]))));
+  card.append(kicker, el('h2', '', name), el('p', 'body', tr('{0}. No stories here yet: the fog is still whole.', peopleText(population))));
   const close = el('button', 'close', tr('Close')); close.addEventListener('click', closeCard); card.append(close);
 }
+
+/** A small town's country, named in the page's language (English from the towns file, when it is here). */
+const smallCountry = (code: string) => countryName(code, towns?.countries.find((c) => c.code === code)?.name ?? code);
 
 function openCountry(c: Country) {
   const f = focusOf(c);
@@ -220,7 +257,47 @@ const onWheel = (e: WheelEvent) => { e.preventDefault(); flight = null; idle = f
 canvas.addEventListener('wheel', onWheel, { passive: false });
 labels.addEventListener('wheel', onWheel, { passive: false });
 
-function zoomBy(f: number) { view.alt = Math.max(MIN_ALT, Math.min(MAX_ALT, view.alt * f)); }
+function zoomBy(f: number) {
+  pushOn(overshoot(view.alt, f, MIN_ALT));
+  view.alt = Math.max(MIN_ALT, Math.min(MAX_ALT, view.alt * f));
+}
+
+// ---- into the streets (only on a host with a street map) ----
+// At the closest view, zooming on fills a small bar; full, the globe dives in and the map opens right there.
+const dive = document.createElement('button');
+dive.id = 'dive'; dive.type = 'button'; dive.hidden = true;
+dive.innerHTML = `<span></span><i></i>`;
+dive.querySelector('span')!.textContent = tr('Zoom in further to walk the streets');
+dive.addEventListener('click', () => enterStreets());
+document.body.append(dive);
+let push = 0, pushAt = 0, diving = false;
+function pushOn(over: number) {
+  if (!STREETS || diving || over <= 0) return;
+  push += over; pushAt = performance.now();
+  if (push >= PUSH) enterStreets();
+}
+function enterStreets() {
+  if (!STREETS || diving) return;
+  diving = true; flight = null; velocity = { lat: 0, lon: 0 };
+  const to = streetsAddress(STREETS, view.lat, view.lon);
+  const [sx, sy] = shift();
+  document.body.style.setProperty('--dive-origin', `${((sx + 1) / 2) * 100}% ${((1 - sy) / 2) * 100}%`);
+  document.body.classList.add('to-streets');
+  setTimeout(() => location.assign(to), matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 450);
+}
+// Back from the map (the page kept in memory): the globe as it was, not mid-dive.
+addEventListener('pageshow', () => { diving = false; push = 0; document.body.classList.remove('to-streets'); });
+function placeDive(w: number, h: number, dt: number) {
+  if (!STREETS) return;
+  if (push > 0 && performance.now() - pushAt > 600) push = Math.max(0, push - dt * 0.0008);
+  const show = !diving && !flight && view.alt <= MIN_ALT * 1.6;
+  dive.hidden = !show;
+  if (!show) return;
+  const [sx, sy] = shift();
+  dive.style.left = `${((sx + 1) / 2) * w}px`;
+  dive.style.top = `${((1 - sy) / 2) * h}px`;
+  dive.style.setProperty('--p', String(Math.min(1, push / PUSH)));
+}
 
 function surfaceAt(clientX: number, clientY: number) {
   const box = canvas.getBoundingClientRect();
@@ -260,13 +337,23 @@ search.addEventListener('input', () => {
   const hits: { label: string; sub: string; go: () => void }[] = [
     ...PLACES.filter((p) => p.name.toLowerCase().includes(q)).map((p) => ({ label: p.name, sub: placeSub(p), go: () => openPlace(p) })),
     ...countries.filter((c) => startsWith(c, q)).slice(0, 3).map((c) => ({ label: c.name, sub: tr('Country'), go: () => openCountry(c) })),
-    ...(towns ? findTowns(towns, q, 8).flatMap(({ i, as }) => {
-      const t = towns!, p = placeAt(t, i);
-      if (p && p.name.toLowerCase().includes(q)) return []; // listed above already
-      const label = as ?? t.names[i], aka = as ? `${t.names[i]} · ` : ''; // found by another name: say which town
-      if (p) return [{ label, sub: aka + placeSub(p), go: () => openPlace(p) }];
-      return [{ label, sub: `${aka}${countryOf(t, i)} · ${peopleText(t.population[i])}`, go: () => openTown(t, i) }];
-    }) : []),
+    // Towns big and small in one list, by how they were found and then by size.
+    ...[
+      ...(towns ? findTowns(towns, q, 8).flatMap(({ i, as, tier, score }) => {
+        const t = towns!, p = placeOfTown(t, i);
+        if (p && p.name.toLowerCase().includes(q)) return []; // listed above already
+        const label = as ?? t.names[i], aka = as ? `${t.names[i]} · ` : ''; // found by another name: say which town
+        if (p) return [{ tier, score, label, sub: aka + placeSub(p), go: () => openPlace(p) }];
+        return [{ tier, score, label, sub: `${aka}${countryOf(t, i)} · ${peopleText(t.population[i])}`, go: () => openTown(t, i) }];
+      }) : []),
+      ...findSmall(smallFor(q), q, 8).map(({ town: s, tier, score }) => {
+        const country = smallCountry(s.code), aka = s.as ? `${s.name} · ` : '', p = placeFor(s.lat, s.lon, s.code);
+        // Near a city with stories (Mondorf-les-Bains is Luxembourg's): its card, as for a big town there.
+        if (p) return { tier, score, label: s.as || s.name, sub: aka + placeSub(p), go: () => openPlace(p) };
+        return { tier, score, label: s.as || s.name, sub: `${aka}${country} · ${peopleText(s.population)}`,
+          go: () => openTownAt(s.name, { lat: s.lat, lon: s.lon }, country, s.population) };
+      }),
+    ].sort((a, b) => a.tier - b.tier || b.score - a.score).slice(0, 8),
     ...countries.filter((c) => !startsWith(c, q) && (c.name.toLowerCase().includes(q) || c.english.toLowerCase().includes(q))).slice(0, 2).map((c) => ({ label: c.name, sub: tr('Country'), go: () => openCountry(c) })),
   ].slice(0, 8);
   for (const h of hits) {
@@ -323,16 +410,44 @@ function wantDetail() {
 
 // ---- town names close up: the biggest towns that fit, never on top of each other ----
 const MAX_TOWN_LABELS = 16;
-const townLabels = Array.from({ length: MAX_TOWN_LABELS }, () => {
+/** A town name on the globe: what it says, where its dot is (on the unit sphere) and what a tap opens. */
+interface Shown { name: string; aria: string; at: ArrayLike<number>; open: () => void }
+let shownTowns: Shown[] = [];
+const townLabels = Array.from({ length: MAX_TOWN_LABELS }, (_, k) => {
   const b = document.createElement('button');
   b.className = 'pin town';
   b.hidden = true;
   b.innerHTML = '<span class="dot"></span><span class="name"></span>';
-  b.addEventListener('click', (e) => { e.stopPropagation(); const i = Number(b.dataset.i); if (towns) openTown(towns, i); });
+  b.addEventListener('click', (e) => { e.stopPropagation(); shownTowns[k]?.open(); });
   labels.prepend(b); // under the glowing story pins
   return b;
 });
-let shownTowns: number[] = [];
+
+// The smaller towns' names (src/near.ts) once the globe is this close: only the areas in view are fetched.
+const NEAR_ALT = 0.12;
+let nearIndex: string[] | 'loading' | null = null;
+const nearFiles = new Map<string, NearTown[] | 'loading'>();
+function nearTownsInView(): NearTown[] {
+  if (!nearIndex) {
+    nearIndex = 'loading';
+    fetch(`${BASE}data/near/index.txt`).then((r) => (r.ok ? r.text() : Promise.reject(r.status)))
+      .then((text) => { nearIndex = readNearIndex(text); lastView = ''; })
+      .catch(() => setTimeout(() => { nearIndex = null; }, 30_000)); // offline: try again in a while, not every frame
+  }
+  if (!Array.isArray(nearIndex)) return [];
+  const out: NearTown[] = [];
+  for (const area of areasInView(nearIndex, view.lat, view.lon, Math.max(0.3, view.alt * 35))) {
+    const got = nearFiles.get(area);
+    if (Array.isArray(got)) out.push(...got);
+    else if (!got) {
+      nearFiles.set(area, 'loading');
+      fetch(`${BASE}data/${fileOf(area)}`).then((r) => (r.ok ? r.text() : Promise.reject(r.status)))
+        .then((text) => { nearFiles.set(area, readNear(text)); lastView = ''; })
+        .catch(() => setTimeout(() => nearFiles.delete(area), 30_000));
+    }
+  }
+  return out.sort((a, b) => b.population - a.population);
+}
 
 type Cam = ReturnType<typeof cameraOf>;
 function screenOf(cam: Cam, x: number, y: number, z: number, tanX: number, tanY: number, w: number, h: number) {
@@ -358,29 +473,47 @@ function pickTownLabels(cam: Cam, tanX: number, tanY: number, w: number, h: numb
     !(c && p.x > c.left - 140 && p.x < c.right && p.y > c.top - 16 && p.y < c.bottom + 16);
   // Each label as a box: the dot, then the name to its right (about 7 px a letter at 12 px).
   const boxes: { l: number; r: number; t: number; b: number }[] = taken.map((p) => ({ l: p.x - 12, r: p.x + 110, t: p.y - 13, b: p.y + 13 }));
-  for (let i = 0; i < t.count && shownTowns.length < MAX_TOWN_LABELS; i++) {
-    const s = screenOf(cam, townAt[i * 3], townAt[i * 3 + 1], townAt[i * 3 + 2], tanX, tanY, w, h);
-    if (!s || !free(s) || placeAt(t, i)) continue;
-    const box = { l: s.x - 10, r: s.x + 16 + t.names[i].length * 7, t: s.y - 12, b: s.y + 12 };
-    if (box.r > w - 8) continue; // the name would run off the screen
-    if (boxes.some((o) => box.l < o.r + 8 && box.r > o.l - 8 && box.t < o.b && box.b > o.t)) continue;
+  const fits = (at: ArrayLike<number>, name: string) => {
+    const s = screenOf(cam, at[0], at[1], at[2], tanX, tanY, w, h);
+    if (!s || !free(s)) return false;
+    const box = { l: s.x - 10, r: s.x + 16 + name.length * 7, t: s.y - 12, b: s.y + 12 };
+    if (box.r > w - 8) return false; // the name would run off the screen
+    if (boxes.some((o) => box.l < o.r + 8 && box.r > o.l - 8 && box.t < o.b && box.b > o.t)) return false;
     boxes.push(box);
-    shownTowns.push(i);
+    return true;
+  };
+  for (let i = 0; i < t.count && shownTowns.length < MAX_TOWN_LABELS; i++) {
+    const at = townAt.subarray(i * 3, i * 3 + 3);
+    if (placeAt(t, i) || !fits(at, t.names[i])) continue;
+    const p = placeOfTown(t, i);
+    shownTowns.push({ name: t.names[i], aria: `${t.names[i]}, ${countryOf(t, i)}`, at, open: () => (p ? openPlace(p) : openTown(t, i)) });
+  }
+  // Close up, the smaller towns fill what is left, the biggest first (Torekov by Båstad).
+  if (view.alt <= NEAR_ALT) {
+    for (const n of nearTownsInView()) {
+      if (shownTowns.length >= MAX_TOWN_LABELS) break;
+      const p = placeFor(n.lat, n.lon, n.code);
+      if (p && Math.abs(p.lat - n.lat) < 0.02 && Math.abs(p.lon - n.lon) < 0.03) continue; // the city's own pin
+      const at = direction(n.lat, n.lon);
+      if (!fits(at, n.name)) continue;
+      const country = smallCountry(n.code);
+      shownTowns.push({ name: n.name, aria: `${n.name}, ${country}`, at,
+        open: () => (p ? openPlace(p) : openTownAt(n.name, { lat: n.lat, lon: n.lon }, country, n.population)) });
+    }
   }
   townLabels.forEach((b, k) => {
-    const i = shownTowns[k];
-    if (i === undefined) { b.hidden = true; return; }
-    b.dataset.i = String(i);
-    (b.querySelector('.name') as HTMLElement).textContent = t.names[i];
-    b.setAttribute('aria-label', `${t.names[i]}, ${countryOf(t, i)}`);
+    const sh = shownTowns[k];
+    if (!sh) { b.hidden = true; return; }
+    (b.querySelector('.name') as HTMLElement).textContent = sh.name;
+    b.setAttribute('aria-label', sh.aria);
   });
 }
 
 function placeTownLabels(cam: Cam, tanX: number, tanY: number, w: number, h: number) {
   townLabels.forEach((b, k) => {
-    const i = shownTowns[k];
-    if (i === undefined) { b.hidden = true; return; }
-    const s = screenOf(cam, townAt[i * 3], townAt[i * 3 + 1], townAt[i * 3 + 2], tanX, tanY, w, h);
+    const sh = shownTowns[k];
+    if (!sh) { b.hidden = true; return; }
+    const s = screenOf(cam, sh.at[0], sh.at[1], sh.at[2], tanX, tanY, w, h);
     b.hidden = !s;
     if (s) b.style.transform = `translate(${s.x}px, ${s.y}px)`;
   });
@@ -418,6 +551,7 @@ function frame(t: number) {
     pin.el.style.transform = `translate(${((s.x + sx + 1) / 2) * w}px, ${((1 - s.y - sy) / 2) * h}px)`;
   }
 
+  placeDive(w, h, dt);
   if (towns && key0 !== lastView) pickTownLabels(cam, tanX, tanY, w, h);
   placeTownLabels(cam, tanX, tanY, w, h);
 

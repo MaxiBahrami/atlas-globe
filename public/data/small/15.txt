@@ -1,0 +1,660 @@
+ATWN-SMALL	1	21
+suffolk downs station	Suffolk Downs Station		42.390	-70.998	15000	US
+zubin potok	Zubin Potok		42.914	20.690	14900	XK
+walldorf	Walldorf		49.306	8.642	14842	DE
+lady lake	Lady Lake		28.917	-81.923	14717	US
+ladywell	Ladywell		51.455	-0.022	14515	GB
+san gabriel	San Gabriel		0.594	-77.831	14487	EC
+орехов	Orikhiv	Орехов	47.576	35.783	14479	UA
+పవయ	Pawai	పవాయి	24.266	80.162	14465	IN
+morris	Morris		41.357	-88.421	14363	US
+สายบร	Sai Buri	สายบุรี	6.701	101.617	14356	TH
+tachov	Tachov		49.795	12.634	14308	CZ
+antas	Antas		-10.412	-38.331	14206	BR
+dapeoua	Dapéoua		6.138	-6.878	13945	CI
+средни ахтуба	Srednyaya Akhtuba	Средни Ахтуба	48.710	44.867	13887	RU
+средняя ахтуба	Srednyaya Akhtuba	Средняя Ахтуба	48.710	44.867	13887	RU
+thompson	Thompson		55.743	-97.856	13678	CA
+клетня	Kletnya	Клетня	53.390	33.217	13658	RU
+xudat	Xudat		41.631	48.682	13625	AZ
+tilang pur kotla	Tilang Pur Kotla		28.650	77.027	13614	IN
+garhi pukhta	Garhi Pūkhta		29.550	77.309	13381	IN
+coquimatlan	Coquimatlán		19.204	-103.811	13358	MX
+gomeneberi	Goménébéri		5.379	-5.518	13132	CI
+antanandava	Antanandava		-19.083	47.950	12755	MG
+comines	Comines		50.761	3.011	12548	FR
+morrumbene	Morrumbene		-23.658	35.345	12532	MZ
+запрудня	Zaprudnya	Запрудня	56.567	37.433	12517	RU
+いちのみや	Ichinomiya	いちのみや	35.372	140.380	12494	JP
+morropon	Morropón		-5.187	-79.971	12307	PE
+axixa	Axixá		-2.837	-44.053	12183	BR
+hoor	Höör		55.934	13.539	12152	SE
+san gabriel chilac	San Gabriel Chilac		18.326	-97.347	12149	MX
+walldurn	Walldürn		49.584	9.366	12113	DE
+wagar	Wagar		16.152	36.203	11950	SD
+san juan tezompa	San Juan Tezompa		19.207	-98.961	11819	MX
+გაგრა	Gagra	გაგრა	43.279	40.271	11807	GE
+de haan	De Haan		51.273	3.034	11766	BE
+wallington	Wallington		40.853	-74.114	11716	US
+wallisellen	Wallisellen		47.415	8.597	11705	CH
+wallingford	Wallingford		51.600	-1.125	11600	GB
+jesus gomez portugal margaritas	Jesús Gómez Portugal (Margaritas)		21.999	-102.291	11589	MX
+redkino	Redkino		56.648	36.297	11507	RU
+wronki	Wronki		52.711	16.380	11462	PL
+roding	Roding		49.194	12.520	11406	DE
+antarjal	Antarjal		23.054	70.083	11256	IN
+tupac amaru	Tupac Amaru		-13.711	-76.150	11159	PE
+antakotako	Antakotako		-15.317	49.800	11000	MG
+anta	Anta		41.266	-8.628	10951	PT
+downham market	Downham Market		52.607	0.384	10884	GB
+viralimalai	Virālimalai		10.602	78.547	10883	IN
+viraganur	Vīraganūr		11.476	78.736	10854	IN
+suoyarvi	Suoyarvi		62.088	32.373	10833	RU
+amu er jingtao shequ	Amu’er Jingtao Shequ		52.861	123.149	10811	CN
+mulungu do morro	Mulungu do Morro		-11.966	-41.639	10673	BR
+axixa do tocantins	Axixá do Tocantins		-5.616	-47.786	10663	BR
+morro bay	Morro Bay		35.366	-120.850	10639	US
+downpatrick	Downpatrick		54.328	-5.715	10507	GB
+førde	Førde		61.452	5.857	10339	NO
+wallaceburg	Wallaceburg		42.593	-82.389	10323	CA
+مشهد ريزه	Mashhad Rīzeh	مشهد ريزه	34.792	60.505	10105	IR
+rodinghausen	Rödinghausen		52.250	8.483	10101	DE
+otumba de gomez farias	Otumba de Gómez Farías		19.699	-98.758	10097	MX
+santiago tilapa	Santiago Tílapa		19.190	-99.421	10087	MX
+san mateo tezoquipan miraflores	San Mateo Tezoquipan Miraflores		19.223	-98.812	9904	MX
+ou smach	Ou Smach		14.425	103.696	9854	KH
+shwe kokko	Shwe Kokko		16.821	98.531	9837	MM
+ilitha	Ilitha		-32.892	27.530	9757	ZA
+wagana	Wagana		5.581	-5.368	9753	CI
+wallerfangen	Wallerfangen		49.327	6.711	9733	DE
+morrinsville	Morrinsville		-37.648	175.520	9710	NZ
+new romney	New Romney		50.986	0.941	9674	GB
+everswinkel	Everswinkel		51.926	7.847	9576	DE
+средец	Sredets	Средец	42.347	27.179	9573	BG
+морки	Morki	Морки	56.432	48.999	9568	RU
+vaittilingapuram	Vaittilingapuram		9.475	77.610	9538	IN
+rodino	Rodino		52.498	80.203	9537	RU
+ehringshausen	Ehringshausen		50.600	8.383	9505	DE
+皆野	Minano	皆野	36.074	139.100	9497	JP
+nohan	Nohan		31.034	76.571	9439	IN
+thompson	Thompson		41.959	-71.863	9358	US
+bewbush	Bewbush		51.103	-0.223	9081	GB
+luis gomes	Luís Gomes		-6.414	-38.389	9070	BR
+evergreen	Evergreen		39.633	-105.317	9038	US
+thomaston	Thomaston		32.888	-84.327	9032	US
+coqueiral	Coqueiral		-21.189	-45.441	9023	BR
+六都寨	Liuduzhai	六都寨	27.366	110.935	8970	CN
+san sebastian de la gomera	San Sebastián de la Gomera		28.092	-17.113	8964	ES
+tachikawa	Tachikawa		34.851	135.878	8911	JP
+срэмскі карлауцы	Sremski Karlovci	Срэмскі-Карлаўцы	45.203	19.934	8839	RS
+revel	Revel		43.459	2.004	8710	FR
+marte r gomez tobarito	Marte R. Gómez (Tobarito)		27.368	-109.886	8700	MX
+qaminis	Qamīnis		31.658	20.017	8688	LY
+semonkong	Semonkong		-29.843	28.050	8636	LS
+morrisville	Morrisville		40.212	-74.788	8605	US
+jesus gomez portugal	Jesús Gómez Portugal		21.999	-102.291	8579	MX
+thompsonville	Thompsonville		41.997	-72.599	8577	US
+чермен	Chermen	Чермен	43.152	44.712	8550	RU
+ladysmith	Ladysmith		48.990	-123.817	8537	CA
+грушеве	Hrushovo	Грушеве	48.007	23.774	8500	UA
+грушово	Hrushovo	Грушово	48.007	23.774	8500	UA
+naila	Naila		50.330	11.705	8441	DE
+san juan tilapa	San Juan Tilapa		19.222	-99.660	8420	MX
+lady grey	Lady Grey		-30.711	27.216	8414	ZA
+tuparendi	Tuparendi		-27.756	-54.482	8363	BR
+средняя елюзань	Srednyaya Yelyuzan’	Средняя Елюзань	53.024	45.953	8279	RU
+вишково	Vyshkovo	Вишково	48.049	23.420	8243	UA
+gomez plata	Gómez Plata		6.682	-75.219	8235	CO
+rodi	Rodi		-0.625	34.503	8122	KE
+tupassi	Tupãssi		-24.588	-53.512	8077	BR
+south san gabriel	South San Gabriel		34.049	-118.095	8070	US
+tuparetama	Tuparetama		-7.602	-37.311	8005	BR
+vaitele	Vaitele		-13.829	-171.806	7972	WS
+downingtown	Downingtown		40.007	-75.703	7946	US
+waller	Waller		47.201	-122.369	7922	US
+comines	Comines		50.775	3.001	7899	BE
+vaithisvarankoil	Vaithīsvarankoil		11.196	79.707	7676	IN
+ladyville	Ladyville		17.554	-88.290	7655	BZ
+evergreen	Evergreen		48.226	-114.276	7616	US
+revelstoke	Revelstoke		50.997	-118.195	7547	CA
+румянцево	Rumyantsevo	Румянцево	55.973	36.534	7345	RU
+morrow	Morrow		33.583	-84.339	7338	US
+tilaran	Tilarán		10.467	-84.968	7301	CR
+稍良	Xiaoliang	稍良	33.759	105.086	7214	CN
+мала даныліука	Mala Danylivka	Мала Даныліўка	50.062	36.168	7211	UA
+tila	Tila		17.300	-92.426	7164	MX
+ferreira gomes	Ferreira Gomes		0.858	-51.180	7145	BR
+koyekro	Koyékro		6.153	-4.746	7138	CI
+viraganur	Viraganūr		9.904	78.155	7121	IN
+walled lake	Walled Lake		42.538	-83.481	7110	US
+port wallace	Port Wallace		44.699	-63.548	6963	CA
+大石田町	Ōishida	大石田町	38.597	140.374	6945	JP
+pedro gomes	Pedro Gomes		-18.101	-54.552	6941	BR
+antaliya	Antaliya		20.765	72.991	6936	IN
+sao thome das letras	São Thomé das Letras		-21.722	-44.985	6904	BR
+комишани	Komyshany	Комишани	46.640	32.503	6896	UA
+tiglauigan	Tiglauigan		10.953	123.358	6848	PH
+sicaya	Sicaya		-12.015	-75.280	6842	PE
+rosporden	Rosporden		47.961	-3.835	6779	FR
+antagarh	Antāgarh		20.093	81.159	6777	IN
+morrilton	Morrilton		35.151	-92.744	6738	US
+ajuricaba	Ajuricaba		-28.239	-53.771	6720	BR
+wallersdorf	Wallersdorf		48.738	12.747	6702	DE
+thomson	Thomson		33.471	-82.505	6689	US
+saint gabriel	Saint Gabriel		30.258	-91.099	6677	US
+morrope	Mórrope		-6.535	-80.011	6662	PE
+lagoa d anta	Lagoa d'Anta		-6.391	-35.598	6654	BR
+lower allston	Lower Allston		42.365	-71.126	6570	US
+downside	Downside		51.310	-0.412	6564	GB
+ishpeming	Ishpeming		46.489	-87.668	6483	US
+女川町	Onagawa Chō	女川町	38.447	141.448	6430	JP
+everman	Everman		32.631	-97.289	6352	US
+اسلندز	Aşlān Dūz	اَسلَندُّز	39.444	47.406	6348	IR
+wervershoof	Wervershoof		52.730	5.158	6345	NL
+sao miguel do anta	São Miguel do Anta		-20.707	-42.719	6334	BR
+rio das antas	Rio das Antas		-26.899	-51.074	6253	BR
+россь	Ross’	Россь	53.284	24.407	6200	BY
+rodionovo nesvetaiskoye	Rodionovo-Nesvetaiskoye		47.600	39.700	6197	RU
+rodionovo nesvetayskaya	Rodionovo-Nesvetayskaya		47.609	39.712	6188	RU
+javier rojo gomez	Javier Rojo Gómez		20.070	-98.418	6186	MX
+среднебелая	Srednebelaya	Среднебелая	50.659	128.011	6148	RU
+san gabriel tetzoyocan	San Gabriel Tetzoyocán		18.757	-97.703	6060	MX
+грушківськии висілок	Blahovishchenske	Грушківський висілок	48.328	30.236	6051	UA
+morro redondo	Morro Redondo		-31.588	-52.632	6046	BR
+fayt lez manage	Fayt-lez-Manage		50.487	4.230	6040	BE
+morro reuter	Morro Reuter		-29.538	-51.081	6029	BR
+virapandiyanpattanam	Vīrapāndiyanpattanam		8.519	78.118	6015	IN
+ehringsdorf	Ehringsdorf		50.959	11.342	6000	DE
+anta gorda	Anta Gorda		-28.970	-52.005	5957	BR
+vaitoare	Vaitoare		-16.676	-151.457	5946	PF
+larsmo	Larsmo		63.754	22.747	5934	FI
+los zacatones	Los Zacatones		22.961	-102.056	5913	MX
+saint pierre d irube	Saint-Pierre-d'Irube		43.474	-1.453	5900	FR
+tanglewilde thompson place	Tanglewilde-Thompson Place		47.051	-122.781	5892	US
+anta	Anta		-13.471	-72.148	5859	PE
+himberg	Himberg		48.083	16.433	5857	AT
+малые дербеты	Malyye Derbety	Малые Дербеты	47.955	44.681	5822	RU
+tacherting	Tacherting		48.078	12.570	5704	DE
+coqueiro seco	Coqueiro Seco		-9.638	-35.803	5700	BR
+walluf	Walluf		50.040	8.155	5698	DE
+morristown	Morristown		44.557	-72.624	5653	US
+felda maokil	FELDA Maokil		2.296	102.968	5630	MY
+wallers	Wallers		50.374	3.392	5546	FR
+morris plains	Morris Plains		40.822	-74.481	5532	US
+comisani	Comişani		44.883	25.583	5401	RO
+россоны	Rossony	Россоны	55.906	28.813	5400	BY
+среднии	Sredniy	Средний	52.888	103.490	5400	RU
+nailsworth	Nailsworth		51.694	-2.220	5394	GB
+грушевое	Martan-Chu	Грушевое	43.064	45.562	5385	RU
+nailong	Nailong		11.054	124.038	5379	PH
+tezonapa	Tezonapa		18.607	-96.684	5376	MX
+nababeep	Nababeep		-29.592	17.786	5374	ZA
+клетская	Kletskaya	Клетская	49.314	43.063	5362	RU
+клетски	Kletskaya	Клетски	49.314	43.063	5362	RU
+клетскии	Kletskaya	Клетский	49.314	43.063	5362	RU
+клетська	Kletskaya	Клетська	49.314	43.063	5362	RU
+sihlea	Sihlea		45.500	27.117	5354	RO
+morris	Morris		45.586	-95.914	5352	US
+nai ledri	Nai-Ledri		23.177	82.199	5334	IN
+valentin gomez farias	Valentín Gómez Farías		29.358	-107.739	5330	MX
+tezontepec	Tezontepec		19.881	-98.819	5214	MX
+комишуваха	Komyshuvakha	Комишуваха	47.715	35.524	5211	UA
+san pedro itzican	San Pedro Itzicán		20.317	-102.954	5199	MX
+白土	Baitu	白土	29.380	108.642	5188	CN
+henndorf am wallersee	Henndorf am Wallersee		47.900	13.183	5182	AT
+chisten koye	Chisten’koye		44.882	34.047	5126	UA
+sotnikovskoye	Sotnikovskoye		45.004	43.777	5116	RU
+antanhol	Antanhol		40.168	-8.463	5108	PT
+san gabriel	San Gabriel		13.567	123.100	5065	PH
+tayzhina	Tayzhina		53.668	87.436	5063	RU
+tupandi	Tupandi		-29.476	-51.421	5029	BR
+paseos de itzincab	Paseos de Itzincab		20.916	-89.698	5013	MX
+mios	Mios		44.606	-0.937	5002	FR
+morro da cruz	Morro da Cruz		-27.585	-48.536	5000	BR
+нежданинское	Nezhdaninskoe	Нежданинское	62.505	139.051	5000	RU
+morroa	Morroa		9.333	-75.305	4949	CO
+vaitape	Vaitape		-16.507	-151.749	4927	PF
+красныи терчек	Yarkoye Pole	Кра́сный Терче́к	45.206	35.198	4914	UA
+iscuande	Iscuandé		2.451	-77.980	4875	CO
+thomassique	Thomassique		19.082	-71.839	4857	HT
+neumarkt am wallersee	Neumarkt am Wallersee		47.950	13.233	4851	AT
+morros	Morros		-9.447	-46.300	4829	BR
+murhari	Murhāri		24.179	91.823	4827	IN
+kokkinotrimithia	Kokkinotrimithiá		35.153	33.200	4817	CY
+comillas	Comillas		15.398	120.700	4809	PH
+cisano bergamasco	Cisano Bergamasco		45.742	9.471	4803	IT
+bir nabala	Bīr Nabālā		31.851	35.204	4776	PS
+tezontepec de aldama	Tezontepec de Aldama		20.193	-99.273	4731	MX
+is	Is		58.791	59.718	4729	RU
+san gabriel	San Gabriel		16.676	120.403	4717	PH
+бежаницы	Bezhanitsy	Бежаницы	56.975	29.885	4711	RU
+يافت	Bandar-e Lāft	يافت	26.896	55.758	4668	IR
+jim thorpe	Jim Thorpe		40.876	-75.732	4641	US
+roxby downs	Roxby Downs		-30.563	136.895	4616	AU
+san gabriel	San Gabriel		19.748	-103.767	4606	MX
+tezoyuca	Tezoyuca		18.805	-99.202	4555	MX
+gabriola	Gabriola		49.170	-123.850	4500	CA
+morro cabeca no tempo	Morro Cabeça no Tempo		-9.726	-43.909	4458	BR
+san jorge tezoquipan	San Jorge Tezoquipan		19.321	-98.313	4438	MX
+saint loup sur semouse	Saint-Loup-sur-Semouse		47.883	6.275	4424	FR
+vezin le coquet	Vezin-le-Coquet		48.119	-1.756	4416	FR
+seekirchen am wallersee	Seekirchen am Wallersee		47.900	13.133	4399	AT
+sotnikovo	Sotnikovo		51.884	107.483	4396	RU
+gomec	Gömeç		39.390	26.841	4380	TR
+σουροβιγλι	Strátos	Σουροβίγλι	38.667	21.315	4369	GR
+san gabriel	San Gabriel		21.018	-103.014	4358	MX
+wervicq sud	Wervicq-Sud		50.775	3.042	4354	FR
+среднее	Serednye	Среднее	48.540	22.504	4336	UA
+crawley down	Crawley Down		51.121	-0.077	4300	GB
+засосна	Zasosna	Засосна	50.631	38.397	4287	RU
+santiago tezontlale	Santiago Tezontlale		20.162	-99.099	4226	MX
+ozuluama de mascarenas	Ozuluama de Mascareñas		21.660	-97.850	4225	MX
+allston brighton	Allston/Brighton		42.356	-71.142	4185	US
+santo antao do tojal	Santo Antão do Tojal		38.852	-9.140	4156	PT
+morrison	Morrison		41.810	-89.965	4145	US
+frutuoso gomes	Frutuoso Gomes		-6.160	-37.842	4122	BR
+san gabriel	San Gabriel		14.511	-91.507	4118	GT
+peyrolles en provence	Peyrolles-en-Provence		43.645	5.585	4084	FR
+чермоз	Chermoz	Чермоз	58.781	56.158	4079	RU
+antagan segunda	Antagan Segunda		17.283	121.872	4066	PH
+everberg	Everberg		50.877	4.570	4064	BE
+wall ferraz	Wall Ferraz		-7.233	-41.910	4059	BR
+koyelga	Koyelga		54.652	60.905	4053	RU
+thomasville	Thomasville		31.913	-87.736	4051	US
+грушевская	Grushevskaya	Грушевская	47.441	39.951	4044	RU
+конышевка	Konyshëvka	Конышёвка	51.842	35.294	4038	RU
+crehange	Créhange		49.059	6.582	4002	FR
+antanimena	Antanimena		-23.550	44.100	4000	MG
+грушівка	Hrushivka	Грушівка	47.584	34.015	3998	UA
+castel morrone	Castel Morrone		41.121	14.355	3988	IT
+morrell park	Morrell Park		39.265	-76.661	3970	US
+wallace	Wallace		34.736	-77.995	3964	US
+興部町	Okoppe	興部町	44.469	143.120	3963	JP
+san pedro comitancillo	San Pedro Comitancillo		16.491	-95.158	3941	MX
+adlkofen	Adlkofen		48.550	12.267	3934	DE
+karmah an nuzul	Karmah an Nuzul		19.633	30.417	3928	SD
+ano arhanes	Ano Arhanes		35.233	25.167	3913	GR
+morrum	Mörrum		56.193	14.747	3903	SE
+idyllwild pine cove	Idyllwild-Pine Cove		33.744	-116.726	3874	US
+coquille	Coquille		43.177	-124.188	3858	US
+thompson s station	Thompson's Station		35.802	-86.911	3801	US
+evergreen	Evergreen		31.433	-86.957	3774	US
+tachott brana	Tachott Brana		15.433	-12.268	3735	MR
+le revest les eaux	Le Revest-les-Eaux		43.176	5.927	3733	FR
+deutsch evern	Deutsch Evern		53.201	10.433	3727	DE
+thomonde	Thomonde		19.017	-71.962	3696	HT
+spoltore	Spoltore		42.455	14.140	3693	IT
+σουροβιτσεβο	Amýntaio	Σουροβίτσεβο	40.690	21.680	3671	GR
+σουροβιτς	Amýntaio	Σούροβιτς	40.690	21.680	3671	GR
+evergreen	Evergreen		44.842	-89.638	3669	US
+hatundere	Hatundere		38.702	27.049	3660	TR
+jabuz	Jābūz		35.234	58.083	3639	IR
+wallhausen	Wallhausen		49.210	10.062	3630	DE
+thompsonville	Thompsonville		42.315	-71.184	3623	US
+ahondo	Ahondo		6.307	-5.151	3611	CI
+nabannagan west	Nabannagan West		18.072	121.536	3596	PH
+coqui	Coquí		17.974	-66.227	3590	PR
+idyllwild	Idyllwild		33.740	-116.719	3583	US
+bobcaygeon	Bobcaygeon		44.546	-78.542	3576	CA
+wallaroo	Wallaroo		-33.939	137.634	3529	AU
+thompsonville	Thompsonville		40.291	-80.108	3520	US
+san gabriel mixtepec	San Gabriel Mixtepec		16.096	-97.082	3518	MX
+комишівка	Komyshivka	Комишівка	45.519	29.124	3491	UA
+wallerstein	Wallerstein		48.887	10.476	3473	DE
+среднеколимск	Srednekolymsk	Среднеколимск	67.456	153.704	3459	RU
+среднеколымск	Srednekolymsk	Среднеколымск	67.456	153.704	3459	RU
+средњеколимск	Srednekolymsk	Средњеколимск	67.456	153.704	3459	RU
+peyrehorade	Peyrehorade		43.545	-1.101	3419	FR
+romny	Romny		50.719	129.293	3413	RU
+etna	Etna		40.504	-79.949	3401	US
+noha	Noha		40.153	18.166	3396	IT
+pedra do anta	Pedra do Anta		-20.597	-42.714	3311	BR
+thomery	Thomery		48.407	2.789	3288	FR
+среднии икорец	Sredniy Ikorets	Средний Икорец	51.067	39.758	3273	RU
+morrison	Morrison		-32.595	-62.835	3245	AR
+لم اباد	Lomābād	لم آباد	35.643	50.958	3227	IR
+saint thomas	Saint-Thomas		46.017	-73.349	3193	CA
+ladysmith	Ladysmith		45.463	-91.104	3188	US
+antas	Antas		37.245	-1.918	3166	ES
+zeo	Zéo		7.120	-7.469	3160	CI
+allstedt	Allstedt		51.404	11.387	3153	DE
+comillas norte	Comillas Norte		16.959	120.747	3148	PH
+morro do pilar	Morro do Pilar		-19.216	-43.376	3133	BR
+cutten	Cutten		40.770	-124.143	3108	US
+wallenfels	Wallenfels		50.269	11.471	3101	DE
+пояконда	Poyakonda	Пояконда	66.594	32.821	3100	RU
+tezoquipa	Tezoquipa		20.056	-99.205	3098	MX
+почтовое	Poshtove	Почтовое	44.835	33.962	3086	UA
+wallburg	Wallburg		36.010	-80.139	3078	US
+morrinhos do sul	Morrinhos do Sul		-29.365	-49.935	3071	BR
+rodi garganico	Rodi Garganico		41.927	15.882	3055	IT
+semoy	Semoy		47.933	1.950	3053	FR
+орехово	Orikhove	Орехово	45.129	33.632	3049	UA
+блечепсин	Blechepsin	Блечепсин	44.820	40.500	3031	RU
+блечепсін	Blechepsin	Блечепсін	44.820	40.500	3031	RU
+morrisburg	Morrisburg		44.900	-75.183	3014	CA
+morro grande	Morro Grande		-28.801	-49.721	3010	BR
+san gabriel las palmas	San Gabriel las Palmas		18.614	-99.347	3005	MX
+downtown	Downtown		-7.262	72.377	3000	IO
+愛別町	Aibetsu	愛別町	43.907	142.577	2992	JP
+san gabriel first	San Gabriel First		15.767	120.457	2992	PH
+wallace bay	Wallace Bay		4.255	117.668	2987	MY
+arc les gray	Arc-lès-Gray		47.457	5.585	2986	FR
+卡家曼乡	Kajiaman	卡家曼乡	35.089	102.914	2986	CN
+нов чигла	Novaya Chigla	Нов.Чигла	51.222	40.480	2978	RU
+nabangig	Nabangig		12.099	123.950	2973	PH
+mount morris	Mount Morris		43.119	-83.695	2964	US
+rodilhan	Rodilhan		43.827	4.431	2939	FR
+javier rojo gomez	Javier Rojo Gómez		18.274	-88.681	2911	MX
+saint gabriel	Saint-Gabriel		46.300	-73.382	2901	CA
+hahira	Hahira		30.991	-83.373	2899	US
+mount morris	Mount Morris		42.726	-77.874	2899	US
+քյավթառլի	Panik	Քյավթառլի	40.664	43.971	2883	AM
+քյավթառլու	Panik	Քյավթառլու	40.664	43.971	2883	AM
+papworth everard	Papworth Everard		52.249	-0.118	2880	GB
+mount morris	Mount Morris		42.050	-89.431	2877	US
+tomas gomensoro	Tomás Gomensoro		-30.429	-57.436	2872	UY
+cassia dos coqueiros	Cássia dos Coqueiros		-21.283	-47.170	2799	BR
+saint pons de thomieres	Saint-Pons-de-Thomières		43.483	2.767	2792	FR
+comendador gomes	Comendador Gomes		-19.698	-49.081	2773	BR
+gabriel monteiro	Gabriel Monteiro		-21.531	-50.555	2763	BR
+tilapa	Tilapa		18.597	-98.552	2759	MX
+apc	Apc		47.794	19.694	2754	HU
+ha hieu	Hạ Hiệu		22.433	105.850	2739	VN
+downton	Downton		50.994	-1.751	2731	GB
+wallerstadten	Wallerstädten		49.904	8.451	2725	DE
+saint gabriel de brandon	Saint-Gabriel-de-Brandon		46.281	-73.380	2684	CA
+west ishpeming	West Ishpeming		46.484	-87.701	2662	US
+thomaston	Thomaston		40.786	-73.714	2639	US
+morro de mazatan	Morro de Mazatán		16.097	-95.379	2625	MX
+cakılkoy	Çakılköy		41.125	28.449	2612	TR
+eversley	Eversley		51.354	-0.889	2600	GB
+everson	Everson		48.920	-122.343	2600	US
+wallaceville	Wallaceville		-41.133	175.050	2590	NZ
+ruidoso downs	Ruidoso Downs		33.329	-105.604	2586	US
+afotobo	Afotobo		7.670	-5.463	2564	CI
+san gabriel	San Gabriel		20.173	-99.336	2557	MX
+павянец	Povenets	Павянец	62.849	34.826	2539	RU
+gabriel leyva velazquez	Gabriel Leyva Velázquez		25.791	-108.563	2529	MX
+بش وشتا	Panj Peykar	بَش وشتا	36.949	54.160	2528	IR
+all saints	All Saints		17.067	-61.793	2526	AG
+waller	Waller		30.057	-95.927	2522	US
+σουρπη	Soúrpi	Σούρπη	39.103	22.898	2485	GR
+پره	Bārūj	پَرِه	38.503	45.695	2481	IR
+peyrins	Peyrins		45.093	5.045	2478	FR
+semonte casamorcia	Semonte-Casamorcia		43.368	12.531	2459	IT
+morro agudo de goias	Morro Agudo de Goiás		-15.321	-50.057	2456	BR
+thomastown	Thomastown		52.527	-7.137	2445	IE
+coquelles	Coquelles		50.935	1.799	2439	FR
+ореховка	Orikhivka	Ореховка	45.807	28.903	2426	UA
+itzig	Itzig		49.588	6.171	2414	LU
+morro da garca	Morro da Garça		-18.547	-44.602	2411	BR
+ejido javier rojo gomez	Ejido Javier Rojo Gómez		32.494	-116.822	2408	MX
+peyruis	Peyruis		44.029	5.940	2375	FR
+چهار روستايی	Chahār Rūstā’ī	چهار روستائی	29.548	50.782	2365	IR
+aggugaddah	Aggugaddah		17.700	121.802	2364	PH
+thommen	Thommen		50.219	6.074	2342	BE
+စအင	Si In	စီအင်	24.245	97.292	2306	MM
+tezonteopan de bonilla	Tezonteopan de Bonilla		18.748	-98.491	2290	MX
+wallkill	Wallkill		41.606	-74.184	2288	US
+walldorf	Walldorf		50.617	10.383	2281	DE
+romney marsh	Romney Marsh		51.023	0.915	2279	GB
+грушовка	Hrushivka	Грушовка	45.022	34.972	2269	UA
+грушівка	Hrushivka	Грушівка	45.022	34.972	2269	UA
+san gabriel zepayautla	San Gabriel Zepayautla		19.013	-99.552	2263	MX
+սևկար	Sevkar	Սևկար	41.016	45.142	2234	AM
+naili	Naili		11.767	122.177	2221	PH
+tupang	Tupang		17.905	121.641	2213	PH
+coqueiros do sul	Coqueiros do Sul		-28.119	-52.782	2211	BR
+wallsee	Wallsee		48.167	14.717	2199	AT
+wallhausen	Wallhausen		51.461	11.208	2189	DE
+комиш зоря	Komysh-Zorya	Комиш-Зоря	47.331	36.696	2188	UA
+revello	Revello		44.655	7.390	2186	IT
+jabugo	Jabugo		37.916	-6.730	2183	ES
+obudovac	Obudovac		44.952	18.599	2171	BA
+poco das antas	Poço das Antas		-29.449	-51.671	2171	BR
+comillas	Comillas		43.386	-4.292	2156	ES
+revere	Revere		45.052	11.131	2142	IT
+plechatel	Pléchâtel		47.895	-1.749	2128	FR
+everbeek	Everbeek		50.763	3.809	2124	BE
+macario j gomez colonia	Macario J. Gómez [Colonia]		21.981	-102.251	2122	MX
+комишня	Komyshnya	Комишня	50.186	33.683	2087	UA
+san jose tilapa	San José Tilapa		18.164	-97.101	2081	MX
+cakırlı	Çakırlı		40.518	29.452	2071	TR
+etel	Étel		47.658	-3.201	2068	FR
+גבעת אבני	Giv‘at Avni	גִּבְעַת אַבְנִי	32.775	35.438	2049	IL
+san juanito itzicuaro	San Juanito Itzícuaro		19.672	-101.254	2044	MX
+morrisville	Morrisville		44.562	-72.598	2040	US
+vireux wallerand	Vireux-Wallerand		50.082	4.730	2034	FR
+haanrade	Haanrade		50.880	6.074	2015	NL
+wallern an der trattnach	Wallern an der Trattnach		48.233	13.946	2007	AT
+pukhivka	Pukhivka		50.610	30.718	1996	UA
+gabriel esquinca	Gabriel Esquinca		16.941	-93.176	1968	MX
+gometz le chatel	Gometz-le-Châtel		48.678	2.138	1954	FR
+wallerawang	Wallerawang		-33.411	150.065	1943	AU
+taching am see	Taching am See		47.959	12.729	1937	DE
+morris	Morris		33.748	-86.809	1934	US
+morris	Morris		49.355	-97.366	1916	CA
+thomaston	Thomaston		41.674	-73.073	1910	US
+чермалик	Chermalyk	Чермалик	47.314	37.808	1908	UA
+kaala gomen	Kaala-Gomén		-20.667	164.400	1897	NC
+thomaston	Thomaston		44.079	-69.182	1875	US
+nohanent	Nohanent		45.808	3.055	1868	FR
+himbergen	Himbergen		53.094	10.729	1856	DE
+evercreech	Evercreech		51.148	-2.506	1845	GB
+wallertheim	Wallertheim		49.836	8.051	1826	DE
+morrovalle	Morrovalle		43.318	13.595	1821	IT
+cakıs	Çakış		36.920	31.185	1820	TR
+tilapan	Tilapan		18.349	-95.328	1809	MX
+sicamous	Sicamous		50.833	-118.986	1786	CA
+wallace	Wallace		30.677	-87.180	1785	US
+smackover	Smackover		33.365	-92.725	1782	US
+торфянои	Torfyanoy	Торфяной	58.492	49.198	1775	RU
+romney	Romney		39.342	-78.757	1773	US
+morrisville	Morrisville		42.899	-75.640	1764	US
+everett	Everett		40.011	-78.373	1759	US
+kokkini chani	Kokkíni Cháni		35.328	25.258	1755	GR
+reves	Rèves		50.538	4.411	1734	BE
+wa gauk taw	Wa Gauk Taw		16.431	95.952	1734	MM
+reventin vaugris	Reventin-Vaugris		45.466	4.842	1731	FR
+yves gomezee	Yves-Gomezée		50.239	4.493	1680	BE
+ignacio zaragoza el morro	Ignacio Zaragoza (El Morro)		16.599	-93.351	1675	MX
+todwick	Todwick		53.354	-1.257	1673	GB
+walla walla east	Walla Walla East		46.052	-118.304	1672	US
+avajiq	Āvājīq		39.332	44.154	1663	IR
+ореховка	Orikhivka	Ореховка	48.291	39.203	1656	UA
+nabagala	Nabagala		10.169	-7.660	1655	CI
+μπαχοβο	Prómachoi	Μπάχοβο	41.025	22.004	1654	GR
+axixintla	Axixintla		18.602	-99.518	1647	MX
+san gabriele mondonuovo	San Gabriele-Mondonuovo		44.667	11.583	1644	IT
+north tawton	North Tawton		50.800	-3.898	1630	GB
+wallern im burgenland	Wallern im Burgenland		47.728	16.937	1629	AT
+ореховка	Orikhivka	Ореховка	49.970	33.273	1628	UA
+san gabriel ixtla	San Gabriel Ixtla		19.259	-100.124	1624	MX
+rospez	Rospez		48.729	-3.385	1621	FR
+wallhausen	Wallhausen		49.883	7.767	1617	DE
+sainte foy de peyrolieres	Sainte-Foy-de-Peyrolières		43.493	1.146	1615	FR
+gomez poniente	Gómez Poniente		19.773	-97.487	1614	MX
+wendisch evern	Wendisch Evern		53.216	10.471	1597	DE
+marnes la coquette	Marnes-la-Coquette		48.827	2.172	1595	FR
+sainte marie sur semois	Sainte-Marie-sur-Semois		49.671	5.564	1584	BE
+вита почтовая	Vita-Poshtova	Вита-Почтовая	50.319	30.381	1584	UA
+morro d alba	Morro d'Alba		43.600	13.213	1581	IT
+tupataro	Tupátaro		19.814	-100.307	1581	MX
+crehen	Créhen		48.545	-2.214	1576	FR
+palykavichy pyershyya	Palykavichy Pyershyya		53.985	30.360	1572	BY
+peyrestortes	Peyrestortes		42.754	2.851	1561	FR
+σουρωτη	Sourotí	Σουρωτή	40.473	23.092	1560	GR
+virazeil	Virazeil		44.507	0.220	1557	FR
+rodigo	Rodigo		45.199	10.625	1555	IT
+malen koye	Malen’koye		45.076	33.999	1546	UA
+morrisonville	Morrisonville		44.693	-73.562	1545	US
+cuttoli corticchiato	Cuttoli-Corticchiato		41.983	8.917	1533	FR
+ladybank	Ladybank		56.274	-3.124	1530	GB
+springfield downtown	Springfield Downtown		40.705	-74.317	1520	US
+geusa	Geusa		51.339	11.944	1519	DE
+სათხე	Satkhe	სათხე	41.287	43.657	1516	GE
+فروتقه	Forūtaqeh	فروتقه	35.214	58.510	1515	IR
+қызылжар	Kyzylzhar	Қызылжар	49.982	72.608	1514	KZ
+deyvillers	Deyvillers		48.200	6.515	1480	FR
+el palmar san gabriel	El Palmar (San Gabriel)		16.846	-93.016	1477	MX
+gualtieri sicamino	Gualtieri Sicaminò		38.163	15.317	1475	IT
+kokkinochoma	Kokkinóchoma		40.927	24.308	1472	GR
+south thomaston	South Thomaston		44.051	-69.128	1472	US
+morris	Morris		35.608	-95.860	1462	US
+мунии	Stepnoye	Муни́й	45.652	33.774	1461	UA
+gabriel leyva solano zapotillo dos	Gabriel Leyva Solano (Zapotillo Dos)		25.883	-109.009	1450	MX
+wallgau	Wallgau		47.517	11.283	1446	DE
+tupataro	Tupátaro		20.594	-101.646	1441	MX
+nda akissikro	Nda Akissikro		7.120	-4.806	1438	CI
+rodi	Rodì		38.108	15.169	1436	IT
+vaitogi	Vaitogi		-14.353	-170.738	1436	AS
+фоти сала	Golubinka	Фоти́-Сала́	44.594	33.915	1433	UA
+javier rojo gomez	Javier Rojo Gómez		25.495	-108.377	1429	MX
+vysne ruzbachy	Vyšné Ružbachy		49.304	20.566	1419	SK
+бене	Bene	Бене	48.167	22.757	1409	UA
+la coquille	La Coquille		45.542	0.976	1393	FR
+wallerfing	Wallerfing		48.684	12.880	1388	DE
+nailloux	Nailloux		43.356	1.623	1385	FR
+tupanci do sul	Tupanci do Sul		-27.925	-51.536	1374	BR
+gbihana	Gbihana		7.815	-6.468	1371	CI
+carlos gomes	Carlos Gomes		-27.718	-51.914	1368	BR
+минлерчик	Zhuravlyovka	Минлерчи́к	45.177	33.997	1368	UA
+colonia gomez morin	Colonia Gómez Morín		31.882	-116.544	1362	MX
+wallington	Wallington		-38.226	144.512	1361	AU
+morrito	Morrito		11.621	-85.081	1360	NI
+san gabriel	San Gabriel		21.132	-100.834	1359	MX
+morristown	Morristown		39.673	-85.699	1358	US
+redkey	Redkey		40.349	-85.150	1344	US
+wallmerod	Wallmerod		50.483	7.950	1341	DE
+thompson falls	Thompson Falls		47.595	-115.338	1332	US
+piane di morro	Piane di Morro		42.823	13.653	1331	IT
+россошки	Rozsishky	Россошки	48.777	30.037	1323	UA
+heddon on the wall	Heddon on the Wall		54.997	-1.794	1318	GB
+ignacio gutierrez gomez	Ignacio Gutiérrez Gómez		18.247	-93.398	1307	MX
+ortgraben	Ortgraben		47.450	16.050	1305	AT
+перфилово	Perfilovo	Перфилово	54.411	100.485	1300	RU
+waganiec	Waganiec		52.801	18.876	1300	PL
+imai	Imai		34.513	136.124	1295	JP
+wallis	Wallis		29.631	-96.065	1294	US
+coqueiro baixo	Coqueiro Baixo		-29.179	-52.090	1290	BR
+fort thompson	Fort Thompson		44.069	-99.438	1282	US
+wallenpaupack lake estates	Wallenpaupack Lake Estates		41.399	-75.274	1279	US
+morrow	Morrow		39.355	-84.127	1272	US
+thomasburg	Thomasburg		53.232	10.658	1269	DE
+walls	Walls		34.958	-90.153	1268	US
+morrisville	Morrisville		39.895	-80.162	1265	US
+marte r gomez	Marte R. Gómez		14.927	-92.444	1263	MX
+wallmenroth	Wallmenroth		50.800	7.833	1261	DE
+boissy le cutte	Boissy-le-Cutté		48.470	2.283	1258	FR
+gomez	Gómez		8.565	-82.740	1257	PA
+gabriel hernandez mancinas	Gabriel Hernández (Mancinas)		23.812	-104.024	1256	MX
+san donato val di comino	San Donato Val di Comino		41.707	13.812	1256	IT
+cakırca	Çakırca		40.471	29.663	1256	TR
+revel	Revel		45.186	5.872	1251	FR
+era	Era		25.023	74.582	1246	IN
+thomas	Thomas		35.744	-98.748	1244	US
+alton downs	Alton Downs		-23.300	150.350	1233	AU
+cakırkas	Çakırkaş		38.767	39.971	1230	TR
+morre	Morre		47.226	6.075	1227	FR
+էքրեք	Agarak	Էքրեք	41.011	44.468	1221	AM
+batopilas de manuel gomez morin	Batopilas de Manuel Gómez Morín		27.027	-107.739	1220	MX
+amado gomez	Amado Gómez		18.148	-93.356	1218	MX
+etna	Etna		39.957	-82.682	1215	US
+saint julien de peyrolas	Saint-Julien-de-Peyrolas		44.288	4.565	1206	FR
+everdingen	Everdingen		51.965	5.156	1200	NL
+грушевка	Hrushivka	Грушевка	48.180	25.967	1187	UA
+грушівка	Hrushivka	Грушівка	48.180	25.967	1187	UA
+la peyratte	La Peyratte		46.675	-0.149	1187	FR
+cakırkaya	Çakırkaya		37.652	40.168	1186	TR
+peyrat de bellac	Peyrat-de-Bellac		46.142	1.037	1168	FR
+la palmita la palmita de san gabriel	La Palmita (La Palmita de San Gabriel)		20.498	-100.878	1167	MX
+грушевка	Hrushivka	Грушевка	48.025	30.935	1150	UA
+грушівка	Hrushivka	Грушівка	48.025	30.935	1150	UA
+el ahuacate	El Ahuacate		21.514	-104.944	1148	MX
+қорғас	Khorgos	Қорғас	44.223	80.385	1148	KZ
+san gabriel y san ignacio	San Gabriel y San Ignacio		20.440	-101.608	1147	MX
+san juan tezongo	San Juan Tezongo		19.845	-97.364	1144	MX
+san lorenzo itzicuaro	San Lorenzo Itzícuaro		19.677	-101.281	1143	MX
+peyrat le chateau	Peyrat-le-Château		45.814	1.773	1140	FR
+wallhausen	Wallhausen		47.748	9.134	1137	DE
+thomasboro	Thomasboro		40.242	-88.184	1133	US
+cakırbey	Çakırbey		39.276	42.947	1132	TR
+ayios thomas	Áyios Thomás		38.277	23.589	1131	GR
+мала моштаница	Mala Moštanica	Мала Моштаница	44.638	20.306	1125	RS
+wallwitz	Wallwitz		51.580	11.929	1124	DE
+tupambae	Tupambaé		-32.833	-54.767	1122	UY
+la salvetat peyrales	La Salvetat-Peyralès		44.220	2.203	1109	FR
+stoke gabriel	Stoke Gabriel		50.403	-3.621	1107	GB
+peyrilhac	Peyrilhac		45.951	1.134	1105	FR
+ampliacion tezoyuca	Ampliación Tezoyuca		19.583	-98.925	1100	MX
+alt wallmoden	Alt Wallmoden		52.019	10.303	1095	DE
+средно коњари	Sredno Konjari	Средно Коњари	41.957	21.715	1089	MK
+mount morris	Mount Morris		44.114	-89.191	1085	US
+santiago tilapa	Santiago Tilapa		17.259	-98.261	1073	MX
+peyriac minervois	Peyriac-Minervois		43.291	2.566	1070	FR
+antalovtsi	Antalovtsi		48.626	22.516	1059	UA
+comisarovca noua	Comisarovca Nouă		47.331	29.347	1059	MD
+بست ملخی	Bast-e Malakhī	بست ملخی	27.798	52.371	1058	IR
+zubivka	Zubivka		50.016	33.699	1057	UA
+kokkonion	Kokkónion		37.971	22.780	1056	GR
+gometz la ville	Gometz-la-Ville		48.672	2.129	1053	FR
+etna	Etna		44.821	-69.111	1052	US
+augusto gomez villanueva	Augusto Gómez Villanueva		19.021	-104.003	1048	MX
+uehrde	Uehrde		52.099	10.765	1041	DE
+thomm	Thomm		49.741	6.805	1038	DE
+νυμφαι	Nýmfes	Νύμφαι	39.756	19.785	1033	GR
+νυμφες	Nýmfes	Νύμφες	39.756	19.785	1033	GR
+peyriac de mer	Peyriac-de-Mer		43.087	2.957	1032	FR
+morrisonville	Morrisonville		39.420	-89.456	1028	US
+foderlach i	Föderlach I		46.600	13.961	1022	AT
+болакчелі	Rozivka	Болакчелі	46.044	29.899	1010	UA
+san gabriel azteca	San Gabriel Azteca		19.880	-98.615	1009	MX
+cominio	Cominio		42.312	13.432	1008	IT
+σωσανδρα	Sosándra	Σωσάνδρα	40.999	22.033	1008	GR
+thompson	Thompson		47.774	-97.110	1005	US
+wallendorf	Wallendorf		51.360	12.075	1005	DE
+krasnen koye	Krasnen’koye		48.134	30.327	1002	UA
+la morra	La Morra		44.638	7.931	1000	IT
+sveti kriz zacretje	Sveti Križ Začretje		46.081	15.911	922	HR
+comitini	Comitini		37.407	13.645	897	IT
+era	Era		46.244	9.395	889	IT
+antau	Antau		47.774	16.480	842	AT
+comiziano	Comiziano		40.952	14.551	765	IT
+wallace	Wallace		47.474	-115.928	761	US
+comignago	Comignago		45.715	8.564	752	IT
+rosport	Rosport		49.805	6.505	681	LU
+larsnes	Larsnes		62.203	5.577	626	NO
+anta	Anta		-9.357	-77.598	614	PE
+tiglieto	Tiglieto		44.523	8.619	613	IT
+cisano	Cisano		44.086	8.148	585	IT
+morra de sanctis	Morra de Sanctis		40.929	15.243	573	IT
+cakırbeyli	Çakırbeyli		37.735	27.824	560	TR
+antaparco	Antaparco		-13.076	-74.412	555	PE
+patmos	Pátmos		37.309	26.547	541	GR
+viracacha	Viracachá		5.436	-73.296	541	CO
+ususau	Ususău		46.071	21.814	533	RO
+everton	Everton		52.146	-0.246	523	GB
+anta	Anta		-12.812	-74.639	517	PE
+gomecello	Gomecello		41.043	-5.536	509	ES
+santiago tilantongo	Santiago Tilantongo		17.284	-97.340	474	MX
+morrone del sannio	Morrone del Sannio		41.711	14.781	471	IT
+eversholt	Eversholt		51.987	-0.560	420	GB
+thomasberg	Thomasberg		47.567	16.133	392	AT
+cerreto di spoleto	Cerreto di Spoleto		42.822	12.920	366	IT
+casas de don gomez	Casas de Don Gómez		40.009	-6.601	353	ES
+zubiena	Zubiena		45.493	7.996	345	IT
+morro d oro	Morro d'Oro		42.663	13.921	335	IT
+revellinos	Revellinos		41.890	-5.569	301	ES
+zubieta	Zubieta		43.125	-1.742	292	ES
+thomatal	Thomatal		47.067	13.750	290	AT
+downieville	Downieville		39.559	-120.827	282	US
+monteleone di spoleto	Monteleone di Spoleto		42.650	12.952	275	IT
+antagnod	Antagnod		45.815	7.689	242	IT
+monasterio de rodilla	Monasterio de Rodilla		42.458	-3.470	219	ES
+nuno gomez	Nuño Gómez		40.114	-4.620	204	ES
+revenga de campos	Revenga de Campos		42.284	-4.482	179	ES
+tigliole	Tigliole		44.886	8.077	154	IT
+villanueva de gomez	Villanueva de Gómez		40.883	-4.716	142	ES
+morro reatino	Morro Reatino		42.522	12.834	63	IT
+fresno de rodilla	Fresno de Rodilla		42.421	-3.485	44	ES

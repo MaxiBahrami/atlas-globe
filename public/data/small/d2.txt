@@ -1,0 +1,748 @@
+ATWN-SMALL	1	210
+wolseley	Wolseley		-33.414	19.201	14533	ZA
+pawai	Pawai		24.266	80.162	14465	IN
+rio grande city	Rio Grande City		26.380	-98.820	14404	US
+higashimoricho	Higashimorichō		42.110	140.599	14338	JP
+каруківка	Koryukivka	Каруківка	51.775	32.247	14215	UA
+meilen	Meilen		47.272	8.646	14207	CH
+石堤	Shidi	石堤	28.753	109.192	14152	CN
+uruobo okija	Uruobo-Okija		5.900	6.843	13898	NG
+zhovkva	Zhovkva		50.058	23.973	13852	UA
+uruoca	Uruoca		-3.314	-40.557	13746	BR
+wolsztyn	Wolsztyn		52.116	16.117	13689	PL
+union hidalgo	Unión Hidalgo		16.472	-94.830	13683	MX
+motupe	Motupe		-6.152	-79.714	13681	PE
+rio grande	Río Grande		18.380	-65.831	13467	PR
+villa union	Villa Unión		23.190	-106.219	13404	MX
+higashiagatsuma	Higashiagatsuma		36.573	138.826	13349	JP
+san miguel octopan	San Miguel Octopan		20.574	-100.748	13303	MX
+wadenswil	Wädenswil		47.227	8.669	13269	CH
+wormer	Wormer		52.495	4.806	13175	NL
+rio grande	Río Grande		16.011	-97.436	12943	MX
+mering	Mering		48.266	10.985	12820	DE
+kafin hausa	Kafin Hausa		12.239	9.911	12609	NG
+cassano delle murge	Cassano delle Murge		40.891	16.765	12321	IT
+bella union	Bella Unión		-30.260	-57.599	12200	UY
+union market	Union Market		38.909	-76.998	12186	US
+bhonrasa	Bhonrāsa		22.993	76.210	12166	IN
+l union	L'Union		43.660	1.483	12139	FR
+saubara	Saubara		-12.738	-38.769	12105	BR
+zelzate	Zelzate		51.190	3.808	11901	BE
+neustadt in sachsen	Neustadt in Sachsen		51.028	14.218	11810	DE
+sajoszentpeter	Sajószentpéter		48.217	20.717	11679	HU
+hildburghausen	Hildburghausen		50.426	10.732	11632	DE
+mericourt	Méricourt		50.401	2.862	11580	FR
+tai mong tsai	Tai Mong Tsai		22.400	114.302	11526	HK
+ไพรบง	Phrai Bueng	ไพรบึง	14.748	104.363	11494	TH
+royse city	Royse City		32.975	-96.332	11465	US
+韩院	Hanyuan	韩院	33.955	104.689	11463	CN
+світлодарськ	Svitlodarsk	Світлодарськ	48.434	38.223	11127	UA
+eura	Eura		61.133	22.133	11093	FI
+union	Union		38.450	-91.008	10957	US
+ровеньки	Roven’ki	Ровеньки	49.918	38.907	10939	RU
+villa union	Villa Unión		23.975	-104.045	10753	MX
+anyksciai	Anykščiai		55.526	25.103	10575	LT
+union city	Union City		36.424	-89.057	10573	US
+жыдачив	Zhydachiv	Жыдачив	49.383	24.139	10353	UA
+жыдачыу	Zhydachiv	Жыдачыў	49.383	24.139	10353	UA
+cuajinicuilapa	Cuajinicuilapa		16.471	-98.414	10282	MX
+gislaved	Gislaved		57.304	13.541	10180	SE
+higashikagura	Higashikagura		43.697	142.451	10127	JP
+kolondieba	Kolondiéba		11.089	-6.893	10041	ML
+uniontown	Uniontown		39.900	-79.716	9990	US
+mongoumba	Mongoumba		3.642	18.594	9985	CF
+union park	Union Park		28.568	-81.286	9765	US
+中里町	Nakasato	中里町	40.969	140.439	9657	JP
+ajigasawa	Ajigasawa		40.774	140.203	9613	JP
+royston	Royston		53.600	-1.450	9584	GB
+union choco	Unión Chocó		8.084	-77.535	9497	PA
+новии світ	Novyi Svit	Новий Світ	47.807	38.021	9488	UA
+fehrbellin	Fehrbellin		52.813	12.764	9413	DE
+harvard	Harvard		42.422	-88.614	9194	US
+union de tula	Unión de Tula		19.956	-104.268	9035	MX
+eurajoki	Eurajoki		61.200	21.733	9000	FI
+delligsen	Delligsen		51.941	9.803	8986	DE
+anzola dell emilia	Anzola dell'Emilia		44.542	11.205	8927	IT
+ozzano dell emilia	Ozzano dell'Emilia		44.444	11.476	8825	IT
+потанино	Potanino	Потанино	55.179	61.622	8717	RU
+kololi	Kololi		13.450	-16.717	8710	GM
+ٱlmadam	Al Madam	ٱlmadam	24.974	55.778	8652	AE
+بسطام	Basţām	بسطام	36.485	55.000	8609	IR
+saint gely du fesc	Saint-Gély-du-Fesc		43.693	3.806	8605	FR
+самоиловка	Samoylovka	Самойловка	51.185	43.709	8584	RU
+нерубаиское	Nerubayske	Нерубайское	46.544	30.629	8558	UA
+нерубаиське	Nerubayske	Нерубайське	46.544	30.629	8558	UA
+орлов	Orlov	Орлов	58.539	48.892	8400	RU
+dalhart	Dalhart		36.059	-102.513	8370	US
+mahopac	Mahopac		41.372	-73.733	8369	US
+isola della scala	Isola della Scala		45.269	11.008	8348	IT
+casarsa della delizia	Casarsa della Delizia		45.951	12.842	8320	IT
+higashikawa	Higashikawa		43.699	142.510	8314	JP
+bad sachsa	Bad Sachsa		51.595	10.555	8244	DE
+union y progreso	Unión y Progreso		18.873	-97.119	8181	MX
+hausham	Hausham		47.747	11.841	8177	DE
+aspach	Aspach		48.967	9.400	8131	DE
+meriden	Meriden		51.683	-0.381	8100	GB
+mahomet	Mahomet		40.195	-88.404	8056	US
+union	Union		34.715	-81.624	8045	US
+cazorla	Cazorla		37.915	-3.003	8039	ES
+west cambridge harvard square	West Cambridge/Harvard Square		42.372	-71.119	8023	US
+پره سر	Pareh Sar	پره سر	37.600	49.071	8016	IR
+merikanjaka	Merikanjaka		-19.133	47.850	8000	MG
+hausjarvi	Hausjärvi		60.783	24.933	7923	FI
+южно курильск	Yuzhno-Kurilsk	Южно-Курильск	44.027	145.861	7777	RU
+южно курильськ	Yuzhno-Kurilsk	Южно-Курильськ	44.027	145.861	7777	RU
+сурск	Sursk	Сурск	53.075	45.685	7623	RU
+union de san antonio	Unión de San Antonio		21.127	-102.006	7620	MX
+dalhousie	Dalhousie		32.552	75.947	7601	IN
+porto potenza picena	Porto Potenza Picena		43.358	13.697	7596	IT
+maholi	Maholi		27.375	80.827	7548	IN
+تسج	Tasūj	تَسُّج	38.316	45.360	7522	IR
+motueka	Motueka		-41.133	173.017	7485	NZ
+сурскае	Surskoye	Сурскае	54.480	46.721	7324	RU
+сурско	Surskoye	Сурско	54.480	46.721	7324	RU
+сурское	Surskoye	Сурское	54.480	46.721	7324	RU
+сурське	Surskoye	Сурське	54.480	46.721	7324	RU
+adbhar	Adbhār		21.953	83.025	7272	IN
+higashiando	Higashiando		34.609	135.757	7225	JP
+شاه طره	Shahrak-e Shāţarreh	شاه طره	35.588	51.287	7150	IR
+san diego de la union	San Diego de la Unión		21.468	-100.873	7116	MX
+isola delle femmine	Isola delle Femmine		38.191	13.247	7100	IT
+santo tomas la union	Santo Tomás La Unión		14.632	-91.411	7081	GT
+seefeld	Seefeld		48.035	11.214	7033	DE
+san giorgio delle pertiche	San Giorgio delle Pertiche		45.541	11.894	7009	IT
+umatilla	Umatilla		45.917	-119.343	7009	US
+vallo della lucania	Vallo della Lucania		40.228	15.266	6899	IT
+higashiemi	Higashiemi		35.064	140.062	6841	JP
+mongmong toto maite village	Mongmong-Toto-Maite Village		13.469	144.782	6825	GU
+giardini naxos	Giardini-Naxos		37.828	15.267	6802	IT
+higashinaka	Higashinaka		34.019	135.185	6781	JP
+neue kolonie westhausen	Neue Kolonie Westhausen		51.550	7.367	6735	DE
+глазуновка	Glazunovka	Глазуновка	52.501	36.320	6666	RU
+wadebridge	Wadebridge		50.517	-4.836	6599	GB
+unionville	Unionville		35.087	-80.509	6547	US
+kolossi	Kolossi		34.669	32.934	6478	CY
+union	Union		39.898	-84.306	6461	US
+mongomo	Mongomo		1.627	11.313	6393	GQ
+dalhem	Dalhem		50.713	5.728	6391	BE
+mynamaki	Mynämäki		60.679	21.993	6271	FI
+foiano della chiana	Foiano della Chiana		43.253	11.816	6215	IT
+delle	Delle		47.508	7.000	6186	FR
+iacri	Iacri		-21.858	-50.689	6131	BR
+harvard	Harvard		42.500	-71.583	6085	US
+kolonia	Kolonia		6.964	158.206	6074	FM
+bazarnyy syzgan	Bazarnyy Syzgan		53.750	46.759	6039	RU
+union gap	Union Gap		46.557	-120.475	6037	US
+borgoricco san michele delle badesse sant eufemia	Borgoricco-San Michele delle Badesse-Sant'Eufemia		45.535	11.941	6036	IT
+meridianville	Meridianville		34.851	-86.572	6021	US
+monga	Monga		5.476	-3.661	5902	CI
+divnomorskoye	Divnomorskoye		44.502	38.134	5880	RU
+мурованые куриловцы	Murovani Kurylivtsi	Мурованые Куриловцы	48.718	27.531	5859	UA
+муровані курилівці	Murovani Kurylivtsi	Муровані Курилівці	48.718	27.531	5859	UA
+kolodeznyy	Kolodeznyy		51.333	39.183	5857	RU
+士幌	Shihoro	士幌	43.167	143.250	5848	JP
+oyama higashicho	Ōyama-higashichō		35.750	139.706	5832	JP
+rio grande do piaui	Rio Grande do Piauí		-7.776	-43.135	5801	BR
+union	Union		38.946	-84.680	5795	US
+цаган аман	Tsagan Aman	Цаган Аман	47.563	46.720	5769	RU
+kolosovka	Kolosovka		56.469	73.617	5759	RU
+hausach	Hausach		48.284	8.176	5748	DE
+kolonia town	Kolonia Town		6.964	158.206	5681	FM
+زرین اباد	Zarrīn Rūd	زرین آباد	35.759	48.478	5664	IR
+زرین رود	Zarrīn Rūd	زرین رود	35.759	48.478	5664	IR
+granarolo dell emilia e viadagola	Granarolo dell'Emilia e Viadagola		44.553	11.443	5633	IT
+higashi nihombashi	Higashi-nihombashi		35.693	139.786	5628	JP
+union beach	Union Beach		40.447	-74.178	5595	US
+wadesboro	Wadesboro		34.968	-80.077	5584	US
+mahonda	Mahonda		-6.450	39.467	5569	TZ
+uniondale	Uniondale		-33.659	23.123	5421	ZA
+онгудаи	Onguday	Онгудай	50.750	86.134	5406	RU
+higashidate	Higashidate		36.867	140.433	5392	JP
+giarmata	Giarmata		45.838	21.311	5357	RO
+villa union	Villa Unión		28.222	-100.726	5350	MX
+copsa mica	Copşa Mică		46.117	24.250	5349	RO
+hildegarde	Hildegarde		46.123	-64.854	5327	CA
+meri rastila	Meri-Rastila		60.200	25.119	5327	FI
+harvest	Harvest		34.856	-86.751	5281	US
+de witt	De Witt		41.823	-90.538	5242	US
+sachkhere	Sachkhere		42.336	43.406	5235	GE
+kolo	Kolo		-29.689	27.688	5233	LS
+tiakur	Tiakur		-8.150	127.795	5227	ID
+la union	La Union		6.704	126.088	5221	PH
+wormhout	Wormhout		50.881	2.469	5216	FR
+higashifushimi	HIgashifushimi		35.725	139.560	5187	JP
+дмитровск орловскии	Dmitrovsk	Дмитровск-Орловский	52.505	35.146	5177	RU
+villa union	Villa Union		28.217	-100.717	5147	MX
+wadersloh	Wadersloh		51.733	8.250	5130	DE
+sekimachi higashi	Sekimachi-higashi		35.726	139.584	5076	JP
+angamacutiro de la union	Angamacutiro de la Unión		20.151	-101.710	5030	MX
+челарево	Čelarevo	Челарево	45.270	19.525	5017	RS
+dellwood	Dellwood		38.749	-90.286	5011	US
+oryahovo	Oryahovo		43.738	23.959	5007	BG
+bulri	Bulri		24.867	68.333	4997	PK
+hilders	Hilders		50.572	10.003	4973	DE
+也格孜托别	Egiztobe	也格孜托别	47.859	87.005	4960	CN
+也格孜托别乡	Egiztobe	也格孜托别乡	47.859	87.005	4960	CN
+łaskarzew	Łaskarzew		51.790	21.591	4893	PL
+union grove	Union Grove		42.688	-88.051	4891	US
+周溪乡	Zhouxi	周溪乡	31.817	108.477	4873	CN
+фарносава	Fornosovo	Фарносава	59.569	30.554	4841	RU
+kolochava	Kolochava		48.426	23.698	4839	UA
+la union	La Unión		26.820	-109.608	4812	MX
+la union	La Unión		-9.827	-76.802	4788	PE
+merine	Merine		40.334	18.224	4785	IT
+la union	La Union		9.086	125.536	4758	PH
+rio grande	Río Grande		-14.516	-75.199	4689	PE
+villa giardino	Villa Giardino		-31.050	-64.497	4679	AR
+dewitt	DeWitt		42.842	-84.569	4655	US
+union	Union		10.669	124.325	4581	PH
+moturoa	Moturoa		-39.064	174.036	4580	NZ
+meridiano	Meridiano		-20.359	-50.173	4572	BR
+ភម តងមង	Reaksmei Sameakki	ភូមិ តោងមោង	11.602	104.176	4571	KH
+sachseln	Sachseln		46.867	8.233	4511	CH
+ka mahonisi	Ka-Mahonisi		-23.056	30.636	4490	ZA
+la union	La Unión		8.850	-75.279	4427	CO
+cashel	Cashel		52.516	-7.886	4422	IE
+eurasburg	Eurasburg		47.854	11.406	4397	DE
+merisani	Merişani		44.968	24.743	4390	RO
+jundrov	Jundrov		49.209	16.553	4379	CZ
+nervesa della battaglia	Nervesa della Battaglia		45.812	12.198	4349	IT
+μαλια	Mália	Μάλια	35.284	25.463	4343	GR
+potenza picena	Potenza Picena		43.366	13.622	4326	IT
+meriel	Mériel		49.076	2.211	4319	FR
+сурсько литовське	Sursko-Lytovske	Сурсько-Литовське	48.338	34.937	4264	UA
+cazones de herrera	Cazones de Herrera		20.704	-97.310	4260	MX
+ابراهیم اباد اجيرلو	Ajīrlū	ابراهیم آباد اجيرلو	39.621	47.918	4259	IR
+seeheilbad graal muritz	Seeheilbad Graal-Müritz		54.251	12.251	4242	DE
+jundia	Jundiá		-8.935	-35.574	4176	BR
+san fermo della battaglia	San Fermo della Battaglia		45.809	9.047	4176	IT
+wadena	Wadena		46.442	-95.136	4176	US
+рамешки	Rameshki	Рамешки	57.344	36.044	4110	RU
+sinking spring	Sinking Spring		40.327	-76.011	4101	US
+چاه عینی	‘Alāmardasht	چاه عینی	27.625	52.998	4068	IR
+орлово	Orlovo	Орлово	51.759	39.588	4047	RU
+motuca	Motuca		-21.508	-48.151	4034	BR
+mongrando	Mongrando		45.528	8.007	4022	IT
+кыһыл хонуу	Krasnaya Polyana	Кыһыл Хонуу	43.680	40.204	4020	RU
+kolonyama	Kolonyama		-29.065	27.733	3989	LS
+mietingen	Mietingen		48.183	9.900	3986	DE
+ponte dell olio	Ponte dell'Olio		44.868	9.644	3984	IT
+merimbula	Merimbula		-36.889	149.910	3973	AU
+محی اباد	Moḩīābād	محی آباد	30.084	57.169	3930	IR
+鹿部	Shikabe	鹿部	42.030	140.823	3920	JP
+union springs	Union Springs		32.144	-85.715	3919	US
+meridian	Meridian		40.848	-79.962	3881	US
+زرین اباد	Pahleh	زرّین آباد	33.010	46.884	3870	IR
+زرین اباد بالا	Pahleh	زرّین آباد بالا	33.010	46.884	3870	IR
+sernaglia della battaglia	Sernaglia della Battaglia		45.871	12.133	3869	IT
+castiglione della pescaia	Castiglione della Pescaia		42.769	10.877	3860	IT
+la union del cuatro	La Unión del Cuatro		20.530	-103.370	3841	MX
+cazouls les beziers	Cazouls-lès-Béziers		43.392	3.101	3837	FR
+teuchitlan	Teuchitlán		20.685	-103.849	3774	MX
+fehraltorf	Fehraltorf		47.388	8.751	3767	CH
+wadestown	Wadestown		-41.267	174.767	3740	NZ
+jundia	Jundiá		-6.270	-35.327	3739	BR
+паша	Pasha	Паша	60.395	33.043	3718	RU
+дуван	Duvan	Дуван	55.695	57.902	3710	RU
+dell rapids	Dell Rapids		43.826	-96.706	3706	US
+umatilla	Umatilla		28.929	-81.666	3702	US
+bilyi kolodiaz	Bilyi Kolodiaz		50.204	37.113	3698	UA
+کنویس	Kenevīst	کنویس	36.293	59.823	3695	IR
+la union	La Unión		14.967	-89.290	3682	GT
+хатассы	Khatassy	Хатассы	61.906	129.633	3676	RU
+курисово	Kurisove	Курисово	46.969	30.959	3676	UA
+seefeld in tirol	Seefeld in Tirol		47.330	11.188	3648	AT
+koloniya zastav ye	Koloniya Zastav’ye		50.817	27.033	3642	UA
+hausen	Hausen		49.689	11.032	3625	DE
+куриловка	Kurylivka	Куриловка	49.660	37.703	3620	UA
+курилівка	Kurylivka	Курилівка	49.660	37.703	3620	UA
+kologriv	Kologriv		58.827	44.318	3605	RU
+sarre union	Sarre-Union		48.938	7.094	3572	FR
+merida	Merida		10.910	124.538	3570	PH
+洗新	Xixin	洗新	29.919	108.395	3541	CN
+val della torre	Val della Torre		45.155	7.445	3529	IT
+sant eufemia della fonte	Sant'Eufemia della Fonte		45.521	10.283	3500	IT
+sajokaza	Sajókaza		48.283	20.583	3494	HU
+pawa	Pawa		13.177	123.730	3486	PH
+hildrizhausen	Hildrizhausen		48.624	8.966	3474	DE
+zhovtantsi	Zhovtantsi		49.991	24.245	3469	UA
+tofoa koloua	Tofoa-Koloua		-21.156	-175.229	3467	TO
+сурское	Syrskoye	Сурское	52.571	39.531	3454	RU
+union city	Union City		40.202	-84.809	3447	US
+higashikanagawa	Higashikanagawa		35.479	139.637	3434	JP
+hausmannstatten	Hausmannstätten		46.991	15.511	3433	AT
+spezzano della sila	Spezzano della Sila		39.300	16.339	3419	IT
+sepikaha	Sépikaha		8.908	-5.045	3417	CI
+yarada	Yārāda		17.659	83.274	3406	IN
+kolon	Kolon		9.044	-4.215	3400	CI
+rio dell	Rio Dell		40.499	-124.106	3387	US
+kologo	Kologo		8.976	-6.887	3384	CI
+giano dell umbria	Giano dell'Umbria		42.834	12.578	3383	IT
+kolonowskie	Kolonowskie		50.653	18.385	3382	PL
+hlynyany	Hlynyany		49.824	24.514	3372	UA
+citta della pieve	Città della Pieve		42.959	12.007	3360	IT
+altzayanca	Altzayanca		19.431	-97.796	3353	MX
+sachsen bei ansbach	Sachsen bei Ansbach		49.290	10.660	3349	DE
+jundiai do sul	Jundiaí do Sul		-23.437	-50.248	3333	BR
+picerno	Picerno		40.640	15.642	3330	IT
+la bruffiere	La Bruffière		47.014	-1.198	3320	FR
+uniontown	Uniontown		40.975	-81.408	3309	US
+de witt	De Witt		34.293	-91.338	3292	US
+las quintas fronterizas	Las Quintas Fronterizas		28.691	-100.469	3290	US
+las quintas fronterizas colonia	Las Quintas Fronterizas Colonia		28.691	-100.469	3290	US
+harvey	Harvey		-33.079	115.915	3281	AU
+castione della presolana	Castione della Presolana		45.915	10.055	3273	IT
+hauswalde	Hauswalde		51.152	14.086	3265	DE
+dello	Dello		45.419	10.076	3259	IT
+recoaro terme	Recoaro Terme		45.704	11.222	3259	IT
+hausen am albis hausen dorf	Hausen am Albis / Hausen (Dorf)		47.245	8.533	3253	CH
+la union	La Unión		17.983	-101.806	3241	MX
+орловка	Orlovka	Орловка	44.691	44.174	3236	RU
+dalhousie	Dalhousie		48.064	-66.375	3223	CA
+union city	Union City		41.900	-79.845	3217	US
+hlynne	Hlynne		51.526	27.413	3215	UA
+νεα τιρυνθα	Néa Tírins	Νέα Τίρυνθα	37.608	22.820	3207	GR
+νεα τιρυνς	Néa Tírins	Νέα Τίρυνς	37.608	22.820	3207	GR
+хатанга	Khatanga	Хатанга	71.980	102.471	3205	RU
+teuchern	Teuchern		51.121	12.024	3197	DE
+west union	West Union		38.795	-83.545	3179	US
+світлополянськ	Svetlopolyansk	Світлополянськ	59.418	52.360	3176	RU
+cashmere	Cashmere		47.522	-120.470	3159	US
+motuo	Motuo		29.313	95.307	3157	CN
+tus e sofla	Tūs-e Soflá		36.484	59.519	3114	IR
+sajobabony	Sajóbábony		48.167	20.733	3113	HU
+wormleysburg	Wormleysburg		40.263	-76.914	3079	US
+νεα τριγλια	Néa Tríglia	Νέα Τρίγλια	40.306	23.207	3071	GR
+la union	La Unión		14.814	-88.408	3054	HN
+kolodenka	Kolodenka		50.586	26.316	3052	UA
+орловка	Orlivka	Орловка	45.317	28.440	3047	UA
+nanga merit	Nanga Merit		2.283	113.133	3016	MY
+sajolad	Sajólád		48.040	20.902	3001	HU
+ruaudin	Ruaudin		47.945	0.266	2994	FR
+wegliniec	Węgliniec		51.288	15.229	2992	PL
+arkel	Arkel		51.864	4.994	2980	NL
+світлогірське	Svitlohirske	Світлогірське	48.890	34.071	2980	UA
+alessandria della rocca	Alessandria della Rocca		37.568	13.453	2979	IT
+mynai	Mynai		48.589	22.275	2973	UA
+meridian	Meridian		39.540	-104.845	2970	US
+mongar	Mongar		27.275	91.240	2969	BT
+jinping	Jinping		31.208	109.935	2954	CN
+koloa poipu	Koloa-Poipu		21.894	-159.465	2936	US
+мызур	Mizur	Мызур	42.851	44.054	2934	RU
+giarratana	Giarratana		37.047	14.795	2932	IT
+hildale	Hildale		37.004	-112.967	2927	US
+meric	Meriç		41.192	26.421	2921	TR
+fonbeauzard	Fonbeauzard		43.678	1.434	2914	FR
+kolobovo	Kolobovo		56.702	41.342	2910	RU
+gadu	Gadu		17.629	121.611	2902	PH
+merikarvia	Merikarvia		61.858	21.500	2882	FI
+hausen	Hausen		47.464	8.210	2881	CH
+euratsfeld	Euratsfeld		48.082	14.932	2827	AT
+pona ouinlo	Pona-Ouinlo		6.741	-7.060	2814	CI
+harveys lake	Harveys Lake		41.383	-76.025	2791	US
+sachayoj	Sachayoj		-26.676	-61.814	2777	AR
+p irveli ot obaia	P’irveli Ot’obaia		42.486	41.623	2772	GE
+marciano della chiana	Marciano della Chiana		43.305	11.786	2757	IT
+ابراهیم سمیع	Ebrāhīm Samī‘	ابراهیم سمیع	38.956	46.668	2721	IR
+higashichichibu	Higashichichibu		36.058	139.195	2709	JP
+graafwater	Graafwater		-32.155	18.603	2708	ZA
+анадолка	Dolyns’ke	Анадолка	45.469	28.326	2705	UA
+wisconsin dells	Wisconsin Dells		43.627	-89.771	2705	US
+riogordo	Ríogordo		36.917	-4.293	2701	ES
+ابراهيم اباد	Ebrāhīmābād	ابراهيم آباد	35.972	46.833	2682	IR
+kolomak	Kolomak		49.841	35.300	2681	UA
+sachin ina	Sachin INA		21.092	72.859	2680	IN
+tamworth	Tamworth		43.860	-71.263	2673	US
+rio grande	Rio Grande		39.015	-74.882	2670	US
+eielson air force base	Eielson Air Force Base		64.663	-147.054	2647	US
+lake wynonah	Lake Wynonah		40.599	-76.164	2640	US
+mahounou akoue	Mahounou-Akoué		6.956	-5.377	2640	CI
+union juarez	Unión Juárez		15.063	-92.081	2635	MX
+meribel	Méribel		45.415	6.565	2626	FR
+sinkaha	Sinkaha		8.731	-5.423	2625	CI
+emona	Emona		-29.554	31.097	2590	ZA
+djahio	Djahio		4.868	-6.757	2587	CI
+royston	Royston		34.287	-83.110	2574	US
+wolston	Wolston		52.377	-1.395	2564	GB
+pawak	Pawak		8.016	124.256	2555	PH
+сурско михаиловка	Sursko-Mykhaylivka	Сурско-Михайловка	48.274	34.727	2552	UA
+сурсько михаилівка	Sursko-Mykhaylivka	Сурсько-Михайлівка	48.274	34.727	2552	UA
+куриловка	Kurylivka	Куриловка	48.576	34.605	2551	UA
+курилівка	Kurylivka	Курилівка	48.576	34.605	2551	UA
+palazzolo dello stella	Palazzolo dello Stella		45.798	13.088	2544	IT
+swalluwnest	Swalluwnest		-26.232	30.871	2520	ZA
+かふか	Kafukamura	かふか	45.302	141.041	2509	JP
+wolsingham	Wolsingham		54.731	-1.883	2503	GB
+самохваловичи	Samakhvalavichy	Самохваловичи	53.740	27.504	2500	BY
+de wijk	De Wijk		52.673	6.290	2495	NL
+alftanes	Álftanes		64.100	-22.017	2484	IS
+suaza	Suaza		1.976	-75.795	2481	CO
+san cipriano picentino	San Cipriano Picentino		40.720	14.872	2475	IT
+acquaviva picena	Acquaviva Picena		42.940	13.822	2468	IT
+gadung	Gadung		6.803	124.020	2456	PH
+aspatria	Aspatria		54.766	-3.328	2454	GB
+mahounou nanafoue	Mahounou-Nanafoué		6.811	-5.138	2443	CI
+fußgonheim	Fußgönheim		49.461	8.292	2436	DE
+haus im ennstal	Haus im Ennstal		47.411	13.768	2429	AT
+северо курильск	Kasivobara	Северо-Курильск	50.673	156.124	2422	RU
+east uniontown	East Uniontown		39.900	-79.698	2419	US
+monguel	Mônguel		16.424	-13.141	2417	MR
+uniontown	Uniontown		32.450	-87.514	2415	US
+castagnole delle lanze	Castagnole delle Lanze		44.750	8.150	2410	IT
+hausen	Hausen		47.681	7.840	2410	DE
+west union	West Union		42.963	-91.808	2409	US
+mount union	Mount Union		40.385	-77.882	2396	US
+la union	La Unión		15.717	-87.000	2382	HN
+زرین اباد	Zarrīnābād	زرین آباد	36.426	48.282	2374	IR
+union	Union		9.757	126.110	2368	PH
+kolokaha	Kolokaha		8.972	-5.193	2365	CI
+el fuerte de la union	El Fuerte de la Unión		19.431	-97.561	2356	MX
+wenceslau braz	Wenceslau Braz		-22.535	-45.362	2356	BR
+нижня дуванка	Nyzhnia Duvanka	Нижня Дуванка	49.586	38.172	2353	UA
+нижняя дуванка	Nyzhnia Duvanka	Нижняя Дуванка	49.586	38.172	2353	UA
+haag am hausruck	Haag am Hausruck		48.184	13.644	2349	AT
+alfta	Alfta		61.347	16.075	2348	SE
+koloriang	Koloriāng		27.910	93.355	2345	IN
+union	Unión		-35.154	-65.946	2341	AR
+дуванкои	Verkhnosadove	Дуванко́й	44.689	33.702	2331	UA
+mongua	Mongua		5.751	-72.803	2322	CO
+نزلة عيسى	Nazlat ‘Īsá	نزلة عيسى	32.416	35.059	2313	PS
+si in	Si In		24.245	97.292	2306	MM
+mongui	Monguí		5.722	-72.849	2299	CO
+union	Union		44.211	-69.274	2297	US
+reconvilier	Reconvilier		47.234	7.222	2291	CH
+sajoszoged	Sajószöged		47.950	21.000	2289	HU
+oistins	Oistins		13.071	-59.546	2285	BB
+union	Union		11.761	121.896	2285	PH
+merignies	Mérignies		50.506	3.110	2270	FR
+union	Union		10.047	124.515	2270	PH
+khachpar	Khachpar		40.125	44.406	2262	AM
+heci	Heci		47.343	26.662	2254	RO
+grumolo delle abbadesse	Grumolo delle Abbadesse		45.517	11.672	2249	IT
+fesches le chatel	Fesches-le-Châtel		47.524	6.905	2245	FR
+روشت بزرج	Ravesht-e Bozorg	روشت بزرج	37.373	46.111	2231	IR
+union ejidal tierra y libertad	Unión Ejidal Tierra y Libertad		19.657	-98.338	2210	MX
+sajovamos	Sajóvámos		48.182	20.831	2206	HU
+zlutice	Žlutice		50.092	13.163	2187	CZ
+խուրում	Horom	Խուրում	40.660	43.890	2162	AM
+recodo	Recodo		11.949	123.737	2160	PH
+орловат	Orlovat	Орловат	45.242	20.581	2159	RS
+sachsenhagen	Sachsenhagen		52.397	9.268	2154	DE
+merizo village	Merizo Village		13.266	144.669	2152	GU
+пуило	Piylo	Пуйло	49.003	24.310	2150	UA
+koloa	Koloa		21.904	-159.467	2144	US
+pawa	Pawa		11.563	122.817	2138	PH
+pawa	Pawa		13.133	123.891	2123	PH
+union	Union		45.208	-117.865	2120	US
+kolodne	Kolodne		48.165	23.600	2119	UA
+نخل ابراهيمی	Nakhl-e Ebrāhīmī	نخل ابراهيمی	27.131	56.915	2094	IR
+nobile monguzzo	Nobile-Monguzzo		45.780	9.230	2092	IT
+citta giardino	Città Giardino		37.104	15.212	2082	IT
+деспотово	Despotovo	Деспотово	45.460	19.527	2077	RS
+mong pawk	Möng Pawk		22.006	99.311	2069	MM
+hausen	Hausen		48.860	12.006	2068	DE
+орловскии	Orlovskiy	Орловский	51.042	114.848	2045	RU
+hausen	Hausen		49.870	9.210	2033	DE
+wremen	Wremen		53.650	8.517	2023	DE
+hausen	Hausen		50.542	7.407	2009	DE
+dellok	Dellok		16.041	97.918	2000	MM
+hildebran	Hildebran		35.714	-81.422	2000	US
+mietne	Miętne		51.921	21.575	2000	PL
+rio grande	Río Grande		20.344	-102.006	1995	MX
+нерушаи	Nerushay	Нерушай	45.664	29.515	1993	UA
+meri	Merì		38.166	15.250	1988	IT
+union	Union		32.572	-89.121	1987	US
+cehal	Cehal		47.383	22.600	1976	RO
+hausmening	Hausmening		48.071	14.814	1967	AT
+hauset	Hauset		50.711	6.070	1962	BE
+union city	Union City		35.392	-97.941	1942	US
+kosbucagı	Kösbucağı		36.686	34.247	1933	TR
+snyachiv	Snyachiv		48.191	25.845	1932	UA
+самодед	Samoded	Самодед	63.608	40.511	1928	RU
+merindol	Mérindol		43.755	5.204	1925	FR
+wadeye	Wadeye		-14.238	129.522	1924	AU
+merin	Měřín		49.393	15.884	1910	CZ
+sachsenhausen	Sachsenhausen		51.243	9.010	1903	DE
+castanea delle furie	Castanea delle Furie		38.262	15.522	1888	IT
+oliva de merida	Oliva de Mérida		38.791	-6.124	1888	ES
+hildisrieden	Hildisrieden		47.151	8.226	1882	CH
+аблеш	Prudy	Абле́ш	45.239	34.702	1876	UA
+aspasia	Aspásia		-20.159	-50.727	1873	BR
+sepidouo	Sépidouo		8.984	-3.125	1866	CI
+monghidoro	Monghidoro		44.223	11.323	1861	IT
+union buena vista	Unión Buena Vista		16.486	-92.818	1847	MX
+світязь	Svityaz	Світязь	51.482	23.859	1845	UA
+unionville	Unionville		31.435	-83.510	1845	US
+union roja	Unión Roja		15.047	-92.217	1829	MX
+unionville	Unionville		40.477	-93.003	1815	US
+recogne	Recogne		49.912	5.354	1810	BE
+aspang markt	Aspang Markt		47.550	16.083	1804	AT
+zhovte	Zhovte		48.496	33.544	1797	UA
+tegizchil	Tegizchil		42.565	78.421	1791	KG
+mietoinen	Mietoinen		60.633	21.933	1785	FI
+harvey	Harvey		47.770	-99.935	1779	US
+fehring	Fehring		46.936	16.012	1777	AT
+sachica	Sáchica		5.585	-73.542	1774	CO
+monte obscuro	Monte Obscuro		22.220	-101.029	1771	MX
+wormley	Wormley		51.136	-0.647	1770	GB
+seyring	Seyring		48.333	16.483	1757	AT
+meriden	Meriden		52.438	-1.644	1753	GB
+ponton dell elce	Ponton dell'Elce		42.023	12.235	1736	IT
+اميدچه	Omīdcheh	اُميدچِه	38.287	48.141	1710	IR
+feroleto della chiesa	Feroleto della Chiesa		38.466	16.070	1709	IT
+union point	Union Point		33.616	-83.075	1709	US
+haussy	Haussy		50.218	3.477	1704	FR
+san martino della battaglia	San Martino della Battaglia		45.438	10.601	1701	IT
+giardinello	Giardinello		38.087	13.156	1699	IT
+hlyns k	Hlyns'k		50.060	23.900	1698	UA
+asparetto	Asparetto		45.220	11.183	1688	IT
+meridian hills	Meridian Hills		39.890	-86.157	1682	US
+harvington	Harvington		52.141	-1.923	1680	GB
+libre union	Libre Unión		20.707	-88.809	1671	MX
+obaix	Obaix		50.530	4.361	1666	BE
+самош	Samoš	Самош	45.203	20.774	1658	RS
+eurasburg	Eurasburg		48.333	11.083	1657	DE
+hlynsk	Hlynsk		48.955	32.901	1654	UA
+union	Unión		-24.808	-56.521	1653	PY
+hlynytsya	Hlynytsya		48.334	25.705	1641	UA
+کفری	Kafrī	کفری	29.501	52.486	1636	IR
+kolodeje	Koloděje		50.063	14.643	1626	CZ
+la union	La Unión		-2.850	-78.783	1622	EC
+la union	La Unión		20.262	-97.871	1622	MX
+gorgo della chiesa	Gorgo della Chiesa		45.787	12.563	1618	IT
+recoveco	Recoveco		24.995	-107.728	1618	MX
+royston	Royston		49.647	-124.947	1616	CA
+dykivka	Dykivka		48.779	32.846	1615	UA
+la meilleraie tillay	La Meilleraie-Tillay		46.741	-0.846	1613	FR
+moio della civitella pellare	Moio della Civitella-Pellare		40.247	15.269	1611	IT
+світле	Svetloye	Світле	45.633	34.663	1608	UA
+курильск	Kuril’sk	Кури́льск	45.227	147.878	1607	RU
+union buenavista	Unión Buenavista		15.794	-92.545	1600	MX
+մեծ ղալանջա	Marmashen	Մեծ Ղալանջա	40.835	43.778	1598	AM
+madonna dell acqua	Madonna dell'Acqua		43.743	10.375	1595	IT
+ابراهيم اباد	Ebrāhīmābād	ابراهيم آباد	34.203	50.046	1593	IR
+union city	Union City		42.067	-85.136	1584	US
+boege	Boëge		46.207	6.404	1574	FR
+reith bei seefeld	Reith bei Seefeld		47.300	11.200	1574	AT
+merisani	Merișani		44.252	24.875	1567	RO
+rovere della luna	Roverè della Luna		46.250	11.172	1565	IT
+wenceslao escalante	Wenceslao Escalante		-33.172	-62.769	1549	AR
+mata obscura	Mata Obscura		19.218	-96.854	1539	MX
+merimasku	Merimasku		60.483	21.867	1538	FI
+santa maria della versa	Santa Maria della Versa		44.988	9.300	1534	IT
+sustedt	Süstedt		52.862	8.922	1533	DE
+hausleiten	Hausleiten		48.383	16.100	1522	AT
+ابراهيم اباد	Ebrāhīmābād	ابراهيم آباد	32.102	54.095	1509	IR
+gyundyukoru	Gyundyukoru		37.142	40.501	1507	TR
+sepidar	Sepīdār		30.596	51.363	1503	IR
+meillac	Meillac		48.412	-1.813	1497	FR
+meridian	Meridian		34.427	-97.978	1493	US
+самотоевка	Samotoyivka	Самотоевка	50.808	35.152	1487	UA
+самотоівка	Samotoyivka	Самотоївка	50.808	35.152	1487	UA
+bueil	Bueil		48.932	1.443	1480	FR
+dellfeld	Dellfeld		49.234	7.474	1472	DE
+jadval e torki	Jadval-e Torkī		29.270	51.908	1471	IR
+madonna dell albero	Madonna Dell'Albero		44.381	12.200	1471	IT
+saubens	Saubens		43.478	1.354	1465	FR
+قية باشى بزرج	Qayah Bāshī	قية باشى بزرج	39.110	47.218	1456	IR
+ancy sur moselle	Ancy-sur-Moselle		49.057	6.058	1455	FR
+meilhan sur garonne	Meilhan-sur-Garonne		44.521	0.033	1451	FR
+monguelfo	Monguelfo		46.758	12.106	1450	IT
+ponte della venturina	Ponte della Venturina		44.130	10.991	1450	IT
+neumarkt im hausruckkreis	Neumarkt im Hausruckkreis		48.273	13.728	1443	AT
+la union	La Unión		17.848	-92.496	1442	MX
+sajopetri	Sajópetri		48.035	20.888	1439	HU
+new union	New Union		35.533	-86.081	1431	US
+cash	Cash		16.264	-92.098	1429	MX
+fort recovery	Fort Recovery		40.413	-84.776	1429	US
+самоков	Samokov	Самоков	41.683	21.146	1429	MK
+meridian	Meridian		31.923	-97.657	1427	US
+mongana	Mongana		9.962	-6.265	1420	CI
+самоилівка	Iverske	Самойлівка	48.640	36.959	1419	UA
+castelnuovo della daunia	Castelnuovo della Daunia		41.581	15.118	1412	IT
+merida	Mérida		16.567	-93.817	1412	MX
+harvey	Harvey		46.495	-87.354	1393	US
+kawt dun	Kawt Dun		16.437	96.166	1392	MM
+giarmata vii	Giarmata-Vii		45.800	21.300	1371	RO
+unionville	Unionville		35.622	-86.593	1368	US
+dalheim	Dalheim		49.541	6.260	1364	LU
+тогаилы	Kormovoye	Тогайлы́	45.500	33.612	1360	UA
+south uniontown	South Uniontown		39.893	-79.747	1360	US
+nokesville	Nokesville		38.699	-77.580	1354	US
+mahora	Mahora		39.217	-1.733	1346	ES
+hausern	Häusern		47.750	8.167	1340	DE
+merimeri	Mériméri		9.303	-6.376	1335	CI
+san giovanni incarico	San Giovanni Incarico		41.500	13.559	1321	IT
+okalongo	Okalongo		-17.440	15.332	1320	NA
+las quemazones	Las Quemazones		25.686	-108.452	1319	MX
+kolongonoua	Kolongonoua		7.675	-5.162	1313	CI
+zhovte	Zhovte		48.649	39.109	1312	UA
+santa caterina dello ionio marina	Santa Caterina dello Ionio Marina		38.527	16.571	1311	IT
+loro piceno	Loro Piceno		43.164	13.412	1308	IT
+wadena	Wadena		51.950	-103.801	1306	CA
+meillonnas	Meillonnas		46.244	5.350	1305	FR
+mynaral	Mynaral		45.443	73.655	1303	KZ
+rokiciny kolonia	Rokiciny-Kolonia		51.665	19.783	1300	PL
+la union ejido mexcaltepec	La Unión Ejido Mexcaltepec		19.608	-97.711	1295	MX
+moriago della battaglia	Moriago della Battaglia		45.866	12.101	1295	IT
+هیماء	Haymā’	هیماء	19.959	56.276	1294	OM
+світле	Svitle	Світле	48.398	37.115	1286	UA
+ابراهیم اباد	Ebrāhīmābād-e ‘Olyā	ابراهیم آباد	36.415	55.724	1284	IR
+ابراهیم اباد علیا	Ebrāhīmābād-e ‘Olyā	ابراهیم آباد علیا	36.415	55.724	1284	IR
+ابراهيماباد پايين	Ebrāhīmābād-e ‘Olyā	اِبراهيمابادِ پائين	36.415	55.724	1284	IR
+montefiore dell aso	Montefiore dell'Aso		43.053	13.755	1278	IT
+el susto	El Susto		20.059	-98.495	1276	MX
+la union	La Unión		20.892	-97.665	1268	MX
+san giacomo delle segnate	San Giacomo delle Segnate		44.974	11.034	1264	IT
+valea merilor	Valea Merilor		44.472	24.656	1259	RO
+sustrum	Sustrum		52.911	7.282	1258	DE
+sachsenkam	Sachsenkam		47.805	11.644	1251	DE
+sustinente	Sustinente		45.071	11.022	1250	IT
+colonia wenceslao labra	Colonia Wenceslao Labra		19.828	-99.124	1248	MX
+merisani	Merișani		44.117	25.400	1248	RO
+новии світ	Novyi Svit	Новий Світ	44.831	34.914	1248	UA
+stadl hausruck	Stadl-Hausruck		48.083	13.852	1244	AT
+khachaghbyur	Khachaghbyur		40.168	45.693	1242	AM
+villa union	Villa Unión		18.854	-96.981	1213	MX
+neve yaraq	Neve Yaraq		32.133	34.924	1210	IL
+kolonga	Kolonga		-21.133	-175.067	1206	TO
+saubrigues	Saubrigues		43.611	-1.314	1204	FR
+kolonia opacz	Kolonia Opacz		52.179	20.901	1200	PL
+union bay	Union Bay		49.584	-124.886	1200	CA
+kolontayiv	Kolontayiv		49.980	34.960	1192	UA
+alli meria	Álli Meriá		39.370	22.983	1188	GR
+падь мельничная	Pad’ Mel’nichnaya	Падь Мельничная	52.161	104.380	1185	RU
+le breil sur merize	Le Breil-sur-Mérize		48.008	0.477	1181	FR
+aspach le haut	Aspach-le-Haut		47.777	7.131	1180	FR
+sajooros	Sajóörös		47.950	21.033	1180	HU
+экимчан	Ekimchan	Экимчан	53.069	132.940	1177	RU
+union springs	Union Springs		42.840	-76.693	1175	US
+merii petchii	Merii Petchii		44.735	26.301	1171	RO
+san francisco la union	San Francisco la Unión		14.924	-91.542	1170	GT
+kolokaha	Kolokaha		9.048	-6.094	1162	CI
+fort mahon plage	Fort-Mahon-Plage		50.340	1.560	1158	FR
+union de corrientes	Unión de Corrientes		21.976	-105.431	1156	MX
+zlutava	Žlutava		49.200	17.490	1148	CZ
+kolonza	Kolonza		10.649	-6.407	1144	CI
+union hall	Union Hall		37.019	-79.686	1138	US
+іскрівка	Iskrivka	Іскрівка	48.194	33.385	1137	UA
+aspach le bas	Aspach-le-Bas		47.761	7.151	1131	FR
+тогали	Sofiyivka	Тогали	46.906	36.326	1128	UA
+тогалы	Sofiyivka	Тогалы	46.906	36.326	1128	UA
+asparn an der zaya	Asparn an der Zaya		48.583	16.500	1127	AT
+saubion	Saubion		43.671	-1.348	1127	FR
+valverde de merida	Valverde de Mérida		38.911	-6.220	1123	ES
+δραγομανιτσα	Ápsalos	Δραγομανίτσα	40.892	22.057	1121	GR
+dalheim	Dalheim		51.150	6.183	1119	DE
+kolosky	Kolosky		45.271	33.300	1116	UA
+pinto recodo	Pinto Recodo		-6.379	-76.604	1116	PE
+la meilleraye de bretagne	La Meilleraye-de-Bretagne		47.560	-1.402	1113	FR
+barra de cazones	Barra de Cazones		20.723	-97.203	1111	MX
+wolsdorf	Wolsdorf		52.191	10.939	1108	DE
+la union	La Union		31.951	-106.662	1106	US
+орлове	Orlove	Орлове	47.068	35.584	1105	UA
+weglowka	Węglówka		49.734	20.086	1100	PL
+la union	La Union		17.899	-88.881	1099	MX
+cashton	Cashton		43.742	-90.779	1097	US
+dellwood	Dellwood		45.090	-92.972	1094	US
+meridian station	Meridian Station		32.550	-88.618	1090	US
+sachkovichi	Sachkovichi		52.346	32.225	1090	RU
+ancy le franc	Ancy-le-Franc		47.776	4.164	1089	FR
+el valle de la union	El Valle de La Unión		9.238	-79.660	1081	PA
+meilhan	Meilhan		43.864	-0.706	1080	FR
+wade	Wade		30.642	-88.570	1074	US
+rio grande	Río Grande		8.432	-80.487	1070	PA
+mahone bay	Mahone Bay		44.449	-64.382	1064	CA
+furdenheim	Furdenheim		48.611	7.561	1061	FR
+sachsenburg	Sachsenburg		46.829	13.355	1061	AT
+zhovnyne	Zhovnyne		49.381	32.681	1058	UA
+el recodo	El Recodo		27.077	-109.528	1050	MX
+union juarez	Unión Juárez		16.128	-91.933	1050	MX
+sache	Saché		47.247	0.545	1046	FR
+merino	Merino		20.494	-100.883	1044	MX
+meri	Meri		44.834	26.309	1043	RO
+camerata picena	Camerata Picena		43.578	13.352	1040	IT
+la union paso largo	La Unión Paso Largo		20.143	-96.999	1038	MX
+poggio picenze	Poggio Picenze		42.321	13.540	1036	IT
+світлодолинське	Svitlodolynske	Світлодолинське	46.091	29.587	1034	UA
+el recodo de san jose axalco	El Recodo de San José Axalco		19.203	-98.903	1032	MX
+merijarvi	Merijärvi		64.300	24.450	1032	FI
+aspach	Aspach		47.642	7.234	1030	FR
+світле	Svitle	Світле	48.309	37.230	1025	UA
+torre de picenardi	Torre de' Picenardi		45.143	10.288	1021	IT
+villa tejupam de la union	Villa Tejúpam de la Unión		17.663	-97.471	1020	MX
+глазовка	Glazovka	Глазовка	45.388	36.580	1018	UA
+глазівка	Glazovka	Глазівка	45.388	36.580	1018	UA
+орловское	Orlovskoye	Орловское	45.811	33.973	1014	UA
+union agropecuarios lazaro cardenas del norte	Unión Agropecuarios Lázaro Cárdenas del Norte		25.832	-100.384	1014	MX
+union juarez	Unión Juárez		17.281	-92.400	1012	MX
+teuchel	Teuchel		51.888	12.646	1009	DE
+giardina gallotti	Giardina Gallotti		37.351	13.523	1008	IT
+dalheim	Dalheim		49.827	8.295	1007	DE
+union de azuero	Unión de Azuero		9.158	-79.168	1004	PA
+ottnang am hausruck	Ottnang am Hausruck		48.096	13.658	1003	AT
+kolodeznoye	Kolodeznoye		45.227	34.337	997	UA
+wolfsegg am hausruck	Wolfsegg am Hausruck		48.107	13.673	972	AT
+susticacan	Susticacán		22.611	-103.099	932	MX
+sepino	Sepino		41.408	14.619	925	IT
+hausbrunn	Hausbrunn		48.626	16.828	922	AT
+san biagio della cima	San Biagio della Cima		43.818	7.651	913	IT
+monte giardino	Monte Giardino		43.909	12.482	910	SM
+umatac village	Umatac Village		13.298	144.663	903	GU
+san nicola dell alto	San Nicola dell'Alto		39.291	16.972	898	IT
+fai della paganella	Fai della Paganella		46.178	11.069	884	IT
+haus	Haus		47.410	13.767	880	AT
+west union	West Union		39.296	-80.777	831	US
+kolomatske	Kolomatske		49.609	34.768	814	UA
+san pedro de merida	San Pedro de Mérida		38.950	-6.186	791	ES
+wormeldange	Wormeldange		49.611	6.405	786	LU
+mongiuffi melia	Mongiuffi Melia		37.903	15.275	783	IT
+sant andrea apostolo dello ionio	Sant'Andrea Apostolo dello Ionio		38.622	16.530	770	IT
+san giorgio della richinvelda	San Giorgio della Richinvelda		46.048	12.869	742	IT
+santa caterina dello ionio	Santa Caterina dello Ionio		38.533	16.522	733	IT
+calvagese della riviera	Calvagese della Riviera		45.539	10.446	728	IT
+giarole	Giarole		45.061	8.567	702	IT
+nuova conza della campania	Nuova Conza della Campania		40.859	15.336	695	IT
+dellach im drautal	Dellach im Drautal		46.737	13.078	677	AT
+montalto delle marche	Montalto delle Marche		42.990	13.608	669	IT
+incahuasi	Incahuasi		-6.237	-79.315	644	PE
+hauskirchen	Hauskirchen		48.613	16.759	624	AT
+eads	Eads		38.481	-102.782	608	US
+crosio della valle	Crosio della Valle		45.760	8.770	606	IT
+las yaras	Las Yaras		-17.864	-70.561	585	PE
+dellach	Dellach		46.662	13.080	576	AT
+mongrassano	Mongrassano		39.526	16.112	563	IT
+union	Union		37.592	-80.544	559	US
+mongiana	Mongiana		38.515	16.319	557	IT
+calvi dell umbria	Calvi dell'Umbria		42.404	12.568	548	IT
+kolomyichykha	Kolomyichykha		49.448	37.972	527	UA
+chiusi della verna	Chiusi della Verna		43.697	11.935	485	IT
+mongardino	Mongardino		44.849	8.219	434	IT
+sachet	Sachet		46.370	11.931	419	IT
+union santena	Unión Santeña		8.835	-78.649	413	PA
+terfens	Terfens		47.324	11.644	406	AT
+ciperez	Cipérez		40.962	-6.266	376	ES
+saubraz	Saubraz		46.516	6.330	354	CH
+san pio delle camere	San Pio delle Camere		42.284	13.656	345	IT
+sant ilario dello ionio	Sant'Ilario dello Ionio		38.219	16.195	345	IT
+sale delle langhe	Sale delle Langhe		44.395	8.080	324	IT
+yarabamba	Yarabamba		-16.547	-71.475	323	PE
+belmonte piceno	Belmonte Piceno		43.092	13.539	317	IT
+aspariegos	Aspariegos		41.675	-5.600	306	ES
+cappella de picenardi	Cappella de' Picenardi		45.159	10.230	286	IT
+valle dell angelo	Valle dell'Angelo		40.344	15.368	278	IT
+aspa	Aspa		41.495	0.673	273	ES
+fontana delle monache	Fontana delle Monache		44.114	10.279	266	IT
+koloni	Koloni		34.749	32.466	264	CY
+conca della campania	Conca della Campania		41.332	13.991	242	IT
+merisi	Merisi		41.585	42.009	237	GE
+bruflat	Bruflat		60.888	9.641	235	NO
+monchio delle corti	Monchio delle Corti		44.412	10.124	230	IT
+mongnod	Mongnod		45.805	7.568	208	IT
+frinco	Frinco		45.004	8.172	183	IT
+carpineto della nora	Carpineto della Nora		42.334	13.861	175	IT
+albaretto della torre	Albaretto della Torre		44.596	8.065	88	IT
+castello dell acqua	Castello dell'Acqua		46.145	10.016	77	IT
+rio grande	Río Grande		7.719	-81.334	71	PA
+mongiardino ligure	Mongiardino Ligure		44.634	9.065	22	IT
+blello	Blello		45.838	9.571	7	IT

@@ -24,7 +24,7 @@ export class Globe {
     this.gl = gl;
     this.prog = this.link(vertex, fragment);
     gl.useProgram(this.prog);
-    for (const name of ['uCamPos', 'uCamF', 'uCamR', 'uCamU', 'uTan', 'uSun', 'uTime', 'uDay', 'uNight', 'uMask', 'uDetail', 'uNightDetail', 'uDetailBox', 'uDetailOn', 'uNightDetailOn', 'uHover', 'uSelected', 'uBorders', 'uClouds', 'uShift', 'uFar', 'uExposure'])
+    for (const name of ['uCamPos', 'uCamF', 'uCamR', 'uCamU', 'uTan', 'uSun', 'uTime', 'uDay', 'uNight', 'uMask', 'uDetail', 'uNightDetail', 'uDetailBox', 'uDetailOn', 'uNightDetailOn', 'uHover', 'uSelected', 'uBorders', 'uClouds', 'uSky', 'uSkyOn', 'uShift', 'uFar', 'uExposure'])
       this.u[name] = gl.getUniformLocation(this.prog, name);
     // One triangle that covers the screen.
     const buf = gl.createBuffer();
@@ -33,7 +33,7 @@ export class Globe {
     const loc = gl.getAttribLocation(this.prog, 'aPos');
     gl.enableVertexAttribArray(loc);
     gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
-    for (const [name, unit] of [['uDay', 0], ['uNight', 1], ['uMask', 2], ['uDetail', 3], ['uNightDetail', 4]] as const) {
+    for (const [name, unit] of [['uDay', 0], ['uNight', 1], ['uMask', 2], ['uDetail', 3], ['uNightDetail', 4], ['uSky', 5]] as const) {
       this.tex[name] = this.blank(unit);
       gl.uniform1i(this.u[name], unit);
     }
@@ -95,6 +95,13 @@ export class Globe {
     this.upload('uDay', 0, d);
     this.upload('uNight', 1, n);
   }
+
+  /** Yesterday's real clouds (see clouds.ts): red is cloud, green is where a satellite saw anything. */
+  setClouds(map: RawPixels) {
+    this.upload('uSky', 5, map);
+    this.skyOn = true;
+  }
+  private skyOn = false;
 
   /** Land in red, borders in green, each country's number in blue, drawn once from the borders file. */
   buildMask(countries: Country[], w: number, h: number) {
@@ -170,6 +177,7 @@ export class Globe {
     gl.uniform1f(this.u.uSelected, opts.selected);
     gl.uniform1f(this.u.uBorders, Math.max(0, Math.min(1, (1.6 - view.alt) / 1.2)));
     gl.uniform1f(this.u.uClouds, opts.clouds);
+    gl.uniform1f(this.u.uSkyOn, this.skyOn ? 1 : 0);
     gl.uniform2f(this.u.uShift, opts.shift[0], opts.shift[1]);
     const far = Math.max(0, Math.min(1, (view.alt - 0.08) / 0.4));
     gl.uniform1f(this.u.uFar, far);

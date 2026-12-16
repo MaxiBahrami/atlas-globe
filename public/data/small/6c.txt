@@ -1,0 +1,539 @@
+ATWN-SMALL	1	108
+لالجین	Lālejīn	لالجین	34.975	48.476	14916	IR
+لالجين	Lālejīn	لالَجين	34.975	48.476	14916	IR
+sao francisco do para	São Francisco do Pará		-1.169	-47.795	14894	BR
+メンタヒカシ	Mendahigashi	メンダヒガシ	32.242	130.897	14676	JP
+cherang ruku	Cherang Ruku		5.871	102.495	14656	MY
+sao felix do araguaia	São Félix do Araguaia		-11.617	-50.669	14332	BR
+heggadadevankote	Heggadadevankote		12.088	76.330	14313	IN
+qianhai bay area	Qianhai Bay Area		22.536	113.887	14239	CN
+kiruhura	Kiruhura		-0.197	30.844	14000	UG
+bicas	Bicas		-21.725	-43.059	13978	BR
+pagsangahan	Pagsañgahan		13.216	122.543	13573	PH
+muynoq	Mŭynoq		43.768	59.021	13500	UZ
+месембрія	Nesebar	Месембрія	42.659	27.736	13347	BG
+الطارف	El Tarf	الطارف	36.767	8.314	13346	DZ
+new ulm	New Ulm		44.312	-94.461	13327	US
+ghaura	Ghaura		24.506	79.078	13301	IN
+zaouia ait ishak	Zaouïa Aït Ishak		32.762	-5.725	13299	MA
+bijni	Bijni		26.496	90.703	13257	IN
+شهرك خاور شهر	Khāvar Shahr	شَهرَكِ خاوَر شَهر	35.556	51.559	13203	IR
+el carril	El Carril		-25.072	-65.493	13124	AR
+dolbeau mistassini	Dolbeau-Mistassini		48.879	-72.231	12916	CA
+rezzato	Rezzato		45.512	10.317	12779	IT
+直升	Zhisheng	直升	29.374	105.653	12750	CN
+banbalah	Banbalah		35.700	10.800	12367	TN
+henlow	Henlow		52.030	-0.286	12320	GB
+el carmen	El Carmen		-36.898	-72.026	12277	CL
+el carmen	El Carmen		-36.291	-72.037	12277	CL
+temirlanovka	Temirlanovka		42.600	69.258	12245	KZ
+sao francisco do maranhao	São Francisco do Maranhão		-6.251	-42.870	12218	BR
+ban bachiang	Ban Bachiang		15.253	105.932	12116	LA
+el carmen	El Carmen		8.511	-73.448	12001	CO
+ירוחם	Yeroẖam	ירוחם	30.988	34.932	11989	IL
+taskent	Taşkent		36.924	32.491	11838	TR
+rurrenabaque	Rurrenabaque		-14.441	-67.528	11749	BO
+sao felix da marinha	São Félix da Marinha		41.036	-8.623	11685	PT
+mexico	Mexico		39.170	-91.883	11660	US
+الدبه سودان	Ad Dabbah	الدبه، سودان	18.050	30.950	11626	SD
+skofja loka	Škofja Loka		46.166	14.306	11619	SI
+el campo	El Campo		29.197	-96.270	11604	US
+atescatempa	Atescatempa		14.175	-89.742	11543	GT
+редкино	Redkino	Редкино	56.648	36.297	11507	RU
+henley on thames	Henley-on-Thames		51.533	-0.900	11494	GB
+بنی عباس	Béni Abbès	بنی عباس	30.133	-2.166	11416	DZ
+板溪	Banxi	板溪	28.734	108.817	11164	CN
+lantana	Lantana		26.587	-80.052	11136	US
+niesky	Niesky		51.292	14.821	11111	DE
+sao felix	São Félix		-12.605	-38.972	11026	BR
+temiskaming shores	Temiskaming Shores		47.494	-79.715	10442	CA
+кемин	Kemin	Кемин	42.786	75.692	10354	KG
+鵜殿	Udono	鵜殿	33.737	136.011	10321	JP
+sao filipe	São Filipe		14.896	-24.496	10097	CV
+el casar	El Casar		38.531	-5.925	10031	ES
+san mateo mexicaltzingo	San Mateo Mexicaltzingo		19.211	-99.587	9693	MX
+sao felipe	São Felipe		-14.840	-41.395	9574	BR
+கரத	Garautha	கரௌதா	25.572	79.298	9489	IN
+jiraun kasba	Jiraūn Kasba		25.121	78.656	9426	IN
+东溪镇	Dōngxī Zhèn	东溪镇	30.272	108.068	9339	CN
+qiancheng	Qiancheng		27.185	109.765	9260	CN
+vettweiß	Vettweiß		50.733	6.600	9116	DE
+purpe	Purpe		64.480	76.690	9099	RU
+sao francisco do brejao	São Francisco do Brejão		-5.123	-47.386	9051	BR
+mogral	Mogrāl		12.573	74.958	8912	IN
+西窪	Saikubo	西窪	36.522	138.540	8850	JP
+abu ghaush	Abū Ghaush		31.806	35.109	8848	IL
+شهرك فتح اباد	Kārzīn	شهرك فتح آباد	28.409	53.108	8841	IR
+吉野町	Yoshino-chō	吉野町	34.396	135.858	8829	JP
+razvilka	Razvilka		55.592	37.741	8701	RU
+temirgoyevskaya	Temirgoyevskaya		45.114	40.280	8588	RU
+lycksele	Lycksele		64.595	18.674	8545	SE
+ақсу	Aksu	Ақсу	52.444	71.958	8543	KZ
+bicaz	Bicaz		46.917	26.067	8340	RO
+razvad	Răzvad		44.933	25.533	8305	RO
+新子安	Shinkoyasu	新子安	35.490	139.655	8227	JP
+buhlertal	Bühlertal		48.686	8.189	8144	DE
+pagsanghan	Pagsanghan		11.966	124.721	8024	PH
+kasbate el djena	Kasbate El Djena		27.020	1.045	8009	DZ
+santo domingo de guzman	Santo Domingo de Guzmán		19.593	-99.780	8008	MX
+revolucion mexicana	Revolución Mexicana		16.171	-93.075	7989	MX
+vradiyivka	Vradiyivka		47.864	30.589	7956	UA
+donji vakuf	Donji Vakuf		44.144	17.400	7955	BA
+saint yrieix la perche	Saint-Yrieix-la-Perche		45.514	1.203	7895	FR
+zaouiat djedidi	Zaouiat Djedidi		36.644	10.574	7886	TN
+loppi	Loppi		60.717	24.450	7622	FI
+cubati	Cubati		-6.866	-36.351	7580	BR
+meximieux	Meximieux		45.908	5.199	7467	FR
+شهرك ایزد شهر	Īzad Shahr	شهرك ایزد شهر	36.599	52.127	7439	IR
+sezimovo usti	Sezimovo Ústí		49.385	14.685	7420	CZ
+barrio de mexico	Barrio de México		19.282	-99.828	7414	MX
+mexia	Mexia		31.680	-96.482	7406	US
+albbruck	Albbruck		47.591	8.130	7372	DE
+banbasa	Banbasa		28.991	80.076	7138	IN
+豊郷町	Toyosato	豊郷町	35.200	136.230	7132	JP
+wanewa	Wanéwa		5.824	-6.112	7036	CI
+mistelbach	Mistelbach		48.570	16.577	6959	AT
+el campanario y oradel	El Campanario y Oradel		27.473	-99.620	6951	MX
+abcoude	Abcoude		52.273	4.969	6920	NL
+բերդ	Berd	Բերդ	40.881	45.389	6900	AM
+բերդագյուղ	Berd	Բերդագյուղ	40.881	45.389	6900	AM
+բերդգյուղ	Berd	Բերդգյուղ	40.881	45.389	6900	AM
+lantana	Lantana		33.091	-97.124	6874	US
+saint yrieix sur charente	Saint-Yrieix-sur-Charente		45.675	0.127	6832	FR
+cubas	Cubas		40.189	-3.835	6807	ES
+zaouiet kountech	Zaouiet Kountech		35.633	10.767	6713	TN
+坪林区	Pinglin	坪林区	24.935	121.710	6503	TW
+geithain	Geithain		51.055	12.697	6459	DE
+白沙镇	Baisha	白沙镇	29.372	106.926	6412	CN
+le mesnil esnard	Le Mesnil-Esnard		49.413	1.145	6380	FR
+sao francisco de goias	São Francisco de Goiás		-15.931	-49.261	6378	BR
+mistrato	Mistrató		5.296	-75.884	6263	CO
+sao francisco de paula	São Francisco de Paula		-20.710	-44.985	6187	BR
+biddu	Biddū		31.835	35.149	6180	PS
+coronel bicaco	Coronel Bicaco		-27.716	-53.701	6144	BR
+temizhbekskaya	Temizhbekskaya		45.446	40.845	6111	RU
+ko lanta	Ko Lanta		7.534	99.086	6090	TH
+жирнов	Zhirnov	Жирнов	48.171	41.126	6069	RU
+zaouiet ed debarh	Zaouiet ed Debarh		29.699	0.713	5915	DZ
+betxi	Betxí		39.933	-0.200	5902	ES
+mexicanos	Mexicanos		20.530	-101.072	5782	MX
+lanton	Lanton		44.707	-1.040	5765	FR
+sao francisco de sales	São Francisco de Sales		-19.863	-49.774	5732	BR
+豆坝	Douba	豆坝	33.257	105.468	5694	CN
+qihama	Qihama		33.381	101.986	5658	CN
+حوارة	Ḩuwwārah	حوارة	32.152	35.257	5633	PS
+orahovica donja	Orahovica Donja		44.653	18.370	5612	BA
+ungca	Ungca		10.750	122.550	5599	PH
+sao francisco de assis do piaui	São Francisco de Assis do Piauí		-8.238	-41.686	5572	BR
+حوارة	Huwara	حوارة	32.152	35.257	5570	PS
+حواره	Huwara	حواره	32.152	35.257	5570	PS
+donja mahala	Donja Mahala		45.043	18.670	5565	BA
+janja	Janja		44.666	19.247	5544	BA
+kfar vradim	Kfar Vradim		32.994	35.278	5534	IL
+fellsmere	Fellsmere		27.768	-80.601	5514	US
+նոր սոյլան	Vayk	Նոր Սոյլան	39.690	45.469	5453	AM
+sao francisco do piaui	São Francisco do Piauí		-7.251	-42.543	5392	BR
+سنجل	Sinjil	سنجل	32.033	35.265	5371	PS
+agba mbayassou	Agba-Mbayassou		7.115	-4.268	5366	CI
+zaouiet medien	Zaouiet Medien		36.768	9.089	5356	TN
+ձագ	Yeranos	Ձագ	40.204	45.192	5337	AM
+donji miholjac	Donji Miholjac		45.761	18.167	5330	HR
+capiago intimiano olmeda	Capiago-Intimiano-Olmeda		45.769	9.128	5270	IT
+vrontados	Vrontádos		38.409	26.129	5270	GR
+sao felipe d oeste	São Felipe d'Oeste		-11.902	-61.502	5258	BR
+شهرك امير اباد	Amīrābād	شَهرَكِ اَمير آباد	35.682	50.795	5221	IR
+scarperia	Scarperia		43.994	11.354	5163	IT
+goazra	Goazra		6.944	-5.969	5156	CI
+el castillo	El Castillo		19.547	-96.865	5154	MX
+fells point	Fells Point		39.283	-76.593	5057	US
+zaouiet azmour	Zaouiet Azmour		36.924	11.008	5057	TN
+temiscouata sur le lac	Témiscouata-sur-le-Lac		47.678	-68.877	5054	CA
+شهرك پرندك	Parandak	شَهرَكِ پَرَندَك	35.512	51.053	5038	IR
+lantapan	Lantapan		7.998	125.028	5021	PH
+biddinghuizen	Biddinghuizen		52.455	5.693	5010	NL
+temin	Temin		5.532	-3.272	4990	CI
+mistretta	Mistretta		37.928	14.358	4976	IT
+облешево	Oblesevo	Облешево	41.883	22.334	4972	MK
+loppem	Loppem		51.157	3.196	4913	BE
+cuba	Cuba		38.165	-7.892	4878	PT
+sao francisco do gloria	São Francisco do Glória		-20.789	-42.267	4800	BR
+temirtau	Temirtau		53.138	87.454	4723	RU
+ақсу аюлы	Aksu-Ayuly	Ақсу-Аюлы	48.768	73.673	4721	KZ
+el caney	El Caney		21.300	-78.483	4597	CU
+ақсуат	Aksuat	Ақсуат	47.761	82.809	4549	KZ
+janjanbureh	Janjanbureh		13.540	-14.764	4547	GM
+el carpio	El Carpio		37.941	-4.497	4483	ES
+atessa	Atessa		42.070	14.450	4410	IT
+scarborough	Scarborough		43.578	-70.322	4403	US
+sao felix de balsas	São Félix de Balsas		-7.083	-44.813	4402	BR
+редковцы	Ridkivtsi	Редковцы	48.339	26.073	4376	UA
+bozhurishte	Bozhurishte		42.763	23.197	4360	BG
+吾塔木乡	Wutamu	吾塔木乡	39.022	88.133	4360	CN
+سیاسک	Sīāsak	سیاسک	36.366	59.669	4311	IR
+pagsabangan	Pagsabangan		7.481	125.749	4284	PH
+pagsanjan	Pagsanjan		14.273	121.455	4279	PH
+buhl	Buhl		42.599	-114.759	4275	US
+bicazu ardelean	Bicazu Ardelean		46.850	25.933	4212	RO
+sao francisco do oeste	São Francisco do Oeste		-5.975	-38.152	4161	BR
+qiandengyingcun	Qiandengyingcun		36.139	120.574	4140	CN
+kenmar	Kenmar		41.253	-76.959	4124	US
+puerto guzman	Puerto Guzmán		0.970	-76.586	4094	CO
+marin epagnier	Marin-Epagnier		47.010	6.999	4087	CH
+joquicingo de leon guzman	Joquicingo de León Guzmán		19.049	-99.531	4033	MX
+mexilhoeira grande	Mexilhoeira Grande		37.159	-8.615	4029	PT
+бабынино	Babynino	Бабынино	54.389	35.740	4009	RU
+东溪镇	Dongxi	东溪镇	32.066	106.248	4000	CN
+فرخد	Farkhad	فرخد	36.431	59.648	3977	IR
+فرخده	Farkhad	فرخده	36.431	59.648	3977	IR
+صفا	Şaffā	صفا	31.906	35.061	3904	PS
+scarness	Scarness		-25.284	152.856	3897	AU
+holhol	Holhol		11.310	42.929	3875	DJ
+mistelgau	Mistelgau		49.913	11.466	3858	DE
+ban boun nua	Ban Boun-Nua		21.636	101.903	3855	LA
+la lantejuela	La Lantejuela		37.353	-5.225	3834	ES
+lantzville	Lantzville		49.245	-124.075	3817	CA
+dubrave donje	Dubrave Donje		44.481	18.697	3811	BA
+temizhbekskaya	Temizhbekskaya		45.451	41.039	3811	RU
+donja međiđa	Donja Međiđa		44.802	18.405	3782	BA
+olmen	Olmen		51.142	5.150	3778	BE
+el cambio	El Cambio		25.640	-103.329	3773	MX
+نزرل	Naz̧arlū	نَزَرلُّ	38.180	45.913	3773	IR
+lokachi	Lokachi		50.739	24.649	3746	UA
+olmedo	Olmedo		40.652	8.380	3643	IT
+达麦乡	Damai	达麦乡	35.200	102.664	3633	CN
+dak cheung	Dak Cheung		15.467	107.267	3625	LA
+colonias nuevo mexico	Colonias Nuevo México		20.985	-101.484	3585	MX
+epagny	Épagny		45.936	6.083	3581	FR
+olmedo	Olmedo		41.287	-4.689	3570	ES
+bical norte	Bical Norte		15.815	120.435	3550	PH
+svatoborice mistrin	Svatobořice-Mistřín		48.976	17.088	3549	CZ
+vukovije donje	Vukovije Donje		44.462	18.749	3535	BA
+vettelschoß	Vettelschoß		50.617	7.350	3510	DE
+sao fernando	São Fernando		-6.376	-37.184	3492	BR
+donja dubica	Donja Dubica		45.076	18.410	3489	BA
+mina mexico	Mina México		19.411	-99.730	3479	MX
+el cazadero	El Cazadero		20.301	-99.871	3401	MX
+cuba	Cuba		38.063	-91.403	3374	US
+բերդա	Berdavan	Բերդա	41.205	45.000	3343	AM
+բերդագյուղ	Berdavan	Բերդագյուղ	41.205	45.000	3343	AM
+բերդավան	Berdavan	Բերդավան	41.205	45.000	3343	AM
+բերդաւան	Berdavan	Բերդաւան	41.205	45.000	3343	AM
+leon guzman	León Guzmán		25.501	-103.659	3335	MX
+temiraul	Temiraul		43.253	46.825	3331	RU
+jirny	Jirny		50.116	14.699	3280	CZ
+el canton de san pablo	El Cantón de San Pablo		5.339	-76.731	3271	CO
+el cairo	El Cairo		4.763	-76.221	3268	CO
+el capulin	El Capulín		21.041	-100.320	3258	MX
+sao francisco	São Francisco		-10.333	-36.888	3243	BR
+buhl	Buhl		47.928	7.187	3223	FR
+scarisoara	Scărişoara		44.000	24.567	3221	RO
+skibby	Skibby		55.751	11.961	3217	DK
+شهرك	Ţāleqān	شهرك	36.174	50.769	3211	IR
+sao felix de minas	São Félix de Minas		-18.591	-41.488	3200	BR
+ban bang decha	Ban Bang Decha		14.006	101.334	3143	TH
+puebla de guzman	Puebla de Guzmán		37.614	-7.249	3142	ES
+sao francisco	São Francisco		-6.619	-38.094	3137	BR
+oujeft	Oujeft		19.962	-13.059	3134	MR
+taskopru	Taşköprü		40.674	29.391	3129	TR
+buhlertann	Bühlertann		49.042	9.909	3123	DE
+el carrizal grande	El Carrizal Grande		20.706	-101.306	3113	MX
+nove misto	Nove Misto		48.981	29.828	3109	UA
+lantangan	Lantangan		11.588	123.326	3103	PH
+gilgandra	Gilgandra		-31.712	148.663	3095	AU
+bicaz chei	Bicaz-Chei		46.817	25.883	3082	RO
+angwin	Angwin		38.576	-122.450	3051	US
+zaouia	Zaouia		26.702	1.389	3026	DZ
+nuevo mexico	Nuevo México		16.469	-93.438	3014	MX
+el castillo	El Castillo		24.544	-107.703	3009	MX
+eleu dit leauwette	Éleu-dit-Leauwette		50.421	2.811	2962	FR
+el castillo	El Castillo		20.581	-100.493	2878	MX
+mistissini	Mistissini		50.418	-73.869	2869	CA
+henley in arden	Henley in Arden		52.290	-1.778	2859	GB
+sao felix do piaui	São Félix do Piauí		-5.933	-42.114	2842	BR
+smyha	Smyha		50.238	25.765	2800	UA
+ziasso	Ziasso		10.000	-6.500	2779	CI
+skibbereen	Skibbereen		51.550	-9.267	2778	IE
+cotmon	Cotmon		13.117	123.664	2770	PH
+laroque d olmes	Laroque-d'Olmes		42.970	1.871	2713	FR
+colonia agricola mexico palmitas	Colonia Agrícola México (Palmitas)		25.110	-107.945	2692	MX
+el cabezon	El Cabezón		20.496	-103.951	2683	MX
+bozhedarivka	Bozhedarivka		48.357	34.112	2651	UA
+lantian	Lantian		31.924	108.888	2644	CN
+el carril	El Carril		18.449	-70.028	2643	DO
+el carmen aztama	El Carmen Aztama		19.230	-98.219	2612	MX
+sao francisco	São Francisco		-20.359	-50.697	2602	BR
+el castillo	El Castillo		3.564	-73.795	2581	CO
+temir	Temir		49.143	57.127	2560	KZ
+donji seget	Donji Seget		43.517	16.233	2530	HR
+el carrizalito	El Carrizalito		20.703	-101.325	2492	MX
+el capulin	El Capulín		20.228	-102.490	2438	MX
+cizer	Cizer		47.067	22.883	2420	RO
+sluiskil	Sluiskil		51.278	3.836	2411	NL
+donji milanovac	Donji Milanovac		44.466	22.152	2410	RS
+castilleja de guzman	Castilleja de Guzmán		37.410	-6.055	2405	ES
+don juan	Don Juan		18.828	-69.946	2396	DO
+lantangan	Lantangan		12.198	123.271	2385	PH
+დილისკა	Dilisk’a	დილისკა	41.429	43.462	2374	GE
+loppersum	Loppersum		53.332	6.747	2365	NL
+fell	Fell		49.767	6.783	2342	DE
+felletin	Felletin		45.884	2.173	2332	FR
+cubarral	Cubarral		3.795	-73.841	2280	CO
+el carmen	El Carmen		5.888	-75.164	2258	CO
+lantangan	Lantangan		11.386	122.889	2252	PH
+cotmeana	Cotmeana		44.967	24.617	2230	RO
+lantz	Lantz		44.983	-63.482	2229	CA
+lobnitz	Löbnitz		51.592	12.463	2216	DE
+el castillo	El Castillo		23.195	-106.338	2208	MX
+lenham	Lenham		51.237	0.719	2197	GB
+el carmen el limon	El Carmen (El Limón)		17.891	-93.165	2182	MX
+el carpio de tajo	El Carpio de Tajo		39.888	-4.454	2181	ES
+scarnafigi	Scarnafigi		44.679	7.565	2176	IT
+kenmare	Kenmare		51.883	-9.583	2175	IE
+el camaron	El Camarón		16.556	-96.029	2170	MX
+puia villanova	Puia-Villanova		45.862	12.571	2167	IT
+el carreton	El Carretón		21.630	-100.981	2161	MX
+essex fells	Essex Fells		40.825	-74.285	2159	US
+بريج	Buraydīj	بريج	35.387	36.461	2153	SY
+razvani	Răzvani		44.421	26.881	2153	RO
+trausdorf an der wulka	Trausdorf an der Wulka		47.813	16.558	2142	AT
+donja stubica	Donja Stubica		45.983	15.967	2121	HR
+donji andrijevci	Donji Andrijevci		45.188	18.300	2097	HR
+pagsanahan norte	Pagsanahan Norte		17.919	120.446	2089	PH
+կարճաղբյուր	Karchaghbyur	Կարճաղբյուր	40.170	45.578	2081	AM
+сабла	Partizanskoye	Сабла́	44.834	34.085	2079	UA
+саблы	Partizanskoye	Саблы́	44.834	34.085	2079	UA
+lozzo atestino	Lozzo Atestino		45.294	11.605	2072	IT
+cuba city	Cuba City		42.606	-90.430	2055	US
+el capulin	El Capulín		21.828	-100.037	2049	MX
+buhlerzell	Bühlerzell		49.003	9.921	2044	DE
+sebastian elcano	Sebastián Elcano		-30.160	-63.592	2042	AR
+nieszawa	Nieszawa		52.835	18.899	2002	PL
+el cacao	El Cacao		18.527	-70.296	1997	DO
+bir mogran	Bir Mogran		25.230	-11.579	1993	MR
+тигиль	Tigil’	Тигиль	57.761	158.684	1993	RU
+vieil aklodj	Vieil-Aklodj		5.419	-4.352	1992	CI
+опитне	Opytne	Опитне	48.556	38.017	1983	UA
+esnandes	Esnandes		46.250	-1.116	1959	FR
+sluis	Sluis		51.308	3.386	1935	NL
+wulkaprodersdorf	Wulkaprodersdorf		47.798	16.504	1919	AT
+тузли	Tuzly	Тузли	45.865	30.098	1914	UA
+тузлы	Tuzly	Тузлы	45.865	30.098	1914	UA
+el carmen xalpatlahuaya	El Carmen Xalpatlahuaya		19.392	-97.982	1907	MX
+el cahulote de santa ana	El Cahulote de Santa Ana		19.076	-101.582	1901	MX
+velyka krucha	Velyka Krucha		50.193	32.565	1886	UA
+wulknitz	Wülknitz		51.367	13.400	1877	DE
+sao felix do tocantins	São Félix do Tocantins		-10.168	-46.659	1875	BR
+misterton	Misterton		53.445	-0.850	1862	GB
+temiscaming	Témiscaming		46.721	-79.097	1854	CA
+بركان	Barqan	بركان	32.109	35.112	1833	PS
+scarisoara	Scărişoara		46.467	22.850	1808	RO
+شهرك بهشتی	Shahrak-e Beheshtī	شهرك بهشتی	37.164	54.968	1778	IR
+isojoki	Isojoki		62.113	21.959	1771	FI
+catcliffe	Catcliffe		53.393	-1.362	1766	GB
+lenhovda	Lenhovda		57.000	15.283	1762	SE
+vrontou	Vrontoú		40.194	22.432	1762	GR
+nuevo mexico	Nuevo México		19.455	-97.618	1756	MX
+mexico	Mexico		44.561	-70.545	1743	US
+donji vinjani	Donji Vinjani		43.446	17.241	1735	HR
+el carrizo	El Carrizo		16.254	-98.031	1723	MX
+bozhuyuk	Bozhüyük		38.957	30.580	1710	TR
+scarcelli	Scarcelli		39.400	16.017	1700	IT
+mistley	Mistley		51.943	1.083	1696	GB
+donji dobric	Donji Dobrić		44.612	19.331	1695	RS
+el carmen	El Carmen		20.640	-101.373	1693	MX
+viva mexico	Viva México		14.911	-92.327	1691	MX
+strozanac donji	Strožanac - Donji		43.499	16.537	1687	HR
+lantriac	Lantriac		45.001	4.004	1680	FR
+עין ורד	Ein Vered	עֵין וֶרֶד	32.267	34.933	1673	IL
+tswafeng	Tswafeng		-24.770	30.975	1660	ZA
+donja dubrava	Donja Dubrava		46.315	16.812	1658	HR
+xhoris	Xhoris		50.446	5.604	1645	BE
+el castillo de las guardas	El Castillo de las Guardas		37.693	-6.315	1633	ES
+krucemburk	Krucemburk		49.688	15.852	1630	CZ
+glavina donja	Glavina Donja		43.445	17.199	1625	HR
+klietz	Klietz		52.668	12.068	1618	DE
+fellering	Fellering		47.897	6.986	1617	FR
+san marcos atesquilapan	San Marcos Atesquilapan		19.690	-96.885	1616	MX
+bir mogrein	Bîr Mogreïn		25.221	-11.579	1613	MR
+buhler	Bühler		47.373	9.425	1612	CH
+donja lomnica	Donja Lomnica		45.712	16.021	1603	HR
+tasker	Tasker		15.117	10.697	1587	NE
+なかかわ	Nakagawa	なかがわ	44.814	142.078	1585	JP
+scarlino scalo	Scarlino Scalo		42.940	10.838	1582	IT
+wulkenzin	Wulkenzin		53.544	13.169	1579	DE
+mexico	Mexico		43.460	-76.229	1574	US
+san francisco de guzman	San Francisco de Guzmán		19.620	-99.775	1562	MX
+σεβαστιανα	Sevastianá	Σεβαστιανά	40.769	22.123	1561	GR
+temimilcingo	Temimilcingo		18.729	-99.160	1560	MX
+el carmen	El Carmen		20.654	-103.911	1557	MX
+zemunik donji	Zemunik Donji		44.107	15.381	1557	HR
+el capulin	El Capulín		20.008	-98.276	1550	MX
+kamyanyy mist	Kamyanyy Mist		47.908	30.789	1535	UA
+cuba	Cuba		42.218	-78.275	1529	US
+ban boten	Ban Botèn		21.176	101.666	1525	LA
+الطاح	Tah	الطاح	27.673	-12.958	1516	MA
+դողս	Doghs	Դողս	40.222	44.272	1515	AM
+gielow	Gielow		53.698	12.745	1506	DE
+emley	Emley		53.614	-1.631	1497	GB
+مرزان کش	Jūben	مرزان کش	36.872	49.485	1478	IR
+fellingsbro	Fellingsbro		59.433	15.583	1475	SE
+قودجان	Qūdejān	قودجان	33.282	50.316	1472	IR
+cubara	Cubará		7.006	-72.106	1466	CO
+felline	Felline		39.937	18.118	1466	IT
+el capomal	El Capomal		21.838	-105.121	1463	MX
+donja bistra	Donja Bistra		45.908	15.854	1455	HR
+felleries	Felleries		50.147	4.033	1454	FR
+donji stupnik	Donji Stupnik		45.740	15.860	1447	HR
+puianello	Puianello		44.626	10.564	1443	IT
+scardovari	Scardovari		44.898	12.455	1434	IT
+new union	New Union		35.533	-86.081	1431	US
+el carmen	El Carmen		15.576	-93.129	1416	MX
+donji kraljevec	Donji Kraljevec		46.367	16.649	1407	HR
+kasbach ohlenberg	Kasbach-Ohlenberg		50.583	7.267	1406	DE
+دل شير بروهي	Dil Sher Brohi	دل شير بروهي	28.045	68.071	1400	PK
+jirnsum	Jirnsum		53.078	5.793	1375	NL
+oriskany	Oriskany		43.157	-75.333	1375	US
+lanta	Lanta		43.561	1.655	1373	FR
+cerro guzman	Cerro Guzmán		19.236	-96.378	1370	MX
+el casar de escalona	El Casar de Escalona		40.046	-4.525	1367	ES
+cuba	Cuba		42.184	-88.191	1361	US
+razvanje	Razvanje		46.514	15.636	1357	SI
+buhler	Buhler		38.134	-97.770	1332	US
+abcoven	Abcoven		51.528	5.083	1325	NL
+biddenden	Biddenden		51.115	0.638	1303	GB
+ляличи	Lyalichi	Ляличи	44.073	132.387	1300	RU
+ban bang boribun	Ban Bang Boribun		14.031	101.428	1296	TH
+lantian	Lantian		27.025	109.295	1292	CN
+donji prolozac	Donji Proložac		43.470	17.156	1288	HR
+el carmen	El Carmen		16.951	-98.237	1282	MX
+bicaz	Bicaz		47.467	23.033	1272	RO
+lantrativka	Lantrativka		49.940	38.262	1268	UA
+izimsa	Izimșa		44.178	22.956	1267	RO
+el calvario	El Calvario		17.218	-92.557	1262	MX
+san genesio atesino	San Genesio Atesino		46.535	11.330	1253	IT
+el capulin	El Capulín		20.275	-100.986	1249	MX
+тузла	Pochetnoye	Тузла́	45.995	33.766	1247	UA
+el cayaco	El Cayaco		17.047	-100.267	1242	MX
+el carmen	El Carmen		19.889	-98.957	1238	MX
+gniguedougou	Gniguédougou		5.730	-5.430	1228	CI
+constitucion mexicana	Constitución Mexicana		17.341	-95.373	1222	MX
+cuba	Cuba		40.493	-90.191	1222	US
+bozhkivske	Bozhkivske		49.670	34.759	1214	UA
+cesvaine	Cesvaine		56.968	26.308	1210	LV
+hinx	Hinx		43.702	-0.927	1204	FR
+agronomos mexicanos	Agrónomos Mexicanos		16.350	-93.530	1202	MX
+donji vidovec	Donji Vidovec		46.329	16.787	1197	HR
+fellheim	Fellheim		48.073	10.152	1197	DE
+scarcroft	Scarcroft		53.867	-1.450	1194	GB
+le donjon	Le Donjon		46.351	3.793	1191	FR
+el carmen ocotepec	El Carmen Ocotepec		19.687	-99.974	1190	MX
+sankt gilgen	Sankt Gilgen		47.767	13.367	1189	AT
+el cazadero	El Cazadero		23.673	-103.123	1186	MX
+mistrice	Mistřice		49.087	17.536	1181	CZ
+fellsburg	Fellsburg		40.183	-79.824	1180	US
+fellerdilln	Fellerdilln		50.794	8.203	1179	DE
+lo	Lo		50.980	2.750	1179	BE
+romero de guzman	Romero de Guzmán		20.030	-102.258	1177	MX
+olmeto	Olmeto		41.717	8.918	1176	FR
+la cluse et mijoux	La Cluse-et-Mijoux		46.883	6.383	1171	FR
+zdenci brdovecki	Zdenci Brdovečki		45.867	15.750	1169	HR
+lantic	Lantic		48.606	-2.882	1167	FR
+mexico beach	Mexico Beach		29.948	-85.420	1167	US
+sao francisco	São Francisco		14.979	-23.493	1166	CV
+villeneuve d olmes	Villeneuve-d'Olmes		42.908	1.821	1159	FR
+el carmen	El Carmen		20.575	-100.288	1158	MX
+donji zabar	Donji Žabar		44.943	18.647	1157	BA
+el canario	El Canario		20.157	-101.336	1157	MX
+el carmen	El Carmen		19.242	-97.201	1156	MX
+donja trnova	Donja Trnova		44.658	19.102	1154	BA
+bozhou	Bozhou		27.379	109.278	1150	CN
+gilgilcay	Gilgilçay		41.139	49.090	1147	AZ
+bozhuyuk	Bozhüyük		37.981	41.413	1140	TR
+lenhausen	Lenhausen		51.200	7.968	1140	DE
+el cano	El Caño		8.408	-80.517	1129	PA
+scario	Scario		40.062	15.474	1124	IT
+geitelde	Geitelde		52.210	10.469	1122	DE
+ニシオコッヘ	Nishiokoppe	ニシオコッペ	44.331	142.949	1120	JP
+lokavec	Lokavec		45.902	13.880	1119	SI
+saint martin de hinx	Saint-Martin-de-Hinx		43.582	-1.271	1115	FR
+klieken	Klieken		51.888	12.371	1111	DE
+ministro ramos mexia	Ministro Ramos Mexía		-40.507	-67.261	1101	AR
+gielniow	Gielniów		51.401	20.481	1100	PL
+el cabi	El Cabi		19.190	-98.854	1093	MX
+pasci donji	Pasci Donji		44.503	18.655	1092	BA
+ciudad guzman cereso	Ciudad Guzmán [CERESO]		19.652	-103.500	1086	MX
+kenmare	Kenmare		48.675	-102.083	1083	US
+el carmen	El Carmen		20.407	-102.420	1081	MX
+el carrizal	El Carrizal		22.341	-101.168	1081	MX
+κατω λιποχωρι	Káto Lipochóri	Κάτω Λιποχώρι	40.758	22.180	1074	GR
+κατω λιποχωριον	Káto Lipochóri	Κάτω Λιποχώριον	40.758	22.180	1074	GR
+el capulin la nueva pochota	El Capulín (La Nueva Pochota)		18.230	-96.278	1073	MX
+orissaare	Orissaare		58.559	23.083	1065	EE
+lantosque	Lantosque		43.974	7.312	1063	FR
+фруктове	Fruktove	Фруктове	46.732	35.201	1057	UA
+grabovica donja	Grabovica Donja		44.549	18.712	1054	BA
+el caracol	El Caracol		20.567	-100.983	1052	MX
+el camalote	El Camalote		15.873	-96.624	1046	MX
+שדה חמד	Sde H̱emed	שדה חמד	32.160	34.943	1042	IL
+akutan	Akutan		54.134	-165.775	1040	US
+el carricito	El Carricito		25.975	-108.932	1036	MX
+el carmen el desierto del carmen	El Carmen (El Desierto del Carmen)		18.920	-99.557	1032	MX
+donje ladanje	Donje Ladanje		46.303	16.169	1030	HR
+el capulo la quebradora	El Capulo (La Quebradora)		18.949	-98.269	1019	MX
+fellegara	Fellegara		44.611	10.697	1017	IT
+obodnica donja	Obodnica Donja		44.612	18.640	1017	BA
+yılmazkoy	Yılmazköy		37.858	27.890	1014	TR
+yoe	Yoe		39.909	-76.637	1011	US
+donja moticina	Donja Motičina		45.495	18.024	990	HR
+donja voca	Donja Voća		46.301	16.105	958	HR
+olmeneta	Olmeneta		45.235	10.023	920	IT
+henllan	Henllan		53.200	-3.467	862	GB
+donja pusca	Donja Pušća		45.917	15.778	846	HR
+rifreddo	Rifreddo		44.651	7.346	770	IT
+el cardo	El Cardo		-16.603	-72.727	744	PE
+zdenci	Zdenci		45.589	17.950	737	HR
+vetto	Vetto		44.484	10.339	683	IT
+donji lapac	Donji Lapac		44.553	15.962	677	HR
+toral de los guzmanes	Toral de los Guzmanes		42.243	-5.568	646	ES
+san silvestre de guzman	San Silvestre de Guzmán		37.388	-7.349	624	ES
+orista	Oristà		41.933	2.067	591	ES
+el calvario	El Calvario		4.353	-73.711	557	CO
+donji muc	Donji Muć		43.694	16.462	541	HR
+biddestone	Biddestone		51.461	-2.198	498	GB
+lanteira	Lanteira		37.169	-3.138	489	ES
+wielka nieszawka	Wielka Nieszawka		52.996	18.510	460	PL
+oxamarca	Oxamarca		-7.042	-78.068	449	PE
+lantadilla	Lantadilla		42.341	-4.279	442	ES
+scarlino	Scarlino		42.908	10.851	429	IT
+alio	Alió		41.294	1.306	403	ES
+scarmagno	Scarmagno		45.385	7.841	380	IT
+el carate	El Carate		7.732	-80.295	345	PA
+montaldo scarampi	Montaldo Scarampi		44.830	8.259	323	IT
+rezzago	Rezzago		45.867	9.249	307	IT
+almonacid de la cuba	Almonacid de la Cuba		41.281	-0.793	300	ES
+el cacao	El Cacao		7.449	-80.404	261	PA
+rezzo	Rezzo		44.021	7.872	237	IT
+guzman	Guzmán		8.523	-80.586	228	PA
+guzmango	Guzmango		-7.385	-78.896	222	PE
+olmeda del rey	Olmeda del Rey		39.800	-2.083	215	ES
+donji kukuruzari	Donji Kukuruzari		45.266	16.483	188	HR
+olmedillo de roa	Olmedillo de Roa		41.784	-3.934	186	ES
+janjina	Janjina		42.925	17.428	185	HR
+val rezzo	Val Rezzo		46.073	9.112	182	IT
+olmedilla de alarcon	Olmedilla de Alarcón		39.617	-2.100	145	ES
+el canafistulo	El Cañafístulo		7.621	-80.232	141	PA
+olmedo de camaces	Olmedo de Camaces		40.880	-6.624	137	ES
+el calabacito	El Calabacito		7.721	-80.597	134	PA
+donjimeno	Donjimeno		40.960	-4.846	128	ES
+el capuri	El Capurí		7.726	-80.644	124	PA
+olmeda de cobeta	Olmeda de Cobeta		40.860	-2.183	112	ES
+san roman de la cuba	San Román de la Cuba		42.263	-4.857	108	ES
+janjaillo	Janjaillo		-11.765	-75.611	91	PE
+orisoain	Orísoain		42.601	-1.604	83	ES
+llano de olmedo	Llano de Olmedo		41.267	-4.614	79	ES
+zavrc	Zavrč		46.390	16.050	73	SI
+rezzoaglio	Rezzoaglio		44.526	9.388	64	IT
+olmeda de la cuesta	Olmeda de la Cuesta		40.311	-2.476	43	ES
+orisje	Orišje		45.405	15.291	39	HR
+olmedilla de eliz	Olmedilla de Eliz		40.302	-2.420	30	ES
+san giorgio scarampi	San Giorgio Scarampi		44.611	8.242	22	IT
