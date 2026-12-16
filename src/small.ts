@@ -3,7 +3,7 @@
  * in 256 files by the head of each name (its first 4 letters, spaces left out; see pipeline/towns_format.py, "the
  * smaller towns"), and a search fetches only the file of what was typed.
  */
-import { simplify, Typos } from './towns';
+import { simplify, typoTier, Typos } from './towns';
 
 export interface SmallTown {
   key: string;        // the name searched, simplified
@@ -54,7 +54,8 @@ export function readSmall(text: string): SmallTown[] {
 
 /**
  * Small towns for what someone typed, as findTowns() ranks them: the exact name (another name a little after), then
- * names that start with it or have a word that does, then from 4 letters names a typo or two away. One hit per town.
+ * names that start with it or have a word that does, then from 4 letters names a typo or two away (only letters left out
+ * first). One hit per town.
  */
 export function findSmall(rows: SmallTown[], query: string, limit = 8): SmallHit[] {
   const q = simplify(query);
@@ -75,7 +76,7 @@ export function findSmall(rows: SmallTown[], query: string, limit = 8): SmallHit
     const most = q.length >= 8 ? 2 : 1, near = new Typos(q, most);
     for (const r of rows) {
       const d = near.to(r.key);
-      if (d <= most) offer(r, 2, r.population / (r.as ? 2 + 6 * d : 1 + 3 * d));
+      if (d <= most) offer(r, typoTier(q, r.key, most), r.population / (r.as ? 2 + 6 * d : 1 + 3 * d));
     }
   }
   return [...best.values()].sort((a, b) => a.tier - b.tier || b.score - a.score).slice(0, limit);

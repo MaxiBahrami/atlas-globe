@@ -28,7 +28,8 @@ export interface LocalNames {
 export interface TownHit {
   i: number;
   as?: string;
-  /** How it was found (0 exact, 0.5 exact other name, 1 start or word, 2 typo) and how strongly: for merging lists. */
+  /** How it was found (0 exact, 0.5 exact other name, 1 start or word, 1.5 letters left out, 2 other typo) and how
+   * strongly: for merging lists. */
   tier: number;
   score: number;
 }
@@ -88,7 +89,8 @@ export const countryOf = (t: Towns, i: number) => { const c = t.countries[t.coun
  *      a name that starts with it counts four times the people of one with the word inside, and other
  *      names count half as much as main ones
  *   3. if that leaves room: names one typo away (two from 8 letters on), also while still typing
- *      ("gothenbrug", "munchn", "kyot")
+ *      ("gothenbrug", "munchn", "kyot"); a typo that only left letters out comes first ("skanr" is Skanör before
+ *      Skardu): on a phone a missed letter is the usual typo
  * The whole list is read every time (a few milliseconds), so a small town with exactly that name is never missed.
  */
 export function findTowns(t: Towns, query: string, limit = 6): TownHit[] {
@@ -123,7 +125,7 @@ export function findTowns(t: Towns, query: string, limit = 6): TownHit[] {
     const near = new Typos(q, most);
     for (let i = 0; i < t.count; i++) {
       const d = near.to(t.keys[i]);
-      if (d <= most) offer(i, 2, t.population[i] / (1 + 3 * d));
+      if (d <= most) offer(i, typoTier(q, t.keys[i], most), t.population[i] / (1 + 3 * d));
     }
     // An other name only counts for towns whose own name was not near enough: "stokholm" is Stockholm,
     // not Stockholm as "Stokholmas".
@@ -132,7 +134,7 @@ export function findTowns(t: Towns, query: string, limit = 6): TownHit[] {
       const i = L.town[k];
       if (byOwnName.has(i)) continue;
       const d = near.to(L.keys[k]);
-      if (d <= most) offer(i, 2, t.population[i] / (2 + 6 * d), L.names[k]);
+      if (d <= most) offer(i, typoTier(q, L.keys[k], most), t.population[i] / (2 + 6 * d), L.names[k]);
     }
   }
   // An other name only a letter off the town's own (Lisboa, Stokholm; two letters from 8 letters on) is shown
@@ -143,6 +145,17 @@ export function findTowns(t: Towns, query: string, limit = 6): TownHit[] {
   };
   return [...best].sort((a, b) => a[1].tier - b[1].tier || b[1].score - a[1].score)
     .slice(0, limit).map(([i, b]) => (b.as && !sameAsOwn(b.as, i) ? { i, as: b.as, tier: b.tier, score: b.score } : { i, tier: b.tier, score: b.score }));
+}
+
+/**
+ * A typo's tier: 1.5 if every typed letter is in the name's start in the same order and only letters were left out
+ * ("skanr" in "skanor", "munchn" in "munchen"), else 2 (a wrong, extra or swapped letter).
+ */
+export function typoTier(q: string, key: string, most: number): number {
+  const start = key.slice(0, q.length + most);
+  let j = 0;
+  for (let i = 0; i < start.length && j < q.length; i++) if (start[i] === q[j]) j++;
+  return j === q.length ? 1.5 : 2;
 }
 
 /**
