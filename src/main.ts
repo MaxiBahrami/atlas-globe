@@ -116,8 +116,8 @@ function smallFor(query: string): SmallTown[] {
 }
 
 /** The pinned city (with stories, or coming soon) that this town is, if any: it already has its own pin and card. */
-const placeAt = (t: Towns, i: number) =>
-  PLACES.find((p) => Math.abs(p.lat - latOf(t, i)) < 0.2 && Math.abs(p.lon - lonOf(t, i)) < 0.3);
+const placeNear = (lat: number, lon: number) => PLACES.find((p) => Math.abs(p.lat - lat) < 0.2 && Math.abs(p.lon - lon) < 0.3);
+const placeAt = (t: Towns, i: number) => placeNear(latOf(t, i), lonOf(t, i));
 
 // ---- city lights on top: HTML, so they are sharp, readable and can be tapped ----
 const pins = PLACES.map((p) => {
@@ -342,7 +342,9 @@ search.addEventListener('input', () => {
         return [{ tier, score, label, sub: `${aka}${countryOf(t, i)} · ${peopleText(t.population[i])}`, go: () => openTown(t, i) }];
       }) : []),
       ...findSmall(smallFor(q), q, 8).map(({ town: s, tier, score }) => {
-        const country = smallCountry(s.code), aka = s.as ? `${s.name} · ` : '';
+        const country = smallCountry(s.code), aka = s.as ? `${s.name} · ` : '', p = placeNear(s.lat, s.lon);
+        // Near a city with stories (Mondorf-les-Bains is Luxembourg's): its card, as for a big town there.
+        if (p) return { tier, score, label: s.as || s.name, sub: aka + placeSub(p), go: () => openPlace(p) };
         return { tier, score, label: s.as || s.name, sub: `${aka}${country} · ${peopleText(s.population)}`,
           go: () => openTownAt(s.name, { lat: s.lat, lon: s.lon }, country, s.population) };
       }),
