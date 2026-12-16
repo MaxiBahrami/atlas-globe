@@ -10,7 +10,7 @@
     "test": "vitest run",
     "build:embed": "tsc --noEmit && vite build --config vite.embed.config.ts"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@types/node": "^24.19.5",
     "typescript": "^5.9.3",

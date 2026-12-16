@@ -113,4 +113,4 @@ The same globe is the front page of Atlas on [EDUFY](https://biruni.pro/atlas), 
 - **Towns:** [GeoNames](https://www.geonames.org/) (CC BY 4.0), towns with 1,000 people or more.
 - **Font:** Hanken Grotesk, SIL Open Font License 1.1; see `public/fonts/OFL.txt`.
 
-The code is MIT licensed; see `LICENSE`.
+The code is source-available under the [PolyForm Strict License 1.0.0](LICENSE): you may read it and use it for personal, non-commercial purposes, but not change, share or sell it. For any other use, ask me first.
