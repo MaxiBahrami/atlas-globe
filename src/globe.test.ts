@@ -92,7 +92,7 @@ describe('the close-up tiles', () => {
 });
 
 describe('the towns file', async () => {
-  const { readTowns, readLocalNames, findTowns, Typos, latOf, lonOf, countryOf, peopleText, simplify } = await import('./towns');
+  const { readTowns, readLocalNames, findTowns, Typos, typoTier, latOf, lonOf, countryOf, peopleText, simplify } = await import('./towns');
   // Written by the Python pipeline's tests: the same bytes are checked on both sides.
   const bytes = readFileSync('pipeline/fixtures/sample.bin');
   const namesText = readFileSync('pipeline/fixtures/sample-names.txt', 'utf8');
@@ -150,6 +150,13 @@ describe('the towns file', async () => {
     expect(near.to('munchengladbach')).toBe(1);
     expect(near.to('manchester')).toBe(2);
     expect(new Typos('gothenbrug', 2).to('gothenburg')).toBe(1);
+    // Only letters left out ranks before a wrong, extra or swapped letter.
+    expect(typoTier('skanr', 'skanor med falsterbo', 1)).toBe(1.5);
+    expect(typoTier('munchn', 'munchen', 1)).toBe(1.5);
+    expect(typoTier('skanr', 'skardu', 1)).toBe(2);
+    expect(typoTier('gothenbrug', 'gothenburg', 2)).toBe(2);
+    expect(typoTier('skanr', 'skanderborg', 1)).toBe(2); // the r must be within the name's start
+    expect(find('stokholm', t)).toEqual(['Stockholm']); // still the town's own name, not an other name
   });
   it('refuses a broken file', () => {
     const copy = bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength);

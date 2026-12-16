@@ -9,6 +9,7 @@ const FILE = [
   'пушкино\tPushkino\tПушкино\t56.010\t37.847\t9000\tRU',
   'pushkino\tPushkino\t\t56.010\t37.847\t9000\tRU',
   'elyria heights\tElyria Heights\t\t41.4\t-82.1\t1200\tUS',
+  'skarsta\tSkarsta\t\t59.0\t17.0\t14000\tSE',
 ].join('\n');
 
 describe('the smaller towns', () => {
@@ -24,12 +25,13 @@ describe('the smaller towns', () => {
 
   it('reads a file and finds by name, by a word inside and by a typo', () => {
     const rows = readSmall(FILE);
-    expect(rows).toHaveLength(6);
+    expect(rows).toHaveLength(7);
     expect(rows[0]).toEqual({ key: 'skanor med falsterbo', name: 'Skanör med Falsterbo', as: '', lat: 55.4, lon: 12.85, population: 7077, code: 'SE' });
     expect(findSmall(rows, 'Ely').map((h) => [h.town.name, h.tier])).toEqual([['Ely', 0], ['Elyria Heights', 1]]);
     expect(findSmall(rows, 'york')[0].town.name).toBe('New York Mills');
     expect(findSmall(rows, 'skanör')[0].town.name).toBe('Skanör med Falsterbo');
-    expect(findSmall(rows, 'skanr')[0]).toMatchObject({ tier: 2 });
+    // A missed letter comes before a wrong one, though Skarsta ("skar…", one wrong letter) has twice the people.
+    expect(findSmall(rows, 'skanr').map((h) => [h.town.name, h.tier])).toEqual([['Skanör med Falsterbo', 1.5], ['Skarsta', 2]]);
     // One hit per town, by the way it was found best.
     const p = findSmall(rows, 'Пушкино');
     expect(p).toHaveLength(1);
