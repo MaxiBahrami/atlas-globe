@@ -1,0 +1,668 @@
+ATWN-SMALL	1	61
+mermoz boabab	Mermoz Boabab		14.706	-17.476	15000	SN
+la chapelle saint luc	La Chapelle-Saint-Luc		48.317	4.040	14623	FR
+leopoldsburg	Leopoldsburg		51.117	5.250	14149	BE
+toulepleu guere	Toulépleu Gueré		6.574	-8.426	14098	CI
+aguas vermelhas	Águas Vermelhas		-15.747	-41.460	14037	BR
+peabiru	Peabiru		-23.913	-52.343	14007	BR
+papagou	Papágou		37.986	23.793	13962	GR
+οικισμος παπαγου	Papágou	Οικισμός Παπάγου	37.986	23.793	13962	GR
+παπαγου	Papágou	Παπάγου	37.986	23.793	13962	GR
+cossato	Cossato		45.570	8.185	13931	IT
+papagaios	Papagaios		-19.449	-44.748	13920	BR
+papampeta	Pāpampeta		14.686	77.578	13850	IN
+донскои	Donskoy	Донской	47.414	40.257	13627	RU
+ickenham	Ickenham		51.564	-0.444	13600	GB
+santa leopoldina	Santa Leopoldina		-20.101	-40.530	13106	BR
+صلاخد	Şalākhid	صلاخد	32.871	36.573	12842	SY
+gnato	Gnato		4.433	-7.540	12803	CI
+mar de espanha	Mar de Espanha		-21.867	-43.010	12721	BR
+rio vermelho	Rio Vermelho		-18.294	-43.009	12641	BR
+dores do indaia	Dores do Indaiá		-19.463	-45.602	12630	BR
+san rafael	San Rafael		6.294	-75.026	12578	CO
+ammur	Ammūr		12.975	79.363	12513	IN
+etrek	Etrek		37.662	54.764	12508	TM
+zaspa rozstaje	Zaspa-Rozstaje		54.397	18.613	12446	PL
+artesia	Artesia		32.842	-104.403	12036	US
+rielasingen worblingen	Rielasingen-Worblingen		47.735	8.840	11953	DE
+сибирскии	Sibirskiy	Сибирский	53.580	83.767	11952	RU
+сибирское	Sibirskiy	Сибирское	53.580	83.767	11952	RU
+atraulia	Atraulia		26.333	82.947	11847	IN
+isaszeg	Isaszeg		47.530	19.402	11402	HU
+santa cruz de bezana	Santa Cruz de Bezana		43.444	-3.903	11279	ES
+چمستان	Chamestān	چمستان	36.478	52.118	11194	IR
+vermilion on the lake	Vermilion-on-the-Lake		41.428	-82.324	11006	US
+artena	Artena		41.741	12.907	10805	IT
+vermillion	Vermillion		42.779	-96.929	10738	US
+indaw	Indaw		24.221	96.142	10706	MM
+jitwarpur nizamat	Jitwārpur Nizāmat		25.849	85.801	10568	IN
+范坝	Fanba	范坝	32.728	105.115	10542	CN
+arteaga	Arteaga		18.357	-102.291	10537	MX
+pozantı	Pozantı		37.428	34.872	10517	TR
+locri	Locri		38.239	16.260	10486	IT
+calabazar de sagua	Calabazar de Sagua		22.646	-79.896	10455	CU
+брэды	Bredy	Брэды	52.420	60.337	10450	RU
+vermilion	Vermilion		41.422	-82.365	10434	US
+xincheng	Xincheng		34.856	106.221	10361	CN
+papao	Papao		-17.750	-149.550	10360	PF
+mayiladi	Mayilādi		8.155	77.506	10070	IN
+guidel plage	Guidel-Plage		47.768	-3.522	9800	FR
+rafael delgado	Rafael Delgado		18.810	-97.072	9594	MX
+lachute	Lachute		45.650	-74.333	9562	CA
+la chapelle saint mesmin	La Chapelle-Saint-Mesmin		47.886	1.835	9532	FR
+ras	Rās		26.306	74.195	9511	IN
+paparhahandi	Pāparhāhāndi		19.333	82.517	9390	IN
+saint cyprien plage	Saint-Cyprien-Plage		42.632	3.033	9369	FR
+aiea	‘Aiea		21.382	-157.934	9338	US
+san zeno san giuseppe	San Zeno-San Giuseppe		45.757	11.762	9334	IT
+rozsoshentsi	Rozsoshentsi		49.541	34.506	9272	UA
+jitwarpur chauth	Jitwārpur Chauth		25.850	85.807	9267	IN
+larmor plage	Larmor-Plage		47.706	-3.383	9151	FR
+herculandia	Herculândia		-22.004	-50.385	9125	BR
+al jubayl	Al Jubayl		25.400	49.650	9108	SA
+fort polk south	Fort Polk South		31.051	-93.216	9038	US
+rafard	Rafard		-23.012	-47.527	8965	BR
+лев толстои	Lev Tolstoy	Лев Толстой	53.210	39.454	8955	RU
+san rafael	San Rafael		10.018	-84.095	8887	CR
+toulepleu	Toulépleu		6.580	-8.411	8794	CI
+lachen	Lachen		47.192	8.853	8754	CH
+leopoldo de bulhoes	Leopoldo de Bulhões		-16.619	-48.744	8745	BR
+villanueva del arzobispo	Villanueva del Arzobispo		38.168	-3.007	8716	ES
+napoleon	Napoleon		41.392	-84.125	8595	US
+mecca	Mecca		33.572	-116.078	8577	US
+arteaga	Arteaga		25.445	-100.847	8446	MX
+bell block	Bell Block		-39.033	174.150	8260	NZ
+novi sanzhary	Novi Sanzhary		49.334	34.315	8179	UA
+新店镇	Xindian	新店镇	24.610	118.241	8145	CN
+malzeville	Malzéville		48.712	6.185	8095	FR
+dylym	Dylym		43.071	46.635	8069	RU
+al jubaylah	Al Jubaylah		24.911	46.447	8005	SA
+urdinarrain	Urdinarrain		-32.691	-58.888	7992	AR
+san rafael	San Rafael		-35.306	-71.519	7964	CL
+bir lahmar	Bir Lahmar		33.150	10.367	7955	TN
+plaine des papayes	Plaine des Papayes		-20.065	57.572	7925	MU
+tubod	Tubod		7.372	125.645	7871	PH
+κουφαλια	Koufália	Κουφάλια	40.778	22.572	7850	GR
+имени карла либкнехта	Imeni Karla Libknekhta	Имени Карла Либкнехта	51.620	35.476	7773	RU
+толстов юрт	Tolstoy-Yurt	Толстов-Юрт	43.444	45.779	7772	RU
+толстои юрт	Tolstoy-Yurt	Толстой-Юрт	43.444	45.779	7772	RU
+sao rafael	São Rafael		-5.802	-36.887	7711	BR
+santa maria del tule	Santa María del Tule		17.047	-96.636	7636	MX
+ellwood city	Ellwood City		40.862	-80.286	7617	US
+havsa	Havsa		41.549	26.822	7510	TR
+saguday	Saguday		16.543	121.564	7464	PH
+indargarh	Indargarh		25.728	76.190	7444	IN
+گویم	Gūyom	گویم	29.823	52.395	7297	IR
+clifton springs	Clifton Springs		-38.157	144.555	7264	AU
+bigues i riells	Bigues i Riells		41.683	2.233	7175	ES
+anhee	Anhée		50.310	4.878	7125	BE
+понинка	Poninka	Понинка	50.184	27.528	7120	UA
+la chamba	La Chamba		4.026	-74.868	7075	CO
+новыи ургал	Novyy Urgal	Новый Ургал	51.071	132.602	7061	RU
+انبار الوم	Anbār Ālūm	انبار آلوم	37.133	54.620	7003	IR
+inda chhoi	Inda Chhoi		29.640	75.790	7000	IN
+vineuil	Vineuil		47.584	1.376	6950	FR
+мохсоголлох	Mokhsogollokh	Мохсоголлох	61.396	128.938	6947	RU
+мохсоголох	Mokhsogollokh	Мохсоголох	61.396	128.938	6947	RU
+мохсоҕоллоох	Mokhsogollokh	Мохсоҕоллоох	61.396	128.938	6947	RU
+сибирцево	Sibirtsevo	Сибирцево	44.202	132.461	6908	RU
+xinchengzi	Xinchengzi		34.017	104.442	6857	CN
+indaparapeo	Indaparapeo		19.790	-100.969	6791	MX
+五马	Wuma	五马	33.063	105.443	6743	CN
+шаранга	Sharanga	Шаранга	57.177	46.538	6709	RU
+深圳	Shenzhen	深圳	24.957	121.012	6700	TW
+clifton heights	Clifton Heights		39.929	-75.296	6684	US
+loon plage	Loon-Plage		50.996	2.218	6640	FR
+papatowai	Papatowai		-46.561	169.471	6593	NZ
+bon accueil	Bon Accueil		-20.175	57.672	6553	MU
+san zenon	San Zenón		9.242	-74.500	6520	CO
+san rafael	San Rafael		20.189	-96.867	6515	MX
+san zenone degli ezzelini	San Zenone degli Ezzelini		45.780	11.837	6506	IT
+artern	Artern		51.364	11.292	6462	DE
+etrechy	Étréchy		48.495	2.195	6461	FR
+sakiet sidi youssef	Sakiet Sidi Youssef		36.223	8.355	6442	TN
+azabu juban	Azabu-jūban		35.656	139.735	6394	JP
+indaiabira	Indaiabira		-15.492	-42.197	6346	BR
+clarkston heights vineland	Clarkston Heights-Vineland		46.387	-117.083	6326	US
+asakawa	Asakawa		37.083	140.414	6315	JP
+bohain en vermandois	Bohain-en-Vermandois		49.987	3.453	6299	FR
+pirogovskiy	Pirogovskiy		55.978	37.734	6208	RU
+chatelaillon plage	Châtelaillon-Plage		46.073	-1.088	6059	FR
+baile herculane	Băile Herculane		44.880	22.413	6022	RO
+buitenpost	Buitenpost		53.252	6.145	5910	NL
+toulouges	Toulouges		42.671	2.832	5820	FR
+lachendorf	Lachendorf		52.617	10.242	5805	DE
+anhembi	Anhembi		-22.789	-48.127	5766	BR
+shizi	Shizi		33.744	104.680	5766	CN
+vine grove	Vine Grove		37.810	-85.981	5760	US
+karvad	Karvad		20.356	72.955	5746	IN
+miercurea nirajului	Miercurea Nirajului		46.533	24.800	5741	RO
+hoylake	Hoylake		53.390	-3.181	5710	GB
+le touquet paris plage	Le Touquet-Paris-Plage		50.524	1.586	5696	FR
+oye plage	Oye-Plage		50.977	2.043	5683	FR
+نگور	Negūr	نگور	25.389	61.138	5670	IR
+artes	Artés		41.798	1.954	5648	ES
+leopoldsdorf	Leopoldsdorf		48.116	16.391	5585	AT
+елово	Yelovo	Елово	57.052	54.920	5570	RU
+шаран	Sharan	Шаран	54.821	53.992	5555	RU
+دير ابو ضعيف	Dayr Abū Ḑa‘īf	دير أبو ضعيف	32.456	35.362	5506	PS
+niramargar	Nīramārgar		12.886	74.915	5503	IN
+長野原町	Naganohara	長野原町	36.550	138.633	5495	JP
+aiea heights	‘Aiea Heights		21.391	-157.921	5487	US
+papayal	Papayal		-4.078	-80.737	5484	PE
+lachen speyerdorf	Lachen-Speyerdorf		49.330	8.200	5470	DE
+la charite sur loire	La Charité-sur-Loire		47.183	3.017	5460	FR
+san rafael del norte	San Rafael del Norte		13.212	-86.111	5458	NI
+napoles	Napoles		10.504	122.898	5440	PH
+rafael fernandes	Rafael Fernandes		-6.195	-38.226	5432	BR
+englewood cliffs	Englewood Cliffs		40.885	-73.952	5403	US
+донское	Donske	Донское	47.514	37.537	5362	UA
+донське	Donske	Донське	47.514	37.537	5362	UA
+red cliffs	Red Cliffs		-34.309	142.190	5294	AU
+san rafael del yuma	San Rafael del Yuma		18.430	-68.674	5285	DO
+la chevroliere	La Chevrolière		47.091	-1.611	5220	FR
+mayisad	Mayisad		19.176	-72.140	5204	HT
+bazman	Bazmān		27.856	60.181	5192	IR
+plagiari	Plagiári		40.473	22.958	5091	GR
+saguing	Saguing		6.980	125.078	5073	PH
+arteche	Arteche		12.264	125.405	5025	PH
+sea cliff	Sea Cliff		40.849	-73.645	5025	US
+kyrnasivka	Kyrnasivka		48.592	28.979	4997	UA
+petrovice u karvine	Petrovice u Karviné		49.896	18.548	4973	CZ
+zee hpyu kone	Zee Hpyu Kone		25.990	95.697	4960	MM
+rozsypne	Rozsypne		48.150	38.576	4911	UA
+vermelho novo	Vermelho Novo		-20.036	-42.267	4899	BR
+rafael j garcia	Rafael J. García		19.254	-97.183	4869	MX
+деиское	Deyskoye	Дейское	43.475	44.162	4736	RU
+اسفم	Asram	اَسفَم	36.606	53.239	4712	IR
+la chatre	La Châtre		46.582	1.987	4687	FR
+sanzieni	Sânzieni		46.050	26.133	4634	RO
+la chapelle basse mer	La Chapelle-Basse-Mer		47.272	-1.338	4595	FR
+刈羽村	Kariwa	刈羽村	37.430	138.619	4578	JP
+vermelles	Vermelles		50.489	2.747	4568	FR
+san zeno naviglio	San Zeno Naviglio		45.493	10.218	4490	IT
+янчекрак	Stepnohirsk	Янчекрак	47.590	35.364	4420	UA
+san rafael ixtapalucan	San Rafael Ixtapalucan		19.292	-98.558	4379	MX
+isasani	Isasani		21.098	79.004	4366	IN
+polk city	Polk City		41.771	-93.713	4323	US
+san rafael pie de la cuesta	San Rafael Pie de la Cuesta		14.931	-91.914	4320	GT
+донское	Donskoye	Донское	52.775	41.478	4305	RU
+umm qays	Umm Qays		32.653	35.685	4294	JO
+сапожок	Sapozhok	Сапожок	53.943	40.683	4283	RU
+دهنو	Deh Now	دهنو	35.250	58.304	4279	IR
+юкаменское	Yukamenskoye	Юкаменское	57.888	52.245	4278	RU
+la chaussee saint victor	La Chaussée-Saint-Victor		47.616	1.368	4253	FR
+la chapelle sur crecy	La Chapelle-sur-Crécy		48.859	2.926	4249	FR
+lidice	Lídice		8.749	-79.910	4245	PA
+n driagui	N'Driagui		5.658	-6.613	4216	CI
+gatlinburg	Gatlinburg		35.715	-83.512	4184	US
+ده نو ميلاس	Deh-e Nowmīlās-e Soflá	ده نو ميلاس	31.477	50.799	4131	IR
+ده نومیلاس سفلی	Deh-e Nowmīlās-e Soflá	ده نومیلاس سفلی	31.477	50.799	4131	IR
+pedra do indaia	Pedra do Indaiá		-20.258	-45.209	4112	BR
+zerqan	Zerqan		41.502	20.361	4111	AL
+rafael lucio	Rafael Lucio		19.593	-96.990	4097	MX
+vermilion	Vermilion		53.354	-110.858	4084	CA
+ribeirao vermelho	Ribeirão Vermelho		-21.191	-45.062	4080	BR
+valras plage	Valras-Plage		43.248	3.290	4078	FR
+papalotla	Papalotla		19.563	-98.858	4076	MX
+juban	Juban		12.848	123.988	4075	PH
+vineland	Vineland		43.151	-79.394	4074	CA
+סביון	Savyon	סַבְיוֹן	32.047	34.877	4036	IL
+osiek nad notecia	Osiek nad Notecią		53.120	17.291	4000	PL
+σοχος	Sochós	Σοχός	40.818	23.355	3987	GR
+leubsdorf	Leubsdorf		50.800	13.167	3981	DE
+leopoldov	Leopoldov		48.446	17.765	3946	SK
+lidianopolis	Lidianópolis		-24.109	-51.653	3938	BR
+herculaneum	Herculaneum		38.268	-90.380	3935	US
+sainte marie plage	Sainte-Marie-Plage		42.725	3.038	3927	FR
+دهنو	Dezhkord	دهنو	30.721	51.959	3924	IR
+hercules	Hércules		28.043	-103.791	3914	MX
+донское	Donskoye	Донское	52.617	38.974	3860	RU
+ovilla	Ovilla		32.527	-96.886	3855	US
+san rafael	San Rafael		13.217	123.600	3846	PH
+fort mardyck	Fort-Mardyck		51.029	2.307	3845	FR
+sagud bahley	Sagud-Bahley		16.117	120.391	3810	PH
+pirok	Pirok		41.911	20.911	3801	MK
+sagu	Şagu		46.050	21.283	3797	RO
+san rafael	San Rafael		14.128	121.415	3792	PH
+saint mard	Saint-Mard		49.037	2.696	3761	FR
+vine hill	Vine Hill		38.009	-122.096	3761	US
+etrepagny	Étrépagny		49.306	1.611	3761	FR
+leopolis	Leópolis		-23.080	-50.751	3752	BR
+زياران	Zīārān	زياران	36.120	50.529	3749	IR
+clifton forge	Clifton Forge		37.816	-79.824	3739	US
+casola di napoli	Casola di Napoli		40.698	14.530	3699	IT
+vermezzo	Vermezzo		45.396	8.979	3690	IT
+clifton	Clifton		33.051	-109.296	3685	US
+вратница	Vratnica	Вратница	42.143	21.117	3678	MK
+rafal	Rafal		38.105	-0.849	3659	ES
+artesa de segre	Artesa de Segre		41.895	1.046	3657	ES
+villar del arzobispo	Villar del Arzobispo		39.733	-0.817	3626	ES
+arteni	Arteni		40.297	43.767	3625	AM
+san rafael	San Rafael		10.064	-84.474	3624	CR
+la chapelle des fougeretz	La Chapelle-des-Fougeretz		48.177	-1.732	3621	FR
+суслонгер	Suslonger	Суслонгер	56.316	48.253	3597	RU
+chevry cossigny	Chevry-Cossigny		48.725	2.661	3575	FR
+ուռնուտ	Sarnaghbyur	Ուռնուտ	40.524	43.912	3564	AM
+ah twin yae kyaw	Ah Twin Yae Kyaw		16.597	95.890	3558	MM
+luxia	Luxia		26.930	118.807	3540	CN
+hugo napoleao	Hugo Napoleão		-5.989	-42.556	3518	BR
+papanoa	Papanoa		17.324	-101.041	3505	MX
+ex vinedos guadalupe	Ex-Viñedos Guadalupe		21.959	-102.274	3499	MX
+polkton	Polkton		35.008	-80.201	3495	US
+san rafael	San Rafael		11.178	122.827	3492	PH
+brgy bulwang numancia	Brgy. Bulwang, Numancia		11.722	122.361	3462	PH
+rafalivka	Rafalivka		51.312	25.993	3462	UA
+artemisio	Artemísio		39.010	23.228	3410	GR
+uacon	Uacon		15.679	119.940	3377	PH
+vineyards	Vineyards		26.224	-81.728	3375	US
+pirogovo	Pirogovo		56.780	53.150	3363	RU
+clifton	Clifton		31.782	-97.577	3361	US
+san francisco lachigolo	San Francisco Lachigoló		17.015	-96.599	3338	MX
+kparognoua	Kparognoua		5.674	-5.983	3312	CI
+keiskammahoek	Keiskammahoek		-32.682	27.150	3276	ZA
+seacliff	Seacliff		36.974	-121.916	3267	US
+толсти	Tovste	Толсти	48.846	25.726	3248	UA
+толстое	Tovste	Толстое	48.846	25.726	3248	UA
+la chapelle saint ursin	La Chapelle-Saint-Ursin		47.062	2.324	3245	FR
+pirovskoye	Pirovskoye		57.630	92.264	3241	RU
+yae kyaw	Yae Kyaw		16.780	96.009	3237	MM
+донски	Donskoye	Донски	54.938	19.968	3212	RU
+донское	Donskoye	Донское	54.938	19.968	3212	RU
+донське	Donskoye	Донське	54.938	19.968	3212	RU
+поигоҳи ҳавои донскуи	Donskoye	Пойгоҳи ҳавоӣ донскуи	54.938	19.968	3212	RU
+mar vermelho	Mar Vermelho		-9.447	-36.388	3212	BR
+clifton beach	Clifton Beach		-16.763	145.672	3207	AU
+san zenone al lambro	San Zenone al Lambro		45.327	9.356	3203	IT
+vineyard	Vineyard		40.297	-111.747	3195	US
+cliffwood beach	Cliffwood Beach		40.442	-74.217	3194	US
+isabela de sagua	Isabela de Sagua		22.939	-80.012	3187	CU
+elk ridge	Elk Ridge		40.011	-111.677	3183	US
+la chapelle des marais	La Chapelle-des-Marais		47.448	-2.242	3183	FR
+tubod dugoan	Tubod-dugoan		10.044	123.499	3141	PH
+yae kyaw	Yae Kyaw		16.701	96.342	3126	MM
+duingen	Duingen		52.004	9.696	3116	DE
+رمون	Rammūn	رمون	31.933	35.298	3101	PS
+сростки	Srostki	Сростки	52.421	85.699	3049	RU
+erkheim	Erkheim		48.037	10.336	3046	DE
+la chapelle la reine	La Chapelle-la-Reine		48.318	2.572	3042	FR
+san rafael	San Rafael		13.094	122.960	3036	PH
+yae kyaw su	Yae Kyaw Su		16.676	96.044	3034	MM
+brgy new buswang kalibo	Brgy. New Buswang, Kalibo		11.712	122.385	3000	PH
+equihen plage	Équihen-Plage		50.676	1.572	2986	FR
+tairov	Tairov		40.161	44.434	2976	AM
+суслово	Suslovo	Суслово	56.217	88.117	2974	RU
+papara	Papara		10.624	-6.253	2934	CI
+rafael godeiro	Rafael Godeiro		-6.076	-37.717	2934	BR
+saint mard	Saint-Mard		49.554	5.534	2888	BE
+almere duin	Almere Duin		52.342	5.141	2875	NL
+нава басань	Nova Basan	Нава Басань	50.568	31.511	2869	UA
+нов басань	Nova Basan	Нов.Басань	50.568	31.511	2869	UA
+нова басань	Nova Basan	Нова Басань	50.568	31.511	2869	UA
+новая басань	Nova Basan	Новая Басань	50.568	31.511	2869	UA
+fort polk north	Fort Polk North		31.103	-93.179	2864	US
+cosse le vivien	Cossé-le-Vivien		47.945	-0.912	2862	FR
+新店镇	Xindian	新店镇	26.122	119.302	2860	CN
+la chaize le vicomte	La Chaize-le-Vicomte		46.673	-1.292	2858	FR
+valea seaca	Valea Seacă		46.243	27.046	2835	RO
+bilwang	Bilwang		10.883	124.467	2808	PH
+sabang indan	Sabang Indan		14.219	122.915	2803	PH
+seaca	Seaca		43.750	25.067	2797	RO
+cossonay	Cossonay		46.614	6.506	2795	CH
+craponne sur arzon	Craponne-sur-Arzon		45.331	3.848	2794	FR
+fasnia	Fasnia		28.236	-16.439	2777	ES
+san rafael	San Rafael		14.899	120.694	2777	PH
+estrela do indaia	Estrela do Indaiá		-19.522	-45.788	2772	BR
+tairan camp	Tairan Camp		6.640	121.840	2766	PH
+lachar	Láchar		37.195	-3.833	2765	ES
+زيارت	Zīārat	زيارت	29.282	51.071	2758	IR
+زيارات	Zīārat	زِيارات	29.282	51.071	2758	IR
+papatlatla	Papatlatla		20.902	-98.452	2750	MX
+san rafael	San Rafael		12.890	123.682	2720	PH
+papanice	Papanice		39.071	17.027	2705	IT
+san rafael tenanyecac	San Rafael Tenanyecac		19.248	-98.371	2699	MX
+clifton	Clifton		35.387	-87.995	2663	US
+la chataigneraie	La Châtaigneraie		46.650	-0.741	2649	FR
+la chapelle de guinchay	La Chapelle-de-Guinchay		46.208	4.762	2626	FR
+leopoldsdorf im marchfelde	Leopoldsdorf im Marchfelde		48.223	16.689	2615	AT
+la chapelle en serval	La Chapelle-en-Serval		49.128	2.534	2592	FR
+نراق	Narāq	نراق	34.011	50.838	2592	IR
+artegna	Artegna		46.239	13.154	2588	IT
+san rafael las flores	San Rafael Las Flores		14.476	-90.179	2572	GT
+honaunau napoopoo	Honaunau-Napoopoo		19.456	-155.865	2567	US
+mardie	Mardié		47.886	2.057	2504	FR
+herchies	Herchies		50.528	3.857	2480	BE
+la chapelle launay	La Chapelle-Launay		47.372	-1.972	2467	FR
+marden	Marden		51.175	0.489	2466	GB
+brgy mabilo new washington	Brgy. Mabilo, New Washington		11.678	122.407	2440	PH
+vinerea	Vinerea		45.886	23.353	2440	RO
+tule	Tulé		7.935	-6.131	2421	CI
+cliffe	Cliffe		51.462	0.498	2403	GB
+le bois plage en re	Le Bois-Plage-en-Ré		46.186	-1.392	2401	FR
+etrelles	Étrelles		48.061	-1.194	2395	FR
+san rafael	San Rafael		25.029	-100.554	2379	MX
+accusilian	Accusilian		17.748	121.463	2377	PH
+valea seaca	Valea Seacă		46.465	26.881	2356	RO
+jubasan	Jubasan		12.484	124.287	2328	PH
+rafael gonzalez	Rafael Gonzalez		18.427	-66.787	2325	PR
+ակոռի	Akori	Ակոռի	41.090	44.617	2314	AM
+tubod	Tubod		9.996	123.573	2310	PH
+barneville plage	Barneville-Plage		49.368	-1.765	2308	FR
+hercegszanto	Hercegszántó		45.950	18.939	2308	HU
+belkovice lastany	Bělkovice-Lašťany		49.668	17.316	2302	CZ
+papaloapan	Papaloapan		18.160	-96.094	2302	MX
+seaca	Seaca		44.167	24.750	2302	RO
+پاتاوه	Pātāveh	پاتاوه	30.955	51.269	2284	IR
+پاتاوه فاطمی زاده	Pātāveh	پاتاوه فاطمی زاده	30.955	51.269	2284	IR
+datianzhuang	Datianzhuang		39.273	117.754	2254	CN
+el papayo	El Papayo		17.037	-100.250	2247	MX
+sanza	Sanza		40.244	15.554	2247	IT
+kyrnychky	Kyrnychky		45.705	29.069	2245	UA
+sagurong	Sagurong		13.780	122.959	2243	PH
+seaca de camp	Seaca de Câmp		43.933	23.217	2238	RO
+սեվքար	Sevkar	Սեվքար	41.016	45.142	2234	AM
+san rafael caleria	San Rafael Calería		18.940	-96.944	2233	MX
+santos reyes papalo	Santos Reyes Pápalo		17.805	-96.861	2221	MX
+toulenne	Toulenne		44.559	-0.263	2210	FR
+la chapelle saint aubin	La Chapelle-Saint-Aubin		48.036	0.160	2201	FR
+arzon	Arzon		47.549	-2.896	2193	FR
+castro urdiales	Castro Urdiales		20.597	-103.819	2193	MX
+artemovsk	Artemovsk		54.348	93.436	2179	RU
+albalate del arzobispo	Albalate del Arzobispo		41.122	-0.511	2163	ES
+karvia	Karvia		62.133	22.567	2162	FI
+san rafael	San Rafael		27.489	-107.890	2160	MX
+marda	Mardā		32.114	35.195	2142	PS
+san rafael	San Rafael		7.764	126.456	2126	PH
+lachowice	Lachowice		49.716	19.475	2121	PL
+vineyard haven	Vineyard Haven		41.454	-70.601	2114	US
+la chapelle thouarault	La Chapelle-Thouarault		48.124	-1.866	2113	FR
+bezau	Bezau		47.385	9.901	2100	AT
+воютичи	Voyutychi	Воютичи	49.557	23.094	2099	UA
+воютичі	Voyutychi	Воютичі	49.557	23.094	2099	UA
+clifton springs	Clifton Springs		42.962	-77.140	2092	US
+rafael yanez sosa el mezquite	Rafael Yáñez Sosa (El Mezquite)		23.328	-102.610	2085	MX
+sagunto	Sagunto		16.201	120.515	2082	PH
+rafat	Rāfāt		31.871	35.192	2061	PS
+papatlazolco	Papatlazolco		20.177	-97.992	2048	MX
+carbon cliff	Carbon Cliff		41.495	-90.391	2037	US
+湯山	Yuyama	湯山	32.329	131.055	2033	JP
+веряця	Veriatsia	Веряця	48.168	23.158	2032	UA
+rozsaszentmarton	Rózsaszentmárton		47.782	19.742	2028	HU
+taira	Taira		35.633	137.333	2016	JP
+nea karvali	Néa Karváli		40.961	24.511	2003	GR
+san rafael tepatlaxco	San Rafael Tepatlaxco		19.298	-98.120	2003	MX
+brgy nalook kalibo	Brgy. Nalook, kalibo		11.686	122.369	2000	PH
+brgy tinigao kalibo	Brgy. Tinigao, Kalibo		11.700	122.367	2000	PH
+pironchamps	Pironchamps		50.432	4.520	2000	BE
+донское	Donske	Донское	45.045	34.214	1997	UA
+донське	Donske	Донське	45.045	34.214	1997	UA
+la chapelle heulin	La Chapelle-Heulin		47.177	-1.341	1997	FR
+saguipleu	Saguipleu		7.207	-7.767	1996	CI
+huisseau sur cosson	Huisseau-sur-Cosson		47.593	1.453	1990	FR
+san jose de vinedo	San José de Viñedo		25.649	-103.401	1984	MX
+butcher s hill	Butcher's Hill		39.290	-76.588	1970	US
+noyelles les vermelles	Noyelles-lès-Vermelles		50.490	2.726	1968	FR
+nivolas vermelle	Nivolas-Vermelle		45.559	5.306	1967	FR
+ocuilan de arteaga	Ocuilan de Arteaga		18.979	-99.417	1954	MX
+rafat	Rāfāt		32.078	35.044	1952	PS
+νεα φωκαια	Néa Fókaia	Νέα Φώκαια	40.133	23.398	1944	GR
+دهنو	Dehnow	دهنو	27.452	52.736	1930	IR
+san rafael	San Rafael		20.753	-100.286	1914	MX
+rafaila	Rafaila		46.801	27.362	1908	RO
+polk city	Polk City		28.183	-81.824	1907	US
+modliborzyce	Modliborzyce		50.754	22.329	1904	PL
+clifton	Clifton		-43.564	172.749	1900	NZ
+san giovanni a piro	San Giovanni A Piro		40.051	15.446	1897	IT
+seacliff	Seacliff		-35.035	138.523	1887	AU
+rivedoux plage	Rivedoux-Plage		46.159	-1.271	1885	FR
+artesia	Artesia		-24.012	26.320	1871	BW
+rafael capo	Rafael Capo		18.407	-66.782	1863	PR
+vermiglio	Vermiglio		46.297	10.691	1856	IT
+artenay	Artenay		48.082	1.881	1855	FR
+santa cruz papalutla	Santa Cruz Papalutla		16.957	-96.584	1835	MX
+tulette	Tulette		44.287	4.931	1826	FR
+andrei saguna	Andrei Șaguna		46.288	21.392	1824	RO
+buitrago del lozoya	Buitrago del Lozoya		40.991	-3.634	1811	ES
+խաչթառակ	Khashtarak	Խաչթառակ	40.937	45.182	1806	AM
+խաչթարակ	Khashtarak	Խաչթարակ	40.937	45.182	1806	AM
+խաչթարաղ	Khashtarak	Խաչթարաղ	40.937	45.182	1806	AM
+oak cliff place	Oak Cliff Place		29.927	-95.627	1800	US
+la chapelle saint laurent	La Chapelle-Saint-Laurent		46.746	-0.477	1785	FR
+valea seaca	Valea Seacă		47.292	26.669	1782	RO
+yackandandah	Yackandandah		-36.314	146.840	1763	AU
+artemio trevino	Artemio Treviño		25.835	-100.143	1756	MX
+mayisyan	Mayisyan		40.157	44.092	1751	AM
+papaloctipan	Papaloctipan		20.424	-97.955	1745	MX
+leubsdorf	Leubsdorf		50.550	7.300	1724	DE
+vermes	Vermeş		45.521	21.660	1705	RO
+klausen leopoldsdorf	Klausen-Leopoldsdorf		48.088	16.017	1701	AT
+macot la plagne	Mâcot-la-Plagne		45.550	6.667	1696	FR
+dommartin les toul	Dommartin-lès-Toul		48.669	5.910	1688	FR
+taira	Taira		26.631	128.151	1683	JP
+bosch en duin	Bosch en Duin		52.117	5.242	1675	NL
+etretat	Étretat		49.707	0.205	1658	FR
+toulon sur arroux	Toulon-sur-Arroux		46.693	4.139	1655	FR
+santiago lachiguiri	Santiago Lachiguiri		16.686	-95.532	1652	MX
+etreux	Étreux		49.983	3.650	1645	FR
+la chartre sur le loir	La Chartre-sur-le-Loir		47.729	0.574	1633	FR
+tanwan	Tanwan		27.966	110.150	1630	CN
+ozbek	Özbek		38.365	26.705	1617	TR
+elk rapids	Elk Rapids		44.896	-85.416	1615	US
+lachapelle aux pots	Lachapelle-aux-Pots		49.449	1.902	1614	FR
+шаралдаи	Sharalday	Шаралдай	51.024	107.645	1600	RU
+clifden	Clifden		53.489	-10.019	1597	IE
+santa maria papalo	Santa María Pápalo		17.784	-96.797	1593	MX
+merville franceville plage	Merville-Franceville-Plage		49.272	-0.196	1592	FR
+tairua	Tairua		-37.017	175.850	1588	NZ
+vuzenica	Vuzenica		46.597	15.163	1580	SI
+toulaud	Toulaud		44.898	4.816	1579	FR
+etrembieres	Étrembières		46.179	6.227	1573	FR
+hui	Hui		28.540	75.981	1566	IN
+la chapelle de la tour	La Chapelle-de-la-Tour		45.585	5.464	1566	FR
+artenara	Artenara		28.021	-15.647	1565	ES
+belkıs	Belkıs		36.925	31.146	1564	TR
+atrab	Aţrab		36.714	53.323	1558	IR
+kampong indarasabak	Kampong Indarasabak		4.300	118.167	1558	MY
+spas zaulok	Spas-Zaulok		56.483	36.567	1553	RU
+vineuil saint firmin	Vineuil-Saint-Firmin		49.200	2.496	1545	FR
+mardeuil	Mardeuil		49.054	3.930	1537	FR
+nerkin bazmaberd	Nerkin Bazmaberd		40.339	44.014	1537	AM
+valea seaca	Valea Seacă		47.139	26.300	1530	RO
+la chapelle sur loire	La Chapelle-sur-Loire		47.251	0.219	1529	FR
+toulake	Toulaké		4.531	-7.220	1529	CI
+san miguel papaxtla	San Miguel Papaxtla		19.063	-98.390	1526	MX
+san rafael petzal	San Rafael Petzal		15.405	-91.665	1525	GT
+villa hermosa las pozas	Villa Hermosa (Las Pozas)		17.634	-101.466	1519	MX
+rafael hernandez	Rafael Hernandez		18.471	-67.079	1516	PR
+leubnitz	Leubnitz		50.723	12.357	1509	DE
+mobarakeh ye karvan	Mobārakeh-ye Karvan		32.822	50.977	1504	IR
+brgy bachaw norte kalibo	Brgy. Bachaw Norte, Kalibo		11.718	122.378	1500	PH
+hyeranyony	Hyeranyony		54.116	25.577	1500	BY
+выбор	Vybor	Выбор	57.227	29.166	1500	RU
+شخيب	shokhaibٍ	شخيب	24.490	46.269	1500	SA
+el tule	El Tule		20.028	-105.244	1498	MX
+belkol	Belköl		44.814	65.588	1486	KZ
+клисура	Klisura	Клисура	42.693	24.450	1485	BG
+el puente del arzobispo	El Puente del Arzobispo		39.802	-5.172	1478	ES
+san jose lachiguiri	San José Lachiguiri		16.378	-96.336	1474	MX
+groffliers	Groffliers		50.384	1.615	1472	FR
+san rafael rio seco	San Rafael Río Seco		18.876	-96.881	1468	MX
+barrio los tules	Barrio los Tules		19.429	-100.075	1451	MX
+pirovac	Pirovac		43.819	15.673	1434	HR
+هلپه ای	Halpah’ī	هلپه ای	29.406	51.166	1427	IR
+هلپهيی	Halpah’ī	هَلپَهئی	29.406	51.166	1427	IR
+هلپهی	Halpah’ī	هَلپِهی	29.406	51.166	1427	IR
+هلپه	Halpah’ī	هِلپِه	29.406	51.166	1427	IR
+clifton	Clifton		-27.934	151.907	1420	AU
+providencia de napoles	Providencia de Nápoles		21.023	-101.458	1417	MX
+ein rafa	‘Ein Rāfa		31.790	35.115	1417	IL
+artesiano	Artesianó		39.402	21.896	1412	GR
+clifton	Clifton		40.935	-87.934	1410	US
+mardimago	Mardimago		45.107	11.837	1408	IT
+kampung telaga papan	Kampung Telaga Papan		5.763	102.639	1400	MY
+la roche vineuse	La Roche-Vineuse		46.345	4.720	1392	FR
+mali pozarevac	Mali Požarevac		44.563	20.654	1391	RS
+lachen	Lachen		47.946	10.239	1390	DE
+el tule	El Tule		22.640	-102.038	1383	MX
+duino	Duino		45.773	13.604	1369	IT
+la higuerita colonia san rafael	La Higuerita (Colonia San Rafael)		19.619	-102.484	1366	MX
+pirongia	Pirongia		-38.000	175.200	1360	NZ
+la chapelle gauthier	La Chapelle-Gauthier		48.549	2.898	1358	FR
+pirou	Pirou		49.181	-1.574	1353	FR
+san rafael	San Rafael		25.493	-108.305	1351	MX
+lachapelle sous aubenas	Lachapelle-sous-Aubenas		44.564	4.364	1350	FR
+kuddeworde	Kuddewörde		53.588	10.403	1343	DE
+valea seaca	Valea Seacă		48.081	23.165	1335	RO
+santa clara del tule	Santa Clara del Tule		19.824	-100.827	1326	MX
+rozsishky	Rozsishky		48.777	30.037	1323	UA
+mayisyan	Mayisyan		40.847	43.839	1322	AM
+lown e sadat	Lown-e Sādāt		34.884	46.701	1316	IR
+papa ikou	Pāpa‘ikou		19.787	-155.093	1314	US
+smegorzow	Smęgorzów		50.228	21.004	1305	PL
+artemivka	Artemivka		49.930	37.082	1304	UA
+san vicente lachixio	San Vicente Lachixío		16.704	-97.019	1295	MX
+kyaw	Kyaw		21.928	94.358	1294	MM
+fort belknap agency	Fort Belknap Agency		48.483	-108.765	1293	US
+epitalio	Epitálio		37.627	21.495	1291	GR
+επιταλιο	Epitálio	Επιτάλιο	37.627	21.495	1291	GR
+επιταλιον	Epitálio	Επιτάλιον	37.627	21.495	1291	GR
+puunsi	Püünsi		59.547	24.802	1290	EE
+bezannes	Bezannes		49.223	3.989	1286	FR
+santa cruz lachixolana	Santa Cruz Lachixolana		17.228	-96.856	1283	MX
+stari sanzhary	Stari Sanzhary		49.425	34.453	1283	UA
+papaplaya	Papaplaya		-6.209	-75.782	1276	PE
+papauti	Păpăuți		45.783	26.133	1275	RO
+rafael perazza	Rafael Perazza		-34.523	-56.797	1274	UY
+san rafael	San Rafael		17.227	-98.424	1274	MX
+ده نو	Deh Now	ده نو	27.596	53.051	1271	IR
+la chapelle janson	La Chapelle-Janson		48.348	-1.102	1268	FR
+modlnica	Modlnica		50.130	19.865	1265	PL
+west blocton	West Blocton		33.118	-87.125	1261	US
+la chapelle du noyer	La Chapelle-du-Noyer		48.032	1.310	1258	FR
+napoleon	Napoleon		42.161	-84.246	1258	US
+vermenton	Vermenton		47.665	3.735	1257	FR
+ханино	Khanino	Ханино	54.211	36.623	1256	RU
+dahuangpu	Dahuangpu		39.441	117.278	1254	CN
+παλαια φωκαια	Palaiá Fókaia	Παλαιά Φώκαια	37.720	23.948	1254	GR
+φωκαια	Palaiá Fókaia	Φώκαια	37.720	23.948	1254	GR
+san rafael	San Rafael		20.704	-90.158	1252	MX
+toulon	Toulon		41.094	-89.865	1248	US
+bezanjerd	Bezanjerd		35.225	58.271	1245	IR
+san zeno di montagna	San Zeno di Montagna		45.637	10.732	1243	IT
+mardarivka	Mardarivka		47.536	29.737	1241	UA
+ehlscheid	Ehlscheid		50.514	7.467	1237	DE
+san cristobal lachirioag	San Cristóbal Lachirioag		17.336	-96.165	1229	MX
+san rafael zaragoza	San Rafael Zaragoza		18.641	-99.005	1226	MX
+ղազանչի	Meghrashen	Ղազանչի	40.670	43.957	1223	AM
+epitacio huerta	Epitacio Huerta		20.135	-100.293	1222	MX
+tuejar	Tuéjar		39.767	-1.033	1212	ES
+тенистое	Tenistoye	Тенистое	44.743	33.668	1211	UA
+duin en bosch	Duin en Bosch		52.559	4.648	1210	NL
+la chambre	La Chambre		45.359	6.300	1205	FR
+vermilion bay	Vermilion Bay		49.860	-93.388	1200	CA
+san juan lachao	San Juan Lachao		16.159	-97.124	1195	MX
+el tule	El Tule		22.084	-102.091	1189	MX
+arzo	Arzo		45.876	8.941	1188	CH
+ayer s cliff	Ayer's Cliff		45.168	-72.040	1180	CA
+vinez	Vinež		45.098	14.107	1172	HR
+la chapelle du genet	La Chapelle-du-Genêt		47.182	-1.019	1165	FR
+la jubaudiere	La Jubaudière		47.172	-0.892	1161	FR
+fort mahon plage	Fort-Mahon-Plage		50.340	1.560	1158	FR
+landero y coss	Landero y Coss		19.735	-96.852	1154	MX
+מבוא ביתר	Mevo Betar	מְבוֹא בֵּיתָר	31.722	35.107	1153	IL
+מבוא ניתר	Mevo Betar	מבוא ניתר	31.722	35.107	1153	IL
+modlniczka	Modlniczka		50.117	19.855	1149	PL
+vineuil	Vineuil		46.900	1.635	1149	FR
+la chapelle saint florent	La Chapelle-Saint-Florent		47.334	-1.056	1148	FR
+ammurin	‘Ammūrīn		35.322	36.382	1145	SY
+peabody	Peabody		38.169	-97.107	1144	US
+elk run heights	Elk Run Heights		42.467	-92.257	1134	US
+rafael pascacio gamboa	Rafael Pascacio Gamboa		17.918	-93.268	1133	MX
+xiloxochico de rafael avila camacho	Xiloxochico de Rafael Ávila Camacho		20.046	-97.491	1131	MX
+nea plagia	Néa Plágia		40.265	23.204	1127	GR
+gaillac toulza	Gaillac-Toulza		43.255	1.471	1123	FR
+sierra papacal	Sierra Papacal		21.124	-89.730	1108	MX
+toulon sur allier	Toulon-sur-Allier		46.518	3.360	1106	FR
+blockley	Blockley		52.012	-1.763	1104	GB
+belle plagne	Belle-Plagne		45.509	6.707	1100	FR
+saint bris le vineux	Saint-Bris-le-Vineux		47.744	3.649	1097	FR
+vermand	Vermand		49.876	3.150	1096	FR
+santa maria lachixio	Santa María Lachixío		16.727	-97.019	1091	MX
+artemare	Artemare		45.874	5.694	1081	FR
+علما الشعب	Aalma ech Chaab	علما الشعب	33.105	35.182	1080	LB
+la chapelle achard	La Chapelle-Achard		46.589	-1.647	1078	FR
+ozbek	Özbek		36.968	34.944	1078	TR
+san juan lachigalla	San Juan Lachigalla		16.592	-96.548	1077	MX
+rafael ramirez	Rafael Ramírez		16.462	-91.945	1075	MX
+chyzne	Chyżne		49.427	19.670	1069	PL
+la chapelle reanville	La Chapelle-Réanville		49.098	1.382	1067	FR
+san martin lachila	San Martín Lachila		16.612	-96.849	1066	MX
+san zeno	San Zeno		45.634	10.730	1063	IT
+san rafael la independencia	San Rafael La Independencia		15.701	-91.536	1059	GT
+ixtolco de morelos	Ixtolco de Morelos		19.906	-97.818	1058	MX
+san marcos arteaga	San Marcos Arteaga		17.720	-97.861	1058	MX
+oguedoume	Oguédoumé		5.378	-3.775	1050	CI
+etreillers	Étreillers		49.831	3.160	1048	FR
+herculian	Herculian		46.134	25.710	1047	RO
+roz sur couesnon	Roz-sur-Couesnon		48.588	-1.593	1038	FR
+دته خېل	Datta Khel	دته خېل	32.908	69.745	1037	PK
+blenod les toul	Blénod-lès-Toul		48.599	5.837	1033	FR
+ղազարաբադ	Isahakyan	Ղազարաբադ	40.616	43.726	1028	AM
+ղազարապատ	Isahakyan	Ղազարապատ	40.616	43.726	1028	AM
+bazmaghbyur	Bazmaghbyur		40.337	44.315	1024	AM
+le malzieu ville	Le Malzieu-Ville		44.856	3.330	1023	FR
+colonia rafael corrales ayala	Colonia Rafael Corrales Ayala		20.902	-101.516	1020	MX
+vieille toulouse	Vieille-Toulouse		43.524	1.442	1020	FR
+san rafael tecario	San Rafael Tecario		19.212	-101.506	1015	MX
+גבעת חיים מאחד	Giv‘at H̱ayyim Me’uẖad	גבעת חיים מאחד	32.392	34.930	1006	IL
+ozbek	Özbek		37.178	41.693	1002	TR
+vineland	Vineland		46.164	-93.757	1001	US
+cossoine	Cossoine		40.431	8.716	900	IT
+atrani	Atrani		40.636	14.609	887	IT
+hercegovac	Hercegovac		45.659	17.014	857	HR
+el tule	El Tule		27.054	-106.266	811	MX
+napoleon	Napoleon		46.508	-99.771	787	US
+lachaqui	Lachaqui		-11.553	-76.627	766	PE
+seaca de padure	Seaca de Pădure		44.366	23.306	699	RO
+napoleonville	Napoleonville		29.940	-91.025	639	US
+sanzoles	Sanzoles		41.432	-5.567	636	ES
+san zenone al po	San Zenone al Po		45.109	9.362	593	IT
+urdiales del paramo	Urdiales del Páramo		42.370	-5.773	593	ES
+rielves	Rielves		39.962	-4.193	586	ES
+pozal de gallinas	Pozal de Gallinas		41.318	-4.839	505	ES
+cossogno	Cossogno		45.964	8.510	497	IT
+saguache	Saguache		38.087	-106.142	480	US
+papasidero	Papasidero		39.872	15.906	457	IT
+vinebre	Vinebre		41.185	0.589	448	ES
+san zenone	San Zenone		45.642	10.147	427	IT
+cossignano	Cossignano		42.984	13.690	396	IT
+anfo	Anfo		45.766	10.494	390	IT
+poza de la sal	Poza de la Sal		42.665	-3.501	383	ES
+alberuela de tubo	Alberuela de Tubo		41.908	-0.214	376	ES
+herce	Herce		42.214	-2.165	356	ES
+cossombrato	Cossombrato		44.990	8.139	342	IT
+sanzeno	Sanzeno		46.366	11.076	339	IT
+cossano canavese	Cossano Canavese		45.388	7.992	336	IT
+cossano belbo	Cossano Belbo		44.669	8.199	323	IT
+papatrigo	Papatrigo		40.868	-4.834	292	ES
+cosseria	Cosseria		44.368	8.235	278	IT
+poza de la vega	Poza de la Vega		42.578	-4.798	266	ES
+matilla de arzon	Matilla de Arzón		42.105	-5.642	243	ES
+pozan de vero	Pozán de Vero		42.082	0.031	241	ES
+cella dati	Cella Dati		45.095	10.221	203	IT
+accumoli	Accumoli		42.695	13.248	198	IT
+palacios del arzobispo	Palacios del Arzobispo		41.167	-5.889	193	ES
+rafales	Ráfales		40.838	0.019	175	ES
+cervera de buitrago	Cervera de Buitrago		40.920	-3.527	130	ES
+tulebras	Tulebras		41.977	-1.676	106	ES
+pozalmuro	Pozalmuro		41.774	-2.102	101	ES
+oyace	Oyace		45.851	7.383	81	IT
+vinegra de morana	Viñegra de Moraña		40.851	-4.921	81	ES
+bezas	Bezas		40.331	-1.325	78	ES
+lerga	Lerga		42.568	-1.501	75	ES
+santo domingo de piron	Santo Domingo de Pirón		41.041	-3.989	65	ES
+isasca	Isasca		44.588	7.382	63	IT
+undues de lerda	Undués de Lerda		42.566	-1.169	63	ES
+buitrago	Buitrago		41.847	-2.409	55	ES
+pozanco	Pozanco		40.801	-4.668	51	ES
+adrada de piron	Adrada de Pirón		41.053	-4.051	43	ES

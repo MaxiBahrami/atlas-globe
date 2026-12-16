@@ -1,0 +1,662 @@
+ATWN-SMALL	1	10
+mohiuddinnagar	Mohiuddinnagar		25.574	85.669	14938	IN
+manantheri	Mānantheri		11.841	75.609	14667	IN
+mauda	Mauda		21.146	79.398	14606	IN
+zabianka wejhera jelitkowo tysiaclecia	Żabianka-Wejhera-Jelitkowo-Tysiąclecia		54.423	18.574	14540	PL
+chik banavar	Chik Bānavar		13.082	77.502	14409	IN
+menemeni	Meneméni		40.658	22.897	14297	GR
+orumanayur	Orumanayūr		10.570	76.029	14064	IN
+auburn	Auburn		38.897	-121.077	13776	US
+大元村	Tai Yuen Estate	大元村	22.456	114.170	13614	HK
+lewisville	Lewisville		36.097	-80.419	13567	US
+achanputtur	Achanputtūr		9.041	77.297	13566	IN
+kidira	Kidira		14.457	-12.217	13551	SN
+gaoping	Gaoping		29.841	105.667	13523	CN
+tarrafal	Tarrafal		15.279	-23.752	13483	CV
+菱角	Lingjiao	菱角	31.398	109.440	13364	CN
+manapakkam	Manapakkam		13.016	80.176	13344	IN
+mambang di awan	Mambang Di Awan		4.267	101.150	13300	MY
+manati	Manatí		21.311	-76.935	13278	CU
+salamanca	Salamanca		-31.779	-70.964	13265	CL
+selenginsk	Selenginsk		52.006	106.865	13187	RU
+urakam	Urakam		10.433	76.217	13149	IN
+sala	Sala		59.920	16.607	13087	SE
+north auburn	North Auburn		38.931	-121.082	13022	US
+key biscayne	Key Biscayne		25.694	-80.163	12990	US
+auburn	Auburn		41.367	-85.059	12979	US
+salakhid	Şalākhid		32.871	36.573	12842	SY
+pecica	Pecica		46.167	21.067	12804	RO
+urakawa	Urakawa		42.156	142.784	12800	JP
+oleggio	Oleggio		45.597	8.642	12655	IT
+awantipur	Awantipur		33.920	75.015	12647	IN
+zorritos	Zorritos		-3.680	-80.678	12261	PE
+江池	Jiangchi	江池	29.914	108.027	12131	CN
+кам янка на дніпрі	Kamyanka-Dniprovska	Кам'янка-на-Дніпрі	47.496	34.410	12117	UA
+кам янка дніпровська	Kamyanka-Dniprovska	Кам’янка-Дніпровська	47.496	34.410	12117	UA
+vav	Vāv		24.365	71.512	12034	IN
+mana camp	Mana-Camp		21.194	81.717	11953	IN
+zriba village	Zriba-Village		36.343	10.249	11849	TN
+timgad	Timgad		35.493	6.470	11828	DZ
+sala consilina	Sala Consilina		40.401	15.591	11734	IT
+chikiti	Chikiti		19.202	84.615	11645	IN
+goedereede	Goedereede		51.818	3.981	11597	NL
+tarrytown	Tarrytown		41.076	-73.859	11560	US
+chikkabidarakallu	Chikkabidarakallu		13.052	77.488	11554	IN
+кам янка	Kamyanka	Кам’янка	49.040	32.102	11501	UA
+lewisburg	Lewisburg		35.449	-86.789	11480	US
+вахрушеве	Bokovo-Khrustalne	Вахрушеве	48.151	38.780	11421	UA
+вахрушево	Bokovo-Khrustalne	Вахрушево	48.151	38.780	11421	UA
+nong chik	Nong Chik		6.844	101.178	11385	TH
+ermoupolis	Ermoúpolis		37.445	24.943	11351	GR
+lewis center	Lewis Center		40.198	-83.010	11261	US
+l vovskiy	L’vovskiy		55.319	37.523	11202	RU
+львовскии	L’vovskiy	Львовский	55.319	37.523	11202	RU
+leiwang	Leiwang		34.051	105.144	11143	CN
+joint base lewis mcchord	Joint Base Lewis McChord		47.108	-122.577	11046	US
+manavalakurichi	Manavālakurichi		8.148	77.306	10969	IN
+dek emhare	Dek’emhāre		15.070	39.047	10959	ER
+bohl iggelheim	Böhl-Iggelheim		49.381	8.304	10797	DE
+eningen unter achalm	Eningen unter Achalm		48.487	9.259	10715	DE
+lido di jesolo	Lido di Jesolo		45.507	12.647	10523	IT
+manaira	Manaíra		-7.706	-38.154	10434	BR
+кам янка бузька	Kamyanka-Buzka	Кам’янка-Бузька	50.107	24.345	10397	UA
+pfutsero	Pfutsero		25.570	94.298	10371	IN
+acharapakkam	Acharapākkam		12.403	79.817	10362	IN
+таксимо	Taksimo	Таксимо	56.345	114.894	10359	RU
+таксимо суурин	Taksimo	Таксимо суурин	56.345	114.894	10359	RU
+таксіма	Taksimo	Таксіма	56.345	114.894	10359	RU
+вахруши	Vakhrushi	Вахруши	58.685	50.026	10330	RU
+valreas	Valréas		44.385	4.991	10211	FR
+lizzano	Lizzano		40.393	17.446	10116	IT
+saladoblanco	Saladoblanco		1.992	-76.043	10076	CO
+salaverry	Salaverry		-8.221	-78.977	10066	PE
+salak	Salak		2.557	98.323	10057	ID
+dießen am ammersee	Dießen am Ammersee		47.951	11.103	10050	DE
+manaquiri	Manaquiri		-3.317	-60.350	9981	BR
+chikhli kalan	Chikhli Kalān		22.215	78.743	9840	IN
+manaure	Manaure		11.775	-72.444	9703	CO
+inacio martins	Inácio Martins		-25.571	-51.079	9670	BR
+大石乡	Dashi	大石乡	30.200	107.536	9434	CN
+verkhniye achaluki	Verkhniye Achaluki		43.347	44.697	9393	RU
+manalongon	Manalongon		9.221	122.886	9321	PH
+manaure balcon del cesar	Manaure Balcón del Cesar		10.393	-73.032	9313	CO
+racconigi	Racconigi		44.766	7.679	9156	IT
+salair	Salair		54.231	85.797	9096	RU
+lewisville	Lewisville		46.104	-64.753	9060	CA
+manamodu	Manamodu		11.197	79.595	9017	IN
+manappakkam	Manappakkam		13.011	80.169	8851	IN
+selendi	Selendi		38.744	28.868	8735	TR
+awans	Awans		50.668	5.463	8612	BE
+meythet	Meythet		45.918	6.094	8538	FR
+manalurpettai	Manalūrpettai		12.008	79.092	8523	IN
+暨龙	Jilong	暨龙	29.723	108.005	8470	CN
+achacachi	Achacachi		-16.047	-68.685	8447	BO
+awang	Awang		7.153	124.221	8417	PH
+saint laurent de la salanque	Saint-Laurent-de-la-Salanque		42.774	2.990	8293	FR
+bad voslau	Bad Vöslau		47.965	16.214	8276	AT
+lewistown	Lewistown		40.599	-77.571	8271	US
+parfino	Parfino		57.973	31.648	8254	RU
+камянец	Kamenets	Камянец	52.400	23.810	8114	BY
+manali	Manāli		32.257	77.175	8096	IN
+dunajska luzna	Dunajská Lužná		48.083	17.261	7955	SK
+saladan	Saladan		7.613	99.037	7946	TH
+بيت عوا	Bayt ‘Awwā	بيت عوا	31.509	34.949	7943	PS
+salach	Salach		48.692	9.737	7778	DE
+草坪	Caoping	草坪	33.680	104.808	7772	CN
+alosso ii	Alosso-II		5.564	-3.500	7758	CI
+qaryat manarat shabak	Qaryat Manārat Shabak		36.317	43.331	7745	IQ
+salazie	Salazie		-21.027	55.539	7696	RE
+bacsalmas	Bácsalmás		46.126	19.333	7608	HU
+laguna salada	Laguna Salada		19.650	-71.084	7601	DO
+salami	Salāmī		34.744	59.976	7555	IR
+tarrafas	Tarrafas		-6.684	-39.761	7529	BR
+auburn	Auburn		34.014	-83.828	7524	US
+chikhli	Chikhli		20.758	73.063	7480	IN
+salahonda	Salahonda		2.041	-78.659	7430	CO
+гидроторф	Gidrotorf	Гидроторф	56.476	43.538	7424	RU
+мөслим	Muslyumovo	Мөслим	55.307	53.189	7406	RU
+jamunamukh	Jamunāmukh		26.101	92.743	7377	IN
+manavalassery	Manavalassery		10.361	76.172	7364	IN
+el progreso	El Progreso		14.356	-89.849	7350	GT
+manakkody	Manakkody		10.486	76.170	7150	IN
+chikola	Chikola		43.195	43.920	7142	RU
+salal	Salal		14.844	17.225	7139	TD
+manazuru	Manazuru		35.153	139.139	7061	JP
+буденное	Biruch	Буденное	50.649	38.404	7026	RU
+manato	Manato		-22.400	47.483	7000	MG
+chikwawa	Chikwawa		-16.034	34.801	6987	MW
+bohlen	Böhlen		51.201	12.386	6982	DE
+auburndale	Auburndale		42.347	-71.249	6928	US
+selenice	Selenicë		40.531	19.636	6912	AL
+خاراس	Khārās	خاراس	31.615	35.042	6885	PS
+кам янка	Kamyanka	Кам'янка	48.028	25.900	6847	UA
+krasnyy chikoy	Krasnyy Chikoy		50.364	108.756	6824	RU
+manas	Manas		42.727	47.678	6753	RU
+eibenstock	Eibenstock		50.494	12.600	6706	DE
+salat	Salat		37.842	40.886	6677	TR
+awancang	Awancang		33.771	101.697	6619	CN
+софиевка	Sofiyivka	Софиевка	48.047	33.872	6601	UA
+benito garcia el zorrillo	Benito García (El Zorrillo)		31.671	-116.511	6598	MX
+brebu manastirei	Brebu Mânăstirei		45.183	25.767	6576	RO
+софиевская борщаговка	Sofiyivska Borschagivka	Софиевская Борщаговка	50.410	30.367	6571	UA
+veseli nad luznici	Veselí nad Lužnicí		49.184	14.697	6534	CZ
+pecigrad	Pećigrad		45.054	15.897	6514	BA
+salawagan	Salawagan		7.705	125.115	6508	PH
+managok	Managok		8.029	125.189	6477	PH
+salay	Salay		8.859	124.789	6428	PH
+salas	Salas		43.412	-6.260	6350	ES
+beli manastir	Beli Manastir		45.770	18.604	6327	HR
+sala	Sala		40.855	14.873	6237	IT
+chikjajur	Chikjājūr		14.127	76.141	6236	IN
+tarrant	Tarrant		33.583	-86.773	6210	US
+santo inacio	Santo Inácio		-22.698	-51.794	6181	BR
+domusnovas	Domusnovas		39.324	8.649	6178	IT
+salamina	Salamina		10.490	-74.795	6166	CO
+jamul	Jamul		32.717	-116.876	6163	US
+chikhlakasa	Chikhlākasa		20.600	81.078	6160	IN
+хлевное	Khlevnoye	Хлевное	52.195	39.089	6150	RU
+manat	Manat		7.533	126.017	6148	PH
+manastirea	Mânăstirea		44.217	26.900	6123	RO
+lizzanello	Lizzanello		40.305	18.223	6115	IT
+安溪	Anxi	安溪	29.564	106.042	6075	CN
+баикалово	Baykalovo	Байкалово	57.396	63.768	6043	RU
+fayt lez manage	Fayt-lez-Manage		50.487	4.230	6040	BE
+siu chik sha	Siu Chik Sha		22.301	114.275	6005	HK
+lewin brzeski	Lewin Brzeski		50.749	17.617	6000	PL
+inaciolandia	Inaciolândia		-18.488	-49.987	5954	BR
+salapungan	Salapungan		15.134	120.928	5928	PH
+mana	Mana		5.669	-53.779	5885	GF
+lewistown	Lewistown		47.062	-109.428	5874	US
+al manamah	Al Manāmah		25.330	56.022	5823	AE
+manasquan	Manasquan		40.126	-74.049	5815	US
+lewisburg	Lewisburg		40.965	-76.884	5774	US
+kato achaia	Káto Achaḯa		38.150	21.550	5752	GR
+copalnic manastur	Copalnic Mănăştur		47.500	23.683	5747	RO
+salamba	Salamba		28.115	77.046	5727	IN
+кам янець	Kamyanets	Кам'янець	48.361	32.655	5675	UA
+montpon menesterol	Montpon-Ménestérol		45.010	0.159	5658	FR
+փոքր ղարաքիլիսա	Azatan	Փոքր Ղարաքիլիսա	40.720	43.827	5655	AM
+cankuzo	Cankuzo		-3.219	30.553	5607	BI
+salamanca	Salamanca		42.158	-78.715	5586	US
+salavan	Salavan		15.717	106.417	5521	LA
+hethersett	Hethersett		52.598	1.174	5520	GB
+отинія	Otyniia	Отинія	48.738	24.861	5444	UA
+pyawbwe gyi	Pyawbwe Gyi		16.677	96.144	5438	MM
+krokroum	Krokroum		5.211	-5.409	5410	CI
+golkhera	Golkhera		22.438	75.660	5409	IN
+joca marques	Joca Marques		-3.498	-42.433	5394	BR
+batwar salarzai	Batwar Salarzai		34.926	71.514	5267	PK
+nizhniye achaluki	Nizhniye Achaluki		43.403	44.759	5247	RU
+sainte menehould	Sainte-Menehould		49.090	4.897	5237	FR
+chikhaldara	Chikhaldara		21.400	77.319	5158	IN
+chik	Chik		54.993	82.431	5094	RU
+auburn	Auburn		43.005	-71.348	5089	US
+woburn sands	Woburn Sands		52.016	-0.650	5074	GB
+krokek	Krokek		58.672	16.367	5053	SE
+alto salaverry	Alto Salaverry		-8.187	-78.986	5014	PE
+nu uuli	Nu‘uuli		-14.316	-170.697	5000	AS
+salamanca	Salamanca		10.747	123.530	4994	PH
+buntingford	Buntingford		51.946	-0.018	4948	GB
+peciu nou	Peciu Nou		45.606	21.058	4937	RO
+aubusson	Aubusson		45.955	2.167	4907	FR
+salakati	Salakati		26.444	90.364	4863	IN
+had beni chiker	Had Beni Chiker		35.277	-3.015	4852	MA
+san jeronimo acazulco	San Jerónimo Acazulco		19.265	-99.415	4827	MX
+auburn	Auburn		39.592	-89.746	4793	US
+qibyah	Qibyah		31.977	35.010	4761	PS
+buntesti	Bunteşti		46.617	22.467	4676	RO
+набережное	Kulary	Набережное	43.240	45.504	4673	RU
+gorah salathian	Gorah Salathian		32.605	75.042	4629	IN
+manasia	Manasia		44.700	26.667	4617	RO
+manay	Manay		7.342	125.575	4610	PH
+selezni	Selezni		52.804	41.240	4603	RU
+salaza	Salaza		15.454	119.955	4599	PH
+manaskent	Manaskent		42.740	47.691	4577	RU
+great ayton	Great Ayton		54.491	-1.136	4518	GB
+sala baganza	Sala Baganza		44.716	10.226	4517	IT
+σαπες	Sápes	Σάπες	41.029	25.693	4506	GR
+vorniceni	Vorniceni		47.983	26.667	4490	RO
+paucartambo	Paucartambo		-10.773	-75.811	4438	PE
+bocicoiu mare	Bocicoiu Mare		47.963	24.011	4400	RO
+mils bei solbad hall	Mils bei Solbad Hall		47.283	11.533	4377	AT
+tarrafal de sao nicolau	Tarrafal de São Nicolau		16.566	-24.358	4371	CV
+chikhla	Chikhla		21.553	79.762	4352	IN
+foldes	Földes		47.300	21.367	4345	HU
+alosno	Alosno		37.549	-7.115	4341	ES
+oinofyta	Oinófyta		38.312	23.640	4314	GR
+بيت عور التحتا	Bayt ‘Ūr at Taḩtā	بيت عور التحتا	31.896	35.082	4313	PS
+achajur	Achajur		40.988	45.150	4304	AM
+awano	Awano		35.350	137.800	4299	JP
+trapeang sala khang lech	Trapeang Sala Khang Lech		10.717	104.600	4294	KH
+el progreso	El Progreso		9.257	-79.115	4292	PA
+salanda	Sålanda		57.983	12.217	4240	SE
+azoyu	Azoyú		16.733	-98.602	4211	MX
+teltipan de juarez	Teltipán de Juárez		20.115	-99.202	4207	MX
+vizantea manastireasca	Vizantea-Mânăstirească		45.983	26.783	4201	RO
+moclin	Moclín		37.340	-3.787	4173	ES
+вахрушево	Vakhrushevo	Вахрушево	55.232	61.717	4152	RU
+salard	Sălard		47.217	22.050	4109	RO
+otkaznoye	Otkaznoye		44.326	43.861	4090	RU
+trapeang sala khang kaeut	Trapeang Sala Khang Kaeut		10.704	104.620	4087	KH
+manakkudi mukkuvartura	Manakkudi Mukkuvartura		8.090	77.481	4083	IN
+valras plage	Valras-Plage		43.248	3.290	4078	FR
+neukirchen beim heiligen blut	Neukirchen beim Heiligen Blut		49.259	12.969	4071	DE
+лесколово	Leskolovo	Лесколово	60.263	30.455	4039	RU
+agın	Ağın		38.944	38.715	4014	TR
+sala kechik	Sala Kechik		5.984	100.349	3991	MY
+salaise sur sanne	Salaise-sur-Sanne		45.351	4.811	3981	FR
+pyawbwe lay	Pyawbwe Lay		16.746	96.092	3961	MM
+lewisburg	Lewisburg		37.802	-80.446	3949	US
+بيت عنان	Bayt ‘Anān	بيت عنان	31.851	35.112	3946	PS
+teltower vorstadt	Teltower Vorstadt		52.389	13.077	3941	DE
+mohiabad	Moḩīābād		30.084	57.169	3930	IR
+乙部町	Otobe	乙部町	41.968	140.138	3925	JP
+manapa	Manapa		8.978	125.439	3919	PH
+эрки	Yerky	Эрки	48.986	30.996	3893	UA
+salama	Salama		32.893	35.371	3878	IL
+calıskan	Çalışkan		37.297	42.641	3810	TR
+tarragona	Tarragona		7.049	126.447	3777	PH
+ipiacu	Ipiaçu		-18.692	-49.943	3775	BR
+баикит	Baykit	Байкит	61.677	96.379	3748	RU
+кам яні потоки	Kamiani Potoky	Кам’яні Потоки	48.979	33.527	3662	UA
+selebissou	Sélébissou		6.346	-4.658	3660	CI
+suchdol nad luznici	Suchdol nad Lužnicí		48.890	14.877	3659	CZ
+peci	Peći		44.631	16.782	3650	BA
+lisar	Līsār		37.956	48.908	3647	IR
+santo inacio do piaui	Santo Inácio do Piauí		-7.424	-41.914	3646	BR
+နသမန	Ne Tha Mein	နဲသမိန်	17.037	95.821	3628	MM
+高岩	Zhaojia	高岩	29.266	107.550	3616	CN
+manastirea humorului	Mănăstirea Humorului		47.600	25.867	3573	RO
+colonia el salado	Colonia el Salado		19.584	-98.991	3567	MX
+cava manara	Cava Manara		45.140	9.108	3526	IT
+փոքր վեդի	Pokr Vedi	Փոքր Վեդի	39.903	44.603	3519	AM
+chrzanow	Chrzanów		50.773	22.604	3506	PL
+софиевка	Sofiyivka	Софиевка	45.095	34.001	3481	UA
+кам янка	Kam'yanka	Кам’янка	45.564	28.882	3478	UA
+salakta	Salakta		35.394	11.044	3477	TN
+managa	Managa		6.746	125.268	3460	PH
+seleshchyna	Seleshchyna		49.459	34.835	3458	UA
+selemet	Selemet		46.578	28.926	3449	MD
+velventos	Velventós		40.255	22.075	3448	GR
+manaloal	Manaloal		7.366	125.660	3446	PH
+auburn lake trails	Auburn Lake Trails		38.914	-120.952	3426	US
+yuxarı salahlı	Yuxarı Salahlı		41.243	45.267	3406	AZ
+mananbri	Mananbri		8.666	-6.615	3384	CI
+auburn	Auburn		40.393	-95.839	3339	US
+el tarra	El Tarra		8.575	-73.096	3336	CO
+saynatsalo	Säynätsalo		62.140	25.769	3322	FI
+giteranyi	Giteranyi		-2.484	30.465	3320	BI
+ראש פינה	Rosh Pinna	ראש פינה	32.969	35.542	3308	IL
+jamu mare	Jamu Mare		45.254	21.417	3289	RO
+lewisporte	Lewisporte		49.243	-55.062	3288	CA
+foldeak	Földeák		46.317	20.500	3255	HU
+łobzenica	Łobżenica		53.262	17.256	3211	PL
+parfen yevo	Parfen’yevo		58.483	43.406	3200	RU
+житнево	Zhitnevo	Житнево	55.342	37.915	3193	RU
+pehlivankoy	Pehlivanköy		41.348	26.925	3153	TR
+manalad	Manalad		10.006	122.777	3151	PH
+seleus	Seleuş		46.383	21.717	3140	RO
+salacea	Sălacea		47.467	22.317	3138	RO
+repnoye	Repnoye		51.592	43.186	3131	RU
+репное	Repnoye	Репное	51.592	43.186	3131	RU
+plana nad luznici	Planá nad Lužnicí		49.354	14.701	3128	CZ
+кам яне	Kamyane	Кам’яне	48.168	39.165	3116	UA
+rammun	Rammūn		31.933	35.298	3101	PS
+salatig	Sălăţig		47.367	23.133	3094	RO
+velvary	Velvary		50.282	14.236	3080	CZ
+bacsbokod	Bácsbokod		46.125	19.156	3077	HU
+golkoy	Gölköy		40.699	31.510	3067	TR
+pecineaga	Pecineaga		43.900	28.500	3040	RO
+барта	Plavni	Барта	45.396	28.582	3029	UA
+manaul	Manaul		12.453	121.411	3011	PH
+lewiston	Lewiston		-34.604	138.591	3009	AU
+չիգդամլու	Azatavan	Չիգդամլու	39.986	44.506	2991	AM
+seghill	Seghill		55.062	-1.550	2990	GB
+кам яна	Kamyana	Кам'яна	48.233	25.850	2956	UA
+итон кхаьлла	Itum-Kali	Итон-Кхаьлла	42.736	45.577	2922	RU
+итон кхелли	Itum-Kali	Итон-Кхелли	42.736	45.577	2922	RU
+manamrag	Manamrag		13.735	124.106	2920	PH
+eibelstadt	Eibelstadt		49.724	10.000	2907	DE
+элeк	Alikovo	Элĕк	55.738	46.755	2886	RU
+вахрушев	Vakhrushev	Вахрушев	48.994	142.859	2884	RU
+admannshagen bargeshagen	Admannshagen-Bargeshagen		54.130	11.999	2855	DE
+tarrenz	Tarrenz		47.267	10.767	2828	AT
+salama	Salamá		14.833	-86.583	2820	HN
+низы	Nyzy	Низы	50.783	34.784	2819	UA
+salar	Salar		37.150	-4.066	2772	ES
+selekaha	Sélékaha		9.107	-5.251	2752	CI
+salasu de sus	Sălaşu de Sus		45.517	22.950	2748	RO
+камянске	Kamyanske	Камянске	45.819	29.259	2739	UA
+кам янське	Kamyanske	Кам’янське	45.819	29.259	2739	UA
+cainenii mici	Câinenii Mici		45.483	24.300	2731	RO
+conjunto habitacional ecologico suteym	Conjunto Habitacional Ecológico SUTEYM		19.369	-99.779	2719	MX
+san jose el saladillo el saladillo	San José el Saladillo (El Saladillo)		22.685	-102.038	2718	MX
+stoczek łukowski	Stoczek Łukowski		51.961	21.971	2718	PL
+el progreso	El Progreso		16.877	-93.222	2704	MX
+chikindzonot	Chikindzonot		20.338	-88.487	2699	MX
+north fort lewis	North Fort Lewis		47.121	-122.595	2699	US
+el tephe	El Tephé		20.449	-99.175	2690	MX
+villelongue de la salanque	Villelongue-de-la-Salanque		42.727	2.982	2690	FR
+krokos	Krókos		40.263	21.818	2687	GR
+cagdianao	Cagdianao		9.921	125.669	2676	PH
+muzykivka	Muzykivka		46.751	32.563	2672	UA
+el provencio	El Provencio		39.377	-2.574	2668	ES
+bourg achard	Bourg-Achard		49.353	0.816	2652	FR
+bacsay	Bacsay		15.621	120.343	2615	PH
+лукново	Luknovo	Лукново	56.180	42.040	2614	RU
+łukowa	Łukowa		50.374	22.943	2604	PL
+salandra	Salandra		40.527	16.320	2598	IT
+lewiston	Lewiston		43.173	-79.036	2596	US
+grand manan	Grand Manan		44.698	-66.821	2595	CA
+firuz salar	Fīrūz Sālār		37.789	45.933	2582	IR
+lisa	Lisa		43.800	25.133	2576	RO
+lvove	Lvove		46.794	33.155	2565	UA
+львове	Lvove	Львове	46.794	33.155	2565	UA
+львово	Lvove	Львово	46.794	33.155	2565	UA
+кам янське	Kamyanske	Кам’янське	47.618	34.428	2563	UA
+selenduma	Selenduma		50.913	106.241	2562	RU
+east ayton	East Ayton		54.255	-0.475	2559	GB
+radfeld	Radfeld		47.448	11.914	2554	AT
+بش وشتا	Panj Peykar	بَش وشتا	36.949	54.160	2528	IR
+りくへつ	Rikubetsu	りくべつ	43.471	143.746	2528	JP
+achada fazenda	Achada Fazenda		15.119	-23.519	2498	CV
+salacgriva	Salacgrīva		57.753	24.359	2480	LV
+seleznivka	Seleznivka		48.393	38.788	2438	UA
+burhai	Burhai		24.357	86.546	2410	IN
+santa maria di sala	Santa Maria di Sala		45.507	12.036	2408	IT
+goedverwag	Goedverwag		-32.868	18.694	2371	ZA
+кам янии брід	Kamyanyi Brid	Кам’яний Брід	50.416	27.840	2355	UA
+кам яны брыд	Kamyanyi Brid	Кам’яны Брыд	50.416	27.840	2355	UA
+manacsac	Manacsac		15.595	120.791	2313	PH
+manahawkin	Manahawkin		39.695	-74.259	2303	US
+ecole valentin	École-Valentin		47.267	5.983	2295	FR
+manatal	Manatal		14.877	120.916	2290	PH
+ermo	Ermo		-28.983	-49.644	2269	BR
+salies du salat	Salies-du-Salat		43.102	0.958	2262	FR
+lewistown	Lewistown		40.393	-90.155	2261	US
+la mothe achard	La Mothe-Achard		46.618	-1.659	2257	FR
+salatrucu	Sălătrucu		45.333	24.517	2251	RO
+manatee road	Manatee Road		29.513	-82.914	2244	US
+pecinci	Pećinci		44.909	19.966	2232	RS
+manaulanan	Manaulanan		7.048	124.619	2231	PH
+lubok buntar	Lubok Buntar		5.142	100.590	2228	MY
+łukowica	Łukowica		49.611	20.483	2220	PL
+salatrucel	Sălătrucel		45.250	24.383	2206	RO
+el salado	El Salado		24.508	-107.160	2205	MX
+pauca	Păuca		46.017	23.900	2191	RO
+mananum	Mananum		8.833	124.950	2185	PH
+sala	Sala		44.156	12.383	2157	IT
+salado	Salado		30.947	-97.539	2140	US
+krokees	Krokeés		36.883	22.547	2138	GR
+بيت عمرة	Bayt ‘Amrah	بيت عمرة	31.450	35.050	2133	PS
+مست سفلى	Mast-e Soflá	مست سفلى	34.278	49.288	2128	IR
+مهر سفلى	Mast-e Soflá	مهر سفلى	34.278	49.288	2128	IR
+viljakkala	Viljakkala		61.706	23.267	2125	FI
+manaring	Manaring		17.173	121.903	2114	PH
+auburn	Auburn		43.603	-84.070	2113	US
+koczała	Koczała		53.904	17.065	2111	PL
+bad vigaun	Bad Vigaun		47.667	13.133	2089	AT
+meneni	Ménéni		8.362	-6.181	2080	CI
+سنخواست	Sankhvāst	سنخواست	37.099	56.852	2077	IR
+salas de los infantes	Salas de los Infantes		42.022	-3.286	2072	ES
+փոքր այլուր	Pokr Mantash	Փոքր Այլուր	40.640	44.047	2068	AM
+փոքր առըխվալի	Pokr Mantash	Փոքր Առըխվալի	40.640	44.047	2068	AM
+փոքր արախվալի	Pokr Mantash	Փոքր Արախվալի	40.640	44.047	2068	AM
+փոքր արըխվալի	Pokr Mantash	Փոքր Արըխվալի	40.640	44.047	2068	AM
+փոքր արըխվելի	Pokr Mantash	Փոքր Արըխվելի	40.640	44.047	2068	AM
+փոքր արիխվալի	Pokr Mantash	Փոքր Արիխվալի	40.640	44.047	2068	AM
+փոքր արխվալի	Pokr Mantash	Փոքր Արխվալի	40.640	44.047	2068	AM
+փոքր մանթաշ	Pokr Mantash	Փոքր Մանթաշ	40.640	44.047	2068	AM
+ult ugun	Ult-Ugun		61.506	74.216	2064	RU
+selero	Sélero		41.134	24.994	2059	GR
+milsbeek	Milsbeek		51.725	5.949	2055	NL
+камянское	Kamyanske	Камянское	47.539	35.374	2054	UA
+кам янське	Kamyanske	Кам’янське	47.539	35.374	2054	UA
+caino	Caino		45.609	10.313	2051	IT
+փոքր բեկանդ	Anushavan	Փոքր Բեկանդ	40.650	43.981	2023	AM
+փոքր բեքյանդ	Anushavan	Փոքր Բեքյանդ	40.650	43.981	2023	AM
+փոքր պարնի	Anushavan	Փոքր Պարնի	40.650	43.981	2023	AM
+חרבת אבו תלול	Khirbat Abu Tulūl	חרבת אבו תלול	31.142	34.914	2023	IL
+achada riba	Achada Riba		15.092	-23.666	2013	CV
+mala mana	Malá Maňa		48.145	18.265	2004	SK
+arroyo salado	Arroyo Salado		19.500	-69.900	1990	DO
+luzna	Lužná		50.124	13.770	1984	CZ
+krokom	Krokom		63.326	14.449	1953	SE
+klagerup	Klågerup		55.594	13.246	1940	SE
+лески	Lisky	Лески	45.463	29.486	1931	UA
+manatutu	Manatutu		-8.511	126.013	1924	TL
+meneke	Ménéké		4.520	-7.273	1919	CI
+արևշատ	Arevshat	Արևշատ	40.653	44.044	1906	AM
+تاجاباد سفلى	Rasūlābād-e Soflá	تاجابادِ سُفلَى	34.879	48.219	1901	IR
+تاجياباد سفلى	Rasūlābād-e Soflá	تاجيابادِ سُفلَى	34.879	48.219	1901	IR
+رسولاباد سفلى	Rasūlābād-e Soflá	رَسولابادِ سُفلَى	34.879	48.219	1901	IR
+кам яниця	Kamianytsia	Кам’яниця	48.693	22.396	1886	UA
+noisy sur ecole	Noisy-sur-École		48.367	2.508	1886	FR
+salas nocajski	Salaš Noćajski		44.947	19.586	1876	RS
+kajov	Kájov		48.811	14.259	1870	CZ
+agubedia	Agubedia		42.768	41.669	1864	GE
+monte salas	Monte Salas		18.937	-97.018	1850	MX
+sala al barro	Sala al Barro		45.821	9.362	1850	IT
+achada lem	Achada Lem		15.139	-23.678	1841	CV
+oleggio castello	Oleggio Castello		45.749	8.527	1833	IT
+salantai	Salantai		56.056	21.569	1829	LT
+meneac	Ménéac		48.140	-2.461	1808	FR
+manadoun	Manadoun		9.801	-7.325	1797	CI
+uerikon	Uerikon		47.237	8.757	1794	CH
+ناغان سفلى	Nāghān-e Soflá	ناغان سفلى	31.524	50.757	1792	IR
+hnget pyaw san	Hnget Pyaw San		16.648	95.946	1791	MM
+veksø	Veksø		55.755	12.238	1786	DK
+betty s goed	Betty's Goed		-26.254	30.912	1784	ZA
+rammelsbach	Rammelsbach		49.542	7.444	1783	DE
+بيت عينون	Bayt ‘Īnūn	بيت عينون	31.559	35.124	1782	PS
+manastireni	Mânăstireni		46.767	23.083	1771	RO
+lewisburg	Lewisburg		39.846	-84.540	1770	US
+lewiston	Lewiston		41.976	-111.856	1768	US
+seleus	Seleuš		45.128	20.915	1765	RS
+salassa	Salassa		45.362	7.683	1763	IT
+menetrol	Ménétrol		45.872	3.124	1758	FR
+manastiur	Mănăştiur		45.817	22.067	1757	RO
+salama	Salamá		15.750	-85.967	1737	HN
+achau	Achau		48.080	16.386	1736	AT
+sala bolognese	Sala Bolognese		44.614	11.257	1723	IT
+lewisville	Lewisville		45.810	-122.523	1722	US
+արևշատ	Arevshat	Արևշատ	40.040	44.542	1717	AM
+menetou salon	Menetou-Salon		47.232	2.487	1706	FR
+salajwe	Salajwe		-23.696	24.717	1705	BW
+lewisport	Lewisport		37.937	-86.902	1698	US
+salaparuta	Salaparuta		37.757	13.010	1698	IT
+سارلی مختوم	Sārlī Makhtūm	سارلی مختوم	37.283	55.217	1695	IR
+سارلی مخدوم	Sārlī Makhtūm	سارلی مخدوم	37.283	55.217	1695	IR
+suno	Suno		45.631	8.544	1694	IT
+selea	Séléa		-11.788	43.270	1662	KM
+lomnice nad luznici	Lomnice nad Lužnicí		49.085	14.717	1660	CZ
+acharbania	Acharbania		20.823	92.312	1659	BD
+lisa	Lisa		45.717	24.850	1653	RO
+manawan	Manawan		47.220	-74.386	1648	CA
+tarro	Tarro		-32.800	151.667	1636	AU
+san jose de tarros	San José de Tarros		15.300	-88.700	1634	HN
+coux	Coux		44.735	4.621	1581	FR
+баиковщина	Boikivshchyna	Байковщина	49.910	32.250	1580	UA
+manadhoo	Manadhoo		5.767	73.414	1580	MV
+menekie	Ménékié		6.184	-6.071	1572	CI
+lewiston	Lewiston		43.984	-91.869	1571	US
+seleus	Seleuș		46.243	24.694	1569	RO
+nea iraklitsa	Néa Iraklítsa		40.864	24.317	1560	GR
+кизил пунар	Kozatske	Кизил Пунар	46.349	30.045	1550	UA
+telti	Telti		40.876	9.353	1544	IT
+bet zayit	Bet Zayit		31.782	35.162	1540	IL
+salas crnobarski	Salaš Crnobarski		44.828	19.394	1538	RS
+кам янии міст	Kamyanyy Mist	Кам'яний Міст	47.908	30.789	1535	UA
+камянское	Kamyanske	Камянское	48.280	22.944	1528	UA
+кам янське	Kamyanske	Кам’янське	48.280	22.944	1528	UA
+rammenau	Rammenau		51.150	14.133	1522	DE
+tah	Tah		27.673	-12.958	1516	MA
+pont de salars	Pont-de-Salars		44.281	2.727	1515	FR
+salazar	Salazar		19.308	-99.388	1515	MX
+βερναρδεικα	Aktaío	Βερναρδέικα	38.304	21.794	1494	GR
+menestreau en villette	Ménestreau-en-Villette		47.700	2.023	1466	FR
+leiwen	Leiwen		49.817	6.883	1460	DE
+дуляпино	Dulyapino	Дуляпино	57.258	40.815	1456	RU
+north lewisburg	North Lewisburg		40.223	-83.557	1445	US
+кам янка	Kamyanka	Кам'янка	46.817	31.673	1436	UA
+кам яне	Kamyane	Кам'яне	48.186	29.931	1425	UA
+камяне	Kamyane	Камяне	48.186	29.931	1425	UA
+հայ գերգեր	Gargar	Հայ Գերգեր	40.958	44.442	1414	AM
+հայգյառգյառ	Gargar	Հայգյառգյառ	40.958	44.442	1414	AM
+bacsszolos	Bácsszőlős		46.150	19.450	1412	HU
+achada monte	Achada Monte		15.235	-23.644	1400	CV
+лескаука	Lyeskawka	Лескаўка	54.002	27.711	1400	BY
+menen	Menen		-0.545	166.949	1400	NR
+selezyan	Selezyan		54.906	61.824	1400	RU
+el progreso	El Progreso		16.116	-91.860	1399	MX
+soisy sur ecole	Soisy-sur-École		48.476	2.493	1395	FR
+весняне	Vesnyane	Весняне	46.978	31.887	1393	UA
+весняное	Vesnyane	Весняное	46.978	31.887	1393	UA
+lewiston	Lewiston		44.884	-84.306	1392	US
+камянка	Kamyanka	Камянка	46.635	30.241	1390	UA
+кам янка	Kamyanka	Кам’янка	46.635	30.241	1390	UA
+salafchegan	Salafchegān		34.478	50.459	1390	IR
+menesplet	Ménesplet		45.017	0.107	1363	FR
+moigny sur ecole	Moigny-sur-École		48.433	2.458	1358	FR
+تشوان سفلى	Chavān-e Soflá	تشوان سفلى	37.489	46.171	1354	IR
+auburn	Auburn		36.864	-86.710	1352	US
+colonia ecologica asociacion de lucha social lucha social	Colonia Ecológica Asociación de Lucha Social (Lucha Social)		19.688	-100.609	1349	MX
+софиевка	Sofiivka	Софиевка	48.081	31.066	1343	UA
+буденец	Budenets	Буденец	48.083	25.649	1325	UA
+буденець	Budenets	Буденець	48.083	25.649	1325	UA
+փոքր արմալու	Abovyan	Փոքր Արմալու	40.049	44.547	1319	AM
+manawa	Manawa		44.464	-88.920	1316	US
+clecy	Clécy		48.917	-0.480	1311	FR
+el saladito	El Saladito		23.869	-106.848	1310	MX
+el progreso	El Progreso		20.019	-97.365	1305	MX
+rammingen	Rammingen		48.518	10.172	1303	DE
+selent	Selent		54.289	10.427	1303	DE
+gumbrechtshoffen	Gumbrechtshoffen		48.906	7.629	1299	FR
+piaggine	Piaggine		40.345	15.378	1298	IT
+santa elena de jamuz	Santa Elena de Jamuz		42.261	-5.888	1296	ES
+selegas	Selegas		39.568	9.103	1295	IT
+manaca norte	Manaca Norte		8.340	-82.809	1294	PA
+софиевка	Sofiyivka	Софиевка	47.683	32.362	1289	UA
+valros	Valros		43.420	3.366	1276	FR
+փոքր բաշքենդ	Saralanj	Փոքր Բաշքենդ	40.621	44.020	1270	AM
+буденовец	Budenovetc	Будёновец	56.380	37.628	1268	RU
+empaque tarriba	Empaque Tarriba		23.900	-106.931	1268	MX
+san francisco menendez	San Francisco Menéndez		13.843	-90.016	1264	SV
+seleho	Sélého		9.186	-6.707	1261	CI
+velva	Velva		48.056	-100.929	1260	US
+cejc	Čejč		48.947	16.965	1252	CZ
+meneou	Meneou		34.861	33.593	1248	CY
+bacsborsod	Bácsborsód		46.099	19.158	1245	HU
+achada tenda	Achada Tenda		15.248	-23.660	1242	CV
+gumbole	Gumböle		60.219	24.617	1237	FI
+manalisco	Manalisco		21.060	-102.922	1231	MX
+manasota key	Manasota Key		26.925	-82.352	1229	US
+plouneour menez	Plounéour-Ménez		48.439	-3.892	1229	FR
+ach andara	Ach’andara		43.189	40.719	1226	GE
+manaca civil	Manaca Civil		8.325	-82.818	1220	PA
+auburn	Auburn		38.906	-95.816	1218	US
+nea selefkeia	Néa Seléfkeia		39.525	20.255	1213	GR
+salavatlı	Salavatlı		37.891	28.103	1204	TR
+будеи	Budey	Будеи	48.055	29.277	1200	UA
+будеі	Budey	Будеї	48.055	29.277	1200	UA
+chrzastowice	Chrząstowice		50.666	18.073	1200	PL
+камянюкі	Kamyanyuki	Камянюкі	52.558	23.805	1200	BY
+lewin kłodzki	Lewin Kłodzki		50.406	16.291	1200	PL
+łukowa	Łukowa		50.093	20.975	1200	PL
+burham	Burham		51.332	0.478	1195	GB
+lewiston	Lewiston		40.707	-122.808	1193	US
+chikcha	Chikcha		57.146	65.978	1188	RU
+кам яне	Kamyane	Кам’яне	47.875	35.397	1188	UA
+salambigar	Salambigar		4.979	114.988	1184	BN
+lewisville	Lewisville		33.358	-93.578	1181	US
+manau	Mânău		47.482	23.262	1179	RO
+salamansa	Salamansa		16.903	-24.944	1172	CV
+moclinejo	Moclinejo		36.771	-4.255	1167	ES
+manastur	Mănăștur		46.009	21.134	1153	RO
+saint sauveur sur ecole	Saint-Sauveur-sur-École		48.498	2.547	1152	FR
+vogau	Vogau		46.732	15.608	1151	AT
+manasterz	Manasterz		49.935	22.346	1149	PL
+saladero	Saladero		21.424	-97.545	1145	MX
+el progreso	El Progreso		25.432	-108.592	1137	MX
+salagnon	Salagnon		45.669	5.363	1122	FR
+qereshnik	Qereshnik		40.763	20.010	1105	AL
+ursa	Ursa		43.788	24.638	1102	RO
+acharavi	Acharávi		39.794	19.817	1100	GR
+afanas yeva	Afanas’yeva		54.640	100.618	1100	RU
+مازوبن سفلى	Māzūbon-e Soflá	مازوبن سفلى	36.734	50.945	1095	IR
+el progreso	El Progreso		20.114	-97.014	1094	MX
+acazonica	Acazónica		19.213	-96.591	1078	MX
+la chapelle achard	La Chapelle-Achard		46.589	-1.647	1078	FR
+maud	Maud		35.130	-96.776	1076	US
+maud	Maud		33.333	-94.343	1071	US
+manaia	Manaia		-39.550	174.133	1070	NZ
+manantiales	Manantiales		20.173	-97.111	1070	MX
+lisanza	Lisanza		45.739	8.599	1068	IT
+menerbes	Ménerbes		43.832	5.206	1062	FR
+dar salam	Dar Salam		-12.251	44.388	1059	KM
+la sala la caliente	La Sala (La Caliente)		20.207	-98.873	1059	MX
+el progreso	El Progreso		18.560	-97.858	1053	MX
+փոքր կարաքիլիսա	Lernahovit	Փոքր Կարաքիլիսա	41.162	44.370	1049	AM
+փոքր ղարաքիլիսա	Lernahovit	Փոքր Ղարաքիլիսա	41.162	44.370	1049	AM
+manastirea	Mănăstirea		46.950	27.200	1033	RO
+vogar	Vogar		63.982	-22.385	1029	IS
+achada leitao	Achada Leitão		15.097	-23.618	1025	CV
+achada fatima	Achada Fatima		15.139	-23.535	1022	CV
+кам янии брід	Kamyanyi Brid	Кам'яний Брід	49.263	30.683	1021	UA
+san joaquin zorrillos	San Joaquín Zorrillos		20.621	-103.017	1020	MX
+mohi moussadougou	Mohi-Moussadougou		9.043	-7.627	1017	CI
+domus de maria	Domus de Maria		38.945	8.863	1015	IT
+manailesti	Mănăilești		45.025	24.125	1015	RO
+el progreso hidalgo	El Progreso Hidalgo		18.846	-99.614	1010	MX
+selec	Selec		48.784	17.991	1010	SK
+zarlardinge	Zarlardinge		50.762	3.829	1008	BE
+el progreso	El Progreso		16.303	-91.927	1007	MX
+bohlerwerk	Böhlerwerk		47.985	14.748	1003	AT
+дихтинец	Dykhtynets	Дихтинец	48.059	25.044	1003	UA
+дихтинець	Dykhtynets	Дихтинець	48.059	25.044	1003	UA
+viljevo	Viljevo		45.751	18.063	987	HR
+woburn	Woburn		51.989	-0.619	933	GB
+chrzypsko wielkie	Chrzypsko Wielkie		52.628	16.229	920	PL
+salara	Salara		44.986	11.427	876	IT
+paucas	Paucas		-9.152	-76.898	868	PE
+sankt veit am vogau	Sankt Veit am Vogau		46.747	15.626	846	AT
+doninos de salamanca	Doñinos de Salamanca		40.960	-5.743	835	ES
+oinousses	Oinoússes		38.515	26.222	792	GR
+paucarbamba	Paucarbamba		-12.554	-74.532	786	PE
+krokowa	Krokowa		54.779	18.162	782	PL
+paucar	Paucar		-10.370	-76.445	702	PE
+mils bei imst	Mils bei Imst		47.206	10.675	679	AT
+arignano	Arignano		45.040	7.902	668	IT
+paucarcolla	Paucarcolla		-15.745	-70.056	616	PE
+sala comacina	Sala Comacina		45.964	9.166	614	IT
+piagge	Piagge		43.734	12.969	600	IT
+raccuja	Raccuja		38.056	14.910	584	IT
+izcuchaca	Izcuchaca		-12.501	-74.997	580	PE
+lizzano in belvedere	Lizzano in Belvedere		44.161	10.894	575	IT
+salamanca	Salamanca		-15.505	-72.834	547	PE
+филатовка	Filatovka	Филатовка	46.082	33.785	516	UA
+lisane ostrovicke	Lišane Ostrovičke		43.973	15.761	509	HR
+geboltskirchen	Geboltskirchen		48.153	13.634	452	AT
+manaria	Mañaria		43.138	-2.661	449	ES
+cankova	Cankova		46.720	16.022	446	SI
+sant angelo in lizzola	Sant'Angelo in Lizzola		43.827	12.801	419	IT
+sala biellese	Sala Biellese		45.509	7.958	399	IT
+el manantial	El Manantial		7.784	-80.242	363	PA
+salas altas	Salas Altas		42.114	0.068	357	ES
+achanizo	Achanizo		-15.805	-73.967	352	PE
+sala monferrato	Sala Monferrato		45.075	8.361	339	IT
+caines kuens	Caines - Kuens		46.700	11.170	318	IT
+caines	Caines		46.698	11.171	278	IT
+santiago de paucaray	Santiago de Paucaray		-14.045	-73.639	275	PE
+torlino vimercati	Torlino Vimercati		45.417	9.595	265	IT
+el prado	El Prado		-7.034	-79.011	259	PE
+salares	Salares		36.855	-4.024	217	ES
+val rezzo	Val Rezzo		46.073	9.112	182	IT
+salasco	Salasco		45.326	8.264	174	IT
+salas bajas	Salas Bajas		42.100	0.083	160	ES
+meneses de campos	Meneses de Campos		41.941	-4.919	143	ES
+salas de bureba	Salas de Bureba		42.692	-3.474	140	ES
+bocigas	Bocigas		41.231	-4.681	128	ES
+achaya	Achaya		-15.285	-70.161	117	PE
+torlengua	Torlengua		41.455	-2.162	93	ES
+zorraquin	Zorraquín		42.326	-3.039	53	ES

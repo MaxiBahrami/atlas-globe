@@ -1,0 +1,620 @@
+ATWN-SMALL	1	245
+la gloria	La Gloria		8.620	-73.802	14989	CO
+sigulda	Sigulda		57.154	24.860	14757	LV
+tihuatlan	Tihuatlan		20.714	-97.533	14417	MX
+nazira	Nāzirā		26.916	94.736	14302	IN
+hirobaba	Hirobaba		36.423	138.970	14216	JP
+arroio dos ratos	Arroio dos Ratos		-30.077	-51.729	14177	BR
+kozhukkallur	Kozhukkallur		11.515	75.708	14007	IN
+сарыозек	Saryozek	Сарыозек	44.362	77.973	13930	KZ
+сарыөзек	Saryozek	Сарыөзек	44.362	77.973	13930	KZ
+середня ахтуба	Srednyaya Akhtuba	Середня Ахтуба	48.710	44.867	13887	RU
+средни ахтуба	Srednyaya Akhtuba	Средни Ахтуба	48.710	44.867	13887	RU
+средняя ахтуба	Srednyaya Akhtuba	Средняя Ахтуба	48.710	44.867	13887	RU
+сярэдняя ахтуба	Srednyaya Akhtuba	Сярэдняя Ахтуба	48.710	44.867	13887	RU
+joshimath	Joshīmath		30.555	79.564	13865	IN
+lich	Lich		50.521	8.816	13534	DE
+kampung titi tinggi	Kampung Titi Tinggi		6.637	100.263	13403	MY
+shazi	Shazi		30.028	108.408	13338	CN
+san leone mose	San Leone Mosè		37.265	13.584	13332	IT
+hessisch lichtenau	Hessisch Lichtenau		51.200	9.719	13291	DE
+龙滩子	Longtanzi	龙滩子	29.501	105.797	13258	CN
+fostoria	Fostoria		41.157	-83.417	13167	US
+ганцавичи	Hantsavichy	Ганцавичи	52.759	26.431	13155	BY
+ганцавічы	Hantsavichy	Ганцавічы	52.759	26.431	13155	BY
+ганцевичи	Hantsavichy	Ганцевичи	52.759	26.431	13155	BY
+ганцевичі	Hantsavichy	Ганцевичі	52.759	26.431	13155	BY
+kłobuck	Kłobuck		50.901	18.937	12934	PL
+ツルタ	Tsuruta	ツルタ	40.752	140.432	12870	JP
+lichuan	Lichuan		33.773	105.946	12554	CN
+dar ould zidouh	Dar Ould Zidouh		32.312	-6.905	12547	MA
+gotzis	Götzis		47.333	9.633	12426	AT
+yagoori	Yagoori		8.752	46.964	12190	SO
+sant arpino	Sant'Arpino		40.957	14.251	12028	IT
+kozhancheri	Kozhancheri		9.350	76.700	12021	IN
+titisee neustadt	Titisee-Neustadt		47.921	8.191	12019	DE
+сураж	Surazh	Сураж	53.017	32.392	11962	RU
+sugarland run	Sugarland Run		39.038	-77.375	11799	US
+trezzo sull adda	Trezzo sull'Adda		45.605	9.514	11782	IT
+lala	Lāla		24.554	92.616	11771	IN
+santa croce sull arno	Santa Croce sull'Arno		43.717	10.772	11685	IT
+etaples	Étaples		50.522	1.633	11397	FR
+lichtenau	Lichtenau		51.617	8.897	11268	DE
+kin	Kin		26.452	127.918	11259	JP
+anenecuilco	Anenecuilco		18.779	-98.986	11227	MX
+ha ergai dadui	Ha’ergai Dadui		37.252	100.421	11128	CN
+lauffen am neckar	Lauffen am Neckar		49.073	9.146	11068	DE
+muggia	Muggia		45.604	13.768	10929	IT
+lichtenstein	Lichtenstein		50.757	12.630	10875	DE
+dispur	Dispur		26.136	91.801	10812	IN
+el baul	El Baúl		8.962	-68.295	10760	VE
+хилок	Khilok	Хилок	51.359	110.462	10627	RU
+claveria	Claveria		18.607	121.083	10618	PH
+dashkasan	Dashkasan		40.524	46.082	10600	AZ
+裴兴	Peixing	裴兴	30.126	107.518	10593	CN
+yandong	Yandong		26.099	108.966	10506	CN
+la bisbal d emporda	la Bisbal d'Empordà		41.950	3.050	10385	ES
+arluno	Arluno		45.503	8.942	10362	IT
+нольо	Nolinsk	Нольо	57.559	49.933	10282	RU
+didievi	Didiévi		7.129	-4.898	10262	CI
+wildberg	Wildberg		48.623	8.745	10187	DE
+kozhukkully	Kozhukkully		10.521	76.278	9918	IN
+jasrana	Jasrāna		27.236	78.652	9883	IN
+la labor	La Labor		14.486	-89.003	9838	HN
+кокошкино	Kokoshkino	Кокошкино	55.599	37.171	9818	RU
+kacanik	Kačanik		42.232	21.259	9800	XK
+bad wildbad	Bad Wildbad		48.751	8.550	9565	DE
+sugar grove	Sugar Grove		41.761	-88.444	9512	US
+dashi	Dashi		30.200	107.536	9434	CN
+sulldorf	Sülldorf		53.579	9.800	9430	DE
+αδαμας	Orchomenós	Αδάμας	38.493	22.980	9381	GR
+box elder	Box Elder		44.112	-103.068	9289	US
+lala	Lala		7.973	123.747	9273	PH
+castelletto sopra ticino	Castelletto Sopra Ticino		45.720	8.634	9213	IT
+sugahama	Sugahama		35.656	135.973	9179	JP
+ratoath	Ratoath		53.508	-6.463	9043	IE
+thyolo	Thyolo		-16.068	35.140	8845	MW
+lalam	Lālam		9.717	76.700	8571	IN
+seisui	Seisui		28.137	129.331	8546	JP
+laufenburg	Laufenburg		47.565	8.060	8515	DE
+tuan giao	Tuần Giáo		21.583	103.417	8512	VN
+orlov	Orlov		58.539	48.892	8400	RU
+gavardo sopraponte	Gavardo-Sopraponte		45.589	10.443	8323	IT
+titiribi	Titiribí		6.063	-75.794	8316	CO
+sugarmill woods	Sugarmill Woods		28.732	-82.506	8287	US
+dasht e archi	Dasht-e Archī		37.133	69.167	8263	AF
+anenii noi	Anenii Noi		46.878	29.235	8250	MD
+shotts	Shotts		55.820	-3.797	8235	GB
+lichtervelde	Lichtervelde		51.033	3.150	8169	BE
+веліж	Velizh	Веліж	55.604	31.199	8146	RU
+kontcha	Kontcha		7.967	12.233	8018	CM
+jasrasar	Jasrāsar		27.707	73.813	8000	IN
+kozhevnikovo	Kozhevnikovo		56.262	83.968	7970	RU
+lichang	Lichang		30.349	108.141	7943	CN
+томаровка	Tomarovka	Томаровка	50.683	36.234	7916	RU
+wahpeton	Wahpeton		46.265	-96.606	7899	US
+ρωσσοχωρι	Drosiá	Ρωσσοχώρι	38.120	23.864	7837	GR
+claveria	Claveria		8.610	124.895	7784	PH
+yandev	Yandev		7.363	9.042	7750	NG
+brembate di sopra	Brembate di Sopra		45.717	9.579	7627	IT
+bingtuan sanshiliu tuan	Bingtuan Sanshiliu Tuan		39.244	88.900	7600	CN
+san miguel siguila	San Miguel Sigüilá		14.895	-91.615	7551	GT
+სურამი	Surami	სურამი	42.024	43.556	7492	GE
+onil	Onil		38.626	-0.673	7474	ES
+kahla	Kahla		50.807	11.585	7422	DE
+joshua tree	Joshua Tree		34.135	-116.313	7414	US
+wilderness	Wilderness		-33.994	22.576	7385	ZA
+srbac	Srbac		45.097	17.523	7380	BA
+yandong	Yandong		29.286	108.238	7334	CN
+wanfercee baulet	Wanfercée-Baulet		50.473	4.587	7246	BE
+δωδωνη	Dodóni	Δωδώνη	39.543	20.773	7199	GR
+kahl am main	Kahl am Main		50.070	9.006	7198	DE
+hiroo	Hiroo		42.282	143.298	7182	JP
+san pedro de tutule	San Pedro de Tutule		14.251	-87.854	7165	HN
+lichtentanne	Lichtentanne		50.693	12.426	7163	DE
+sullivan	Sullivan		38.208	-91.160	7135	US
+bonate sopra	Bonate Sopra		45.682	9.560	7060	IT
+konta	Konta		17.805	81.387	7038	IN
+behompy	Behompy		-23.250	43.850	7000	MG
+дунаи	Dunay	Дунай	42.879	132.335	6967	RU
+leleble	Léléblé		6.233	-5.223	6870	CI
+laufen	Laufen		47.936	12.929	6869	DE
+mina clavero	Mina Clavero		-31.729	-65.005	6855	AR
+томаковка	Tomakivka	Томаковка	47.811	34.743	6828	UA
+томаківка	Tomakivka	Томаківка	47.811	34.743	6828	UA
+дрыса	Verkhnedvinsk	Дрыса	55.777	27.937	6771	BY
+пыталава	Pytalovo	Пыталава	57.069	27.915	6767	RU
+пыталово	Pytalovo	Пыталово	57.069	27.915	6767	RU
+nazir town	Nazir Town		33.306	73.483	6750	PK
+wildwood	Wildwood		28.865	-82.041	6590	US
+zeale	Zéalé		6.988	-8.161	6491	CI
+lichtenegg	Lichtenegg		48.150	14.000	6465	AT
+sirnach	Sirnach		47.462	8.998	6463	CH
+деденево	Dedenëvo	Деденёво	56.243	37.518	6455	RU
+raon l etape	Raon-l'Étape		48.404	6.839	6420	FR
+calheta de sao miguel	Calheta de São Miguel		15.186	-23.592	6329	CV
+sully sur loire	Sully-sur-Loire		47.764	2.372	6285	FR
+muggensturm	Muggensturm		48.867	8.283	6243	DE
+lichtaart	Lichtaart		51.225	4.917	6212	BE
+raton	Raton		36.903	-104.439	6187	US
+claveria	Claveria		12.903	123.246	6185	PH
+caldaro sulla strada del vino	Caldaro sulla Strada del Vino		46.413	11.246	6183	IT
+madzhalis	Madzhalis		42.122	47.833	6173	RU
+cadelbosco di sopra	Cadelbosco di Sopra		44.766	10.599	6162	IT
+pohorelice	Pohořelice		48.981	16.524	6126	CZ
+orlovista	Orlovista		28.538	-81.460	6123	US
+بخشيش	Bakhshāyesh	بِخشَيِش	38.133	46.946	6102	IR
+osprey	Osprey		27.196	-82.490	6100	US
+joshua	Joshua		32.462	-97.388	6066	US
+nampicuan	Nampicuan		15.731	120.625	6058	PH
+boi	Boi		9.561	9.502	6033	NG
+concepcion tutuapa	Concepción Tutuapa		15.239	-91.845	6006	GT
+yanda bayo	Yanda Bayo		11.507	10.746	5927	NG
+пушкинские горы	Pushkinskiye Gory	Пушкинские Горы	57.017	28.925	5920	RU
+claver	Claver		9.572	125.733	5906	PH
+suga inadazutsumi	Suga-inadazutsumi		35.635	139.540	5842	JP
+didizo	Didizo		5.651	-5.460	5737	CI
+laufen	Laufen		47.422	7.499	5618	CH
+ак джар	Ak-Dzhar	Ак-Джар	41.174	75.789	5559	KG
+titi	Titi		2.998	102.076	5533	MY
+温水镇	Wenshui	温水镇	28.451	106.527	5531	CN
+tutu	Tutu		18.339	-64.887	5519	VI
+mishkovo pohorilove	Mishkovo-Pohorilove		46.995	32.110	5484	UA
+nuevo sullana	Nuevo Sullana		-4.921	-80.727	5484	PE
+чепеларе	Chepelare	Чепеларе	41.733	24.683	5478	BG
+sefid dasht	Sefīd Dasht		32.132	51.182	5471	IR
+томашполь	Tomashpil	Томашполь	48.537	28.513	5463	UA
+томашпіль	Tomashpil	Томашпіль	48.537	28.513	5463	UA
+dashtika	Dashtika		24.901	89.337	5394	BD
+shotor khar	Shotor Khār		35.461	51.114	5360	IR
+laufach	Laufach		50.017	9.300	5354	DE
+sirna	Şirna		44.800	25.950	5331	RO
+им воровского	Imeni Vorovskogo	Им.Воровского	55.732	38.324	5303	RU
+lichk	Lichk		40.159	45.235	5292	AM
+dosrius	Dosrius		41.583	2.417	5281	ES
+yagoshima	Yagoshima		37.269	139.887	5264	JP
+пэчэнижын	Pechenizhyn	Пэчэнижын	48.517	24.883	5240	UA
+пэчэніжын	Pechenizhyn	Пэчэніжын	48.517	24.883	5240	UA
+kampung padang lalang	Kampung Padang Lalang		6.164	100.310	5216	MY
+bisbee	Bisbee		31.448	-109.928	5208	US
+石莲镇	Shilian	石莲镇	29.069	106.925	5153	CN
+wildwood	Wildwood		38.992	-74.815	5149	US
+sugarcreek	Sugarcreek		41.421	-79.881	5120	US
+la glacerie	La Glacerie		49.605	-1.582	5117	FR
+ars sur moselle	Ars-sur-Moselle		49.078	6.074	5116	FR
+пэчэнігы	Pechenihy	Пэчэнігы	49.869	36.939	5112	UA
+joshipur	Joshipur		21.963	86.075	5101	IN
+shazui	Shazui		22.519	114.033	5092	CN
+кумены	Kumëny	Кумены	58.108	49.913	5090	RU
+lichtenau	Lichtenau		48.726	8.005	5023	DE
+lake wildwood	Lake Wildwood		39.233	-121.201	4991	US
+osio sopra	Osio Sopra		45.629	9.585	4927	IT
+томари	Tomari	Томари	47.766	142.066	4910	RU
+concordia sulla secchia	Concordia sulla Secchia		44.913	10.988	4832	IT
+dos rios	Dos Ríos		18.946	-97.029	4825	MX
+siguenza	Sigüenza		41.069	-2.643	4818	ES
+сержень юрт	Serzhen’-Yurt	Сержень-Юрт	43.123	45.986	4773	RU
+shazikou	Shazikou		36.115	120.537	4750	CN
+bojkovice	Bojkovice		49.039	17.815	4742	CZ
+erda	Erda		40.613	-112.304	4642	US
+tihu	Tihu		26.476	91.267	4599	IN
+foster	Foster		41.854	-71.758	4598	US
+boulay moselle	Boulay-Moselle		49.183	6.500	4583	FR
+сарыг сеп	Saryg-Sep	Сарыг-Сеп	51.491	95.561	4582	RU
+بزنجان	Bezenjān	بزنجان	29.255	56.697	4517	IR
+dashti	Dashtī		27.178	53.005	4495	IR
+sullivan	Sullivan		39.599	-88.608	4494	US
+hiromi	Hiromi		32.833	132.717	4434	JP
+moses lake north	Moses Lake North		47.194	-119.317	4418	US
+st stephen	St. Stephen		45.180	-67.295	4415	CA
+højby	Højby		55.332	10.437	4406	DK
+چهل حجره	Chehel Ḩojreh	چهل حجره	36.414	59.512	4399	IR
+сары шаган	Saryshaghan	Сары-Шаган	46.118	73.613	4365	KZ
+сарышаган	Saryshaghan	Сарышаган	46.118	73.613	4365	KZ
+сарышаған	Saryshaghan	Сарышаған	46.118	73.613	4365	KZ
+kveda chkhorots q u	Kveda Chkhorots’q’u		42.492	42.111	4357	GE
+шелаболиха	Shelabolikha	Шелаболиха	53.415	82.613	4298	RU
+elmenhorst lichtenhagen	Elmenhorst/Lichtenhagen		54.156	12.011	4273	DE
+dos rios	Dos Ríos		19.374	-99.344	4249	MX
+honesdale	Honesdale		41.577	-75.259	4233	US
+sullivan city	Sullivan City		26.278	-98.564	4189	US
+sullivan	Sullivan		39.095	-87.406	4155	US
+gotzens	Götzens		47.236	11.312	4150	AT
+pagny sur moselle	Pagny-sur-Moselle		48.984	6.021	4149	FR
+ocna sugatag	Ocna Şugatag		47.783	23.933	4147	RO
+bramberg am wildkogel	Bramberg am Wildkogel		47.270	12.338	4116	AT
+clavier	Clavier		50.410	5.358	4092	BE
+ahi dasht	Āhī Dasht		36.524	53.069	4092	IR
+моталь	Motal’	Моталь	52.314	25.607	4079	BY
+wildenfels	Wildenfels		50.668	12.609	4072	DE
+дельжилер	Delzhyler	Дельжилер	45.840	29.487	4071	UA
+orlovo	Orlovo		51.759	39.588	4047	RU
+поцерски причиновић	Pocerski Pričinović	Поцерски Причиновић	44.722	19.707	4018	RS
+dashtak	Dashtak		32.163	50.453	4016	IR
+santa rita de siguas	Santa Rita de Siguas		-16.496	-72.087	4014	PE
+boffalora sopra ticino	Boffalora Sopra Ticino		45.467	8.831	3992	IT
+canneto sull oglio	Canneto sull'Oglio		45.152	10.383	3992	IT
+lauf	Lauf		48.650	8.133	3973	DE
+yago	Yago		21.837	-105.064	3965	MX
+yagodnoye	Yagodnoye		62.527	149.625	3921	RU
+north wildwood	North Wildwood		39.001	-74.799	3901	US
+nazirpara	Nāzirpāra		20.849	92.304	3900	BD
+yertsevo	Yertsevo		60.797	40.086	3860	RU
+dashiv	Dashiv		49.004	29.440	3852	UA
+zaberfeld	Zaberfeld		49.056	8.927	3843	DE
+la lantejuela	La Lantejuela		37.353	-5.225	3834	ES
+els banys d arles	els Banys d'Arles		42.473	2.669	3829	FR
+calheta	Calheta		38.602	-28.018	3773	PT
+lichtenau	Lichtenau		49.160	10.379	3741	DE
+honea path	Honea Path		34.447	-82.392	3707	US
+rupt sur moselle	Rupt-sur-Moselle		47.923	6.663	3707	FR
+tutuala	Tutuala		-8.394	127.255	3707	TL
+بيت سوريك	Bayt Sūrīk	بيت سوريك	31.824	35.149	3705	PS
+lonquimay	Lonquimay		-38.454	-71.370	3677	CL
+laufenburg	Laufenburg		47.560	8.062	3632	CH
+双龙乡	Shuanglong	双龙乡	29.090	108.258	3620	CN
+san agustin del pulque	San Agustín del Pulque		19.962	-101.073	3561	MX
+kısas	Kısas		37.106	38.932	3555	TR
+prignano sulla secchia	Prignano sulla Secchia		44.438	10.692	3551	IT
+තලවකල	Talawakele	තලවාකැලෙ	6.937	80.658	3545	LK
+omao kukuiula	Omao-Kukuiula		21.901	-159.486	3538	US
+invorio	Invorio		45.757	8.487	3510	IT
+luhe wildenau	Luhe-Wildenau		49.584	12.149	3505	DE
+ратково	Ratkovo	Ратково	45.456	19.337	3411	RS
+yandyki	Yandyki		45.769	47.126	3411	RU
+nazimiye	Nazimiye		39.180	39.828	3396	TR
+saint georges sur baulche	Saint-Georges-sur-Baulche		47.800	3.531	3379	FR
+kozhva	Kozhva		65.107	57.046	3374	RU
+дунавци	Dunavtsi	Дунавци	43.921	22.821	3371	BG
+egmond aan den hoef	Egmond aan den Hoef		52.623	4.653	3360	NL
+wildflecken	Wildflecken		50.378	9.911	3352	DE
+didi lilo	Didi Lilo		41.736	44.965	3349	GE
+rignano sull arno	Rignano sull'Arno		43.721	11.452	3343	IT
+sugar creek	Sugar Creek		39.110	-94.445	3320	US
+shotorak	Shotorak		36.319	59.725	3315	IR
+mauleon licharre	Mauléon-Licharre		43.224	-0.887	3313	FR
+фрікацеи	Lymans’ke	Фрікацей	45.430	28.413	3302	UA
+saulxures sur moselotte	Saulxures-sur-Moselotte		47.949	6.770	3294	FR
+bjæverskov	Bjæverskov		55.458	12.037	3279	DK
+didia	Didia		6.435	-5.852	3270	CI
+arco da calheta	Arco da Calheta		32.715	-17.150	3241	PT
+orlovka	Orlovka		44.691	44.174	3236	RU
+ozona	Ozona		30.710	-101.201	3225	US
+bisbin	Bisbin		37.339	42.569	3196	TR
+tutuka	Tutuka		-26.777	29.353	3191	ZA
+сары тюз	Sary-Tyuz	Сары-Тюз	43.902	41.895	3188	RU
+wildwood crest	Wildwood Crest		38.975	-74.834	3182	US
+sugag	Şugag		45.767	23.633	3175	RO
+saint didier en velay	Saint-Didier-en-Velay		45.303	4.275	3144	FR
+erolzheim	Erolzheim		48.090	10.073	3140	DE
+la gloria	La Gloria		19.426	-96.402	3140	MX
+wildwood lake	Wildwood Lake		35.092	-84.854	3124	US
+joshil	Joshil		17.247	-92.363	3110	MX
+صماد	Şamād	صماد	32.476	36.521	3098	SY
+дровяная	Drovyanaya	Дровяная	51.580	113.045	3090	RU
+wilder	Wilder		39.056	-84.487	3088	US
+la laja	La Laja		20.580	-103.122	3069	MX
+kurzetnik	Kurzętnik		53.399	19.579	3065	PL
+lichtenberg	Lichtenberg		50.835	13.425	3060	DE
+sug aksy	Sug-Aksy		51.404	91.279	3051	RU
+zabeltitz	Zabeltitz		51.351	13.505	3047	DE
+акджол	Ak-Jol	Акджол	41.567	72.195	3046	KG
+tuturano	Tuturano		40.545	17.948	3045	IT
+пулгон	Pulgon	Пулгон	40.147	71.730	3014	KG
+wildervank	Wildervank		53.081	6.862	2990	NL
+орлянское	Orlianske	Орлянское	47.334	35.099	2974	UA
+орлянське	Orlianske	Орлянське	47.334	35.099	2974	UA
+lichtenworth	Lichtenwörth		47.828	16.299	2969	AT
+nezeheh	Nezeheh		31.237	49.126	2947	IR
+lalagsan	Lalagsan		10.282	123.013	2941	PH
+рудзенск	Rudzyensk	Рудзенск	53.598	27.862	2900	BY
+san fior di sopra	San Fior di Sopra		45.922	12.361	2898	IT
+يتما	Yatmā	يتما	32.109	35.269	2897	PS
+μυκηνες	Mikínai	Μυκήνες	37.719	22.746	2885	GR
+բճնի	Bjni	Բճնի	40.454	44.648	2865	AM
+pełczyce	Pełczyce		53.044	15.304	2808	PL
+poho	Poho		8.298	-8.086	2807	CI
+белчишта	Belčišta	Белчишта	41.303	20.830	2804	MK
+atid	Atid		46.450	25.050	2797	RO
+la labor	La Labor		21.372	-104.719	2774	MX
+lalapasa	Lâlapaşa		41.840	26.736	2771	TR
+sugal	Sugal		5.662	125.462	2759	PH
+ksiaz wielkopolski	Książ Wielkopolski		52.062	17.240	2736	PL
+пушкино	Pushkino	Пушкино	51.235	46.974	2728	RU
+многовершинныи	Mnogovershinnyy	Многовершинный	53.934	139.930	2719	RU
+honeoye falls	Honeoye Falls		42.952	-77.590	2711	US
+al raafah	Al Raafah		25.551	55.686	2704	AE
+egmond binnen	Egmond-Binnen		52.596	4.656	2700	NL
+moseushi	Moseushi		43.688	141.959	2693	JP
+pioppo	Pioppo		38.050	13.233	2656	IT
+tuhian	Tuhian		13.622	122.218	2646	PH
+moser	Möser		52.214	11.793	2637	DE
+adityapatna	Adityapatna		13.269	76.715	2623	IN
+wildon	Wildon		46.888	15.515	2604	AT
+elsbethen	Elsbethen		47.765	13.081	2589	AT
+san luis de gaceno	San Luis de Gaceno		4.821	-73.169	2579	CO
+lalab	Lalab		11.575	122.428	2542	PH
+saint didier sur chalaronne	Saint-Didier-sur-Chalaronne		46.177	4.816	2521	FR
+la gloria	La Gloria		19.396	-97.282	2510	MX
+egmond aan zee	Egmond aan Zee		52.620	4.627	2505	NL
+fulopszallas	Fülöpszállás		46.821	19.237	2503	HU
+wildpoldsried	Wildpoldsried		47.767	10.400	2501	DE
+hidalgo joshil	Hidalgo Joshil		17.227	-92.347	2496	MX
+ksiazenice	Książenice		50.155	18.599	2459	PL
+wild peach village	Wild Peach Village		29.084	-95.634	2452	US
+томашгород	Tomashhorod	Томашгород	51.370	27.068	2442	UA
+guiwanon	Guiwanon		11.197	123.708	2433	PH
+fenyeslitke	Fényeslitke		48.271	22.100	2425	HU
+дунаевцы	Dunayivtsi	Дунаевцы	49.021	26.841	2417	UA
+дунаівці	Dunayivtsi	Дунаївці	49.021	26.841	2417	UA
+seis de enero	Seis de Enero		23.367	-103.075	2416	MX
+кокоревка	Kokorevka	Кокоревка	52.587	34.276	2403	RU
+chkhorotsqu	Chkhorotsqu		42.520	42.127	2372	GE
+dashava	Dashava		49.265	24.017	2366	UA
+dashentang	Dashentang		39.217	117.953	2362	CN
+la lastrilla	La Lastrilla		40.968	-4.105	2359	ES
+remedello di sopra	Remedello di Sopra		45.279	10.371	2336	IT
+lalasso	Lalasso		7.304	-3.727	2315	CI
+wilderswil	Wilderswil		46.664	7.862	2303	CH
+dashinchilling	Dashinchilling		47.850	104.050	2300	MN
+vazquez	Vázquez		18.066	-66.239	2297	PR
+kloppenheim	Kloppenheim		50.094	8.305	2294	DE
+сура	Sura	Сура	53.888	45.742	2275	RU
+wees	Wees		54.806	9.517	2247	DE
+sugarcreek	Sugarcreek		40.503	-81.641	2234	US
+lau fau shan	Lau Fau Shan		22.283	113.934	2230	HK
+zabele	Zabelê		-8.076	-37.098	2228	BR
+sugarcreek police dept	Sugarcreek Police Dept		40.503	-81.642	2220	US
+fresse sur moselle	Fresse-sur-Moselle		47.876	6.786	2219	FR
+siguinon	Siguinon		10.942	124.681	2211	PH
+fenyampleu	Fényampleu		7.448	-7.401	2205	CI
+gace	Gacé		48.793	0.296	2163	FR
+orlovat	Orlovat		45.242	20.581	2159	RS
+elsburg gold mine	Elsburg Gold Mine		-26.410	27.681	2141	ZA
+נוף איילון	Nof Ayalon	נוף איילון	31.871	34.991	2128	IL
+им воровского	Imeni Vorovskogo	Им.Воровского	55.724	41.119	2110	RU
+dashtavan	Dashtavan		40.100	44.392	2108	AM
+valle di casies gsies	Valle di Casies - Gsies		46.768	12.179	2098	IT
+cenate sopra	Cenate Sopra		45.713	9.822	2082	IT
+la laja	La Laja		20.529	-100.762	2075	MX
+виселки	Dniprovka	Виселки	45.714	34.363	2068	UA
+castelfranco di sopra	Castelfranco di Sopra		43.622	11.559	2066	IT
+al rashaydeh	Al Rashaydeh		31.753	35.347	2060	PS
+siguirini	Siguirini		11.829	-10.045	2054	GN
+seis de octubre santo nino	Seis de Octubre (Santo Niño)		25.764	-103.239	2053	MX
+orlovskiy	Orlovskiy		51.042	114.848	2045	RU
+la lande de fronsac	La Lande-de-Fronsac		44.980	-0.381	2036	FR
+tutubigan	Tutubigan		11.840	125.061	2030	PH
+lalawigan	Lalawigan		11.589	125.470	2025	PH
+lelekovice	Lelekovice		49.291	16.579	2009	CZ
+kontenko	Kontenko		45.358	36.832	2000	RU
+la labor	La Labor		21.964	-102.696	1988	MX
+elsberry	Elsberry		39.167	-90.781	1986	US
+tobercurry	Tobercurry		54.050	-8.733	1986	IE
+saint didier	Saint-Didier		44.004	5.111	1982	FR
+lovrenc na pohorju	Lovrenc na Pohorju		46.541	15.392	1977	SI
+kampung lalang	Kampung Lalang		5.792	100.897	1976	MY
+dashtchi	Dashtchī		32.564	51.493	1965	IR
+calhoun falls	Calhoun Falls		34.092	-82.596	1964	US
+lelesti	Leleşti		45.100	23.200	1951	RO
+felipe yofre	Felipe Yofré		-29.103	-58.341	1947	AR
+saint elie de caxton	Saint-Élie-de-Caxton		46.483	-72.966	1934	CA
+flavigny sur moselle	Flavigny-sur-Moselle		48.566	6.189	1932	FR
+la laguna y monte del castillo	La Laguna y Monte del Castillo		18.983	-96.078	1920	MX
+didiassa	Didiassa		7.079	-4.357	1908	CI
+lichte	Lichte		50.518	11.185	1906	DE
+yukhari dashkasan	Yukhari Dashkasan		40.494	46.072	1900	AZ
+la gloria	La Gloria		15.964	-91.965	1874	MX
+lichtensteig	Lichtensteig		47.324	9.088	1870	CH
+noveant sur moselle	Novéant-sur-Moselle		49.024	6.048	1867	FR
+sulligent	Sulligent		33.902	-88.134	1844	US
+угроеды	Uhroidy	Угроеды	50.863	35.278	1837	UA
+угроіди	Uhroidy	Угроїди	50.863	35.278	1837	UA
+ایرين	Īrīn	ایرين	35.578	51.214	1822	IR
+leleasca	Leleasca		44.783	24.433	1819	RO
+corny sur moselle	Corny-sur-Moselle		49.036	6.061	1806	FR
+la lande patry	La Lande-Patry		48.762	-0.599	1804	FR
+baule	Baule		47.811	1.673	1802	FR
+la gloria	La Gloria		16.149	-94.093	1801	MX
+sullivans island	Sullivans Island		32.763	-79.837	1791	US
+at idzt a	At’idzt’a		43.222	40.362	1785	GE
+mosetse	Mosetse		-20.750	26.650	1780	BW
+kozhanka	Kozhanka		49.972	29.764	1778	UA
+wildenhain	Wildenhain		51.308	13.477	1765	DE
+honey brook	Honey Brook		40.094	-75.911	1758	US
+densus	Densuş		45.583	22.800	1756	RO
+la laguna	La Laguna		19.734	-98.500	1756	MX
+vallon en sully	Vallon-en-Sully		46.536	2.608	1754	FR
+kloplou	Kloplou		7.374	-7.274	1752	CI
+bagnoli di sopra	Bagnoli di Sopra		45.187	11.884	1745	IT
+foster	Foster		-38.653	146.201	1740	AU
+calhoun city	Calhoun City		33.855	-89.311	1739	US
+lichtenberg	Lichtenberg		51.183	13.967	1736	DE
+titi gajah	Titi Gajah		6.202	100.393	1727	MY
+chatel sur moselle	Châtel-sur-Moselle		48.314	6.394	1716	FR
+saint didier de formans	Saint-Didier-de-Formans		45.960	4.784	1700	FR
+сары	Sary	Сары	50.313	33.930	1699	UA
+سارلی مخدوم	Sārlī Makhtūm	سارلی مخدوم	37.283	55.217	1695	IR
+wilder	Wilder		43.673	-72.309	1690	US
+vevay	Vevay		38.748	-85.067	1679	US
+lonquimay	Lonquimay		-36.466	-63.624	1672	AR
+батагаи алыта	Batagay-Alyta	Батагай-Алыта	67.799	130.404	1666	RU
+gotzendorf an der leitha	Götzendorf an der Leitha		48.017	16.583	1662	AT
+kontokali	Kontokáli		39.644	19.852	1660	GR
+san antonio de los vazquez	San Antonio de los Vázquez		20.817	-103.146	1658	MX
+honey grove	Honey Grove		33.583	-95.910	1656	US
+huijbergen	Huijbergen		51.432	4.376	1655	NL
+长沙	Changsha	长沙	28.688	105.990	1653	CN
+lichah	Līchāh		37.369	49.895	1648	IR
+lalaklu	Lalaklū		37.041	45.918	1640	IR
+estreito da calheta	Estreito da Calheta		32.737	-17.187	1630	PT
+wilder	Wilder		43.677	-116.912	1622	US
+san vito sullo ionio	San Vito Sullo Ionio		38.707	16.409	1619	IT
+calheta	Calheta		32.728	-17.179	1618	PT
+yertarskiy	Yertarskiy		56.790	64.300	1612	RU
+pohorilivka	Pohorilivka		48.547	25.964	1605	UA
+ahu dasht	Āhū Dasht		36.501	52.151	1594	IR
+la labor	La Labor		20.533	-100.702	1579	MX
+montesano sulla marcellana	Montesano sulla Marcellana		40.276	15.704	1569	IT
+la laborcita	La Laborcita		21.107	-101.552	1567	MX
+ay sur moselle	Ay-sur-Moselle		49.243	6.206	1563	FR
+la lagunilla	La Lagunilla		20.067	-98.479	1538	MX
+scheffau am wilden kaiser	Scheffau am Wilden Kaiser		47.529	12.251	1536	AT
+arpino	Arpino		41.647	13.612	1535	IT
+saint didier de la tour	Saint-Didier-de-la-Tour		45.558	5.480	1535	FR
+san lucas del pulque	San Lucas del Pulque		19.101	-100.028	1535	MX
+dashkawka	Dashkawka		53.735	30.262	1528	BY
+seis de octubre	Seis de Octubre		25.814	-103.575	1528	MX
+نوجه ده سادات	Nowjeh Deh-e Sādāt	نوجه ده سادات	37.911	46.964	1527	IR
+wilderness rim	Wilderness Rim		47.447	-121.769	1523	US
+shotley gate	Shotley Gate		51.958	1.269	1511	GB
+saint maurice sur moselle	Saint-Maurice-sur-Moselle		47.859	6.825	1507	FR
+zabele	Zabelê		-5.374	-35.738	1500	BR
+baulon	Baulon		47.985	-1.932	1491	FR
+kontariotissa	Kontariótissa		40.228	22.461	1489	GR
+la gloria	La Gloria		17.442	-92.954	1478	MX
+santiago vazquez	Santiago Vázquez		-34.790	-56.350	1468	UY
+bryson city	Bryson City		35.431	-83.449	1458	US
+ancy sur moselle	Ancy-sur-Moselle		49.057	6.058	1455	FR
+honeyville	Honeyville		41.639	-112.079	1454	US
+baulne	Baulne		48.493	2.362	1453	FR
+la laguna	La Laguna		18.799	-97.737	1438	MX
+lormaison	Lormaison		49.256	2.106	1431	FR
+tobermory	Tobermory		45.250	-81.666	1427	CA
+højby	Højby		55.911	11.598	1422	DK
+пушкіно	Mizhlisne	Пушкіно	48.175	22.859	1421	UA
+wilderen	Wilderen		50.815	5.142	1414	BE
+tuana i	Tuana‘i		-13.800	-171.862	1407	WS
+weesen	Weesen		47.134	9.096	1402	CH
+saint didier	Saint-Didier		48.095	-1.372	1400	FR
+en boqeq	‘En Boqeq		31.199	35.363	1400	IL
+dasht	Dasht		37.306	56.009	1393	IR
+lalapanzi	Lalapanzi		-19.332	30.178	1390	ZW
+lormes	Lormes		47.290	3.817	1389	FR
+honeybourne	Honeybourne		52.095	-1.831	1388	GB
+seis de enero	Seis de Enero		25.520	-103.602	1372	MX
+wildenberg	Wildenberg		48.730	11.898	1353	DE
+曾家	Zengjia	曾家	32.620	106.101	1350	CN
+lichnov	Lichnov		49.564	18.169	1335	CZ
+νεα εφεσος	Néa Éfesos	Νέα Έφεσος	40.229	22.498	1328	GR
+sugar city	Sugar City		43.873	-111.748	1328	US
+madzharovo	Madzharovo		41.635	25.864	1319	BG
+многоудобное	Mnogoudobnoye	Многоудобное	43.468	132.466	1317	RU
+لون سادات	Lown-e Sādāt	لون سادات	34.884	46.701	1316	IR
+dos rios	Dos Ríos		19.484	-96.799	1307	MX
+oma o	‘Ōma‘o		21.926	-159.488	1301	US
+ភម លបកខចរ	Nokor Pheas	ភូមិ ល្បើកខ្ចារ	13.647	103.734	1300	KH
+rutki kossaki	Rutki-Kossaki		53.089	22.440	1300	PL
+sat sugatag	Sat-Șugatag		47.798	23.906	1299	RO
+lichtenhain	Lichtenhain		50.915	11.567	1286	DE
+在所	Zaisho	在所	25.832	131.230	1285	JP
+la glorieta	La Glorieta		19.412	-99.386	1279	MX
+iva	Iva		34.306	-82.664	1278	US
+kontsovo	Kontsovo		48.571	22.248	1278	UA
+laufelfingen	Läufelfingen		47.395	7.856	1271	CH
+αδαμαντας	Adámas	Αδάμαντας	36.725	24.447	1268	GR
+αδαμας	Adámas	Αδάμας	36.725	24.447	1268	GR
+கடகய	Kotkhai	கோட்காய்	31.117	77.539	1253	IN
+foster brook	Foster Brook		41.975	-78.617	1251	US
+بزنجرد	Bezanjerd	بزنجرد	35.225	58.271	1245	IR
+wildsteig	Wildsteig		47.701	10.938	1245	DE
+wildwood	Wildwood		30.524	-94.442	1235	US
+sullivan	Sullivan		44.520	-68.197	1232	US
+la laguna	La Laguna		16.694	-91.949	1222	MX
+wildhaus	Wildhaus		47.206	9.354	1221	CH
+saint didier sous riverie	Saint-Didier-sous-Riverie		45.596	4.606	1214	FR
+花秋	Huaqiu	花秋	28.117	106.602	1212	CN
+la gleize	La Gleize		50.411	5.847	1212	BE
+lichtenberg	Lichtenberg		50.383	11.676	1184	DE
+calhau	Calhau		16.852	-24.867	1177	CV
+lalas	Lálas		37.709	21.721	1168	GR
+fulopjakab	Fülöpjakab		46.742	19.721	1162	HU
+arpi	Arpi		39.739	45.267	1161	AM
+lelefiru	Lelefiru		-8.084	146.062	1159	PG
+skrljevo	Škrljevo		45.321	14.533	1158	HR
+وادي فوكين	Wādī Fūkīn	وادي فوكين	31.707	35.104	1153	PS
+la laja	La Laja		20.574	-99.979	1150	MX
+хацежына	Khatsyezhyna	Хацежына	53.909	27.307	1145	BY
+lalan	Lālān		35.993	51.578	1135	IR
+wildemann	Wildemann		51.828	10.282	1135	DE
+honey	Honey		20.239	-98.212	1131	MX
+μυκη	Mýki	Μύκη	41.244	24.921	1130	GR
+valle de vazquez	Valle de Vázquez		18.530	-99.069	1125	MX
+allerheiligen bei wildon	Allerheiligen bei Wildon		46.914	15.554	1124	AT
+tyhee	Tyhee		42.952	-112.466	1123	US
+ecaussinnes lalaing	Écaussinnes-Lalaing		50.569	4.184	1119	BE
+hone	Hone		45.614	7.739	1115	IT
+la laguna	La Laguna		19.482	-96.933	1112	MX
+orlove	Orlove		47.068	35.584	1105	UA
+ratowice	Ratowice		51.033	17.272	1100	PL
+пушкино	Pushkino	Пушкино	45.204	34.976	1098	UA
+пушкіне	Pushkino	Пушкіне	45.204	34.976	1098	UA
+эсен эки	Pushkino	Эсен-Эки́	45.204	34.976	1098	UA
+wildwood	Wildwood		35.804	-83.871	1098	US
+αγιος μαμας	Ágios Mámas	Άγιος Μάμας	40.259	23.336	1093	GR
+шом	Shom	Шом	48.288	22.437	1091	UA
+lichnov	Lichnov		50.008	17.626	1088	CZ
+calheta	Calheta		15.230	-23.214	1081	CV
+petralia soprana	Petralia Soprana		37.801	14.108	1074	IT
+la laguna	La Laguna		24.214	-103.183	1067	MX
+گورک سادات	Gūrak Sādāt	گورک سادات	28.946	51.053	1066	IR
+sugar factory	Sugar Factory		17.088	-61.818	1051	AG
+marz dasht	Marz Dasht		37.387	49.680	1049	IR
+nazia	Nazia		6.244	-6.021	1048	CI
+seissan	Seissan		43.492	0.592	1048	FR
+soprabolzano	Soprabolzano		46.529	11.404	1043	IT
+claville	Claville		49.048	1.020	1032	FR
+nazirpur	Nazirpur		24.661	91.216	1029	BD
+santa rosa caxtlahuaca	Santa Rosa Caxtlahuaca		17.303	-98.017	1028	MX
+magre sulla strada del vino	Magrè sulla Strada del Vino		46.288	11.211	1026	IT
+saint martin lalande	Saint-Martin-Lalande		43.300	2.018	1026	FR
+wildermieming	Wildermieming		47.317	11.017	1024	AT
+ripalta arpina	Ripalta Arpina		45.302	9.729	1019	IT
+orlovskoye	Orlovskoye		45.811	33.973	1014	UA
+dasht	Dasht		40.228	44.300	1008	AM
+forni di sopra	Forni di Sopra		46.420	12.583	966	IT
+cortaccia sulla strada del vino	Cortaccia sulla Strada del Vino		46.314	11.224	917	IT
+laglio	Laglio		45.881	9.137	917	IT
+сары баш	Sary-Bash	Сары-Баш	45.571	33.787	835	UA
+soprana	Soprana		45.639	8.199	835	IT
+san pietro mosezzo	San Pietro Mosezzo		45.455	8.544	776	IT
+calhoun	Calhoun		37.539	-87.258	762	US
+densburen	Densbüren		47.453	8.053	758	CH
+gopfritz an der wild	Göpfritz an der Wild		48.725	15.402	755	AT
+bauladu	Bauladu		40.021	8.672	672	IT
+cortina sulla strada del vino	Cortina sulla Strada del Vino		46.269	11.222	640	IT
+beade	Beade		42.331	-8.130	576	ES
+telve di sopra	Telve di Sopra		46.071	11.472	564	IT
+colla muggiasca	Colla-Muggiasca		45.983	9.623	522	IT
+lelese	Lelese		45.733	22.700	505	RO
+san martino sulla marrucina	San Martino sulla Marrucina		42.224	14.216	501	IT
+томашевка	Tomashivka	Томашевка	50.198	29.827	455	UA
+томашовка	Tomashivka	Томашовка	50.198	29.827	455	UA
+томашівка	Tomashivka	Томашівка	50.198	29.827	455	UA
+wildalpen	Wildalpen		47.650	14.983	431	AT
+casaletto di sopra	Casaletto di Sopra		45.419	9.783	423	IT
+beadnell	Beadnell		55.557	-1.633	408	GB
+ribnica na pohorju	Ribnica na Pohorju		46.535	15.273	404	SI
+frabosa soprana	Frabosa Soprana		44.291	7.804	397	IT
+isca sullo ionio	Isca sullo Ionio		38.601	16.520	386	IT
+la laja	La Laja		7.734	-80.251	383	PA
+merso di sopra	Merso di Sopra		46.124	13.528	380	IT
+muggendorf	Muggendorf		47.911	15.935	346	AT
+brunn an der wild	Brunn an der Wild		48.694	15.520	343	AT
+lichtenegg	Lichtenegg		47.600	16.200	314	AT
+la laguna	La Laguna		9.044	-79.839	312	PA
+quarna sopra	Quarna Sopra		45.873	8.374	289	IT
+clavijo	Clavijo		42.349	-2.427	263	ES
+pre saint didier	Prè Saint Didier		45.764	6.986	258	IT
+la laguna	La Laguna		8.606	-80.047	253	PA
+tobed	Tobed		41.339	-1.400	249	ES
+pino sulla sponda del lago maggiore	Pino sulla Sponda del Lago Maggiore		46.101	8.739	247	IT
+tramonti di sopra	Tramonti di Sopra		46.310	12.790	239	IT
+anento	Anento		41.070	-1.334	200	ES
+sigues	Sigüés		42.630	-1.012	170	ES
+claviere	Claviere		44.939	6.752	163	IT
+titili	Titili		-15.515	-69.348	154	PE
+morro reatino	Morro Reatino		42.522	12.834	63	IT
+la laguna	La Laguna		8.341	-80.729	52	PA
+clavesana	Clavesana		44.483	7.911	43	IT
+paredes de siguenza	Paredes de Sigüenza		41.243	-2.734	42	ES

@@ -1,0 +1,741 @@
+ATWN-SMALL	1	157
+mendrisio	Mendrisio		45.870	8.982	14942	CH
+mende	Mende		44.522	3.500	14837	FR
+glen allen	Glen Allen		37.666	-77.506	14774	US
+la entrada	La Entrada		15.064	-88.746	14739	HN
+mendahigashi	Mendahigashi		32.242	130.897	14676	JP
+santa marta de tormes	Santa Marta de Tormes		40.951	-5.627	14630	ES
+sai buri	Sai Buri		6.701	101.617	14356	TH
+bad wurzach	Bad Wurzach		47.908	9.897	14323	DE
+glens falls	Glens Falls		43.310	-73.644	14291	US
+bad worishofen	Bad Wörishofen		48.007	10.597	14028	DE
+barra do mendes	Barra do Mendes		-11.810	-42.059	13833	BR
+دوبران	Dabīrān	دوبران	28.406	54.188	13809	IR
+ain lechiakh	Aïn Lechiakh		36.158	2.405	13745	DZ
+abergavenny	Abergavenny		51.821	-3.017	13695	GB
+нова одеса	Nova Odesa	Нова Одеса	47.313	31.770	13547	UA
+новая одесса	Nova Odesa	Новая Одесса	47.313	31.770	13547	UA
+нови одесса	Nova Odesa	Нови Одесса	47.313	31.770	13547	UA
+ног одессæ	Nova Odesa	Ног Одессæ	47.313	31.770	13547	UA
+glenmont	Glenmont		39.058	-77.050	13529	US
+glenn dale	Glenn Dale		38.988	-76.821	13466	US
+فرادنبه	Farādonbeh	فرادنبه	32.008	51.212	13317	IR
+sveti nikole	Sveti Nikole		41.870	21.953	13292	MK
+pechory	Pechory		57.816	27.612	13246	RU
+glenpool	Glenpool		35.955	-96.009	13225	US
+bohmte	Bohmte		52.367	8.317	13153	DE
+svetlyy yar	Svetlyy Yar		48.474	44.785	13131	RU
+tongkang pechah	Tongkang Pechah		1.920	102.956	13000	MY
+glen carbon	Glen Carbon		38.748	-89.983	12966	US
+селятино	Selyatino	Селятино	55.515	36.977	12954	RU
+alora	Alora		36.824	-4.706	12951	ES
+buritirama	Buritirama		-5.593	-47.018	12918	BR
+fgura	Fgura		35.870	14.513	12877	MT
+glendale	Glendale		43.135	-87.936	12870	US
+simplicio mendes	Simplício Mendes		-7.854	-41.910	12746	BR
+bom repouso	Bom Repouso		-22.471	-46.145	12649	BR
+bad wunnenberg	Bad Wünnenberg		51.520	8.699	12439	DE
+bochil	Bochil		16.996	-92.895	12404	MX
+หวยเมก	Huai Mek	ห้วยเม็ก	16.590	103.235	12352	TH
+bocholt	Bocholt		51.173	5.580	12346	BE
+brwinow	Brwinów		52.143	20.717	12315	PL
+sikandra	Sikandra		26.367	79.630	12289	IN
+svetlyy	Svetlyy		51.674	45.631	12222	RU
+glenn heights	Glenn Heights		32.549	-96.857	12042	US
+bad windsheim	Bad Windsheim		49.503	10.415	12022	DE
+bochum	Bochum		-23.286	29.140	12000	ZA
+yemetsk	Yemetsk		63.472	41.780	12000	RU
+glen rock	Glen Rock		40.963	-74.133	11999	US
+pargas	Pargas		60.307	22.301	11962	FI
+pargolovo	Pargolovo		60.081	30.276	11962	RU
+glen cairn	Glen Cairn		45.293	-75.880	11836	CA
+glenharvie	Glenharvie		-26.390	27.616	11763	ZA
+vaux le penil	Vaux-le-Pénil		48.528	2.692	11758	FR
+شهرک شهید شرافت	Sharāfat	شهرک شهید شرافت	32.088	48.768	11757	IR
+bellegarde sur valserine	Bellegarde-sur-Valserine		46.108	5.824	11699	FR
+sunninghill	Sunninghill		51.401	-0.656	11603	GB
+pergine valsugana	Pergine Valsugana		46.064	11.238	11538	IT
+mendota	Mendota		36.754	-120.382	11430	US
+αγιος νικολαος λασιθιου	Ágios Nikólaos	Άγιος Νικόλαος Λασιθίου	35.191	25.715	11421	GR
+emmaus	Emmaus		40.540	-75.497	11368	US
+abergele	Abergele		53.284	-3.582	11290	GB
+pechea	Pechea		45.633	27.800	11287	RO
+mendota heights	Mendota Heights		44.884	-93.138	11223	US
+ниж одес	Nizhniy Odes	Ниж.Одес	63.645	54.856	11165	RU
+нижнии одес	Nizhniy Odes	Нижний Одес	63.645	54.856	11165	RU
+мескер эвла	Mesker-Yurt	Мескер-Эвла	43.251	45.907	11147	RU
+dois irmaos do buriti	Dois Irmãos do Buriti		-20.680	-55.296	11100	BR
+svetlogorsk	Svetlogorsk		54.940	20.155	11000	RU
+byelaazyorsk	Byelaazyorsk		52.473	25.178	10984	BY
+vorotynsk	Vorotynsk		54.428	36.046	10977	RU
+abertillery	Abertillery		51.730	-3.134	10946	GB
+buriya	Būriya		30.159	77.358	10903	IN
+davos	Davos		46.804	9.837	10898	CH
+yemel yanovo	Yemel’yanovo		56.170	92.672	10800	RU
+parga	Párga		39.286	20.400	10762	GR
+eningen unter achalm	Eningen unter Achalm		48.487	9.259	10715	DE
+buriti do tocantins	Buriti do Tocantins		-5.315	-48.230	10654	BR
+al burikent	Al’burikent		42.974	47.471	10591	RU
+כפר יסיף	Kfar Yasif	כַּפְר יָסִיף	32.955	35.162	10526	IL
+unterfohring	Unterföhring		48.193	11.643	10500	DE
+buriti alegre	Buriti Alegre		-18.140	-49.040	10495	BR
+шахь гириин эвла	Staryye Atagi	Шахь-Гирийн-Эвла	43.120	45.741	10183	RU
+岩下	Iwashita	岩下	32.653	130.812	10132	JP
+abercarn	Abercarn		51.647	-3.135	10118	GB
+aberkenfig	Aberkenfig		51.540	-3.596	10083	GB
+teluk mas	Teluk Mas		2.165	102.322	10028	MY
+glenfield	Glenfield		52.647	-1.195	10000	GB
+sangkhla buri	Sangkhla Buri		15.156	98.454	10000	TH
+glenwood springs	Glenwood Springs		39.551	-107.325	9906	US
+glendale	Glendale		-17.355	31.067	9798	ZW
+khodzha maston	Khodzha-Maston		38.745	68.627	9781	TJ
+plombieres	Plombières		50.737	5.959	9596	BE
+bad wildbad	Bad Wildbad		48.751	8.550	9565	DE
+vilkaviskis	Vilkaviskis		54.652	23.032	9444	LT
+pau brasil	Pau Brasil		-15.464	-39.651	9370	BR
+катар юрт	Katyr-Yurt	Катар-Юрт	43.172	45.370	9202	RU
+unterhausen	Unterhausen		48.430	9.255	9030	DE
+криводановка	Krivodanovka	Криводановка	55.088	82.655	9006	RU
+glenwood	Glenwood		41.543	-87.602	8996	US
+glenshaw	Glenshaw		40.533	-79.968	8981	US
+svetlyy	Svetlyy		50.820	60.851	8976	RU
+glen cairn	Glen Cairn		46.117	-64.850	8960	CA
+khodoriv	Khodoriv		49.407	24.313	8954	UA
+glencoe	Glencoe		42.135	-87.758	8945	US
+sikandarpur	Sikandarpur		29.415	76.934	8894	IN
+mendig	Mendig		50.367	7.283	8813	DE
+orapa	Orapa		-21.311	25.376	8648	BW
+valsequillo de gran canaria	Valsequillo de Gran Canaria		27.986	-15.497	8635	ES
+sontra	Sontra		51.072	9.936	8624	DE
+in buri	In Buri		15.007	100.325	8586	TH
+aberdeen	Aberdeen		-32.476	24.065	8580	ZA
+успэнка	Uspenka	Успэнка	48.391	39.163	8550	UA
+glens falls north	Glens Falls North		43.335	-73.683	8443	US
+troitsko pechorsk	Troitsko-Pechorsk		62.719	56.172	8414	RU
+上糸田	Kamiitoda	上糸田	33.656	130.782	8407	JP
+glenside	Glenside		40.102	-75.152	8384	US
+мглін	Mglin	Мглін	53.060	32.848	8368	RU
+aberdeen centre	Aberdeen Centre		22.248	114.154	8353	HK
+tidavur	Tidāvūr		11.494	78.697	8230	IN
+leiva	Leiva		1.935	-77.306	8201	CO
+tidaholm	Tidaholm		58.180	13.958	8175	SE
+coccaglio	Coccaglio		45.564	9.972	8135	IT
+gleno	Gleno		-8.724	125.436	8133	TL
+aizpute	Aizpute		56.721	21.602	8083	LV
+serzedo	Serzedo		41.405	-8.229	8000	PT
+vorona teodoru	Vorona Teodoru		47.550	26.600	7992	RO
+unterageri	Unterägeri		47.136	8.585	7973	CH
+mendeleyevo	Mendeleyevo		56.033	37.217	7964	RU
+tqibuli	Tqibuli		42.348	42.998	7957	GE
+ditang	Ditang		29.605	108.217	7902	CN
+serzedo	Serzedo		41.051	-8.616	7891	PT
+девкар эвла	Tolstoy-Yurt	Девкар-Эвла	43.444	45.779	7772	RU
+tai	Taï		5.874	-7.455	7670	CI
+glen ridge	Glen Ridge		40.805	-74.204	7660	US
+maple glen	Maple Glen		40.016	-79.977	7635	US
+криве озеро	Kryve Ozero	Криве Озеро	47.948	30.347	7583	UA
+кривое озеро	Kryve Ozero	Кривое Озеро	47.948	30.347	7583	UA
+untergruppenbach	Untergruppenbach		49.089	9.275	7567	DE
+svetlyy	Svetlyy		56.917	85.967	7536	RU
+buriti dos montes	Buriti dos Montes		-5.312	-41.097	7434	BR
+سدگ اباد	Sidqābād	سدگ آباد	35.023	69.351	7407	AF
+bunumbu	Bunumbu		8.174	-10.864	7355	SL
+aberdeen	Aberdeen		35.132	-79.429	7343	US
+شهرک شهید چمران	Ṣāleḥ Shahr	شهرک شهید چمران	32.213	48.672	7309	IR
+alor merah	Alor Merah		6.167	100.383	7273	MY
+glenmarie estate	Glenmarie Estate		3.083	101.583	7265	MY
+баилар сабасы	Bogatyye Saby	Байлар Сабасы	56.009	50.447	7209	RU
+mendota	Mendota		41.547	-89.118	7204	US
+glenmore	Glenmore		-26.265	30.844	7180	ZA
+glenolden	Glenolden		39.900	-75.289	7173	US
+منظریه	Manz̧arīyeh	منظریّه	31.945	51.872	7164	IR
+مزارع العقدة	Mazāri‘ al ‘Uqdah	مزارع العقدة	24.241	55.842	7091	OM
+west glens falls	West Glens Falls		43.300	-73.684	7071	US
+kujjanur	Kujjanūr		9.874	77.375	7024	IN
+bad wimpfen	Bad Wimpfen		49.230	9.156	6968	DE
+boa vista do burica	Boa Vista do Buricá		-27.669	-54.110	6966	BR
+vorozhba	Vorozhba		51.173	34.227	6809	UA
+maple glen	Maple Glen		40.179	-75.180	6742	US
+acuitzio del canje	Acuitzio del Canje		19.496	-101.333	6733	MX
+east glenville	East Glenville		42.895	-73.928	6616	US
+gleneagle	Gleneagle		39.045	-104.824	6611	US
+мурзинка	Nova Praha	Мурзинка	48.569	32.904	6593	UA
+borgo valsugana	Borgo Valsugana		46.051	11.458	6587	IT
+forest glen	Forest Glen		39.015	-77.055	6582	US
+voronizh	Voronizh		51.776	33.459	6560	UA
+voronovytsya	Voronovytsya		49.109	28.687	6516	UA
+abertridwr	Abertridwr		51.596	-3.268	6504	GB
+vaux sous chevremont	Vaux-sous-Chèvremont		50.603	5.633	6503	BE
+сколе	Skole	Сколе	49.038	23.514	6491	UA
+untermeitingen	Untermeitingen		48.161	10.807	6415	DE
+svetla nad sazavou	Světlá nad Sázavou		49.668	15.404	6394	CZ
+untersiggenthal	Untersiggenthal		47.502	8.256	6344	CH
+glenarden	Glenarden		38.929	-76.862	6326	US
+untergriesbach	Untergriesbach		48.574	13.667	6294	DE
+泉崎村	Izumizaki	泉崎村	37.159	140.297	6265	JP
+福山	Matsumae	福山	41.427	140.103	6260	JP
+mendonca	Mendonça		-21.185	-49.580	6159	BR
+vorotynets	Vorotynets		56.061	45.865	6151	RU
+گرجی محله	Gorjī Maḩalleh	گرجی محله	36.678	53.445	6129	IR
+chai buri	Chai Buri		8.462	99.076	6126	TH
+bununu	Bununu		9.882	9.681	6123	NG
+glen innes	Glen Innes		-29.735	151.738	6093	AU
+شهرک شهید مدنی	Shahrak-e Madanī	شهرک شهید مدنی	30.547	49.259	6089	IR
+галич	Halych	Галич	49.124	24.727	6086	UA
+gaoqiao	Gaoqiao		34.095	105.949	6061	CN
+sunnyvale	Sunnyvale		32.797	-96.561	6044	US
+одесское	Odesskoye	Одесское	54.215	72.965	6025	RU
+кривошеино	Krivosheino	Кривошеино	57.343	83.924	6010	RU
+sonta	Sonta		45.594	19.097	5991	RS
+yizhivtsi	Yizhivtsi		48.025	25.646	5987	UA
+st leonards	St Leonards		50.831	-1.844	5984	GB
+abercynon	Abercynon		51.645	-3.327	5983	GB
+духауніцкае	Dukhovnitskoye	Духаўніцкае	52.479	48.209	5943	RU
+glendale	Glendale		38.596	-90.377	5927	US
+кривогаштани	Krivogashtani	Кривогаштани	41.336	21.333	5899	MK
+bohmenkirch	Böhmenkirch		48.683	9.933	5774	DE
+дубин эвла	Duba-Yurt	Дубин-Эвла	43.035	45.730	5751	RU
+sontheim an der brenz	Sontheim an der Brenz		48.552	10.291	5656	DE
+rib mountain	Rib Mountain		44.913	-89.675	5651	US
+mendes pimentel	Mendes Pimentel		-18.661	-41.405	5606	BR
+маков	Makiv	Маков	48.795	26.681	5602	UA
+dettingen unter teck	Dettingen unter Teck		48.617	9.450	5567	DE
+voronovo	Voronovo		54.154	25.312	5532	BY
+glencoe	Glencoe		44.769	-94.152	5521	US
+glendive	Glendive		47.105	-104.712	5490	US
+bagong sikat	Bagong Sikat		12.367	121.062	5468	PH
+ain leuh	Aïn Leuh		33.290	-5.339	5426	MA
+aberdeen	Aberdeen		33.825	-88.544	5397	US
+mendon	Mendon		42.106	-71.552	5378	US
+imeni vorovskogo	Imeni Vorovskogo		55.732	38.324	5303	RU
+glenwood	Glenwood		41.047	-95.743	5253	US
+尼巴	Niba	尼巴	34.458	103.085	5251	CN
+pechenizhyn	Pechenizhyn		48.517	24.883	5240	UA
+hofheim in unterfranken	Hofheim in Unterfranken		50.137	10.523	5199	DE
+glendale	Glendale		39.705	-104.934	5198	US
+glencoe	Glencoe		33.957	-85.932	5153	US
+sunnyslope	Sunnyslope		34.012	-117.433	5153	US
+unterseen	Unterseen		46.685	7.847	5150	CH
+欧拉	Oula	欧拉	34.077	101.722	5142	CN
+pechenihy	Pechenihy		49.869	36.939	5112	UA
+glennville	Glennville		31.937	-81.928	5086	US
+vorontsovka	Vorontsovka		50.613	40.355	5067	RU
+abercanaid	Abercanaid		51.724	-3.366	5061	GB
+sunne	Sunne		59.838	13.143	5026	SE
+mendham	Mendham		40.776	-74.601	5001	US
+fevik	Fevik		58.378	8.676	4989	NO
+tarsali	Tarsali		22.256	73.217	4929	IN
+glenbrook	Glenbrook		-33.767	150.617	4913	AU
+ollainville	Ollainville		48.591	2.219	4883	FR
+alba de tormes	Alba de Tormes		40.827	-5.512	4881	ES
+untermhaus	Untermhaus		50.885	12.065	4858	DE
+plomari	Plomári		38.975	26.371	4852	GR
+gurab zarmikh	Gūrāb Zarmīkh		37.293	49.238	4840	IR
+emmaboda	Emmaboda		56.633	15.536	4818	SE
+pargaresti	Pârgăreşti		46.250	26.650	4798	RO
+serzhen yurt	Serzhen’-Yurt		43.123	45.986	4773	RU
+сирж эвла	Serzhen’-Yurt	Сирж-Эвла	43.123	45.986	4773	RU
+сиржа эвла	Serzhen’-Yurt	Сиржа-Эвла	43.123	45.986	4773	RU
+لکلر	Laklār	لکلر	37.107	46.084	4767	IR
+ширча эвла	Kalininaul	Ширча-Эвла	43.071	46.567	4752	RU
+glendora	Glendora		39.840	-75.074	4750	US
+reporyje	Řeporyje		50.032	14.317	4729	CZ
+glen head	Glen Head		40.835	-73.624	4697	US
+unterschneidheim	Unterschneidheim		48.933	10.367	4684	DE
+mount repose	Mount Repose		39.201	-84.224	4672	US
+vaux sur seine	Vaux-sur-Seine		49.013	1.969	4600	FR
+vaux sur sure	Vaux-sur-Sûre		49.911	5.578	4581	BE
+unterensingen	Unterensingen		48.655	9.358	4565	DE
+ecommoy	Écommoy		47.828	0.273	4537	FR
+agucadoura	Aguçadoura		41.431	-8.778	4521	PT
+духаушчына	Dukhovshchina	Духаўшчына	55.192	32.411	4494	RU
+бони эвла	Novolakskoye	Бони-Эвла	43.121	46.483	4463	RU
+اريق	Ārūq	آريق	37.137	46.146	4462	IR
+buribay	Buribay		51.962	58.159	4461	RU
+tarskoye	Tarskoye		42.966	44.775	4449	RU
+oukaimedene	Oukaïmedene		31.206	-7.861	4440	MA
+لاله زار	Lālehzār	لاله زار	29.522	56.818	4429	IR
+lonate ceppino	Lonate Ceppino		45.709	8.879	4406	IT
+buritizal	Buritizal		-20.191	-47.708	4356	BR
+bocholtz	Bocholtz		50.818	6.006	4340	NL
+plomelin	Plomelin		47.936	-4.153	4318	FR
+bad wiessee	Bad Wiessee		47.717	11.717	4293	DE
+burias	Burias		11.446	122.550	4281	PH
+mendeleyevo	Mendeleyevo		58.167	68.300	4270	RU
+شهرک شهید پور محمدی	Shahrak-e Shahīd Moḩammad Nūrī	شهرک شهید پور محمّدی	32.006	48.830	4256	IR
+mende	Mende		47.431	19.456	4250	HU
+dona emma	Dona Emma		-26.987	-49.723	4221	BR
+paopao	Paopao		-17.519	-149.822	4221	PF
+vorokhta	Vorokhta		48.293	24.564	4212	UA
+untersiemau	Untersiemau		50.194	10.974	4208	DE
+vizantea manastireasca	Vizantea-Mânăstirească		45.983	26.783	4201	RO
+мгліів	Mliiv	Мгліїв	49.337	31.517	4158	UA
+unterluß	Unterlüß		52.835	10.297	4158	DE
+unterjettingen	Unterjettingen		48.562	8.784	4120	DE
+unterbreizbach	Unterbreizbach		50.817	9.983	4102	DE
+янів	Ivaniv	Янів	49.488	28.345	4087	UA
+burias	Burias		5.718	125.254	4066	PH
+شهید بیرانوند	Sarāb Ḩammām	شهید بیرانوند	33.115	47.693	4054	IR
+شهید جودکی	Sarāb Ḩammām	شهید جودکی	33.115	47.693	4054	IR
+sunndalsøra	Sunndalsøra		62.675	8.563	4054	NO
+serzedelo	Serzedelo		41.401	-8.369	4020	PT
+pechersk	Pechersk		54.854	32.032	4000	RU
+voronkiv	Voronkiv		50.222	30.900	4000	UA
+λουρος	Loúros	Λούρος	39.166	20.756	3987	GR
+рубанівка	Rubanivka	Рубанівка	46.998	34.170	3927	UA
+sveti vlas	Sveti Vlas		42.714	27.759	3875	BG
+untereisesheim	Untereisesheim		49.211	9.202	3861	DE
+la mendieta	La Mendieta		-24.314	-64.967	3812	AR
+شهرک شهید محمد منتظری	Montazeran	شهرک شهید محمد منتظری	32.269	48.384	3804	IR
+glenwood landing	Glenwood Landing		40.831	-73.639	3779	US
+vals les bains	Vals-les-Bains		44.666	4.366	3777	FR
+чаек	Chayek	Чаек	41.928	74.517	3762	KG
+juillan	Juillan		43.201	0.023	3759	FR
+vals pres le puy	Vals-près-le-Puy		45.032	3.878	3758	FR
+vaux sur mer	Vaux-sur-Mer		45.645	-1.060	3738	FR
+mendavia	Mendavia		42.443	-2.201	3725	ES
+radgoszcz	Radgoszcz		50.206	21.113	3700	PL
+key center	Key Center		47.341	-122.745	3692	US
+криводол	Krivodol	Криводол	43.374	23.484	3651	BG
+south glens falls	South Glens Falls		43.299	-73.635	3580	US
+aberdeen	Aberdeen		42.345	-71.150	3575	US
+aberfan	Aberfan		51.689	-3.342	3547	GB
+bad weißenstadt	Bad Weißenstadt		50.102	11.888	3545	DE
+unterwossen	Unterwössen		47.733	12.467	3545	DE
+крива	Kryva	Крива	48.027	23.712	3524	UA
+marina di davoli	Marina di Davoli		38.664	16.548	3519	IT
+mauer	Mauer		49.341	8.800	3498	DE
+unterwaltersdorf	Unterwaltersdorf		47.961	16.430	3490	AT
+piano di coreglia ghivizzano	Piano di Coreglia-Ghivizzano		44.033	10.517	3447	IT
+voroklini	Voróklini		34.981	33.656	3446	CY
+emmaus	Emmaus		56.775	36.126	3404	RU
+plomeur	Plomeur		47.840	-4.285	3402	FR
+gijzegem	Gijzegem		50.986	4.049	3383	BE
+vilkhivtsi	Vilkhivtsi		48.107	23.748	3374	UA
+tyshkivka	Tyshkivka		48.496	30.942	3368	UA
+pechbonnieu	Pechbonnieu		43.704	1.467	3357	FR
+gevrey chambertin	Gevrey-Chambertin		47.226	4.968	3356	FR
+voujeaucourt	Voujeaucourt		47.475	6.774	3346	FR
+mauerbach	Mauerbach		48.245	16.168	3331	AT
+luterbach	Luterbach		47.214	7.585	3292	CH
+sunnyslope	Sunnyslope		47.473	-120.337	3252	US
+mendeleyevo	Mendeleyevo		58.170	54.996	3245	RU
+voroshnevo	Voroshnëvo		51.652	36.050	3244	RU
+vilkhivtsi lazy	Vilkhivtsi-Lazy		48.128	23.692	3215	UA
+luzon	Luzon		6.519	126.094	3211	PH
+vera mendes	Vera Mendes		-7.603	-41.483	3185	BR
+elixhausen	Elixhausen		47.867	13.067	3183	AT
+svetlopolyansk	Svetlopolyansk		59.418	52.360	3176	RU
+gornja radgona	Gornja Radgona		46.673	15.992	3159	SI
+buritinopolis	Buritinópolis		-14.457	-46.437	3145	BR
+paralia avlidhos	Paralía Avlídhos		38.380	23.628	3115	GR
+unterkulm	Unterkulm		47.310	8.114	3099	CH
+elixir	Elíxir		15.483	-86.300	3079	HN
+ишхоин эвла	Ishkhoy-Yurt	Ишхойн-Эвла	43.213	46.389	3051	RU
+vilkhovets	Vilkhovets		49.036	30.888	3048	UA
+stejari	Stejari		44.767	23.683	3046	RO
+ou kanthor	Ou Kanthor		12.697	104.842	3039	KH
+khodz	Khodz’		44.510	40.714	3028	RU
+unteni	Unţeni		47.800	26.783	3022	RO
+untermunkheim	Untermünkheim		49.153	9.734	3019	DE
+ibros	Ibros		38.021	-3.503	3007	ES
+unterwellenborn	Unterwellenborn		50.650	11.433	3002	DE
+unterneukirchen	Unterneukirchen		48.167	12.617	2987	DE
+zell unter aichelberg	Zell unter Aichelberg		48.649	9.571	2984	DE
+great glen	Great Glen		52.575	-1.035	2977	GB
+bad wilsnack	Bad Wilsnack		52.956	11.949	2941	DE
+mauerstetten	Mauerstetten		47.894	10.671	2922	DE
+yecora	Yécora		28.372	-108.928	2920	MX
+крива	Kryva	Крива	48.172	23.236	2911	UA
+دو برجی	Do Borjī	دو برجی	28.307	55.193	2907	IR
+unterkirnach	Unterkirnach		48.079	8.366	2895	DE
+inabaan sur	Inabaan Sur		16.263	120.478	2831	PH
+tunkas	Tunkás		20.902	-88.751	2828	MX
+мар янівка	Maryanivka	Мар’янівка	50.453	24.801	2807	UA
+цебрик	Tsebrykove	Цебрик	47.147	30.108	2806	UA
+цебрикове	Tsebrykove	Цебрикове	47.147	30.108	2806	UA
+pechenga	Pechenga		69.526	31.170	2791	RU
+glenboig	Glenboig		55.894	-4.046	2780	GB
+криве озеро друге	Kryve Ozero Druhe	Криве Озеро Друге	47.930	30.349	2766	UA
+кривое озеро второе	Kryve Ozero Druhe	Кривое Озеро Второе	47.930	30.349	2766	UA
+tepich	Tepich		20.242	-88.257	2753	MX
+mauern	Mauern		48.517	11.900	2752	DE
+glen raven	Glen Raven		36.113	-79.476	2750	US
+unterthingau	Unterthingau		47.772	10.504	2747	DE
+abernathy	Abernathy		33.832	-101.843	2743	US
+buriti de goias	Buriti de Goiás		-16.181	-50.431	2732	BR
+unterpleichfeld	Unterpleichfeld		49.869	10.044	2718	DE
+pech	Pech		50.653	7.112	2707	DE
+tormac	Tormac		45.521	21.494	2706	RO
+hetit	Hetit		37.038	43.728	2700	IQ
+tarso	Tarso		5.865	-75.822	2700	CO
+canjulao	Canjulao		9.661	124.353	2693	PH
+plombieres les dijon	Plombières-lès-Dijon		47.333	4.967	2688	FR
+mauerkirchen	Mauerkirchen		48.192	13.133	2684	AT
+unterengstringen	Unterengstringen		47.414	8.448	2675	CH
+aberdeen	Aberdeen		26.551	-80.149	2672	US
+bagong sikat	Bagong-Sikat		15.480	121.307	2665	PH
+lutecia	Lutécia		-22.340	-50.392	2661	BR
+burila mare	Burila Mare		44.453	22.574	2656	RO
+foley	Foley		45.665	-93.910	2656	US
+مزایجان	Mazāyjān	مزایجان	28.056	54.654	2655	IR
+mucsony	Múcsony		48.267	20.683	2631	HU
+burirao	Burirao		9.200	118.100	2626	PH
+unterpremstatten	Unterpremstätten		46.965	15.404	2609	AT
+glenrock	Glenrock		42.861	-105.872	2598	US
+sveti ivan zelina	Sveti Ivan Zelina		45.960	16.243	2583	HR
+glencoe	Glencoe		29.026	-80.972	2582	US
+glen rose	Glen Rose		32.235	-97.755	2580	US
+glenwood	Glenwood		45.650	-95.390	2568	US
+teluk bahang	Teluk Bahang		5.458	100.215	2531	MY
+vizal santo nino	Vizal Santo Niño		15.029	120.905	2529	PH
+bochalema	Bochalema		7.611	-72.648	2511	CO
+vorona	Vorona		47.577	26.631	2501	RO
+баруны	Baruny	Баруны	54.317	26.138	2500	BY
+burin	Būrīn		32.185	35.250	2500	PS
+мар янівка	Mar’yanovka	Мар’янівка	45.446	34.295	2494	UA
+sontheim	Sontheim		48.007	10.355	2490	DE
+mendenhall	Mendenhall		31.962	-89.870	2488	US
+san jose de mendoza	San José de Mendoza		20.689	-101.214	2445	MX
+son thuy	Sơn Thủy		16.253	107.273	2437	VN
+nimpleu i	Nimpleu I		7.472	-8.093	2435	CI
+gregorio mendez	Gregorio Méndez		18.047	-93.083	2434	MX
+unter abtsteinach	Unter-Abtsteinach		49.527	8.787	2414	DE
+sontecomapan	Sontecomapan		18.503	-95.036	2413	MX
+bunuel	Buñuel		41.980	-1.445	2402	ES
+گرجی	Gorjī-ye 'Olyā	گرجی	36.365	59.645	2394	IR
+گرجی عليا	Gorjī-ye 'Olyā	گرجی عليا	36.365	59.645	2394	IR
+mauer bei amstetten	Mauer bei Amstetten		48.096	14.801	2391	AT
+buritica	Buriticá		6.719	-75.907	2388	CO
+селятин	Seliatyn	Селятин	47.867	25.199	2380	UA
+velyka burimka	Velyka Burimka		49.611	32.641	2380	UA
+سر رايس	Sarrās	سر رائس	27.489	57.518	2350	IR
+glenville	Glenville		41.035	-73.660	2327	US
+uayalceh de peon	Uayalceh de Peón		20.693	-89.595	2323	MX
+locoal mendon	Locoal-Mendon		47.705	-3.108	2322	FR
+vizal san pablo	Vizal San Pablo		15.062	120.900	2322	PH
+unteriberg	Unteriberg		47.063	8.805	2307	CH
+untervaz	Untervaz		46.928	9.534	2303	CH
+stejaru	Stejaru		44.767	28.550	2301	RO
+glenmavis	Glenmavis		55.889	-3.987	2290	GB
+vilkija	Vilkija		55.046	23.586	2289	LT
+unterreichenbach	Unterreichenbach		48.825	8.709	2282	DE
+verkhni vorota	Verkhni Vorota		48.746	23.143	2258	UA
+stejaru	Stejaru		44.183	24.883	2249	RO
+alor janggus	Alor Janggus		6.174	100.312	2243	MY
+davod	Dávod		45.995	18.917	2240	HU
+nyzhni vorota	Nyzhni Vorota		48.771	23.098	2240	UA
+mala burimka	Mala Burimka		49.649	32.598	2239	UA
+burin	Burin		47.083	-55.191	2237	CA
+vizarron de montes	Vizarrón de Montes		20.832	-99.720	2235	MX
+leivi	Leivi		44.353	9.311	2218	IT
+бур янівка	Avdiyivske	Бур'янівка	48.100	37.595	2208	UA
+pargny sur saulx	Pargny-sur-Saulx		48.769	4.838	2199	FR
+галицинове	Halytsynove	Галицинове	46.800	31.951	2196	UA
+галицыново	Halytsynove	Галицыново	46.800	31.951	2196	UA
+juilly	Juilly		49.014	2.706	2195	FR
+ελουντα	Eloúnda	Ελούντα	35.265	25.721	2193	GR
+گرجی اباد	Gorjīābād	گرجی آباد	36.522	52.723	2174	IR
+unterdietfurt	Unterdietfurt		48.383	12.667	2174	DE
+svetovrachane	Svetovrachane		42.783	23.388	2172	BG
+glendale	Glendale		41.397	-81.542	2164	US
+krhova	Krhová		49.488	18.003	2161	CZ
+glendale	Glendale		39.271	-84.459	2153	US
+glenwood	Glenwood		34.327	-93.551	2141	US
+sunny brae	Sunny Brae		46.104	-64.777	2135	CA
+درب گنبد	Darb-e Gonbad	درب گنبد	33.689	47.151	2131	IR
+glencoe	Glencoe		42.750	-81.716	2126	CA
+imeni vorovskogo	Imeni Vorovskogo		55.724	41.119	2110	RU
+plomodiern	Plomodiern		48.181	-4.232	2108	FR
+glen mill	Glen Mill		-29.294	31.140	2106	ZA
+aberdeen proving ground	Aberdeen Proving Ground		39.467	-76.131	2093	US
+illschwang	Illschwang		49.450	11.683	2091	DE
+кривцово	Krivtsovo	Кривцово	56.150	36.883	2063	RU
+кошмановка	Koshmanivka	Кошмановка	49.528	34.981	2061	UA
+кошманівка	Koshmanivka	Кошманівка	49.528	34.981	2061	UA
+pont de vaux	Pont-de-Vaux		46.433	4.945	2055	FR
+glen rock	Glen Rock		39.793	-76.730	2031	US
+davor	Davor		45.115	17.516	2025	HR
+aberdeen	Aberdeen		-32.166	150.890	2021	AU
+كلمية	Kilmia	كلمية	12.186	52.233	2013	YE
+كلميه	Kilmia	كلميه	12.186	52.233	2013	YE
+bochkivtsi	Bochkivtsi		48.430	26.173	2004	UA
+ollantaytambo	Ollantaytambo		-13.257	-72.263	2000	PE
+voronky	Voronky		50.215	33.030	2000	UA
+شهید ايت الله سعیدی	Khalaf-e Mosallam	شهید آيت الله سعیدی	32.117	48.242	1999	IR
+شهید سعیدی	Khalaf-e Mosallam	شهید سعیدی	32.117	48.242	1999	IR
+unterlangkampfen	Unterlangkampfen		47.550	12.100	1999	AT
+waffenbrunn	Waffenbrunn		49.267	12.667	1999	DE
+khodosy	Khodosy		53.927	31.479	1990	BY
+untersteinach	Untersteinach		50.133	11.517	1989	DE
+glenmoor	Glenmoor		40.666	-80.623	1987	US
+aberfeldy	Aberfeldy		56.622	-3.867	1960	GB
+las ollas	Las Ollas		18.014	-66.421	1949	PR
+west glendive	West Glendive		47.111	-104.750	1948	US
+plombieres les bains	Plombières-les-Bains		47.963	6.458	1943	FR
+alorton	Alorton		38.590	-90.120	1933	US
+aberdeen	Aberdeen		42.944	-112.838	1929	US
+قاسم اباد گرجی	Qāsemābād-e Gorjī	قاسم آباد گرجی	35.831	50.742	1928	IR
+mendicino	Mendicino		39.263	16.195	1910	IT
+le pechereau	Le Pêchereau		46.577	1.547	1906	FR
+شهید اباد	Jīān	شهید آباد	30.017	52.283	1905	IR
+vorokomle	Vorokomle		51.709	25.072	1902	UA
+گنبدلی	Gonbadlī	گنبدلی	36.385	60.860	1877	IR
+aberdeen	Aberdeen		41.439	-87.111	1875	US
+bochov	Bochov		50.149	13.052	1874	CZ
+glen lyon	Glen Lyon		41.175	-76.075	1873	US
+gleneagle	Gleneagle		-27.933	152.983	1870	AU
+watkins glen	Watkins Glen		42.381	-76.873	1859	US
+vilkhivka	Vilkhivka		48.265	23.067	1857	UA
+inola	Inola		36.151	-95.509	1834	US
+tars	Tårs		57.383	10.117	1825	DK
+casola valsenio	Casola Valsenio		44.224	11.625	1815	IT
+juan n mendez	Juan N. Méndez		18.543	-97.772	1794	MX
+tunkhannock	Tunkhannock		41.539	-75.947	1780	US
+tarsiab	Tarsīāb		36.594	52.281	1773	IR
+untersiebenbrunn	Untersiebenbrunn		48.257	16.745	1761	AT
+untermerzbach	Untermerzbach		50.128	10.856	1759	DE
+галицкое	Halytske	Галицкое	49.805	24.767	1738	UA
+галицьке	Halytske	Галицьке	49.805	24.767	1738	UA
+sveti anton	Sveti Anton		45.526	13.832	1736	SI
+σχισμα ελουντας	Schísma Eloúndas	Σχίσμα Ελούντας	35.258	25.728	1730	GR
+saint barthelemy de vals	Saint-Barthélemy-de-Vals		45.169	4.872	1728	FR
+кир баиляр	Leninskoye	Кир-Байляр	45.268	34.050	1725	UA
+la encarnacion	La Encarnación		19.412	-100.392	1714	MX
+zabierzow bochenski	Zabierzów Bocheński		50.068	20.319	1700	PL
+unterreit	Unterreit		48.117	12.333	1673	DE
+gaoqiao	Gaoqiao		26.634	110.900	1670	CN
+glen gardner	Glen Gardner		40.697	-74.941	1663	US
+glendale	Glendale		31.365	-89.306	1657	US
+aberdour	Aberdour		56.054	-3.301	1650	GB
+mendaro	Mendaro		43.253	-2.386	1650	ES
+aberporth	Aberporth		52.132	-4.542	1648	GB
+yosypivka	Yosypivka		48.359	30.212	1640	UA
+novki	Novki		56.364	41.087	1639	RU
+yizhar	Yiẕhar		32.167	35.239	1635	PS
+narciso mendoza	Narciso Mendoza		18.874	-98.970	1612	MX
+svetloye	Svetloye		45.633	34.663	1608	UA
+aberdeen	Aberdeen		38.656	-83.761	1607	US
+մեջդլի	Nor Kyank	Մեջդլի	40.658	43.932	1606	AM
+sveti filip i jakov	Sveti Filip i Jakov		43.965	15.430	1603	HR
+крива балка	Kryva Balka	Крива Балка	46.191	29.894	1574	UA
+кривая балка	Kryva Balka	Кривая Балка	46.191	29.894	1574	UA
+say otes	Say-Otes		44.328	53.532	1571	KZ
+canjayar	Canjáyar		37.010	-2.739	1568	ES
+sunnyside tahoe city	Sunnyside-Tahoe City		39.150	-120.161	1557	US
+ozvar	Ozvār		32.523	51.919	1553	IR
+ramløse	Ramløse		56.014	12.116	1551	DK
+glenville	Glenville		38.934	-80.838	1543	US
+saint pargoire	Saint-Pargoire		43.528	3.520	1530	FR
+glendale	Glendale		39.949	-80.754	1526	US
+هفت چاشمه	Haft Cheshmeh	هَفت چاشمِه	37.635	45.960	1526	IR
+sayoren	Sayören		37.488	38.151	1518	TR
+aberford	Aberford		53.826	-1.342	1503	GB
+burias	Buriaș		44.733	25.981	1501	RO
+folembray	Folembray		49.543	3.291	1500	FR
+glen alpine	Glen Alpine		35.729	-81.779	1500	US
+сколково	Skolkovo	Сколково	55.688	37.368	1500	RU
+milroy	Milroy		40.714	-77.591	1498	US
+pechbrunn	Pechbrunn		49.967	12.167	1493	DE
+glenmore	Glenmore		-33.132	26.875	1491	ZA
+крива балка	Kryva Balka	Крива Балка	46.958	31.810	1489	UA
+кривая балка	Kryva Balka	Кривая Балка	46.958	31.810	1489	UA
+la encarnacion	La Encarnación		14.667	-89.088	1484	HN
+abernethy	Abernethy		56.332	-3.312	1470	GB
+pechabou	Péchabou		43.501	1.508	1461	FR
+svetice	Světice		49.970	14.666	1457	CZ
+vilkhivchyk	Vilkhivchyk		48.128	23.736	1448	UA
+شهرک شهید نامجو	Shahrak-e Nāmjū	شهرک شهید نامجو	27.339	56.334	1438	IR
+unterammergau	Unterammergau		47.617	11.027	1435	DE
+yosypivka	Yosypivka		46.407	30.436	1429	UA
+aberaeron	Aberaeron		52.242	-4.259	1422	GB
+cedar glen lakes	Cedar Glen Lakes		39.952	-74.400	1421	US
+kasbach ohlenberg	Kasbach-Ohlenberg		50.583	7.267	1406	DE
+valsinni	Valsinni		40.171	16.444	1400	IT
+veurey voroize	Veurey-Voroize		45.273	5.614	1399	FR
+caio	Caió		11.929	-16.203	1398	GW
+svetlogorsk	Svetlogorsk		66.938	88.353	1398	RU
+voronivka	Voronivka		47.656	31.413	1394	UA
+olla	Olla		31.903	-92.243	1386	US
+الجريفية	Jraifia	الجريفية	24.912	-14.821	1385	EH
+sveta marija	Sveta Marija		46.332	16.745	1374	HR
+yemelyanovka	Yemelyanovka		45.533	34.896	1374	UA
+tarsia	Tarsia		39.623	16.273	1373	IT
+kuce	Kuče		45.676	16.143	1370	HR
+unteregg	Unteregg		47.967	10.467	1370	DE
+vilkhovatyi	Vilkhovatyi		48.012	24.170	1365	UA
+sveta nedjelja	Sveta Nedjelja		45.798	15.781	1363	HR
+burica	Burica		8.034	-82.869	1360	PA
+burie	Burie		45.773	-0.423	1355	FR
+khodosivka	Khodosivka		50.272	30.523	1354	UA
+mendon	Mendon		41.710	-111.978	1348	US
+кривая руда	Krivaya Ruda	Кривая Руда	49.200	33.717	1345	UA
+крива руда	Kryva Ruda	Крива Руда	49.513	32.984	1345	UA
+кривая руда	Kryva Ruda	Кривая_руда	49.513	32.984	1345	UA
+svetla hora	Světlá Hora		50.046	17.399	1337	CZ
+unterdießen	Unterdießen		47.983	10.833	1323	DE
+glenmora	Glenmora		30.977	-92.585	1320	US
+untermaßfeld	Untermaßfeld		50.533	10.417	1316	DE
+untergriesheim	Untergriesheim		49.267	9.223	1315	DE
+الک	Alek	الک	34.803	46.845	1303	IR
+sunnyside	Sunnyside		31.239	-82.342	1303	US
+мар янівка	Maryanivka	Мар'янівка	47.444	30.150	1301	UA
+кривичи	Kryvichy	Кривичи	54.713	27.289	1298	BY
+vilkhuvatka	Vilkhuvatka		50.187	37.515	1294	UA
+glenariff	Glenariff		55.050	-6.067	1286	GB
+najaf	Najaf		37.572	56.896	1279	IR
+valstrona	Valstrona		45.908	8.343	1270	IT
+san jose ojetenan	San José Ojetenán		15.217	-91.967	1269	GT
+cedar glen west	Cedar Glen West		40.042	-74.293	1267	US
+unterlunkhofen	Unterlunkhofen		47.321	8.381	1263	CH
+coccanile cesta	Coccanile-Cesta		44.917	11.867	1262	IT
+unterleinleiter	Unterleinleiter		49.823	11.189	1258	DE
+aberchirder	Aberchirder		57.560	-2.629	1250	GB
+vilkhivka	Vilkhivka		49.988	36.514	1244	UA
+گنبدان	Gonbadān	گنبدان	35.070	48.382	1233	IR
+ollastra	Ollastra		39.951	8.734	1233	IT
+glenns ferry	Glenns Ferry		42.955	-115.301	1229	US
+vauxhall	Vauxhall		50.067	-112.119	1222	CA
+glenwood city	Glenwood City		45.059	-92.172	1219	US
+mon repos	Mon Repos		13.860	-60.902	1212	LC
+thundorf in unterfranken	Thundorf in Unterfranken		50.201	10.319	1202	DE
+mauensee	Mauensee		47.167	8.068	1199	CH
+el juile	El Juile		17.743	-94.989	1195	MX
+narciso mendoza	Narciso Mendoza		16.580	-92.989	1193	MX
+buridar	Būrīdar		35.200	46.512	1182	IR
+سه تلون	Seh Talvan	سه تلون	31.200	49.896	1182	IR
+aberlady	Aberlady		56.009	-2.859	1180	GB
+pechucalco 2da seccion las cruces	Pechucalco 2da. Sección (Las Cruces)		18.127	-93.191	1180	MX
+شهید کامجو	Shahīd Kāmjū	شهید کامجو	36.385	59.644	1171	IR
+las ollas	Las Ollas		16.781	-92.553	1165	MX
+uelversheim	Uelversheim		49.810	8.289	1162	DE
+valsad ina	Valsad INA		20.623	72.971	1162	IN
+garganta la olla	Garganta la Olla		40.110	-5.777	1154	ES
+najaru	Najaru		14.472	33.248	1153	SD
+unterschefflenz	Unterschefflenz		49.393	9.270	1146	DE
+glenmore	Glenmore		44.386	-87.927	1142	US
+la parguera	La Parguera		17.975	-67.047	1141	PR
+hetin	Hetin		45.662	20.791	1139	RS
+pechucalco	Pechucalco		18.094	-93.166	1139	MX
+leivonmaki	Leivonmäki		61.912	26.128	1138	FI
+bet arif	Bet ‘Arif		31.996	34.934	1137	IL
+juillac	Juillac		45.318	1.323	1130	FR
+κατω καμηλα	Káto Kamíla	Κάτω Καμήλα	41.021	23.483	1127	GR
+οσμαν καμηλα	Káto Kamíla	Οσμάν Καμήλα	41.021	23.483	1127	GR
+spring glen	Spring Glen		39.659	-110.853	1126	US
+tonquedec	Tonquédec		48.669	-3.397	1120	FR
+مند بالا	Mand-e Bālā	مند بالا	27.120	59.561	1119	IR
+la entrada	La Entrada		19.554	-69.908	1112	DO
+bad waltersdorf	Bad Waltersdorf		47.170	16.009	1111	AT
+svetlaya	Svetlaya		46.541	138.331	1109	RU
+gregorio mendez	Gregorio Méndez		18.196	-93.102	1105	MX
+la enea	La Enea		7.832	-80.273	1105	PA
+vaux en bugey	Vaux-en-Bugey		45.927	5.351	1105	FR
+кривуши	Kryvushi	Кривуши	49.093	33.348	1100	UA
+кривуші	Kryvushi	Кривуші	49.093	33.348	1100	UA
+ojo de agua de mendoza	Ojo de Agua de Mendoza		20.166	-100.569	1090	MX
+glenavy	Glenavy		54.592	-6.214	1089	GB
+bochojbo alto	Bochojbo Alto		16.736	-92.717	1088	MX
+rhodt unter rietburg	Rhodt unter Rietburg		49.270	8.108	1088	DE
+валер янівка	Valeryanivka	Валер’янівка	47.639	37.381	1088	UA
+کته گنبد	Kateh Gonbad	کته گنبد	29.270	53.143	1086	IR
+vorobyovo	Vorobyovo		45.329	33.247	1085	UA
+voroux lez liers	Voroux-lez-Liers		50.687	5.554	1084	BE
+unterdorf	Unterdorf		47.845	13.228	1082	AT
+parghelia	Parghelia		38.682	15.921	1081	IT
+չոթուռ	Saramej	Չոթուռ	40.775	44.222	1076	AM
+չոթուր	Saramej	Չոթուր	40.775	44.222	1076	AM
+piha	Piha		-36.950	174.467	1070	NZ
+sveti duh	Sveti Duh		46.183	14.333	1066	SI
+галитси	Galitsy	Галитси	56.178	42.846	1060	RU
+галицы	Galitsy	Галицы	56.178	42.846	1060	RU
+галиці	Galitsy	Галиці	56.178	42.846	1060	RU
+narciso mendoza	Narciso Mendoza		24.013	-103.966	1053	MX
+stejaru	Stejaru		46.919	26.180	1053	RO
+glengarry	Glengarry		-38.117	146.567	1052	AU
+sveti petar u sumi	Sveti Petar u Šumi		45.184	13.868	1051	HR
+lloqan	Lloqan		42.524	20.281	1050	XK
+sveti ivan zabno	Sveti Ivan Žabno		45.946	16.613	1049	HR
+mendigorria	Mendigorría		42.628	-1.835	1044	ES
+tormestorp	Tormestorp		56.114	13.745	1043	SE
+sika koumenakro	Sika Kouménakro		7.318	-3.995	1039	CI
+svetlii	Svetlîi		46.017	28.568	1037	MD
+گنبدواز	Gonbad-e Vāz	گنبدواز	36.456	59.589	1036	IR
+nana glen	Nana Glen		-30.133	153.017	1036	AU
+mendon	Mendon		43.652	-72.928	1033	US
+vorontsovka	Vorontsovka		46.653	38.079	1030	RU
+unternberg	Unternberg		47.113	13.743	1028	AT
+vaux et borset	Vaux-et-Borset		50.614	5.234	1028	BE
+charlestown of aberlour	Charlestown of Aberlour		57.471	-3.225	1020	GB
+криворіжжя	Kryvorizhzhya	Криворіжжя	48.442	36.914	1018	UA
+corby glen	Corby Glen		52.813	-0.518	1017	GB
+davoli	Davoli		38.649	16.488	1016	IT
+colonia la calzada la olla	Colonia la Calzada (La Olla)		20.503	-100.959	1015	MX
+paso de mendez	Paso de Méndez		22.516	-102.468	1010	MX
+vals platz	Vals Platz		46.616	9.180	1006	CH
+valstagna	Valstagna		45.851	11.666	970	IT
+sveti kriz zacretje	Sveti Križ Začretje		46.081	15.911	922	HR
+apongo	Apongo		-14.013	-73.932	898	PE
+cocconato	Cocconato		45.086	8.040	895	IT
+mendez	Méndez		25.118	-98.587	864	MX
+caiolo	Caiolo		46.150	9.815	851	IT
+san pedro tidaa	San Pedro Tidaá		17.340	-97.377	826	MX
+мурза кояш	Krasnoarmeyskoye	Мурза́-Коя́ш	45.991	34.030	765	UA
+unterwart	Unterwart		47.264	16.229	754	AT
+buriasco	Buriasco		44.872	7.412	738	IT
+mendoza	Mendoza		9.016	-79.849	729	PA
+folegandros	Folégandros		36.628	24.920	667	GR
+unterlamm	Unterlamm		46.977	16.064	641	AT
+zagvozd	Zagvozd		43.398	17.057	640	HR
+unterfrauenhaid	Unterfrauenhaid		47.571	16.499	638	AT
+sveti ilija	Sveti Ilija		46.247	16.325	572	HR
+unterstinkenbrunn	Unterstinkenbrunn		48.668	16.346	557	AT
+sveti ðurđ	Sveti Ðurđ		46.284	16.604	556	HR
+montenero val cocchiara	Montenero Val Cocchiara		41.717	14.069	554	IT
+vals	Vals		47.045	11.533	526	AT
+abertura	Abertura		39.244	-5.814	509	ES
+ceppaloni	Ceppaloni		41.045	14.761	500	IT
+lloque	Lloque		-16.333	-70.733	466	PE
+sveti martin na muri	Sveti Martin na Muri		46.525	16.363	452	HR
+cassina valsassina	Cassina Valsassina		45.932	9.479	451	IT
+klaffer am hochficht	Klaffer am Hochficht		48.695	13.881	405	AT
+unterfladnitz	Unterfladnitz		47.183	15.667	331	AT
+valseca	Valseca		40.999	-4.175	327	ES
+tormos	Tormos		38.801	-0.072	307	ES
+alagna valsesia	Alagna Valsesia		45.852	7.938	301	IT
+ollauri	Ollauri		42.543	-2.834	299	ES
+sveti tomaz	Sveti Tomaž		46.484	16.079	284	SI
+leiva	Leiva		42.503	-3.047	273	ES
+sveti lovrec	Sveti Lovreč		45.176	13.742	267	HR
+unterbergla	Unterbergla		46.807	15.315	267	AT
+untertauern	Untertauern		47.304	13.507	264	AT
+almenara de tormes	Almenara de Tormes		41.064	-5.824	260	ES
+crandola valsassina	Crandola Valsassina		46.023	9.379	252	IT
+ceppo morelli	Ceppo Morelli		45.971	8.067	250	IT
+unterperfuss	Unterperfuss		47.267	11.250	248	AT
+svetvincenat	Svetvinčenat		45.088	13.884	245	HR
+villagonzalo de tormes	Villagonzalo de Tormes		40.892	-5.497	233	ES
+unterauersbach	Unterauersbach		46.866	15.770	231	AT
+sveti petar orehovec	Sveti Petar Orehovec		46.079	16.454	226	HR
+mendatica	Mendatica		44.077	7.806	222	IT
+unterkohlstatten	Unterkohlstätten		47.376	16.325	220	AT
+untertilliach	Untertilliach		46.703	12.678	211	AT
+sveti jurij	Sveti Jurij		46.569	16.023	209	SI
+tormantos	Tormantos		42.494	-3.074	197	ES
+valsalabroso	Valsalabroso		41.110	-6.503	189	ES
+valsavarenche	Valsavarenche		45.592	7.210	180	IT
+navalperal de tormes	Navalperal de Tormes		40.353	-5.301	134	ES
+aldeavieja de tormes	Aldeavieja de Tormes		40.583	-5.617	131	ES
+anover de tormes	Añover de Tormes		41.137	-5.916	100	ES
+la ensenada	La Ensenada		8.366	-78.846	94	PA
+tormellas	Tormellas		40.304	-5.512	88	ES
+luzon	Luzón		41.027	-2.277	80	ES
+san millan de yecora	San Millán de Yécora		42.547	-3.097	74	ES
+salvatierra de tormes	Salvatierra de Tormes		40.590	-5.598	67	ES
+valsalobre	Valsalobre		40.617	-2.093	65	ES
+ronchi valsugana	Ronchi Valsugana		46.068	11.435	58	IT
+san lorenzo de tormes	San Lorenzo de Tormes		40.370	-5.488	58	ES
+tormon	Tormón		40.203	-1.354	41	ES
+tremedal de tormes	Tremedal de Tormes		41.074	-6.182	36	ES
+yemeda	Yémeda		39.767	-1.717	26	ES
+unterjosefstal	Unterjosefstal		48.292	14.575	6	AT

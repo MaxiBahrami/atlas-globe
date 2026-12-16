@@ -1,0 +1,627 @@
+ATWN-SMALL	1	41
+restinga seca	Restinga Sêca		-29.813	-53.375	14939	BR
+bailleul	Bailleul		50.736	2.736	14884	FR
+bailu	Bailu		31.613	109.674	14870	CN
+obra	Obra		24.891	84.374	14786	IN
+文蔵	Buzō	文蔵	35.841	139.671	14678	JP
+otley	Otley		53.906	-1.694	14668	GB
+drogichin	Drogichin		52.187	25.160	14659	BY
+veal sbov	Veal Sbov		11.535	104.976	14481	KH
+dhasa	Dhasa		21.805	71.516	14448	IN
+渠口镇	Qukou	渠口镇	31.138	108.479	14437	CN
+pilisvorosvar	Pilisvörösvár		47.614	18.909	14274	HU
+chebrolu	Chebrolu		16.822	81.397	14216	IN
+luchenza	Luchenza		-16.007	35.309	14211	MW
+real del valle el paraiso fraccionamiento	Real del Valle (El Paraíso) [Fraccionamiento]		20.546	-103.370	13949	MX
+yan anxiang	Yan’anxiang		34.460	104.917	13871	CN
+deodapolis	Deodápolis		-22.276	-54.165	13663	BR
+sar bu taung	Sar Bu Taung		17.213	96.230	13649	MM
+جنت شهر	Jannat Shahr	جنت شهر	28.654	54.685	13598	IR
+tinchlik	Tinchlik		40.476	71.551	13470	UZ
+boumalne dades	Boumalne Dades		31.380	-5.988	13461	MA
+sarbogard	Sárbogárd		46.887	18.620	13424	HU
+litein	Litein		-0.582	35.190	13403	KE
+鶴田	Tsuruta	鶴田	40.752	140.432	12870	JP
+fraccionamiento geovillas los pinos	Fraccionamiento Geovillas los Pinos		19.217	-96.226	12840	MX
+mesolongi	Mesolóngi		38.371	21.432	12785	GR
+diping	Diping		25.762	109.243	12692	CN
+de doorns	De Doorns		-33.477	19.666	12679	ZA
+cervignano del friuli	Cervignano del Friuli		45.821	13.339	12275	IT
+adahidoukou	Adahidoukou		5.311	-5.225	11823	CI
+shubarkuduk	Shubarkuduk		49.144	56.482	11733	KZ
+devon	Devon		-26.356	28.778	11476	ZA
+bailin	Bailin		33.485	105.012	11144	CN
+pilis	Pilis		47.289	19.548	11102	HU
+cookstown	Cookstown		54.643	-6.746	11081	GB
+villas de la hacienda fraccionamiento	Villas de la Hacienda [Fraccionamiento]		20.531	-103.383	11078	MX
+limburgerhof	Limburgerhof		49.424	8.392	10753	DE
+власово аюта	Ayutinskiy	Власово-Аюта	47.782	40.148	10623	RU
+cervien	Červień		53.706	28.431	10617	BY
+weddington	Weddington		35.022	-80.761	10531	US
+limin mesoyaias	Limín Mesoyaías		37.891	24.003	10526	GR
+しはやま	Shibayama	しばやま	40.612	141.335	10447	JP
+シハヤマ	Shibayama	シバヤマ	40.612	141.335	10447	JP
+doorn	Doorn		52.033	5.346	10330	NL
+fraccionamiento la trinidad	Fraccionamiento la Trinidad		19.829	-99.083	10230	MX
+cervinara	Cervinara		41.020	14.614	10150	IT
+rebecq rognon	Rebecq-Rognon		50.651	4.107	10049	BE
+villa literno	Villa Literno		41.009	14.076	10027	IT
+deodora	Deodora		22.615	80.362	10008	IN
+krzeszowice	Krzeszowice		50.142	19.632	9978	PL
+liteni	Liteni		47.567	26.200	9833	RO
+luchow	Lüchow		52.967	11.158	9678	DE
+pilikodu	Pilikōdu		12.192	75.164	9676	IN
+velyki luchky	Velyki Luchky		48.417	22.573	9650	UA
+اروه در جزین	Qorveh-ye Dargazīn	اروه در جزین	35.310	49.100	9540	IR
+غروه	Qorveh-ye Dargazīn	غُروِه	35.310	49.100	9540	IR
+limbodi	Limbodi		22.667	75.890	9488	IN
+pustomyty	Pustomyty		49.717	23.907	9434	UA
+преображение	Preobrazheniye	Преображение	42.901	133.904	9113	RU
+fraccionamiento lomas de ahuatlan	Fraccionamiento Lomas de Ahuatlán		18.954	-99.257	8990	MX
+おおたき	Ōtaki	おおたき	35.288	140.244	8982	JP
+uncha sawana	Ūncha Sawāna		29.621	76.999	8922	IN
+mirpur bhtoro	Mirpur Bhtoro		24.729	68.260	8866	PK
+alella	Alella		41.494	2.295	8859	ES
+cervera	Cervera		41.670	1.272	8724	ES
+sarbisheh	Sarbīsheh		32.576	59.798	8715	IR
+fraccionamiento mision del valle	Fraccionamiento Misión del Valle		19.766	-101.122	8663	MX
+shubarshi	Shubarshi		48.580	57.183	8651	KZ
+turceni	Turceni		44.683	23.367	8458	RO
+rancho alegre fraccionamiento	Rancho Alegre [Fraccionamiento]		20.474	-103.258	8441	MX
+cerveny kostelec	Červený Kostelec		50.476	16.093	8441	CZ
+カルマイ	Karumai	カルマイ	40.321	141.458	8421	JP
+gloplou	Gloplou		7.113	-7.352	8418	CI
+гълъбово	Gŭlŭbovo	Гълъбово	42.133	25.850	8400	BG
+hayrat	Hayrat		40.885	40.365	8384	TR
+mirpur sakro	Mirpur Sakro		24.547	67.628	8371	PK
+baleni sarbi	Băleni Sârbi		44.817	25.633	8231	RO
+sarbhog	Sarbhog		26.489	90.884	8112	IN
+bailey	Bailey		39.406	-105.473	8042	US
+egestorf	Egestorf		52.286	9.517	7959	DE
+栗子乡	Lizi	栗子乡	29.811	107.924	7942	CN
+bailuquan	Bailuquan		38.071	114.269	7779	CN
+marina di cerveteri	Marina di Cerveteri		41.980	12.053	7720	IT
+cicuco	Cicuco		9.278	-74.643	7662	CO
+katlenburg lindau	Katlenburg-Lindau		51.683	10.100	7581	DE
+πυθαγορειο	Pythagóreio	Πυθαγόρειο	37.691	26.943	7515	GR
+roanoke	Roanoke		33.004	-97.226	7400	US
+devonshire parish	Devonshire Parish		32.306	-64.757	7330	BM
+егуновце	Jegunovce	Егуновце	42.072	21.123	7313	MK
+егуновче	Jegunovce	Егуновче	42.072	21.123	7313	MK
+maieru	Măieru		47.400	24.750	7259	RO
+cervello	Cervelló		41.396	1.959	7151	ES
+vokhtoga	Vokhtoga		58.809	41.062	7107	RU
+haj kaddour	Haj Kaddour		33.825	-5.425	7106	MA
+santa coloma de cervello	Santa Coloma de Cervelló		41.367	2.014	7086	ES
+dade city	Dade City		28.365	-82.196	6955	US
+gorham	Gorham		43.680	-70.444	6882	US
+cookhouse	Cookhouse		-32.743	25.800	6837	ZA
+kotba	Kotba		22.439	83.740	6805	IN
+більмак	Bilmak	Більмак	47.359	36.653	6802	UA
+нижняя тавда	Nizhnyaya Tavda	Нижняя Тавда	57.669	66.178	6711	RU
+тавдинская слобода	Nizhnyaya Tavda	Тавдинская Слобода	57.669	66.178	6711	RU
+fraccionamiento colinas del sol	Fraccionamiento Colinas del Sol		19.372	-99.740	6640	MX
+baillargues	Baillargues		43.661	4.013	6570	FR
+devon	Devon		53.367	-113.735	6545	CA
+limbazi	Limbaži		57.513	24.719	6517	LV
+峰岩乡	Fengyan	峰岩乡	29.297	107.152	6473	CN
+piliscsaba	Piliscsaba		47.634	18.829	6468	HU
+ابو مدين	Al Mughrāqah	ابو مدين	31.466	34.412	6448	PS
+vecchiano nodica	Vecchiano-Nodica		43.783	10.384	6324	IT
+fraccionamiento los angeles	Fraccionamiento los Ángeles		23.188	-106.330	6282	MX
+sabana seca	Sabana Seca		18.427	-66.185	6247	PR
+turcianske teplice	Turčianske Teplice		48.862	18.860	6213	SK
+mesoraca	Mesoraca		39.079	16.788	6158	IT
+buc	Buc		48.776	2.126	6120	FR
+anxi	Anxi		29.564	106.042	6075	CN
+fraccionamiento arboledas san ramon	Fraccionamiento Arboledas San Ramón		19.094	-96.157	6050	MX
+talmon	Talmon		31.939	35.135	6039	IL
+doornkop	Doornkop		-25.608	29.431	6037	ZA
+waki	Waki		34.200	132.217	6034	JP
+baile herculane	Băile Herculane		44.880	22.413	6022	RO
+roanoke	Roanoke		33.151	-85.372	6005	US
+сонта	Sonta	Сонта	45.594	19.097	5991	RS
+fraccionamiento galaxia tarimbaro	Fraccionamiento Galaxia Tarímbaro		19.762	-101.194	5989	MX
+omis	Omiš		43.445	16.689	5985	HR
+fraccionamiento metropolis ii	Fraccionamiento Metrópolis II		19.756	-101.204	5973	MX
+mirpur	Mīrpur		30.612	76.853	5967	IN
+tsz man estate	Tsz Man Estate		22.348	114.203	5936	HK
+海洋岛镇	Haiyang	海洋岛镇	39.059	123.170	5906	CN
+зилаир	Zilair	Зилаир	52.233	57.442	5872	RU
+talmaciu	Tălmaciu		45.667	24.265	5849	RO
+下沙	Xiasha	下沙	22.654	113.817	5766	CN
+saint hilaire de talmont	Saint-Hilaire de Talmont		46.470	-1.603	5737	FR
+birqin	Birqīn		32.455	35.261	5730	PS
+baillif	Baillif		16.020	-61.746	5705	GP
+les trois ilets	Les Trois-Îlets		14.539	-61.034	5657	MQ
+villeneuve sur yonne	Villeneuve-sur-Yonne		48.082	3.297	5627	FR
+идрица	Idritsa	Идрица	56.332	28.893	5623	RU
+limbourg	Limbourg		50.612	5.941	5612	BE
+devoto	Devoto		-31.402	-62.306	5597	AR
+идринское	Idrinskoye	Идринское	54.370	92.136	5498	RU
+преображенская	Preobrazhenskaya	Преображенская	50.741	43.053	5475	RU
+cookham	Cookham		51.559	-0.708	5422	GB
+doornsteeg	Doornsteeg		52.230	5.454	5400	NL
+cookshire eaton	Cookshire-Eaton		45.417	-71.632	5344	CA
+st peter parish	St. Peter Parish		17.085	-61.712	5325	AG
+مدينة الشمال	Madīnat ash Shamāl	مدينة الشمال	26.129	51.201	5267	QA
+urtenen	Urtenen		47.027	7.501	5258	CH
+pustoshka	Pustoshka		56.335	29.369	5253	RU
+verkh chebula	Verkh-Chebula		56.031	87.620	5224	RU
+zi byu gon	Zi Byu Gon		16.737	95.917	5221	MM
+kerns	Kerns		46.901	8.275	5217	CH
+cervantes	Cervantes		-39.054	-67.394	5173	AR
+san andres villa seca	San Andrés Villa Seca		14.578	-91.585	5102	GT
+komeshcheh	Komeshcheh		32.905	51.810	5100	IR
+podu turcului	Podu Turcului		46.200	27.383	5081	RO
+open door	Open Door		-34.491	-59.075	5014	AR
+hacienda san marcos fraccionamiento	Hacienda San Marcos [Fraccionamiento]		21.806	-102.266	5000	MX
+krzemieniewo	Krzemieniewo		51.859	16.834	5000	PL
+язиково	Yazykovo	Язиково	54.292	47.389	4918	RU
+cervo	Cervo		43.670	-7.410	4908	ES
+limbaan	Limbaan		7.640	125.821	4855	PH
+drogenbos	Drogenbos		50.787	4.315	4843	BE
+limbo	Limbo		7.252	124.244	4842	PH
+tea	Tea		43.446	-96.836	4839	US
+cheboygan	Cheboygan		45.647	-84.474	4733	US
+talmest	Talmest		31.812	-9.338	4726	MA
+аксу аюлы	Aksu-Ayuly	Аксу-Аюлы	48.768	73.673	4721	KZ
+ақсу аюлы	Aksu-Ayuly	Ақсу-Аюлы	48.768	73.673	4721	KZ
+baile dranceni	Băile Drânceni		46.815	28.102	4719	RO
+fraccionamiento ocuiltzapotlan dos	Fraccionamiento Ocuiltzapotlán Dos		18.109	-92.868	4675	MX
+vokhma	Vokhma		58.931	46.759	4663	RU
+ponyri vtoryye	Ponyri Vtoryye		52.280	36.225	4591	RU
+katlabuh	Katlabuh		45.582	28.982	4586	UA
+impruneta	Impruneta		43.685	11.254	4576	IT
+baile olanesti	Băile Olănești		45.200	24.233	4562	RO
+ده چشمه	Deh Cheshmeh	ده چشمه	32.227	50.554	4510	IR
+tinca	Tinca		46.775	21.933	4494	RO
+campestre las palomas fraccionamiento	Campestre las Palomas [Fraccionamiento]		20.818	-103.452	4488	MX
+krzepice	Krzepice		50.971	18.729	4479	PL
+cuxton	Cuxton		51.374	0.457	4438	GB
+زويلة	Zawīlah	زويلة	26.162	15.125	4434	LY
+rebe	Rebe		7.908	123.816	4413	PH
+liteni	Liteni		47.520	26.528	4410	RO
+doorwerth	Doorwerth		51.979	5.797	4370	NL
+su planu	Su Planu		39.255	9.107	4318	IT
+bailly	Bailly		48.842	2.077	4300	FR
+ash shubak	Ash-Shūbak		30.519	35.558	4275	JO
+deda	Deda		46.933	24.900	4263	RO
+نور محمدی	Shahrak-e Shahīd Moḩammad Nūrī	نور محمدی	32.006	48.830	4256	IR
+pilisszentivan	Pilisszentiván		47.610	18.899	4218	HU
+ивенец	Ivyanyets	Ивенец	53.886	26.743	4206	BY
+dadeguhe	Dadéguhé		6.519	-6.751	4193	CI
+vuvulane	Vuvulane		-26.074	31.877	4155	SZ
+fuentes de ebro	Fuentes de Ebro		41.513	-0.632	4150	ES
+cervaro	Cervaro		41.483	13.902	4141	IT
+чaнлa	Tsil’na	Чăнлă	54.595	48.141	4122	RU
+talmassons	Talmassons		45.928	13.122	4076	IT
+tetange	Tétange		49.476	6.042	4033	LU
+east devonport	East Devonport		-41.188	146.387	4016	AU
+ferapontovo	Ferapontovo		59.954	38.567	4000	RU
+c 32 licenciado francisco trujillo gurria	C-32 (Licenciado Francisco Trujillo Gurría)		17.968	-93.501	3917	MX
+budogoshch	Budogoshch’		59.282	32.471	3865	RU
+nowe miasto nad pilica	Nowe Miasto nad Pilicą		51.618	20.576	3856	PL
+mesopotamia	Mesopotamía		40.503	21.161	3855	GR
+turckheim	Turckheim		48.087	7.277	3790	FR
+vistas del maguey fraccionamiento	Vistas del Maguey [Fraccionamiento]		20.528	-102.523	3765	MX
+el saucillo fraccionamiento	El Saucillo (Fraccionamiento)		20.068	-98.732	3743	MX
+frackville	Frackville		40.784	-76.230	3729	US
+bailly romainvilliers	Bailly-Romainvilliers		48.847	2.824	3692	FR
+fraccionamiento costa dorada	Fraccionamiento Costa Dorada		19.208	-96.216	3660	MX
+tamarit de llitera tamarite de litera	Tamarit de Llitera / Tamarite de Litera		41.869	0.422	3655	ES
+turcoaia	Turcoaia		45.109	28.188	3646	RO
+cristeros fraccionamiento	Cristeros [Fraccionamiento]		21.321	-101.973	3592	MX
+froidchapelle	Froidchapelle		50.151	4.327	3579	BE
+le rouret	Le Rouret		43.679	7.015	3575	FR
+преображенка	Preobrazhenka	Преображенка	47.581	35.801	3550	UA
+abolikro	Abolikro		7.685	-5.333	3546	CI
+ardino	Ardino		41.583	25.134	3531	BG
+hay river	Hay River		60.816	-115.800	3528	CA
+luhe wildenau	Luhe-Wildenau		49.584	12.149	3505	DE
+captain cook	Captain Cook		19.497	-155.922	3429	US
+pili	Pili		13.066	121.520	3421	PH
+bagneres de luchon	Bagnères-de-Luchon		42.791	0.593	3380	FR
+saint georges les baillargeaux	Saint-Georges-lès-Baillargeaux		46.671	0.398	3363	FR
+cervenia	Cervenia		43.833	25.467	3360	RO
+sarbandan	Sarbandān		35.640	52.314	3352	IR
+arboledas paso blanco fraccionamiento	Arboledas Paso Blanco [Fraccionamiento]		21.964	-102.302	3313	MX
+anduze	Anduze		44.055	3.985	3295	FR
+pont sur yonne	Pont-sur-Yonne		48.283	3.202	3272	FR
+fraccionamiento valle dorado	Fraccionamiento Valle Dorado		18.869	-97.122	3245	MX
+limbuhan	Limbuhan		11.884	124.050	3191	PH
+pilisborosjeno	Pilisborosjenő		47.607	18.993	3180	HU
+cervena voda	Červená Voda		50.040	16.743	3180	CZ
+cooktown	Cooktown		-15.466	145.250	3173	AU
+dadeville	Dadeville		32.831	-85.764	3150	US
+dhasa	Dhasa		22.642	88.087	3140	IN
+sacosu turcesc	Sacoşu Turcesc		45.652	21.429	3121	RO
+dade city north	Dade City North		28.383	-82.194	3113	US
+ujan	Ujan		40.297	44.205	3107	AM
+tinchebray	Tinchebray		48.764	-0.733	3102	FR
+cervantes	Cervantes		16.991	120.736	3099	PH
+cervera del rio alhama	Cervera del Río Alhama		42.005	-1.955	3099	ES
+adjelilie	Adjélilié		6.067	-5.486	3068	CI
+primera fraccion de crespo	Primera Fracción de Crespo		20.496	-100.854	3062	MX
+pemzashen	Pemzashen		40.586	43.943	3055	AM
+fraccionamiento las fuentes	Fraccionamiento las Fuentes		19.496	-96.886	3039	MX
+fraccionamiento cosmopolis octavo sector	Fraccionamiento Cosmópolis Octavo Sector		25.825	-100.246	2996	MX
+naniekaha	Naniékaha		9.784	-5.143	2972	CI
+fraccionamiento real de san pablo	Fraccionamiento Real de San Pablo		19.389	-99.649	2967	MX
+раків ліс	Rakiv Lis	Раків Ліс	51.622	24.924	2958	UA
+graymoor devondale	Graymoor-Devondale		38.273	-85.623	2950	US
+ribeira seca	Ribeira Seca		37.817	-25.533	2950	PT
+obrajuelo	Obrajuelo		20.595	-100.558	2932	MX
+luchana	Luchana		25.790	-103.194	2929	MX
+важини	Vazhiny	Важини	60.964	34.022	2926	RU
+важины	Vazhiny	Важины	60.964	34.022	2926	RU
+bailan	Bailan		11.458	122.830	2885	PH
+baile govora	Băile Govora		45.083	24.183	2862	RO
+limbalod	Limbalod		7.133	124.799	2848	PH
+narusawa	Narusawa		35.483	138.701	2824	JP
+łetownia	Łętownia		49.697	19.871	2800	PL
+glopaoudi	Glopaoudi		6.544	-7.633	2796	CI
+баловне	Balovne	Баловне	47.051	31.886	2792	UA
+баловное	Balovne	Баловное	47.051	31.886	2792	UA
+suplacu de barcau	Suplacu de Barcău		47.257	22.532	2791	RO
+mesopotam	Mesopotam		39.910	20.092	2786	AL
+mesopotamos	Mesopótamos		36.977	21.827	2786	GR
+limbadi caroni	Limbadi-Caroni		38.559	15.964	2727	IT
+secanj	Sečanj		45.367	20.772	2718	RS
+wimsheim	Wimsheim		48.850	8.833	2705	DE
+cervera de pisuerga	Cervera de Pisuerga		42.867	-4.498	2699	ES
+pili	Pili		11.120	123.015	2695	PH
+fraccionamiento san miguel	Fraccionamiento San Miguel		20.071	-102.687	2692	MX
+bailieborough	Bailieborough		53.917	-6.967	2683	IE
+krzemienica	Krzemienica		50.062	22.181	2664	PL
+արալեզ	Aralez	Արալեզ	39.900	44.651	2661	AM
+fraccionamiento mision de san javier	Fraccionamiento Misión de San Javier		25.746	-100.152	2655	MX
+devola	Devola		39.474	-81.479	2652	US
+fraccionamiento los prados	Fraccionamiento los Prados		17.978	-94.639	2652	MX
+solre sur sambre	Solre-sur-Sambre		50.308	4.154	2650	BE
+st peter s	St. Peter's		45.657	-60.874	2634	CA
+perwez	Perwez		50.624	4.814	2632	BE
+meson de los sauces	Mesón de los Sauces		21.574	-102.138	2625	MX
+fraccionamiento ex hacienda el refugio	Fraccionamiento Ex-Hacienda el Refugio		19.951	-102.256	2620	MX
+шафраново	Shafranovo	Шафраново	53.967	54.767	2611	RU
+fraccionamiento rinconada del valle	Fraccionamiento Rinconada del Valle		19.411	-99.574	2604	MX
+limbricht	Limbricht		51.012	5.838	2575	NL
+авіаторське	Aviatorske	Авіаторське	48.368	35.080	2567	UA
+aldeanueva de ebro	Aldeanueva de Ebro		42.229	-1.887	2550	ES
+cervantes	Cervantes		10.873	123.521	2520	PH
+dadeng	Dadeng		24.544	118.328	2520	CN
+cartagena fraccionamiento	Cartagena [Fraccionamiento]		21.956	-102.276	2496	MX
+pustunich	Pustunich		20.369	-89.512	2480	MX
+ouffet	Ouffet		50.439	5.466	2477	BE
+rinconada la loma fraccionamiento	Rinconada la Loma [Fraccionamiento]		20.454	-103.219	2476	MX
+nodioni	Nodioni		8.709	-6.249	2475	CI
+maierus	Măieruş		45.900	25.533	2472	RO
+egestorf	Egestorf		53.193	10.063	2451	DE
+budoia	Budoia		46.045	12.534	2449	IT
+maienfeld	Maienfeld		47.005	9.531	2435	CH
+el burgo de ebro	El Burgo de Ebro		41.572	-0.741	2432	ES
+limbach	Limbach		48.290	17.223	2423	SK
+fraccionamiento ciudad yagul	Fraccionamiento Ciudad Yagul		16.977	-96.462	2408	MX
+fraccionamiento ex hacienda catano	Fraccionamiento Ex-Hacienda Catano		17.227	-96.816	2403	MX
+sho rsuv	Sho‘rsuv		40.284	70.800	2400	UZ
+tin can bay	Tin Can Bay		-25.919	153.003	2378	AU
+hacienda la cruz fraccionamiento	Hacienda la Cruz [Fraccionamiento]		20.633	-100.263	2373	MX
+pina de ebro	Pina de Ebro		41.488	-0.531	2373	ES
+turcinesti	Turcineşti		45.093	23.303	2373	RO
+mismaloya fraccionamiento pedregal de santa martha	Mismaloya (Fraccionamiento Pedregal de Santa Martha)		20.607	-103.171	2356	MX
+cervantes	Cervantes		12.369	124.660	2344	PH
+pilig	Pilig		17.343	121.774	2336	PH
+suplac	Suplac		46.396	24.517	2332	RO
+husasau de tinca	Husasău de Tinca		46.817	21.917	2324	RO
+piliscsev	Piliscsév		47.679	18.819	2310	HU
+下沙	Xiasha	下沙	22.529	114.021	2308	CN
+идризово	Идризово		41.961	21.576	2292	MK
+բուլախլար	Noramarg	Բուլախլար	40.022	44.425	2291	AM
+բուլախլի	Noramarg	Բուլախլի	40.022	44.425	2291	AM
+բուլաղլար	Noramarg	Բուլաղլար	40.022	44.425	2291	AM
+բուլաղլի	Noramarg	Բուլաղլի	40.022	44.425	2291	AM
+cima del sol fraccionamiento cima del sol	Cima del Sol (Fraccionamiento Cima del Sol)		20.469	-103.417	2290	MX
+quebrada seca	Quebrada Seca		15.661	-87.949	2248	HN
+pilisszanto	Pilisszántó		47.669	18.888	2245	HU
+weddingstedt	Weddingstedt		54.234	9.091	2235	DE
+roura	Roura		4.729	-52.325	2229	GF
+hayredin	Hayredin		43.602	23.661	2228	BG
+pilisszentkereszt	Pilisszentkereszt		47.691	18.905	2224	HU
+mabharule	Mabharule		-24.901	31.393	2200	ZA
+barrio de jesus fraccion primera	Barrio de Jesús Fracción Primera		19.368	-99.687	2174	MX
+fjugesta	Fjugesta		59.174	14.872	2160	SE
+pili	Pili		12.981	123.864	2159	PH
+naruja	Naruja		41.907	41.954	2148	GE
+adjekonankro	Adjékonankro		5.704	-4.868	2132	CI
+swiatniki gorne	Świątniki Górne		49.934	19.954	2125	PL
+bail	Bail		16.287	120.400	2120	PH
+met	Met		19.615	77.849	2107	IN
+ზედა საქარა	Zeda Sakara	ზედა საქარა	42.144	43.066	2099	GE
+drogomysl	Drogomyśl		49.870	18.757	2091	PL
+doornenburg	Doornenburg		51.890	6.000	2075	NL
+roanoke	Roanoke		40.796	-89.197	2073	US
+pustiana	Pustiana		46.590	26.631	2070	RO
+cervignano d adda	Cervignano d'Adda		45.374	9.424	2069	IT
+porto cervo	Porto Cervo		41.141	9.533	2050	IT
+bailleul sur therain	Bailleul-sur-Thérain		49.385	2.223	2045	FR
+limbus	Limbuš		46.554	15.584	2040	SI
+sarbaz	Sarbāz		26.632	61.258	2020	IR
+bosco mesola	Bosco Mesola		44.876	12.231	2014	IT
+liter	Litér		47.101	18.005	2010	HU
+більче золоте	Bilche-Zolote	Більче-Золоте	48.775	25.877	2002	UA
+solrød	Solrød		55.536	12.183	2000	DK
+pilica	Pilica		50.468	19.657	1999	PL
+valle huejucar fraccionamiento popular fraccionamiento	Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]		21.831	-102.750	1991	MX
+la lucha	La Lucha		18.181	-93.323	1989	MX
+fraccionamiento hacienda del bosque	Fraccionamiento Hacienda del Bosque		19.727	-98.969	1983	MX
+el obraje	El Obraje		22.179	-101.590	1980	MX
+a roang hai	A Roàng Hai		16.112	107.397	1976	VN
+froideconche	Froideconche		47.821	6.415	1959	FR
+villas fundadores fraccionamiento	Villas Fundadores [Fraccionamiento]		20.378	-99.909	1956	MX
+mesopolis	Mesópolis		-19.966	-50.638	1952	BR
+pilismarot	Pilismarót		47.785	18.875	1952	HU
+cervino	Cervino		41.040	14.424	1942	IT
+fraccionamiento monte olivo	Fraccionamiento Monte Olivo		19.985	-102.251	1942	MX
+більшыуцы	Bilshivtsi	Більшыўцы	49.182	24.740	1938	UA
+більшівці	Bilshivtsi	Більшівці	49.182	24.740	1938	UA
+pustimer	Pustiměř		49.323	17.028	1929	CZ
+limbong	Limbong		6.133	100.417	1919	MY
+naruja	Năruja		45.833	26.783	1914	RO
+fraccionamiento paseo de las torres	Fraccionamiento Paseo de las Torres		21.168	-101.758	1901	MX
+shubranets	Shubranets		48.396	25.888	1888	UA
+fraccionamiento san miguel	Fraccionamiento San Miguel		17.213	-96.787	1884	MX
+maierato	Maierato		38.711	16.175	1879	IT
+omisalj	Omišalj		45.211	14.555	1877	HR
+paseos de la providencia fraccionamiento	Paseos de la Providencia [Fraccionamiento]		22.024	-102.277	1867	MX
+fraccionamiento universo	Fraccionamiento Universo		18.962	-99.186	1862	MX
+san sebastian fraccionamiento	San Sebastián [Fraccionamiento]		21.821	-102.271	1862	MX
+fraccionamiento real del valle	Fraccionamiento Real del Valle		16.933	-96.768	1821	MX
+chebika	Chebika		34.319	7.935	1820	TN
+puste ulany	Pusté Úľany		48.232	17.574	1819	SK
+baillet en france	Baillet-en-France		49.062	2.299	1805	FR
+solre le chateau	Solre-le-Château		50.174	4.089	1793	FR
+преображенка	Preobrazhenka	Преображенка	46.188	33.599	1792	UA
+fraccionamiento y club de golf los encinos	Fraccionamiento y Club de Golf los Encinos		19.289	-99.480	1769	MX
+fraccionamiento la florida	Fraccionamiento la Florida		20.587	-97.428	1757	MX
+chebsara	Chebsara		59.200	38.836	1742	RU
+gurrea de gallego	Gurrea de Gállego		42.015	-0.761	1742	ES
+більська воля	Bilska Volya	Більська Воля	51.457	25.812	1741	UA
+sarbeni	Sârbeni		44.467	25.383	1740	RO
+rancho bellavista fraccionamiento	Rancho Bellavista [Fraccionamiento]		20.607	-100.450	1705	MX
+el obraje	El Obraje		14.000	-86.433	1703	HN
+roanoke	Roanoke		40.963	-85.373	1701	US
+drogeham	Drogeham		53.202	6.112	1690	NL
+mesogi	Mesógi		34.815	32.456	1689	CY
+baile tusnad	Băile Tuşnad		46.144	25.857	1675	RO
+rosia de secas	Roşia de Secaş		46.050	23.883	1660	RO
+north devon	North Devon		45.971	-66.633	1652	CA
+cerveny ujezd	Červený Újezd		50.070	14.166	1650	CZ
+cookley	Cookley		52.317	1.450	1637	GB
+fraccionamiento santa cruz	Fraccionamiento Santa Cruz		17.972	-94.895	1636	MX
+naninne	Naninne		50.419	4.926	1634	BE
+santiago azajo	Santiago Azajo		19.708	-101.687	1634	MX
+san jose de cervera	San José de Cervera		20.968	-101.302	1629	MX
+cervera de la marenda	Cervera de la Marenda		42.441	3.165	1628	FR
+krzeszow	Krzeszów		49.759	19.489	1618	PL
+cervene pecky	Červené Pečky		49.978	15.209	1617	CZ
+luche pringe	Luché-Pringé		47.703	0.075	1613	FR
+gorham	Gorham		44.388	-71.173	1600	US
+մերեմ նիշին	Marmashen	Մերեմ Նիշին	40.835	43.778	1598	AM
+paseos de las haciendas fraccionamiento	Paseos de las Haciendas [Fraccionamiento]		21.992	-102.344	1596	MX
+champs sur yonne	Champs-sur-Yonne		47.733	3.600	1593	FR
+كردر	Kardar	كردر	27.079	57.040	1592	IR
+cervione	Cervione		42.328	9.493	1589	FR
+maierhofen	Maierhöfen		47.650	10.050	1582	DE
+yaoshi	Yaoshi		26.293	110.789	1580	CN
+limbach	Limbach		50.583	12.250	1574	DE
+lit et mixe	Lit-et-Mixe		44.032	-1.257	1571	FR
+nanikon	Nänikon		47.370	8.689	1560	CH
+turchi	Tūrchī		36.983	46.200	1556	IR
+doornspijk	Doornspijk		52.418	5.818	1555	NL
+mesoukro	Mesoukro		8.035	-5.400	1547	CI
+fraccion milpillas	Fracción Milpillas		22.228	-100.964	1546	MX
+krzeszow	Krzeszów		50.734	16.070	1527	PL
+fraccionamiento la virgen	Fraccionamiento la Virgen		19.323	-98.274	1518	MX
+froideville	Froideville		46.601	6.681	1518	CH
+devon	Devon		40.049	-75.429	1515	US
+fraccionamiento las liebres	Fraccionamiento las Liebres		20.648	-101.396	1513	MX
+исаеве	Isayeve	Исаеве	47.475	30.502	1513	UA
+bailleau le pin	Bailleau-le-Pin		48.367	1.329	1508	FR
+bailleval	Bailleval		49.346	2.457	1489	FR
+valle de los girasoles fraccionamiento	Valle de los Girasoles [Fraccionamiento]		20.427	-103.199	1478	MX
+devon	Devon		45.964	-66.617	1477	CA
+yasga	Ýasga		39.708	55.558	1460	TM
+fermin rabadan cervantes	Fermín Rabadán Cervantes		18.315	-99.567	1459	MX
+krzeczow	Krzeczów		49.989	20.488	1454	PL
+krasnyy luch	Krasnyy Luch		57.067	30.090	1452	RU
+лупполово	Luppolovo	Лупполово	60.154	30.280	1452	RU
+مدينة الحق	Madīnat al Ḩaqq	مدينة الحق	17.178	54.386	1451	OM
+łetownia	Łętownia		50.325	22.234	1450	PL
+cervenka	Červenka		49.721	17.078	1445	CZ
+fraccionamiento praderas de la venta	Fraccionamiento Praderas de la Venta		20.536	-101.000	1420	MX
+krzeszyce	Krzeszyce		52.583	15.007	1400	PL
+krzecin	Krzęcin		49.943	19.742	1400	PL
+kernville	Kernville		35.755	-118.425	1395	US
+pusta polom	Pustá Polom		49.849	17.998	1394	CZ
+komeayo	Koméayo		6.025	-6.395	1383	CI
+turcesti	Turcești		45.040	23.866	1383	RO
+talmacel	Tălmăcel		45.647	24.243	1381	RO
+pilikwe	Pilikwe		-22.799	27.194	1375	BW
+siachoque	Siachoque		5.512	-73.244	1375	CO
+adahama	Adahama		7.271	-3.543	1366	CI
+liteni	Liteni		47.302	27.038	1366	RO
+արալըխ	Yerazgavors	Արալըխ	40.703	43.776	1365	AM
+արալըղ	Yerazgavors	Արալըղ	40.703	43.776	1365	AM
+արալիխ	Yerazgavors	Արալիխ	40.703	43.776	1365	AM
+արալուխ	Yerazgavors	Արալուխ	40.703	43.776	1365	AM
+roan mountain	Roan Mountain		36.196	-82.070	1360	US
+yaoshi	Yaoshi		27.639	109.530	1350	CN
+colonia ecologica asociacion de lucha social lucha social	Colonia Ecológica Asociación de Lucha Social (Lucha Social)		19.688	-100.609	1349	MX
+villers perwin	Villers-Perwin		50.528	4.480	1347	BE
+secaria	Secăria		45.283	25.683	1341	RO
+fraccionamiento villas de la llave	Fraccionamiento Villas de la Llave		18.916	-96.991	1334	MX
+fraccionamiento villa jardin	Fraccionamiento Villa Jardín		20.992	-101.852	1330	MX
+meson nuevo canada de la magdalena	Mesón Nuevo (Cañada de la Magdalena)		19.815	-101.166	1324	MX
+fraccionamiento del magisterio tulancinguense	Fraccionamiento del Magisterio Tulancinguense		20.076	-98.400	1316	MX
+fraccionamiento la noria	Fraccionamiento la Noria		25.557	-103.344	1313	MX
+pusta	Pusta		47.246	22.724	1312	RO
+cervere	Cervere		44.634	7.789	1310	IT
+laguna seca	Laguna Seca		23.062	-102.495	1302	MX
+fraccionamiento laureles erendira	Fraccionamiento Laureles Eréndira		19.772	-101.131	1290	MX
+ejido san jose xilatzen	Ejido San José Xilatzén		21.675	-98.927	1279	MX
+budoni	Budoni		40.705	9.704	1277	IT
+odaia turcului	Odaia Turcului		44.698	25.451	1270	RO
+canove di roana	Canove di Roana		45.864	11.473	1269	IT
+olhivka	Olhivka		46.792	33.196	1266	UA
+mesocco	Mesocco		46.394	9.233	1262	CH
+cerva	Cerva		39.024	16.745	1258	IT
+dipignano	Dipignano		39.239	16.252	1252	IT
+sarbi	Sârbi		47.943	26.918	1252	RO
+ardingly	Ardingly		51.049	-0.077	1250	GB
+baileux	Baileux		50.029	4.375	1249	BE
+mesola	Mesola		44.918	12.231	1248	IT
+shubarkol	Shubarköl		48.882	68.807	1247	KZ
+sarbi	Sârbi		47.193	22.122	1240	RO
+assabli komenankro	Assabli-Komenankro		7.293	-4.208	1237	CI
+pluwig	Pluwig		49.690	6.712	1237	DE
+el obraje	El Obraje		19.723	-99.963	1224	MX
+fraccion san roque el prieto	Fracción San Roque (El Prieto)		19.687	-99.172	1219	MX
+cookstown	Cookstown		44.183	-79.700	1214	CA
+seca	Seča		45.496	13.615	1210	SI
+цир	Tsyr	Цир	51.821	25.286	1207	UA
+большое скуратово	Bol’shoye Skuratovo	Большое Скуратово	53.439	36.841	1200	RU
+скуратово	Bol’shoye Skuratovo	Скуратово	53.439	36.841	1200	RU
+shubenka	Shubenka		52.655	85.099	1200	RU
+bailleul sir berthoult	Bailleul-Sir-Berthoult		50.338	2.851	1199	FR
+vila seca	Vila Seca		41.500	-8.685	1197	PT
+turcia	Turcia		42.534	-5.878	1194	ES
+fraccionamiento riberas de san jeronimo	Fraccionamiento Riberas de San Jerónimo		17.113	-96.777	1191	MX
+wimsbach	Wimsbach		48.067	13.900	1187	AT
+ardin	Ardin		46.474	-0.558	1185	FR
+luchyste	Luchyste		44.736	34.401	1180	UA
+baile borsa	Băile Borșa		47.684	24.714	1175	RO
+kernilis	Kernilis		48.571	-4.420	1174	FR
+el obraje	El Obraje		13.154	-87.131	1172	HN
+pustoviitove	Pustoviitove		49.339	33.378	1164	UA
+tincontlan	Tincontlán		20.822	-97.691	1162	MX
+fraccionamiento paraiso real	Fraccionamiento Paraíso Real		21.113	-101.581	1157	MX
+fraccionamiento colinas universidad	Fraccionamiento Colinas Universidad		20.018	-102.737	1152	MX
+rio di pusteria	Rio di Pusteria		46.797	11.668	1151	IT
+fraccionamiento los alamos	Fraccionamiento los Álamos		18.924	-96.975	1150	MX
+ferantera	Férantéra		8.239	-7.799	1147	CI
+мякса	Myaksa	Мякса	58.889	38.194	1143	RU
+pie falcade	Pie' Falcade		46.357	11.872	1143	IT
+cervasca	Cervasca		44.381	7.471	1139	IT
+keuka park	Keuka Park		42.615	-77.092	1137	US
+las golondrinas fraccionamiento	Las Golondrinas [Fraccionamiento]		22.105	-103.254	1135	MX
+laguna seca	Laguna Seca		14.700	-86.100	1131	HN
+luchki	Luchki		44.286	132.261	1131	RU
+talmage	Talmage		39.133	-123.168	1130	US
+varmahang	Varmahang		34.795	46.886	1125	IR
+katlovce	Kátlovce		48.524	17.610	1119	SK
+luchsingen	Luchsingen		46.966	9.037	1119	CH
+buc	Buč		46.219	14.720	1118	SI
+fraccionamiento villas de guanajuato	Fraccionamiento Villas de Guanajuato		20.960	-101.298	1114	MX
+ribeira seca	Ribeira Seca		37.722	-25.418	1106	PT
+fraccionamiento privadas del sol	Fraccionamiento Privadas del Sol		19.752	-101.191	1105	MX
+bailleau l eveque	Bailleau-l'Évêque		48.490	1.397	1103	FR
+paseos del valle fraccionamiento	Paseos del Valle [Fraccionamiento]		20.522	-103.333	1103	MX
+roana	Roana		45.877	11.453	1093	IT
+rebesovice	Rebešovice		49.105	16.635	1092	CZ
+colonia fraccionamiento el puente	Colonia Fraccionamiento el Puente		20.524	-100.897	1087	MX
+weddersleben	Weddersleben		51.765	11.085	1086	DE
+judgeford	Judgeford		-41.117	174.933	1080	NZ
+omissy	Omissy		49.878	3.312	1078	FR
+la seca	La Seca		41.414	-4.906	1075	ES
+بان رحمان ملکشاهی	Bān Raḩmān	بان رحمان ملکشاهی	33.161	46.356	1070	IR
+talmas	Talmas		50.030	2.326	1068	FR
+talmine	Talmine		29.329	-0.497	1067	DZ
+santa isabel fraccionamiento	Santa Isabel [Fraccionamiento]		22.081	-102.268	1065	MX
+suplingen	Süplingen		52.288	11.325	1065	DE
+turcio segunda seccion	Turcio Segunda Sección		19.366	-99.961	1065	MX
+sarbazan	Sarbazan		44.019	-0.312	1060	FR
+el meson	El Mesón		16.846	-99.059	1057	MX
+khromove	Khromove		48.601	37.949	1054	UA
+fraccionamiento del valle	Fraccionamiento del Valle		31.911	-116.261	1052	MX
+vlkos	Vlkoš		48.990	17.164	1052	CZ
+turcianske klacany	Turčianske Kľačany		49.116	18.949	1050	SK
+bailly carrois	Bailly-Carrois		48.580	2.990	1044	FR
+montemayor de pililla	Montemayor de Pililla		41.509	-4.457	1042	ES
+obrajuelo	Obrajuelo		20.108	-100.850	1042	MX
+שדי חמד	Sde H̱emed	שְׂדֵי חֶמֶד	32.160	34.943	1042	IL
+sarbi	Sârbi		47.762	23.945	1040	RO
+տաշխալա	Karaberd	Տաշխալա	40.543	43.833	1039	AM
+naniasso	Naniasso		10.421	-6.479	1038	CI
+limbi	Limbi		-12.239	44.505	1037	KM
+courlon sur yonne	Courlon-sur-Yonne		48.339	3.167	1036	FR
+fraccionamiento la mezquitera	Fraccionamiento la Mezquitera		21.010	-101.835	1034	MX
+танхои	Tankhoy	Танхой	51.557	105.126	1028	RU
+cervarese santa croce	Cervarese Santa Croce		45.424	11.688	1026	IT
+ribeira seca	Ribeira Seca		38.600	-27.983	1025	PT
+weddelbrook	Weddelbrook		53.903	9.829	1025	DE
+cervesina	Cervesina		45.061	9.017	1023	IT
+chebanse	Chebanse		41.003	-87.908	1023	US
+krzeczowice	Krzeczowice		49.989	22.464	1023	PL
+cervo	Cervo		43.926	8.115	1021	IT
+cookshire	Cookshire		45.415	-71.630	1021	CA
+vokhaiko	Vokhaïkó		37.948	22.792	1020	GR
+fraccionamiento carlos salinas de gortari	Fraccionamiento Carlos Salinas de Gortari		20.110	-98.430	1016	MX
+قصر قدور	Ksar Kaddour	قصر قدور	29.589	0.374	1016	DZ
+olafsvik	Ólafsvík		64.894	-23.709	1010	IS
+saint leger sur roanne	Saint-Léger-sur-Roanne		46.042	3.996	1009	FR
+saint martin de queyrieres	Saint-Martin-de-Queyrières		44.823	6.579	1007	FR
+froidfond	Froidfond		46.869	-1.759	1001	FR
+roure	Roure		45.002	7.132	897	IT
+komenda	Komenda		46.205	14.538	881	SI
+cervia de ter	Cervià de Ter		42.066	2.907	756	ES
+krzecin	Krzęcin		53.082	15.490	747	PL
+krzeszow	Krzeszów		50.404	22.342	734	PL
+varmo	Varmo		45.886	12.990	709	IT
+villafranca de ebro	Villafranca de Ebro		41.575	-0.650	692	ES
+komen	Komen		45.816	13.748	650	SI
+pradilla de ebro	Pradilla de Ebro		41.861	-1.263	644	ES
+cerveno	Cerveno		46.002	10.328	639	IT
+nuez de ebro	Nuez de Ebro		41.590	-0.668	637	ES
+cervera del maestre	Cervera del Maestre		40.454	0.277	627	ES
+tinco	Tinco		-9.271	-77.678	560	PE
+cabanas de ebro	Cabañas de Ebro		41.800	-1.200	523	ES
+obrazow	Obrazów		50.693	21.650	518	PL
+robleda cervantes	Robleda-Cervantes		42.082	-6.594	475	ES
+hamnvik	Hamnvik		68.779	17.172	474	NO
+dipilto	Dipilto		13.721	-86.506	467	NI
+braone	Braone		45.990	10.342	436	IT
+cervicati	Cervicati		39.542	16.127	436	IT
+pusterwald	Pusterwald		47.306	14.376	425	AT
+perwang am grabensee	Perwang am Grabensee		48.007	13.083	423	AT
+vrbje	Vrbje		45.188	17.419	358	HR
+cervera de los montes	Cervera de los Montes		40.052	-4.811	346	ES
+cervatos de la cueza	Cervatos de la Cueza		42.291	-4.769	334	ES
+mesones de isuela	Mesones de Isuela		41.551	-1.539	334	ES
+cervera de la canada	Cervera de la Cañada		41.433	-1.736	328	ES
+secas	Secaş		45.885	21.819	301	RO
+alcala de gurrea	Alcalá de Gurrea		42.067	-0.685	295	ES
+cervera del llano	Cervera del Llano		39.783	-2.420	294	ES
+sant eufemia a maiella	Sant'Eufemia a Maiella		42.126	14.027	274	IT
+alcala de ebro	Alcalá de Ebro		41.815	-1.194	269	ES
+velilla de ebro	Velilla de Ebro		41.374	-0.435	260	ES
+bailo	Bailo		42.509	-0.811	243	ES
+maiera	Maierà		39.717	15.850	234	IT
+anduins	Anduins		46.233	12.958	229	IT
+gurro	Gurro		46.085	8.568	229	IT
+naruszewo	Naruszewo		52.527	20.352	222	PL
+castelletto cervo	Castelletto Cervo		45.521	8.225	216	IT
+cervara di roma	Cervara di Roma		41.988	13.068	202	IT
+braojos	Braojos		41.040	-3.643	193	ES
+adahuesca	Adahuesca		42.146	-0.008	169	ES
+secastilla	Secastilla		42.181	0.267	140	ES
+ciruelos de cervera	Ciruelos de Cervera		41.906	-3.530	139	ES
+cervillego de la cruz	Cervillego de la Cruz		41.188	-4.950	137	ES
+cervera de buitrago	Cervera de Buitrago		40.920	-3.527	130	ES
+maierdorf	Maierdorf		46.892	15.850	128	AT
+campiglia cervo	Campiglia Cervo		45.663	8.000	101	IT
+espinosa de cervera	Espinosa de Cervera		41.897	-3.469	97	ES
+matilla la seca	Matilla la Seca		41.579	-5.500	60	ES
+cerveruela	Cerveruela		41.216	-1.215	32	ES
+cervatto	Cervatto		45.883	8.162	22	IT
+krc bosiljevski	Krč Bosiljevski		45.406	15.276	22	HR
+fraconalto	Fraconalto		44.591	8.878	10	IT

@@ -1,0 +1,578 @@
+ATWN-SMALL	1	115
+ladozhskaya	Ladozhskaya		45.309	39.938	14904	RU
+glen allen	Glen Allen		37.666	-77.506	14774	US
+cayıralan	Çayıralan		39.303	35.644	14734	TR
+білозерське	Bilozerske	Білозерське	48.534	37.063	14634	UA
+yen vien	Yên Viên		21.083	105.917	14482	VN
+ヌマフクロ	Numabukuro	ヌマブクロ	35.722	139.666	13829	JP
+hatcho muta	Hatchō-muta		33.211	130.434	13820	JP
+targu frumos	Târgu Frumos		47.200	27.000	13797	RO
+紅磡	Hung Hom	紅磡	22.307	114.185	13762	HK
+santa rita	Santa Rita		-3.864	-43.860	13224	BR
+san jeronimo	San Jerónimo		6.443	-75.728	13158	CO
+wehr	Wehr		47.630	7.904	13037	DE
+santa rita	Santa Rita		15.167	-87.283	12869	HN
+горназаводск	Gornozavodsk	Горназаводск	58.373	58.326	12796	RU
+горнозаводск	Gornozavodsk	Горнозаводск	58.373	58.326	12796	RU
+горнозаводськ	Gornozavodsk	Горнозаводськ	58.373	58.326	12796	RU
+allemansdrif	Allemansdrif		-25.114	28.909	12670	ZA
+runka	Runka		12.448	7.309	12665	NG
+中庙	Zhongmiao	中庙	32.767	105.355	11851	CN
+cypress lake	Cypress Lake		26.538	-81.899	11846	US
+santa rita	Santa Rita		-25.796	-55.088	11823	PY
+rianxo	Rianxo		42.650	-8.818	11769	ES
+椎田	Shiida	椎田	33.653	131.058	11737	JP
+zetel	Zetel		53.416	7.968	11684	DE
+jeronimo monteiro	Jerônimo Monteiro		-20.789	-41.395	11575	BR
+laren	Laren		52.257	5.228	11547	NL
+jerome	Jerome		42.724	-114.519	11184	US
+la resolana	La Resolana		19.604	-104.434	11180	MX
+laredo	Laredo		43.410	-3.416	11148	ES
+беразіно	Bierazino	Беразіно	53.839	28.988	11125	BY
+taylorville	Taylorville		39.549	-89.295	10873	US
+мачулищи	Machulishchy	Мачулищи	53.779	27.595	10869	BY
+мачулішчы	Machulishchy	Мачулішчы	53.779	27.595	10869	BY
+jimbolia	Jimbolia		45.791	20.717	10860	RO
+sedriano	Sedriano		45.491	8.972	10833	IT
+sao jeronimo da serra	São Jerônimo da Serra		-23.716	-50.741	10830	BR
+sedro woolley	Sedro-Woolley		48.504	-122.236	10815	US
+simojovel de allende	Simojovel de Allende		17.140	-92.714	10762	MX
+aerzen	Aerzen		52.050	9.259	10755	DE
+баетов	Baetovo	Баетов	41.267	74.957	10682	KG
+баетово	Baetovo	Баетово	41.267	74.957	10682	KG
+lejanias	Lejanías		3.528	-74.023	10576	CO
+машкова	Moshkovo	Машкова	55.305	83.613	10541	RU
+ala	Ala		10.254	76.186	10493	IN
+曲水	Qushui	曲水	30.683	108.021	10359	CN
+горняк	Hirnyk	Горняк	48.057	37.372	10357	UA
+बसन	Basna	बसना	21.279	82.827	10345	IN
+alleroy	Alleroy		43.217	46.282	10247	RU
+bou ficha	Bou Ficha		36.300	10.455	9931	TN
+initao	Initao		8.500	124.304	9922	PH
+runkel	Runkel		50.406	8.155	9872	DE
+prikro	Prikro		7.647	-3.996	9839	CI
+горныи	Gornyy	Горный	55.115	83.906	9808	RU
+hatch end	Hatch End		51.608	-0.374	9800	GB
+alleur	Alleur		50.675	5.513	9768	BE
+kakosi	Kakosi		24.004	72.303	9734	IN
+novaya ladoga	Novaya Ladoga		60.102	32.302	9680	RU
+білозерка	Bilozerka	Білозерка	46.627	32.444	9565	UA
+глыбокая	Hlyboka	Глыбокая	48.088	25.928	9424	UA
+nerkin getashen	Nerkin Getashen		40.142	45.271	9410	AM
+wehrheim	Wehrheim		50.300	8.567	9383	DE
+saint cyprien plage	Saint-Cyprien-Plage		42.632	3.033	9369	FR
+mouans sartoux	Mouans-Sartoux		43.621	6.971	9330	FR
+горнятскии	Gornyatskiy	Горнятский	48.296	40.924	9292	RU
+горняцкии	Gornyatskiy	Горняцкий	48.296	40.924	9292	RU
+los lagos	Los Lagos		-39.864	-72.809	9277	CL
+دير الغصون	Dayr al Ghuşūn	دير الغصون	32.352	35.077	9187	PS
+gex	Gex		46.333	6.058	9177	FR
+la resurreccion	La Resurrección		19.103	-98.130	9065	MX
+五城目町	Gojōnome	五城目町	39.933	140.117	9015	JP
+cypress gardens	Cypress Gardens		27.994	-81.690	8917	US
+bad sooden allendorf	Bad Sooden-Allendorf		51.271	9.975	8915	DE
+talpa de allende	Talpa de Allende		20.381	-104.822	8839	MX
+san jeronimo de tunan	San Jeronimo De Tunan		-11.956	-75.284	8772	PE
+kako	Kako		4.776	-7.017	8690	CI
+morden	Morden		49.192	-98.101	8668	CA
+mhlume	Mhlume		-26.026	31.814	8652	SZ
+білозір я	Bilozirya	Білозір'я	49.301	31.894	8506	UA
+affienou	Affiénou		5.411	-2.925	8502	CI
+santa rita de caldas	Santa Rita de Caldas		-22.029	-46.337	8460	BR
+santa rita tlahuapan	Santa Rita Tlahuapan		19.332	-98.577	8412	MX
+levuka	Levuka		-18.067	179.317	8360	FJ
+akieni	Akiéni		-1.175	13.876	8241	GA
+muhlhausen	Mühlhausen		49.249	8.727	8176	DE
+cayırhan	Çayırhan		40.098	31.673	8156	TR
+san jeronimo	San Jerónimo		15.060	-90.240	8093	GT
+allersberg	Allersberg		49.251	11.237	8054	DE
+uhldingen muhlhofen	Uhldingen-Mühlhofen		47.733	9.250	8013	DE
+bobures	Bobures		9.242	-71.175	8012	VE
+feurs	Feurs		45.733	4.228	7901	FR
+euxton	Euxton		53.670	-2.676	7863	GB
+білокуракине	Bilokurakyne	Білокуракине	49.533	38.728	7712	UA
+hood river	Hood River		45.705	-121.521	7624	US
+allen	Allen		12.501	124.285	7502	PH
+santa rita village	Santa Rita Village		13.386	144.672	7500	GU
+zadawa	Zadawa		11.450	10.367	7495	NG
+muhlenberg	Mühlenberg		52.343	9.691	7448	DE
+горныи	Gornyi	Горный	51.548	113.039	7411	RU
+كميجان	Komījān	كميجان	34.721	49.327	7358	IR
+orstad	Orstad		58.785	5.704	7358	NO
+po loti	Po‘loti		39.034	65.729	7282	UZ
+头渡镇	Toudu	头渡镇	28.938	107.182	7255	CN
+san jeronimo de juarez	San Jerónimo de Juárez		17.137	-100.469	7200	MX
+la dorada	La Dorada		0.343	-76.911	7185	CO
+lares	Lares		18.295	-66.877	7184	PR
+old windsor	Old Windsor		51.458	-0.587	7168	GB
+mordovo	Mordovo		52.087	40.773	7112	RU
+алзамаи	Alzamay	Алзамай	55.556	98.664	7058	RU
+allensbach	Allensbach		47.715	9.071	7053	DE
+горныи	Gornyy	Горный	51.757	48.537	7045	RU
+tsolo	Tsolo		-31.308	28.755	6860	ZA
+san jeronimito	San Jeronimito		17.567	-101.345	6830	MX
+allendale	Allendale		41.041	-74.129	6822	US
+riano	Riano		42.093	12.515	6784	IT
+jimbaran	Jimbaran		-7.950	110.767	6778	ID
+santa rita de minas	Santa Rita de Minas		-19.874	-42.132	6773	BR
+taylor mill	Taylor Mill		38.998	-84.496	6769	US
+la reforma	La Reforma		25.082	-108.056	6743	MX
+なかとみ	Nagadomi	ながどみ	35.429	140.231	6721	JP
+lower allen	Lower Allen		40.226	-76.901	6694	US
+san jeronimo coyula	San Jerónimo Coyula		18.894	-98.517	6622	MX
+zingem	Zingem		50.904	3.653	6588	BE
+горностаевка	Hornostayivka	Горностаевка	47.012	33.730	6541	UA
+горностаівка	Hornostayivka	Горностаївка	47.012	33.730	6541	UA
+san jeronimo amanalco	San Jerónimo Amanalco		19.518	-98.762	6519	MX
+mordelles	Mordelles		48.075	-1.846	6484	FR
+велика білозерка	Velyka Bilozerka	Велика Білозерка	47.276	34.685	6200	UA
+dobczyce	Dobczyce		49.881	20.089	6171	PL
+frumusica	Frumuşica		47.533	26.900	6069	RO
+taylor	Taylor		41.395	-75.707	6025	US
+毛坪村	Zhongping	毛坪村	28.416	109.129	6003	CN
+santa rita do araguaia	Santa Rita do Araguaia		-17.326	-53.205	5924	BR
+santa rita do itueto	Santa Rita do Itueto		-19.360	-41.380	5826	BR
+lejamani	Lejamaní		14.367	-87.707	5781	HN
+allendorf	Allendorf		51.030	8.672	5719	DE
+wehrda	Wehrda		50.838	8.756	5718	DE
+мала білозерка	Mala Bilozerka	Мала Білозерка	47.244	34.931	5717	UA
+zetea	Zetea		46.383	25.367	5670	RO
+muhlau	Mühlau		47.283	11.400	5652	AT
+вялікая бераставіца	Vyalikaya Byerastavitsa	Вялікая Бераставіца	53.196	24.020	5647	BY
+san jeronimo	San Jerónimo		-13.651	-73.364	5609	PE
+rianu	Riañu		43.328	-5.718	5600	ES
+горнозаводск	Gornozavodsk	Горнозаводск	46.561	141.842	5579	RU
+los llanos	Los Llanos		18.620	-69.496	5529	DO
+mordogan	Mordoğan		38.516	26.625	5433	TR
+diepoldsau	Diepoldsau		47.386	9.656	5401	CH
+حلاوة	Ḩalāwah	حلاوة	32.384	35.662	5376	JO
+lare	Lare		0.337	37.937	5358	KE
+kiyamgei	Kiyamgei		24.745	93.938	5336	IN
+ala	Ala		45.761	11.005	5331	IT
+білогір я	Bilohirya	Білогір’я	49.999	26.414	5244	UA
+frumusita	Frumuşiţa		45.667	28.067	5206	RO
+affing	Affing		48.467	10.983	5171	DE
+歌志内市	Utashinai	歌志内市	43.517	142.050	5162	JP
+горные ключи	Gornyye Klyuchi	Горные Ключи	45.245	133.500	5146	RU
+port allen	Port Allen		30.452	-91.210	5130	US
+ladovskaya balka	Ladovskaya Balka		45.630	41.402	5117	RU
+frumusani	Frumuşani		44.296	26.326	5111	RO
+velke ulany	Veľké Úľany		48.166	17.575	5094	SK
+allegan	Allegan		42.529	-85.855	5071	US
+горноправдинск	Gornopravdinsk	Горноправдинск	60.050	69.900	5048	RU
+жақсы	Zhaksy	Жақсы	51.911	67.317	5001	KZ
+闽安	Min’ancun	闽安	26.050	119.500	5000	CN
+تبنين	Tebnine	تبنين	33.194	35.410	5000	LB
+ritapolis	Ritápolis		-21.026	-44.324	4994	BR
+santa rita	Santa Rita		14.999	120.612	4990	PH
+pleurtuit	Pleurtuit		48.579	-2.060	4989	FR
+riantec	Riantec		47.712	-3.310	4945	FR
+djebilet rosfa	Djebilet Rosfa		34.864	0.835	4930	DZ
+la reforma	La Reforma		14.801	-91.822	4905	GT
+mount hood village	Mount Hood Village		45.355	-121.981	4864	US
+san jeronimo acazulco	San Jerónimo Acazulco		19.265	-99.415	4827	MX
+san jeronimo ocotitla	San Jerónimo Ocotitla		19.031	-97.964	4809	MX
+muhlberg	Mühlberg		51.435	13.222	4758	DE
+santa rita de jacutinga	Santa Rita de Jacutinga		-22.149	-44.095	4755	BR
+allershausen	Allershausen		48.433	11.600	4734	DE
+bad berneck im fichtelgebirge	Bad Berneck im Fichtelgebirge		50.046	11.672	4723	DE
+bobuo ii	Bobuo II		5.591	-6.030	4713	CI
+techuchulco de allende	Techuchulco de Allende		19.113	-99.525	4713	MX
+old westbury	Old Westbury		40.789	-73.600	4678	US
+la reole	La Réole		44.582	-0.039	4651	FR
+горныи щит	Gornyy Shchit	Горный Щит	56.688	60.519	4648	RU
+zey	Zey		37.787	38.244	4535	TR
+dumlupınar	Dumlupınar		40.123	32.943	4518	TR
+jedelienne	Jedelienne		35.593	9.060	4352	TN
+taylor creek	Taylor Creek		27.217	-80.790	4348	US
+santa rita	Santa Rita		11.450	124.942	4338	PH
+jimbaran	Jimbaran		-7.156	110.470	4317	ID
+пронск	Pronsk	Пронск	54.114	39.599	4222	RU
+ie	Ie		26.710	127.809	4192	JP
+valle de ignacio allende	Valle de Ignacio Allende		26.935	-105.394	4185	MX
+allendorf an der lahn	Allendorf an der Lahn		50.551	8.620	4170	DE
+taylor	Taylor		34.465	-110.091	4151	US
+nova santa rita	Nova Santa Rita		-8.074	-42.050	4147	BR
+allendorf an der lumda	Allendorf an der Lumda		50.677	8.821	4060	DE
+pleumeur bodou	Pleumeur-Bodou		48.773	-3.517	4027	FR
+santa rita de siguas	Santa Rita de Siguas		-16.496	-72.087	4014	PE
+los laureles	Los Laureles		-38.258	-73.059	4010	CL
+utting am ammersee	Utting am Ammersee		48.026	11.086	3983	DE
+rianapolis	Rianápolis		-15.447	-49.510	3980	BR
+rians	Rians		43.607	5.757	3929	FR
+allevard	Allevard		45.394	6.075	3783	FR
+hofkirchen	Hofkirchen		48.678	13.119	3712	DE
+білолуцьк	Bilolutsk	Білолуцьк	49.695	39.024	3695	UA
+muhlhausen ehingen	Mühlhausen-Ehingen		47.811	8.812	3669	DE
+taylor lake village	Taylor Lake Village		29.575	-95.050	3656	US
+muhlheim an der donau	Mühlheim an der Donau		48.031	8.884	3622	DE
+frumoasa	Frumoasa		46.450	25.850	3599	RO
+frumosu	Frumosu		47.617	25.650	3571	RO
+frumoasa	Frumoasa		46.663	26.542	3550	RO
+la dolores	La Dolores		18.375	-65.856	3534	PR
+la dormida	La Dormida		-33.347	-67.917	3533	AR
+桑坝	Sangba	桑坝	34.039	103.790	3525	CN
+hatchobori	Hatchōbori		35.675	139.775	3515	JP
+nieuw beijerland	Nieuw-Beijerland		51.812	4.343	3510	NL
+allennes les marais	Allennes-les-Marais		50.538	2.954	3488	FR
+san jeronimo zacualpan	San Jerónimo Zacualpan		19.241	-98.261	3485	MX
+muhlheim am bach	Mühlheim am Bach		48.379	8.697	3476	DE
+бальшавік	Bal’shavik	Бальшавік	54.004	27.567	3470	BY
+santa rita do trivelato	Santa Rita do Trivelato		-13.815	-55.276	3463	BR
+білогорськ	Belogorsk	Білогорськ	55.018	88.490	3452	RU
+san jeronimo ixtapantongo	San Jerónimo Ixtapantongo		19.540	-99.769	3449	MX
+горнореченскии	Gornorechenskiy	Горнореченский	44.264	135.114	3409	RU
+ignacio allende	Ignacio Allende		18.383	-92.844	3408	MX
+mouassue	Mouassué		5.562	-2.788	3391	CI
+мачухи	Machukhy	Мачухи	49.521	34.431	3337	UA
+santa rita de ibitipoca	Santa Rita de Ibitipoca		-21.563	-43.915	3301	BR
+kiyasovo	Kiyasovo		56.349	53.124	3265	RU
+нові білокоровичі	Novi Bilokorovychi	Нові Білокоровичі	51.115	28.055	3251	UA
+пищана	Pischchana	Пищана	48.129	29.731	3234	UA
+әиет	Ayatskiy	Әйет	52.862	61.526	3221	KZ
+santa rita	Santa Rita		15.619	120.870	3211	PH
+zingst	Zingst		54.436	12.689	3198	DE
+білоріченськии	Bilorichenskyi	Білоріченський	48.447	39.102	3194	UA
+pleuro	Pleuro		8.973	-5.772	3194	CI
+dumlupınar	Dumlupınar		38.854	29.977	3179	TR
+prikubanskiy	Prikubanskiy		45.002	41.179	3168	RU
+горное лоо	Gornoye Loo	Горное Лоо	43.713	39.605	3156	RU
+ladonia	Ladonia		32.468	-85.079	3142	US
+прыводзіна	Privodino	Прыводзіна	61.076	46.502	3140	RU
+ala	Ala		34.625	102.887	3136	CN
+әиет	Ayat	Әйет	52.836	62.521	3130	KZ
+allendale	Allendale		33.008	-81.308	3126	US
+kreva	Kreva		54.312	26.292	3100	BY
+san jeronimo	San Jerónimo		22.654	-102.493	3080	MX
+білоусівка	Bilousivka	Білоусівка	48.536	27.339	3057	UA
+ulaniv	Ulaniv		49.695	28.133	3038	UA
+λεωνιδιο	Leonídio	Λεωνίδιο	37.167	22.858	3020	GR
+λεωνιδιον	Leonídio	Λεωνίδιον	37.167	22.858	3020	GR
+cut bank	Cut Bank		48.633	-112.326	3002	US
+تیفاریتی	Tifariti	تیفاریتی	26.158	-10.559	3000	EH
+skævinge	Skævinge		55.908	12.150	2964	DK
+赤	Aka	赤	33.599	130.874	2960	JP
+avord	Avord		47.035	2.653	2957	FR
+semypolky	Semypolky		50.726	30.934	2939	UA
+axintele	Axintele		44.600	26.783	2912	RO
+fichtenberg	Fichtenberg		48.986	9.712	2894	DE
+wehringen	Wehringen		48.250	10.800	2877	DE
+fichtenwalde	Fichtenwalde		52.280	12.883	2874	DE
+la reid	La Reid		50.489	5.791	2874	BE
+larenguan	Larenguan		34.531	102.636	2870	CN
+xom muoi lam	Xóm Mười Lăm		19.223	105.657	2855	VN
+pleubian	Pleubian		48.842	-3.139	2804	FR
+entronque laredo salinas victoria	Entronque Laredo-Salinas Victoria		25.855	-100.247	2758	MX
+zuid beijerland	Zuid-Beijerland		51.751	4.368	2740	NL
+muhleberg	Mühleberg		46.955	7.261	2739	CH
+santa rita d oeste	Santa Rita d'Oeste		-20.144	-50.830	2733	BR
+горнии	Gornyy	Горний	47.816	40.204	2716	RU
+горныи	Gornyy	Горный	47.816	40.204	2716	RU
+santa rita copan	Santa Rita, Copan		14.867	-89.100	2704	HN
+alsheim	Alsheim		49.768	8.340	2691	DE
+santa rita do novo destino	Santa Rita do Novo Destino		-15.135	-49.120	2689	BR
+dumlan	Dumlan		7.428	125.882	2661	PH
+горныи балыклеи	Gornyy Balykley	Горный Балыклей	49.550	45.068	2656	RU
+ванчиковцы	Vanchikivtsi	Ванчиковцы	48.216	26.449	2656	UA
+ванчиківці	Vanchikivtsi	Ванчиківці	48.216	26.449	2656	UA
+santa rita	Santa Rita		20.442	-102.390	2638	MX
+laguna de santa rita	Laguna de Santa Rita		22.114	-100.847	2635	MX
+pleudihen sur rance	Pleudihen-sur-Rance		48.517	-1.967	2618	FR
+pleuven	Pleuven		47.906	-4.044	2598	FR
+ignacio allende	Ignacio Allende		24.475	-103.998	2588	MX
+frumoasa	Frumoasa		43.800	25.467	2587	RO
+verkh suyetka	Verkh-Suyetka		53.304	80.048	2580	RU
+san jeronimo bonchete	San Jerónimo Bonchete		19.631	-99.949	2564	MX
+san jeronimo de los jarros	San Jerónimo de los Jarros		19.879	-99.923	2555	MX
+jim brown	Jim Brown		-24.980	31.088	2552	ZA
+fustinana	Fustiñana		42.021	-1.485	2550	ES
+горни брег	Gornji Breg	Горни-Брег	45.920	20.018	2536	RS
+горнии брег	Gornji Breg	Горний Брег	45.920	20.018	2536	RS
+горньи брег	Gornji Breg	Горньи Брег	45.920	20.018	2536	RS
+ignacio allende	Ignacio Allende		19.345	-99.361	2525	MX
+білокоровичі	Bilokorovychi	Білокоровичі	51.107	28.016	2520	UA
+truchtersheim	Truchtersheim		48.663	7.608	2517	FR
+prikro ouelle	Prikro-Ouellé		7.303	-4.097	2509	CI
+des allemands	Des Allemands		29.824	-90.475	2505	US
+старии білоус	Staryi Bilous	Старий Білоус	51.492	31.212	2502	UA
+san jeronimo almoloya	San Jerónimo Almoloya		18.941	-98.011	2482	MX
+san jeronimo	San Jerónimo		19.243	-100.022	2472	MX
+santa rita	Santa Rita		-17.980	-63.371	2444	BO
+taylor	Taylor		31.165	-85.468	2402	US
+kelvedon hatch	Kelvedon Hatch		51.667	0.268	2400	GB
+san jeronimo	San Jerónimo		13.177	-87.136	2381	HN
+п ятихатка	Pyatikhatka	П’ятихатка	45.323	34.255	2375	UA
+człopa	Człopa		53.089	16.121	2370	PL
+muhlingen	Mühlingen		47.917	9.017	2370	DE
+muhlau	Mühlau		50.900	12.767	2340	DE
+білолісся	Bilolissya	Білолісся	45.892	29.699	2335	UA
+pleumeleuc	Pleumeleuc		48.184	-1.919	2330	FR
+नमच	Namche Bazaar	नाम्चे	27.805	86.711	2324	NP
+san jeronimo tlacochahuaya	San Jerónimo Tlacochahuaya		17.008	-96.582	2302	MX
+los llanos	Los Llanos		18.055	-66.406	2301	PR
+三宅	Miyake	三宅	34.090	139.519	2273	JP
+santa rita	Santa Rita		-27.519	-54.729	2273	AR
+los laureles	Los Laureles		19.488	-89.994	2251	MX
+allex	Allex		44.768	4.898	2245	FR
+kiln	Kiln		30.409	-89.435	2238	US
+rieschweiler muhlbach	Rieschweiler-Mühlbach		49.233	7.500	2201	DE
+wofford heights	Wofford Heights		35.707	-118.456	2200	US
+alleins	Alleins		43.704	5.162	2176	FR
+buxy	Buxy		46.714	4.704	2171	FR
+geuensee	Geuensee		47.200	8.107	2168	CH
+saint cyprien	Saint-Cyprien		45.535	4.234	2163	FR
+trucksville	Trucksville		41.304	-75.932	2152	US
+горностаевка	Gornostayevka	Горностаевка	45.278	36.186	2132	UA
+горностаівка	Gornostayevka	Горностаївка	45.278	36.186	2132	UA
+puvirnituq	Puvirnituq		60.036	-77.274	2129	CA
+walzenhausen	Walzenhausen		47.449	9.605	2120	CH
+fichtelberg	Fichtelberg		50.003	11.854	2111	DE
+port allegany	Port Allegany		41.811	-78.280	2091	US
+allendorf	Allendorf		50.749	8.184	2088	DE
+taylorsville	Taylorsville		35.922	-81.176	2078	US
+schitu frumoasa	Schitu Frumoasa		46.635	26.488	2057	RO
+tshituni	Tshituni		-22.904	30.035	2039	ZA
+zadareni	Zădăreni		46.133	21.218	2032	RO
+neinstedt	Neinstedt		51.749	11.087	2017	DE
+прывольны	Pryvol’ny	Прывольны	53.797	27.797	2000	BY
+staraya ladoga	Staraya Ladoga		59.999	32.294	2000	RU
+горно оризари	Gorno Orizari	Горно Оризари	41.686	21.735	1999	MK
+білоглинка	Beloglinka	Білоглинка	44.995	34.042	1989	UA
+auffargis	Auffargis		48.700	1.887	1983	FR
+muhldorf bei feldbach	Mühldorf bei Feldbach		46.939	15.908	1981	AT
+san jeronimo de araceo	San Jerónimo de Araceo		20.326	-101.182	1960	MX
+santa rita arriba	Santa Rita Arriba		9.333	-79.792	1960	PA
+taylor	Taylor		31.975	-86.233	1946	US
+بنه حسين کلولی	Shahrak-e Kūlūrī	بنه حسين کلولی	32.353	48.471	1941	IR
+lhuentse	Lhuentse		27.668	91.184	1935	BT
+wroxall	Wroxall		52.338	-1.669	1927	GB
+mordano	Mordano		44.397	11.808	1903	IT
+diepenheim	Diepenheim		52.200	6.556	1900	NL
+hagenberg im muhlkreis	Hagenberg im Mühlkreis		48.368	14.517	1884	AT
+ابی سفلی	Ābī-ye Soflá	آبی سفلی	36.030	48.605	1875	IR
+truccazzano	Truccazzano		45.485	9.470	1864	IT
+aigen im muhlkreis	Aigen im Mühlkreis		48.646	13.971	1861	AT
+san jeronimo tulija	San Jerónimo Tulijá		17.224	-91.790	1859	MX
+zell im fichtelgebirge	Zell im Fichtelgebirge		50.135	11.823	1857	DE
+mordy	Mordy		52.212	22.517	1843	PL
+buenavista de allende	Buenavista de Allende		17.001	-99.213	1841	MX
+auffay	Auffay		49.719	1.099	1826	FR
+allentown	Allentown		40.178	-74.583	1825	US
+puste ulany	Pusté Úľany		48.232	17.574	1819	SK
+білогородка	Bilohorodka	Білогородка	50.004	26.642	1816	UA
+allende	Allende		27.192	-109.908	1810	MX
+san jeronimo purenchecuaro	San Jerónimo Purenchécuaro		19.679	-101.612	1798	MX
+san jeronimo	San Jerónimo		14.627	-87.607	1789	HN
+jimbaran	Jimbaran		-8.791	115.160	1785	ID
+muhltroff	Mühltroff		50.539	11.928	1775	DE
+ladoix serrigny	Ladoix-Serrigny		47.067	4.883	1772	FR
+san jeronimo yahuiche	San Jerónimo Yahuiche		17.109	-96.770	1762	MX
+білозірка	Bilozirka	Білозірка	47.088	32.451	1757	UA
+haslach an der muhl	Haslach an der Mühl		48.576	14.040	1754	AT
+wroxall	Wroxall		50.616	-1.223	1753	GB
+танзыбеи	Tanzybey	Танзыбей	53.133	92.943	1743	RU
+allegany	Allegany		42.090	-78.494	1738	US
+пищане	Pishchane	Пищане	50.952	34.070	1734	UA
+affi	Affi		45.553	10.786	1733	IT
+laren	Laren		52.194	6.365	1730	NL
+σχισμα ελουντας	Schísma Eloúndas	Σχίσμα Ελούντας	35.258	25.728	1730	GR
+muhlhausen	Mühlhausen		49.754	10.776	1723	DE
+muhlenbach	Mühlenbach		48.250	8.117	1698	DE
+alle	Alle		47.425	7.130	1693	CH
+colonia ignacio allende	Colonia Ignacio Allende		19.357	-97.784	1693	MX
+antwerp	Antwerp		41.181	-84.741	1692	US
+san jeronimo taviche	San Jerónimo Taviche		16.714	-96.594	1688	MX
+santa rita	Santa Rita		14.917	-88.217	1687	HN
+uttigen	Uttigen		46.794	7.578	1673	CH
+aya prikro	Aya Prikro		7.280	-5.232	1663	CI
+jerome	Jerome		39.768	-89.681	1651	US
+білоусівка	Bilousivka	Білоусівка	49.941	32.377	1650	UA
+saint cyprien	Saint-Cyprien		44.869	1.042	1637	FR
+горныи	Gornyy	Горный	50.763	136.450	1625	RU
+naizin	Naizin		47.990	-2.833	1625	FR
+allende	Allende		20.721	-102.084	1618	MX
+mouanko	Mouanko		3.640	9.777	1604	CM
+hatch	Hatch		32.665	-107.153	1600	US
+boua kako	Boua Kako		6.149	-5.300	1598	CI
+pleucadeuc	Pleucadeuc		47.759	-2.376	1595	FR
+muhldorf	Mühldorf		47.897	13.950	1579	AT
+santa ana de allende	Santa Ana de Allende		21.125	-98.986	1575	MX
+frumuseni	Frumușeni		46.103	21.462	1570	RO
+dobcross	Dobcross		53.556	-2.013	1567	GB
+frumuselu	Frumușelu		46.278	27.352	1551	RO
+nerkin bazmaberd	Nerkin Bazmaberd		40.339	44.014	1537	AM
+korvenkyla	Korvenkylä		61.181	28.700	1536	FI
+vaglio basilicata	Vaglio Basilicata		40.666	15.914	1534	IT
+tynaarlo	Tynaarlo		53.078	6.617	1530	NL
+la resource	La Resource		13.745	-60.958	1521	LC
+ulanow	Ulanów		50.490	22.264	1520	PL
+los laureles	Los Laureles		-29.368	-59.736	1519	AR
+santa rita	Santa Rita		20.364	-97.817	1510	MX
+allendale	Allendale		38.445	-121.943	1506	US
+горна малина	Gorna Malina	Горна Малина	42.693	23.707	1501	BG
+zebowice	Zębowice		50.763	18.344	1500	PL
+білоярівка	Biloiarivka	Білоярівка	47.796	38.602	1497	UA
+semykozivka	Semykozivka		49.241	39.571	1492	UA
+گامیشلی یلقی	Gāmīshlī Yelqī	گامیشلی یلقی	36.988	54.549	1490	IR
+san jeronimo el grande	San Jerónimo el Grande		18.212	-100.502	1472	MX
+muhlanger	Mühlanger		51.850	12.750	1467	DE
+пищане	Pishchane	Пищане	51.508	25.167	1450	UA
+san jeronimo coaltepec	San Jerónimo Coaltepec		20.004	-97.866	1438	MX
+los limones	Los Limones		19.601	-102.530	1429	MX
+muhlenberg park	Muhlenberg Park		40.385	-75.941	1420	US
+горное	Hirne	Горное	48.060	38.199	1409	UA
+pleugueneuc	Pleugueneuc		48.398	-1.903	1403	FR
+bavorov	Bavorov		49.122	14.079	1401	CZ
+ignacio allende	Ignacio Allende		16.526	-92.992	1396	MX
+новии білоус	Novyi Bilous	Новий Білоус	51.536	31.189	1394	UA
+zekharya	Zekharya		31.709	34.945	1392	IL
+la reforma	La Reforma		19.596	-96.633	1389	MX
+santa rita	Santa Rita		16.132	-91.975	1389	MX
+san jeronimo totoltepec	San Jerónimo Totoltepec		19.315	-100.203	1383	MX
+pueblito de allende	Pueblito de Allende		26.989	-105.327	1381	MX
+los lorenzos	Los Lorenzos		21.072	-101.376	1380	MX
+bam	Bām		36.905	57.937	1368	IR
+lembach im muhlkreis	Lembach im Mühlkreis		48.495	13.895	1367	AT
+muhlen in taufers	Mühlen in Taufers		46.899	11.943	1366	IT
+la reforma	La Reforma		16.624	-97.845	1362	MX
+бірлестік	Birlestik	Бірлестік	53.584	68.354	1354	KZ
+san jose villa de allende	San José Villa de Allende		19.375	-100.149	1354	MX
+boyd	Boyd		33.079	-97.565	1335	US
+поселок опытно показательного хозяиства ермолино	Yermolino	Посёлок Опытно-Показательного Хозяйства Ермолино	56.149	37.491	1334	RU
+los lotes	Los Lotes		9.125	-79.291	1323	PA
+mordino	Mordino		61.353	51.896	1323	RU
+affile	Affile		41.884	13.099	1320	IT
+santa rita	Santa Rita		22.912	-102.418	1320	MX
+ubilio garcia	Ubilio García		17.084	-91.472	1318	MX
+taylor	Taylor		56.153	-120.681	1317	CA
+bobulesti	Bobulești		47.751	27.227	1314	RO
+prikazy	Příkazy		49.644	17.143	1311	CZ
+alzonne	Alzonne		43.254	2.176	1308	FR
+taylorsville	Taylorsville		31.830	-89.428	1302	US
+port hood	Port Hood		46.017	-61.532	1300	CA
+sankt martin im muhlkreis	Sankt Martin im Mühlkreis		48.416	14.038	1300	AT
+la reforma	La Reforma		21.999	-100.095	1296	MX
+hofkirchen im traunkreis	Hofkirchen im Traunkreis		48.143	14.378	1293	AT
+nerkene	Nerkéné		9.096	-5.720	1293	CI
+los lirios	Los Lirios		18.500	-95.389	1292	MX
+allentsteig	Allentsteig		48.697	15.328	1291	AT
+sedrina	Sedrina		45.781	9.624	1276	IT
+білоусівка	Bilousivka	Білоусівка	47.422	31.533	1274	UA
+muhlbach am hochkonig	Mühlbach am Hochkönig		47.377	13.129	1271	AT
+neumarkt im muhlkreis	Neumarkt im Mühlkreis		48.428	14.484	1270	AT
+muhlethurnen	Mühlethurnen		46.813	7.509	1265	CH
+беранци	Beranci	Беранци	41.160	21.360	1264	MK
+kakopetria	Kakopetriá		34.988	32.905	1255	CY
+hochstadt im fichtelgebirge	Höchstädt im Fichtelgebirge		50.102	12.087	1225	DE
+tsabit	Tsabit		28.350	-0.224	1224	DZ
+усово тупік	Usovo-Tupik	Усово-Тупік	55.730	37.220	1223	RU
+rio rita	Río Rita		9.309	-79.791	1222	PA
+muhlehalde	Mühlehalde		47.283	8.534	1220	CH
+cypress quarters	Cypress Quarters		27.252	-80.814	1215	US
+伊平屋	Iheya	伊平屋	27.019	127.974	1214	JP
+la reforma	La Reforma		21.074	-98.870	1212	MX
+la remuee	La Remuée		49.528	0.403	1207	FR
+larequille	Larequille		46.252	2.702	1205	FR
+ladon	Ladon		48.003	2.537	1203	FR
+pleumartin	Pleumartin		46.738	0.766	1196	FR
+pleugriffet	Pleugriffet		47.987	-2.685	1194	FR
+fraccionamiento riberas de san jeronimo	Fraccionamiento Riberas de San Jerónimo		17.113	-96.777	1191	MX
+pleumeur gautier	Pleumeur-Gautier		48.802	-3.157	1186	FR
+si umu	Si’umu		-14.009	-171.777	1183	WS
+santa rita	Santa Rita		21.982	-99.844	1178	MX
+ignacio allende concepcion	Ignacio Allende (Concepción)		20.011	-97.634	1175	MX
+گوروان	Gowravān	گوروان	37.450	45.904	1172	IR
+muhl rosin	Mühl Rosin		53.764	12.214	1168	DE
+la regrippiere	La Regrippière		47.181	-1.176	1167	FR
+mouatro	Mouatro		7.059	-8.272	1165	CI
+san jeronimo xayacatlan	San Jerónimo Xayacatlán		18.220	-97.913	1163	MX
+пища	Pishcha	Пища	51.609	23.822	1162	UA
+oorbeek	Oorbeek		50.799	4.892	1158	BE
+wehr	Wehr		50.417	7.217	1152	DE
+lotialga	Lotialga		8.860	-5.570	1148	CI
+білогорівка	Bilohorivka	Білогорівка	48.926	38.247	1142	UA
+alleghenyville	Alleghenyville		40.234	-75.989	1134	US
+cayırbası	Çayırbaşı		41.151	29.649	1132	TR
+fenais da ajuda	Fenais da Ajuda		37.851	-25.324	1131	PT
+allerheiligen bei wildon	Allerheiligen bei Wildon		46.914	15.554	1124	AT
+la dominelais	La Dominelais		47.762	-1.688	1123	FR
+nerkin sasnashen	Nerkin Sasnashen		40.356	43.992	1114	AM
+stazione di allerona	Stazione di Allerona		42.785	12.037	1107	IT
+los liros	Los Liros		16.740	-98.217	1095	MX
+san jeronimo axochitlan	San Jerónimo Axochitlán		18.278	-97.263	1088	MX
+bandar e mo allem	Bandar-e Mo‘allem		26.658	55.050	1086	IR
+la reforma	La Reforma		18.304	-96.316	1085	MX
+muhlen eichsen	Mühlen Eichsen		53.758	11.250	1083	DE
+coucy le chateau auffrique	Coucy-le-Château-Auffrique		49.521	3.324	1082	FR
+پیر سهراب	Pīr Sohrāb	پیر سهراب	25.734	60.877	1081	IR
+saint cyprien	Saint-Cyprien		47.896	-69.020	1078	CA
+santa rita	Santa Rita		23.944	-102.917	1076	MX
+stover	Stover		38.441	-92.992	1074	US
+allegre	Allègre		45.200	3.712	1070	FR
+la remaudiere	La Remaudière		47.238	-1.244	1068	FR
+allende	Allende		19.539	-97.597	1064	MX
+santa rita	Santa Rita		19.167	-96.260	1056	MX
+esparragosa de lares	Esparragosa de Lares		38.975	-5.270	1054	ES
+mouanatrindri	Mouanatrindri		-12.900	45.098	1054	YT
+kakohoro	Kakohoro		9.854	-6.910	1052	CI
+пуків	Pukiv	Пуків	49.395	24.696	1052	UA
+muhlhausen	Mühlhausen		48.577	9.657	1049	DE
+san jeronimo	San Jerónimo		14.967	-88.867	1046	HN
+dealu frumos	Dealu Frumos		45.186	25.413	1041	RO
+pleudaniel	Pleudaniel		48.768	-3.142	1041	FR
+hyriavi iskivtsi	Hyriavi Iskivtsi		50.426	33.310	1040	UA
+los llanitos	Los Llanitos		13.287	-87.334	1040	HN
+rainbach im muhlkreis	Rainbach im Mühlkreis		48.558	14.474	1037	AT
+горностаиполь	Hornostaypil	Горностайполь	51.069	30.251	1033	UA
+горностаипіль	Hornostaypil	Горностайпіль	51.069	30.251	1033	UA
+пищане	Pishchane	Пищане	49.741	34.153	1029	UA
+taylorsville	Taylorsville		38.032	-85.342	1028	US
+kakoubroukro	Kakoubroukro		6.846	-5.137	1020	CI
+rians	Rians		47.179	2.614	1020	FR
+cayırdere	Çayırdere		38.219	39.574	1020	TR
+jerome	Jerome		40.209	-78.984	1017	US
+pouilly les feurs	Pouilly-lès-Feurs		45.798	4.233	1015	FR
+taylors falls	Taylors Falls		45.402	-92.652	1014	US
+біловод	Bilovod	Біловод	50.670	33.465	1011	UA
+saint ouen des alleux	Saint-Ouen-des-Alleux		48.328	-1.426	1004	FR
+santa rita	Santa Rita		8.860	-79.880	987	PA
+pylkonmaki	Pylkönmäki		62.667	24.800	981	FI
+san jeronimo coatlan	San Jerónimo Coatlán		16.232	-96.869	961	MX
+muhldorf	Mühldorf		46.860	13.354	935	AT
+san jeronimo silacayoapilla	San Jerónimo Silacayoapilla		17.811	-97.845	903	MX
+vaglia	Vaglia		43.911	11.280	885	IT
+san jeronimo tecoatl	San Jerónimo Tecóatl		18.167	-96.913	869	MX
+reichenau im muhlkreis	Reichenau im Mühlkreis		48.457	14.349	860	AT
+azzio	Azzio		45.885	8.709	764	IT
+білоцерківка	Bilotserkivka	Білоцерківка	49.675	33.787	699	UA
+jedenspeigen	Jedenspeigen		48.498	16.872	674	AT
+bavois	Bavois		46.684	6.567	662	CH
+alleghe	Alleghe		46.407	12.023	656	IT
+truchas	Truchas		42.261	-6.436	647	ES
+dieppe bay town	Dieppe Bay Town		17.415	-62.814	592	KN
+korvekula	Kõrveküla		58.424	26.782	571	EE
+castel ritaldi	Castel Ritaldi		42.822	12.674	569	IT
+llocnou de sant jeroni	Llocnou de Sant Jeroni		38.917	-0.283	568	ES
+riano	Riaño		42.977	-5.004	531	ES
+lares	Lares		-13.104	-72.044	522	PE
+amusco	Amusco		42.173	-4.470	494	ES
+boydton	Boydton		36.668	-78.388	416	US
+allerheiligen im muhlkreis	Allerheiligen im Mühlkreis		48.302	14.651	403	AT
+allerona	Allerona		42.812	11.975	388	IT
+muhlgraben	Mühlgraben		46.887	16.039	376	AT
+sankt gotthard im muhlkreis	Sankt Gotthard im Mühlkreis		48.380	14.132	322	AT
+muhldorf	Mühldorf		48.374	15.347	303	AT
+muhlen	Mühlen		47.031	14.508	294	AT
+ottenschlag im muhlkreis	Ottenschlag im Mühlkreis		48.466	14.385	201	AT
+taylor	Taylor		41.770	-99.379	177	US
+frumales	Frumales		41.383	-4.186	172	ES
+atajate	Atajate		36.640	-5.246	170	ES
+peralejos de las truchas	Peralejos de las Truchas		40.593	-1.910	167	ES
+amusquillo	Amusquillo		41.749	-4.301	162	ES
+allepuz	Allepuz		40.493	-0.725	151	ES
+vaglio serra	Vaglio Serra		44.796	8.339	151	IT
+los llanitos	Los Llanitos		8.599	-80.093	146	PA
+san jeronimo sosola	San Jerónimo Sosola		17.367	-97.033	95	MX
+haibach im muhlkreis	Haibach im Mühlkreis		48.444	14.344	70	AT
+allein	Allein		45.807	7.273	65	IT
+muhlbachl	Mühlbachl		47.133	11.450	57	AT

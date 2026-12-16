@@ -1,0 +1,590 @@
+ATWN-SMALL	1	250
+wiefelstede	Wiefelstede		53.256	8.117	14775	DE
+карловка	Karlivka	Карловка	49.455	35.135	14470	UA
+карлівка	Karlivka	Карлівка	49.455	35.135	14470	UA
+νεα μαινεμενη	Meneméni	Νέα Μαινεμένη	40.658	22.897	14297	GR
+altes lager	Altes Lager		48.418	9.536	14092	DE
+calapor	Calapor		15.465	73.847	14077	IN
+calarasi	Călăraşi		47.255	28.310	14066	MD
+بيله سوار	Bīleh Savār	بيله سوار	39.380	48.355	14000	IR
+te awamutu	Te Awamutu		-38.008	175.330	14000	NZ
+groß zimmern	Groß-Zimmern		49.874	8.829	13870	DE
+chkalovsk	Chkalovsk		56.765	43.247	13577	RU
+宜居	Yiju	宜居	28.877	108.591	13557	CN
+denzlingen	Denzlingen		48.067	7.883	13511	DE
+bagohouo	Bagohouo		6.890	-7.193	13441	CI
+soddy daisy	Soddy-Daisy		35.236	-85.191	13171	US
+rumilly	Rumilly		45.861	5.945	13077	FR
+溪口	Xikou	溪口	28.601	108.919	13059	CN
+calan	Călan		45.733	22.983	12782	RO
+покровское	Pokrovskoye	Покровское	47.414	38.899	12576	RU
+bolanos de calatrava	Bolaños de Calatrava		38.907	-3.663	12490	ES
+wilmington	Wilmington		39.445	-83.829	12449	US
+bosilovo	Bosilovo		41.441	22.728	12447	MK
+kurskaya	Kurskaya		44.043	44.455	12036	RU
+kursunlu	Kurşunlu		40.841	33.260	11956	TR
+ronchi dei legionari	Ronchi dei Legionari		45.827	13.504	11902	IT
+kuhalur	Kuhalur		11.434	77.496	11753	IN
+карло марксове	Sofiyivka	Карло-Марксове	48.264	38.159	11458	UA
+карло марксово	Sofiyivka	Карло-Марксово	48.264	38.159	11458	UA
+saavedra	Saavedra		-38.787	-73.397	11384	CL
+северное	Syeverne	Северное	48.096	38.684	11314	UA
+kimberley	Kimberley		52.983	-1.267	11273	GB
+bagodine	Bagodine		16.240	-13.722	11263	MR
+kursavka	Kursavka		44.462	42.504	11043	RU
+coite do noia	Coité do Nóia		-9.632	-36.579	11036	BR
+северск	Siversk	Северск	48.865	38.097	10875	UA
+kursenai	Kuršėnai		56.003	22.937	10829	LT
+瑞江	Mizue	瑞江	35.694	139.895	10827	JP
+νεα μηχανιωνα	Néa Michanióna	Νέα Μηχανιώνα	40.464	22.862	10784	GR
+покровка	Pokrovka	Покровка	43.951	131.638	10614	RU
+tobly bangolo	Tobly Bangolo		6.743	-7.189	10552	CI
+هريس	Herīs	هريس	38.248	47.117	10515	IR
+lyakhovichi	Lyakhovichi		53.039	26.263	10473	BY
+建平	Jianping	建平	31.045	109.925	10464	CN
+calabazar de sagua	Calabazar de Sagua		22.646	-79.896	10455	CU
+nova dubnica	Nová Dubnica		48.935	18.146	10425	SK
+biskupiec	Biskupiec		53.865	20.957	10340	PL
+hoeilaart	Hoeilaart		50.767	4.468	10272	BE
+la calamine	La Calamine		50.718	6.011	10232	BE
+eybens	Eybens		45.148	5.750	10195	FR
+calasparra	Calasparra		38.230	-1.700	10178	ES
+shasta lake	Shasta Lake		40.680	-122.371	10159	US
+weeze	Weeze		51.627	6.198	10131	DE
+sulecin	Sulęcin		52.444	15.117	10090	PL
+сартана	Sartana	Сартана	47.175	37.692	10070	UA
+kwale	Kwale		-4.174	39.452	10063	KE
+campobello di licata	Campobello di Licata		37.258	13.918	10047	IT
+νεα μουδανια	Néa Moudhaniá	Νέα Μουδανιά	40.244	23.285	10042	GR
+lordelo	Lordelo		41.235	-8.403	10035	PT
+legian	Legian		-8.704	115.170	10000	ID
+upminster	Upminster		51.556	0.256	10000	GB
+kozarska dubica	Kozarska Dubica		45.177	16.809	9959	BA
+kestell	Kestell		-28.311	28.704	9907	ZA
+покровское	Pokrovske	Покровское	47.981	36.234	9868	UA
+покровське	Pokrovske	Покровське	47.981	36.234	9868	UA
+покровск	Pokrovsk	Покровск	61.479	129.139	9763	RU
+покровскаи	Pokrovsk	Покровскай	61.479	129.139	9763	RU
+покровськ	Pokrovsk	Покровськ	61.479	129.139	9763	RU
+gekhi	Gekhi		43.164	45.472	9714	RU
+danville	Danville		39.761	-86.526	9614	US
+santa rosa de calamuchita	Santa Rosa de Calamuchita		-32.064	-64.540	9504	AR
+calatrava	Calatrava		10.595	123.484	9489	PH
+dumar kachhar	Dumar Kachhar		23.169	82.111	9480	IN
+ono niimachi	Ono-niimachi		37.287	140.633	9471	JP
+kimbo	Kimbo		10.400	-13.550	9326	GN
+calamar	Calamar		10.253	-74.916	9180	CO
+huichapan	Huichapan		20.376	-99.649	9051	MX
+тячeв	Tyachiv	Тячeв	48.011	23.572	9019	UA
+calandula	Calandula		-9.090	15.954	9000	AO
+calandula	Calandula		-13.467	19.617	9000	AO
+kitimat	Kitimat		54.052	-128.653	8987	CA
+сремски карловци	Sremski Karlovci	Сремски Карловци	45.203	19.934	8839	RS
+срэмскі карлауцы	Sremski Karlovci	Срэмскі-Карлаўцы	45.203	19.934	8839	RS
+calai	Calai		-17.889	19.771	8741	AO
+aldrich garden	Aldrich Garden		22.281	114.229	8644	HK
+покровка	Pokrovka	Покровка	42.736	71.610	8522	KG
+bagnara calabra	Bagnara Calabra		38.288	15.806	8505	IT
+sulebhavi	Sulebhāvi		15.896	74.655	8503	IN
+kaure shah zerin	Kaure Shah Zerin		30.842	73.108	8475	PK
+jouy en josas	Jouy-en-Josas		48.759	2.170	8383	FR
+geroskipou	Geroskipou		34.761	32.448	8355	CY
+тосон цэнгэл	Tsengel	Тосон-Цэнгэл	49.478	100.889	8348	MN
+absecon	Absecon		39.428	-74.496	8317	US
+qarqaraly	Qarqaraly		49.412	75.472	8195	KZ
+песочныи	Pesochnyy	Песочный	60.123	30.164	8130	RU
+αλμυρος	Almyrós	Αλμυρός	39.182	22.759	7955	GR
+gahini	Gahini		-1.841	30.482	7917	RW
+wilmington manor	Wilmington Manor		39.687	-75.584	7889	US
+bagouri	Bagouri		7.130	-6.815	7858	CI
+имени карла либкнехта	Imeni Karla Libknekhta	Имени Карла Либкнехта	51.620	35.476	7773	RU
+северныи	Severnyy	Северный	50.675	36.559	7752	RU
+benjamin aceval	Benjamín Aceval		-24.997	-57.552	7751	PY
+زرگان	Zargān-e Karāneh	زرگان	31.366	48.760	7744	IR
+شهرک زرگان	Zargān-e Karāneh	شهرک زرگان	31.366	48.760	7744	IR
+gerolstein	Gerolstein		50.222	6.660	7664	DE
+bahramtepe	Bahramtepe		39.745	47.955	7442	AZ
+sirgora	Sirgora		22.206	78.883	7430	IN
+kimberley	Kimberley		49.671	-115.978	7425	CA
+muiden	Muiden		52.330	5.069	7325	NL
+vaqueros	Vaqueros		-24.696	-65.410	7324	AR
+عمرو اباد	Manz̧arīyeh	عمرو آباد	31.945	51.872	7164	IR
+calatagan	Calatagan		13.588	124.207	7132	PH
+apprompron	Apprompron		6.292	-3.315	7102	CI
+сахновщина	Sakhnovshchyna	Сахновщина	49.150	35.873	7010	UA
+сахноушчына	Sakhnovshchyna	Сахноўшчына	49.150	35.873	7010	UA
+kachug	Kachug		53.962	105.886	6971	RU
+criuleni	Criuleni		47.213	29.158	6932	MD
+kimbimbi	Kimbimbi		-0.622	37.365	6826	KE
+licab	Licab		15.544	120.763	6783	PH
+gerolzhofen	Gerolzhofen		49.900	10.348	6781	DE
+huicungo	Huicungo		-7.319	-76.776	6757	PE
+bagontapay	Bagontapay		6.859	124.909	6747	PH
+kimberly	Kimberly		44.272	-88.339	6744	US
+calamba	Calamba		8.559	123.642	6738	PH
+calarasi	Călăraşi		44.205	27.314	6687	RO
+calarasi	Călăraşi		43.793	24.044	6632	RO
+akaren	Akaren		28.317	129.933	6629	JP
+покровка вторая	Pryazovske	Покровка Вторая	46.731	35.641	6578	UA
+покровка друга	Pryazovske	Покровка Друга	46.731	35.641	6578	UA
+северо енисеискии	Severo-Yeniseyskiy	Северо-Енисейский	60.376	93.030	6564	RU
+заокскии	Zaokskiy	Заокский	54.730	37.397	6480	RU
+bagong bayan ii a	Bagong Bayan II-A		14.068	121.319	6471	PH
+bagolieoua	Bagoliéoua		6.168	-6.533	6446	CI
+cala rajada	Cala Rajada		39.712	3.463	6390	ES
+dul durga	Dul’durga		50.674	113.589	6382	RU
+sulejow	Sulejów		51.354	19.885	6332	PL
+wilmore	Wilmore		37.862	-84.662	6247	US
+danville	Danville		34.415	-87.088	6242	US
+kwali	Kwali		8.883	7.019	6229	NG
+dubnany	Dubňany		48.917	17.090	6179	CZ
+calamonte	Calamonte		38.889	-6.388	6117	ES
+zimmern ob rottweil	Zimmern ob Rottweil		48.167	8.594	6061	DE
+dubna	Dubna		54.154	36.961	6019	RU
+calabugao	Calabugao		8.456	125.159	5982	PH
+akarp	Åkarp		55.654	13.111	5959	SE
+shashe mooke	Shashe Mooke		-21.188	27.379	5897	BW
+kozaki	Kōzaki		35.900	140.400	5884	JP
+kozawa	Kozawa		42.971	140.679	5772	JP
+kauranwali	Kaurānwāli		30.384	74.064	5770	IN
+calafindesti	Calafindeşti		47.850	26.117	5764	RO
+溪口	Xikou	溪口	30.610	108.339	5695	CN
+wilmington	Wilmington		41.308	-88.147	5694	US
+齐哈玛	Qihama	齐哈玛	33.381	101.986	5658	CN
+kozare	Kozarë		40.831	19.901	5622	AL
+james calata	James Calata		-31.121	26.807	5590	ZA
+taoudi	Taoudi		8.137	-3.435	5571	CI
+chaah bahru	Chaah Bahru		2.099	103.022	5509	MY
+τσερι	Tséri	Τσέρι	35.073	33.323	5498	CY
+bagong sikat	Bagong Sikat		12.367	121.062	5468	PH
+akarsu	Akarsu		37.226	41.051	5440	TR
+skoropuskovskiy	Skoropuskovskiy		56.367	38.167	5434	RU
+bahrampur	Bahrāmpur		32.131	75.396	5432	IN
+gbeugrehoa	Gbeugréhoa		6.205	-6.338	5423	CI
+mmathete	Mmathete		-25.322	25.269	5421	BW
+corigliano calabro	Corigliano Calabro		39.596	16.519	5402	IT
+kachrauli	Kachrauli		29.458	76.949	5400	IN
+akarp	Åkarp		58.233	13.650	5393	SE
+северное	Severnoye	Северное	56.350	78.365	5373	RU
+argamasilla de calatrava	Argamasilla de Calatrava		38.730	-4.076	5371	ES
+zimmerman	Zimmerman		45.443	-93.590	5350	US
+donji miholjac	Donji Miholjac		45.761	18.167	5330	HR
+mugnano del cardinale	Mugnano del Cardinale		40.942	14.636	5312	IT
+kitim	Kitim		32.438	35.897	5292	JO
+moral de calatrava	Moral de Calatrava		38.830	-3.578	5236	ES
+moab	Moab		38.573	-109.550	5235	US
+الخنزيرة	Al Khinzīrah	الخنزيرة	31.051	35.606	5231	JO
+амурзет	Amurzet	Амурзет	47.694	131.096	5213	RU
+cala millor	Cala Millor		39.605	3.387	5197	ES
+ایسک	Āyask	آیسک	33.887	58.382	5143	IR
+kiti	Kíti		34.849	33.575	5136	CY
+kauran	Kauran		6.795	124.470	5120	PH
+mosli pt i	Mosli Pt I		24.860	92.477	5087	IN
+урыв покровка	Uryv-Pokrovka	Урыв-Покровка	51.116	39.164	5074	RU
+木葉	Konoha	木葉	32.919	130.627	5045	JP
+suleqan	Sūleqān		35.822	51.265	5013	IR
+покрово пригородное	Pokrovo-Prigorodnoye	Покрово-Пригородное	52.683	41.423	5012	RU
+lord s bank	Lord’s Bank		17.545	-88.333	4876	BZ
+aknoul	Aknoul		34.654	-3.868	4807	MA
+zimmi	Zimmi		7.314	-11.308	4796	SL
+el akarta	El Akarta		32.674	-9.095	4770	MA
+северное	Severnoye	Северное	54.093	52.542	4695	RU
+danville	Danville		40.963	-76.613	4689	US
+la calzada de calatrava	La Calzada de Calatrava		38.703	-3.776	4633	ES
+calatafimi	Calatafimi		37.914	12.864	4572	IT
+покровское	Pokrovskoye	Покровское	52.607	36.868	4566	RU
+покровское ленинскии	Pokrovskoye	Покровское Ленинский	52.607	36.868	4566	RU
+lordelo	Lordelo		41.374	-8.380	4560	PT
+calatugas	Calatugas		9.169	118.224	4542	PH
+danville	Danville		42.913	-71.124	4537	US
+calantas	Calantas		15.019	120.518	4519	PH
+calanas	Calañas		37.656	-6.880	4506	ES
+rancho calaveras	Rancho Calaveras		38.127	-120.858	4489	US
+kesteren	Kesteren		51.935	5.569	4455	NL
+do kuhak	Do Kūhak		29.792	52.416	4453	IR
+acevedo	Acevedo		1.805	-75.890	4451	CO
+zverinogolovskoye	Zverinogolovskoye		54.454	64.852	4400	RU
+calauag	Calauag		10.668	119.570	4379	PH
+kimbiri	Kimbiri		-12.619	-73.788	4369	PE
+থওগ	Theog	থেওগ	31.122	77.358	4353	IN
+calaba	Calaba		17.618	120.616	4348	PH
+calamocha	Calamocha		40.919	-1.298	4313	ES
+kacha	Kacha		44.776	33.544	4282	UA
+kazimierz biskupi	Kazimierz Biskupi		52.311	18.166	4280	PL
+calaba	Calaba		15.300	120.874	4229	PH
+bagong barrio	Bagong Barrio		14.890	120.941	4205	PH
+ust kachka	Ust’-Kachka		58.004	55.672	4190	RU
+водстрои	Vodstroy	Водстрой	48.842	44.558	4173	RU
+saint calais	Saint-Calais		47.920	0.744	4121	FR
+moabi	Moabi		-2.422	11.001	4108	GA
+calatabiano	Calatabiano		37.820	15.231	4102	IT
+sebt jahjouh	Sebt Jahjouh		33.716	-5.669	4094	MA
+kozarmisleny	Kozármisleny		46.030	18.292	4093	HU
+νεα μαγνησια	Néa Magnisía	Νέα Μαγνησία	40.688	22.846	4088	GR
+calangianus	Calangianus		40.920	9.193	4086	IT
+raschau	Raschau		50.531	12.833	4085	DE
+پیر یوسفیان	Pīr Yūsefīān	پیر یوسفیان	36.159	50.025	4071	IR
+طول	Ţabl	طول	26.757	55.726	4069	IR
+campo calabro	Campo Calabro		38.216	15.659	4003	IT
+calarasi	Călăraşi		47.606	27.260	3962	RO
+северомуиск	Severomuysk	Северомуйск	56.177	113.570	3962	RU
+fuente vaqueros	Fuente Vaqueros		37.220	-3.783	3955	ES
+gonars	Gonars		45.897	13.244	3938	IT
+wilmer	Wilmer		32.589	-96.685	3928	US
+imeni tsyurupy	Imeni Tsyurupy		55.496	38.651	3926	RU
+argyle	Argyle		33.121	-97.183	3905	US
+hyzne	Hyżne		49.918	22.181	3900	PL
+סלאמה	Salama	סלאמה	32.893	35.371	3878	IL
+סלמה	Salama	סלמה	32.893	35.371	3878	IL
+ilok	Ilok		45.222	19.377	3842	HR
+покровское	Pokrovskoye	Покровское	43.289	46.665	3827	RU
+cala d or	Cala d'Or		39.378	3.235	3823	ES
+северныи	Severnyy	Северный	56.733	37.650	3796	RU
+haltwhistle	Haltwhistle		54.971	-2.457	3791	GB
+рудозем	Rudozem	Рудозем	41.488	24.849	3783	BG
+santo domingo keste	Santo Domingo Kesté		19.500	-90.511	3763	MX
+kozatske	Kozatske		46.786	33.350	3746	UA
+calamar	Calamar		1.960	-72.653	3745	CO
+suleymanlı	Süleymanlı		38.984	27.776	3718	TR
+νεα μανολαδα	Néa Manoláda	Νέα Μανολάδα	38.054	21.382	3696	GR
+νεα μανολας	Néa Manoláda	Νέα Μανολάς	38.054	21.382	3696	GR
+geroldswil	Geroldswil		47.422	8.411	3681	CH
+skorodnoye	Skorodnoye		51.071	37.228	3677	RU
+koza	Koza		10.868	13.882	3665	CM
+macvanska mitrovica	Mačvanska Mitrovica		44.967	19.593	3661	RS
+kimbila	Kimbila		20.934	-89.125	3633	MX
+calanda	Calanda		40.942	-0.232	3630	ES
+wespelaar	Wespelaar		50.961	4.640	3612	BE
+kimberly	Kimberly		42.534	-114.365	3610	US
+северное	Severnoye	Северное	44.832	42.858	3607	RU
+chkalovskoye	Chkalovskoye		44.838	133.044	3606	RU
+kozachi laheri	Kozachi Laheri		46.705	32.982	3587	UA
+покровское	Pokrovskoye	Покровское	56.470	61.609	3573	RU
+skorcz	Skórcz		53.794	18.526	3564	PL
+pen argyl	Pen Argyl		40.869	-75.255	3541	US
+bosingen	Bösingen		48.233	8.550	3501	DE
+kursunlu	Kurşunlu		40.037	29.660	3461	TR
+сырскии	Syrskoye	Сырский	52.571	39.531	3454	RU
+сырское	Syrskoye	Сырское	52.571	39.531	3454	RU
+мшинская	Mshinskaya	Мшинская	59.015	29.943	3450	RU
+kwaluseni	Kwaluseni		-26.477	31.333	3395	SZ
+calape	Calape		9.892	123.875	3367	PH
+северка	Severka	Северка	56.869	60.301	3325	RU
+morano calabro	Morano Calabro		39.841	16.138	3310	IT
+calaf	Calaf		41.733	1.514	3306	ES
+lordstown	Lordstown		41.166	-80.858	3300	US
+mount shasta	Mount Shasta		41.310	-122.312	3296	US
+tlamaco san geronimo tlamaco	Tlamaco (San Gerónimo Tlamaco)		20.035	-99.229	3285	MX
+kuhanjan	Kūhanjān		29.230	52.959	3281	IR
+kachtem	Kachtem		50.933	3.194	3276	BE
+kachujan gaon	Kachujan Gaon		27.498	95.364	3246	IN
+gerolsbach	Gerolsbach		48.493	11.361	3244	DE
+skorokhodove	Skorokhodove		49.774	35.074	3238	UA
+bosisio parini	Bosisio Parini		45.801	9.290	3223	IT
+geroldsgrun	Geroldsgrün		50.333	11.600	3189	DE
+bahreghan	Bahreghān		30.213	52.018	3167	IR
+calascibetta	Calascibetta		37.590	14.272	3167	IT
+ближне песочное	Blizhne-Pesochnoye	Ближне-Песочное	55.346	42.102	3156	RU
+подгорная покровка	Podgorodnyaya Pokrovka	Подгорная Покровка	51.828	54.987	3123	RU
+подгородняя покровка	Podgorodnyaya Pokrovka	Подгородняя Покровка	51.828	54.987	3123	RU
+bosingen	Bösingen		46.892	7.228	3118	CH
+ibwayn	‘Ibwayn		32.031	35.200	3077	PS
+calatorao	Calatorao		41.522	-1.347	3047	ES
+taoudenni	Taoudenni		22.677	-3.979	3019	ML
+песочное	Pesochnoye	Песочное	58.006	39.177	3005	RU
+torralba de calatrava	Torralba de Calatrava		39.018	-3.751	2993	ES
+bagombong	Bagombong		14.341	121.377	2984	PH
+calais	Calais		45.184	-67.277	2980	US
+beaminster	Beaminster		50.809	-2.739	2957	GB
+calape	Calape		10.274	122.974	2954	PH
+chapadao do lageado	Chapadão do Lageado		-27.591	-49.554	2950	BR
+valle de vaquerias	Valle de Vaquerías		25.633	-100.147	2908	MX
+kimberly	Kimberly		33.773	-86.814	2892	US
+apprieu	Apprieu		45.396	5.500	2854	FR
+calape	Calape		11.176	124.034	2832	PH
+rumillies	Rumillies		50.621	3.443	2818	BE
+aldrans	Aldrans		47.250	11.450	2808	AT
+pralboino	Pralboino		45.267	10.218	2795	IT
+lagerdorf	Lägerdorf		53.888	9.572	2790	DE
+покровское	Pokrovske	Покровское	47.552	34.152	2774	UA
+покровське	Pokrovske	Покровське	47.552	34.152	2774	UA
+pozuelo de calatrava	Pozuelo de Calatrava		38.583	-3.833	2762	ES
+calabaca	Calabaca		14.300	122.434	2749	PH
+calamba	Calamba		10.175	123.283	2719	PH
+calamba	Calamba		9.104	125.594	2713	PH
+calaya	Calaya		10.492	122.626	2713	PH
+calatele	Călăţele		46.767	23.017	2689	RO
+амурское	Amurskoye	Амурское	45.278	34.128	2687	UA
+амурське	Amurskoye	Амурське	45.278	34.128	2687	UA
+calamagui east	Calamagui East		17.488	121.768	2671	PH
+carrion de calatrava	Carrión de Calatrava		39.019	-3.817	2669	ES
+novi kozarci	Novi Kozarci		45.782	20.623	2668	RS
+bagong sikat	Bagong-Sikat		15.480	121.307	2665	PH
+tjudo	Tjudö		60.333	19.950	2630	AX
+kachina village	Kachina Village		35.097	-111.693	2622	US
+calape	Calape		11.943	125.021	2587	PH
+calantas	Calantas		13.972	120.775	2564	PH
+gug tappeh	Gūg Tappeh		37.002	46.004	2548	IR
+calarasi	Călăraşi		46.483	23.867	2544	RO
+calantac	Calantac		17.909	121.723	2541	PH
+suletea	Şuletea		46.289	27.912	2535	RO
+lordsburg	Lordsburg		32.350	-108.709	2531	US
+calangain	Calangain		14.898	120.559	2526	PH
+two wells	Two Wells		-34.593	138.514	2515	AU
+cala sur	Cala Sur		19.833	-97.421	2511	MX
+calamundingan	Calamundingan		12.931	121.471	2502	PH
+נעורה	Nā‘ūra	נָעוּרָה	32.614	35.392	2481	IL
+calaoagan	Calaoagan		18.043	121.723	2471	PH
+helpa	Heľpa		48.861	19.969	2471	SK
+rascon	Rascón		21.971	-99.257	2469	MX
+calancuasan norte	Calancuasan Norte		15.801	120.641	2453	PH
+calasgasan	Calasgasan		14.083	122.933	2447	PH
+chiusa di pesio	Chiusa di Pesio		44.326	7.674	2429	IT
+soriano calabro	Soriano Calabro		38.600	16.222	2424	IT
+северо курильск	Kasivobara	Северо-Курильск	50.673	156.124	2422	RU
+calabasa	Calabasa		7.246	122.234	2419	PH
+kestanelik	Kestanelik		41.235	28.495	2418	TR
+хулимсунт	Khulimsunt	Хулимсунт	62.863	61.644	2409	RU
+kimball	Kimball		41.236	-103.663	2405	US
+bagong tanza	Bagong Tanza		16.983	121.611	2404	PH
+calampisauan	Calampisauan		10.610	123.477	2382	PH
+покровское	Pokrovske	Покровское	49.644	34.133	2363	UA
+покровське	Pokrovske	Покровське	49.644	34.133	2363	UA
+danville	Danville		35.054	-93.394	2350	US
+calasetta	Calasetta		39.107	8.368	2331	IT
+کرج اباد	Karajābād	کرج آباد	37.370	46.407	2325	IR
+kimberling city	Kimberling City		36.633	-93.417	2313	US
+νεα μεσημβρια	Néa Mesimvría	Νέα Μεσημβρία	40.752	22.769	2303	GR
+uebigau	Uebigau		51.594	13.300	2300	DE
+нерль	Nerl’	Нерль	56.663	40.389	2292	RU
+calayaan	Calayaan		15.567	120.514	2285	PH
+calachuchi	Calachuchi		12.218	123.531	2278	PH
+когам	Qogham	Когам	42.828	68.281	2276	KZ
+corquilleroy	Corquilleroy		48.042	2.704	2272	FR
+culubasa	Culubasa		15.144	120.652	2268	PH
+encantada ranchito el calaboz	Encantada-Ranchito-El Calaboz		26.033	-97.633	2255	US
+new wilmington	New Wilmington		41.122	-80.333	2233	US
+rascaeti	Răscăeți		44.592	25.270	2232	RO
+calatrava	Calatrava		12.620	122.071	2225	PH
+mmathubudukwane	Mmathubudukwane		-24.600	26.433	2221	BW
+halton	Halton		53.317	-2.700	2218	GB
+νεα μαλγαρα	Néa Málgara	Νέα Μάλγαρα	40.610	22.682	2218	GR
+северныи коспашскии	Severnyy-Kospashskiy	Северный-Коспашский	59.090	57.804	2212	RU
+saavedra	Saavedra		9.985	123.372	2190	PH
+wilmerding	Wilmerding		40.391	-79.810	2156	US
+kursunlu	Kurşunlu		37.076	30.810	2152	TR
+mihoveni	Mihoveni		47.680	26.182	2152	RO
+κομποτι	Kompóti	Κομπότι	39.103	21.084	2150	GR
+κομποτιον	Kompóti	Κομπότιον	39.103	21.084	2150	GR
+третии северныи	Tretiy Severnyy	Третий северный	60.209	59.961	2128	RU
+calabash	Calabash		33.891	-78.568	2119	US
+calalzo di cadore	Calalzo di Cadore		46.446	12.382	2113	IT
+helper	Helper		39.684	-110.855	2112	US
+шильда	Shil’da	Шильда	51.814	59.774	2106	RU
+bagolino	Bagolino		45.825	10.462	2104	IT
+san costantino calabro	San Costantino Calabro		38.633	16.076	2097	IT
+saint osyth	Saint Osyth		51.800	1.083	2093	GB
+bahrdorf	Bahrdorf		52.386	11.000	2087	DE
+huichihuayan	Huichihuayan		21.484	-98.968	2073	MX
+милиево	Miliyeve	Милиево	48.327	25.289	2071	UA
+halton	Halton		54.079	-2.758	2056	GB
+hov	Hov		60.699	10.352	2054	NO
+geromina	Geromina		45.536	9.575	2036	IT
+vojvoda stepa	Vojvoda Stepa		45.685	20.655	2032	RS
+helpsen	Helpsen		52.311	9.117	2005	DE
+gołuchow	Gołuchów		51.850	17.931	2000	PL
+malaya dubna	Malaya Dubna		55.878	38.954	1968	RU
+покровское	Pokrovske	Покровское	49.738	38.225	1968	UA
+покровське	Pokrovske	Покровське	49.738	38.225	1968	UA
+biskamzha	Biskamzha		53.450	89.527	1961	RU
+zabljak	Žabljak		43.154	19.123	1937	ME
+bago	Bago		5.493	-4.269	1928	CI
+biskupiec	Biskupiec		53.501	19.351	1927	PL
+kuhardt	Kuhardt		49.146	8.314	1927	DE
+villa rumipal	Villa Rumipal		-32.189	-64.479	1922	AR
+کوجنق	Kūjanaq	کوجنق	38.491	47.511	1920	IR
+bahramabad	Bahrāmābād		35.572	51.260	1889	IR
+pralungo	Pralungo		45.590	8.040	1866	IT
+suleymanobası	Süleymanobası		37.252	37.551	1861	TR
+skrea	Skrea		56.883	12.567	1846	SE
+kimbirila	Kimbirila		9.706	-7.609	1845	CI
+покровське	Pokrovske	Покровське	47.050	37.467	1838	UA
+انوچ	Anūch	انوچ	34.108	48.574	1833	IR
+bosia	Bosia		47.217	27.767	1818	RO
+gonazofla	Gonazofla		6.636	-6.116	1809	CI
+kester	Kester		50.764	4.121	1800	BE
+симонов	Symoniv	Симонов	50.574	26.630	1776	UA
+симонів	Symoniv	Симонів	50.574	26.630	1776	UA
+серпневе	Serpneve	Серпневе	46.305	29.015	1774	UA
+серпневи	Serpneve	Серпневи	46.305	29.015	1774	UA
+серпневое	Serpneve	Серпневое	46.305	29.015	1774	UA
+shasta	Shasta		40.599	-122.492	1771	US
+danville	Danville		45.783	-72.016	1761	CA
+calamanda	Calamanda		20.547	-100.186	1743	MX
+oelixdorf	Oelixdorf		53.927	9.564	1735	DE
+muiderberg	Muiderberg		52.326	5.121	1730	NL
+kursanec	Kuršanec		46.330	16.402	1727	HR
+северка	Severka	Северка	52.133	79.283	1701	RU
+jois	Jois		47.962	16.796	1693	AT
+calabritto	Calabritto		40.783	15.223	1688	IT
+gerolsheim	Gerolsheim		49.548	8.264	1684	DE
+badia calavena	Badia Calavena		45.565	11.152	1678	IT
+alcolea de calatrava	Alcolea de Calatrava		38.987	-4.116	1634	ES
+cala gonone	Cala Gonone		40.281	9.630	1618	IT
+monterosso calabro	Monterosso Calabro		38.717	16.291	1617	IT
+kahen zagna	Kahen-Zagna		6.974	-7.547	1593	CI
+τσερπιστα	Terpní	Τσερπίστα	40.916	23.481	1593	GR
+yanmen	Yanmen		27.855	109.740	1590	CN
+rascafria	Rascafría		40.904	-3.879	1588	ES
+el muey	El Muey		20.503	-103.221	1587	MX
+kozatska sloboda	Kozatska Sloboda		47.119	33.856	1583	UA
+kestila	Kestilä		64.350	26.279	1576	FI
+kozatske	Kozatske		49.099	31.145	1569	UA
+seizra	Séizra		7.520	-6.184	1564	CI
+rumilly en cambresis	Rumilly-en-Cambrésis		50.127	3.219	1553	FR
+kozatske	Kozatske		46.349	30.045	1550	UA
+джага кущу	Okhotnikovo	Джага́-Кущу́	45.240	33.594	1550	UA
+geest gerompont petit rosiere	Geest-Gérompont-Petit-Rosière		50.640	4.859	1545	BE
+les loges en josas	Les Loges-en-Josas		48.764	2.140	1539	FR
+rascruci	Răscruci		46.906	23.769	1522	RO
+daisendorf	Daisendorf		47.713	9.268	1514	DE
+suleczyno	Sulęczyno		54.233	17.773	1500	PL
+alkoven	Alkoven		48.288	14.107	1498	AT
+dub nad moravou	Dub nad Moravou		49.482	17.277	1485	CZ
+ayveri	Ayveri		37.738	40.091	1480	TR
+zgornje bitnje	Zgornje Bitnje		46.220	14.337	1480	SI
+la genetouze	La Génétouze		46.733	-1.517	1465	FR
+bahrynivka	Bahrynivka		47.983	25.946	1456	UA
+luson luesen	Luson - Luesen		46.746	11.761	1455	IT
+rufling	Rufling		48.278	14.217	1450	AT
+shesh bahreh ye bala	Shesh Bahreh-ye Bālā		31.500	50.806	1435	IR
+lage mierde	Lage Mierde		51.406	5.147	1405	NL
+kimball	Kimball		35.048	-85.672	1401	US
+skoroszyce	Skoroszyce		50.596	17.382	1400	PL
+mihovljan	Mihovljan		46.406	16.446	1391	HR
+calamonaci	Calamonaci		37.526	13.291	1375	IT
+νεα μαδυτος	Néa Mádytos	Νέα Μάδυτος	40.623	23.561	1369	GR
+покровская богачка	Pokrovska Bahachka	Покровская_богачка	49.861	33.149	1369	UA
+покровська багачка	Pokrovska Bahachka	Покровська Багачка	49.861	33.149	1369	UA
+cala norte	Cala Norte		19.848	-97.423	1357	MX
+villa insurgentes el calabazal	Villa Insurgentes (El Calabazal)		23.743	-103.843	1355	MX
+покровское	Pokrovske	Покровское	48.624	38.143	1333	UA
+покровське	Pokrovske	Покровське	48.624	38.143	1333	UA
+bahram	Bahrām		38.434	45.716	1322	IR
+argyropouli	Argyropoúli		39.826	22.307	1311	GR
+otaslavice	Otaslavice		49.388	17.071	1302	CZ
+laguna de vaquerias	Laguna de Vaquerías		20.354	-100.135	1295	MX
+կլիչքենդ	Sarigyugh	Կլիչքենդ	41.035	45.145	1276	AM
+dasa	Dasà		38.565	16.195	1272	IT
+tobly	Tobly		7.258	-7.193	1271	CI
+skorodystyk	Skorodystyk		49.535	32.313	1269	UA
+corral de calatrava	Corral de Calatrava		38.858	-4.081	1261	ES
+calacea	Călacea		46.677	21.933	1258	RO
+bahrenborstel	Bahrenborstel		52.570	8.809	1253	DE
+初山別	Shosanbetsu	初山別	44.534	141.770	1249	JP
+kwale	Kwalé		8.286	-5.728	1247	CI
+geroldshausen	Geroldshausen		49.684	9.902	1246	DE
+geronimo	Geronimo		34.481	-98.383	1235	US
+ярове	Yarove	Ярове	46.045	29.096	1234	UA
+яровое	Yarove	Яровое	46.045	29.096	1234	UA
+яровка	Yarivka	Яровка	48.359	26.530	1223	UA
+wilmot	Wilmot		43.452	-71.914	1218	US
+kurskoye	Kurskoye		45.029	34.936	1204	UA
+muides sur loire	Muides-sur-Loire		47.670	1.527	1203	FR
+capitan pablo lagerenza	Capitán Pablo Lagerenza		-19.917	-60.783	1200	PY
+kozacha lopan	Kozacha Lopan		50.332	36.198	1200	UA
+ruminghem	Ruminghem		50.859	2.158	1200	FR
+skorogoszcz	Skorogoszcz		50.759	17.682	1200	PL
+jecopaco	Jecopaco		27.198	-109.770	1196	MX
+pian di mugnone	Pian di Mugnone		43.818	11.296	1172	IT
+eyvigues et eybenes	Eyvigues-et-Eybènes		44.933	1.350	1164	FR
+urca	Urca		46.549	23.962	1156	RO
+ngukurr	Ngukurr		-14.731	134.731	1154	AU
+gona	Gona		8.279	-6.099	1147	CI
+macvilho	Macvilhó		16.858	-92.694	1142	MX
+dubne	Dubné		48.976	14.360	1141	CZ
+بيله وار	Bīlevār	بيله وار	38.675	45.117	1139	IR
+danvers	Danvers		40.529	-89.177	1137	US
+calaceite	Calaceite		41.016	0.189	1134	ES
+general lauro g caloca el rascon	General Lauro G. Caloca (El Rascón)		22.378	-102.058	1121	MX
+sulek	Sülek		36.820	31.480	1105	TR
+kimbolton	Kimbolton		52.297	-0.389	1103	GB
+chkalovo	Chkalovo		45.605	34.834	1098	UA
+aydoilles	Aydoilles		48.210	6.574	1095	FR
+haltinne	Haltinne		50.451	5.077	1095	BE
+wilmcote	Wilmcote		52.221	-1.765	1092	GB
+biskupice radłowskie	Biskupice Radłowskie		50.121	20.859	1091	PL
+kozatske	Kozatske		48.337	33.462	1088	UA
+cerchiara di calabria	Cerchiara di Calabria		39.860	16.384	1084	IT
+zimmersheim	Zimmersheim		47.721	7.388	1080	FR
+san juan de la vaqueria	San Juan de la Vaquería		25.254	-101.217	1077	MX
+свято покровське	Svyato-Pokrovske	Свято-Покровське	47.165	37.170	1077	UA
+sulekler	Sülekler		37.133	30.083	1076	TR
+kozagacı	Kozağacı		36.951	29.919	1072	TR
+vaquerias	Vaquerías		21.768	-101.654	1067	MX
+gerolfingen	Gerolfingen		49.053	10.512	1066	DE
+sculia	Sculia		45.444	21.432	1048	RO
+skreia	Skreia		60.653	10.936	1036	NO
+geronimo	Geronimo		29.663	-97.967	1032	US
+bahramiyeh	Bahrāmīyeh		36.662	57.515	1028	IR
+покровка	Pokrovka	Покровка	47.353	31.524	1027	UA
+піі	Piyi	Пії	49.875	31.126	1019	UA
+danville	Danville		40.448	-82.260	1018	US
+சஙககர	Sigiriya	சிங்ககிரி	7.949	80.750	1001	LK
+samper de calanda	Samper de Calanda		41.189	-0.389	985	ES
+helpston	Helpston		52.632	-0.347	981	GB
+skorzec	Skórzec		52.107	22.131	969	PL
+mihovljan	Mihovljan		46.133	15.972	956	HR
+gerocarne	Gerocarne		38.588	16.218	947	IT
+bosio	Bosio		44.650	8.793	925	IT
+rasca	Râșca		46.740	23.106	902	RO
+pralormo	Pralormo		44.860	7.904	897	IT
+santiago de calatrava	Santiago de Calatrava		37.754	-4.171	876	ES
+calana	Calana		-17.943	-70.189	875	PE
+calavino	Calavino		46.046	10.984	824	IT
+calamandrana	Calamandrana		44.738	8.337	815	IT
+valenzuela de calatrava	Valenzuela de Calatrava		38.853	-3.772	788	ES
+paterno calabro	Paterno Calabro		39.228	16.265	778	IT
+calasca castiglione	Calasca-Castiglione		46.021	8.215	765	IT
+aiello calabro	Aiello Calabro		39.118	16.165	724	IT
+hinojosas de calatrava	Hinojosas de Calatrava		38.614	-4.140	712	ES
+higuera de calatrava	Higuera de Calatrava		37.798	-4.157	709	ES
+podravska moslavina	Podravska Moslavina		45.786	17.983	655	HR
+calango	Calango		-12.526	-76.544	651	PE
+villamayor de calatrava	Villamayor de Calatrava		38.788	-4.138	618	ES
+agnana calabra	Agnana Calabra		38.302	16.227	543	IT
+suleymanlı	Süleymanlı		37.876	36.833	518	TR
+belmonte calabro	Belmonte Calabro		39.164	16.082	456	IT
+calapuja	Calapuja		-15.310	-70.222	375	PE
+luesia	Luesia		42.370	-1.024	371	ES
+calamarca	Calamarca		-8.170	-78.412	364	PE
+foz calanda	Foz-Calanda		40.922	-0.265	289	ES
+san lorenzo de calatrava	San Lorenzo de Calatrava		38.477	-3.826	277	ES
+biskupija	Biskupija		44.011	16.237	266	HR
+prali	Prali		44.889	7.051	266	IT
+unesic	Unešić		43.741	16.190	265	HR
+gerolding	Gerolding		48.250	15.417	263	AT
+gerosa	Gerosa		45.850	9.572	254	IT
+calanna	Calanna		38.185	15.723	214	IT
+villalcazar de sirga	Villalcázar de Sirga		42.317	-4.543	209	ES
+bauen	Bauen		46.936	8.578	206	CH
+sgonico	Sgonico		45.736	13.747	200	IT
+el munoz	El Muñoz		7.676	-80.321	161	PA
+castrillo de onielo	Castrillo de Onielo		41.858	-4.301	153	ES
+gerola alta	Gerola Alta		46.060	9.550	152	IT
+hov	Hov		61.507	-6.760	149	FO
+calascio	Calascio		42.326	13.697	136	IT
+el calabacito	El Calabacito		7.721	-80.597	134	PA
+calahorra de boedo	Calahorra de Boedo		42.574	-4.385	123	ES
+canada de calatrava	Cañada de Calatrava		38.854	-4.021	106	ES
+calabacito	Calabacito		8.245	-81.080	100	PA
+etayo	Etayo		42.617	-2.154	95	ES
+beamud	Beamud		40.186	-1.829	94	ES
+calatanazor	Calatañazor		41.699	-2.818	60	ES
+bosiljevo	Bosiljevo		45.413	15.288	44	HR
+luesma	Luesma		41.166	-1.146	41	ES
+bosia	Bosia		44.602	8.147	28	IT
+josa	Josa		40.956	-0.767	28	ES
+krc bosiljevski	Krč Bosiljevski		45.406	15.276	22	HR
+fuembellida	Fuembellida		40.756	-1.999	14	ES
+avesnes sur helpe	Avesnes-sur-Helpe		50.124	3.926	7	FR

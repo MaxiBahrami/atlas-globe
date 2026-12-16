@@ -1,0 +1,659 @@
+ATWN-SMALL	1	86
+gaspe	Gaspé		48.833	-64.482	14819	CA
+मदकलतर	Mudukulathur	मुदुकुलातूर	9.342	78.514	14789	IN
+मदकलथर	Mudukulathur	मुदुकुलाथुर	9.342	78.514	14789	IN
+মদকলথর	Mudukulathur	মুদুকুলাথুর	9.342	78.514	14789	IN
+મદકલથર	Mudukulathur	મુદૂકુલાથુર	9.342	78.514	14789	IN
+మదకలతర	Mudukulathur	ముదుకులతూర్	9.342	78.514	14789	IN
+meethari marwar	Meethari Marwar		27.576	74.687	14760	IN
+milovice	Milovice		50.226	14.889	14609	CZ
+east islip	East Islip		40.732	-73.186	14475	US
+hetton le hole	Hetton-Le-Hole		54.817	-1.450	14402	GB
+monte alegre de sergipe	Monte Alegre de Sergipe		-10.027	-37.562	14336	BR
+榆盘乡	Yupan	榆盘乡	34.917	104.916	14227	CN
+west derby	West Derby		53.433	-2.910	13837	GB
+sintiou bamambe	Sintiou Bamambé		15.367	-13.135	13823	SN
+buggenhout	Buggenhout		51.016	4.202	13510	BE
+βαρυμποπη	Makrakómi	Βαρυμπόπη	38.941	22.115	13500	GR
+bunhe	Bunhe		48.221	38.284	13495	UA
+崇兴	Chongxing	崇兴	29.995	107.509	13081	CN
+bacon	Bacon		6.356	-3.910	13066	CI
+khoyniki	Khoyniki		51.908	29.983	13001	BY
+selyatino	Selyatino		55.515	36.977	12954	RU
+derby	Derby		41.321	-73.089	12700	US
+teegalpahad	Teegalpahad		18.859	79.489	12656	IN
+soni	Soni		-4.850	38.367	12402	TZ
+santo domingo	Santo Domingo		6.473	-75.165	12394	CO
+jessheim	Jessheim		60.142	11.175	12365	NO
+темірлан	Temirlanovka	Темірлан	42.600	69.258	12245	KZ
+nizhniye sergi	Nizhniye Sergi		56.661	59.300	12077	RU
+colchani	Colchani		-20.300	-66.933	11988	BO
+glen cairn	Glen Cairn		45.293	-75.880	11836	CA
+tarnos	Tarnos		43.542	-1.463	11554	FR
+dabrowa tarnowska	Dąbrowa Tarnowska		50.175	20.986	11291	PL
+raymondville	Raymondville		26.481	-97.783	11139	US
+saint raymond	Saint-Raymond		46.890	-71.834	11108	CA
+jessen	Jessen		51.793	12.958	11065	DE
+aubiere	Aubière		45.751	3.111	11054	FR
+weyburn	Weyburn		49.667	-103.851	10870	CA
+kapa a	Kapa‘a		22.075	-159.319	10699	US
+zayukovo	Zayukovo		43.616	43.334	10559	RU
+曲水乡	Qushui	曲水乡	30.683	108.021	10359	CN
+sao domingos	São Domingos		-10.791	-37.568	10327	BR
+英艾日克	Ying'airike	英艾日克	37.255	79.900	10253	CN
+龙集	Longji	龙集	29.462	105.405	10111	CN
+santiago jamiltepec	Santiago Jamiltepec		16.281	-97.823	10107	MX
+tarnby	Tårnby		55.630	12.600	10000	DK
+jamisa	Jamisa		13.417	-16.717	9962	GM
+gasparillo	Gasparillo		10.317	-61.426	9925	TT
+soeda	Soeda		33.572	130.854	9802	JP
+cairo	Cairo		30.878	-84.202	9752	US
+blitta	Blitta		8.323	0.986	9735	TG
+sao domingos	São Domingos		-13.398	-46.318	9711	BR
+kapatagan	Kapatagan		7.900	123.769	9664	PH
+bu ayna nujaydat	Bu'ayna-Nujaydat		32.810	35.370	9645	IL
+בועיינה נוג ידאת	Bu'ayna-Nujaydat	בועיינה-נוג'ידאת	32.810	35.370	9645	IL
+tonla	Tonla		6.354	-5.644	9463	CI
+dettingen an der erms	Dettingen an der Erms		48.531	9.345	9271	DE
+тысуль	Tisul’	Тысуль	55.757	88.311	9249	RU
+sao domingos	São Domingos		-26.558	-52.532	9226	BR
+dom inocencio	Dom Inocêncio		-9.005	-41.975	9159	BR
+tarnogaj	Tarnogaj		51.082	17.063	9108	PL
+comendador levy gasparian	Comendador Levy Gasparian		-22.029	-43.205	9044	BR
+glen cairn	Glen Cairn		46.117	-64.850	8960	CA
+cairo montenotte	Cairo Montenotte		44.398	8.278	8925	IT
+sergeyevka	Sergeyevka		53.881	67.409	8845	KZ
+radzymin	Radzymin		52.416	21.184	8818	PL
+ahuimanu	‘Āhuimanu		21.445	-157.838	8810	US
+santo domingo xenacoj	Santo Domingo Xenacoj		14.681	-90.700	8791	GT
+помічна	Pomichna	Помічна	48.240	31.409	8750	UA
+torpa	Torpa		22.936	85.089	8592	IN
+sao domingos do norte	São Domingos do Norte		-19.145	-40.622	8589	BR
+zorneding	Zorneding		48.084	11.824	8581	DE
+bacobampo	Bacobampo		26.982	-109.653	8539	MX
+sunset hills	Sunset Hills		38.539	-90.407	8539	US
+saint aubin les elbeuf	Saint-Aubin-lès-Elbeuf		49.304	1.011	8486	FR
+san gaspar tlahuelilpan	San Gaspar Tlahuelilpan		19.243	-99.547	8456	MX
+sao domingos	São Domingos		-11.466	-39.526	8426	BR
+burtonsville	Burtonsville		39.111	-76.932	8323	US
+gupitan	Gupitan		7.776	125.641	8235	PH
+sergokala	Sergokala		42.454	47.660	8165	RU
+రహర	Rohru	రోహ్రు	31.203	77.755	8160	IN
+santo domingo de guzman	Santo Domingo de Guzmán		19.593	-99.780	8008	MX
+aynab	‘Aynab		35.428	36.240	8000	SY
+sao domingos do azeitao	São Domingos do Azeitão		-6.813	-44.644	7992	BR
+tarnok	Tárnok		47.373	18.846	7990	HU
+derbent	Derbent		38.014	32.016	7919	TR
+uzes	Uzès		44.013	4.420	7841	FR
+облучье	Obluch’ye	Облучье	49.016	131.054	7831	RU
+novo milosevo	Novo Miloševo		45.719	20.304	7805	RS
+терекли мектеб	Terekli-Mekteb	Терекли-Мектеб	44.166	45.872	7799	RU
+plopeni	Plopeni		45.050	25.952	7718	RO
+torpoint	Torpoint		50.375	-4.196	7717	GB
+derby	Derby		39.839	-104.919	7685	US
+معمولان	Ma‘mūlān	معمولان	33.379	47.960	7656	IR
+弟子屈	Teshikaga	弟子屈	43.480	144.496	7631	JP
+san gaspar tonatico	San Gaspar Tonatico		18.807	-99.669	7565	MX
+badja kunda	Badja Kunda		13.467	-14.050	7403	GM
+ugurludag	Uğurludağ		40.446	34.453	7399	TR
+emiliano zapata santo domingo	Emiliano Zapata (Santo Domingo)		19.580	-99.788	7331	MX
+borgo a buggiano	Borgo a Buggiano		43.875	10.735	7302	IT
+santo domingo zanatepec	Santo Domingo Zanatepec		16.483	-94.348	7249	MX
+la ferte saint aubin	La Ferté-Saint-Aubin		47.717	1.939	7178	FR
+luis domingues	Luís Domingues		-1.327	-45.898	7161	BR
+stewarton	Stewarton		55.680	-4.514	7140	GB
+jessup	Jessup		39.149	-76.775	7137	US
+miloslavov	Miloslavov		48.106	17.300	7005	SK
+burton	Burton		32.436	-80.724	6976	US
+城元	Shiromoto	城元	31.241	130.789	6944	JP
+hettange grande	Hettange-Grande		49.407	6.152	6922	FR
+vlahita	Vlăhiţa		46.345	25.527	6922	RO
+apuarema	Apuarema		-13.856	-39.744	6913	BR
+burton latimer	Burton Latimer		52.364	-0.679	6890	GB
+东安	Dong’an	东安	31.778	109.086	6834	CN
+akdas	Akdaş		40.042	53.127	6750	TM
+santo domingo	Santo Domingo		-33.636	-71.627	6696	CL
+brebu manastirei	Brebu Mânăstirei		45.183	25.767	6576	RO
+plopsoru	Plopşoru		44.783	23.350	6576	RO
+verkhniye sergi	Verkhniye Sergi		56.647	59.556	6520	RU
+gaspar hernandez	Gaspar Hernández		19.627	-70.278	6506	DO
+sutası	Sutaşı		36.082	36.006	6402	TR
+bol sheust ikinskoye	Bol’sheust’ikinskoye		55.945	58.263	6397	RU
+lei king wan	Lei King Wan		22.284	114.223	6389	HK
+gaolou	Gaolou		30.048	105.979	6364	CN
+santo domingo suchitepequez	Santo Domingo Suchitepéquez		14.479	-91.483	6270	GT
+santo domingo de la calzada	Santo Domingo de la Calzada		42.440	-2.954	6223	ES
+chiwan	Chiwan		22.482	113.885	6203	CN
+plymouth meeting	Plymouth Meeting		40.102	-75.274	6177	US
+tarnova	Târnova		46.317	21.800	6146	RO
+теміжбекська	Temizhbekskaya	Теміжбекська	45.446	40.845	6111	RU
+raymun	Raymūn		32.282	35.828	6082	JO
+stewartville	Stewartville		43.856	-92.489	6037	US
+sao domingos	São Domingos		12.402	-16.201	6004	GW
+vila nova da telha	Vila Nova da Telha		41.257	-8.666	6004	PT
+la estancia	La Estancia		20.422	-100.068	5992	MX
+aubigny sur nere	Aubigny-sur-Nère		47.488	2.439	5984	FR
+ntokou raymondville	Ntokou-Raymondville		0.000	16.391	5909	CG
+domingo arenas	Domingo Arenas		19.140	-98.457	5864	MX
+vila nova da telha	Vila Nova da Telha		41.072	-8.641	5848	PT
+santo domingo	Santo Domingo		12.264	-85.082	5827	NI
+malyye derbety	Malyye Derbety		47.955	44.681	5822	RU
+radziejow	Radziejów		52.625	18.528	5759	PL
+santo domingo	Santo Domingo		10.064	-84.155	5745	CR
+west rancho dominguez	West Rancho Dominguez		33.894	-118.271	5669	US
+coronel domingos soares	Coronel Domingos Soares		-26.228	-52.032	5649	BR
+frei gaspar	Frei Gaspar		-18.066	-41.429	5640	BR
+sao domingos das dores	São Domingos das Dores		-19.527	-42.011	5626	BR
+villemur sur tarn	Villemur-sur-Tarn		43.867	1.503	5580	FR
+tat	Tát		47.741	18.648	5575	HU
+ashmuji khalsa	Ashmuji Khalsa		33.671	75.073	5567	IN
+awarta	‘Awartā		32.161	35.284	5563	PS
+milot	Milot		19.608	-72.213	5534	HT
+glessen	Glessen		50.967	6.749	5520	DE
+kislyakovskaya	Kislyakovskaya		46.442	39.675	5501	RU
+хреновое	Khrenovoye	Хреновое	51.118	40.290	5476	RU
+colceag	Colceag		44.950	26.350	5473	RO
+великие копани	Velyki Kopani	Великие Копани	46.489	32.972	5464	UA
+великі копані	Velyki Kopani	Великі Копані	46.489	32.972	5464	UA
+cairima	Cairima		33.361	102.097	5463	CN
+saint aubin de medoc	Saint-Aubin-de-Médoc		44.912	-0.725	5440	FR
+tarnogskiy gorodok	Tarnogskiy Gorodok		60.500	43.576	5432	RU
+santo domingo petapa	Santo Domingo Petapa		16.818	-95.140	5429	MX
+sayre	Sayre		41.979	-76.516	5424	US
+milove	Milove		49.376	40.136	5418	UA
+davrapada	Dāvrapāda		18.796	73.078	5389	IN
+islip terrace	Islip Terrace		40.750	-73.194	5389	US
+la esperanza	La Esperanza		14.302	-88.167	5318	HN
+bacolod	Bacolod		8.117	123.917	5294	PH
+sunset beach pupukea	Sunset Beach-Pūpūkea		21.662	-158.054	5235	US
+nueil les aubiers	Nueil-les-Aubiers		46.933	-0.583	5195	FR
+sunset	Sunset		41.136	-112.031	5183	US
+miba	Miba		33.543	105.782	5175	CN
+bacong	Bacong		9.246	123.296	5091	PH
+sergeyevka	Sergeyevka		43.350	133.358	5081	RU
+santo domingo	Santo Domingo		14.991	120.743	5045	PH
+seubersdorf	Seubersdorf		49.162	11.627	5035	DE
+santo domingo	Santo Domingo		13.420	123.449	5031	PH
+bacon	Bacon		13.038	124.041	5010	PH
+la esperanza	La Esperanza		-24.225	-64.838	5002	AR
+sergio osmena sr	Sergio Osmeña Sr		8.167	123.500	4954	PH
+fort stewart	Fort Stewart		31.872	-81.610	4924	US
+cocal de telha	Cocal de Telha		-4.559	-41.972	4911	BR
+peculiar	Peculiar		38.719	-94.459	4885	US
+ponte buggianese	Ponte Buggianese		43.846	10.748	4850	IT
+کوشک مهدی	Kūshk-e Mehdī	کوشک مهدی	36.390	59.565	4807	IR
+colchester	Colchester		41.576	-72.332	4781	US
+sayre	Sayre		35.291	-99.640	4773	US
+aubin	Aubin		44.528	2.244	4735	FR
+plopii slavitesti	Plopii Slăviţeştí		43.967	24.683	4716	RO
+miloslavskoye	Miloslavskoye		53.581	39.448	4693	RU
+лешница	Lešnica	Лешница	44.653	19.310	4678	RS
+raymond	Raymond		43.901	-70.470	4649	US
+damagaram taker	Damagaram Takèr		14.138	9.484	4592	NE
+ayna	Ayna		-12.650	-73.917	4588	PE
+уват	Uvat	Уват	59.142	68.889	4581	RU
+уватское	Uvat	Уватское	59.142	68.889	4581	RU
+islington	Islington		-24.624	31.267	4560	ZA
+da	Da		6.975	-7.546	4543	CI
+radziechowy	Radziechowy		49.647	19.131	4541	PL
+brebieres	Brebières		50.333	3.017	4522	FR
+sergeant bluff	Sergeant Bluff		42.404	-96.359	4520	US
+ruckersdorf	Rückersdorf		49.498	11.248	4518	DE
+jessup	Jessup		41.469	-75.562	4495	US
+ahualulco del sonido trece	Ahualulco del Sonido Trece		22.400	-101.166	4492	MX
+lake lalla takerkoust	Lake Lalla Takerkoust		31.362	-8.134	4455	MA
+milowka	Milówka		49.555	19.091	4448	PL
+чучково	Chuchkovo	Чучково	54.270	41.447	4404	RU
+nizhniy kislyay	Nizhniy Kislyay		50.854	40.173	4394	RU
+gropello cairoli	Gropello Cairoli		45.177	8.994	4365	IT
+aubignan	Aubignan		44.100	5.025	4336	FR
+искър	Iskar	Искър	43.460	24.257	4329	BG
+tarnowo podgorne	Tarnowo Podgórne		52.466	16.663	4235	PL
+kapaya	Kapaya		6.543	124.563	4201	PH
+aotea	Aotea		-39.628	175.310	4170	NZ
+derby	Derby		-25.909	27.042	4157	ZA
+kapasia	Kapasia		24.114	90.561	4137	BD
+derby	Derby		-17.303	123.629	4110	AU
+burton	Burton		53.267	-0.567	4106	GB
+domingos mourao	Domingos Mourão		-4.254	-41.270	4075	BR
+burtunay	Burtunay		42.989	46.630	4014	RU
+newton stewart	Newton Stewart		54.958	-4.483	4010	GB
+копанская	Kopanskaya	Копанская	46.279	38.480	4008	RU
+κρανιδι	Kranídi	Κρανίδι	37.380	23.160	4006	GR
+κρανιδιον	Kranídi	Κρανίδιον	37.380	23.160	4006	GR
+la escondida	La Escondida		-27.106	-59.446	3948	AR
+trzin	Trzin		46.136	14.562	3925	SI
+lisle sur tarn	Lisle-sur-Tarn		43.853	1.810	3871	FR
+ეიეოწმინდა	Ninotsminda	ეიეოწმინდა	41.267	43.590	3844	GE
+buggingen	Buggingen		47.847	7.638	3816	DE
+sunset beach	Sunset Beach		33.881	-78.512	3801	US
+tarnow opolski	Tarnów Opolski		50.576	18.084	3800	PL
+santo domingo	Santo Domingo		15.031	-92.104	3796	MX
+hettstadt	Hettstadt		49.799	9.815	3780	DE
+santo domingo keste	Santo Domingo Kesté		19.500	-90.511	3763	MX
+sergeyevka	Sergeyevka		44.337	131.661	3760	RU
+cairnryan	Cairnryan		54.971	-5.020	3757	GB
+burton joyce	Burton Joyce		52.988	-1.034	3752	GB
+raymond	Raymond		49.464	-112.660	3708	CA
+trzic	Tržič		46.364	14.310	3670	SI
+professor jamil	Professor Jamil		-17.249	-49.242	3649	BR
+santo domingo	Santo Domingo		18.063	-66.752	3633	PR
+santiago apostol	Santiago Apóstol		16.804	-96.720	3616	MX
+zeyabar	Zeyābar		37.426	49.246	3603	IR
+zornheim	Zornheim		49.890	8.225	3559	DE
+kapandriti	Kapandríti		38.216	23.879	3534	GR
+حسن اباد یاسوکند	Yāsūkand	حسن آباد یاسوکند	36.284	47.746	3490	IR
+santo domingo	Santo Domingo		14.134	122.888	3481	PH
+sergnano	Sergnano		45.428	9.701	3467	IT
+велика копаня	Velyka Kopanya	Велика Копаня	48.193	23.129	3457	UA
+аул хаміта ергаліева	Xamït Erğalïyev awılı	Аул Хаміта Ергаліева	47.353	51.201	3451	KZ
+хаміта єрґалієва	Xamït Erğalïyev awılı	Хаміта Єрґалієва	47.353	51.201	3451	KZ
+tarnogrod	Tarnogród		50.361	22.742	3396	PL
+takeley	Takeley		51.871	0.266	3387	GB
+jamilena	Jamilena		37.747	-3.914	3384	ES
+burtonwood	Burtonwood		53.429	-2.659	3361	GB
+cairate	Cairate		45.688	8.868	3357	IT
+malko tarnovo	Malko Tarnovo		41.980	27.525	3336	BG
+burtenbach	Burtenbach		48.341	10.453	3323	DE
+edcouch	Edcouch		26.294	-97.961	3316	US
+plopana	Plopana		46.683	27.217	3291	RO
+telha	Telha		-10.208	-36.884	3274	BR
+saint aubin du cormier	Saint-Aubin-du-Cormier		48.260	-1.400	3269	FR
+el cairo	El Cairo		4.763	-76.221	3268	CO
+حسن اباد	‘Alīābād Gūneh	حسن آباد	35.757	50.879	3256	IR
+saint raymond	Saint-Raymond		45.467	-73.609	3227	CA
+aghiresu fabrici	Aghireșu-Fabrici		46.867	23.271	3193	RO
+alexandru vlahuta	Alexandru Vlăhuţă		46.417	27.633	3139	RO
+فرعون	Far‘ūn	فرعون	32.286	35.023	3072	PS
+gimbsheim	Gimbsheim		49.778	8.375	3066	DE
+brebbia	Brebbia		45.830	8.650	3063	IT
+milosesti	Miloşeşti		44.733	27.233	3056	RO
+hettenleidelheim	Hettenleidelheim		49.536	8.074	3049	DE
+raymundo enriquez	Raymundo Enríquez		14.867	-92.314	3049	MX
+ak jol	Ak-Jol		41.567	72.195	3046	KG
+le coudray	Le Coudray		48.421	1.501	3045	FR
+nyzhnye selyshche	Nyzhnye Selyshche		48.199	23.448	3044	UA
+coudoux	Coudoux		43.558	5.249	3024	FR
+արևիկ	Arevik	Արևիկ	40.100	44.094	3018	AM
+santo domingo aztacameca	Santo Domingo Aztacameca		19.782	-98.769	3012	MX
+копашневе	Kopashnovo	Копашневе	48.218	23.484	3010	UA
+копашново	Kopashnovo	Копашново	48.218	23.484	3010	UA
+bistrica pri trzicu	Bistrica pri Tržiču		46.355	14.292	2996	SI
+نالوس	Nālūs	نالوس	36.983	45.144	2973	IR
+sunset	Sunset		30.411	-92.068	2967	US
+illnau	Illnau		47.411	8.721	2964	CH
+doctor domingo chanona	Doctor Domingo Chanona		16.346	-93.417	2962	MX
+sao domingos	São Domingos		15.024	-23.562	2960	CV
+islington	Islington		18.309	-76.855	2958	JM
+le coudray montceaux	Le Coudray-Montceaux		48.564	2.500	2956	FR
+suz on	Suz-on		7.663	125.638	2936	PH
+neauphle le chateau	Neauphle-le-Château		48.814	1.906	2933	FR
+vale de sao domingos	Vale de São Domingos		-15.298	-59.067	2907	BR
+brebeni	Brebeni		44.367	24.450	2904	RO
+baco	Baco		13.357	121.098	2903	PH
+kapatan	Kapatan		5.901	125.237	2902	PH
+brebu megiesesc	Brebu Megieșesc		45.168	25.775	2877	RO
+bourg de thizy	Bourg-de-Thizy		46.034	4.299	2863	FR
+raymond	Raymond		43.036	-71.183	2855	US
+santo domingo	Santo Domingo		14.965	120.557	2846	PH
+schœneck	Schœneck		49.217	6.917	2846	FR
+sonina	Sonina		50.061	22.266	2836	PL
+estacion apostoles	Estación Apóstoles		-27.912	-55.809	2819	AR
+raymond	Raymond		46.686	-123.733	2815	US
+blita	Blita		7.528	-7.946	2811	CI
+gokra	Gokra		6.686	-6.579	2805	CI
+radziszow	Radziszów		49.935	19.815	2800	PL
+гели	Geli	Гели	42.729	47.402	2798	RU
+bayt imrin	Bayt Imrīn		32.293	35.216	2794	PS
+bacolod	Bacolod		12.229	123.509	2773	PH
+sao domingos do sul	São Domingos do Sul		-28.531	-51.888	2754	BR
+man ga leik	Man Ga leik		16.482	95.965	2739	MM
+plopis	Plopiş		47.133	22.683	2731	RO
+kapatalan	Kapatalan		14.474	121.490	2719	PH
+la esperanza	La Esperanza		8.210	-72.464	2718	CO
+thizy les bourgs	Thizy-les-Bourgs		46.030	4.313	2718	FR
+santo domingo tonala	Santo Domingo Tonalá		17.675	-97.964	2704	MX
+heage	Heage		53.050	-1.447	2698	GB
+plopeni	Plopeni		47.659	26.339	2691	RO
+santo domingo	Santo Domingo		13.700	123.167	2665	PH
+gerbole zucche	Gerbole-Zucche		44.986	7.517	2645	IT
+kislang	Kisláng		46.957	18.388	2641	HU
+santo domingo	Santo Domingo		17.160	121.752	2640	PH
+petlalcingo	Petlalcingo		18.085	-97.918	2621	MX
+metapa de dominguez	Metapa de Domínguez		14.836	-92.191	2610	MX
+sao domingos	São Domingos		-6.816	-37.942	2595	BR
+anzin saint aubin	Anzin-Saint-Aubin		50.313	2.747	2586	FR
+sao domingos do cariri	São Domingos do Cariri		-7.636	-36.433	2585	BR
+santo domingo armenta	Santo Domingo Armenta		16.332	-98.378	2577	MX
+sunshine beach	Sunshine Beach		-26.406	153.108	2564	AU
+botley	Botley		50.914	-1.270	2562	GB
+south hetton	South Hetton		54.799	-1.407	2561	GB
+темір	Temir	Темір	49.143	57.127	2560	KZ
+la esperanza	La Esperanza		16.152	-91.869	2549	MX
+ikinu	Ikinu		-1.108	36.792	2532	KE
+marssac sur tarn	Marssac-sur-Tarn		43.918	2.029	2531	FR
+domitz	Dömitz		53.141	11.250	2522	DE
+שימשית	Shimshit	שימשית	32.733	35.247	2514	IL
+aubigny	Aubigny		46.598	-1.454	2508	FR
+minas de sao domingos	Minas de São Domingos		37.673	-7.498	2500	PT
+colchester	Colchester		-33.691	25.822	2483	ZA
+santo domingo tomaltepec	Santo Domingo Tomaltepec		17.061	-96.623	2483	MX
+coudersport	Coudersport		41.775	-78.021	2482	US
+cairneyhill	Cairneyhill		56.059	-3.535	2480	GB
+santo domingo huehuetlan	Santo Domingo Huehuetlán		18.739	-98.164	2477	MX
+saint aubin sauges	Saint-Aubin-Sauges		46.894	6.773	2476	CH
+santo domingo pueblo	Santo Domingo Pueblo		35.515	-106.366	2456	US
+burton upon stather	Burton upon Stather		53.649	-0.685	2410	GB
+la estrella	La Estrella		20.391	-101.921	2389	MX
+ahuisculco	Ahuisculco		20.568	-103.702	2364	MX
+la ferte milon	La Ferté-Milon		49.175	3.129	2359	FR
+zbrosławice	Zbrosławice		50.416	18.754	2345	PL
+colchester	Colchester		41.983	-82.933	2334	CA
+myan gokro	Myan-Gokro		8.009	-5.419	2334	CI
+aynabus	‘Aynabūs		32.147	35.245	2315	PS
+apostolache	Apostolache		45.133	26.267	2311	RO
+la esperanza	La Esperanza		17.760	-99.248	2311	MX
+stewartstown	Stewartstown		39.754	-76.591	2305	US
+wola radziszowska	Wola Radziszowska		49.906	19.788	2300	PL
+бакшеево	Baksheyevo	Бакшеево	55.709	39.877	2296	RU
+bacong	Bacong		9.741	124.569	2287	PH
+بزباز	Bozbāz	بزباز	27.467	52.721	2286	IR
+plopu	Plopu		45.017	26.150	2282	RO
+la estanzuela	La Estanzuela		21.210	-103.465	2269	MX
+cauffry	Cauffry		49.320	2.446	2257	FR
+sergio butron casas	Sergio Butrón Casas		18.514	-88.569	2235	MX
+raymond	Raymond		32.259	-90.423	2225	US
+hettlingen	Hettlingen		47.546	8.705	2221	CH
+aubigne racan	Aubigné-Racan		47.691	0.267	2211	FR
+la chapelle saint aubin	La Chapelle-Saint-Aubin		48.036	0.160	2201	FR
+la estanzuela	La Estanzuela		20.669	-103.826	2199	MX
+bacolod	Bacolod		8.932	126.289	2171	PH
+zagkliveri	Zagkliveri		40.571	23.289	2169	GR
+jamindan	Jamindan		11.400	122.498	2162	PH
+мали копани	Mali Kopani	Мали Копани	46.436	32.725	2159	UA
+малі копані	Mali Kopani	Малі Копані	46.436	32.725	2159	UA
+milot	Milot		41.684	19.716	2157	AL
+centro1 santa rosa 1 baco oriental mindoro	Centro1, Santa. Rosa 1, Baco, Oriental Mindoro		13.374	121.063	2129	PH
+takenouchi	Takenouchi		36.707	137.306	2113	JP
+apostag	Apostag		46.882	18.962	2099	HU
+охрімівка	Okhrimivka	Охрімівка	46.507	35.288	2094	UA
+cliserio alanis san gaspar	Cliserio Alanís (San Gaspar)		18.861	-99.160	2092	MX
+santo domingo teojomulco	Santo Domingo Teojomulco		16.590	-97.226	2091	MX
+hettingen	Hettingen		48.216	9.232	2059	DE
+la esperanza	La Esperanza		22.008	-100.765	2054	MX
+la escalera	La Escalera		17.844	-92.526	2052	MX
+torpe	Torpè		40.628	9.679	2044	IT
+la escondida	La Escondida		21.689	-101.535	2040	MX
+tarnava	Târnava		44.144	25.563	2019	RO
+la esperanza	La Esperanza		15.633	-85.767	2014	HN
+belisario dominguez	Belisario Domínguez		15.299	-92.381	2011	MX
+saint aubin le cloud	Saint-Aubin-le-Cloud		46.652	-0.354	2004	FR
+buđanovci	Buđanovci		44.894	19.863	1999	RS
+la estacada	La Estacada		20.822	-100.408	1972	MX
+مهدی رجه	Mehdī Rajeh	مهدی رجه	36.696	53.661	1954	IR
+dominion	Dominion		46.217	-60.015	1953	CA
+tarna mare	Tarna Mare		48.092	23.194	1951	RO
+βαρυμπομπη	Varybóbi	Βαρυμπόμπη	38.127	23.787	1950	GR
+kisleta	Kisléta		47.842	22.004	1944	HU
+milotice	Milotice		48.955	17.142	1941	CZ
+hettenshausen	Hettenshausen		48.500	11.500	1935	DE
+radzyn chełminski	Radzyń Chełmiński		53.385	18.937	1934	PL
+saint elie de caxton	Saint-Élie-de-Caxton		46.483	-72.966	1934	CA
+villa dominguez	Villa Domínguez		-31.986	-58.962	1925	AR
+stewart manor	Stewart Manor		40.719	-73.688	1914	US
+ahuiran	Ahuirán		19.666	-102.073	1906	MX
+ayioi apostoloi	Áyioi Apóstoloi		38.292	23.910	1904	GR
+ikinji zobujug	Ikinji Zobujug		39.556	47.398	1900	AZ
+la esperanza	La Esperanza		8.406	-82.790	1890	PA
+sunshine ranches	Sunshine Ranches		26.046	-80.329	1884	US
+bacorehuis	Bacorehuis		26.319	-109.086	1882	MX
+san raymundo jalpan	San Raymundo Jalpan		16.971	-96.756	1882	MX
+saint aubin sur mer	Saint-Aubin-sur-Mer		49.328	-0.387	1881	FR
+san gaspar	San Gaspar		18.777	-99.549	1881	MX
+domio	Domio		45.610	13.831	1860	IT
+kedington	Kedington		52.093	0.487	1849	GB
+la estanzuela	La Estanzuela		20.178	-98.758	1847	MX
+milo	Milo		45.254	-68.986	1847	US
+tarnova	Târnova		45.343	22.006	1844	RO
+stewkley	Stewkley		51.927	-0.764	1840	GB
+tarnaors	Tarnaörs		47.595	20.053	1840	HU
+puente de domingo florez	Puente de Domingo Flórez		42.412	-6.821	1829	ES
+gebsattel	Gebsattel		49.350	10.200	1826	DE
+islita	Islita		32.385	-114.867	1825	MX
+buzet sur tarn	Buzet-sur-Tarn		43.780	1.633	1820	FR
+pieve del cairo	Pieve del Cairo		45.049	8.803	1820	IT
+l ajoupa bouillon	L'Ajoupa-Bouillon		14.821	-61.117	1815	MQ
+santo domingo tepuxtepec	Santo Domingo Tepuxtepec		16.956	-96.056	1813	MX
+vorra	Vorra		49.557	11.494	1810	DE
+meetse	Meetse		-24.853	31.342	1809	ZA
+tarnalelesz	Tarnalelesz		48.050	20.183	1805	HU
+gasperina	Gasperina		38.740	16.507	1801	IT
+ruckersdorf	Rückersdorf		51.570	13.572	1773	DE
+santo domingo	Santo Domingo		7.749	-80.241	1772	PA
+stewartville	Stewartville		33.079	-86.244	1767	US
+kapaau	Kapaau		20.234	-155.802	1734	US
+cairo	Cairo		37.005	-89.176	1733	US
+colchane	Colchane		-19.276	-68.638	1728	CL
+veljusa	Veljusa		41.476	22.567	1720	MK
+cairon	Cairon		49.240	-0.450	1674	FR
+la estancia	La Estancia		15.283	-87.550	1668	HN
+jamijarvi	Jämijärvi		61.817	22.700	1659	FI
+saint aubin	Saint Aubin		-20.496	57.550	1659	MU
+bamanasso	Bamanasso		8.383	-6.133	1647	CI
+imrish	Imrīsh		31.469	35.008	1640	PS
+saros pe tarnave	Șaroș pe Târnave		46.200	24.550	1640	RO
+santo domingo de morelos	Santo Domingo de Morelos		15.834	-96.667	1620	MX
+արևիկ	Arevik	Արևիկ	40.742	43.904	1600	AM
+saint aubin	Saint-Aubin		47.033	5.327	1600	FR
+aghios panteleimon	Aghios Panteleímon		38.116	23.982	1591	GR
+meliton albanez dominguez	Melitón Albáñez Domínguez		23.661	-110.421	1588	MX
+caira	Caira		41.533	13.817	1586	IT
+santo domingo	Santo Domingo		17.028	-91.417	1584	MX
+selyshche	Selyshche		49.327	31.150	1580	UA
+poienarii apostoli	Poienarii Apostoli		44.772	26.054	1577	RO
+zarpen	Zarpen		53.870	10.516	1577	DE
+saint domineuc	Saint-Domineuc		48.373	-1.876	1576	FR
+martinez dominguez	Martínez Domínguez		22.748	-102.481	1574	MX
+burtrask	Burträsk		64.517	20.650	1573	SE
+la esperanza	La Esperanza		25.348	-108.187	1565	MX
+нов леушино	Novoye Leushino	Нов.Леушино	56.807	40.514	1565	RU
+новое леушино	Novoye Leushino	Новое Леушино	56.807	40.514	1565	RU
+stewiacke	Stewiacke		45.133	-63.349	1557	CA
+plopu	Plopu		45.148	27.514	1555	RO
+ayn arik	‘Ayn ‘Arīk		31.906	35.143	1546	PS
+santo domingo ocotitlan	Santo Domingo Ocotitlán		19.014	-99.061	1541	MX
+gaole graba	Gaolé-Graba		7.580	-7.360	1537	CI
+sveio	Sveio		59.542	5.352	1529	NO
+менчикури	Menchykury	Менчикури	47.073	34.803	1527	UA
+belisario dominguez	Belisario Domínguez		16.892	-92.661	1526	MX
+jamioulx	Jamioulx		50.353	4.413	1522	BE
+neaua	Neaua		46.483	24.833	1521	RO
+la esquina	La Esquina		20.546	-99.707	1520	MX
+la estancia	La Estancia		15.050	-86.350	1508	HN
+moutiers les mauxfaits	Moutiers-les-Mauxfaits		46.494	-1.427	1508	FR
+san gaspar	San Gaspar		18.952	-99.701	1506	MX
+tarnawa dolna	Tarnawa Dolna		49.780	19.565	1500	PL
+مهدی اباد	Mehdīābād	مهدی آباد	36.171	49.880	1494	IR
+مهدی اباد بزرگ	Mehdīābād	مهدی آباد بزرگ	36.171	49.880	1494	IR
+saint aubin sur gaillon	Saint-Aubin-sur-Gaillon		49.147	1.329	1492	FR
+tarnowiec	Tarnowiec		49.982	20.987	1485	PL
+la estancia	La Estancia		20.299	-98.689	1481	MX
+kaparellion	Kaparéllion		38.237	23.214	1478	GR
+san pietro apostolo	San Pietro Apostolo		39.004	16.468	1463	IT
+burton	Burton		41.471	-81.145	1461	US
+la esperanza	La Esperanza		19.682	-99.515	1458	MX
+ahuille	Ahuillé		48.021	-0.871	1451	FR
+венец	Venets	Венец	43.550	26.933	1450	BG
+la baconniere	La Baconnière		48.183	-0.894	1449	FR
+la esperanza	La Esperanza		25.566	-103.280	1447	MX
+san pedro apostol	San Pedro Apóstol		16.737	-96.725	1447	MX
+san pedro petlacotla	San Pedro Petlacotla		20.412	-97.914	1444	MX
+la estancia de amezcua	La Estancia de Amezcua		20.007	-102.247	1437	MX
+sutamarchan	Sutamarchán		5.615	-73.617	1432	CO
+bacova	Bacova		45.664	21.552	1424	RO
+gaspoltshofen	Gaspoltshofen		48.143	13.736	1422	AT
+la esperanza	La Esperanza		19.825	-99.557	1421	MX
+حسن اباد وسطی	Ḩasanābād-e Vosţá	حسن آباد وسطی	32.789	50.955	1421	IR
+حسن اباد پايین	Ḩasanābād-e Vosţá	حسن آباد پائین	32.789	50.955	1421	IR
+aubigny en artois	Aubigny-en-Artois		50.350	2.583	1412	FR
+saint aubin des chateaux	Saint-Aubin-des-Châteaux		47.720	-1.487	1411	FR
+torphins	Torphins		57.106	-2.624	1410	GB
+cairo	Cairo		42.299	-73.998	1402	US
+radziłow	Radziłów		53.410	22.410	1400	PL
+santo domingo atoyatempan	Santo Domingo Atoyatempan		18.904	-98.373	1400	MX
+belisario dominguez	Belisario Domínguez		17.406	-91.984	1393	MX
+cherry burton	Cherry Burton		53.867	-0.500	1392	GB
+villers sur coudun	Villers-sur-Coudun		49.483	2.805	1377	FR
+aghiresu	Aghireșu		46.872	23.238	1375	RO
+selyshche	Selyshche		48.499	27.090	1375	UA
+akdam	Akdam		36.642	31.806	1371	TR
+tarnava	Târnava		46.140	24.289	1368	RO
+la estacion	La Estación		16.767	-99.666	1366	MX
+sergy	Sergy		46.251	6.002	1366	FR
+el tejocote el domingo	El Tejocote (El Domingo)		21.676	-100.915	1346	MX
+κρανεα ελασσονος	Kraniá Elassónas	Κρανέα Ελασσόνος	39.951	21.971	1346	GR
+κρανια ελασσονας	Kraniá Elassónas	Κρανιά Ελασσόνας	39.951	21.971	1346	GR
+la estancia	La Estancia		20.315	-98.905	1341	MX
+colchester	Colchester		40.426	-90.793	1337	US
+sutatausa	Sutatausa		5.248	-73.852	1332	CO
+ahuihuiyuco	Ahuihuiyuco		17.630	-99.227	1320	MX
+la escondida	La Escondida		22.035	-102.257	1318	MX
+la estancia	La Estancia		20.390	-99.205	1312	MX
+breb	Breb		47.749	23.905	1307	RO
+santo domingo chihuitan	Santo Domingo Chihuitán		16.592	-95.163	1304	MX
+tarnowka	Tarnówka		53.342	16.853	1300	PL
+brebu	Brebu		45.420	21.992	1292	RO
+tarnow	Tarnow		53.779	12.018	1284	DE
+erwangzhuang	Erwangzhuang		39.392	117.354	1282	CN
+plopi	Plopi		47.960	29.161	1277	MD
+мала копаня	Mala Kopania	Мала Копаня	48.168	23.094	1259	UA
+saint aubin sur scie	Saint-Aubin-sur-Scie		49.872	1.068	1259	FR
+hettinger	Hettinger		46.001	-102.637	1257	US
+ahuikoi	Ahuikoi		6.166	-3.721	1254	CI
+gasport	Gasport		43.199	-78.576	1248	US
+santo domingo de las palmas	Santo Domingo de las Palmas		16.137	-91.322	1248	MX
+копаигород	Kopaihorod	Копайгород	48.854	27.802	1247	UA
+oriente 1ra seccion santo domingo	Oriente 1ra. Sección (Santo Domingo)		18.264	-93.203	1244	MX
+santo domingo jalieza	Santo Domingo Jalieza		16.868	-96.629	1244	MX
+sergio villasenor	Sergio Villaseñor		20.645	-100.421	1238	MX
+bamaga	Bamaga		-10.892	142.389	1237	AU
+kislingbury	Kislingbury		52.230	-0.979	1237	GB
+plopeni	Plopeni		43.951	28.195	1236	RO
+santo domingo	Santo Domingo		20.600	-90.117	1234	MX
+akdam	Akdam		40.162	43.288	1233	TR
+saint aubin des ormeaux	Saint-Aubin-des-Ormeaux		46.992	-1.043	1232	FR
+burt	Burt		43.237	-83.906	1228	US
+la esperanza	La Esperanza		20.055	-102.411	1225	MX
+burton on the wolds	Burton on the Wolds		52.786	-1.130	1218	GB
+la estancia de san jose del carmen	La Estancia de San José del Carmen		20.296	-100.861	1218	MX
+santo domingo	Santo Domingo		8.510	-82.714	1216	PA
+tarnowiec	Tarnowiec		49.731	21.577	1200	PL
+ejido la pitahaya santo domingo	Ejido la Pitahaya (Santo Domingo)		21.606	-100.761	1197	MX
+aghires	Aghireș		47.162	23.018	1196	RO
+stewartby	Stewartby		52.070	-0.515	1190	GB
+radzanowo	Radzanowo		52.573	19.891	1186	PL
+sergen	Sergen		38.301	40.357	1186	TR
+santo domingo shomege shomege	Santo Domingo Shomege (Shomege)		19.845	-99.902	1178	MX
+tarnsjo	Tärnsjö		60.150	16.933	1174	SE
+la esperanza granjas familiares	La Esperanza [Granjas Familiares]		32.463	-117.105	1173	MX
+urawatawangoda	Urawatawangoda		6.053	80.843	1173	LK
+la espigadilla	La Espigadilla		7.888	-80.389	1172	PA
+bunhian	Bunhian		16.981	121.315	1166	PH
+saint aubin routot	Saint-Aubin-Routot		49.523	0.326	1150	FR
+coudekerque village	Coudekerque-Village		51.000	2.417	1147	FR
+ayn al bayda	‘Ayn al Bayḑā		32.381	35.508	1145	PS
+ruckersville	Ruckersville		38.233	-78.369	1141	US
+saint aubin en bray	Saint-Aubin-en-Bray		49.421	1.878	1134	FR
+zuccoli	Zuccoli		-12.507	131.007	1133	AU
+plopu	Plopu		46.393	26.503	1132	RO
+ترکمن ده همسین	Deh-e Torkaman	ترکمن ده همسین	35.676	51.608	1127	IR
+la dominelais	La Dominelais		47.762	-1.688	1123	FR
+sergines	Sergines		48.342	3.262	1121	FR
+saint aubin d arquenay	Saint-Aubin-d'Arquenay		49.263	-0.290	1118	FR
+l isle aux coudres	L'Isle-aux-Coudres		47.371	-70.403	1116	CA
+la esmeralda	La Esmeralda		27.287	-103.663	1111	MX
+belisario dominguez	Belisario Domínguez		19.872	-100.973	1105	MX
+blitterswijck	Blitterswijck		51.531	6.108	1105	NL
+копани	Kopani	Копани	47.760	38.338	1102	UA
+копаны	Kopani	Копаны	47.760	38.338	1102	UA
+копані	Kopani	Копані	47.760	38.338	1102	UA
+saeffelen	Saeffelen		51.037	5.960	1100	DE
+neaufles saint martin	Neaufles-Saint-Martin		49.276	1.728	1096	FR
+bacoachi	Bacoachi		30.630	-109.967	1090	MX
+la estrella	La Estrella		18.604	-92.581	1083	MX
+aynalı	Aynalı		38.102	39.456	1080	TR
+бакша	Baksha	Бакша	48.009	29.977	1078	UA
+la estancia sector uno la estancia	La Estancia Sector Uno (La Estancia)		19.871	-99.792	1075	MX
+کهريزک	Kahrīzak	کهريزک	35.825	50.709	1072	IR
+general luis felipe dominguez suarez	General Luis Felipe Domínguez Suárez		17.656	-91.537	1049	MX
+santo domingo	Santo Domingo		22.283	-100.170	1047	MX
+santo domingo xagacia	Santo Domingo Xagacía		17.155	-96.268	1047	MX
+aubiet	Aubiet		43.646	0.784	1046	FR
+kedichem	Kedichem		51.860	5.050	1045	NL
+akdam	Akdam		37.551	35.619	1044	TR
+aubie	Aubie		45.019	-0.406	1043	FR
+doctor belisario dominguez la barra	Doctor Belisario Domínguez (La Barra)		15.889	-93.704	1043	MX
+plopsoru	Plopșoru		44.012	25.993	1042	RO
+aubigny au bac	Aubigny-au-Bac		50.264	3.164	1041	FR
+buggerru	Buggerru		39.398	8.402	1037	IT
+coudun	Coudun		49.461	2.812	1034	FR
+domicella	Domicella		40.880	14.587	1032	IT
+la esperanza	La Esperanza		15.451	-93.163	1031	MX
+la esperanza el zapotal	La Esperanza (El Zapotal)		15.449	-93.164	1031	MX
+saint aubin des bois	Saint-Aubin-des-Bois		48.465	1.358	1029	FR
+مهدی اباد	Mehdīābād	مهدی آباد	32.809	50.993	1028	IR
+awarua plains	Awarua Plains		-46.483	168.383	1020	NZ
+botlhapatlou	Botlhapatlou		-24.026	25.490	1013	BW
+brebeuf	Brébeuf		46.076	-74.678	1009	CA
+kedigbo	Kédigbo		5.291	-5.926	1002	CI
+santo domingo yanhuitlan	Santo Domingo Yanhuitlán		17.529	-97.343	1002	MX
+tarnawatka	Tarnawatka		50.532	23.396	1000	PL
+burton pidsea	Burton Pidsea		53.763	-0.107	944	GB
+ayna	Ayna		38.550	-2.083	943	ES
+radzanow	Radzanów		52.942	20.092	930	PL
+ølen	Ølen		59.604	5.808	891	NO
+la estrella	La Estrella		8.518	-82.670	885	PA
+san juan petlapa	San Juan Petlapa		17.469	-96.036	867	MX
+sonico	Sonico		46.166	10.351	851	IT
+santo domingo ozolotepec	Santo Domingo Ozolotepec		16.150	-96.310	834	MX
+sutatenza	Sutatenza		5.023	-73.452	827	CO
+milos	Mílos		36.745	24.427	819	GR
+santo domingo albarradas	Santo Domingo Albarradas		17.068	-96.201	778	MX
+sant andrea apostolo dello ionio	Sant'Andrea Apostolo dello Ionio		38.622	16.530	770	IT
+vilviestre del pinar	Vilviestre del Pinar		41.950	-3.078	742	ES
+santo domingo	Santo Domingo		23.327	-101.736	730	MX
+colca	Colca		-13.713	-74.034	714	PE
+north luffenham	North Luffenham		52.621	-0.620	679	GB
+parzeczew	Parzęczew		51.949	19.206	672	PL
+milo	Milo		37.724	15.116	619	IT
+cairani	Cairani		-17.286	-70.363	604	PE
+santo domingo roayaga	Santo Domingo Roayaga		17.338	-96.115	583	MX
+san gaspar ixchil	San Gaspar Ixchil		15.388	-91.726	551	GT
+dominowo	Dominowo		52.292	17.358	547	PL
+radziejowice	Radziejowice		52.008	20.548	546	PL
+colcabamba	Colcabamba		-14.006	-73.255	532	PE
+petlovac	Petlovac		45.758	18.528	532	HR
+vilvestre	Vilvestre		41.106	-6.727	527	ES
+la esmeralda	La Esmeralda		8.268	-78.925	524	PA
+domingo perez	Domingo Pérez		39.977	-4.506	501	ES
+south luffenham	South Luffenham		52.609	-0.612	455	GB
+santo domingo yodohino	Santo Domingo Yodohino		17.617	-97.683	363	MX
+colcabamba	Colcabamba		-9.595	-77.809	359	PE
+radzanow	Radzanów		51.558	20.864	356	PL
+celle enomondo	Celle Enomondo		44.857	8.124	318	IT
+cairano	Cairano		40.896	15.371	305	IT
+santo domingo de silos	Santo Domingo de Silos		41.964	-3.417	286	ES
+zuccarello	Zuccarello		44.110	8.118	279	IT
+villar de domingo garcia	Villar de Domingo García		40.237	-2.291	272	ES
+kumrovec	Kumrovec		46.078	15.676	245	HR
+parzanica	Parzanica		45.739	10.035	237	IT
+santo domingo de capillas	Santo Domingo de Capillas		-13.737	-75.243	219	PE
+valnegra	Valnegra		45.949	9.689	207	IT
+colcha	Colcha		-13.852	-71.803	194	PE
+la esperanza	La Esperanza		-6.593	-78.895	179	PE
+santo domingo tlatayapam	Santo Domingo Tlatayápam		17.408	-97.347	147	MX
+santo domingo de las posadas	Santo Domingo de las Posadas		40.812	-4.634	93	ES
+santo domingo de los olleros	Santo Domingo de Los Olleros		-12.215	-76.512	91	PE
+brebu nou	Brebu Nou		45.233	22.133	86	RO
+santo domingo de piron	Santo Domingo de Pirón		41.041	-3.989	65	ES
+domingo garcia	Domingo García		41.115	-4.379	48	ES

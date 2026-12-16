@@ -1,0 +1,721 @@
+ATWN-SMALL	1	65
+lubsko	Lubsko		51.785	14.972	14994	PL
+utran	Utrān		21.233	72.867	14855	IN
+kuusamo	Kuusamo		65.964	29.189	14784	FI
+sokone	Sokone		13.878	-16.368	14745	SN
+zabianka wejhera jelitkowo tysiaclecia	Żabianka-Wejhera-Jelitkowo-Tysiąclecia		54.423	18.574	14540	PL
+kau wa keng	Kau Wa Keng		22.346	114.137	14283	HK
+rio	Río		38.296	21.785	14219	GR
+caldas	Caldas		-21.924	-46.386	14217	BR
+yangi marg ilon	Yangi Marg‘ilon		40.427	71.719	14114	UZ
+pakhi khanauri	Pakhi Khanauri		29.843	76.114	14096	IN
+gondomar	Gondomar		42.112	-8.750	13841	ES
+tikri khurd	Tīkri Khurd		28.835	77.120	13772	IN
+engenheiro caldas	Engenheiro Caldas		-19.200	-42.047	13622	BR
+אל פרידיס	Furaydis	אל פרידיס	32.597	34.953	13548	IL
+פרידיס	Furaydis	פֻרֵידִיס	32.597	34.953	13548	IL
+wah kwai	Wah Kwai		22.251	114.140	13309	HK
+portage la prairie	Portage la Prairie		49.973	-98.293	13304	CA
+caldeirao grande	Caldeirão Grande		-11.020	-40.303	13080	BR
+adolfo ruiz cortines	Adolfo Ruiz Cortines		25.704	-108.719	12978	MX
+adolfo ruiz cortines	Adolfo Ruíz Cortínes		25.750	-108.750	12947	MX
+dardenne prairie	Dardenne Prairie		38.770	-90.729	12890	US
+lyangasovo	Lyangasovo		58.518	49.447	12626	RU
+taopingxiang	Taopingxiang		34.161	104.953	12601	CN
+bad wunnenberg	Bad Wünnenberg		51.520	8.699	12439	DE
+mosina	Mosina		52.245	16.847	12318	PL
+дорогобуж	Dorogobuzh	Дорогобуж	54.915	33.299	12293	RU
+南腰界乡	Nanyaojie	南腰界乡	28.400	108.645	12156	CN
+honiton	Honiton		50.800	-3.189	12154	GB
+մանից գոմ	Alaverdi	Մանից Գոմ	41.098	44.673	12152	AM
+մանից գոմեր	Alaverdi	Մանից Գոմեր	41.098	44.673	12152	AM
+pakhar	Pākhar		27.117	76.911	11960	IN
+منسور اباد	Mehrān	مَنسور آباد	33.122	46.165	11831	IR
+白石	Baishi	白石	29.684	108.563	11706	CN
+prairie ridge	Prairie Ridge		47.138	-122.149	11464	US
+الاوجام	Al Awjām	الاوجام	26.563	49.943	11460	SA
+two rivers	Two Rivers		44.154	-87.569	11331	US
+broussard	Broussard		30.147	-91.961	11303	US
+raj pur khurd	Raj Pur Khurd		28.494	77.191	11161	IN
+svitlodarsk	Svitlodarsk		48.434	38.223	11127	UA
+gosselies	Gosselies		50.469	4.433	11017	BE
+mahu khurd	Mahu Khurd		26.469	76.733	10971	IN
+brou akpaousso	Brou akpaousso		6.909	-4.056	10914	CI
+старые дороги	Staryye Dorogi	Старые Дороги	53.040	28.267	10683	BY
+puth khurd	Pūth Khurd		28.770	77.049	10654	IN
+lalmatie	Lalmatie		-20.190	57.661	10641	MU
+ulricehamn	Ulricehamn		57.792	13.414	10629	SE
+鱼池	Yuchi	鱼池	30.266	108.224	10607	CN
+cortes	Cortês		-8.470	-35.541	10512	BR
+favaro veneto	Favaro Veneto		45.504	12.279	10491	IT
+онохои	Onokhoy	Онохой	51.926	108.060	10478	RU
+san juan de abajo	San Juan de Abajo		20.815	-105.193	10442	MX
+белые берега	Belyye Berega	Белые Берега	53.209	34.664	10425	RU
+broudoukou kpenda	Broudoukou-Kpenda		5.523	-5.514	10408	CI
+каменка бугская	Kamyanka-Buzka	Каменка-Бугская	50.107	24.345	10397	UA
+caldogno rettorgole cresole	Caldogno-Rettorgole-Cresole		45.608	11.503	10361	IT
+caldas de vizela	Caldas de Vizela		41.382	-8.309	10239	PT
+pakhanjur	Pākhanjur		20.033	80.621	10201	IN
+dulag	Dulag		10.953	125.032	10151	PH
+caldas de reis	Caldas de Reis		42.605	-8.642	10036	ES
+алонец	Olonets	Алонец	60.981	32.973	10005	RU
+بستک	Bastak	بستک	27.199	54.367	9959	IR
+corte madera	Corte Madera		37.925	-122.527	9901	US
+caldicot	Caldicot		51.587	-2.757	9813	GB
+yanhanshan	Yanhanshan		22.537	113.982	9808	CN
+khera khurd	Khera Khurd		28.776	77.100	9777	IN
+عقلة الصقور	‘Uqlat aş Şuqūr	عقلة الصُّقور	25.829	42.201	9717	SA
+jequia da praia	Jequiá da Praia		-10.011	-36.025	9625	BR
+sokolovo kundryuchenskiy	Sokolovo-Kundryuchenskiy		47.835	39.947	9585	RU
+белыничи	Belynichi	Белыничи	53.995	29.709	9553	BY
+bizana	Bizana		-30.859	29.854	9553	ZA
+brouafla nattis	Brouafla-nattis		7.596	-6.518	9529	CI
+novyi svit	Novyi Svit		47.807	38.021	9488	UA
+praia norte	Praia Norte		-5.393	-47.811	9460	BR
+wah kwai estate	Wah Kwai Estate		22.250	114.140	9321	HK
+gondizalves	Gondizalves		41.542	-8.456	9148	PT
+praia bebe	Praia Bebe		-12.410	13.503	9082	AO
+cortalim	Cortalim		15.402	73.909	9080	IN
+томмот	Tommot	Томмот	58.957	126.292	9034	RU
+anle garden	Anle Garden		22.582	113.899	9000	CN
+broukro	Broukro		6.646	-4.223	8954	CI
+белыи яр	Belyy Yar	Белый Яр	53.594	91.382	8951	RU
+broughton astley	Broughton Astley		52.528	-1.218	8940	GB
+heerde	Heerde		52.387	6.040	8850	NL
+sokolac	Sokolac		43.938	18.801	8842	BA
+כסרא סמיע	Kisra - Sume'a	כִּסְרָא-סֻמֵיע	32.973	35.299	8818	IL
+כסרא סומיע	Kisra - Sume'a	כסרא סומיע	32.973	35.299	8818	IL
+cortez	Cortez		37.349	-108.586	8715	US
+vyetka	Vyetka		52.554	31.181	8580	BY
+ghlin	Ghlin		50.473	3.903	8485	BE
+gond pipri	Gond Pīpri		19.715	79.686	8474	IN
+pauli brousse	Pauli-Brousse		4.963	-6.190	8464	CI
+santa rita de caldas	Santa Rita de Caldas		-22.029	-46.337	8460	BR
+soko	Soko		7.992	-2.744	8427	CI
+san miguel duenas	San Miguel Dueñas		14.522	-90.799	8424	GT
+軽米	Karumai	軽米	40.321	141.458	8421	JP
+praia grande	Praia Grande		-29.197	-49.950	8270	BR
+notre dame des prairies	Notre-Dame-des-Prairies		46.050	-73.432	8230	CA
+pakhtakoron	Pakhtakoron		40.157	68.747	8220	TJ
+kangarali khurd	Kangarāli-khurd		15.895	74.499	8204	IN
+dulayti	Dulayti		47.766	87.083	8133	CN
+tonk khurd	Tonk Khurd		23.098	76.216	7979	IN
+hawthorn woods	Hawthorn Woods		42.217	-88.050	7961	US
+cajueiro da praia	Cajueiro da Praia		-2.931	-41.336	7957	BR
+caldwell	Caldwell		40.840	-74.277	7948	US
+metro harbour	Metro Harbour		22.324	114.160	7887	HK
+белыи яр	Belyy Yar	Белый Яр	58.443	85.045	7795	RU
+calden	Calden		51.409	9.402	7752	DE
+svit	Svit		49.060	20.207	7700	SK
+қазалы	Kazalinsk	Қазалы	45.763	62.103	7686	KZ
+井手町	Ide	井手町	34.800	135.812	7661	JP
+curno	Curno		45.689	9.609	7575	IT
+dan sadau	Dan Sadau		11.296	6.495	7568	NG
+dulao	Dulao		10.542	122.938	7403	PH
+nuporanga	Nuporanga		-20.731	-47.752	7391	BR
+hughson	Hughson		37.597	-120.866	7384	US
+khur	Khūr		27.646	54.344	7338	IR
+咸宜	Xianyi	咸宜	31.689	108.654	7232	CN
+khurin	Khūrīn		35.403	51.639	7223	IR
+corte	Corte		42.310	9.149	7217	FR
+łazy	Łazy		50.428	19.395	7166	PL
+كفر سوم	Kafr Sawm	كفر سوم	32.685	35.801	7152	JO
+elzach	Elzach		48.172	8.070	7088	DE
+broumov	Broumov		50.586	16.332	6998	CZ
+vleuten	Vleuten		52.106	5.015	6945	NL
+cortland	Cortland		41.330	-80.725	6927	US
+asan khurd	Āsan Khurd		29.404	76.873	6873	IN
+khur	Khūr		33.775	55.083	6765	IR
+san juan tehuixtitlan	San Juan Tehuixtitlán		19.055	-98.770	6743	MX
+praid	Praid		46.550	25.133	6739	RO
+heers	Heers		50.754	5.302	6689	BE
+north caldwell	North Caldwell		40.865	-74.258	6661	US
+wilhelmsburg	Wilhelmsburg		48.106	15.605	6624	AT
+sokol skoye	Sokol’skoye		57.139	43.163	6474	RU
+praia a mare	Praia a Mare		39.894	15.784	6470	IT
+kuusalu	Kuusalu		59.444	25.441	6464	EE
+mortagne sur sevre	Mortagne-sur-Sèvre		46.992	-0.953	6428	FR
+segunda jerusalen azunguillo	Segunda Jerusalén - Azunguillo		-5.989	-77.277	6412	PE
+bighapur khurd	Bīghāpur Khurd		26.347	80.657	6409	IN
+prairie view	Prairie View		30.093	-95.988	6369	US
+metropolis	Metropolis		37.151	-88.732	6334	US
+tehuixtla	Tehuixtla		18.560	-99.270	6311	MX
+jima abajo	Jima Abajo		19.133	-70.376	6299	DO
+skowhegan	Skowhegan		44.765	-69.719	6297	US
+omachi	Ōmachi		33.219	130.120	6293	JP
+san lucas ojitlan	San Lucas Ojitlán		18.058	-96.398	6289	MX
+calderara di reno	Calderara di Reno		44.563	11.271	6287	IT
+corte franca	Corte Franca		45.630	9.988	6282	IT
+titel	Titel		45.206	20.294	6227	RS
+gond pontouvre	Gond-Pontouvre		45.683	0.167	6218	FR
+otavi	Otavi		-19.638	17.340	6213	NA
+caldaro sulla strada del vino	Caldaro sulla Strada del Vino		46.413	11.246	6183	IT
+sokolovyy	Sokolovyy		51.569	45.833	6183	RU
+villa cortese	Villa Cortese		45.567	8.887	6145	IT
+喀什塔什	Kashitashi	喀什塔什	36.304	79.915	6099	CN
+praia da vitoria	Praia da Vitória		38.733	-27.067	6061	PT
+gossops green	Gossops Green		51.111	-0.217	6000	GB
+san pablo viejo abajo	San Pablo Viejo Abajo		8.455	-82.505	5992	PA
+broughton	Broughton		53.163	-2.993	5974	GB
+fraccionamiento metropolis ii	Fraccionamiento Metrópolis II		19.756	-101.204	5973	MX
+wiecbork	Więcbork		53.354	17.491	5953	PL
+sokol	Sokol		51.800	107.444	5928	RU
+prairie du chien	Prairie du Chien		43.052	-91.141	5757	US
+caldas brandao	Caldas Brandão		-7.103	-35.326	5753	BR
+caldiero	Caldiero		45.414	11.177	5743	IT
+caldelas	Caldelas		41.671	-8.381	5724	PT
+самусь	Samus’	Самусь	56.745	84.704	5706	RU
+գալդեմա	Azatan	Գալդեմա	40.720	43.827	5655	AM
+san pedro abajo	San Pedro Abajo		19.485	-99.581	5581	MX
+dubki	Dubki		43.021	46.837	5576	RU
+satraud khurd	Sātraud Khurd		29.131	75.788	5568	IN
+белые столбы	Belyye Stolby	Белые Столбы	55.331	37.854	5563	RU
+khurba	Khurba		50.407	136.883	5537	RU
+smigiel	Śmigiel		52.013	16.527	5531	PL
+brouagui	Brouagui		5.651	-6.824	5530	CI
+caldeirao grande do piaui	Caldeirão Grande do Piauí		-7.332	-40.639	5503	BR
+доор ангар суурин	Nizhneangarsk	Доор Ангар суурин	55.793	109.580	5493	RU
+fulchur	Fulchur		21.437	80.204	5480	IN
+broubrou	Broubrou		5.725	-4.824	5471	CI
+tehuitzingo	Tehuitzingo		18.332	-98.276	5456	MX
+yanhe	Yanhe		32.059	108.396	5444	CN
+brouta	Brouta		7.250	-6.185	5438	CI
+ҷиликул	Jilikŭl	Ҷиликӯл	37.492	68.531	5434	TJ
+土地乡	Tudi	土地乡	29.505	107.900	5433	CN
+cortina d ampezzo	Cortina d'Ampezzo		46.537	12.139	5423	IT
+dulangan	Dulangan		11.456	122.956	5339	PH
+calderitas	Calderitas		18.556	-88.255	5326	MX
+cercado abajo	Cercado Abajo		18.727	-71.517	5316	DO
+elmpt	Elmpt		51.210	6.153	5310	DE
+prairie grove	Prairie Grove		35.976	-94.318	5186	US
+rumlang	Rümlang		47.450	8.530	5144	CH
+wilhermsdorf	Wilhermsdorf		49.483	10.716	5105	DE
+zokoguhe dideguhe	Zokoguhé-Didéguhé		7.068	-6.459	5081	CI
+uryv pokrovka	Uryv-Pokrovka		51.116	39.164	5074	RU
+bizanos	Bizanos		43.288	-0.352	5055	FR
+піндушы	Pindushi	Піндушы	62.915	34.580	5053	RU
+ភម រកកណតល	Roka Kandal	ភូមិ រកាកណ្តាល	12.461	106.028	5010	KH
+vila praia de ancora	Vila Praia de Âncora		41.811	-8.853	4987	PT
+wilhelmsdorf	Wilhelmsdorf		47.866	9.426	4903	DE
+каротыч	Korotych	Каротыч	49.947	36.037	4889	UA
+san luis tehuiloyocan	San Luis Tehuiloyocan		19.039	-98.337	4878	MX
+erdmannhausen	Erdmannhausen		48.943	9.296	4848	DE
+rufina	Rufina		43.824	11.487	4809	IT
+saint laurent sur sevre	Saint-Laurent-sur-Sèvre		46.959	-0.893	4799	FR
+нефтегорск	Neftegorsk	Нефтегорск	44.366	39.708	4785	RU
+wonthaggi	Wonthaggi		-38.606	145.594	4784	AU
+boe	Boé		44.160	0.628	4746	FR
+toila	Toila		59.421	27.508	4735	EE
+s heerenberg	's-Heerenberg		51.877	6.259	4720	NL
+east calder	East Calder		55.892	-3.464	4710	GB
+te aroha	Te Aroha		-37.528	175.710	4700	NZ
+zabierzow	Zabierzów		50.114	19.798	4689	PL
+brou sur chantereine	Brou-sur-Chantereine		48.883	2.633	4682	FR
+satama sokoura	Satama-Sokoura		7.900	-4.364	4679	CI
+broughton	Broughton		53.567	-0.550	4677	GB
+нефтобод	Neftobod	Нефтобод	40.215	70.572	4603	TJ
+hawthorne	Hawthorne		41.107	-73.796	4586	US
+titesti	Titeşti		45.017	25.000	4581	RO
+bandakanyi sokoura	Bandakanyi-Sokoura		8.111	-3.628	4577	CI
+tobishima	Tobishima		35.079	136.791	4575	JP
+ភម តងមង	Reaksmei Sameakki	ភូមិ តោងមោង	11.602	104.176	4571	KH
+dansuli	Dansuli		6.641	124.583	4561	PH
+dansville	Dansville		42.561	-77.696	4550	US
+san juan de abajo	San Juan de Abajo		21.056	-101.634	4514	MX
+caldazinha	Caldazinha		-16.714	-49.002	4507	BR
+brou attakro	Brou-Attakro		6.677	-3.804	4473	CI
+irchester	Irchester		52.281	-0.645	4419	GB
+cortaillod	Cortaillod		46.943	6.844	4410	CH
+khur	Khūr		36.015	50.706	4409	IR
+prairie heights	Prairie Heights		47.149	-122.105	4405	US
+el zapote	El Zapote		21.114	-102.807	4401	MX
+sokol	Sokol		59.922	150.744	4374	RU
+sokolo	Sokolo		14.733	-6.122	4374	ML
+molino abajo	Molino Abajo		19.450	-99.602	4330	MX
+cortland	Cortland		41.920	-88.689	4325	US
+дорохово	Dorokhovo	Дорохово	55.551	36.374	4313	RU
+gossau	Gossau		47.305	8.758	4287	CH
+caldwell	Caldwell		30.531	-96.693	4283	US
+brouafla	Brouafla		7.244	-6.683	4270	CI
+satama sokoro	Satama-Sokoro		7.898	-4.530	4268	CI
+prairie du sac	Prairie du Sac		43.287	-89.724	4255	US
+cortez	Cortez		27.469	-82.686	4241	US
+lorane	Lorane		40.288	-75.855	4236	US
+calderino	Calderino		44.458	11.199	4214	IT
+белыи	Belyy	Белый	55.841	32.941	4189	RU
+cortegaca	Cortegaça		40.949	-8.621	4139	PT
+wilhelmsthal	Wilhelmsthal		50.311	11.373	4123	DE
+vijes	Vijes		3.699	-76.442	4070	CO
+mosinee	Mosinee		44.793	-89.703	4030	US
+sevrier	Sevrier		45.864	6.140	4014	FR
+dulangan	Dulangan		13.305	121.113	3995	PH
+gondecourt	Gondecourt		50.545	2.984	3994	FR
+sokołow małopolski	Sokołów Małopolski		50.229	22.120	3975	PL
+gbrakro	Gbrakro		7.744	-4.041	3961	CI
+victoria de cortazar	Victoria de Cortazar		20.335	-101.032	3950	MX
+real hacienda metropolis	Real Hacienda (Metrópolis)		19.751	-101.197	3921	MX
+saint tite	Saint-Tite		46.733	-72.566	3880	CA
+leglise	Léglise		49.800	5.537	3865	BE
+τσετερακη	Mesopotamía	Τσετεράκη	40.503	21.161	3855	GR
+τσετιρακη	Mesopotamía	Τσετιράκη	40.503	21.161	3855	GR
+τσετιροκι	Mesopotamía	Τσετιρόκι	40.503	21.161	3855	GR
+taxach	Taxach		47.726	13.072	3855	AT
+puerto cortes	Puerto Cortés		8.962	-83.525	3850	CR
+brou	Brou		48.217	1.165	3848	FR
+nazelles negron	Nazelles-Négron		47.433	0.950	3831	FR
+heerjansdam	Heerjansdam		51.836	4.564	3770	NL
+дорогино	Dorogino	Дорогино	54.360	83.320	3762	RU
+te kauwhata	Te Kauwhata		-37.400	175.150	3740	NZ
+самур	Samur	Самур	41.825	48.486	3730	RU
+bilovice nad svitavou	Bílovice nad Svitavou		49.247	16.672	3725	CZ
+duenas	Dueñas		11.067	122.615	3705	PH
+белыи колодезь	Bilyi Kolodiaz	Белый Колодезь	50.204	37.113	3698	UA
+jeßnitz	Jeßnitz		51.683	12.300	3667	DE
+cortemaggiore	Cortemaggiore		44.992	9.928	3659	IT
+tworog	Tworóg		50.531	18.716	3607	PL
+soko	Soko		8.337	-6.983	3599	CI
+cortes de la frontera	Cortes de la Frontera		36.617	-5.343	3579	ES
+la caldera	La Caldera		-24.605	-65.382	3572	AR
+жвирка	Zhvyrka	Жвирка	50.466	24.267	3562	UA
+gossolengo	Gossolengo		45.002	9.618	3542	IT
+campo limpido favale	Campo Limpido-Favale		41.967	12.770	3528	IT
+caldono	Caldono		2.797	-76.483	3517	CO
+нов буян	Novyy Buyan	Нов. Буян	53.686	50.047	3508	RU
+новыи буян	Novyy Buyan	Новый Буян	53.686	50.047	3508	RU
+aneby	Aneby		57.839	14.810	3496	SE
+bal shavik	Bal’shavik		54.004	27.567	3470	BY
+mid calder	Mid Calder		55.893	-3.480	3460	GB
+alfonso g calderon poblado siete	Alfonso G. Calderón (Poblado Siete)		26.065	-109.020	3456	MX
+wilhelmsfeld	Wilhelmsfeld		49.471	8.754	3433	DE
+khursa	Khursā		31.482	35.017	3388	PS
+dubki	Dubki		57.528	39.738	3385	RU
+frasnes lez gosselies	Frasnes-lez-Gosselies		50.538	4.452	3356	BE
+long prairie	Long Prairie		45.975	-94.866	3347	US
+mlu prey muoy	Mlu Prey Muoy		13.810	105.276	3337	KH
+扎麻什乡	Zhamashi	扎麻什乡	38.204	100.015	3322	CN
+kobern gondorf	Kobern-Gondorf		50.302	7.456	3306	DE
+nero brousse	Nero-Brousse		4.806	-6.926	3282	CI
+sokolovo	Sokolovo		52.532	84.790	3281	RU
+huncovce	Huncovce		49.115	20.377	3277	SK
+hawthorne	Hawthorne		38.525	-118.625	3269	US
+ulrichstein	Ulrichstein		50.575	9.193	3258	DE
+sokol	Sokol		47.244	142.754	3228	RU
+jonschwil	Jonschwil		47.424	9.087	3221	CH
+rurka khurd	Rūrka Khurd		31.121	75.795	3194	IN
+gondelsheim	Gondelsheim		49.059	8.658	3183	DE
+east prairie	East Prairie		36.780	-89.386	3155	US
+sokolovskoye	Sokolovskoye		45.258	40.680	3138	RU
+vylok	Vylok		48.110	22.839	3136	UA
+west calder	West Calder		55.852	-3.570	3100	GB
+duenas	Dueñas		41.877	-4.547	3066	ES
+уст маја	Ust-Maya	Уст-Маја	60.416	134.544	3062	RU
+қазақстан	Kazakhstan	Қазақстан	43.520	77.775	3050	KZ
+laguna larga de cortes	Laguna Larga de Cortés		20.396	-101.938	3040	MX
+cortes	Cortes		9.280	126.191	3026	PH
+tehuetlan	Tehuetlán		21.053	-98.509	3024	MX
+anjani khurd	Anjani Khurd		20.067	76.479	3021	IN
+онохино	Onokhino	Онохино	56.925	65.539	3012	RU
+تيفاريتى	Tifariti	تيفاريتى	26.158	-10.559	3000	EH
+تيفاريتي	Tifariti	تيفاريتي	26.158	-10.559	3000	EH
+metropole building	Metropole Building		22.291	114.199	2980	HK
+svitlohirske	Svitlohirske		48.890	34.071	2980	UA
+caldararu	Căldăraru		44.450	24.950	2975	RO
+iloni	Iloni		-12.846	45.190	2970	YT
+caldonazzo	Caldonazzo		45.994	11.264	2946	IT
+sokoro	Sokoro		10.204	-7.832	2937	CI
+dansweiler	Dansweiler		50.957	6.766	2920	DE
+sokozoa	Sokozoa		6.243	-6.617	2920	CI
+اق كند	Āqkand	آق كند	37.258	48.065	2902	IR
+tobias fornier	Tobias Fornier		10.515	121.946	2893	PH
+high prairie	High Prairie		55.433	-116.486	2878	CA
+gossendorf	Gössendorf		46.998	15.486	2856	AT
+danszentmiklos	Dánszentmiklós		47.215	19.547	2838	HU
+nazeriyeh	Nāz̧erīyeh		36.475	59.390	2827	IR
+santa rufina	Santa Rufina		42.409	12.918	2813	IT
+gondia	Gondia		7.921	-3.377	2810	CI
+tworkow	Tworków		50.006	18.236	2800	PL
+taxa cheya	Taxa Cheya		37.035	43.761	2790	IQ
+khurampur	Khurampur		31.051	75.471	2776	IN
+north wonthaggi	North Wonthaggi		-38.578	145.593	2746	AU
+tobique valley	Tobique Valley		46.935	-67.391	2740	CA
+белыи городок	Belyy Gorodok	Белый Городок	56.965	37.513	2735	RU
+birken honigsessen	Birken-Honigsessen		50.817	7.733	2678	DE
+jibao an	Jibao-an		10.783	122.500	2677	PH
+siogui abajo	Sioguí Abajo		8.481	-82.663	2675	PA
+dulangan	Dulangan		13.469	120.980	2663	PH
+brush prairie	Brush Prairie		45.733	-122.546	2652	US
+сімэіз	Simeyiz	Сімэіз	44.406	34.007	2604	UA
+broudoume	Broudoumé		6.363	-5.871	2599	CI
+broughshane	Broughshane		54.893	-6.209	2581	GB
+сэдове	Siedove	Сэдове	47.079	38.154	2569	UA
+sokourani	Sokourani		9.298	-6.665	2567	CI
+gallo tre re mezzana corti	Gallo-Tre Re-Mezzana Corti		45.126	9.122	2563	IT
+san isidro boxipe	San Isidro Boxipe		19.601	-99.891	2563	MX
+mlu prey pir	Mlu Prey Pir		13.777	105.269	2546	KH
+大嶝	Dadeng	大嶝	24.544	118.328	2520	CN
+bu craa	Bu Craa		26.354	-12.784	2519	EH
+el zapotal del norte	El Zapotal del Norte		15.517	-88.050	2508	HN
+sokoro	Sokoro		9.532	-5.222	2500	CI
+စရ	San	စံရွာ	16.698	96.012	2492	MM
+cortoghiana	Cortoghiana		39.212	8.465	2478	IT
+la gacilly	La Gacilly		47.765	-2.132	2453	FR
+tomas oppus	Tomas Oppus		10.251	124.983	2446	PH
+caldercruix	Caldercruix		55.889	-3.887	2440	GB
+caldine	Caldine		43.828	11.304	2404	IT
+rio rufino	Rio Rufino		-27.861	-49.779	2397	BR
+cortez	Cortez		11.530	122.397	2390	PH
+tehuilotepec	Tehuilotepec		18.552	-99.581	2377	MX
+սայաթ նովա	Sayat-Nova	Սայաթ-Նովա	40.075	44.400	2376	AM
+cortes de baza	Cortes de Baza		37.655	-2.772	2354	ES
+la foret sur sevre	La Forêt-sur-Sèvre		46.770	-0.649	2333	FR
+les brouzils	Les Brouzils		46.887	-1.322	2311	FR
+irchwitz	Irchwitz		50.646	12.218	2285	DE
+самуил	Samuil	Самуил	43.517	26.750	2283	BG
+gondreville	Gondreville		48.694	5.965	2270	FR
+dubky	Dubky		44.936	34.024	2256	UA
+каролино бугаз	Karolino-Buhaz	Каролино-Бугаз	46.144	30.531	2241	UA
+кароліно бугаз	Karolino-Buhaz	Кароліно-Бугаз	46.144	30.531	2241	UA
+senador cortes	Senador Cortes		-21.801	-42.946	2240	BR
+maisdon sur sevre	Maisdon-sur-Sèvre		47.098	-1.385	2218	FR
+hughesville	Hughesville		38.533	-76.784	2197	US
+sokolivka	Sokolivka		48.294	25.003	2193	UA
+cortona	Cortona		43.275	11.985	2167	IT
+north prairie	North Prairie		42.934	-88.405	2158	US
+fegreac	Fégréac		47.585	-2.045	2156	FR
+дорослово	Doroslovo	Дорослово	45.607	19.189	2131	RS
+el corte	El Corte		18.457	-95.735	2126	MX
+hughesville	Hughesville		41.241	-76.724	2099	US
+inez	Inez		28.904	-96.788	2098	US
+bajuha khurd	Bajuha Khurd		31.197	75.576	2096	IN
+broughton	Broughton		52.373	-0.775	2093	GB
+praiano	Praiano		40.612	14.525	2087	IT
+дорошівка	Doroshivka	Дорошівка	47.478	31.463	2083	UA
+pedro corto	Pedro Corto		18.849	-71.410	2067	DO
+tocob leglemal	Tocob Leglemal		17.234	-92.378	2067	MX
+prairie creek	Prairie Creek		36.342	-94.062	2066	US
+rio abajo	Río Abajo		14.169	-87.205	2055	HN
+трехизбенка	Tryokhizbenka	Трехизбенка	48.757	38.965	2054	UA
+vivy	Vivy		47.326	-0.056	2054	FR
+oppuurs	Oppuurs		51.066	4.242	2052	BE
+caldarasti	Căldărăști		44.894	27.034	2051	RO
+rhumspringe	Rhumspringe		51.583	10.300	2050	DE
+бугское	Bouzke	Бугское	47.603	31.208	2043	UA
+el corte	El Corte		21.720	-105.244	2025	MX
+corteolona	Corteolona		45.158	9.372	2023	IT
+shavertown	Shavertown		41.320	-75.938	2019	US
+cortale	Cortale		38.840	16.410	2002	IT
+culp creek	Culp Creek		43.703	-122.848	2000	US
+blooming prairie	Blooming Prairie		43.867	-93.051	1993	US
+שעלבים	Sha‘alvim	שַׁעַלְבִים	31.870	34.987	1987	IL
+gonderange	Gonderange		49.695	6.246	1983	LU
+afiny	Afiny		47.296	37.611	1979	UA
+el cortijo	El Cortijo		16.990	-99.149	1979	MX
+chozas de abajo	Chozas de Abajo		42.507	-5.687	1976	ES
+لتگاء	Les̄gā’	لَتگاء	34.990	48.544	1973	IR
+لتگاه	Les̄gā’	لَتگاه	34.990	48.544	1973	IR
+jonstorp	Jonstorp		56.234	12.672	1972	SE
+sokolniki	Sokolniki		50.638	21.806	1965	PL
+fords prairie	Fords Prairie		46.741	-122.995	1959	US
+sevres anxaumont	Sèvres-Anxaumont		46.569	0.465	1957	FR
+texalpan de abajo	Texalpan de Abajo		18.424	-95.257	1950	MX
+st jean pla de corts	St. Jean-Pla-de-Corts		42.511	2.791	1942	FR
+el zamorano	El Zamorano		20.808	-100.119	1938	MX
+sankt ulrich am pillersee	Sankt Ulrich am Pillersee		47.527	12.572	1938	AT
+עדי	‘Adi	עֲדִי	32.785	35.173	1910	IL
+kurort jonsdorf	Kurort Jonsdorf		50.858	14.709	1905	DE
+cortil noirmont	Cortil-Noirmont		50.581	4.643	1893	BE
+brice prairie	Brice Prairie		43.939	-91.300	1887	US
+conches sur gondoire	Conches-sur-Gondoire		48.856	2.718	1886	FR
+fern prairie	Fern Prairie		45.637	-122.399	1884	US
+tehuipango	Tehuipango		18.520	-97.054	1884	MX
+piaxtla de abajo	Piaxtla de Abajo		23.833	-106.660	1877	MX
+نيارق	Nīāraq	نيارق	38.269	48.633	1873	IR
+prairie grove	Prairie Grove		42.279	-88.261	1869	US
+ban dansavan	Ban Dansavan		16.625	106.578	1868	LA
+sint ulriks kapelle	Sint-Ulriks-Kapelle		50.879	4.219	1868	BE
+favara	Favara		39.117	-0.283	1855	ES
+cortanovci	Čortanovci		45.155	20.019	1853	RS
+cortemilia	Cortemilia		44.580	8.194	1845	IT
+svityaz	Svityaz		51.482	23.859	1845	UA
+didenheim	Didenheim		47.719	7.302	1842	FR
+caserio de cortes	Caserío de Cortés		19.199	-98.954	1841	MX
+east broughton	East Broughton		46.214	-71.077	1832	CA
+hoeleden	Hoeleden		50.867	4.985	1831	BE
+adolfo ruiz cortines	Adolfo Ruíz Cortines		20.596	-97.306	1828	MX
+sokokro	Sokokro		7.069	-4.599	1820	CI
+orehovica	Orehovica		46.332	16.507	1803	HR
+les gonds	Les Gonds		45.715	-0.617	1779	FR
+hughes springs	Hughes Springs		32.998	-94.631	1776	US
+kuusjoki	Kuusjoki		60.517	23.200	1775	FI
+jonstorp	Jonstorp		58.000	12.717	1771	SE
+доробратове	Dorobratovo	Доробратове	48.353	22.903	1769	UA
+доробратово	Dorobratovo	Доробратово	48.353	22.903	1769	UA
+bizaki	Bīzakī		36.619	52.857	1768	IR
+sokolnice	Sokolnice		49.114	16.722	1761	CZ
+huncote	Huncote		52.573	-1.236	1756	GB
+azun atme	Azun Atme		32.122	35.020	1746	PS
+behchoko	Behchokǫ̀		62.803	-116.046	1746	CA
+لیردف	Līrdaf	لیردف	25.638	58.865	1734	IR
+colonia adolfo ruiz cortines colonia obrera	Colonia Adolfo Ruiz Cortines (Colonia Obrera)		18.257	-96.161	1724	MX
+prairie city	Prairie City		41.599	-93.235	1709	US
+praia do ribatejo	Praia do Ribatejo		39.467	-8.350	1702	PT
+svitavka	Svitávka		49.502	16.598	1700	CZ
+zabierzow bochenski	Zabierzów Bocheński		50.068	20.319	1700	PL
+banos de rio tobia	Baños de Río Tobía		42.335	-2.761	1698	ES
+caldwell	Caldwell		39.748	-81.517	1690	US
+elsnig	Elsnig		51.610	12.928	1687	DE
+lester prairie	Lester Prairie		44.884	-94.042	1686	US
+playita cortada	Playita Cortada		17.985	-66.439	1677	PR
+dimboola	Dimboola		-36.456	142.033	1672	AU
+қарсақбаи	Qarsaqbay	Қарсақбай	47.837	66.726	1668	KZ
+broulee	Broulee		-35.855	150.174	1639	AU
+sokourala	Sokourala		7.850	-7.758	1639	CI
+sun prairie	Sun Prairie		47.537	-111.481	1630	US
+broukro	Broukro		5.989	-4.913	1617	CI
+saas fee	Saas-Fee		46.108	7.927	1611	CH
+calderbank	Calderbank		55.843	-3.971	1610	GB
+pine prairie	Pine Prairie		30.784	-92.425	1592	US
+sankt ulrich bei steyr	Sankt Ulrich bei Steyr		48.021	14.437	1587	AT
+hradec nad svitavou	Hradec nad Svitavou		49.711	16.481	1584	CZ
+kehtna	Kehtna		58.930	24.878	1579	EE
+lubstorf	Lübstorf		53.726	11.415	1570	DE
+saint ulric	Saint-Ulric		48.787	-67.702	1567	CA
+pixendorf	Pixendorf		48.288	15.977	1558	AT
+evolene	Evolène		46.114	7.494	1557	CH
+sokouraba	Sokouraba		10.114	-7.060	1554	CI
+tehui	Téhui		7.774	-3.239	1551	CI
+laujar de andarax	Laujar de Andarax		36.995	-2.890	1538	ES
+orduna de abajo	Orduña de Abajo		20.758	-100.783	1538	MX
+diendana sokoura	Diendana-Sokoura		8.152	-4.383	1537	CI
+juan lopez abajo	Juan López Abajo		19.433	-70.500	1535	DO
+дорошовцы	Doroshivtsi	Дорошовцы	48.590	25.886	1534	UA
+дорошівці	Doroshivtsi	Дорошівці	48.590	25.886	1534	UA
+cuttoli corticchiato	Cuttoli-Corticchiato		41.983	8.917	1533	FR
+sokorodougou	Sokorodougou		9.028	-7.584	1530	CI
+бугское	Buzke	Бугское	47.430	31.998	1529	UA
+sokorogo	Sokorogo		8.312	-4.596	1529	CI
+brezova nad svitavou	Březová nad Svitavou		49.644	16.518	1518	CZ
+honigsberg	Hönigsberg		47.581	15.636	1516	AT
+sokol	Sokol		57.915	56.046	1505	RU
+metro city new township	Metro City New Township		1.568	110.306	1500	MY
+el sauz de abajo	El Sauz de Abajo		20.075	-102.268	1492	MX
+hawthorne	Hawthorne		29.592	-82.087	1492	US
+fort loramie	Fort Loramie		40.351	-84.374	1491	US
+ojitos	Ojitos		24.309	-103.344	1490	MX
+hawthorne	Hawthorne		28.761	-81.871	1475	US
+dohouba	Dohouba		6.800	-8.325	1473	CI
+հաճի նազար	Kamo	Հաճի Նազար	40.826	43.951	1465	AM
+հաջի նազար	Kamo	Հաջի Նազար	40.826	43.951	1465	AM
+հաջի նազար կուլի	Kamo	Հաջի Նազար Կուլի	40.826	43.951	1465	AM
+հաջի նազար ղուլի	Kamo	Հաջի Նազար Ղուլի	40.826	43.951	1465	AM
+dulac	Dulac		29.389	-90.714	1463	US
+el zapote bravo	El Zapote Bravo		20.662	-97.999	1463	MX
+babice nad svitavou	Babice nad Svitavou		49.283	16.696	1462	CZ
+dulab	Dūlāb		26.678	55.461	1453	IR
+sokoły	Sokoły		52.993	22.701	1450	PL
+gossersweiler stein	Gossersweiler-Stein		49.150	7.933	1445	DE
+missen wilhams	Missen-Wilhams		47.600	10.117	1441	DE
+taxadho	Taxadho		20.433	-99.150	1417	MX
+leliukhivka	Leliukhivka		49.352	34.297	1407	UA
+yagca	Yağca		37.063	30.558	1405	TR
+gondrecourt le chateau	Gondrecourt-le-Château		48.514	5.511	1397	FR
+hughestown	Hughestown		41.327	-75.773	1397	US
+sokourala	Sokourala		8.328	-7.509	1390	CI
+el zapotal	El Zapotal		16.750	-91.442	1385	MX
+закупне	Zakupne	Закупне	49.117	26.333	1384	UA
+закупное	Zakupne	Закупное	49.117	26.333	1384	UA
+san jose de abajo	San José de Abajo		18.776	-96.777	1379	MX
+lubsza	Lubsza		50.916	17.522	1375	PL
+aneby	Åneby		60.089	10.870	1373	NO
+buenavista de cortes	Buenavista de Cortés		20.372	-101.870	1368	MX
+cortenuova	Cortenuova		45.539	9.788	1367	IT
+ngunguru	Ngunguru		-35.617	174.500	1358	NZ
+cortland west	Cortland West		42.594	-76.226	1356	US
+gossea	Gosséa		6.857	-6.554	1352	CI
+doubravice nad svitavou	Doubravice nad Svitavou		49.437	16.629	1333	CZ
+gondershausen	Gondershausen		50.150	7.500	1332	DE
+caldarola	Caldarola		43.143	13.224	1330	IT
+dohoupleu	Dohoupleu		6.647	-8.347	1327	CI
+jaula de abajo	Jaula de Abajo		22.029	-101.589	1326	MX
+oppurg	Oppurg		50.711	11.653	1325	DE
+hughes	Hughes		34.949	-90.471	1323	US
+shave tsiyyon	Shave Tsiyyon		32.981	35.083	1321	IL
+heerle	Heerle		51.519	4.360	1320	NL
+gossenheim	Gössenheim		50.017	9.783	1319	DE
+sindere sokoro	Sindéré-Sokoro		8.730	-4.762	1318	CI
+duenweg	Duenweg		37.084	-94.414	1306	US
+łazy	Łazy		52.084	20.874	1300	PL
+тимковичи	Timkovichi	Тимковичи	53.071	26.990	1299	BY
+saint amand sur sevre	Saint-Amand-sur-Sèvre		46.869	-0.796	1298	FR
+villa caldari	Villa Caldari		42.296	14.362	1289	IT
+svitle	Svitle		48.398	37.115	1286	UA
+stony prairie	Stony Prairie		41.345	-83.141	1284	US
+cannizzaro favara	Cannizzaro-Favara		38.062	13.272	1283	IT
+brouwershaven	Brouwershaven		51.727	3.913	1275	NL
+donigala fenugheddu	Donigala Fenugheddu		39.935	8.573	1275	IT
+wilhelmsdorf	Wilhelmsdorf		49.564	10.737	1269	DE
+sokolovo brdo	Sokolovo Brdo		43.137	19.806	1261	RS
+zabia wola	Żabia Wola		52.032	20.691	1256	PL
+corte de peleas	Corte de Peleas		38.726	-6.670	1255	ES
+hughenden	Hughenden		-20.844	144.200	1253	AU
+sokolyne	Sokolyne		44.550	33.959	1251	UA
+tehuixtla	Tehuixtla		18.317	-99.933	1251	MX
+novyi svit	Novyi Svit		44.831	34.914	1248	UA
+sokolo	Sokolo		8.943	-4.248	1244	CI
+el cortes	El Cortés		16.778	-99.501	1242	MX
+qal eh ye nazer	Qal‘eh-ye Nāz̧er		32.884	50.817	1241	IR
+cortenova	Cortenova		46.000	9.385	1238	IT
+sevrey	Sevrey		46.738	4.840	1238	FR
+san jose de abajo unidad habitacional	San José de Abajo [Unidad Habitacional]		18.920	-96.964	1236	MX
+jons	Jons		45.808	5.081	1235	FR
+izotepec	Izotepec		17.585	-99.954	1232	MX
+juncalito abajo	Juncalito Abajo		19.220	-70.819	1229	DO
+brou totokro	Brou Totokro		7.164	-4.863	1226	CI
+castro caldelas	Castro Caldelas		42.374	-7.426	1224	ES
+corte de frati	Corte de' Frati		45.218	10.102	1224	IT
+heere	Heere		52.067	10.250	1221	DE
+sokolce	Sokolce		47.852	17.828	1215	SK
+கடகணணவ	Kadugannawa	கடுகண்ணாவை	7.255	80.524	1214	LK
+port broughton	Port Broughton		-33.601	137.936	1214	AU
+brouckerque	Brouckerque		50.955	2.294	1208	FR
+sokolniki	Sokolniki		51.307	18.333	1200	PL
+praz sur arly	Praz-sur-Arly		45.837	6.573	1197	FR
+ban dansavan	Ban Dansavan		18.441	102.560	1196	LA
+eburu	Eburu		4.600	115.717	1192	MY
+casale corte cerro	Casale Corte Cerro		45.915	8.414	1191	IT
+rio canas abajo	Río Cañas Abajo		18.038	-66.468	1185	PR
+potrerillos abajo	Potrerillos Abajo		8.645	-82.486	1182	PA
+ajani khurd	Ajani Khurd		18.620	76.941	1178	IN
+wola zabierzowska	Wola Zabierzowska		50.073	20.332	1177	PL
+delgado de abajo	Delgado de Abajo		20.718	-100.893	1172	MX
+pakharevka	Pakharevka		45.835	34.161	1161	UA
+bizanet	Bizanet		43.165	2.870	1158	FR
+san esteban de abajo	San Esteban de Abajo		25.708	-103.000	1158	MX
+el cortezo	El Cortezo		8.346	-80.587	1157	PA
+cripple creek	Cripple Creek		38.747	-105.178	1155	US
+kan sokoura	Kan-sokoura		8.822	-6.271	1145	CI
+ulrichsberg	Ulrichsberg		48.675	13.910	1144	AT
+brouzra	Brouzra		7.657	-5.940	1139	CI
+irchonwelz	Irchonwelz		50.621	3.751	1137	BE
+broukro ahoue	Broukro Ahoué		7.371	-5.219	1129	CI
+caldararu	Căldăraru		44.413	26.263	1128	RO
+caldierino rota	Caldierino-Rota		45.416	11.157	1126	IT
+zabieniec	Żabieniec		52.059	21.048	1126	PL
+brout vernet	Broût-Vernet		46.188	3.273	1124	FR
+tulillo de abajo	Tulillo de Abajo		21.086	-100.484	1121	MX
+corte	Corte		45.308	12.072	1119	IT
+irchenrieth	Irchenrieth		49.623	12.225	1117	DE
+ojite rancho nuevo	Ojite Rancho Nuevo		20.969	-97.528	1116	MX
+saas grund	Saas-Grund		46.123	7.937	1116	CH
+seyyed shavur	Seyyed Shāvūr		31.832	48.452	1114	IR
+bizau	Bizau		47.369	9.928	1110	AT
+tite	Tite		11.783	-15.400	1109	GW
+metro	Métro		8.934	-7.164	1103	CI
+guadalupe calderon	Guadalupe Calderón		18.966	-97.858	1100	MX
+broubrou sokoura	Broubrou-Sokoura		8.524	-4.311	1088	CI
+sokolova balka	Sokolova Balka		49.200	34.615	1084	UA
+el cortijo	El Cortijo		20.469	-103.422	1082	MX
+yagcılar	Yağcılar		38.673	27.292	1080	TR
+ulrichskirchen	Ulrichskirchen		48.400	16.483	1079	AT
+santa maria cortijo	Santa María Cortijo		16.451	-98.286	1075	MX
+sokolniky	Sokolníky		48.383	18.109	1069	SK
+янишполе	Yanishpole	Янишполе	62.111	34.270	1069	RU
+hugh town	Hugh Town		49.914	-6.311	1068	GB
+favari avatanei	Favari-Avatanei		44.912	7.800	1067	IT
+favaios	Favaios		41.269	-7.505	1064	PT
+el zapotillo	El Zapotillo		16.837	-92.952	1058	MX
+el zapote	El Zapote		21.735	-101.049	1052	MX
+gondrin	Gondrin		43.885	0.237	1049	FR
+rio	Rio		43.448	-89.240	1044	US
+sunar khurd	Sunār Khurd		31.157	75.703	1040	IN
+dimbulah	Dimbulah		-17.148	145.110	1034	AU
+svitlodolynske	Svitlodolynske		46.091	29.587	1034	UA
+brouch	Brouch		49.736	6.023	1033	LU
+caldwell	Caldwell		37.032	-97.607	1030	US
+svitle	Svitle		48.309	37.230	1025	UA
+el zarzal	El Zarzal		17.013	-95.037	1022	MX
+sokolovica	Sokolovica		43.215	20.316	1022	RS
+sola boni broukro	Sola-Boni-Broukro		7.585	-5.224	1018	CI
+sainte marie de gosse	Sainte-Marie-de-Gosse		43.550	-0.233	1016	FR
+palmas de abajo	Palmas de Abajo		19.590	-96.436	1014	MX
+πετεινος	Peteinós	Πετεινός	41.101	24.898	1014	GR
+heerewaarden	Heerewaarden		51.818	5.393	1005	NL
+la pommeraie sur sevre	La Pommeraie-sur-Sèvre		46.835	-0.778	1005	FR
+parkers prairie	Parkers Prairie		46.153	-95.329	1005	US
+сопачов	Sopachiv	Сопачов	51.418	25.890	1005	UA
+сопачів	Sopachiv	Сопачів	51.418	25.890	1005	UA
+n detiesso sokoura	N'Détiesso-Sokoura		7.474	-2.944	1004	CI
+calvarrasa de abajo	Calvarrasa de Abajo		40.946	-5.553	1003	ES
+santo domingo yanhuitlan	Santo Domingo Yanhuitlán		17.529	-97.343	1002	MX
+cortes de pallas	Cortes de Pallás		39.250	-0.933	999	ES
+corte de cortesi con cignone	Corte de' Cortesi con Cignone		45.273	10.008	993	IT
+santa ines yatzeche	Santa Inés Yatzeche		16.806	-96.757	921	MX
+cortaccia sulla strada del vino	Cortaccia sulla Strada del Vino		46.314	11.224	917	IT
+lora de estepa	Lora de Estepa		37.269	-4.828	815	ES
+loranze	Loranzè		45.443	7.813	810	IT
+terraverde corte palasio	Terraverde-Corte Palasio		45.316	9.562	724	IT
+titesti	Titești		45.420	24.393	713	RO
+loranca de tajuna	Loranca de Tajuña		40.444	-3.111	711	ES
+sankt ulrich am waasen	Sankt Ulrich am Waasen		46.933	15.533	700	AT
+inez	Inez		37.866	-82.539	684	US
+encinas de abajo	Encinas de Abajo		40.935	-5.470	648	ES
+cortina sulla strada del vino	Cortina sulla Strada del Vino		46.269	11.222	640	IT
+gossendorf	Gossendorf		46.911	15.930	632	AT
+ferreras de abajo	Ferreras de Abajo		41.897	-6.079	618	ES
+caldes	Caldes		46.367	10.940	561	IT
+didesti	Didești		44.217	24.883	531	RO
+san didero	San Didero		45.135	7.213	529	IT
+окуневка	Okunevka	Окунёвка	45.369	32.764	522	UA
+окунівка	Okunevka	Окунівка	45.369	32.764	522	UA
+hawthorn	Hawthorn		54.800	-1.350	500	GB
+caldas	Caldas		5.555	-73.866	475	CO
+corteno golgi	Corteno Golgi		46.166	10.243	462	IT
+cochea abajo	Cochea Abajo		8.507	-82.360	435	PA
+san juan yatzona	San Juan Yatzona		17.402	-96.169	428	MX
+las guias abajo	Las Guías Abajo		8.198	-80.757	416	PA
+corte de cortesi	Corte de' Cortesi		45.273	10.007	408	IT
+omacha	Omacha		-14.071	-71.740	398	PE
+cortes de arenoso	Cortes de Arenoso		40.188	-0.542	394	ES
+sokolovac	Sokolovac		46.111	16.706	381	HR
+fresnillo de las duenas	Fresnillo de las Dueñas		41.647	-3.646	375	ES
+caldera	Caldera		8.654	-82.380	355	PA
+wieczfnia koscielna	Wieczfnia Kościelna		53.195	20.476	337	PL
+cortiglione	Cortiglione		44.822	8.358	316	IT
+mancera de abajo	Mancera de Abajo		40.840	-5.199	316	ES
+llano abajo	Llano Abajo		7.794	-80.408	304	PA
+higuera de las duenas	Higuera de las Dueñas		40.239	-4.604	300	ES
+cilleruelo de abajo	Cilleruelo de Abajo		41.884	-3.797	283	ES
+leliceni	Leliceni		46.347	25.848	270	RO
+cortanze	Cortanze		45.014	8.089	257	IT
+peleas de abajo	Peleas de Abajo		41.393	-5.690	254	ES
+arenzana de abajo	Arenzana de Abajo		42.386	-2.719	252	ES
+el cortezo	El Cortezo		7.429	-80.633	239	PA
+bayubas de abajo	Bayubas de Abajo		41.527	-2.896	237	ES
+monchio delle corti	Monchio delle Corti		44.412	10.124	230	IT
+sveti petar orehovec	Sveti Petar Orehovec		46.079	16.454	226	HR
+sargentes de la lora	Sargentes de la Lora		42.769	-3.873	204	ES
+favale di malvaro	Favale di Malvaro		44.452	9.260	201	IT
+cerezo de abajo	Cerezo de Abajo		41.218	-3.591	200	ES
+tuhelj	Tuhelj		46.077	15.747	195	HR
+pinel de abajo	Piñel de Abajo		41.675	-4.147	189	ES
+peralejos de abajo	Peralejos de Abajo		41.005	-6.362	186	ES
+san baltazar yatzachi el bajo	San Baltazar Yatzachi el Bajo		17.227	-96.221	170	MX
+melgar de abajo	Melgar de Abajo		42.243	-5.142	166	ES
+pineda de giguela	Pineda de Gigüela		40.085	-2.544	136	ES
+cortazzone	Cortazzone		44.979	8.061	134	IT
+cortino	Cortino		42.622	13.508	133	IT
+viniegra de abajo	Viniegra de Abajo		42.151	-2.889	110	ES
+campillo de duenas	Campillo de Dueñas		40.884	-1.685	108	ES
+cortes de aragon	Cortes de Aragón		40.974	-0.836	107	ES
+tabera de abajo	Tabera de Abajo		40.910	-6.002	104	ES
+padilla de abajo	Padilla de Abajo		42.408	-4.177	102	ES
+canillas de abajo	Canillas de Abajo		40.923	-5.929	101	ES
+yelamos de abajo	Yélamos de Abajo		40.631	-2.858	81	ES
+tobia	Tobía		42.298	-2.814	80	ES
+cortandone	Cortandone		44.959	8.058	79	IT
+castroserna de abajo	Castroserna de Abajo		41.208	-3.734	46	ES
+tobi village	Tobi Village		3.005	131.122	44	PW
+rublacedo de abajo	Rublacedo de Abajo		42.553	-3.502	43	ES
+abajas	Abajas		42.623	-3.581	37	ES
+carrascosa de abajo	Carrascosa de Abajo		41.423	-3.090	32	ES
+condemios de abajo	Condemios de Abajo		41.217	-3.100	30	ES

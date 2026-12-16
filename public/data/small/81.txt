@@ -1,0 +1,556 @@
+ATWN-SMALL	1	129
+cleveleys	Cleveleys		53.877	-3.040	15000	GB
+petersfield	Petersfield		51.005	-0.934	14974	GB
+botelhos	Botelhos		-21.633	-46.395	14828	BR
+targuist	Targuist		34.938	-4.319	14621	MA
+матвеев курган	Matveyev Kurgan	Матвеев Курган	47.567	38.869	14342	RU
+bad camberg	Bad Camberg		50.297	8.269	14195	DE
+targu frumos	Târgu Frumos		47.200	27.000	13797	RO
+milford haven	Milford Haven		51.713	-5.034	13582	GB
+thisted	Thisted		56.955	8.695	13461	DK
+telamba	Telamba		4.730	114.567	13253	BN
+targu ocna	Târgu Ocna		46.279	26.613	13127	RO
+petershagen	Petershagen		52.521	13.787	12931	DE
+mantenopolis	Mantenópolis		-18.863	-41.123	12770	BR
+cleveland	Cleveland		33.744	-90.725	12327	US
+saltcoats	Saltcoats		55.636	-4.786	12250	GB
+valga	Valga		57.778	26.047	11792	EE
+manto	Manto		14.917	-86.383	11641	HN
+sunzha	Sunzha		43.059	44.823	11548	RU
+hobe sound	Hobe Sound		27.059	-80.136	11521	US
+saint peter	Saint Peter		44.324	-93.958	11196	US
+nevele	Nevele		51.035	3.546	11153	BE
+mantua	Mantua		22.292	-84.283	10797	CU
+klarenthal	Klarenthal		50.088	8.202	10704	DE
+parshadepur	Parshādepur		26.074	81.492	10690	IN
+takli	Tākli		20.471	75.024	10630	IN
+suthalia	Suthālia		23.996	77.140	10596	IN
+لشت نشا	Lasht-e Neshā	لشت نشا	37.361	49.861	10539	IR
+لشت نشاء	Lasht-e Neshā	لشت نشاء	37.361	49.861	10539	IR
+timra	Timrå		62.487	17.326	10495	SE
+高浜町	Takahama	高浜町	35.490	135.550	10490	JP
+زندة جان	Zindah Jān	زندة جان	34.343	61.747	10418	AF
+petegem aan de leie	Petegem-aan-de-Leie		50.967	3.533	10332	BE
+bamhni	Bamhnī		22.482	80.372	10266	IN
+milford	Milford		38.913	-75.428	10252	US
+salto do jacui	Salto do Jacuí		-29.088	-53.212	10203	BR
+parsons	Parsons		37.340	-95.261	10090	US
+al wafrah	Al Wafrah		28.639	47.931	10017	KW
+mantasoa	Mantasoa		-19.017	47.833	10000	MG
+telaga batu	Telaga Batu		5.467	100.233	10000	MY
+sernovodsk	Sernovodsk		43.313	45.160	9882	RU
+cleveland park	Cleveland Park		38.936	-77.066	9790	US
+三建乡	Sanjian	三建乡	29.805	107.864	9713	CN
+neves paulista	Neves Paulista		-20.846	-49.630	9699	BR
+visrampuree	Visrampuree		20.079	81.772	9641	IN
+石家镇	Shijia	石家镇	29.237	108.612	9629	CN
+leibnitz	Leibnitz		46.782	15.538	9620	AT
+saltsjobaden	Saltsjöbaden		59.283	18.300	9477	SE
+saint pete beach	Saint Pete Beach		27.725	-82.741	9346	US
+leiba	Leiba		33.791	105.038	9217	CN
+mantsebo	Mantsebo		-29.483	27.517	9216	LS
+salto grande	Salto Grande		-22.893	-49.986	9050	BR
+saltaire	Saltaire		53.833	-1.783	9000	GB
+manteno	Manteno		41.251	-87.831	8999	US
+magomeni	Magomeni		-5.233	38.117	8944	TZ
+sernur	Sernur		56.936	49.149	8921	RU
+મહરણ	Mahroni	મહરોણી	24.586	78.728	8898	IN
+மஹரண	Mahroni	மஹரோணி	24.586	78.728	8898	IN
+milford	Milford		42.835	-71.649	8835	US
+ардатов	Ardatov	Ардатов	55.239	43.096	8710	RU
+targu carbunesti	Târgu Cărbuneşti		44.950	23.517	8646	RO
+ардатау	Ardatov	Ардатаў	54.845	46.244	8584	RU
+ардатов	Ardatov	Ардатов	54.845	46.244	8584	RU
+ардатов балһсн	Ardatov	Ардатов балһсн	54.845	46.244	8584	RU
+zepce	Žepče		44.427	18.038	8502	BA
+kiseljak	Kiseljak		43.943	18.081	8475	BA
+targsoru vechi	Târgşoru Vechi		44.867	25.917	8460	RO
+neves	Neves		0.357	6.549	8391	ST
+bibinagar	Bībīnagar		17.473	78.796	8320	IN
+कलवलर	Kilvelur	कीलवेलूर	10.767	79.742	8272	IN
+oradell	Oradell		40.959	-74.037	8218	US
+saltinho	Saltinho		-22.847	-47.677	8161	BR
+reis magos	Reis Magos		15.508	73.810	8053	IN
+manticao	Manticao		8.404	124.287	7956	PH
+中心场	Tiefeng	中心场	30.968	108.395	7934	CN
+sutherlin	Sutherlin		43.390	-123.313	7912	US
+staraya sunzha	Staraya Sunzha		43.335	45.744	7860	RU
+cleveland	Cleveland		30.341	-95.085	7858	US
+waounde	Waoundé		15.264	-12.868	7816	SN
+filipestii de targ	Filipeştii de Târg		44.983	25.783	7794	RO
+pointe noire	Pointe-Noire		16.232	-61.789	7749	GP
+ariranha	Ariranha		-21.188	-48.787	7653	BR
+teotitlan de flores magon	Teotitlán de Flores Magón		18.131	-97.069	7598	MX
+listowel	Listowel		43.733	-80.950	7530	CA
+oak island	Oak Island		33.917	-78.161	7507	US
+addo	Addo		-33.548	25.690	7475	ZA
+valguarnera caropepe	Valguarnera Caropepe		37.495	14.390	7453	IT
+magogeni	Magogeni		-25.788	31.608	7396	ZA
+salto del guaira	Salto del Guairá		-24.063	-54.308	7385	PY
+زړه شرن	Zaṟah Sharan	زړه شرن	33.146	68.792	7366	AF
+nevesinje	Nevesinje		43.259	18.113	7313	BA
+gbalebouo	Gbalébouo		5.737	-6.346	7184	CI
+san sperate	San Sperate		39.358	9.008	7158	IT
+mantua	Mantua		38.854	-77.259	7135	US
+mantyharju	Mäntyharju		61.417	26.883	7076	FI
+баксаненок	Baksanenok	Баксаненок	43.690	43.655	7058	RU
+bibiclat	Bibiclat		15.522	120.862	7039	PH
+el campanario y oradel	El Campanario y Oradel		27.473	-99.620	6951	MX
+south cleveland	South Cleveland		35.106	-84.890	6912	US
+milford	Milford		39.175	-84.294	6876	US
+reet	Reet		51.102	4.413	6865	BE
+pihuamo	Pihuamo		19.250	-103.383	6838	MX
+parsberg	Parsberg		49.161	11.718	6772	DE
+木凉乡	Muliang	木凉乡	29.216	107.022	6770	CN
+saint pierre d oleron	Saint-Pierre-d'Oléron		45.944	-1.306	6751	FR
+keyworth	Keyworth		52.871	-1.090	6733	GB
+sidi bibi	Sidi Bibi		30.238	-9.529	6728	MA
+zane	Zanè		45.722	11.449	6600	IT
+new milford	New Milford		41.577	-73.408	6523	US
+milford	Milford		42.594	-83.599	6472	US
+mantta	Mänttä		62.030	24.628	6459	FI
+conde sur noireau	Condé-sur-Noireau		48.849	-0.552	6364	FR
+buna hir	Buna Hir		34.524	74.203	6348	IN
+milford	Milford		51.173	-0.650	6220	GB
+valga	Valga		42.698	-8.640	6143	ES
+salto da divisa	Salto da Divisa		-16.003	-39.947	6110	BR
+zanesti	Zăneşti		46.817	26.550	6077	RO
+mantalongon	Mantalongon		9.811	123.462	6070	PH
+parscov	Pârscov		45.283	26.550	5968	RO
+mantsonyane	Mantsonyane		-29.533	28.270	5965	LS
+petershausen	Petershausen		48.410	11.471	5965	DE
+saltburn by the sea	Saltburn-by-the-Sea		54.582	-0.974	5958	GB
+izhmorskiy	Izhmorskiy		56.192	86.642	5950	RU
+magor	Magor		51.579	-2.831	5941	GB
+λεονταριο	Leondárion	Λεοντάριο	37.987	23.855	5929	GR
+λεονταριον	Leondárion	Λεοντάριον	37.987	23.855	5929	GR
+klarup	Klarup		57.012	10.056	5745	DK
+roches noire	Roches Noire		-20.111	57.712	5733	MU
+大川	Dachuan	大川	33.716	104.436	5723	CN
+vogtsburg	Vogtsburg		48.097	7.642	5686	DE
+xitangtuo	Xitangtuo		39.322	117.488	5684	CN
+sernancelhe	Sernancelhe		40.899	-7.493	5671	PT
+novyy toryal	Novyy Toryal		57.004	48.734	5629	RU
+نرجه	Narjeh	نرجه	35.991	49.625	5604	IR
+mantongouine	Mantongouiné		7.288	-8.038	5553	CI
+sao joao do manteninha	São João do Manteninha		-18.721	-41.160	5331	BR
+st peter parish	St. Peter Parish		17.085	-61.712	5325	AG
+targu trotus	Târgu Trotuş		46.267	26.667	5305	RO
+radstock	Radstock		51.292	-2.445	5275	GB
+salto de agua	Salto de Agua		17.554	-92.340	5199	MX
+salto do itarare	Salto do Itararé		-23.601	-49.626	5192	BR
+budleigh salterton	Budleigh Salterton		50.630	-3.322	5185	GB
+chropyne	Chropyně		49.356	17.365	5172	CZ
+salvaterra de magos	Salvaterra de Magos		39.028	-8.793	5165	PT
+petersaurach	Petersaurach		49.300	10.750	5116	DE
+韩家园	Hanjiayuan	韩家园	52.063	125.731	5107	CN
+neverkino	Neverkino		52.785	46.742	5105	RU
+saltillo	Saltillo		34.376	-88.682	5004	US
+mantin	Mantin		2.824	101.895	4974	MY
+alaharma	Alahärmä		63.248	22.855	4915	FI
+exton	Exton		40.029	-75.621	4842	US
+listowel	Listowel		52.446	-9.485	4820	IE
+noirmoutier en l ile	Noirmoutier-en-l'Île		47.005	-2.242	4800	FR
+santa maria do salto	Santa Maria do Salto		-16.249	-40.149	4755	BR
+magoula	Magoúla		38.080	23.521	4735	GR
+saint martin de valgalgues	Saint-Martin-de-Valgalgues		44.163	4.082	4696	FR
+listvyagi	Listvyagi		53.677	86.951	4627	RU
+saltykovka	Saltykovka		55.767	37.935	4573	RU
+meyami	Meyami		36.411	55.650	4566	IR
+peterculter	Peterculter		57.099	-2.266	4560	GB
+vogt	Vogt		47.767	9.767	4534	DE
+east petersburg	East Petersburg		40.100	-76.354	4525	US
+salto de las rosas	Salto de las Rosas		-34.724	-68.228	4505	AR
+volta mantovana	Volta Mantovana		45.322	10.659	4491	IT
+ashdown	Ashdown		33.674	-94.131	4479	US
+salto encantado	Salto Encantado		-27.087	-54.833	4466	AR
+ilulissat	Ilulissat		69.220	-51.099	4413	GL
+sykesville	Sykesville		39.374	-76.968	4412	US
+vila nova de milfontes	Vila Nova de Milfontes		37.724	-8.783	4393	PT
+salto veloso	Salto Veloso		-26.907	-51.406	4390	BR
+milford on sea	Milford on Sea		50.726	-1.590	4348	GB
+acao	Acao		16.526	120.376	4307	PH
+messias targino	Messias Targino		-6.079	-37.514	4274	BR
+jose raydan	José Raydan		-18.219	-42.499	4268	BR
+pete	Pété		16.108	-13.950	4211	SN
+دير جرير	Dayr Jarīr	دير جرير	31.966	35.293	4156	PS
+pulau tidung	Pulau Tidung		-5.798	106.498	4148	ID
+targu bujor	Târgu Bujor		45.867	27.900	4121	RO
+elbingerode	Elbingerode		51.770	10.806	4112	DE
+sankt peter ording	Sankt Peter-Ording		54.304	8.641	4092	DE
+saltford	Saltford		51.401	-2.459	4073	GB
+klosters serneus	Klosters Serneus		46.889	9.838	4044	CH
+el salto de eyipantla	El Salto de Eyipantla		18.390	-95.203	4011	MX
+bibinje	Bibinje		44.073	15.284	3962	HR
+reyes mantecon	Reyes Mantecón		16.907	-96.727	3962	MX
+leiblfing	Leiblfing		48.776	12.518	3919	DE
+fas	Fas		14.354	-16.034	3904	SN
+manteigas	Manteigas		40.403	-7.540	3900	PT
+sernaglia della battaglia	Sernaglia della Battaglia		45.871	12.133	3869	IT
+targanice	Targanice		49.806	19.324	3860	PL
+salteras	Salteras		37.421	-6.110	3814	ES
+mantorp	Mantorp		58.350	15.283	3781	SE
+saint heand	Saint-Héand		45.527	4.371	3781	FR
+staryi saltiv	Staryi Saltiv		50.072	36.785	3776	UA
+cleveland	Cleveland		34.597	-83.763	3773	US
+вэндычаны	Vendychany	Вэндычаны	48.615	27.794	3768	UA
+salton city	Salton City		33.299	-115.956	3763	US
+матвіівка	Matviivka	Матвіївка	47.074	35.145	3716	UA
+salto do ceu	Salto do Céu		-15.130	-58.127	3679	BR
+saltinho	Saltinho		-26.609	-53.056	3632	BR
+coulanges les nevers	Coulanges-lès-Nevers		47.005	3.188	3610	FR
+izhma	Izhma		65.008	53.911	3599	RU
+sperone	Sperone		40.953	14.605	3599	IT
+optasi	Optaşi		44.583	24.650	3581	RO
+sernovodsk	Sernovodsk		53.923	51.257	3570	RU
+vlokhoven	Vlokhoven		51.472	5.483	3570	NL
+ricardo flores magon	Ricardo Flores Magón		16.394	-92.696	3483	MX
+بيدك	Bīdak	بيدك	37.472	57.220	3482	IR
+ecsed	Ecséd		47.733	19.767	3457	HU
+petersfield	Petersfield		18.262	-78.071	3454	JM
+objat	Objat		45.263	1.408	3452	FR
+kiseljak	Kiseljak		44.489	18.570	3447	BA
+tlucna	Tlučná		49.724	13.235	3427	CZ
+cleves	Cleves		39.162	-84.749	3386	US
+manta	Manta		44.616	7.487	3372	IT
+telaga mas	Telaga Mas		6.167	100.467	3367	MY
+manti	Manti		39.268	-111.637	3353	US
+ecser	Ecser		47.444	19.325	3333	HU
+vaulnaveys le haut	Vaulnaveys-le-Haut		45.125	5.817	3328	FR
+ղըզըլղոչ	Ashotsk	Ղըզըլղոչ	41.038	43.858	3325	AM
+seukendorf	Seukendorf		49.488	10.880	3287	DE
+матвеевка	Matveyevka	Матвеевка	52.150	56.183	3276	RU
+gbaleville	Gbaléville		6.144	-6.453	3270	CI
+underwood petersville	Underwood-Petersville		34.877	-87.697	3247	US
+cleveland	Cleveland		36.310	-96.466	3216	US
+saltabarranca	Saltabarranca		18.591	-95.532	3215	MX
+mantin heights	Mantin Heights		22.319	114.182	3189	HK
+thise	Thise		47.285	6.081	3161	FR
+jojoima	Jojoima		7.878	-10.790	3136	SL
+dolus d oleron	Dolus-d'Oléron		45.917	-1.267	3114	FR
+peterborough	Peterborough		42.871	-71.952	3103	US
+valgreghentino	Valgreghentino		45.779	9.413	3103	IT
+halıdere	Halıdere		40.716	29.752	3073	TR
+vogtareuth	Vogtareuth		47.947	12.181	3045	DE
+ngoloblasso	Ngoloblasso		9.685	-7.224	3020	CI
+milford	Milford		43.325	-95.150	3018	US
+sperlonga	Sperlonga		41.259	13.433	3008	IT
+bad peterstal griesbach	Bad Peterstal-Griesbach		48.433	8.217	3006	DE
+chroscice	Chróścice		50.781	17.812	3000	PL
+cleveland	Cleveland		26.962	-81.984	2990	US
+mantel	Mantel		49.654	12.041	2951	DE
+petersburg	Petersburg		56.812	-132.956	2948	US
+targusor	Târguşor		44.450	28.417	2937	RO
+puhi	Puhi		21.969	-159.400	2906	US
+mantignano ugnano	Mantignano-Ugnano		43.782	11.170	2893	IT
+tone tin gan south	Tone Tin Gan South		16.662	96.194	2887	MM
+saltrio	Saltrio		45.873	8.924	2870	IT
+poederlee	Poederlee		51.228	4.840	2845	BE
+north zanesville	North Zanesville		39.979	-82.003	2816	US
+brka	Brka		44.828	18.724	2800	BA
+manturovo	Manturovo		51.455	37.128	2755	RU
+sao jose do mantimento	São José do Mantimento		-20.005	-41.745	2753	BR
+petelea	Petelea		46.729	24.707	2735	RO
+boteni	Boteni		45.183	25.117	2733	RO
+svaty peter	Svätý Peter		47.842	18.254	2712	SK
+tymbark	Tymbark		49.729	20.325	2700	PL
+spercheiada	Spercheiáda		38.907	22.128	2691	GR
+listvyanskiy	Listvyanskiy		54.440	83.498	2673	RU
+achterveld	Achterveld		52.136	5.497	2652	NL
+magocs	Mágocs		46.350	18.232	2652	HU
+list	List		55.019	8.431	2642	DE
+st peter s	St. Peter's		45.657	-60.874	2634	CA
+apozol	Apozol		21.470	-103.090	2626	MX
+ритопек	Ritopek	Ритопек	44.738	20.655	2613	RS
+radstadt	Radstadt		47.383	13.450	2580	AT
+spermezeu	Spermezeu		47.300	24.150	2573	RO
+petervasara	Pétervására		48.017	20.100	2568	HU
+bibione	Bibione		45.636	13.036	2564	IT
+nevez	Névez		47.820	-3.792	2560	FR
+petersburg	Petersburg		38.993	-79.124	2520	US
+clever	Clever		37.030	-93.473	2517	US
+sankt peter	Sankt Peter		48.015	8.033	2509	DE
+gbaleyo	Gbaléyo		5.762	-6.547	2508	CI
+ricardo flores magon	Ricardo Flores Magón		20.514	-97.495	2475	MX
+nacip raydan	Nacip Raydan		-18.457	-42.249	2459	BR
+vaulx milieu	Vaulx-Milieu		45.613	5.184	2401	FR
+企岗	Qigang	企岗	22.640	113.826	2392	CN
+ngolodougou	Ngolodougou		9.133	-5.160	2369	CI
+breklum	Breklum		54.600	8.983	2365	DE
+grande riviere noire	Grande Rivière Noire		-20.361	57.373	2361	MU
+bibiana	Bibiana		44.799	7.288	2360	IT
+neveklov	Neveklov		49.754	14.533	2357	CZ
+petersburg	Petersburg		38.492	-87.279	2347	US
+never	Never		53.980	124.161	2344	RU
+asirah al qibliyah	‘Aşīrah al Qiblīyah		32.178	35.216	2341	PS
+parsons	Parsons		35.650	-88.127	2337	US
+изобильное	Izobilne	Изобильное	44.703	34.354	2333	UA
+ariranha do ivai	Ariranha do Ivaí		-24.386	-51.585	2329	BR
+colonia ricardo flores magon	Colonia Ricardo Flores Magón		19.268	-99.758	2315	MX
+neve daniel	Neve Daniel		31.677	35.144	2315	PS
+leibertingen	Leibertingen		48.043	9.013	2307	DE
+telafas	Telafas		6.630	124.973	2306	PH
+botesti	Boţeşti		46.800	27.883	2292	RO
+mantiquil	Mantiquil		9.167	123.050	2281	PH
+mantalongon	Mantalongon		10.126	123.581	2274	PH
+mantoudi	Mantoúdi		38.798	23.480	2245	GR
+bibita	Bibita		7.697	-7.086	2234	CI
+milford	Milford		44.946	-68.644	2233	US
+بویوک روشت	Ravesht-e Bozorg	بویوک روشت	37.373	46.111	2231	IR
+mago	Mago		53.259	140.181	2206	RU
+petersburg	Petersburg		40.012	-89.848	2190	US
+sperenberg	Sperenberg		52.141	13.365	2180	DE
+cuci	Cuci		46.467	24.150	2171	RO
+בית השמונאי	Bet H̱ashmonay	בית השמונאי	31.889	34.917	2153	IL
+mets mantash	Mets Mantash		40.644	44.057	2147	AM
+buna	Buna		30.433	-93.962	2142	US
+el salto	El Salto		23.196	-103.067	2137	MX
+saint folquin	Saint-Folquin		50.945	2.124	2126	FR
+milford	Milford		40.774	-97.051	2107	US
+oradour sur glane	Oradour-sur-Glane		45.933	1.031	2088	FR
+mantang	Mantang		11.870	125.428	2081	PH
+mantamados	Mantamádos		39.310	26.336	2070	GR
+saltair	Saltair		48.950	-123.769	2069	CA
+pokr mantash	Pokr Mantash		40.640	44.047	2068	AM
+petegem	Petegem		50.833	3.550	2060	BE
+petegem aan de schelde	Petegem-aan-de-Schelde		50.833	3.556	2060	BE
+rivarolo mantovano	Rivarolo Mantovano		45.073	10.437	2059	IT
+عابود	‘Ābūd	عابود	32.016	35.068	2056	PS
+mantignana	Mantignana		43.160	12.289	2053	IT
+laguna del mante	Laguna del Mante		22.220	-98.988	2036	MX
+los telares	Los Telares		-28.985	-63.450	2032	AR
+saltville	Saltville		36.882	-81.762	2031	US
+faella	Faella		43.627	11.518	2019	IT
+kocoren	Koçören		36.180	36.096	2013	TR
+listrac medoc	Listrac-Médoc		45.074	-0.792	2002	FR
+south milford	South Milford		53.777	-1.246	1995	GB
+wewahitchka	Wewahitchka		30.113	-85.200	1995	US
+ricardo flores magon	Ricardo Flores Magón		25.741	-108.996	1993	MX
+tonengo casale	Tonengo-Casale		45.286	7.940	1991	IT
+south zanesville	South Zanesville		39.899	-82.006	1989	US
+sperieteni	Speriețeni		44.766	25.452	1982	RO
+serne	Serne		48.365	22.448	1979	UA
+parsau	Parsau		52.535	10.890	1973	DE
+peteri	Péteri		47.391	19.410	1970	HU
+sankt peter in der au markt	Sankt Peter in der Au Markt		48.044	14.622	1955	AT
+gbalekro	Gbalekro		5.950	-4.279	1948	CI
+muzla	Mužla		47.793	18.599	1912	SK
+مکان مستقل	‘Ezzatābād	مکان مستقل	38.585	44.969	1912	IR
+قاسماباد كوچك	Qāsemābād-e Kūchak	قاسِمابادِ كوچِك	35.912	50.672	1901	IR
+cortil noirmont	Cortil-Noirmont		50.581	4.643	1893	BE
+zbuch	Zbůch		49.678	13.226	1890	CZ
+gbalo	Gbalo		9.844	-6.297	1855	CI
+targon	Targon		44.735	-0.264	1837	FR
+salto de tepuxtepec	Salto de Tepuxtepec		19.991	-100.225	1836	MX
+zbuczyn	Zbuczyn		52.090	22.438	1836	PL
+brekstad	Brekstad		63.687	9.665	1835	NO
+łobodno	Łobodno		50.931	18.991	1810	PL
+krasnaya zarya	Krasnaya Zarya		52.785	37.687	1802	RU
+peteye	Pétéyé		8.394	-3.093	1787	CI
+saint sernin du bois	Saint-Sernin-du-Bois		46.841	4.433	1749	FR
+neves	Neves		38.023	-7.813	1747	PT
+noiretable	Noirétable		45.817	3.762	1747	FR
+botesdale	Botesdale		52.342	1.004	1742	GB
+chroscina	Chróścina		50.623	17.369	1736	PL
+petersdorf	Petersdorf		48.517	11.033	1719	DE
+oradour sur vayres	Oradour-sur-Vayres		45.732	0.867	1713	FR
+listvyanka	Listvyanka		51.856	104.861	1700	RU
+zarya	Zarya		52.597	85.176	1700	RU
+saltvik	Saltvik		60.283	20.050	1691	AX
+oekene	Oekene		50.918	3.157	1689	BE
+targowisko	Targowisko		49.985	20.293	1670	PL
+magoudouboua	Magoudouboua		6.508	-6.291	1665	CI
+کاه فشان	Kāfoshān	کاه فشان	32.576	51.499	1655	IR
+brekoua	Brékoua		6.168	-5.813	1654	CI
+ricardo flores magon	Ricardo Flores Magón		22.453	-97.907	1649	MX
+chocholna velcice	Chocholná-Velčice		48.871	17.948	1648	SK
+parsonsfield	Parsonsfield		43.727	-70.929	1647	US
+ricardo flores magon	Ricardo Flores Magón		20.192	-97.620	1642	MX
+wola uhruska	Wola Uhruska		51.321	23.626	1639	PL
+nevetlenfolu	Nevetlenfolu		48.017	23.000	1632	UA
+le noirmont	Le Noirmont		47.225	6.958	1617	CH
+арданове	Ardanovo	Арданове	48.332	22.950	1615	UA
+арданово	Ardanovo	Арданово	48.332	22.950	1615	UA
+scey sur saone et saint albin	Scey-sur-Saône-et-Saint-Albin		47.664	5.975	1614	FR
+listeava	Lișteava		43.834	23.920	1612	RO
+east cleveland	East Cleveland		35.161	-84.858	1608	US
+λεοναρισσο	Leonárisso	Λεονάρισσο	35.469	34.139	1593	CY
+chroscina	Chrościna		50.666	17.818	1585	PL
+cleveland	Cleveland		45.667	-72.082	1581	CA
+magoula	Magoúla		37.080	22.405	1566	GR
+milford	Milford		41.410	-85.846	1562	US
+ejido saltillo	Ejido Saltillo		32.424	-115.125	1560	MX
+achtrup	Achtrup		54.791	9.028	1557	DE
+ازوار	Ozvār	ازوار	32.523	51.919	1553	IR
+gbaleguhe	Gbaléguhé		6.244	-6.512	1546	CI
+peterborough	Peterborough		-32.972	138.841	1530	AU
+oakington	Oakington		52.260	0.068	1527	GB
+villa mantero	Villa Mantero		-32.398	-58.746	1526	AR
+ban boten	Ban Botèn		21.176	101.666	1525	LA
+torre colonna sperone	Torre Colonna-Sperone		38.030	13.574	1521	IT
+clevedon	Clevedon		-37.000	175.050	1515	NZ
+օճագգուլի	Arapi	Օճագգուլի	40.783	43.806	1501	AM
+labastide saint sernin	Labastide-Saint-Sernin		43.737	1.470	1499	FR
+vonore	Vonore		35.590	-84.242	1493	US
+saint peter	Saint Peter		43.836	-88.341	1489	US
+mantegazza	Mantegazza		45.509	8.973	1479	IT
+petenou	Péténou		7.842	-5.414	1479	CI
+santa cristina valgardena	Santa Cristina Valgardena		46.563	11.732	1477	IT
+בית השטה	Bet HaShitta	בית השטה	32.552	35.439	1468	IL
+בית השיטה	Bet HaShitta	בית השיטה	32.552	35.439	1468	IL
+cleveland	Cleveland		43.915	-87.747	1468	US
+ricardo flores magon	Ricardo Flores Magón		24.463	-104.530	1467	MX
+valganna	Valganna		45.902	8.823	1462	IT
+thisnes	Thisnes		50.666	5.044	1461	BE
+el salto	El Salto		16.864	-99.766	1453	MX
+sibret	Sibret		49.971	5.635	1443	BE
+timrat	Timrat		32.703	35.223	1443	IL
+halıcılar	Halıcılar		37.707	30.399	1440	TR
+gbaleu	Gbaleu		7.193	-8.265	1431	CI
+parsons	Parsons		39.096	-79.681	1431	US
+alahacı	Alahacı		37.216	37.772	1428	TR
+manta	Manta		5.009	-73.541	1410	CO
+kampung telaga papan	Kampung Telaga Papan		5.763	102.639	1400	MY
+manteo	Manteo		35.908	-75.676	1388	US
+san vito al mantico	San Vito al Mantico		45.472	10.892	1380	IT
+neve yamin	Neve Yamin		32.172	34.940	1377	IL
+ngolato	Ngolato		7.550	-3.231	1376	CI
+manton	Manton		44.411	-85.399	1371	US
+dyingele	Dyingélé		9.543	-7.138	1368	CI
+si kunda	Si Kunda		13.433	-15.567	1344	GM
+vaulx lez tournai	Vaulx-lez-Tournai		50.594	3.430	1343	BE
+sutherland	Sutherland		41.157	-101.126	1336	US
+tel adashim	Tel ‘Adashim		32.657	35.302	1335	IL
+milford	Milford		38.397	-113.011	1331	US
+sernhac	Sernhac		43.911	4.552	1331	FR
+botesti	Boţeşti		45.017	25.133	1330	RO
+brekov	Brekov		48.906	21.836	1323	SK
+cleveland	Cleveland		33.991	-86.577	1315	US
+petekkaya	Petekkaya		38.095	39.436	1313	TR
+توتلی كوچك	Tūtlī-ye Kūchak	توتلی كوچك	37.289	55.229	1311	IR
+mantoukoua	Mantoukoua		7.722	-2.899	1300	CI
+leibstadt	Leibstadt		47.588	8.176	1287	CH
+nir tsvi	Nir Tsvi		31.953	34.863	1286	IL
+neustadt vogtland	Neustadt Vogtland		50.461	12.332	1274	DE
+sperry	Sperry		36.297	-95.991	1268	US
+parshall	Parshall		47.953	-102.135	1263	US
+vaulnaveys le bas	Vaulnaveys-le-Bas		45.100	5.825	1258	FR
+manto del rio ejido	Manto del Río Ejido		19.840	-99.927	1250	MX
+milford	Milford		40.628	-87.696	1242	US
+peteranec	Peteranec		46.192	16.892	1240	HR
+cuciulata	Cuciulata		45.944	25.275	1230	RO
+zorge	Zorge		51.633	10.633	1230	DE
+saint sernin	Saint-Sernin		44.571	4.392	1224	FR
+milford	Milford		39.953	-79.104	1222	US
+saltillo	Saltillo		16.394	-91.949	1222	MX
+neve yaraq	Neve Yaraq		32.133	34.924	1210	IL
+chroustovice	Chroustovice		49.956	15.991	1208	CZ
+sankt peterzell	Sankt Peterzell		47.318	9.176	1207	CH
+milford	Milford		40.569	-75.095	1204	US
+manta rota	Manta Rota		37.168	-7.518	1200	PT
+mantorville	Mantorville		44.069	-92.756	1200	US
+manthelan	Manthelan		47.136	0.793	1198	FR
+valgatara	Valgatara		45.535	10.912	1186	IT
+neverin	Neverin		53.619	13.335	1179	DE
+von ormy	Von Ormy		29.289	-98.644	1175	US
+magothla	Magothla		-23.567	27.000	1174	BW
+saint denis d oleron	Saint-Denis-d'Oléron		46.034	-1.378	1172	FR
+kelpen oler	Kelpen-Oler		51.218	5.826	1170	NL
+domnesti targ	Domnești-Târg		46.017	27.183	1169	RO
+stary targ	Stary Targ		53.923	19.170	1162	PL
+tsvitkove	Tsvitkove		49.155	31.532	1157	UA
+בית הגדי	Bet HaGaddi	בית הגדי	31.425	34.606	1146	IL
+parschlug	Parschlug		47.481	15.286	1146	AT
+saltillo	Saltillo		18.159	-94.853	1146	MX
+zaryby	Záryby		50.221	14.626	1143	CZ
+cleve	Cleve		-33.700	136.500	1142	AU
+ecseg	Ecseg		47.898	19.606	1142	HU
+parsia	Parsia		26.418	83.744	1141	IN
+mantachie	Mantachie		34.324	-88.491	1138	US
+szeleveny	Szelevény		46.803	20.203	1137	HU
+tsvitne	Tsvitne		48.956	32.499	1137	UA
+sykesville	Sykesville		41.050	-78.822	1135	US
+vaulx vraucourt	Vaulx-Vraucourt		50.149	2.908	1133	FR
+petersburg	Petersburg		41.901	-83.715	1131	US
+petersburg	Petersburg		33.870	-101.597	1131	US
+mantiglia di ardea	Mantiglia di Ardea		41.677	12.615	1130	IT
+gbalagoua	Gbalagoua		6.773	-6.447	1120	CI
+wola sernicka	Wola Sernicka		51.450	22.684	1118	PL
+milford	Milford		43.101	-88.847	1116	US
+saltangara	Saltangará		62.116	-6.718	1116	FO
+deuna	Deuna		51.355	10.474	1114	DE
+bibikorefla	Bibikoréfla		7.406	-5.984	1113	CI
+radslavice	Radslavice		49.478	17.517	1110	CZ
+piario	Piario		45.896	9.927	1109	IT
+яинцы	Jajinci	Яинцы	44.741	20.486	1105	RS
+milford station	Milford Station		45.041	-63.436	1100	CA
+spergau	Spergau		51.293	12.023	1095	DE
+mantgum	Mantgum		53.129	5.719	1090	NL
+sibrina	Sibřina		50.057	14.669	1089	CZ
+bohynivka	Bohynivka		48.489	36.354	1073	UA
+brekendorf	Brekendorf		54.421	9.633	1067	DE
+magoula	Magoúla		38.412	23.821	1063	GR
+el bingu	El Bingú		20.592	-99.143	1061	MX
+botersen	Bötersen		53.137	9.316	1055	DE
+el salto de espejo	El Salto de Espejo		20.450	-100.506	1052	MX
+gbalo	Gbalo		8.017	-6.417	1038	CI
+magoula	Magoúla		39.454	21.804	1036	GR
+oyuklu	Oyuklu		38.317	40.783	1025	TR
+mantua	Mantua		41.284	-81.224	1021	US
+баксы	Glazovka	Баксы́	45.388	36.580	1018	UA
+peteinos	Peteinós		41.101	24.898	1014	GR
+mantua	Mantua		40.078	-81.679	1008	US
+ecoyeux	Écoyeux		45.822	-0.506	1008	FR
+sankt peter am wimberg	Sankt Peter am Wimberg		48.502	14.078	1007	AT
+speracedes	Spéracèdes		43.648	6.859	1007	FR
+vizuresti	Vizurești		44.640	25.807	1007	RO
+hehalom	Héhalom		47.780	19.585	1006	HU
+beedenbostel	Beedenbostel		52.643	10.259	1005	DE
+sperchogeia	Sperchógeia		37.074	22.062	1004	GR
+petit noir	Petit-Noir		46.933	5.333	1002	FR
+sibraguhe	Sibraguhé		6.822	-6.656	1002	CI
+sankt peter freienstein	Sankt Peter-Freienstein		47.396	15.032	998	AT
+изобильное	Izobilne	Изобильное	45.570	34.945	991	UA
+milford	Milford		41.322	-74.802	980	US
+vrginmost	Vrginmost		45.353	15.866	860	HR
+valgioie	Valgioie		45.064	7.349	824	IT
+goworowo	Goworowo		52.901	21.556	820	PL
+eloxochitlan de flores magon	Eloxochitlán de Flores Magón		18.177	-96.876	811	MX
+nevestino	Nevestino		42.255	22.849	779	BG
+bugnara	Bugnara		42.024	13.861	776	IT
+saltara	Saltara		43.753	12.899	761	IT
+saltillo	Saltillo		19.296	-97.297	761	MX
+leiben	Leiben		48.246	15.275	760	AT
+sankt peter am ottersbach	Sankt Peter am Ottersbach		46.798	15.759	754	AT
+mariana mantovana	Mariana Mantovana		45.193	10.487	657	IT
+sankt peter am kammersberg	Sankt Peter am Kammersberg		47.187	14.185	632	AT
+mantello	Mantello		46.152	9.489	622	IT
+exton	Exton		52.691	-0.635	607	GB
+telatyn	Telatyn		50.527	23.840	603	PL
+sperlinga	Sperlinga		37.767	14.351	600	IT
+listvennoye	Listvennoye		45.481	34.811	549	UA
+sankt peter am hart	Sankt Peter am Hart		48.253	13.096	546	AT
+sankt peter im sulmtal	Sankt Peter im Sulmtal		46.756	15.252	544	AT
+botesti	Botești		47.052	26.749	501	RO
+sibratsgfall	Sibratsgfäll		47.427	10.038	478	AT
+spera	Spera		46.070	11.509	476	IT
+magomadas	Magomadas		40.263	8.523	450	IT
+sernio	Sernio		46.224	10.205	450	IT
+manternach	Manternach		49.703	6.426	443	LU
+serniki	Serniki		51.437	22.659	382	PL
+valgrana	Valgrana		44.412	7.381	375	IT
+elbigenalp	Elbigenalp		47.290	10.436	372	AT
+manta	Manta		-12.620	-75.211	362	PE
+manton	Manton		52.632	-0.700	359	GB
+sankt peter ob judenburg	Sankt Peter ob Judenburg		47.184	14.586	350	AT
+valgoglio	Valgoglio		45.975	9.914	345	IT
+chrostkowo	Chrostkowo		52.944	19.253	314	PL
+lizoain	Lizoáin		42.799	-1.468	300	ES
+szelkow	Szelków		52.835	21.218	284	PL
+petrella salto	Petrella Salto		42.294	13.068	260	IT
+mantinos	Mantinos		42.753	-4.842	169	ES
+valganon	Valgañón		42.318	-3.067	156	ES
+tonezza del cimone	Tonezza del Cimone		45.859	11.346	152	IT
+mantiel	Mantiel		40.619	-2.663	73	ES
+tonengo	Tonengo		45.118	8.002	69	IT
+valgrisenche	Valgrisenche		45.630	7.064	49	IT

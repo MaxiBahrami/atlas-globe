@@ -1,0 +1,605 @@
+ATWN-SMALL	1	126
+uirauna	Uiraúna		-6.518	-38.412	14930	BR
+brynmawr	Brynmawr		51.800	-3.183	14924	GB
+大和	Tianhe	大和	31.288	108.193	14818	CN
+el maknassi	El Maknassi		34.604	9.608	14773	TN
+romilly sur seine	Romilly-sur-Seine		48.511	3.726	14566	FR
+majitha	Majītha		31.757	74.959	14503	IN
+matveyev kurgan	Matveyev Kurgan		47.567	38.869	14342	RU
+ambikapur part x	Ambikapur Part-X		24.799	92.792	14283	IN
+uiramuta	Uiramutã		4.596	-60.168	13751	BR
+lubbeek	Lubbeek		50.883	4.839	13574	BE
+шақан	Shakhan	Шақан	49.820	72.654	13273	KZ
+carrieres sur seine	Carrières-sur-Seine		48.907	2.179	12829	FR
+kaufungen	Kaufungen		51.281	9.619	12683	DE
+pullur	Pullur		10.345	76.244	12656	IN
+sirsa	Sirsā		25.263	82.092	12608	IN
+dennery	Dennery		13.914	-60.891	12589	LC
+triel sur seine	Triel-sur-Seine		48.978	2.007	12574	FR
+приморскии	Prymorskyi	Приморский	45.112	35.479	12560	UA
+приморськии	Prymorskyi	Приморський	45.112	35.479	12560	UA
+จอมทอง	Chom Thong	จอมทอง	18.417	98.674	12488	TH
+bryne	Bryne		58.735	5.648	12465	NO
+wachtersbach	Wächtersbach		50.255	9.296	12464	DE
+eatontown	Eatontown		40.296	-74.051	12301	US
+маискии	Mayskiy	Майский	47.696	40.103	12136	RU
+trieu khuc	Triều Khúc		20.981	105.802	12000	VN
+ստեպանավան	Stepanavan	Ստեպանավան	41.010	44.385	11982	AM
+konigsdorf	Königsdorf		50.939	6.773	11941	DE
+umm as sahik	Umm as Sāhik		26.654	49.916	11813	SA
+竜王町	Ryūō	竜王町	35.061	136.125	11789	JP
+majikavo koropa	Majikavo Koropa		-12.747	45.221	11698	YT
+ambicapur pt viii	Ambicapur Pt VIII		24.821	92.775	11691	IN
+skofja loka	Škofja Loka		46.166	14.306	11619	SI
+ساکب	Sakib	ساکب	32.284	35.809	11586	JO
+omaruru	Omaruru		-21.424	15.946	11547	NA
+joigny	Joigny		47.983	3.401	11527	FR
+oissel sur seine	Oissel-sur-Seine		49.333	1.094	11495	FR
+shagonar	Shagonar		51.534	92.932	11415	RU
+el matama	El Matama		16.709	33.356	11366	SD
+లకషటటపట	Lakshettipet	లక్షేట్టిపేట	18.867	79.217	11322	IN
+приморск	Prymorsk	Приморск	46.734	36.346	11157	UA
+приморськ	Prymorsk	Приморськ	46.734	36.346	11157	UA
+chegem vtoroy	Chegem Vtoroy		43.596	43.599	10951	RU
+rehburg loccum	Rehburg-Loccum		52.470	9.200	10894	DE
+croissy sur seine	Croissy-sur-Seine		48.879	2.138	10751	FR
+hawera	Hawera		-39.592	174.283	10700	NZ
+давыдово	Davydovo	Давыдово	55.609	38.861	10606	RU
+seini	Seini		47.750	23.283	10382	RO
+valea calugareasca	Valea Călugărească		44.967	26.150	10378	RO
+pullambadi	Pullambādi		10.941	78.910	10288	IN
+behren les forbach	Behren-lès-Forbach		49.169	6.939	10225	FR
+върнячка баня	Vrnjačka Banja	Върнячка баня	43.627	20.896	10207	RS
+konigstadten	Königstädten		49.963	8.450	10200	DE
+приморское	Sartana	Приморское	47.175	37.692	10070	UA
+cuango calumbo	Cuango Calumbo		-7.677	15.107	9977	AO
+konigsbach stein	Königsbach-Stein		48.966	8.606	9906	DE
+கசயன	Kishni	கிசுயினி	27.025	79.262	9852	IN
+kaufering	Kaufering		48.091	10.879	9820	DE
+bad konig	Bad König		49.743	9.008	9687	DE
+kozuchow	Kożuchów		51.746	15.595	9679	PL
+imam sahib	Imām Şāḩib		37.189	68.936	9659	AF
+pohrebyshche	Pohrebyshche		49.485	29.260	9620	UA
+蒲生	Gamō	蒲生	35.865	139.802	9258	JP
+brod	Brod		45.137	17.987	9249	BA
+tittachcheri	Tittachcheri		10.867	79.789	9245	IN
+gunong	Gunong		6.190	100.341	9200	MY
+saint dennis	Saint Dennis		38.188	-85.846	9177	US
+tittangulam	Tittangulam		9.171	77.898	9115	IN
+เทศบาลเมองแมฮองสอน	Mae Hong Son	เทศบาลเมืองแม่ฮ่องสอน	19.300	97.969	9109	TH
+caxias	Caxias		38.703	-9.277	9007	PT
+маскаленкі	Moskalënki	Маскаленкі	54.938	71.936	8974	RU
+lake wylie	Lake Wylie		35.108	-81.043	8841	US
+маискии	Novyye Atagi	Майский	43.135	45.773	8760	RU
+маиское	Novyye Atagi	Майское	43.135	45.773	8760	RU
+inekar	Inékar		15.959	3.141	8714	ML
+wieruszow	Wieruszów		51.295	18.155	8692	PL
+kurgunta	Kurgunta		17.193	77.358	8682	IN
+pullach im isartal	Pullach im Isartal		48.061	11.521	8589	DE
+north weeki wachee	North Weeki Wachee		28.550	-82.559	8524	US
+water eaton	Water Eaton		51.987	-0.722	8412	GB
+sopo	Sopó		4.907	-73.938	8396	CO
+juprelle	Juprelle		50.708	5.531	8354	BE
+eaton	Eaton		39.744	-84.637	8217	US
+жанибек	Zhanibek	Жанибек	49.423	46.846	8212	KZ
+weenen	Weenen		-28.849	30.077	8183	ZA
+calusco d adda	Calusco d'Adda		45.688	9.471	8157	IT
+koni djodjo	Koni-Djodjo		-12.230	44.482	8109	KM
+el maamoura	El Maamoura		36.465	10.806	8039	TN
+elmas	Elmas		39.269	9.050	8025	IT
+ambicapur pt vi	Ambicapur Pt VI		24.783	92.789	7971	IN
+kozu	Kōzu		35.282	139.209	7909	JP
+calumet park	Calumet Park		41.663	-87.661	7865	US
+denny	Denny		56.023	-3.908	7860	GB
+wachtendonk	Wachtendonk		51.409	6.339	7823	DE
+yuto	Yuto		-23.643	-64.472	7732	AR
+corella	Corella		42.115	-1.786	7576	ES
+soisy sur seine	Soisy-sur-Seine		48.649	2.452	7552	FR
+маискии	Mayskiy	Майский	50.522	36.467	7537	RU
+konigsbronn	Königsbronn		48.743	10.112	7420	DE
+cesky brod	Český Brod		50.074	14.861	7355	CZ
+new shagunnu	New Shagunnu		10.340	4.469	7349	NG
+sobeslav	Soběslav		49.260	14.719	7308	CZ
+μεγαλο πευκο	Néa Péramos	Μεγάλο Πεύκο	38.006	23.423	7260	GR
+danbao	Danbao		32.861	104.773	7252	CN
+sirsia	Sirsia		24.212	86.313	7181	IN
+kaufman	Kaufman		32.589	-96.309	7156	US
+bad konigshofen im grabfeld	Bad Königshofen im Grabfeld		50.301	10.469	7066	DE
+koni	Koni		22.122	82.134	7065	IN
+kurgahalli	Kurgahalli		12.355	76.577	7065	IN
+بندر سيرف	Bandar-e Sīraf	بَندَرِ سيرَف	27.666	52.346	6992	IR
+سيرف	Bandar-e Sīraf	سيرَف	27.666	52.346	6992	IR
+konigsee	Königsee		50.661	11.097	6979	DE
+chatillon sur seine	Châtillon-sur-Seine		47.859	4.574	6939	FR
+wachtebeke	Wachtebeke		51.169	3.872	6911	BE
+jam sahib	Jām Sāhib		26.296	68.629	6869	PK
+baarle nassau	Baarle-Nassau		51.447	4.929	6845	NL
+brynna	Brynna		51.538	-3.464	6686	GB
+danbury	Danbury		51.716	0.582	6673	GB
+champagne sur seine	Champagne-sur-Seine		48.398	2.798	6608	FR
+みやはら	Miyahara	みやはら	33.123	131.070	6590	JP
+eatonton	Eatonton		33.327	-83.388	6520	US
+ambivali t tungartan	Ambivali T. Tungartan		18.898	73.173	6497	IN
+bad sobernheim	Bad Sobernheim		49.786	7.651	6479	DE
+omarska	Omarska		44.892	16.898	6466	BA
+calugareni	Călugăreni		44.172	25.996	6444	RO
+zelezny brod	Železný Brod		50.643	15.254	6442	CZ
+pointe calumet	Pointe-Calumet		45.500	-73.966	6396	CA
+wiernsheim	Wiernsheim		48.883	8.850	6391	DE
+odoyev	Odoyev		53.936	36.688	6386	RU
+pabrade	Pabradė		54.981	25.761	6375	LT
+天城	Amagi	天城	27.817	128.900	6350	JP
+приморск	Primorsk	Приморск	60.366	28.606	6334	RU
+приморськ	Primorsk	Приморськ	60.366	28.606	6334	RU
+koniecpol	Koniecpol		50.775	19.689	6318	PL
+wieringerwerf	Wieringerwerf		52.851	5.026	6305	NL
+হলস	Hesla	হেলসা	24.063	85.879	6286	IN
+kozul ka	Kozul’ka		56.165	91.391	6257	RU
+culaba	Culaba		11.658	124.543	6231	PH
+konigsfeld im schwarzwald	Königsfeld im Schwarzwald		48.138	8.420	6212	DE
+nassian	Nassian		8.453	-3.472	6202	CI
+caluula	Caluula		11.966	50.757	6100	SO
+tittmoning	Tittmoning		48.062	12.768	6084	DE
+nogent sur seine	Nogent-sur-Seine		48.494	3.503	6071	FR
+białe błota	Białe Błota		53.095	17.916	5989	PL
+teaca	Teaca		46.917	24.517	5954	RO
+ablon sur seine	Ablon-sur-Seine		48.727	2.427	5906	FR
+давыдовка	Davydovka	Давыдовка	51.158	39.429	5841	RU
+đurđevac	Đurđevac		46.041	17.070	5834	HR
+kampong gunong	Kampong Gunong		5.717	101.750	5800	MY
+eaton socon	Eaton Socon		52.218	-0.289	5704	GB
+brynamman	Brynamman		51.800	-3.867	5693	GB
+西塘坨	Xitangtuo	西塘坨	39.322	117.488	5684	CN
+давыд гарадок	Davyd-Haradok	Давыд-Гарадок	52.057	27.216	5658	BY
+makedonski brod	Makedonski Brod		41.513	21.216	5607	MK
+pugalur agraharam	Pugalūr Agrahāram		11.088	78.006	5556	IN
+helden	Helden		51.319	6.000	5530	NL
+caxingo	Caxingó		-3.417	-41.896	5496	BR
+san jose teacalco	San José Teacalco		19.336	-98.065	5381	MX
+calumbi	Calumbi		-7.941	-38.150	5367	BR
+cookshire eaton	Cookshire-Eaton		45.417	-71.632	5344	CA
+nassau village ratliff	Nassau Village-Ratliff		30.511	-81.809	5337	US
+jogindarnagar	Jogindarnagar		31.987	76.789	5335	IN
+schonau am konigssee	Schönau am Königssee		47.601	12.987	5315	DE
+saintry sur seine	Saintry-sur-Seine		48.596	2.495	5308	FR
+μεγαλοπολη	Megalópoli	Μεγαλόπολη	37.401	22.142	5283	GR
+eaton rapids	Eaton Rapids		42.509	-84.656	5225	US
+guijuelo	Guijuelo		40.558	-5.671	5221	ES
+caluso	Caluso		45.305	7.891	5203	IT
+maji mazuri	Maji Mazuri		-0.020	35.691	5138	KE
+czempin	Czempiń		52.144	16.764	5093	PL
+nassogne	Nassogne		50.128	5.343	5081	BE
+villennes sur seine	Villennes-sur-Seine		48.941	1.991	5070	FR
+metchosin	Metchosin		48.383	-123.536	5067	CA
+calubcub dos	Calubcub Dos		13.739	121.422	5019	PH
+nassau	Nassau		50.315	7.800	5015	DE
+bryn mawr	Bryn Mawr		40.304	-80.087	5009	US
+daigyoji	Daigyōji		33.598	130.851	5008	JP
+nao mian sahib	Nao Mian Sahib		28.154	68.637	5000	PK
+oughtibridge	Oughtibridge		53.436	-1.539	4939	GB
+rosny sur seine	Rosny-sur-Seine		48.998	1.631	4936	FR
+eaton	Eaton		40.530	-104.711	4928	US
+piombino dese	Piombino Dese		45.610	11.994	4879	IT
+прималкинское	Primalkinskoye	Прималкинское	43.747	44.008	4873	RU
+fendalton	Fendalton		-43.517	172.600	4870	NZ
+niskayuna	Niskayuna		42.805	-73.893	4859	US
+konigsbruck	Königsbrück		51.265	13.905	4815	DE
+majirgaon	Majirgaon		26.135	91.568	4774	IN
+el masdour	El Masdour		35.682	10.727	4705	TN
+wachenheim	Wachenheim		49.440	8.180	4678	DE
+la frette sur seine	La Frette-sur-Seine		48.981	2.179	4649	FR
+santa praxedes	Santa Praxedes		18.567	121.000	4643	PH
+le cap d agde	Le Cap d'Agde		43.278	3.514	4600	FR
+vaux sur seine	Vaux-sur-Seine		49.013	1.969	4600	FR
+luizi calugara	Luizi-Călugăra		46.533	26.833	4596	RO
+ponyri vtoryye	Ponyri Vtoryye		52.280	36.225	4591	RU
+wachau	Wachau		51.162	13.907	4551	DE
+nehvizdy	Nehvizdy		50.131	14.730	4528	CZ
+calumpang	Calumpang		15.174	121.025	4433	PH
+culasi	Culasi		11.427	122.056	4385	PH
+oppdal	Oppdal		62.594	9.691	4310	NO
+koningshooikt	Koningshooikt		51.096	4.610	4280	BE
+santa apolonia teacalco	Santa Apolonia Teacalco		19.242	-98.312	4261	MX
+teacapan	Teacapán		22.540	-105.738	4252	MX
+corenc	Corenc		45.219	5.765	4217	FR
+bonnieres sur seine	Bonnières-sur-Seine		49.035	1.578	4187	FR
+імліів	Mliiv	Імліїв	49.337	31.517	4158	UA
+दइतर	Daitari	दइतारी	21.100	85.750	4146	IN
+দইতর	Daitari	দাইতারি	21.100	85.750	4146	IN
+soporna	Šoporňa		48.254	17.817	4143	SK
+culasi	Culasi		11.079	122.982	4123	PH
+pullens hope	Pullens Hope		-26.020	29.595	4120	ZA
+nassau bay	Nassau Bay		29.545	-95.091	4100	US
+thyrnau	Thyrnau		48.617	13.533	4075	DE
+banyliv pidhirnyi	Banyliv-Pidhirnyi		48.083	25.483	4012	UA
+auneau	Auneau		48.464	1.773	4007	FR
+wierzbica	Wierzbica		51.249	21.083	3956	PL
+el mazra a	El Mazra‘a		32.983	35.098	3920	IL
+eaton bray	Eaton Bray		51.877	-0.592	3912	GB
+kogbera	Kogbéra		8.014	-4.589	3878	CI
+нове давыдково	Nove Davydkovo	Нове Давыдково	48.441	22.623	3853	UA
+новое давыдково	Nove Davydkovo	Новое Давыдково	48.441	22.623	3853	UA
+приморське	Prymorske	Приморське	47.645	35.291	3840	UA
+bar sur seine	Bar-sur-Seine		48.113	4.377	3838	FR
+tittling	Tittling		48.726	13.382	3800	DE
+bitz	Bitz		48.244	9.091	3792	DE
+praxedis guerrero	Praxédis Guerrero		31.367	-106.017	3787	MX
+el maiten	El Maitén		-42.050	-71.168	3782	AR
+приморка	Primorka	Приморка	47.279	39.053	3780	RU
+bryn mawr	Bryn Mawr		40.020	-75.305	3779	US
+konigswartha	Königswartha		51.310	14.328	3767	DE
+jasov	Jasov		48.683	20.976	3718	SK
+czemierniki	Czemierniki		51.673	22.639	3700	PL
+nassau	Nassau		38.752	-75.188	3699	US
+corerepe	Corerepe		25.628	-108.715	3689	MX
+brodina	Brodina		47.883	25.417	3654	RO
+south dennis	South Dennis		41.690	-70.156	3643	US
+khuchni	Khuchni		41.951	47.949	3637	RU
+lukino	Lukino		56.442	43.629	3619	RU
+koniakow	Koniaków		49.551	18.949	3584	PL
+ambikanagar	Ambikanagar		15.127	74.657	3556	IN
+mezieres sur seine	Mézières-sur-Seine		48.961	1.792	3543	FR
+приморско	Primorsko	Приморско	42.268	27.756	3531	BG
+culaman	Culaman		5.960	125.659	3523	PH
+varennes sur seine	Varennes-sur-Seine		48.373	2.926	3494	FR
+μεγα μπισδουνι	Eleoúsa	Μέγα Μπισδούνι	39.706	20.793	3484	GR
+μεγαλο μπισδουνι	Eleoúsa	Μεγάλο Μπισδούνι	39.706	20.793	3484	GR
+brodokalmak	Brodokalmak		55.575	62.082	3466	RU
+piano di coreglia ghivizzano	Piano di Coreglia-Ghivizzano		44.033	10.517	3447	IT
+wierzawice	Wierzawice		50.236	22.451	3408	PL
+calumpang	Calumpang		14.197	121.402	3403	PH
+gołancz	Gołańcz		52.943	17.300	3375	PL
+oreye	Oreye		50.732	5.358	3373	BE
+koni	Koni		9.588	-5.687	3369	CI
+табага	Tabaga	Табага	61.855	129.600	3360	RU
+табаҕа	Tabaga	Табаҕа	61.855	129.600	3360	RU
+behringen	Behringen		50.773	11.014	3358	DE
+давыдовка	Davydivka	Давыдовка	48.138	25.547	3344	UA
+brodhead	Brodhead		42.618	-89.376	3291	US
+koni ngani	Koni-Ngani		-12.216	44.480	3288	KM
+konigheim	Königheim		49.620	9.596	3283	DE
+dymchurch	Dymchurch		51.025	0.994	3263	GB
+krasnyy kurgan	Krasnyy Kurgan		43.942	42.611	3243	RU
+батинци	Batinci	Батинци	41.919	21.480	3239	MK
+приморск	Primorsk	Приморск	49.265	45.029	3235	RU
+куба таба	Kuba-Taba	Куба-Таба	43.776	43.443	3179	RU
+saint aunes	Saint-Aunès		43.641	3.966	3165	FR
+dennis port	Dennis Port		41.658	-70.129	3162	US
+elmalı	Elmalı		41.139	29.130	3147	TR
+lukiv	Lukiv		51.230	24.341	3147	UA
+μεγαλη παναγια	Megáli Panagía	Μεγάλη Παναγία	40.445	23.680	3126	GR
+pidhaytsi	Pidhaytsi		50.713	25.404	3085	UA
+yerington	Yerington		38.986	-119.163	3064	US
+lukiv	Lukiv		51.052	25.401	3043	UA
+elma	Elma		47.003	-123.409	3034	US
+sobedoufla	Sobédoufla		7.735	-6.402	3032	CI
+konigstein	Königstein		50.916	14.072	3011	DE
+জহদপর	Jahedpur	জাহিদপুর	24.833	91.650	3000	BD
+wierzchosławice	Wierzchosławice		50.025	20.857	3000	PL
+א שיח דאוד	Esh Sheikh Dannūn	א שיח’ דאוד	32.994	35.148	2996	IL
+sober	Sober		42.461	-7.586	2983	ES
+san juan teacalco	San Juan Teacalco		19.804	-98.853	2970	MX
+gorki vtoryye	Gorki Vtoryye		55.726	37.163	2966	RU
+culacling	Culacling		13.781	122.877	2965	PH
+hirrlingen	Hirrlingen		48.412	8.887	2963	DE
+broderstorf	Broderstorf		54.081	12.264	2948	DE
+konitsa	Kónitsa		40.049	20.757	2942	GR
+konigsdorf	Königsdorf		47.815	11.481	2923	DE
+eatonville	Eatonville		46.867	-122.266	2900	US
+auneuil	Auneuil		49.370	1.997	2891	FR
+wiers	Wiers		50.509	3.535	2886	BE
+маискии	Mayskiy	Майский	48.999	140.206	2883	RU
+cugliate fabiasco	Cugliate-Fabiasco		45.946	8.819	2873	IT
+lytle	Lytle		29.233	-98.796	2869	US
+pulle	Pulle		51.203	4.714	2810	BE
+پرده گوشه	Pardeh Gūsheh	پرده گوشه	37.709	48.892	2801	IR
+uirapuru	Uirapuru		-14.285	-49.922	2798	BR
+east dennis	East Dennis		41.743	-70.162	2753	US
+wachock	Wąchock		51.074	21.012	2747	PL
+sobetsu	Sōbetsu		42.556	140.886	2743	JP
+vernou la celle sur seine	Vernou-la-Celle-sur-Seine		48.388	2.847	2742	FR
+ايزباران	Ezbārān	إيزباران	36.650	52.489	2719	IR
+gavrilovka vtoraya	Gavrilovka Vtoraya		52.877	42.771	2699	RU
+pidhaytsi	Pidhaytsi		49.268	25.128	2688	UA
+buccino	Buccino		40.637	15.381	2686	IT
+wieren	Wieren		52.885	10.659	2666	DE
+dennison	Dennison		40.393	-81.334	2640	US
+khan sahib	Khān Sāhib		33.933	74.657	2630	IN
+vyssi brod	Vyšší Brod		48.616	14.312	2628	CZ
+san francisco independencia santa maria aserradero	San Francisco Independencia (Santa María Aserradero)		19.069	-97.430	2627	MX
+konice	Konice		49.590	16.889	2620	CZ
+brodarica	Brodarica		43.680	15.920	2611	HR
+guijalo	Guijalo		13.737	123.868	2604	PH
+brody	Brody		49.867	19.697	2577	PL
+elma center	Elma Center		42.830	-78.636	2571	US
+ερυθρες	Erythrés	Ερυθρές	38.217	23.322	2567	GR
+ερυθραι	Erythrés	Ερυθραί	38.217	23.322	2567	GR
+acli	Acli		15.123	120.645	2555	PH
+saaban	Saaban		13.130	121.369	2527	PH
+konigstetten	Königstetten		48.302	16.145	2517	AT
+calumpang	Calumpang		13.990	121.549	2498	PH
+табаки	Tabaky	Табаки	45.727	28.607	2498	UA
+konigswalde	Königswalde		50.550	13.050	2477	DE
+culasian	Culasian		11.307	124.611	2475	PH
+mizpe yeriho	Miẕpé Yeriẖo		31.817	35.394	2453	IL
+al lubban ash sharqiyah	Al Lubban ash Sharqīyah		32.070	35.240	2439	PS
+calumpang	Calumpang		13.842	120.976	2422	PH
+jogighopa	Jogīghopa		26.226	90.572	2415	IN
+qareh chal	Qareh Chāl		37.120	46.126	2391	IR
+fjaras kyrkby	Fjärås kyrkby		57.459	12.175	2385	SE
+wieringerwaard	Wieringerwaard		52.836	4.865	2360	NL
+μεγαλα καλυβια	Megála Kalývia	Μεγάλα Καλύβια	39.497	21.788	2345	GR
+nassereith	Nassereith		47.317	10.833	2342	AT
+calumboyan	Calumboyan		10.791	124.027	2339	PH
+flins sur seine	Flins-sur-Seine		48.965	1.873	2328	FR
+عمان	‘Ommān	عمان	35.334	49.110	2305	IR
+heldrungen	Heldrungen		51.302	11.218	2297	DE
+el maguey	El Maguey		20.980	-101.847	2289	MX
+vulaines sur seine	Vulaines-sur-Seine		48.432	2.765	2273	FR
+eatonville	Eatonville		28.615	-81.381	2271	US
+brodske	Brodské		48.691	17.014	2244	SK
+west dennis	West Dennis		41.665	-70.173	2242	US
+приморск	Primorsk	Приморск	54.739	20.006	2222	RU
+приморськ	Primorsk	Приморськ	54.739	20.006	2222	RU
+sahispur	Sahispur		23.065	88.611	2222	IN
+konia	Konia		34.785	32.459	2209	CY
+skofljica	Škofljica		45.984	14.575	2209	SI
+saint dennis	Saint Dennis		50.383	-4.883	2206	GB
+wachenroth	Wachenroth		49.752	10.713	2205	DE
+lake hawea	Lake Hawea		-44.608	169.260	2190	NZ
+aoiz	Aoiz		42.786	-1.373	2188	ES
+lukicevo	Lukićevo		45.338	20.499	2186	RS
+sahinbey	Şahinbey		36.907	37.204	2181	TR
+jasonville	Jasonville		39.163	-87.199	2165	US
+pidhorodna	Pidhorodna		48.108	30.889	2150	UA
+brodetske	Brodetske		49.760	28.618	2147	UA
+хасан батир	Vynohradne	Хасан-Батир	45.808	28.995	2144	UA
+cuglieri	Cuglieri		40.188	8.568	2141	IT
+bray sur seine	Bray-sur-Seine		48.414	3.239	2135	FR
+ras atiyah	Rās ‘Aţīyah		32.158	34.991	2129	PS
+praxedis g guerrero	Praxedis G. Guerrero		31.370	-106.006	2128	MX
+ахелои	Aheloy	Ахелой	42.650	27.648	2112	BG
+sopotnica	Sopotnica		41.296	21.154	2110	MK
+pohreby	Pohreby		50.555	30.645	2087	UA
+majikavo lamir	Majikavo Lamir		-12.756	45.230	2081	YT
+livry sur seine	Livry-sur-Seine		48.518	2.679	2074	FR
+ტაბახმელა	T’abakhmela	ტაბახმელა	41.652	44.757	2073	GE
+little eaton	Little Eaton		52.970	-1.460	2060	GB
+маискии	Mayskiy	Майский	53.962	38.212	2055	RU
+samois sur seine	Samois-sur-Seine		48.453	2.750	2055	FR
+guezon gbean	Guézon-Gbéan		7.293	-7.306	2044	CI
+follainville dennemont	Follainville-Dennemont		49.022	1.713	2021	FR
+маиское	Mayskoye	Майское	45.596	34.552	2016	UA
+маиське	Mayskoye	Майське	45.596	34.552	2016	UA
+k atskhi	K’atskhi		42.284	43.209	2000	GE
+wierzchlas	Wierzchlas		51.205	18.665	2000	PL
+خیرود کنار	Kheyr Rūd Kenār	خیرود کنار	36.613	51.560	1996	IR
+soponya	Soponya		47.015	18.453	1996	HU
+մակարաշեն	Lernapat	Մակարաշեն	40.815	44.393	1994	AM
+el mango	El Mangó		18.234	-65.880	1979	PR
+brodek u prerova	Brodek u Přerova		49.484	17.338	1972	CZ
+volochayevka vtoraya	Volochayevka Vtoraya		48.569	134.580	1971	RU
+pohreby	Pohreby		49.252	33.319	1969	UA
+urcuit	Urcuit		43.485	-1.337	1936	FR
+vic sur cere	Vic-sur-Cère		44.980	2.625	1936	FR
+seine port	Seine-Port		48.557	2.553	1935	FR
+iktabah	Iktābah		32.327	35.053	1919	PS
+la mailleraye sur seine	La Mailleraye-sur-Seine		49.483	0.770	1916	FR
+guinglo gbean	Guinglo-Gbéan		7.271	-7.323	1915	CI
+majiadian	Majiadian		39.658	117.266	1911	CN
+pullenreuth	Pullenreuth		49.933	12.000	1902	DE
+seine bight village	Seine Bight Village		16.569	-88.365	1895	BZ
+el maluco	El Maluco		20.144	-101.676	1892	MX
+mezy sur seine	Mézy-sur-Seine		49.000	1.883	1892	FR
+goziogouine i	Goziogouiné I		7.146	-7.563	1891	CI
+ambia	Ambía		42.206	-7.737	1885	ES
+ambivere	Ambivere		45.720	9.550	1879	IT
+heldergem	Heldergem		50.878	3.958	1878	BE
+buccheri	Buccheri		37.125	14.852	1860	IT
+kozushima	Kōzushima		34.200	139.133	1855	JP
+приміське	Prymiske	Приміське	47.607	34.342	1848	UA
+dennington	Dennington		-38.355	142.434	1842	AU
+приморское	Prymorske	Приморское	45.690	29.797	1841	UA
+приморське	Prymorske	Приморське	45.690	29.797	1841	UA
+el maranon	El Marañón		15.395	-88.054	1836	HN
+brodski varos	Brodski Varoš		45.181	17.979	1829	HR
+vic sur aisne	Vic-sur-Aisne		49.406	3.112	1824	FR
+zgornji duplek	Zgornji Duplek		46.514	15.721	1824	SI
+vledder	Vledder		52.856	6.208	1815	NL
+qareh khezer	Qareh Kheẕer		37.026	46.164	1813	IR
+seingbouse	Seingbouse		49.113	6.832	1809	FR
+aserrio de gariche	Aserrío de Gariché		8.486	-82.789	1804	PA
+brodheadsville	Brodheadsville		40.925	-75.394	1800	US
+wierde	Wierde		50.426	4.951	1790	BE
+danbury	Danbury		29.228	-95.345	1776	US
+metcalfe	Metcalfe		45.233	-75.466	1776	CA
+konigsfeld	Königsfeld		51.067	12.750	1770	DE
+ambierle	Ambierle		46.106	3.893	1767	FR
+gosberton	Gosberton		52.869	-0.161	1764	GB
+pidhirne	Pidhirne		46.247	29.042	1763	UA
+konigstein	Königstein		49.609	11.631	1761	DE
+behrang stesen	Behrang Stesen		3.744	101.451	1754	MY
+eaton	Eaton		40.340	-85.351	1748	US
+brody	Brody		51.025	21.221	1737	PL
+konitz	Könitz		50.650	11.488	1719	DE
+stazione montalto coretto	Stazione Montalto-Coretto		39.407	16.243	1712	IT
+كورانه	Kūrāneh	كورانه	36.276	50.124	1709	IR
+bucchianico	Bucchianico		42.304	14.184	1702	IT
+приморск	Primorsk	Приморск	55.206	91.883	1696	RU
+spodnji duplek	Spodnji Duplek		46.504	15.745	1689	SI
+gozi	Gozi		7.456	-6.343	1682	CI
+приморське	Prymorske	Приморське	46.177	33.026	1680	UA
+dosolo	Dosolo		44.953	10.636	1667	IT
+sopotnia wielka	Sopotnia Wielka		49.569	19.283	1667	PL
+приморское	Prymors’ke	Приморское	45.518	29.605	1612	UA
+приморське	Prymors’ke	Приморське	45.518	29.605	1612	UA
+courcelles sur seine	Courcelles-sur-Seine		49.183	1.360	1601	FR
+brody parcele	Brody-Parcele		52.478	20.750	1600	PL
+licusati	Licusati		40.054	15.364	1600	IT
+vic sur seille	Vic-sur-Seille		48.782	6.531	1600	FR
+табачне	Tabachnoye	Табачне	44.902	33.676	1597	UA
+табачное	Tabachnoye	Табачное	44.902	33.676	1597	UA
+el tzay	El Tzay		16.864	-92.312	1594	MX
+olusjerd	Olūsjerd		34.958	50.344	1594	IR
+бојане	Bojane	Бојане	42.000	21.193	1579	MK
+praxedis de guerrero	Praxedis de Guerrero		16.720	-96.640	1576	MX
+brodoufla	Brodoufla		7.518	-5.815	1573	CI
+上林	Shanglin	上林	24.428	118.230	1570	TW
+an nassariyah	An Naşşārīyah		32.236	35.387	1568	PS
+μεγαλοχωρι	Megalochóri	Μεγαλοχώρι	39.560	21.842	1564	GR
+μεγαλοχωριον	Megalochóri	Μεγαλοχώριον	39.560	21.842	1564	GR
+guijo de galisteo	Guijo de Galisteo		40.094	-6.410	1547	ES
+coredo	Coredo		46.349	11.090	1544	IT
+el acebuche	El Acebuche		20.223	-100.744	1542	MX
+wierzchowo	Wierzchowo		53.460	16.100	1541	PL
+koningsbosch	Koningsbosch		51.052	5.958	1540	NL
+wierzchucino	Wierzchucino		54.788	18.003	1536	PL
+dennyloanhead	Dennyloanhead		55.999	-3.913	1530	GB
+տատլու	Paravakar	Տատլու	40.982	45.367	1523	AM
+marolles sur seine	Marolles-sur-Seine		48.387	3.036	1521	FR
+teacalco de dorantes san jose teacalco	Teacalco de Dorantes (San José Teacalco)		18.804	-98.507	1520	MX
+danby	Danby		54.466	-0.911	1515	GB
+nassian	Nassian		9.398	-4.480	1505	CI
+bucciano	Bucciano		41.078	14.569	1503	IT
+hawe ben alean	Hawe Ben Alean		35.271	43.378	1500	IQ
+konieczkowa	Konieczkowa		49.842	21.928	1500	PL
+muhammad moryal sahito jo goth	Muhammad Moryal Sahito Jo Goth		27.168	68.403	1500	PK
+san pablo pixtun	San Pablo Pixtún		19.134	-90.732	1498	MX
+brodek u prostejova	Brodek u Prostějova		49.370	17.089	1477	CZ
+nassandres	Nassandres		49.126	0.736	1468	FR
+seinnan	Seinnan		25.937	95.606	1462	MM
+dennheritz	Dennheritz		50.814	12.465	1460	DE
+al lubban al gharbi	Al Lubban al Gharbī		32.035	35.039	1456	PS
+aseri	Aseri		59.453	26.872	1439	EE
+nassoulo	Nassoulo		8.715	-4.739	1437	CI
+calugareni	Călugăreni		45.083	26.383	1425	RO
+saint ours	Saint-Ours		45.850	2.892	1425	FR
+خم پیچ	Kham Pīch	خم پیچ	33.302	50.445	1414	IR
+el maguey	El Maguey		18.833	-96.734	1413	MX
+μεγαλη χωρα	Megáli Khóra	Μεγάλη Χώρα	38.646	21.373	1408	GR
+приморское	Prymorske	Приморское	47.315	37.945	1407	UA
+приморське	Prymorske	Приморське	47.315	37.945	1407	UA
+sighnaghi	Sighnaghi		41.619	45.922	1407	GE
+eatons neck	Eatons Neck		40.931	-73.402	1406	US
+spodnje skofije	Spodnje Škofije		45.572	13.793	1402	SI
+wierzchosławice	Wierzchosławice		52.869	18.356	1400	PL
+sopotu nou	Şopotu Nou		44.815	21.858	1397	RO
+bryn athyn	Bryn Athyn		40.132	-75.067	1392	US
+pohrebeni	Pohrebeni		47.556	28.909	1385	MD
+mery sur seine	Méry-sur-Seine		48.509	3.891	1380	FR
+aunay sous auneau	Aunay-sous-Auneau		48.441	1.811	1378	FR
+konigsfeld	Königsfeld		49.946	11.165	1372	DE
+ambillou	Ambillou		47.451	0.447	1359	FR
+soporu de campie	Soporu de Câmpie		46.696	24.007	1356	RO
+konispol	Konispol		39.659	20.181	1349	AL
+koninksem	Koninksem		50.765	5.439	1336	BE
+etampes sur marne	Étampes-sur-Marne		49.035	3.419	1323	FR
+oughterard	Oughterard		53.417	-9.333	1318	IE
+oughterard	Oughterard		53.278	-6.564	1318	IE
+sicki brod	Šički Brod		44.523	18.595	1315	BA
+mussy sur seine	Mussy-sur-Seine		47.978	4.497	1308	FR
+konima	Konima		8.334	-7.293	1305	CI
+pidhorodnye	Pidhorodnye		49.536	25.524	1304	UA
+ucpınar	Üçpınar		38.734	27.362	1303	TR
+coreno ausonio	Coreno Ausonio		41.347	13.776	1289	IT
+табачне	Tabachnoye	Табачне	45.613	34.615	1287	UA
+табачное	Tabachnoye	Табачное	45.613	34.615	1287	UA
+danby	Danby		43.346	-72.995	1286	US
+табанович	Tabanović	Табанович	44.820	19.641	1286	RS
+табановић	Tabanović	Табановић	44.820	19.641	1286	RS
+brodski stupnik	Brodski Stupnik		45.168	17.804	1285	HR
+konigshain	Königshain		51.183	14.867	1283	DE
+koningslust	Koningslust		51.358	5.993	1270	NL
+elmalı	Elmalı		36.950	29.233	1269	TR
+chiry ourscamp	Chiry-Ourscamp		49.544	2.947	1257	FR
+oursbelille	Oursbelille		43.287	0.037	1251	FR
+tmourghout	Tmourghout		33.907	-4.027	1250	MA
+dasuz	Daşüz		41.097	47.084	1243	AZ
+lukiantsi	Lukiantsi		50.247	36.507	1242	UA
+calumet	Calumet		40.211	-79.485	1241	US
+πελενδρι	Peléndri	Πελένδρι	34.896	32.968	1237	CY
+kouame akaffoukro	Kouamé-Akaffoukro		7.118	-4.861	1231	CI
+давыдов брод	Davydiv Brid	Давыдов Брод	47.239	33.191	1223	UA
+eaton estates	Eaton Estates		41.309	-82.006	1222	US
+konigswiesen	Königswiesen		48.405	14.838	1209	AT
+brodhead	Brodhead		37.404	-84.414	1205	US
+pulligny	Pulligny		48.539	6.144	1205	FR
+wierzbna	Wierzbna		50.033	22.601	1201	PL
+las yerbitas aserradero	Las Yerbitas [Aserradero]		26.080	-106.780	1200	MX
+приморскии	Primorskiy	Приморский	43.100	131.589	1196	RU
+маиское	Mayskoye	Майское	52.272	50.034	1190	RU
+zmeu	Zmeu		47.192	27.179	1189	RO
+մեծ քյափանակ	Basen	Մեծ Քյափանակ	40.758	43.993	1186	AM
+denno	Denno		46.274	11.049	1186	IT
+el marcol	El Marcol		25.497	-108.515	1186	MX
+pohronsky ruskov	Pohronský Ruskov		47.974	18.656	1185	SK
+ზემო ბარღები	Zemo-Barghebi	ზემო ბარღები	42.567	41.654	1159	GE
+yotenere	Yoténéré		9.545	-3.325	1147	CI
+weeki wachee gardens	Weeki Wachee Gardens		28.534	-82.630	1146	US
+coreses	Coreses		41.548	-5.623	1145	ES
+pidhaytsi	Pidhaytsi		48.588	32.251	1145	UA
+danbury	Danbury		43.526	-71.862	1141	US
+el mango	El Mango		17.162	-92.060	1141	MX
+caxitepec	Caxitepec		17.294	-98.967	1125	MX
+nassau	Nassau		42.516	-73.610	1124	US
+calui	Călui		44.453	24.064	1111	RO
+gura caluiu	Gura Căluiu		44.459	24.035	1108	RO
+давыдовцы	Davydivtsi	Давыдовцы	48.488	25.708	1107	UA
+seinsheim	Seinsheim		49.641	10.220	1102	DE
+behram	Behram		39.493	26.333	1100	TR
+pohranice	Pohranice		48.331	18.179	1099	SK
+cenkovce	Čenkovce		48.106	17.430	1099	SK
+criquebeuf sur seine	Criquebeuf-sur-Seine		49.306	1.100	1085	FR
+pohreby	Pohreby		50.092	32.190	1079	UA
+pidhirtsi	Pidhirtsi		49.946	24.980	1076	UA
+brody	Brody		51.790	14.773	1070	PL
+el magueyal	El Magueyal		19.925	-99.580	1063	MX
+quillebeuf sur seine	Quillebeuf-sur-Seine		49.469	0.528	1059	FR
+pidhirne	Pidhirne		48.398	23.029	1057	UA
+kokhav michael sobell	Kokhav Michael Sobell		31.628	34.669	1053	IL
+wierzbno	Wierzbno		50.937	17.180	1047	PL
+chatenay sur seine	Châtenay-sur-Seine		48.418	3.095	1042	FR
+metcalfe	Metcalfe		33.454	-91.007	1014	US
+brodła	Brodła		50.043	19.589	1005	PL
+bucca	Bucca		-24.867	152.100	1005	AU
+hawesville	Hawesville		37.900	-86.755	1002	US
+vocin	Voćin		45.618	17.548	956	HR
+bryn	Bryn		51.616	-3.712	923	GB
+weißenkirchen in der wachau	Weißenkirchen in der Wachau		48.398	15.469	887	AT
+ковыльное	Kovyl’noye	Ковыльное	45.690	33.528	783	UA
+konigsdorf	Königsdorf		47.002	16.168	781	AT
+coreglia antelminelli	Coreglia Antelminelli		44.063	10.524	769	IT
+bot	Bot		41.009	0.384	768	ES
+kozubszczyzna	Kozubszczyzna		51.223	22.427	750	PL
+brodnica	Brodnica		52.141	16.891	722	PL
+acebo	Acebo		40.201	-6.717	702	ES
+guijo de granadilla	Guijo de Granadilla		40.194	-6.163	674	ES
+licurici	Licurici		44.917	23.617	579	RO
+pulloxhill	Pulloxhill		51.995	-0.453	569	GB
+pullo	Pullo		-15.210	-73.827	567	PE
+μεγαλοχωρι	Megalochóri	Μεγαλοχώρι	37.711	23.347	566	GR
+sopot	Sopot		44.417	23.500	472	RO
+guijo de santa barbara	Guijo de Santa Bárbara		40.154	-5.654	429	ES
+ambite	Ambite		40.332	-3.180	381	ES
+wierzbinek	Wierzbinek		52.440	18.511	380	PL
+el manantial	El Manantial		7.784	-80.242	363	PA
+wierzbno	Wierzbno		52.310	21.859	358	PL
+fendels	Fendels		47.054	10.678	297	AT
+soportujar	Soportújar		36.929	-3.405	273	ES
+aldford	Aldford		53.128	-2.868	272	GB
+stara błotnica	Stara Błotnica		51.547	20.975	272	PL
+brod moravice	Brod Moravice		45.463	14.971	270	HR
+corera	Corera		42.343	-2.220	260	ES
+guijo de coria	Guijo de Coria		40.101	-6.464	254	ES
+el maranon	El Marañón		8.036	-81.215	205	PA
+licupis	Licupis		-6.424	-79.242	193	PE
+danbury	Danbury		36.409	-80.206	187	US
+μεγαλο χωριο	Megálo Chorió	Μεγάλο Χωριό	37.458	26.973	168	GR
+roio del sangro	Roio del Sangro		41.912	14.374	158	IT
+casas de guijarro	Casas de Guijarro		39.350	-2.167	130	ES
+guijo de avila	Guijo de Ávila		40.531	-5.640	109	ES
+coreglia ligure	Coreglia Ligure		44.388	9.261	99	IT
+el maria	El María		8.029	-81.444	87	PA
+buccinasco	Buccinasco		45.407	9.108	79	IT
+brodic	Brodić		46.021	17.251	63	HR
+el macano	El Macano		7.688	-80.405	34	PA

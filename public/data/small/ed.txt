@@ -1,0 +1,871 @@
+ATWN-SMALL	1	237
+ناحيا بێگوڤا	Begova	ناحيا بێگوڤا	37.237	43.163	15000	IQ
+mukkudal	Mukkūdal		8.743	77.522	14983	IN
+palmeirais	Palmeirais		-5.978	-43.063	14587	BR
+los palmitos	Los Palmitos		9.379	-75.268	14385	CO
+zavidovici	Zavidovići		44.446	18.150	14380	BA
+زهک	Zehak	زهک	30.894	61.680	14324	IR
+松溉镇	Songgai	松溉镇	29.058	105.892	14270	CN
+palmira	Palmira		18.883	-97.111	14256	MX
+சரகன	Chirgaon	சீர்கான்	25.572	78.814	14147	IN
+bou fekrane	Bou Fekrane		33.761	-5.487	14131	MA
+maqat	Maqat		47.650	53.343	14082	KZ
+pyin ma pin	Pyin Ma Pin		16.996	96.132	14025	MM
+jever	Jever		53.573	7.900	13937	DE
+sidi bou lanouar	Sidi Bou Lanouar		32.860	-6.880	13929	MA
+palmetto estates	Palmetto Estates		25.621	-80.362	13498	US
+barentin	Barentin		49.545	0.955	13441	FR
+palmacia	Palmácia		-4.150	-38.846	13439	BR
+esgueira	Esgueira		40.649	-8.629	13431	PT
+adrasmon	Adrasmon		40.649	69.985	13372	TJ
+moldova noua	Moldova Nouă		44.737	21.667	13263	RO
+palmetto	Palmetto		27.521	-82.572	13249	US
+zavitinsk	Zavitinsk		50.111	129.440	13198	RU
+светлыи яр	Svetlyy Yar	Светлый Яр	48.474	44.785	13131	RU
+palmital	Palmital		-24.893	-52.203	12960	BR
+fort drum	Fort Drum		44.058	-75.762	12955	US
+بيتونيا	Baytūnyā	بيتونيا	31.897	35.170	12822	PS
+bare	Bāre		12.446	75.042	12804	IN
+ghanpur	Ghanpur		17.850	79.367	12721	IN
+palma campania	Palma Campania		40.866	14.552	12689	IT
+barela	Barela		23.097	80.051	12620	IN
+san miguel de bolivar	San Miguel de Bolívar		-1.709	-79.042	12575	EC
+хафуз	Prymorskyi	Хафуз	45.112	35.479	12560	UA
+mogilno	Mogilno		52.658	17.956	12465	PL
+شالاتین	Shalateen	شالاتین	23.132	35.591	12443	EG
+ottawa	Ottawa		38.616	-95.268	12387	US
+gibraleon	Gibraleón		37.376	-6.969	12258	ES
+светлыи	Svetlyy	Светлый	51.674	45.631	12222	RU
+ottaikkalmantapam	Ottaikkālmantapam		10.883	76.994	12207	IN
+dunkirk	Dunkirk		42.480	-79.334	12081	US
+snihurivka	Snihurivka		47.077	32.820	12045	UA
+stafford	Stafford		41.985	-72.289	12029	US
+north palm beach	North Palm Beach		26.818	-80.082	12015	US
+cacalomacan	Cacalomacán		19.253	-99.705	12001	MX
+qax	Qax		41.418	46.920	11992	AZ
+murnau am staffelsee	Murnau am Staffelsee		47.681	11.201	11958	DE
+διαβατα	Diavatá	Διαβατά	40.687	22.858	11876	GR
+urlati	Urlaţi		44.983	26.233	11798	RO
+bolintin vale	Bolintin Vale		44.449	25.758	11700	RO
+xexeu	Xexéu		-8.802	-35.627	11699	BR
+lexington park	Lexington Park		38.267	-76.454	11626	US
+toongabbie west	Toongabbie West		-33.783	150.933	11578	AU
+las palmas	Las Palmas		22.937	-109.942	11562	MX
+chesapeake ranch estates drum point	Chesapeake Ranch Estates-Drum Point		38.350	-76.419	11503	US
+alby	Alby		59.233	17.854	11400	SE
+شهر امام خمینی	Shahr-e Emām	شهر امام خمینی	32.228	48.426	11393	IR
+شهرک امام خمینی	Shahr-e Emām	شهرک امام خمینی	32.228	48.426	11393	IR
+enghien	Enghien		50.694	4.038	11367	BE
+palmares do sul	Palmares do Sul		-30.258	-50.510	11330	BR
+uvel skiy	Uvel’skiy		54.443	61.355	11293	RU
+kouamefra	Kouaméfra		6.592	-5.424	11237	CI
+sao bras de alportel	São Brás de Alportel		37.153	-7.888	11153	PT
+palmerstown	Palmerstown		53.350	-6.378	11130	IE
+светлодарск	Svitlodarsk	Светлодарск	48.434	38.223	11127	UA
+komsomol skiy	Komsomol’skiy		54.445	45.831	11070	RU
+diabo	Diabo		7.790	-5.171	11047	CI
+lupao	Lupao		15.879	120.898	11000	PH
+oktyabr skiy	Oktyabr’skiy		55.608	37.977	11000	RU
+светлагорск	Svetlogorsk	Светлагорск	54.940	20.155	11000	RU
+светлогорск	Svetlogorsk	Светлогорск	54.940	20.155	11000	RU
+enghien les bains	Enghien-les-Bains		48.967	2.317	10951	FR
+san martino di lupari	San Martino di Lupari		45.651	11.860	10931	IT
+peligros	Peligros		37.232	-3.629	10910	ES
+offumpo	Offumpo		5.952	-4.457	10791	CI
+fuente palmera	Fuente Palmera		37.705	-5.100	10788	ES
+la palma del condado	La Palma del Condado		37.386	-6.552	10762	ES
+bolivar	Bolivar		37.614	-93.410	10714	US
+ah pyin pa dan	Ah Pyin Pa Dan		16.861	96.028	10712	MM
+baetovo	Baetovo		41.267	74.957	10682	KG
+angleur	Angleur		50.611	5.599	10647	BE
+ust kinel skiy	Ust’-Kinel’skiy		53.268	50.578	10634	RU
+bad staffelstein	Bad Staffelstein		50.102	11.001	10618	DE
+ottawa	Ottawa		5.718	-6.275	10586	CI
+bound brook	Bound Brook		40.568	-74.538	10497	US
+moldava nad bodvou	Moldava nad Bodvou		48.614	21.000	10266	SK
+boundji	Boundji		-1.026	15.359	10224	CG
+врњачка бања	Vrnjačka Banja	Врњачка Бања	43.627	20.896	10207	RS
+میانرودان	Mīānrūd	میانرودان	32.154	48.440	10110	IR
+kouassi kouassikro	Kouassi-Kouassikro		7.341	-4.677	10102	CI
+lexington	Lexington		40.781	-99.742	10075	US
+mold	Mold		53.167	-3.141	10058	GB
+oldenburg in holstein	Oldenburg in Holstein		54.295	10.890	9940	DE
+purkersdorf	Purkersdorf		48.208	16.175	9931	AT
+بويین و میاندشت	Bū’īn va Mīāndasht	بوئین و میاندشت	33.076	50.164	9889	IR
+میاندشت	Bū’īn va Mīāndasht	میاندشت	33.076	50.164	9889	IR
+nueva palmira	Nueva Palmira		-33.870	-58.412	9857	UY
+general angel flores la palma	General Ángel Flores (La Palma)		24.819	-107.657	9812	MX
+sasaima	Sasaima		4.967	-74.435	9807	CO
+ecaussinnes d enghien	Écaussinnes-d'Enghien		50.568	4.166	9802	BE
+امام صاحب	Imām Şāḩib	إمام صاحب	37.189	68.936	9659	AF
+palmares paulista	Palmares Paulista		-21.083	-48.801	9650	BR
+bolivar	Bolívar		5.989	-73.771	9567	CO
+ovada	Ovada		44.637	8.642	9542	IT
+ottapparai	Ottappārai		11.178	77.581	9493	IN
+нов свет	Novyi Svit	Нов.Свет	47.807	38.021	9488	UA
+ugleural skiy	Ugleural’skiy		58.944	57.594	9451	RU
+al ghantu	Al Ghanţū		34.822	36.696	9412	SY
+boli	Boli		7.226	-4.807	9386	CI
+needamangalam	Needamangalam		10.774	79.419	9336	IN
+saksaul skiy	Saksaul’skiy		47.082	61.152	9296	KZ
+assaie kouassikro	Assaie-kouassikro		6.965	-3.903	9180	CI
+holsbeek	Holsbeek		50.921	4.757	9094	BE
+muyu	Muyu		31.472	110.387	9089	CN
+palmeiras	Palmeiras		-12.529	-41.559	9071	BR
+pelissanne	Pélissanne		43.633	5.152	9064	FR
+lexiu	Lexiu		34.741	103.090	9057	CN
+cayman palms	Cayman Palms		19.278	-81.270	9043	KY
+ottappatti	Ottappatti		9.896	78.090	9016	IN
+oktyabr skiy	Oktyabr’skiy		61.089	43.172	9008	RU
+oktyabr skiy	Oktyabr’skiy		56.517	57.205	8990	RU
+светлыи	Svetlyy	Светлый	50.820	60.851	8976	RU
+viale	Viale		-31.868	-60.008	8939	AR
+zwenkau	Zwenkau		51.219	12.330	8905	DE
+palmeira d oeste	Palmeira d'Oeste		-20.416	-50.762	8903	BR
+bounta	Bounta		7.647	-7.959	8890	CI
+el tumbador	El Tumbador		14.864	-91.934	8856	GT
+cukurca	Çukurca		37.248	43.614	8843	TR
+lobuche	Lobuche		27.948	86.810	8767	NP
+kirn	Kirn		49.789	7.458	8762	DE
+الجفر	Al Jafr	الجفر	25.377	49.722	8715	SA
+bogdanci	Bogdanci		41.204	22.576	8636	MK
+palm beach	Palm Beach		26.706	-80.036	8612	US
+ရစ	Ye Su	ရဲစု	17.056	96.129	8537	MM
+oktyabr skiy	Oktyabr’skiy		50.445	36.361	8471	RU
+evinayong	Evinayong		1.437	10.551	8462	GQ
+вятлуга	Vetluga	Вятлуга	57.855	45.778	8455	RU
+drumheller	Drumheller		51.462	-112.710	8430	CA
+les angles	Les Angles		43.955	4.766	8318	FR
+puerto bolivar	Puerto Bolívar		-3.266	-79.997	8300	EC
+les anglais	Les Anglais		18.305	-74.220	8247	HT
+весьегонск	Ves’yegonsk	Весьегонск	58.668	37.264	8200	RU
+jonacatepec de leandro valle	Jonacatepec de Leandro Valle		18.681	-98.804	8123	MX
+coronel moldes	Coronel Moldes		-33.622	-64.597	8104	AR
+kouassi datekro	Kouassi-Datékro		7.817	-3.526	7965	CI
+khokhol skiy	Khokhol’skiy		51.570	38.771	7963	RU
+palmitinho	Palmitinho		-27.355	-53.555	7839	BR
+lexington	Lexington		35.651	-88.393	7822	US
+チョウナン	Chōnan	チョウナン	35.397	140.235	7743	JP
+neede	Neede		52.134	6.614	7730	NL
+thousand palms	Thousand Palms		33.820	-116.390	7715	US
+palma sola	Palma Sola		-26.348	-53.278	7605	BR
+sukekawa	Sukekawa		38.752	139.860	7601	JP
+светлыи	Svetlyy	Светлый	56.917	85.967	7536	RU
+sidi senoussi سيدي سنوسي	Sidi Senoussi سيدي سنوسي		34.997	-1.094	7500	DZ
+noyelles sous lens	Noyelles-sous-Lens		50.431	2.872	7467	FR
+edremit	Edremit		38.421	43.259	7464	TR
+palmyra	Palmyra		40.309	-76.593	7451	US
+krasnosel skiy	Krasnosel’skiy		45.392	40.608	7403	RU
+zavidovo	Zavidovo		56.533	36.533	7400	RU
+elin pelin	Elin Pelin		42.667	23.600	7373	BG
+san lorenzo cacaotepec	San Lorenzo Cacaotepec		17.128	-96.802	7351	MX
+vadu moldovei	Vadu Moldovei		47.383	26.367	7325	RO
+palmyra	Palmyra		40.007	-75.028	7314	US
+krasnosel skiy	Krasnosel’skiy		53.265	24.424	7300	BY
+lexington	Lexington		37.784	-79.443	7262	US
+усть баргузин	Ust’-Barguzin	Усть-Баргузин	53.411	109.031	7195	RU
+усць баргузін	Ust’-Barguzin	Усць-Баргузін	53.411	109.031	7195	RU
+久米島	Kumejima	久米島	26.341	126.805	7192	JP
+катран	Katran	Катран	39.844	70.015	7149	KG
+ghansor	Ghansor		22.660	79.950	7120	IN
+palmeiropolis	Palmeirópolis		-13.044	-48.402	7119	BR
+nor geghi	Nor Geghi		40.317	44.578	7048	AM
+pratola peligna	Pratola Peligna		42.097	13.875	7043	IT
+palmanova	Palmanova		39.525	2.539	7040	ES
+palmeirina	Palmeirina		-9.004	-36.326	7031	BR
+ытык кюель	Ytyk-Kyuyël’	Ытык-Кюёль	62.362	133.562	7023	RU
+fouquieres les lens	Fouquières-lès-Lens		50.428	2.913	7008	FR
+nyrany	Nýřany		49.711	13.212	6994	CZ
+ghanaur	Ghanaur		30.331	76.612	6985	IN
+nieheim	Nieheim		51.805	9.113	6961	DE
+lanot	Lanot		11.519	122.757	6928	PH
+zaural skiy	Zaural’skiy		54.785	61.242	6878	RU
+la plaine des palmistes	La Plaine-des-Palmistes		-21.134	55.628	6821	RE
+tumbotino	Tumbotino		55.999	43.024	6791	RU
+дулово	Dulovo	Дулово	43.817	27.150	6788	BG
+palmer	Palmer		61.599	-149.115	6788	US
+cacalchen	Cacalchen		20.984	-89.227	6787	MX
+мокроус	Mokrous	Мокроус	51.238	47.514	6738	RU
+knetzgau	Knetzgau		49.983	10.550	6647	DE
+ural skiy	Ural’skiy		57.935	55.551	6626	RU
+мокрин	Mokrin	Мокрин	45.934	20.412	6567	RS
+ភម ឆលង	Chhloung	ភូមិ ឆ្លូង	12.256	105.970	6566	KH
+aish maqam	Aish Maqām		33.865	75.284	6519	IN
+banyan garden	Banyan Garden		22.335	114.148	6515	HK
+bounkiling	Bounkiling		13.050	-15.700	6416	SN
+cox	Cox		38.142	-0.887	6411	ES
+kouan houle	Kouan Houlé		7.393	-8.261	6406	CI
+pelican bay	Pelican Bay		26.231	-81.806	6346	US
+palmopolis	Palmópolis		-16.735	-40.420	6301	BR
+tumbe	Tumbe		12.868	74.988	6230	IN
+courcelles les lens	Courcelles-lès-Lens		50.417	3.017	6205	FR
+ampfing	Ampfing		48.254	12.415	6188	DE
+bolintin deal	Bolintin Deal		44.459	25.821	6139	RO
+kirnapur	Kirnāpur		21.626	80.331	6137	IN
+gannat	Gannat		46.100	3.198	6096	FR
+oktyabr skiy	Oktyabr’skiy		54.227	38.894	6067	RU
+баргузин	Barguzin	Баргузин	53.617	109.632	6052	RU
+oktyabr skiy	Oktyabr’skiy		49.057	140.255	6037	RU
+zaviyeh	Zāviyeh		35.381	50.568	6027	IR
+potcoava	Potcoava		44.483	24.650	6022	RO
+shibli umm al ghanam	Shibli–Umm al-Ghanam		32.691	35.401	5995	IL
+cesmeli	Çeşmeli		36.686	34.422	5925	TR
+میان ده	Miyanshahr	میان ده	28.718	53.858	5912	IR
+میانده	Miyanshahr	میانده	28.718	53.858	5912	IR
+میان شهر	Miyanshahr	میان‌شهر	28.718	53.858	5912	IR
+smyshlyayevka	Smyshlyayevka		53.239	50.391	5908	RU
+ghanteshvar	Ghanteshvar		22.336	70.753	5874	IN
+valea moldovei	Valea Moldovei		47.473	26.024	5814	RO
+امام شهر	Emām Shahr	امام شهر	28.447	53.153	5803	IR
+شهرک امام	Emām Shahr	شهرک امام	28.447	53.153	5803	IR
+امامزاده عبد الله	Emāmzādeh ‘Abdollāh	اِمامزادِه عَبد اللَّه	36.406	52.309	5768	IR
+stafa	Stäfa		47.243	8.723	5737	CH
+ijebu ife	Ijebu-Ife		6.778	4.034	5733	NG
+palmview	Palmview		26.233	-98.371	5715	US
+palma	Palma		-21.375	-42.314	5707	BR
+palmeira	Palmeira		41.591	-8.428	5700	PT
+tulay na lupa	Tulay na Lupa		14.093	122.786	5693	PH
+kario ghanwar	Kario Ghanwar		24.808	68.605	5685	PK
+loison sous lens	Loison-sous-Lens		50.438	2.853	5683	FR
+wuwu	Wuwu		22.545	113.957	5623	CN
+onze lieve vrouw waver	Onze-Lieve-Vrouw-Waver		51.063	4.579	5621	BE
+nova palma	Nova Palma		-29.472	-53.469	5586	BR
+palmview south	Palmview South		26.216	-98.379	5575	US
+angles	Anglès		41.956	2.636	5519	ES
+တၼၼတယ ဝင	Tanintharyi	တၼိၼ်းတႃႇယီႇ၊ ဝဵင်း	12.090	99.012	5514	MM
+west bountiful	West Bountiful		40.894	-111.902	5511	US
+شهرک امام حسن	Shahrak-e Emām Ḩasan	شهرک امام حسن	35.488	51.346	5394	IR
+شهرک امام حسن مجتبی	Shahrak-e Emām Ḩasan	شهرک امام حسن مجتبی	35.488	51.346	5394	IR
+new norfolk	New Norfolk		-42.783	147.059	5366	AU
+bounafla	Bounafla		6.722	-5.518	5352	CI
+palmito	Palmito		9.332	-75.542	5345	CO
+palma sola	Palma Sola		-23.978	-64.303	5318	AR
+palmerton	Palmerton		40.801	-75.612	5305	US
+palm springs north	Palm Springs North		25.935	-80.334	5253	US
+monteforte d alpone	Monteforte d'Alpone		45.420	11.284	5235	IT
+bounantinfla	Bounantinfla		6.754	-5.916	5234	CI
+coronel moldes	Coronel Moldes		-25.280	-65.478	5177	AR
+palmindustrie tamabo	Palmindustrie Tamabo		5.441	-4.795	5177	CI
+vetovo	Vetovo		43.700	26.267	5175	BG
+cacabelos	Cacabelos		42.600	-6.724	5120	ES
+قوشن قشلاق	Qeshlāq-e Malārd	قوشِن قِشلاق	35.642	50.978	5110	IR
+komsomol skiy	Komsomol’skiy		45.329	46.042	5099	RU
+bolivar	Bolivar		35.256	-88.988	5093	US
+lensahn	Lensahn		54.217	10.883	5085	DE
+camp diable	Camp Diable		-20.463	57.579	5082	MU
+palmeira do piaui	Palmeira do Piauí		-8.726	-44.237	5048	BR
+banyuls de la marenda	Banyuls de la Marenda		42.484	3.129	5006	FR
+ینگی امام	Yengī Emām	ینگی امام	35.939	50.722	4999	IR
+dolna banya	Dolna Banya		42.311	23.765	4990	BG
+stafford springs	Stafford Springs		41.954	-72.302	4988	US
+moldovita	Moldoviţa		47.683	25.533	4985	RO
+needles	Needles		34.848	-114.614	4984	US
+slanic moldova	Slănic-Moldova		46.223	26.474	4955	RO
+palmeirante	Palmeirante		-7.860	-47.926	4909	BR
+palmeiras do tocantins	Palmeiras do Tocantins		-6.612	-47.546	4897	BR
+ghanaula	Ghanaula		31.025	76.603	4894	IN
+palma gil	Palma Gil		7.642	125.629	4894	PH
+palmar de bravo	Palmar de Bravo		18.836	-97.547	4870	MX
+south bound brook	South Bound Brook		40.553	-74.532	4863	US
+мокроусово	Mokrousovo	Мокроусово	55.809	66.771	4851	RU
+ricardo palma	Ricardo Palma		-11.920	-76.656	4842	PE
+evin malmaison	Évin-Malmaison		50.439	3.031	4805	FR
+میاندشت	Nīmbelūk	میاندشت	33.914	58.931	4762	IR
+palmetto	Palmetto		33.518	-84.670	4733	US
+lexington	Lexington		40.679	-82.582	4731	US
+new lexington	New Lexington		39.714	-82.208	4727	US
+tres palmeiras	Três Palmeiras		-27.615	-52.844	4716	BR
+urshel skiy	Urshel’skiy		55.678	40.217	4683	RU
+vatra moldovitei	Vatra Moldoviţei		47.650	25.567	4653	RO
+offutt air force base	Offutt Air Force Base		41.120	-95.921	4644	US
+bir ghandouz	Bir Ghandouz		22.053	-16.748	4625	EH
+sapareva banya	Sapareva Banya		42.289	23.263	4610	BG
+lexington	Lexington		39.185	-93.880	4598	US
+حاجی قوشن	Ḩājjī Qūshān	حاجی قوشن	37.428	55.361	4546	IR
+el palmar	El Palmar		8.306	-82.851	4536	PA
+gibraltar	Gibraltar		42.095	-83.190	4531	US
+needham market	Needham Market		52.156	1.052	4528	GB
+dve mogili	Dve Mogili		43.593	25.875	4526	BG
+mataas na lupa	Mataas Na Lupa		14.227	120.883	4510	PH
+boliqueime	Boliqueime		37.137	-8.158	4470	PT
+drumcondra	Drumcondra		53.371	-6.253	4465	IE
+lanoraie	Lanoraie		45.967	-73.216	4447	CA
+ottawa hills	Ottawa Hills		41.664	-83.643	4443	US
+пнів	Pniv	Пнів	48.615	24.528	4443	UA
+تيت	Tit	تيت	26.936	1.492	4417	DZ
+ottawa	Ottawa		41.019	-84.047	4398	US
+mogila	Mogila		41.108	21.379	4392	MK
+stafford	Stafford		38.422	-77.408	4320	US
+finedon	Finedon		52.339	-0.650	4309	GB
+чмыревка	Chmyrivka	Чмыревка	49.290	38.941	4293	UA
+nova palmeira	Nova Palmeira		-6.678	-36.421	4259	BR
+san juan cacahuatepec	San Juan Cacahuatepec		16.615	-98.155	4236	MX
+итатскии	Itatskiy	Итатский	56.070	89.037	4235	RU
+la norville	La Norville		48.582	2.262	4191	FR
+sotillo de la adrada	Sotillo de la Adrada		40.291	-4.584	4188	ES
+bi r al ghanam	Bi’r al Ghanam		32.309	12.569	4182	LY
+bolivar	Bolívar		4.338	-76.184	4165	CO
+cacaulandia	Cacaulândia		-10.339	-62.895	4150	BR
+fundu moldovei	Fundu Moldovei		47.533	25.400	4135	RO
+isle of palms	Isle of Palms		32.787	-79.795	4133	US
+khyriv	Khyriv		49.535	22.853	4104	UA
+manakkudi mukkuvartura	Manakkudi Mukkuvartura		8.090	77.481	4083	IN
+tumble	Tumble		51.784	-4.110	4040	GB
+banyliv pidhirnyi	Banyliv-Pidhirnyi		48.083	25.483	4012	UA
+kouakro	Kouakro		5.444	-2.906	4005	CI
+bogdanesti	Bogdăneşti		47.367	26.283	3981	RO
+alitagtag	Alitagtag		13.864	121.004	3960	PH
+sao jose das palmeiras	São José das Palmeiras		-24.837	-54.064	3957	BR
+la nora	La Ñora		37.990	-1.197	3949	ES
+kouadioukro	Kouadioukro		7.255	-3.768	3944	CI
+la palmilla	La Palmilla		20.019	-97.146	3927	MX
+the common	The Common		19.379	-81.401	3920	KY
+c 32 licenciado francisco trujillo gurria	C-32 (Licenciado Francisco Trujillo Gurría)		17.968	-93.501	3917	MX
+finestrat	Finestrat		38.567	-0.212	3908	ES
+lens	Lens		50.557	3.899	3902	BE
+banyliv	Banyliv		48.366	25.350	3897	UA
+свети влас	Sveti Vlas	Свети-Влас	42.714	27.759	3875	BG
+alpoyeca	Alpoyeca		17.671	-98.510	3874	MX
+the central park	The Central Park		22.317	114.162	3873	HK
+ban boun nua	Ban Boun-Nua		21.636	101.903	3855	LA
+palminopolis	Palminópolis		-16.796	-50.165	3851	BR
+els banys d arles	els Banys d'Arles		42.473	2.669	3829	FR
+barton under needwood	Barton under Needwood		52.763	-1.724	3796	GB
+la palma	La Palma		20.148	-102.762	3787	MX
+lilla edet	Lilla Edet		58.133	12.133	3772	SE
+palmer heights	Palmer Heights		40.687	-75.262	3762	US
+աղավնատուն	Aghavnatun	Աղավնատուն	40.233	44.253	3750	AM
+diabugu	Diabugu		13.383	-14.400	3722	GM
+staffelfelden	Staffelfelden		47.826	7.252	3709	FR
+palmar arriba	Palmar Arriba		19.540	-70.738	3700	DO
+palmci	Palmci		5.278	-4.988	3685	CI
+hinchley wood	Hinchley Wood		51.375	-0.338	3674	GB
+الجفتلك	Al Jiftlik	الجفتلك	32.141	35.487	3666	PS
+bou nane	Bou’nane		32.037	-3.050	3635	MA
+san agustin de las palmas	San Agustín de las Palmas		19.323	-100.151	3630	MX
+moldovenesti	Moldoveneşti		46.500	23.650	3618	RO
+palmyra	Palmyra		39.794	-91.523	3616	US
+kyzyl oktyabr skiy	Kyzyl-Oktyabr’skiy		43.826	41.786	3603	RU
+элтон	El’ton	Элтон	49.127	46.847	3600	RU
+gannaly	Gaňňaly		37.034	60.797	3580	TM
+hatillo palma	Hatillo Palma		19.663	-71.194	3574	DO
+الجفر	Al Jafr	الجفر	30.318	36.178	3557	JO
+lens	Lens		46.283	7.450	3497	CH
+oktyabr skiy	Oktyabr’skiy		48.655	43.804	3489	RU
+bolia	Bolia		6.771	-6.397	3450	CI
+тищенское	Tishchenskoye	Тищенское	45.461	41.674	3437	RU
+palmyra	Palmyra		43.064	-77.233	3413	US
+bogdan voda	Bogdan Vodă		47.692	24.266	3377	RO
+кожва	Kozhva	Кожва	65.107	57.046	3374	RU
+lobuni	Lobuni		4.833	36.100	3363	ET
+jevenstedt	Jevenstedt		54.235	9.664	3332	DE
+norg	Norg		53.067	6.458	3290	NL
+kikima	Kikima		-1.662	37.447	3269	KE
+san andres cacaloapan	San Andrés Cacaloapan		18.584	-97.587	3263	MX
+新乐	Xinle	新乐	29.927	108.468	3256	CN
+tumbala	Tumbala		17.277	-92.317	3227	MX
+new holstein	New Holstein		43.950	-88.084	3216	US
+pavel banya	Pavel Banya		42.600	25.200	3212	BG
+leandro ferreira	Leandro Ferreira		-19.718	-45.025	3199	BR
+bogdand	Bogdand		47.417	22.933	3179	RO
+светлапалянск	Svetlopolyansk	Светлапалянск	59.418	52.360	3176	RU
+светлополянск	Svetlopolyansk	Светлополянск	59.418	52.360	3176	RU
+матіів	Lukiv	Матіїв	51.230	24.341	3147	UA
+palma sola	Palma Sola		19.772	-96.432	3144	MX
+bolitoc	Bolitoc		15.739	119.877	3131	PH
+palmar chico	Palmar Chico		18.696	-100.369	3127	MX
+needville	Needville		29.399	-95.838	3063	US
+tha nat pyin	Tha Nat Pyin		17.080	96.316	3052	MM
+holsted	Holsted		55.511	8.919	3034	DK
+kouatchienkro	Kouatchienkro		6.892	-3.612	3030	CI
+royal palm estates	Royal Palm Estates		26.681	-80.133	3025	US
+kenvil	Kenvil		40.880	-74.618	3009	US
+cacaloxuchitl	Cacaloxúchitl		18.787	-98.486	3006	MX
+san gabriel las palmas	San Gabriel las Palmas		18.614	-99.347	3005	MX
+юганец	Yuganets	Юганец	56.251	43.231	2991	RU
+светлогорское	Svitlohirske	Светлогорское	48.890	34.071	2980	UA
+al ittihad	Al Ittiḩād		31.976	35.116	2978	PS
+heirok	Heirok		24.586	94.067	2974	IN
+bogdana	Bogdana		43.933	25.083	2970	RO
+tahunanui	Tahunanui		-41.287	173.246	2970	NZ
+kouasililie	Kouasililié		5.715	-5.560	2924	CI
+lupac	Lupac		45.280	21.813	2922	RO
+el palmar	El Palmar		20.693	-99.708	2884	MX
+drumright	Drumright		35.988	-96.601	2880	US
+သရကပငခင	Tha Yet Pin Chaung	သရက်ပင်ချောင်	16.913	96.339	2871	MM
+kouakouamekrou	Kouakouamékrou		7.261	-3.054	2845	CI
+ojo de agua de palmillas	Ojo de Agua de Palmillas		22.620	-105.604	2833	MX
+palmas	Palmas		17.987	-66.025	2829	PR
+kastel stafilic	Kaštel Štafilić		43.550	16.333	2822	HR
+دستگرد امامزاده	Dastgerd-e Emāmzādeh	دستگرد امامزاده	32.100	50.987	2810	IR
+barenstein	Bärenstein		50.500	13.027	2804	DE
+bolisong	Bolisong		9.691	123.152	2802	PH
+tumbiscatio de ruiz	Tumbiscatío de Ruiz		18.525	-102.375	2801	MX
+vetouo	Vétouo		6.963	-8.116	2781	CI
+امام قیس	Emām Qeys	امام قیس	31.750	51.305	2758	IR
+komsomol skiy	Komsomol’skiy		43.978	46.699	2753	RU
+tyenigoue	Tyénigoué		7.848	-6.104	2748	CI
+bogdanesti	Bogdăneşti		46.217	26.683	2740	RO
+bounta	Bounta		7.253	-8.358	2732	CI
+drum point	Drum Point		38.327	-76.426	2731	US
+امام حسن	Emām Ḩasan	امام حسن	29.843	50.263	2731	IR
+kouafla	Kouafla		7.607	-5.876	2700	CI
+colonia agricola mexico palmitas	Colonia Agrícola México (Palmitas)		25.110	-107.945	2692	MX
+palmhurst	Palmhurst		26.258	-98.318	2687	US
+toong	Toong		14.071	120.763	2684	PH
+bende kouassikro	Bendé Kouassikro		7.667	-5.145	2671	CI
+gan ner	Gan Ner		32.529	35.337	2670	IL
+ottange	Ottange		49.443	6.020	2666	FR
+bolilao	Bolilao		10.883	122.733	2651	PH
+holsworthy	Holsworthy		50.812	-4.354	2641	GB
+tyengala	Tyengala		8.340	-5.126	2635	CI
+dunkirk	Dunkirk		40.756	-86.394	2630	US
+mogilany	Mogilany		49.939	19.890	2605	PL
+uyaan	Uyaan		7.863	124.041	2601	PH
+palmer lake	Palmer Lake		39.122	-104.917	2590	US
+santa maria huiramangaro san juan tumbio	Santa María Huiramangaro (San Juan Tumbio)		19.513	-101.765	2590	MX
+chak abdul ghani	Chak Abdul Ghani		25.856	85.737	2586	IN
+верхнии авзян	Verkhniy Avzyan	Верхний Авзян	53.529	57.537	2581	RU
+kouakouagui	Kouakouagui		5.930	-6.802	2575	CI
+uznove	Uznovë		40.697	19.980	2569	AL
+bolingit	Bolingit		15.959	120.350	2568	PH
+palmeira	Palmeira		-27.583	-50.159	2561	BR
+nenita	Nenita		12.492	124.804	2551	PH
+bondie kouamanakro	Bondié Kouamanakro		7.204	-3.968	2534	CI
+leanyfalu	Leányfalu		47.718	19.086	2534	HU
+cacaopera	Cacaopera		13.767	-88.083	2528	SV
+dunkirk town center	Dunkirk Town Center		38.720	-76.659	2520	US
+lens sur geer	Lens-sur-Geer		50.722	5.351	2516	BE
+palmanova	Palmanova		45.905	13.310	2515	IT
+dunkirk	Dunkirk		38.722	-76.661	2509	US
+moldoveni	Moldoveni		46.833	26.767	2508	RO
+anglesea	Anglesea		-38.407	144.186	2473	AU
+velikooktyabr skiy	Velikooktyabr’skiy		57.433	33.816	2472	RU
+anibongan	Anibongan		7.393	125.719	2468	PH
+loburg	Loburg		52.115	12.078	2467	DE
+boungoueni	Boungouéni		-12.206	44.299	2465	KM
+pelican rapids	Pelican Rapids		46.571	-96.083	2461	US
+loburn	Loburn		-43.250	172.533	2460	NZ
+tumbler ridge	Tumbler Ridge		55.130	-120.994	2454	CA
+mogielnica	Mogielnica		51.694	20.722	2453	PL
+koua	Koua		7.506	-7.270	2450	CI
+el palmar	El Palmar		18.411	-71.246	2445	DO
+ali terme	Alì Terme		38.005	15.423	2440	IT
+lutter am barenberge	Lutter am Barenberge		51.989	10.269	2422	DE
+lexington hills	Lexington Hills		37.165	-121.973	2421	US
+дулове	Dulovo	Дулове	48.144	23.587	2420	UA
+дулово	Dulovo	Дулово	48.144	23.587	2420	UA
+la noria	La Noria		16.254	-95.221	2420	MX
+bolivar peninsula	Bolivar Peninsula		29.478	-94.580	2417	US
+seehausen am staffelsee	Seehausen am Staffelsee		47.689	11.185	2416	DE
+kouata	Kouata		7.893	-5.828	2413	CI
+palma grande	Palma Grande		21.993	-105.389	2399	MX
+la palma	La Palma		20.516	-100.698	2392	MX
+san jose del palmar	San José del Palmar		4.896	-76.234	2392	CO
+kouakou	Kouakou		6.998	-5.512	2374	CI
+dunkirk	Dunkirk		40.375	-85.209	2339	US
+idalou	Idalou		33.666	-101.683	2337	US
+anglanou	Anglanou		6.295	-4.484	2335	CI
+palmeira	Palmeira		16.758	-22.983	2320	CV
+bountou	Bountou		8.493	-7.183	2319	CI
+jak	Ják		47.142	16.581	2310	HU
+ottana	Ottana		40.234	9.045	2307	IT
+otta	Otta		61.771	9.535	2283	NO
+kunfeherto	Kunfehértó		46.361	19.415	2281	HU
+palmilla	Palmilla		-34.593	-71.364	2268	CL
+la adrada	La Adrada		40.300	-4.636	2265	ES
+tumbagaan	Tumbagaan		5.366	120.314	2261	PH
+palmelo	Palmelo		-17.324	-48.423	2259	BR
+kouassianiaguene	Kouassianiaguéné		7.389	-3.037	2252	CI
+holstein	Hölstein		47.423	7.770	2249	CH
+moldovka	Moldovka		43.449	39.942	2245	RU
+bareqet	Bareqet		32.017	34.944	2232	IL
+nyrad	Nyråd		55.005	11.961	2224	DK
+janqur	Jānqūr		38.150	46.900	2221	IR
+lupane	Lupane		-18.931	27.807	2211	ZW
+insheim	Insheim		49.158	8.147	2203	DE
+needingworth	Needingworth		52.331	-0.031	2191	GB
+watlington	Watlington		51.643	-1.004	2187	GB
+puerta de palmillas	Puerta de Palmillas		20.313	-99.919	2176	MX
+barendorf	Barendorf		53.229	10.522	2173	DE
+световрачане	Svetovrachane	Световрачане	42.783	23.388	2172	BG
+kouakoussekro	Kouakoussekro		7.290	-4.154	2171	CI
+lexington	Lexington		35.015	-97.336	2161	US
+san jose palmar	San Jose Palmar		18.062	-88.564	2146	BZ
+kouassi nawa	Kouassi-Nawa		8.118	-2.911	2144	CI
+drumettaz	Drumettaz		45.661	5.922	2141	FR
+bolila	Bolila		6.372	125.571	2125	PH
+palmitas	Palmitas		-33.507	-57.801	2123	UY
+alpo	Alpo		45.377	10.920	2106	IT
+la palma	La Palma		20.522	-100.174	2100	MX
+kouakoudougou	Kouakoudougou		7.770	-4.245	2096	CI
+gegeny	Gégény		48.150	21.950	2093	HU
+santo antonio do palma	Santo Antônio do Palma		-28.497	-52.025	2091	BR
+bolindale	Bolindale		41.207	-80.778	2089	US
+kouameagui	Kouaméagui		5.475	-6.473	2079	CI
+palmillas	Palmillas		18.815	-96.771	2077	MX
+cacao	Cacao		18.437	-66.937	2068	PR
+kouakoukrakro	Kouakoukrakro		7.474	-3.251	2065	CI
+lexington	Lexington		40.641	-88.783	2059	US
+moldova sulita	Moldova Suliţa		47.683	25.250	2059	RO
+hinckley	Hinckley		41.769	-88.641	2058	US
+cacao	Cacao		18.195	-88.695	2056	MX
+palmer	Palmer		32.431	-96.668	2055	US
+palmonostora	Pálmonostora		46.624	19.952	2052	HU
+lexington	Lexington		45.142	-93.163	2049	US
+palmyra	Palmyra		44.846	-69.359	2031	US
+groß oesingen	Groß Oesingen		52.648	10.464	2017	DE
+oktyabr skiy	Oktyabr’skiy		56.219	42.041	2017	RU
+cacalutla	Cacalutla		17.123	-100.350	2010	MX
+kouakou kankrou	Kouakou-Kankrou		7.969	-3.628	2007	CI
+sasadaira	Sasadaira		35.706	139.143	2003	JP
+بستی امام دین نگر	Basti Imam Din Nagar	بستی امام دین نگر	30.411	71.995	2000	PK
+普济	Puji	普济	32.239	106.455	2000	CN
+el cacao	El Cacao		18.527	-70.296	1997	DO
+palmar de ocoa	Palmar de Ocoa		18.297	-70.586	1997	DO
+deki kouadiokro	Déki-Kouadiokro		7.173	-4.135	1995	CI
+kouassiblekro	Kouassiblékro		7.673	-4.946	1993	CI
+աղավնաձոր	Aghavnadzor	Աղավնաձոր	39.782	45.227	1986	AM
+fines	Fines		37.361	-2.258	1955	ES
+pelican narrows	Pelican Narrows		55.167	-102.934	1942	CA
+cubzac les ponts	Cubzac-les-Ponts		44.971	-0.454	1937	FR
+alby sur cheran	Alby-sur-Chéran		45.817	6.017	1924	FR
+ottava	Ottava		40.785	8.475	1923	IT
+palmillas	Palmillas		19.694	-99.950	1918	MX
+palmillas	Palmillas		20.218	-99.198	1910	MX
+vroutek	Vroutek		50.180	13.380	1898	CZ
+yafi kouamekro	Yafi-Kouamékro		7.050	-4.296	1896	CI
+kouakro	Kouakro		6.651	-4.438	1895	CI
+fuencaliente de la palma	Fuencaliente de la Palma		28.492	-17.845	1894	ES
+palmeira	Palmeira		42.583	-8.950	1894	ES
+bareyo	Bareyo		43.467	-3.601	1893	ES
+cacalotenango	Cacalotenango		18.546	-99.644	1877	MX
+temriuk	Temriuk		47.265	36.980	1876	UA
+գագարին	Gagarin	Գագարին	40.540	44.870	1872	AM
+lawton	Lawton		42.167	-85.847	1866	US
+yomian kouadiokro	Yomian Kouadiokro		7.833	-5.165	1866	CI
+kouassidiotekro	Kouassidiotékro		7.134	-3.958	1860	CI
+angles	Angles		46.408	-1.404	1858	FR
+ampliacion la hincada	Ampliación la Hincada		22.215	-99.236	1850	MX
+nor gyugh	Nor Gyugh		40.265	44.655	1836	AM
+nus	Nus		45.740	7.467	1826	IT
+san francisco de la palma	San Francisco de la Palma		20.660	-100.515	1825	MX
+drummond	Drummond		-29.756	30.690	1823	ZA
+hinckley	Hinckley		46.011	-92.944	1806	US
+tumbarumba	Tumbarumba		-35.778	148.012	1798	AU
+lanov	Lánov		50.620	15.656	1789	CZ
+rødvig	Rødvig		55.255	12.379	1783	DK
+palmyra	Palmyra		42.878	-88.586	1776	US
+pelindaba	Pelindaba		-24.608	31.012	1768	ZA
+bruchweiler barenbach	Bruchweiler-Bärenbach		49.117	7.800	1767	DE
+kouadiotekro	Kouadiotékro		6.561	-4.742	1752	CI
+vampula	Vampula		61.017	22.700	1743	FI
+la palma	La Palma		8.405	-78.140	1728	PA
+palmillas	Palmillas		19.347	-99.683	1717	MX
+santana 2da seccion b la palma	Santana 2da. Sección B (La Palma)		18.175	-93.432	1715	MX
+palm aire	Palm Aire		26.206	-80.192	1702	US
+la norita	La Norita		20.554	-100.517	1701	MX
+tumby bay	Tumby Bay		-34.377	136.101	1696	AU
+koffi kouassikro	Koffi-Kouassikro		7.177	-5.208	1694	CI
+ganne	Ganné		7.626	-7.318	1692	CI
+cacalotan	Cacalotán		23.068	-105.842	1690	MX
+calichar palma sola	Calichar Palma Sola		20.442	-97.551	1689	MX
+gannaput	Gannaput		-28.753	21.848	1674	ZA
+palmar grande	Palmar Grande		-27.941	-57.901	1672	AR
+la noria	La Noria		20.512	-100.346	1665	MX
+sasar	Săsar		47.644	23.499	1662	RO
+αγγελοκαστρο	Angelókastro	Αγγελόκαστρο	38.566	21.296	1661	GR
+αγγελοκαστρον	Angelókastro	Αγγελόκαστρον	38.566	21.296	1661	GR
+boliden	Boliden		64.867	20.383	1661	SE
+ruds vedby	Ruds-Vedby		55.541	11.380	1661	DK
+flor de cacao	Flor de Cacao		16.129	-90.451	1655	MX
+palma de gandia	Palma de Gandía		38.927	-0.220	1655	ES
+kouayaguiepleu	Kouayaguiépleu		6.946	-8.298	1652	CI
+lazne kynzvart	Lázně Kynžvart		50.011	12.625	1647	CZ
+lanouee	Lanouée		48.002	-2.582	1638	FR
+adrara san martino	Adrara San Martino		45.702	9.949	1636	IT
+pelican bay	Pelican Bay		32.921	-97.518	1635	US
+نهر میان	Nahr-e Mīān	نهر میان	33.999	49.208	1634	IR
+мгачи	Mgachi	Мгачи	51.048	142.273	1632	RU
+san antonio las palmas	San Antonio las Palmas		17.672	-96.091	1632	MX
+bouniakro	Bouniakro		7.861	-4.012	1629	CI
+kouaisseizra	Kouaïsséizra		7.559	-5.912	1628	CI
+bolinas	Bolinas		37.909	-122.686	1620	US
+vezenobres	Vézénobres		44.053	4.136	1619	FR
+kouarabo	Kouarabo		7.805	-5.698	1617	CI
+barehsar	Barehsar		36.773	49.756	1612	IR
+cacahuatal	Cacahuatal		18.831	-96.841	1609	MX
+lexington	Lexington		33.113	-90.053	1609	US
+kouassisserenou	Kouassissérénou		7.653	-2.907	1608	CI
+светлое	Svetloye	Светлое	45.633	34.663	1608	UA
+las palmas ii	Las Palmas II		26.202	-97.738	1605	US
+la palma	La Palma		17.082	-99.510	1597	MX
+las palmas	Las Palmas		22.033	-98.874	1592	MX
+cukuroba	Çukuroba		36.764	37.142	1585	TR
+kouadiokro	Kouadiokro		6.615	-3.819	1582	CI
+stafford	Stafford		45.381	-122.704	1577	US
+bogdanita	Bogdăniţa		46.450	27.683	1573	RO
+gege	Gegë		40.837	19.926	1571	AL
+kouame lekro	Kouamé-Lékro		7.316	-4.073	1565	CI
+el palmar	El Palmar		19.140	-97.053	1560	MX
+kouassidougou	Kouassidougou		8.026	-3.457	1559	CI
+palmariggi	Palmariggi		40.131	18.379	1554	IT
+palmichal	Palmichal		9.838	-84.204	1545	CR
+αγγελοχωρι	Angelochóri	Αγγελοχώρι	40.679	22.199	1526	GR
+αγγελοχωριον	Angelochóri	Αγγελοχώριον	40.679	22.199	1526	GR
+семкава	Syomkava	Сёмкава	54.010	27.441	1522	BY
+via lippia	Via Lippia		43.086	12.481	1521	IT
+kouamekro	Kouamékro		6.192	-4.439	1520	CI
+les deux alpes	Les Deux Alpes		45.012	6.125	1520	FR
+moldoveni	Moldoveni		44.714	26.519	1516	RO
+palma pegada	Palma Pegada		22.710	-101.792	1516	MX
+essan kouakoukro	Essan Kouakoukro		7.372	-4.701	1505	CI
+ghana town	Ghana Town		13.384	-16.766	1500	GM
+palmito del verde	Palmito del Verde		22.659	-105.771	1499	MX
+kouafo akidom	Kouafo-Akidom		8.205	-2.849	1497	CI
+be er toviyya	Be’er Toviyya		31.735	34.724	1495	IL
+руская мокра	Ruska Mokra	Руская Мокра	48.351	23.899	1490	UA
+руська мокра	Ruska Mokra	Руська Мокра	48.351	23.899	1490	UA
+el palmar san gabriel	El Palmar (San Gabriel)		16.846	-93.016	1477	MX
+ceacu	Ceacu		44.265	27.252	1469	RO
+palmillas de san juan	Palmillas de San Juan		20.770	-100.864	1467	MX
+east lexington	East Lexington		37.793	-79.425	1463	US
+kouandi ndakro	Kouandi-Ndakro		7.579	-4.001	1462	CI
+colonia palma	Colonia Palma		19.564	-99.424	1459	MX
+bounadougou	Bounadougou		8.387	-4.703	1458	CI
+yusef reza	Yūsef Reẕā		35.358	51.693	1453	IR
+lanobre	Lanobre		45.439	2.534	1443	FR
+pelivan	Pelivan		47.404	28.776	1430	MD
+la palma	La Palma		17.980	-92.804	1427	MX
+barenton	Barenton		48.600	-0.833	1426	FR
+south palm beach	South Palm Beach		26.589	-80.039	1424	US
+ولين	Bīneh	وِلِيَن	36.018	50.843	1420	IR
+san antonio de las palmas	San Antonio de las Palmas		19.718	-98.856	1411	MX
+mbabrasso	Mbabrasso		7.685	-4.013	1410	CI
+kouadjannikro	Kouadjannikro		7.630	-4.750	1402	CI
+kouassikro	Kouassikro		7.600	-4.350	1400	CI
+kouassi kouamekro	Kouassi Kouamékro		7.919	-5.709	1398	CI
+светлогорск	Svetlogorsk	Светлогорск	66.938	88.353	1398	RU
+la palma	La Palma		20.180	-97.068	1392	MX
+onnestad	Önnestad		56.057	14.022	1392	SE
+holstein	Holstein		42.489	-95.545	1391	US
+koua	Koua		-11.405	43.347	1391	KM
+palmillas	Palmillas		20.336	-99.941	1378	MX
+vezelise	Vézelise		48.487	6.088	1372	FR
+dunkeswell	Dunkeswell		50.863	-3.223	1361	GB
+palmar de cuautla	Palmar de Cuautla		22.220	-105.647	1359	MX
+toto kouassikro	Toto Kouassikro		6.578	-5.060	1358	CI
+san pedro cacahuatepec	San Pedro Cacahuatepec		16.815	-99.668	1353	MX
+la palma	La Palma		19.045	-96.828	1352	MX
+ejido palma ejido san francisco	Ejido Palma (Ejido San Francisco)		19.569	-99.409	1350	MX
+гур івка	Huryivka	Гур'ївка	47.125	31.863	1349	UA
+grzmiaca	Grzmiąca		53.837	16.435	1348	PL
+palmas bellas	Palmas Bellas		9.228	-80.085	1337	PA
+sainte thecle	Sainte-Thècle		46.817	-72.499	1333	CA
+dunkeld	Dunkeld		56.566	-3.586	1330	GB
+kouadio sakassou	Kouadio-Sakassou		7.482	-5.576	1322	CI
+east newnan	East Newnan		33.351	-84.777	1321	US
+general simon bolivar	General Simón Bolívar		24.688	-103.226	1321	MX
+kouadiokrou	Kouadiokrou		7.095	-3.035	1320	CI
+anglesola	Anglesola		41.656	1.083	1313	ES
+baretswil	Bäretswil		47.337	8.856	1313	CH
+moldoveni	Moldoveni		43.778	24.728	1312	RO
+zaviyeh e hasan khan	Zāvīyeh-e Ḩasan Khān		38.562	44.878	1311	IR
+sasamon	Sasamón		42.417	-4.043	1309	ES
+palmdale	Palmdale		40.298	-76.619	1308	US
+el palmito	El Palmito		19.918	-99.682	1305	MX
+khalaf tahuneh	Khalaf Ţāḩūneh		30.005	52.951	1303	IR
+zyuzel skiy	Zyuzel’skiy		56.486	60.133	1300	RU
+kouadjokro	Kouadjokro		6.004	-4.519	1296	CI
+sasabe	Sásabe		31.475	-111.545	1295	MX
+διαβατος	Diavatós	Διαβατός	40.546	22.267	1294	GR
+palm valley	Palm Valley		26.202	-97.754	1294	US
+las palmas	Las Palmas		8.136	-81.454	1291	PA
+pyin ka do	Pyin Ka Do		16.576	95.909	1291	MM
+el juncal	El Juncal		15.501	-86.431	1286	HN
+adjoumani kouassikro	Adjoumani-Kouassikro		6.652	-3.329	1284	CI
+kouablazra	Kouablazra		7.280	-6.247	1284	CI
+la palma	La Palma		7.729	-80.382	1283	PA
+pruille le chetif	Pruillé-le-Chétif		47.994	0.107	1282	FR
+աղավնաձոր	Aghavnadzor	Աղավնաձոր	40.578	44.699	1279	AM
+barenburg	Barenburg		52.620	8.799	1277	DE
+kouakro mizron	Kouakro-Mizron		7.834	-5.079	1271	CI
+staffolo	Staffolo		43.433	13.185	1269	IT
+lupareve	Lupareve		46.692	31.975	1268	UA
+kouadiokoto	Kouadiokoto		7.962	-3.469	1260	CI
+abtenau	Abtenau		47.564	13.346	1259	AT
+foto kouamekro	Foto-Kouamékro		7.568	-5.131	1248	CI
+новыи свет	Novyi Svit	Новый Свет	44.831	34.914	1248	UA
+santo domingo de las palmas	Santo Domingo de las Palmas		16.137	-91.322	1248	MX
+zapotitlan palmas	Zapotitlán Palmas		17.890	-97.818	1246	MX
+la palma	La Palma		25.609	-103.321	1242	MX
+san juan bautista cacalote	San Juan Bautista Cacalote		20.348	-100.788	1241	MX
+dyarala	Dyarala		8.475	-6.103	1239	CI
+kouame akaffoukro	Kouamé-Akaffoukro		7.118	-4.861	1231	CI
+cukurbag	Çukurbağ		39.114	43.016	1229	TR
+cacate	Cacaté		16.845	-92.835	1225	MX
+la noria de san antonio	La Noria de San Antonio		23.507	-106.314	1220	MX
+oriente 2da seccion palma huaca	Oriente 2da. Sección (Palma Huaca)		18.329	-93.185	1220	MX
+eckington	Eckington		52.067	-2.117	1217	GB
+palm beach shores	Palm Beach Shores		26.778	-80.036	1208	US
+palmer	Palmer		18.371	-65.774	1205	PR
+lens saint remy	Lens-Saint-Remy		50.651	5.132	1204	BE
+la palmita y anexos la presita	La Palmita y Anexos (La Presita)		24.909	-107.452	1203	MX
+ampflwang	Ampflwang		48.083	13.567	1201	AT
+shal skiy	Shal’skiy		61.797	36.017	1200	RU
+diabugu basilla	Diabugu Basilla		13.333	-13.950	1199	GM
+lawtell	Lawtell		30.519	-92.185	1198	US
+el juile	El Juile		17.743	-94.989	1195	MX
+san miguel de las palmas	San Miguel de las Palmas		18.252	-99.201	1194	MX
+لیماک	Līmāk	لیماک	36.840	50.739	1183	IR
+lexington	Lexington		30.419	-97.012	1181	US
+αγγελοχωρι	Angelochóri	Αγγελοχώρι	40.497	22.834	1178	GR
+αγγελοχωριον	Angelochóri	Αγγελοχώριον	40.497	22.834	1178	GR
+ejido general leandro valle	Ejido General Leandro Valle		30.622	-115.966	1174	MX
+سمل جنوبی	Samal-e Jonūbī	سمل جنوبی	29.101	51.227	1172	IR
+cukurkoy	Çukurköy		38.453	40.340	1170	TR
+palmarejo	Palmarejo		18.040	-67.077	1169	PR
+la palmita la palmita de san gabriel	La Palmita (La Palmita de San Gabriel)		20.498	-100.878	1167	MX
+lama dei peligni	Lama dei Peligni		42.042	14.187	1163	IT
+assoumou kouassikro	Assoumou-Kouassikro		7.586	-3.787	1161	CI
+ايجان	Ayjān	ايجان	34.284	49.298	1161	IR
+la palma	La Palma		28.050	-110.701	1160	MX
+diablo	Diablo		37.835	-121.958	1158	US
+lengbe kouassiblekro	Lengbé Kouassiblékro		7.324	-4.638	1158	CI
+san agustin del palmar	San Agustín del Palmar		18.516	-96.721	1156	MX
+zavisice	Závišice		49.613	18.103	1156	CZ
+yoman kouahipla	Yoman Kouahipla		7.922	-5.780	1153	CI
+palmona park	Palmona Park		26.686	-81.896	1146	US
+la palma	La Palma		7.692	-80.192	1144	PA
+palmira	Palmira		8.734	-82.459	1144	PA
+banyeleu	Banyeleu		6.871	-8.242	1139	CI
+bolivar	Bolivar		43.071	-75.889	1138	US
+el palmarcito	El Palmarcito		15.497	-93.214	1135	MX
+kouassi ngatakro	Kouassi-Ngatakro		7.384	-3.994	1134	CI
+drumnadrochit	Drumnadrochit		57.334	-4.480	1130	GB
+lexington	Lexington		43.268	-82.531	1128	US
+el palmar grande	El Palmar Grande		15.501	-92.254	1127	MX
+potcoava falcoeni	Potcoava Fălcoeni		44.495	24.616	1126	RO
+շեն ղոշավանք	Gosh	Շեն Ղոշավանք	40.731	45.000	1123	AM
+boling	Boling		29.264	-95.944	1122	US
+kirnberg an der mank	Kirnberg an der Mank		48.072	15.322	1122	AT
+diolala	Diolala		10.198	-7.343	1120	CI
+palmar grande	Palmar Grande		18.515	-96.779	1120	MX
+pampanal de bolivar	Pampanal de Bolívar		1.353	-78.894	1118	EC
+vampolieri l	Vampolieri l		37.569	15.152	1115	IT
+la palma	La Palma		21.491	-105.177	1113	MX
+светлая	Svetlaya	Светлая	46.541	138.331	1109	RU
+bouni	Bouni		-11.487	43.388	1104	KM
+palmillas	Palmillas		18.523	-99.426	1104	MX
+kouadio etienkro	Kouadio-Etienkro		6.795	-4.749	1103	CI
+ndo kouassikro	Ndo Kouassikro		7.035	-4.734	1101	CI
+banyuls dels aspres	Banyuls-dels-Aspres		42.566	2.866	1100	FR
+bogdaniec	Bogdaniec		52.689	15.071	1100	PL
+palmas arborea	Palmas Arborea		39.877	8.644	1092	IT
+palmillas	Palmillas		23.302	-99.550	1092	MX
+kouassi badoukro	Kouassi-Badoukro		7.409	-3.206	1090	CI
+el palmar	El Palmar		18.804	-96.672	1089	MX
+palmarejo	Palmarejo		18.068	-66.325	1087	PR
+кобзарцы	Kobzartsi	Кобзарцы	47.144	32.766	1081	UA
+кобзарці	Kobzartsi	Кобзарці	47.144	32.766	1081	UA
+el palmar	El Palmar		19.388	-96.431	1074	MX
+alitası	Alitaşı		37.813	39.665	1065	TR
+barenstein	Bärenstein		50.801	13.798	1064	DE
+la palma las palmas	La Palma (Las Palmas)		19.771	-101.141	1064	MX
+bolivar	Bolivar		39.323	-77.753	1060	US
+ляшки гостинцеві	Hostyntseve	Ляшки-Гостинцеві	49.798	23.199	1060	UA
+staffelbach	Staffelbach		47.284	8.042	1059	CH
+koffi kouadiokro	Koffi-Kouadiokro		7.242	-4.499	1050	CI
+palmerston	Palmerston		-45.478	170.720	1050	NZ
+sasaltitla	Sasaltitla		20.935	-98.197	1049	MX
+بيت وزن	Bayt Wazan	بيت وزن	32.231	35.216	1046	PS
+матіиово	Matiiovo	Матійово	48.132	22.910	1046	UA
+potcoava	Potcoava		44.263	27.132	1045	RO
+el tumbo	El Tumbo		17.078	-91.626	1044	MX
+gy	Gy		47.406	5.812	1043	FR
+la noria	La Noria		25.709	-108.492	1043	MX
+zwentendorf	Zwentendorf		48.345	15.910	1039	AT
+la palma	La Palma		25.383	-108.159	1038	MX
+koklo kouassikro	Koklo Kouassikro		7.380	-4.931	1034	CI
+светлодолинское	Svitlodolynske	Светлодолинское	46.091	29.587	1034	UA
+kugaaruk	Kugaaruk		68.534	-89.825	1033	CA
+ony tabre	Ony-Tabré		6.180	-5.959	1033	CI
+kouadioagui	Kouadioagui		5.347	-6.629	1031	CI
+kouadio kissikro	Kouadio-Kissikro		7.441	-3.022	1027	CI
+kouassi perita	Kouassi-Périta		6.936	-5.644	1026	CI
+kouatoutou	Kouatoutou		7.714	-3.070	1025	CI
+kouakro	Kouakro		7.797	-4.832	1022	CI
+lanouaille	Lanouaille		45.392	1.138	1021	FR
+palmira	Palmira		49.769	32.174	1021	UA
+attien kouassikro	Attien Kouassikro		7.099	-4.872	1020	CI
+թթուջուր	Ttujur	Թթուջուր	40.646	45.316	1020	AM
+sasaoukro	Sasaoukro		7.170	-4.625	1017	CI
+palmar primero	Palmar Primero		22.371	-101.098	1016	MX
+bogdanesti	Bogdănești		46.450	27.727	1014	RO
+palmas de abajo	Palmas de Abajo		19.590	-96.436	1014	MX
+ayzan kouamikro	Ayzan-Kouamikro		7.478	-3.918	1011	CI
+la cruz del palmar	La Cruz del Palmar		20.968	-100.844	1009	MX
+bolivar	Bolivar		42.067	-78.168	1006	US
+santiago cacaloxtepec	Santiago Cacaloxtepec		17.720	-97.741	991	MX
+torricella peligna	Torricella Peligna		42.024	14.259	961	IT
+rifiano	Rifiano		46.703	11.181	958	IT
+bolimow	Bolimów		52.077	20.164	930	PL
+palmira centro	Palmira Centro		8.742	-82.451	920	PA
+boliney	Boliney		17.408	120.781	863	PH
+julcan	Julcan		-11.760	-75.436	845	PE
+las palmitas	Las Palmitas		7.767	-80.290	821	PA
+julcamarca	Julcamarca		-13.014	-74.445	816	PE
+adrara san rocco	Adrara San Rocco		45.716	9.959	799	IT
+barengo	Barengo		45.576	8.514	760	IT
+baressa	Baressa		39.713	8.875	723	IT
+palmoli	Palmoli		41.939	14.581	676	IT
+ganna	Ganna		45.902	8.826	661	IT
+palmas del socorro	Palmas del Socorro		6.408	-73.288	657	CO
+cacao	Cacao		8.760	-80.013	636	PA
+bogdana	Bogdana		46.527	27.633	627	RO
+santa margherita di staffora	Santa Margherita di Staffora		44.772	9.240	617	IT
+bogdanovci	Bogdanovci		45.341	18.931	614	HR
+palmera	Palmera		38.939	-0.154	605	ES
+orihuela del tremedal	Orihuela del Tremedal		40.550	-1.650	590	ES
+ottati	Ottati		40.463	15.315	586	IT
+bolivar	Bolívar		-6.977	-79.178	571	PE
+sant alessio con vialone	Sant'Alessio Con Vialone		45.222	9.226	570	IT
+banyalbufar	Banyalbufar		39.687	2.514	568	ES
+lupara	Lupara		41.761	14.734	503	IT
+bogda	Bogda		45.978	21.573	465	RO
+taranta peligna	Taranta Peligna		42.021	14.171	399	IT
+barete	Barete		42.450	13.281	386	IT
+anibare	Anibare		-0.528	166.952	373	NR
+palmar	Palmar		6.538	-73.292	360	CO
+pina de esgueva	Piña de Esgueva		41.728	-4.428	349	ES
+castronuevo de esgueva	Castronuevo de Esgueva		41.682	-4.589	346	ES
+encinas de esgueva	Encinas de Esgueva		41.757	-4.104	342	ES
+esguevillas de esgueva	Esguevillas de Esgueva		41.750	-4.381	342	ES
+rzewnie	Rzewnie		52.835	21.337	293	PL
+el cacao	El Cacao		7.449	-80.404	261	PA
+adrada de haza	Adrada de Haza		41.595	-3.823	255	ES
+palmira	Palmira		9.547	-79.215	254	PA
+staffa	Staffa		45.969	7.967	253	IT
+cabanes de esgueva	Cabañes de Esgueva		41.830	-3.788	236	ES
+lexington	Lexington		33.870	-83.112	227	US
+viale	Viale		45.000	8.050	225	IT
+vialfre	Vialfrè		45.381	7.818	224	IT
+olmos de esgueva	Olmos de Esgueva		41.688	-4.523	210	ES
+adrados	Adrados		41.368	-4.112	176	ES
+bolivia	Bolivia		34.068	-78.148	151	US
+terradillos de esgueva	Terradillos de Esgueva		41.819	-3.843	129	ES
+villarmentero de esgueva	Villarmentero de Esgueva		41.685	-4.546	127	ES
+bahabon de esgueva	Bahabón de Esgueva		41.862	-3.730	120	ES
+canillas de esgueva	Canillas de Esgueva		41.755	-4.125	104	ES
+palmyra	Palmyra		37.861	-78.263	104	US
+villaverde mogina	Villaverde-Mogina		42.160	-4.050	104	ES
+bijuesca	Bijuesca		41.541	-1.920	99	ES
+torre de esgueva	Torre de Esgueva		41.768	-4.200	97	ES
+palmira	Palmira		7.663	-80.357	93	PA
+san pedro palmiches	San Pedro Palmiches		40.430	-2.406	92	ES
+jirueque	Jirueque		40.964	-2.903	87	ES
+adradas	Adradas		41.351	-2.474	84	ES
+palmaces de jadraque	Pálmaces de Jadraque		41.056	-2.911	68	ES
+palmiano	Palmiano		42.899	13.459	62	IT
+adrada de piron	Adrada de Pirón		41.053	-4.051	43	ES
+las palmas	Las Palmas		7.683	-80.497	13	PA

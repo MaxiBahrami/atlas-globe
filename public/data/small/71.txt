@@ -1,0 +1,697 @@
+ATWN-SMALL	1	113
+فیروز کوه	Fayrōz Kōh	فیروز کوه	34.520	65.251	15000	AF
+فیروز کوہ	Fayrōz Kōh	فیروز کوہ	34.520	65.251	15000	AF
+troon	Troon		55.544	-4.663	14950	GB
+nowy dwor	Nowy Dwór		51.115	16.956	14832	PL
+iksal	Iksāl		32.682	35.324	14784	IL
+adelaide	Adelaide		-32.707	26.296	14606	ZA
+miami springs	Miami Springs		25.822	-80.290	14490	US
+下堡	Xiabao	下堡	31.575	109.521	14458	CN
+太龙镇	Tailong	太龙镇	30.898	108.524	14148	CN
+吐尔洪	Turgun	吐尔洪	46.979	89.843	14143	CN
+lobatera	Lobatera		7.930	-72.247	14041	VE
+bouza	Bouza		14.423	6.043	14032	NE
+santa adelia	Santa Adélia		-21.243	-48.804	14018	BR
+ryhope	Ryhope		54.871	-1.370	14000	GB
+la llagosta	La Llagosta		41.514	2.193	13820	ES
+cacu	Caçu		-18.557	-51.131	13774	BR
+miami	Miami		36.875	-94.877	13611	US
+firminopolis	Firminópolis		-16.582	-50.305	13449	BR
+zaozersk	Zaozërsk		69.401	32.448	13429	RU
+tahannout	Tahannout		31.352	-7.950	13215	MA
+沿溪镇	Yanxi	沿溪镇	30.297	108.127	13159	CN
+starovelichkovskaya	Starovelichkovskaya		45.429	38.733	13111	RU
+joure	Joure		52.966	5.803	13090	NL
+lenggeng	Lenggeng		2.856	101.942	13081	MY
+lengede	Lengede		52.205	10.308	12993	DE
+rotenburg an der fulda	Rotenburg an der Fulda		50.996	9.728	12937	DE
+staroderevyankovskaya	Staroderevyankovskaya		46.128	38.967	12918	RU
+les ponts de ce	Les Ponts-de-Cé		47.423	-0.525	12915	FR
+hanover	Hanover		40.805	-74.367	12898	US
+土居	Toi	土居	33.585	130.676	12878	JP
+lenggong	Lenggong		5.106	100.968	12722	MY
+kegeyli shahar	Kegeyli Shahar		42.777	59.608	12400	UZ
+starotitarovskaya	Starotitarovskaya		45.219	37.155	12351	RU
+azenha	Azenha		41.077	-8.625	12260	PT
+south miami	South Miami		25.708	-80.293	12242	US
+somerville	Somerville		40.574	-74.610	12202	US
+east hanover	East Hanover		40.820	-74.365	12194	US
+luling	Luling		29.932	-90.366	12119	US
+diavata	Diavatá		40.687	22.858	11876	GR
+de lier	De Lier		51.975	4.249	11823	NL
+somersworth	Somersworth		43.262	-70.865	11759	US
+stary liskovec	Starý Lískovec		49.164	16.561	11538	CZ
+jiran	Jīran		24.309	74.891	11518	IN
+dhuwaran	Dhuwaran		22.238	72.759	11473	IN
+somerset	Somerset		37.092	-84.604	11439	US
+ust donetskiy	Ust’-Donetskiy		47.644	40.872	11357	RU
+ghazipur	Ghāzīpur		25.098	86.660	11299	IN
+the wharf	The Wharf		38.879	-77.025	11274	US
+deshun	Deshun		26.182	109.320	11166	CN
+мескар эвл	Mesker-Yurt	Мескар-Эвл	43.251	45.907	11147	RU
+мескер эвла	Mesker-Yurt	Мескер-Эвла	43.251	45.907	11147	RU
+мескер юрт	Mesker-Yurt	Мескер-Юрт	43.251	45.907	11147	RU
+hinwil	Hinwil		47.294	8.844	11135	CH
+ban muang nan	Ban Muang-Nan		19.498	101.880	11104	LA
+cacuia	Cacuia		-22.810	-43.191	11013	BR
+daurala	Daurāla		29.113	77.705	10915	IN
+starokorsunskaya	Starokorsunskaya		45.057	39.316	10915	RU
+miami shores	Miami Shores		25.863	-80.193	10831	US
+磨刀洞	Wuping	磨刀洞	29.796	108.085	10800	CN
+someren	Someren		51.385	5.711	10690	NL
+somers point	Somers Point		39.318	-74.595	10688	US
+staryye dorogi	Staryye Dorogi		53.040	28.267	10683	BY
+sainte adele	Sainte-Adèle		45.950	-74.133	10634	CA
+staromyshastovskaya	Staromyshastovskaya		45.343	39.076	10625	RU
+porto firme	Porto Firme		-20.673	-43.084	10569	BR
+staronizhestebliyevskaya	Staronizhestebliyevskaya		45.383	38.443	10478	RU
+zaozyornyy	Zaozyornyy		55.962	94.707	10336	RU
+liping	Liping		33.186	104.884	10287	CN
+staryye atagi	Staryye Atagi		43.120	45.741	10183	RU
+kunratice	Kunratice		50.014	14.483	10091	CZ
+kegen	Kegen		43.015	79.226	9993	KZ
+robore	Roboré		-18.335	-59.761	9882	BO
+nowy dwor gdanski	Nowy Dwór Gdański		54.213	19.118	9822	PL
+оитал	Oytal	Ойтал	42.906	73.270	9821	KZ
+staryye ozinki	Staryye Ozinki		51.179	49.677	9733	RU
+rio de loba	Rio de Loba		40.666	-7.878	9529	PT
+svobodnyy	Svobodnyy		58.040	60.396	9508	RU
+somers	Somers		42.640	-87.910	9454	US
+lenggries	Lenggries		47.683	11.575	9432	DE
+jiraun kasba	Jiraūn Kasba		25.121	78.656	9426	IN
+المزار	Al Mazār al Janūbī	المزار	31.067	35.695	9383	JO
+المزار الجنوبي	Al Mazār al Janūbī	المزار الجنوبي	31.067	35.695	9383	JO
+staryi krym	Staryi Krym		45.029	35.092	9370	UA
+nuvem	Nuvem		15.317	73.939	9288	IN
+جوزغان	Jūraqān	جوزغان	34.885	48.554	9234	IR
+فیرورق	Fīrūraq	فیرورق	38.580	44.836	9190	IR
+staritsa	Staritsa		56.505	34.934	9134	RU
+木鱼	Muyu	木鱼	31.472	110.387	9089	CN
+stary sacz	Stary Sącz		49.564	20.635	8959	PL
+παραλια πατρας	Paralía	Παραλία Πάτρας	38.198	21.703	8903	GR
+παραλια πατρων	Paralía	Παραλία Πατρών	38.198	21.703	8903	GR
+donets	Donets		49.508	36.566	8893	UA
+bidkhun	Bīdkhūn		27.479	52.667	8886	IR
+stare miasto	Stare Miasto		51.110	17.037	8883	PL
+sethiyathope	Sethiyathope		11.437	79.543	8824	IN
+l isle jourdain	L'Isle-Jourdain		43.612	1.087	8729	FR
+yomou	Yomou		7.567	-9.263	8674	GN
+hanover	Hanover		43.702	-72.290	8636	US
+дзержинськии	Lyubymivka	Дзержинський	48.046	39.439	8599	UA
+暨龙乡	Jilong	暨龙乡	29.723	108.005	8470	CN
+stara tura	Stará Turá		48.777	17.694	8432	SK
+somero	Somero		60.617	23.533	8423	FI
+vavarai	Vavarai		8.292	77.162	8362	IN
+staraya stanitsa	Staraya Stanitsa		48.346	40.294	8284	RU
+чополт ош	Temnikov	Чополт ош	54.631	43.219	8252	RU
+east somerville	East Somerville		42.387	-71.084	8170	US
+lengenfeld	Lengenfeld		50.569	12.364	8141	DE
+gueoul	Guéoul		15.483	-16.350	8003	SN
+north star	North Star		39.761	-75.719	7980	US
+aniva	Aniva		46.716	142.532	7963	RU
+黎场	Lichang	黎场	30.349	108.141	7943	CN
+ban mae thalop	Ban Mae Thalop		19.722	99.181	7930	TH
+mamit	Mamit		23.927	92.490	7884	IN
+staraya sunzha	Staraya Sunzha		43.335	45.744	7860	RU
+lulindi	Lulindi		-10.817	39.133	7807	TZ
+star	Star		43.692	-116.493	7797	US
+дзержинское	Dzerzhinskoye	Дзержинское	56.830	95.227	7775	RU
+田舎舘	Inakadate	田舎舘	40.631	140.555	7766	JP
+pniewy	Pniewy		52.509	16.257	7738	PL
+rimpar	Rimpar		49.857	9.957	7718	DE
+senador firmino	Senador Firmino		-20.912	-43.097	7716	BR
+hanover	Hanover		44.150	-81.033	7688	CA
+hencha	Hencha		35.122	10.742	7575	TN
+trooz	Trooz		50.570	5.695	7559	BE
+nouvelle matmata	Nouvelle Matmata		33.630	10.060	7526	TN
+maquine	Maquiné		-29.675	-50.207	7418	BR
+المزونة	Mezzouna	المزونة	34.578	9.842	7390	TN
+lengshuiguan	Lengshuiguan		29.382	107.144	7345	CN
+lengnau	Lengnau		47.182	7.368	7336	CH
+vila nova da barquinha	Vila Nova da Barquinha		39.461	-8.436	7322	PT
+adelsdorf	Adelsdorf		49.470	10.685	7245	DE
+khoshk bijar	Khoshk Bījār		37.374	49.758	7245	IR
+nouvelle france	Nouvelle France		-20.371	57.561	7238	MU
+staraya stanitsa	Staraya Stanitsa		45.010	41.151	7145	RU
+staranzano	Staranzano		45.802	13.502	7125	IT
+menzel bouzaiane	Menzel Bouzaiane		34.573	9.426	7113	TN
+othis	Othis		49.074	2.675	7084	FR
+techirghiol	Techirghiol		44.050	28.600	7083	RO
+nouvel ousrou	Nouvel-Ousrou		5.411	-4.513	6967	CI
+kastel stari	Kaštel Stari		43.550	16.350	6950	HR
+staraya mayna	Staraya Mayna		54.606	48.925	6927	RU
+staroyur yevo	Staroyur’yevo		53.319	40.702	6900	RU
+maminigui	Maminigui		7.402	-5.841	6895	CI
+γαργαλιανοι	Gargaliánoi	Γαργαλιάνοι	37.065	21.638	6864	GR
+izvoarele	Izvoarele		45.033	25.267	6836	RO
+sidi bouzid	Sidi Bouzid		33.232	-8.551	6741	MA
+felda gugusan adela	Felda Gugusan Adela		1.479	104.177	6736	MY
+llagostera	Llagostera		41.827	2.894	6713	ES
+staryy cherek	Staryy Cherek		43.471	43.856	6702	RU
+starcevo	Starčevo		44.807	20.705	6661	RS
+roteiro	Roteiro		-9.833	-35.978	6607	BR
+starchiojd	Starchiojd		45.317	26.183	6592	RO
+vodice	Vodice		43.761	15.783	6592	HR
+staroye arakchino	Staroye Arakchino		55.804	48.971	6587	RU
+stare mesto	Staré Město		49.075	17.433	6585	CZ
+adelebsen	Adelebsen		51.583	9.755	6541	DE
+sint maria lierde	Sint-Maria-Lierde		50.819	3.844	6449	BE
+adelia maria	Adelia María		-33.632	-64.021	6434	AR
+χλωρακας	Chlórakas	Χλώρακας	34.798	32.407	6421	CY
+west somerville davis square	West Somerville/Davis Square		42.396	-71.123	6393	US
+stare mesto	Staré Město		50.087	14.420	6272	CZ
+lengshui	Lengshui		30.130	108.546	6234	CN
+рождественскии	Rozhdestvenskiy	Рождественский	54.296	37.570	6222	RU
+ямільчынэ	Yemilchyne	Ямільчынэ	50.872	27.802	6162	UA
+lespezi	Lespezi		47.367	26.700	6138	RO
+المزرعة القبلية	Az Zaytūnīyah	المزرعة القبلية	31.954	35.162	6107	PS
+lobao	Lobão		40.987	-8.486	6049	PT
+starobesheve	Starobesheve		47.751	38.030	6044	UA
+somerset	Somerset		40.008	-79.078	6032	US
+staraya kulatka	Staraya Kulatka		52.729	47.621	6022	RU
+სართიჭალა	Sartich’ala	სართიჭალა	41.718	45.176	6009	GE
+port la nouvelle	Port-La Nouvelle		43.018	3.050	6000	FR
+starobin	Starobin		52.727	27.461	6000	BY
+maquoketa	Maquoketa		42.069	-90.666	5989	US
+staryi krym	Staryi Krym		47.161	37.488	5977	UA
+west miami	West Miami		25.763	-80.296	5965	US
+barranco de loba	Barranco de Loba		8.946	-74.106	5933	CO
+barqin	Barqin		27.548	13.629	5902	LY
+فیروزه	Fīrūzeh	فیروزه	37.598	58.791	5884	IR
+wernberg koblitz	Wernberg-Köblitz		49.539	12.161	5830	DE
+luling	Luling		29.681	-97.647	5764	US
+offanengo	Offanengo		45.379	9.742	5759	IT
+trooper	Trooper		40.150	-75.402	5744	US
+tahably glode	Tahably Glodé		6.744	-7.242	5742	CI
+staroleushkovskaya	Staroleushkovskaya		45.987	39.760	5733	RU
+кош агач	Kosh-Agach	Кош-Агач	49.993	88.676	5732	RU
+vodiane	Vodiane		47.487	34.502	5685	UA
+starokucherganovka	Starokucherganovka		46.325	47.956	5658	RU
+طرفاية	Tarfaya	طرفاية	27.939	-12.926	5615	MA
+طرفایه	Tarfaya	طرفایه	27.939	-12.926	5615	MA
+starobaltachevo	Starobaltachevo		56.001	55.916	5612	RU
+offa	Offa		5.922	-4.347	5610	CI
+staryi sambir	Staryi Sambir		49.440	23.001	5603	UA
+staraya vichuga	Staraya Vichuga		57.268	41.879	5599	RU
+adelsheim	Adelsheim		49.401	9.393	5536	DE
+ban mae waen	Ban Mae Waen		19.314	99.188	5517	TH
+chipping sodbury	Chipping Sodbury		51.538	-2.394	5500	GB
+gueoule	Guéoulé		7.599	-7.901	5488	CI
+dworp	Dworp		50.730	4.301	5470	BE
+serednie vodiane	Serednie Vodiane		47.983	23.909	5465	UA
+somerdale	Somerdale		39.844	-75.023	5460	US
+lesparre medoc	Lesparre-Médoc		45.307	-0.938	5406	FR
+stary plzenec	Starý Plzenec		49.698	13.473	5403	CZ
+starke	Starke		29.944	-82.110	5397	US
+staromykhailivka	Staromykhailivka		47.993	37.586	5333	UA
+adel	Adel		31.137	-83.424	5316	US
+stara synyava	Stara Synyava		49.597	27.615	5311	UA
+ipala	Ipala		14.620	-89.619	5283	GT
+കസള	Kasauli	കസോളി	30.899	76.966	5215	IN
+aruvankad	Aruvankad		11.363	76.758	5175	IN
+فیروز اباد بالا	Fīrūzān	فیروز آباد بالا	34.361	48.115	5173	IR
+فیروز اباد علیا	Fīrūzān	فیروز آباد علیا	34.361	48.115	5173	IR
+فیروزان	Fīrūzān	فیروزان	34.361	48.115	5173	IR
+جام خانه	Jām Khāneh	جام خانه	36.589	53.256	5173	IR
+扫管笏村	So Kwun Wat Tsuen	扫管笏村	22.385	114.004	5172	HK
+starozhilovo	Starozhilovo		54.233	39.909	5147	RU
+starokozache	Starokozache		46.336	29.989	5108	UA
+stari kuty	Stari Kuty		48.279	25.163	5068	UA
+starocherkasskaya	Starocherkasskaya		47.241	40.042	5060	RU
+stara vyzhivka	Stara Vyzhivka		51.437	24.440	5058	UA
+staroaleyskoye	Staroaleyskoye		51.008	81.995	5037	RU
+рождествено	Rozhdestveno	Рождествено	53.237	50.060	5004	RU
+koblach	Koblach		47.333	9.600	5003	AT
+ban mai khao	Ban Mai Khao		8.127	98.307	5000	TH
+ponte felcino	Ponte Felcino		43.130	12.449	5000	IT
+weisi science technology garden	Weisi Science & Technology Garden		22.685	113.782	5000	CN
+star	Star’		53.624	34.152	4994	RU
+sergio osmena sr	Sergio Osmeña Sr		8.167	123.500	4954	PH
+vamdrup	Vamdrup		55.428	9.284	4943	DK
+opotiki	Opotiki		-38.009	177.287	4900	NZ
+niny	Niny		44.488	43.949	4894	RU
+la hestre	La Hestre		50.476	4.247	4890	BE
+firmino alves	Firmino Alves		-14.985	-39.924	4873	BR
+osmena	Osmeña		10.521	119.926	4866	PH
+lengefeld	Lengefeld		50.719	13.193	4834	DE
+burg stargard	Burg Stargard		53.495	13.310	4780	DE
+novyi starodub	Novyi Starodub		48.515	33.171	4777	UA
+loknya	Loknya		56.826	30.141	4762	RU
+izvoarele	Izvoarele		44.034	25.775	4753	RO
+miami heights	Miami Heights		39.165	-84.721	4731	US
+tahara	Tahara		10.154	-7.123	4721	CI
+techuchulco de allende	Techuchulco de Allende		19.113	-99.525	4713	MX
+ひふか	Bifuka	びふか	44.475	142.343	4609	JP
+neepawa	Neepawa		50.229	-99.466	4609	CA
+starobachaty	Starobachaty		54.242	86.207	4608	RU
+lobato	Lobato		-23.008	-51.951	4601	BR
+ភម អនលងរន	Anlong Run	ភូមិ អន្លង់រុន	13.167	103.025	4478	KH
+staraya	Staraya		59.927	30.628	4444	RU
+maquiling	Maquiling		10.781	123.394	4441	PH
+المزرعة الشرقية	Al Mazra‘ah ash Sharqīyah	المزرعة الشرقية	32.000	35.282	4435	PS
+starosubkhangulovo	Starosubkhangulovo		53.104	57.429	4351	RU
+zaozerne	Zaozerne		45.158	33.279	4332	UA
+bouzonville	Bouzonville		49.292	6.534	4293	FR
+jourdanton	Jourdanton		28.918	-98.546	4275	US
+adel	Adel		41.614	-94.017	4245	US
+рождественськии	Syvaske	Рождественський	46.385	34.547	4242	UA
+somerton	Somerton		51.954	-1.276	4225	GB
+lipiany	Lipiany		53.003	14.969	4159	PL
+san vicente de la barquera	San Vicente de la Barquera		43.385	-4.399	4158	ES
+sankt georgen an der gusen	Sankt Georgen an der Gusen		48.272	14.450	4149	AT
+monteiro lobato	Monteiro Lobato		-22.957	-45.840	4138	BR
+starodubskoye	Starodubskoye		44.563	44.015	4104	RU
+staraya poltavka	Staraya Poltavka		50.477	46.483	4068	RU
+starotimoshkino	Starotimoshkino		53.719	47.531	4061	RU
+dauriya	Dauriya		49.926	116.845	4058	RU
+roe	Roè		45.626	10.500	4058	IT
+خانه زنیان	Khāneh Zenyān	خانه زنیان	29.672	52.148	4027	IR
+ده خلیف	Māl Khalīfeh	دِه خَلیفَ	31.291	51.260	4024	IR
+ده خلیفه	Māl Khalīfeh	دِهِ خَلیفِه	31.291	51.260	4024	IR
+the waterfront	The Waterfront		22.305	114.163	4002	HK
+punkaharju	Punkaharju		61.759	29.388	3984	FI
+adela	Adela		12.442	120.973	3926	PH
+staryy urukh	Staryy Urukh		43.340	44.019	3848	RU
+frystak	Fryšták		49.285	17.683	3834	CZ
+izvoarele	Izvoarele		45.033	28.533	3817	RO
+vii dwor	VII Dwór		54.393	18.574	3808	PL
+new hanover	New Hanover		-29.355	30.528	3804	ZA
+deshaies	Deshaies		16.307	-61.794	3792	GP
+izvoarele	Izvoarele		44.267	24.517	3792	RO
+staryi saltiv	Staryi Saltiv		50.072	36.785	3776	UA
+somerset	Somerset		-41.041	145.831	3772	AU
+lipin bor	Lipin Bor		60.263	37.978	3771	RU
+rotem	Rotem		51.053	5.741	3710	BE
+ရမတက အထက	Shan Te Gyi Upper	ရှမ်းတဲကြီး အထက်	17.037	96.303	3647	MM
+somerset	Somerset		38.648	-120.686	3642	US
+hatillo de loba	Hatillo de Loba		8.956	-74.078	3639	CO
+vrakhati	Vrakháti		37.959	22.806	3603	GR
+stara kresna	Stara Kresna		41.800	23.183	3586	BG
+lobanovo	Lobanovo		57.859	56.303	3563	RU
+עוזייר	‘Uzayr	עוזייר	32.791	35.325	3557	IL
+staropesterevo	Staropesterevo		54.500	86.409	3554	RU
+hanover	Hanover		38.714	-85.474	3543	US
+starovirivka	Starovirivka		49.555	35.748	3543	UA
+adelboden	Adelboden		46.491	7.560	3541	CH
+somersham	Somersham		52.383	0.000	3524	GB
+donetskyi	Donetskyi		48.700	38.676	3509	UA
+ameide	Ameide		51.955	4.963	3500	NL
+rimpeso	Rimpeso		7.024	124.100	3494	PH
+gusevskiy	Gusevskiy		55.662	40.563	3473	RU
+ilva mica	Ilva Mică		47.317	24.667	3431	RO
+stari bohorodchany	Stari Bohorodchany		48.829	24.526	3426	UA
+les pieux	Les Pieux		49.513	-1.807	3413	FR
+大垭	Daya	大垭	29.026	107.886	3407	CN
+kunrade	Kunrade		50.878	5.931	3405	NL
+stari banovci	Stari Banovci		44.984	20.284	3393	RS
+lengyeltoti	Lengyeltóti		46.670	17.644	3380	HU
+staromlynivka	Staromlynivka		47.697	36.827	3373	UA
+star dojran	Star Dojran		41.187	22.719	3348	MK
+staroye drozhzhanoye	Staroye Drozhzhanoye		54.724	47.557	3338	RU
+lierneux	Lierneux		50.285	5.792	3332	BE
+san michele di ganzaria	San Michele di Ganzaria		37.280	14.426	3311	IT
+گاو خانه	Gāv Khāneh	گاو خانه	34.146	49.724	3296	IR
+starychi	Starychi		49.980	23.558	3293	UA
+hanover	Hanover		45.156	-93.666	3289	US
+lengpui	Lengpui		23.832	92.626	3282	IN
+tußling	Tüßling		48.212	12.600	3240	DE
+staroutkinsk	Staroutkinsk		57.230	59.335	3188	RU
+roteglia	Roteglia		44.484	10.688	3171	IT
+starza vecchia	Starza Vecchia		40.890	14.401	3135	IT
+bijaynagar	Bijaynagar		23.216	89.181	3120	BD
+վջան	Ujan	Վջան	40.297	44.205	3107	AM
+starodzhereliyevskaya	Starodzhereliyevskaya		45.476	38.297	3106	RU
+stara wies	Stara Wieś		49.715	22.004	3100	PL
+somerville	Somerville		35.244	-89.350	3094	US
+staropavlovskaya	Staropavlovskaya		43.849	43.633	3081	RU
+рождествено	Rozhdestveno	Рождествено	55.854	37.049	3062	RU
+nouvelle arcadie	Nouvelle-Arcadie		46.698	-65.361	3060	CA
+izvoru barzii	Izvoru Bârzii		44.707	22.674	3059	RO
+stara nekrasivka	Stara Nekrasivka		45.337	28.923	3050	UA
+cukalat	Cukalat		40.730	19.791	3045	AL
+mathias lobato	Mathias Lobato		-18.578	-41.909	3038	BR
+grabownica starzenska	Grabownica Starzeńska		49.659	22.078	3000	PL
+norsup	Norsup		-16.065	167.397	2998	VU
+somes odorhei	Someş-Odorhei		47.317	23.267	2993	RO
+stara ves nad ondrejnici	Stará Ves nad Ondřejnicí		49.728	18.189	2990	CZ
+equihen plage	Équihen-Plage		50.676	1.572	2986	FR
+дзержинск хх	Tsentral’nyy	Дзержинск-ХХ	56.297	42.789	2958	RU
+le nouvion en thierache	Le Nouvion-en-Thiérache		50.016	3.785	2951	FR
+ou bak roteh	Ou Bak Roteh		11.150	103.983	2943	KH
+izvoru	Izvoru		44.494	25.065	2940	RO
+zoandie	Zoandié		7.663	-7.319	2929	CI
+maquinchao	Maquinchao		-41.249	-68.703	2926	AR
+osmena	Osmeña		12.732	123.332	2915	PH
+lespignan	Lespignan		43.274	3.172	2895	FR
+stare selo	Stare Selo		51.613	27.131	2880	UA
+vrakun	Vrakúň		47.943	17.601	2835	SK
+nouvoitou	Nouvoitou		48.041	-1.547	2785	FR
+kuplu	Küplü		41.107	26.352	2780	TR
+staryy nadym	Staryy Nadym		65.612	72.684	2766	RU
+stara bystrica	Stará Bystrica		49.347	18.949	2740	SK
+yomogita	Yomogita		40.980	140.655	2740	JP
+someren eind	Someren-Eind		51.358	5.733	2725	NL
+شهرک لومار	Lūmār	شهرک لومار	33.565	46.814	2696	IR
+لومار	Lūmār	لومار	33.565	46.814	2696	IR
+somerset	Somerset		45.124	-92.674	2693	US
+дзержинское	Dzerzhinskoye	Дзержинское	45.818	81.080	2682	KZ
+lengerich	Lengerich		52.554	7.532	2679	DE
+firmi	Firmi		44.541	2.308	2678	FR
+lengdorf	Lengdorf		48.257	12.050	2648	DE
+izvoru de sus	Izvoru de Sus		44.817	24.650	2641	RO
+فیروزی	Fīrūzī	فیروزی	30.442	53.275	2639	IR
+فیروزی سر تم	Fīrūzī	فیروزی سر تم	30.442	53.275	2639	IR
+oacalco	Oacalco		18.922	-99.029	2634	MX
+donegal	Donegal		54.654	-8.111	2618	IE
+ភម នងសវ	Neang Sav	ភូមិ នាងសាវ	12.554	104.494	2618	KH
+crna bara	Crna Bara		44.874	19.395	2606	RS
+punkalaidun	Punkalaidun		61.117	23.100	2595	FI
+فیروز سالار	Fīrūz Sālār	فیروز سالار	37.789	45.933	2582	IR
+izvoarele	Izvoarele		43.817	25.383	2578	RO
+ilva mare	Ilva Mare		47.367	24.900	2574	RO
+stara zburivka	Stara Zburivka		46.472	32.424	2572	UA
+sasunik	Sasunik		40.250	44.344	2571	AM
+lenguazaque	Lenguazaque		5.307	-73.712	2555	CO
+雨竜町	Uryū	雨竜町	43.639	141.888	2546	JP
+unlingen	Unlingen		48.167	9.522	2512	DE
+stari broskivtsi	Stari Broskivtsi		48.239	25.747	2503	UA
+staryi bilous	Staryi Bilous		51.492	31.212	2502	UA
+tahakro	Tahakro		6.993	-3.737	2499	CI
+robonkon	Robonkon		7.753	123.419	2494	PH
+adelheidsdorf	Adelheidsdorf		52.564	10.060	2489	DE
+techaluta de montenegro	Techaluta de Montenegro		20.072	-103.551	2476	MX
+hanonu	Hanönü		41.627	34.467	2445	TR
+lespinasse	Lespinasse		43.712	1.385	2435	FR
+ganzda	Ganzda		19.990	-99.847	2433	MX
+khaneh ye barq e mojarlu	Khāneh-ye Barq-e Mojarlū		37.305	46.021	2426	IR
+خانه برق جديد	Khāneh-ye Barq-e Mojarlū	خانه برق جديد	37.305	46.021	2426	IR
+خانه برق جدید	Khāneh-ye Barq-e Mojarlū	خانه برق جدید	37.305	46.021	2426	IR
+خانه برق مجرلو	Khāneh-ye Barq-e Mojarlū	خانه برق مجرلو	37.305	46.021	2426	IR
+قشلاق خانه برق	Khāneh-ye Barq-e Mojarlū	قشلاق خانه برق	37.305	46.021	2426	IR
+crna na koroskem	Črna na Koroškem		46.470	14.850	2409	SI
+stary jicin	Starý Jičín		49.577	17.962	2405	CZ
+la adela	La Adela		-38.983	-64.083	2395	AR
+stara zhadova	Stara Zhadova		48.200	25.517	2392	UA
+kobleve	Kobleve		46.665	31.208	2385	UA
+pniel	Pniel		-33.893	18.959	2366	ZA
+газимурскии завод	Gazimurskiy Zavod	Газимурский Завод	51.550	118.329	2358	RU
+el adelanto	El Adelanto		14.171	-89.827	2341	GT
+izvoarele	Izvoarele		45.284	26.001	2329	RO
+jirandeh	Jīrandeh		36.700	49.792	2320	IR
+numaligarh refinery township	Numaligarh Refinery Township		26.589	93.744	2318	IN
+new miami	New Miami		39.435	-84.537	2316	US
+maquiapo	Maquiapo		14.986	120.559	2307	PH
+starcevica	Starcevica		44.757	17.212	2300	BA
+adelandia	Adelândia		-16.415	-50.166	2297	BR
+star valley	Star Valley		34.255	-111.258	2277	US
+svobodnyy	Svobodnyy		52.330	46.371	2275	RU
+izvoarele sucevei	Izvoarele Sucevei		47.750	25.183	2262	RO
+janesville	Janesville		44.116	-93.708	2254	US
+betws	Betws		51.569	-3.588	2253	GB
+starigrad	Starigrad		46.137	16.805	2248	HR
+nouvion sur meuse	Nouvion-sur-Meuse		49.699	4.796	2247	FR
+adelsried	Adelsried		48.425	10.718	2240	DE
+kurort gohrisch	Kurort Gohrisch		50.912	14.107	2234	DE
+ברקת	Bareqet	בַּרֶקֶת	32.017	34.944	2232	IL
+lierna	Lierna		45.958	9.305	2232	IT
+staraya toropa	Staraya Toropa		56.280	31.670	2232	RU
+stari troyany	Stari Troyany		45.673	29.179	2225	UA
+lipia	Lipia		44.710	26.264	2222	RO
+staric	Staříč		49.686	18.273	2214	CZ
+魏王庄	Weiwangzhuang	魏王庄	39.025	117.441	2214	CN
+eischen	Eischen		49.686	5.879	2206	LU
+roßhaupten	Roßhaupten		48.429	10.469	2189	DE
+spisska stara ves	Spišská Stará Ves		49.383	20.360	2187	SK
+star city	Star City		33.943	-91.843	2180	US
+stare nechanice	Staré Nechanice		50.243	15.618	2180	CZ
+lipinki	Lipinki		49.673	21.293	2157	PL
+haxey	Haxey		53.489	-0.840	2153	GB
+betwagan	Betwagan		17.083	120.967	2132	PH
+starozreby	Staroźreby		52.633	19.985	2128	PL
+izvoare	Izvoare		44.148	23.296	2121	RO
+stare selo	Stare Selo		49.708	24.193	2119	UA
+shtulim	Shtulim		31.774	34.684	2116	IL
+lespezi	Lespezi		46.665	26.769	2108	RO
+stare kurowo	Stare Kurowo		52.857	15.677	2100	PL
+stara ushytsya	Stara Ushytsya		48.594	27.075	2097	UA
+hpe kha me	Hpe Kha Me		17.076	96.390	2091	MM
+starup	Starup		55.241	9.535	2091	DK
+stare selo	Stare Selo		50.826	34.809	2079	UA
+stare hradiste	Staré Hradiště		50.065	15.779	2079	CZ
+izvoarele	Izvoarele		46.170	23.904	2078	RO
+valea lupului	Valea Lupului		47.179	27.500	2078	RO
+adelberg	Adelberg		48.762	9.600	2065	DE
+remlingen	Remlingen		52.114	10.674	2065	DE
+norsjo	Norsjö		64.912	19.482	2057	SE
+давлет агач	Delen	Давлет-Агач	45.915	29.197	2056	UA
+bouzke	Bouzke		47.603	31.208	2043	UA
+staryy vovchynets	Staryy Vovchynets		48.005	25.933	2039	UA
+seth	Seth		53.847	10.174	2026	DE
+stara paka	Stará Paka		50.510	15.494	2026	CZ
+seth ward	Seth Ward		34.212	-101.690	2025	US
+orbyhus	Örbyhus		60.224	17.701	2025	SE
+star city	Star City		39.658	-79.986	2014	US
+catlin	Catlin		40.065	-87.702	2007	US
+staraya ladoga	Staraya Ladoga		59.999	32.294	2000	RU
+el jabali	El Jabalí		21.884	-100.053	1994	MX
+techachaltitla	Techachaltitla		19.365	-98.941	1994	MX
+sadlinki	Sadlinki		53.665	18.868	1987	PL
+firmo	Firmo		39.722	16.163	1982	IT
+рождествено	Rozhdestveno	Рождествено	59.325	29.949	1968	RU
+lipik	Lipik		45.411	17.152	1967	HR
+barqueiros	Barqueiros		41.491	-8.732	1957	PT
+rudgwick	Rudgwick		51.087	-0.452	1955	GB
+svoboda nad upou	Svoboda nad Úpou		50.626	15.816	1951	CZ
+stari zednik	Stari Žednik		45.949	19.630	1947	RS
+el jacal	El Jacal		19.405	-100.089	1928	MX
+rødby	Rødby		54.695	11.389	1927	DK
+stari grad	Stari Grad		43.184	16.598	1921	HR
+ipalapa	Ipalapa		16.639	-98.032	1907	MX
+stari grad	Stari Grad		44.430	15.062	1906	HR
+nemcice nad hanou	Němčice nad Hanou		49.342	17.206	1902	CZ
+sint martens lierde	Sint-Martens-Lierde		50.804	3.825	1892	BE
+stari mikanovci	Stari Mikanovci		45.287	18.559	1883	HR
+зозів	Zoziv	Зозів	49.316	29.012	1883	UA
+зозіу	Zoziv	Зозіў	49.316	29.012	1883	UA
+ban muang et	Ban Muang-Èt		20.815	104.004	1880	LA
+mamithi	Mamithí		20.411	-99.663	1875	MX
+adelmannsfelden	Adelmannsfelden		48.955	10.005	1871	DE
+lipia	Lipia		45.140	26.735	1870	RO
+плеханово	Plekhanovo	Плеханово	52.638	39.847	1850	RU
+liers	Liers		50.694	5.565	1840	BE
+staryi chortoryisk	Staryi Chortoryisk		51.225	25.879	1840	UA
+stare pole	Stare Pole		54.057	19.209	1834	PL
+barqan	Barqan		32.109	35.112	1833	PS
+stara tsarychanka	Stara Tsarychanka		46.289	29.867	1831	UA
+el jaral	El Jaral		20.408	-100.456	1820	MX
+дзержинське	Zrazkove	Дзержинське	48.560	39.221	1820	UA
+catlettsburg	Catlettsburg		38.405	-82.600	1808	US
+lipinki łuzyckie	Lipinki Łużyckie		51.640	14.999	1800	PL
+stare juchy	Stare Juchy		53.922	22.174	1800	PL
+les planes d hostoles	les Planes d'Hostoles		42.057	2.541	1800	ES
+somers	Somers		41.985	-72.446	1789	US
+miami	Miami		33.399	-110.869	1783	US
+somerset	Somerset		29.226	-98.658	1783	US
+deshler	Deshler		41.208	-83.899	1781	US
+starksboro	Starksboro		44.227	-73.057	1776	US
+чоповичи	Chopovychi	Чоповичи	50.830	28.955	1770	UA
+чоповичі	Chopovychi	Чоповичі	50.830	28.955	1770	UA
+santa adelaida	Santa Adelaida		25.853	-97.660	1754	MX
+kenbe	Kenbé		8.036	-7.006	1750	CI
+faone	Faone		-17.669	-149.309	1747	PF
+donethat	Donethat		20.258	100.163	1743	LA
+starcross	Starcross		50.627	-3.448	1737	GB
+bayt iksa	Bayt Iksā		31.817	35.179	1734	PS
+north somercotes	North Somercotes		53.446	0.141	1732	GB
+monk fryston	Monk Fryston		53.762	-1.238	1728	GB
+staryy merchyk	Staryy Merchyk		49.981	35.759	1709	UA
+stary wisnicz	Stary Wiśnicz		49.925	20.486	1705	PL
+izvoru berheciului	Izvoru Berheciului		46.583	27.217	1697	RO
+bojanowo stare	Bojanowo Stare		51.993	16.584	1692	PL
+starkenberg	Starkenberg		50.984	12.310	1692	DE
+el jazmin	El Jazmín		20.344	-100.047	1682	MX
+staropyshminsk	Staropyshminsk		56.939	60.903	1679	RU
+mamirolle	Mamirolle		47.199	6.159	1671	FR
+cruden bay	Cruden Bay		57.418	-1.853	1670	GB
+stare mesto	Staré Město		50.162	16.947	1667	CZ
+staryi liubar	Staryi Liubar		49.926	27.737	1658	UA
+koblenz	Koblenz		47.610	8.238	1651	CH
+lenguezan	Lenguézan		7.700	-3.933	1651	CI
+port des barques	Port-des-Barques		45.948	-1.078	1642	FR
+askyaran	Askyaran		39.939	46.832	1639	AZ
+izvoru crisului	Izvoru Crişului		46.833	23.100	1638	RO
+starosillya	Starosillya		46.331	29.469	1634	UA
+lone star	Lone Star		33.786	-95.388	1631	US
+el jardin	El Jardín		17.167	-92.599	1626	MX
+stari kodaky	Stari Kodaky		48.377	35.124	1619	UA
+el jaguey	El Jaguey		20.915	-101.634	1613	MX
+rzeczyca	Rzeczyca		51.598	20.295	1589	PL
+vodice	Vodice		46.190	14.495	1589	SI
+palykavichy pyershyya	Palykavichy Pyershyya		53.985	30.360	1572	BY
+שדה עוזיהו	Sde ‘Uziyyahu	שְׂדֵה עוֹזִיָּהוּ	31.757	34.679	1571	IL
+adelshofen	Adelshofen		48.183	11.117	1568	DE
+rzeczenica	Rzeczenica		53.758	17.108	1566	PL
+lenguedougou	Lenguédougou		8.988	-6.243	1562	CI
+stary kolin	Starý Kolín		50.010	15.294	1561	CZ
+stare miasto	Stare Miasto		50.289	22.429	1551	PL
+star valley ranch	Star Valley Ranch		42.971	-110.956	1548	US
+vineuil saint firmin	Vineuil-Saint-Firmin		49.200	2.496	1545	FR
+remlingen	Remlingen		49.805	9.695	1543	DE
+starec	Stařeč		49.198	15.828	1539	CZ
+shturmove	Shturmove		44.568	33.622	1535	UA
+lone star	Lone Star		32.944	-94.707	1525	US
+stare mesto	Staré Město		49.670	18.363	1517	CZ
+stari bar	Stari Bar		42.097	19.136	1514	ME
+doneztebe santesteban	Doneztebe-Santesteban		43.133	-1.667	1506	ES
+rzeczyca	Rzeczyca		51.962	22.749	1500	PL
+stare miasto	Stare Miasto		52.180	18.215	1500	PL
+staryy togul	Staryy Togul		53.429	85.901	1500	RU
+adelzhausen	Adelzhausen		48.357	11.139	1498	DE
+liergues	Liergues		45.971	4.662	1496	FR
+ban mueang pon	Ban Mueang Pon		18.742	97.928	1490	TH
+bouzov	Bouzov		49.704	16.893	1490	CZ
+felcra lubek sireh	FELCRA Lubek Sireh		6.650	100.224	1490	MY
+izvoarele	Izvoarele		44.170	26.314	1489	RO
+stara kiszewa	Stara Kiszewa		53.990	18.170	1480	PL
+starobelokurikha	Starobelokurikha		52.052	85.088	1480	RU
+kirchschlag in der buckligen welt	Kirchschlag in der Buckligen Welt		47.503	16.297	1473	AT
+somerset	Somerset		39.807	-82.297	1464	US
+izvoarele	Izvoarele		47.042	26.902	1463	RO
+lierop	Lierop		51.419	5.679	1460	NL
+stare bogaczowice	Stare Bogaczowice		50.848	16.193	1450	PL
+rødbyhavn	Rødbyhavn		54.659	11.355	1445	DK
+fafala	Fafala		10.243	-6.878	1442	CI
+hanover	Hanover		-32.819	27.481	1437	ZA
+lengfelden	Lengfelden		47.850	13.050	1432	AT
+izvoare	Izvoare		46.747	26.802	1431	RO
+گيو شوييكی	Shūrekī	گيو شوئيكی	28.834	51.201	1415	IR
+kunreuth	Kunreuth		50.233	11.531	1411	DE
+janesville	Janesville		40.297	-120.524	1408	US
+lobanovo	Lobanovo		45.776	34.242	1402	UA
+lengenfeld	Lengenfeld		48.472	15.599	1399	AT
+lengkuas	Lengkuas		6.028	100.382	1389	MY
+offagna	Offagna		43.526	13.441	1386	IT
+somerville	Somerville		30.346	-96.528	1383	US
+lengenwang	Lengenwang		47.700	10.600	1375	DE
+stare hodejovice	Staré Hodějovice		48.946	14.521	1370	CZ
+ينگی کند خانه برق	Banājūy-e Shomālī	ينگی کند خانه برق	37.300	46.022	1366	IR
+ینگی کند خانه برق	Banājūy-e Shomālī	ینگی کند خانه برق	37.300	46.022	1366	IR
+bouzille	Bouzillé		47.337	-1.111	1353	FR
+bouzigues	Bouzigues		43.448	3.658	1352	FR
+someru	Sõmeru		59.361	26.438	1350	EE
+bouzoupalegnoa	Bouzoupalégnoa		5.901	-5.907	1348	CI
+grzybowo	Grzybowo		54.159	15.486	1347	PL
+stari lec	Stari Lec		45.284	20.964	1341	RS
+casa del diavolo	Casa del Diavolo		43.188	12.449	1332	IT
+πατριδα	Patrída	Πατρίδα	40.561	22.185	1330	GR
+πατρις	Patrída	Πατρίς	40.561	22.185	1330	GR
+hestra	Hestra		57.442	13.596	1327	SE
+hestra	Hestra		57.917	14.583	1326	SE
+dzikow stary	Dzików Stary		50.247	22.930	1320	PL
+starokrzepice	Starokrzepice		50.949	18.653	1319	PL
+starowa gora	Starowa Góra		51.691	19.484	1300	PL
+el jaguey	El Jagüey		20.241	-99.608	1298	MX
+les peintures	Les Peintures		45.069	-0.098	1298	FR
+smygehamn	Smygehamn		55.343	13.370	1297	SE
+somenasse	Soménassé		8.374	-3.758	1296	CI
+diavatos	Diavatós		40.546	22.267	1294	GR
+tahapleu	Tahapleu		7.180	-8.055	1291	CI
+somerset	Somerset		38.966	-77.096	1288	US
+stari sanzhary	Stari Sanzhary		49.425	34.453	1283	UA
+ostseebad gohren	Ostseebad Göhren		54.341	13.738	1280	DE
+les ponts de martel	Les Ponts-de-Martel		46.997	6.731	1278	CH
+staro petrovo selo	Staro Petrovo Selo		45.231	17.520	1277	HR
+stare babice	Stare Babice		52.260	20.834	1268	PL
+ban mahaxai	Ban Mahaxai		17.417	105.198	1267	LA
+staraya akkermanovka	Staraya Akkermanovka		51.247	58.239	1264	RU
+starbuck	Starbuck		45.614	-95.531	1264	US
+miamitown	Miamitown		39.216	-84.704	1259	US
+stara kamienica	Stara Kamienica		50.916	15.573	1253	PL
+nouvion	Nouvion		50.200	1.783	1251	FR
+ya qub lengeh	Ya‘qūb Lengeh		36.842	53.349	1246	IR
+stare krecany	Staré Křečany		50.950	14.496	1244	CZ
+агач эли	Likarstvenne	Ага́ч-Эли́	44.942	33.822	1241	UA
+starcza	Starcza		50.664	19.042	1232	PL
+izvoarele	Izvoarele		44.310	22.663	1231	RO
+kenbridge	Kenbridge		36.962	-78.125	1227	US
+techachalco	Techachalco		18.954	-97.470	1215	MX
+potrero de los sanchez estacion techa	Potrero de los Sánchez (Estación Techa)		25.110	-107.901	1205	MX
+sadlers	Sadlers		17.405	-62.793	1205	KN
+betws y coed	Betws-y-Coed		53.094	-3.807	1200	GB
+nowe lipiny	Nowe Lipiny		52.358	21.271	1200	PL
+staryi dobrotvir	Staryi Dobrotvir		50.232	24.377	1200	UA
+lespezi	Lespezi		46.160	27.241	1192	RO
+lobatos	Lobatos		22.824	-103.406	1192	MX
+gusenburg	Gusenburg		49.633	6.900	1187	DE
+janela	Janela		17.120	-24.986	1167	CV
+stary targ	Stary Targ		53.923	19.170	1162	PL
+lengbe kouassiblekro	Lengbé Kouassiblékro		7.324	-4.638	1158	CI
+stara hut	Stará Huť		49.782	14.197	1158	CZ
+starciu	Stârciu		47.087	22.920	1149	RO
+saint germain lespinasse	Saint-Germain-Lespinasse		46.103	3.965	1147	FR
+izvoare	Izvoare		46.910	26.470	1146	RO
+hanover	Hanover		40.080	-82.261	1131	US
+valea izvoarelor	Valea Izvoarelor		46.439	24.376	1130	RO
+eljas	Eljas		40.216	-6.846	1125	ES
+stari jankovci	Stari Jankovci		45.262	18.914	1124	HR
+אלון הגליל	Allon HaGalil	אלון הגליל	32.758	35.221	1118	IL
+כפר אוריה ב	Tselafon	כפר אוריה ב	31.805	34.932	1115	IL
+la bastide des jourdans	La Bastide-des-Jourdans		43.785	5.634	1110	FR
+somers	Somers		48.080	-114.222	1109	US
+lipie	Lipie		51.013	18.797	1103	PL
+дзержинск	Dzerzhinsk	Дзержинск	52.280	104.387	1100	RU
+holgate	Holgate		41.249	-84.133	1096	US
+izvoru dulce	Izvoru Dulce		45.342	26.777	1093	RO
+techichili	Techichili		19.171	-99.422	1091	MX
+bijagua	Bijagua		10.732	-85.057	1090	CR
+coada izvorului	Coada Izvorului		44.858	25.819	1086	RO
+voroux lez liers	Voroux-lez-Liers		50.687	5.554	1084	BE
+starohorozhene	Starohorozhene		47.497	32.342	1077	UA
+stara sil	Stara Sil		49.489	22.966	1074	UA
+rotello	Rotello		41.748	15.006	1072	IT
+stara kulna	Stara Kulna		47.695	29.315	1067	UA
+el jaralito	El Jaralito		22.039	-100.821	1065	MX
+el jazmin	El Jazmín		19.653	-103.710	1061	MX
+bouzy la foret	Bouzy-la-Forêt		47.851	2.378	1059	FR
+stantsia staritsa	Stantsia Staritsa		56.532	34.773	1053	RU
+grzybowa gora	Grzybowa Góra		51.133	20.962	1052	PL
+starigrad	Starigrad		44.296	15.439	1051	HR
+starove	Starovë		40.717	19.918	1043	AL
+deshovki	Deshovki		54.002	35.788	1042	RU
+stare mesto	Staré Město		49.794	16.675	1031	CZ
+stara mykolayivka	Stara Mykolayivka		50.221	25.768	1024	UA
+izvor	Izvor		42.203	21.578	1014	MK
+slottsbron	Slottsbron		59.323	13.103	1010	SE
+staryi uhryniv	Staryi Uhryniv		48.947	24.371	1010	UA
+starobohdanivka	Starobohdanivka		47.115	35.489	1001	UA
+droß	Droß		48.464	15.576	1000	AT
+potworow	Potworów		51.509	20.722	990	PL
+rotenturm an der pinka	Rotenturm an der Pinka		47.250	16.250	966	AT
+frysztak	Frysztak		49.842	21.609	950	PL
+starse	Starše		46.466	15.767	803	SI
+holguera	Holguera		39.899	-6.350	770	ES
+rzeczniow	Rzeczniów		51.128	21.440	673	PL
+kuplu	Küplü		40.098	30.000	660	TR
+stary zamosc	Stary Zamość		50.820	23.172	637	PL
+stara dabrowa	Stara Dąbrowa		53.422	15.144	618	PL
+miami	Miami		35.691	-100.638	589	US
+stare czarnowo	Stare Czarnowo		53.279	14.779	520	PL
+maqueda	Maqueda		40.066	-4.371	513	ES
+crnac	Crnac		45.696	17.937	407	HR
+rotella	Rotella		42.954	13.558	406	IT
+tahal	Tahal		37.228	-2.285	393	ES
+uscimow stary	Uścimów Stary		51.470	22.955	346	PL
+izvoru	Izvoru		45.192	26.592	282	RO
+stara błotnica	Stara Błotnica		51.547	20.975	272	PL
+bijagual	Bijagual		8.515	-82.334	257	PA
+hanover	Hanover		37.767	-77.370	252	US
+san giovanni lipioni	San Giovanni Lipioni		41.844	14.563	210	IT
+stara gradiska	Stara Gradiška		45.149	17.247	207	HR
+rhemes saint georges	Rhemes-Saint-Georges		45.652	7.154	195	IT
+gusendos de los oteros	Gusendos de los Oteros		42.378	-5.431	173	ES
+barquedo	Barquedo		45.743	8.496	139	IT
+henche	Henche		40.715	-2.707	119	ES
+ganz	Ganz		47.582	15.683	112	AT
+rhemes notre dame	Rhemes-Notre-Dame		45.570	7.119	112	IT
+la bouza	La Bouza		40.836	-6.796	66	ES
+saint rhemy	Saint-Rhémy		45.836	7.184	8	IT

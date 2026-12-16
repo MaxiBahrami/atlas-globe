@@ -1,0 +1,528 @@
+ATWN-SMALL	1	17
+soyatkalan	Soyatkalan		24.189	76.178	14781	IN
+星桥	Chengbei	星桥	30.721	107.785	14306	CN
+bhairapura	Bhairāpura		12.220	76.899	14276	IN
+fene	Fene		43.450	-8.150	14165	ES
+halawa	Hālawa		21.379	-157.922	14014	US
+saint helena bay	Saint Helena Bay		-32.767	18.033	13813	ZA
+шамалган	Jıbek joly	Шамалган	43.375	76.624	13616	KZ
+skoghall	Skoghall		59.323	13.466	13605	SE
+土桥	Tuqiao	土桥	29.770	106.013	13496	CN
+halawa heights	Hālawa Heights		21.378	-157.914	13408	US
+цивильск	Tsivil’sk	Цивильск	55.870	47.479	13252	RU
+wezembeek oppem	Wezembeek-Oppem		50.840	4.494	13245	BE
+helensburgh	Helensburgh		56.006	-4.726	13230	GB
+majholi	Majholi		23.501	79.924	13210	IN
+yanxi	Yanxi		30.297	108.127	13159	CN
+wiesmoor	Wiesmoor		53.415	7.736	13157	DE
+маслянино	Maslyanino	Маслянино	54.343	84.212	13000	RU
+saint helens	Saint Helens		45.864	-122.806	12883	US
+郭河	Guohe	郭河	33.351	105.149	12585	CN
+sillamae	Sillamäe		59.397	27.763	12480	EE
+鹤游	Heyou	鹤游	30.083	107.352	12374	CN
+chateau gontier	Château-Gontier		47.827	-0.705	12292	FR
+majhauli	Majhauli		24.120	81.630	11892	IN
+gugan	Gūgān		37.783	45.904	11742	IR
+cordoba santa leticia	Córdoba (Santa Leticia)		18.909	-96.979	11720	MX
+arlington	Arlington		35.296	-89.661	11625	US
+hirschaid	Hirschaid		49.818	10.989	11508	DE
+roing	Roing		28.143	95.845	11389	IN
+az zabyah	Az̧ Z̧abyah		17.118	42.667	11287	SA
+gerze	Gerze		41.804	35.201	11260	TR
+联合	Lianhe	联合	29.593	108.427	11254	CN
+soyaux	Soyaux		45.641	0.198	11220	FR
+hirson	Hirson		49.923	4.083	11133	FR
+helena west helena	Helena-West Helena		34.529	-90.590	11109	US
+cordele	Cordele		31.964	-83.782	10943	US
+kesabpur	Kesabpur		22.968	88.263	10921	IN
+halapitan	Halapitan		7.918	125.330	10870	PH
+маиртуп	Mayrtup	Майртуп	43.203	46.132	10778	RU
+halayhay	Halayhay		14.374	120.813	10630	PH
+nolinsk	Nolinsk		57.559	49.933	10282	RU
+nogliki	Nogliki		51.797	143.136	10098	RU
+titu	Titu		44.650	25.533	10081	RO
+villanueva de cordoba	Villanueva de Córdoba		38.323	-4.629	10057	ES
+kesap	Keşap		40.910	38.501	10047	TR
+dancu	Dancu		46.758	28.207	10000	MD
+dancalan	Dancalan		9.982	122.739	9863	PH
+svidnik	Svidník		49.308	21.570	9839	SK
+namli	Namli		23.461	75.060	9774	IN
+gunnedah	Gunnedah		-30.981	150.258	9761	AU
+山北	Yamakita	山北	35.363	139.080	9761	JP
+safford	Safford		32.834	-109.708	9683	US
+wahlstedt	Wahlstedt		53.953	10.213	9553	DE
+gunningsville	Gunningsville		46.074	-64.773	9479	CA
+halacho	Halachó		20.479	-90.082	9412	MX
+gerzat	Gerzat		45.826	3.145	9382	FR
+hunstanton	Hunstanton		52.950	0.500	9332	GB
+hirschberg an der bergstraße	Hirschberg an der Bergstraße		49.507	8.657	9294	DE
+hirske	Hirske		48.740	38.496	9274	UA
+joghtay	Joghtāy		36.636	57.073	9268	IR
+saffle	Säffle		59.132	12.929	9150	SE
+bhairamgarh	Bhairamgarh		19.006	81.059	9026	IN
+silleda	Silleda		42.696	-8.247	9018	ES
+今歸仁村	Nakijin	今歸仁村	26.676	127.972	8894	JP
+lukhovka	Lukhovka		54.148	45.257	8892	RU
+پردنجان	Pardanjān	پردنجان	32.253	50.599	8699	IR
+majhgawan	Majhgawān		24.921	80.808	8290	IN
+helena valley southeast	Helena Valley Southeast		46.615	-111.922	8227	US
+shaft	Shaft		37.170	49.400	8184	IR
+жатаи	Zhatay	Жатай	62.163	129.834	8131	RU
+isla soyaltepec	Isla Soyaltepec		18.201	-96.483	8116	MX
+saacow	Saacow		1.628	42.441	7893	SO
+silly	Silly		50.649	3.924	7887	BE
+helena valley west central	Helena Valley West Central		46.663	-112.060	7883	US
+wavrin	Wavrin		50.574	2.936	7770	FR
+west helena	West Helena		34.551	-90.642	7679	US
+дзятлава	Dyatlovo	Дзятлава	53.462	25.408	7596	BY
+cordisburgo	Cordisburgo		-19.125	-44.321	7547	BR
+cordeiros	Cordeiros		-15.039	-41.935	7546	BR
+масловка	Maslovka	Масловка	51.550	39.245	7518	RU
+nasrabad	Naşrābād		35.418	60.316	7460	IR
+شهرك ایزد شهر	Īzad Shahr	شهرك ایزد شهر	36.599	52.127	7439	IR
+ozora	Ozora		43.913	144.169	7430	JP
+reutte	Reutte		47.483	10.717	7420	AT
+shaftesbury	Shaftesbury		51.005	-2.193	7314	GB
+halasztelek	Halásztelek		47.362	18.981	7245	HU
+helegiu	Helegiu		46.350	26.750	7195	RO
+khubash	Khubāsh		17.556	44.748	7182	SA
+cordun	Cordun		46.950	26.867	7124	RO
+ان گیزام	In Guezzam	ان گیزام	19.574	5.768	7045	DZ
+این گیزام	In Guezzam	این گیزام	19.574	5.768	7045	DZ
+as saffaniyah	As Saffānīyah		27.971	48.730	7014	SA
+dancu	Dancu		47.154	27.666	6903	RO
+majhauli khetal	Majhauli Khetal		26.110	85.366	6820	IN
+oppenheim	Oppenheim		49.855	8.360	6789	DE
+saint sulpice la pointe	Saint-Sulpice-la-Pointe		43.775	1.685	6714	FR
+вад	Vad	Вад	55.530	44.207	6698	RU
+gan	Gan		7.066	-7.894	6677	CI
+cordoba	Córdoba		9.586	-74.827	6597	CO
+eenhana	Eenhana		-17.485	16.329	6551	NA
+shaffa	Shaffa		10.507	12.333	6508	NG
+macclenny	Macclenny		30.282	-82.122	6487	US
+nasrabad	Naşrābād		32.279	52.063	6425	IR
+تگاب	Tagāb	تگاب	34.855	69.649	6400	AF
+arlington heights	Arlington Heights		40.990	-75.216	6333	US
+lorqui	Lorquí		38.083	-1.251	6293	ES
+hirschau	Hirschau		49.544	11.946	6258	DE
+an nasr	An Naşr		31.281	34.303	6211	PS
+zell im wiesental	Zell im Wiesental		47.706	7.852	6206	DE
+broek op langedijk	Broek op Langedijk		52.674	4.806	6165	NL
+teabo	Teabo		20.400	-89.283	6115	MX
+gunnison	Gunnison		38.546	-106.925	6076	US
+morro reuter	Morro Reuter		-29.538	-51.081	6029	BR
+yoakum	Yoakum		29.288	-97.152	6016	US
+中平	Zhongping	中平	28.416	109.129	6003	CN
+หวยคต	Huai Khot	ห้วยคต	15.291	99.617	5940	TH
+santa helena de minas	Santa Helena de Minas		-16.939	-40.683	5938	BR
+ایزد خواست	Īzad Khvāst	ایزد خواست	31.520	52.128	5910	IR
+fulshear	Fulshear		29.690	-95.900	5886	US
+maria helena	Maria Helena		-23.616	-53.205	5865	BR
+santa helena	Santa Helena		-6.720	-38.638	5865	BR
+halaucesti	Hălăuceşti		47.100	26.800	5819	RO
+saint helena	Saint Helena		38.505	-122.470	5814	US
+gugark	Gugark		40.805	44.540	5809	AM
+عنبران	‘Anbarān	عنبران	38.487	48.432	5757	IR
+маслова пристань	Maslova Pristan’	Маслова Пристань	50.457	36.736	5669	RU
+маслоускі прычал	Maslova Pristan’	Маслоўскі прычал	50.457	36.736	5669	RU
+majhihara	Majhihara		20.175	86.000	5598	IN
+арамашевская	Aromashevo	Арамашевская	56.868	68.645	5573	RU
+helena	Helena		34.530	-90.592	5548	US
+titusville	Titusville		41.627	-79.674	5389	US
+wiesenburg	Wiesenburg		52.115	12.455	5380	DE
+halawah	Ḩalāwah		32.384	35.662	5376	JO
+gan	Gan		43.229	-0.387	5373	FR
+маршинцы	Marshyntsi	Маршинцы	48.212	26.299	5353	UA
+маршинці	Marshyntsi	Маршинці	48.212	26.299	5353	UA
+בת חפר	Bat H̱efer	בַּת חֵפֶר	32.334	35.013	5301	IL
+mount arlington	Mount Arlington		40.926	-74.635	5300	US
+goscicino	Gościcino		54.605	18.155	5278	PL
+piding	Piding		47.767	12.917	5259	DE
+ticleni	Ţicleni		44.883	23.400	5250	RO
+prayon	Prayon		50.578	5.675	5240	BE
+etalle	Étalle		49.674	5.600	5228	BE
+валчедрам	Valchedram	Валчедрам	43.693	23.445	5207	BG
+bhainsa	Bhainsa		23.865	78.730	5144	IN
+dastna	Dastnā’		32.058	50.771	5143	IR
+caltzontzin	Caltzontzin		19.429	-102.006	5136	MX
+daghagheleh	Daghāgheleh		31.389	48.689	5116	IR
+shohimardon	Shohimardon		39.983	71.805	5100	UZ
+sulphur	Sulphur		34.508	-96.968	5097	US
+ачыт	Achit	Ачыт	56.800	57.902	5036	RU
+majhiari	Majhiāri		33.597	74.225	5033	IN
+nasrallah	Nasrallah		35.356	9.831	5012	TN
+san martin caltenco	San Martín Caltenco		18.885	-97.819	5003	MX
+pakxong	Pakxong		15.182	106.230	5000	LA
+cordignano	Cordignano		45.949	12.416	4974	IT
+oppenau	Oppenau		48.473	8.160	4973	DE
+wieselburg	Wieselburg		48.133	15.133	4950	AT
+wesendorf	Wesendorf		52.592	10.537	4924	DE
+dancagan	Dancagan		7.609	125.004	4864	PH
+cordilheira alta	Cordilheira Alta		-26.984	-52.603	4781	BR
+wiesentheid	Wiesentheid		49.795	10.345	4759	DE
+arlington	Arlington		-28.029	27.853	4714	ZA
+lauzoua	Lauzoua		5.203	-5.310	4705	CI
+montalban de cordoba	Montalbán de Córdoba		37.580	-4.749	4665	ES
+lely resort	Lely Resort		26.081	-81.698	4646	US
+piolenc	Piolenc		44.178	4.762	4606	FR
+cordon	Cordon		16.674	121.466	4514	PH
+saint lubin des joncherets	Saint-Lubin-des-Joncherets		48.767	1.217	4513	FR
+банаиаул	Novolakskoye	Банайаул	43.121	46.483	4463	RU
+nova santa helena	Nova Santa Helena		-10.849	-55.183	4431	BR
+nuba	Nūbā		31.609	35.035	4328	PS
+bhairabi	Bhairabi		24.195	92.545	4320	IN
+oppenweiler	Oppenweiler		48.983	9.459	4295	DE
+bad wiessee	Bad Wiessee		47.717	11.717	4293	DE
+saint sulpice	Saint-Sulpice		44.913	-0.396	4289	FR
+san francisco soyaniquilpan	San Francisco Soyaniquilpan		20.013	-99.527	4287	MX
+verneuil en halatte	Verneuil-en-Halatte		49.279	2.524	4254	FR
+ярмәкәи	Yermekeyevo	Ярмәкәй	54.073	53.675	4214	RU
+la balme de sillingy	La Balme-de-Sillingy		45.969	6.042	4205	FR
+broechem	Broechem		51.181	4.602	4090	BE
+cordoba	Córdoba		4.391	-75.687	4063	CO
+arlington	Arlington		41.696	-73.897	4061	US
+soyataco	Soyataco		18.210	-93.074	4046	MX
+gunnislake	Gunnislake		50.524	-4.213	4044	GB
+sillon	Sillon		11.199	123.767	4042	PH
+caltavuturo	Caltavuturo		37.820	13.892	4033	IT
+wonder lake	Wonder Lake		42.385	-88.347	4026	US
+iztapa	Iztapa		13.933	-90.707	4020	GT
+soyalo	Soyaló		16.890	-92.924	4014	MX
+racines ratschings	Racines - Ratschings		46.882	11.378	4010	IT
+hirschfelde	Hirschfelde		50.944	14.885	3994	DE
+цар калоян	Tsar Kaloyan	Цар Калоян	43.617	26.250	3994	BG
+gigean	Gigean		43.500	3.712	3977	FR
+spurgeon	Spurgeon		36.440	-82.456	3957	US
+wiesau	Wiesau		49.908	12.189	3916	DE
+soyatitan	Soyatitán		16.294	-92.424	3904	MX
+saffa	Şaffā		31.906	35.061	3904	PS
+halanzy	Halanzy		49.561	5.744	3890	BE
+はまとんへつ	Hamatonbetsu	はまとんべつ	45.133	142.383	3841	JP
+halayhayin	Halayhayin		14.189	121.407	3834	PH
+wiesa	Wiesa		50.611	13.014	3811	DE
+villafranca de cordoba	Villafranca de Córdoba		37.963	-4.545	3799	ES
+cordoba	Córdoba		0.854	-77.518	3784	CO
+n denoukro	N'Dénoukro		6.901	-5.846	3745	CI
+ixil	Ixil		21.154	-89.482	3728	MX
+de noord	De Noord		52.708	4.851	3695	NL
+hirschhorn	Hirschhorn		49.446	8.896	3691	DE
+nowa wies	Nowa Wieś		49.907	19.216	3648	PL
+vivian	Vivian		32.872	-93.987	3626	US
+los helechos	Los Helechos		-27.557	-55.076	3616	AR
+viviers	Viviers		44.483	4.689	3616	FR
+шамары	Shamary	Шамары	57.343	58.220	3605	RU
+wiesenfelden	Wiesenfelden		49.041	12.540	3596	DE
+miggiano	Miggiano		39.962	18.311	3595	IT
+itacurubi de la cordillera	Itacurubí de la Cordillera		-25.462	-56.853	3576	PY
+olur	Olur		40.822	42.131	3546	TR
+gerzel aul	Gerzel’-Aul		43.247	46.402	3527	RU
+san luis soyatlan	San Luis Soyatlán		20.197	-103.306	3512	MX
+都督	Dudu	都督	29.633	108.114	3492	CN
+helena valley northwest	Helena Valley Northwest		46.729	-112.063	3482	US
+aldgate	Aldgate		-35.017	138.733	3471	AU
+сладково	Sladkovo	Сладково	55.528	70.339	3455	RU
+сладковское	Sladkovo	Сладковское	55.528	70.339	3455	RU
+lely	Lely		26.101	-81.728	3451	US
+helensville	Helensville		-36.678	174.450	3420	NZ
+sao jose dos cordeiros	São José dos Cordeiros		-7.391	-36.808	3411	BR
+caxhuacan	Caxhuacán		20.064	-97.607	3383	MX
+vivier au court	Vivier-au-Court		49.733	4.829	3357	FR
+wesenberg	Wesenberg		53.280	12.969	3346	DE
+villaviciosa de cordoba	Villaviciosa de Córdoba		38.083	-5.017	3298	ES
+halaszi	Halászi		47.889	17.326	3279	HU
+caltabellotta	Caltabellotta		37.575	13.216	3267	IT
+gunnison	Gunnison		39.155	-111.818	3238	US
+шаман юрт	Shaami-Yurt	Шаман-Юрт	43.226	45.388	3209	RU
+沼田	Numata	沼田	43.803	141.939	3207	JP
+cordislandia	Cordislândia		-21.793	-45.701	3200	BR
+sillingy	Sillingy		45.948	6.044	3196	FR
+nigui saff	Nigui Saff		5.247	-4.615	3161	CI
+disley	Disley		53.359	-2.038	3159	GB
+wiesenbach	Wiesenbach		49.361	8.804	3158	DE
+lukh	Lukh		57.010	42.259	3157	RU
+broek in waterland	Broek in Waterland		52.434	4.996	3150	NL
+fenegro	Fenegrò		45.702	9.000	3114	IT
+stara wies	Stara Wieś		49.715	22.004	3100	PL
+nicolae titulescu	Nicolae Titulescu		44.300	24.800	3095	RO
+sillawit	Sillawit		16.873	121.759	3084	PH
+arlington	Arlington		39.349	-76.683	3065	US
+уус мааиа	Ust-Maya	Уус Маайа	60.416	134.544	3062	RU
+helena valley northeast	Helena Valley Northeast		46.699	-111.952	2995	US
+noling	Noling		6.660	124.100	2989	PH
+dastjerd	Dastjerd		35.010	48.527	2955	IR
+silloth	Silloth		54.869	-3.384	2906	GB
+san simeon xipetzingo	San Simeón Xipetzingo		19.480	-98.293	2898	MX
+cordell	Cordell		35.291	-98.988	2892	US
+saffre	Saffré		47.501	-1.579	2884	FR
+helena	Helena		32.074	-82.915	2883	US
+cosse le vivien	Cossé-le-Vivien		47.945	-0.912	2862	FR
+st helena	St Helena		-37.690	145.123	2846	AU
+caltana	Caltana		45.483	12.030	2838	IT
+dastgerd e emamzadeh	Dastgerd-e Emāmzādeh		32.100	50.987	2810	IR
+contralmirante cordero	Contralmirante Cordero		-38.756	-68.100	2782	AR
+umm an nasr	Umm an Naşr		31.561	34.519	2763	PS
+danciulesti	Dănciuleşti		44.733	23.750	2756	RO
+wiesen	Wiesen		47.738	16.338	2751	AT
+cordemais	Cordemais		47.291	-1.879	2747	FR
+sille le guillaume	Sillé-le-Guillaume		48.183	-0.129	2747	FR
+pidigan	Pidigan		17.570	120.590	2734	PH
+lake helen	Lake Helen		28.981	-81.233	2687	US
+saint helen	Saint Helen		44.364	-84.410	2668	US
+kesalahti	Kesälahti		61.898	29.835	2665	FI
+oppeano	Oppeano		45.303	11.180	2653	IT
+cordaville	Cordaville		42.269	-71.524	2650	US
+goscino	Gościno		54.051	15.653	2636	PL
+cordes lakes	Cordes Lakes		34.308	-112.103	2633	US
+anping	Anping		27.866	110.116	2630	CN
+shafranovo	Shafranovo		53.967	54.767	2611	RU
+cordovado	Cordovado		45.844	12.885	2607	IT
+ရသစကလ	Ywar Thit Ka Lay	ရွာသစ်ကလေး	16.597	96.409	2599	MM
+cordova	Cordova		10.730	122.401	2589	PH
+wiesent	Wiesent		49.017	12.383	2561	DE
+prayssac	Prayssac		44.504	1.188	2557	FR
+helemano	Helemano		21.536	-158.019	2549	US
+saint sulpice de royan	Saint-Sulpice-de-Royan		45.672	-1.012	2466	FR
+sahhouman	Sahhouman		5.398	-3.141	2464	CI
+mizpe yeriho	Miẕpé Yeriẖo		31.817	35.394	2453	IL
+saint lambert de lauzon	Saint-Lambert-de-Lauzon		46.586	-71.209	2443	CA
+white sulphur springs	White Sulphur Springs		37.797	-80.298	2438	US
+santa helena	Santa Helena		-26.938	-53.619	2425	BR
+caltrano	Caltrano		45.773	11.456	2422	IT
+arlington heights	Arlington Heights		48.202	-122.062	2284	US
+gunness	Gunness		53.591	-0.728	2253	GB
+маслове	Maslovo	Маслове	45.792	34.363	2222	UA
+маслово	Maslovo	Маслово	45.792	34.363	2222	UA
+sillenstede	Sillenstede		53.574	7.985	2220	DE
+nowa wies wielka	Nowa Wieś Wielka		52.972	18.090	2207	PL
+wiesensteig	Wiesensteig		48.561	9.625	2199	DE
+cordova	Cordova		60.543	-145.759	2196	US
+bertha shaft village	Bertha Shaft Village		-26.755	27.939	2193	ZA
+sigillo	Sigillo		43.331	12.741	2192	IT
+nowa wies leborska	Nowa Wieś Lęborska		54.559	17.728	2188	PL
+saffig	Saffig		50.383	7.417	2184	DE
+nasrabad	Naşrābād		35.250	58.266	2182	IR
+soyatlan del oro	Soyatlán del Oro		20.302	-104.281	2181	MX
+skogstorp	Skogstorp		59.325	16.483	2180	SE
+cordareni	Cordăreni		47.983	26.583	2172	RO
+arlington	Arlington		44.608	-94.081	2169	US
+hirsingue	Hirsingue		47.588	7.253	2156	FR
+den oever	Den Oever		52.934	5.031	2145	NL
+dastak	Dastak		37.386	50.143	2122	IR
+hirschberg	Hirschberg		50.405	11.818	2105	DE
+teggiano macchiaroli	Teggiano-Macchiaroli		40.379	15.540	2103	IT
+sforzacosta	Sforzacosta		43.257	13.423	2102	IT
+buje	Buje		45.410	13.662	2087	HR
+wiesiesdraai	Wiesiesdraai		-33.895	19.075	2069	ZA
+gontenschwil	Gontenschwil		47.272	8.144	2067	CH
+east helena	East Helena		46.590	-111.916	2057	US
+st helens	St Helens		-41.320	148.239	2045	AU
+opperdoes	Opperdoes		52.759	5.075	2035	NL
+cordova	Cordova		33.760	-87.183	2028	US
+los cordobas	Los Córdobas		8.894	-76.355	2007	CO
+fluelen	Flüelen		46.905	8.624	2000	CH
+broekhorn	Broekhorn		52.672	4.821	1995	NL
+wahlbach	Wahlbach		50.757	8.059	1981	DE
+κατω σχολαρι	Káto Scholári	Κάτω Σχολάρι	40.429	23.030	1963	GR
+κατω σχολαριον	Káto Scholári	Κάτω Σχολάριον	40.429	23.030	1963	GR
+wondai	Wondai		-26.318	151.872	1963	AU
+saint sulpice de pommeray	Saint-Sulpice-de-Pommeray		47.600	1.267	1962	FR
+broekhem	Broekhem		50.871	5.821	1960	NL
+vallee jonction	Vallée-Jonction		46.374	-70.919	1940	CA
+skogn	Skogn		63.704	11.193	1935	NO
+saint sulpice le gueretois	Saint-Sulpice-le-Guérétois		46.200	1.829	1934	FR
+macchia	Macchia		40.654	14.979	1933	IT
+jonchery sur vesle	Jonchery-sur-Vesle		49.290	3.813	1928	FR
+sainte helene	Sainte-Hélène		44.965	-0.884	1925	FR
+fenelon falls	Fenelon Falls		44.533	-78.750	1915	CA
+ایزد اباد	‘Ezzatābād	ایزد آباد	38.585	44.969	1912	IR
+kazzaz e bala	Kazzāz-e Bālā		34.003	49.438	1908	IR
+feneu	Feneu		47.572	-0.593	1899	FR
+saacy sur marne	Saâcy-sur-Marne		48.962	3.211	1866	FR
+gerzen	Gerzen		48.507	12.427	1864	DE
+wieszowa	Wieszowa		50.384	18.759	1860	PL
+helesmes	Hélesmes		50.370	3.359	1856	FR
+saint sulpice sur leze	Saint-Sulpice-sur-Lèze		43.329	1.322	1841	FR
+saint etienne des oullieres	Saint-Étienne-des-Oullières		46.067	4.649	1832	FR
+ابرين	Īrīn	اَبرين	35.578	51.214	1822	IR
+jazan	Jazan		36.209	54.395	1818	IR
+renska wies	Reńska Wieś		50.316	18.126	1800	PL
+reut	Reut		48.592	13.123	1793	DE
+saint sulpice de faleyrens	Saint-Sulpice-de-Faleyrens		44.875	-0.190	1789	FR
+cordova	Cordova		34.913	-79.822	1775	US
+west arlington	West Arlington		39.337	-76.695	1773	US
+wavrechain sous denain	Wavrechain-sous-Denain		50.332	3.413	1769	FR
+port sulphur	Port Sulphur		29.480	-89.694	1760	US
+caltignaga	Caltignaga		45.521	8.586	1743	IT
+ozora	Ozora		46.751	18.400	1742	HU
+nasrabad	Naşrābād		34.817	59.825	1739	IR
+viviers les montagnes	Viviers-lès-Montagnes		43.555	2.177	1738	FR
+tabiago cibrone	Tabiago-Cibrone		45.756	9.267	1715	IT
+wiesenthau	Wiesenthau		49.713	11.136	1711	DE
+sillery	Sillery		49.198	4.132	1702	FR
+шаманка	Shamanka	Шаманка	52.072	103.824	1700	RU
+maccagno	Maccagno		46.044	8.734	1698	IT
+łaziska	Łaziska		49.936	18.447	1689	PL
+与那国	Yonakuni	与那国	24.467	123.000	1684	JP
+wiesing	Wiesing		47.405	11.797	1683	AT
+abazivka	Abazivka		49.605	34.349	1679	UA
+noli	Noli		44.206	8.415	1673	IT
+ფსხუ	Pskhu	ფსხუ	43.393	40.815	1659	GE
+caltimacan	Caltimacán		20.537	-99.369	1650	MX
+helena west side	Helena West Side		46.597	-112.113	1637	US
+gontaud de nogaret	Gontaud-de-Nogaret		44.450	0.300	1626	FR
+viviers du lac	Viviers-du-Lac		45.650	5.900	1622	FR
+ရသစက	Ywar Thit Gyi	ရွာသစ်ကြီး	16.622	96.421	1619	MM
+adihao	Adihao		5.286	-3.615	1613	CI
+dastjerd	Dastjerd		37.756	45.896	1608	IR
+sillian	Sillian		46.753	12.421	1604	AT
+saint vivien de medoc	Saint-Vivien-de-Médoc		45.431	-1.036	1595	FR
+lauzerte	Lauzerte		44.256	1.138	1592	FR
+san luis del cordero	San Luis del Cordero		25.417	-104.278	1584	MX
+viviez	Viviez		44.557	2.216	1582	FR
+helena number one	Helena Number One		6.673	-57.925	1568	GY
+saint sulpice sur risle	Saint-Sulpice-sur-Risle		48.781	0.657	1559	FR
+broeksittard	Broeksittard		51.003	5.895	1550	NL
+wiesmath	Wiesmath		47.617	16.283	1548	AT
+soyatlan de afuera	Soyatlán de Afuera		19.691	-103.283	1543	MX
+svratka	Svratka		49.711	16.032	1539	CZ
+saint martin du vivier	Saint-Martin-du-Vivier		49.467	1.167	1530	FR
+sillans	Sillans		45.343	5.389	1528	FR
+tring jonction	Tring-Jonction		46.273	-70.995	1526	CA
+kesabli	Késabli		7.314	-7.302	1524	CI
+gontepleu	Gontepleu		6.759	-8.259	1515	CI
+fenerkoy	Fenerköy		41.151	28.236	1509	TR
+vœuil et giget	Vœuil-et-Giget		45.583	0.150	1505	FR
+下两乡	Xialiang	下两乡	32.077	106.772	1500	CN
+maccacari	Maccacari		45.143	11.135	1488	IT
+ابريز	Ābrīz	آبريز	37.892	46.880	1463	IR
+nor kesaria	Nor Kesaria		40.059	43.907	1458	AM
+arlington	Arlington		40.894	-83.650	1453	US
+wiesthal	Wiesthal		50.033	9.433	1445	DE
+cordau	Cordău		46.950	21.983	1440	RO
+hirschfeld	Hirschfeld		51.383	13.617	1436	DE
+گنجان	Gonjān	گنجان	29.343	56.940	1428	IR
+helena	Helena		36.546	-98.270	1426	US
+wielka wies	Wielka Wieś		51.071	20.967	1425	PL
+saint sulpice la foret	Saint-Sulpice-la-Forêt		48.218	-1.580	1423	FR
+pray	Pray		45.675	8.210	1408	IT
+arlington	Arlington		31.440	-84.725	1406	US
+gonten	Gonten		47.327	9.347	1406	CH
+weselberg	Weselberg		49.337	7.608	1402	DE
+hirschegg	Hirschegg		47.348	10.171	1389	AT
+wahlen	Wahlen		47.402	7.515	1383	CH
+wiesenau	Wiesenau		52.231	14.591	1382	DE
+joncherey	Joncherey		47.529	7.003	1374	FR
+mała wies	Mała Wieś		52.458	20.102	1361	PL
+danceu	Dănceu		44.364	22.721	1360	RO
+fenevychi	Fenevychi		50.853	30.071	1350	UA
+macclesfield	Macclesfield		-35.172	138.836	1343	AU
+oppede le vieux	Oppède le Vieux		43.828	5.161	1314	FR
+hirsivka	Hirsivka		46.640	35.395	1313	UA
+wielka wies	Wielka Wieś		49.936	20.823	1311	PL
+hirschbach	Hirschbach		49.550	11.533	1299	DE
+hirschfeld	Hirschfeld		50.625	12.457	1287	DE
+reuth	Reuth		49.991	11.695	1277	DE
+ղլիջքենդ	Sarigyugh	Ղլիջքենդ	41.035	45.145	1276	AM
+ղլիջքյանդ	Sarigyugh	Ղլիջքյանդ	41.035	45.145	1276	AM
+iztacapa	Iztacapa		21.370	-98.942	1272	MX
+تخت قیصر	Takht-e Qeyşar	تخت قیصر	32.059	48.868	1266	IR
+saint sulpice les feuilles	Saint-Sulpice-les-Feuilles		46.318	1.368	1262	FR
+годыновка	Hodynivka	Годыновка	48.183	26.133	1261	UA
+tye	Tye		32.458	-99.871	1260	US
+colonia aquiles cordoba moran	Colonia Aquiles Córdoba Morán		19.707	-100.535	1255	MX
+годылов	Hodyliv	Годылов	48.246	25.926	1255	UA
+arlington	Arlington		41.453	-96.351	1246	US
+підплеша	Pidplesha	Підплеша	48.131	23.800	1244	UA
+halanga	Halânga		44.681	22.690	1239	RO
+saint sulpice de cognac	Saint-Sulpice-de-Cognac		45.760	-0.382	1226	FR
+broeksterwald	Broeksterwâld		53.275	5.996	1225	NL
+arlington	Arlington		43.075	-73.154	1213	US
+st helens	St. Helens		50.697	-1.112	1213	GB
+ticlacayan	Ticlacayán		-10.534	-76.164	1212	PE
+lorquin	Lorquin		48.671	6.999	1207	FR
+skoger	Skoger		59.713	10.254	1206	NO
+spur	Spur		33.476	-100.856	1205	US
+helena	Helena		30.495	-88.496	1184	US
+大融	Darong	大融	25.785	108.864	1171	CN
+gerzeh	Gerzeh		26.740	53.960	1170	IR
+soyata	Soyata		18.369	-95.282	1168	MX
+fenes	Feneș		46.104	23.295	1163	RO
+silly le long	Silly-le-Long		49.107	2.792	1155	FR
+saint sulpice	Saint-Sulpice		49.350	2.123	1144	FR
+wiesen	Wiesen		50.117	9.367	1139	DE
+cordry sweetwater lakes	Cordry Sweetwater Lakes		39.305	-86.118	1128	US
+wielka wies	Wielka Wieś		50.157	19.844	1127	PL
+soyakrou	Soyakrou		7.249	-3.048	1126	CI
+lauzacco	Lauzacco		45.981	13.280	1122	IT
+maccarese	Maccarese		41.877	12.220	1112	IT
+sulphur springs	Sulphur Springs		34.181	-92.123	1101	US
+le vivier sur mer	Le Vivier-sur-Mer		48.602	-1.775	1097	FR
+saint helen	Saint-Hélen		48.471	-1.959	1093	FR
+reuth	Reuth		50.617	12.217	1083	DE
+cordes sur ciel	Cordes-sur-Ciel		44.067	1.950	1081	FR
+roncherolles sur le vivier	Roncherolles-sur-le-Vivier		49.467	1.183	1076	FR
+sainte helene sur isere	Sainte-Hélène-sur-Isère		45.614	6.321	1074	FR
+caltı	Çaltı		40.043	30.248	1074	TR
+oppenhuizen	Oppenhuizen		53.012	5.695	1065	NL
+cordobilla de lacara	Cordobilla de Lácara		39.148	-6.436	1062	ES
+saint andre sur vieux jonc	Saint-André-sur-Vieux-Jonc		46.159	5.148	1059	FR
+montsegur sur lauzon	Montségur-sur-Lauzon		44.361	4.855	1053	FR
+mały płock	Mały Płock		53.304	22.028	1051	PL
+sainte helene	Sainte-Hélène		47.720	-3.205	1050	FR
+shafer	Shafer		45.387	-92.748	1036	US
+etalans	Étalans		47.151	6.273	1030	FR
+wiesviller	Wiesviller		49.081	7.164	1029	FR
+wahlitz	Wahlitz		52.104	11.779	1027	DE
+wavreille	Wavreille		50.121	5.248	1026	BE
+בן זכאי	Ben Zakkay	בֶּן זַכַּאי	31.856	34.727	1025	IL
+gunnebo	Gunnebo		57.717	16.533	1022	SE
+halaresti	Hălărești		46.394	27.556	1012	RO
+cordon	Cordon		45.921	6.605	1006	FR
+dastgerd e mehr avaran	Dastgerd-e Mehr Āvarān		32.408	51.585	1004	IR
+maccoli perrillo	Maccoli-Perrillo		41.088	14.806	1004	IT
+sigiriya	Sigiriya		7.949	80.750	1001	LK
+goscieradow	Gościeradów		50.869	22.005	960	PL
+titulcia	Titulcia		40.135	-3.568	945	ES
+white sulphur springs	White Sulphur Springs		46.548	-110.902	910	US
+macchia d isernia	Macchia d'Isernia		41.561	14.170	841	IT
+wiesfleck	Wiesfleck		47.385	16.146	829	AT
+tuti	Tuti		-15.533	-71.550	747	PE
+helesteni	Heleșteni		47.203	26.878	740	RO
+calto	Calto		44.991	11.359	711	IT
+colloredo di monte albano lauzzana	Colloredo di Monte Albano-Lauzzana		46.159	13.123	710	IT
+hot sulphur springs	Hot Sulphur Springs		40.073	-106.103	677	US
+reuthe	Reuthe		47.371	9.895	669	AT
+ratschendorf	Ratschendorf		46.742	15.816	627	AT
+ticllos	Ticllos		-10.252	-77.191	612	PE
+macchia valfortore	Macchia Valfortore		41.595	14.912	557	IT
+oppeid	Oppeid		68.085	15.609	551	NO
+hirschbach	Hirschbach		48.743	15.125	520	AT
+łaziska	Łaziska		51.142	21.879	519	PL
+sillapata	Sillapata		-9.758	-76.774	504	PE
+gonte	Gonte		45.995	8.650	501	IT
+macchiagodena	Macchiagodena		41.559	14.410	464	IT
+villanova del sillaro	Villanova del Sillaro		45.238	9.482	459	IT
+sillavengo	Sillavengo		45.521	8.441	449	IT
+cordillera	Cordillera		8.709	-82.601	444	PA
+corduente	Corduente		40.843	-1.978	421	ES
+cordova	Córdova		-14.040	-75.184	379	PE
+wies	Wies		46.720	15.272	362	AT
+sillano	Sillano		44.223	10.302	352	IT
+fenestrelle	Fenestrelle		45.036	7.049	317	IT
+ratsch an der weinstraße	Ratsch an der Weinstraße		46.689	15.571	308	AT
+foz calanda	Foz-Calanda		40.922	-0.265	289	ES
+caltılıbuk	Çaltılıbük		39.956	28.599	274	TR
+omas	Omas		-12.517	-76.283	249	PE
+wahl	Wahl		49.837	5.906	235	LU
+cordovin	Cordovín		42.386	-2.815	217	ES
+oppenberg	Oppenberg		47.483	14.267	212	AT
+quintana del pidio	Quintana del Pidio		41.759	-3.751	181	ES
+waldkirchen am wesen	Waldkirchen am Wesen		48.441	13.822	174	AT
+ticllas	Ticllas		-13.133	-74.333	169	PE
+cordovilla	Cordovilla		40.951	-5.407	133	ES
+cordovilla la real	Cordovilla la Real		42.080	-4.260	115	ES
+caltojar	Caltojar		41.402	-2.764	109	ES
+san bartolo soyaltepec	San Bartolo Soyaltepec		17.590	-97.307	69	MX
+namlos	Namlos		47.350	10.667	30	AT
+maccastorna	Maccastorna		45.147	9.855	26	IT
+tutin	Tutin		42.990	20.331	4	RS

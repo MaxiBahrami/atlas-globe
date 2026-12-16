@@ -1,0 +1,741 @@
+ATWN-SMALL	1	117
+白鹿	Bailu	白鹿	31.613	109.674	14870	CN
+cerritos	Cerritos		22.428	-100.285	14804	MX
+komatsu	Komatsu		38.002	140.041	14558	JP
+hayvoron	Hayvoron		48.343	29.866	14523	UA
+swieqi	Swieqi		35.922	14.480	14452	MT
+bhimnagar	Bhīmnagar		20.724	78.584	14394	IN
+nganda	Nganda		13.833	-15.417	14369	SN
+abu zayyan	Abū Zayyān		32.100	12.979	14332	LY
+fraga	Fraga		41.523	0.349	14302	ES
+cerrik	Cërrik		41.032	19.976	14269	AL
+turgun	Turgun		46.979	89.843	14143	CN
+ershui	Ershui		23.810	120.617	14080	TW
+urtaowul	Ŭrtaowul		41.187	69.145	14047	UZ
+bhimavaram	Bhīmavaram		18.030	79.539	13841	IN
+cerro largo	Cerro Largo		-28.149	-54.738	13705	BR
+adjamene	Adjaméné		4.766	-6.843	13638	CI
+jıbek joly	Jıbek joly		43.375	76.624	13616	KZ
+fereydunshahr	Fereydūnshahr		32.942	50.120	13603	IR
+tingalachi	Tingalāchi		8.201	77.304	13567	IN
+kampung titi tinggi	Kampung Titi Tinggi		6.637	100.263	13403	MY
+azangaro	Azángaro		-14.914	-70.198	13290	PE
+saka	Saka		34.333	132.517	13265	JP
+sakawa	Sakawa		33.507	133.285	13223	JP
+dedemsvaart	Dedemsvaart		52.600	6.458	13090	NL
+sakai	Sakai		34.955	133.912	13053	JP
+turgen	Turgen		43.401	77.593	13000	KZ
+곡산	Koksan-ŭp	곡산	38.782	126.666	12923	KP
+곡산읍	Koksan-ŭp	곡산읍	38.782	126.666	12923	KP
+मद	Mundi	मूँदी	22.067	76.493	12889	IN
+mjolby	Mjölby		58.326	15.124	12858	SE
+ferentino	Ferentino		41.691	13.256	12539	IT
+mablethorpe	Mablethorpe		53.341	0.261	12531	GB
+gbon	Gbon		9.832	-6.447	12464	CI
+ardmore	Ardmore		40.007	-75.285	12455	US
+drochtersen	Drochtersen		53.710	9.385	12364	DE
+kampung bukit tinggi bentong	Kampung Bukit Tinggi, Bentong		3.349	101.826	12346	MY
+stanytsya luhanska	Stanytsya-Luhanska		48.662	39.484	12258	UA
+山木屋	Yamakiya	山木屋	37.605	140.661	12170	JP
+jodar	Jódar		37.841	-3.353	12157	ES
+sakamoto	Sakamoto		37.917	140.900	12046	JP
+cerro maggiore	Cerro Maggiore		45.594	8.954	12027	IT
+adalaj	Adalaj		23.165	72.581	11957	IN
+pogranichnyy	Pogranichnyy		44.410	131.378	11930	RU
+斜里	Honmachi	斜里	43.911	144.667	11897	JP
+sakarcage	Sakarçäge		37.664	61.660	11891	TM
+ko pha ngan	Ko Pha Ngan		9.758	100.029	11846	TH
+persembe	Perşembe		41.066	37.771	11808	TR
+चकट	Chikiti	चिकिटी	19.202	84.615	11645	IN
+ଚକଟ	Chikiti	ଚିକିଟି	19.202	84.615	11645	IN
+bhim	Bhim		25.738	74.080	11568	IN
+dadaab	Dadaab		0.052	40.309	11525	KE
+phung nghia	Phụng Nghia		20.950	105.717	11500	VN
+甘地	Amaji	甘地	34.991	134.759	11231	JP
+talibon	Talibon		10.149	124.325	11209	PH
+mesker yurt	Mesker-Yurt		43.251	45.907	11147	RU
+kham sakae saeng	Kham Sakae Saeng		15.332	102.173	11018	TH
+cerro cora	Cerro Corá		-6.046	-36.346	11000	BR
+bhimpur	Bhimpur		20.450	72.883	10936	IN
+onati	Oñati		43.033	-2.410	10896	ES
+đai nghia	Đại Nghĩa		15.879	108.089	10808	VN
+teteven	Teteven		42.917	24.267	10790	BG
+kathanian	Kathāniān		31.637	74.757	10679	IN
+borshchiv	Borshchiv		48.803	26.032	10632	UA
+abdel begrou	Abdel Begrou		15.498	-6.951	10599	ML
+πορτο ραφτη	Limín Mesoyaías	Πόρτο Ράφτη	37.891	24.003	10526	GR
+borsbeek	Borsbeek		51.197	4.485	10334	BE
+tetela del volcan	Tetela del Volcán		18.893	-98.730	10199	MX
+san ignacio cerro gordo	San Ignacio Cerro Gordo		20.743	-102.537	9774	MX
+qahjavarestan	Qahjāvarestān		32.702	51.839	9712	IR
+teterow	Teterow		53.774	12.576	9544	DE
+loon	Loon		9.800	123.793	9484	PH
+tapukrah	Tapukrāh		28.111	76.833	9471	IN
+persan	Persan		49.153	2.272	9314	FR
+sakai	Sakai		35.353	139.210	9300	JP
+kathu	Kathu		-27.696	23.049	9219	ZA
+cerro grande do sul	Cerro Grande do Sul		-30.597	-51.751	9178	BR
+rouvroy	Rouvroy		50.392	2.904	9122	FR
+borskoye	Borskoye		53.025	51.699	9119	RU
+el nino	El Niño		32.508	-116.792	8999	MX
+solvesborg	Sölvesborg		56.052	14.575	8972	SE
+立川	Tachikawa	立川	34.851	135.878	8911	JP
+tasso fragoso	Tasso Fragoso		-8.475	-45.743	8862	BR
+flieden	Flieden		50.424	9.567	8843	DE
+alvaro obregon	Álvaro Obregón		19.825	-101.039	8807	MX
+tapulikaupunki	Tapulikaupunki		60.275	25.022	8741	FI
+sao jose do cerrito	São José do Cerrito		-27.663	-50.580	8708	BR
+tetepango	Tetepango		20.103	-99.156	8705	MX
+el cerrillo vista hermosa	El Cerrillo Vista Hermosa		19.323	-99.543	8699	MX
+mirto	Mirto		39.601	16.774	8684	IT
+novo talitsy	Novo-Talitsy		57.004	40.859	8563	RU
+borsdorf	Borsdorf		51.350	12.533	8489	DE
+аккистау	Akkistau	Аккистау	47.221	51.006	8486	KZ
+ბოლნისი	Bolnisi	ბოლნისი	41.451	44.538	8461	GE
+gorla minore	Gorla Minore		45.641	8.903	8324	IT
+安平	Abira	安平	42.817	141.833	8323	JP
+ruzyne	Ruzyně		50.090	14.313	8188	CZ
+binissalem	Binissalem		39.687	2.844	8143	ES
+st paul parish	St. Paul Parish		17.023	-61.769	8128	AG
+azhikkal	Azhikkal		11.940	75.305	8117	IN
+sakahogi	Sakahogi		35.427	136.985	8071	JP
+bhimarayanagudi	Bhimarayanagudi		16.726	76.798	8029	IN
+capljina	Čapljina		43.121	17.684	7923	BA
+棣棠乡	Ditang	棣棠乡	29.605	108.217	7902	CN
+mably	Mably		46.065	4.060	7830	FR
+tingambato	Tingambato		19.502	-101.853	7771	MX
+general daniel cerri	General Daniel Cerri		-38.719	-62.395	7704	AR
+pershore	Pershore		52.112	-2.076	7626	GB
+cerro de ortega	Cerro de Ortega		18.750	-103.719	7598	MX
+talisay	Talisay		14.134	122.923	7544	PH
+лысые горы	Lysyye Gory	Лысые Горы	51.551	44.840	7501	RU
+teteghem	Téteghem		51.019	2.445	7465	FR
+taligaman	Taligaman		8.904	125.656	7430	PH
+kot fatah	Kot Fatah		30.113	75.087	7412	IN
+kanzra	Kanzra		7.323	-6.222	7347	CI
+taliouine	Taliouine		30.529	-7.913	7345	MA
+adalar	Adalar		40.868	29.133	7335	TR
+talipadi	Tālipādi		13.066	74.854	7237	IN
+teteringen	Teteringen		51.609	4.821	7230	NL
+ciudad cerralvo	Ciudad Cerralvo		26.086	-99.617	7169	MX
+sakaridani	Sakaridani		34.270	132.917	7158	JP
+komarichi	Komarichi		52.421	34.798	7090	RU
+zuidhorn	Zuidhorn		53.247	6.403	7075	NL
+cerro de san antonio	Cerro de San Antonio		10.326	-74.869	7057	CO
+apetatitlan antonio carbajal	Apetatitlán Antonio Carbajal		19.336	-98.179	7026	MX
+biruch	Biruch		50.649	38.404	7026	RU
+reilingen	Reilingen		49.295	8.569	7022	DE
+niorouhio	Niorouhio		5.768	-6.120	6935	CI
+tinguindin	Tingüindín		19.739	-102.482	6923	MX
+zuid scharwoude	Zuid-Scharwoude		52.687	4.808	6880	NL
+glazunovka	Glazunovka		52.501	36.320	6666	RU
+loon plage	Loon-Plage		50.996	2.218	6640	FR
+bhim tal	Bhīm Tāl		29.344	79.563	6625	IN
+sint katherina lombeek	Sint-Katherina-Lombeek		50.873	4.154	6607	BE
+sofiyivska borschagivka	Sofiyivska Borschagivka		50.410	30.367	6571	UA
+brakel	Brakel		50.801	3.763	6513	BE
+feres	Féres		40.893	26.172	6500	GR
+petropavlivska borshchahivka	Petropavlivska Borshchahivka		50.434	30.329	6485	UA
+dedenevo	Dedenëvo		56.243	37.518	6455	RU
+gorle	Gorle		45.701	9.714	6441	IT
+solvay	Solvay		43.058	-76.207	6425	US
+la magdalena tetela morelos	La Magdalena Tetela Morelos		19.049	-97.941	6421	MX
+piebly un	Piébly Un		7.251	-7.083	6413	CI
+lozuvatka	Lozuvatka		48.060	33.281	6412	UA
+dedebit	Dedebit		14.070	37.763	6376	ET
+kathleen	Kathleen		28.121	-82.023	6332	US
+perseverance	Perseverance		-4.604	55.464	6209	SC
+балкашино	Balkashino	Балкашино	52.518	68.752	6147	KZ
+zelo buon persico	Zelo Buon Persico		45.412	9.432	6140	IT
+komadi	Komádi		47.000	21.500	6091	HU
+komaba	Komaba		35.433	137.733	6068	JP
+tinganga	Tinganga		-1.130	36.814	6059	KE
+varias	Variaş		46.017	20.950	6054	RO
+talitsy	Talitsy		56.528	42.332	6003	RU
+乌龙乡	Wulong	乌龙乡	31.654	109.431	5993	CN
+katherine	Katherine		-14.465	132.263	5980	AU
+talipaw	Talipaw		5.910	121.094	5977	PH
+пушкинские горы	Pushkinskiye Gory	Пушкинские Горы	57.017	28.925	5920	RU
+san jose tetel	San José Tetel		19.433	-98.159	5884	MX
+gorleston on sea	Gorleston-on-Sea		52.573	1.731	5882	GB
+zeitlarn	Zeitlarn		49.078	12.112	5849	DE
+perstorp	Perstorp		56.138	13.395	5847	SE
+zeithain	Zeithain		51.334	13.338	5839	DE
+sakaouo	Sakaouo		6.464	-5.691	5810	CI
+cerrito	Cerrito		-31.856	-52.813	5808	BR
+zuiderburen	Zuiderburen		53.173	5.843	5790	NL
+solvang	Solvang		34.596	-120.138	5741	US
+goyali	Goyali		24.899	72.830	5728	IN
+st paul	St. Paul		53.983	-111.285	5728	CA
+балки	Balky	Балки	47.386	34.931	5717	UA
+alvaro obregon	Álvaro Obregón		14.923	-92.378	5717	MX
+nagbukel	Nagbukel		17.447	120.525	5465	PH
+cerro gordo	Cerro Gordo		20.593	-101.127	5460	MX
+gaiseni	Găiseni		44.515	25.645	5455	RO
+talisayan	Talisayan		6.987	121.927	5445	PH
+villamuriel de cerrato	Villamuriel de Cerrato		41.949	-4.516	5437	ES
+cerro azul	Cerro Azul		-27.634	-55.497	5323	AR
+tingjiang	Tingjiang		26.074	119.506	5320	CN
+nombre de dios	Nombre de Dios		23.849	-104.247	5302	MX
+litayan	Litayan		7.336	124.035	5294	PH
+manlio fabio altamirano	Manlio Fabio Altamirano		19.094	-96.334	5283	MX
+luc la primaube	Luc-la-Primaube		44.314	2.536	5267	FR
+leusden zuid	Leusden-Zuid		52.117	5.406	5210	NL
+daday	Daday		41.479	33.467	5199	TR
+bhim kanari	Bhim Kanari		23.798	86.195	5170	IN
+turgenevo	Turgenevo		54.846	46.330	5168	RU
+ipnari	Ipnari		43.228	40.333	5166	GE
+talisay	Talisay		13.181	122.624	5141	PH
+ладовская балка	Ladovskaya Balka	Ладовская Балка	45.630	41.402	5117	RU
+nagbalaye	Nagbalaye		9.249	122.876	5108	PH
+el cerrito corona	El Cerrito Corona		33.841	-117.523	5100	US
+gbonkaha	Gbonkaha		9.117	-6.897	5099	CI
+fragagnano	Fragagnano		40.430	17.476	5098	IT
+gorla maggiore	Gorla Maggiore		45.664	8.895	5043	IT
+nghia đan	Nghĩa Đàn		19.300	105.433	5037	VN
+stift quernheim	Stift Quernheim		52.243	8.627	5000	DE
+авдон	Avdon	Авдон	54.667	55.717	4980	RU
+luhacovice	Luhačovice		49.100	17.757	4978	CZ
+บงนาราง	Bueng Na Rang	บึงนาราง	16.171	100.125	4948	TH
+gorlago	Gorlago		45.674	9.823	4898	IT
+tetecala	Tetecala		18.730	-99.398	4893	MX
+sarfa	Şarfā		31.330	35.654	4873	JO
+binitayan	Binitayan		13.294	123.758	4802	PH
+alto da maia	Alto da Maia		41.211	-8.566	4762	PT
+biruinta	Biruinţa		47.814	28.070	4700	MD
+צור הדסה	Tsur Hadassa	צור הדסה	31.719	35.097	4700	IL
+talisay	Talisay		13.971	121.205	4679	PH
+cristobal obregon	Cristóbal Obregón		16.432	-93.457	4664	MX
+el cerro mission	El Cerro Mission		34.762	-106.644	4657	US
+nanmu	Nanmu		28.603	108.764	4648	CN
+huarancante	Huarancante		-15.768	-71.460	4638	PE
+la roquette sur siagne	La Roquette-sur-Siagne		43.599	6.957	4636	FR
+vrbno pod pradedem	Vrbno pod Pradědem		50.121	17.383	4627	CZ
+talisayan	Talisayan		9.000	124.881	4616	PH
+teteltzingo	Teteltzingo		19.051	-97.145	4605	MX
+nganon	Nganon		9.682	-5.992	4599	CI
+talin	Talin		40.392	43.878	4541	AM
+zuidoostbeemster	Zuidoostbeemster		52.517	4.946	4520	NL
+swieradow zdroj	Świeradów-Zdrój		50.909	15.343	4492	PL
+talipan	Talipan		13.933	121.683	4473	PH
+teteles de avila castillo	Teteles de Avila Castillo		19.857	-97.457	4471	MX
+huarichancara	Huarichancara		-15.640	-71.061	4445	PE
+capleni	Căpleni		47.717	22.500	4424	RO
+borso del grappa	Borso del Grappa		45.810	11.774	4410	IT
+huari	Huari		-9.347	-77.171	4406	PE
+gbonne	Gbonné		7.531	-7.413	4285	CI
+tetelco	Tetelco		19.217	-98.973	4246	MX
+tetela de ocampo	Tetela de Ocampo		19.818	-97.807	4234	MX
+tras cerros	Tras Cerros		15.300	-88.667	4174	HN
+sakakita	Sakakita		36.426	138.017	4149	JP
+koflach	Köflach		47.067	15.083	4105	AT
+верхняя балкария	Verkhnyaya Balkariya	Верхняя Балкария	43.125	43.457	4076	RU
+passos maia	Passos Maia		-26.780	-52.061	4034	BR
+ceica	Ceica		46.850	22.183	4028	RO
+i n ouagar	I-n-Ouagar		14.926	5.976	4000	NE
+zuid berghuizen	Zuid-Berghuizen		52.301	6.933	3970	NL
+borsky mikulas	Borský Mikuláš		48.631	17.214	3942	SK
+zlate hory	Zlaté Hory		50.264	17.396	3933	CZ
+swierklany gorne	Świerklany Górne		50.028	18.590	3912	PL
+zuidlaren	Zuidlaren		53.094	6.682	3905	NL
+velsen zuid	Velsen-Zuid		52.460	4.650	3885	NL
+huarte	Huarte		42.830	-1.591	3879	ES
+კარდენახი	K’ardenakhi	კარდენახი	41.674	45.889	3873	GE
+rang du fliers	Rang-du-Fliers		50.417	1.644	3860	FR
+tal i mun doc	Tal I Mun Doc		15.212	120.685	3855	PH
+varin	Varín		49.202	18.871	3853	SK
+binidayan	Binidayan		7.807	124.168	3848	PH
+colonia alvaro obregon tlalmimilolpan	Colonia Álvaro Obregón Tlalmimilolpan		19.377	-99.494	3843	MX
+ريز اب	Shahrak-e Emam	ريز آب	28.853	55.016	3840	IR
+cerro branco	Cerro Branco		-29.654	-52.934	3802	BR
+swierklaniec	Świerklaniec		50.442	18.937	3786	PL
+kanzlerfeld	Kanzlerfeld		52.286	10.457	3782	DE
+cerrah	Cerrah		40.071	29.447	3707	TR
+komarno	Komarno		49.627	23.696	3707	UA
+pichling bei koflach	Pichling bei Köflach		47.048	15.071	3631	AT
+cerro verde	Cerro Verde		-16.450	-71.616	3602	PE
+sakanoue	Sakanoue		41.915	140.288	3592	JP
+dulce nombre	Dulce Nombre		14.848	-88.832	3589	HN
+лобаново	Lobanovo	Лобаново	57.859	56.303	3563	RU
+alvaro obregon	Álvaro Obregón		16.298	-95.084	3558	MX
+el rubio	El Rubio		37.356	-4.989	3557	ES
+sankt katharinen	Sankt Katharinen		50.583	7.383	3534	DE
+hajos	Hajós		46.399	19.121	3520	HU
+dudu	Dudu		29.633	108.114	3492	CN
+cerreto d esi	Cerreto d'Esi		43.317	12.988	3491	IT
+saint michel chef chef	Saint-Michel-Chef-Chef		47.180	-2.157	3435	FR
+swierklany dolne	Świerklany Dolne		50.018	18.577	3420	PL
+jau do tocantins	Jaú do Tocantins		-12.655	-48.593	3403	BR
+santpoort zuid	Santpoort-Zuid		52.421	4.631	3390	NL
+saint cezaire sur siagne	Saint-Cézaire-sur-Siagne		43.650	6.792	3383	FR
+fere en tardenois	Fère-en-Tardenois		49.200	3.517	3370	FR
+bors	Borş		47.117	21.817	3346	RO
+poggio mirteto	Poggio Mirteto		42.268	12.688	3343	IT
+мачехи	Machukhy	Мачехи	49.521	34.431	3337	UA
+talinka	Talinka		61.551	66.442	3333	RU
+cerro negro	Cerro Negro		-27.795	-50.876	3317	BR
+koni ngani	Koni-Ngani		-12.216	44.480	3288	KM
+binic	Binic		48.605	-2.824	3272	FR
+saint chef	Saint-Chef		45.636	5.365	3265	FR
+katherine east	Katherine East		-14.466	132.286	3242	AU
+مدحاء	Madḩā’	مدحاء	25.284	56.332	3217	OM
+tetela	Tetela		18.508	-96.458	3214	MX
+azanka	Azanka		58.040	64.789	3210	RU
+tetelilla	Tetelilla		18.613	-98.771	3182	MX
+burguillos del cerro	Burguillos del Cerro		38.380	-6.590	3170	ES
+lita	Liţa		43.800	24.817	3166	RO
+drocourt	Drocourt		50.390	2.924	3146	FR
+toumodi sakassou	Toumodi Sakassou		7.399	-5.564	3146	CI
+borshchivka	Borshchivka		49.503	36.971	3139	UA
+obreja	Obreja		45.483	22.250	3136	RO
+fliess	Fliess		47.117	10.617	3127	AT
+santo nombre	Santo Nombre		18.674	-97.676	3111	MX
+katharinenberg	Katharinenberg		51.181	10.261	3107	DE
+binitinan	Binitinan		8.710	124.776	3101	PH
+mutne	Mútne		49.462	19.320	3092	SK
+おおきみ	Ōgimi	おおぎみ	26.701	128.117	3092	JP
+tingsryd	Tingsryd		56.525	14.979	3087	SE
+el cerro de la sauceda	El Cerro de la Sauceda		20.094	-102.342	3069	MX
+tetecalita	Tetecalita		18.769	-99.179	3055	MX
+glotovka	Glotovka		53.949	46.704	3039	RU
+bobryk pershyy	Bobryk Pershyy		47.917	30.179	3034	UA
+dedegbeu	Dédégbeu		6.708	-6.767	3023	CI
+летка	Letka	Летка	59.601	49.423	2984	RU
+turgi	Turgi		47.492	8.254	2982	CH
+gbondougou	Gbondougou		8.633	-5.847	2973	CI
+el cerro	El Cerro		34.774	-106.704	2953	US
+江边	Jiangbian	江边	22.775	113.810	2943	CN
+persinari	Perșinari		44.802	25.499	2938	RO
+varilhes	Varilhes		43.046	1.628	2892	FR
+eime	Eime		52.074	9.721	2888	DE
+la fere	La Fère		49.663	3.366	2880	FR
+cugliate fabiasco	Cugliate-Fabiasco		45.946	8.819	2873	IT
+alvaro obregon	Álvaro Obregón		18.299	-88.651	2869	MX
+huara	Huara		-19.996	-69.772	2858	CL
+gbonou	Gbonou		7.148	-4.404	2836	CI
+chef lieu	Chef-Lieu		45.751	7.354	2827	IT
+borsec	Borsec		46.950	25.567	2815	RO
+ocuapan	Ocuapan		17.854	-93.489	2800	MX
+le bignon	Le Bignon		47.099	-1.491	2793	FR
+gais	Gais		47.361	9.454	2778	CH
+nagbacalan	Nagbacalan		18.116	120.523	2778	PH
+borsodnadasd	Borsodnádasd		48.117	20.250	2767	HU
+armbouts cappel	Armbouts-Cappel		50.977	2.354	2762	FR
+tinglev	Tinglev		54.938	9.255	2761	DK
+ngandana	Ngandana		10.239	-5.940	2758	CI
+zuid beijerland	Zuid-Beijerland		51.751	4.368	2740	NL
+auribeau sur siagne	Auribeau-sur-Siagne		43.601	6.910	2736	FR
+surdila gaiseanca	Surdila-Găiseanca		45.067	27.333	2726	RO
+el huarache el guarache	El Huarache (El Guarache)		25.520	-103.487	2709	MX
+horyniec zdroj	Horyniec-Zdrój		50.192	23.363	2700	PL
+cerrillos campo 35	Cerrillos (Campo 35)		25.878	-108.901	2677	MX
+vanush	Vanūsh		36.560	51.861	2669	IR
+santa cruz tetela	Santa Cruz Tetela		19.293	-98.208	2668	MX
+persico dosimo	Persico Dosimo		45.186	10.105	2657	IT
+tingloy	Tingloy		13.661	120.871	2646	PH
+swieciechowa	Święciechowa		51.855	16.498	2640	PL
+el cerro de andevalo	El Cerro de Andévalo		37.735	-6.937	2639	ES
+canadas de obregon	Cañadas de Obregón		21.149	-102.687	2625	MX
+doudeville	Doudeville		49.723	0.785	2611	FR
+luhanske	Luhanske		48.445	38.255	2604	UA
+cerreto guidi	Cerreto Guidi		43.759	10.882	2602	IT
+el nigromante	El Nigromante		17.765	-95.757	2594	MX
+nghi xuan	Nghi Xuân		18.658	105.752	2590	VN
+talisay	Talisay		6.720	126.100	2583	PH
+холодна балка	Kholodna Balka	Холодна Балка	46.606	30.584	2582	UA
+холодная балка	Kholodna Balka	Холодная Балка	46.606	30.584	2582	UA
+brakel	Brakel		51.818	5.090	2555	NL
+bignan	Bignan		47.879	-2.774	2532	FR
+frombork	Frombork		54.358	19.680	2529	PL
+talisma	Talismã		-12.795	-49.093	2509	BR
+los cerrillos	Los Cerrillos		-34.605	-56.356	2508	UY
+hajoho	Hajoho		-12.124	44.489	2505	KM
+teterivka	Teterivka		50.236	28.567	2498	UA
+macieira da maia	Macieira da Maia		41.342	-8.665	2491	PT
+moncourt fromonville	Moncourt-Fromonville		48.307	2.705	2480	FR
+el nispero	El Níspero		14.767	-88.333	2474	HN
+swierzawa	Świerzawa		51.014	15.895	2469	PL
+sol vychegodsk	Sol’vychegodsk		61.330	46.916	2465	RU
+gießhubl	Gießhübl		48.098	16.235	2440	AT
+cerrito	Cerrito		6.843	-72.694	2435	CO
+chef boutonne	Chef-Boutonne		46.109	-0.070	2434	FR
+komarov	Komárov		49.806	13.856	2418	CZ
+مطماطة	Matmata	مطماطة	33.544	9.972	2406	TN
+adjame	Adjamé		6.275	-3.517	2402	CI
+san diego del cerrito	San Diego del Cerrito		19.509	-100.007	2402	MX
+pers jussy	Pers-Jussy		46.106	6.270	2386	FR
+muzzana del turgnano	Muzzana del Turgnano		45.818	13.128	2382	IT
+cerro grande	Cerro Grande		-27.606	-53.167	2379	BR
+cerro al lambro	Cerro al Lambro		45.330	9.339	2373	IT
+san sebastian teteles	San Sebastián Teteles		19.032	-97.790	2366	MX
+borsbeke	Borsbeke		50.906	3.890	2363	BE
+talisay	Talisay		13.915	120.623	2356	PH
+fere champenoise	Fère-Champenoise		48.754	3.991	2339	FR
+san fabian	San Fabian		15.596	120.907	2335	PH
+talisayan	Talisayan		10.950	124.700	2332	PH
+nanmaizhu	Nanmaizhu		39.502	117.745	2309	CN
+varisto	Varisto		60.270	24.818	2298	FI
+خير اباد	Kheyrābād	خير آباد	34.140	50.010	2280	IR
+san francisco tetetla	San Francisco Tetetla		19.116	-99.600	2275	MX
+turgoyak	Turgoyak		55.150	60.118	2275	RU
+مدحاء الجديدة	Madḩā’ al Jadīdah	مدحاء الجديدة	25.283	56.333	2260	OM
+zuidbroek	Zuidbroek		53.163	6.861	2255	NL
+a ting	A Ting		15.986	107.827	2243	VN
+borsice	Boršice		49.063	17.351	2239	CZ
+los angeles tetela	Los Ángeles Tetela		18.890	-98.167	2237	MX
+ban khlong sakae	Ban Khlong Sakae		13.731	100.622	2236	TH
+kop van zuid	Kop van Zuid		51.906	4.487	2235	NL
+pershagen	Pershagen		59.155	17.653	2235	SE
+zeitlofs	Zeitlofs		50.262	9.672	2228	DE
+တငကန	Taung Kone	တောင်ကုန်း	16.457	96.315	2222	MM
+barrio de centro del cerrillo	Barrio de Centro del Cerrillo		19.537	-99.954	2203	MX
+los cerritos	Los Cerritos		20.562	-100.063	2202	MX
+el nigromante	El Nigromante		22.154	-101.711	2200	MX
+talisay	Talisay		9.819	125.616	2200	PH
+eimeldingen	Eimeldingen		47.633	7.600	2194	DE
+el encanto del cerril	El Encanto del Cerril		18.932	-98.426	2191	MX
+ferel	Férel		47.482	-2.344	2189	FR
+سكل	Seh Gel	سكل	27.370	57.173	2187	IR
+komati	Komati		-26.095	29.461	2181	ZA
+shufah	Shūfah		32.276	35.081	2174	PS
+feresti	Ferești		46.782	27.701	2151	RO
+krzanowice	Krzanowice		50.018	18.123	2149	PL
+летки	Litky	Летки	50.709	30.749	2149	UA
+cerro gordo	Cerro Gordo		21.974	-100.807	2123	MX
+coober pedy	Coober Pedy		-29.014	134.755	2106	AU
+borsov nad vltavou	Boršov nad Vltavou		48.924	14.435	2105	CZ
+zeda sakara	Zeda Sakara		42.144	43.066	2099	GE
+rebais	Rebais		48.847	3.232	2081	FR
+попова балка	Popova Balka	Попова Балка	47.809	38.291	2076	UA
+turgut	Turgut		37.375	28.031	2065	TR
+borstel hohenraden	Borstel-Hohenraden		53.683	9.817	2064	DE
+francisco sarabia cerrito pelon	Francisco Sarabia (Cerrito Pelón)		20.031	-102.702	2056	MX
+вишњићево	Višnjićevo	Вишњићево	44.967	19.290	2030	RS
+вишњикево	Višnjićevo	Вишњиќево	44.967	19.290	2030	RS
+roodt sur syre	Roodt-sur-Syre		49.666	6.303	2017	LU
+nyalas	Nyalas		2.434	102.471	2009	MY
+ting kok	Ting Kok		22.473	114.220	2000	HK
+swieta katarzyna	Święta Katarzyna		51.026	17.115	2000	PL
+swietajno	Świętajno		53.567	21.215	2000	PL
+cerreto sannita	Cerreto Sannita		41.283	14.561	1998	IT
+san jose del cerrito de camargo	San José del Cerrito de Camargo		20.419	-101.042	1998	MX
+maia	Maia		44.736	26.402	1991	RO
+cerro gordo	Cerro Gordo		20.373	-99.914	1987	MX
+cerro veronese	Cerro Veronese		45.574	11.042	1978	IT
+fabiansebestyen	Fábiánsebestyén		46.683	20.467	1970	HU
+caplan	Caplan		48.103	-65.684	1966	CA
+rouvroy	Rouvroy		49.538	5.490	1946	BE
+nganane	Nganane		-6.400	39.550	1929	TZ
+doudleby nad orlici	Doudleby nad Orlicí		50.107	16.261	1926	CZ
+la azozuca	La Azozuca		16.821	-99.042	1924	MX
+colonia agricola alvaro obregon	Colonia Agrícola Álvaro Obregón		19.228	-99.556	1922	MX
+maia	Maia		37.832	-25.390	1900	PT
+hamjago	Hamjago		-12.688	45.075	1899	YT
+san felipe otlaltepec	San Felipe Otlaltepec		18.402	-97.908	1899	MX
+gorliczyna	Gorliczyna		50.092	22.488	1897	PL
+шубранец	Shubranets	Шубранец	48.396	25.888	1888	UA
+шубранець	Shubranets	Шубранець	48.396	25.888	1888	UA
+pouxeux	Pouxeux		48.106	6.573	1882	FR
+cerro las iguanas	Cerro las Iguanas		18.411	-95.200	1844	MX
+borsa	Borşa		46.933	23.667	1841	RO
+komariv	Komariv		48.561	26.989	1804	UA
+katherine south	Katherine South		-14.468	132.258	1802	AU
+hruba borsa	Hrubá Borša		48.181	17.483	1792	SK
+alvaro obregon	Álvaro Obregón		16.095	-91.843	1790	MX
+rouvreux	Rouvreux		50.490	5.650	1777	BE
+azanovo	Azanovo		56.718	48.224	1764	RU
+gais	Gais		46.837	11.949	1764	IT
+nioro	Nioro		13.350	-15.750	1746	GM
+san miguel tetepelcingo	San Miguel Tetepelcingo		16.398	-97.901	1738	MX
+roodhouse	Roodhouse		39.484	-90.372	1730	US
+dedebagı	Dedebağı		37.295	29.445	1729	TR
+apetlon	Apetlon		47.744	16.830	1728	AT
+borshchi	Borshchi		47.868	29.487	1724	UA
+colonia adolfo ruiz cortines colonia obrera	Colonia Adolfo Ruiz Cortines (Colonia Obrera)		18.257	-96.161	1724	MX
+brakne hoby	Bräkne-Hoby		56.233	15.117	1708	SE
+sl azany	Sl’ažany		48.395	18.328	1706	SK
+komar	Komar		47.978	36.746	1705	UA
+el cerrito	El Cerrito		19.355	-99.348	1701	MX
+hodslavice	Hodslavice		49.539	18.024	1699	CZ
+dadadakallahalli	Dadadakallahalli		12.384	76.482	1695	IN
+kutlubey	Kutlubey		37.307	41.177	1685	TR
+varin	Varin		13.869	103.830	1684	KH
+los cerritos	Los Cerritos		18.079	-94.616	1670	MX
+کلیسا کندی	Āvājīq	کلیسا کندی	39.332	44.154	1663	IR
+sakae	Sakae		36.988	138.577	1660	JP
+alvaro obregon	Álvaro Obregón		19.028	-97.902	1641	MX
+sainte fereole	Sainte-Féréole		45.229	1.582	1636	FR
+feremandougou	Férémandougou		8.958	-7.572	1625	CI
+begrolles en mauges	Bégrolles-en-Mauges		47.141	-0.940	1617	FR
+huarina	Huarina		-16.191	-68.601	1616	BO
+գիւլագարակ	Gyulagarak	Գիւլագարակ	40.965	44.471	1614	AM
+komarivtsi	Komarivtsi		48.199	25.580	1610	UA
+secemin	Secemin		50.767	19.836	1600	PL
+swietajno	Swiętajno		54.002	22.318	1600	PL
+borsky svaty jur	Borský Svätý Jur		48.614	17.047	1598	SK
+تبادکان	Tabādakān	تبادکان	36.479	59.908	1596	IR
+valencia de cerro gordo	Valencia de Cerro Gordo		20.601	-101.082	1591	MX
+балковцы	Balkivtsi	Балковцы	48.350	26.567	1577	UA
+балківці	Balkivtsi	Балківці	48.350	26.567	1577	UA
+tingdong	Tingdong		25.824	108.612	1577	CN
+zilwaukee	Zilwaukee		43.476	-83.921	1577	US
+ruski komarivtsi	Ruski Komarivtsi		48.521	22.438	1576	UA
+крива балка	Kryva Balka	Крива Балка	46.191	29.894	1574	UA
+кривая балка	Kryva Balka	Кривая Балка	46.191	29.894	1574	UA
+ferefougoula	Féréfougoula		9.285	-7.730	1573	CI
+cerro punta	Cerro Punta		8.852	-82.574	1568	PA
+nitchidorf	Niţchidorf		45.583	21.533	1567	RO
+θυμιανα	Thymianá	Θυμιανά	38.314	26.133	1566	GR
+los cristales talican	Los Cristales (Talican)		19.872	-97.594	1560	MX
+cerro gordo	Cerro Gordo		19.434	-96.700	1557	MX
+cerro del aire	Cerro del Aire		16.110	-97.204	1535	MX
+شيوخ العروب	Shuyūkh al ‘Arrūb	شيوخ العروب	31.617	35.144	1527	PS
+cerro de san francisco	Cerro de San Francisco		19.370	-99.352	1518	MX
+dedelstorf	Dedelstorf		52.701	10.504	1515	DE
+komarikhinskiy	Komarikhinskiy		58.098	57.116	1510	RU
+rouffignac saint cernin de reilhac	Rouffignac-Saint-Cernin-de-Reilhac		45.050	0.967	1508	FR
+turgutlu	Turgutlu		37.512	35.801	1506	TR
+odranski obrez	Odranski Obrež		45.717	15.933	1503	HR
+maiac	Maiac		47.237	29.385	1500	MD
+گميشلی يلقی	Gāmīshlī Yelqī	گميشلی يلقی	36.988	54.549	1490	IR
+крива балка	Kryva Balka	Крива Балка	46.958	31.810	1489	UA
+кривая балка	Kryva Balka	Кривая Балка	46.958	31.810	1489	UA
+cerro de piedra	Cerro de Piedra		16.775	-99.629	1487	MX
+el nith	El Nith		20.488	-99.192	1487	MX
+tingwick	Tingwick		45.880	-71.942	1484	CA
+dedekoy	Dedeköy		40.748	35.042	1476	TR
+koma	Koma		10.085	-7.250	1470	CI
+yakpabo sakassou	Yakpabo-Sakassou		6.928	-4.887	1460	CI
+zrub komarivskyy	Zrub-Komarivskyy		48.159	25.569	1451	UA
+tetecolala	Tetecolala		18.922	-99.163	1449	MX
+cusuna	Cusuna		15.850	-85.233	1441	HN
+نو بند جدید	Now Band	نو بند جدید	27.263	57.032	1436	IR
+borstel	Borstel		52.670	8.969	1427	DE
+colonia obrera	Colonia Obrera		15.098	-92.498	1427	MX
+hreyhove	Hreyhove		47.114	32.300	1422	UA
+reillanne	Reillanne		43.879	5.659	1410	FR
+лобанове	Lobanovo	Лобанове	45.776	34.242	1402	UA
+лобаново	Lobanovo	Лобаново	45.776	34.242	1402	UA
+cerritos	Cerritos		19.133	-96.610	1397	MX
+feredougou	Férédougou		9.842	-7.740	1387	CI
+beauvoir sur niort	Beauvoir-sur-Niort		46.182	-0.474	1377	FR
+nefyn	Nefyn		52.935	-4.522	1373	GB
+cerro guzman	Cerro Guzmán		19.236	-96.378	1370	MX
+tetessi	Tétessi		7.582	-3.706	1370	CI
+cuxpala	Cuxpala		20.560	-103.644	1369	MX
+el rucio	El Rucio		23.407	-102.081	1369	MX
+kasperske hory	Kašperské Hory		49.143	13.556	1369	CZ
+borstendorf	Borstendorf		50.773	13.179	1363	DE
+turgenevka	Turgenevka		44.697	33.830	1359	UA
+alvaro obregon	Álvaro Obregón		25.514	-103.505	1359	MX
+cerro gordo	Cerro Gordo		39.891	-88.728	1353	US
+obrejita	Obrejița		45.501	27.090	1351	RO
+san lucas huarirapeo la mesa de san lucas	San Lucas Huarirapeo (La Mesa de San Lucas)		19.679	-100.624	1346	MX
+el nihuil	El Nihuil		-35.030	-68.674	1327	AR
+komabo	Komabo		7.839	-3.419	1326	CI
+kouadio sakassou	Kouadio-Sakassou		7.482	-5.576	1322	CI
+nanmuping	Nanmuping		27.311	109.679	1320	CN
+gbonnielle	Gbonniellé		9.123	-6.524	1317	CI
+colonia obrera	Colonia Obrera		18.932	-99.039	1316	MX
+ngata sakassou	Ngata Sakassou		7.824	-5.067	1311	CI
+san vito cerreto	San Vito-Cerreto		44.023	10.172	1311	IT
+talisman	Talismán		14.963	-92.147	1311	MX
+ferenbalm	Ferenbalm		46.949	7.211	1310	CH
+cerritos	Cerritos		20.353	-99.012	1306	MX
+luhavaya slabada	Luhavaya Slabada		53.782	27.843	1306	BY
+alvaro obregon santa cruz	Álvaro Obregón (Santa Cruz)		18.394	-92.800	1304	MX
+komarowka podlaska	Komarówka Podlaska		51.803	22.944	1300	PL
+cerratina	Cerratina		42.390	14.103	1297	IT
+coreno ausonio	Coreno Ausonio		41.347	13.776	1289	IT
+cerro azul	Cerro Azul		9.157	-79.421	1287	PA
+maiaky	Maiaky		48.947	37.620	1286	UA
+persenbeug	Persenbeug		48.187	15.088	1286	AT
+luhanka	Luhanka		48.190	33.287	1283	UA
+սռի	Sarigyugh	Սռի	41.035	45.145	1276	AM
+cerro cama	Cerro Cama		9.028	-79.907	1274	PA
+cerro gordo	Cerro Gordo		19.569	-96.649	1273	MX
+ferentillo	Ferentillo		42.620	12.787	1272	IT
+cerro armadillo grande	Cerro Armadillo Grande		17.866	-96.309	1266	MX
+vari	Vári		37.399	24.949	1266	GR
+colonia obrera	Colonia Obrera		19.229	-97.797	1258	MX
+los dulces nombres	Los Dulces Nombres		20.648	-100.965	1258	MX
+nombre de jesus	Nombre de Jesús		15.350	-86.683	1250	HN
+cerro grande	Cerro Grande		20.239	-97.682	1245	MX
+dedestapolcsany	Dédestapolcsány		48.183	20.483	1235	HU
+балка волошська	Khreshchatytske	Балка Волошська	47.233	37.927	1235	UA
+santiago tetepec	Santiago Tetepec		16.322	-97.748	1231	MX
+komarovo	Komarovo		60.187	29.809	1230	RU
+cerritos del pilar	Cerritos del Pilar		19.445	-100.019	1228	MX
+tres cerros	Tres Cerros		16.916	-92.473	1228	MX
+stepanivka persha	Stepanivka Persha		46.476	35.548	1227	UA
+colonia alvaro obregon	Colonia Álvaro Obregón		22.252	-99.674	1221	MX
+spabrucken	Spabrücken		49.900	7.717	1218	DE
+מגדים	Megadim	מְגָדִים	32.727	34.962	1215	IL
+pogrzebien	Pogrzebień		50.067	18.299	1215	PL
+cerrito de gasca	Cerrito de Gasca		20.619	-101.063	1214	MX
+ardmore	Ardmore		34.992	-86.847	1213	US
+велика балка	Velyka Balka	Велика Балка	46.561	30.609	1212	UA
+հարթագյուղ	Hartagyugh	Հարթագյուղ	40.835	44.046	1207	AM
+gbon houye	Gbon Houyé		7.424	-8.340	1206	CI
+cerrito de zavala	Cerrito de Zavala		22.537	-100.977	1203	MX
+nudol	Nudol’		56.100	36.517	1200	RU
+bining	Bining		49.037	7.253	1192	FR
+casale corte cerro	Casale Corte Cerro		45.915	8.414	1191	IT
+pommerit jaudy	Pommerit-Jaudy		48.732	-3.244	1187	FR
+maiak	Maiak		47.965	38.029	1180	UA
+manlio fabio altamirano	Manlio Fabio Altamirano		20.748	-97.321	1178	MX
+morne doudon	Morne Doudon		14.010	-60.972	1176	LC
+baile borsa	Băile Borșa		47.684	24.714	1175	RO
+buenavista tetela	Buenavista Tetela		18.920	-98.176	1172	MX
+uscie gorlickie	Uście Gorlickie		49.522	21.138	1172	PL
+cerro blanco	Cerro Blanco		14.663	-87.785	1169	HN
+cerreto laziale	Cerreto Laziale		41.943	12.982	1163	IT
+eimen	Eimen		51.883	9.783	1162	DE
+cerro cora	Cerro Corá		-27.514	-55.609	1153	AR
+nalzovske hory	Nalžovské Hory		49.331	13.545	1152	CZ
+casa de cerros	Casa de Cerros		22.885	-102.520	1145	MX
+томина балка	Tomyna Balka	Томина Балка	46.624	32.308	1145	UA
+komatou	Komatou		8.539	-6.611	1144	CI
+lozuvatka	Lozuvatka		48.466	33.884	1142	UA
+fromelennes	Fromelennes		50.123	4.860	1137	FR
+glott	Glött		48.500	10.483	1135	DE
+חוסן	H̱osen	חוסן	32.999	35.298	1135	IL
+cerrito de jaral	Cerrito de Jaral		22.224	-101.062	1131	MX
+luhanske	Luhanske		45.802	34.238	1129	UA
+reil	Reil		50.017	7.117	1126	DE
+alvaro obregon	Álvaro Obregón		16.844	-93.193	1126	MX
+santa cruz otlatla	Santa Cruz Otlatla		19.372	-98.623	1123	MX
+cerro quemado	Cerro Quemado		18.154	-96.575	1122	MX
+seccion del cerrito	Sección del Cerrito		19.559	-99.678	1121	MX
+sloboda komarivtsi	Sloboda-Komarivtsi		48.228	25.628	1120	UA
+brakaguhe	Brakaguhé		6.801	-6.548	1118	CI
+loonbeek	Loonbeek		50.809	4.610	1116	BE
+persani	Perșani		45.782	25.213	1104	RO
+cerritos de cardenas	Cerritos de Cárdenas		19.969	-100.022	1099	MX
+talihina	Talihina		34.751	-95.048	1097	US
+libertad alvaro obregon	Libertad Álvaro Obregón		19.135	-97.767	1096	MX
+n gangoro ahitou	N'Gangoro-Ahitou		7.031	-5.076	1096	CI
+cerro colorado	Cerro Colorado		19.164	-100.083	1094	MX
+cerro grande	Cerro Grande		13.817	-87.250	1093	HN
+tingewick	Tingewick		51.990	-1.048	1093	GB
+cerro colorado	Cerro Colorado		19.317	-100.466	1091	MX
+el nilo	El Nilo		25.733	-102.943	1091	MX
+соколова балка	Sokolova Balka	Соколова Балка	49.200	34.615	1084	UA
+fragneto monforte	Fragneto Monforte		41.246	14.763	1083	IT
+lake secession	Lake Secession		34.285	-82.595	1083	US
+glothe	Glöthe		51.910	11.675	1082	DE
+krasna talivka	Krasna Talivka		48.863	39.847	1081	UA
+cerro del murcielago	Cerro del Murciélago		19.282	-99.755	1079	MX
+swiekatowo	Świekatowo		53.419	18.097	1077	PL
+богинівка	Bohynivka	Богинівка	48.489	36.354	1073	UA
+pershozvanivka	Pershozvanivka		48.338	39.426	1071	UA
+dudu	Dudu		43.979	24.678	1069	RO
+colonia los cerritos	Colonia los Cerritos		18.954	-99.192	1068	MX
+glazebury	Glazebury		53.471	-2.498	1068	GB
+sankt kathrein am offenegg	Sankt Kathrein am Offenegg		47.301	15.578	1067	AT
+бурлача балка	Burlacha Balka	Бурлача Балка	46.340	30.664	1063	UA
+бурлачья балка	Burlacha Balka	Бурлачья Балка	46.340	30.664	1063	UA
+alvaro obregon 2da seccion el lechugal	Álvaro Obregón 2da. Sección (El Lechugal)		18.393	-92.791	1059	MX
+sakarkaya	Sakarkaya		37.645	37.404	1053	TR
+bignoux	Bignoux		46.600	0.469	1052	FR
+siaga	Siaga		7.942	-2.951	1048	CI
+komarow osada	Komarów-Osada		50.629	23.477	1044	PL
+voznesenka persha	Voznesenka Persha		46.132	29.479	1044	UA
+гастелло	Gastello	Гастелло	49.102	142.944	1042	RU
+cerro colorado	Cerro Colorado		20.401	-101.324	1039	MX
+persunari	Perșunari		45.057	26.448	1039	RO
+cerrito	Cerrito		-27.342	-57.641	1036	PY
+ferestrau oituz	Ferestrău-Oituz		46.202	26.576	1036	RO
+zeitouo	Zéitouo		6.629	-8.361	1034	CI
+cerrce	Cerrcë		42.780	20.453	1032	XK
+ordway	Ordway		38.218	-103.756	1032	US
+alvaro obregon	Álvaro Obregón		20.707	-99.373	1032	MX
+tetelcingo	Tetelcingo		18.239	-98.027	1029	MX
+vaux et borset	Vaux-et-Borset		50.614	5.234	1028	BE
+cerrito de la cruz	Cerrito de la Cruz		22.657	-102.272	1021	MX
+glazovka	Glazovka		45.388	36.580	1018	UA
+kutluca	Kutluca		37.593	37.977	1018	TR
+perstejn	Perštejn		50.382	13.110	1017	CZ
+el rusio	El Rusio		14.467	-86.367	1016	HN
+cerritos	Cerritos		20.885	-100.599	1015	MX
+ardmore	Ardmore		48.639	-123.469	1014	CA
+ardagger stift	Ardagger Stift		48.150	14.833	1008	AT
+tingvoll	Tingvoll		62.913	8.205	1005	NO
+հարթավան	Hartavan	Հարթավան	40.478	44.400	1004	AM
+tano sakassou	Tano Sakassou		7.466	-5.091	1004	CI
+cerro agudo	Cerro Agudo		25.597	-107.963	1003	MX
+cerro de la cruz	Cerro de la Cruz		20.815	-100.501	1003	MX
+nombela	Nombela		40.155	-4.502	998	ES
+swiedziebnia	Świedziebnia		53.152	19.555	958	PL
+ausonia	Ausonia		41.358	13.750	932	IT
+olaberria	Olaberria		43.027	-2.203	930	ES
+fromista	Frómista		42.267	-4.405	920	ES
+vrbnik	Vrbnik		45.076	14.672	887	HR
+komancza	Komańcza		49.339	22.062	880	PL
+wotje	Wotje		9.454	170.237	880	MH
+mirto	Mirto		38.084	14.746	874	IT
+nombre de dios	Nombre de Dios		9.582	-79.468	872	PA
+swiecie nad osa	Świecie nad Osą		53.444	19.102	870	PL
+ferez	Férez		38.350	-2.000	804	ES
+huaribamba	Huaribamba		-12.280	-74.938	787	PE
+fragneto l abate	Fragneto L'Abate		41.256	14.784	769	IT
+varisella	Varisella		45.208	7.484	713	IT
+taliga	Táliga		38.529	-7.017	705	ES
+luhanka	Luhanka		61.797	25.705	688	FI
+tingo de saposoa	Tingo de Saposoa		-7.094	-76.642	675	PE
+swiercze	Świercze		52.671	20.764	672	PL
+swierzno	Świerzno		53.965	14.965	670	PL
+fabianki	Fabianki		52.719	19.109	660	PL
+cerro tanaro	Cerro Tanaro		44.873	8.359	615	IT
+cerreto castello	Cerreto Castello		45.564	8.161	568	IT
+los cerritos	Los Cerritos		7.800	-80.606	531	PA
+sankt kathrein am hauenstein	Sankt Kathrein am Hauenstein		47.489	15.694	496	AT
+swierczow	Świerczów		50.960	17.759	492	PL
+cerro banco	Cerro Banco		8.460	-82.032	487	PA
+tingo de ponasa	Tingo de Ponasa		-6.932	-76.252	421	PE
+cerrione	Cerrione		45.469	8.068	409	IT
+jivia	Jivia		-10.024	-76.679	405	PE
+miranda de azan	Miranda de Azán		40.888	-5.682	384	ES
+cerreto di spoleto	Cerreto di Spoleto		42.822	12.920	366	IT
+gora swietej małgorzaty	Góra Świętej Małgorzaty		52.057	19.320	357	PL
+huaros	Huaros		-11.407	-76.575	341	PE
+huaripampa	Huaripampa		-8.952	-77.815	331	PE
+cerro cana	Cerro Caña		8.349	-81.615	319	PA
+cerrina	Cerrina		45.121	8.214	314	IT
+cerro al volturno	Cerro al Volturno		41.654	14.103	297	IT
+sankt katharein an der laming	Sankt Katharein an der Laming		47.471	15.163	276	AT
+castroverde de cerrato	Castroverde de Cerrato		41.756	-4.222	268	ES
+san pietro in cerro	San Pietro in Cerro		45.021	9.950	254	IT
+cerro viejo	Cerro Viejo		8.254	-81.575	253	PA
+abbadia cerreto	Abbadia Cerreto		45.312	9.594	231	IT
+cerralbo	Cerralbo		40.973	-6.587	231	ES
+cobos de cerrato	Cobos de Cerrato		42.028	-4.003	213	ES
+espinosa de cerrato	Espinosa de Cerrato		41.967	-3.953	208	ES
+soto de cerrato	Soto de Cerrato		41.953	-4.430	207	ES
+cerreto grue	Cerreto Grue		44.843	8.930	201	IT
+azangaro	Azángaro		-12.998	-75.837	194	PE
+litago	Litago		41.814	-1.753	192	ES
+cerro largo	Cerro Largo		7.839	-80.831	170	PA
+cerro plata	Cerro Plata		8.477	-81.546	162	PA
+tingo	Tingo		-6.372	-77.912	162	PE
+cerreto d asti	Cerreto d'Asti		45.052	8.035	158	IT
+tabanera de cerrato	Tabanera de Cerrato		42.025	-4.124	140	ES
+poblacion de cerrato	Población de Cerrato		41.793	-4.429	138	ES
+hermedes de cerrato	Hérmedes de Cerrato		41.820	-4.174	123	ES
+hornillos de cerrato	Hornillos de Cerrato		41.988	-4.272	119	ES
+reillo	Reíllo		39.900	-1.867	118	ES
+valle de cerrato	Valle de Cerrato		41.880	-4.362	112	ES
+hontoria de cerrato	Hontoria de Cerrato		41.911	-4.442	111	ES
+alba de cerrato	Alba de Cerrato		41.813	-4.365	99	ES
+cerro de san pedro	Cerro de San Pedro		22.218	-100.800	97	MX
+cubillas de cerrato	Cubillas de Cerrato		41.798	-4.467	76	ES
+cerreto langhe	Cerreto Langhe		44.575	8.098	73	IT
+adalia	Adalia		41.649	-5.121	65	ES
+reinoso de cerrato	Reinoso de Cerrato		41.976	-4.383	63	ES
+los cerros de paja	Los Cerros de Paja		7.721	-80.671	61	PA
+cerraton de juarros	Cerratón de Juarros		42.422	-3.373	56	ES
+santa marta del cerro	Santa Marta del Cerro		41.218	-3.686	53	ES
+huermeces del cerro	Huérmeces del Cerro		41.053	-2.797	52	ES
+nombrevilla	Nombrevilla		41.107	-1.359	47	ES
+arroyo de las fraguas	Arroyo de las Fraguas		41.102	-3.130	42	ES
+valdelagua del cerro	Valdelagua del Cerro		41.888	-2.115	15	ES

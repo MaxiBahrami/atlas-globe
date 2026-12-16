@@ -1,0 +1,786 @@
+ATWN-SMALL	1	76
+burbach	Burbach		50.751	8.079	14942	DE
+بيت ساحور	Bayt Sāḩūr	بيت ساحور	31.701	35.226	14921	PS
+courcouronnes	Courcouronnes		48.614	2.408	14856	FR
+canalete	Canalete		8.676	-76.204	14831	CO
+усть абакан	Ust’-Abakan	Усть-Абакан	53.836	91.390	14696	RU
+七戸町	Shichinohe	七戸町	40.691	141.155	14556	JP
+chiang khong	Chiang Khong		20.261	100.405	14505	TH
+rojhan	Rojhan		28.687	69.954	14494	PK
+长滩乡	Changtan	长滩乡	29.347	108.220	14396	CN
+mankera	Mankera		31.388	71.440	14184	PK
+мурмаши	Murmashi	Мурмаши	68.815	32.811	14152	RU
+мурмашы	Murmashi	Мурмашы	68.815	32.811	14152	RU
+мурмаші	Murmashi	Мурмаші	68.815	32.811	14152	RU
+chiang kham	Chiang Kham		19.523	100.300	14092	TH
+si chiang mai	Si Chiang Mai		17.956	102.587	14068	TH
+又一村	Yau Yat Chuen	又一村	22.331	114.174	14059	HK
+washington court house	Washington Court House		39.536	-83.439	14019	US
+canals	Canals		38.963	-0.584	13941	ES
+nova canaa	Nova Canaã		-14.794	-40.142	13715	BR
+bexley	Bexley		39.969	-82.938	13654	US
+canasgordas	Cañasgordas		6.750	-76.025	13595	CO
+north mankato	North Mankato		44.173	-94.034	13529	US
+voisins le bretonneux	Voisins-le-Bretonneux		48.758	2.051	13486	FR
+timmapur	Timmāpur		19.048	78.641	13485	IN
+tidjikja	Tidjikja		18.556	-11.427	13479	MR
+chiaravalle	Chiaravalle		43.601	13.325	13465	IT
+jesenice	Jesenice		46.432	14.062	13255	SI
+chiang klang	Chiang Klang		19.294	100.862	13244	TH
+selouma	Selouma		11.117	-10.983	13188	GN
+adi keyh	Adi Keyh		14.844	39.377	13061	ER
+뒤모래터	Twimoraet’ŏ	뒤모래터	38.996	125.690	13050	KP
+kujama	Kujama		10.458	7.638	12967	NG
+mankoeng	Mankoeng		-23.900	29.817	12499	ZA
+steamboat springs	Steamboat Springs		40.485	-106.832	12435	US
+canacona	Canacona		14.996	74.051	12434	IN
+aleksandrow kujawski	Aleksandrów Kujawski		52.877	18.693	12290	PL
+cananeia	Cananéia		-25.015	-47.927	12289	BR
+xicohtzinco	Xicohtzinco		19.174	-98.234	12255	MX
+bretzfeld	Bretzfeld		49.179	9.438	12162	DE
+ירחם	Yeroẖam	ירחם	30.988	34.932	11989	IL
+mankuwa	Mānkuwa		23.210	69.568	11975	IN
+chiatura	Chiatura		42.298	43.299	11943	GE
+novo selo	Novo Selo		41.415	22.883	11818	MK
+mau narok	Mau Narok		-0.607	36.008	11806	KE
+nova canaa do norte	Nova Canaã do Norte		-10.638	-55.709	11771	BR
+cosne cours sur loire	Cosne-Cours-sur-Loire		47.411	2.925	11613	FR
+stary liskovec	Starý Lískovec		49.164	16.561	11538	CZ
+chiautla de tapia	Chiautla de Tapia		18.301	-98.603	11511	MX
+canatlan	Canatlán		24.527	-104.774	11495	MX
+al awjam	Al Awjām		26.563	49.943	11460	SA
+许明寺镇	Xumingsi	许明寺镇	30.162	107.582	11429	CN
+αγιος νικολαος	Ágios Nikólaos	Άγιος Νικόλαος	35.191	25.715	11421	GR
+αγιος νικολαος λασιθιου	Ágios Nikólaos	Άγιος Νικόλαος Λασιθίου	35.191	25.715	11421	GR
+dugo selo	Dugo Selo		45.806	16.244	11097	HR
+gebeit	Gebeit		21.067	36.317	11095	SD
+cassina de pecchi	Cassina de' Pecchi		45.516	9.360	11042	IT
+rivarolo canavese	Rivarolo Canavese		45.328	7.721	10978	IT
+gola bazar	Gola Bāzār		26.345	83.353	10936	IN
+خان ببین	Khān Bebīn	خان ببین	37.012	54.988	10878	IR
+خان بین	Khān Bebīn	خان بین	37.012	54.988	10878	IR
+chiampo	Chiampo		45.547	11.283	10857	IT
+chiang saen	Chiang Saen		20.275	100.087	10807	TH
+大观	Daguan	大观	30.555	107.806	10767	CN
+jesenice	Jesenice		49.968	14.514	10625	CZ
+canapolis	Canápolis		-18.725	-49.204	10608	BR
+la canada	La Cañada		20.606	-100.331	10506	MX
+lai tsui court	Lai Tsui Court		22.334	114.155	10438	HK
+canandaigua	Canandaigua		42.874	-77.288	10431	US
+columbia	Columbia		40.034	-76.504	10388	US
+taksimo	Taksimo		56.345	114.894	10359	RU
+courrieres	Courrières		50.457	2.947	10330	FR
+jesenik	Jeseník		50.229	17.205	10324	CZ
+ciudad de chiautla de tapia	Ciudad de Chiautla de Tapia		18.300	-98.604	10320	MX
+little canada	Little Canada		45.027	-93.088	10319	US
+長沼町	Naganuma	長沼町	43.006	141.690	10289	JP
+ermelo	Ermelo		52.298	5.622	10255	NL
+canapolis	Canápolis		-13.071	-44.202	10225	BR
+columbia	Columbia		38.444	-90.201	10191	US
+aigle	Aigle		46.318	6.965	10134	CH
+زله	Zillah	زله	28.551	17.544	10030	LY
+八达岭镇	Badaling	八达岭镇	40.364	115.985	10024	CN
+la manga del mar menor	La Manga del Mar Menor		37.641	-0.717	10000	ES
+اشرف اباد	Eslāmābād	اَشرَف آباد	35.560	51.519	9999	IR
+تامصلوحت	Tameslouht	تامصلوحت	31.495	-8.098	9929	MA
+cape canaveral	Cape Canaveral		28.406	-80.605	9912	US
+canar	Cañar		-2.559	-78.938	9900	EC
+夏兴场	Yanshan	夏兴场	30.554	108.309	9845	CN
+chiautla	Chiautla		19.549	-98.882	9839	MX
+sidi as sayd	Sīdī aş Şayd		32.335	13.479	9821	LY
+golaghatia basti	Golaghatia Basti		25.992	92.864	9809	IN
+nea chalkidona	Néa Chalkidóna		38.027	23.731	9760	GR
+mankapur	Mankāpur		27.052	82.230	9746	IN
+达木斯	Damusi	达木斯	37.756	76.612	9678	CN
+novy liskovec	Nový Lískovec		49.183	16.561	9622	CZ
+xicotencatl	Xicoténcatl		22.998	-98.941	9593	MX
+grand couronne	Grand-Couronne		49.356	1.006	9569	FR
+hoi fu court	Hoi Fu Court		22.316	114.165	9540	HK
+court saint etienne	Court-Saint-Étienne		50.634	4.569	9353	BE
+villa elisa	Villa Elisa		-32.163	-58.401	9334	AR
+villa canas	Villa Cañás		-34.004	-61.607	9328	AR
+liskeard	Liskeard		50.455	-4.465	9237	GB
+salkhad	Şalkhad		32.492	36.711	9155	SY
+gokdepe obasy	Gökdepe obasy		38.235	57.970	9150	TM
+timmendorfer strand	Timmendorfer Strand		53.995	10.777	9127	DE
+七戸町	Sannohe	七戸町	40.373	141.257	9082	JP
+oakville	Oakville		41.593	-73.085	9047	US
+marco de canavezes	Marco de Canavezes		41.184	-8.149	9042	PT
+backo petrovo selo	Bačko Petrovo Selo		45.707	20.079	8959	RS
+arimalam	Arimalam		10.255	78.884	8948	IN
+columbia city	Columbia City		41.157	-85.488	8857	US
+columbus	Columbus		40.073	-74.721	8783	US
+petit couronne	Petit-Couronne		49.383	1.017	8761	FR
+al jafr	Al Jafr		25.377	49.722	8715	SA
+ramgarh	Rāmgarh		25.289	83.654	8690	IN
+valsequillo de gran canaria	Valsequillo de Gran Canaria		27.986	-15.497	8635	ES
+tarxien	Tarxien		35.866	14.515	8627	MT
+petit canal	Petit-Canal		16.379	-61.487	8554	GP
+chiantla	Chiantla		15.355	-91.458	8465	GT
+ramgarh	Rāmgarh		25.891	78.329	8423	IN
+menominee	Menominee		45.108	-87.614	8382	US
+canals	Canals		-33.562	-62.885	8343	AR
+гал гіала	Kalinovskaya	Гал-ГІала	43.574	45.521	8305	RU
+golakganj	Golakganj		26.102	89.823	8244	IN
+coluna	Coluna		-18.234	-42.840	8163	BR
+radlett	Radlett		51.686	-0.319	8163	GB
+македонска каменица	Makedonska Kamenica	Македонска Каменица	42.021	22.590	8114	MK
+chiajna	Chiajna		44.460	25.973	8105	RO
+chiasso	Chiasso		45.832	9.031	8060	CH
+三笠	Mikasa	三笠	43.256	141.888	8040	JP
+le roeulx	Le Roeulx		50.504	4.112	7968	BE
+el golaa	El Golaa		33.485	9.007	7912	TN
+qiryat ye arim	Qiryat Ye‘arim		31.803	35.102	7839	IL
+canal winchester	Canal Winchester		39.843	-82.805	7818	US
+alawalpur	Alāwalpur		31.432	75.656	7815	IN
+elisio medrado	Elísio Medrado		-12.946	-39.522	7808	BR
+جميل حمد	Qaryat Manārat Shabak	جميل حمد	36.317	43.331	7745	IQ
+jamwa ramgarh	Jamwa Rāmgarh		27.020	76.011	7665	IN
+mankivka	Mankivka		48.964	30.336	7634	UA
+la couronne	La Couronne		45.611	0.099	7590	FR
+san lorenzo chiautzingo	San Lorenzo Chiautzingo		19.204	-98.467	7477	MX
+canalicchio	Canalicchio		37.541	15.096	7329	IT
+cagnano varano	Cagnano Varano		41.828	15.772	7309	IT
+douar el caid el gueddari	Douar el Caïd el Gueddari		34.421	-6.091	7254	MA
+mount maunganui	Mount Maunganui		-37.642	176.186	7250	NZ
+hoi lok court	Hoi Lok Court		22.328	114.149	7247	HK
+chiavenna	Chiavenna		46.321	9.398	7239	IT
+chartres de bretagne	Chartres-de-Bretagne		48.040	-1.705	7074	FR
+la cocha	La Cocha		-27.769	-65.587	7066	AR
+межава	Mezhova	Межава	48.254	36.732	7022	UA
+juigne	Juigné		47.719	-0.394	7007	FR
+can asujan	Can-asujan		10.130	123.657	6994	PH
+jockgrim	Jockgrim		49.093	8.275	6970	DE
+gokdepe	Gökdepe		37.515	62.023	6767	TM
+montoir de bretagne	Montoir-de-Bretagne		47.328	-2.149	6762	FR
+chong chien court wyler gardens	Chong Chien Court - Wyler Gardens		22.318	114.192	6746	HK
+san pedro de coche	San Pedro de Coche		10.782	-63.996	6704	VE
+courtry	Courtry		48.919	2.604	6610	FR
+伊仙	Isen	伊仙	27.676	128.937	6594	JP
+cochituate	Cochituate		42.321	-71.364	6569	US
+lung poon court	Lung Poon Court		22.342	114.200	6550	HK
+columbiana	Columbiana		40.888	-80.694	6291	US
+zitlaltepec	Zitlaltépec		19.204	-97.907	6280	MX
+tung hei court	Tung Hei Court		22.280	114.219	6262	HK
+courdimanche	Courdimanche		49.035	2.001	6256	FR
+columbia	Columbia		31.252	-89.838	6229	US
+foiano della chiana	Foiano della Chiana		43.253	11.816	6215	IT
+courcelles les lens	Courcelles-lès-Lens		50.417	3.017	6205	FR
+acapetahua	Acapetahua		15.282	-92.689	6194	MX
+chianciano terme	Chianciano Terme		43.042	11.812	6162	IT
+دير سامت	Dayr Sāmit	دير سامت	31.521	34.974	6144	PS
+taksony	Taksony		47.330	19.067	6129	HU
+cana	Čaňa		48.610	21.326	6109	SK
+bain de bretagne	Bain-de-Bretagne		47.847	-1.686	6098	FR
+zitlala	Zitlala		17.690	-99.185	6065	MX
+космач	Kosmach	Космач	48.331	24.814	6054	UA
+seloncourt	Seloncourt		47.460	6.855	6046	FR
+tin ma court	Tin Ma Court		22.343	114.187	6034	HK
+colusa	Colusa		39.214	-122.009	5935	US
+can avid	Can-Avid		11.995	125.447	5928	PH
+niz mankata	Niz - Mankata		27.464	94.921	5924	IN
+pauillac	Pauillac		45.200	-0.749	5792	FR
+parlli part	Parlli Part		26.099	91.540	5788	IN
+san jose xicohtencatl	San José Xicohténcatl		19.354	-97.831	5761	MX
+courthezon	Courthézon		44.088	4.884	5723	FR
+cochirleanca	Cochirleanca		45.217	27.033	5712	RO
+cournonterral	Cournonterral		43.559	3.720	5682	FR
+coursan	Coursan		43.234	3.057	5632	FR
+ramgarh	Rāmgarh		32.508	74.964	5612	IN
+македонски брод	Makedonski Brod	Македонски Брод	41.513	21.216	5607	MK
+македонськи брод	Makedonski Brod	Македонськи-Брод	41.513	21.216	5607	MK
+ukholovo	Ukholovo		53.792	40.487	5558	RU
+здвинск	Zdvinsk	Здвинск	54.705	78.670	5539	RU
+columbio	Columbio		6.696	124.937	5516	PH
+canal fulton	Canal Fulton		40.890	-81.598	5487	US
+брошнев осада	Broshniv-Osada	Брошнев-Осада	48.998	24.194	5482	UA
+брошнив осада	Broshniv-Osada	Брошнив-Осада	48.998	24.194	5482	UA
+брошнів осада	Broshniv-Osada	Брошнів-Осада	48.998	24.194	5482	UA
+than uyen	Than Uyên		21.959	103.880	5482	VN
+浩口乡	Haokou	浩口乡	29.093	107.831	5475	CN
+kuznia raciborska	Kuźnia Raciborska		50.201	18.311	5472	PL
+cham golak	Cham Golak		32.445	48.442	5446	IR
+magpet	Magpet		7.100	125.115	5414	PH
+dol de bretagne	Dol-de-Bretagne		48.550	-1.751	5394	FR
+cochrane	Cochrane		49.067	-81.033	5390	CA
+cape may court house	Cape May Court House		39.083	-74.824	5338	US
+опошня	Opishnya	Опошня	49.959	34.606	5278	UA
+cana verde	Cana Verde		-21.021	-45.182	5272	BR
+botzingen	Bötzingen		48.076	7.725	5239	DE
+cochem	Cochem		50.145	7.164	5215	DE
+san benigno canavese	San Benigno Canavese		45.226	7.784	5214	IT
+yue on court	Yue On Court		22.243	114.157	5175	HK
+utashinai	Utashinai		43.517	142.050	5162	JP
+anacleto canabal 2da seccion	Anacleto Canabal 2da. Sección		17.976	-93.024	5153	MX
+vigneux de bretagne	Vigneux-de-Bretagne		47.325	-1.737	5095	FR
+columbia falls	Columbia Falls		48.372	-114.182	5093	US
+ножин юрт	Nozhay-Yurt	Ножин-Юрт	43.094	46.376	5073	RU
+سجزی	Sagzī	سجزی	32.691	52.124	5063	IR
+tung yuk court	Tung Yuk Court		22.282	114.227	5052	HK
+piotrkow kujawski	Piotrków Kujawski		52.551	18.499	5030	PL
+columbus	Columbus		43.338	-89.015	4996	US
+タッコ	Takko	タッコ	40.334	141.150	4968	JP
+ramgarh	Rāmgarh		33.404	74.224	4945	IN
+ramgarh	Rāmgarh		30.649	76.889	4934	IN
+canas	Canas		-22.704	-45.055	4931	BR
+chun man court	Chun Man Court		22.315	114.179	4929	HK
+tjøme	Tjøme		59.111	10.393	4928	NO
+avgorou	Avgórou		35.036	33.839	4921	CY
+courpiere	Courpière		45.757	3.542	4918	FR
+vorden	Vorden		52.105	6.310	4900	NL
+saint nom la breteche	Saint-Nom-la-Bretêche		48.859	2.022	4828	FR
+tab	Tab		46.731	18.032	4824	HU
+san jose chiapa	San José Chiapa		19.241	-97.766	4821	MX
+gway tauk aing	Gway Tauk Aing		17.294	96.191	4814	MM
+заиково	Zaykovo	Зайково	57.561	62.757	4731	RU
+ugra	Ugra		54.778	34.327	4721	RU
+canaa	Canaã		-20.686	-42.620	4715	BR
+maungu	Maungu		-3.558	38.749	4713	KE
+chiaramonte gulfi	Chiaramonte Gulfi		37.031	14.703	4676	IT
+raciaz	Raciąż		52.782	20.118	4676	PL
+piamborno	Piamborno		45.920	10.225	4670	IT
+canastota	Canastota		43.080	-75.751	4661	US
+columbia	Columbia		37.103	-85.306	4644	US
+canayan	Canayan		8.196	125.145	4639	PH
+катлабуг	Katlabuh	Катлабуг	45.582	28.982	4586	UA
+colonia elisa	Colonia Elisa		-26.932	-59.519	4570	AR
+la guerche de bretagne	La Guerche-de-Bretagne		47.942	-1.231	4552	FR
+montauban de bretagne	Montauban-de-Bretagne		48.199	-2.048	4552	FR
+ramgarh	Ramgarh		20.563	85.991	4545	IN
+brzesc kujawski	Brześć Kujawski		52.605	18.902	4522	PL
+cours la ville	Cours-la-Ville		46.100	4.317	4501	FR
+canabrava do norte	Canabrava do Norte		-11.054	-51.831	4480	BR
+breteuil	Breteuil		49.634	2.295	4436	FR
+canale	Canale		44.795	7.994	4426	IT
+eliseu martins	Eliseu Martins		-8.097	-43.664	4377	BR
+оранжереи	Oranzherei	Оранжереи	45.848	47.566	4367	RU
+cochran	Cochran		32.387	-83.355	4363	US
+racines	Racines		46.867	11.300	4363	IT
+san bartolome xicomulco	San Bartolome Xicomulco		19.206	-99.068	4340	MX
+david canabarro	David Canabarro		-28.389	-51.847	4321	BR
+bretteville sur odon	Bretteville-sur-Odon		49.166	-0.417	4320	FR
+بناب	Benab-e Marand	بناب	38.428	45.907	4311	IR
+spotsylvania courthouse	Spotsylvania Courthouse		38.198	-77.588	4239	US
+cochoapa	Cochoapa		16.722	-98.374	4237	MX
+ορμηδεια	Ormidhia	Ορμήδεια	34.992	33.777	4189	CY
+columbiana	Columbiana		33.178	-86.607	4168	US
+llera de canales	Llera de Canales		23.318	-99.025	4148	MX
+kiszombor	Kiszombor		46.183	20.433	4131	HU
+morelos canada	Morelos Cañada		18.735	-97.421	4121	MX
+gebenstorf	Gebenstorf		47.481	8.239	4100	CH
+broadview court	Broadview Court		22.243	114.166	4087	HK
+нова ушиця	Nova Ushytsya	Нова Ушиця	48.837	27.271	4075	UA
+новая ушица	Nova Ushytsya	Новая Ушица	48.837	27.271	4075	UA
+al awja	Al ‘Awjā		31.951	35.468	4067	PS
+oak view	Oak View		34.400	-119.300	4066	US
+courseulles sur mer	Courseulles-sur-Mer		49.330	-0.456	4061	FR
+le thillot	Le Thillot		47.879	6.763	4032	FR
+chianchitta trappitello	Chianchitta-Trappitello		37.830	15.251	4029	IT
+брезник	Breznik	Брезник	42.741	22.907	4020	BG
+racines ratschings	Racines - Ratschings		46.882	11.378	4010	IT
+columbus	Columbus		45.265	-93.050	4007	US
+canaoalan	Canaoalan		16.029	120.296	4005	PH
+king shan court	King Shan Court		22.342	114.210	3999	HK
+villers bretonneux	Villers-Bretonneux		49.868	2.517	3996	FR
+saint hilaire de brethmas	Saint-Hilaire-de-Brethmas		44.081	4.125	3992	FR
+west columbia	West Columbia		29.144	-95.645	3935	US
+ανδρος	Andros	Άνδρος	37.837	24.937	3918	GR
+双港	Shuanggang	双港	39.044	117.310	3914	CN
+chiapetta	Chiapetta		-27.923	-53.941	3913	BR
+cochamo	Cochamó		-41.498	-72.308	3908	CL
+ka lung court	Ka Lung Court		22.249	114.139	3906	HK
+zanzansso	Zanzansso		7.374	-3.878	3890	CI
+le thillay	Le Thillay		49.007	2.472	3887	FR
+bol shoye selo	Bol’shoye Selo		57.718	38.933	3885	RU
+al awinat	Al ‘Awinat		25.781	10.561	3881	LY
+colunga	Colunga		43.485	-5.270	3868	ES
+bretcu	Breţcu		46.050	26.300	3866	RO
+chiapilla	Chiapilla		16.570	-92.720	3809	MX
+chesterfield court house	Chesterfield Court House		37.377	-77.505	3808	US
+chiaravalle centrale	Chiaravalle Centrale		38.679	16.409	3795	IT
+greve in chianti	Greve in Chianti		43.585	11.317	3792	IT
+fal	Fāl		27.630	52.700	3757	IR
+igalo	Igalo		42.460	18.506	3754	ME
+ανδραβιδα	Andravída	Ανδραβίδα	37.906	21.269	3753	GR
+breteuil	Breteuil		48.833	0.917	3714	FR
+canauay	Canauay		9.065	123.052	3712	PH
+بيت سوريك	Bayt Sūrīk	بيت سوريك	31.824	35.149	3705	PS
+maunawili	Maunawili		21.373	-157.771	3697	US
+raciu	Râciu		46.683	24.400	3694	RO
+courtenay	Courtenay		48.039	3.059	3688	FR
+周参見	Susami	周参見	33.550	135.500	3685	JP
+saint columb major	Saint Columb Major		50.432	-4.943	3679	GB
+衙口村	Yakoucun	衙口村	24.672	118.637	3660	CN
+rusko selo	Rusko Selo		45.763	20.571	3657	RS
+columbus	Columbus		29.707	-96.540	3629	US
+արտենի	Arteni	Արտենի	40.297	43.767	3625	AM
+courtown	Courtown		52.644	-6.229	3591	IE
+zanzra	Zanzra		7.480	-6.211	3580	CI
+buyo	Buyo		13.114	123.867	3579	PH
+ravno selo	Ravno Selo		45.450	19.621	3574	RS
+saint brice courcelles	Saint-Brice-Courcelles		49.267	3.983	3570	FR
+دير بلوط	Dayr Ballūţ	دير بلوط	32.066	35.025	3566	PS
+凤埔乡	Fengpu	凤埔乡	26.683	118.760	3560	CN
+al jafr	Al Jafr		30.318	36.178	3557	JO
+fu keung court	Fu Keung Court		22.340	114.185	3557	HK
+canala	Canala		-21.524	165.971	3538	NC
+canas de senhorim	Canas de Senhorim		40.500	-7.899	3509	PT
+мурмино	Murmino	Мурмино	54.604	40.055	3506	RU
+tung tao court	Tung Tao Court		22.282	114.225	3506	HK
+oak valley	Oak Valley		39.801	-75.162	3483	US
+forno canavese	Forno Canavese		45.343	7.590	3438	IT
+αγιος νικολαος	Áyios Nikólaos	Άγιος Νικόλαος	38.421	23.648	3426	GR
+canalejas	Canalejas		19.976	-99.608	3417	MX
+canavieira	Canavieira		-7.688	-43.721	3414	BR
+kai tsui court	Kai Tsui Court		22.262	114.251	3379	HK
+san giusto canavese	San Giusto Canavese		45.315	7.810	3379	IT
+cocheren	Cocheren		49.144	6.856	3378	FR
+canada de cisneros	Cañada de Cisneros		19.696	-99.336	3369	MX
+maunatlala	Maunatlala		-22.597	27.630	3361	BW
+pavone canavese	Pavone Canavese		45.442	7.853	3361	IT
+vivier au court	Vivier-au-Court		49.733	4.829	3357	FR
+banatsko veliko selo	Banatsko Veliko Selo		45.820	20.608	3332	RS
+vordorf	Vordorf		52.365	10.520	3310	DE
+bretignolles sur mer	Bretignolles-sur-Mer		46.628	-1.857	3293	FR
+burbank	Burbank		46.200	-119.013	3291	US
+մուսալեռ	Musaler	Մուսալեռ	40.156	44.378	3287	AM
+canada de bustos	Cañada de Bustos		20.906	-101.313	3275	MX
+pont canavese	Pont Canavese		45.421	7.600	3264	IT
+breteil	Breteil		48.145	-1.899	3242	FR
+tung chun court	Tung Chun Court		22.278	114.222	3242	HK
+canazas	Cañazas		8.320	-81.212	3219	PA
+olemps	Olemps		44.346	2.551	3208	FR
+bjorklinge	Björklinge		60.030	17.552	3186	SE
+jesewitz	Jesewitz		51.423	12.563	3174	DE
+amatlan de canas	Amatlán de Cañas		20.808	-104.405	3157	MX
+columbus	Columbus		37.169	-94.844	3146	US
+elisiario	Elisiário		-21.166	-49.112	3138	BR
+μεγαλη παναγια	Megáli Panagía	Μεγάλη Παναγία	40.445	23.680	3126	GR
+onkerzele	Onkerzele		50.782	3.911	3108	BE
+courroux	Courroux		47.361	7.374	3085	CH
+canada rosal	Cañada Rosal		37.599	-5.210	3071	ES
+usvyaty	Usvyaty		55.743	30.752	3060	RU
+арсаки	Arsaki	Арсаки	56.380	38.475	3059	RU
+yue fai court	Yue Fai Court		22.250	114.157	3025	HK
+canadian	Canadian		35.913	-100.382	3013	US
+gaozhuang	Gaozhuang		39.269	117.976	3011	CN
+san carlo canavese	San Carlo Canavese		45.245	7.606	3011	IT
+canaman	Canaman		13.648	123.170	3010	PH
+sayda	Şaydā		32.385	35.119	2988	PS
+les houches	Les Houches		45.893	6.806	2985	FR
+race course	Race Course		17.836	-77.285	2974	JM
+gloucester courthouse	Gloucester Courthouse		37.410	-76.527	2951	US
+south wave court	South Wave Court		22.245	114.166	2939	HK
+παναιτωλιο	Panaitólion	Παναιτώλιο	38.583	21.447	2935	GR
+παναιτωλιον	Panaitólion	Παναιτώλιον	38.583	21.447	2935	GR
+courchelettes	Courchelettes		50.340	3.059	2919	FR
+gleed	Gleed		46.658	-120.613	2906	US
+تلفيت	Talfīt	تلفيت	32.087	35.291	2906	PS
+burbure	Burbure		50.537	2.469	2898	FR
+ste anne	Ste. Anne		49.670	-96.650	2891	CA
+polotitlan de la ilustracion	Polotitlán de la Ilustración		20.224	-99.815	2881	MX
+stare selo	Stare Selo		51.613	27.131	2880	UA
+buyo	Buyo		13.681	123.473	2879	PH
+cochrane	Cochrane		-47.256	-72.570	2867	CL
+courcelles chaussy	Courcelles-Chaussy		49.109	6.402	2855	FR
+courville sur eure	Courville-sur-Eure		48.449	1.241	2820	FR
+radlje ob dravi	Radlje ob Dravi		46.615	15.225	2811	SI
+canakca	Çanakça		41.247	28.495	2807	TR
+ελατεια	Eláteia	Ελάτεια	38.628	22.765	2804	GR
+chiador	Chiador		-22.003	-43.058	2800	BR
+courmayeur	Courmayeur		45.797	6.969	2794	IT
+dertsen	Dertsen		48.336	22.683	2793	UA
+romano canavese	Romano Canavese		45.399	7.869	2792	IT
+canan norte	Canan Norte		15.910	120.478	2780	PH
+красна зорька	Krasna Zor'ka	Красна Зорька	45.134	34.040	2777	UA
+красная зорька	Krasna Zor'ka	Красная Зорька	45.134	34.040	2777	UA
+izbica kujawska	Izbica Kujawska		52.421	18.763	2771	PL
+marciano della chiana	Marciano della Chiana		43.305	11.786	2757	IT
+canadian lakes	Canadian Lakes		43.579	-85.302	2756	US
+بيت سيرا	Bayt Sīrā	بيت سيرا	31.888	35.046	2744	PS
+milyutinskaya	Milyutinskaya		48.628	41.669	2743	RU
+peccioli	Peccioli		43.550	10.717	2715	IT
+maure de bretagne	Maure-de-Bretagne		47.892	-1.992	2711	FR
+bykivnia	Bykivnia		50.473	30.671	2700	UA
+fay de bretagne	Fay-de-Bretagne		47.415	-1.792	2687	FR
+pozo canada	Pozo-Cañada		38.803	-1.735	2681	ES
+cour cheverny	Cour-Cheverny		47.510	1.456	2675	FR
+courtisols	Courtisols		48.987	4.517	2644	FR
+san pedro chiautzingo	San Pedro Chiautzingo		19.571	-98.789	2636	MX
+las grullas margen izquierda	Las Grullas Margen Izquierda		25.854	-109.329	2628	MX
+canadas de obregon	Cañadas de Obregón		21.149	-102.687	2625	MX
+cochoapa el grande	Cochoapa el Grande		17.192	-98.455	2610	MX
+woodhaven court	Woodhaven Court		46.117	-64.867	2608	CA
+anacleto canabal 3ra seccion	Anacleto Canabal 3ra. Sección		18.018	-92.990	2589	MX
+colucan	Colucan		18.509	-98.481	2577	MX
+հայթաղ	Haytagh	Հայթաղ	40.180	44.233	2527	AM
+vouani	Vouani		-12.244	44.374	2513	KM
+santa elisabetta	Santa Elisabetta		37.432	13.554	2505	IT
+sutton courtenay	Sutton Courtenay		51.641	-1.277	2467	GB
+bretzenheim	Bretzenheim		49.878	7.897	2455	DE
+juigne sur loire	Juigné sur Loire		47.407	-0.476	2412	FR
+golasecca	Golasecca		45.698	8.661	2404	IT
+złotniki kujawskie	Złotniki Kujawskie		52.899	18.146	2400	PL
+manzana quinta la canada	Manzana Quinta (La Cañada)		19.542	-99.603	2393	MX
+timmonsville	Timmonsville		34.135	-79.940	2378	US
+selongey	Selongey		47.588	5.185	2348	FR
+colugna	Colugna		46.091	13.203	2346	IT
+courlay	Courlay		46.779	-0.568	2330	FR
+courrendlin	Courrendlin		47.339	7.372	2314	CH
+bretteville l orgueilleuse	Bretteville-l'Orgueilleuse		49.212	-0.514	2298	FR
+columbia	Columbia		38.036	-120.401	2297	US
+gebesee	Gebesee		51.115	10.935	2287	DE
+timmerlah	Timmerlah		52.239	10.450	2282	DE
+chianchitta pallio	Chianchitta-Pallio		37.821	15.253	2267	IT
+courtetelle	Courtételle		47.341	7.318	2248	CH
+san antonio canada	San Antonio Cañada		18.516	-97.294	2242	MX
+sayda	Sayda		50.711	13.422	2235	DE
+las canadas	Las Cañadas		20.297	-101.978	2223	MX
+serquigny	Serquigny		49.109	0.710	2216	FR
+san giorgio canavese	San Giorgio Canavese		45.336	7.798	2214	IT
+cournonsec	Cournonsec		43.549	3.706	2205	FR
+cagnac les mines	Cagnac-les-Mines		43.985	2.141	2195	FR
+mur de bretagne	Mûr-de-Bretagne		48.201	-2.986	2183	FR
+mank	Mank		48.110	15.339	2178	AT
+m gbasso	M'Gbasso		5.446	-2.887	2167	CI
+canadensis	Canadensis		41.192	-75.251	2164	US
+canajoharie	Canajoharie		42.906	-74.572	2163	US
+maunabo	Maunabo		18.007	-65.899	2154	PR
+canaveral	Cañaveral		14.984	-88.025	2137	HN
+menou	Ménou		6.456	-4.656	2137	CI
+παναγια ανθουσης	Anthoúsa	Παναγιά Ανθούσης	38.025	23.876	2132	GR
+strada in chianti	Strada in Chianti		43.659	11.297	2128	IT
+富岡町	Tomioka	富岡町	37.333	141.017	2128	JP
+стојаково	Stojakovo	Стојаково	41.156	22.578	2125	MK
+stare selo	Stare Selo		49.708	24.193	2119	UA
+canada de caracheo	Cañada de Caracheo		20.375	-100.948	2109	MX
+anitrella chiaiamari	Anitrella-Chiaiamari		41.638	13.548	2108	IT
+courgenay	Courgenay		47.405	7.125	2106	CH
+canaan	Canaan		44.762	-69.561	2097	US
+стара ушиця	Stara Ushytsya	Стара Ушиця	48.594	27.075	2097	UA
+старая ушица	Stara Ushytsya	Старая Ушица	48.594	27.075	2097	UA
+canale monterano	Canale Monterano		42.136	12.103	2080	IT
+stare selo	Stare Selo		50.826	34.809	2079	UA
+san jose casas caidas	San José Casas Caídas		20.421	-102.441	2067	MX
+columbus grove	Columbus Grove		40.919	-84.057	2063	US
+columbus	Columbus		45.637	-109.252	2042	US
+þorlakshofn	Þorlákshöfn		63.856	-21.383	2037	IS
+ալաշկերտ	Alashkert	Ալաշկերտ	40.107	44.051	2034	AM
+nova canaa paulista	Nova Canaã Paulista		-20.386	-50.949	2032	BR
+novyi bykiv	Novyi Bykiv		50.601	31.672	2024	UA
+torfou	Torfou		47.037	-1.116	2023	FR
+cagno	Cagno		45.811	8.917	2004	IT
+menole	Ménolé		4.680	-6.831	1984	CI
+radley	Radley		51.687	-1.240	1979	GB
+jesenice	Jesenice		43.462	16.602	1978	HR
+αγιος νικολαος	Ágios Nikólaos	Άγιος Νικόλαος	40.249	23.696	1965	GR
+paseo de las canadas	Paseo de las Cañadas		20.621	-103.198	1963	MX
+canada de madero	Cañada de Madero		19.965	-99.394	1960	MX
+columbia city	Columbia City		45.890	-122.807	1958	US
+брезово	Brezovo	Брезово	42.347	25.076	1947	BG
+chiatipan	Chiatipán		21.021	-98.527	1942	MX
+lisky	Lisky		45.463	29.486	1931	UA
+kujanaq	Kūjanaq		38.491	47.511	1920	IR
+soshychne	Soshychne		51.471	24.879	1917	UA
+پير بلوط	Pīr Balūţ	پير بلوط	32.412	50.708	1916	IR
+chozas de canales	Chozas de Canales		40.100	-4.043	1912	ES
+bykivka	Bykivka		50.293	27.983	1911	UA
+harbour breton	Harbour Breton		47.483	-55.798	1898	CA
+jesenik nad odrou	Jeseník nad Odrou		49.612	17.905	1898	CZ
+kiszkowo	Kiszkowo		52.589	17.266	1893	PL
+saint erme outre et ramecourt	Saint-Erme-Outre-et-Ramecourt		49.515	3.841	1885	FR
+темрюк	Temriuk	Темрюк	47.265	36.980	1876	UA
+canaries	Canaries		13.902	-61.065	1862	LC
+columbus junction	Columbus Junction		41.280	-91.361	1860	US
+santa cruz acapa	Santa Cruz Acapa		18.406	-97.326	1859	MX
+kywe lu aing	Kywe Lu Aing		16.635	96.124	1858	MM
+liskow	Lisków		51.833	18.398	1858	PL
+sens de bretagne	Sens-de-Bretagne		48.333	-1.536	1851	FR
+sainte reine de bretagne	Sainte-Reine-de-Bretagne		47.441	-2.194	1829	FR
+arimis	Arimís		14.783	-86.000	1817	HN
+кои чокрак	Hryhorivka	Кой Чокрак	46.290	33.734	1814	UA
+ανδρουσα	Androúsa	Ανδρούσα	37.110	21.943	1800	GR
+golaiesti	Golăiești		47.233	27.700	1783	RO
+torfyanoy	Torfyanoy		58.492	49.198	1775	RU
+burbage	Burbage		51.352	-1.671	1772	GB
+chiassa tregozzano	Chiassa-Tregozzano		43.513	11.891	1767	IT
+ديرستان	Dayrestān	ديرستان	26.746	55.935	1764	IR
+gokdere	Gökdere		37.033	30.900	1763	TR
+cana chapeton	Cana Chapetón		19.607	-71.257	1758	DO
+nove selo	Nove Selo		48.118	22.886	1741	UA
+aiglemont	Aiglemont		49.780	4.765	1725	FR
+canach	Canach		49.607	6.326	1722	LU
+giovi ponte alla chiassa	Giovi-Ponte alla Chiassa		43.526	11.866	1715	IT
+saint pierre la cour	Saint-Pierre-la-Cour		48.115	-1.026	1711	FR
+shyamnagar	Shyāmnagar		23.244	89.194	1709	BD
+courchevel	Courchevel		45.415	6.636	1700	FR
+ursk	Ursk		54.454	85.400	1700	RU
+aiglsbach	Aiglsbach		48.692	11.708	1677	DE
+kværndrup	Kværndrup		55.178	10.525	1673	DK
+courmelles	Courmelles		49.346	3.312	1671	FR
+космынино	Kosmynino	Космынино	57.582	40.764	1670	RU
+san juan juquila mixes	San Juan Juquila Mixes		16.936	-95.918	1668	MX
+le temple de bretagne	Le Temple-de-Bretagne		47.329	-1.791	1665	FR
+vordemwald	Vordemwald		47.276	7.901	1661	CH
+soerendonk	Soerendonk		51.301	5.575	1660	NL
+cagny	Cagny		49.146	-0.256	1653	FR
+salkove	Salkove		48.257	29.983	1651	UA
+gaozeng	Gaozeng		25.802	108.938	1650	CN
+petzenkirchen	Petzenkirchen		48.147	15.155	1648	AT
+sauze vaussais	Sauzé-Vaussais		46.134	0.107	1640	FR
+chiaramonti	Chiaramonti		40.748	8.821	1639	IT
+chiarano	Chiarano		45.730	12.572	1639	IT
+dekokaha	Dékokaha		9.655	-5.180	1637	CI
+canada del tabaco	Cañada del Tabaco		21.710	-105.354	1636	MX
+jesenice	Jesenice		50.097	13.469	1635	CZ
+canamero	Cañamero		39.380	-5.389	1626	ES
+columbus	Columbus		31.828	-107.640	1625	US
+acapetlahuaya	Acapetlahuaya		18.418	-100.072	1618	MX
+brette les pins	Brette-les-Pins		47.912	0.336	1618	FR
+thil	Thil		49.473	5.908	1618	FR
+courcelles sur seine	Courcelles-sur-Seine		49.183	1.360	1601	FR
+内坑镇	Neikeng	内坑镇	24.785	118.460	1600	CN
+raciazek	Raciążek		52.856	18.813	1600	PL
+raciu	Raciu		44.818	25.441	1581	RO
+ایده لو	Īdahlū	ایده لو	35.343	48.457	1580	IR
+novo selo	Novo Selo		44.162	22.784	1574	BG
+bretteville sur laize	Bretteville-sur-Laize		49.045	-0.326	1572	FR
+lit et mixe	Lit-et-Mixe		44.032	-1.257	1571	FR
+niwiska	Niwiska		50.225	21.630	1560	PL
+sainte elisabeth	Sainte-Élisabeth		46.095	-73.352	1559	CA
+isla de canas	Isla de Cañas		-22.899	-64.665	1548	AR
+perla de acapulco	Perla de Acapulco		16.796	-91.478	1527	MX
+san rafael petzal	San Rafael Petzal		15.405	-91.665	1525	GT
+космач	Kosmach	Космач	48.750	24.370	1517	UA
+la canada	La Cañada		19.486	-99.599	1512	MX
+courfaivre	Courfaivre		47.335	7.282	1508	CH
+barrio de canales	Barrio de Canales		19.373	-99.376	1505	MX
+magny cours	Magny-Cours		46.883	3.150	1501	FR
+anton yevka	Anton’yevka		51.996	83.974	1500	RU
+courriere	Courrière		50.380	4.986	1496	BE
+bjorko	Björkö		57.732	11.679	1495	SE
+reek	Reek		51.746	5.682	1495	NL
+canaro	Canaro		44.934	11.675	1494	IT
+salkımbagı	Salkımbağı		37.828	38.574	1488	TR
+велика рублівка	Velyka Rublivka	Велика Рублівка	49.896	34.801	1485	UA
+куяльник	Kuyalnyk	Куяльник	47.730	29.562	1482	UA
+jesenwang	Jesenwang		48.167	11.133	1480	DE
+stara kiszewa	Stara Kiszewa		53.990	18.170	1480	PL
+bocchigliero	Bocchigliero		39.419	16.751	1474	IT
+xicotencatl	Xicoténcatl		17.517	-92.704	1474	MX
+حسن رود	Ḩasan Rūd	حسن رود	37.446	49.622	1466	IR
+courcy	Courcy		49.324	4.003	1453	FR
+novo selo	Novo Selo		44.670	19.345	1452	RS
+castelnuovo bocca d adda	Castelnuovo Bocca d'Adda		45.111	9.864	1433	IT
+coursac	Coursac		45.129	0.638	1429	FR
+cagny	Cagny		49.862	2.343	1427	FR
+stearns	Stearns		36.699	-84.477	1416	US
+canada de guadarrama	Cañada de Guadarrama		19.313	-99.790	1414	MX
+чавдар	Chavdar	Чавдар	42.650	24.050	1398	BG
+la canada	La Cañada		19.996	-99.241	1397	MX
+chiaverano	Chiaverano		45.499	7.903	1396	IT
+cours de pile	Cours-de-Pile		44.841	0.545	1395	FR
+canas	Cañas		23.742	-103.245	1393	MX
+courpalay	Courpalay		48.649	2.961	1391	FR
+gol abbas	Gol ‘Abbās		35.365	51.661	1391	IR
+laplje selo	Laplje Selo		42.597	21.141	1387	XK
+canada de negros	Cañada de Negros		20.927	-101.921	1385	MX
+goenie	Goénié		7.105	-7.471	1379	CI
+houlbec cocherel	Houlbec-Cocherel		49.074	1.366	1378	FR
+columbus air force base	Columbus Air Force Base		33.632	-88.452	1373	US
+racice pistovice	Račice-Pístovice		49.276	16.881	1369	CZ
+bretoncelles	Bretoncelles		48.431	0.888	1367	FR
+castellina in chianti	Castellina in Chianti		43.464	11.290	1365	IT
+columbine valley	Columbine Valley		39.601	-105.032	1360	US
+niplou	Niplou		4.797	-7.394	1359	CI
+timmernabben	Timmernabben		56.967	16.433	1357	SE
+улахан ан	Ulakhan-An	Улахан-Ан	61.301	128.261	1354	RU
+vorderthiersee	Vorderthiersee		47.583	12.100	1348	AT
+bretenoux	Bretenoux		44.915	1.838	1346	FR
+rovinjsko selo	Rovinjsko Selo		45.106	13.716	1339	HR
+niendele segbere	Niendélé-Ségbéré		8.596	-4.579	1336	CI
+hruzko zorianske	Hruzko-Zorianske		47.944	38.087	1333	UA
+чартамлык	Chortomlyk	Чартамлык	47.624	34.141	1332	UA
+chiaucingo	Chiaucingo		17.741	-98.697	1331	MX
+court	Court		47.240	7.337	1328	CH
+meson nuevo canada de la magdalena	Mesón Nuevo (Cañada de la Magdalena)		19.815	-101.166	1324	MX
+canada de ramirez	Cañada de Ramírez		20.297	-101.963	1320	MX
+novo selo rok	Novo Selo Rok		46.428	16.462	1320	HR
+cochstedt	Cochstedt		51.882	11.411	1311	DE
+lubien kujawski	Lubień Kujawski		52.406	19.164	1293	PL
+staro petrovo selo	Staro Petrovo Selo		45.231	17.520	1277	HR
+bretteville du grand caux	Bretteville-du-Grand-Caux		49.667	0.400	1271	FR
+canaveral	Cañaveral		39.792	-6.391	1271	ES
+giv at ye arim	Giv‘at Ye‘arim		31.787	35.092	1271	IL
+ocina de sus	Ocina de Sus		45.201	25.599	1268	RO
+cana	Cana		36.590	-80.672	1254	US
+arimatea	Arimatea		17.341	-91.876	1251	MX
+courtland	Courtland		36.716	-77.068	1246	US
+רמות השבים	Ramat HaKovesh	רָמוֹת הַשָּׁבִים	32.217	34.938	1246	IL
+bjorneborg	Björneborg		59.241	14.249	1237	SE
+le theil de bretagne	Le Theil-de-Bretagne		47.920	-1.430	1237	FR
+juigne sur sarthe	Juigné-sur-Sarthe		47.864	-0.287	1232	FR
+elishama	Elishama‘		32.152	34.928	1229	IL
+niple	Niplé		9.487	-5.861	1218	CI
+menores	Menores		20.920	-101.395	1217	MX
+canaan	Canaan		42.027	-73.329	1212	US
+courzieu	Courzieu		45.743	4.571	1205	FR
+snug	Snug		-43.067	147.255	1203	AU
+colubro	Colubro		41.735	12.867	1196	IT
+chiaromonte	Chiaromonte		40.123	16.214	1191	IT
+rio canas abajo	Río Cañas Abajo		18.038	-66.468	1185	PR
+canada	Cañada		20.175	-99.188	1183	MX
+thilouze	Thilouze		47.224	0.580	1176	FR
+courcon	Courçon		46.244	-0.813	1173	FR
+whimple	Whimple		50.766	-3.357	1173	GB
+candia canavese	Candia Canavese		45.327	7.884	1165	IT
+courtelary	Courtelary		47.178	7.072	1163	CH
+panzano in chianti	Panzano in Chianti		43.544	11.314	1161	IT
+el canario	El Canario		20.157	-101.336	1157	MX
+kumdanlı	Kumdanlı		38.324	30.976	1156	TR
+mus	Mus		43.740	4.201	1150	FR
+villa elisa	Villa Elisa		19.686	-71.270	1143	DO
+cours les barres	Cours-les-Barres		47.025	3.032	1142	FR
+la courtine	La Courtine		45.701	2.263	1130	FR
+timmaspe	Timmaspe		54.140	9.894	1124	DE
+gaiole in chianti	Gaiole in Chianti		43.467	11.434	1122	IT
+kirnberg an der mank	Kirnberg an der Mank		48.072	15.322	1122	AT
+timmenrode	Timmenrode		51.771	11.006	1116	DE
+villa di chiavenna	Villa di Chiavenna		46.331	9.481	1116	IT
+la meilleraye de bretagne	La Meilleraye-de-Bretagne		47.560	-1.402	1113	FR
+cochranton	Cochranton		41.520	-80.048	1109	US
+eliseni	Eliseni		46.292	24.937	1104	RO
+menou	Menou		7.017	-5.216	1104	CI
+south canal	South Canal		41.177	-80.987	1100	US
+amelia court house	Amelia Court House		37.343	-77.981	1099	US
+las canas	Las Cañas		20.295	-101.418	1093	MX
+thilay	Thilay		49.873	4.808	1093	FR
+las canas	Las Cañas		18.566	-101.976	1076	MX
+平江口	Pingjiang	平江口	25.811	108.662	1076	CN
+courcelles les montbeliard	Courcelles-lès-Montbéliard		47.501	6.785	1073	FR
+la canada	La Cañada		19.499	-97.734	1073	MX
+canavaccio	Canavaccio		43.694	12.699	1072	IT
+seloignes	Seloignes		50.015	4.255	1070	BE
+serques	Serques		50.793	2.201	1061	FR
+courgevaux	Courgevaux		46.906	7.112	1057	CH
+canada de luque	Cañada de Luque		-30.735	-63.724	1054	AR
+yedandiekaha	Yédandiékaha		9.327	-4.942	1046	CI
+ch iauri	Ch’iauri		41.703	46.150	1044	GE
+cascina elisa	Cascina Elisa		45.604	8.800	1043	IT
+ایوند	Īvand	ایوند	38.349	46.117	1043	IR
+courcite	Courcité		48.306	-0.250	1042	FR
+courteilles	Courteilles		48.775	-0.199	1041	FR
+leone santa elisabetta	Leone-Santa Elisabetta		46.732	11.649	1041	IT
+de koog	De Koog		53.097	4.761	1040	NL
+bjorboholm	Björboholm		57.871	12.325	1036	SE
+bretteville	Bretteville		49.654	-1.529	1036	FR
+courlon sur yonne	Courlon-sur-Yonne		48.339	3.167	1036	FR
+thil	Thil		45.814	5.023	1036	FR
+la canada	La Cañada		17.070	-96.778	1033	MX
+αγιος ανδρεας	Ágios Andréas	Άγιος Ανδρέας	37.345	22.765	1033	GR
+νεα στυρα	Néa Stíra	Νέα Στύρα	38.179	24.208	1031	GR
+segbere	Ségbéré		8.444	-4.636	1030	CI
+saint trivier de courtes	Saint-Trivier-de-Courtes		46.460	5.078	1025	FR
+houck	Houck		35.283	-109.207	1024	US
+χαζναταρ	Chrysochórafa	Χαζνατάρ	41.181	23.236	1023	GR
+serqueux	Serqueux		49.632	1.540	1016	FR
+new columbia	New Columbia		41.041	-76.867	1013	US
+maungatapere	Maungatapere		-35.750	174.200	1007	NZ
+vorderthal	Vorderthal		47.122	8.902	1006	CH
+canazei	Canazei		46.476	11.769	1001	IT
+villanova canavese	Villanova Canavese		45.244	7.552	1001	IT
+columbus	Columbus		35.253	-82.197	994	US
+rewal	Rewal		54.081	15.015	959	PL
+chianni	Chianni		43.482	10.641	957	IT
+vordernberg	Vordernberg		47.488	14.994	923	AT
+vauda canavese superiore	Vauda Canavese Superiore		45.279	7.619	899	IT
+mankato	Mankato		39.787	-98.210	840	US
+columbia	Columbia		35.918	-76.252	832	US
+fiorano canavese	Fiorano Canavese		45.468	7.834	828	IT
+canaveral	Cañaveral		8.517	-80.430	827	PA
+аксюру конрат	Kondratyevo	Аксюру́-Конра́т	45.631	34.474	803	UA
+orio canavese	Orio Canavese		45.329	7.860	800	IT
+макеевка	Makiyivka	Макеевка	50.667	31.828	794	UA
+gola	Gola		46.196	17.058	779	HR
+canale d agordo	Canale d'Agordo		46.357	11.914	718	IT
+palazzo canavese	Palazzo Canavese		45.460	7.978	709	IT
+radda in chianti	Radda in Chianti		43.485	11.374	708	IT
+xicotlan	Xicotlán		18.059	-98.525	706	MX
+gornje jesenje	Gornje Jesenje		46.206	15.912	669	HR
+santa cruz de los canamos	Santa Cruz de los Cáñamos		38.638	-2.866	637	ES
+lac des aigles	Lac-des-Aigles		47.990	-68.678	629	CA
+canamares	Cañamares		40.452	-2.240	623	ES
+rocca canavese	Rocca Canavese		45.309	7.579	605	IT
+cochabamba	Cochabamba		-9.095	-76.837	588	PE
+chiara	Chiara		-13.867	-73.669	566	PE
+barone canavese	Barone Canavese		45.326	7.873	547	IT
+charlotte court house	Charlotte Court House		37.057	-78.638	530	US
+cocharcas	Cocharcas		-13.611	-73.739	529	PE
+torre canavese	Torre Canavese		45.392	7.760	510	IT
+cochas	Cochas		-11.660	-75.102	488	PE
+perosa canavese	Perosa Canavese		45.397	7.831	484	IT
+san martino canavese	San Martino Canavese		45.395	7.816	481	IT
+villar de canas	Villar de Cañas		39.779	-2.564	481	ES
+cochabamba	Cochabamba		-9.494	-77.859	470	PE
+salerano canavese	Salerano Canavese		45.458	7.851	446	IT
+cochea abajo	Cochea Abajo		8.507	-82.360	435	PA
+vico canavese	Vico Canavese		45.493	7.779	430	IT
+cochamarca	Cochamarca		-10.862	-77.129	424	PE
+canal san bovo	Canal San Bovo		46.157	11.730	409	IT
+canalejas del arroyo	Canalejas del Arroyo		40.368	-2.494	398	ES
+canaveras	Cañaveras		40.360	-2.396	397	ES
+columbia	Columbia		32.105	-92.078	382	US
+almendral de la canada	Almendral de la Cañada		40.185	-4.742	375	ES
+canas gordas	Cañas Gordas		8.747	-82.917	374	PA
+jafre	Jafre		42.073	3.011	368	ES
+canaveral	Cañaveral		-3.942	-80.651	351	PE
+fleccia chianavasso	Fleccia-Chianavasso		44.947	7.215	339	IT
+torrijo de la canada	Torrijo de la Cañada		41.473	-1.874	338	ES
+canar	Cáñar		36.927	-3.428	337	ES
+cossano canavese	Cossano Canavese		45.388	7.992	336	IT
+burbaguena	Burbáguena		41.018	-1.338	334	ES
+cagno	Cagnò		46.394	11.041	333	IT
+cagnano amiterno	Cagnano Amiterno		42.457	13.228	330	IT
+cervera de la canada	Cervera de la Cañada		41.433	-1.736	328	ES
+chiara	Chiara		-13.273	-74.206	328	PE
+canaris	Cañaris		-6.045	-79.265	323	PE
+canada del hoyo	Cañada del Hoyo		39.967	-1.900	321	ES
+cerro cana	Cerro Caña		8.349	-81.615	319	PA
+canas	Cañas		7.448	-80.263	318	PA
+canalejas de penafiel	Canalejas de Peñafiel		41.525	-4.115	308	ES
+bretea romana	Bretea Română		45.661	23.017	301	RO
+bretstein	Bretstein		47.333	14.417	299	AT
+bretocino	Bretocino		41.884	-5.755	284	ES
+vorderhornbach	Vorderhornbach		47.370	10.539	277	AT
+chiauci	Chiauci		41.678	14.384	263	IT
+cochas	Cochas		-12.296	-76.160	262	PE
+bocco	Bocco		44.351	9.303	261	IT
+cochapeti	Cochapetí		-9.987	-77.646	255	PE
+chianche	Chianche		41.046	14.789	246	IT
+breto	Bretó		41.879	-5.739	236	ES
+chianocco	Chianocco		45.149	7.170	224	IT
+chiaulis	Chiaulis		46.389	12.992	202	IT
+pecco	Pecco		45.452	7.777	202	IT
+baldissero canavese	Baldissero Canavese		45.410	7.744	200	IT
+chialamberto	Chialamberto		45.363	7.344	200	IT
+canaveruelas	Cañaveruelas		40.400	-2.637	197	ES
+civitella in val di chiana	Civitella in Val di Chiana		43.417	11.723	185	IT
+ronco canavese	Ronco Canavese		45.501	7.547	177	IT
+zapardiel de la canada	Zapardiel de la Cañada		40.606	-5.338	157	ES
+jesenice	Jesenice		44.230	15.578	151	HR
+canas	Cañas		42.392	-2.846	142	ES
+el canafistulo	El Cañafístulo		7.621	-80.232	141	PA
+colungo	Colungo		42.171	0.068	133	ES
+parlasco	Parlasco		46.018	9.345	131	IT
+atalaya del canavate	Atalaya del Cañavate		39.519	-2.252	115	ES
+chia	Chía		42.521	0.466	114	ES
+canada de calatrava	Cañada de Calatrava		38.854	-4.021	106	ES
+cochamal	Cochamal		-6.406	-77.583	104	PE
+boccioleto	Boccioleto		45.830	8.113	99	IT
+canales de la sierra	Canales de la Sierra		42.142	-3.025	90	ES
+king and queen court house	King and Queen Court House		37.670	-76.877	85	US
+canada de benatanduz	Cañada de Benatanduz		40.579	-0.537	67	ES
+canales	Canales		41.003	-4.902	54	ES
+canada vellida	Cañada Vellida		40.708	-0.915	50	ES
+canamaque	Cañamaque		41.445	-2.238	43	ES
+klepece selo	Klepeće Selo		45.494	14.950	1	HR

@@ -1,0 +1,757 @@
+ATWN-SMALL	1	227
+caconda	Caconda		-13.736	15.062	15000	AO
+cacongo	Cacongo		-5.239	12.144	15000	AO
+胡川	Huchuan	胡川	34.926	106.147	14993	CN
+ixopo	Ixopo		-30.150	30.083	14929	ZA
+arriana	Arrianá		41.081	25.695	14905	GR
+araputanga	Araputanga		-15.471	-58.353	14854	BR
+fatehgarh	Fatehgarh		27.364	79.631	14847	IN
+oberndorf	Oberndorf		48.291	8.572	14740	DE
+уч коргон	Uch-Korgon	Уч-Коргон	40.229	72.059	14708	KG
+trou aux biches	Trou aux Biches		-20.033	57.550	14706	MU
+ふそう	Buzō	ぶぞう	35.841	139.671	14678	JP
+santo antonio dos lopes	Santo Antônio dos Lopes		-4.867	-44.367	14522	BR
+eustaquio lopez	Eustaquio Lopez		10.819	123.041	14408	PH
+zehak	Zehak		30.894	61.680	14324	IR
+तरवकर	Turuvekere	तुरुवेकेरे	13.164	76.666	14194	IN
+તરવકર	Turuvekere	તુરુવેકેરે	13.164	76.666	14194	IN
+தரவகர	Turuvekere	துருவேகெரே	13.164	76.666	14194	IN
+తరవకర	Turuvekere	తురువెకెరే	13.164	76.666	14194	IN
+ತರವಕರ	Turuvekere	ತುರುವೇಕೆರೆ	13.164	76.666	14194	IN
+misasi	Misasi		-3.000	33.083	14170	TZ
+misau	Misau		11.314	10.467	13957	NG
+cacolo	Cacolo		-10.145	19.266	13498	AO
+sao simao	São Simão		-21.479	-47.551	13442	BR
+룡강읍	Ryonggang-ŭp	룡강읍	38.856	125.424	13440	KP
+яя	Yaya	Яя	56.199	86.434	13238	RU
+værløse	Værløse		55.783	12.369	13197	DK
+stahnsdorf	Stahnsdorf		52.383	13.217	12964	DE
+неман	Neman	Неман	55.031	22.026	12507	RU
+dunetha	Dunetha		20.429	72.851	12470	IN
+oberhaching	Oberhaching		48.025	11.597	12470	DE
+arrigorriaga	Arrigorriaga		43.210	-2.886	12435	ES
+双龙镇	Shuanglongchang	双龙镇	30.132	107.721	12372	CN
+dar el barka	Dar el Barka		16.683	-14.700	12353	MR
+niefern oschelbronn	Niefern-Öschelbronn		48.917	8.783	12341	DE
+فنجان	Senjān	فنجان	34.053	49.621	12249	IR
+obernai	Obernai		48.463	7.481	12138	FR
+the mountain	The Mountain		19.331	-81.199	12028	KY
+fatehpur	Fatehpur		25.509	85.194	11982	IN
+barkly east	Barkly East		-30.968	27.596	11965	ZA
+puren	Purén		-38.033	-73.071	11815	CL
+rychnov nad kneznou	Rychnov nad Kněžnou		50.163	16.275	11693	CZ
+sao sebastiao do uatuma	São Sebastião do Uatumã		-2.565	-57.873	11670	BR
+barkly west	Barkly West		-28.535	24.522	11621	ZA
+sason	Sason		38.328	41.414	11403	TR
+oberschleißheim	Oberschleißheim		48.250	11.567	11290	DE
+barkhera kalan	Barkhera Kalān		28.452	79.807	11209	IN
+hanur	Hanūr		12.087	77.302	11066	IN
+sao sebastiao de lagoa de roca	São Sebastião de Lagoa de Roça		-7.106	-35.869	11040	BR
+勝間田	Katsumada	勝間田	35.033	134.117	10888	JP
+avelino lopes	Avelino Lopes		-10.137	-43.949	10866	BR
+کوهبنان	Kūhbanān	کوهبنان	31.410	56.283	10761	IR
+maxhutte haidhof	Maxhütte-Haidhof		49.200	12.092	10674	DE
+hanumantanpatti	Hanumantanpatti		9.786	77.317	10619	IN
+trou du nord	Trou du Nord		19.617	-72.024	10569	HT
+oulad yaich	Oulad Yaïch		32.435	-6.324	10560	MA
+oberderdingen	Oberderdingen		49.066	8.803	10515	DE
+sao sebastiao da grama	São Sebastião da Grama		-21.711	-46.821	10441	BR
+двубратскии	Dvubratskiy	Двубратский	45.239	39.805	10272	RU
+高野町	Takanomachi	高野町	36.165	138.483	10218	JP
+tori fatehpur	Tori-Fatehpur		25.455	79.114	10210	IN
+oberwil	Oberwil		47.514	7.558	10187	CH
+oberzent	Oberzent		49.568	8.974	10153	DE
+obernkirchen	Obernkirchen		52.272	9.129	10120	DE
+amesbury	Amesbury		51.175	-1.781	10116	GB
+oftersheim	Oftersheim		49.365	8.583	10100	DE
+sao sebastiao do maranhao	São Sebastião do Maranhão		-18.084	-42.571	10079	BR
+arapgir	Arapgir		39.041	38.495	10022	TR
+guia lopes da laguna	Guia Lopes da Laguna		-21.458	-56.114	9940	BR
+barkuhi	Barkuhi		22.190	78.705	9895	IN
+fate	Fate		32.942	-96.381	9847	US
+noria	Norīa		32.521	74.798	9662	IN
+usiacuri	Usiacurí		10.743	-74.976	9543	CO
+oberhausen rheinhausen	Oberhausen-Rheinhausen		49.274	8.472	9420	DE
+oprysheny	Oprysheny		48.053	26.027	9376	UA
+pureza	Pureza		-5.467	-35.556	9362	BR
+ettimadai	Ettimadai		10.891	76.909	9352	IN
+hurmantgokje	Hurmantgökje		38.073	58.017	9302	TM
+oberstdorf	Oberstdorf		47.407	10.279	9279	DE
+ong do	Ông Do		8.824	105.009	9253	VN
+lana	Lana		46.612	11.157	9244	IT
+reshetylivka	Reshetylivka		49.563	34.079	9240	UA
+paulo lopes	Paulo Lopes		-27.962	-48.684	9063	BR
+dialakoro	Dialakoro		8.192	-5.843	8979	CI
+lanark	Lanark		55.674	-3.782	8880	GB
+fateh pur beri	Fateh Pur Beri		28.458	77.179	8861	IN
+fatehabad	Fatehābād		31.381	75.100	8860	IN
+obernburg am main	Obernburg am Main		49.836	9.131	8853	DE
+sao sebastiao do oeste	São Sebastião do Oeste		-20.276	-45.005	8815	BR
+adolfo lopez mateos	Adolfo López Mateos		28.467	-107.300	8770	MX
+barkhan	Barkhan		29.898	69.526	8760	PK
+bolgar	Bolgar		54.974	49.031	8640	RU
+tazeh shahr	Tāzeh Shahr		38.176	44.692	8629	IR
+gueugnon	Gueugnon		46.604	4.063	8486	FR
+arapora	Araporã		-18.436	-49.185	8479	BR
+kunhegyes	Kunhegyes		47.367	20.633	8462	HU
+klippan	Klippan		56.136	13.131	8411	SE
+finkenstein am faaker see	Finkenstein am Faaker See		46.561	13.871	8406	AT
+oberkochen	Oberkochen		48.784	10.105	8373	DE
+oberlin	Oberlin		41.294	-82.217	8350	US
+novi knezevac	Novi Kneževac		46.050	20.100	8166	RS
+ottobeuren	Ottobeuren		47.941	10.300	8095	DE
+sao sebastiao da amoreira	São Sebastião da Amoreira		-23.465	-50.761	8063	BR
+araponga	Araponga		-20.667	-42.521	8048	BR
+oberstenfeld	Oberstenfeld		49.026	9.321	8046	DE
+sao sebastiao do alto	São Sebastião do Alto		-21.957	-42.135	7999	BR
+obersiggenthal	Obersiggenthal		47.487	8.297	7990	CH
+buarcos	Buarcos		40.166	-8.877	7865	PT
+oberwart	Oberwart		47.290	16.206	7799	AT
+barkot	Barkot		30.809	78.206	7725	IN
+fateh nangal	Fateh Nangal		31.945	75.319	7721	IN
+oberriet	Oberriet		47.321	9.568	7675	CH
+oberentfelden	Oberentfelden		47.356	8.046	7553	CH
+dunellen	Dunellen		40.589	-74.472	7431	US
+monticello conte otto	Monticello Conte Otto		45.598	11.572	7361	IT
+ober saulheim	Ober-Saulheim		49.864	8.135	7325	DE
+nyrob	Nyrob		60.733	56.720	7314	RU
+bermuda dunes	Bermuda Dunes		33.743	-116.289	7282	US
+daganzo de arriba	Daganzo de Arriba		40.543	-3.455	7242	ES
+sa idabad	Sa‘īdābād		35.734	51.701	7200	IR
+oberstaufen	Oberstaufen		47.556	10.022	7190	DE
+ita	Itá		-27.278	-52.327	7067	BR
+san pedro arriba	San Pedro Arriba		19.484	-99.564	7040	MX
+obertraubling	Obertraubling		48.967	12.167	7037	DE
+idabel	Idabel		33.896	-94.826	7007	US
+oberkassel	Oberkassel		50.714	7.166	7000	DE
+arrifes	Arrifes		37.767	-25.700	6981	PT
+тасқала	Tasqala	Тасқала	51.111	50.295	6980	KZ
+сянно	Senno	Сянно	54.812	29.701	6974	BY
+tazedurmus	Täzedurmuş		37.933	58.585	6945	TM
+arrifana	Arrifana		40.916	-8.497	6927	PT
+knezha	Knezha		43.500	24.083	6889	BG
+viola	Viola		41.136	-74.082	6868	US
+knezevo	Kneževo		44.491	17.382	6866	BA
+rahm	Rahm		51.524	7.387	6820	DE
+oberlungwitz	Oberlungwitz		50.782	12.708	6794	DE
+東中	Higashinaka	東中	34.019	135.185	6781	JP
+вінницькі хутори	Vinnytski Khutory	Вінницькі Хутори	49.207	28.555	6770	UA
+макраус	Mokrous	Макраус	51.238	47.514	6738	RU
+piława gorna	Piława Górna		50.684	16.744	6736	PL
+reshetikha	Reshetikha		56.216	43.288	6710	RU
+air force academy	Air Force Academy		38.994	-104.864	6680	US
+ponciano arriaga	Ponciano Arriaga		22.262	-98.590	6665	MX
+ліпауцы	Lipovtsy	Ліпаўцы	44.200	131.723	6581	RU
+oberthal	Oberthal		49.513	7.084	6581	DE
+丰州	Fengzhou	丰州	24.958	118.534	6500	CN
+токаревка	Tokaryovka	Токаревка	52.000	41.150	6468	RU
+съединение	Saedinenie	Съединение	42.267	24.550	6427	BG
+obergunzburg	Obergünzburg		47.845	10.418	6424	DE
+misasa	Misasa		35.410	133.895	6407	JP
+sao sebastiao da bela vista	São Sebastião da Bela Vista		-22.159	-45.754	6387	BR
+коивисто	Primorsk	Коивисто	60.366	28.606	6334	RU
+dom expedito lopes	Dom Expedito Lopes		-6.959	-41.641	6320	BR
+haag in oberbayern	Haag in Oberbayern		48.162	12.179	6218	DE
+fatehpur	Fatehpur		33.492	74.106	6188	PK
+klipphausen	Klipphausen		51.068	13.514	6161	DE
+oberndorf bei salzburg	Oberndorf bei Salzburg		47.939	12.951	6102	AT
+доманевка	Domanivka	Доманевка	47.629	30.986	5972	UA
+доманивка	Domanivka	Доманивка	47.629	30.986	5972	UA
+доманівка	Domanivka	Доманівка	47.629	30.986	5972	UA
+ober morlen	Ober-Mörlen		50.373	8.691	5967	DE
+oberweimar	Oberweimar		50.965	11.348	5947	DE
+fatehpur chaurasi	Fatehpur Chaurāsi		26.789	80.265	5931	IN
+oberkotzau	Oberkotzau		50.262	11.935	5920	DE
+veragua arriba	Veragua Arriba		19.583	-70.333	5858	DO
+micheldorf in oberosterreich	Micheldorf in Oberösterreich		47.878	14.134	5854	AT
+oberengstringen	Oberengstringen		47.408	8.465	5805	CH
+trouville sur mer	Trouville-sur-Mer		49.366	0.080	5751	FR
+lipsko	Lipsko		51.160	21.649	5723	PL
+fatezh	Fatezh		52.090	35.859	5722	RU
+galaxia la noria	Galaxia la Noria		20.457	-103.419	5681	MX
+san victor arriba	San Víctor Arriba		19.477	-70.536	5624	DO
+oberuzwil	Oberuzwil		47.431	9.127	5616	CH
+gendt	Gendt		51.877	5.971	5590	NL
+lopez jaena	Lopez Jaena		10.848	123.414	5573	PH
+uznach	Uznach		47.224	8.983	5561	CH
+arapoema	Arapoema		-7.658	-49.064	5553	BR
+adolfo lopez mateos el tamarindo	Adolfo López Mateos (El Tamarindo)		24.896	-107.633	5546	MX
+adro	Adro		45.621	9.962	5535	IT
+bolgare	Bolgare		45.632	9.814	5440	IT
+oberboihingen	Oberboihingen		48.650	9.367	5435	DE
+san ildefonso	San Ildefonso		40.902	-4.007	5426	ES
+villa de arriaga	Villa de Arriaga		21.909	-101.382	5426	MX
+سنگ بار	Barf Anbār	سنگ بار	33.003	50.194	5382	IR
+oberwaltersdorf	Oberwaltersdorf		47.976	16.322	5353	AT
+lopez jaena	Lopez Jaena		6.476	124.698	5352	PH
+oberammergau	Oberammergau		47.598	11.067	5344	DE
+ភម អញចញរង	Anhchanh Rung	ភូមិ អញ្ចាញរូង	12.352	104.426	5322	KH
+taze eyyam	Täze eýýam		38.172	58.047	5196	TM
+alpatovo	Alpatovo		43.703	45.242	5192	RU
+山中	Yamanaka	山中	35.425	138.842	5179	JP
+oberthulba	Oberthulba		50.199	9.959	5151	DE
+bereni dialla	Béréni-Dialla		8.004	-6.861	5124	CI
+oberding	Oberding		48.317	11.850	5101	DE
+rahmatabad	Raḩmatābād		28.645	59.060	5055	IR
+tazehabad	Tāzehābād		36.632	51.485	5029	IR
+oberviechtach	Oberviechtach		49.458	12.417	5022	DE
+ettingen	Ettingen		47.482	7.547	4980	CH
+violet	Violet		29.896	-89.898	4973	US
+vodskov	Vodskov		57.109	10.022	4822	DK
+obersontheim	Obersontheim		49.057	9.899	4810	DE
+knezica	Knežica		45.105	16.677	4792	BA
+liloy	Liloy		8.114	122.659	4784	PH
+oberhausbergen	Oberhausbergen		48.606	7.688	4758	FR
+oberaudorf	Oberaudorf		47.648	12.172	4756	DE
+bray dunes	Bray-Dunes		51.078	2.517	4681	FR
+oberhaid	Oberhaid		50.126	11.805	4680	DE
+kampung air lanas	Kampung Air Lanas		5.776	101.885	4645	MY
+ဆတလင	Sar Ta Lin	ဆားတလင်း	17.062	96.308	4550	MM
+san ildefonso	San Ildefonso		19.997	-99.370	4423	MX
+tazewell	Tazewell		37.115	-81.520	4421	US
+oberrieden	Oberrieden		47.274	8.578	4413	CH
+san ildefonso	San Ildefonso		19.561	-99.786	4371	MX
+lopezville	Lopezville		26.238	-98.160	4333	US
+ofterdingen	Ofterdingen		48.417	9.033	4329	DE
+misano adriatico	Misano Adriatico		43.977	12.698	4325	IT
+oberteuringen	Oberteuringen		47.724	9.470	4304	DE
+oberpleis	Oberpleis		50.707	7.274	4285	DE
+sao sebastiao do tocantins	São Sebastião do Tocantins		-5.257	-48.200	4189	BR
+vodstroy	Vodstroy		48.842	44.558	4173	RU
+vadeni	Vădeni		45.367	27.933	4173	RO
+obertrum am see	Obertrum am See		47.937	13.077	4158	AT
+oberalm	Oberalm		47.700	13.100	4145	AT
+ober olm	Ober-Olm		49.937	8.189	4133	DE
+arapgala	Arapgala		37.346	59.530	4125	TM
+vihiers	Vihiers		47.146	-0.535	4118	FR
+токаревка	Tokarevka	Токаревка	50.116	73.160	4098	KZ
+fohorem	Fohorem		-9.284	125.089	4086	TL
+mogglingen	Mögglingen		48.823	9.963	4085	DE
+tazeh qal eh	Tāzeh Qal‘eh		37.136	46.068	4058	IR
+катюжанка	Katiuzhanka	Катюжанка	50.806	30.138	4046	UA
+oberrohrdorf	Oberrohrdorf		47.418	8.320	4001	CH
+the meadows	The Meadows		27.362	-82.469	3994	US
+lopera	Lopera		37.945	-4.215	3986	ES
+gendringen	Gendringen		51.873	6.376	3880	NL
+ein naquba	‘Ein Naqūbā		31.794	35.121	3849	IL
+obernzell	Obernzell		48.555	13.637	3843	DE
+新下川	Shinshimokawa	新下川	44.245	142.677	3836	JP
+estero del idolo	Estero del Ídolo		20.890	-97.659	3833	MX
+arriate	Arriate		36.800	-5.141	3821	ES
+tireo arriba	Tireo Arriba		18.935	-70.689	3816	DO
+violetbank d	Violetbank D		-24.737	31.016	3815	ZA
+нема	Nema	Нема	57.507	50.501	3797	RU
+hanusovce nad toplou	Hanušovce nad Topľou		49.027	21.504	3782	SK
+oberschona	Oberschöna		50.898	13.254	3764	DE
+lehota pod vtacnikom	Lehota pod Vtáčnikom		48.691	18.599	3751	SK
+las norias de ojocaliente	Las Norias de Ojocaliente		21.889	-102.217	3741	MX
+tabara arriba	Tábara Arriba		18.570	-70.880	3736	DO
+los algarrobos arriba	Los Algarrobos Arriba		8.520	-82.425	3727	PA
+aix noulette	Aix-Noulette		50.426	2.706	3717	FR
+violaines	Violaines		50.542	2.789	3716	FR
+oberrot	Oberrot		49.014	9.667	3713	DE
+laidley	Laidley		-27.633	152.393	3711	AU
+palmar arriba	Palmar Arriba		19.540	-70.738	3700	DO
+lopez	López		2.433	-76.800	3699	CO
+отрадно кубанское	Otrado-Kubanskoye	Отрадно-Кубанское	45.244	40.841	3697	RU
+отрадо кубанское	Otrado-Kubanskoye	Отрадо-Кубанское	45.244	40.841	3697	RU
+dunean	Dunean		34.825	-82.419	3671	US
+ober grafendorf	Ober-Grafendorf		48.150	15.545	3668	AT
+ca tiepolo	Ca' Tiepolo		44.949	12.339	3666	IT
+barkhamsted	Barkhamsted		41.929	-72.914	3647	US
+barkewol	Barkéwol		16.640	-12.498	3622	MR
+rio verde arriba	Río Verde Arriba		19.316	-70.566	3613	DO
+մարգահովիտ	Margahovit	Մարգահովիտ	40.734	44.685	3601	AM
+abzakovo	Abzakovo		53.829	58.593	3600	RU
+木西合乡	Muxihe	木西合乡	33.757	101.245	3578	CN
+lopez jaena	Lopez Jaena		8.553	123.761	3575	PH
+oberjettingen	Oberjettingen		48.575	8.776	3571	DE
+ottope	Ottopé		5.698	-4.317	3567	CI
+oberglatt	Oberglatt		47.476	8.519	3564	CH
+klipplaat	Klipplaat		-33.019	24.341	3554	ZA
+liloan	Liloan		10.158	125.118	3549	PH
+mbala	Mbala		9.357	-6.073	3544	CI
+tlmace	Tlmače		48.289	18.532	3542	SK
+arapua	Arapuã		-24.316	-51.787	3527	BR
+loperhet	Loperhet		48.375	-4.306	3524	FR
+liloan	Liloan		11.044	124.551	3521	PH
+oberaula	Oberaula		50.850	9.467	3481	DE
+amesti	Amesti		36.964	-121.779	3478	US
+кама	Kama	Кама	56.305	54.094	3439	RU
+ar rihiyah	Ar Rīḩīyah		31.470	35.078	3369	PS
+didi lilo	Didi Lilo		41.736	44.965	3349	GE
+alizai	Alizai		33.536	70.346	3334	PK
+annino	Annino		59.771	30.056	3315	RU
+高野町	Kōya	高野町	34.213	135.622	3279	JP
+sao sebastiao do umbuzeiro	São Sebastião do Umbuzeiro		-8.152	-37.010	3279	BR
+sa idabad	Sa‘īdābād		38.565	45.023	3255	IR
+oberon	Oberon		-33.704	149.859	3234	AU
+oberkirch	Oberkirch		47.156	8.116	3228	CH
+oberperfuss	Oberperfuss		47.245	11.248	3221	AT
+san ildefonso tultepec	San Ildefonso Tultepec		20.144	-99.958	3204	MX
+кубанскии	Kubanskiy	Кубанский	45.929	40.581	3200	RU
+reshetnikovo	Reshetnikovo		56.450	36.567	3192	RU
+куба таба	Kuba-Taba	Куба-Таба	43.776	43.443	3179	RU
+oberwesel	Oberwesel		50.108	7.725	3128	DE
+oberhoffen sur moder	Oberhoffen-sur-Moder		48.784	7.863	3119	FR
+gipf oberfrick	Gipf-Oberfrick		47.499	8.005	3102	CH
+lanai city	Lanai City		20.828	-156.924	3102	US
+themar	Themar		50.505	10.615	3083	DE
+bemfica	Bemfica		39.143	-8.687	3067	PT
+баи хаак	Bay-Khaak	Бай-Хаак	51.161	94.464	3058	RU
+баи хак	Bay-Khaak	Бай-Хак	51.161	94.464	3058	RU
+trouy	Trouy		47.012	2.360	3030	FR
+oberriexingen	Oberriexingen		48.927	9.027	3029	DE
+oberndorf an der melk	Oberndorf an der Melk		48.063	15.219	2980	AT
+кубачи	Kubachi	Кубачи	42.086	47.603	2977	RU
+oberelsbach	Oberelsbach		50.441	10.117	2970	DE
+obermichelbach	Obermichelbach		49.531	10.909	2970	DE
+new tazewell	New Tazewell		36.443	-83.600	2957	US
+obertyn	Obertyn		48.700	25.169	2957	UA
+ban wat bot	Ban Wat Bot		14.036	101.335	2922	TH
+oberreichenbach	Oberreichenbach		48.733	8.667	2922	DE
+oberried	Oberried		47.933	7.950	2904	DE
+oberburg	Oberburg		47.037	7.627	2901	CH
+stahlavy	Šťáhlavy		49.676	13.504	2894	CZ
+lanao	Lanao		11.256	124.024	2875	PH
+obermeilen	Obermeilen		47.266	8.656	2871	CH
+san juan pan de arriba	San Juan Pan de Arriba		21.472	-100.919	2867	MX
+oberdiessbach	Oberdiessbach		46.841	7.617	2860	CH
+hanusovice	Hanušovice		50.080	16.936	2837	CZ
+san antonio alpanocan	San Antonio Alpanocan		18.877	-98.711	2828	MX
+тпиг	Tpig	Тпиг	41.781	47.589	2823	RU
+misano di gera d adda	Misano di Gera d'Adda		45.469	9.621	2806	IT
+łambinowice	Łambinowice		50.539	17.561	2800	PL
+violi charaki	Violí Charáki		35.359	24.439	2785	GR
+oberwolfach	Oberwolfach		48.317	8.217	2758	DE
+rincon de lopez	Rincón de López		19.054	-103.933	2756	MX
+klipheuwel	Klipheuwel		-33.701	18.699	2748	ZA
+oberschneiding	Oberschneiding		48.796	12.642	2745	DE
+mount barker	Mount Barker		-34.631	117.666	2682	AU
+obernzenn	Obernzenn		49.452	10.467	2679	DE
+արմաշ	Armash	Արմաշ	39.767	44.811	2678	AM
+anilao	Anilao		12.714	121.512	2677	PH
+arapua	Arapuá		-19.034	-46.156	2631	BR
+grosseto prugna	Grosseto-Prugna		41.871	8.964	2628	FR
+alpaco	Alpaco		10.244	123.683	2599	PH
+ceamurlia de jos	Ceamurlia de Jos		44.733	28.717	2596	RO
+kurort oberwiesenthal	Kurort Oberwiesenthal		50.419	12.968	2592	DE
+кубань	Kuban’	Кубань	45.354	40.410	2586	RU
+lipsheim	Lipsheim		48.492	7.668	2586	FR
+prugy	Prügy		48.083	21.250	2568	HU
+oberharmersbach	Oberharmersbach		48.374	8.125	2558	DE
+oberhausen	Oberhausen		48.722	11.112	2558	DE
+zoatecpan	Zoatecpan		19.934	-97.620	2556	MX
+troutman	Troutman		35.701	-80.888	2544	US
+dakota dunes	Dakota Dunes		42.487	-96.486	2540	US
+norias del paso hondo	Norias del Paso Hondo		21.862	-102.207	2539	MX
+lope de vega	Lope de Vega		12.298	124.624	2532	PH
+analco de ponciano arriaga santa cruz analco	Analco de Ponciano Arriaga (Santa Cruz Analco)		19.264	-98.500	2521	MX
+brieskow finkenheerd	Brieskow-Finkenheerd		52.254	14.573	2518	DE
+lanas	Lanas		12.049	121.919	2499	PH
+hanu conachi	Hanu Conachi		45.587	27.595	2484	RO
+them	Them		56.094	9.549	2477	DK
+the merton	The Merton		22.283	114.126	2474	HK
+slon	Slon		45.355	26.042	2469	RO
+lipsk	Lipsk		53.733	23.402	2463	PL
+ၼၼယၼ ဝင	Nanyun	ၼၢၼ်းယုၼ်း၊ ဝဵင်း	26.980	96.169	2444	MM
+rohrbach in oberosterreich	Rohrbach in Oberösterreich		48.573	13.988	2432	AT
+иланджа	Ilandža	Иланджа	45.169	20.920	2426	RS
+obertaufkirchen	Obertaufkirchen		48.260	12.279	2424	DE
+la noria	La Noria		16.254	-95.221	2420	MX
+chuniapan de arriba	Chuniapan de Arriba		18.348	-95.181	2418	MX
+dolno palciste	Dolno Palčište		41.969	20.929	2414	MK
+san jose el idolo	San José El Ídolo		14.450	-91.422	2412	GT
+wheeler army airfield	Wheeler Army Airfield		21.475	-158.034	2412	US
+san ildefonso	San Ildefonso		20.567	-100.172	2406	MX
+el recuerdo de ancon xoconoxtle de arriba	El Recuerdo de Ancón (Xoconoxtle de Arriba)		20.638	-101.127	2405	MX
+the mountain	The Mountain		13.374	-81.361	2404	CO
+oberhausen	Oberhausen		48.177	16.585	2403	AT
+violetville	Violetville		39.268	-76.674	2403	US
+aanjar	Aanjar		33.728	35.931	2400	LB
+sao salvador do tocantins	São Salvador do Tocantins		-12.744	-48.236	2385	BR
+obergurig	Obergurig		51.133	14.405	2361	DE
+oberndorf in tirol	Oberndorf in Tirol		47.500	12.383	2361	AT
+arapei	Arapeí		-22.674	-44.448	2355	BR
+oberndorf	Oberndorf		48.669	10.867	2355	DE
+knezmost	Kněžmost		50.489	15.038	2331	CZ
+lanas	Lanas		10.267	123.733	2325	PH
+pomfret	Pomfret		-25.816	23.524	2323	ZA
+卡坝	Kaba	卡坝	33.980	103.495	2302	CN
+sao sebastiao do rio verde	São Sebastião do Rio Verde		-22.218	-44.976	2300	BR
+seitingen oberflacht	Seitingen-Oberflacht		48.017	8.717	2298	DE
+oberdorla	Oberdorla		51.166	10.422	2296	DE
+lupo	Lupo		11.508	122.479	2291	PH
+tazewell	Tazewell		36.454	-83.569	2288	US
+sasovo	Sasovo		48.092	23.075	2281	UA
+gobernador lopez	Gobernador López		-27.666	-55.214	2256	AR
+ilderton	Ilderton		43.079	-81.381	2250	CA
+obercunnersdorf	Obercunnersdorf		50.917	13.560	2249	DE
+oberdorf	Oberdorf		47.394	7.752	2248	CH
+домантове	Domantove	Домантове	49.673	31.914	2245	UA
+puerto adolfo lopez mateos	Puerto Adolfo López Mateos		25.192	-112.110	2212	MX
+oberpframmern	Oberpframmern		48.022	11.813	2188	DE
+obertrubach	Obertrubach		49.700	11.350	2185	DE
+isaac arriaga santa ana mancera	Isaac Arriaga (Santa Ana Mancera)		20.246	-101.494	2182	MX
+lanat	Lanat		15.792	120.605	2178	PH
+tiep	Tiep		16.238	119.861	2178	PH
+oberau	Oberau		47.443	12.049	2172	AT
+thembisile	Thembisile		-25.604	28.888	2167	ZA
+arapara	Ārāpāra		23.855	90.250	2167	BD
+lipscomb	Lipscomb		33.426	-86.927	2155	US
+octaviano lopez	Octaviano López		27.003	-105.033	2148	MX
+huacapa y amestoy	Huacapa y Amestoy		18.053	-93.198	2146	MX
+texalpan de arriba	Texalpan de Arriba		18.429	-95.244	2142	MX
+alpachiri	Alpachiri		-37.377	-63.773	2138	AR
+oberpullendorf	Oberpullendorf		47.504	16.504	2130	AT
+petit trou de nippes	Petit Trou de Nippes		18.525	-73.508	2130	HT
+sao sebastiao	São Sebastião		38.666	-27.090	2096	PT
+moggio udinese	Moggio Udinese		46.411	13.201	2095	IT
+oberhausen	Oberhausen		47.783	11.133	2094	DE
+oberleichtersbach	Oberleichtersbach		50.283	9.800	2077	DE
+obergosgen	Obergösgen		47.365	7.952	2076	CH
+obergriesbach	Obergriesbach		48.423	11.069	2050	DE
+oberschaeffolsheim	Oberschaeffolsheim		48.586	7.650	2050	FR
+delgado de arriba	Delgado de Arriba		20.723	-100.903	2038	MX
+corral de piedras de arriba	Corral de Piedras de Arriba		20.977	-100.594	2037	MX
+oberndorf in der ebene	Oberndorf in der Ebene		48.270	15.690	2034	AT
+токаревка	Tokarivka	Токаревка	47.306	31.015	2029	UA
+токарівка	Tokarivka	Токарівка	47.306	31.015	2029	UA
+ofterschwang	Ofterschwang		47.500	10.233	2021	DE
+նոր արմավիր	Nor Armavir	Նոր Արմավիր	40.086	43.995	2014	AM
+oberdischingen	Oberdischingen		48.300	9.833	2006	DE
+barkasovo	Barkasovo		48.365	22.493	2001	UA
+troubky	Troubky		49.432	17.349	1993	CZ
+tazeh kand	Tāzeh Kand		37.980	46.001	1980	IR
+doctor cecilio baez	Doctor Cecilio Báez		-25.069	-56.243	1977	PY
+oberhofen im inntal	Oberhofen im Inntal		47.298	11.086	1976	AT
+troup	Troup		32.145	-95.121	1966	US
+ഗൽമർഗ	Gulmarg	ഗുൽമർഗ്	34.054	74.382	1965	IN
+santa rita arriba	Santa Rita Arriba		9.333	-79.792	1960	PA
+banwell	Banwell		51.329	-2.869	1956	GB
+viol	Viöl		54.571	9.180	1956	DE
+cacouna	Cacouna		47.917	-69.501	1939	CA
+oberurnen	Oberurnen		47.114	9.059	1932	CH
+subteniente lopez	Subteniente López		18.495	-88.391	1915	MX
+koishiwara	Koishiwara		33.471	130.830	1899	JP
+oberlunkhofen	Oberlunkhofen		47.312	8.392	1880	CH
+tzompantepec	Tzompantepec		19.376	-98.090	1869	MX
+farra d alpago	Farra d'Alpago		46.121	12.359	1864	IT
+αγναντερο	Agnanteró	Αγναντερό	39.486	21.848	1859	GR
+αγναντερον	Agnanteró	Αγναντερόν	39.486	21.848	1859	GR
+sukkozero	Sukkozero		63.170	32.344	1854	RU
+токари	Tokari	Токари	50.918	34.897	1848	UA
+токарі	Tokari	Токарі	50.918	34.897	1848	UA
+troubelice	Troubelice		49.817	17.081	1846	CZ
+obernheim kirchenarnbach	Obernheim-Kirchenarnbach		49.350	7.583	1831	DE
+obernbreit	Obernbreit		49.659	10.164	1829	DE
+oberegg	Oberegg		47.425	9.551	1827	CH
+troubsko	Troubsko		49.170	16.511	1822	CZ
+purekh	Purekh		56.647	43.068	1820	RU
+камаджи	Zarechnoye	Камаджи́	45.736	34.483	1820	UA
+la haye du puits	La Haye-du-Puits		49.290	-1.543	1810	FR
+oberbuchsiten	Oberbuchsiten		47.313	7.768	1807	CH
+tazehabad kola	Tāzehābād Kolā		36.773	53.272	1807	IR
+ban wang man	Ban Wang Man		17.206	99.091	1806	TH
+ширівці	Shyrivtsi	Ширівці	48.424	26.297	1806	UA
+colonia adolfo lopez mateos	Colonia Adolfo López Mateos		19.401	-99.459	1801	MX
+ettiswil	Ettiswil		47.150	8.018	1801	CH
+san jeronimo purenchecuaro	San Jerónimo Purenchécuaro		19.679	-101.612	1798	MX
+glide	Glide		43.302	-123.101	1795	US
+ငကပစမ	Hnget Pyaw San	ငှက်ပျောစမ်း	16.648	95.946	1791	MM
+obersiebenbrunn	Obersiebenbrunn		48.265	16.711	1774	AT
+san pedro arriba 3ra seccion	San Pedro Arriba 3ra. Sección		19.501	-99.557	1770	MX
+oberlin	Oberlin		39.818	-100.528	1761	US
+oberlin	Oberlin		30.620	-92.763	1752	US
+kamenec pod vtacnikom	Kamenec pod Vtáčnikom		48.673	18.551	1751	SK
+purechucho	Purechucho		18.582	-100.888	1735	MX
+abzac	Abzac		45.016	-0.129	1732	FR
+genderen	Genderen		51.736	5.088	1730	NL
+obernberg am inn	Obernberg am Inn		48.321	13.334	1729	AT
+сичавка	Sychavka	Сичавка	46.642	31.105	1722	UA
+van wyksvlei	Van Wyksvlei		-30.351	21.825	1721	ZA
+oberdachstetten	Oberdachstetten		49.417	10.433	1720	DE
+kunheim	Kunheim		48.077	7.535	1719	FR
+մեծ արմալու	Arevshat	Մեծ Արմալու	40.040	44.542	1717	AM
+el rosario de arriba	El Rosario de Arriba		30.060	-115.724	1704	MX
+la norita	La Norita		20.554	-100.517	1701	MX
+oberroblingen	Oberröblingen		51.437	11.307	1701	DE
+sukko	Sukko		44.799	37.421	1700	RU
+lopez rayon	López Rayón		22.497	-98.460	1695	MX
+oberstreu	Oberstreu		50.403	10.288	1689	DE
+obersußbach	Obersüßbach		48.617	11.950	1682	DE
+obergum	Obergum		53.333	6.517	1675	NL
+el porvenir el porvenir de arriba	El Porvenir (El Porvenir de Arriba)		25.774	-103.325	1672	MX
+whaplode	Whaplode		52.799	-0.036	1666	GB
+la noria	La Noria		20.512	-100.346	1665	MX
+noria de angeles	Noria de Ángeles		22.443	-101.909	1662	MX
+სალმე	Pskhu	სალმე	43.393	40.815	1659	GE
+violes	Violès		44.162	4.955	1657	FR
+arapahoe	Arapahoe		42.962	-108.490	1656	US
+oberweißbach	Oberweißbach		50.582	11.144	1653	DE
+oberottmarshausen	Oberottmarshausen		48.237	10.858	1648	DE
+oberbergkirchen	Oberbergkirchen		48.300	12.383	1629	DE
+noria nueva	Noria Nueva		20.556	-100.125	1627	MX
+oberhof	Oberhof		50.704	10.727	1626	DE
+reshtaqun	Reshtaqūn		36.333	50.152	1608	IR
+obermeitingen	Obermeitingen		48.147	10.806	1600	DE
+oberrotweil	Oberrotweil		48.090	7.636	1600	DE
+oberhaslach	Oberhaslach		48.550	7.332	1592	FR
+obermieming	Obermieming		47.309	10.974	1592	AT
+αγιος παντελεημων μαραθωνα	Aghios Panteleímon	Άγιος Παντελεήμων Μαραθώνα	38.116	23.982	1591	GR
+oberstadion	Oberstadion		48.186	9.692	1577	DE
+tiepa	Tiépa		6.237	-5.921	1577	CI
+ignacio lopez rayon	Ignacio López Rayón		14.622	-92.187	1573	MX
+hacienda arriba	Hacienda Arriba		21.231	-101.705	1570	MX
+oberreute	Oberreute		47.563	9.944	1566	DE
+barkelsby	Barkelsby		54.501	9.840	1564	DE
+oberndorf	Oberndorf		53.752	9.144	1556	DE
+obernheim	Obernheim		48.163	8.861	1554	DE
+trouillas	Trouillas		42.611	2.808	1552	FR
+puos d alpago	Puos d'Alpago		46.142	12.362	1547	IT
+obermodern zutzendorf	Obermodern-Zutzendorf		48.850	7.533	1542	FR
+oberlichtenau	Oberlichtenau		51.219	13.990	1538	DE
+juan lopez abajo	Juan López Abajo		19.433	-70.500	1535	DO
+oberbronn	Oberbronn		48.940	7.607	1511	FR
+токари	Tokari	Токари	50.413	33.423	1511	UA
+токарі	Tokari	Токарі	50.413	33.423	1511	UA
+oberschefflenz	Oberschefflenz		49.416	9.282	1505	DE
+arapi	Arapi		40.783	43.806	1501	AM
+usiazh	Usiazh		54.076	28.007	1500	BY
+annicco	Annicco		45.243	9.879	1499	IT
+carlos antonio lopez	Carlos Antonio López		-26.399	-54.757	1496	PY
+ames lake	Ames Lake		47.633	-121.966	1486	US
+մարգարա	Margara	Մարգարա	40.033	44.180	1485	AM
+oberschweinbach	Oberschweinbach		48.238	11.156	1480	DE
+oberpremstatten	Oberpremstätten		46.974	15.404	1475	AT
+joba arriba	Joba Arriba		19.567	-70.267	1471	DO
+thembalethu	Thembalethu		-27.617	32.028	1471	ZA
+lanaja	Lanaja		41.771	-0.331	1465	ES
+langenlebarn oberaigen	Langenlebarn-Oberaigen		48.330	16.111	1457	AT
+obersochering	Obersöchering		47.733	11.217	1454	DE
+gueux	Gueux		49.250	3.910	1453	FR
+finkenstein	Finkenstein		46.562	13.871	1451	AT
+oberbipp	Oberbipp		47.261	7.664	1440	CH
+oberschwarzach	Oberschwarzach		49.861	10.410	1425	DE
+tazehabad	Tāzehābād		36.711	51.172	1425	IR
+kouohara	Kouohara		8.455	-4.669	1419	CI
+livinallongo del col di lana	Livinallongo del Col di Lana		46.482	11.954	1417	IT
+اكنت	Ākand	اَكَنت	36.695	53.080	1416	IR
+cacota	Cácota		7.268	-72.642	1415	CO
+barkaro	Barkarö		59.549	16.507	1404	SE
+obergau	Obergäu		47.590	13.176	1397	AT
+ka a awa	Ka‘a‘awa		21.554	-157.851	1379	US
+lanark	Lanark		42.102	-89.833	1373	US
+violay	Violay		45.853	4.360	1366	FR
+ried im oberinntal	Ried im Oberinntal		47.050	10.650	1365	AT
+tazeh kand e khusheh mehr	Tāzeh Kand-e Khūsheh Mehr		37.294	46.098	1358	IR
+ettienkro	Ettienkro		6.867	-4.421	1357	CI
+темеш	Shelkovichnoye	Теме́ш	45.187	33.688	1357	UA
+angbavia	Angbavia		6.386	-5.016	1355	CI
+candelero arriba	Candelero Arriba		18.102	-65.837	1346	PR
+louis trichardt airforce base	Louis Trichardt Airforce Base		-23.153	29.704	1345	ZA
+adolfo lopez mateos	Adolfo López Mateos		17.216	-93.479	1342	MX
+dunes city	Dunes City		43.883	-124.115	1339	US
+knezevi vinogradi	Kneževi Vinogradi		45.750	18.733	1332	HR
+درجزین	Darjazīn	درجزین	35.361	49.076	1331	IR
+dyoronakaha	Dyoronakaha		9.360	-5.140	1331	CI
+alizay	Alizay		49.322	1.179	1327	FR
+angboudjou	Angboudjou		5.154	-3.207	1322	CI
+փոքր արմալու	Abovyan	Փոքր Արմալու	40.049	44.547	1319	AM
+oberhelfenschwil	Oberhelfenschwil		47.357	9.111	1318	CH
+adolfo lopez mateos	Adolfo López Mateos		19.802	-100.000	1316	MX
+oberscheinfeld	Oberscheinfeld		49.708	10.434	1315	DE
+fraccionamiento la noria	Fraccionamiento la Noria		25.557	-103.344	1313	MX
+zozea	Zozea		20.435	-99.357	1311	MX
+san ildefonso villa alta	San Ildefonso Villa Alta		17.338	-96.153	1309	MX
+the moorings	The Moorings		19.733	-79.783	1306	KY
+smogen	Smögen		58.356	11.224	1292	SE
+montenegro la lana	Montenegro la Lana		17.593	-95.865	1282	MX
+obermaßfeld grimmenthal	Obermaßfeld-Grimmenthal		50.529	10.440	1281	DE
+oberotterbach	Oberotterbach		49.070	7.970	1275	DE
+obermarchtal	Obermarchtal		48.233	9.572	1268	DE
+oberostendorf	Oberostendorf		47.944	10.743	1268	DE
+oberruti	Oberrüti		47.167	8.394	1268	CH
+sao sebastiao do rio preto	São Sebastião do Rio Preto		-19.292	-43.174	1259	BR
+barker heights	Barker Heights		35.311	-82.444	1254	US
+куцеволовка	Kutsevolivka	Куцеволовка	48.872	33.819	1252	UA
+куцеволівка	Kutsevolivka	Куцеволівка	48.872	33.819	1252	UA
+dunedoo	Dunedoo		-32.016	149.387	1250	AU
+しょさんへつ	Shosanbetsu	しょさんべつ	44.534	141.770	1249	JP
+oberrieden	Oberrieden		48.089	10.426	1247	DE
+ռանչպար	Ranchpar	Ռանչպար	40.028	44.370	1241	AM
+tiepli	Tiépli		7.542	-5.005	1240	CI
+barkaker	Barkåker		59.319	10.390	1238	NO
+colonia angel bocanegra adolfo lopez mateos	Colonia Ángel Bocanegra (Adolfo López Mateos)		18.926	-99.030	1235	MX
+knezice	Kněžice		49.271	15.672	1233	CZ
+oberwiera	Oberwiera		50.889	12.544	1227	DE
+orduna de arriba	Orduña de Arriba		20.765	-100.793	1227	MX
+виленка	Vilenka	Виленка	54.269	38.917	1224	RU
+la noria de san antonio	La Noria de San Antonio		23.507	-106.314	1220	MX
+barrio de arriba de san juan xoconusco	Barrio de Arriba de San Juan Xoconusco		19.320	-100.270	1216	MX
+mier y noriega	Mier y Noriega		23.423	-100.119	1214	MX
+kaokosabli	Kaokosabli		7.346	-7.403	1212	CI
+vetas	Vetas		7.309	-72.871	1210	CO
+oberneukirchen	Oberneukirchen		48.464	14.223	1209	AT
+finkenberg	Finkenberg		47.153	11.822	1204	AT
+oberreichenbach	Oberreichenbach		49.589	10.769	1204	DE
+diale	Diale		7.049	-5.616	1197	CI
+saint ciers d abzac	Saint-Ciers-d'Abzac		45.031	-0.278	1193	FR
+los idolos	Los Ídolos		19.413	-96.518	1189	MX
+ober florsheim	Ober-Flörsheim		49.683	8.155	1187	DE
+noria del borrego norias	Noria del Borrego (Norias)		22.287	-102.042	1186	MX
+obermoschel	Obermoschel		49.728	7.773	1183	DE
+alpatlahuac	Alpatláhuac		19.120	-97.094	1181	MX
+орашац	Orashac	Орашац	42.062	21.800	1179	MK
+san ildefonso	San Ildefonso		19.349	-100.138	1178	MX
+afytos	Áfytos		40.099	23.437	1178	GR
+san jose de rancho nuevo los arrieros	San José de Rancho Nuevo (Los Arrieros)		21.596	-101.004	1172	MX
+ames	Ames		31.521	-97.779	1171	US
+oberfell	Oberfell		50.260	7.445	1165	DE
+домачeво	Damachava	Домачëво	51.744	23.605	1162	BY
+домачеве	Damachava	Домачеве	51.744	23.605	1162	BY
+домачово	Damachava	Домачово	51.744	23.605	1162	BY
+san francisco de arriba	San Francisco de Arriba		25.750	-103.157	1157	MX
+oberschutzen	Oberschützen		47.351	16.207	1156	AT
+oberhergheim	Oberhergheim		47.967	7.395	1149	FR
+genderkingen	Genderkingen		48.700	10.883	1147	DE
+rezovac	Rezovac		45.805	17.411	1146	HR
+oberporing	Oberpöring		48.702	12.825	1143	DE
+moggio di sotto	Moggio di Sotto		46.407	13.195	1142	IT
+oberwolbling	Oberwölbling		48.317	15.592	1138	AT
+seyyed rahman	Seyyed Raḩmān		31.976	48.438	1138	IR
+loperec	Lopérec		48.277	-4.048	1129	FR
+glidden	Glidden		42.057	-94.729	1127	US
+shtormovoye	Shtormovoye		45.267	33.087	1124	UA
+alparslan	Alparslan		40.807	36.342	1122	TR
+hayes subdivision	Hayes Subdivision		45.055	-64.588	1121	CA
+ogden dunes	Ogden Dunes		41.623	-87.192	1115	US
+jaltiche de arriba	Jaltiche de Arriba		21.775	-102.788	1114	MX
+siogui arriba	Sioguí Arriba		8.539	-82.684	1112	PA
+palcza	Palcza		49.805	19.744	1100	PL
+oberschrot	Oberschrot		46.741	7.281	1099	CH
+дулат	Zorkino	Дула́т	45.548	34.710	1099	UA
+vetagrande	Vetagrande		22.834	-102.556	1093	MX
+ottobiano	Ottobiano		45.154	8.832	1090	IT
+paso canoas arriba	Paso Canoas Arriba		8.565	-82.822	1090	PA
+knezpole	Kněžpole		49.099	17.517	1089	CZ
+reshafim	Reshafim		32.481	35.476	1089	IL
+troulloi	Troúlloi		35.033	33.616	1078	CY
+sargento lopez 2da seccion el chuzo	Sargento López 2da. Sección (El Chuzo)		18.200	-93.292	1076	MX
+potrerillos arriba	Potrerillos Arriba		8.688	-82.492	1074	PA
+oberelbert	Oberelbert		50.392	7.817	1072	DE
+ban rahman	Bān Raḩmān		33.161	46.356	1070	IR
+oberzissen	Oberzissen		50.450	7.200	1069	DE
+ames	Ames		30.054	-94.744	1064	US
+centro de arriba	Centro de Arriba		21.732	-102.499	1064	MX
+magas arriba	Magas Arriba		18.017	-66.769	1063	PR
+norias del refugio	Norias del Refugio		23.013	-100.472	1061	MX
+oberseifersdorf	Oberseifersdorf		50.943	14.804	1061	DE
+oberpleichfeld	Oberpleichfeld		49.877	10.087	1051	DE
+hoya de cintora la hoya de arriba	Hoya de Cintora (La Hoya de Arriba)		20.364	-101.208	1050	MX
+obermehler	Obermehler		51.270	10.598	1049	DE
+obersinn	Obersinn		50.209	9.615	1048	DE
+вінницьке	Vinnytske	Вінницьке	44.981	33.739	1048	UA
+knezdub	Kněždub		48.887	17.395	1044	CZ
+santa maria del buaraje	Santa María del Buaraje		27.303	-109.802	1044	MX
+la noria	La Noria		25.709	-108.492	1043	MX
+ettington	Ettington		52.138	-1.607	1039	GB
+alpaugh	Alpaugh		35.888	-119.487	1026	US
+corralejo de arriba	Corralejo de Arriba		20.897	-100.654	1026	MX
+oberlangkampfen	Oberlangkampfen		47.521	12.089	1025	AT
+santa ana arriba	Santa Ana Arriba		7.935	-80.364	1025	PA
+obernfeld	Obernfeld		51.550	10.233	1022	DE
+bark	Bark		53.911	10.179	1017	DE
+alparea	Alparea		47.031	22.048	1010	RO
+arapahoe	Arapahoe		40.304	-99.900	1010	US
+adroukro	Adroukro		7.523	-3.938	1007	CI
+ceamurlia de sus	Ceamurlia de Sus		44.764	28.609	1006	RO
+barkisland	Barkisland		53.676	-1.918	1004	GB
+palca	Palca		-15.237	-70.598	969	PE
+oberdorf im burgenland	Oberdorf im Burgenland		47.217	16.217	959	AT
+sankt michael in obersteiermark	Sankt Michael in Obersteiermark		47.338	15.018	949	AT
+obervogau	Obervogau		46.745	15.585	948	AT
+arapa	Arapa		-15.139	-70.110	907	PE
+oberlienz	Oberlienz		46.847	12.731	892	AT
+san ildefonso amatlan	San Ildefonso Amatlán		16.334	-96.492	883	MX
+hurm	Hürm		48.156	15.413	880	AT
+pruggern	Pruggern		47.425	13.871	869	AT
+guaca arriba	Guacá Arriba		8.540	-82.494	834	PA
+токарево	Tokarevo	Токарево	45.284	35.152	831	UA
+токарєве	Tokarevo	Токарєве	45.284	35.152	831	UA
+arapaho	Arapaho		35.578	-98.965	826	US
+oberloisdorf	Oberloisdorf		47.447	16.508	824	AT
+san lupo	San Lupo		41.261	14.635	709	IT
+zontecomatlan de lopez y fuentes	Zontecomatlán de López y Fuentes		20.762	-98.343	672	MX
+calvarrasa de arriba	Calvarrasa de Arriba		40.907	-5.592	671	ES
+oberndorf bei schwanenstadt	Oberndorf bei Schwanenstadt		48.056	13.757	667	AT
+макреш	Makresh	Макреш	43.768	22.664	660	BG
+oberhaag	Oberhaag		46.687	15.332	650	AT
+oberwang	Oberwang		47.867	13.433	646	AT
+obervellach	Obervellach		46.937	13.204	638	AT
+oberzeiring	Oberzeiring		47.250	14.483	611	AT
+alpartir	Alpartir		41.423	-1.381	604	ES
+oberaich	Oberaich		47.400	15.217	575	AT
+moggers	Möggers		47.562	9.817	565	AT
+piippola	Piippola		64.167	25.967	550	FI
+camaron arriba	Camarón Arriba		8.388	-81.996	515	PA
+ferreras de arriba	Ferreras de Arriba		41.899	-6.195	513	ES
+arapiles	Arapiles		40.894	-5.645	509	ES
+chiguiri arriba	Chiguirí Arriba		8.675	-80.189	509	PA
+moggio	Moggio		45.932	9.486	493	IT
+oberweg	Oberweg		47.150	14.633	493	AT
+figueruela de arriba	Figueruela de Arriba		41.869	-6.445	477	ES
+obertilliach	Obertilliach		46.711	12.614	452	AT
+oberdorf am hochegg	Oberdorf am Hochegg		46.979	15.722	445	AT
+manzanal de arriba	Manzanal de Arriba		41.992	-6.440	429	ES
+oberwolz stadt	Oberwölz Stadt		47.201	14.283	420	AT
+rovira arriba	Rovira Arriba		8.639	-82.503	403	PA
+obernberg am brenner	Obernberg am Brenner		47.017	11.417	381	AT
+arriach	Arriach		46.729	13.850	368	AT
+regueras de arriba	Regueras de Arriba		42.294	-5.860	358	ES
+guarare arriba	Guararé Arriba		7.808	-80.359	350	PA
+oberdrauburg	Oberdrauburg		46.743	12.970	346	AT
+pieve d alpago	Pieve d'Alpago		46.167	12.353	338	IT
+bicton	Bicton		52.728	-2.816	331	GB
+pisba	Pisba		5.724	-72.486	307	CO
+winklern bei oberwolz	Winklern bei Oberwölz		47.200	14.233	307	AT
+lupoglav	Lupoglav		45.353	14.107	298	HR
+alpandeire	Alpandeire		36.634	-5.202	285	ES
+oberrettenbach	Oberrettenbach		47.150	15.800	276	AT
+encinas de arriba	Encinas de Arriba		40.771	-5.557	275	ES
+melgar de arriba	Melgar de Arriba		42.268	-5.097	259	ES
+parada de arriba	Parada de Arriba		40.987	-5.793	237	ES
+quintanilla de arriba	Quintanilla de Arriba		41.620	-4.218	230	ES
+ottone	Ottone		44.623	9.333	211	IT
+scagnello	Scagnello		44.333	7.986	209	IT
+paredon arriba	Paredón Arriba		8.455	-81.194	207	PA
+kula norinska	Kula Norinska		43.031	17.605	205	HR
+oberhofen am irrsee	Oberhofen am Irrsee		47.950	13.300	193	AT
+viola	Viola		44.291	7.965	191	IT
+palca	Palca		-17.778	-69.960	189	PE
+pitaloza arriba	Pitaloza Arriba		7.642	-80.669	188	PA
+condemios de arriba	Condemios de Arriba		41.216	-3.125	187	ES
+cerezo de arriba	Cerezo de Arriba		41.239	-3.558	186	ES
+roburent	Roburent		44.306	7.892	183	IT
+huerta de arriba	Huerta de Arriba		42.117	-3.082	171	ES
+oberstorcha	Oberstorcha		46.967	15.800	152	AT
+pinel de arriba	Piñel de Arriba		41.699	-4.128	136	ES
+sankt georgen bei obernberg am inn	Sankt Georgen bei Obernberg am Inn		48.292	13.333	120	AT
+yelamos de arriba	Yélamos de Arriba		40.640	-2.843	119	ES
+oria arriba	Oria Arriba		7.507	-80.206	118	PA
+mancera de arriba	Mancera de Arriba		40.791	-5.148	116	ES
+oberkurzheim	Oberkurzheim		47.233	14.583	107	AT
+padilla de arriba	Padilla de Arriba		42.438	-4.191	102	ES
+alpanseque	Alpanseque		41.265	-2.671	99	ES
+cedro arriba	Cedro Arriba		7.781	-80.531	93	PA
+san javier de alpabamba	San Javier de Alpabamba		-15.057	-73.322	80	PE
+leones arriba	Leones Arriba		7.770	-80.851	71	PA
+bayubas de arriba	Bayubas de Arriba		41.557	-2.887	69	ES
+leones arriba	Leones Arriba		7.754	-81.116	69	PA
+cilleruelo de arriba	Cilleruelo de Arriba		41.905	-3.661	68	ES
+ngetkib	Ngetkib		7.365	134.515	62	PW
+peralejos de arriba	Peralejos de Arriba		41.004	-6.334	60	ES
+viniegra de arriba	Viniegra de Arriba		42.095	-2.833	45	ES
+vadena	Vadena		46.414	11.305	44	IT
+amayuelas de arriba	Amayuelas de Arriba		42.211	-4.489	38	ES
+arenzana de arriba	Arenzana de Arriba		42.387	-2.695	32	ES

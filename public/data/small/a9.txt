@@ -1,0 +1,608 @@
+ATWN-SMALL	1	169
+صور باهر	Şūr Bāhir	صور باهر	31.737	35.233	15000	PS
+зеленагорск	Zelenogorsk	Зеленагорск	60.200	29.702	14958	RU
+зеленогорск	Zelenogorsk	Зеленогорск	60.200	29.702	14958	RU
+зеленогорськ	Zelenogorsk	Зеленогорськ	60.200	29.702	14958	RU
+lalejin	Lālejīn		34.975	48.476	14916	IR
+sao jose do rio claro	São José do Rio Claro		-13.447	-56.721	14662	BR
+clark	Clark		40.630	-74.310	14628	US
+juan rodriguez clara	Juan Rodríguez Clara		17.993	-95.401	14628	MX
+νεα αλικαρνασσος	Néa Alikarnassós	Νέα Αλικαρνασσός	35.339	25.160	14624	GR
+claremont	Claremont		-33.981	18.465	14531	ZA
+jibia	Jibia		13.094	7.226	14424	NG
+callaway	Callaway		30.153	-85.570	14405	US
+santa clara del cobre	Santa Clara del Cobre		19.407	-101.640	14359	MX
+城北乡	Chengbei	城北乡	30.721	107.785	14306	CN
+ပဉမပင	Pyin Ma Pin	ပျဉ်းမပင်	16.996	96.132	14025	MM
+clarkson	Clarkson		-31.683	115.725	13904	AU
+clarksburg	Clarksburg		39.239	-77.279	13766	US
+заозерск	Zaozërsk	Заозерск	69.401	32.448	13429	RU
+calle larga	Calle Larga		-32.855	-70.626	13366	CL
+namtu	Namtu		23.077	97.403	13298	MM
+泥阳	Niyang	泥阳	33.819	105.821	13284	CN
+உடல	Udala	உடலா	21.578	86.567	13152	IN
+claremont	Claremont		43.377	-72.347	12984	US
+nova crixas	Nova Crixás		-14.099	-50.327	12945	BR
+puluvappatti	Pūluvappatti		10.963	76.816	12853	IN
+豆坪	Douping	豆坪	33.517	105.465	12772	CN
+зеленодольськ	Zelenodolsk	Зеленодольськ	47.555	33.659	12692	UA
+el fuerte	El Fuerte		26.417	-108.618	12566	MX
+plaza huincul	Plaza Huincul		-38.930	-69.208	12273	AR
+clarkston	Clarkston		33.810	-84.240	12215	US
+гнівань	Hnivan	Гнівань	49.094	28.338	12191	UA
+central business district	Central Business District		52.130	-106.662	12101	CA
+александровск сахалинскии	Aleksandrovsk-Sakhalinskiy	Александровск-Сахалинский	50.896	142.163	12024	RU
+distraccion	Distracción		10.898	-72.887	11934	CO
+kozlovka	Kozlovka		55.843	48.249	11700	RU
+ഉപപള	Uppala	ഉപ്പള	12.684	74.901	11542	IN
+nehoiu	Nehoiu		45.417	26.300	11350	RO
+kozloduy	Kozloduy		43.777	23.730	11331	BG
+estiva gerbi	Estiva Gerbi		-22.271	-46.945	11295	BR
+glubokiy	Glubokiy		48.527	40.331	11225	RU
+анастасиевская	Anastasiyevskaya	Анастасиевская	45.216	37.893	11204	RU
+glubokoye	Glubokoye		50.139	82.311	11192	KZ
+fulkumari	Fulkumari		23.523	91.505	11160	IN
+topoloveni	Topoloveni		44.817	25.083	11039	RO
+siltara	Siltara		21.381	81.664	10721	IN
+ribeirao claro	Ribeirão Claro		-23.194	-49.758	10645	BR
+усцюжна	Ustyuzhna	Усцюжна	58.839	36.432	10566	RU
+zabaykal sk	Zabaykal’sk		49.651	117.327	10563	RU
+we	Wé		-20.917	167.265	10375	NC
+заозерныи	Zaozyornyy	Заозерный	55.962	94.707	10336	RU
+otopeni	Otopeni		44.550	26.067	10332	RO
+νεα αρτακη	Néa Artáki	Νέα Αρτάκη	38.520	23.633	10302	GR
+laubach	Laubach		50.542	8.990	10205	DE
+la leonesa	La Leonesa		-27.038	-58.705	10067	AR
+tobati	Tobatí		-25.261	-57.083	9952	PY
+heeze	Heeze		51.383	5.571	9945	NL
+αγιος στεφανος	Ágios Stéfanos	Άγιος Στέφανος	38.147	23.856	9892	GR
+maizieres les metz	Maizières-lès-Metz		49.213	6.160	9845	FR
+озинки	Staryye Ozinki	Озинки	51.179	49.677	9733	RU
+старые озинки	Staryye Ozinki	Старые Озинки	51.179	49.677	9733	RU
+гихтіа	Gekhi	ГихтІа	43.164	45.472	9714	RU
+гихтіе	Gekhi	ГихтІе	43.164	45.472	9714	RU
+santa clara	Santa Clara		40.200	-8.440	9637	PT
+mizhhirya	Mizhhirya		48.524	23.501	9567	UA
+鹿角镇	Lujiao	鹿角镇	29.134	108.285	9519	CN
+clarkston	Clarkston		55.786	-4.277	9460	GB
+сопиште	Sopište	Сопиште	41.956	21.429	9460	MK
+clarksville	Clarksville		35.471	-93.467	9433	US
+چهار برج قدیم	Chahār Borj	چهار برج قدیم	37.125	45.978	9406	IR
+chak sixty five a gugera distributary	Chak Sixty-five A Gugera Distributary		30.819	73.227	9401	PK
+नडमगलम	Needamangalam	नीडामंगलम	10.774	79.419	9336	IN
+elsfleth	Elsfleth		53.237	8.457	9310	DE
+bojo	Bōjo		33.320	130.422	9286	JP
+pulungmasle	Pulungmasle		15.000	120.558	9277	PH
+khuza ah	Khuzā‘ah		31.307	34.361	9023	PS
+clarendon hills	Clarendon Hills		42.275	-71.124	8971	US
+san mateo xoloc	San Mateo Xoloc		19.703	-99.254	8958	MX
+桐梓镇	Tongzi	桐梓镇	29.559	107.951	8896	CN
+dunn loring	Dunn Loring		38.893	-77.222	8803	US
+montes claros de goias	Montes Claros de Goiás		-16.008	-51.397	8756	BR
+marte r gomez tobarito	Marte R. Gómez (Tobarito)		27.368	-109.886	8700	MX
+clarendon hills	Clarendon Hills		41.798	-87.955	8676	US
+huinca renanco	Huinca Renancó		-34.841	-64.375	8637	AR
+trørød	Trørød		55.839	12.544	8576	DK
+кизляр	Kizlyar	Кизляр	43.704	44.594	8544	RU
+сычевка	Sychëvka	Сычевка	55.830	34.277	8510	RU
+zabalj	Žabalj		45.372	20.064	8503	RS
+hunkuyi	Hunkuyi		11.267	7.649	8465	NG
+かるまい	Karumai	かるまい	40.321	141.458	8421	JP
+siltamaki	Siltamäki		60.278	24.983	8241	FI
+lelanga	Lelanga		22.392	83.581	8208	IN
+claremont	Claremont		-31.980	115.782	8033	AU
+sant julia de loria	Sant Julià de Lòria		42.464	1.491	8022	AD
+upton lea	Upton Lea		51.518	-0.577	8000	GB
+namtsy	Namtsy		62.724	129.666	7980	RU
+honaz	Honaz		37.757	29.270	7974	TR
+tobarra	Tobarra		38.592	-1.692	7884	ES
+สวางวรวงศ	Sawang Wirawong	สว่างวีรวงศ์	15.242	105.092	7773	TH
+clarens	Clarens		-28.515	28.420	7644	ZA
+la legua san jacinto	La Legua - San Jacinto		-5.236	-80.659	7548	PE
+ostseebad kuhlungsborn	Ostseebad Kühlungsborn		54.148	11.743	7453	DE
+guissona	Guissona		41.783	1.300	7390	ES
+clarkston	Clarkston		46.416	-117.046	7317	US
+苏园	Suyuan	苏园	33.673	105.453	7295	CN
+зеленоборскии	Zelenoborskiy	Зеленоборский	66.845	32.362	7207	RU
+claro dos pocoes	Claro dos Poções		-17.080	-44.209	7166	BR
+clarin	Clarin		8.202	123.858	7125	PH
+нура	Nura	Нура	50.262	71.548	7037	KZ
+ытык кюель	Ytyk-Kyuyël’	Ытык-Кюёль	62.362	133.562	7023	RU
+santa clara de valladares	Santa Clara de Valladares		19.639	-102.491	6917	MX
+oasis	Oasis		33.466	-116.099	6890	US
+santa clara do sul	Santa Clara do Sul		-29.469	-52.087	6887	BR
+san pietro clarenza	San Pietro Clarenza		37.569	15.023	6886	IT
+santa clara	Santa Clara		37.133	-113.654	6841	US
+legden	Legden		52.033	7.100	6725	DE
+clarenville	Clarenville		48.167	-53.965	6704	CA
+lung poon court	Lung Poon Court		22.342	114.200	6550	HK
+п ята рота	Pryvillia	П'ята рота	49.006	38.299	6520	UA
+taxisco	Taxisco		14.067	-90.468	6518	GT
+topolovgrad	Topolovgrad		42.083	26.333	6464	BG
+єкатериновка	Yekaterinovka	Єкатериновка	52.049	44.346	6435	RU
+ksieze	Księże		51.075	17.086	6379	PL
+topolobampo	Topolobampo		25.601	-109.050	6361	MX
+iowa park	Iowa Park		33.951	-98.669	6344	US
+clarkston heights vineland	Clarkston Heights-Vineland		46.387	-117.083	6326	US
+gerbrunn	Gerbrunn		49.775	9.994	6149	DE
+district heights	District Heights		38.858	-76.889	6144	US
+clarion	Clarion		41.215	-79.385	6089	US
+lorinci	Lőrinci		47.733	19.679	6089	HU
+halych	Halych		49.124	24.727	6086	UA
+san miguel zapotitlan	San Miguel Zapotitlán		25.948	-109.047	6048	MX
+guise	Guise		49.901	3.628	6033	FR
+水田	Shuitian	水田	29.401	108.736	5984	CN
+عبسان الصغيرة	‘Abasān al Jadīdah	عبسان الصغيرة	31.342	34.346	5984	PS
+le lavandou	Le Lavandou		43.137	6.366	5902	FR
+νεα αγχιαλος	Néa Anchiálos	Νέα Αγχίαλος	39.280	22.818	5881	GR
+upton	Upton		53.615	-1.287	5874	GB
+gerbole	Gerbole		45.001	7.507	5868	IT
+loriol sur drome	Loriol-sur-Drôme		44.747	4.817	5803	FR
+callington	Callington		50.501	-4.313	5786	GB
+зеленовка	Zelenivka	Зеленовка	46.717	32.657	5775	UA
+зеленівка	Zelenivka	Зеленівка	46.717	32.657	5775	UA
+callenberg	Callenberg		50.850	12.633	5763	DE
+guisguis	Guisguis		13.874	121.519	5741	PH
+bitche	Bitche		49.052	7.430	5668	FR
+pulung santol	Pulung Santol		15.046	120.562	5591	PH
+kwaadmechelen	Kwaadmechelen		51.101	5.145	5574	BE
+mizhirah	Mizhirah		16.826	42.733	5529	SA
+new alresford	New Alresford		51.086	-1.170	5431	GB
+clarinda	Clarinda		40.740	-95.038	5418	US
+klotze	Klötze		52.628	11.167	5398	DE
+santa clara la laguna	Santa Clara La Laguna		14.715	-91.304	5306	GT
+asekeyevo	Asekeyevo		53.578	52.822	5267	RU
+west clarkston highland	West Clarkston-Highland		46.403	-117.064	5261	US
+зеленогорскии	Zelenogorskiy	Зеленогорский	55.033	87.000	5249	RU
+何家堡	Hejiabao	何家堡	34.037	104.316	5210	CN
+iowa falls	Iowa Falls		42.522	-93.251	5195	US
+ceriano laghetto	Ceriano Laghetto		45.629	9.080	5149	IT
+calliope	Calliope		-24.007	151.200	5060	AU
+piotrkow kujawski	Piotrków Kujawski		52.551	18.499	5030	PL
+parc oasis	Parc Oasis		22.333	114.175	5005	HK
+jiuxiangling	Jiuxiangling		22.588	113.951	5001	CN
+topolog	Topolog		44.883	28.367	4982	RO
+zapotlan de juarez	Zapotlán de Juárez		19.976	-98.864	4961	MX
+clarks summit	Clarks Summit		41.489	-75.709	4950	US
+santa clara	Santa Clara		-24.310	-64.661	4883	AR
+omak	Omak		48.411	-119.528	4854	US
+moulins les metz	Moulins-lès-Metz		49.104	6.108	4786	FR
+santa clara ocoyucan	Santa Clara Ocoyucan		18.976	-98.301	4747	MX
+nezavertailovca	Nezavertailovca		46.597	29.938	4742	MD
+zabala	Zăbala		45.900	26.183	4729	RO
+店子乡	Dianzi	店子乡	34.631	103.665	4722	CN
+claraval	Claraval		-20.401	-47.285	4658	BR
+bifuka	Bifuka		44.475	142.343	4609	JP
+cluny	Cluny		46.433	4.658	4581	FR
+habsheim	Habsheim		47.730	7.418	4534	FR
+foglas	Foglaş		47.250	22.533	4517	RO
+zapolyarnyy	Zapolyarnyy		67.496	63.733	4476	RU
+santa clara	Santa Clara		13.754	121.061	4430	PH
+lalehzar	Lālehzār		29.522	56.818	4429	IR
+toporivtsi	Toporivtsi		48.386	26.091	4425	UA
+san martin zapotitlan	San Martín Zapotitlán		14.608	-91.606	4419	GT
+el zapote	El Zapote		21.114	-102.807	4401	MX
+jezerski	Jezerski		44.982	16.094	4361	BA
+божурище	Bozhurishte	Божурище	42.763	23.197	4360	BG
+clarkson	Clarkson		43.233	-77.928	4358	US
+заозерне	Zaozerne	Заозерне	45.158	33.279	4332	UA
+заозерное	Zaozerne	Заозерное	45.158	33.279	4332	UA
+santa clara	Santa Clara		6.678	122.060	4306	PH
+kimongo	Kimongo		-4.475	12.943	4278	CG
+le landeron	Le Landeron		47.057	7.071	4278	CH
+kozlovo	Kozlovo		56.510	36.273	4248	RU
+clarkdale	Clarkdale		34.771	-112.058	4240	US
+zapodeni	Zăpodeni		46.750	27.650	4207	RO
+nałeczow	Nałęczów		51.286	22.215	4200	PL
+leland	Leland		33.405	-90.898	4188	US
+lipa piotrowska	Lipa Piotrowska		51.174	16.994	4170	PL
+loria bessica	Loria Bessica		45.730	11.865	4168	IT
+сахарна головка	Sakharna Holovka	Сахарна Головка	44.584	33.644	4146	UA
+сахарная головка	Sakharna Holovka	Сахарная Головка	44.584	33.644	4146	UA
+topolevo	Topolevo		48.507	135.176	4117	RU
+buczkowice	Buczkowice		49.729	19.069	4102	PL
+santa clara	Santa Clara		24.475	-103.357	4061	MX
+callanca	Callanca		-14.181	-71.141	4046	PE
+laghetto	Laghetto		41.967	12.656	4038	IT
+зеленикова	Zelenikovo	Зеленикова	41.884	21.590	4020	MK
+зелениково	Zelenikovo	Зелениково	41.884	21.590	4020	MK
+mosal sk	Mosal’sk		54.490	34.981	3972	RU
+longeville les metz	Longeville-lès-Metz		49.114	6.136	3970	FR
+golfo de santa clara	Golfo de Santa Clara		31.689	-114.495	3967	MX
+callander	Callander		46.217	-79.366	3964	CA
+bojon lova	Bojon-Lova		45.340	12.083	3914	IT
+kimoukro	Kimoukro		6.513	-5.300	3894	CI
+santa clara de juarez	Santa Clara de Juárez		19.722	-99.609	3878	MX
+nezamabad	Nez̧āmābād		36.292	49.859	3857	IR
+сунгурларе	Sungurlare	Сунгурларе	42.767	26.783	3834	BG
+san pedro mixtepec distrito veintiseis	San Pedro Mixtepec Distrito Veintiséis		16.272	-96.284	3816	MX
+сахарово	Sakharovo	Сахарово	56.899	36.050	3790	RU
+hoedspruit	Hoedspruit		-24.351	30.953	3782	ZA
+claresholm	Claresholm		50.033	-113.585	3780	CA
+southern shops	Southern Shops		34.986	-81.995	3767	US
+metzger	Metzger		45.447	-122.759	3765	US
+az zababidah	Az Zabābidah		32.387	35.324	3751	PS
+rus	Rus		38.048	-3.463	3727	ES
+plutarco elias calles la y griega	Plutarco Elías Calles (La Y Griega)		30.802	-112.718	3725	MX
+claremorris	Claremorris		53.717	-9.000	3687	IE
+شیخ	Chenār-e Soflá	شیخ	34.771	47.976	3628	IR
+wiekevorst	Wiekevorst		51.108	4.792	3589	BE
+gozpınar	Gözpınar		37.977	41.458	3574	TR
+lake clarke shores	Lake Clarke Shores		26.645	-80.076	3552	US
+duliby	Duliby		49.232	23.819	3533	UA
+zapotitlan de vadillo	Zapotitlán de Vadillo		19.549	-103.811	3530	MX
+glubokiy	Glubokiy		44.947	41.018	3513	RU
+aguas claras	Aguas Claras		18.253	-65.653	3499	PR
+clarenville shoal harbour	Clarenville-Shoal Harbour		48.181	-53.970	3478	CA
+tres zapotes	Tres Zapotes		18.467	-95.438	3464	MX
+zapotitan de hidalgo	Zapotitán de Hidalgo		20.325	-103.479	3449	MX
+ratkovo	Ratkovo		45.456	19.337	3411	RS
+siltepec	Siltepec		15.557	-92.322	3400	MX
+clarensac	Clarensac		43.825	4.220	3382	FR
+нурадилово	Nuradilovo	Нурадилово	43.284	46.458	3371	RU
+kozlovka	Kozlovka		50.862	40.452	3343	RU
+старое дрожжаное	Staroye Drozhzhanoye	Старое Дрожжаное	54.724	47.557	3338	RU
+oasis	Oasis		19.202	-96.219	3325	MX
+zapotlan del rey	Zapotlán del Rey		20.466	-102.926	3280	MX
+lauben	Lauben		47.783	10.300	3274	DE
+khuzi	Khūzī		27.448	52.973	3245	IR
+σαλεσι	Avlónas	Σάλεσι	38.251	23.696	3244	GR
+clara	Clara		53.343	-7.614	3242	IE
+saint julien les metz	Saint-Julien-lès-Metz		49.133	6.202	3228	FR
+luang namtha	Luang Namtha		20.949	101.402	3225	LA
+clare	Clare		-33.833	138.611	3223	AU
+iowa	Iowa		30.237	-93.014	3219	US
+utrillas	Utrillas		40.813	-0.845	3219	ES
+зеленая роща	Shaami-Yurt	Зелёная Роща	43.226	45.388	3209	RU
+clarin	Clarin		9.962	124.025	3200	PH
+clarksville	Clarksville		33.611	-95.053	3187	US
+kozlovice	Kozlovice		49.590	18.257	3161	CZ
+isigny sur mer	Isigny-sur-Mer		49.316	-1.104	3137	FR
+isigny le buat	Isigny-le-Buat		48.617	-1.170	3136	FR
+topolniky	Topoľníky		47.967	17.790	3135	SK
+guisguis	Guisguis		15.793	119.977	3128	PH
+metztitlan	Metztitlán		20.595	-98.764	3125	MX
+callander	Callander		56.244	-4.216	3120	GB
+clare	Clare		43.819	-84.769	3082	US
+اسلام اباد قدیم	Eslāmābād	اسلام اباد قدیم	39.583	47.715	3068	IR
+metz tessy	Metz-Tessy		45.933	6.110	3051	FR
+hirka polonka	Hirka Polonka		50.683	25.267	3044	UA
+silt	Silt		39.549	-107.656	3043	US
+зеленец	Zelenets	Зеленец	61.885	50.749	3040	RU
+xoloateno	Xoloateno		19.831	-97.369	3022	MX
+upton	Upton		42.175	-71.602	3013	US
+fernando de noronha distrito estadual	Fernando de Noronha (Distrito Estadual)		-3.840	-32.411	3012	BR
+zapopan2	Zapopan2		20.717	-103.400	3000	MX
+clarcona	Clarcona		28.613	-81.499	2990	US
+шпыкіу	Shpykiv	Шпыкіў	48.784	28.564	2974	UA
+بني خداش	Beni Kheddache	بني خداش	33.253	10.199	2968	TN
+сычево	Sychëvo	Сычево	55.958	36.228	2947	RU
+topolovatu mare	Topolovăţu Mare		45.774	21.619	2942	RO
+siltse	Siltse		48.291	22.991	2934	UA
+gerbstedt	Gerbstedt		51.633	11.627	2885	DE
+alrewas	Alrewas		52.733	-1.750	2852	GB
+zapotlan	Zapotlán		19.547	-98.903	2849	MX
+veverska bityska	Veverská Bítýška		49.276	16.437	2842	CZ
+laghetto	Laghetto		41.856	12.725	2829	IT
+topolcani	Topolčani		41.228	21.431	2773	MK
+xolotla	Xolotla		20.258	-98.133	2770	MX
+clarion	Clarion		42.732	-93.733	2767	US
+emaqeleni	Emaqeleni		-28.926	31.707	2741	ZA
+erdevik	Erdevik		45.117	19.409	2736	RS
+guinayangan fourth district of quezon	Guinayangan, Fourth District of Quezon		13.900	122.448	2732	PH
+clarendon marine	Clarendon Marine		-34.012	25.366	2730	ZA
+erdeven	Erdeven		47.642	-3.157	2725	FR
+زنجیره علیا	Zanjīreh-ye ‘Olyā	زنجیره علیا	33.809	46.567	2724	IR
+dulian	Dulian		7.121	122.179	2721	PH
+zapoapan	Zapoapan		18.839	-96.992	2716	MX
+santa clara huitziltepec	Santa Clara Huitziltepec		18.769	-97.881	2709	MX
+zapotitlan	Zapotitlán		18.330	-97.474	2700	MX
+guisser	Guisser		32.766	-7.498	2698	MA
+le landreau	Le Landreau		47.204	-1.305	2674	FR
+clarkson valley	Clarkson Valley		38.618	-90.589	2652	US
+clarence	Clarence		42.977	-78.592	2646	US
+gerbole zucche	Gerbole-Zucche		44.986	7.517	2645	IT
+callian	Callian		43.622	6.753	2641	FR
+santa clara	Santa Clara		20.179	-101.433	2633	MX
+тајци	Taytsy	Тајци	59.664	30.115	2631	RU
+topolcianky	Topoľčianky		48.416	18.413	2617	SK
+rus	Rus		47.283	23.600	2608	RO
+fogliano	Fogliano		44.648	10.645	2607	IT
+clarks town	Clarks Town		18.418	-77.546	2606	JM
+зеленыи бор	Zelënyy Bor	Зеленый Бор	53.622	91.615	2604	RU
+topolovo	Topolovo		41.900	25.000	2600	BG
+santa clara d oeste	Santa Clara d'Oeste		-20.094	-50.926	2598	BR
+loris	Loris		34.056	-78.890	2591	US
+san biagio di callalta	San Biagio di Callalta		45.684	12.377	2584	IT
+tobaccoville	Tobaccoville		36.238	-80.371	2584	US
+foglianise	Foglianise		41.161	14.671	2573	IT
+dulig	Dulig		16.002	120.169	2572	PH
+market shop	Market Shop		17.132	-62.573	2568	KN
+honaunau napoopoo	Honaunau-Napoopoo		19.456	-155.865	2567	US
+callac	Callac		48.404	-3.428	2564	FR
+guiscriff	Guiscriff		48.050	-3.645	2554	FR
+bosdak	Bosdak		13.400	122.500	2549	PH
+toporu	Toporu		44.011	25.653	2536	RO
+n gbribo	N'Gbribo		6.269	-4.446	2534	CI
+clare a	Clare A		-24.633	31.300	2518	ZA
+el zapotal del norte	El Zapotal del Norte		15.517	-88.050	2508	HN
+lalendorf	Lalendorf		53.758	12.390	2506	DE
+bagbası	Bağbaşı		37.278	37.272	2498	TR
+callan	Callan		52.545	-7.391	2475	IE
+claromeco	Claromecó		-38.857	-60.073	2442	AR
+favignana	Favignana		37.930	12.330	2438	IT
+honalo	Honalo		19.546	-155.932	2423	US
+callantsoog	Callantsoog		52.840	4.696	2420	NL
+ronshausen	Ronshausen		50.950	9.850	2409	DE
+auggen	Auggen		47.783	7.600	2404	DE
+sugenheim	Sugenheim		49.603	10.436	2388	DE
+el fuerte de la union	El Fuerte de la Unión		19.431	-97.561	2356	MX
+claryville	Claryville		38.919	-84.395	2355	US
+santa clara de olimar	Santa Clara de Olimar		-32.923	-54.944	2341	UY
+ဝသငခ	Wa Thin Kha	ဝါးသိင်္ခ	16.498	95.905	2331	MM
+gerbido	Gerbido		45.044	7.614	2330	IT
+claro	Claro		46.258	9.023	2296	CH
+հաբիլքենդ	Noramarg	Հաբիլքենդ	40.022	44.425	2291	AM
+kimobetsu	Kimobetsu		42.790	140.935	2286	JP
+foglizzo	Foglizzo		45.274	7.821	2278	IT
+clarence center	Clarence Center		43.011	-78.638	2257	US
+зеленоборск	Zelenoborsk	Зеленоборск	61.471	64.043	2252	RU
+san miguel zapotitlan	San Miguel Zapotitlán		20.391	-102.994	2225	MX
+rohrbach les bitche	Rohrbach-lès-Bitche		49.044	7.268	2212	FR
+מרכז שפירא	Merkaz Shapira	מֶרְכַּז שַׁפִּירָא	31.699	34.709	2210	IL
+κοπανος	Kopanós	Κοπανός	40.634	22.129	2202	GR
+сычевка	Sychëvka	Сычевка	52.051	84.779	2200	RU
+guisijan	Guisijan		11.093	122.046	2196	PH
+halytsynove	Halytsynove		46.800	31.951	2196	UA
+clarkson	Clarkson		-34.015	24.343	2185	ZA
+la pobla de claramunt	La Pobla de Claramunt		41.554	1.677	2177	ES
+зеленоградскии	Zelenogradskiy	Зеленоградский	56.100	37.917	2155	RU
+callala bay	Callala Bay		-34.997	150.723	2131	AU
+san francisco mata clara	San Francisco (Mata Clara)		18.814	-96.746	2131	MX
+san cristobal zapotitlan	San Cristóbal Zapotitlán		20.225	-103.372	2119	MX
+yatayti calle	Yatayti Calle		-29.028	-58.912	2114	AR
+callaguip	Callaguip		18.071	120.487	2105	PH
+ալիբեկլու	Artimet	Ալիբեկլու	40.150	44.267	2098	AM
+ալիբեքլու	Artimet	Ալիբեքլու	40.150	44.267	2098	AM
+ներքին ալիբեկլու	Artimet	Ներքին Ալիբեկլու	40.150	44.267	2098	AM
+beon gohouo	Béon-Gohouo		6.986	-7.569	2093	CI
+wee waa	Wee Waa		-30.227	149.440	2072	AU
+зеленыи город	Zelyony Gorod	Зелёный город	56.178	44.074	2032	RU
+clare	Clare		52.079	0.582	2028	GB
+alresford	Alresford		51.854	1.002	2009	GB
+loriol du comtat	Loriol-du-Comtat		44.077	5.001	2006	FR
+khalaf e mosallam	Khalaf-e Mosallam		32.117	48.242	1999	IR
+prsovce	Pršovce		42.083	21.060	1999	MK
+зеленая дубрава	Khodosy	Зелёная Дубрава	53.927	31.479	1990	BY
+зелена	Zelena	Зелена	48.364	26.735	1980	UA
+белушья губа	Belush’ya Guba	Белушья Губа	71.540	52.333	1972	RU
+στεφανοβικειο	Stefanovíkeio	Στεφανοβίκειο	39.464	22.742	1970	GR
+στεφανοβικειον	Stefanovíkeio	Στεφανοβίκειον	39.464	22.742	1970	GR
+στεφανοβικι	Stefanovíkeio	Στεφανοβίκι	39.464	22.742	1970	GR
+στεφανοβικιον	Stefanovíkeio	Στεφανοβίκιον	39.464	22.742	1970	GR
+clarendon	Clarendon		34.938	-100.888	1944	US
+clarence town	Clarence Town		-32.584	151.778	1943	AU
+guisseny	Guissény		48.634	-4.409	1938	FR
+ahlsdorf	Ahlsdorf		51.545	11.467	1912	DE
+clark mills	Clark Mills		43.092	-75.380	1905	US
+le lardin saint lazare	Le Lardin-Saint-Lazare		45.133	1.217	1900	FR
+зелении гаи	Zelenyy Hay	Зелений Гай	48.225	26.212	1891	UA
+зеленыи гаи	Zelenyy Hay	Зелёный Гай	48.225	26.212	1891	UA
+зеленогорское	Zelenogorskoye	Зеленогорское	45.012	34.468	1877	UA
+зеленогірське	Zelenogorskoye	Зеленогірське	45.012	34.468	1877	UA
+upton upon severn	Upton upon Severn		52.063	-2.218	1861	GB
+zaporozhye	Zaporozhye		51.613	67.425	1835	KZ
+toporzysko	Toporzysko		49.625	19.802	1833	PL
+милетино	Miletino	Милетино	41.908	21.016	1820	MK
+guiscard	Guiscard		49.657	3.051	1802	FR
+kozliv	Kozliv		49.554	25.346	1778	UA
+zaidin	Zaidín		41.604	0.264	1774	ES
+асаново	Asanovo	Асаново	54.894	55.491	1764	RU
+pulumer	Pulumer		39.484	39.895	1759	TR
+jezewo	Jeżewo		53.511	18.494	1753	PL
+clarence town	Clarence Town		23.100	-74.983	1752	BS
+zapotitlan	Zapotitlán		20.002	-97.714	1747	MX
+clarkesville	Clarkesville		34.613	-83.525	1746	US
+el fuerte	El Fuerte		21.713	-100.664	1744	MX
+halytske	Halytske		49.805	24.767	1738	UA
+clunes	Clunes		-37.295	143.786	1725	AU
+fogliano	Fogliano		45.866	13.482	1715	IT
+zapotitlan tablas	Zapotitlán Tablas		17.424	-98.781	1713	MX
+анастасиевка	Anastasiyevka	Анастасиевка	47.561	38.528	1684	RU
+pont de metz	Pont-de-Metz		49.878	2.243	1682	FR
+ronsberg	Ronsberg		47.896	10.416	1675	DE
+ravni topolovac	Ravni Topolovac		45.461	20.569	1656	RS
+dolega district	Dolega District		8.567	-82.414	1653	PA
+νεα απολλωνια	Néa Apollonía	Νέα Απολλωνία	40.626	23.441	1652	GR
+santa clara	Santa Clara		32.780	-108.150	1638	US
+bosdorf	Bösdorf		54.140	10.491	1629	DE
+cluny	Cluny		-20.367	57.604	1629	MU
+topolita	Topolița		47.168	26.383	1621	RO
+اورزمان	Āvarzamān	آورزمان	34.266	48.512	1621	IR
+اور زمان تپه قيلی	Āvarzamān	آوَر زَمان تَپِّه قَيِلی	34.266	48.512	1621	IR
+zapotitlan	Zapotitlán		14.139	-89.826	1617	GT
+reuland	Reuland		50.196	6.135	1592	BE
+насипне	Nasypne	Насипне	45.053	35.294	1581	UA
+la calle	La Calle		20.286	-101.637	1580	MX
+santa clara	Santa Clara		19.699	-98.578	1571	MX
+clarks beach	Clarks Beach		-37.142	174.715	1560	NZ
+clarkville	Clarkville		-43.417	172.617	1550	NZ
+topolna	Topolná		49.122	17.544	1545	CZ
+leland grove	Leland Grove		39.777	-89.679	1523	US
+evodoula	Évodoula		4.093	11.198	1521	CM
+calliano	Calliano		45.933	11.095	1510	IT
+clarendon	Clarendon		34.693	-91.314	1504	US
+mosar	Mosar		55.227	27.465	1500	BY
+el fuerte	El Fuerte		23.854	-103.121	1498	MX
+callas	Callas		43.593	6.538	1497	FR
+зеленогірське	Zelenohirske	Зеленогірське	47.878	30.098	1493	UA
+nezamyslice	Nezamyslice		49.325	17.173	1490	CZ
+boxasni	Boxasní		20.671	-99.849	1481	MX
+zapotitlan lagunas	Zapotitlán Lagunas		17.756	-98.390	1477	MX
+clarks green	Clarks Green		41.499	-75.696	1476	US
+قدیم اباد	Qadīmābād	قدیم آباد	36.181	49.974	1469	IR
+banatska topola	Banatska Topola		45.672	20.465	1463	RS
+el zapote bravo	El Zapote Bravo		20.662	-97.999	1463	MX
+laleraba	Laléraba		10.130	-5.079	1451	CI
+gabriel leyva solano zapotillo dos	Gabriel Leyva Solano (Zapotillo Dos)		25.883	-109.009	1450	MX
+l orignal	L'Orignal		45.620	-74.692	1450	CA
+lorino	Lorino		65.503	-171.704	1450	RU
+distington	Distington		54.597	-3.539	1445	GB
+gerbeviller	Gerbéviller		48.496	6.511	1443	FR
+distroff	Distroff		49.333	6.267	1436	FR
+apfelstadt	Apfelstädt		50.902	10.890	1433	DE
+abshineh	Ābshīneh		34.780	48.613	1429	IR
+mizhlisne	Mizhlisne		48.175	22.859	1421	UA
+kozlucay	Kozluçay		38.203	31.295	1413	TR
+santa clara	Santa Clara		9.034	-79.753	1410	PA
+clarksville	Clarksville		42.785	-92.668	1409	US
+dasle	Dasle		47.478	6.897	1409	FR
+nezamabad	Nez̧āmābād		35.342	49.086	1408	IR
+metzervisse	Metzervisse		49.315	6.283	1407	FR
+klotten	Klotten		50.167	7.200	1401	DE
+clarke s beach	Clarke's Beach		47.542	-53.284	1400	CA
+zapolice	Zapolice		51.543	18.883	1394	PL
+clarendon	Clarendon		45.650	-76.516	1392	CA
+honaker	Honaker		37.016	-81.974	1392	US
+el zapotal	El Zapotal		16.750	-91.442	1385	MX
+rydsgard	Rydsgård		55.473	13.588	1383	SE
+zapoapan de cabanas	Zapoapan de Cabañas		18.333	-95.097	1382	MX
+distre	Distré		47.223	-0.111	1377	FR
+kozlany	Kožlany		49.994	13.541	1374	CZ
+calle real	Calle Real		19.490	-99.610	1368	MX
+claremont	Claremont		35.715	-81.146	1365	US
+lauben	Lauben		48.059	10.290	1361	DE
+santa clara	Santa Clara		8.835	-82.782	1360	PA
+kon pang	Kon Pang		11.733	108.083	1347	VN
+lalezar	Lälezar		37.311	62.255	1336	TM
+сурдук	Surduk	Сурдук	45.071	20.325	1332	RS
+bauhieleu	Bauhiéleu		7.005	-8.105	1330	CI
+santa clara del tule	Santa Clara del Tule		19.824	-100.827	1326	MX
+claret	Claret		43.862	3.905	1324	FR
+clara city	Clara City		44.955	-95.366	1320	US
+zabanandougou	Zabanandougou		8.270	-8.167	1317	CI
+qarah mosalla	Qarah Moşallá		37.559	56.878	1311	IR
+zapote de peralta	Zapote de Peralta		20.451	-101.395	1307	MX
+topolsica	Topolšica		46.400	15.022	1294	SI
+tsrufa	Tsrufa		32.648	34.947	1287	IL
+clarborough	Clarborough		53.345	-0.904	1281	GB
+nezamabad	Nez̧āmābād		30.708	52.591	1275	IR
+wiek	Wiek		54.622	13.292	1269	DE
+callender	Callender		35.053	-120.596	1262	US
+коккози	Sokolyne	Коккози	44.550	33.959	1251	UA
+claregalway	Claregalway		53.339	-8.945	1248	IE
+zapotitlan palmas	Zapotitlán Palmas		17.890	-97.818	1246	MX
+clarkton	Clarkton		36.452	-89.967	1231	US
+fort clark springs	Fort Clark Springs		29.306	-100.422	1228	US
+san pablo pejo	San Pablo Pejo		20.034	-100.937	1227	MX
+clarksville	Clarksville		36.624	-78.557	1204	US
+san agustin zapotlan	San Agustín Zapotlán		19.876	-98.714	1204	MX
+کرف علیا	Karf-e ‘Olyā	کرف علیا	31.521	50.712	1198	IR
+callahan	Callahan		30.562	-81.831	1185	US
+ярополец	Yaropolets	Ярополец	56.133	35.833	1184	RU
+nehora	Nehora		31.623	34.704	1181	IL
+xolostitla de morelos xolostitla	Xolostitla de Morelos (Xolostitla)		20.066	-98.639	1179	MX
+loriguilla	Loriguilla		39.490	-0.571	1177	ES
+arroyo zapotillo	Arroyo Zapotillo		18.076	-96.544	1174	MX
+iowa colony	Iowa Colony		29.482	-95.415	1170	US
+donji zabar	Donji Žabar		44.943	18.647	1157	BA
+taxiarches	Taxiárches		39.576	21.892	1157	GR
+lalevade d ardeche	Lalevade-d'Ardèche		44.648	4.323	1156	FR
+clarenceville	Clarenceville		45.067	-73.249	1154	CA
+ksiezomierz	Księżomierz		50.909	21.990	1153	PL
+كفار عصيون	Kefar ‘Eẕyon	كفار عصيون	31.650	35.117	1152	PS
+שדה נחמיה	Sde Neẖemya	שְׂדֵה נְחֶמְיָה	33.188	35.624	1147	IL
+ksiezpol	Księżpol		50.423	22.735	1145	PL
+jezero	Jezero		44.865	17.394	1144	BA
+congregacion calles	Congregación Calles		25.225	-99.935	1142	MX
+joslin	Joslin		-34.900	138.627	1138	AU
+santa clara	Santa Clara		18.215	-66.132	1138	PR
+clary	Clary		50.078	3.399	1128	FR
+зелении гаи	Zelenyi Hai	Зелений Гай	46.942	32.242	1128	UA
+зеленыи гаи	Zelenyi Hai	Зелёный Гай	46.942	32.242	1128	UA
+zapote de cestau	Zapote de Cestau		20.484	-101.675	1125	MX
+zapotan	Zapotán		21.088	-104.863	1125	MX
+laghetti	Laghetti		46.275	11.240	1124	IT
+khuzhir	Khuzhir		53.194	107.340	1118	RU
+erdeborn	Erdeborn		51.476	11.635	1117	DE
+zapotanito	Zapotanito		21.305	-104.609	1116	MX
+miguel utrilla los chorros	Miguel Utrilla (Los Chorros)		16.943	-92.480	1113	MX
+metzeral	Metzeral		48.012	7.071	1109	FR
+topory	Topory		49.650	29.317	1109	UA
+upton	Upton		44.100	-104.628	1109	US
+zapote de palomas	Zapote de Palomas		20.584	-101.115	1108	MX
+زرکی	Zarkī	زرکی	36.357	59.646	1107	IR
+santa maria zapotitlan	Santa María Zapotitlán		16.128	-95.852	1104	MX
+topol noye	Topol’noye		51.511	84.481	1100	RU
+toba	Toba		45.689	20.557	1099	RS
+le langon	Le Langon		46.438	-0.950	1090	FR
+поселок зеленыи гаи	Posëlok Zelënyy Gay	Посёлок Зелёный Гай	52.955	40.396	1084	RU
+laubach	Laubach		50.233	7.073	1073	DE
+zaporizhzhya	Zaporizhzhya		47.152	35.742	1073	UA
+zapote de barajas	Zapote de Barajas		20.375	-101.700	1069	MX
+san juan zapotitlan	San Juan Zapotitlán		17.805	-96.606	1068	MX
+jarosov nad nezarkou	Jarošov nad Nežárkou		49.190	15.067	1067	CZ
+gerber	Gerber		40.056	-122.150	1060	US
+el zapotillo	El Zapotillo		16.837	-92.952	1058	MX
+zapotillo de mogotes	Zapotillo de Mogotes		20.379	-101.249	1057	MX
+apfeldorf	Apfeldorf		47.900	10.933	1056	DE
+uny lelant	Uny Lelant		50.183	-5.440	1056	GB
+wiekszyce	Większyce		50.337	18.102	1055	PL
+νεα αφησια	Sárti	Νέα Αφησιά	40.094	23.979	1054	GR
+guisande	Guisande		41.483	-8.446	1053	PT
+loriga	Loriga		40.325	-7.690	1053	PT
+el zapote	El Zapote		21.735	-101.049	1052	MX
+clark	Clark		44.878	-97.733	1050	US
+zapoapan de amapan	Zapoapan de Amapan		18.238	-95.184	1043	MX
+kozluca	Kozluca		37.493	30.133	1042	TR
+topolyne	Topolyne		47.236	37.390	1040	UA
+frei laubersheim	Frei-Laubersheim		49.800	7.900	1039	DE
+san jose boxay	San José Boxay		20.262	-99.101	1037	MX
+clarkston	Clarkston		42.736	-83.419	1035	US
+callejones	Callejones		15.167	-88.650	1033	HN
+la esperanza el zapotal	La Esperanza (El Zapotal)		15.449	-93.164	1031	MX
+favieres	Favières		48.763	2.775	1025	FR
+santa clara pueblo	Santa Clara Pueblo		35.966	-106.089	1018	US
+zaporizke	Zaporizke		47.647	33.811	1017	UA
+bosdarros	Bosdarros		43.210	-0.362	1016	FR
+clarks	Clarks		32.027	-92.139	1006	US
+νεα ανατολη	Néa Anatolí	Νέα Ανατολή	35.009	25.662	1002	GR
+buczek	Buczek		51.502	19.164	980	PL
+kimolos	Kímolos		36.794	24.576	837	GR
+calliano	Calliano		45.008	8.257	825	IT
+piana crixia	Piana Crixia		44.485	8.308	816	IT
+зелене	Zelene	Зелене	48.047	24.750	814	UA
+leland	Leland		66.064	12.943	718	NO
+орталан	Zemlyanichnoye	Ортала́н	44.974	34.836	660	UA
+callanmarca	Callanmarca		-12.867	-74.623	652	PE
+guisando	Guisando		40.222	-5.139	635	ES
+foglo	Föglö		60.014	20.414	632	AX
+jezero	Jezero		44.350	17.169	581	BA
+zgornje jezersko	Zgornje Jezersko		46.394	14.507	568	SI
+san miguel ixitlan	San Miguel Ixitlán		18.001	-97.775	565	MX
+fuentes claras	Fuentes Claras		40.864	-1.323	554	ES
+callayuc	Callayuc		-6.181	-78.910	525	PE
+zrinski topolovac	Zrinski Topolovac		46.018	16.756	524	HR
+ronsecco	Ronsecco		45.253	8.277	503	IT
+tobadill	Tobadill		47.125	10.514	496	AT
+topolka	Topólka		52.503	18.712	449	PL
+utrik	Utrik		11.228	169.847	409	MH
+rons	Röns		47.217	9.700	386	AT
+calles	Calles		39.721	-0.971	384	ES
+leland	Leland		45.023	-85.760	377	US
+zapotillo	Zapotillo		8.007	-81.509	375	PA
+eskuernaga villabuena de alava	Eskuernaga / Villabuena de Álava		42.548	-2.666	311	ES
+tobaj	Tobaj		47.083	16.300	296	AT
+upton scudamore	Upton Scudamore		51.230	-2.193	295	GB
+зелене	Zelene	Зелене	44.596	34.009	280	UA
+зеленое	Zelene	Зелёное	44.596	34.009	280	UA
+santa clara de avedillo	Santa Clara de Avedillo		41.339	-5.677	232	ES
+apfelberg	Apfelberg		47.200	14.833	198	AT
+montecalvo in foglia	Montecalvo in Foglia		43.811	12.632	197	IT
+δοβρα	Asprángeloi	Δοβρά	39.823	20.729	165	GR
+santo tome de zabarcos	Santo Tomé de Zabarcos		40.787	-4.910	112	ES
+clares de ribota	Clarés de Ribota		41.530	-1.838	99	ES
+ababuj	Ababuj		40.549	-0.808	92	ES
+laghi	Laghi		45.825	11.272	50	IT
+callabiana chiesa	Callabiana - Chiesa		45.631	8.097	43	IT
+tobar	Tobar		42.484	-3.940	41	ES

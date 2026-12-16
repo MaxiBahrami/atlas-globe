@@ -1,0 +1,609 @@
+ATWN-SMALL	1	80
+general mariano alvarez	General Mariano Alvarez		14.293	121.003	33768	PH
+amersfoort	Amersfoort		-27.009	29.866	14778	ZA
+kupwara	Kupwāra		34.031	74.264	14711	IN
+general fernandez oro	General Fernández Oro		-38.953	-67.925	14675	AR
+royal kunia	Royal Kunia		21.394	-158.027	14525	US
+general miguel aleman	General Miguel Alemán		18.892	-96.797	14287	MX
+maximo paz	Máximo Paz		-34.937	-58.619	14278	AR
+tenancingo de degollado	Tenancingo de Degollado		18.961	-99.594	14174	MX
+el guetar	El Guetar		34.336	8.950	14088	TN
+dunda	Dunda		-8.117	34.250	14080	TZ
+kirakat	Kirākat		25.637	82.916	14034	IN
+dundonald	Dundonald		54.592	-5.798	13985	GB
+kem	Kem’		64.957	34.592	13829	RU
+general carneiro	General Carneiro		-26.427	-51.316	13685	BR
+bouandougou	Bouandougou		8.216	-5.670	13665	CI
+america	América		-35.498	-62.974	13619	AR
+sainte maxime	Sainte-Maxime		43.309	6.638	13582	FR
+sasni	Sāsni		27.703	78.083	13498	IN
+olympia heights	Olympia Heights		25.727	-80.355	13488	US
+dundigal	Dundigal		17.608	78.415	13465	IN
+ひかわたい	Hikawadai	ひかわだい	35.755	139.668	13410	JP
+ヒカワタイ	Hikawadai	ヒカワダイ	35.755	139.668	13410	JP
+bou arada	Bou Arada		36.353	9.622	13170	TN
+hantsavichy	Hantsavichy		52.759	26.431	13155	BY
+geneva	Geneva		42.869	-76.978	13062	US
+ampil pram daeum	Ampil Pram Daeum		13.260	102.770	12822	KH
+כבול	Kābūl	כבול	32.869	35.212	12589	IL
+gohitafla	Gohitafla		7.491	-5.880	12519	CI
+arumbavur	Arumbāvūr		11.381	78.730	12467	IN
+камбарка	Kambarka	Камбарка	56.267	54.206	12464	RU
+vaddu	Vaddu		15.187	76.631	12453	IN
+bou arkoub	Bou Arkoub		36.539	10.551	12312	TN
+barjora	Barjora		23.428	87.290	12294	IN
+dundrum	Dundrum		53.291	-6.257	12152	IE
+イチノヘ	Ichinohe	イチノヘ	40.220	141.290	12053	JP
+shatou residential	Shatou Residential		22.528	114.043	11738	CN
+kiraz	Kiraz		38.231	28.204	11718	TR
+kiranur	Kīranūr		10.570	78.787	11667	IN
+松树	Songshu	松树	34.933	106.057	11581	CN
+colonia general alfredo stroessner	Colonia General Alfredo Stroessner		-25.364	-55.707	11558	PY
+figeac	Figeac		44.609	2.032	11491	FR
+联合乡	Lianhe	联合乡	29.593	108.427	11254	CN
+archaia olympia	Archaía Olympía		37.648	21.627	11153	GR
+小河镇	Xiaohe	小河镇	28.659	108.637	11069	CN
+diamond springs	Diamond Springs		38.695	-120.815	11037	US
+mamre	Mamre		-33.513	18.474	10840	ZA
+kounkane	Kounkané		12.933	-14.083	10798	SN
+degollado	Degollado		20.467	-102.150	10753	MX
+ertvelde	Ertvelde		51.179	3.747	10730	BE
+cubulco	Cubulco		15.105	-90.629	10681	GT
+veseli nad moravou	Veselí nad Moravou		48.954	17.376	10574	CZ
+nor hachn	Nor Hachn		40.303	44.583	10460	AM
+general cabrera	General Cabrera		-32.810	-63.872	10351	AR
+sao romao	São Romão		-16.369	-45.069	10315	BR
+general salgado	General Salgado		-20.648	-50.361	10312	BR
+аллерои	Alleroy	Аллерой	43.217	46.282	10247	RU
+saint julien en genevois	Saint-Julien-en-Genevois		46.144	6.083	10108	FR
+residencia moacir pu5bhv	Residencia Moacir PU5BHV		-26.910	-49.365	10000	BR
+general zuazua	General Zuazua		25.896	-100.108	9898	MX
+new albany	New Albany		40.081	-82.809	9879	US
+general angel flores la palma	General Ángel Flores (La Palma)		24.819	-107.657	9812	MX
+yuehai residential	Yuehai Residential		22.514	113.929	9732	CN
+vesele	Vesele		47.010	34.918	9719	UA
+genemuiden	Genemuiden		52.623	6.040	9700	NL
+龙沙镇	Longsha	龙沙镇	30.135	108.184	9648	CN
+домбаровскии	Dombarovskiy	Домбаровский	50.758	59.539	9556	RU
+huixquilucan de degollado	Huixquilucan de Degollado		19.360	-99.352	9554	MX
+максатиха	Maksatikha	Максатиха	57.797	35.883	9441	RU
+general la madrid	General La Madrid		-37.247	-61.263	9400	AR
+sao roque	São Roque		32.667	-16.917	9385	PT
+nanyuan residential	Nanyuan Residential		22.541	114.095	9372	CN
+домбровица	Dubrovytsya	Домбровица	51.571	26.564	9343	UA
+shahe residential	Shahe Residential		22.535	113.980	9302	CN
+koun sat	Koun Sat		10.601	104.280	9277	KH
+general alvear	General Alvear		-36.022	-60.014	9209	AR
+general luna	General Luna		13.687	122.171	9177	PH
+glienicke	Glienicke		52.634	13.326	9144	DE
+mbamba bay	Mbamba Bay		-11.283	34.767	8997	TZ
+आमनगव	Amingaon	आमिनगाँव	26.185	91.679	8855	IN
+newark	Newark		43.047	-77.095	8843	US
+new albany	New Albany		34.494	-89.008	8830	US
+veselyy	Vesëlyy		47.092	40.742	8820	RU
+residence bel air	Residence Bel-air		22.255	114.133	8795	HK
+ភម កណដលភម	Roka Khnaor	ភូមិ កណ្ដាលភូមិ	12.246	105.761	8790	KH
+saori	Sāori		21.112	79.546	8770	IN
+vrapciste	Vrapčište		41.835	20.886	8652	MK
+general ramirez	General Ramírez		-32.177	-60.202	8614	AR
+лясковец	Lyaskovets	Лясковец	43.111	25.728	8488	BG
+பமடல	Bomdila	பொம்டிலா	27.265	92.425	8370	IN
+potlogi	Potlogi		44.550	25.583	8299	RO
+evian les bains	Évian-les-Bains		46.401	6.588	8207	FR
+geneseo	Geneseo		42.796	-77.817	8173	US
+diamondhead	Diamondhead		30.395	-89.364	8132	US
+lake purdy	Lake Purdy		33.430	-86.681	7857	US
+lake geneva	Lake Geneva		42.592	-88.433	7778	US
+камбилеевское	Kambileyevskoye	Камбилеевское	43.079	44.752	7770	RU
+general toshevo	General Toshevo		43.701	28.038	7758	BG
+el cuervo	El Cuervo		36.853	-6.038	7745	ES
+sao rafael	São Rafael		-5.802	-36.887	7711	BR
+general daniel cerri	General Daniel Cerri		-38.719	-62.395	7704	AR
+general camara	General Câmara		-29.905	-51.760	7612	BR
+ડલહઉઝ	Dalhousie	ડેલહાઉઝી	32.552	75.947	7601	IN
+origgio	Origgio		45.597	9.016	7399	IT
+west dundee	West Dundee		42.098	-88.283	7395	US
+benemerito de las americas	Benemérito de las Américas		16.515	-90.653	7259	MX
+sao roque de minas	São Roque de Minas		-20.245	-46.366	7129	BR
+koun fao	Koun-Fao		7.488	-3.252	7114	CI
+kounahiri	Kounahiri		7.791	-5.835	7107	CI
+diamarakro	Diamarakro		6.237	-3.320	7102	CI
+зоринск	Zorynsk	Зоринск	48.412	38.624	7096	UA
+зоринськ	Zorynsk	Зоринськ	48.412	38.624	7096	UA
+віліне	Vilino	Віліне	44.846	33.672	6960	UA
+bouanze	Bouanzé		15.819	-12.232	6955	MR
+thelepte	Thelepte		34.978	8.593	6932	TN
+psygansu	Psygansu		43.413	43.791	6885	RU
+kawazu ikadaba	Kawazu-ikadaba		34.772	138.966	6870	JP
+питалово	Pytalovo	Питалово	57.069	27.915	6767	RU
+koira	Koīra		21.905	85.242	6763	IN
+mount olympus	Mount Olympus		40.685	-111.789	6748	US
+буды	Budy	Буды	49.891	36.021	6742	UA
+general sampaio	General Sampaio		-4.053	-39.454	6734	BR
+zaouiet kountech	Zaouiet Kountech		35.633	10.767	6713	TN
+вожега	Vozhega	Вожега	60.472	40.221	6703	RU
+geneseo	Geneseo		41.448	-90.154	6538	US
+veseli nad luznici	Veselí nad Lužnicí		49.184	14.697	6534	CZ
+sao romao	São Romão		40.401	-7.715	6500	PT
+семеновка	Semenovka	Семеновка	56.647	47.980	6495	RU
+kiranur	Kīranūr		10.594	77.503	6487	IN
+stainforth	Stainforth		53.600	-1.033	6483	GB
+newarthill	Newarthill		55.815	-3.937	6480	GB
+geneva	Geneva		39.662	-82.433	6447	US
+general conesa	General Conesa		-40.104	-64.456	6432	AR
+kenyam	Kenyam		-4.600	138.384	6394	ID
+ciudad general teran	Ciudad General Terán		25.259	-99.683	6333	MX
+diamante	Diamante		-7.428	-38.264	6299	BR
+vaddeswaram	Vaddeswaram		16.447	80.613	6275	IN
+general carneiro	General Carneiro		-15.711	-52.755	6250	BR
+arumbanur	Arumbanūr		9.994	78.192	6148	IN
+la ie	Lā‘ie		21.645	-157.923	6138	US
+семенівка	Semenivka	Семенівка	49.597	33.179	6089	UA
+семеновка	Semenivka	Семёновка	49.597	33.179	6089	UA
+geneva	Geneva		41.805	-80.948	6051	US
+中平乡	Zhongping	中平乡	28.416	109.129	6003	CN
+שבלי אם אל ע נם	Shibli–Umm al-Ghanam	שִׁבְּלִי-אֻם אל-עַ'נַם	32.691	35.401	5995	IL
+שבלי אום אל גנם	Shibli–Umm al-Ghanam	שבלי - אום אל-גנם	32.691	35.401	5995	IL
+万寿宫	Wulong	万寿宫	31.654	109.431	5993	CN
+kouniohou	Kouniohou		7.667	0.800	5979	TG
+ohain	Ohain		50.699	4.470	5977	BE
+americo de campos	Américo de Campos		-20.299	-49.732	5975	BR
+watchung	Watchung		40.638	-74.451	5916	US
+qumbu	Qumbu		-31.163	28.871	5904	ZA
+noumousseria i	Noumousséria I		6.710	-6.663	5893	CI
+villa general belgrano	Villa General Belgrano		-31.978	-64.556	5888	AR
+saint genest lerpt	Saint-Genest-Lerpt		45.443	4.340	5792	FR
+veselynove	Veselynove		47.357	31.232	5785	UA
+bouafla	Bouafla		7.252	-5.850	5750	CI
+lesko	Lesko		49.470	22.330	5700	PL
+bouaye	Bouaye		47.143	-1.689	5673	FR
+sao raimundo do doca bezerra	São Raimundo do Doca Bezerra		-5.105	-45.077	5650	BR
+司门前	Simenqian	司门前	27.487	110.886	5640	CN
+семеновка	Semenivka	Семеновка	52.179	32.582	5600	UA
+семенівка	Semenivka	Семенівка	52.179	32.582	5600	UA
+sao roque	São Roque		40.872	-8.471	5575	PT
+αφαντου	Afántou	Αφάντου	36.294	28.162	5562	GR
+generalenbuurt	Generalenbuurt		51.462	5.481	5545	NL
+अजन बदरक	Anjani Budruk	अंजनी बुद्रुक	20.172	76.648	5543	IN
+general levalle	General Levalle		-34.007	-63.923	5492	AR
+gananoque	Gananoque		44.333	-76.166	5458	CA
+piscu vechi	Piscu Vechi		43.900	23.167	5445	RO
+new alresford	New Alresford		51.086	-1.170	5431	GB
+dundori	Dundori		-0.252	36.236	5392	KE
+cajititlan	Cajititlán		20.431	-103.309	5323	MX
+targu trotus	Târgu Trotuş		46.267	26.667	5305	RO
+americano do brasil	Americano do Brasil		-16.255	-49.983	5259	BR
+boua	Boua		5.020	-7.054	5257	CI
+desselgem	Desselgem		50.886	3.360	5234	BE
+veseloyarsk	Veseloyarsk		51.287	81.107	5230	RU
+aga	Aga		14.097	120.802	5218	PH
+diamante do norte	Diamante do Norte		-22.656	-52.860	5142	BR
+amerongen	Amerongen		52.002	5.460	5085	NL
+kiramisse	Kiramissé		8.222	-3.447	5081	CI
+衡家洞	Ningchang	衡家洞	31.482	109.640	5068	CN
+mkhchyan	Mkhchyan		40.022	44.492	5022	AM
+akrehamn	Åkrehamn		59.261	5.187	5018	NO
+naubaisa goan	Naubaisa Goan		26.796	94.216	5015	IN
+piscu	Piscu		45.500	27.733	5002	RO
+olympia fields	Olympia Fields		41.513	-87.674	4988	US
+bouape	Bouapé		6.262	-3.815	4950	CI
+sao roque	São Roque		37.754	-25.641	4932	PT
+tummikapalle	Tummikāpalle		17.913	83.179	4911	IN
+kunigami	Kunigami		26.759	128.163	4908	JP
+bouaka	Bouaka		7.671	-6.097	4846	CI
+שבלי	Shibli	שבלי	32.694	35.392	4800	IL
+dundonald	Dundonald		-26.247	30.818	4764	ZA
+αγια ναπα	Ayia Napa	Αγία Νάπα	34.982	34.002	4717	CY
+general panfilo natera	General Pánfilo Natera		22.665	-102.110	4599	MX
+general lazaro cardenas	General Lázaro Cárdenas		20.562	-100.245	4572	MX
+diamante d oeste	Diamante d’Oeste		-24.945	-54.104	4557	BR
+sao roberto	São Roberto		-5.021	-44.991	4544	BR
+general macarthur	General MacArthur		11.246	125.539	4491	PH
+diamankani	Diamankani		10.563	-6.530	4487	CI
+the long beach	The Long Beach		22.319	114.156	4472	HK
+geneva	Geneva		31.033	-85.864	4460	US
+sainte genevieve	Sainte Genevieve		37.981	-90.042	4410	US
+چهل حجره	Chehel Ḩojreh	چهل حجره	36.414	59.512	4399	IR
+norheimsund	Norheimsund		60.371	6.146	4399	NO
+general cepeda	General Cepeda		25.378	-101.476	4382	MX
+guetuzon ii	Guétuzon II		6.751	-6.923	4380	CI
+black diamond	Black Diamond		47.309	-122.003	4376	US
+кобижча	Kobyzhcha	Кобижча	50.829	31.504	4332	UA
+american falls	American Falls		42.786	-112.854	4321	US
+general lazaro cardenas el colorado	General Lázaro Cárdenas (El Colorado)		20.564	-100.244	4315	MX
+banteay ampil	Banteay Ampil		14.237	103.129	4246	KH
+groß glienicke	Groß Glienicke		52.463	13.103	4201	DE
+maximiliano de almeida	Maximiliano de Almeida		-27.632	-51.803	4191	BR
+general galarza	General Galarza		-32.720	-59.396	4150	AR
+алмазна	Almazna	Алмазна	48.520	38.580	4148	UA
+алмазная	Almazna	Алмазная	48.520	38.580	4148	UA
+hocaba	Hocaba		20.816	-89.246	4127	MX
+אום בטין	Umm Batin	אום בטין	31.277	34.882	4093	IL
+dundee	Dundee		28.023	-81.619	4090	US
+general artigas	General Artigas		-26.935	-56.222	4073	PY
+leskolovo	Leskolovo		60.263	30.455	4039	RU
+shhriston	Shhriston		38.556	68.990	4029	TJ
+villa general guemes	Villa General Guemes		-24.755	-59.489	4000	AR
+maximo serdan	Máximo Serdán		19.263	-97.828	3998	MX
+pizhma	Pizhma		57.864	47.117	3996	RU
+dundee	Dundee		41.957	-83.660	3994	US
+general bravo	General Bravo		25.793	-99.180	3927	MX
+chmielnik	Chmielnik		50.614	20.752	3926	PL
+general pizarro	General Pizarro		-24.228	-63.989	3905	AR
+pizhanka	Pizhanka		57.461	48.541	3900	RU
+general enrique estrada	General Enrique Estrada		22.997	-102.743	3887	MX
+de goorn	De Goorn		52.626	4.947	3870	NL
+chateauneuf du faou	Châteauneuf-du-Faou		48.187	-3.815	3841	FR
+betlitsa	Betlitsa		54.013	33.948	3825	RU
+general enrique godoy	General Enrique Godoy		-39.079	-67.158	3823	AR
+شهرک شهید محمد منتظری	Montazeran	شهرک شهید محمد منتظری	32.269	48.384	3804	IR
+general felipe angeles los angeles	General Felipe Ángeles (Los Ángeles)		19.898	-98.926	3776	MX
+maxineni	Măxineni		45.400	27.633	3758	RO
+кошурниково	Koshurnikovo	Кошурниково	54.167	93.300	3743	RU
+sao roque do pico	São Roque do Pico		38.516	-28.308	3705	PT
+norwood young america	Norwood Young America		44.774	-93.922	3677	US
+amyntaio	Amýntaio		40.690	21.680	3671	GR
+black diamond	Black Diamond		50.688	-114.232	3663	CA
+douar sidi bouafif	Douar Sidi Bouafif		35.172	-3.867	3658	MA
+ganaoni	Ganaoni		9.285	-6.323	3658	CI
+genesee	Genesee		39.686	-105.273	3609	US
+villa general mitre	Villa General Mitre		-29.142	-62.655	3605	AR
+watchet	Watchet		51.182	-3.331	3581	GB
+amerang	Amerang		47.991	12.308	3574	DE
+ляскеля	Lyaskelya	Ляскеля	61.763	31.006	3571	RU
+akreby	Akréby		6.144	-3.385	3557	CI
+general nakar	General Nakar		14.764	121.636	3532	PH
+general vedia	General Vedia		-26.932	-58.659	3513	AR
+animas trujano	Ánimas Trujano		16.989	-96.714	3505	MX
+都督乡	Dudu	都督乡	29.633	108.114	3492	CN
+generac	Générac		43.728	4.348	3488	FR
+кобилецька поляна	Kobyletska Polyana	Кобилецька Поляна	48.061	24.072	3483	UA
+gilserberg	Gilserberg		50.950	9.067	3470	DE
+новые зори	Novyye Zori	Новые Зори	53.248	83.425	3469	RU
+chmielnik	Chmielnik		49.974	22.145	3466	PL
+hurley	Hurley		41.925	-74.061	3458	US
+polizzi generosa	Polizzi Generosa		37.812	14.003	3454	IT
+արզնի	Arzni	Արզնի	40.296	44.596	3417	AM
+bormida genepro	Bormida-Genepro		44.391	8.200	3407	IT
+gura bicului	Gura Bîcului		46.930	29.460	3401	MD
+cajibio	Cajibío		2.623	-76.570	3365	CO
+alwernia	Alwernia		50.061	19.540	3362	PL
+penjamillo de degollado	Penjamillo de Degollado		20.104	-101.933	3353	MX
+gohifla	Gohifla		7.305	-6.001	3326	CI
+dauin	Dauin		9.191	123.265	3304	PH
+n ziagui	N'Ziagui		5.546	-6.922	3300	CI
+nova america da colina	Nova América da Colina		-23.331	-50.718	3280	BR
+the latitude	The Latitude		22.333	114.197	3264	HK
+макслахти	Glebychevo	Макслахти	60.439	28.718	3243	RU
+pischchana	Pischchana		48.129	29.731	3234	UA
+staig	Staig		48.300	9.991	3205	DE
+dundee	Dundee		45.278	-123.011	3200	US
+east dundee	East Dundee		42.099	-88.271	3200	US
+piscolt	Pişcolt		47.583	22.300	3199	RO
+neuilly en thelle	Neuilly-en-Thelle		49.224	2.285	3194	FR
+sant omobono terme	Sant'Omobono Terme		45.808	9.536	3184	IT
+diamante do sul	Diamante do Sul		-25.043	-52.680	3171	BR
+olym	Olym		51.682	38.177	3128	RU
+diamante	Diamante		39.681	15.822	3101	IT
+алмазныи	Almaznyy	Алмазный	48.045	40.045	3080	RU
+general maynard	General Maynard		-10.689	-36.984	3037	BR
+le faouet	Le Faouët		48.033	-3.490	3032	FR
+dhuleta	Dhuleta		31.117	75.829	3008	IN
+san genesio ed uniti	San Genesio ed Uniti		45.234	9.180	3003	IT
+playa de las americas	Playa de las Américas		28.064	-16.730	3000	ES
+vrap	Vrap		41.148	19.788	3000	AL
+oravske vesele	Oravské Veselé		49.466	19.383	2991	SK
+general elizardo aquino	General Elizardo Aquino		-24.445	-56.899	2983	PY
+general campos	General Campos		-31.523	-58.406	2982	AR
+pischia	Pişchia		45.903	21.337	2974	RO
+kuninkaala	Kuninkaala		60.285	25.046	2969	FI
+geneva	Geneva		28.740	-81.115	2940	US
+коигородок	Koygorodok	Койгородок	60.444	51.003	2924	RU
+hantesti	Hănțești		47.755	26.374	2920	RO
+saint genes champanelle	Saint-Genès-Champanelle		45.720	3.019	2907	FR
+saint genest malifaux	Saint-Genest-Malifaux		45.341	4.417	2905	FR
+семеновка	Semenivka	Семеновка	46.895	35.408	2869	UA
+семенівка	Semenivka	Семенівка	46.895	35.408	2869	UA
+خلق اباد	Kholqābād	خلق آباد	36.393	59.635	2857	IR
+خلق اباد سفلی	Kholqābād	خلق آباد سفلی	36.393	59.635	2857	IR
+خلق اباد پايین	Kholqābād	خلق آباد پائین	36.393	59.635	2857	IR
+general san martin	General San Martín		-37.979	-63.603	2846	AR
+amery	Amery		45.307	-92.362	2834	US
+thorens glieres	Thorens-Glières		45.995	6.246	2829	FR
+ganapi	Ganapi		17.202	121.865	2815	PH
+dundalk	Dundalk		44.168	-80.394	2803	CA
+hinlayagan ilaud	Hinlayagan Ilaud		10.031	124.335	2788	PH
+general luna	General Luna		15.731	121.179	2774	PH
+diamalabo	Diamalabo		6.922	-5.339	2766	CI
+genech	Genech		50.531	3.217	2762	FR
+fohnsdorf	Fohnsdorf		47.208	14.676	2748	AT
+cajimos	Cajimos		12.595	122.275	2739	PH
+residence cogneau larivot	Résidence Cogneau-Larivot		4.894	-52.341	2730	GF
+piscina	Piscina		44.919	7.425	2710	IT
+bou attouche	Bou Attouche		33.899	9.785	2700	TN
+kenyenya	Kenyenya		-0.888	34.732	2698	KE
+saint maximin	Saint-Maximin		49.222	2.454	2685	FR
+sainte genevieve	Sainte-Geneviève		49.289	2.199	2682	FR
+dundonald	Dundonald		55.579	-4.595	2670	GB
+kirazlı	Kirazlı		40.100	29.042	2663	TR
+hrvatski leskovac	Hrvatski Leskovac		45.743	15.890	2659	HR
+barjols	Barjols		43.558	6.008	2619	FR
+estancia de animas	Estancia de Ánimas		22.491	-101.993	2605	MX
+general roca	General Roca		-32.731	-61.916	2597	AR
+hocalar	Hocalar		38.578	29.968	2588	TR
+ameri	‘Āmerī		28.508	51.100	2581	IR
+dauis	Dauis		9.625	123.866	2553	PH
+dessel	Dessel		51.239	5.114	2553	BE
+scafa	Scafa		42.266	13.997	2536	IT
+newa talai	Newa Talai		24.352	73.748	2525	IN
+sasnovy bor	Sasnovy Bor		52.519	29.599	2500	BY
+orp le grand	Orp-le-Grand		50.703	4.989	2496	BE
+семеикино	Simeychyne	Семейкино	48.326	39.534	2493	UA
+diamond	Diamond		41.289	-88.252	2488	US
+ebcor town	Ebcor Town		7.441	124.397	2483	PH
+new agutaya	New Agutaya		10.561	119.308	2464	PH
+niegowonice	Niegowonice		50.389	19.423	2453	PL
+zabłudow	Zabłudów		53.014	23.338	2452	PL
+general lavalle	General Lavalle		-36.408	-56.943	2445	AR
+bouan houye	Bouan Houyé		7.546	-8.332	2416	CI
+saint philbert de bouaine	Saint-Philbert-de-Bouaine		46.987	-1.520	2413	FR
+ganassi	Ganassi		7.827	124.103	2412	PH
+irogogoua	Irogogoua		6.412	-6.576	2412	CI
+general eugenio a garay	General Eugenio A. Garay		-20.517	-62.133	2409	PY
+east newark	East Newark		40.748	-74.162	2406	US
+dolni kounice	Dolní Kounice		49.070	16.465	2403	CZ
+watchtower	Watchtower		41.638	-74.260	2381	US
+diamantina	Diamantina		16.918	121.627	2367	PH
+el cuervero cuerveros	El Cuervero (Cuerveros)		21.861	-102.684	2350	MX
+πυλος	Pýlos	Πύλος	36.913	21.697	2345	GR
+kampung enggor	Kampung Enggor		4.826	100.970	2342	MY
+توريان	Tūrān	توريان	26.873	56.017	2339	IR
+nova america	Nova América		-15.022	-49.896	2337	BR
+plonevez du faou	Plonévez-du-Faou		48.253	-3.826	2332	FR
+maxingal	Maxingal		18.215	121.668	2323	PH
+geneva	Geneva		48.746	-122.402	2321	US
+bicurga	Bicurga		1.581	10.467	2318	GQ
+koundoudougou	Koundoudougou		8.395	-4.664	2306	CI
+el curtidor	El Curtidor		19.292	-99.835	2301	MX
+mbocayaty	Mbocayaty		-25.719	-56.422	2296	PY
+ovakavagı	Ovakavağı		37.711	32.935	2261	TR
+slootdorp	Slootdorp		52.843	4.972	2255	NL
+sainte genevieve de berthier	Sainte-Geneviève-de-Berthier		46.092	-73.212	2253	CA
+las animas	Las Animas		38.067	-103.223	2227	US
+geneston	Geneston		47.056	-1.511	2217	FR
+general calixto contreras	General Calixto Contreras		24.430	-104.046	2213	MX
+general conesa	General Conesa		-36.521	-57.325	2190	AR
+bouafla	Bouafla		7.451	-6.734	2176	CI
+максимільянівка	Maksymilyanivka	Максимільянівка	47.975	37.393	2171	UA
+le mesnil en thelle	Le Mesnil-en-Thelle		49.178	2.286	2170	FR
+general andres figueroa	General Andrés Figueroa		20.300	-103.607	2164	MX
+el diamante de echeverria	El Diamante de Echeverría		16.112	-92.879	2157	MX
+qey araq	Qey‘araq		38.064	47.229	2155	IR
+mamrux	Mamrux		41.542	46.767	2150	AZ
+al araqa	Al ‘Araqa		32.471	35.200	2135	PS
+general baldissera	General Baldissera		-33.122	-62.304	2133	AR
+piscopio	Piscopio		38.664	16.111	2133	IT
+geneva	Geneva		40.527	-97.596	2131	US
+bouafle	Bouafle		48.965	1.901	2115	FR
+kirakira	Kirakira		-10.454	161.920	2107	SB
+ganado	Ganado		29.041	-96.514	2095	US
+hurlock	Hurlock		38.624	-75.854	2092	US
+ban vangluang	Ban Vangluang		18.572	103.035	2086	LA
+kountze	Kountze		30.372	-94.312	2083	US
+максимовка	Maksymivka	Максимовка	49.185	33.174	2052	UA
+максимівка	Maksymivka	Максимівка	49.185	33.174	2052	UA
+kafegue	Kafégué		8.665	-6.158	2040	CI
+dundowran beach	Dundowran Beach		-25.269	152.762	2020	AU
+hantsindzi	Hantsindzi		-11.432	43.411	2004	KM
+wohyn	Wohyń		51.756	22.786	2000	PL
+kafeh baluchi	Kāfeh Bālūchī		26.742	61.562	1975	IR
+diamond	Diamond		13.141	-61.168	1971	VC
+drubiaglio grangia	Drubiaglio-Grangia		45.096	7.419	1966	IT
+newaygo	Newaygo		43.420	-85.800	1957	US
+new athens	New Athens		38.326	-89.877	1951	US
+general zaragoza	General Zaragoza		23.973	-99.773	1941	MX
+west hurley	West Hurley		41.997	-74.105	1939	US
+семенівка	Semenivka	Семенівка	47.947	31.061	1937	UA
+семеновка	Semenivka	Семёновка	47.947	31.061	1937	UA
+general lazaro cardenas	General Lázaro Cárdenas		25.294	-103.998	1927	MX
+lugwardine	Lugwardine		52.066	-2.658	1913	GB
+niegrouboue	Niégrouboué		5.414	-5.900	1910	CI
+stainz	Stainz		46.894	15.267	1903	AT
+molkom	Molkom		59.601	13.721	1896	SE
+villair amerique	Villair-Amerique		45.748	7.390	1820	IT
+kenyon	Kenyon		44.272	-92.985	1814	US
+stainach	Stainach		47.533	14.109	1799	AT
+veselyy kut	Veselyy Kut		46.054	29.289	1797	UA
+kunin	Kunín		49.634	17.990	1795	CZ
+las animas	Las Ánimas		22.091	-102.267	1794	MX
+origny sainte benoite	Origny-Sainte-Benoite		49.833	3.500	1780	FR
+pischelsdorf in der steiermark	Pischelsdorf in der Steiermark		47.174	15.806	1769	AT
+potlogeni	Potlogeni		43.880	24.631	1767	RO
+бармашове	Bilozirka	Бармашове	47.088	32.451	1757	UA
+dundong	Dundong		26.012	109.141	1722	CN
+diamond harbour	Diamond Harbour		-43.629	172.725	1720	NZ
+mebo	Mébo		7.612	-4.904	1707	CI
+le faou	Le Faou		48.295	-4.179	1703	FR
+алмазныи	Almaznyy	Алмазный	62.449	114.328	1699	RU
+dundaga	Dundaga		57.505	22.350	1682	LV
+vesele	Vesele		44.855	34.880	1675	UA
+stainburn	Stainburn		53.933	-1.617	1666	GB
+dundee	Dundee		42.523	-76.977	1665	US
+general guido	General Guido		-36.642	-57.792	1647	AR
+репужинци	Repuzhyntsi	Репужинци	48.656	25.791	1636	UA
+репужинці	Repuzhyntsi	Репужинці	48.656	25.791	1636	UA
+general ignacio zaragoza	General Ignacio Zaragoza		21.882	-102.465	1630	MX
+animana	Animaná		-25.970	-65.948	1622	AR
+saint jouin bruneval	Saint-Jouin-Bruneval		49.643	0.164	1617	FR
+boua kako	Boua Kako		6.149	-5.300	1598	CI
+hurlach	Hurlach		48.118	10.811	1582	DE
+chmielno	Chmielno		54.325	18.099	1580	PL
+aga	Aga		50.950	12.083	1576	DE
+el cuyo	El Cuyo		21.516	-87.679	1567	MX
+اربطان	Arbaţān	اربطان	38.484	45.717	1563	IR
+drubeck	Drübeck		51.858	10.718	1557	DE
+las animas	Las Ánimas		16.971	-99.319	1557	MX
+hurley	Hurley		30.661	-88.494	1551	US
+general pedro maria anaya	General Pedro María Anaya		20.155	-99.348	1548	MX
+general jose maria delgado	General José María Delgado		-27.090	-56.525	1544	PY
+purdy	Purdy		47.389	-122.625	1544	US
+伊是名村	Izena	伊是名村	26.917	127.931	1518	JP
+jullouville	Jullouville		48.776	-1.564	1517	FR
+razboieni cetate	Războieni-Cetate		46.413	23.872	1508	RO
+barjac	Barjac		44.308	4.348	1503	FR
+chmielowice	Chmielowice		50.650	17.867	1500	PL
+kounde	Koundé		10.019	-6.163	1497	CI
+hurley	Hurley		46.450	-90.187	1493	US
+dundas	Dundas		44.429	-93.202	1481	US
+barjouville	Barjouville		48.410	1.476	1473	FR
+la genetouze	La Génétouze		46.733	-1.517	1465	FR
+les geneveys sur coffrane	Les Geneveys-sur-Coffrane		47.015	6.851	1458	CH
+origny en thierache	Origny-en-Thiérache		49.893	4.016	1456	FR
+animas	Animas		18.445	-66.635	1450	PR
+l orignal	L'Orignal		45.620	-74.692	1450	CA
+genelard	Génelard		46.581	4.236	1442	FR
+norheim	Norheim		49.811	7.815	1438	DE
+general alvear	General Alvear		-27.426	-55.169	1431	AR
+general enrique martinez	General Enrique Martínez		-33.204	-53.805	1430	UY
+bouafoukro	Bouafoukro		6.672	-4.475	1424	CI
+general higinio morinigo	General Higinio Morínigo		-25.950	-55.917	1399	PY
+veselynivka	Veselynivka		50.242	31.274	1399	UA
+residencial las olas	Residencial las Olas		18.119	-94.566	1391	MX
+veselovka	Veselovka		45.377	33.214	1390	UA
+el diamante la retranca	El Diamante (La Retranca)		30.846	-112.640	1374	MX
+guethary	Guéthary		43.424	-1.609	1370	FR
+vesela tarasivka	Vesela Tarasivka		48.514	39.079	1368	UA
+piscila	Piscila		19.159	-103.702	1352	MX
+семенівка	Semenivka	Семенівка	46.608	33.597	1349	UA
+семеновка	Semenivka	Семёновка	46.608	33.597	1349	UA
+ban vanghin	Ban Vanghin		19.340	101.765	1348	LA
+gberekoro noumousso	Gbérékoro-Noumousso		8.273	-4.299	1345	CI
+general jose eduvigis diaz	General José Eduvigis Díaz		-27.202	-58.369	1345	PY
+piscu sadovei	Piscu Sadovei		43.877	23.937	1344	RO
+diamba	Diamba		7.810	-3.313	1326	CI
+general simon bolivar	General Simón Bolívar		24.688	-103.226	1321	MX
+geneva	Geneva		40.592	-84.957	1320	US
+villaggio residenziale	Villaggio Residenziale		45.528	9.467	1319	IT
+geneva	Geneva		39.392	-85.720	1316	US
+zabłocie	Zabłocie		49.903	18.781	1316	PL
+residencial tajin	Residencial Tajín		20.598	-97.417	1314	MX
+staindrop	Staindrop		54.581	-1.807	1310	GB
+laboissiere en thelle	Laboissière-en-Thelle		49.293	2.162	1309	FR
+chminianska nova ves	Chminianska Nová Ves		49.003	21.083	1299	SK
+general francisco villa	General Francisco Villa		18.744	-102.250	1298	MX
+el cubolero	El Cubolero		13.467	-87.667	1286	HN
+iyaba	Iyaba		7.174	-7.878	1282	CI
+general mosconi	General Mosconi		-23.185	-62.307	1279	AR
+ban vangthoum	Ban Vangthoum		18.248	101.353	1270	LA
+עצמון	‘Atsmon Segev	עַצְמוֹן	32.866	35.252	1259	IL
+עצמון שגב	‘Atsmon Segev	עצמון שגב	32.866	35.252	1259	IL
+skivarp	Skivarp		55.417	13.567	1258	SE
+hurley	Hurley		32.699	-108.132	1256	US
+hantsport	Hantsport		45.067	-64.180	1253	CA
+san genesio atesino	San Genesio Atesino		46.535	11.330	1253	IT
+ampil	Ampil		14.047	103.546	1247	KH
+مرز سركلاه	Bāghū Kenāreh	مَرزِ سَركُلاه	36.793	54.031	1242	IR
+nove veseli	Nové Veselí		49.520	15.909	1236	CZ
+vesele	Veselé		48.550	17.734	1234	SK
+molkar	Molkār		36.587	51.706	1223	IR
+geneva on the lake	Geneva-on-the-Lake		41.859	-80.954	1214	US
+ganado	Ganado		35.711	-109.542	1210	US
+vesela dolyna	Vesela Dolyna		46.232	29.324	1207	UA
+fuig	Fuig		17.988	-66.916	1204	PR
+razboieni	Războieni		47.218	27.050	1200	RO
+piscu nou	Piscu Nou		43.924	23.179	1197	RO
+vesela hora	Vesela Hora		48.710	39.255	1197	UA
+veselyi podil	Veselyi Podil		49.596	33.259	1196	UA
+kirazlıyayla	Kirazlıyayla		36.978	29.203	1191	TR
+el cuenqueno	El Cuenqueño		20.327	-102.457	1177	MX
+newark	Newark		35.702	-91.442	1177	US
+america	America		51.437	5.979	1175	NL
+ejido general leandro valle	Ejido General Leandro Valle		30.622	-115.966	1174	MX
+new dundee	New Dundee		43.351	-80.537	1174	CA
+saint maxire	Saint-Maxire		46.400	-0.478	1172	FR
+la chapelle du genet	La Chapelle-du-Genêt		47.182	-1.019	1165	FR
+general juan jose rios	General Juan José Ríos		24.326	-103.406	1160	MX
+diamond ridge	Diamond Ridge		59.676	-151.558	1156	US
+gilsdorf	Gilsdorf		49.865	6.180	1145	LU
+кошуляни	Koshulyany	Кошуляни	48.248	26.558	1141	UA
+кошуляны	Koshulyany	Кошуляны	48.248	26.558	1141	UA
+purda	Purda		53.708	20.707	1140	PL
+capu piscului	Capu Piscului		45.180	24.977	1139	RO
+قلقس	Qalqas	قلقس	31.492	35.095	1132	PS
+auxon dessous	Auxon-Dessous		47.300	5.950	1131	FR
+dego	Dego		44.445	8.308	1131	IT
+el cuitzillo grande	El Cuitzillo Grande		19.780	-101.117	1130	MX
+maxilly sur leman	Maxilly-sur-Léman		46.398	6.631	1130	FR
+general juan jose baz san jose del corral	General Juan José Baz (San José del Corral)		18.822	-96.818	1127	MX
+miteguekaha	Mitéguékaha		9.625	-5.455	1126	CI
+doxteje centro	Doxteje Centro		19.975	-99.955	1121	MX
+doxteje centro	Doxtejé Centro		19.972	-99.952	1121	MX
+general lauro g caloca el rascon	General Lauro G. Caloca (El Rascón)		22.378	-102.058	1121	MX
+las animas	Las Ánimas		14.250	-86.567	1117	HN
+nerkin sasnashen	Nerkin Sasnashen		40.356	43.992	1114	AM
+אילת השחר	Ayyelet HaShaẖar	אילת השחר	33.023	35.577	1105	IL
+general alatriste san joaquin	General Alatriste (San Joaquín)		18.840	-96.794	1104	MX
+purdy	Purdy		36.817	-93.921	1103	US
+residencial arboledas	Residencial Arboledas		20.064	-99.302	1103	MX
+black diamond	Black Diamond		28.912	-82.486	1101	US
+kunice	Kunice		51.222	16.248	1100	PL
+dessenheim	Dessenheim		47.978	7.489	1090	FR
+dundrum	Dundrum		54.258	-5.845	1090	GB
+sainte genevieve des bois	Sainte-Geneviève-des-Bois		47.818	2.817	1087	FR
+general pascual fentes	General Pascual Fentes		16.435	-94.263	1082	MX
+bouagleu i	Bouagleu I		7.199	-8.124	1079	CI
+αρμα	Árma	Άρμα	38.351	23.486	1078	GR
+america libre	América Libre		16.615	-92.992	1073	MX
+las animas	Las Ánimas		20.396	-101.799	1063	MX
+cubulcut	Cubulcut		47.323	22.186	1062	RO
+newark	Newark		33.001	-97.484	1061	US
+nueva america	Nueva América		15.922	-92.306	1057	MX
+general luis felipe dominguez suarez	General Luis Felipe Domínguez Suárez		17.656	-91.537	1049	MX
+thelus	Thélus		50.354	2.801	1047	FR
+veseus	Veseuș		46.275	24.143	1047	RO
+arum	Arum		53.130	5.476	1040	NL
+kountiguisso	Kountiguisso		8.517	-7.373	1034	CI
+betley	Betley		53.034	-2.369	1033	GB
+sainte genevieve de batiscan	Sainte-Geneviève-de-Batiscan		46.530	-72.339	1028	CA
+newark	Newark		41.537	-88.583	1025	US
+crouy en thelle	Crouy-en-Thelle		49.215	2.321	1023	FR
+gohizra	Gohizra		7.376	-6.622	1021	CI
+leskovec pri krskem	Leskovec pri Krškem		45.936	15.472	1021	SI
+doxteje barrio primero	Doxteje Barrio Primero		19.960	-99.959	1020	MX
+general trevino	General Treviño		26.223	-99.485	1019	MX
+sainte genevieve sur argence	Sainte-Geneviève-sur-Argence		44.803	2.758	1018	FR
+general manuel j campos	General Manuel J. Campos		-37.461	-63.586	1016	AR
+el cuije	El Cuije		25.696	-103.341	1015	MX
+blaison gohier	Blaison-Gohier		47.400	-0.377	1014	FR
+piscoiu	Piscoiu		44.852	23.754	1013	RO
+бармаки	Barmaky	Бармаки	50.636	26.304	1012	UA
+ecrainville	Écrainville		49.649	0.325	1006	FR
+ottnang am hausruck	Ottnang am Hausruck		48.096	13.658	1003	AT
+castelvecchio subequo	Castelvecchio Subequo		42.129	13.729	964	IT
+sankt stefan ob stainz	Sankt Stefan ob Stainz		46.929	15.259	946	AT
+leskovik	Leskovik		40.151	20.597	939	AL
+refrancore	Refrancore		44.936	8.341	873	IT
+piscinas	Piscinas		39.074	8.666	839	IT
+алма тамак	Peschanoye	Алма́-Тама́к	44.843	33.609	820	UA
+pisciotta	Pisciotta		40.109	15.235	750	IT
+kostanjevica na krki	Kostanjevica na Krki		45.846	15.420	695	SI
+razboienii de jos	Războienii de Jos		47.069	26.564	659	RO
+refrontolo	Refrontolo		45.923	12.209	648	IT
+new augusta	New Augusta		31.203	-89.037	641	US
+leskova dolina	Leskova Dolina		45.621	14.461	539	SI
+el cuy	El Cuy		-39.926	-68.343	510	AR
+re	Re		46.131	8.546	502	IT
+generalski stol	Generalski Stol		45.342	15.376	482	HR
+desselbrunn	Desselbrunn		48.021	13.770	452	AT
+san genesio	San Genesio		46.658	11.925	375	IT
+barjas	Barjas		42.612	-6.980	355	ES
+staiti	Staiti		38.000	16.033	273	IT
+dundry	Dundry		51.399	-2.640	269	GB
+general berthelot	General Berthelot		45.617	22.883	239	RO
+stainz bei straden	Stainz bei Straden		46.824	15.892	238	AT
+resiutta	Resiutta		46.394	13.218	233	IT
+villa general roca	Villa General Roca		-32.666	-66.451	196	AR
+kunie	Kunie		49.392	37.246	139	UA
+kirazlı	Kirazlı		40.042	26.701	122	TR
+genevilla	Genevilla		42.645	-2.390	100	ES
+reznos	Reznos		41.591	-2.028	42	ES

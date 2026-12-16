@@ -1,0 +1,788 @@
+ATWN-SMALL	1	246
+sangali	Sangali		7.069	122.201	14727	PH
+san gwann	San Ġwann		35.906	14.476	14720	MT
+san giorgio ionico	San Giorgio Ionico		40.458	17.380	14618	IT
+san gabriel	San Gabriel		0.594	-77.831	14487	EC
+knokke	Knokke		51.351	3.287	14449	BE
+sai buri	Sai Buri		6.701	101.617	14356	TH
+tanjung bungah	Tanjung Bungah		5.465	100.282	14271	MY
+soeng sang	Soeng Sang		14.426	102.461	14138	TH
+suhut	Şuhut		38.531	30.546	13842	TR
+san giljan	San Ġiljan		35.918	14.490	13792	MT
+zmiyiv	Zmiyiv		49.697	36.362	13737	UA
+sangin	Sangīn		32.073	64.836	13579	AF
+gidi	Gidi		23.691	85.364	13356	IN
+kushk	Kūshk		32.642	51.500	13248	IR
+san gregorio cuautzingo	San Gregorio Cuautzingo		19.257	-98.858	13138	MX
+saint marys	Saint Marys		41.428	-78.561	13070	US
+lowshan	Lowshān		36.630	49.513	13032	IR
+sangao	Sangão		-28.638	-49.129	12882	BR
+agenebode	Agenebode		7.105	6.694	12730	NG
+alfredo baquerizo moreno	Alfredo Baquerizo Moreno		-1.917	-79.517	12617	EC
+sangar	Sangar		37.179	49.694	12583	IR
+tanjung tokong	Tanjung Tokong		5.461	100.307	12550	MY
+mulsen	Mülsen		50.750	12.567	12489	DE
+sangan	Sangān		34.399	60.258	12443	IR
+ierapetra	Ierápetra		35.012	25.742	12355	GR
+plaza huincul	Plaza Huincul		-38.930	-69.208	12273	AR
+presidencia de la plaza	Presidencia de la Plaza		-27.002	-59.845	12231	AR
+marysville	Marysville		39.146	-121.591	12216	US
+mar yanskaya	Mar’yanskaya		45.103	38.640	12215	RU
+san gabriel chilac	San Gabriel Chilac		18.326	-97.347	12149	MX
+стамболииски	Stamboliyski	Стамболийски	42.133	24.533	12070	BG
+san german	San Germán		18.082	-67.045	12055	PR
+youngsville	Youngsville		30.100	-91.990	11961	US
+sangalkam	Sangalkam		14.780	-17.228	11915	SN
+maryville	Maryville		40.346	-94.872	11879	US
+lomas de san agustin	Lomas de San Agustín		20.527	-103.468	11836	MX
+non sang	Non Sang		16.869	102.566	11819	TH
+las lomas	Las Lomas		8.429	-82.389	11726	PA
+белая халуніца	Belaya Kholunitsa	Белая Халуніца	58.840	50.839	11658	RU
+cosne cours sur loire	Cosne-Cours-sur-Loire		47.411	2.925	11613	FR
+heddesheim	Heddesheim		49.506	8.604	11544	DE
+san gregorio de nigua	San Gregorio de Nigua		18.383	-70.052	11542	DO
+tagami	Tagami		37.711	139.072	11481	JP
+melchor de mencos	Melchor de Mencos		17.066	-89.152	11457	GT
+шагаан арыг	Shagonar	Шагаан-Арыг	51.534	92.932	11415	RU
+leominster	Leominster		52.226	-2.745	10938	GB
+कमलपर	Kamalpur	कमलपुर	24.196	91.834	10872	IN
+কমলপর	Kamalpur	কমলপুর	24.196	91.834	10872	IN
+கமலபர	Kamalpur	கமல்பூர்	24.196	91.834	10872	IN
+maryanaj	Maryānaj		34.831	48.459	10848	IR
+sangmeshwar	Sangmeshwār		20.550	74.528	10815	IN
+san gennaro vesuviano	San Gennaro Vesuviano		40.862	14.524	10684	IT
+درب مزار	Darb-e Behesht	درب مزار	29.236	57.332	10670	IR
+kushalgarh	Kushālgarh		23.199	74.451	10666	IN
+kushnarenkovo	Kushnarënkovo		55.105	55.351	10650	RU
+melchendorf	Melchendorf		50.952	11.073	10602	DE
+kampung tanjung keling	Kampung Tanjung Keling		2.227	102.172	10552	MY
+kahriz sang	Kahrīz Sang		32.627	51.482	10442	IR
+sangouine	Sangouiné		7.275	-7.779	10313	CI
+jarville la malgrange	Jarville-la-Malgrange		48.667	6.203	10248	FR
+behren les forbach	Behren-lès-Forbach		49.169	6.939	10225	FR
+шахь гириин эвла	Staryye Atagi	Шахь-Гирийн-Эвла	43.120	45.741	10183	RU
+young	Young		-34.313	148.301	10160	AU
+datta	Datta		5.936	-5.325	10095	CI
+sangkhla buri	Sangkhla Buri		15.156	98.454	10000	TH
+燕翅塝	Pinghe	燕翅塝	31.260	109.948	9990	CN
+sangsong ni	Sangsŏng-ni		39.169	126.886	9888	KP
+tekit	Tekit		20.536	-89.334	9834	MX
+apiuna	Apiúna		-27.036	-49.390	9811	BR
+marysville	Marysville		42.913	-82.487	9757	US
+чауси	Chausy	Чауси	53.807	30.966	9690	BY
+чаусы	Chausy	Чаусы	53.807	30.966	9690	BY
+sangonera la verde	Sangonera la Verde		37.929	-1.208	9648	ES
+велика димерка	Velyka Dymerka	Велика Димерка	50.591	30.901	9606	UA
+великая димерка	Velyka Dymerka	Великая Димерка	50.591	30.901	9606	UA
+ghomrassen	Ghomrassen		33.059	10.337	9568	TN
+田坝	Tianba	田坝	31.401	108.863	9568	CN
+maryport	Maryport		54.714	-3.495	9555	GB
+crook	Crook		54.713	-1.750	9498	GB
+las lomas	Las Lomas		-4.653	-80.247	9450	PE
+ban khao nang sang hua	Ban Khao Nang Sang Hua		14.543	99.768	9256	TH
+mnichovo hradiste	Mnichovo Hradiště		50.527	14.971	9123	CZ
+mae hong son	Mae Hong Son		19.300	97.969	9109	TH
+tagaw bay	Tagāw-Bāy		35.699	66.062	9096	AF
+mar yinka	Mar'yinka		47.945	37.505	9089	UA
+gudensberg	Gudensberg		51.177	9.367	9032	DE
+fraccionamiento lomas de ahuatlan	Fraccionamiento Lomas de Ahuatlán		18.954	-99.257	8990	MX
+lomas de barrillas	Lomas de Barrillas		18.148	-94.526	8915	MX
+san guillermo	San Guillermo		-30.359	-61.917	8691	AR
+roznov	Roznov		46.833	26.517	8688	RO
+ran	Ran		22.179	69.333	8648	IN
+san gavino monreale	San Gavino Monreale		39.550	8.791	8647	IT
+fougamou	Fougamou		-1.215	10.584	8629	GA
+warwick parish	Warwick Parish		32.266	-64.809	8615	BM
+belvata	Belvata		12.355	76.650	8605	IN
+san giorgio del sannio	San Giorgio del Sannio		41.068	14.853	8579	IT
+mar yanovka	Mar’yanovka		54.962	72.645	8575	RU
+karkaj	Karkaj		38.036	46.432	8496	IR
+forbes	Forbes		-33.384	148.008	8481	AU
+auvelais	Auvelais		50.450	4.632	8456	BE
+san gaspar tlahuelilpan	San Gaspar Tlahuelilpan		19.243	-99.547	8456	MX
+dusak	Duşak		37.195	60.025	8405	TM
+tres lomas	Tres Lomas		-36.459	-62.862	8405	AR
+karkkila	Karkkila		60.534	24.210	8391	FI
+tanjung piandang	Tanjung Piandang		5.072	100.381	8352	MY
+saint marys	Saint Marys		40.542	-84.389	8332	US
+belvaux	Belvaux		49.510	5.924	8329	LU
+kamiyubetsu tonden shigaichi	Kamiyūbetsu Tonden Shigaichi		44.136	143.567	8270	JP
+san giuseppe jato	San Giuseppe Jato		37.973	13.189	8245	IT
+sangeorz bai	Sângeorz-Băi		47.368	24.672	8244	RO
+sangaree	Sangaree		33.035	-80.128	8220	US
+fisksatra	Fisksätra		59.292	18.255	8117	SE
+kalundri	Kālundri		18.980	73.127	8101	IN
+cudalbi	Cudalbi		45.783	27.700	8055	RO
+тымаускае	Tymovskoye	Тымаўскае	50.848	142.663	8030	RU
+sangueya	Sanguéya		10.700	-14.367	8015	GN
+asavleh	Āsāvleh		35.295	47.043	8009	IR
+maryville	Maryville		38.724	-89.956	7902	US
+kushuhum	Kushuhum		47.710	35.216	7886	UA
+maryborough	Maryborough		-37.046	143.739	7830	AU
+crookston	Crookston		47.774	-96.608	7787	US
+sangeorgiu de mures	Sângeorgiu de Mureş		46.570	24.595	7776	RO
+san giovanni gemini	San Giovanni Gemini		37.628	13.644	7774	IT
+lomazzo	Lomazzo		45.697	9.034	7772	IT
+sanger	Sanger		33.363	-97.174	7747	US
+киргиз міяки	Kirgiz-Miyaki	Киргиз-Міяки	53.631	54.804	7673	RU
+новые лапсары	Novyye Lapsary	Новые Лапсары	56.069	47.214	7582	RU
+нові лапсари	Novyye Lapsary	Нові Лапсари	56.069	47.214	7582	RU
+san gaspar tonatico	San Gaspar Tonatico		18.807	-99.669	7565	MX
+دريانة	Daryānah	دريانة	32.348	20.309	7558	LY
+lomas de sargentillo	Lomas de Sargentillo		-1.881	-80.084	7542	EC
+locorotondo	Locorotondo		40.757	17.324	7471	IT
+st marys	St. Marys		43.250	-81.133	7386	CA
+st mary parish	St. Mary Parish		17.072	-61.874	7341	AG
+puerto baquerizo moreno	Puerto Baquerizo Moreno		-0.902	-89.610	7290	EC
+taga	Taga		35.226	136.286	7274	JP
+sangke	Sangke		35.112	102.427	7236	CN
+la cumbre	La Cumbre		-30.982	-64.491	7235	AR
+महप	Mohpa	मोहपा	21.310	78.830	7140	IN
+tsqaltubo	Tsqaltubo		42.329	42.598	7104	GE
+fort belvoir	Fort Belvoir		38.712	-77.146	7100	US
+مزارع العقدة	Mazāri‘ al ‘Uqdah	مزارع العقدة	24.241	55.842	7091	OM
+karkevand	Karkevand		32.342	51.446	7058	IR
+san giorgio delle pertiche	San Giorgio delle Pertiche		45.541	11.894	7009	IT
+tagadi	Tagadi		8.632	-2.625	6975	CI
+auvers sur oise	Auvers-sur-Oise		49.072	2.170	6972	FR
+kusheriki	Kusheriki		10.537	6.437	6941	NG
+great neck plaza	Great Neck Plaza		40.787	-73.727	6925	US
+belvedere	Belvedere		45.690	11.772	6878	IT
+vrnograc	Vrnograč		45.164	15.954	6860	BA
+مزارع العبدلي	Mazāri‘ al ‘Abdalī	مزارع العبدلي	30.042	47.722	6835	KW
+warwick	Warwick		41.256	-74.360	6823	US
+maythalun	Maythalūn		32.348	35.274	6804	PS
+reggiolo	Reggiolo		44.918	10.810	6753	IT
+san giorgio su legnano	San Giorgio Su Legnano		45.574	8.914	6725	IT
+poiana lacului	Poiana Lacului		44.817	24.733	6705	RO
+loma de cabrera	Loma de Cabrera		19.433	-71.600	6679	DO
+youngtown	Youngtown		33.594	-112.303	6613	US
+lomas de santa anita	Lomas de Santa Anita		32.543	-116.651	6604	MX
+wepion	Wépion		50.422	4.864	6586	BE
+lomas verdes	Lomas Verdes		19.504	-96.889	6583	MX
+κιρετς κιοι	Asvestochóri	Κιρέτς Κιόι	40.641	23.025	6551	GR
+sangramnagar	Sangramnagar		17.892	75.006	6499	IN
+sanguem	Sanguem		15.229	74.151	6444	IN
+tagab	Tagāb		34.855	69.649	6400	AF
+zmiyevka	Zmiyëvka		52.666	36.377	6288	RU
+belvedere	Belvedere		37.088	15.213	6263	IT
+san giorgio di nogaro	San Giorgio di Nogaro		45.827	13.211	6219	IT
+la verpilliere	La Verpillière		45.634	5.146	6205	FR
+conjunto urbano la loma i	Conjunto Urbano la Loma I		19.326	-99.732	6192	MX
+sangrampur	Sangrāmpur		24.674	87.847	6184	IN
+belvedere marittimo	Belvedere Marittimo		39.619	15.862	6182	IT
+lomara	Lomara		10.352	-6.339	6127	CI
+san gabriel tetzoyocan	San Gabriel Tetzoyocán		18.757	-97.703	6060	MX
+castel di sangro	Castel di Sangro		41.784	14.107	5891	IT
+san giorgio di piano	San Giorgio di Piano		44.647	11.374	5850	IT
+belvedere	Belvedere		33.531	-81.945	5792	US
+παλαμας	Palamás	Παλαμάς	39.467	22.083	5719	GR
+lomas de altavista	Lomas de Altavista		19.361	-98.945	5704	MX
+le touquet paris plage	Le Touquet-Paris-Plage		50.524	1.586	5696	FR
+hommersak	Hommersåk		58.926	5.851	5692	NO
+la curva	La Curva		17.868	-92.488	5651	MX
+loma la paz	Loma la Paz		25.711	-100.135	5629	MX
+димер	Dymer	Димер	50.786	30.304	5624	UA
+ლაგოდეხი	Lagodekhi	ლაგოდეხი	41.827	46.275	5607	GE
+саідин кіотар	Goy-Chu	СаІдин-КІотар	43.056	45.607	5559	RU
+goito	Goito		45.251	10.661	5538	IT
+leomidouo	Léomidouo		9.035	-2.904	5519	CI
+forbach	Forbach		48.683	8.350	5477	DE
+isanti	Isanti		45.490	-93.248	5464	US
+kampong tanjong chat	Kampong Tanjong Chat		6.150	102.250	5462	MY
+中益	Zhongyi	中益	30.094	108.331	5434	CN
+hommelvik	Hommelvik		63.411	10.794	5418	NO
+san giovanni in marignano	San Giovanni in Marignano		43.940	12.712	5409	IT
+ceska skalice	Česká Skalice		50.395	16.043	5402	CZ
+hnidyn	Hnidyn		50.326	30.715	5400	UA
+sangvi	Sangvi		21.808	75.613	5383	IN
+sanga sanga	Sanga-Sanga		5.072	119.785	5295	PH
+sangeru	Sângeru		45.133	26.350	5271	RO
+shigony	Shigony		53.386	48.674	5268	RU
+skalite	Skalité		49.497	18.897	5231	SK
+marystown	Marystown		47.167	-55.148	5204	CA
+mont belvieu	Mont Belvieu		29.848	-94.891	5193	US
+arıcak	Arıcak		38.563	40.125	5168	TR
+baquero norte	Baquero Norte		15.716	120.554	5145	PH
+polva	Põlva		58.060	27.069	5115	EE
+sangolqui	Sangolquí		-0.334	-78.452	5114	EC
+san gregorio di catania	San Gregorio di Catania		37.568	15.111	5100	IT
+san luis de la loma	San Luis de la Loma		17.271	-100.892	5085	MX
+баваниште	Bavanište	Баваниште	44.819	20.877	5082	RS
+san gines de la jara	San Ginés de la Jara		37.641	-0.823	5081	ES
+eleanor roosevelt	Eleanor Roosevelt		18.416	-66.064	5075	PR
+san gabriel	San Gabriel		13.567	123.100	5065	PH
+zaouiet azmour	Zaouiet Azmour		36.924	11.008	5057	TN
+ndelele	Ndelele		4.041	14.925	5040	CM
+sanguesa zangoza	Sangüesa/Zangoza		42.575	-1.283	5030	ES
+مزارع النوباني	Banī Zayd ash Shārqīyah	مزارع النوباني	32.049	35.166	5015	PS
+la cuesta	La Cuesta		41.083	-3.960	5000	ES
+nowe skalmierzyce	Nowe Skalmierzyce		51.710	17.993	4961	PL
+karkamıs	Karkamış		36.835	37.998	4951	TR
+ottery st mary	Ottery St Mary		50.750	-3.267	4898	GB
+san giustino	San Giustino		43.547	12.175	4862	IT
+karkola	Kärkölä		60.613	23.942	4853	FI
+amzya	Amzya		56.235	54.385	4843	RU
+kushk e mehdi	Kūshk-e Mehdī		36.390	59.565	4807	IR
+sangeorgiu de padure	Sângeorgiu de Pădure		46.431	24.843	4794	RO
+mulsanne	Mulsanne		47.912	0.248	4787	FR
+warwick	Warwick		45.950	-71.982	4766	CA
+kalu chak	Kālu Chak		32.657	74.902	4725	IN
+san gabriel	San Gabriel		16.676	120.403	4717	PH
+youndouo	Youndouo		8.825	-2.957	4717	CI
+elko new market	Elko New Market		44.565	-93.327	4705	US
+melchor ocampo	Melchor Ocampo		19.944	-99.285	4679	MX
+sangar	Sangar		63.924	127.467	4633	RU
+sangat	Sangat		10.136	123.690	4608	PH
+san gabriel	San Gabriel		19.748	-103.767	4606	MX
+tai on lau	Tai On Lau		22.283	114.222	4561	HK
+sangalhos	Sangalhos		40.487	-8.470	4516	PT
+kushnytsia	Kushnytsia		48.453	23.262	4508	UA
+lomagna	Lomagna		45.666	9.377	4497	IT
+saghravan	Sāghravan		36.525	59.324	4455	IR
+loma alta	Loma Alta		19.691	-99.449	4402	MX
+tagana an	Tagana-an		9.697	125.586	4386	PH
+otigheim	Ötigheim		48.891	8.234	4386	DE
+san gregorio atzompa	San Gregorio Atzompa		19.023	-98.348	4378	MX
+сары шаган	Saryshaghan	Сары-Шаган	46.118	73.613	4365	KZ
+san gabriel	San Gabriel		21.018	-103.014	4358	MX
+san giorgio piacentino	San Giorgio Piacentino		44.952	9.738	4353	IT
+villas de la loma	Villas de la Loma		19.690	-101.299	4336	MX
+youngstown	Youngstown		30.364	-85.438	4324	US
+sangzi	Sangzi		39.906	117.157	4315	CN
+saint andre de sangonis	Saint-André-de-Sangonis		43.650	3.503	4270	FR
+сурсько литовське	Sursko-Lytovske	Сурсько-Литовське	48.338	34.937	4264	UA
+loma pelada	Loma Pelada		20.572	-101.294	4262	MX
+fougerolles	Fougerolles		47.885	6.405	4242	FR
+mary esther	Mary Esther		30.410	-86.665	4238	US
+malgrate	Malgrate		45.849	9.376	4216	IT
+sangdevin	Sangdevīn		36.997	54.857	4203	IR
+sanga	Sanga		-12.906	35.050	4184	MZ
+skala podilska	Skala-Podilska		48.850	26.201	4174	UA
+sangatte	Sangatte		50.946	1.753	4170	FR
+new maryland	New Maryland		45.897	-66.682	4153	CA
+دريان	Daryān	دَريان	38.216	45.628	4138	IR
+san gabriel	San Gabriel		14.511	-91.507	4118	GT
+faiano	Faiano		40.663	14.902	4087	IT
+san giovanni al natisone	San Giovanni al Natisone		45.971	13.402	4067	IT
+la loma	La Loma		25.464	-103.673	4045	MX
+tagakpan	Tagakpan		7.113	125.429	4019	PH
+verpelet	Verpelét		47.850	20.233	4016	HU
+polvijarvi	Polvijärvi		62.850	29.367	3957	FI
+loma larga	Loma Larga		19.628	-99.346	3945	MX
+ghomanhasan	Ghomanhasan		32.722	74.735	3944	IN
+san guillermo	San Guillermo		16.725	121.810	3926	PH
+kushoky	Kushoky		50.231	73.401	3920	KZ
+ka lung court	Ka Lung Court		22.249	114.139	3906	HK
+sangkhom	Sangkhom		18.064	102.274	3846	TH
+kampung tanjong nangka	Kampung Tanjong Nangka		4.876	114.828	3838	BN
+maytown	Maytown		40.075	-76.582	3824	US
+melchor ocampo	Melchor Ocampo		18.037	-93.362	3821	MX
+skalat	Skalat		49.425	25.976	3814	UA
+colonia lomas de san ramon triquis	Colonia Lomas de San Ramón (Triquis)		30.702	-116.003	3805	MX
+παλαιρος	Pálairos	Πάλαιρος	38.783	20.882	3799	GR
+sangay	Sangay		6.445	124.044	3780	PH
+reggello	Reggello		43.680	11.530	3729	IT
+sanguinetto	Sanguinetto		45.186	11.144	3697	IT
+touques	Touques		49.344	0.102	3681	FR
+norwood young america	Norwood Young America		44.774	-93.922	3677	US
+мезень	Mezen’	Мезень	65.844	44.246	3672	RU
+store heddinge	Store Heddinge		55.310	12.389	3668	DK
+νεα παλατια	Néa Palátia	Νέα Παλάτια	38.319	23.796	3656	GR
+beaumont de lomagne	Beaumont-de-Lomagne		43.883	0.988	3655	FR
+la chapelle des fougeretz	La Chapelle-des-Fougeretz		48.177	-1.732	3621	FR
+barrio cuarto la loma	Barrio Cuarto (La Loma)		19.769	-99.677	3601	MX
+strba	Štrba		49.059	20.080	3600	SK
+نبر	Nibbar	نبر	36.294	8.767	3557	TN
+xiacang	Xiacang		39.786	117.417	3546	CN
+mnich	Mnich		49.889	18.807	3541	PL
+sangba	Sangba		34.039	103.790	3525	CN
+san gabriel mixtepec	San Gabriel Mixtepec		16.096	-97.082	3518	MX
+dattwil	Dättwil		47.455	8.285	3500	CH
+eirinoupoli	Eirinoúpoli		40.678	22.193	3484	GR
+duisburg	Duisburg		50.816	4.555	3471	BE
+sangano	Sangano		45.025	7.450	3459	IT
+βοροκληνη	Voróklini	Βορόκληνη	34.981	33.656	3446	CY
+loma	Loma		9.759	-12.034	3435	SL
+fassuta	Fassūta		33.049	35.309	3426	IL
+san gregorio de polanco	San Gregorio de Polanco		-32.617	-55.833	3415	UY
+san giacomo	San Giacomo		46.456	11.334	3404	IT
+san marcos de la loma	San Marcos de la Loma		19.501	-99.959	3401	MX
+san gregorio magno	San Gregorio Magno		40.660	15.399	3383	IT
+san giusto canavese	San Giusto Canavese		45.315	7.810	3379	IT
+san gemini	San Gemini		42.614	12.545	3375	IT
+la curva	La Curva		12.405	121.046	3359	PH
+nedza	Nędza		50.161	18.311	3344	PL
+կալաչա	Berdavan	Կալաչա	41.205	45.000	3343	AM
+lake belvedere estates	Lake Belvedere Estates		26.689	-80.133	3334	US
+marysville	Marysville		39.841	-96.647	3323	US
+mi ilya	Mi‘ilyā		33.028	35.256	3323	IL
+tai o	Tai O		22.255	113.863	3300	HK
+las lomas	Las Lomas		19.824	-97.612	3268	MX
+san gimignano	San Gimignano		43.474	11.030	3261	IT
+kushk e nar	Kūshk-e Nār		27.251	52.867	3260	IR
+уфимскии	Ufimskiy	Уфимский	56.708	58.052	3260	RU
+lomabad	Lomābād		35.643	50.958	3227	IR
+san giovanni suergiu	San Giovanni Suergiu		39.110	8.520	3198	IT
+tagasilay	Tagasilay		7.303	122.259	3192	PH
+bilje	Bilje		45.607	18.744	3163	HR
+toro sanguei	Toro-Sanguéi		8.301	-3.116	3163	CI
+sencur	Šenčur		46.247	14.420	3152	SI
+las lomas	Las Lomas		26.365	-98.775	3147	US
+розовка	Rozivka	Розовка	47.395	37.071	3140	UA
+kafr saghir	Kafr Şaghīr		36.293	37.256	3130	SY
+трън	Tran	Трън	42.835	22.652	3102	BG
+хелюля	Khelyulya	Хелюля	61.739	30.689	3082	RU
+san gregorio	San Gregorio		14.030	121.264	3068	PH
+tekirova	Tekirova		36.502	30.527	3044	TR
+colonia vista bella lomas del peaje	Colonia Vista Bella (Lomas del Peaje)		19.491	-101.594	3040	MX
+st mary s bay	St Mary's Bay		51.010	0.977	3028	GB
+las lomas	Las Lomas		36.865	-121.735	3024	US
+yountville	Yountville		38.402	-122.361	3017	US
+san gabriel las palmas	San Gabriel las Palmas		18.614	-99.347	3005	MX
+san genesio ed uniti	San Genesio ed Uniti		45.234	9.180	3003	IT
+skalistoye	Skalistoye		44.817	33.978	2997	UA
+san gabriel first	San Gabriel First		15.767	120.457	2992	PH
+ورجوی	Varjavī	ورجوی	37.335	46.241	2989	IR
+zaamslag	Zaamslag		51.312	3.913	2980	NL
+napradea	Năpradea		47.367	23.317	2961	RO
+youngwood	Youngwood		40.240	-79.577	2956	US
+حاجی خادم	Ḩājjī Khādemī	حاجّی خادِم	27.231	57.045	2955	IR
+حاجی خادمی	Ḩājjī Khādemī	حاجی خادمی	27.231	57.045	2955	IR
+sencha	Sencha		50.255	33.349	2953	UA
+capel saint mary	Capel Saint Mary		52.004	1.045	2940	GB
+san giorgio morgeto	San Giorgio Morgeto		38.392	16.088	2938	IT
+polverigi	Polverigi		43.529	13.383	2927	IT
+torino di sangro	Torino di Sangro		42.191	14.543	2923	IT
+shipton under wychwood	Shipton under Wychwood		51.860	-1.598	2892	GB
+lomas de rio medio cuatro	Lomas de Río Medio Cuatro		19.193	-96.211	2882	MX
+полуночное	Polunochnoye	Полуночное	60.870	60.415	2848	RU
+san giovanni bianco	San Giovanni Bianco		45.873	9.654	2844	IT
+skala	Skála		36.850	22.667	2817	GR
+maryanivka	Maryanivka		50.453	24.801	2807	UA
+foug	Foug		48.684	5.787	2805	FR
+كمال اباد	Kamālābād	كمال آباد	36.141	50.058	2802	IR
+sangat kalan	Sangat Kalān		30.083	74.841	2744	IN
+قره قاشلی	Qarah Qāshlī	قره قاشلی	36.897	54.174	2731	IR
+ejido loma de malacota	Ejido Loma de Malacota		19.658	-99.671	2729	MX
+san giuseppe	San Giuseppe		44.722	12.217	2689	IT
+kalugmanan	Kalugmanan		8.278	124.860	2675	PH
+גן נר	Gan Ner	גַּן נֵר	32.529	35.337	2670	IL
+литовко	Litovko	Литовко	49.236	135.178	2670	RU
+sencelles	Sencelles		39.646	2.898	2656	ES
+taganak	Taganak		6.073	118.312	2638	PH
+croom	Croom		38.753	-76.764	2631	US
+san gillio	San Gillio		45.141	7.533	2631	IT
+saint marys	Saint Marys		39.194	-96.071	2627	US
+belvidere	Belvidere		40.830	-75.078	2607	US
+san giovanni ilarione	San Giovanni Ilarione		45.519	11.237	2604	IT
+skalevik	Skålevik		58.080	8.016	2599	NO
+sangowal	Sangowāl		31.010	75.486	2591	IN
+fiskdale	Fiskdale		42.116	-72.113	2583	US
+crookwell	Crookwell		-34.459	149.471	2577	AU
+κριεκουκι	Erythrés	Κριεκούκι	38.217	23.322	2567	GR
+san gabriel	San Gabriel		20.173	-99.336	2557	MX
+san gregorio aztotoacan	San Gregorio Aztotoacan		19.264	-98.492	2547	MX
+loma de san jose	Loma de San José		19.642	-99.328	2541	MX
+marysville	Marysville		40.343	-76.930	2535	US
+bu craa	Bu Craa		26.354	-12.784	2519	EH
+sanghan	Sanghan		9.086	125.573	2509	PH
+naigaon dattapur	Naigaon Dattapur		20.244	76.575	2505	IN
+crooksville	Crooksville		39.769	-82.092	2498	US
+mar yanovka	Mar’yanovka		45.446	34.295	2494	UA
+rinconada la loma fraccionamiento	Rinconada la Loma [Fraccionamiento]		20.454	-103.219	2476	MX
+cosniga zoppe	Cosniga-Zoppè		45.888	12.360	2456	IT
+marynivka	Marynivka		47.776	30.887	2450	UA
+la cumbre	La Cumbre		3.723	-76.021	2432	CO
+lomas de la maestranza	Lomas de la Maestranza		19.688	-101.330	2432	MX
+cosnac	Cosnac		45.134	1.585	2412	FR
+guderup	Guderup		54.990	9.872	2406	DK
+san giuliano terme	San Giuliano Terme		43.764	10.439	2394	IT
+گويينک	Jā’īnak	گوئينک	28.788	51.069	2387	IR
+lomas de san juan	Lomas de San Juan		16.985	-99.804	2377	MX
+θηρα	Firá	Θήρα	36.421	25.431	2376	GR
+παλαιοχωρα	Palaióchora	Παλαιόχωρα	35.231	23.682	2372	GR
+loma rica	Loma Rica		39.312	-121.418	2368	US
+jayezan	Jāyezān		30.875	49.853	2357	IR
+biljaca	Biljača		42.354	21.744	2349	RS
+loma bonita	Loma Bonita		18.931	-99.176	2332	MX
+castelbello ciardes kastelbell tschars	Castelbello-Ciardes - Kastelbell-Tschars		46.628	10.907	2328	IT
+locoal mendon	Locoal-Mendon		47.705	-3.108	2322	FR
+san gregorio	San Gregorio		45.343	11.299	2313	IT
+sangachin	Sangāchīn		37.517	49.311	2305	IR
+locon	Locon		50.570	2.666	2304	FR
+karkijahan	Karkijahan		39.803	46.736	2300	AZ
+вита литовская	Vita-Lytovska	Вита-Литовская	50.326	30.551	2300	UA
+віта литовська	Vita-Lytovska	Віта-Литовська	50.326	30.551	2300	UA
+saint marys	Saint Marys		37.707	-97.640	2289	US
+san gervasio bresciano	San Gervasio Bresciano		45.308	10.147	2288	IT
+polverara	Polverara		45.309	11.955	2283	IT
+sag harbor	Sag Harbor		40.998	-72.293	2282	US
+kralova pri senci	Kráľová pri Senci		48.196	17.450	2279	SK
+san gregorio d ippona	San Gregorio d'Ippona		38.645	16.104	2271	IT
+san gabriel zepayautla	San Gabriel Zepayautla		19.013	-99.552	2263	MX
+mnichovice	Mnichovice		49.936	14.709	2256	CZ
+loma bonita	Loma Bonita		19.187	-100.215	2244	MX
+marysville	Marysville		45.983	-66.582	2223	CA
+nea malgara	Néa Málgara		40.610	22.682	2218	GR
+lomachyntsi	Lomachyntsi		48.584	27.380	2217	UA
+san giorgio canavese	San Giorgio Canavese		45.336	7.798	2214	IT
+belvedere spinello	Belvedere Spinello		39.207	16.892	2207	IT
+loma larga barrio de loma larga	Loma Larga (Barrio de Loma Larga)		19.867	-99.116	2196	MX
+παλαιο τσιφλικι	Palaió Tsiflíki	Παλαιό Τσιφλίκι	40.905	24.351	2195	GR
+παλαιον τσιφλικιον	Palaió Tsiflíki	Παλαιόν Τσιφλίκιον	40.905	24.351	2195	GR
+fasselemon	Fassélémon		9.279	-4.529	2173	CI
+lomas de chapultepec	Lomas de Chapultepec		16.715	-99.610	2173	MX
+loma blanca	Loma Blanca		31.579	-106.298	2169	MX
+san giorgio in bosco	San Giorgio in Bosco		45.589	11.807	2169	IT
+sanguinet	Sanguinet		44.484	-1.076	2168	FR
+loma linda	Loma Linda		20.401	-100.031	2161	MX
+grand fougeray	Grand-Fougeray		47.724	-1.733	2156	FR
+sang e tajan	Sang-e Tajan		36.625	51.494	2148	IR
+taga	Ţaga		46.950	24.050	2124	RO
+tagarades	Tagarádes		40.489	23.022	2122	GR
+belvedere	Belvedere		37.873	-122.464	2121	US
+cosnes	Cosnes		49.520	5.712	2110	FR
+yoleu	Yoleu		7.195	-8.181	2106	CI
+naprawa	Naprawa		49.647	19.879	2100	PL
+la cuesta	La Cuesta		18.790	-97.168	2095	MX
+λεπενου	Lepenoú	Λεπενού	38.708	21.290	2090	GR
+san gregorio	San Gregorio		20.195	-102.550	2087	MX
+vacszentlaszlo	Vácszentlászló		47.574	19.538	2085	HU
+sanguehi	Sanguéhi		8.115	-3.648	2080	CI
+san giorgio a liri	San Giorgio a Liri		41.406	13.760	2069	IT
+san giacomo	San Giacomo		42.794	12.752	2055	IT
+ilyaslı	İlyaslı		38.604	29.201	2035	TR
+la plaza	La Plaza		43.164	-6.099	2029	ES
+heddon greta	Heddon Greta		-32.802	151.513	2025	AU
+cosne d allier	Cosne-d'Allier		46.475	2.831	2006	FR
+sangkae	Sangkae		13.778	105.360	2006	KH
+saint genies de malgoires	Saint-Geniès-de-Malgoirès		43.946	4.216	2001	FR
+san giorgio	San Giorgio		41.094	16.972	2000	IT
+sang uy	Sằng Uỷ		22.700	106.550	2000	VN
+waurika	Waurika		34.167	-97.998	1988	US
+loma grande	Loma Grande		18.922	-97.231	1976	MX
+la cuevita	La Cuevita		20.339	-100.581	1952	MX
+παλαια κορινθος	Arkhaía Kórinthos	Παλαιά Κόρινθος	37.910	22.884	1939	GR
+tekik de regil	Tekik de Regil		20.817	-89.561	1938	MX
+belville	Belville		34.230	-77.989	1936	US
+melchor ocampo	Melchor Ocampo		25.047	-107.894	1933	MX
+san giacomo	San Giacomo		46.173	12.983	1921	IT
+youngstown	Youngstown		43.247	-79.050	1921	US
+цуриб	Tsurib	Цуриб	42.238	46.834	1915	RU
+la plaza del limon	La Plaza del Limón		20.134	-102.432	1905	MX
+san giorgio	San Giorgio		38.168	14.948	1899	IT
+san giovanni a piro	San Giovanni A Piro		40.051	15.446	1897	IT
+san gaspar	San Gaspar		18.777	-99.549	1881	MX
+skalna	Skalná		50.170	12.361	1875	CZ
+ayrum	Ayrum		41.188	44.904	1870	AM
+la cueva	La Cueva		20.484	-100.439	1867	MX
+mata loma	Mata Loma		19.131	-96.295	1864	MX
+فخر اباد	Fakhrābād	فخر آباد	32.416	51.576	1862	IR
+kuala sanglang	Kuala Sanglang		6.261	100.196	1862	MY
+saint marys	Saint Marys		39.392	-81.205	1860	US
+шагани	Prymorske	Шагани	45.690	29.797	1841	UA
+san giovanni in croce	San Giovanni in Croce		45.074	10.373	1829	IT
+sangam	Sangam		34.137	74.771	1819	IN
+las lomas	Las Lomas		20.260	-97.616	1811	MX
+loma de zempoala	Loma de Zempoala		20.291	-101.081	1800	MX
+pleine fougeres	Pleine-Fougères		48.534	-1.564	1795	FR
+malguenac	Malguénac		48.081	-3.052	1791	FR
+san giovanni	San Giovanni		37.735	15.159	1789	IT
+skalmierzyce	Skalmierzyce		51.701	17.963	1789	PL
+san giovanni san bernardino	San Giovanni-San Bernardino		44.793	9.609	1788	IT
+meudt	Meudt		50.499	7.895	1783	DE
+san giorgio al tagliamento pozzi	San Giorgio al Tagliamento-Pozzi		45.796	12.964	1782	IT
+fabrica de melchor	Fábrica de Melchor		21.672	-100.901	1777	MX
+belvis de la jara	Belvis de la Jara		39.758	-4.949	1774	ES
+sangkae pir	Sangkae Pir		13.758	105.299	1774	KH
+loma alta taxhimay	Loma Alta Taxhimay		19.842	-99.408	1772	MX
+skals	Skals		56.557	9.404	1759	DK
+skala	Skála		37.322	26.543	1747	GR
+santa rosa loma larga	Santa Rosa Loma Larga		18.230	-95.088	1737	MX
+youngsville	Youngsville		40.781	-75.477	1732	US
+baflo	Baflo		53.362	6.514	1730	NL
+melcice lieskove	Melčice-Lieskové		48.841	17.911	1730	SK
+verplanck	Verplanck		41.253	-73.960	1729	US
+crooked lake park	Crooked Lake Park		27.829	-81.584	1722	US
+παλαια επιδαυρος	Palaiá Epídavros	Παλαιά Επίδαυρος	37.638	23.156	1713	GR
+la cuchilla extramuros de tesistan	La Cuchilla (Extramuros de Tesistán)		20.780	-103.462	1712	MX
+sang tarashan	Sang Tarāshān		36.487	53.075	1712	IR
+манжерок	Manzherok	Манжерок	51.830	85.775	1700	RU
+loma de san miguel	Loma de San Miguel		19.342	-99.792	1676	MX
+st mary s	St Mary's		49.917	-6.295	1666	GB
+youngsville	Youngsville		41.852	-79.319	1665	US
+grandview plaza	Grandview Plaza		39.029	-96.789	1662	US
+kampung gedung siam	Kampung Gedung Siam		3.694	102.963	1658	MY
+san giuseppe le prata cotropagno	San Giuseppe le Prata-Cotropagno		41.678	13.397	1655	IT
+fougerolles du plessis	Fougerolles-du-Plessis		48.475	-0.974	1646	FR
+san gabriele mondonuovo	San Gabriele-Mondonuovo		44.667	11.583	1644	IT
+ras karkar	Rās Karkar		31.942	35.108	1641	PS
+lixhe	Lixhe		50.754	5.680	1626	BE
+san gabriel ixtla	San Gabriel Ixtla		19.259	-100.124	1624	MX
+կալալա	Aygedzor	Կալալա	40.831	45.545	1620	AM
+skalice u ceske lipy	Skalice u České Lípy		50.748	14.530	1620	CZ
+crow agency	Crow Agency		45.602	-107.461	1616	US
+san germano vercellese	San Germano Vercellese		45.351	8.247	1600	IT
+վերին կալանջա	Marmashen	Վերին Կալանջա	40.835	43.778	1598	AM
+eleanor	Eleanor		38.538	-81.932	1586	US
+dattenberg	Dattenberg		50.554	7.294	1579	DE
+belvedere piano tavola	Belvedere-Piano Tavola		37.530	14.988	1574	IT
+faial	Faial		32.783	-16.850	1567	PT
+sanguita	Sanguita		8.489	-3.080	1565	CI
+auvernier	Auvernier		46.975	6.879	1555	CH
+karksi nuia	Karksi-Nuia		58.103	25.563	1554	EE
+la loma	La Loma		8.166	-80.636	1542	PA
+las lomas	Las Lomas		19.446	-96.907	1541	MX
+loma de la esperanza	Loma de la Esperanza		20.659	-101.557	1541	MX
+sangiano	Sangiano		45.875	8.633	1536	IT
+san giustino valdarno	San Giustino Valdarno		43.553	11.705	1528	IT
+la loma de los negritos	La Loma de los Negritos		21.871	-102.350	1519	MX
+saint gervais d auvergne	Saint-Gervais-d'Auvergne		46.029	2.819	1512	FR
+литовеж	Lytovezh	Литовеж	50.643	24.187	1507	UA
+san gaspar	San Gaspar		18.952	-99.701	1506	MX
+san pietro belvedere	San Pietro Belvedere		43.570	10.666	1504	IT
+loma de bacum	Loma de Bácum		27.588	-110.086	1503	MX
+san giorgio	San Giorgio		41.271	14.313	1496	IT
+belves	Belvès		44.776	1.007	1494	FR
+suhurlui	Suhurlui		45.729	27.827	1490	RO
+ανω μητρουσι	Mitroúsi	Άνω Μητρούσι	41.070	23.461	1479	GR
+παλαιφυτο	Palaífyto	Παλαίφυτο	40.783	22.274	1475	GR
+παλαιφυτον	Palaífyto	Παλαίφυτον	40.783	22.274	1475	GR
+san germano chisone	San Germano Chisone		44.902	7.237	1474	IT
+melchnau	Melchnau		47.182	7.851	1467	CH
+pozza di fassa	Pozza di Fassa		46.428	11.687	1462	IT
+ανω μερα	Áno Merá	Άνω Μερά	37.449	25.391	1459	GR
+cosna	Coșna		47.371	25.181	1453	RO
+loma de juarez	Loma de Juárez		19.435	-100.091	1448	MX
+san jose las lomas	San José las Lomas		19.479	-99.671	1448	MX
+auvers le hamon	Auvers-le-Hamon		47.902	-0.352	1445	FR
+31 de octubre	31 de Octubre		27.296	-110.037	1440	MX
+isangel	Isangel		-19.542	169.282	1437	VU
+karkan	Karkān		34.253	49.303	1437	IR
+bures saint mary	Bures Saint Mary		51.972	0.775	1433	GB
+le mas d agenais	Le Mas-d'Agenais		44.411	0.217	1431	FR
+skala oropou	Skála Oropoú		38.320	23.788	1430	GR
+zyndan	Zyndan		42.643	78.870	1425	KG
+geslau	Geslau		49.366	10.315	1424	DE
+polvillos san bartolo quinta seccion	Polvillos (San Bartolo Quinta Sección)		19.236	-100.080	1421	MX
+el polvorin	El Polvorín		16.578	-98.801	1415	MX
+lomas de vallejos	Lomas de Vallejos		-27.738	-57.920	1415	AR
+παλαιοχωρι	Palaiochóri	Παλαιοχώρι	40.943	24.177	1404	GR
+παλαιοχωριον	Palaiochóri	Παλαιοχώριον	40.943	24.177	1404	GR
+san giorgio in salici	San Giorgio in Salici		45.427	10.789	1396	IT
+suhulet	Suhuleț		46.904	27.258	1394	RO
+lomas de tepemecatl	Lomas de Tepemecatl		19.239	-99.239	1392	MX
+belver de cinca	Belver de Cinca		41.693	0.178	1381	ES
+duisans	Duisans		50.306	2.687	1374	FR
+wychbold	Wychbold		52.290	-2.116	1366	GB
+քյոլանլու	Yerazgavors	Քյոլանլու	40.703	43.776	1365	AM
+plaza de caisan	Plaza de Caisán		8.743	-82.821	1363	PA
+la loma la loma de quila	La Loma (La Loma de Quila)		24.381	-107.226	1362	MX
+san gabriel	San Gabriel		21.132	-100.834	1359	MX
+sangabile	Sangabilé		8.362	-2.731	1357	CI
+san giovanni	San Giovanni		46.021	12.516	1356	IT
+lomas de san pablo	Lomas de San Pablo		19.203	-98.918	1354	MX
+hut	Hut		48.311	22.585	1353	UA
+san gregorio	San Gregorio		20.497	-98.018	1351	MX
+розовка	Rozivka	Розовка	48.577	22.280	1348	UA
+crooks	Crooks		43.665	-96.811	1329	US
+lomas de san martin	Lomas de San Martín		25.747	-100.120	1329	MX
+young harris	Young Harris		34.933	-83.847	1325	US
+libertad melchor ocampo	Libertad Melchor Ocampo		16.374	-93.475	1324	MX
+sanguinari	Sanguinari		8.828	-3.176	1322	CI
+san giovanni incarico	San Giovanni Incarico		41.500	13.559	1321	IT
+sangerville	Sangerville		45.165	-69.356	1320	US
+heddon on the wall	Heddon on the Wall		54.997	-1.794	1318	GB
+loma del rio	Loma del Río		19.601	-99.351	1316	MX
+tanjung rambutan	Tanjung Rambutan		4.671	101.155	1311	MY
+san gustavo	San Gustavo		-30.690	-59.399	1307	AR
+taio	Taio		46.321	11.066	1306	IT
+las lomas	Las Lomas		16.982	-100.095	1303	MX
+maryanivka	Maryanivka		47.444	30.150	1301	UA
+fort belknap agency	Fort Belknap Agency		48.483	-108.765	1293	US
+loma	Loma		39.196	-108.813	1293	US
+plaza nueva	Plaza Nueva		18.929	-99.434	1292	MX
+skalbmierz	Skalbmierz		50.320	20.399	1291	PL
+santa cruz de la loma tepetates	Santa Cruz de la Loma (Tepetates)		20.488	-103.550	1290	MX
+la loma	La Loma		20.600	-100.239	1287	MX
+belvedere ostrense	Belvedere Ostrense		43.579	13.167	1283	IT
+lomas del real	Lomas del Real		22.521	-97.900	1279	MX
+san giorgio monferrato	San Giorgio Monferrato		45.107	8.416	1279	IT
+la loma	La Loma		20.020	-100.012	1274	MX
+мезеновка	Mezenivka	Мезеновка	50.635	35.313	1273	UA
+мезенівка	Mezenivka	Мезенівка	50.635	35.313	1273	UA
+sangau e	Sangau ?E?		22.741	93.057	1272	IN
+loma de guadalupe la biznaga	Loma de Guadalupe (La Biznaga)		19.652	-99.369	1271	MX
+mary sur marne	Mary-sur-Marne		49.016	3.028	1266	FR
+san giacomo delle segnate	San Giacomo delle Segnate		44.974	11.034	1264	IT
+παλαιοχωρι	Palaiochóri	Παλαιοχώρι	40.492	23.649	1262	GR
+παλαιοχωριον	Palaiochóri	Παλαιοχώριον	40.492	23.649	1262	GR
+ασημιον	Asímion	Ασήμιον	35.043	25.093	1259	GR
+melcher dallas	Melcher-Dallas		41.225	-93.241	1259	US
+παλαια φωκαια	Palaiá Fókaia	Παλαιά Φώκαια	37.720	23.948	1254	GR
+παλαικαστρο	Palekastro	Παλαίκαστρο	35.198	26.254	1254	GR
+παλαικαστρον	Palekastro	Παλαίκαστρον	35.198	26.254	1254	GR
+παλαιοκαστρον	Palekastro	Παλαιόκαστρον	35.198	26.254	1254	GR
+san genesio atesino	San Genesio Atesino		46.535	11.330	1253	IT
+loma de san francisco	Loma de San Francisco		19.283	-99.809	1252	MX
+loma de sogotegoyo	Loma de Sogotegoyo		18.219	-94.974	1245	MX
+jayena	Jayena		36.949	-3.823	1241	ES
+san giorgio lucano	San Giorgio Lucano		40.111	16.389	1241	IT
+guderhandviertel	Guderhandviertel		53.549	9.610	1239	DE
+loma de los carmona	Loma de los Carmona		19.106	-96.394	1233	MX
+rancho de las lomas	Rancho de las Lomas		17.740	-99.246	1232	MX
+mnichova lehota	Mnichova Lehota		48.836	18.061	1230	SK
+loma alta	Loma Alta		19.797	-98.027	1226	MX
+taiohae	Taiohae		-8.911	-140.100	1224	PF
+la cuesta de penones	La Cuesta de Peñones		21.083	-100.235	1219	MX
+lacu sarat	Lacu Sărat		45.219	27.888	1218	RO
+youngsville	Youngsville		36.025	-78.474	1217	US
+santa cristina de la polvorosa	Santa Cristina de la Polvorosa		42.000	-5.714	1213	ES
+шага	Vesela Dolyna	Шага	46.232	29.324	1207	UA
+wauregan	Wauregan		41.744	-71.909	1205	US
+lacugnano	Lacugnano		43.095	12.332	1202	IT
+kolonia opacz	Kolonia Opacz		52.179	20.901	1200	PL
+san giorgio la molara	San Giorgio la Molara		41.277	14.931	1199	IT
+malgersdorf	Malgersdorf		48.533	12.750	1198	DE
+sanger	Sânger		46.558	24.138	1197	RO
+παλαιοκωμη	Palaiokómi	Παλαιοκώμη	40.871	23.901	1195	GR
+bilje	Bilje		45.894	13.632	1191	SI
+doyet	Doyet		46.336	2.797	1190	FR
+lomas de santa cruz	Lomas de Santa Cruz		18.924	-97.730	1190	MX
+belverde	Belverde		43.348	11.308	1189	IT
+las lomas	Las Lomas		17.952	-94.562	1189	MX
+παλαιοκηπος	Palaiókipos	Παλαιόκηπος	39.056	26.451	1184	GR
+παλαιομοναστηρο	Palaiomonástiro	Παλαιομονάστηρο	39.463	21.658	1182	GR
+παλαιομοναστηρον	Palaiomonástiro	Παλαιομονάστηρον	39.463	21.658	1182	GR
+maryburgh	Maryburgh		57.574	-4.442	1180	GB
+san gregorio	San Gregorio		19.403	-101.538	1180	MX
+oologah	Oologah		36.447	-95.708	1179	US
+skalka nad vahom	Skalka nad Váhom		48.926	18.070	1177	SK
+san giorgio di livenza	San Giorgio di Livenza		45.653	12.797	1171	IT
+croom	Croom		52.519	-8.718	1159	IE
+жоғарғы қаирақты	Verkhniye Kayrakty	Жоғарғы Қайрақты	48.683	73.283	1158	KZ
+an nabi ilyas	An Nabī Ilyās		32.185	35.018	1157	PS
+loma tendida	Loma Tendida		20.376	-101.311	1152	MX
+san gabriel y san ignacio	San Gabriel y San Ignacio		20.440	-101.608	1147	MX
+loma bonita	Loma Bonita		19.263	-99.447	1146	MX
+san german	San Germán		25.216	-97.922	1146	MX
+san giuliano vecchio	San Giuliano Vecchio		44.889	8.761	1145	IT
+loma de guamuchil	Loma de Guamúchil		27.611	-109.988	1135	MX
+sangrobo	Sangrobo		7.658	-5.299	1131	CI
+melchor ocampo	Melchor Ocampo		20.343	-97.535	1126	MX
+saint quentin sur le homme	Saint-Quentin-sur-le-Homme		48.648	-1.318	1125	FR
+rozna dolina	Rožna Dolina		45.942	13.668	1118	SI
+auvers saint georges	Auvers-Saint-Georges		48.493	2.220	1116	FR
+san giorgio di lomellina	San Giorgio di Lomellina		45.175	8.790	1116	IT
+sangmu	Sangmu		28.215	106.269	1110	CN
+san gregorio da sassola	San Gregorio da Sassola		41.919	12.874	1108	IT
+saint sauves d auvergne	Saint-Sauves-d'Auvergne		45.607	2.688	1104	FR
+belver	Belver		41.247	-7.276	1100	PT
+la loma	La Loma		20.169	-99.376	1100	MX
+sangana	Sangana		8.207	-6.506	1100	CI
+touquin	Touquin		48.735	3.012	1097	FR
+loma angosta	Loma Angosta		18.782	-96.671	1094	MX
+san giacomo	San Giacomo		46.160	10.025	1093	IT
+σταλις	Stalís	Σταλίς	35.293	25.433	1092	GR
+σταλιδα	Stalís	Σταλιδα	35.293	25.433	1092	GR
+san gregorio	San Gregorio		18.629	-99.593	1089	MX
+lomas de romero	Lomas de Romero		18.914	-97.717	1087	MX
+lomas de tlatelolco	Lomas de Tlatelolco		32.483	-116.802	1086	MX
+san giovanni patoni	San Giovanni-Patoni		41.772	13.275	1086	IT
+la loma cuexcontitlan	La Loma Cuexcontitlán		19.380	-99.649	1084	MX
+melchor ocampo	Melchor Ocampo		19.840	-97.307	1079	MX
+فخر اباد	Fakhrābād	فخر آباد	37.395	49.873	1077	IR
+loma de yerbabuena	Loma de Yerbabuena		21.061	-101.449	1073	MX
+loma bonita	Loma Bonita		17.787	-92.077	1071	MX
+melchow	Melchow		52.776	13.706	1069	DE
+loma alta	Loma Alta		15.398	-88.563	1067	HN
+mala skala	Malá Skála		50.646	15.195	1067	CZ
+loma chapultepec	Loma Chapultepec		18.120	-96.839	1042	MX
+lomas de ahuatepec	Lomas de Ahuatepec		18.971	-99.190	1040	MX
+datta khel	Datta Khel		32.908	69.745	1037	PK
+san gregorio	San Gregorio		20.545	-101.629	1036	MX
+vigo di fassa	Vigo di Fassa		46.419	11.674	1036	IT
+παλαιοπυργος	Palaiópyrgos	Παλαιόπυργος	39.608	21.817	1035	GR
+san giacomo	San Giacomo		45.594	10.477	1035	IT
+las lomas de tacamichapan	Las Lomas de Tacamichapan		17.866	-94.708	1034	MX
+lomantan	Lomantán		16.440	-92.064	1034	MX
+loma bonita	Loma Bonita		18.513	-96.868	1027	MX
+san ginesio	San Ginesio		43.108	13.321	1027	IT
+skalanion	Skalánion		35.283	25.187	1012	GR
+san giuliano di puglia	San Giuliano di Puglia		41.688	14.962	1011	IT
+las plazuelas	Las Plazuelas		16.874	-99.786	1010	MX
+laculete	Lăculețe		45.018	25.431	1010	RO
+розовка	Rozivka	Розовка	46.044	29.899	1010	UA
+san gabriel azteca	San Gabriel Azteca		19.880	-98.615	1009	MX
+loma del refugio	Loma del Refugio		27.122	-109.459	1008	MX
+melchor ocampo	Melchor Ocampo		17.359	-98.448	1008	MX
+lacusteni	Lăcusteni		44.607	27.676	1005	RO
+san giacomo degli schiavoni	San Giacomo degli Schiavoni		41.962	14.945	944	IT
+san gregorio matese	San Gregorio Matese		41.386	14.372	899	IT
+malgesso	Malgesso		45.828	8.676	884	IT
+krayneye	Krayneye		45.230	33.832	875	UA
+san giovanni del dosso	San Giovanni del Dosso		44.966	11.081	864	IT
+baquedano	Baquedano		-23.334	-69.841	858	CL
+san giorio	San Giorio		45.128	7.177	824	IT
+μηλος	Mílos	Μήλος	36.745	24.427	819	GR
+manganeses de la polvorosa	Manganeses de la Polvorosa		42.036	-5.747	799	ES
+san melchor betaza	San Melchor Betaza		17.253	-96.154	794	MX
+san giorgio di pesaro	San Giorgio di Pesaro		43.722	12.980	790	IT
+kovyl noye	Kovyl’noye		45.690	33.528	783	UA
+polvora	Pólvora		-7.908	-76.671	776	PE
+sant eusanio del sangro	Sant'Eusanio del Sangro		42.169	14.328	775	IT
+san giorgio della richinvelda	San Giorgio della Richinvelda		46.048	12.869	742	IT
+tubre	Tubre		46.644	10.463	723	IT
+san giorgio albanese	San Giorgio Albanese		39.582	16.453	722	IT
+campitello di fassa	Campitello di Fassa		46.476	11.741	672	IT
+belvi	Belvì		39.962	9.184	664	IT
+woonsocket	Woonsocket		44.054	-98.276	659	US
+san giuliano del sannio	San Giuliano del Sannio		41.458	14.642	610	IT
+san giorgio	San Giorgio		45.108	8.414	594	IT
+maryevka	Maryevka		45.113	36.240	591	UA
+lizzano in belvedere	Lizzano in Belvedere		44.161	10.894	575	IT
+san gaspar ixchil	San Gaspar Ixchil		15.388	-91.726	551	GT
+san giovanni di gerace	San Giovanni di Gerace		38.365	16.278	534	IT
+melchor ocampo	Melchor Ocampo		28.194	-108.368	527	MX
+san godenzo	San Godenzo		43.925	11.620	496	IT
+sangineto	Sangineto		39.606	15.915	484	IT
+sangarcia	Sangarcía		40.950	-4.411	445	ES
+san giovanni in galdo	San Giovanni in Galdo		41.591	14.752	429	IT
+belver de los montes	Belver de los Montes		41.723	-5.452	423	ES
+san germano dei berici	San Germano dei Berici		45.402	11.471	386	IT
+san genesio	San Genesio		46.658	11.925	375	IT
+zerlach	Zerlach		46.946	15.651	364	AT
+san giuseppe	San Giuseppe		45.147	7.043	359	IT
+polvica	Polvica		40.695	14.640	346	IT
+san giovanni d asso	San Giovanni d'Asso		43.153	11.589	329	IT
+san giovanni	San Giovanni		44.394	8.497	316	IT
+san gregorio nelle alpi	San Gregorio nelle Alpi		46.104	12.027	313	IT
+老譚成	Cotai	老譚成	22.141	113.563	300	MO
+valdefuentes de sangusin	Valdefuentes de Sangusín		40.466	-5.833	297	ES
+sangarren	Sangarrén		42.019	-0.433	278	ES
+arcos de la polvorosa	Arcos de la Polvorosa		41.944	-5.697	274	ES
+tagamanent	Tagamanent		41.737	2.267	265	ES
+milles de la polvorosa	Milles de la Polvorosa		41.923	-5.733	263	ES
+belvedere langhe	Belvedere Langhe		44.494	7.974	261	IT
+san giacomo vercellese	San Giacomo Vercellese		45.498	8.327	258	IT
+lacusteni	Lăcusteni		44.695	23.900	246	RO
+san giacomo filippo	San Giacomo Filippo		46.338	9.371	211	IT
+san giovanni lipioni	San Giovanni Lipioni		41.844	14.563	210	IT
+fresno de la polvorosa	Fresno de la Polvorosa		42.083	-5.770	198	ES
+san gregorio	San Gregorio		-7.057	-79.095	189	PE
+skalavik	Skálavík		61.831	-6.662	171	FO
+roio del sangro	Roio del Sangro		41.912	14.374	158	IT
+barcial de la loma	Barcial de la Loma		41.951	-5.284	152	ES
+vobbia	Vobbia		44.601	9.039	146	IT
+belveglio	Belveglio		44.830	8.329	143	IT
+san garcia de ingelmos	San García de Ingelmos		40.769	-5.115	135	ES
+montebello sul sangro	Montebello sul Sangro		41.987	14.324	118	IT
+utco	Utco		-6.896	-78.063	80	PE
+la cuesta	La Cuesta		-7.919	-78.705	75	PE
+lomas	Lomas		42.274	-4.551	54	ES
+villalba de la loma	Villalba de la Loma		42.175	-5.190	45	ES
+fago	Fago		42.734	-0.881	33	ES
+baquerin de campos	Baquerín de Campos		42.016	-4.782	23	ES
+san giorgio scarampi	San Giorgio Scarampi		44.611	8.242	22	IT
+loma yuca	Loma Yuca		8.722	-81.402	17	PA

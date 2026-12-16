@@ -1,0 +1,723 @@
+ATWN-SMALL	1	194
+الجونة	El Gouna	الجونة	27.394	33.678	15000	EG
+pomaz	Pomáz		47.642	19.028	14917	HU
+oria	Oria		40.500	17.643	14715	IT
+skipton	Skipton		53.961	-2.017	14623	GB
+tecuala	Tecuala		22.398	-105.457	14511	MX
+قصيبة المديوني	Ksibet el Mediouni	قصيبة المديوني	35.686	10.843	14490	TN
+barlinek	Barlinek		52.995	15.219	14385	PL
+toulepleu guere	Toulépleu Gueré		6.574	-8.426	14098	CI
+bougzoul	Bougzoul		35.706	2.846	14095	DZ
+vicente guerrero	Vicente Guerrero		16.933	-96.701	13794	MX
+amethi	Amethī		26.157	81.805	13684	IN
+ya bad	Ya‘bad		32.446	35.168	13477	PS
+el guerdane	El Guerdane		30.378	-9.020	13445	MA
+कडमड	Kodumudi	कोडुमुडी	11.078	77.884	13225	IN
+কডমড	Kodumudi	কুডুমুডি	11.078	77.884	13225	IN
+கடமட	Kodumudi	கொடுமுடி	11.078	77.884	13225	IN
+мізікевича	Lymanka	Мізікевича	46.386	30.677	13085	UA
+guerrero negro	Guerrero Negro		27.960	-114.056	13054	MX
+cuevas del almanzora	Cuevas del Almanzora		37.297	-1.882	13025	ES
+وادي الجوز	Wadi al-Joz	وادي الجوز	31.790	35.237	13000	PS
+鹿鸣乡	Luming	鹿鸣乡	29.449	108.082	12800	CN
+双河口镇	Shuanghekou	双河口镇	29.619	106.918	12739	CN
+пэрэгінскэ	Perehinske	Пэрэгінскэ	48.811	24.192	12681	UA
+monte sant angelo	Monte Sant'Angelo		41.705	15.961	12482	IT
+cuilapam de guerrero	Cuilápam de Guerrero		16.996	-96.780	12360	MX
+lake los angeles	Lake Los Angeles		34.612	-117.828	12328	US
+kaspi	Kaspi		41.928	44.424	12319	GE
+amethi	Amethi		28.017	81.050	12206	IN
+ղամլուղ ներքին կարանլուխ ներքին կարանլուղ ներքին ղարալըղ ներքին ղարանլըխ ներքին ղարանլըղ ներքին ղարանլուխ ներքին ղարանլուղ	Martuni	Ղամլուղ  Ներքին Կարանլուխ  Ներքին Կարանլուղ  Ներքին Ղարալըղ  Ներքին Ղարանլըխ  Ներքին Ղարանլըղ  Ներքին Ղարանլուխ  Ներքին Ղարանլուղ	40.140	45.302	12034	AM
+angel r cabada	Ángel R. Cabada		18.596	-95.446	12033	MX
+gangavalli	Gangavalli		11.498	78.650	12015	IN
+ganguvarpatti	Ganguvārpatti		10.169	77.697	11942	IN
+cachoeira de minas	Cachoeira de Minas		-22.355	-45.779	11883	BR
+holzgerlingen	Holzgerlingen		48.640	9.011	11613	DE
+carmo da cachoeira	Carmo da Cachoeira		-21.461	-45.224	11547	BR
+sant angelo lodigiano	Sant'Angelo Lodigiano		45.235	9.407	11516	IT
+cachoeira alta	Cachoeira Alta		-18.763	-50.942	11513	BR
+gangelt	Gangelt		50.992	5.998	11484	DE
+hinjawadi	Hinjawadi		18.593	73.730	11459	IN
+vicente guerrero	Vicente Guerrero		30.731	-115.989	11455	MX
+ciudad tecun uman	Ciudad Tecún Umán		14.677	-92.140	11432	GT
+sao tiago	São Tiago		-20.913	-44.509	11192	BR
+la resolana	La Resolana		19.604	-104.434	11180	MX
+tres cachoeiras	Três Cachoeiras		-29.456	-49.924	11115	BR
+bicske	Bicske		47.484	18.644	11072	HU
+new grove	New Grove		-20.409	57.614	11023	MU
+mitchellville	Mitchellville		38.920	-76.808	10967	US
+bhagwanpur desua	Bhagwānpur Desua		25.812	85.838	10950	IN
+putla villa de guerrero	Putla Villa de Guerrero		17.026	-97.928	10925	MX
+laichingen	Laichingen		48.489	9.686	10853	DE
+gangaikondan	Gangaikondān		8.858	77.780	10779	IN
+южно сухокумск	Yuzhno-Sukhokumsk	Южно-Сухокумск	44.660	45.648	10665	RU
+южно сухокумск балһсн	Yuzhno-Sukhokumsk	Южно-Сухокумск балһсн	44.660	45.648	10665	RU
+южно сухокумськ	Yuzhno-Sukhokumsk	Южно-Сухокумськ	44.660	45.648	10665	RU
+iitomi	Iitomi		35.433	138.433	10663	JP
+angelim	Angelim		-8.890	-36.286	10591	BR
+بيت فجار	Bayt Fajjār	بيت فجار	31.624	35.155	10579	PS
+lenzburg	Lenzburg		47.389	8.175	10569	CH
+cacheu	Cacheu		12.274	-16.165	10490	GW
+chene bougeries	Chêne-Bougeries		46.198	6.186	10487	CH
+banposh	Bānposh		22.248	84.810	10430	IN
+ички	Ichki	Ички́	45.343	34.925	10410	UA
+dunbar	Dunbar		56.001	-2.514	10270	GB
+waterloo	Waterloo		38.336	-90.150	10236	US
+watervliet	Watervliet		42.730	-73.701	10214	US
+ghagga	Ghagga		30.020	76.104	10162	IN
+boughton	Boughton		53.200	-0.983	10120	GB
+بيت فوريك	Bayt Fūrīk	بيت فوريك	32.177	35.335	10108	PS
+sao tome	São Tomé		-5.973	-36.075	9972	BR
+sniatyn	Sniatyn		48.449	25.560	9942	UA
+setubinha	Setubinha		-17.602	-42.163	9917	BR
+general angel flores la palma	General Ángel Flores (La Palma)		24.819	-107.657	9812	MX
+la gangosa vistasol	La Gangosa Vistasol		36.806	-2.622	9780	ES
+guerin kouka	Guérin-Kouka		9.691	0.611	9570	TG
+tanhuato de guerrero	Tanhuato de Guerrero		20.285	-102.328	9546	MX
+villa guerrero	Villa Guerrero		18.961	-99.641	9509	MX
+hlinsko	Hlinsko		49.762	15.908	9504	CZ
+గరత	Garautha	గరౌతా	25.572	79.298	9489	IN
+dunblane	Dunblane		56.188	-3.964	9310	GB
+cachoeira dos indios	Cachoeira dos Índios		-6.927	-38.674	9151	BR
+cajobi	Cajobi		-20.880	-48.809	9133	BR
+amaxac de guerrero	Amaxac de Guerrero		19.347	-98.171	9114	MX
+cachoeira de pajeu	Cachoeira de Pajeú		-15.967	-41.496	9110	BR
+island resort	Island Resort		22.267	114.251	9025	HK
+bougival	Bougival		48.862	2.141	8895	FR
+بيدخون	Bīdkhūn	بيدخون	27.479	52.667	8886	IR
+insar	Insar		53.867	44.369	8837	RU
+waterford	Waterford		37.641	-120.760	8824	US
+holzen	Holzen		51.445	7.526	8805	DE
+ghaghra	Ghāghrā		23.267	84.553	8580	IN
+lenzie	Lenzie		55.928	-4.154	8580	GB
+gangsha	Gangsha		22.536	114.066	8461	CN
+water eaton	Water Eaton		51.987	-0.722	8412	GB
+tecumseh	Tecumseh		42.004	-83.945	8372	US
+fort mitchell	Fort Mitchell		39.059	-84.547	8306	US
+zia abad	Ẕīā’ābād		35.993	49.446	8262	IR
+vicente guerrero	Vicente Guerrero		18.389	-92.895	8188	MX
+emvelo	eMvelo		-26.625	30.662	8110	ZA
+bemaitso	Bemaitso		-17.067	48.500	8000	MG
+lesmo	Lesmo		45.649	9.307	7959	IT
+gangadharpur	Gangadharpur		22.760	88.220	7862	IN
+cachoeira dourada	Cachoeira Dourada		-18.492	-49.475	7782	BR
+южно курильск	Yuzhno-Kurilsk	Южно-Курильск	44.027	145.861	7777	RU
+южно курильськ	Yuzhno-Kurilsk	Южно-Курильськ	44.027	145.861	7777	RU
+южнокурилск	Yuzhno-Kurilsk	Южнокурилск	44.027	145.861	7777	RU
+ciudad guerrero	Ciudad Guerrero		28.549	-107.484	7751	MX
+barlin	Barlin		50.452	2.620	7734	FR
+santa maria degli angeli	Santa Maria degli Angeli		43.057	12.575	7719	IT
+angelandia	Angelândia		-17.727	-42.273	7718	BR
+kirgiz miyaki	Kirgiz-Miyaki		53.631	54.804	7673	RU
+dunbar	Dunbar		38.361	-81.737	7659	US
+ametista do sul	Ametista do Sul		-27.361	-53.182	7650	BR
+razdol noye	Razdol’noye		43.540	131.897	7567	RU
+yabassi	Yabassi		4.457	9.968	7560	CM
+acırlı	Acırlı		37.456	41.295	7553	TR
+ampov prey	Ampov Prey		11.387	104.880	7538	KH
+waterboro	Waterboro		43.536	-70.715	7532	US
+airavadanallur	Airāvadanallūr		9.906	78.155	7423	IN
+hat	Hāt		29.332	76.615	7354	IN
+l ametlla del valles	L'Ametlla del Vallès		41.667	2.267	7319	ES
+desula	Desūla		27.532	76.679	7306	IN
+dunboyne	Dunboyne		53.419	-6.474	7272	IE
+шуміліна	Shumilino	Шуміліна	55.298	29.613	7223	BY
+neemrana	Neemrana		27.992	76.385	7143	IN
+nindiri	Nindirí		12.003	-86.121	7073	NI
+saint jean d angely	Saint-Jean-d'Angély		45.944	-0.521	7066	FR
+liptovsky hradok	Liptovský Hrádok		49.040	19.723	7038	SK
+sao thome das letras	São Thomé das Letras		-21.722	-44.985	6904	BR
+barlassina	Barlassina		45.656	9.129	6826	IT
+gangbapleu	Gangbapleu		7.749	-7.893	6803	CI
+sao tomas de aquino	São Tomás de Aquino		-20.784	-47.098	6740	BR
+new waterford	New Waterford		46.250	-60.082	6723	CA
+insaca	Insaca		-15.198	35.871	6668	MZ
+gangkofen	Gangkofen		48.437	12.564	6638	DE
+tecumseh	Tecumseh		35.258	-96.937	6630	US
+guereda	Guéréda		14.517	22.083	6598	TD
+伊仙町	Isen	伊仙町	27.676	128.937	6594	JP
+yzgant	Yzgant		38.182	58.113	6547	TM
+gangaikondan	Gangaikondān		11.539	79.477	6434	IN
+gangi	Gangi		37.796	14.204	6430	IT
+teculutan	Teculután		14.989	-89.719	6407	GT
+guer	Guer		47.904	-2.120	6308	FR
+fraccionamiento los angeles	Fraccionamiento los Ángeles		23.188	-106.330	6282	MX
+hiwasaura	Hiwasaura		33.733	134.537	6222	JP
+barlig	Barlig		17.037	121.104	6168	PH
+gohouo zarabaon	Gohouo-Zarabaon		7.004	-7.750	6160	CI
+sant angelo di piove di sacco	Sant'Angelo di Piove di Sacco		45.317	12.009	6128	IT
+ชยบร	Chai Buri	ชัยบุรี	8.462	99.076	6126	TH
+东园	Dongyuan	东园	24.917	118.752	6100	CN
+finley	Finley		46.154	-119.034	6012	US
+ganges	Ganges		48.853	-123.500	6000	CA
+dyougouble	Dyougoublé		9.528	-5.935	5965	CI
+felipe guerra	Felipe Guerra		-5.597	-37.698	5944	BR
+pagalungan	Pagalungan		7.057	124.701	5932	PH
+barleben	Barleben		52.202	11.618	5895	DE
+barla	Bârla		44.426	24.777	5795	RO
+waterbeach	Waterbeach		52.266	0.191	5795	GB
+piazza del galdo sant angelo	Piazza del Galdo-Sant'Angelo		40.774	14.717	5742	IT
+suklayin	Suklayin		15.757	121.550	5734	PH
+ban phru nai	Ban Phru Nai		7.955	98.590	5713	TH
+san luis tecuautitlan	San Luis Tecuautitlán		19.765	-98.887	5694	MX
+airali	Airali		44.817	7.252	5619	IT
+diakopto	Diakoptó		38.195	22.200	5603	GR
+gatteo sant angelo	Gatteo-Sant'Angelo		44.112	12.391	5603	IT
+medina de pomar	Medina de Pomar		42.929	-3.488	5524	ES
+waterville	Waterville		41.501	-83.718	5514	US
+بيدخت	Bīdokht	بيدخت	34.347	58.757	5501	IR
+kunovice	Kunovice		49.045	17.470	5452	CZ
+suefla	Suéfla		6.852	-5.715	5434	CI
+new gloucester	New Gloucester		43.963	-70.283	5389	US
+khpob ateav	Khpob Ateav		11.063	105.190	5383	KH
+angelina	Angelina		-27.569	-48.985	5358	BR
+waterford	Waterford		42.763	-88.214	5358	US
+بيت فلوح	Jannātah	بيت فلوح	31.670	35.220	5348	PS
+watertown square	Watertown Square		42.365	-71.185	5331	US
+desur	Desūr		12.437	79.481	5312	IN
+sao tome	São Tomé		-23.538	-52.591	5232	BR
+тeплое	Tëploye	Тëплое	53.617	37.589	5149	RU
+barla	Barla		26.430	74.727	5111	IN
+lenzkirch	Lenzkirch		47.868	8.202	5111	DE
+waterloo	Waterloo		42.905	-76.863	5036	US
+angeiras	Angeiras		41.267	-8.711	5034	PT
+kao liao	Kao Liao		15.851	100.079	4988	TH
+bir ghaghar	Bir Ghaghar		30.709	76.889	4943	IN
+sao teotonio	São Teotónio		37.513	-8.707	4936	PT
+pezze di greco	Pezze di Greco		40.810	17.413	4917	IT
+نیمبلوک	Nīmbelūk	نیمبلوک	33.914	58.931	4762	IR
+barling	Barling		35.326	-94.302	4740	US
+angera	Angera		45.776	8.579	4724	IT
+valle de angeles	Valle de Ángeles		14.158	-87.043	4649	HN
+lely resort	Lely Resort		26.081	-81.698	4646	US
+bougou	Bougou		10.223	-5.866	4644	CI
+նոր կողբ	Koghb	Նոր Կողբ	41.182	44.976	4621	AM
+emmingen liptingen	Emmingen-Liptingen		47.933	8.883	4580	DE
+укромне	Ukromnoye	Укромне	45.043	34.003	4567	UA
+укромное	Ukromnoye	Укромное	45.043	34.003	4567	UA
+los guerra	Los Guerra		26.391	-99.079	4566	MX
+la guerche de bretagne	La Guerche-de-Bretagne		47.942	-1.231	4552	FR
+valley waters	Valley Waters		45.673	-65.837	4549	CA
+guerneville	Guerneville		38.502	-122.996	4534	US
+kynsperk nad ohri	Kynšperk nad Ohří		50.119	12.530	4527	CZ
+za bougrine	Za Bougrine		33.855	-4.488	4490	MA
+bouge	Bouge		50.472	4.892	4486	BE
+osa	Osa		53.385	103.869	4454	RU
+pomabamba	Pomabamba		-8.833	-77.467	4453	PE
+waterloo	Waterloo		45.350	-72.516	4410	CA
+grand waterfront	Grand Waterfront		22.319	114.194	4400	HK
+diakhao	Diakhao		14.463	-16.289	4398	SN
+lesmahagow	Lesmahagow		55.637	-3.887	4380	GB
+новая чара	Novaya Chara	Новая Чара	56.797	118.269	4365	RU
+mebifon	Mèbifon		5.953	-3.579	4345	CI
+mosciano sant angelo	Mosciano Sant'Angelo		42.747	13.889	4318	IT
+nueva ciudad guerrero	Nueva Ciudad Guerrero		26.564	-99.226	4312	MX
+colonia los angeles	Colonia los Ángeles		20.535	-100.488	4309	MX
+watertown	Watertown		44.964	-93.847	4289	US
+cachipay	Cachipay		5.267	-74.567	4260	CO
+брыліука	Brylivka	Брыліўка	46.420	33.141	4252	UA
+mitchell	Mitchell		38.733	-86.474	4252	US
+ορμυλια	Ormýlia	Ορμύλια	40.295	23.543	4227	GR
+los angeles	Los Ángeles		25.602	-108.481	4217	MX
+paganica tempera	Paganica-Tempera		42.357	13.471	4205	IT
+lochmoor waterway estates	Lochmoor Waterway Estates		26.644	-81.910	4204	US
+سنگدوین	Sangdevīn	سنگدوین	36.997	54.857	4203	IR
+سنگدوین لقمان حکیم	Sangdevīn	سنگدوین لقمان حکیم	36.997	54.857	4203	IR
+gang mills	Gang Mills		42.146	-77.112	4185	US
+morgans point resort	Morgans Point Resort		31.148	-97.463	4170	US
+glicerio	Glicério		-21.376	-50.206	4138	BR
+აბაშა	Abasha	აბაშა	42.205	42.204	4133	GE
+eraclea	Eraclea		45.578	12.673	4104	IT
+los angeles	Los Angeles		9.012	125.608	4054	PH
+bozzolo	Bozzolo		45.103	10.480	4049	IT
+只見	Tadami	只見	37.350	139.317	4044	JP
+the waterfront	The Waterfront		22.305	114.163	4002	HK
+ganges	Ganges		43.934	3.708	3997	FR
+el angel	El Ángel		0.620	-77.941	3983	EC
+cuevas de san marcos	Cuevas de San Marcos		37.267	-4.414	3955	ES
+pomarico	Pomarico		40.528	16.527	3930	IT
+water ground	Water Ground		19.376	-81.400	3920	KY
+cattolica eraclea	Cattolica Eraclea		37.441	13.393	3909	IT
+cachari	Cacharí		-36.380	-59.502	3903	AR
+gohor	Gohor		46.067	27.400	3886	RO
+villa guerrero	Villa Guerrero		21.983	-103.595	3869	MX
+barlby	Barlby		53.800	-1.041	3860	GB
+νεμηα	Neméa	Νεμηα	37.821	22.661	3853	GR
+guadalupe cachi	Guadalupe Cachi		19.601	-99.825	3812	MX
+praxedis guerrero	Praxédis Guerrero		31.367	-106.017	3787	MX
+general felipe angeles los angeles	General Felipe Ángeles (Los Ángeles)		19.898	-98.926	3776	MX
+skippack	Skippack		40.223	-75.399	3758	US
+holzheim	Holzheim		48.514	10.531	3755	DE
+vescovato	Vescovato		45.174	10.165	3750	IT
+mitchelstown	Mitchelstown		52.266	-8.268	3740	IE
+ихбуурал	Iki Burul	Ихбуурал	45.823	44.646	3709	RU
+liptovske sliace	Liptovské Sliače		49.063	19.392	3707	SK
+cachoeira da prata	Cachoeira da Prata		-19.524	-44.453	3693	BR
+paldit	Paldit		16.167	120.533	3664	PH
+skultorp	Skultorp		58.350	13.833	3644	SE
+sant angelo in vado	Sant'Angelo in Vado		43.665	12.418	3638	IT
+cachtice	Čachtice		48.712	17.787	3636	SK
+kaspichan	Kaspichan		43.317	27.167	3635	BG
+l ange gardien	L'Ange-Gardien		46.920	-71.083	3634	CA
+بالا جاده	Bālā Jāddeh	بالا جاده	36.759	54.177	3604	IR
+উততর বনলইফই	North Vanlaiphai	উত্তর বানলাইফাই	23.132	93.065	3602	IN
+airasca	Airasca		44.917	7.483	3583	IT
+watertown	Watertown		41.606	-73.118	3574	US
+florida pomacochas	Florida ( Pomacochas)		-5.826	-77.970	3570	PE
+gueriafla	Guériafla		7.423	-5.829	3560	CI
+ban phonsavang nua	Ban Phônsavang-Nua		16.585	104.765	3556	LA
+paldiski	Paldiski		59.357	24.053	3542	EE
+sazonovo	Sazonovo		59.092	35.227	3509	RU
+pag asa	Pag-asa		7.576	125.684	3507	PH
+الجوين	Al-Juwain	الجوين	17.538	42.850	3500	SA
+luphisi	Luphisi		-25.406	31.279	3487	ZA
+loksa	Loksa		59.576	25.721	3463	EE
+angerville	Angerville		48.314	1.999	3457	FR
+water orton	Water Orton		52.516	-1.740	3444	GB
+mount angel	Mount Angel		45.068	-122.800	3437	US
+saint malo de guersac	Saint-Malo-de-Guersac		47.351	-2.180	3408	FR
+santa maria cuevas	Santa María Cuevas		19.867	-99.098	3398	MX
+water valley	Water Valley		34.151	-89.631	3380	US
+skultuna	Skultuna		59.717	16.417	3378	SE
+waterloo	Waterloo		43.184	-88.988	3343	US
+carobbio degli angeli	Carobbio degli Angeli		45.665	9.829	3317	IT
+gang	Gang		7.246	124.266	3317	PH
+bourton on the water	Bourton on the Water		51.886	-1.755	3296	GB
+grande cache	Grande Cache		53.883	-119.136	3276	CA
+holzweißig	Holzweißig		51.598	12.308	3250	DE
+amethyst harbour	Amethyst Harbour		48.543	-88.873	3247	CA
+puiseaux	Puiseaux		48.092	2.060	3242	FR
+poman	Pomán		-28.395	-66.218	3200	AR
+vicente guerrero	Vicente Guerrero		19.579	-89.602	3198	MX
+broek in waterland	Broek in Waterland		52.434	4.996	3150	NL
+waterford	Waterford		42.933	-80.283	3132	CA
+purbach am neusiedler see	Purbach am Neusiedler See		47.913	16.696	3128	AT
+les mees	Les Mées		44.030	5.976	3126	FR
+hat	Hat		48.321	22.638	3122	UA
+puiseux en france	Puiseux-en-France		49.056	2.500	3096	FR
+pagatin	Pagatin		6.973	124.475	3079	PH
+kunow	Kunów		50.962	21.281	3078	PL
+pomarance	Pomarance		43.296	10.872	3065	IT
+olyka	Olyka		50.723	25.812	3060	UA
+tecuexcomac	Tecuexcomac		19.294	-98.347	3041	MX
+port angeles east	Port Angeles East		48.107	-123.372	3036	US
+virginia water	Virginia Water		51.403	-0.567	2999	GB
+тав бодрак	Skalistoye	Тав-Бодра́к	44.817	33.978	2997	UA
+degirmenduzu	Değirmendüzü		39.210	42.965	2986	TR
+lo pagan	Lo Pagán		37.818	-0.788	2986	ES
+barlborough	Barlborough		53.288	-1.288	2975	GB
+gangiova	Gângiova		43.900	23.850	2966	RO
+pomarla	Pomârla		48.067	26.317	2964	RO
+pagalungan	Pagalungan		6.266	125.013	2936	PH
+lenzing	Lenzing		47.973	13.608	2928	AT
+cajola	Cajolá		14.922	-91.615	2927	GT
+cache	Cache		34.630	-98.629	2925	US
+ayotoxco de guerrero	Ayotoxco de Guerrero		20.096	-97.410	2911	MX
+nuevo vicente guerrero	Nuevo Vicente Guerrero		16.039	-92.976	2906	MX
+rudzyensk	Rudzyensk		53.598	27.862	2900	BY
+ange	Ånge		62.525	15.659	2889	SE
+central waterford	Central Waterford		41.345	-72.129	2887	US
+łacko	Łącko		49.558	20.436	2875	PL
+mebisa	Mebisa		27.063	89.561	2855	BT
+twin waters	Twin Waters		-26.634	153.081	2848	AU
+watertown	Watertown		30.192	-82.615	2829	US
+կարակալա	Artsvaberd	Կարակալա	40.839	45.470	2797	AM
+gyenesdias	Gyenesdiás		46.771	17.287	2796	HU
+diakhali	Diakhāli		23.945	90.324	2789	BD
+skippers corner	Skippers Corner		34.339	-77.903	2785	US
+նոր կյանք	Nor Kyank	Նոր Կյանք	39.902	44.630	2784	AM
+mitcheldean	Mitcheldean		51.864	-2.490	2783	GB
+santa maria tecuanulco	Santa María Tecuanulco		19.503	-98.763	2773	MX
+razdolinsk	Razdolinsk		58.418	94.616	2762	RU
+bemadi	Bémadi		6.494	-6.637	2744	CI
+осташево	Ostashëvo	Осташево	55.861	35.864	2743	RU
+rinconada de los angeles	Rinconada de los Ángeles		20.026	-98.711	2738	MX
+saint jouan des guerets	Saint-Jouan-des-Guérets		48.599	-1.974	2725	FR
+սուրենավան	Surenavan	Սուրենավան	39.794	44.775	2694	AM
+angels camp	Angels Camp		38.068	-120.540	2677	US
+puisserguier	Puisserguier		43.368	3.041	2666	FR
+lenzen	Lenzen		53.092	11.475	2664	DE
+volgo kaspiyskiy	Volgo-Kaspiyskiy		46.203	47.919	2662	RU
+puerto angel	Puerto Ángel		15.669	-96.492	2645	MX
+sant angelo in formis	Sant'Angelo in Formis		41.117	14.250	2616	IT
+lenzerheide	Lenzerheide		46.722	9.559	2610	CH
+barlestone	Barlestone		52.647	-1.370	2607	GB
+gencsapati	Gencsapáti		47.285	16.596	2580	HU
+gueral	Gueral		41.459	-8.629	2568	PT
+hat	Hať		49.946	18.239	2566	CZ
+pagangan	Pagangan		7.114	124.595	2560	PH
+vescovato	Vescovato		42.493	9.439	2555	FR
+montecristo de guerrero	Montecristo de Guerrero		15.693	-92.620	2546	MX
+alcozauca de guerrero	Alcozauca de Guerrero		17.463	-98.384	2545	MX
+watenbuttel	Watenbüttel		52.306	10.466	2545	DE
+ganghester	Gånghester		57.700	13.017	2533	SE
+agnes water	Agnes Water		-24.212	151.904	2521	AU
+guerigny	Guérigny		47.087	3.202	2486	FR
+yabarak	Yabārak		35.619	50.994	2478	IR
+finley	Finley		-35.655	145.571	2473	AU
+desulo	Desulo		40.015	9.231	2460	IT
+citta sant angelo	Città Sant'Angelo		42.513	14.062	2451	IT
+l ampolla	L'Ampolla		40.812	0.710	2441	ES
+pezzano filetta	Pezzano-Filetta		40.698	14.870	2434	IT
+πυλι	Pylí	Πυλί	36.845	27.159	2430	GR
+πυλιον	Pylí	Πυλίον	36.845	27.159	2430	GR
+ange gardien	Ange-Gardien		45.350	-72.932	2420	CA
+oria	Oria		37.485	-2.293	2402	ES
+wateringbury	Wateringbury		51.255	0.423	2396	GB
+el tecuan	El Tecuán		21.682	-102.022	2384	MX
+diakovce	Diakovce		48.135	17.842	2380	SK
+коболчин	Kobolchyn	Коболчин	48.502	27.369	2355	UA
+santa angel	Santa Angel		11.307	122.641	2344	PH
+hesingue	Hésingue		47.578	7.519	2342	FR
+barlovento	Barlovento		28.827	-17.804	2334	ES
+new gisborne	New Gisborne		-37.461	144.599	2334	AU
+gohondo	Gohondo		8.324	-3.096	2312	CI
+holzhausen	Holzhausen		50.736	8.138	2311	DE
+les marches	Les Marches		45.500	6.004	2304	FR
+mitchellville	Mitchellville		41.669	-93.358	2304	US
+tyegana	Tyégana		9.202	-5.709	2295	CI
+montan angelin arensod	Montan-Angelin-Arensod		45.728	7.276	2293	IT
+angeren	Angeren		51.916	5.958	2275	NL
+waterloo	Waterloo		41.432	-85.020	2248	US
+cuevas	Cuevas		8.019	126.094	2243	PH
+los angeles tetela	Los Ángeles Tetela		18.890	-98.167	2237	MX
+կարադաշ	Sevkar	Կարադաշ	41.016	45.142	2234	AM
+կարակայա	Sevkar	Կարակայա	41.016	45.142	2234	AM
+општина пећинци	Pećinci	Општина Пећинци	44.909	19.966	2232	RS
+hukay	Hukay		13.845	120.703	2230	PH
+magnassini nindri	Magnassini-Nindri		-12.278	44.416	2213	KM
+san juan tecuaco	San Juan Tecuaco		14.084	-90.266	2210	GT
+waterloo	Waterloo		39.563	-86.197	2209	US
+αγιος τυχων	Ágios Týchon	Άγιος Τύχων	34.726	33.139	2204	CY
+moravsky pisek	Moravský Písek		48.990	17.333	2201	CZ
+cachi	Cachi		-25.121	-66.163	2189	AR
+tecuanipan	Tecuanipan		19.013	-98.398	2179	MX
+holzmaden	Holzmaden		48.633	9.517	2172	DE
+new glarus	New Glarus		42.814	-89.635	2172	US
+toogoom	Toogoom		-25.256	152.690	2138	AU
+guerard	Guérard		48.821	2.960	2134	FR
+airaines	Airaines		49.968	1.943	2132	FR
+praxedis g guerrero	Praxedis G. Guerrero		31.370	-106.006	2128	MX
+tlet sidi bouguedra	Tlet Sidi Bouguedra		32.255	-8.981	2127	MA
+san martin cachihuapan	San Martín Cachihuapan		19.714	-99.429	2126	MX
+arukula	Aruküla		59.367	25.076	2113	EE
+sant angelo dei lombardi	Sant'Angelo dei Lombardi		40.929	15.175	2104	IT
+cachira	Cáchira		7.741	-73.048	2097	CO
+beon gohouo	Béon-Gohouo		6.986	-7.569	2093	CI
+nuevo vicente guerrero el chichonal	Nuevo Vicente Guerrero (El Chichonal)		16.485	-92.871	2088	MX
+subcetate	Subcetate		46.850	25.450	2075	RO
+santa barbara de la cueva	Santa Bárbara de la Cueva		20.296	-99.966	2074	MX
+resolven	Resolven		51.712	-3.697	2068	GB
+ganguvada	Ganguvāda		18.667	84.117	2065	IN
+sant angelo in villa giglio	Sant'Angelo in Villa-Giglio		41.662	13.429	2063	IT
+pomaretto	Pomaretto		45.152	8.047	2050	IT
+colonia felipe angeles	Colonia Felipe Ángeles		20.054	-98.419	2045	MX
+kek	Kék		48.117	21.883	2044	HU
+cuevas del campo	Cuevas del Campo		37.608	-2.929	2040	ES
+waterford	Waterford		42.793	-73.681	2037	US
+vicente guerrero	Vicente Guerrero		16.680	-93.261	2009	MX
+pomarolo	Pomarolo		45.928	11.043	2004	IT
+баркасове	Barkasovo	Баркасове	48.365	22.493	2001	UA
+баркасово	Barkasovo	Баркасово	48.365	22.493	2001	UA
+al medy village قرية المدي	Al-Medy Village, قرية المدي		14.402	43.792	2000	YE
+vicente guerrero	Vicente Guerrero		16.439	-92.712	1997	MX
+guerville	Guerville		48.944	1.734	1990	FR
+barlaston	Barlaston		52.942	-2.171	1979	GB
+holzdorf	Holzdorf		50.942	11.279	1978	DE
+старая чара	Chara	Старая Чара	56.903	118.259	1974	RU
+чара	Chara	Чара	56.903	118.259	1974	RU
+les martres d artiere	Les Martres-d'Artière		45.833	3.267	1953	FR
+la cuevita	La Cuevita		20.339	-100.581	1952	MX
+pagazzano	Pagazzano		45.534	9.671	1951	IT
+saint sulpice le gueretois	Saint-Sulpice-le-Guérétois		46.200	1.829	1934	FR
+sant angelo romano	Sant'Angelo Romano		42.036	12.713	1931	IT
+pomarkku	Pomarkku		61.693	22.009	1921	FI
+angelopolis	Angelópolis		6.111	-75.709	1917	CO
+diakohou	Diakohou		7.636	-5.545	1915	CI
+tunica resorts	Tunica Resorts		34.836	-90.347	1910	US
+cachon	Cachón		18.248	-71.189	1903	DO
+pisek	Písek		49.559	18.802	1884	CZ
+зозыв	Zoziv	Зозыв	49.316	29.012	1883	UA
+zozocolco de guerrero	Zozocolco de Guerrero		20.104	-97.569	1873	MX
+la cueva	La Cueva		20.484	-100.439	1867	MX
+cuevas del becerro	Cuevas del Becerro		36.875	-5.045	1859	ES
+waterville	Waterville		44.219	-93.568	1849	US
+mitcham	Mitcham		-34.979	138.622	1832	AU
+cuevas de vinroma	Cuevas de Vinromá		40.310	0.121	1822	ES
+waterbury	Waterbury		44.338	-72.756	1821	US
+cıglı	Çığlı		37.323	43.375	1820	TR
+tucepi	Tučepi		43.272	17.054	1819	HR
+sainte angele de monnoir	Sainte-Angèle-de-Monnoir		45.389	-73.113	1812	CA
+կարալ	Katnajur	Կարալ	40.823	44.141	1794	AM
+bougousso	Bougousso		9.257	-7.824	1786	CI
+los angeles	Los Ángeles		20.554	-100.942	1780	MX
+les molieres	Les Molières		48.673	2.070	1756	FR
+bougouloboua	Bougouloboua		6.547	-6.333	1752	CI
+ejido cajon ojo de agua numero dos	Ejido Cajón Ojo de Agua Número Dos		22.900	-105.971	1750	MX
+holzheim	Holzheim		48.383	10.100	1747	DE
+les mages	Les Mages		44.229	4.166	1730	FR
+watervliet	Watervliet		51.275	3.626	1710	BE
+santa maria de los angeles	Santa María de los Ángeles		19.786	-100.199	1694	MX
+watervliet	Watervliet		42.187	-86.261	1692	US
+waterval	Waterval		-27.783	30.267	1674	ZA
+waterflow	Waterflow		36.760	-108.482	1670	US
+mitchell	Mitchell		41.940	-103.809	1666	US
+noria de angeles	Noria de Ángeles		22.443	-101.909	1662	MX
+angelokastro	Angelókastro		38.566	21.296	1661	GR
+villa guerrero	Villa Guerrero		20.697	-99.761	1651	MX
+иосиповка	Yosypivka	Йосиповка	48.359	30.212	1640	UA
+иосипівка	Yosypivka	Йосипівка	48.359	30.212	1640	UA
+rudziniec	Rudziniec		50.353	18.409	1633	PL
+tecumseh	Tecumseh		40.367	-96.196	1626	US
+villa poma	Villa Poma		45.002	11.114	1621	IT
+los angeles	Los Ángeles		25.519	-103.562	1616	MX
+pezzaze	Pezzaze		45.776	10.236	1613	IT
+les matelles	Les Matelles		43.730	3.809	1610	FR
+yarıslı	Yarışlı		38.547	30.646	1609	TR
+pomacuaran	Pomacuarán		19.621	-102.103	1608	MX
+նոր կյանկ	Nor Kyank	Նոր Կյանկ	40.658	43.932	1606	AM
+նոր կյանք	Nor Kyank	Նոր Կյանք	40.658	43.932	1606	AM
+bemavogo	Bémavogo		9.022	-5.466	1598	CI
+angel gallardo	Ángel Gallardo		-31.561	-60.677	1597	AR
+pomarez	Pomarez		43.630	-0.830	1577	FR
+praxedis de guerrero	Praxedis de Guerrero		16.720	-96.640	1576	MX
+san miguel tecuiciapan	San Miguel Tecuiciapan		17.962	-99.414	1574	MX
+vicente guerrero	Vicente Guerrero		17.513	-92.922	1572	MX
+vicente guerrero	Vicente Guerrero		20.171	-99.056	1568	MX
+dob	Dob		46.152	14.629	1563	SI
+san angel	San Ángel		20.902	-101.919	1563	MX
+изварино	Izvaryne	Изварино	48.288	39.896	1560	UA
+les mathes	Les Mathes		45.718	-1.148	1560	FR
+la gueriniere	La Guérinière		46.967	-2.233	1559	FR
+water mill	Water Mill		40.920	-72.343	1559	US
+တမတက အထက	Ta Mar Ta Kaw Ah Htet	တမာတကော အထက်	16.821	96.047	1554	MM
+waterville	Waterville		42.931	-75.380	1551	US
+liptal	Liptál		49.291	17.922	1547	CZ
+waterford	Waterford		41.943	-79.984	1538	US
+guermantes	Guermantes		48.853	2.705	1537	FR
+kaolinovo	Kaolinovo		43.617	27.117	1537	BG
+saint gence	Saint-Gence		45.922	1.138	1533	FR
+angelochori	Angelochóri		40.679	22.199	1526	GR
+la resource	La Resource		13.745	-60.958	1521	LC
+watertown	Watertown		36.100	-86.132	1517	US
+توتک بن	Tūtkābon	توتک بن	36.893	49.527	1510	IR
+توتکابن	Tūtkābon	توتکابن	36.893	49.527	1510	IR
+guern	Guern		48.030	-3.092	1500	FR
+pomary	Pomary		55.968	48.351	1500	RU
+sniadowo	Śniadowo		53.039	21.991	1500	PL
+les montils	Les Montils		47.495	1.298	1498	FR
+angern an der march	Angern an der March		48.378	16.828	1497	AT
+waterman	Waterman		41.772	-88.774	1494	US
+sant angelo di brolo	Sant'Angelo di Brolo		38.115	14.884	1486	IT
+vicente guerrero	Vicente Guerrero		20.123	-97.654	1486	MX
+cuevas bajas	Cuevas Bajas		37.235	-4.487	1476	ES
+coahuayutla de guerrero	Coahuayutla de Guerrero		18.315	-101.736	1473	MX
+angel albino corzo guadalupe	Ángel Albino Corzo (Guadalupe)		17.126	-93.275	1469	MX
+ejido vicente guerrero	Ejido Vicente Guerrero		32.396	-115.141	1463	MX
+gildardo magana los angeles	Gildardo Magaña (Los Ángeles)		19.549	-102.459	1460	MX
+waterford	Waterford		40.255	-79.168	1460	US
+angervilliers	Angervilliers		48.593	2.065	1458	FR
+նոր կեսարիա	Nor Kesaria	Նոր Կեսարիա	40.059	43.907	1458	AM
+angerville l orcher	Angerville-l'Orcher		49.588	0.282	1451	FR
+guerlesquin	Guerlesquin		48.517	-3.589	1451	FR
+les magnils reigniers	Les Magnils-Reigniers		46.483	-1.217	1443	FR
+san miguel tecuitlapa	San Miguel Tecuitlapa		19.121	-97.547	1442	MX
+анчекрак	Kamyanka	Анчекрак	46.817	31.673	1436	UA
+նոր եդեսիա	Nor Yedesia	Նոր Եդեսիա	40.222	44.133	1432	AM
+inning am holz	Inning am Holz		48.347	12.075	1429	DE
+иосиповка	Yosypivka	Йосиповка	46.407	30.436	1429	UA
+иосипівка	Yosypivka	Йосипівка	46.407	30.436	1429	UA
+ابشینه	Ābshīneh	آبشینه	34.780	48.613	1429	IR
+булганак бодрак	Pozharskoye	Булгана́к-Бодра́к	44.936	33.871	1426	UA
+скотарское	Skotarske	Скотарское	48.733	23.265	1413	UA
+скотарське	Skotarske	Скотарське	48.733	23.265	1413	UA
+nuevo guerrero	Nuevo Guerrero		18.226	-100.526	1411	MX
+sant angelo	Sant'Angelo		45.520	12.019	1407	IT
+cachoeira de goias	Cachoeira de Goiás		-16.668	-50.647	1405	BR
+felipe angeles	Felipe Ángeles		25.868	-109.041	1403	MX
+skulsk	Skulsk		52.482	18.331	1400	PL
+saint amand en puisaye	Saint-Amand-en-Puisaye		47.529	3.074	1398	FR
+vicente guerrero	Vicente Guerrero		16.660	-93.583	1383	MX
+angern	Angern		52.350	11.733	1380	DE
+gangdong	Gangdong		27.917	110.834	1380	CN
+tecuanipa	Tecuanipa		18.881	-98.619	1378	MX
+pagarusa	Pagaruša		42.420	20.742	1374	XK
+degirmendere	Değirmendere		36.576	32.071	1370	TR
+kasperske hory	Kašperské Hory		49.143	13.556	1369	CZ
+gangoro	Gangoro		7.191	-5.297	1362	CI
+mitchell	Mitchell		38.762	-90.085	1356	US
+angeles	Ángeles		9.989	-84.059	1355	CR
+sant angelo muxaro	Sant'Angelo Muxaro		37.480	13.546	1350	IT
+łack	Łąck		52.466	19.611	1350	PL
+watergrasshill	Watergrasshill		52.011	-8.344	1346	IE
+einighausen	Einighausen		51.002	5.828	1340	NL
+lama pezzoli	Lama Pezzoli		45.044	11.909	1334	IT
+santa maria de los angeles	Santa María de los Ángeles		22.284	-101.865	1332	MX
+νεα εφεσος	Néa Éfesos	Νέα Έφεσος	40.229	22.498	1328	GR
+останино	Ostanino	Останино	45.327	35.913	1327	UA
+останіне	Ostanino	Останіне	45.327	35.913	1327	UA
+waterview heights	Waterview Heights		-29.698	152.839	1327	AU
+holzdorf	Holzdorf		51.779	13.128	1324	DE
+sankt gangloff	Sankt Gangloff		50.855	11.894	1322	DE
+vicente guerrero	Vicente Guerrero		27.538	-109.977	1317	MX
+toogoolawah	Toogoolawah		-27.087	152.376	1301	AU
+holzhausen an der haide	Holzhausen an der Haide		50.219	7.910	1291	DE
+reftele	Reftele		57.175	13.595	1289	SE
+аджи ахмат	Tabachnoye	Аджи́-Ахма́т	45.613	34.615	1287	UA
+المدية	Al Midyah	المدية	31.936	35.005	1284	PS
+արուճ	Aruch	Արուճ	40.287	44.078	1284	AM
+pezzana	Pezzana		45.262	8.484	1282	IT
+yukarı tasyalak	Yukarı Taşyalak		36.963	40.132	1268	TR
+tecualtitan	Tecualtitán		20.425	-103.028	1267	MX
+waterfoot	Waterfoot		55.769	-4.284	1260	GB
+kopliku i siperm	Kopliku i Siperm		42.228	19.467	1259	AL
+colonia felipe angeles	Colonia Felipe Ángeles		28.386	-105.513	1254	MX
+maya tecun i	Maya Tecún I		19.153	-90.506	1254	MX
+bougouma	Bougouma		8.390	-6.142	1253	CI
+tecualilla	Tecualilla		22.767	-105.672	1252	MX
+tecuexcontitlan tecoescontitlan	Tecuexcontitlán (Tecoescontitlán)		18.143	-99.578	1252	MX
+רמת הכובש	Ramat HaKovesh	רָמַת הַכּוֹבֵשׁ	32.217	34.938	1246	IL
+sant angelo	Sant'Angelo		40.698	13.893	1245	IT
+barrio del cajon	Barrio del Cajón		19.391	-99.658	1242	MX
+gohouo zibiao	Gohouo-Zibiao		7.230	-7.359	1240	CI
+նոր կյուրին	Nor Kyurin	Նոր Կյուրին	40.074	44.497	1238	AM
+angersdorf	Angersdorf		51.460	11.907	1237	DE
+colonia angel bocanegra adolfo lopez mateos	Colonia Ángel Bocanegra (Adolfo López Mateos)		18.926	-99.030	1235	MX
+angerberg	Angerberg		47.507	12.040	1234	AT
+falling water	Falling Water		35.203	-85.254	1232	US
+angevillers	Angevillers		49.388	6.044	1227	FR
+watering place	Watering Place		19.737	-79.778	1222	KY
+gangloffsommern	Gangloffsömmern		51.189	10.943	1217	DE
+օլուխլու	Dzithankov	Օլուխլու	40.508	43.821	1210	AM
+vicente guerrero	Vicente Guerrero		17.496	-94.719	1203	MX
+new waterford	New Waterford		40.845	-80.615	1202	US
+guernsey	Guernsey		42.270	-104.742	1195	US
+barlogu	Bârlogu		44.627	25.081	1193	RO
+tecuci	Tecuci		44.342	24.860	1189	RO
+bokholt hanredder	Bokholt-Hanredder		53.788	9.736	1188	DE
+մեծ քեփենեկ	Basen	Մեծ Քեփենեկ	40.758	43.993	1186	AM
+san angel	San Ángel		17.482	-99.165	1186	MX
+angelochori	Angelochóri		40.497	22.834	1178	GR
+mitchell	Mitchell		-26.485	147.974	1178	AU
+waterville	Waterville		47.647	-120.071	1171	US
+holzgunz	Holzgünz		48.025	10.259	1170	DE
+guereins	Guéreins		46.103	4.773	1165	FR
+santa ana de guerrero el cascabel	Santa Ana de Guerrero (El Cascabel)		19.276	-100.441	1158	MX
+rudziczka	Rudziczka		50.036	18.762	1152	PL
+yutanduchi de guerrero	Yutanduchi de Guerrero		17.040	-97.298	1148	MX
+les moutiers en retz	Les Moutiers-en-Retz		47.064	-1.999	1145	FR
+nindorf	Nindorf		54.087	9.119	1145	DE
+los angeles	Los Ángeles		17.395	-95.165	1144	MX
+san pedro cajonos	San Pedro Cajonos		17.169	-96.262	1142	MX
+degirmenaltı	Değirmenaltı		38.430	42.175	1137	TR
+angerlo	Angerlo		51.996	6.135	1130	NL
+las cuevas	Las Cuevas		25.497	-103.549	1125	MX
+angel fire	Angel Fire		36.393	-105.285	1122	US
+angeghakot	Angeghakot		39.570	45.945	1121	AM
+pezzan	Pezzan		45.693	12.096	1120	IT
+holzappel	Holzappel		50.350	7.900	1106	DE
+vicente guerrero san javier	Vicente Guerrero (San Javier)		19.950	-98.901	1105	MX
+valle de angeles	Valle de Ángeles		14.499	-87.640	1101	HN
+n gangoro ahitou	N'Gangoro-Ahitou		7.031	-5.076	1096	CI
+yarımca	Yarımca		38.658	39.762	1080	TR
+pagala	Pagala		17.570	120.711	1079	PH
+pisecna	Písečná		49.575	18.787	1073	CZ
+sierra engarceran	Sierra-Engarcerán		40.269	-0.019	1068	ES
+соими	Soymy	Сойми	48.568	23.471	1068	UA
+pisecna	Písečná		50.273	17.254	1063	CZ
+angered	Angered		57.786	12.099	1062	SE
+cache creek	Cache Creek		50.810	-121.325	1061	CA
+tepehuacan de guerrero	Tepehuacán de Guerrero		21.014	-98.841	1061	MX
+weeping water	Weeping Water		40.870	-96.141	1057	US
+san pedro de la cueva	San Pedro de la Cueva		29.288	-109.742	1056	MX
+hanret	Hanret		50.582	4.948	1054	BE
+усје	Usje	Усје	41.959	21.458	1054	MK
+կարաքիլիսա	Lernahovit	Կարաքիլիսա	41.162	44.370	1049	AM
+կարաքլիս	Lernahovit	Կարաքլիս	41.162	44.370	1049	AM
+փոքր կարաքիլիսա	Lernahovit	Փոքր Կարաքիլիսա	41.162	44.370	1049	AM
+waterloo	Waterloo		41.287	-96.286	1044	US
+san angel	San Angel		21.235	-87.432	1041	MX
+珠光	Zhuguang	珠光	22.574	113.956	1040	CN
+colonia felipe angeles	Colonia Felipe Ángeles		22.546	-102.793	1039	MX
+կարաբերդ	Karaberd	Կարաբերդ	40.543	43.833	1039	AM
+hurjuieni	Hurjuieni		47.917	25.817	1034	RO
+puissalicon	Puissalicon		43.458	3.236	1033	FR
+los cajones	Los Cajones		19.209	-101.913	1029	MX
+остапье	Ostapie	Остапье	49.546	33.764	1029	UA
+остап є	Ostapie	Остап’є	49.546	33.764	1029	UA
+san simon de guerrero	San Simón de Guerrero		19.023	-100.008	1022	MX
+sazonivka	Sazonivka		49.857	32.446	1019	UA
+dunbar	Dunbar		39.978	-79.614	1018	US
+paldau	Paldau		46.942	15.796	1014	AT
+castelnau de guers	Castelnau-de-Guers		43.435	3.438	1013	FR
+xoampolco	Xoampolco		19.761	-97.230	1009	MX
+koitan	Koïtan		9.600	-3.767	1004	CI
+pomaretto	Pomaretto		44.956	7.181	976	IT
+guerrero	Guerrero		28.309	-100.379	959	MX
+santa maria de los angeles	Santa María de los Ángeles		22.174	-103.225	957	MX
+totoltepec de guerrero	Totoltepec de Guerrero		18.226	-97.855	911	MX
+fai della paganella	Fai della Paganella		46.178	11.069	884	IT
+sant angelo d alife	Sant'Angelo d'Alife		41.361	14.261	874	IT
+castelnuovo bozzente	Castelnuovo Bozzente		45.765	8.944	864	IT
+зоровка	Zorivka	Зоровка	49.820	32.240	851	UA
+anger	Anger		47.274	15.691	833	AT
+vescovado	Vescovado		43.170	11.392	821	IT
+byrdstown	Byrdstown		36.575	-85.129	814	US
+cachora	Cachora		-13.512	-72.813	805	PE
+sant angelo lomellina	Sant'Angelo Lomellina		45.247	8.643	803	IT
+sant angelo le fratte	Sant'Angelo le Fratte		40.545	15.562	796	IT
+sant angelo all esca	Sant'Angelo All'Esca		41.007	14.993	721	IT
+sant angelo a fasanella	Sant'Angelo A Fasanella		40.457	15.341	716	IT
+torrecilla de los angeles	Torrecilla de los Ángeles		40.248	-6.416	705	ES
+skipsea	Skipsea		53.977	-0.221	693	GB
+pomacocha	Pomacocha		-14.084	-73.591	691	PE
+holzhausen	Holzhausen		48.223	14.097	683	AT
+robres	Robres		41.867	-0.461	664	ES
+vescovana	Vescovana		45.134	11.713	648	IT
+sant angelo a cupolo	Sant'Angelo A Cupolo		41.069	14.804	577	IT
+cuevas del valle	Cuevas del Valle		40.294	-5.009	570	ES
+sant angelo a scala	Sant'Angelo A Scala		40.975	14.740	566	IT
+capitan luis angel vidal	Capitán Luis Ángel Vidal		15.601	-92.628	563	MX
+pomar de valdivia	Pomar de Valdivia		42.774	-4.168	521	ES
+ripalta guerina	Ripalta Guerina		45.306	9.704	509	IT
+susupuato de guerrero	Susupuato de Guerrero		19.215	-100.408	489	MX
+castel sant angelo	Castel Sant'Angelo		42.394	13.027	480	IT
+san mateo cajonos	San Mateo Cajonos		17.161	-96.208	471	MX
+sant angelo in pontano	Sant'Angelo in Pontano		43.098	13.397	449	IT
+finley	Finley		47.514	-97.836	437	US
+pomabamba	Pomabamba		-13.604	-74.235	437	PE
+sant angelo in lizzola	Sant'Angelo in Lizzola		43.827	12.801	419	IT
+pomacocha	Pomacocha		-12.874	-74.532	408	PE
+holzgau	Holzgau		47.260	10.344	388	AT
+villa sant angelo	Villa Sant'Angelo		42.270	13.537	372	IT
+sant angelo del pesco	Sant'Angelo del Pesco		41.882	14.254	368	IT
+cachachi	Cachachi		-7.449	-78.269	355	PE
+los angeles	Los Ángeles		7.885	-80.355	342	PA
+bozzole	Bozzole		45.069	8.606	331	IT
+sant angelo limosano	Sant'Angelo Limosano		41.693	14.603	307	IT
+pomaro monferrato	Pomaro Monferrato		45.062	8.596	298	IT
+valle dell angelo	Valle dell'Angelo		40.344	15.368	278	IT
+san francisco cajonos	San Francisco Cajonos		17.171	-96.250	268	MX
+los angeles	Los Ángeles		8.526	-82.203	250	PA
+paganico sabino	Paganico Sabino		42.190	12.997	180	IT
+cuevas de provanco	Cuevas de Provanco		41.542	-3.962	174	ES
+atea	Atea		41.161	-1.555	171	ES
+cuevas labradas	Cuevas Labradas		40.453	-1.050	170	ES
+san pedro de cachi	San Pedro de Cachi		-13.085	-74.393	138	PE
+bema	Bema		46.108	9.564	136	IT
+cuevas de almuden	Cuevas de Almudén		40.713	-0.830	123	ES
+oria arriba	Oria Arriba		7.507	-80.206	118	PA
+cueva de agreda	Cueva de Ágreda		41.763	-1.888	102	ES
+ucero	Ucero		41.717	-3.052	97	ES
+costa vescovato	Costa Vescovato		44.816	8.927	90	IT
+cachorrilla	Cachorrilla		39.916	-6.669	87	ES
+nafria de ucero	Nafría de Ucero		41.723	-3.095	79	ES
+craco sant angelo	Craco-Sant'Angelo		40.380	16.437	73	IT
+kunoy	Kunoy		62.304	-6.648	70	FO
+pomacancha	Pomacancha		-11.739	-75.624	63	PE
+cuevas de san clemente	Cuevas de San Clemente		42.130	-3.568	56	ES
+pezzolo valle uzzone	Pezzolo Valle Uzzone		44.539	8.194	51	IT
+cueva del hierro	Cueva del Hierro		40.583	-2.036	50	ES
+robres del castillo	Robres del Castillo		42.276	-2.292	39	ES
+navares de las cuevas	Navares de las Cuevas		41.414	-3.751	29	ES
+мали зворник	Mali Zvornik	Мали Зворник	44.373	19.107	4	RS

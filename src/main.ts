@@ -5,6 +5,7 @@ import { countriesOf, focusOf, type Country } from './topo';
 import { subsolarPoint, sunElevation } from './sun';
 import { blockAround, levelFor, setTileSource, stitch } from './tiles';
 import { countryOf, findTowns, latOf, lonOf, peopleText, readLocalNames, readTowns, type Towns } from './towns';
+import { fileFor, findSmall, readSmall, type SmallTown } from './small';
 import { BASE, CLOUDS, PLACES, STREETS, TILES, type Place } from './config';
 import { overshoot, PUSH, streetsAddress } from './streets';
 import { loadClouds } from './clouds';
@@ -97,6 +98,23 @@ function loadLocalNames() {
     .catch(() => { localNamesAsked = false; /* English names still work; try again on the next search */ });
 }
 
+// The smaller towns (1,000 to 15,000 people, src/small.ts): only searched, so each file comes when a search needs it.
+const smallFiles = new Map<string, SmallTown[] | 'loading'>();
+function smallFor(query: string): SmallTown[] {
+  const file = fileFor(query);
+  if (!file) return [];
+  const got = smallFiles.get(file);
+  if (Array.isArray(got)) return got;
+  if (!got) {
+    smallFiles.set(file, 'loading');
+    fetch(`${BASE}data/${file}`).then((r) => (r.ok ? r.text() : Promise.reject(r.status))).then((text) => {
+      smallFiles.set(file, readSmall(text));
+      if (fileFor(search.value) === file) search.dispatchEvent(new Event('input')); // the list may now find more
+    }).catch(() => smallFiles.delete(file)); // tried again with the next letter
+  }
+  return [];
+}
+
 /** The pinned city (with stories, or coming soon) that this town is, if any: it already has its own pin and card. */
 const placeAt = (t: Towns, i: number) =>
   PLACES.find((p) => Math.abs(p.lat - latOf(t, i)) < 0.2 && Math.abs(p.lon - lonOf(t, i)) < 0.3);
@@ -140,18 +158,24 @@ function openPlace(p: Place) {
 }
 
 function openTown(t: Towns, i: number) {
-  const at = { lat: latOf(t, i), lon: lonOf(t, i) };
+  openTownAt(t.names[i], { lat: latOf(t, i), lon: lonOf(t, i) }, countryOf(t, i), t.population[i]);
+}
+
+/** A town's card, big or small: where it is, day or night there, how many people, no stories yet. */
+function openTownAt(name: string, at: { lat: number; lon: number }, country: string, population: number) {
   flyTo({ ...at, alt: 0.05 });
   selected = globe.countryAt(at.lat, at.lon);
   card.hidden = false;
   card.innerHTML = '';
   const kicker = el('p', 'kicker', '');
-  const country = countryOf(t, i);
   cardSun = () => { kicker.textContent = sunLine(country, at); };
   cardSun();
-  card.append(kicker, el('h2', '', t.names[i]), el('p', 'body', tr('{0}. No stories here yet: the fog is still whole.', peopleText(t.population[i]))));
+  card.append(kicker, el('h2', '', name), el('p', 'body', tr('{0}. No stories here yet: the fog is still whole.', peopleText(population))));
   const close = el('button', 'close', tr('Close')); close.addEventListener('click', closeCard); card.append(close);
 }
+
+/** A small town's country, named in the page's language (English from the towns file, when it is here). */
+const smallCountry = (code: string) => countryName(code, towns?.countries.find((c) => c.code === code)?.name ?? code);
 
 function openCountry(c: Country) {
   const f = focusOf(c);
@@ -308,13 +332,21 @@ search.addEventListener('input', () => {
   const hits: { label: string; sub: string; go: () => void }[] = [
     ...PLACES.filter((p) => p.name.toLowerCase().includes(q)).map((p) => ({ label: p.name, sub: placeSub(p), go: () => openPlace(p) })),
     ...countries.filter((c) => startsWith(c, q)).slice(0, 3).map((c) => ({ label: c.name, sub: tr('Country'), go: () => openCountry(c) })),
-    ...(towns ? findTowns(towns, q, 8).flatMap(({ i, as }) => {
-      const t = towns!, p = placeAt(t, i);
-      if (p && p.name.toLowerCase().includes(q)) return []; // listed above already
-      const label = as ?? t.names[i], aka = as ? `${t.names[i]} · ` : ''; // found by another name: say which town
-      if (p) return [{ label, sub: aka + placeSub(p), go: () => openPlace(p) }];
-      return [{ label, sub: `${aka}${countryOf(t, i)} · ${peopleText(t.population[i])}`, go: () => openTown(t, i) }];
-    }) : []),
+    // Towns big and small in one list, by how they were found and then by size.
+    ...[
+      ...(towns ? findTowns(towns, q, 8).flatMap(({ i, as, tier, score }) => {
+        const t = towns!, p = placeAt(t, i);
+        if (p && p.name.toLowerCase().includes(q)) return []; // listed above already
+        const label = as ?? t.names[i], aka = as ? `${t.names[i]} · ` : ''; // found by another name: say which town
+        if (p) return [{ tier, score, label, sub: aka + placeSub(p), go: () => openPlace(p) }];
+        return [{ tier, score, label, sub: `${aka}${countryOf(t, i)} · ${peopleText(t.population[i])}`, go: () => openTown(t, i) }];
+      }) : []),
+      ...findSmall(smallFor(q), q, 8).map(({ town: s, tier, score }) => {
+        const country = smallCountry(s.code), aka = s.as ? `${s.name} · ` : '';
+        return { tier, score, label: s.as || s.name, sub: `${aka}${country} · ${peopleText(s.population)}`,
+          go: () => openTownAt(s.name, { lat: s.lat, lon: s.lon }, country, s.population) };
+      }),
+    ].sort((a, b) => a.tier - b.tier || b.score - a.score).slice(0, 8),
     ...countries.filter((c) => !startsWith(c, q) && (c.name.toLowerCase().includes(q) || c.english.toLowerCase().includes(q))).slice(0, 2).map((c) => ({ label: c.name, sub: tr('Country'), go: () => openCountry(c) })),
   ].slice(0, 8);
   for (const h of hits) {

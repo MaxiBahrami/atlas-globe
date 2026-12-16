@@ -1,0 +1,571 @@
+ATWN-SMALL	1	233
+gubbio	Gubbio		43.350	12.573	14378	IT
+สงเนน	Sung Noen	สูงเนิน	14.899	101.821	14365	TH
+новая ляля	Novaya Lyalya	Новая Ляля	59.052	60.593	14246	RU
+chiva	Chiva		39.467	-0.717	14167	ES
+brecht	Brecht		51.350	4.638	14007	BE
+tola rampurwa motalke kurwa mathia	Tola Rāmpurwā Motalke Kurwa Mathiā		26.866	84.528	13758	IN
+rampur	Rāmpur		24.502	81.055	13638	IN
+piazza	Piazza		45.587	10.155	13507	IT
+brecksville	Brecksville		41.320	-81.627	13440	US
+taromske	Taromske		48.443	34.789	13289	UA
+telisai	Telisai		4.736	114.563	13253	BN
+chivhu	Chivhu		-19.021	30.892	12958	ZW
+鶴田町	Tsuruta	鶴田町	40.752	140.432	12870	JP
+milngavie	Milngavie		55.941	-4.323	12840	GB
+sawyerpuram	Sawyerpuram		8.682	78.027	12792	IN
+paola	Paola		39.363	16.037	12649	IT
+बरल	Barela	बरेल	23.097	80.051	12620	IN
+abensberg	Abensberg		48.817	11.850	12570	DE
+beelitz	Beelitz		52.238	12.971	12475	DE
+vorsma	Vorsma		55.991	43.272	12362	RU
+okmulgee	Okmulgee		35.623	-95.961	12244	US
+cerro maggiore	Cerro Maggiore		45.594	8.954	12027	IT
+flores costa cuca	Flores Costa Cuca		14.632	-91.863	11984	GT
+castelo dos sonhos	Castelo dos Sonhos		-8.317	-55.100	11952	BR
+rampur	Rāmpur		24.340	81.475	11936	IN
+klazienaveen	Klazienaveen		52.724	6.990	11919	NL
+velke mezirici	Velké Meziříčí		49.355	16.012	11709	CZ
+burumburum	Burumburum		11.391	8.723	11689	NG
+brandenburger vorstadt	Brandenburger Vorstadt		52.395	13.039	11544	DE
+云路场	Guoliang	云路场	29.766	105.922	11392	CN
+drøbak	Drøbak		59.662	10.628	11363	NO
+rampura	Rāmpura		26.350	79.182	11347	IN
+qunli	Qunli		30.301	105.838	10951	CN
+el baul	El Baúl		8.962	-68.295	10760	VE
+万灵	Wanling	万灵	29.488	105.649	10626	CN
+морозовљева варош	Imeni Morozova	Морозовљева Варош	59.976	31.038	10623	RU
+san francisco telixtlahuaca	San Francisco Telixtlahuaca		17.296	-96.905	10618	MX
+英吾斯塘	Yingwusitang	英吾斯塘	38.314	77.228	10582	CN
+velky krtis	Veľký Krtíš		48.211	19.350	10552	SK
+bibala	Bibala		-14.767	13.349	10500	AO
+te puke	Te Puke		-37.778	176.330	10500	NZ
+arizona city	Arizona City		32.756	-111.671	10475	US
+zoroyo	Zoroyo		5.895	-6.651	10441	CI
+illora	Illora		37.288	-3.881	10440	ES
+el ban	El’ban		50.095	136.501	10155	RU
+长川	Changchuan	长川	34.715	103.430	10037	CN
+rio segundo	Río Segundo		10.240	-84.317	9853	CR
+អងករស	Angkor Sar	អង្ករស	11.252	105.623	9851	KH
+kiri buru	Kiri Buru		22.083	85.350	9719	IN
+bad konig	Bad König		49.743	9.008	9687	DE
+brechten	Brechten		51.576	7.467	9635	DE
+ගමපහ	Gampaha	ගම්පහ	7.090	79.993	9350	LK
+isabel segunda	Isabel Segunda		18.149	-65.443	9301	PR
+stevenston	Stevenston		55.640	-4.753	9290	GB
+milnrow	Milnrow		53.611	-2.113	9227	GB
+breckerfeld	Breckerfeld		51.259	7.468	9217	DE
+بن خلف	Ḩorr	بن خلف	32.145	48.391	9177	IR
+bad laer	Bad Laer		52.100	8.083	9151	DE
+свердловљева варош	Imeni Sverdlova	Свердловљева Варош	59.796	30.666	9151	RU
+sint lievens houtem	Sint-Lievens-Houtem		50.920	3.862	9146	BE
+sint stevens woluwe	Sint-Stevens-Woluwe		50.868	4.452	9038	BE
+荷田乡	Liuduzhai	荷田乡	27.366	110.935	8970	CN
+houthulst	Houthulst		50.978	2.950	8951	BE
+caister on sea	Caister-on-Sea		52.648	1.726	8901	GB
+telica	Telica		12.522	-86.859	8776	NI
+paola	Paola		35.873	14.499	8706	MT
+تازه شهر	Tāzeh Shahr	تازه شهر	38.176	44.692	8629	IR
+haibach	Haibach		49.964	9.207	8600	DE
+alondra park	Alondra Park		33.889	-118.331	8592	US
+velke kapusany	Veľké Kapušany		48.552	22.080	8527	SK
+north elba	North Elba		44.243	-73.954	8474	US
+piazza	Piazza		45.509	10.424	8378	IT
+aytre	Aytré		46.134	-1.118	8335	FR
+ashland	Ashland		39.863	-75.006	8302	US
+velky meder	Veľký Meder		47.858	17.769	8301	SK
+brecon	Brecon		51.946	-3.389	8250	GB
+san juan tepulco	San Juan Tepulco		19.117	-97.988	8232	MX
+چاه جمال	Chāh-e Jamāl	چاه جمال	27.240	60.694	8144	IR
+большая лепетиха	Velyka Lepetykha	Большая Лепетиха	47.171	33.931	8047	UA
+велика лепетиха	Velyka Lepetykha	Велика Лепетиха	47.171	33.931	8047	UA
+великая лепетиха	Velyka Lepetykha	Великая Лепетиха	47.171	33.931	8047	UA
+ashland	Ashland		46.592	-90.884	8040	US
+muconda	Muconda		-10.592	21.318	8000	AO
+rampur	Rāmpur		20.198	83.520	7892	IN
+valognes	Valognes		49.509	-1.470	7873	FR
+medellin y madero segunda seccion	Medellín y Madero Segunda Sección		18.114	-92.854	7825	MX
+御宿町	Shinmachi	御宿町	35.187	140.358	7523	JP
+ashland	Ashland		37.759	-77.480	7503	US
+balite segundo	Balite Segundo		14.183	120.974	7495	PH
+el bahira	El Bahira		35.333	11.000	7412	TN
+kismatpur	Kismatpur		17.334	78.392	7288	IN
+دخان	Dukhān	دُخَان	25.425	50.782	7250	QA
+ura vajgurore	Ura Vajgurore		40.769	19.878	7232	AL
+brechin	Brechin		56.730	-2.657	7230	GB
+טובא זנגריה	Tūbā Zangarīya	טוּבָּא-זַנְגָרִיָה	32.966	35.593	7173	IL
+azzano san paolo	Azzano San Paolo		45.658	9.673	7131	IT
+colbe	Cölbe		50.851	8.781	7083	DE
+bad konigshofen im grabfeld	Bad Königshofen im Grabfeld		50.301	10.469	7066	DE
+velky saris	Veľký Šariš		49.041	21.199	6976	SK
+bururi	Bururi		-3.949	29.624	6929	BI
+vorst	Vorst		51.080	5.020	6824	BE
+stevensville	Stevensville		38.981	-76.314	6803	US
+minante segundo	Minante Segundo		16.902	121.762	6697	PH
+dayr dibwan	Dayr Dibwān		31.911	35.267	6692	PS
+hapeville	Hapeville		33.660	-84.410	6650	US
+spezzano albanese	Spezzano Albanese		39.669	16.309	6525	IT
+kumsi	Kumsi		14.055	75.400	6468	IN
+el battan	El Battan		36.804	9.844	6458	TN
+borgo maggiore	Borgo Maggiore		43.942	12.447	6424	SM
+segunda jerusalen azunguillo	Segunda Jerusalén - Azunguillo		-5.989	-77.277	6412	PE
+bir zayt	Bīr Zayt		31.970	35.194	6398	PS
+агаповка	Agapovka	Агаповка	53.297	59.134	6362	RU
+beelen	Beelen		51.929	8.111	6344	DE
+chota haibor	Chota Haibor		26.331	92.694	6315	IN
+циркуни	Tsyrkuny	Циркуни	50.084	36.387	6284	UA
+циркуны	Tsyrkuny	Циркуны	50.084	36.387	6284	UA
+英吾斯塘村	Yingwusitangcun	英吾斯塘村	38.179	85.415	6233	CN
+rampur	Rāmpur		31.449	77.631	6206	IN
+enola	Enola		40.290	-76.934	6111	US
+az zaytuniyah	Az Zaytūnīyah		31.954	35.162	6107	PS
+el porvenir	El Porvenir		20.754	-105.242	6046	MX
+saint felix de valois	Saint-Félix-de-Valois		46.170	-73.425	6029	CA
+rampura	Rāmpura		28.190	76.602	5954	IN
+san paolo di civitate	San Paolo di Civitate		41.739	15.261	5898	IT
+poeldijk	Poeldijk		52.024	4.219	5800	NL
+pignataro maggiore	Pignataro Maggiore		41.190	14.170	5783	IT
+piazza del galdo sant angelo	Piazza del Galdo-Sant'Angelo		40.774	14.717	5742	IT
+laer	Laer		52.056	7.358	5690	DE
+vorst	Vorst		51.215	6.584	5670	DE
+meeuwen	Meeuwen		51.099	5.521	5668	BE
+kdol	Kdol		12.239	104.278	5631	KH
+velka lomnica	Veľká Lomnica		49.113	20.360	5612	SK
+breckenridge	Breckenridge		32.756	-98.902	5590	US
+paoli	Paoli		40.042	-75.476	5575	US
+paola	Paola		38.572	-94.879	5527	US
+bad kosen	Bad Kösen		51.134	11.722	5522	DE
+seguie	Séguié		6.056	-4.094	5485	CI
+abenberg	Abenberg		49.243	10.964	5484	DE
+velka bites	Velká Bíteš		49.288	16.227	5482	CZ
+borgo val di taro	Borgo Val di Taro		44.489	9.769	5466	IT
+new stevenston	New Stevenston		55.817	-3.974	5450	GB
+glyn neath	Glyn-neath		51.748	-3.618	5419	GB
+colby	Colby		39.396	-101.052	5417	US
+dolni lutyne	Dolní Lutyně		49.899	18.428	5350	CZ
+valoua	Valoua		5.931	-6.101	5303	CI
+beas de segura	Beas de Segura		38.252	-2.889	5251	ES
+सवरड	Sanvordem	सांवर्डे	15.263	74.120	5103	IN
+velke ulany	Veľké Úľany		48.166	17.575	5094	SK
+valongo	Valongo		40.617	-8.450	5085	PT
+brech	Brech		47.721	-2.997	5071	FR
+hetu	Hetu		29.309	107.029	5059	CN
+awasi	Awasi		-0.168	35.082	5052	KE
+gorla maggiore	Gorla Maggiore		45.664	8.895	5043	IT
+تازه اباد	Tāzehābād	تازه آباد	36.632	51.485	5029	IR
+hikpo xikpo	Hikpo / Xikpo		6.049	0.730	5000	GH
+hapert	Hapert		51.368	5.257	4955	NL
+yosemite lakes	Yosemite Lakes		37.191	-119.773	4952	US
+かみしほろ	Kamishihoro	かみしほろ	43.235	143.285	4908	JP
+カミシホロ	Kamishihoro	カミシホロ	43.235	143.285	4908	JP
+breckenridge	Breckenridge		39.482	-106.038	4896	US
+piazzola	Piazzola		40.873	14.500	4834	IT
+san paolo d argon	San Paolo d'Argon		45.688	9.802	4757	IT
+breckenridge hills	Breckenridge Hills		38.715	-90.367	4715	US
+ashland city	Ashland City		36.274	-87.064	4649	US
+seguelon	Séguélon		9.357	-7.121	4625	CI
+el barril	El Barril		23.075	-102.154	4620	MX
+bacnar	Bacnar		15.886	120.344	4606	PH
+σκυδρα	Skýdra	Σκύδρα	40.767	22.152	4562	GR
+telixtac	Telixtac		18.560	-98.776	4554	MX
+chivay	Chivay		-15.638	-71.601	4543	PE
+ceplenita	Cepleniţa		47.383	27.017	4533	RO
+kjellerup	Kjellerup		56.286	9.435	4514	DK
+nauener vorstadt	Nauener Vorstadt		52.415	13.066	4512	DE
+fortaleza dos valos	Fortaleza dos Valos		-28.797	-53.223	4477	BR
+زهوکی	Zehūkī	زهوکی	27.077	57.064	4451	IR
+al jizah	Al Jīzah		31.699	35.955	4397	JO
+piazza tralia pendolo	Piazza-Tralia-Pendolo		40.674	14.505	4378	IT
+piazzola sul brenta	Piazzola sul Brenta		45.538	11.784	4369	IT
+apore	Aporé		-18.965	-51.926	4325	BR
+velke zaluzie	Veľké Zálužie		48.308	17.939	4315	SK
+piazza roma	Piazza Roma		40.704	14.543	4232	IT
+ngodwana	Ngodwana		-25.569	30.679	4173	ZA
+campo nell elba	Campo nell'Elba		42.748	10.233	4155	IT
+cappella maggiore	Cappella Maggiore		45.972	12.359	4151	IT
+bad karlshafen	Bad Karlshafen		51.643	9.455	4097	DE
+antagan segunda	Antagan Segunda		17.283	121.872	4066	PH
+تازه قلعه	Tāzeh Qal‘eh	تازه قلعه	37.136	46.068	4058	IR
+تازه قليه	Tāzeh Qal‘eh	تازِه قَلئِه	37.136	46.068	4058	IR
+saint romain de colbosc	Saint-Romain-de-Colbosc		49.531	0.357	4052	FR
+湯前町	Yunomae	湯前町	32.283	130.983	4046	JP
+варонькіу	Voronkiv	Варонькіў	50.222	30.900	4000	UA
+zorofla	Zorofla		7.244	-6.264	3969	CI
+teltower vorstadt	Teltower Vorstadt		52.389	13.077	3941	DE
+villedieu les poeles	Villedieu-les-Poêles		48.833	-1.217	3927	FR
+bad kostritz	Bad Köstritz		50.930	12.010	3924	DE
+velka ida	Veľká Ida		48.596	21.168	3917	SK
+elba	Elba		31.415	-86.068	3903	US
+saint martin au laert	Saint-Martin-au-Laërt		50.752	2.241	3881	FR
+ashland	Ashland		38.774	-92.257	3865	US
+velke bilovice	Velké Bílovice		48.849	16.892	3862	CZ
+caissargues	Caissargues		43.796	4.378	3858	FR
+բատիկյան բադիկյան	Gandzak	Բատիկյան  Բադիկյան	40.323	45.110	3810	AM
+bad kleinen	Bad Kleinen		53.771	11.472	3787	DE
+вендичани	Vendychany	Вендичани	48.615	27.794	3768	UA
+вендичаны	Vendychany	Вендичаны	48.615	27.794	3768	UA
+velke levare	Veľké Leváre		48.504	17.004	3767	SK
+la seguiniere	La Séguinière		47.063	-0.940	3744	FR
+velke rovne	Veľké Rovné		49.291	18.584	3740	SK
+velka bystrice	Velká Bystřice		49.595	17.365	3736	CZ
+roebling	Roebling		40.116	-74.786	3715	US
+stevoort	Stevoort		50.919	5.253	3713	BE
+iki burul	Iki Burul		45.823	44.646	3709	RU
+izhevskoye	Izhevskoye		54.557	40.875	3703	RU
+segui	Seguí		-31.956	-60.128	3646	AR
+paoli	Paoli		38.556	-86.468	3629	US
+vorselaar	Vorselaar		51.202	4.773	3622	BE
+le vaudreuil	Le Vaudreuil		49.254	1.210	3612	FR
+tunelu teliu	Tunelu-Teliu		45.700	25.850	3610	RO
+cnra	Cnra		5.773	-5.229	3608	CI
+velke prilepy	Velké Přílepy		50.160	14.314	3601	CZ
+san paolo	San Paolo		45.372	10.024	3593	IT
+潘渡乡	Pandu	潘渡乡	26.236	119.450	3580	CN
+campolongo maggiore liettoli	Campolongo Maggiore Liettoli		45.339	12.024	3578	IT
+هوشک	Hūshak	هوشک	27.403	62.301	3578	IR
+buninyong	Buninyong		-37.650	143.884	3568	AU
+piazza caduti	Piazza Caduti		45.705	9.503	3541	IT
+ардино	Ardino	Ардино	41.583	25.134	3531	BG
+bad klosterlausnitz	Bad Klosterlausnitz		50.917	11.867	3521	DE
+teliu	Teliu		45.699	25.856	3485	RO
+mud	Mūd		32.708	59.523	3477	IR
+buliran segundo	Buliran Segundo		15.267	120.867	3476	PH
+colbitz	Colbitz		52.317	11.605	3443	DE
+san paolo bel sito	San Paolo Bel Sito		40.914	14.549	3422	IT
+spezzano della sila	Spezzano della Sila		39.300	16.339	3419	IT
+velke opatovice	Velké Opatovice		49.612	16.679	3410	CZ
+tarouca	Tarouca		41.018	-7.775	3400	PT
+cais do pico	Cais do Pico		38.525	-28.321	3388	PT
+buruienesti	Buruienești		46.996	26.977	3361	RO
+colinas de santa cruz segunda seccion	Colinas de Santa Cruz Segunda Sección		20.624	-100.467	3326	MX
+vouvry	Vouvry		46.337	6.889	3296	CH
+breckenridge	Breckenridge		46.264	-96.588	3290	US
+azdavay	Azdavay		41.643	33.300	3287	TR
+шуя	Shuya	Шуя	61.953	34.233	3261	RU
+avlum	Avlum		56.265	8.793	3232	DK
+tau	Tau		59.065	5.923	3212	NO
+velky tynec	Velký Týnec		49.550	17.334	3211	CZ
+шаами юрт	Shaami-Yurt	Шаами-Юрт	43.226	45.388	3209	RU
+vouvray	Vouvray		47.411	0.799	3208	FR
+nea tirins	Néa Tírins		37.608	22.820	3207	GR
+el porvenir	El Porvenir		13.762	-87.346	3153	HN
+alon shvut	Alon shvut		31.655	35.126	3151	PS
+uzerche	Uzerche		45.425	1.563	3143	FR
+bacnotan	Bacnotan		16.722	120.353	3142	PH
+مارگون	Mārgown	مارگون	30.992	51.083	3135	IR
+velke pavlovice	Velké Pavlovice		48.905	16.816	3078	CZ
+velky biel	Veľký Biel		48.213	17.361	3074	SK
+mikkola	Mikkola		60.341	25.100	3071	FI
+nea triglia	Néa Tríglia		40.306	23.207	3071	GR
+zayta	Zaytā		32.386	35.051	3052	PS
+fornovo di taro	Fornovo di Taro		44.695	10.102	3029	IT
+velky kyr	Veľký Kýr		48.182	18.157	2975	SK
+shpykiv	Shpykiv		48.784	28.564	2974	UA
+el porvenir	El Porvenir		15.833	-87.933	2940	HN
+hout blerick	Hout-Blerick		51.358	6.131	2890	NL
+гурково	Gurkovo	Гурково	42.667	25.800	2889	BG
+קציר	Tel Qatsir	קָצִיר	32.705	35.618	2878	IL
+תל קציר	Tel Qatsir	תל קציר	32.705	35.618	2878	IL
+velke losiny	Velké Losiny		50.032	17.041	2862	CZ
+velke kostolany	Veľké Kostoľany		48.510	17.722	2847	SK
+vorstetten	Vörstetten		48.067	7.850	2785	DE
+velka nad velickou	Velká nad Veličkou		48.883	17.521	2778	CZ
+formentera de segura	Formentera de Segura		38.085	-0.746	2765	ES
+velke hamry	Velké Hamry		50.714	15.315	2754	CZ
+ashland	Ashland		40.782	-76.346	2734	US
+ashley	Ashley		41.210	-75.897	2726	US
+llombai	Llombai		39.283	-0.567	2720	ES
+parioc segundo	Parioc Segundo		17.175	120.466	2718	PH
+saysain	Saysain		14.561	120.392	2683	PH
+la puerta de segura	La Puerta de Segura		38.353	-2.740	2659	ES
+laersdrift	Laersdrift		-25.365	29.857	2657	ZA
+تازه كند	Angut	تازه كند	39.044	47.745	2645	IR
+تازه كند انگوت	Angut	تازِه كَندِ اَنگوت	39.044	47.745	2645	IR
+يازادیێ	Taxe Cheya Azadiye	ئازادیێ	37.048	43.360	2643	IQ
+k i sawyer air force base	K. I. Sawyer Air Force Base		46.332	-87.366	2624	US
+ငဘတက	Ngar Bat Gyi	ငါးဘတ်ကြီး	24.177	96.805	2598	MM
+cuca	Cuca		45.733	27.883	2580	RO
+patpata segundo	Patpata Segundo		17.183	120.433	2567	PH
+ashland	Ashland		41.039	-96.368	2558	US
+velka maca	Veľká Mača		48.241	17.690	2554	SK
+tepu	Ţepu		45.967	27.367	2538	RO
+goksuncuk	Göksüncük		37.200	37.365	2533	TR
+la ermita nueva jerusalen	La Ermita (Nueva Jerusalén)		19.074	-101.507	2533	MX
+teliucu inferior	Teliucu Inferior		45.717	22.883	2527	RO
+la ermita	La Ermita		14.467	-87.067	2495	HN
+el portal	El Portal		25.855	-80.193	2491	US
+caistor	Caistor		53.497	-0.315	2489	GB
+berliner vorstadt	Berliner Vorstadt		52.412	13.083	2488	DE
+كفر جمال	Kafr Jammāl	كفر جمال	32.226	35.043	2481	PS
+szedres	Szedres		46.476	18.683	2478	HU
+taronik	Taronik		40.134	44.200	2470	AM
+el porvenir agrarista	El Porvenir Agrarista		16.165	-91.836	2468	MX
+мешеишта	Mešeišta	Мешеишта	41.238	20.774	2452	MK
+el barrio de la soledad	El Barrio de la Soledad		16.803	-95.112	2422	MX
+bad kohlgrub	Bad Kohlgrub		47.667	11.050	2416	DE
+ponte taro	Ponte Taro		44.829	10.210	2408	IT
+tarong	Tarong		11.531	123.132	2376	PH
+velka chuchle	Velká Chuchle		50.012	14.387	2371	CZ
+el barco de avila	El Barco de Ávila		40.357	-5.524	2368	ES
+velke karlovice	Velké Karlovice		49.361	18.284	2342	CZ
+iđos	Iđoš		45.826	20.318	2338	RS
+brecey	Brécey		48.724	-1.166	2336	FR
+poiana maggiore	Poiana Maggiore		45.290	11.502	2328	IT
+krov	Kröv		49.983	7.083	2318	DE
+cuca	Cuca		44.950	24.517	2315	RO
+velke porici	Velké Poříčí		50.462	16.189	2275	CZ
+el porvenir	El Porvenir		15.750	-86.933	2269	HN
+lojane	Lojane		42.233	21.666	2234	MK
+bacnor east	Bacnor East		17.034	121.704	2216	PH
+el pont de suert	el Pont de Suert		42.408	0.742	2216	ES
+loiri porto san paolo	Loiri Porto San Paolo		40.843	9.498	2214	IT
+roebuck	Roebuck		34.880	-81.966	2200	US
+milnthorpe	Milnthorpe		54.228	-2.769	2199	GB
+segura de leon	Segura de León		38.117	-6.517	2189	ES
+telihati	Telihati		22.697	88.114	2186	IN
+poelkapelle	Poelkapelle		50.918	2.957	2184	BE
+velka hledsebe	Velká Hleďsebe		49.962	12.668	2164	CZ
+հոռոմ	Horom	Հոռոմ	40.660	43.890	2162	AM
+velky osek	Velký Osek		50.099	15.186	2150	CZ
+aporo	Aporo		19.670	-100.410	2120	MX
+houtvenne	Houtvenne		51.042	4.809	2100	BE
+zayta jamma in	Zaytā Jammā‘īn		32.137	35.186	2092	PS
+la brecha	La Brecha		25.370	-108.419	2085	MX
+zuzenhausen	Zuzenhausen		49.296	8.823	2083	DE
+breckinridge center	Breckinridge Center		37.683	-87.863	2080	US
+buruk	Buruk		37.040	35.455	2039	TR
+arizzano	Arizzano		45.957	8.583	2033	IT
+ιος	Íos	Ίος	36.723	25.282	2024	GR
+bad khowreh	Bād Khowreh		34.743	48.080	2019	IR
+spezzano piccolo	Spezzano Piccolo		39.290	16.342	2013	IT
+kismat rajapur	Kismat Rājāpur		23.252	89.247	1993	BD
+stevenson	Stevenson		34.869	-85.839	1991	US
+terrasse vaudreuil	Terrasse-Vaudreuil		45.400	-73.983	1986	CA
+ashland	Ashland		33.274	-85.836	1983	US
+تازه کند	Tāzeh Kand	تازه کند	37.980	46.001	1980	IR
+markt bibart	Markt Bibart		49.648	10.425	1978	DE
+velky senov	Velký Šenov		50.991	14.374	1978	CZ
+el pozole	El Pozole		22.915	-105.913	1971	MX
+houtain saint simeon	Houtain-Saint-Siméon		50.740	5.612	1969	BE
+velke brezno	Velké Březno		50.663	14.142	1957	CZ
+sunray	Sunray		36.017	-101.825	1931	US
+velke popovice	Velké Popovice		49.923	14.639	1926	CZ
+stevensville	Stevensville		46.510	-114.093	1922	US
+kismaros	Kismaros		47.837	19.005	1911	HU
+milnathort	Milnathort		56.227	-3.419	1910	GB
+alongo	Alongo		6.379	-4.469	1900	CI
+velke nemcice	Velké Němčice		48.992	16.672	1886	CZ
+spezet	Spézet		48.192	-3.716	1881	FR
+el bazhi	El’-Bazhi		51.564	93.135	1872	RU
+elida	Elida		40.789	-84.204	1858	US
+kampong wang tepus	Kampong Wang Tepus		6.250	100.483	1857	MY
+macedonio alonso	Macedonio Alonso		20.274	-97.692	1840	MX
+velky lapas	Veľký Lapáš		48.291	18.181	1840	SK
+salto de tepuxtepec	Salto de Tepuxtepec		19.991	-100.225	1836	MX
+san lorenzo maggiore	San Lorenzo Maggiore		41.249	14.624	1834	IT
+colby	Colby		44.910	-90.316	1828	US
+santo domingo tepuxtepec	Santo Domingo Tepuxtepec		16.956	-96.056	1813	MX
+تازه اباد کولا	Tāzehābād Kolā	تازه آباد کولا	36.773	53.272	1807	IR
+تازه اباد کلا	Tāzehābād Kolā	تازه‌آباد کلا	36.773	53.272	1807	IR
+تازه اباد كلا	Tāzehābād Kolā	تازِه آباد كُلا	36.773	53.272	1807	IR
+segura de la sierra	Segura de la Sierra		38.298	-2.652	1782	ES
+ուշի	Ushi	Ուշի	40.347	44.375	1767	AM
+el pozo	El Pozo		16.920	-92.412	1758	MX
+saint paulet de caisson	Saint-Paulet-de-Caisson		44.263	4.597	1745	FR
+el balsamo	El Bálsamo		15.067	-87.467	1741	HN
+gbadjie	Gbadjié		6.046	-5.905	1731	CI
+karme yosef	Karmé Yosef		31.848	34.920	1730	IL
+arizpe	Arizpe		30.337	-110.166	1718	MX
+el bajio	El Bajío		16.889	-95.035	1717	MX
+segusino	Segusino		45.917	11.956	1692	IT
+abenojar	Abenójar		38.880	-4.357	1683	ES
+velke hostice	Velké Hoštice		49.936	17.974	1675	CZ
+el porvenir el porvenir de arriba	El Porvenir (El Porvenir de Arriba)		25.774	-103.325	1672	MX
+velke janikovce	Veľké Janíkovce		48.285	18.139	1672	SK
+fanano	Fanano		44.212	10.797	1664	IT
+جمالة	Jammālah	جمالة	31.972	35.093	1664	PS
+maggiora	Maggiora		45.689	8.422	1655	IT
+rampur	Rampur		22.639	88.124	1642	IN
+tepusteca	Tepusteca		15.417	-86.317	1638	HN
+gevninge	Gevninge		55.645	11.957	1636	DK
+vorstenbosch	Vorstenbosch		51.653	5.550	1630	NL
+rowhedge	Rowhedge		51.857	0.945	1626	GB
+chivor	Chivor		4.886	-73.369	1622	CO
+velke heraltice	Velké Heraltice		49.975	17.729	1613	CZ
+velka polom	Velká Polom		49.864	18.093	1597	CZ
+velke blahovo	Veľké Blahovo		48.004	17.576	1593	SK
+el porvenir	El Porvenir		17.474	-95.256	1580	MX
+brece	Brécé		48.109	-1.483	1572	FR
+bibano	Bibano		45.908	12.433	1561	IT
+vaudry	Vaudry		48.841	-0.853	1559	FR
+sawyerwood	Sawyerwood		41.038	-81.441	1540	US
+velky cetin	Veľký Cetín		48.220	18.191	1524	SK
+paolisi	Paolisi		41.037	14.579	1519	IT
+el porvenir i	El Porvenir I		19.317	-99.729	1514	MX
+لتینگان	Latīngān	لتینگان	36.630	51.545	1508	IR
+pont rhyd y cyff	Pont Rhyd-y-cyff		51.587	-3.636	1505	GB
+rampur chaudhri	Rāmpur Chaudhri		26.387	81.666	1503	IN
+stevenson	Stevenson		45.696	-121.885	1497	US
+ακταιο	Aktaío	Ακταίο	38.304	21.794	1494	GR
+piazza	Piazza		44.386	7.832	1489	IT
+steventon	Steventon		51.625	-1.321	1485	GB
+敷津	Shikitsu	敷津	34.512	136.203	1479	JP
+piazza di pandola	Piazza di Pandola		40.807	14.772	1476	IT
+san paolo	San Paolo		46.472	11.260	1472	IT
+houthem	Houthem		50.873	5.793	1470	NL
+velke ludince	Veľké Ludince		47.963	18.511	1470	SK
+el potrerillo potrerillo del rincon	El Potrerillo (Potrerillo del Rincón)		16.958	-98.731	1460	MX
+burujon	Burujón		39.901	-4.297	1449	ES
+vorsha	Vorsha		56.049	40.080	1437	RU
+el porvenir de velasco suarez	El Porvenir de Velasco Suárez		15.458	-92.281	1436	MX
+nuevo michoacan estacion riito	Nuevo Michoacán (Estación Riíto)		32.166	-114.962	1425	MX
+تازه اباد	Tāzehābād	تازه آباد	36.711	51.172	1425	IR
+cucaita	Cucaita		5.544	-73.454	1417	CO
+el porvenir	El Porvenir		32.077	-116.625	1416	MX
+el polvorin	El Polvorín		16.578	-98.801	1415	MX
+velky ujezd	Velký Újezd		49.579	17.483	1415	CZ
+houtain l eveque	Houtain-l'Évêque		50.717	5.083	1409	BE
+sunriver	Sunriver		43.884	-121.439	1393	US
+خلة المية	Khallat al Mayyah	خلة المية	31.442	35.143	1391	PS
+sunrise lake	Sunrise Lake		41.310	-74.967	1387	US
+tepusco	Tepusco		21.613	-102.602	1381	MX
+maggotty	Maggotty		18.161	-77.765	1371	JM
+velke dvorniky	Veľké Dvorníky		48.001	17.656	1364	SK
+plaza de caisan	Plaza de Caisán		8.743	-82.821	1363	PA
+roebuck	Roebuck		-18.171	122.501	1363	AU
+ashley	Ashley		40.409	-82.955	1361	US
+تازه کند خوشه مهر	Tāzeh Kand-e Khūsheh Mehr	تازه کند خوشه مهر	37.294	46.098	1358	IR
+تازه کند زوارق	Tāzeh Kand-e Khūsheh Mehr	تازه کند زوارق	37.294	46.098	1358	IR
+تازه کندخوشه مهر	Tāzeh Kand-e Khūsheh Mehr	تازه کندخوشه مهر	37.294	46.098	1358	IR
+el potrero de sataya	El Potrero de Sataya		24.690	-107.709	1351	MX
+чуровичи	Churovichi	Чуровичи	52.169	31.993	1349	RU
+el porvenir	El Porvenir		14.588	-87.893	1337	HN
+houten	Houten		52.028	5.168	1335	NL
+el pochotal	El Pochotal		25.995	-108.844	1323	MX
+casas de fernando alonso	Casas de Fernando Alonso		39.351	-2.324	1315	ES
+velky beranov	Velký Beranov		49.405	15.667	1315	CZ
+fanano	Fanano		43.943	12.748	1314	IT
+templiner vorstadt	Templiner Vorstadt		52.385	13.045	1307	DE
+breckenridge	Breckenridge		43.408	-84.475	1305	US
+ariza	Ariza		41.314	-2.053	1302	ES
+gbadrou	Gbadrou		7.361	-7.468	1302	CI
+lavky	Lavky		48.479	22.695	1299	UA
+faedis	Faedis		46.149	13.345	1290	IT
+san antonio chiverias	San Antonio Chiverías		18.652	-99.221	1280	MX
+el bajio	El Bajío		22.245	-102.308	1278	MX
+el potrero	El Potrero		18.678	-97.256	1269	MX
+santa maria maggiore	Santa Maria Maggiore		46.137	8.461	1264	IT
+velka dobra	Velká Dobrá		50.110	14.070	1264	CZ
+کینک	Kīnak	کینک	31.616	50.786	1262	IR
+ashland	Ashland		39.888	-90.008	1256	US
+houthem	Houthem		50.787	2.964	1256	BE
+el porvenir	El Porvenir		31.239	-105.879	1253	MX
+maggie valley	Maggie Valley		35.518	-83.098	1251	US
+ashland	Ashland		43.695	-71.631	1244	US
+el porvenir	El Porvenir		18.921	-96.926	1243	MX
+chiclana de segura	Chiclana de Segura		38.312	-3.042	1238	ES
+roncofreddo santa paola	Roncofreddo-Santa Paola		44.043	12.315	1237	IT
+segura	Segura		43.008	-2.254	1234	ES
+el pozo	El Pozo		20.637	-100.333	1220	MX
+serfaus	Serfaus		47.040	10.603	1220	AT
+zybiny	Zybiny		45.237	34.650	1220	UA
+piazza brembana	Piazza Brembana		45.948	9.673	1218	IT
+velka losenice	Velká Losenice		49.581	15.837	1215	CZ
+civitella san paolo	Civitella San Paolo		42.199	12.575	1214	IT
+mont sous vaudrey	Mont-sous-Vaudrey		46.979	5.603	1214	FR
+piazzolla	Piazzolla		40.890	14.516	1208	IT
+лепетиха	Lepetykha	Лепетиха	47.327	33.050	1190	UA
+colbert	Colbert		33.853	-96.502	1183	US
+velke albrechtice	Velké Albrechtice		49.750	18.044	1179	CZ
+monclova segundo sector	Monclova Segundo Sector		25.815	-100.397	1177	MX
+el barrido	El Barrido		20.450	-99.191	1145	MX
+a i afjord	Å i Åfjord		63.961	10.225	1145	NO
+aporka	Áporka		47.233	19.017	1142	HU
+maggal	Maggal		32.385	35.034	1139	IL
+segurilla	Segurilla		40.024	-4.864	1132	ES
+ozzano taro	Ozzano Taro		44.710	10.141	1130	IT
+fananganan village	Fananganan village		15.205	145.728	1129	MP
+նավար	Navur	Նավար	40.867	45.342	1129	AM
+velke svatonovice	Velké Svatoňovice		50.532	16.029	1125	CZ
+el bajio	El Bajío		17.982	-92.782	1122	MX
+stevensville	Stevensville		42.014	-86.519	1119	US
+vaudelnay	Vaudelnay		47.137	-0.204	1117	FR
+le vaud	Le Vaud		46.478	6.236	1104	CH
+zacate colorado segundo fraternidad	Zacate Colorado Segundo (Fraternidad)		18.683	-95.971	1099	MX
+noizay	Noizay		47.422	0.892	1091	FR
+la erradura	La Erradura		15.834	-96.335	1077	MX
+luz saint sauveur	Luz-Saint-Sauveur		42.872	-0.003	1074	FR
+velke orviste	Veľké Orvište		48.619	17.788	1073	SK
+monte verde chiveria	Monte Verde Chivería		19.703	-96.696	1072	MX
+piazza al serchio san michele	Piazza al Serchio-San Michele		44.185	10.297	1071	IT
+la presita segundo cuartel	La Presita Segundo Cuartel		20.163	-99.873	1070	MX
+santa rosa segundo	Santa Rosa Segundo		19.978	-88.263	1068	MX
+torquemada	Torquemada		42.035	-4.318	1068	ES
+turcio segunda seccion	Turcio Segunda Sección		19.366	-99.961	1065	MX
+manzana segunda	Manzana Segunda		19.567	-99.594	1064	MX
+taro	Taro		-6.711	156.397	1053	SB
+zuzemberk	Žužemberk		45.834	14.928	1053	SI
+el barrancon del tio blas el barrancon	El Barrancón del Tío Blas (El Barrancón)		25.016	-97.717	1050	MX
+el potrero	El Potrero		19.306	-99.994	1047	MX
+san jose tepuzas	San José Tepuzas		20.354	-100.375	1045	MX
+roz sur couesnon	Roz-sur-Couesnon		48.588	-1.593	1038	FR
+yosemite valley	Yosemite Valley		37.741	-119.578	1035	US
+el tigre segunda manzana de crescencio morales	El Tigre (Segunda Manzana de Crescencio Morales)		19.474	-100.244	1029	MX
+derramadero segundo infiernillo	Derramadero Segundo (Infiernillo)		21.098	-100.514	1023	MX
+chivana	Chivana		15.750	-87.983	1018	HN
+saint jean sur couesnon	Saint-Jean-sur-Couesnon		48.290	-1.369	1015	FR
+el portal	El Portal		15.677	-92.096	1002	MX
+el bajio la laguna	El Bajío (La Laguna)		21.379	-101.950	1001	MX
+abengibre	Abengibre		39.217	-1.533	991	ES
+laerru	Laerru		40.817	8.836	904	IT
+vauda canavese superiore	Vauda Canavese Superiore		45.279	7.619	899	IT
+illorai	Illorai		40.353	9.002	892	IT
+ta u	Ta`ū		-14.234	-169.514	873	AS
+ashland	Ashland		37.189	-99.766	816	US
+san paolo solbrito	San Paolo Solbrito		44.951	7.971	811	IT
+albalat dels tarongers	Albalat dels Tarongers		39.700	-0.333	799	ES
+rio nell elba	Rio nell'Elba		42.812	10.401	782	IT
+milna	Milna		43.327	16.451	775	HR
+bad kreuzen	Bad Kreuzen		48.267	14.806	763	AT
+valor	Válor		36.996	-3.083	743	ES
+ashley	Ashley		46.034	-99.371	726	US
+alonte	Alonte		45.366	11.427	689	IT
+valoria la buena	Valoria la Buena		41.800	-4.531	674	ES
+chivata	Chivatá		5.558	-73.282	664	CO
+el porvenir	El Porvenir		8.232	-81.834	659	PA
+houtskar	Houtskär		60.223	21.372	626	FI
+santa paolina	Santa Paolina		41.022	14.846	608	IT
+stevington	Stevington		52.168	-0.555	552	GB
+el potrero	El Potrero		8.522	-80.521	550	PA
+faedo valtellino	Faedo Valtellino		46.153	9.906	539	IT
+ashland	Ashland		34.833	-89.176	538	US
+bunila	Bunila		45.700	22.667	455	RO
+piazzatorre	Piazzatorre		45.993	9.689	437	IT
+san paolo di jesi	San Paolo di Jesi		43.455	13.173	431	IT
+la ermita	La Ermita		8.461	-80.071	426	PA
+kocierzew południowy	Kocierzew Południowy		52.217	20.018	395	PL
+ramponio verna	Ramponio Verna		45.997	9.066	306	IT
+colbordolo	Colbordolo		43.820	12.721	294	IT
+piazza	Piazza		45.877	11.158	292	IT
+san paolo albanese	San Paolo Albanese		40.036	16.335	285	IT
+buniel	Buniel		42.312	-3.822	269	ES
+monreal de ariza	Monreal de Ariza		41.292	-2.105	248	ES
+pino sulla sponda del lago maggiore	Pino sulla Sponda del Lago Maggiore		46.101	8.739	247	IT
+velkua	Velkua		60.467	21.667	217	FI
+faedo	Faedo		46.192	11.161	216	IT
+el barrito	El Barrito		7.959	-80.948	212	PA
+piazza	Piazza		45.216	11.142	211	IT
+segura de toro	Segura de Toro		40.224	-5.948	194	ES
+carezzano maggiore	Carezzano Maggiore		44.807	8.901	173	IT
+tronzano lago maggiore	Tronzano Lago Maggiore		46.089	8.733	171	IT
+el potrero	El Potrero		8.385	-80.801	168	PA
+alconchel de ariza	Alconchel de Ariza		41.204	-2.122	124	ES
+piazzolo	Piazzolo		45.980	9.671	99	IT
+puerto seguro	Puerto Seguro		40.827	-6.761	99	ES
+cucalon	Cucalón		41.086	-1.215	88	ES
+embid de ariza	Embid de Ariza		41.378	-1.974	75	ES
+taroda	Taroda		41.348	-2.433	75	ES
+haibach im muhlkreis	Haibach im Mühlkreis		48.444	14.344	70	AT
+segura de los banos	Segura de los Baños		40.941	-0.951	36	ES
+pozuel de ariza	Pozuel de Ariza		41.350	-2.150	31	ES
+el porvenir	El Porvenir		9.553	-78.952	10	PA

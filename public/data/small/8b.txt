@@ -1,0 +1,928 @@
+ATWN-SMALL	1	139
+пирятин	Pyryatyn	Пирятин	50.244	32.520	14988	UA
+सयलगड	Sayalgudi	सायलगुड़ी	9.169	78.447	14801	IN
+সযলগড	Sayalgudi	সায়ালগুড়ি	9.169	78.447	14801	IN
+teulada	Teulada		38.729	0.104	14620	ES
+agua fria	Água Fria		-11.867	-38.767	14497	BR
+rio grande city	Rio Grande City		26.380	-98.820	14404	US
+falesti	Fălești		47.577	27.713	14377	MD
+granville	Granville		48.838	-1.597	14289	FR
+gadzhiyevo	Gadzhiyevo		69.255	33.336	14225	RU
+grand bayou mobile home park	Grand Bayou Mobile Home Park		29.908	-90.777	14195	US
+עין מאהל	‘Ein Māhil	עין מאהל	32.723	35.353	14029	IL
+duvernay est	Duvernay-Est		45.655	-73.605	14000	CA
+upper grand lagoon	Upper Grand Lagoon		30.163	-85.741	13963	US
+grand falls windsor	Grand Falls-Windsor		48.933	-55.665	13853	CA
+leinefelde worbis	Leinefelde-Worbis		51.388	10.326	13740	DE
+flemalle grande	Flémalle-Grande		50.609	5.477	13738	BE
+sindi	Sindi		20.805	78.888	13636	IN
+la grange park	La Grange Park		41.835	-87.862	13608	US
+paipa	Paipa		5.780	-73.117	13554	CO
+руза	Ruza	Руза	55.702	36.193	13480	RU
+руза балһсн	Ruza	Руза балһсн	55.702	36.193	13480	RU
+rio grande	Río Grande		18.380	-65.831	13467	PR
+hevie	Hévié		6.417	2.250	13450	BJ
+duverge	Duvergé		18.378	-71.525	13405	DO
+baixa grande do ribeiro	Baixa Grande do Ribeiro		-7.850	-45.214	13272	BR
+zhashkiv	Zhashkiv		49.246	30.099	13242	UA
+岩内町	Iwanai	岩内町	42.974	140.509	13210	JP
+caldeirao grande	Caldeirão Grande		-11.020	-40.303	13080	BR
+la grande	La Grande		45.325	-118.088	13074	US
+khallikot	Khallikot		19.609	85.086	13022	IN
+刚察县	Shaliuhe	刚察县	37.326	100.134	12964	CN
+rio grande	Río Grande		16.011	-97.436	12943	MX
+saumlaki	Saumlaki		-7.986	131.297	12916	ID
+khalilabad	Khalīlābād		35.254	58.286	12751	IR
+塔坪	Quchi	塔坪	31.036	109.749	12728	CN
+ιαλυσου	Ialysós	Ιαλυσού	36.414	28.155	12717	GR
+ιαλυσος	Ialysós	Ιαλυσός	36.414	28.155	12717	GR
+atuncolla	Atuncolla		-15.689	-70.144	12654	PE
+la julia	La Julia		18.467	-69.933	12575	DO
+grand terrace	Grand Terrace		34.034	-117.314	12464	US
+castillo grande	Castillo Grande		-9.278	-76.009	12438	PE
+سورشجان	Sūreshjān	سورشجان	32.316	50.677	12308	IR
+yocon	Yocón		15.017	-86.700	12182	HN
+grand baie	Grand Baie		-20.018	57.580	12173	MU
+grand berebi	Grand Berebi		4.651	-6.924	12104	CI
+rielasingen worblingen	Rielasingen-Worblingen		47.735	8.840	11953	DE
+عناتا	‘Anātā	عناتا	31.809	35.259	11946	PS
+sindo	Sindo		39.806	124.233	11810	KP
+cruz grande	Cruz Grande		16.723	-99.124	11783	MX
+lagoa grande do maranhao	Lagoa Grande do Maranhão		-4.991	-45.386	11411	BR
+gemunden am main	Gemünden am Main		50.049	9.706	11375	DE
+guilherand granges	Guilherand-Granges		44.933	4.874	11365	FR
+sidi tabet	Sidi Tabet		36.910	10.042	11351	TN
+east grand rapids	East Grand Rapids		42.941	-85.610	11311	US
+погар	Pogar	Погар	52.553	33.260	11242	RU
+винзили	Vinzili	Винзили	56.959	65.771	11219	RU
+grandview	Grandview		46.251	-119.902	11176	US
+lourdes	Lourdes		14.967	120.683	11155	PH
+柏林	Bailin	柏林	33.485	105.012	11144	CN
+grand rapids	Grand Rapids		47.237	-93.530	11127	US
+акимовка	Yakymivka	Акимовка	46.701	35.163	11069	UA
+grand haven	Grand Haven		43.063	-86.228	11062	US
+worb	Worb		46.930	7.563	11053	CH
+khalil shahr	Khalīl Shahr		36.702	53.642	11032	IR
+방현동	Panghyŏn-dong	방현동	39.887	125.241	11026	KP
+esme	Eşme		38.400	28.969	11000	TR
+grandola	Grândola		38.177	-8.567	10737	PT
+epping	Epping		51.698	0.111	10695	GB
+khalilabad	Khalīlābād		36.809	49.415	10504	IR
+grange hill	Grange Hill		18.311	-78.184	10429	JM
+sindo	Sindo		-0.541	34.169	10286	KE
+igarape grande	Igarapé Grande		-4.663	-44.856	10231	BR
+pantano grande	Pantano Grande		-30.191	-52.374	10212	BR
+grantsville	Grantsville		40.600	-112.464	10027	US
+pont saint esprit	Pont-Saint-Esprit		44.257	4.648	10002	FR
+altusried	Altusried		47.804	10.214	9950	DE
+grand popo	Grand-Popo		6.280	1.823	9847	BJ
+双河乡	Shuanghe	双河乡	29.549	107.718	9826	CN
+dalgety bay	Dalgety Bay		56.035	-3.350	9810	GB
+bleckede	Bleckede		53.287	10.735	9793	DE
+le grand saconnex	Le Grand-Saconnex		46.232	6.121	9781	CH
+campo grande	Campo Grande		-5.864	-37.310	9730	BR
+гихи	Gekhi	Гихи	43.164	45.472	9714	RU
+grand santi	Grand-Santi		4.273	-54.381	9668	GF
+عين دراهم	Aïne Draham	عين دراهم	36.779	8.687	9659	TN
+lourosa	Lourosa		40.984	-8.551	9619	PT
+debipur	Debīpur		24.250	88.618	9613	IN
+grand couronne	Grand-Couronne		49.356	1.006	9569	FR
+granbury	Granbury		32.442	-97.794	9386	US
+sindos	Síndos		40.670	22.805	9289	GR
+ilha grande	Ilha Grande		-2.852	-41.817	9274	BR
+campo grande	Campo Grande		-27.208	-54.980	9245	AR
+grants	Grants		35.148	-107.853	9239	US
+granada	Granada		6.144	-75.185	9204	CO
+lourinha	Lourinhã		39.242	-9.313	9196	PT
+cerro grande do sul	Cerro Grande do Sul		-30.597	-51.751	9178	BR
+moyeuvre grande	Moyeuvre-Grande		49.253	6.045	9099	FR
+huepil	Huepil		-37.239	-71.942	9092	CL
+caem	Caém		-11.092	-40.435	9058	BR
+salto grande	Salto Grande		-22.893	-49.986	9050	BR
+kosmi	Kosmī		21.804	80.207	8970	IN
+lagoa grande	Lagoa Grande		-17.835	-46.514	8969	BR
+sabana grande	Sabana Grande		18.078	-66.960	8961	PR
+de bilt	De Bilt		52.110	5.181	8945	NL
+deputado irapuan pinheiro	Deputado Irapuan Pinheiro		-5.917	-39.268	8932	BR
+la junta	La Junta		28.479	-107.330	8930	MX
+grande riviere du nord	Grande Rivière du Nord		19.577	-72.169	8836	HT
+villa avila camacho	Villa Avila Camacho		20.386	-97.880	8780	MX
+дехьа атагіа	Novyye Atagi	Дехьа АтагІа	43.135	45.773	8760	RU
+poste de flacq	Poste de Flacq		-20.163	57.731	8659	MU
+east grand forks	East Grand Forks		47.930	-97.025	8643	US
+valsequillo de gran canaria	Valsequillo de Gran Canaria		27.986	-15.497	8635	ES
+leeton	Leeton		-34.551	146.405	8634	AU
+la grange	La Grange		38.408	-85.379	8619	US
+san lucas el grande	San Lucas el Grande		19.306	-98.478	8546	MX
+saint esprit	Saint-Esprit		14.550	-60.933	8508	MQ
+maagoula	Maagoula		36.709	9.212	8392	TN
+बमदल	Bomdila	बोम्दिला	27.265	92.425	8370	IN
+બમદલ	Bomdila	બોમદિલા	27.265	92.425	8370	IN
+ବମଦଲ	Bomdila	ବୋମଦିଲା	27.265	92.425	8370	IN
+東川町	Higashikawa	東川町	43.699	142.510	8314	JP
+campo grande	Campo Grande		-10.233	-36.500	8293	BR
+cappelle la grande	Cappelle-la-Grande		51.000	2.358	8293	FR
+kings grant	Kings Grant		34.263	-77.864	8278	US
+praia grande	Praia Grande		-29.197	-49.950	8270	BR
+нови кнежевац	Novi Kneževac	Нови Кнежевац	46.050	20.100	8166	RS
+taber	Taber		49.787	-112.146	8163	CA
+sant ilario d enza	Sant'Ilario d'Enza		44.759	10.447	8140	IT
+bruino	Bruino		45.015	7.478	8070	IT
+кумылженская	Kumylzhenskaya	Кумылженская	49.882	42.586	8061	RU
+grand blanc	Grand Blanc		42.928	-83.630	7993	US
+黄莺	Huangying	黄莺	29.214	107.685	7955	CN
+pujehun	Pujehun		7.358	-11.721	7926	SL
+双河乡	Shuanghe	双河乡	31.942	108.348	7871	CN
+brejo grande	Brejo Grande		-10.429	-36.466	7841	BR
+南竿	Nangan	南竿	26.150	119.933	7815	TW
+grand bois	Grand Bois		-20.419	57.544	7804	MU
+grand ledge	Grand Ledge		42.753	-84.746	7791	US
+grand morie	Grand Morié		5.983	-4.135	7766	CI
+вылкавэ	Vylkove	Вылкавэ	45.403	29.587	7712	UA
+grand gaube	Grand Gaube		-20.006	57.661	7706	MU
+dar ouled khalifa	Dar Ouled Khalifa		35.350	8.617	7703	TN
+ilare	Ilare		7.351	5.113	7685	NG
+grange hill	Grange Hill		51.612	0.086	7602	GB
+soisy sur seine	Soisy-sur-Seine		48.649	2.452	7552	FR
+tuzamapan	Tuzamapan		19.404	-96.863	7522	MX
+ribeirao grande	Ribeirão Grande		-24.099	-48.365	7450	BR
+timbo grande	Timbó Grande		-26.615	-50.674	7342	BR
+la grande motte	La Grande-Motte		43.561	4.085	7335	FR
+grandview heights	Grandview Heights		39.980	-83.041	7328	US
+atotonilco el grande	Atotonilco el Grande		20.287	-98.669	7261	MX
+grand centre	Grand Centre		54.416	-110.213	7256	CA
+латна	Latnaya	Латна	51.650	38.899	7232	RU
+латная	Latnaya	Латная	51.650	38.899	7232	RU
+granito	Granito		-7.716	-39.615	7206	BR
+maria grande	María Grande		-31.665	-59.900	7101	AR
+irapuru	Irapuru		-21.571	-51.345	7085	BR
+sindou	Sindou		10.667	-5.167	7053	BF
+ville la grand	Ville-la-Grand		46.203	6.250	7033	FR
+sierra grande	Sierra Grande		-41.605	-65.357	6978	AR
+la junta	La Junta		37.985	-103.544	6951	US
+hettange grande	Hettange-Grande		49.407	6.152	6922	FR
+кнежа	Knezha	Кнежа	43.500	24.083	6889	BG
+irapua	Irapuã		-21.279	-49.409	6867	BR
+khaliapali	Khaliapāli		21.364	83.616	6865	IN
+banteay meas khang kaeut	Banteay Meas Khang Kaeut		10.625	104.654	6792	KH
+brejo grande do araguaia	Brejo Grande do Araguaia		-5.699	-48.413	6783	BR
+dovol noye	Dovol’noye		54.495	79.668	6774	RU
+saint philbert de grand lieu	Saint-Philbert-de-Grand-Lieu		47.036	-1.641	6757	FR
+grand alepe	Grand Alépé		5.475	-3.764	6718	CI
+cabeceira grande	Cabeceira Grande		-16.030	-47.091	6627	BR
+grand view garden	Grand View Garden		22.341	114.208	6615	HK
+granichen	Gränichen		47.359	8.102	6557	CH
+gransee	Gransee		53.007	13.158	6544	DE
+करडचर	Koradacheri	कोरडाचेरी	10.770	79.492	6450	IN
+করডচর	Koradacheri	কোরাডাচেরি	10.770	79.492	6450	IN
+grand case	Grand-Case		18.105	-63.054	6333	MF
+khalmion	Khalmion		40.212	71.633	6274	KG
+nossa senhora de lourdes	Nossa Senhora de Lourdes		-10.079	-37.058	6268	BR
+souk el arba des ait baha	Souk El Arba Des Aït Baha		30.070	-9.155	6189	MA
+grand fort philippe	Grand-Fort-Philippe		51.000	2.108	6188	FR
+sarandi grande	Sarandí Grande		-33.733	-56.333	6130	UY
+noeda	Noeda		41.150	-8.583	6100	PT
+alhama de granada	Alhama de Granada		37.007	-3.990	6080	ES
+kosmach	Kosmach		48.331	24.814	6054	UA
+kvinesdal	Kvinesdal		58.312	6.962	6024	NO
+duvenstedt	Duvenstedt		53.708	10.104	6022	DE
+campo grande do piaui	Campo Grande do Piauí		-7.134	-41.038	6020	BR
+շահնազար	Metsavan	Շահնազար	41.202	44.229	6020	AM
+rio hondo	Río Hondo		15.045	-89.585	5997	GT
+dulce grande	Dulce Grande		23.002	-102.174	5967	MX
+mandriola sant agostino	Mandriola-Sant'Agostino		45.369	11.851	5908	IT
+flackwell heath	Flackwell Heath		51.598	-0.706	5900	GB
+grand bourg	Grand-Bourg		15.884	-61.315	5867	GP
+עילבו	‘Eilabun	עֵילַבּוּ	32.837	35.401	5849	IL
+עילבון	‘Eilabun	עַילַבּוּן	32.837	35.401	5849	IL
+ferriere la grande	Ferrière-la-Grande		50.255	3.993	5834	FR
+mourmelon le grand	Mourmelon-le-Grand		49.133	4.364	5829	FR
+granjas ampliacion santa rosa	Granjas Ampliación Santa Rosa		19.593	-98.967	5821	MX
+ميمون اباد	Meymanatābād	ميمون آباد	35.499	51.162	5821	IR
+rio grande do piaui	Rio Grande do Piauí		-7.776	-43.135	5801	BR
+grange	Grange		-34.902	138.490	5759	AU
+granville	Granville		40.068	-82.520	5747	US
+grand yapo	Grand Yapo		5.826	-4.155	5740	CI
+oundle	Oundle		52.481	-0.467	5735	GB
+grand lake	Grand Lake		46.113	-65.957	5725	CA
+sindangan	Sindangan		8.238	122.997	5718	PH
+pijao	Pijao		4.334	-75.704	5668	CO
+puente grande	Puente Grande		20.568	-103.156	5664	MX
+arbaa laaounate	Arbaa Laaounate		32.743	-8.195	5661	MA
+grandes rios	Grandes Rios		-24.146	-51.506	5641	BR
+granarolo dell emilia e viadagola	Granarolo dell'Emilia e Viadagola		44.553	11.443	5633	IT
+huerta grande	Huerta Grande		-31.075	-64.491	5630	AR
+rio hato	Río Hato		8.379	-80.166	5615	PA
+старии самбір	Staryi Sambir	Старий Самбір	49.440	23.001	5603	UA
+старыи самбор	Staryi Sambir	Старый Самбор	49.440	23.001	5603	UA
+altud	Altud		43.722	43.866	5578	RU
+el ksour	El Ksour		35.896	8.885	5576	TN
+ashmuji khalsa	Ashmuji Khalsa		33.671	75.073	5567	IN
+pai pedro	Pai Pedro		-15.517	-43.065	5551	BR
+caldeirao grande do piaui	Caldeirão Grande do Piauí		-7.332	-40.639	5503	BR
+мухор шибирь	Mukhorshibir’	Мухор-Шибирь	51.050	107.830	5500	RU
+мухоршибирь	Mukhorshibir’	Мухоршибирь	51.050	107.830	5500	RU
+el granada	El Granada		37.503	-122.469	5467	US
+worbis	Worbis		51.420	10.363	5371	DE
+qal eh now khaleseh	Qal‘eh Now Khāleseh		35.513	51.515	5352	IR
+grand charmont	Grand-Charmont		47.527	6.826	5347	FR
+san jose de lourdes	San Jose de Lourdes		23.276	-103.010	5339	MX
+gemunde	Gemunde		41.268	-8.645	5284	PT
+самбек	Sambek	Самбек	47.743	39.824	5278	RU
+la granja	La Granja		10.408	122.990	5277	PH
+dalgopol	Dalgopol		43.050	27.350	5272	BG
+graneros	Graneros		-27.649	-65.440	5263	AR
+sinduria	Sinduria		24.390	83.604	5262	IN
+casas grandes	Casas Grandes		30.378	-107.952	5256	MX
+borgolai grant no 11	Borgolai Grant No.11		27.287	95.715	5241	IN
+san dieguito xochimanca	San Dieguito Xochimanca		19.491	-98.825	5239	MX
+rajka	Rajka		47.996	17.198	5224	HU
+grand falls	Grand Falls		47.046	-67.742	5220	CA
+grandwood park	Grandwood Park		42.393	-87.987	5202	US
+vaartbroek	Vaartbroek		51.480	5.498	5200	NL
+villas de irapuato	Villas de Irapuato		20.687	-101.405	5199	MX
+ribeira grande	Ribeira Grande		38.517	-28.700	5198	PT
+بزمان	Bazmān	بزمان	27.856	60.181	5192	IR
+铁干里克	Tieganlike	铁干里克	39.029	88.190	5156	CN
+铁干里克乡	Tieganlike	铁干里克乡	39.029	88.190	5156	CN
+xochitlan todos santos	Xochitlan Todos Santos		18.704	-97.776	5097	MX
+lourical	Louriçal		40.004	-8.737	5085	PT
+hoshcha	Hoshcha		50.602	26.681	5084	UA
+divino de sao lourenco	Divino de São Lourenço		-20.620	-41.683	5083	BR
+granite shoals	Granite Shoals		30.589	-98.384	5071	US
+nesterov	Nesterov		54.631	22.571	5071	RU
+la grand croix	La Grand-Croix		45.504	4.559	5045	FR
+лакха невре	Lakkha Nëvre	Лакха Нёвре	43.610	45.245	5036	RU
+munroe falls	Munroe Falls		41.145	-81.440	5019	US
+沙頭角	Sha Tau Kok	沙頭角	22.546	114.224	5001	HK
+corrego grande	Corrego Grande		-27.601	-48.506	5000	BR
+ганичи	Hanychi	Ганичи	48.127	23.821	4986	UA
+ганичі	Hanychi	Ганичі	48.127	23.821	4986	UA
+al hulwah	Al Ḩulwah		23.439	46.788	4973	SA
+grand bay westfield	Grand Bay-Westfield		45.341	-66.253	4967	CA
+agua fria de goias	Água Fria de Goiás		-14.979	-47.782	4954	BR
+monheim	Monheim		48.844	10.858	4950	DE
+carmen grande	Carmen Grande		10.379	122.916	4945	PH
+erval grande	Erval Grande		-27.391	-52.571	4930	BR
+зубутли миатли	Zubutli-Miatli	Зубутли-Миатли	43.202	46.809	4918	RU
+granicesti	Grăniceşti		47.817	26.067	4916	RO
+bir ali ben khalifa	Bir Ali Ben Khalifa		34.736	10.092	4905	TN
+xochihuehuetlan	Xochihuehuetlán		17.906	-98.487	4859	MX
+دراهك	Dowrāhak	دُراهَك	27.947	51.961	4852	IR
+granjeiro	Granjeiro		-6.888	-39.218	4841	BR
+sabana grande de palenque	Sabana Grande de Palenque		18.263	-70.148	4809	DO
+grand promenade	Grand Promenade		22.285	114.225	4801	HK
+grange over sands	Grange-over-Sands		54.185	-2.925	4788	GB
+la grange	La Grange		29.905	-96.877	4712	US
+вадинск	Vadinsk	Вадинск	53.692	43.057	4708	RU
+rio grande	Río Grande		-14.516	-75.199	4689	PE
+granite falls	Granite Falls		35.797	-81.431	4662	US
+vargem grande do rio pardo	Vargem Grande do Rio Pardo		-15.403	-42.307	4633	BR
+grandyle village	Grandyle Village		42.996	-78.955	4629	US
+grand bank	Grand Bank		47.100	-55.765	4623	CA
+piedade do rio grande	Piedade do Rio Grande		-21.469	-44.196	4604	BR
+agost	Agost		38.440	-0.638	4593	ES
+museros	Museros		39.567	-0.350	4555	ES
+grand champ	Grand-Champ		47.759	-2.846	4528	FR
+vievis	Vievis		54.773	24.811	4521	LT
+varzea grande	Várzea Grande		-6.545	-42.246	4515	BR
+taberg	Taberg		57.677	14.089	4486	SE
+agou gadzepe	Agou Gadzépé		6.883	0.733	4485	TG
+teteles de avila castillo	Teteles de Avila Castillo		19.857	-97.457	4471	MX
+sindala	Sindala		9.098	-4.753	4459	CI
+volta grande	Volta Grande		-21.771	-42.539	4443	BR
+heviz	Hévíz		46.790	17.184	4438	HU
+миатли	Miatli	Миатли	43.082	46.829	4424	RU
+старое миатли	Miatli	Старое-Миатли	43.082	46.829	4424	RU
+sao lourenco do piaui	São Lourenço do Piauí		-9.172	-42.542	4410	BR
+grand waterfront	Grand Waterfront		22.319	114.194	4400	HK
+olho d agua grande	Olho d'Água Grande		-10.058	-36.817	4384	BR
+grand anse	Grand'Anse		-4.331	55.722	4344	SC
+кумыш	Kumysh	Кумыш	43.883	41.893	4306	RU
+umm qays	Umm Qays		32.653	35.685	4294	JO
+tuk meas khang kaeut	Tuk Meas Khang Kaeut		10.665	104.609	4285	KH
+del carmen surigao del norte	Del Carmen, Surigao del Norte		9.869	125.970	4276	PH
+nunoa	Nuñoa		-14.477	-70.636	4271	PE
+pedras grandes	Pedras Grandes		-28.436	-49.185	4245	BR
+ikon khalk	Ikon-Khalk		44.305	41.914	4220	RU
+alturas	Alturas		27.872	-81.715	4185	US
+la jutosa	La Jutosa		15.642	-87.992	4183	HN
+кокрек	Kokrek	Кокрек	43.236	46.727	4181	RU
+ливенка	Livenka	Ливенка	50.449	38.296	4154	RU
+xochistlahuaca	Xochistlahuaca		16.794	-98.241	4152	MX
+grant	Grant		45.084	-92.910	4147	US
+grand anse	Grand'Anse		-4.667	55.467	4140	SC
+grand zia	Grand-Zia		6.188	-6.249	4132	CI
+osteria grande	Osteria Grande		44.428	11.522	4103	IT
+gemunden an der wohra	Gemünden an der Wohra		50.974	8.969	4100	DE
+trapeang sala khang kaeut	Trapeang Sala Khang Kaeut		10.704	104.620	4087	KH
+grant valkaria	Grant-Valkaria		27.940	-80.571	4056	US
+huepetuhe	Huepetuhe		-12.995	-70.525	4056	PE
+del carmen	Del Carmen		15.005	120.534	4053	PH
+grand forks	Grand Forks		49.033	-118.436	4049	CA
+کرن	Karan	کرن	32.229	50.593	4049	IR
+agostitlan	Agostitlán		19.538	-100.618	4048	MX
+mexilhoeira grande	Mexilhoeira Grande		37.159	-8.615	4029	PT
+saint meen le grand	Saint-Méen-le-Grand		48.190	-2.192	4028	FR
+mal khalifeh	Māl Khalīfeh		31.291	51.260	4024	IR
+meichang	Meichang		39.366	117.181	4009	CN
+bitag grande	Bitag Grande		17.902	121.850	4006	PH
+grans	Grans		43.609	5.063	3999	FR
+louros	Loúros		39.166	20.756	3987	GR
+agay	Agay		9.054	125.587	3976	PH
+ribeira grande	Ribeira Grande		37.822	-25.521	3968	PT
+arbazh	Arbazh		57.679	48.306	3943	RU
+pedrogao grande	Pedrógão Grande		39.918	-8.146	3915	PT
+motzorongo	Motzorongo		18.643	-96.730	3909	MX
+sindi	Sindi		58.401	24.668	3906	EE
+килемары	Kilemary	Килемары	56.778	46.865	3903	RU
+nahal teqoa	Naẖal Teqoa‘		31.654	35.228	3882	IL
+lower grand lagoon	Lower Grand Lagoon		30.144	-85.751	3881	US
+lourches	Lourches		50.314	3.353	3859	FR
+lazaro cardenas rancho grande	Lázaro Cárdenas (Rancho Grande)		23.451	-102.963	3857	MX
+valley grande	Valley Grande		32.509	-86.987	3849	US
+puerto esmeralda	Puerto Esmeralda		18.148	-94.518	3826	MX
+kosmonosy	Kosmonosy		50.438	14.930	3822	CZ
+nakhula grant	Nakhula Grant		26.122	92.210	3806	IN
+pinhal grande	Pinhal Grande		-29.346	-53.307	3805	BR
+lourdes	Lourdes		13.390	123.374	3791	PH
+granger	Granger		46.342	-120.187	3695	US
+мыгавэ	Myhove	Мыгавэ	48.156	25.376	3693	UA
+grand jacques	Grand-Jacques		5.197	-4.468	3686	CI
+grand bay	Grand Bay		30.476	-88.342	3672	US
+uturoa	Uturoa		-16.730	-151.443	3668	PF
+altunhisar	Altunhisar		37.992	34.373	3658	TR
+rolo	Rolo		44.885	10.860	3650	IT
+grand	Grand		7.009	-7.408	3633	CI
+grantley	Grantley		39.940	-76.729	3628	US
+zwatzen	Zwätzen		50.959	11.617	3624	DE
+newtown grant	Newtown Grant		40.260	-74.955	3620	US
+xochipala	Xochipala		17.812	-99.639	3620	MX
+pedra grande	Pedra Grande		-5.150	-35.879	3618	BR
+san francisco xochicuautla	San Francisco Xochicuautla		19.373	-99.445	3613	MX
+djagnadou	Djagnadou		5.500	-6.033	3568	CI
+зандак	Zandak	Зандак	43.057	46.456	3549	RU
+зандакъ	Zandak	Зандакъ	43.057	46.456	3549	RU
+зандакъа	Zandak	Зандакъа	43.057	46.456	3549	RU
+motzingen	Mötzingen		48.533	8.774	3542	DE
+san juan xochiaca	San Juan Xochiaca		19.012	-99.540	3536	MX
+granite falls	Granite Falls		48.084	-121.969	3493	US
+saint germain de grantham	Saint-Germain-de-Grantham		45.833	-72.566	3485	CA
+кабылэцька паляна	Kobyletska Polyana	Кабылэцька Паляна	48.061	24.072	3483	UA
+хамит ерғалиев ауылы	Xamït Erğalïyev awılı	Хамит Ерғалиев ауылы	47.353	51.201	3451	KZ
+хамит ерғалииев	Xamït Erğalïyev awılı	Хамит Ерғалийев	47.353	51.201	3451	KZ
+grantorto	Grantorto		45.603	11.732	3435	IT
+kampung sungai udang besar	Kampung Sungai Udang Besar		5.161	100.427	3426	MY
+هوتک	Hūtak	هوتک	30.578	56.930	3415	IR
+tierra fria	Tierra Fría		20.461	-101.040	3415	MX
+nahant	Nahant		42.426	-70.919	3410	US
+кабыльнік	Narach	Кабыльнік	54.910	26.708	3400	BY
+воитовка	Rodnykivka	Войтовка	48.798	30.230	3385	UA
+grande riviere	Grande-Riviere		48.400	-64.501	3384	CA
+teul de gonzalez ortega	Teúl de González Ortega		21.464	-103.461	3374	MX
+cienega grande	Ciénega Grande		22.194	-102.019	3348	MX
+治平	Zhiping	治平	31.801	108.808	3334	CN
+arbaoua	Arbaoua		34.902	-5.949	3330	MA
+maagnas	Maagnas		13.719	123.668	3312	PH
+teulada	Teulada		38.967	8.771	3288	IT
+grande cache	Grande Cache		53.883	-119.136	3276	CA
+drekuha	Drékuha		6.458	-6.741	3257	CI
+αυλων	Avlónas	Αυλών	38.251	23.696	3244	GR
+αυλωνα	Avlónas	Αυλώνα	38.251	23.696	3244	GR
+αυλωνας	Avlónas	Αυλώνας	38.251	23.696	3244	GR
+altura	Altura		39.850	-0.517	3242	ES
+tabernas	Tabernas		37.050	-2.391	3241	ES
+plelan le grand	Plélan-le-Grand		48.002	-2.099	3220	FR
+sainte foy la grande	Sainte-Foy-la-Grande		44.841	0.217	3203	FR
+faleniu	Faleniu		-14.332	-170.744	3200	AS
+lourdes	Lourdes		8.525	124.432	3198	PH
+agua fria	Agua Fría		13.469	-87.551	3196	HN
+esmeralda	Esmeralda		-28.054	-51.190	3195	BR
+grantville	Grantville		33.235	-84.836	3183	US
+crevecœur le grand	Crèvecœur-le-Grand		49.600	2.083	3176	FR
+del campillo	Del Campillo		-34.376	-64.496	3155	AR
+grangeville	Grangeville		45.927	-116.122	3155	US
+notre dame de lourdes	Notre-Dame-de-Lourdes		46.099	-73.428	3141	CA
+dizaj khalil	Dīzaj Khalīl		38.152	45.727	3137	IR
+grand saline	Grand Saline		32.673	-95.709	3131	US
+nørre aby	Nørre Åby		55.461	9.879	3129	DK
+saint alphonse de granby	Saint-Alphonse-de-Granby		45.333	-72.816	3125	CA
+δραμεσι	Paralía Avlídhos	Δράμεσι	38.380	23.628	3115	GR
+el carrizal grande	El Carrizal Grande		20.706	-101.306	3113	MX
+hevizgyork	Hévízgyörk		47.633	19.517	3101	HU
+bruinisse	Bruinisse		51.662	4.094	3100	NL
+grandvillars	Grandvillars		47.539	6.971	3092	FR
+vaarala	Vaarala		60.262	25.093	3089	FI
+vreed en hoop	Vreed-en-Hoop		6.811	-58.194	3073	GY
+sap	Sap		17.583	74.233	3048	IN
+granite hills	Granite Hills		32.803	-116.905	3035	US
+nahari	Nahari		33.417	134.017	3034	JP
+sindal	Sindal		57.471	10.203	3032	DK
+blechepsin	Blechepsin		44.820	40.500	3031	RU
+grand bend	Grand Bend		43.317	-81.750	3031	CA
+khaledabad	Khāledābād		33.701	51.988	3023	IR
+fresnoy le grand	Fresnoy-le-Grand		49.948	3.418	3013	FR
+grandvilliers	Grandvilliers		49.665	1.941	3013	FR
+morro grande	Morro Grande		-28.801	-49.721	3010	BR
+llano grande	Llano Grande		26.130	-97.968	3008	US
+kuala teriang	Kuala Teriang		6.364	99.715	3000	MY
+ribeira grande	Ribeira Grande		17.183	-25.065	3000	CV
+smetowo graniczne	Smętowo Graniczne		53.746	18.686	3000	PL
+tifariti	Tifariti		26.158	-10.559	3000	EH
+granite quarry	Granite Quarry		35.612	-80.447	2995	US
+sennecey le grand	Sennecey-le-Grand		46.641	4.867	2987	FR
+grand motcho	Grand Motcho		5.956	-4.186	2984	CI
+grand mound	Grand Mound		46.788	-123.011	2981	US
+kha lauk chaik	Kha Lauk Chaik		16.841	96.063	2972	MM
+serra grande	Serra Grande		-7.215	-38.370	2942	BR
+کاغذ کنان	Āqkand	کاغذ کنان	37.258	48.065	2902	IR
+rio medio granja	Río Medio [Granja]		19.210	-96.209	2895	MX
+grand deboua	Grand-Déboua		5.951	-5.707	2881	CI
+sindor	Sindor		62.863	51.891	2880	RU
+brebu megiesesc	Brebu Megieșesc		45.168	25.775	2877	RO
+granite falls	Granite Falls		47.890	-120.214	2868	US
+sant agostino	Sant'Agostino		44.792	11.385	2867	IT
+tuzantan	Tuzantán		15.147	-92.423	2863	MX
+erbusco	Erbusco		45.599	9.972	2860	IT
+campo grande	Campo Grande		18.823	-97.012	2859	MX
+aguas frias	Águas Frias		-26.880	-52.859	2839	BR
+ruotsinpyhtaa	Ruotsinpyhtää		60.527	26.462	2836	FI
+卓洋	Zhuoyang	卓洋	26.630	119.022	2830	CN
+agos	Agos		13.343	123.398	2821	PH
+la grange	La Grange		35.307	-77.788	2804	US
+agua fria	Agua Fria		35.654	-106.022	2800	US
+santa cruz el grande	Santa Cruz el Grande		20.375	-102.864	2800	MX
+granite falls	Granite Falls		44.810	-95.546	2747	US
+manuel avila camacho	Manuel Ávila Camacho		20.112	-98.707	2738	MX
+grandson	Grandson		46.809	6.646	2735	CH
+hoshaber	Hoşhaber		39.909	43.966	2732	TR
+granna	Gränna		58.017	14.467	2726	SE
+pawnee	Pawnee		39.592	-89.580	2713	US
+grandate	Grandate		45.767	9.053	2705	IT
+villenauxe la grande	Villenauxe-la-Grande		48.583	3.550	2695	FR
+esmeralda	Esmeralda		15.867	120.715	2674	PH
+rio grande	Rio Grande		39.015	-74.882	2670	US
+kha laung ywa ma	Kha Laung Ywa Ma		16.602	95.905	2641	MM
+graniteville	Graniteville		33.564	-81.808	2614	US
+cochoapa el grande	Cochoapa el Grande		17.192	-98.455	2610	MX
+xochitlan	Xochitlán		18.884	-98.815	2606	MX
+san giovanni ilarione	San Giovanni Ilarione		45.519	11.237	2604	IT
+grand manan	Grand Manan		44.698	-66.821	2595	CA
+alturas	Alturas		41.487	-120.543	2594	US
+faleula	Faleula		-13.795	-171.831	2592	WS
+xochimilco	Xochimilco		18.842	-97.726	2572	MX
+le grand lemps	Le Grand-Lemps		45.396	5.420	2566	FR
+xochiltepec	Xochiltepec		15.128	-92.434	2563	MX
+flachslanden	Flachslanden		49.398	10.513	2559	DE
+равда	Ravda	Равда	42.642	27.677	2556	BG
+granville	Granville		39.646	-79.987	2554	US
+graniceri	Grăniceri		46.517	21.300	2547	RO
+hevillers	Hévillers		50.623	4.617	2547	BE
+yarnton	Yarnton		51.804	-1.311	2545	GB
+javornik	Javorník		50.391	17.003	2544	CZ
+becon les granits	Bécon-les-Granits		47.503	-0.802	2525	FR
+grand bouctouche	Grand-Bouctouche		46.489	-64.710	2513	CA
+divala	Divalá		8.413	-82.714	2506	PA
+muse	Muse		40.293	-80.200	2504	US
+orp le grand	Orp-le-Grand		50.703	4.989	2496	BE
+granges sur vologne	Granges-sur-Vologne		48.145	6.791	2492	FR
+nestervarka	Nestervarka		48.688	28.863	2479	UA
+granja de torrehermosa	Granja de Torrehermosa		38.317	-5.583	2475	ES
+la grande paroisse	La Grande-Paroisse		48.387	2.902	2474	FR
+grand point	Grand Point		30.061	-90.753	2473	US
+grande riviere sud est	Grande Rivière Sud Est		-20.289	57.784	2472	MU
+granville	Granville		43.408	-73.260	2467	US
+mal e khalifeh	Māl-e Khalīfeh		29.598	50.497	2463	IR
+floing	Floing		49.722	4.929	2462	FR
+tuzara	Tuzara		47.242	28.304	2456	MD
+rio hondo	Rio Hondo		26.235	-97.582	2445	US
+traona	Traona		46.147	9.533	2441	IT
+东冲	Dongchongcun	东冲	26.540	119.833	2440	CN
+grantown on spey	Grantown on Spey		57.331	-3.609	2440	GB
+san pedro xochiteotla	San Pedro Xochiteotla		19.308	-98.139	2421	MX
+sindon	Sindon		17.060	122.015	2418	PH
+avilla	Avilla		41.366	-85.239	2413	US
+la granja	La Granja		-31.009	-64.268	2406	AR
+grand roy	Grand Roy		12.132	-61.745	2400	GD
+palma grande	Palma Grande		21.993	-105.389	2399	MX
+liffol le grand	Liffol-le-Grand		48.318	5.581	2392	FR
+cerro grande	Cerro Grande		-27.606	-53.167	2379	BR
+lourdes	Lourdes		15.019	120.851	2370	PH
+el barco de avila	El Barco de Ávila		40.357	-5.524	2368	ES
+grand forks air force base	Grand Forks Air Force Base		47.955	-97.387	2367	US
+xochinanacatlan	Xochinanacatlán		20.195	-97.898	2365	MX
+рочегда	Rochegda	Рочегда	62.668	43.413	2362	RU
+grande riviere noire	Grande Rivière Noire		-20.361	57.373	2361	MU
+khalazir	Khalāzīr		35.608	51.362	2356	IR
+avila	Avila		10.692	122.709	2349	PH
+کلور	Kolūr	کلور	37.388	48.722	2347	IR
+taboleiro grande	Taboleiro Grande		-5.930	-38.045	2338	BR
+le grand bornand	Le Grand-Bornand		45.942	6.431	2331	FR
+nørre alslev	Nørre Alslev		54.898	11.884	2324	DK
+grand leez	Grand-Leez		50.584	4.775	2308	BE
+grantham	Grantham		43.490	-72.138	2308	US
+san antonio el grande	San Antonio el Grande		20.457	-98.035	2284	MX
+san jose buenavista el grande	San José Buenavista el Grande		19.411	-99.580	2279	MX
+vulaines sur seine	Vulaines-sur-Seine		48.432	2.765	2273	FR
+arbatax	Arbatax		39.934	9.706	2272	IT
+musetesti	Muşeteşti		45.150	23.467	2270	RO
+granada	Granada		11.633	123.350	2269	PH
+sao miguel da baixa grande	São Miguel da Baixa Grande		-5.865	-42.187	2269	BR
+grande digue	Grande-Digue		46.300	-64.565	2261	CA
+جوكال	Jowkār	جَوكال	34.433	48.685	2258	IR
+جكر	Jowkār	جُكَر	34.433	48.685	2258	IR
+جو كار	Jowkār	جُو كار	34.433	48.685	2258	IR
+arbat	Arbat		40.139	44.403	2257	AM
+esmeralda	Esmeralda		25.743	-103.431	2249	MX
+mojon grande	Mojón Grande		-27.712	-55.157	2233	AR
+musenita	Muşeniţa		47.967	26.000	2232	RO
+nahawan	Nahawan		9.971	124.048	2226	PH
+le louroux beconnais	Le Louroux Béconnais		47.521	-0.886	2225	FR
+la concepcion xochicuautla	La Concepción Xochicuautla		19.381	-99.442	2218	MX
+casa grande	Casa Grande		-20.793	-43.930	2214	BR
+салдам	Toora-Khem	Салдам	52.469	96.120	2214	RU
+much wenlock	Much Wenlock		52.596	-2.557	2211	GB
+grand sable	Grand Sable		-20.314	57.764	2208	MU
+altura	Altura		37.176	-7.501	2195	PT
+isola del gran sasso d italia	Isola del Gran Sasso d'Italia		42.503	13.657	2162	IT
+crows nest	Crows Nest		-27.260	152.052	2160	AU
+pawnee	Pawnee		36.338	-96.804	2160	US
+grand fougeray	Grand-Fougeray		47.724	-1.733	2156	FR
+khallat ad dar	Khallat ad Dār		31.497	35.114	2153	PS
+grangesberg	Grängesberg		60.075	15.008	2146	SE
+самбатир	Vynohradne	Самбатир	45.808	28.995	2144	UA
+granby	Granby		36.919	-94.255	2128	US
+san miguel xochitecatitla	San Miguel Xochitecatitla		19.239	-98.354	2124	MX
+granja de rocamora	Granja de Rocamora		38.152	-0.892	2117	ES
+loury	Loury		47.999	2.085	2114	FR
+ait khallouf	Ait Khallouf		31.262	-9.273	2109	MA
+khalkoutsion	Khalkoútsion		38.333	23.732	2094	GR
+ma agan mikha el	Ma‘agan Mikha’el		32.555	34.916	2093	IL
+oentsjerk	Oentsjerk		53.250	5.900	2090	NL
+saumalkol	Saumalkol’		53.293	68.105	2074	KZ
+altus bosques	Altus Bosques		20.568	-103.373	2067	MX
+varennes le grand	Varennes-le-Grand		46.719	4.869	2065	FR
+hosha ya	Hosha‘ya		32.759	35.294	2051	IL
+giv at avni	Giv‘at Avni		32.775	35.438	2049	IL
+worben	Worben		47.103	7.295	2042	CH
+granite	Granite		34.962	-99.381	2031	US
+granowo	Granowo		52.222	16.529	2031	PL
+le grand luce	Le Grand-Lucé		47.865	0.469	2023	FR
+gramado dos loureiros	Gramado dos Loureiros		-27.444	-52.917	2014	BR
+vert le grand	Vert-le-Grand		48.572	2.358	2014	FR
+saint esprit	Saint-Esprit		45.900	-73.666	2011	CA
+flic en flac	Flic en Flac		-20.278	57.372	2010	MU
+granitogorsk	Granitogorsk		42.744	73.468	2004	KZ
+slovenski javornik	Slovenski Javornik		46.426	14.087	2002	SI
+shahrak e nahal va bazr	Shahrak-e Nahāl Va Baz̄r		35.790	50.950	2001	IR
+khalaf e mosallam	Khalaf-e Mosallam		32.117	48.242	1999	IR
+monte grande	Monte Grande		20.998	-101.863	1999	MX
+bzince pod javorinou	Bzince pod Javorinou		48.788	17.774	1998	SK
+rio grande	Río Grande		20.344	-102.006	1995	MX
+granen	Grañén		41.941	-0.369	1991	ES
+lohe rickelshof	Lohe-Rickelshof		54.188	9.071	1985	DE
+loma grande	Loma Grande		18.922	-97.231	1976	MX
+drubiaglio grangia	Drubiaglio-Grangia		45.096	7.419	1966	IT
+saint vigor le grand	Saint-Vigor-le-Grand		49.282	-0.686	1962	FR
+lourdes	Lourdes		-20.967	-50.224	1950	BR
+north granby	North Granby		41.996	-72.830	1944	US
+llano grande	Llano Grande		23.864	-105.206	1938	MX
+yuzbasılar	Yüzbaşılar		39.998	44.051	1936	TR
+granite	Granite		40.573	-111.806	1932	US
+divan	Dīvān		26.581	54.585	1931	IR
+grandcamp maisy	Grandcamp-Maisy		49.383	-1.033	1920	FR
+altukhovo	Altukhovo		52.676	34.367	1908	RU
+corroy le grand	Corroy-le-Grand		50.663	4.674	1908	BE
+kecsked	Kecskéd		47.523	18.309	1908	HU
+leetonia	Leetonia		40.877	-80.755	1904	US
+santiago llano grande	Santiago Llano Grande		16.488	-98.290	1880	MX
+granby	Granby		40.086	-105.939	1877	US
+alt duvenstedt	Alt Duvenstedt		54.359	9.644	1875	DE
+xochitlan	Xochitlán		20.296	-99.187	1869	MX
+delcambre	Delcambre		29.948	-91.989	1866	US
+les grandes ventes	Les Grandes-Ventes		49.785	1.229	1859	FR
+25 de agosto	25 de Agosto		-34.412	-56.402	1849	UY
+syntul	Syntul		55.003	41.297	1842	RU
+saint germain de la grange	Saint-Germain-de-la-Grange		48.834	1.899	1827	FR
+eloxochitlan	Eloxochitlán		18.500	-96.954	1823	MX
+eppishausen	Eppishausen		48.167	10.517	1822	DE
+irapeo	Irapeo		19.692	-101.057	1817	MX
+monte grande	Monte Grande		18.087	-67.107	1817	PR
+десантне	Desantne	Десантне	45.574	29.540	1816	UA
+monte grande	Monte Grande		17.936	-92.264	1810	MX
+sindia	Sindia		40.295	8.657	1801	IT
+junkerath	Jünkerath		50.344	6.581	1799	DE
+saint sulpice de faleyrens	Saint-Sulpice-de-Faleyrens		44.875	-0.190	1789	FR
+grande saline	Grande Saline		19.265	-72.769	1787	HT
+saint laurent en grandvaux	Saint-Laurent-en-Grandvaux		46.583	5.950	1779	FR
+manuel avila camacho ponte duro	Manuel Ávila Camacho (Ponte Duro)		15.810	-93.589	1778	MX
+sindihui	Sindihui		17.005	-97.351	1770	MX
+zarza de granadilla	Zarza de Granadilla		40.237	-6.048	1744	ES
+roblada grande	Roblada Grande		16.489	-93.195	1729	MX
+falefa	Falefa		-13.887	-171.588	1707	WS
+lajeado grande	Lajeado Grande		-26.858	-52.567	1702	BR
+tuzamapan	Tuzamapan		20.066	-97.575	1702	MX
+nestoita	Nestoita		47.768	29.351	1698	UA
+grane	Grane		44.733	4.922	1693	FR
+yuzbash kandi	Yūzbāsh Kandī		37.102	46.115	1693	IR
+epping	Epping		43.033	-71.074	1681	US
+palmar grande	Palmar Grande		-27.941	-57.901	1672	AR
+kosmynino	Kosmynino		57.582	40.764	1670	RU
+la cruz de rio grande	La Cruz de Río Grande		13.113	-84.186	1669	NI
+grandview plaza	Grandview Plaza		39.029	-96.789	1662	US
+jimenez del teul	Jiménez del Teul		23.254	-103.799	1662	MX
+grand ronde	Grand Ronde		45.060	-123.609	1661	US
+le grand	Le Grand		37.229	-120.248	1659	US
+grand hallet	Grand-Hallet		50.695	5.036	1650	BE
+falerna scalo	Falerna Scalo		38.973	16.153	1645	IT
+avila beach	Avila Beach		35.180	-120.732	1627	US
+vreeland	Vreeland		52.230	5.032	1625	NL
+mazin grande	Mazín Grande		18.116	-96.310	1619	MX
+grandview	Grandview		32.270	-97.179	1615	US
+δελβινακι	Delvináki	Δελβινάκι	39.934	20.465	1609	GR
+δελβινακιον	Delvináki	Δελβινάκιον	39.934	20.465	1609	GR
+malay le grand	Malay-le-Grand		48.176	3.342	1609	FR
+faleria	Faleria		42.226	12.445	1607	IT
+san francisco grande	San Francisco Grande		20.701	-88.473	1603	MX
+wola debinska	Wola Dębińska		49.982	20.688	1602	PL
+grandhan	Grandhan		50.329	5.410	1593	BE
+τερπνη	Terpní	Τερπνή	40.916	23.481	1593	GR
+vrees	Vrees		52.886	7.772	1577	DE
+ruoti	Ruoti		40.717	15.684	1572	IT
+laguna de tabernillas el resbaloso	Laguna de Tabernillas (El Resbaloso)		19.461	-99.878	1568	MX
+la granada	La Granada		41.378	1.719	1566	ES
+kud	Kūd		33.072	75.287	1565	IN
+xochapa	Xochapa		17.383	-98.450	1565	MX
+arbatan	Arbaţān		38.484	45.717	1563	IR
+grand canyon village	Grand Canyon Village		36.046	-112.154	1550	US
+maizieres la grande paroisse	Maizières-la-Grande-Paroisse		48.510	3.786	1549	FR
+granville	Granville		42.067	-72.861	1548	US
+amigo beach	Amigo Beach		44.692	-79.393	1545	CA
+kot rajkour	Kot Rajkour		32.412	74.629	1542	PK
+agua caliente grande de gastelum	Agua Caliente Grande (De Gastélum)		26.538	-108.348	1540	MX
+llano grande	Llano Grande		25.752	-108.085	1540	MX
+nunomoral	Nuñomoral		40.407	-6.246	1540	ES
+grandfresnoy	Grandfresnoy		49.372	2.652	1538	FR
+կյուլյուճա	Sarahart	Կյուլյուճա	40.870	44.214	1538	AM
+xochiatipan	Xochiatipan		20.835	-98.286	1532	MX
+venta grande	Venta Grande		20.119	-98.099	1528	MX
+granze	Granze		45.156	11.715	1527	IT
+chiriqui grande	Chiriquí Grande		8.949	-82.117	1525	PA
+churuquita grande	Churuquita Grande		8.599	-80.271	1518	PA
+granger	Granger		30.718	-97.443	1517	US
+kosmach	Kosmach		48.750	24.370	1517	UA
+lourdes	Lourdes		7.944	-72.833	1500	CO
+bruille saint amand	Bruille-Saint-Amand		50.466	3.500	1499	FR
+moravsky zizkov	Moravský Žižkov		48.833	16.931	1497	CZ
+granjenal	Granjenal		22.393	-100.069	1496	MX
+lac au saumon	Lac-au-Saumon		48.421	-67.348	1488	CA
+rancho grande	Rancho Grande		14.689	-87.495	1484	HN
+grand reng	Grand-Reng		50.331	4.075	1479	BE
+san jeronimo el grande	San Jerónimo el Grande		18.212	-100.502	1472	MX
+grandview	Grandview		39.194	-84.724	1466	US
+xochicuautla	Xochicuautla		20.054	-97.889	1464	MX
+grand canyon	Grand Canyon		36.054	-112.139	1460	US
+տանուշ	Tavush	Տանուշ	40.918	45.405	1458	AM
+dalga gara	Dâlga-Gară		44.433	27.050	1449	RO
+juan de la granja	Juan de la Granja		19.221	-97.809	1447	MX
+motzing	Mötzing		48.894	12.374	1447	DE
+gornji smrtici	Gornji Smrtići		44.991	17.741	1443	BA
+nørre broby	Nørre Broby		55.252	10.230	1442	DK
+grandfontaine	Grandfontaine		47.198	5.901	1440	FR
+grand rechain	Grand-Rechain		50.608	5.811	1433	BE
+granger	Granger		41.761	-93.824	1431	US
+agua fria	Agua Fría		21.156	-99.798	1427	MX
+grandview	Grandview		39.816	-89.619	1427	US
+xochitlaxco san baltazar	Xochitlaxco (San Baltazar)		19.941	-97.864	1414	MX
+granville south	Granville South		40.052	-82.542	1410	US
+sainte colombe en bruilhois	Sainte-Colombe-en-Bruilhois		44.178	0.515	1409	FR
+san diego el grande	San Diego el Grande		20.888	-101.410	1407	MX
+llano grande	Llano Grande		19.370	-96.884	1405	MX
+veintiuno de agosto	Veintiuno de Agosto		19.725	-97.272	1401	MX
+دل شير بروهي	Dil Sher Brohi	دل شير بروهي	28.045	68.071	1400	PK
+grand isle	Grand Isle		29.237	-89.987	1399	US
+graniti	Graniti		37.890	15.225	1399	IT
+khallat an nu man	Khallat an Nu‘mān		31.717	35.242	1397	PS
+khallat hamamah	Khallat Ḩamāmah		31.722	35.192	1397	PS
+soisy sur ecole	Soisy-sur-École		48.476	2.493	1395	FR
+nuevo xochimilco	Nuevo Xochimilco		17.454	-93.369	1393	MX
+khallat al mayyah	Khallat al Mayyah		31.442	35.143	1391	PS
+xochiltepec	Xochiltepec		18.651	-98.344	1385	MX
+saint majorique de grantham	Saint-Majorique-de-Grantham		45.932	-72.584	1384	CA
+nocera terinese	Nocera Terinese		39.035	16.167	1377	IT
+sacy le grand	Sacy-le-Grand		49.355	2.545	1376	FR
+huepaco	Huepaco		25.984	-108.861	1374	MX
+motz	Mötz		47.283	10.950	1374	AT
+granby	Granby		42.256	-72.516	1368	US
+paddi khalsa	Paddi Khālsa		31.172	75.786	1364	IN
+manuel avila camacho	Manuel Ávila Camacho		16.146	-93.017	1362	MX
+шелюги	Sheliuhy	Шелюги	46.558	35.236	1362	UA
+xochicalco cirenio longares	Xochicalco (Cirenio Longares)		18.787	-99.299	1361	MX
+grandola ed uniti	Grandola ed Uniti		46.025	9.213	1358	IT
+divaca	Divača		45.685	13.970	1357	SI
+xochitepec	Xochitepec		17.183	-99.226	1356	MX
+virey le grand	Virey-le-Grand		46.833	4.867	1350	FR
+arroyo granizo	Arroyo Granizo		17.037	-91.426	1349	MX
+llano grande	Llano Grande		16.939	-99.433	1348	MX
+nørre nebel	Nørre Nebel		55.780	8.295	1348	DK
+xochitonalco	Xochitonalco		18.094	-96.848	1345	MX
+jumilhac le grand	Jumilhac-le-Grand		45.495	1.064	1344	FR
+اسارا	Āsārā	آسارا	36.037	51.195	1339	IR
+sindrilari	Șindrilari		45.791	26.879	1338	RO
+oundjibipa	Oundjibipa		6.326	-5.970	1337	CI
+xochimilco	Xochimilco		20.862	-98.070	1334	MX
+grand halleux	Grand-Halleux		50.326	5.907	1329	BE
+grand marais	Grand Marais		47.750	-90.334	1327	US
+αυλων	Avlón	Αυλών	37.365	21.802	1325	GR
+αυλωνας	Avlón	Αυλώνας	37.365	21.802	1325	GR
+gemunden	Gemünden		49.894	7.478	1323	DE
+վերին աղբաշ	Abovyan	Վերին Աղբաշ	40.049	44.547	1319	AM
+great gransden	Great Gransden		52.185	-0.146	1319	GB
+granville	Granville		41.261	-89.228	1318	US
+sindere sokoro	Sindéré-Sokoro		8.730	-4.762	1318	CI
+esme	Eşme		37.155	40.641	1316	TR
+lourdes	Lourdes		20.513	-100.477	1315	MX
+pierrefitte nestalas	Pierrefitte-Nestalas		42.961	-0.074	1314	FR
+акимовка	Akimovka	Акимовка	45.520	34.824	1312	UA
+le grand bourg	Le Grand-Bourg		46.160	1.645	1312	FR
+trimdon grange	Trimdon Grange		54.714	-1.426	1304	GB
+khalaf tahuneh	Khalaf Ţāḩūneh		30.005	52.951	1303	IR
+woesten	Woesten		50.900	2.790	1303	BE
+teriberka	Teribërka		69.161	35.145	1300	RU
+hawks nest	Hawks Nest		-32.668	152.178	1299	AU
+цімкавічы	Timkovichi	Цімкавічы	53.071	26.990	1299	BY
+granadillas la colonia	Granadillas (La Colonia)		21.380	-101.901	1293	MX
+novyy ropsk	Novyy Ropsk		52.297	32.312	1293	RU
+grant park	Grant Park		41.241	-87.646	1289	US
+grantsburg	Grantsburg		45.776	-92.683	1289	US
+djagoboua	Djagoboua		5.974	-5.728	1287	CI
+granada	Granada		25.641	-103.268	1286	MX
+musei	Musei		39.302	8.666	1285	IT
+fuente de pedro naharro	Fuente de Pedro Naharro		39.924	-3.009	1280	ES
+αυλωναρι	Avlonárion	Αυλωνάρι	38.503	24.125	1273	GR
+bretteville du grand caux	Bretteville-du-Grand-Caux		49.667	0.400	1271	FR
+ajiharacho	Ajiharacho		34.667	135.528	1266	JP
+cerro armadillo grande	Cerro Armadillo Grande		17.866	-96.309	1266	MX
+llano grande	Llano Grande		18.828	-99.767	1258	MX
+xochicoatlan	Xochicoatlán		20.777	-98.680	1254	MX
+grantola	Grantola		45.949	8.774	1251	IT
+khal ch	Khal’ch		52.564	31.136	1249	BY
+هفت شويیه	Haftshūyeh	هفت شوئیه	32.701	51.789	1248	IR
+هفتشویه	Haftshūyeh	هفتشویه	32.701	51.789	1248	IR
+cerro grande	Cerro Grande		20.239	-97.682	1245	MX
+նոր կյուրին	Nor Kyurin	Նոր Կյուրին	40.074	44.497	1238	AM
+bruille lez marchiennes	Bruille-lez-Marchiennes		50.361	3.244	1233	FR
+granadas	Granadas		22.102	-101.864	1231	MX
+granschutz	Granschütz		51.184	12.051	1229	DE
+estacion tuzantan	Estación Tuzantán		15.105	-92.451	1225	MX
+essigny le grand	Essigny-le-Grand		49.779	3.278	1216	FR
+granozzo con monticello	Granozzo con Monticello		45.360	8.573	1216	IT
+frias	Frías		5.030	-75.009	1215	CO
+grandas de salime	Grandas de Salime		43.216	-6.876	1203	ES
+zahara de los atunes	Zahara de los Atunes		36.137	-5.846	1200	ES
+leetsdale	Leetsdale		40.563	-80.208	1199	US
+flacht	Flacht		50.345	8.050	1189	DE
+alfonso garzon granjas familiares	Alfonso Garzón [Granjas Familiares]		32.547	-116.617	1188	MX
+lourmarin	Lourmarin		43.764	5.363	1188	FR
+frias	Frías		20.799	-101.997	1184	MX
+axstedt	Axstedt		53.355	8.775	1182	DE
+musestre	Musestre		45.589	12.372	1182	IT
+klein berßen	Klein Berßen		52.768	7.462	1177	DE
+la barthe de neste	La Barthe-de-Neste		43.080	0.384	1173	FR
+la esperanza granjas familiares	La Esperanza [Granjas Familiares]		32.463	-117.105	1173	MX
+arroyo grande	Arroyo Grande		17.191	-92.872	1172	MX
+հառիճ	Harich	Հառիճ	40.609	44.003	1171	AM
+հառիչ	Harich	Հառիչ	40.609	44.003	1171	AM
+հառիջ	Harich	Հառիջ	40.609	44.003	1171	AM
+la jubaudiere	La Jubaudière		47.172	-0.892	1161	FR
+boe hpyu chaung	Boe Hpyu Chaung		16.627	96.173	1152	MM
+شورک ملکی	Shūrak-e Malekī	شورک ملکی	36.070	60.224	1151	IR
+grand meadow	Grand Meadow		43.706	-92.572	1149	US
+mesa grande	Mesa Grande		21.803	-102.721	1149	MX
+granvilla	Granvilla		46.568	12.689	1145	IT
+san miguel el grande	San Miguel el Grande		17.245	-98.236	1145	MX
+granados	Granados		29.862	-109.311	1144	MX
+wamac	Wamac		38.509	-89.141	1143	US
+xochitepec	Xochitepec		18.228	-98.876	1135	MX
+grant	Grant		40.842	-101.725	1133	US
+xiloxochico de rafael avila camacho	Xiloxochico de Rafael Ávila Camacho		20.046	-97.491	1131	MX
+el cuitzillo grande	El Cuitzillo Grande		19.780	-101.117	1130	MX
+arediou	Aredioú		35.048	33.196	1129	CY
+treppo grande	Treppo Grande		46.200	13.153	1129	IT
+el palmar grande	El Palmar Grande		15.501	-92.254	1127	MX
+la jumelliere	La Jumellière		47.280	-0.730	1122	FR
+grande riviere	Grande Rivière		14.033	-60.953	1121	LC
+friars point	Friars Point		34.371	-90.638	1120	US
+palmar grande	Palmar Grande		18.515	-96.779	1120	MX
+san marcos eloxochitlan	San Marcos Eloxochitlán		20.025	-97.872	1113	MX
+chapallal grande	Chapallal Grande		17.296	-92.945	1112	MX
+la esmeralda	La Esmeralda		27.287	-103.663	1111	MX
+granica	Granica		52.134	20.803	1110	PL
+khaliavyn	Khaliavyn		51.597	31.297	1109	UA
+nauvoo	Nauvoo		40.550	-91.385	1108	US
+granada	Granada		5.067	-74.567	1100	CO
+kyprinos	Kyprínos		41.575	26.229	1095	GR
+huepalcalco san miguel	Huepalcalco (San Miguel)		18.909	-98.750	1094	MX
+cerro grande	Cerro Grande		13.817	-87.250	1093	HN
+grandris	Grandris		46.038	4.475	1090	FR
+berneval le grand	Berneval-le-Grand		49.953	1.188	1089	FR
+sancey le grand	Sancey-le-Grand		47.295	6.583	1085	FR
+khalilabad	Khalīlābād		34.791	59.851	1080	IR
+le grand pressigny	Le Grand-Pressigny		46.920	0.804	1080	FR
+grande vallee	Grande-Vallée		49.224	-65.133	1077	CA
+khallat salih	Khallat Şāliḩ		31.420	35.115	1077	PS
+san cristobal xochimilpa	San Cristóbal Xochimilpa		20.066	-97.907	1077	MX
+suaqui grande	Suaqui Grande		28.394	-109.888	1076	MX
+wargnies le grand	Wargnies-le-Grand		50.308	3.660	1076	FR
+grand djourou	Grand Djourou		4.729	-6.984	1075	CI
+beas de granada	Beas de Granada		37.218	-3.481	1074	ES
+rio grande	Río Grande		8.432	-80.487	1070	PA
+xochiapulco	Xochiapulco		19.821	-97.659	1066	MX
+nahand	Nahand		38.253	46.469	1061	IR
+agosta	Agosta		41.981	13.035	1054	IT
+san pablo el grande	San Pablo el Grande		20.360	-98.160	1053	MX
+pinheiro grande	Pinheiro Grande		39.392	-8.434	1051	PT
+sap	Sáp		47.250	21.367	1046	HU
+la grandeza	La Grandeza		15.511	-92.226	1044	MX
+virieu le grand	Virieu-le-Grand		45.848	5.651	1044	FR
+grand coulee	Grand Coulee		47.942	-119.003	1043	US
+arba	Arba		46.146	12.790	1041	IT
+جمبدواز	Gonbad-e Vāz	جمبدواز	36.456	59.589	1036	IR
+san miguel el grande	San Miguel el Grande		17.046	-97.621	1036	MX
+sindelsdorf	Sindelsdorf		47.725	11.333	1036	DE
+lodo grande	Lodo Grande		17.610	-99.212	1035	MX
+achiet le grand	Achiet-le-Grand		50.131	2.781	1031	FR
+san juan grande	San Juan Grande		20.376	-101.527	1027	MX
+loureira	Loureira		39.660	-8.688	1024	PT
+avilly saint leonard	Avilly-Saint-Léonard		49.194	2.541	1016	FR
+la junta	La Junta		17.828	-97.746	1015	MX
+la junta	La Junta		18.491	-96.656	1014	MX
+xoconoxtle el grande	Xoconoxtle el Grande		20.939	-100.981	1014	MX
+granja	Granja		41.150	-8.567	1009	PT
+rancho grande	Rancho Grande		18.354	-96.349	1009	MX
+tlamaya grande	Tlamaya Grande		20.147	-97.803	1008	MX
+papiu ilarian	Papiu Ilarian		46.560	24.199	997	RO
+falerna	Falerna		39.003	16.172	988	IT
+flachau	Flachau		47.344	13.391	986	AT
+udanin	Udanin		51.037	16.455	982	PL
+san jose estancia grande	San José Estancia Grande		16.365	-98.251	960	MX
+granados	Granados		14.916	-90.523	937	GT
+nestelbach bei graz	Nestelbach bei Graz		47.061	15.611	922	AT
+тотаи	Yermakovo	Тота́й	45.854	34.486	909	UA
+nestorio	Nestório		40.413	21.062	865	GR
+laguna dalga	Laguna Dalga		42.332	-5.752	845	ES
+pawnee city	Pawnee City		40.108	-96.154	827	US
+sama grande	Sama Grande		-17.791	-70.500	826	PE
+grant city	Grant City		40.487	-94.411	812	US
+eloxochitlan de flores magon	Eloxochitlán de Flores Magón		18.177	-96.876	811	MX
+la granadella	la Granadella		41.350	0.667	792	ES
+bruiu	Bruiu		45.867	24.700	782	RO
+sankt nikolai ob draßling	Sankt Nikolai ob Draßling		46.808	15.661	737	AT
+huepac	Huépac		29.913	-110.212	725	MX
+zobern	Zöbern		47.515	16.131	694	AT
+guijo de granadilla	Guijo de Granadilla		40.194	-6.163	674	ES
+grana monferrato	Grana Monferrato		44.998	8.299	615	IT
+eloxochitlan	Eloxochitlán		20.747	-98.808	612	MX
+nestelbach im ilztal	Nestelbach im Ilztal		47.093	15.879	611	AT
+pauli arbarei	Pauli Arbarei		39.662	8.922	611	IT
+sabana grande	Sabana Grande		7.881	-80.638	574	PA
+grantsville	Grantsville		38.923	-81.096	548	US
+la esmeralda	La Esmeralda		8.268	-78.925	524	PA
+sabana grande	Sabana Grande		7.839	-80.366	521	PA
+falerone	Falerone		43.104	13.472	500	IT
+jacas grande	Jacas Grande		-9.540	-76.736	478	PE
+granvin	Granvin		60.524	6.719	460	NO
+llano grande	Llano Grande		8.635	-80.440	438	PA
+floing	Floing		47.264	15.746	434	AT
+villa lourdes	Villa Lourdes		7.810	-80.472	410	PA
+flores de avila	Flores de Ávila		40.934	-5.079	398	ES
+grand cay	Grand Cay		27.220	-78.328	383	BS
+gran	Grän		47.500	10.550	377	AT
+tornadizos de avila	Tornadizos de Ávila		40.628	-4.614	367	ES
+granon	Grañón		42.450	-3.028	360	ES
+frias	Frías		42.762	-3.294	354	ES
+sant ilario dello ionio	Sant'Ilario dello Ionio		38.219	16.195	345	IT
+granja de moreruela	Granja de Moreruela		41.810	-5.739	329	ES
+llano grande	Llano Grande		8.076	-81.135	328	PA
+pujerra	Pujerra		36.613	-5.150	316	ES
+grancy	Grancy		46.592	6.464	308	CH
+monterosso grana	Monterosso Grana		44.408	7.323	259	IT
+granucillo	Granucillo		42.052	-5.928	224	ES
+nuno gomez	Nuño Gómez		40.114	-4.620	204	ES
+llano grande	Llano Grande		7.974	-80.709	203	PA
+arbancon	Arbancón		40.964	-3.115	197	ES
+gemuno	Gemuño		40.592	-4.782	187	ES
+frias de albarracin	Frías de Albarracín		40.338	-1.615	170	ES
+espronceda	Espronceda		42.597	-2.305	160	ES
+granada	Granada		-6.099	-77.627	143	PE
+penalba de avila	Peñalba de Ávila		40.773	-4.746	130	ES
+fale old settlement	Fale old settlement		-9.385	-171.247	120	TK
+guijo de avila	Guijo de Ávila		40.531	-5.640	109	ES
+tabera de abajo	Tabera de Abajo		40.910	-6.002	104	ES
+grand brissogne	Grand Brissogne		45.726	7.393	95	IT
+grancona	Grancona		45.422	11.452	86	IT
+granera	Granera		41.727	2.059	80	ES
+rio hondo	Río Hondo		7.714	-80.357	76	PA
+rio grande	Río Grande		7.719	-81.334	71	PA
+megina	Megina		40.639	-1.870	54	ES
+odalengo grande	Odalengo Grande		45.109	8.167	45	IT

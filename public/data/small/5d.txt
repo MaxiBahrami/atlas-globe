@@ -1,0 +1,534 @@
+ATWN-SMALL	1	93
+loniya	Loniya		22.062	78.913	14989	IN
+duping	Duping		30.931	110.104	14965	CN
+skoczow	Skoczów		49.801	18.788	14810	PL
+krylovskaya	Krylovskaya		46.321	39.970	14605	RU
+lee	Lee		51.456	0.005	14573	GB
+jatoba	Jatobá		-9.183	-38.269	14477	BR
+sahlkamp	Sahlkamp		52.419	9.771	14246	DE
+real del valle el paraiso fraccionamiento	Real del Valle (El Paraíso) [Fraccionamiento]		20.546	-103.370	13949	MX
+seikgyi	Seikgyi		16.759	96.116	13940	MM
+هیدج	Hīdaj	هیدج	36.256	49.133	13840	IR
+gołdap	Gołdap		54.306	22.304	13769	PL
+ปาแดด	Pa Daet	ป่าแดด	19.505	99.992	13624	TH
+poortje	Poortje		-26.460	27.767	13362	ZA
+знаменское	Znamenskoye	Знаменское	57.127	73.826	13300	RU
+knutsford	Knutsford		53.303	-2.375	13191	GB
+bhamian kalan	Bhamiān Kalān		30.919	75.942	13174	IN
+bahce	Bahçe		37.197	36.577	13117	TR
+loningen	Löningen		52.736	7.757	13096	DE
+tehachapi	Tehachapi		35.132	-118.449	13021	US
+broadfield	Broadfield		51.097	-0.207	13000	GB
+bujari	Bujari		-9.831	-67.952	12917	BR
+носівка	Nosivka	Носівка	50.938	31.580	12908	UA
+puliyur	Puliyūr		10.950	78.145	12720	IN
+dange	Dange		12.853	5.346	12369	NG
+broadlands	Broadlands		39.018	-77.520	12313	US
+марьянская	Mar’yanskaya	Марьянская	45.103	38.640	12215	RU
+石圍角	Shek Wai Kok	石圍角	22.375	114.124	12198	HK
+мала знам янка	Kamyanka-Dniprovska	Мала Знам'янка	47.496	34.410	12117	UA
+lonigo	Lonigo		45.386	11.384	12110	IT
+знаменка	Znamenka	Знаменка	52.898	35.977	11995	RU
+san juan bautista	San Juan Bautista		7.965	-80.416	11798	PA
+платнировская	Platnirovskaya	Платнировская	45.395	39.384	11710	RU
+real	Real		41.558	-8.443	11700	PT
+vila real de santo antonio	Vila Real de Santo António		37.195	-7.418	11560	PT
+danguira	Danguira		5.670	-3.768	11481	CI
+прасковея	Praskoveya	Прасковея	44.744	44.203	11420	RU
+shaba	Shaba		29.482	108.639	11414	CN
+shahr e emam	Shahr-e Emām		32.228	48.426	11393	IR
+puliyur	Puliyūr		10.634	78.841	11174	IN
+越	Koshi	越	36.906	137.571	11081	JP
+mancha real	Mancha Real		37.786	-3.612	10972	ES
+sholakkorgan	Sholakkorgan		43.765	69.179	10836	KZ
+santa maria del real	Santa María del Real		14.767	-85.950	10767	HN
+denkendorf	Denkendorf		48.696	9.317	10357	DE
+broadstone	Broadstone		50.757	-1.994	10289	GB
+sultanpur	Sultānpur		23.138	77.934	10268	IN
+shaba	Shaba		33.731	105.564	10107	CN
+sholokhovskiy	Sholokhovskiy		48.281	41.046	10062	RU
+gigant	Gigant		46.507	41.342	10034	RU
+kot sultan	Kot Sultan		30.774	70.931	10000	PK
+dangriga	Dangriga		16.970	-88.233	9927	BZ
+ekhtiarabad	Ekhtīārābād		30.327	56.920	9840	IR
+cogolin	Cogolin		43.253	6.530	9838	FR
+gualdo tadino	Gualdo Tadino		43.229	12.779	9748	IT
+sholur	Shōlūr		11.485	76.656	9745	IN
+hale barns	Hale Barns		53.369	-2.313	9736	GB
+знаменка	Znamenskoye	Знаменка	43.677	45.128	9641	RU
+знаменское	Znamenskoye	Знаменское	43.677	45.128	9641	RU
+դուզքենդ	Akhuryan	Դուզքենդ	40.781	43.900	9619	AM
+դուզքյանդ	Akhuryan	Դուզքյանդ	40.781	43.900	9619	AM
+մեծ դուզքենդ	Akhuryan	Մեծ Դուզքենդ	40.781	43.900	9619	AM
+pulian	Pulian		31.301	109.560	9443	CN
+chak sixty five a gugera distributary	Chak Sixty-five A Gugera Distributary		30.819	73.227	9401	PK
+majlesi	Majlesī		32.199	51.500	9363	IR
+شهر جدید مجلسی	Majlesī	شهر جدید مجلسی	32.199	51.500	9363	IR
+samdrup jongkhar	Samdrup Jongkhar		26.801	91.505	9325	BT
+alaqahdari dishu	‘Alāqahdārī Dīshū		30.432	63.298	9196	AF
+clanwilliam	Clanwilliam		-32.182	18.892	9194	ZA
+real	Real		14.664	121.604	9163	PH
+energetik	Energetik		51.745	58.793	9136	RU
+vavdi bujarg	Vavdi Bujarg		22.775	73.642	9107	IN
+марьинка	Mar'yinka	Марьинка	47.945	37.505	9089	UA
+vrcin	Vrčin		44.668	20.593	9088	RS
+большая знаменка	Velyka Znamianka	Большая Знаменка	47.445	34.351	8989	UA
+велика знам янка	Velyka Znamianka	Велика Знам’янка	47.445	34.351	8989	UA
+знаменка	Znamenka	Знаменка	52.418	41.432	8915	RU
+kim song truong	Kim Song Trường		18.463	105.687	8905	VN
+clanton	Clanton		32.839	-86.629	8844	US
+eskiarab	Eskiarab		40.370	71.419	8781	UZ
+sultan hamud	Sultan Hamud		-2.020	37.372	8718	KE
+soto del real	Soto del Real		40.753	-3.780	8694	ES
+sultanpur	Sultanpur		20.087	76.519	8688	IN
+bahcecik	Bahçecik		40.668	29.915	8648	TR
+марьяновка	Mar’yanovka	Марьяновка	54.962	72.645	8575	RU
+halen	Halen		50.948	5.111	8548	BE
+north haledon	North Haledon		40.955	-74.186	8548	US
+north weeki wachee	North Weeki Wachee		28.550	-82.559	8524	US
+sultanpur	Sultānpur		29.755	78.110	8518	IN
+cul de sac	Cul de Sac		18.049	-63.065	8467	SX
+haledon	Haledon		40.936	-74.186	8451	US
+wugui	Wugui		29.819	105.756	8341	CN
+安平町	Abira	安平町	42.817	141.833	8323	JP
+adilpur	Adilpur		27.937	69.319	8247	PK
+san giuseppe jato	San Giuseppe Jato		37.973	13.189	8245	IT
+كفر اسد	Kafr Asad	كفر أسد	32.598	35.713	8203	JO
+كفراسد	Kafr Asad	كفرأسد	32.598	35.713	8203	JO
+mattru jong	Mattru Jong		7.600	-12.167	8199	SL
+realico	Realicó		-35.038	-64.246	8172	AR
+フユキ	Fuyugi	フユギ	36.096	139.745	8093	JP
+nasvadi	Nasvadi		22.045	73.732	8076	IN
+五里	Wuli	五里	29.359	108.875	8010	CN
+broadview	Broadview		41.864	-87.853	7918	US
+dan gora	Dan Gora		11.535	8.152	7907	NG
+shabankareh	Shabānkāreh		29.472	50.995	7900	IR
+yeang dangkum	Yeang Dangkum		13.755	102.756	7849	KH
+bujalance	Bujalance		37.896	-4.381	7848	ES
+hales corners	Hales Corners		42.938	-88.049	7759	US
+qaryat manarat shabak	Qaryat Manārat Shabak		36.317	43.331	7745	IQ
+habo	Habo		57.912	14.074	7740	SE
+сєвськ	Sevsk	Сєвськ	52.149	34.493	7594	RU
+sultandagı	Sultandağı		38.531	31.228	7550	TR
+tadine	Tadine		-21.548	167.880	7492	NC
+զովունի	Zovuni	Զովունի	40.233	44.511	7483	AM
+jatoba	Jatobá		-5.817	-44.223	7471	BR
+haboro	Haboro		44.358	141.702	7338	JP
+sirvintos	Širvintos		55.044	24.954	7321	LT
+clane	Clane		53.291	-6.689	7280	IE
+hirwaun	Hirwaun		51.739	-3.510	7247	GB
+san andres calpan	San Andrés Calpan		19.104	-98.462	7161	MX
+broadview park	Broadview Park		26.100	-80.209	7125	US
+shabo	Shabo		46.127	30.386	7108	UA
+ijiegwu maa clan	Ijiegwu maa clan		6.824	8.870	7000	NG
+كمبوت	Kambūt	كمبوت	31.904	24.478	6973	LY
+daspalla	Daspalla		20.340	84.847	6906	IN
+san juan bautista	San Juan Bautista		-14.011	-75.736	6871	PE
+krylovskaya	Krylovskaya		46.110	39.303	6831	RU
+口头坝	Koutouba	口头坝	32.940	104.942	6808	CN
+campo real	Campo Real		40.333	-3.383	6711	ES
+ambler	Ambler		40.155	-75.222	6505	US
+gugesti	Gugeşti		45.567	27.133	6478	RO
+puliyoorsalai	Puliyoorsalai		8.420	77.197	6361	IN
+كفر ابيل	Kafr Abīl	كفر آبيل	32.418	35.663	6333	JO
+sultanhisar	Sultanhisar		37.890	28.154	6259	TR
+tadikarakonam	Tadikārakonam		8.330	77.415	6241	IN
+manzanares el real	Manzanares el Real		40.726	-3.863	6231	ES
+el realejo	El Realejo		12.543	-87.165	6208	NI
+سحم الكفارات	Saḩam al Kaffārāt	سحم الكفارات	32.698	35.774	6203	JO
+puerto real	Puerto Real		18.075	-67.187	6166	PR
+jaunay clan	Jaunay-Clan		46.685	0.372	6097	FR
+vale real	Vale Real		-29.398	-51.254	6058	BR
+tichla	Tichla		21.584	-14.972	6036	EH
+amble	Amble		55.333	-1.583	6025	GB
+guged	Gūged		33.476	50.352	6012	IR
+sultan naga dimaporo	Sultan Naga Dimaporo		7.796	123.715	6000	PH
+real del sol	Real del Sol		25.938	-100.181	5983	MX
+cogoleto	Cogoleto		44.390	8.647	5955	IT
+audun le tiche	Audun-le-Tiche		49.472	5.955	5935	FR
+topsham	Topsham		43.928	-69.976	5931	US
+emam shahr	Emām Shahr		28.447	53.153	5803	IR
+dishmuk	Dīshmūk		31.298	50.401	5791	IR
+emamzadeh abdollah	Emāmzādeh ‘Abdollāh		36.406	52.309	5768	IR
+monte real	Monte Real		39.852	-8.863	5756	PT
+бачин кіотар	Goy-Chu	Бачин-КІотар	43.056	45.607	5559	RU
+саідин кіотар	Goy-Chu	СаІдин-КІотар	43.056	45.607	5559	RU
+halesworth	Halesworth		52.346	1.503	5558	GB
+kuhpayeh	Kūhpāyeh		32.715	52.439	5518	IR
+sirvan	Şirvan		38.063	42.025	5510	TR
+доор ангар суурин	Nizhneangarsk	Доор Ангар суурин	55.793	109.580	5493	RU
+san juan bautista valle nacional	San Juan Bautista Valle Nacional		17.775	-96.304	5488	MX
+олхазар кіотар	Alkhazurovo	Олхазар-КІотар	43.064	45.651	5452	RU
+олхазаран кіотар	Alkhazurovo	Олхазаран-КІотар	43.064	45.651	5452	RU
+west clandon	West Clandon		51.261	-0.503	5422	GB
+shahrak e emam hasan	Shahrak-e Emām Ḩasan		35.488	51.346	5394	IR
+talavera la real	Talavera La Real		38.878	-6.769	5376	ES
+fenain	Fenain		50.367	3.300	5346	FR
+zvecka	Zvečka		44.640	20.164	5321	RS
+макане кіотар	Shalazhi	Макане-КІотар	43.095	45.359	5319	RU
+sunset beach pupukea	Sunset Beach-Pūpūkea		21.662	-158.054	5235	US
+ambleve	Amblève		50.354	6.170	5221	BE
+dangyang	Dangyang		31.406	109.978	5160	CN
+tichigan	Tichigan		42.829	-88.198	5133	US
+pupukea	Pupukea		21.655	-158.061	5130	US
+знаменка вторая	Znamyanka Druha	Знаменка Вторая	48.712	32.597	5038	UA
+знам янка друга	Znamyanka Druha	Знам’янка Друга	48.712	32.597	5038	UA
+мамакіин кіотар	Pervomayskaya	МамакІин КІотар	43.403	45.523	5026	RU
+мамакхин кіотар	Pervomayskaya	Мамакхин кІотар	43.403	45.523	5026	RU
+bhamdoun el mhatta	Bhamdoûn el Mhatta		33.809	35.660	5000	LB
+yengi emam	Yengī Emām		35.939	50.722	4999	IR
+كفر الديك	Kafr ad Dīk	كفر الديك	32.067	35.083	4986	PS
+nigrita	Nigríta		40.905	23.499	4947	GR
+hale dharmapuri	Hale Dharmapuri		12.159	78.164	4902	IN
+pulianas	Pulianas		37.223	-3.608	4855	ES
+bhamal	Bhamal		23.781	86.735	4818	IN
+sultan	Sultan		47.863	-121.817	4798	US
+sha biyyat milеhah	Sha'biyyat Milе̄hah		25.135	55.884	4768	AE
+تنگمان	Tankamān	تَنگِمان	35.891	50.615	4654	IR
+cogo	Cogo		1.084	9.693	4607	GQ
+danguwapasi	Danguwapasi		22.169	85.588	4606	IN
+знаменск	Znamensk	Знаменск	54.614	21.227	4600	RU
+lee	Lee		43.123	-71.011	4500	US
+վերին գետաշեն	Verin Getashen	Վերին Գետաշեն	40.131	45.253	4498	AM
+jatoba do piaui	Jatobá do Piauí		-4.771	-41.818	4494	BR
+abstatt	Abstatt		49.068	9.291	4456	DE
+in zghmir	In Zghmir		27.097	-0.115	4442	DZ
+kyain seikgyi	Kyain Seikgyi		15.823	98.253	4428	MM
+csemo	Csemő		47.118	19.691	4411	HU
+shabelkivka	Shabelkivka		48.753	37.492	4354	UA
+luklukan	Luklukan		14.325	122.712	4335	PH
+tichilesti	Tichileşti		45.117	27.900	4270	RO
+broadford	Broadford		-37.203	145.048	4234	AU
+աձուն	Odzun	Աձուն	41.053	44.613	4196	AM
+jongiyeh	Jongīyeh		31.256	48.617	4183	IR
+broadmoor	Broadmoor		37.687	-122.483	4176	US
+acegua	Aceguá		-31.865	-54.167	4170	BR
+знамянка	Znamyanka	Знамянка	47.017	30.295	4134	UA
+знам янка	Znamyanka	Знам’янка	47.017	30.295	4134	UA
+haleyville	Haleyville		34.226	-87.621	4088	US
+shabab	Shabāb		33.748	46.638	4088	IR
+broadview court	Broadview Court		22.243	114.166	4087	HK
+krylbo	Krylbo		60.133	16.217	4072	SE
+ol khovatka	Ol’khovatka		50.279	39.294	4068	RU
+dotou	Dotou		4.826	-6.925	4034	CI
+alianza real	Alianza Real		25.851	-100.383	4022	MX
+վերին արտաշատ	Verin Artashat	Վերին Արտաշատ	39.999	44.582	4022	AM
+adil yangiyurt	Adil’-Yangiyurt		43.563	46.585	4017	RU
+підлипне	Pidlypne	Підлипне	51.198	33.212	4015	UA
+real del padre	Real del Padre		-34.840	-67.763	4004	AR
+paeroa	Paeroa		-37.367	175.667	3994	NZ
+hale iwa	Hale‘iwa		21.593	-158.103	3970	US
+real hacienda metropolis	Real Hacienda (Metrópolis)		19.751	-101.197	3921	MX
+كفر اللبد	Kafr al Labad	كفر اللبد	32.300	35.110	3915	PS
+shabla	Shabla		43.540	28.534	3901	BG
+shabrovskiy	Shabrovskiy		56.636	60.581	3868	RU
+shablykino	Shablykino		52.856	35.197	3848	RU
+shahrak e emam	Shahrak-e Emam		28.853	55.016	3840	IR
+sigmaringendorf	Sigmaringendorf		48.066	9.262	3827	DE
+cogon	Cogon		11.464	122.803	3811	PH
+broadway	Broadway		38.613	-78.799	3807	US
+knutange	Knutange		49.339	6.039	3767	FR
+платоновка	Platonovka	Платоновка	52.711	41.952	3761	RU
+bahcekoy	Bahçeköy		41.179	28.992	3737	TR
+bahcesaray	Bahçesaray		38.125	42.798	3731	TR
+sultan	Sulţān		31.094	20.223	3672	LY
+topsham	Topsham		50.686	-3.467	3624	GB
+dixmoor	Dixmoor		41.632	-87.661	3597	US
+sultepec de pedro ascencio de alquisiras	Sultepec de Pedro Ascencio de Alquisiras		18.859	-99.966	3595	MX
+桐木溪	Tonglou	桐木溪	29.290	108.552	3576	CN
+վերին աղդամ	Gandzakar	Վերին Աղդամ	40.843	45.161	3563	AM
+վերին աղդան	Gandzakar	Վերին Աղդան	40.843	45.161	3563	AM
+վերին աղտան	Gandzakar	Վերին Աղտան	40.843	45.161	3563	AM
+тыгда	Tygda	Тыгда	53.113	126.330	3510	RU
+zalamea la real	Zalamea la Real		37.680	-6.660	3506	ES
+juan bautista alberdi	Juan Bautista Alberdi		-34.439	-61.812	3491	AR
+raditsa krylovka	Raditsa-Krylovka		53.316	34.358	3443	RU
+realmonte	Realmonte		37.308	13.464	3443	IT
+ангара	Perevalne	Ангара́	44.848	34.313	3426	UA
+dange saint romain	Dangé-Saint-Romain		46.933	0.600	3373	FR
+szada	Szada		47.633	19.317	3370	HU
+чоюнчи	Urozhaynoye	Чоюнчи́	45.045	34.135	3350	UA
+վերին ղուկասեան	Ashotsk	Վերին Ղուկասեան	41.038	43.858	3325	AM
+վերին ղուկասյան	Ashotsk	Վերին Ղուկասյան	41.038	43.858	3325	AM
+зональное	Zonal’noye	Зональное	52.666	84.939	3300	RU
+sha bwa	Sha Bwa		16.609	95.938	3295	MM
+شير امين	Shīrāmīn	شير اَمين	37.640	45.869	3282	IR
+bautino	Bautino		44.545	50.246	3247	KZ
+el realito	El Realito		25.665	-97.876	3228	MX
+sigma	Sigma		11.421	122.666	3222	PH
+bojszowy	Bojszowy		50.058	19.101	3219	PL
+shabian	Shabian		22.596	113.845	3208	CN
+cogon	Cogon		10.268	123.759	3204	PH
+broager	Broager		54.889	9.675	3202	DK
+realmont	Réalmont		43.778	2.189	3129	FR
+k olkhida	K’olkhida		43.258	40.288	3102	GE
+bautista	Bautista		15.784	120.498	3097	PH
+sholokhove	Sholokhove		47.692	33.990	3097	UA
+cogollo del cengio	Cogollo del Cengio		45.784	11.425	3095	IT
+dangeni	Dângeni		47.850	26.967	3094	RO
+ҡабаҡ	Kabakovo	Ҡабаҡ	54.537	56.152	3078	RU
+gigaquit	Gigaquit		9.594	125.698	3064	PH
+oppach	Oppach		51.067	14.500	3060	DE
+huiramba	Huiramba		19.546	-101.437	3007	MX
+koggala	Koggala		5.989	80.329	3000	LK
+gbedjenou	Gbédjénou		5.574	-4.903	2999	CI
+lorup	Lorup		52.925	7.643	2986	DE
+vazirabad	Vazīrābād		29.537	52.622	2977	IR
+fraccionamiento real de san pablo	Fraccionamiento Real de San Pablo		19.389	-99.649	2967	MX
+ryjewo	Ryjewo		53.845	18.961	2914	PL
+cogon cruz	Cogon Cruz		10.509	123.970	2901	PH
+քյաֆթառլը	Panik	Քյաֆթառլը	40.664	43.971	2883	AM
+քյաֆթառլի	Panik	Քյաֆթառլի	40.664	43.971	2883	AM
+քյաֆթառլու	Panik	Քյաֆթառլու	40.664	43.971	2883	AM
+քյաֆթարլի	Panik	Քյաֆթարլի	40.664	43.971	2883	AM
+ko ʻolina honokai hale	Ko ʻOlina-Honokai Hale		21.337	-158.117	2871	US
+բջնի	Bjni	Բջնի	40.454	44.648	2865	AM
+платичево	Platičevo	Платичево	44.822	19.795	2812	RS
+dastgerd e emamzadeh	Dastgerd-e Emāmzādeh		32.100	50.987	2810	IR
+tadian	Tadian		16.996	120.820	2803	PH
+aka chantier	Aka-Chantier		5.675	-3.329	2798	CI
+nigre	Nigré		5.620	-7.358	2776	CI
+emam qeys	Emām Qeys		31.750	51.305	2758	IR
+bautar	Băuţar		45.517	22.567	2731	RO
+emam hasan	Emām Ḩasan		29.843	50.263	2731	IR
+los gigantes	Los Gigantes		28.244	-16.842	2721	ES
+topsfield	Topsfield		42.638	-70.950	2717	US
+soyen	Soyen		48.108	12.210	2712	DE
+sultankoy	Sultanköy		41.021	27.989	2708	TR
+новии ангальт	Askaniya-Nova	Новий Ангальт	46.454	33.871	2696	UA
+sheykh shaban	Sheykh Shabān		32.590	50.604	2683	IR
+san juan bautista	San Juan Bautista		14.423	-91.179	2680	GT
+sigmarszell	Sigmarszell		47.589	9.762	2641	DE
+argha	Arghā		35.236	58.219	2620	IR
+eski gediz	Eski Gediz		39.045	29.435	2612	TR
+gunja	Gunja		44.888	18.826	2600	HR
+el nigromante	El Nigromante		17.765	-95.757	2594	MX
+santa maria huiramangaro san juan tumbio	Santa María Huiramangaro (San Juan Tumbio)		19.513	-101.765	2590	MX
+cogon	Cogon		10.037	123.454	2564	PH
+bujan	Bujan		42.326	20.076	2550	AL
+broadway	Broadway		52.038	-1.861	2540	GB
+石盘乡	Shipan	石盘乡	29.139	108.204	2537	CN
+denkingen	Denkingen		48.111	8.738	2530	DE
+ambleside	Ambleside		54.433	-2.962	2529	GB
+shabel skoye	Shabel’skoye		46.853	38.473	2500	RU
+halesite	Halesite		40.888	-73.415	2498	US
+לפיד	Lapid	לפיד	31.918	35.032	2497	IL
+higuera la real	Higuera la Real		38.141	-6.689	2496	ES
+марьяновка	Mar’yanovka	Марьяновка	45.446	34.295	2494	UA
+guiong	Guiong		6.419	122.026	2477	PH
+bisztynek	Bisztynek		54.086	20.902	2462	PL
+denklingen	Denklingen		47.917	10.850	2461	DE
+bautista	Bautista		13.994	121.278	2458	PH
+encinas reales	Encinas Reales		37.274	-4.488	2439	ES
+خانة برق جدید	Khāneh-ye Barq-e Mojarlū	خانة برق جدید	37.305	46.021	2426	IR
+خانه برق جدید	Khāneh-ye Barq-e Mojarlū	خانه برق جدید	37.305	46.021	2426	IR
+danguineu	Danguineu		7.289	-8.195	2418	CI
+seis de enero	Seis de Enero		23.367	-103.075	2416	MX
+alyth	Alyth		56.622	-3.230	2410	GB
+cogon	Cogon		10.713	123.828	2402	PH
+san juan bautista la raya	San Juan Bautista la Raya		16.986	-96.725	2395	MX
+нова знам янка	Nova Znamianka	Нова Знам’янка	49.155	33.407	2379	UA
+червона знам янка	Nova Znamianka	Червона Знам’янка	49.155	33.407	2379	UA
+halenkov	Halenkov		49.317	18.147	2367	CZ
+bujak	Buják		47.884	19.544	2343	HU
+broad creek	Broad Creek		34.721	-76.936	2334	US
+halefoglu	Halefoğlu		40.650	43.292	2310	TR
+real	Real		15.809	120.345	2256	PH
+cogon	Cogon		7.151	125.717	2238	PH
+վերիշեն	Verishen	Վերիշեն	39.531	46.318	2224	AM
+վերիշենի	Verishen	Վերիշենի	39.531	46.318	2224	AM
+վերիշէն	Verishen	Վերիշէն	39.531	46.318	2224	AM
+el nigromante	El Nigromante		22.154	-101.711	2200	MX
+nova haleshchyna	Nova Haleshchyna		49.171	33.756	2195	UA
+bujakow	Bujaków		49.852	19.194	2176	PL
+dangdangla	Dangdangla		17.599	120.632	2173	PH
+sowo	Sowo		9.604	-5.658	2172	CI
+dangcalan	Dangcalan		12.917	123.584	2167	PH
+jo ngay	Jơ Ngây		15.929	107.773	2130	VN
+hle seik	Hle Seik		17.244	95.882	2112	MM
+hale center	Hale Center		34.064	-101.844	2093	US
+gozler	Gözler		38.107	29.154	2083	TR
+canete la real	Cañete la Real		36.952	-5.024	2069	ES
+မပလ	Me Pa Li	မဲပလီ	17.211	95.823	2069	MM
+سر كره	Sar Korreh	سر كره	29.195	51.209	2062	IR
+lee	Lee		42.304	-73.248	2051	US
+real de montroi	Real de Montroi		39.333	-0.600	2031	ES
+ambleteuse	Ambleteuse		50.810	1.609	2023	FR
+uffculme	Uffculme		50.906	-3.327	2021	GB
+campo real	Campo Real		20.787	-103.443	2017	MX
+маифельд	Mayskoye	Ма́йфельд	45.596	34.552	2016	UA
+диида	Dyida	Дийда	48.218	22.572	2013	UA
+szadek	Szadek		51.692	18.975	2012	PL
+fenais da luz	Fenais da Luz		37.825	-25.642	2009	PT
+шашинци	Šašinci	Шашинци	44.965	19.742	1983	RS
+vypolzovo	Vypolzovo		57.877	33.699	1982	RU
+gbedeguela	Gbédéguéla		8.457	-6.651	1974	CI
+san juan bautista	San Juan Bautista		36.846	-121.538	1961	US
+знаменское	Znamenskoye	Знаменское	53.276	35.684	1950	RU
+վերին դվին	Verin Dvin	Վերին Դվին	40.024	44.592	1913	AM
+san bautista	San Bautista		-34.440	-55.959	1905	UY
+biszcza	Biszcza		50.401	22.651	1901	PL
+فشتکه	Fashtakeh	فشتکه	37.428	49.661	1901	IR
+فشتکه زادگاه مهندس حسین نوروزی	Fashtakeh	فشتکه - زادگاه مهندس حسین نوروزی	37.428	49.661	1901	IR
+real de gandia	Real de Gandía		38.948	-0.192	1892	ES
+san juan bautista lo de soto	San Juan Bautista Lo de Soto		16.512	-98.348	1890	MX
+hale	Hale		53.333	-2.800	1841	GB
+dangoukro	Dangoukro		7.538	-4.292	1829	CI
+cridersville	Cridersville		40.654	-84.151	1828	US
+fraccionamiento real del valle	Fraccionamiento Real del Valle		16.933	-96.768	1821	MX
+بغداده	Baghdādeh	بغداده	33.772	58.317	1808	IR
+broad blunsdon	Broad Blunsdon		51.613	-1.779	1803	GB
+zapson	Zapson		48.280	22.475	1799	UA
+amblainville	Amblainville		49.204	2.122	1757	FR
+ocho de enero	Ocho de Enero		26.997	-101.496	1746	MX
+knutwil	Knutwil		47.200	8.073	1722	CH
+halenkovice	Halenkovice		49.171	17.472	1701	CZ
+ronov nad doubravou	Ronov nad Doubravou		49.888	15.531	1668	CZ
+batagay alyta	Batagay-Alyta		67.799	130.404	1666	RU
+realville	Réalville		44.115	1.480	1664	FR
+clancy	Clancy		46.465	-111.986	1661	US
+silherovice	Šilheřovice		49.926	18.270	1622	CZ
+madbury	Madbury		43.169	-70.924	1607	US
+saaguikro	Saaguikro		7.424	-4.644	1600	CI
+վերին կալանջա	Marmashen	Վերին Կալանջա	40.835	43.778	1598	AM
+վերին կանլիջա	Marmashen	Վերին Կանլիջա	40.835	43.778	1598	AM
+վերին ղանլիջա	Marmashen	Վերին Ղանլիջա	40.835	43.778	1598	AM
+ticha	Tichá		49.570	18.221	1585	CZ
+dangizak	Dangīzak		35.930	50.638	1583	IR
+tichit	Tîchît		18.441	-9.494	1580	MR
+ka dang	Ka Dăng		15.881	107.808	1569	VN
+gunjur kuta	Gunjur Kuta		13.533	-14.117	1566	GM
+yzernay	Yzernay		47.021	-0.704	1565	FR
+کاویان	Kāvīān	کاویان	32.472	51.505	1550	IR
+saint gildas de rhuys	Saint-Gildas-de-Rhuys		47.501	-2.839	1533	FR
+shabilu ye sofla	Shabīlū-ye Soflá		37.006	46.145	1533	IR
+dang	Dang		15.827	107.579	1525	VN
+acegua	Aceguá		-31.872	-54.164	1511	UY
+bhamdoun	Bhamdoun		33.795	35.651	1500	LB
+каменные лавы	Kamyennyya Lavy	Каменные Лавы	54.090	30.296	1500	BY
+каменныя лавы	Kamyennyya Lavy	Каменныя Лавы	54.090	30.296	1500	BY
+поселок марьино	Posëlok Mar’ino	Посёлок Марьино	55.550	37.320	1500	RU
+shabilu ye olya	Shabīlū-ye ‘Olyā		37.004	46.150	1494	IR
+kurba	Kurba		57.561	39.498	1493	RU
+rancho tehama reserve	Rancho Tehama Reserve		40.016	-122.401	1485	US
+վերին կարմիր աղբյուր	Verin Karmiraghbyur	Վերին Կարմիր աղբյուր	40.880	45.442	1471	AM
+վերին կարմիրաղբիւր	Verin Karmiraghbyur	Վերին Կարմիրաղբիւր	40.880	45.442	1471	AM
+վերին կարմիրաղբյուր	Verin Karmiraghbyur	Վերին Կարմիրաղբյուր	40.880	45.442	1471	AM
+վերին կարմրաղբյուր	Verin Karmiraghbyur	Վերին Կարմրաղբյուր	40.880	45.442	1471	AM
+վերին կզըլբուլաղ վերին ղզըլբուլաղ	Verin Karmiraghbyur	Վերին Կզըլբուլաղ  Վերին Ղզըլբուլաղ	40.880	45.442	1471	AM
+kimstad	Kimstad		58.550	15.963	1469	SE
+san juan bautista jayacatlan	San Juan Bautista Jayacatlán		17.423	-96.823	1462	MX
+підлиман	Pidlyman	Підлиман	49.337	37.605	1460	UA
+نو بند جدید	Now Band	نو بند جدید	27.263	57.032	1436	IR
+kurbnesh	Kurbnesh		41.780	20.084	1429	AL
+jongny	Jongny		46.479	6.841	1423	CH
+lower broadheath	Lower Broadheath		52.214	-2.277	1406	GB
+ялкала	Il’ichëvo	Ялкала	60.268	29.752	1400	RU
+real de catorce	Real de Catorce		23.690	-100.887	1392	MX
+seis de enero	Seis de Enero		25.520	-103.602	1372	MX
+calle real	Calle Real		19.490	-99.610	1368	MX
+nes	Nes’		66.600	44.681	1368	RU
+yzerfontein	Yzerfontein		-33.344	18.162	1365	ZA
+mahmudabad e do dang	Maḩmūdābād-e Do Dāng		29.253	52.732	1353	IR
+γεργερη	Gérgeri	Γέργερη	35.133	24.950	1345	GR
+нова дофінівка	Nova Dofinivka	Нова Дофінівка	46.580	30.906	1344	UA
+san juan bautista	San Juan Bautista		22.145	-105.097	1344	MX
+neuilly le real	Neuilly-le-Réal		46.464	3.432	1329	FR
+gunjur	Gunjur		13.523	-16.028	1327	GM
+знаменка	Znamenka	Знаменка	51.882	23.655	1324	BY
+asbro	Åsbro		59.000	15.050	1321	SE
+վերին ագ պաշ	Abovyan	Վերին Ագ-Պաշ	40.049	44.547	1319	AM
+վերին աղ բաշ	Abovyan	Վերին Աղ-Բաշ	40.049	44.547	1319	AM
+վերին աղբաշ	Abovyan	Վերին Աղբաշ	40.049	44.547	1319	AM
+ahuacachahue ndog yo itun tichi	Ahuacachahue (Ndog'yo Itún Tichi)		16.829	-98.986	1313	MX
+santa maria la real de nieva	Santa María la Real de Nieva		41.070	-4.407	1310	ES
+seik gyi	Seik Gyi		16.404	96.022	1305	MM
+broadalbin	Broadalbin		43.059	-74.197	1303	US
+gozlukuyu	Gözlükuyu		38.185	34.109	1294	TR
+calpınar	Çalpınar		37.365	41.186	1294	TR
+lomas del real	Lomas del Real		22.521	-97.900	1279	MX
+fenay	Fénay		47.232	5.062	1272	FR
+ubiale clanezzo	Ubiale Clanezzo		45.784	9.619	1272	IT
+nes	Nes		53.445	5.774	1270	NL
+daglıca	Dağlıca		37.432	42.776	1269	TR
+tadim	Tadim		41.507	-8.490	1267	PT
+broadway	Broadway		35.458	-79.053	1264	US
+tok	Tok		63.337	-142.986	1258	US
+dang phlet	Dang Phlet		13.903	105.456	1250	KH
+hunwick	Hunwick		54.688	-1.705	1248	GB
+אילון	Elon	אילון	33.063	35.220	1242	IL
+saint paer	Saint-Paër		49.515	0.879	1241	FR
+san juan bautista cacalote	San Juan Bautista Cacalote		20.348	-100.788	1241	MX
+xmaben	Xmabén		19.235	-89.314	1228	MX
+poortvliet	Poortvliet		51.544	4.143	1220	NL
+arghira	Arghira		47.454	26.473	1214	RO
+ambleny	Ambleny		49.381	3.184	1208	FR
+san vicente calpulalpan tercera manzana	San Vicente (Calpulalpan Tercera Manzana)		20.037	-99.642	1201	MX
+bojszowy nowe	Bojszowy Nowe		50.053	19.050	1192	PL
+be erotayim	Be’erotayim		32.321	34.983	1179	IL
+gugesti	Gugești		46.763	27.901	1178	RO
+bautista chico	Bautista Chico		16.800	-92.712	1173	MX
+bahcebası	Bahçebaşı		38.379	35.493	1163	TR
+loniene	Loniéné		8.312	-4.747	1158	CI
+fraccionamiento paraiso real	Fraccionamiento Paraíso Real		21.113	-101.581	1157	MX
+shaburnovo	Shaburnovo		56.550	37.933	1155	RU
+sultan	Sultan		41.025	26.452	1155	TR
+soye	Soye		50.450	4.730	1150	BE
+weeki wachee gardens	Weeki Wachee Gardens		28.534	-82.630	1146	US
+energy	Energy		37.774	-89.026	1145	US
+mokre lazce	Mokré Lazce		49.905	18.030	1144	CZ
+nigromante	Nigromante		20.962	-100.780	1144	MX
+sultana	Sultana		44.261	26.854	1137	RO
+dangrezo	Dangrézo		8.050	-7.092	1134	CI
+fenais da ajuda	Fenais da Ajuda		37.851	-25.324	1131	PT
+eskihisar	Eskihisar		37.903	28.131	1129	TR
+san felipe sultepec	San Felipe Sultepec		19.591	-98.615	1117	MX
+شلیلوند	Shalīvand	شلیلوند	37.387	46.440	1114	IR
+dixmont	Dixmont		44.680	-69.163	1107	US
+san juan bautista coixtlahuaca	San Juan Bautista Coixtlahuaca		17.725	-97.324	1107	MX
+san juan bautista tlacoatzintepec	San Juan Bautista Tlacoatzintepec		17.860	-96.586	1103	MX
+cul des sarts	Cul-des-Sarts		49.962	4.454	1100	BE
+pabwan	Pabwān		31.122	75.616	1081	IN
+վերին պտղնի	Verin Ptghni	Վերին Պտղնի	40.244	44.574	1073	AM
+bahcedere	Bahçedere		38.801	42.638	1072	TR
+eskilstrup	Eskilstrup		54.856	11.887	1066	DK
+el real de san vicente	El Real de San Vicente		40.136	-4.691	1064	ES
+ourville en caux	Ourville-en-Caux		49.729	0.605	1060	FR
+dang sarak	Dang Sarak		36.793	53.247	1049	IR
+eskifjorður	Eskifjörður		65.073	-14.015	1043	IS
+calpaneria atezquilla	Calpanería Atezquilla		19.656	-97.995	1032	MX
+підлісне	Pidlisne	Підлісне	48.784	32.252	1022	UA
+paso real de sarabia	Paso Real de Sarabia		17.074	-95.047	1019	MX
+oilton	Oilton		36.085	-96.584	1015	US
+bujaraloz	Bujaraloz		41.498	-0.153	997	ES
+cogolo	Cogolo		46.353	10.693	742	IT
+santiuste de san juan bautista	Santiuste de San Juan Bautista		41.156	-4.572	740	ES
+cogollos de guadix	Cogollos de Guadix		37.225	-3.161	727	ES
+san juan bautista tlachichilco	San Juan Bautista Tlachichilco		17.622	-98.343	725	MX
+sigmundsherberg	Sigmundsherberg		48.683	15.750	706	AT
+cogorno	Cogorno		44.321	9.371	665	IT
+cogolludo	Cogolludo		40.947	-3.089	633	ES
+мечит донузлав	Krasnoyarskoye	Мечи́т-Донузла́в	45.507	33.266	626	UA
+puli	Pulí		4.681	-74.714	596	CO
+марьевка	Maryevka	Марьевка	45.113	36.240	591	UA
+san juan de huirpacancha	San Juan de Huirpacancha		-13.956	-75.239	583	PE
+broadus	Broadus		45.444	-105.411	488	US
+sopje	Sopje		45.801	17.742	430	HR
+ragnitz	Ragnitz		46.837	15.593	412	AT
+cogollos	Cogollos		42.200	-3.700	397	ES
+aldea real	Aldea Real		41.186	-4.166	385	ES
+melgar de yuso	Melgar de Yuso		42.254	-4.254	345	ES
+loruns	Lorüns		47.133	9.850	313	AT
+san millan de la cogolla	San Millán de la Cogolla		42.330	-2.862	303	ES
+skocjan	Škocjan		45.907	15.291	246	SI
+eneriz	Enériz		42.671	-1.728	219	ES
+santiago de pupuja	Santiago de Pupuja		-15.054	-70.277	210	PE
+bercianos del real camino	Bercianos del Real Camino		42.387	-5.145	205	ES
+amblar	Amblar		46.395	11.147	204	IT
+moasca	Moasca		44.764	8.278	127	IT
+castelnuovo nigra	Castelnuovo Nigra		45.438	7.695	125	IT
+cordovilla la real	Cordovilla la Real		42.080	-4.260	115	ES
+bujalaro	Bujalaro		40.937	-2.883	80	ES
+ceresole reale	Ceresole Reale		45.432	7.235	46	IT
+cogollor	Cogollor		40.848	-2.744	39	ES
+ledesma de la cogolla	Ledesma de la Cogolla		42.320	-2.719	25	ES

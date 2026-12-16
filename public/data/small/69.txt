@@ -1,0 +1,978 @@
+ATWN-SMALL	1	105
+berea	Berea		-29.852	30.993	15000	ZA
+churhat	Churhat		24.427	81.669	14962	IN
+berea	Berea		37.569	-84.296	14882	US
+ibirataia	Ibirataia		-14.067	-39.641	14882	BR
+garforth	Garforth		53.792	-1.381	14838	GB
+navashino	Navashino		55.543	42.193	14830	RU
+yinxingshu	Yinxingshu		33.805	106.038	14806	CN
+الازرق الشمالي	Al Azraq ash Shamālī	الأزرق الشمالي	31.882	36.830	14800	JO
+berettyoujfalu	Berettyóújfalu		47.224	21.537	14614	HU
+chandapuram	Chandāpuram		8.158	77.365	14598	IN
+chang an	Chang’an		43.027	129.669	14400	CN
+changtan	Changtan		29.347	108.220	14396	CN
+berea	Berea		34.885	-82.456	14295	US
+olpad	Olpād		21.336	72.752	14091	IN
+itaporanga	Itaporanga		-23.708	-49.490	14085	BR
+shergarh	Shergarh		28.651	79.368	14076	IN
+falls church	Falls Church		38.882	-77.171	13892	US
+itapetim	Itapetim		-7.378	-37.190	13791	BR
+flemalle grande	Flémalle-Grande		50.609	5.477	13738	BE
+nonoai	Nonoai		-27.362	-52.771	13719	BR
+itapagipe	Itapagipe		-19.909	-49.381	13690	BR
+itapui	Itapuí		-22.233	-48.719	13659	BR
+etzatlan	Etzatlán		20.767	-104.079	13513	MX
+preußisch oldendorf	Preußisch Oldendorf		52.306	8.493	13447	DE
+balsa nova	Balsa Nova		-25.584	-49.636	13395	BR
+west carrollton city	West Carrollton City		39.672	-84.252	13297	US
+churchdown	Churchdown		51.877	-2.171	13287	GB
+berezne	Berezne		51.003	26.746	13280	UA
+carriere	Carriere		30.617	-89.653	13198	US
+ಊದಲ	Udala	ಊದಲ	21.578	86.567	13152	IN
+balsta	Bålsta		59.567	17.528	13138	SE
+el carril	El Carril		-25.072	-65.493	13124	AR
+wettbergen	Wettbergen		52.330	9.695	13091	DE
+manoel vitorino	Manoel Vitorino		-14.148	-40.241	13087	BR
+chandla	Chandla		25.071	80.193	12838	IN
+carrieres sur seine	Carrières-sur-Seine		48.907	2.179	12829	FR
+cidade gaucha	Cidade Gaúcha		-23.380	-52.945	12797	BR
+new carrollton	New Carrollton		38.970	-76.880	12786	US
+arnouville	Arnouville		48.983	2.417	12783	FR
+itapeva	Itapeva		-22.768	-46.221	12692	BR
+channel land	Channel Land		19.344	-81.218	12623	KY
+বরল	Barela	বরেলা	23.097	80.051	12620	IN
+san vito al tagliamento	San Vito al Tagliamento		45.917	12.859	12599	IT
+channahon	Channahon		41.429	-88.229	12594	US
+changba	Changba		33.428	105.435	12488	CN
+长坝	Changba	长坝	33.428	105.435	12488	CN
+chapada gaucha	Chapada Gaúcha		-15.306	-45.618	12355	BR
+ko chang	Ko Chang		12.045	102.300	12346	TH
+itapejara d oeste	Itapejara d’Oeste		-25.966	-52.816	12344	BR
+pital	Pital		2.267	-75.804	12246	CO
+naval	Naval		11.561	124.397	12217	PH
+babylon	Babylon		40.696	-73.326	12161	US
+grand berebi	Grand Berebi		4.651	-6.924	12104	CI
+chandkapur	Chandkapur		21.281	79.104	12077	IN
+bol sherech ye	Bol’sherech’ye		56.097	74.631	12072	RU
+վեդի	Vedi	Վեդի	39.913	44.721	12060	AM
+chandwa	Chandwā		23.676	84.740	12046	IN
+churriana de la vega	Churriana de la Vega		37.145	-3.646	12001	ES
+白石角	Pak Shek Kok	白石角	22.427	114.204	12000	HK
+chang an	Chang’an		30.831	109.558	11976	CN
+нарыманау	Narimanov	Нарыманаў	46.693	47.851	11905	RU
+шетпе	Shetpe	Шетпе	44.139	52.153	11836	KZ
+ibiracu	Ibiraçu		-19.832	-40.370	11723	BR
+cordoba santa leticia	Córdoba (Santa Leticia)		18.909	-96.979	11720	MX
+ibira	Ibirá		-21.080	-49.241	11690	BR
+santa croce sull arno	Santa Croce sull'Arno		43.717	10.772	11685	IT
+porecatu	Porecatu		-22.756	-51.379	11624	BR
+linkenheim hochstetten	Linkenheim-Hochstetten		49.132	8.412	11599	DE
+ζακυνθος	Zakynthos	Ζάκυνθος	37.780	20.896	11541	GR
+sebt bni garfett	Sebt Bni Garfett		35.258	-5.833	11311	MA
+vitoria do jari	Vitória do Jari		-0.807	-52.453	11291	BR
+bereeda	Bereeda		11.870	51.058	11262	SO
+chandur	Chandūr		17.875	78.100	11220	IN
+مجدل الشمس	Majdal Shams	مجدل الشمس	33.270	35.772	11180	SY
+chantilly	Chantilly		49.195	2.471	11085	FR
+barton upon humber	Barton upon Humber		53.689	-0.444	11066	GB
+carranglan	Carranglan		15.961	121.064	11017	PH
+hatsor haglilit	H̱atsor HaGlilit		32.982	35.545	11013	IL
+jandiala sher khan	Jandiala Sher Khan		31.821	73.918	10985	PK
+ibiraci	Ibiraci		-20.462	-47.122	10948	BR
+carros	Carros		43.792	7.187	10883	FR
+chandur	Chandūr		16.981	79.059	10880	IN
+维新	Weixin	维新	30.047	105.891	10872	CN
+anrochte	Anröchte		51.567	8.333	10847	DE
+јужно сухокумск	Yuzhno-Sukhokumsk	Јужно-Сухокумск	44.660	45.648	10665	RU
+chandarun	Chāndarun		26.927	74.336	10655	IN
+bereket	Bereket		37.836	58.908	10597	TM
+carregado	Carregado		39.024	-8.977	10474	PT
+նոր հաճըն	Nor Hachn	Նոր Հաճըն	40.303	44.583	10460	AM
+радивилов	Radyvyliv	Радивилов	50.130	25.252	10427	UA
+радивилів	Radyvyliv	Радивилів	50.130	25.252	10427	UA
+belyye berega	Belyye Berega		53.209	34.664	10425	RU
+ebejico	Ebéjico		6.326	-75.768	10338	CO
+haspra	Haspra		44.436	34.112	10310	UA
+cuatro cienegas de carranza	Cuatro Ciénegas de Carranza		26.985	-102.064	10309	MX
+itapitanga	Itapitanga		-14.423	-39.565	10279	BR
+felipe carrillo puerto	Felipe Carrillo Puerto		19.161	-102.707	10217	MX
+sheregesh	Sheregesh		52.921	87.987	10114	RU
+sherlovaya gora	Sherlovaya Gora		50.534	116.318	10081	RU
+yel nya	Yel’nya		54.577	33.185	10050	RU
+changchuan	Changchuan		34.715	103.430	10037	CN
+ap binh chanh	Ấp Bình Chánh		10.553	105.258	10000	VN
+carroll	Carroll		42.066	-94.867	9968	US
+chandbali	Chāndbāli		20.775	86.741	9918	IN
+vitorino	Vitorino		-26.265	-52.781	9706	BR
+महसळ	Mhasla	म्हसळा	18.133	73.112	9679	IN
+berezivka	Berezivka		47.200	30.909	9644	UA
+masku	Masku		60.571	22.099	9628	FI
+куанда	Kuanda	Куанда	56.327	116.093	9601	RU
+нарышкино	Naryshkino	Нарышкино	52.968	35.727	9600	RU
+balsamo	Bálsamo		-20.735	-49.584	9596	BR
+доссор	Dossor	Доссор	47.532	52.971	9526	KZ
+sherborne	Sherborne		50.946	-2.518	9523	GB
+chanteloup les vignes	Chanteloup-les-Vignes		48.976	2.033	9521	FR
+chantada	Chantada		42.609	-7.771	9339	ES
+chanute	Chanute		37.679	-95.457	9252	US
+an ros	An Ros		53.524	-6.105	9231	IE
+itapiranga	Itapiranga		-2.749	-58.022	9230	BR
+wasa	Wasa		33.896	135.208	9219	JP
+gaucha do norte	Gaúcha do Norte		-13.242	-53.080	9181	BR
+itapebi	Itapebi		-15.969	-39.533	9174	BR
+pencoed	Pencoed		51.524	-3.500	9166	GB
+damrei phong	Damrei Phong		12.169	106.080	9130	KH
+радишани	Radishani	Радишани	42.061	21.448	9123	MK
+ибреси	Ibresi	Ибреси	55.301	47.038	9113	RU
+chandiman	Chandīman		30.732	76.899	9051	IN
+ільниця	Ilnytsia	Ільниця	48.357	23.076	9050	UA
+preutesti	Preuteşti		47.450	26.417	9048	RO
+chanco	Chanco		-35.737	-72.533	9003	CL
+memmelsdorf	Memmelsdorf		49.930	10.959	9001	DE
+mem martins	Mem Martins		38.794	-9.343	9000	PT
+オオタキ	Ōtaki	オオタキ	35.288	140.244	8982	JP
+chany	Chany		55.312	76.760	8923	RU
+chandrapur	Chandrapur		22.604	70.959	8906	IN
+ibirapua	Ibirapuã		-17.688	-40.109	8896	BR
+gullegem	Gullegem		50.843	3.205	8888	BE
+wetter	Wetter		50.903	8.724	8867	DE
+porec	Poreč		45.226	13.595	8841	HR
+poreba	Poręba		50.488	19.339	8718	PL
+чигирин	Chyhyryn	Чигирин	49.080	32.661	8664	UA
+changping	Changping		30.443	108.248	8580	CN
+itapua do oeste	Itapuã do Oeste		-9.186	-63.185	8548	BR
+itape	Itapé		-14.898	-39.421	8526	BR
+velyka berezovytsya	Velyka Berezovytsya		49.499	25.612	8391	UA
+chantonnay	Chantonnay		46.687	-1.051	8375	FR
+humboldt	Humboldt		35.820	-88.916	8313	US
+tiekou carrefour	Tiékou-Carrefour		6.359	-4.286	8265	CI
+lehurutshe	Lehurutshe		-25.481	25.965	8252	ZA
+humberston	Humberston		53.530	-0.025	8216	GB
+wasagu	Wasagu		11.376	5.795	8157	NG
+blama	Blama		7.875	-11.345	8146	SL
+carrara san giorgio	Carrara San Giorgio		45.293	11.818	8101	IT
+sheringham	Sheringham		52.941	1.209	8090	GB
+itapirapua	Itapirapuã		-15.823	-50.613	8007	BR
+beregovoy	Beregovoy		55.173	73.220	7961	RU
+pencahue	Pencahue		-35.393	-71.801	7924	CL
+chandler	Chandler		48.349	-64.679	7914	CA
+wettringen	Wettringen		52.209	7.319	7897	DE
+balsas	Balsas		-3.761	-79.824	7875	EC
+fuveau	Fuveau		43.456	5.561	7845	FR
+carryduff	Carryduff		54.518	-5.887	7798	GB
+chandrapada	Chandrapada		19.362	72.882	7750	IN
+changsheng	Changsheng		29.355	108.324	7739	CN
+нарынкол	Narynkol	Нарынкол	42.726	80.175	7731	KZ
+нарынқол	Narynkol	Нарынқол	42.726	80.175	7731	KZ
+changlingpi	Changlingpi		22.601	114.007	7721	CN
+velykyy bereznyy	Velykyy Bereznyy		48.893	22.461	7713	UA
+chandrapur	Chandrapur		21.708	83.235	7688	IN
+alkhan churt	Alkhan-Churt		43.352	44.787	7666	RU
+navalur	Nāvalūr		12.845	80.226	7610	IN
+teotitlan de flores magon	Teotitlán de Flores Magón		18.131	-97.069	7598	MX
+berehomet	Berehomet		48.171	25.330	7583	UA
+chantepie	Chantepie		48.088	-1.617	7560	FR
+bereznehuvate	Bereznehuvate		47.309	32.851	7552	UA
+murrells inlet	Murrells Inlet		33.551	-79.041	7547	US
+houdeng aimeries	Houdeng-Aimeries		50.481	4.145	7534	BE
+chantongia	Chantongia		26.546	94.686	7532	IN
+navasota	Navasota		30.388	-96.088	7476	US
+عصيرة الشمالية	‘Aşīrah ash Shamālīyah	عصيرة الشمالية	32.251	35.267	7475	PS
+ibirajuba	Ibirajuba		-8.581	-36.179	7344	BR
+грабово	Grabovo	Грабово	53.388	45.064	7303	RU
+churapcha	Churapcha		62.000	132.433	7280	RU
+sherbakul	Sherbakul’		54.631	72.397	7251	RU
+кипуче	Kypuche	Кипуче	48.441	38.732	7203	UA
+sabroom	Sabroom		23.002	91.724	7142	IN
+balsall common	Balsall Common		52.392	-1.650	7039	GB
+berezovo	Berëzovo		63.938	65.042	7034	RU
+withamsville	Withamsville		39.062	-84.288	7021	US
+chanal	Chanal		16.657	-92.257	7008	MX
+damrei choan khla	Damrei Choan Khla		12.693	104.899	6976	KH
+szklarska poreba	Szklarska Poręba		50.826	15.523	6970	PL
+verkhniye kigi	Verkhniye Kigi		55.408	58.601	6885	RU
+阿子滩	Azitan	阿子滩	34.709	103.313	6881	CN
+chandan hola	Chandan Hola		28.469	77.183	6780	IN
+ibiraiaras	Ibiraiaras		-28.370	-51.636	6776	BR
+kampong damrei	Kampong Damrei		12.114	106.077	6726	KH
+matnog	Matnog		12.588	124.088	6721	PH
+church hill	Church Hill		36.522	-82.713	6719	US
+sherburn in elmet	Sherburn in Elmet		53.795	-1.247	6657	GB
+sheragada	Sheragada		19.513	84.604	6653	IN
+nonouan	Nonouan		5.023	-6.372	6652	CI
+carrollton	Carrollton		43.459	-83.930	6583	US
+chanari	Chanāri		24.916	83.797	6569	IN
+berezanskaya	Berezanskaya		45.706	39.593	6568	RU
+рокитне	Rokytne	Рокитне	51.279	27.217	6521	UA
+рокитное	Rokytne	Рокитное	51.279	27.217	6521	UA
+sheremet yevskiy	Sheremet’yevskiy		55.976	37.494	6500	RU
+carry le rouet	Carry-le-Rouet		43.331	5.152	6434	FR
+poretskoye	Poretskoye		55.197	46.329	6420	RU
+ibirarema	Ibirarema		-22.817	-50.072	6385	BR
+carrazeda de anciaes	Carrazeda de Anciães		41.242	-7.307	6373	PT
+sabrosa	Sabrosa		41.267	-7.576	6361	PT
+engenheiro navarro	Engenheiro Navarro		-17.280	-43.950	6354	BR
+腴地	Yudi	腴地	29.003	108.915	6303	CN
+venustiano carranza	Venustiano Carranza		20.507	-97.668	6263	MX
+hasparren	Hasparren		43.384	-1.305	6250	FR
+changlang	Changlang		27.132	95.735	6236	IN
+bereznik	Berëznik		62.858	42.702	6218	RU
+teotlaltzingo	Teotlaltzingo		19.231	-98.501	6166	MX
+withernsea	Withernsea		53.731	0.032	6159	GB
+vito	Vito		10.903	123.515	6141	PH
+梨树乡	Lishu	梨树乡	30.664	108.748	6116	CN
+naval station guantanamo bay	Naval Station Guantanamo Bay		19.916	-75.144	6100	CU
+colonia venustiano carranza	Colonia Venustiano Carranza		32.230	-115.168	6098	MX
+sheridan	Sheridan		45.099	-123.395	6094	US
+praia da vitoria	Praia da Vitória		38.733	-27.067	6061	PT
+sheridan	Sheridan		39.647	-105.025	6039	US
+nikolo berezovka	Nikolo-Berëzovka		56.124	54.156	5981	RU
+trapeang chan	Trapeang Chan		12.472	104.410	5931	KH
+carrizo springs	Carrizo Springs		28.522	-99.861	5898	US
+balsthal	Balsthal		47.316	7.693	5863	CH
+hagley	Hagley		52.426	-2.128	5850	GB
+saint memmie	Saint-Memmie		48.952	4.384	5833	FR
+berentin	Berenţīn		27.283	57.224	5799	IR
+carrick on suir	Carrick-on-Suir		52.349	-7.413	5771	IE
+sherpura	Sherpura		21.714	72.972	5748	IN
+villa emilio carranza	Villa Emilio Carranza		19.970	-96.612	5727	MX
+belaya berezka	Belaya Berëzka		52.385	33.482	5716	RU
+bielou carrefour	Bielou-carrefour		8.541	-6.201	5710	CI
+saint arnoult en yvelines	Saint-Arnoult-en-Yvelines		48.571	1.940	5698	FR
+navas	Navàs		41.900	1.878	5696	ES
+porto dos gauchos	Porto dos Gaúchos		-11.535	-57.414	5690	BR
+gauchy	Gauchy		49.828	3.274	5676	FR
+balsic	Balsic		14.859	120.482	5661	PH
+beresti tazlau	Bereşti-Tazlău		46.467	26.667	5661	RO
+chandra	Chandra		-12.195	44.465	5645	KM
+pia	Pia		42.745	2.920	5640	FR
+chanar ladeado	Chañar Ladeado		-33.325	-62.037	5639	AR
+berezovyy	Berëzovyy		51.671	135.675	5633	RU
+chandigarh	Chandigarh		23.502	91.337	5607	IN
+carregal do sal	Carregal do Sal		40.433	-8.000	5600	PT
+chanal	Chanal		16.717	-92.400	5592	MX
+berezeni	Berezeni		46.376	28.148	5590	RO
+boncelles	Boncelles		50.571	5.536	5578	BE
+chandpur	Chāndpur		19.943	85.407	5565	IN
+nowdezh	Nowdezh		27.527	57.457	5562	IR
+bereblo	Béréblo		5.275	-7.463	5549	CI
+navarcles	Navarcles		41.752	1.904	5548	ES
+change	Changé		47.987	0.283	5546	FR
+воранава	Voronovo	Воранава	54.154	25.312	5532	BY
+carral	Carral		43.229	-8.355	5525	ES
+srpska crnja	Srpska Crnja		45.725	20.690	5467	RS
+barra de carrasco	Barra de Carrasco		-34.877	-56.030	5410	UY
+sherwood manor	Sherwood Manor		42.013	-72.564	5410	US
+vitor meireles	Vitor Meireles		-26.882	-49.835	5370	BR
+changsari	Chāngsāri		26.264	91.684	5354	IN
+sao jose da vitoria	São José da Vitória		-15.081	-39.338	5315	BR
+singhesar asthan	Singhesar Asthan		25.982	86.794	5298	IN
+مدينة الشمال	Madīnat ash Shamāl	مدينة الشمال	26.129	51.201	5267	QA
+مدینة الشمال	Madīnat ash Shamāl	مدینة الشمال	26.129	51.201	5267	QA
+change	Changé		48.099	-0.790	5245	FR
+улкен нарын	Ulken Naryn	Улкен Нарын	49.212	84.508	5236	KZ
+berezna	Berezna		51.578	31.787	5172	UA
+خربثا المصباح	Kharbathā al Mişbāḩ	خربثا المصباح	31.885	35.072	5141	PS
+survepalle bit ii	Survepalle Bit ? II		14.269	79.962	5129	IN
+bereni dialla	Béréni-Dialla		8.004	-6.861	5124	CI
+chandrapur baghicha	Chandrapur Baghicha		26.238	91.929	5106	IN
+bonchamp les laval	Bonchamp-lès-Laval		48.074	-0.702	5094	FR
+navas de san juan	Navas de San Juan		38.184	-3.316	5083	ES
+ibiracatu	Ibiracatu		-15.664	-44.164	5081	BR
+venustiano carranza	Venustiano Carranza		16.190	-91.927	5081	MX
+carrigtwohill	Carrigtwohill		51.908	-8.263	5080	IE
+carrickmacross	Carrickmacross		53.973	-6.719	5032	IE
+las navas del marques	Las Navas del Marqués		40.602	-4.334	5005	ES
+ابو سمبل	Abu Simbel	أبو سمبل	22.346	31.616	5000	EG
+kampung sungai penchala	Kampung Sungai Penchala		3.162	101.627	5000	MY
+nava bhildi	Nava Bhildi		24.191	72.006	4994	IN
+arnold	Arnold		40.580	-79.767	4988	US
+castelnuovo di garfagnana	Castelnuovo di Garfagnana		44.113	10.405	4983	IT
+sao teotonio	São Teotónio		37.513	-8.707	4936	PT
+зализное	Zalizne	Зализное	48.371	37.886	4928	UA
+colonia venustiano carranza	Colonia Venustiano Carranza		28.639	-100.557	4921	MX
+chanhe	Chanhe		33.537	105.657	4918	CN
+churra	Churra		38.023	-1.133	4875	ES
+радищево	Radishchevo	Радищево	52.852	47.864	4845	RU
+chandil	Chāndil		22.957	86.053	4839	IN
+الشملي	Ash Shamli	الشملي	26.858	40.329	4830	SA
+linkebeek	Linkebeek		50.768	4.337	4823	BE
+humboldt	Humboldt		52.200	-105.126	4822	CA
+اسلاماباد خشكه	Eslāmābād	اِسلامابادِ خُشكِه	35.626	51.299	4820	IR
+bereslavka	Bereslavka		48.625	44.045	4817	RU
+sheridan	Sheridan		34.307	-92.401	4812	US
+naval academy	Naval Academy		38.986	-76.488	4802	US
+changgui	Changgui		31.494	109.367	4770	CN
+carrick on shannon	Carrick-on-Shannon		53.947	-8.090	4743	IE
+churchill	Churchill		-38.308	146.414	4732	AU
+churumuco de morelos	Churumuco de Morelos		18.664	-101.648	4725	MX
+navalvillar de pela	Navalvillar de Pela		39.094	-5.468	4697	ES
+brou sur chantereine	Brou-sur-Chantereine		48.883	2.633	4682	FR
+santa cruz da vitoria	Santa Cruz da Vitória		-14.961	-39.812	4681	BR
+moeciu de jos	Moeciu de Jos		45.483	25.317	4680	RO
+bereldange	Béreldange		49.655	6.119	4665	LU
+flemington	Flemington		40.512	-74.859	4641	US
+sherman	Sherman		39.894	-89.605	4605	US
+humboldt	Humboldt		42.721	-94.215	4596	US
+carrollton	Carrollton		36.947	-76.561	4574	US
+la ferte gaucher	La Ferté-Gaucher		48.783	3.307	4567	FR
+cobleskill	Cobleskill		42.678	-74.485	4566	US
+incisa in val d arno	Incisa in Val d'Arno		43.655	11.449	4566	IT
+ingham	Ingham		-18.646	146.162	4557	AU
+تمرقره قوزی	Tamer-e Qarah Qūzī	تمرقره قوزی	37.498	55.500	4535	IR
+تمرقره قوزی علیا	Tamer-e Qarah Qūzī	تمرقره قوزی علیا	37.498	55.500	4535	IR
+تمره قره قوزی	Tamer-e Qarah Qūzī	تمره قره قوزی	37.498	55.500	4535	IR
+قره قوزی پايین	Tamer-e Qarah Qūzī	قره قوزی پائین	37.498	55.500	4535	IR
+قره قوزی	Tamer-e Qarah Qūzī	قَرِه قوزی	37.498	55.500	4535	IR
+church point	Church Point		30.403	-92.215	4521	US
+humbeek	Humbeek		50.968	4.380	4464	BE
+sao joao do itaperiu	São João do Itaperiú		-26.618	-48.768	4463	BR
+sham churasi	Shām Churāsi		31.500	75.749	4426	IN
+sao felix de balsas	São Félix de Balsas		-7.083	-44.813	4402	BR
+carrascal	Carrascal		9.370	125.949	4385	PH
+saint pierre de chandieu	Saint-Pierre-de-Chandieu		45.646	5.015	4357	FR
+teotitlan del valle	Teotitlán del Valle		17.030	-96.520	4357	MX
+beresti sat	Bereşti-Sat		46.100	27.883	4352	RO
+yad binyamin	Yad Binyamin		31.797	34.821	4338	IL
+itapirapua paulista	Itapirapuã Paulista		-24.574	-49.171	4306	BR
+beresford	Beresford		47.691	-65.699	4294	CA
+venustiano carranza	Venustiano Carranza		25.352	-102.957	4288	MX
+sherborn	Sherborn		42.239	-71.370	4273	US
+carrillos	Carrillos		10.029	-84.274	4258	CR
+navahermosa	Navahermosa		39.635	-4.470	4146	ES
+chancelade	Chancelade		45.206	0.665	4144	FR
+pashiya	Pashiya		58.432	58.256	4140	RU
+pore	Pore		5.728	-71.993	4133	CO
+churchville	Churchville		40.194	-75.004	4128	US
+arno	Arnö		58.727	17.023	4124	SE
+berezanka	Berezanka		46.852	31.385	4114	UA
+большие ржавки	Rzhavki	Большие Ржавки	56.016	37.227	4084	RU
+малые ржавки	Rzhavki	Малые Ржавки	56.016	37.227	4084	RU
+новые ржавки	Rzhavki	Новые Ржавки	56.016	37.227	4084	RU
+ржавки	Rzhavki	Ржавки	56.016	37.227	4084	RU
+阿克提坎墩	Aketikandun	阿克提坎墩	38.334	85.570	4081	CN
+church	Church		53.752	-2.391	4077	GB
+sabreguhe	Sabréguhé		6.295	-6.743	4054	CI
+carrancas	Carrancas		-21.488	-44.642	4049	BR
+jesus carranza	Jesús Carranza		17.435	-95.026	4023	MX
+babynino	Babynino		54.389	35.740	4009	RU
+خليج مكادى	Makadi Bay	خليج مكادى	26.991	33.900	4000	EG
+خليج مكادي	Makadi Bay	خليج مكادي	26.991	33.900	4000	EG
+san vito	San Vito		8.821	-82.971	3981	CR
+itapura	Itapura		-20.646	-51.509	3979	BR
+san felipe teotitlan	San Felipe Teotitlán		19.803	-98.702	3974	MX
+carroll valley	Carroll Valley		39.749	-77.383	3941	US
+arno	Arnö		60.117	18.633	3925	SE
+dewey humboldt	Dewey-Humboldt		34.530	-112.242	3894	US
+carrollton	Carrollton		38.681	-85.179	3886	US
+felipe carrillo puerto	Felipe Carrillo Puerto		20.137	-96.952	3877	MX
+survilliers	Survilliers		49.097	2.544	3869	FR
+arnold	Arnold		38.255	-120.351	3843	US
+sherman	Sherman		41.579	-73.496	3827	US
+santa maria texmelucan	Santa María Texmelucan		19.294	-98.538	3754	MX
+llosa de ranes	Llosa de Ranes		39.022	-0.538	3725	ES
+tijola	Tíjola		37.346	-2.433	3724	ES
+ibirapuita	Ibirapuitã		-28.625	-52.511	3723	BR
+sherwood	Sherwood		39.085	-84.361	3719	US
+pasha	Pasha		60.395	33.043	3718	RU
+balsorano	Balsorano		41.810	13.560	3705	IT
+church stretton	Church Stretton		52.538	-2.801	3698	GB
+yangon rubber chan	Yangon Rubber Chan		16.681	95.939	3687	MM
+itapiratins	Itapiratins		-8.384	-48.111	3679	BR
+tim	Tim		51.626	37.127	3673	RU
+berezove	Berezove		51.583	27.347	3670	UA
+canet d en berenguer	Canet d'En Berenguer		39.683	-0.217	3669	ES
+salitral de carrera	Salitral de Carrera		22.866	-102.083	3669	MX
+ita pasila	Itä-Pasila		60.199	24.940	3656	FI
+carrollton	Carrollton		39.358	-93.496	3638	US
+inubia paulista	Inúbia Paulista		-21.770	-50.962	3615	BR
+porto vitoria	Porto Vitória		-26.161	-51.232	3562	BR
+sabro	Sabro		56.213	10.034	3562	DK
+channel port aux basques	Channel-Port aux Basques		47.573	-59.138	3547	CA
+калчева	Kalcheva	Калчева	45.736	28.808	3536	UA
+калчево	Kalcheva	Калчево	45.736	28.808	3536	UA
+փոքր վեդի	Pokr Vedi	Փոքր Վեդի	39.903	44.603	3519	AM
+sussex inlet	Sussex Inlet		-35.157	150.585	3509	AU
+aime	Aime		45.556	6.650	3507	FR
+zouzoua	Zouzoua		6.558	-6.351	3505	CI
+chaniers	Chaniers		45.718	-0.558	3488	FR
+зализничное	Zaliznychne	Зализничное	45.749	28.614	3487	UA
+cigales	Cigales		41.758	-4.698	3482	ES
+carracedelo	Carracedelo		42.556	-6.733	3481	ES
+bal shavik	Bal’shavik		54.004	27.567	3470	BY
+радица крыловка	Raditsa-Krylovka	Радица-Крыловка	53.316	34.358	3443	RU
+las navas	Las Navas		12.339	125.031	3415	PH
+humboldt hill	Humboldt Hill		40.726	-124.190	3414	US
+san vito	San Vito		39.441	9.541	3396	IT
+berevoesti	Berevoeşti		45.233	24.917	3385	RO
+chandler	Chandler		38.042	-87.368	3385	US
+beresti bistrita	Bereşti-Bistriţa		46.717	26.833	3377	RO
+carrasco bonito	Carrasco Bonito		-5.322	-48.035	3362	BR
+rignano sull arno	Rignano sull'Arno		43.721	11.452	3343	IT
+san vito romano	San Vito Romano		41.880	12.978	3337	IT
+otera	Ōtera		37.558	139.988	3322	JP
+srpski itebej	Srpski Itebej		45.567	20.713	3281	RS
+vitoria das missoes	Vitória das Missões		-28.351	-54.496	3260	BR
+chandrai	Chandrai		25.428	72.940	3249	IN
+okemah	Okemah		35.433	-96.305	3247	US
+cigand	Cigánd		48.256	21.892	3245	HU
+зрновци	Zrnovci	Зрновци	41.855	22.445	3236	MK
+balsareny	Balsareny		41.863	1.874	3233	ES
+san vito di leguzzano	San Vito di Leguzzano		45.685	11.389	3218	IT
+bereshneh	Bereshneh		30.206	52.038	3196	IR
+tea tree gully	Tea Tree Gully		-34.817	138.733	3188	AU
+damrei slab	Damrei Slab		12.902	104.693	3181	KH
+srae chan	Srae Chan		11.983	104.375	3180	KH
+chandler	Chandler		35.702	-96.881	3175	US
+carrubazza motta	Carrubazza-Motta		37.553	15.108	3170	IT
+ponce inlet	Ponce Inlet		29.096	-80.937	3157	US
+changqiao	Changqiao		26.821	118.844	3150	CN
+chantraine	Chantraine		48.172	6.435	3140	FR
+sherburn	Sherburn		54.776	-1.505	3140	GB
+carrollton	Carrollton		40.573	-81.086	3137	US
+carru	Carrù		44.480	7.872	3134	IT
+el carrizal grande	El Carrizal Grande		20.706	-101.306	3113	MX
+carre	Carrè		45.749	11.458	3110	IT
+channel islands beach	Channel Islands Beach		34.158	-119.223	3103	US
+beresfield	Beresfield		-32.800	151.650	3102	AU
+ржавинцы	Rzhavyntsi	Ржавинцы	48.507	26.077	3079	UA
+ржавинці	Rzhavyntsi	Ржавинці	48.507	26.077	3079	UA
+changata	Changata		18.273	-100.585	3068	MX
+sherrill	Sherrill		43.074	-75.598	3066	US
+bereznyky	Bereznyky		48.511	23.222	3055	UA
+pitangueiras	Pitangueiras		-23.231	-51.586	3046	BR
+carronshore	Carronshore		56.031	-3.783	3040	GB
+ranerou	Ranérou		15.300	-13.967	3027	SN
+now deh e malek	Now Deh-e Malek		36.883	54.652	3026	IR
+bereman	Béréman		8.397	-6.762	3024	CI
+solbiate arno	Solbiate Arno		45.720	8.814	3016	IT
+navalquejigo	Navalquejigo		40.607	-4.050	3000	ES
+słonsk	Słońsk		52.563	14.805	3000	PL
+now deh e khanduz	Now Deh-e Khāndūz		37.076	55.263	2989	IR
+churchill	Churchill		40.438	-79.843	2979	US
+rankin inlet	Rankin Inlet		62.809	-92.085	2975	CA
+hickory withe	Hickory Withe		35.244	-89.589	2973	US
+onca de pitangui	Onça de Pitangui		-19.730	-44.807	2969	BR
+doctor domingo chanona	Doctor Domingo Chanona		16.346	-93.417	2962	MX
+arnold	Arnold		46.880	-92.090	2960	US
+chandler	Chandler		32.308	-95.480	2949	US
+chanceaux sur choisille	Chanceaux-sur-Choisille		47.471	0.705	2944	FR
+sheridan	Sheridan		40.135	-86.221	2934	US
+navarres	Navarrés		39.102	-0.695	2929	ES
+beresti	Berești		46.100	27.883	2916	RO
+le tignet	Le Tignet		43.640	6.846	2909	FR
+hichan	Hīchān		26.351	60.075	2905	IR
+czudec	Czudec		49.945	21.841	2900	PL
+flemingsburg	Flemingsburg		38.422	-83.734	2894	US
+berezovo	Berezovo		48.300	23.479	2885	UA
+dziuche	Dziuche		19.897	-88.809	2870	MX
+sherwood	Sherwood		44.174	-88.260	2865	US
+tisdale	Tisdale		52.850	-104.051	2862	CA
+astheim	Astheim		49.936	8.382	2850	DE
+carrillo puerto	Carrillo Puerto		19.094	-90.523	2829	MX
+due carrare	Due Carrare		45.292	11.824	2829	IT
+matnog	Matnog		14.067	122.933	2822	PH
+barrow upon humber	Barrow upon Humber		53.675	-0.381	2820	GB
+haspres	Haspres		50.258	3.417	2812	FR
+خربثا بني حارث	Kharbathā Banī Ḩārith	خربثا بني حارث	31.945	35.072	2808	PS
+berestya	Berestya		51.528	26.545	2807	UA
+deh mir	Deh Mīr		27.194	60.424	2803	IR
+aka chantier	Aka-Chantier		5.675	-3.329	2798	CI
+horishni sherivtsi	Horishni Sherivtsi		48.398	25.948	2793	UA
+vista gaucha	Vista Gaúcha		-27.289	-53.703	2783	BR
+tuod	Tuod		8.343	124.354	2778	PH
+beremend	Beremend		45.791	18.433	2775	HU
+cigaras	Cigaras		14.227	121.430	2775	PH
+velyki berehy	Velyki Berehy		48.232	22.746	2766	UA
+los navalmorales	Los Navalmorales		39.725	-4.642	2759	ES
+los navalucillos	Los Navalucillos		39.667	-4.642	2748	ES
+sheridan	Sheridan		41.530	-88.680	2743	US
+san vito lo capo	San Vito Lo Capo		38.174	12.736	2730	IT
+carrabelle	Carrabelle		29.853	-84.664	2729	US
+vitomiresti	Vitomireşti		44.867	24.400	2678	RO
+carrillo puerto	Carrillo Puerto		15.011	-92.195	2676	MX
+carrion de calatrava	Carrión de Calatrava		39.019	-3.817	2669	ES
+colonia venustiano carranza	Colonia Venustiano Carranza		19.400	-98.058	2665	MX
+nava de la asuncion	Nava de la Asunción		41.156	-4.488	2662	ES
+el carril	El Carril		18.449	-70.028	2643	DO
+macuilxochitl de artigas carranza	Macuilxóchitl de Artigas Carranza		17.016	-96.540	2633	MX
+ytre arna	Ytre Arna		60.462	5.433	2626	NO
+hman pin	Hman Pin		26.022	95.756	2616	MM
+berekua	Berekua		15.233	-61.317	2608	DM
+gullhaug	Gullhaug		59.501	10.252	2604	NO
+churintzio	Churintzio		20.151	-102.066	2592	MX
+carrizo de la ribera	Carrizo de la Ribera		42.584	-5.829	2581	ES
+memmingerberg	Memmingerberg		47.988	10.223	2579	DE
+gullane	Gullane		56.037	-2.828	2570	GB
+san jeronimo bonchete	San Jerónimo Bonchete		19.631	-99.949	2564	MX
+carrizales	Carrizales		18.482	-66.790	2556	PR
+carron	Carron		56.026	-3.793	2530	GB
+carriedo	Carriedo		16.031	120.755	2524	PH
+poreba spytkowska	Poręba Spytkowska		49.940	20.554	2500	PL
+carranque	Carranque		40.170	-3.901	2494	ES
+arnot	Arnót		48.131	20.858	2493	HU
+navatat	Navatat		15.850	120.391	2493	PH
+el carrizalito	El Carrizalito		20.703	-101.325	2492	MX
+рокитне	Rokytne	Рокитне	48.330	26.190	2468	UA
+itapora do tocantins	Itaporã do Tocantins		-8.571	-48.689	2464	BR
+berezayka	Berezayka		57.988	33.904	2432	RU
+carrollton	Carrollton		39.302	-90.407	2429	US
+changtun	Changtun		39.443	117.071	2415	CN
+nono	Nono		-31.797	-65.003	2408	AR
+navacerrada	Navacerrada		40.729	-4.017	2402	ES
+carrillo puerto	Carrillo Puerto		22.431	-97.964	2388	MX
+berehove	Berehove		45.097	35.436	2377	UA
+changar talai	Changar Talai		31.453	76.523	2372	IN
+krasnyy bereg	Krasnyy Bereg		53.329	30.193	2359	BY
+saint marc des carrieres	Saint-Marc-des-Carrières		46.683	-72.049	2358	CA
+carrion de los condes	Carrión de los Condes		42.341	-4.601	2350	ES
+sheragul	Sheragul		54.462	100.910	2350	RU
+el pital	El Pital		20.157	-96.898	2346	MX
+ko chang tai	Ko Chang Tai		12.002	102.373	2346	TH
+navas del rey	Navas del Rey		40.386	-4.251	2342	ES
+秩父別町	Chippubetsu	秩父別町	43.767	141.967	2329	JP
+carrapateira	Carrapateira		-7.039	-38.344	2312	BR
+beregazzo con figliaro	Beregazzo con Figliaro		45.781	8.944	2310	IT
+carrion de los cespedes	Carrión de los Céspedes		37.370	-6.329	2285	ES
+paredes de nava	Paredes de Nava		42.154	-4.692	2274	ES
+linkou	Linkou		26.248	109.864	2270	CN
+effort	Effort		40.939	-75.435	2269	US
+carrena	Carreña		43.317	-4.846	2262	ES
+נילי	Nili	נִילִי	31.964	35.049	2262	IL
+nebikon	Nebikon		47.192	7.978	2241	CH
+carrara pontenuovo	Carrara-Pontenuovo		41.540	12.955	2235	IT
+navalcan	Navalcán		40.067	-5.083	2227	ES
+chan cenote	Chan Cenote		20.992	-87.785	2225	MX
+iribafla	Iribafla		6.730	-6.118	2219	CI
+dzonot carretero	Dzonot Carretero		21.403	-87.878	2184	MX
+bere alston	Bere Alston		50.482	-4.190	2164	GB
+el carreton	El Carretón		21.630	-100.981	2161	MX
+rio chancala	Río Chancalá		17.335	-91.684	2156	MX
+churchill	Churchill		41.162	-80.665	2149	US
+bereguardo	Bereguardo		45.257	9.027	2146	IT
+babyn	Babyn		48.525	26.857	2143	UA
+lundin links	Lundin Links		56.214	-2.952	2124	GB
+navaconcejo	Navaconcejo		40.177	-5.831	2121	ES
+navaluenga	Navaluenga		40.411	-4.709	2118	ES
+nava del rey	Nava del Rey		41.330	-5.081	2110	ES
+churipitzeo	Churipitzeo		20.412	-101.744	2105	MX
+chanas	Chanas		45.319	4.818	2104	FR
+carriedo	Carriedo		12.934	124.105	2091	PH
+santo stefano carraie	Santo Stefano-Carraie		44.315	12.186	2091	IT
+navajo	Navajo		36.946	-107.063	2087	US
+brisas del carrizal	Brisas del Carrizal		18.016	-92.971	2085	MX
+churs	Chūrs		38.830	45.035	2081	IR
+sainte anne de sabrevois	Sainte-Anne-de-Sabrevois		45.207	-73.230	2074	CA
+arnoldstein	Arnoldstein		46.546	13.710	2072	AT
+carrington	Carrington		47.450	-99.126	2072	US
+bayou gauche	Bayou Gauche		29.787	-90.413	2071	US
+arno	Arno		7.067	171.554	2068	MH
+san francisco del chanar	San Francisco del Chañar		-29.788	-63.944	2067	AR
+pital	Pital		10.451	-84.274	2046	CR
+wettin	Wettin		51.586	11.806	2046	DE
+las navajas	Las Navajas		20.532	-103.680	2037	MX
+churchville	Churchville		43.104	-77.884	2032	US
+carrizal	Carrizal		20.596	-97.257	2019	MX
+felipe carrillo puerto	Felipe Carrillo Puerto		24.333	-104.011	2019	MX
+linkhout	Linkhout		50.968	5.137	2019	BE
+san vito chietino	San Vito Chietino		42.290	14.443	2009	IT
+gullu	Güllü		38.271	29.105	2000	TR
+pitampura	Pitampura		28.690	77.131	2000	IN
+balsorano nuovo	Balsorano Nuovo		41.809	13.561	1992	IT
+bagnolo san vito	Bagnolo San Vito		45.089	10.877	1991	IT
+мислешево	Mislesevo	Мислешево	41.185	20.709	1988	MK
+vitorchiano	Vitorchiano		42.466	12.172	1982	IT
+beresford	Beresford		43.081	-96.774	1976	US
+berezova rudka	Berezova Rudka		50.316	32.233	1971	UA
+chanar punco	Chañar Punco		-26.725	-66.072	1966	AR
+ranea	Råneå		65.855	22.291	1966	SE
+porech ye rybnoye	Porech’ye-Rybnoye		57.098	39.384	1949	RU
+chanteloup en brie	Chanteloup-en-Brie		48.855	2.739	1943	FR
+lehututu	Lehututu		-23.915	21.830	1942	BW
+itapuca	Itapuca		-28.780	-52.172	1937	BR
+pen clawdd	Pen-clawdd		51.640	-4.099	1935	GB
+berehuifalu	Berehuifalu		48.283	22.817	1926	UA
+navarre	Navarre		40.724	-81.522	1922	US
+carranco	Carranco		21.820	-101.097	1918	MX
+hrochuv tynec	Hrochův Týnec		49.959	15.911	1899	CZ
+el chante	El Chante		19.718	-104.201	1880	MX
+sesquile	Sesquilé		5.045	-73.797	1876	CO
+poreba wielka	Poręba Wielka		50.011	19.284	1858	PL
+humboldt	Humboldt		37.811	-95.437	1856	US
+changi village	Changi Village		1.390	103.987	1850	SG
+emilio carranza	Emilio Carranza		24.103	-103.667	1849	MX
+chantal	Chantal		18.202	-73.890	1848	HT
+gaucin	Gaucín		36.518	-5.316	1847	ES
+santa lucia teotepec	Santa Lucía Teotepec		16.143	-97.209	1844	MX
+sabran	Sabran		44.151	4.548	1841	FR
+withcott	Withcott		-27.554	152.024	1821	AU
+радивоновка	Radyvonivka	Радивоновка	46.659	35.249	1809	UA
+радивонівка	Radyvonivka	Радивонівка	46.659	35.249	1809	UA
+changchi	Changchi		32.164	106.658	1800	CN
+churubusco	Churubusco		41.231	-85.319	1795	US
+vitoria brasil	Vitória Brasil		-20.197	-50.484	1794	BR
+satolas et bonce	Satolas-et-Bonce		45.694	5.130	1781	FR
+pencin	Pěnčín		50.688	15.236	1769	CZ
+manzana sexta parte centro	Manzana Sexta Parte Centro		19.527	-99.605	1759	MX
+kokkini chani	Kokkíni Cháni		35.328	25.258	1755	GR
+hoviksnas	Höviksnäs		58.033	11.767	1750	SE
+el balsamo	El Bálsamo		15.067	-87.467	1741	HN
+garfield	Garfield		-38.090	145.675	1738	AU
+دیلمان	Deylamān	دیلمان	36.889	49.906	1729	IR
+el carrizo	El Carrizo		16.254	-98.031	1723	MX
+arnold line	Arnold Line		31.335	-89.373	1719	US
+linkuva	Linkuva		56.086	23.971	1719	LT
+pont l abbe d arnoult	Pont-l'Abbé-d'Arnoult		45.828	-0.875	1716	FR
+burnt church	Burnt Church		47.199	-65.140	1715	CA
+nuevo balsas	Nuevo Balsas		18.033	-99.759	1711	MX
+zouzousso ii	Zouzousso II		7.820	-7.652	1707	CI
+navalagamella	Navalagamella		40.469	-4.123	1700	ES
+garfield	Garfield		30.187	-97.558	1698	US
+berezivka	Berezivka		49.907	36.066	1695	UA
+wettolsheim	Wettolsheim		48.058	7.298	1687	FR
+berendeyevo	Berendeyevo		56.601	39.022	1676	RU
+carrillo puerto	Carrillo Puerto		20.419	-97.179	1673	MX
+saint sorlin en valloire	Saint-Sorlin-en-Valloire		45.288	4.949	1669	FR
+channel lake	Channel Lake		42.479	-88.138	1664	US
+chanteheux	Chanteheux		48.597	6.528	1664	FR
+δοκιμιο	Dhokímion	Δοκίμιο	38.614	21.381	1664	GR
+δοκιμιον	Dhokímion	Δοκίμιον	38.614	21.381	1664	GR
+chancy	Chancy		46.150	5.972	1653	CH
+changsha	Changsha		28.688	105.990	1653	CN
+navajo	Navajo		35.900	-109.034	1645	US
+gullbrandstorp	Gullbrandstorp		56.700	12.733	1642	SE
+habanero 1ra seccion venustiano carranza	Habanero 1ra. Sección (Venustiano Carranza)		17.968	-93.328	1641	MX
+itape	Itapé		-25.852	-56.614	1641	PY
+navassa	Navassa		34.255	-78.007	1636	US
+geysdorp	Geysdorp		-26.537	25.303	1635	ZA
+berestechko	Berestechko		50.360	25.111	1634	UA
+church hill	Church Hill		40.682	-77.599	1627	US
+carrier mills	Carrier Mills		37.684	-88.633	1625	US
+mount carroll	Mount Carroll		42.095	-89.978	1620	US
+san vito sullo ionio	San Vito Sullo Ionio		38.707	16.409	1619	IT
+berezivka	Berezivka		49.442	35.701	1618	UA
+el pitahayo	El Pitahayo		16.532	-98.527	1617	MX
+navarrete	Navarrete		21.649	-105.115	1603	MX
+axuxco	Axuxco		18.230	-97.207	1598	MX
+malyy bereznyy	Malyy Bereznyy		48.860	22.445	1597	UA
+balsham	Balsham		52.132	0.316	1591	GB
+velilla del rio carrion	Velilla del Río Carrión		42.826	-4.846	1591	ES
+atzendorf	Atzendorf		51.920	11.599	1586	DE
+la candelaria teotlalpan	La Candelaria Teotlalpan		19.333	-98.226	1585	MX
+vis	Vis		43.062	16.183	1582	HR
+texmola	Texmola		18.940	-97.244	1581	MX
+ocotlan de venustiano carranza	Ocotlán de Venustiano Carranza		18.791	-97.669	1577	MX
+navar	Navār		35.349	49.056	1574	IR
+радисне	Radisne	Радисне	47.000	30.339	1574	UA
+beregsau mare	Beregsău Mare		45.759	21.027	1571	RO
+santa maria navarrese	Santa Maria Navarrese		39.990	9.684	1569	IT
+gullspang	Gullspång		58.986	14.096	1568	SE
+bereina	Bereina		-8.632	146.507	1565	PG
+carrizosa	Carrizosa		38.842	-2.993	1556	ES
+pond inlet	Pond Inlet		72.699	-77.960	1555	CA
+shershentsi	Shershentsi		47.988	29.009	1555	UA
+emilio carranza santa cruz	Emilio Carranza (Santa Cruz)		19.713	-97.653	1554	MX
+ndayakro	Ndayakro		6.729	-4.553	1551	CI
+san vito	San Vito		46.463	12.206	1548	IT
+san vito	San Vito		45.755	11.916	1543	IT
+alnys	Alnyş		37.261	62.385	1539	TM
+humber arm south	Humber Arm South		49.009	-58.135	1537	CA
+zaziwil	Zäziwil		46.902	7.662	1535	CH
+south witham	South Witham		52.765	-0.628	1533	GB
+pencuyut	Pencuyut		20.293	-89.289	1524	MX
+carrilobo	Carrilobo		-31.874	-63.117	1522	AR
+ახალი ათონი	Akhali Atoni	ახალი ათონი	43.084	40.819	1518	GE
+churuquita grande	Churuquita Grande		8.599	-80.271	1518	PA
+chandul	Chandul		22.669	88.107	1512	IN
+krutyi bereh	Krutyi Bereh		49.620	34.597	1510	UA
+venustiano carranza	Venustiano Carranza		19.011	-104.110	1503	MX
+teotlalco	Teotlalco		18.469	-98.778	1502	MX
+harina pashdal bar	Harina Pashdal Bar		21.902	87.706	1500	IN
+sherwood content	Sherwood Content		18.391	-77.628	1499	JM
+navariia	Navariia		49.750	23.927	1493	UA
+navas del madrono	Navas del Madroño		39.623	-6.653	1491	ES
+chanonat	Chanonat		45.693	3.094	1487	FR
+pencaitland	Pencaitland		55.907	-2.895	1480	GB
+جورة الشمعة	Jūrat ash Sham‘ah	جورة الشمعة	31.651	35.170	1472	PS
+balsamo oriental	Bálsamo Oriental		15.483	-86.333	1465	HN
+monte san vito	Monte San Vito		43.601	13.268	1459	IT
+مدينة الحق	Madīnat al Ḩaqq	مدينة الحق	17.178	54.386	1451	OM
+sherston	Sherston		51.572	-2.213	1449	GB
+moeche	Moeche		43.550	-8.017	1445	ES
+beresti	Berești		46.203	27.145	1435	RO
+navas de oro	Navas de Oro		41.196	-4.438	1435	ES
+changy les bois	Changy-les-Bois		47.858	2.685	1434	FR
+hrochot	Hrochoť		48.656	19.313	1433	SK
+san romano in garfagnana	San Romano in Garfagnana		44.169	10.347	1432	IT
+berezotocha	Berezotocha		50.067	33.136	1430	UA
+bereketli zaman	Bereketli zaman		37.799	58.710	1429	TM
+san andres teotilalpam	San Andrés Teotilalpam		17.954	-96.656	1429	MX
+зализниця	Zaliznytsia	Зализниця	51.695	25.572	1423	UA
+секретарка	Sekretarka	Секретарка	48.051	30.525	1422	UA
+chandon	Chandon		46.149	4.214	1413	FR
+gockhausen	Gockhausen		47.381	8.600	1411	CH
+dil sher brohi	Dil Sher Brohi		28.045	68.071	1400	PK
+kodra	Kodra		50.595	29.559	1399	UA
+carrozziere	Carrozziere		37.038	15.272	1394	IT
+sabres	Sabres		44.149	-0.741	1393	FR
+jesus carranza rancho de jesus	Jesús Carranza (Rancho de Jesús)		18.945	-99.631	1382	MX
+san vito al mantico	San Vito al Mantico		45.472	10.892	1380	IT
+churchill	Churchill		51.343	-2.783	1378	GB
+chantome	Chantôme		46.411	1.556	1372	FR
+livre sur changeon	Livré-sur-Changeon		48.219	-1.344	1366	FR
+eguzon chantome	Éguzon-Chantôme		46.450	1.583	1362	FR
+sherkaly	Sherkaly		62.758	65.475	1361	RU
+deaj	Deaj		46.347	24.402	1359	RO
+church fenton	Church Fenton		53.826	-1.219	1357	GB
+churovichi	Churovichi		52.169	31.993	1349	RU
+atzeneta d albaida	Atzeneta d'Albaida		38.833	-0.500	1344	ES
+flemington	Flemington		41.126	-77.472	1339	US
+sherburne	Sherburne		42.678	-75.499	1332	US
+pencran	Pencran		48.438	-4.234	1330	FR
+gullubahce	Güllübahçe		37.666	27.320	1324	TR
+styrso	Styrsö		57.616	11.786	1324	SE
+san vito cerreto	San Vito-Cerreto		44.023	10.172	1311	IT
+berekhya	Berekhya		31.669	34.626	1308	IL
+berezovka	Berezovka		45.575	33.344	1308	UA
+berezova luka	Berezova Luka		50.273	33.728	1305	UA
+bere regis	Bere Regis		50.754	-2.216	1304	GB
+boncourt	Boncourt		47.495	7.013	1304	CH
+chanteloup	Chanteloup		47.966	-1.615	1304	FR
+saint arnoult	Saint-Arnoult		49.527	0.671	1301	FR
+venustiano carranza	Venustiano Carranza		16.896	-93.005	1301	MX
+грабове	Hrabove	Грабове	48.023	29.036	1293	UA
+грабово	Hrabove	Грабово	48.023	29.036	1293	UA
+berestove	Berestove		48.757	38.246	1278	UA
+нои ніколаифельд	Berestove	Ной-Ніколайфельд	48.757	38.246	1278	UA
+navailles angos	Navailles-Angos		43.414	-0.342	1276	FR
+navarrenx	Navarrenx		43.322	-0.760	1275	FR
+saint carreuc	Saint-Carreuc		48.398	-2.732	1274	FR
+ts inubani	Ts’inubani		41.701	45.012	1274	GE
+nonoava	Nonoava		27.472	-106.735	1272	MX
+chanteau	Chanteau		47.967	1.971	1268	FR
+вергулевка	Verhulivka	Вергулёвка	48.396	38.492	1267	UA
+вергулівка	Verhulivka	Вергулівка	48.396	38.492	1267	UA
+maskall	Maskall		17.878	-88.312	1260	BZ
+puerto de carroza	Puerto de Carroza		20.897	-100.411	1260	MX
+venustiano carranza	Venustiano Carranza		24.472	-104.626	1259	MX
+campo carretero	Campo Carretero		30.771	-110.855	1252	MX
+petit nado	Petit-Nado		4.762	-6.808	1252	CI
+ranelagh	Ranelagh		-43.010	147.038	1249	AU
+el pitahayal	El Pitahayal		25.470	-108.367	1248	MX
+cementeras del pital	Cementeras del Pital		20.177	-96.896	1247	MX
+подплеша	Pidplesha	Подплеша	48.131	23.800	1244	UA
+berezovka	Berëzovka		52.351	85.827	1243	RU
+chanu	Chanu		48.729	-0.676	1238	FR
+sheridan	Sheridan		38.980	-121.376	1238	US
+arnolds park	Arnolds Park		43.373	-95.124	1234	US
+changra	Changra		0.350	6.687	1224	ST
+san cristobal los nava	San Cristóbal los Nava		18.995	-97.832	1219	MX
+churwalden	Churwalden		46.781	9.544	1214	CH
+chanac	Chanac		44.466	3.343	1212	FR
+marina di san vito	Marina di San Vito		42.305	14.448	1204	IT
+sherburn hill	Sherburn Hill		54.773	-1.480	1202	GB
+carraia	Carraia		43.895	11.182	1201	IT
+balsa	Balşa		46.033	23.117	1200	RO
+carrizalillo	Carrizalillo		17.850	-99.713	1200	MX
+ejido la pitahaya santo domingo	Ejido la Pitahaya (Santo Domingo)		21.606	-100.761	1197	MX
+chantenay saint imbert	Chantenay-Saint-Imbert		46.733	3.183	1190	FR
+santa cruz texmalaquilla	Santa Cruz Texmalaquilla		18.943	-97.287	1190	MX
+sherwood shores	Sherwood Shores		33.852	-96.818	1190	US
+bals	Balș		47.296	26.979	1187	RO
+berezan	Berezan		46.569	30.430	1186	UA
+sherborne st john	Sherborne St John		51.297	-1.114	1186	GB
+уляп	Ulyap	Уляп	45.054	39.947	1186	RU
+south gull lake	South Gull Lake		42.388	-85.397	1182	US
+navalmanzano	Navalmanzano		41.216	-4.256	1179	ES
+poreba	Poręba		49.796	20.017	1178	PL
+ζιδομιστα	Próti	Ζιδομίστα	40.944	24.001	1176	GR
+navalperal de pinares	Navalperal de Pinares		40.594	-4.411	1174	ES
+kelpen oler	Kelpen-Oler		51.218	5.826	1170	NL
+dayna	Daýna		38.192	57.007	1161	TM
+nebian	Nébian		43.606	3.431	1160	FR
+carreira	Carreira		39.868	-8.854	1159	PT
+witheridge	Witheridge		50.917	-3.704	1158	GB
+felipe carrillo puerto	Felipe Carrillo Puerto		21.132	-104.861	1154	MX
+sherpur	Sherpur		31.043	75.594	1152	IN
+bereznyaki	Bereznyaki		56.937	103.585	1149	RU
+κατω ποζαρ	Loutráki	Κάτω Πόζαρ	40.971	21.947	1146	GR
+ποζαρ	Loutráki	Ποζάρ	40.971	21.947	1146	GR
+wetterzeube	Wetterzeube		51.000	12.017	1145	DE
+churuquita chiquita	Churuquita Chiquita		8.573	-80.277	1142	PA
+vitove	Vitove		49.106	32.751	1138	UA
+opijnen	Opijnen		51.829	5.299	1135	NL
+chancenay	Chancenay		48.670	4.987	1131	FR
+church rock	Church Rock		35.534	-108.600	1128	US
+nova berezivka	Nova Berezivka		49.890	36.101	1128	UA
+заливне	Sukholuzhzhia	Заливне	46.217	30.264	1127	UA
+рокитне	Rokytne	Рокитне	49.142	33.531	1124	UA
+preuilly sur claise	Preuilly-sur-Claise		46.854	0.930	1122	FR
+blamont	Blamont		47.385	6.848	1121	FR
+barrio el boncho	Barrio el Boncho		19.426	-100.106	1114	MX
+alberto carrera torres	Alberto Carrera Torres		21.772	-101.012	1109	MX
+uad damran	Uad Damran		27.462	-12.992	1108	EH
+pencader	Pencader		52.001	-4.266	1107	GB
+maskinonge	Maskinongé		46.229	-73.019	1105	CA
+nuille sur vicoin	Nuillé-sur-Vicoin		47.985	-0.783	1103	FR
+ahillones	Ahillones		38.267	-5.850	1101	ES
+carruba	Carruba		37.691	15.188	1099	IT
+зализничне	Zaliznychne	Зализничне	47.649	36.167	1099	UA
+зализнични	Zaliznychne	Зализнични	47.649	36.167	1099	UA
+зализничное	Zaliznychne	Зализничное	47.649	36.167	1099	UA
+churt	Churt		51.136	-0.775	1098	GB
+venustiano carranza pena blanca	Venustiano Carranza (Peña Blanca)		17.642	-94.754	1097	MX
+הרדוף	Harduf	הַרְדּוּף	32.763	35.175	1095	IL
+le luart	Le Luart		48.070	0.587	1093	FR
+san vito	San Vito		44.558	10.974	1091	IT
+carriage club	Carriage Club		39.532	-104.901	1090	US
+dehmolla	Dehmollā		36.275	54.762	1090	IR
+sherburn	Sherburn		43.652	-94.727	1089	US
+carrillo	Carrillo		23.206	-102.985	1088	MX
+san vito	San Vito		45.419	11.962	1086	IT
+saint meme les carrieres	Saint-Même-les-Carrières		45.644	-0.142	1084	FR
+san vito al torre	San Vito al Torre		45.896	13.376	1083	IT
+el carrizal	El Carrizal		22.341	-101.168	1081	MX
+felipe carrillo puerto	Felipe Carrillo Puerto		19.399	-97.855	1081	MX
+chanchen primero	Chanchen Primero		20.401	-87.968	1078	MX
+paso carretas	Paso Carretas		18.920	-97.252	1074	MX
+half berebi	Half Berebi		4.559	-7.028	1072	CI
+saint sorlin en bugey	Saint-Sorlin-en-Bugey		45.886	5.367	1067	FR
+llanera de ranes	Llanera de Ranes		38.995	-0.575	1059	ES
+pitaru	Pitaru		44.591	25.584	1059	RO
+berezivske	Berezivske		50.007	35.959	1057	UA
+chantelle	Chantelle		46.238	3.153	1056	FR
+sahuaral de otero	Sahuaral de Otero		26.884	-109.733	1055	MX
+секретаревка	Sekretarivka	Секретаревка	46.660	30.283	1054	UA
+секретарівка	Sekretarivka	Секретарівка	46.660	30.283	1054	UA
+tha min chan	Tha Min Chan		16.488	96.238	1045	MM
+bailly carrois	Bailly-Carrois		48.580	2.990	1044	FR
+changis sur marne	Changis-sur-Marne		48.958	3.022	1038	FR
+el carricito	El Carricito		25.975	-108.932	1036	MX
+felipe carrillo puerto	Felipe Carrillo Puerto		19.897	-101.038	1029	MX
+kampung batu sembilan luar	Kampung Batu Sembilan Luar		4.349	103.394	1028	MY
+pashkivtsi	Pashkivtsi		48.394	26.482	1027	UA
+porepunkah	Porepunkah		-36.696	146.910	1024	AU
+sheriff hutton	Sheriff Hutton		54.089	-1.006	1019	GB
+chanos curson	Chanos-Curson		45.061	4.924	1018	FR
+berente	Berente		48.233	20.667	1017	HU
+la cruz y carrizal	La Cruz y Carrizal		19.827	-99.418	1015	MX
+east gull lake	East Gull Lake		46.408	-94.356	1011	US
+sherrills ford	Sherrills Ford		35.620	-80.986	1007	US
+tozihuic	Tozihuic		19.251	-97.097	1006	MX
+beregazzo	Beregazzo		45.770	8.959	1005	IT
+navaleno	Navaleno		41.838	-3.004	997	ES
+balsam lake	Balsam Lake		45.452	-92.455	991	US
+beretinec	Beretinec		46.250	16.300	988	HR
+carrollton	Carrollton		33.262	-88.095	988	US
+san vito di fagagna	San Vito di Fagagna		46.091	13.066	959	IT
+sherington	Sherington		52.112	-0.700	954	GB
+nava	Nava		45.762	9.363	949	IT
+carrizozo	Carrizozo		33.642	-105.877	941	US
+nava de arevalo	Nava de Arévalo		40.978	-4.776	934	ES
+otero de herreros	Otero de Herreros		40.820	-4.210	885	ES
+navata	Navata		42.224	2.861	857	ES
+carratraca	Carratraca		36.853	-4.820	849	ES
+fuentes de nava	Fuentes de Nava		42.083	-4.783	767	ES
+navalafuente	Navalafuente		40.821	-3.673	765	ES
+san nicolas de carretas	San Nicolás de Carretas		28.250	-106.510	726	MX
+chane	Chañe		41.338	-4.428	714	ES
+navamorcuende	Navamorcuende		40.157	-4.786	702	ES
+atzenbrugg	Atzenbrugg		48.291	15.906	694	AT
+villaobispo de otero	Villaobispo de Otero		42.501	-6.058	649	ES
+herrera de los navarros	Herrera de los Navarros		41.210	-1.083	645	ES
+navajas	Navajas		39.883	-0.500	640	ES
+savnik	Šavnik		42.957	19.096	633	ME
+san juan de la nava	San Juan de la Nava		40.479	-4.682	626	ES
+navasfrias	Navasfrías		40.297	-6.820	623	ES
+wettmannstatten	Wettmannstätten		46.831	15.387	591	AT
+luunja	Luunja		58.356	26.881	579	EE
+carrascal de barregas	Carrascal de Barregas		40.979	-5.762	567	ES
+carrocera	Carrocera		42.796	-5.744	559	ES
+carrodano	Carrodano		44.242	9.656	545	IT
+letino	Letino		41.453	14.255	538	IT
+alessandria del carretto	Alessandria del Carretto		39.959	16.380	523	IT
+navas de jorquera	Navas de Jorquera		39.283	-1.717	517	ES
+ranemsletta	Ranemsletta		64.494	11.949	510	NO
+torres del carrizal	Torres del Carrizal		41.617	-5.672	500	ES
+navarro	Navarro		-6.333	-75.750	498	PE
+navalmoral	Navalmoral		40.460	-4.769	491	ES
+ari	Ari		42.290	14.259	482	IT
+torre beretti	Torre Beretti		45.060	8.671	479	IT
+castiglione di garfagnana	Castiglione di Garfagnana		44.152	10.412	477	IT
+carrosio	Carrosio		44.658	8.831	431	IT
+navalvillar de ibor	Navalvillar de Ibor		39.584	-5.413	430	ES
+navarrevisca	Navarrevisca		40.364	-4.894	411	ES
+pajares de los oteros	Pajares de los Oteros		42.330	-5.473	409	ES
+navalosa	Navalosa		40.402	-4.930	405	ES
+berek	Berek		45.738	16.830	395	HR
+navas de estena	Navas de Estena		39.495	-4.522	392	ES
+casaseca de las chanas	Casaseca de las Chanas		41.439	-5.675	369	ES
+navan	Naván		-10.839	-77.011	362	PE
+channing	Channing		35.684	-102.330	360	US
+navales	Navales		40.789	-5.479	358	ES
+navafria	Navafría		41.055	-3.825	345	ES
+vitomarci	Vitomarci		46.528	15.939	329	SI
+churubamba	Churubamba		-9.826	-76.133	323	PE
+carriches	Carriches		39.964	-4.459	312	ES
+boca de balsa	Boca de Balsa		8.530	-82.031	304	PA
+navatalgordo	Navatalgordo		40.415	-4.872	302	ES
+naval	Naval		42.195	0.152	295	ES
+matadeon de los oteros	Matadeón de los Oteros		42.338	-5.369	277	ES
+navalacruz	Navalacruz		40.440	-4.931	271	ES
+navarredonda de la rinconada	Navarredonda de la Rinconada		40.607	-6.012	269	ES
+navalpino	Navalpino		39.226	-4.591	264	ES
+balsas	Balsas		-6.833	-78.017	259	PE
+corbillos de los oteros	Corbillos de los Oteros		42.408	-5.460	253	ES
+carro	Carro		44.272	9.609	249	IT
+churuja	Churuja		-6.014	-77.953	248	PE
+changuillo	Changuillo		-14.664	-75.223	247	PE
+balsa de ves	Balsa de Ves		39.267	-1.200	244	ES
+nava de roa	Nava de Roa		41.613	-3.964	240	ES
+carrascal del obispo	Carrascal del Obispo		40.764	-5.999	229	ES
+otero	Otero		40.001	-4.515	227	ES
+otero de bodas	Otero de Bodas		41.939	-6.150	219	ES
+navahondilla	Navahondilla		40.325	-4.497	211	ES
+navaridas	Navaridas		42.546	-2.627	207	ES
+bereni	Bereni		46.557	24.868	205	RO
+navascues	Navascués		42.718	-1.117	198	ES
+nava de sotrobal	Nava de Sotrobal		40.890	-5.286	197	ES
+pitaloza arriba	Pitaloza Arriba		7.642	-80.669	188	PA
+cubillas de los oteros	Cubillas de los Oteros		42.372	-5.509	185	ES
+carrollton	Carrollton		33.508	-89.920	182	US
+celle di san vito	Celle di San Vito		41.326	15.181	176	IT
+gusendos de los oteros	Gusendos de los Oteros		42.378	-5.431	173	ES
+ντοβρα	Asprángeloi	Ντοβρά	39.823	20.729	165	GR
+cerecinos del carrizal	Cerecinos del Carrizal		41.684	-5.653	157	ES
+navacepedilla de corneja	Navacepedilla de Corneja		40.486	-5.184	155	ES
+nava de francia	Nava de Francia		40.536	-6.116	149	ES
+villar de los navarros	Villar de los Navarros		41.159	-1.042	145	ES
+navacarros	Navacarros		40.398	-5.714	143	ES
+carrascosa de haro	Carrascosa de Haro		39.598	-2.542	141	ES
+navalilla	Navalilla		41.341	-3.932	137	ES
+nava del barco	Nava del Barco		40.293	-5.540	136	ES
+navalperal de tormes	Navalperal de Tormes		40.353	-5.301	134	ES
+navares de enmedio	Navares de Enmedio		41.381	-3.723	129	ES
+navamorales	Navamorales		40.476	-5.479	127	ES
+pitarque	Pitarque		40.648	-0.593	118	ES
+carrascosa	Carrascosa		40.591	-2.163	113	ES
+nava de bejar	Nava de Béjar		40.475	-5.679	111	ES
+سوق العنان	Al ‘Inān	سوق العنان	16.722	44.313	100	YE
+navatejares	Navatejares		40.336	-5.532	81	ES
+bustillo del paramo de carrion	Bustillo del Páramo de Carrión		42.355	-4.740	79	ES
+carricola	Carrícola		38.841	-0.473	79	ES
+navaescurial	Navaescurial		40.472	-5.278	73	ES
+navares de ayuso	Navares de Ayuso		41.374	-3.707	71	ES
+navalmoralejo	Navalmoralejo		39.739	-5.144	70	ES
+navalmoral de bejar	Navalmoral de Béjar		40.423	-5.783	63	ES
+atzesberg	Atzesberg		48.540	13.869	57	AT
+navadijos	Navadijos		40.425	-5.083	57	ES
+navardun	Navardún		42.513	-1.148	54	ES
+navaquesera	Navaquesera		40.426	-4.911	47	ES
+navas de bureba	Navas de Bureba		42.681	-3.327	45	ES
+carrias	Carrias		42.481	-3.283	40	ES
+sorlada	Sorlada		42.615	-2.215	38	ES
+carrascosa de abajo	Carrascosa de Abajo		41.423	-3.090	32	ES
+navares de las cuevas	Navares de las Cuevas		41.414	-3.751	29	ES
+carrega ligure	Carrega Ligure		44.619	9.176	22	IT
+navajun	Navajún		41.967	-2.100	18	ES
+carrascosa de la sierra	Carrascosa de la Sierra		41.895	-2.280	14	ES

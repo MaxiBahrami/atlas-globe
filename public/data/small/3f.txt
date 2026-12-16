@@ -1,0 +1,577 @@
+ATWN-SMALL	1	63
+tel mond	Tel Mond		32.253	34.918	14771	IL
+knaresborough	Knaresborough		54.009	-1.469	14740	GB
+tracunhaem	Tracunhaém		-7.805	-35.240	14439	BR
+ma wan	Ma Wan		22.352	114.060	14409	HK
+rio de oro	Río de Oro		8.292	-73.385	14408	CO
+eppelheim	Eppelheim		49.402	8.636	14190	DE
+بترا	Wādī Mūsá	بترا	30.321	35.479	14000	JO
+igarape do meio	Igarapé do Meio		-3.639	-45.189	13974	BR
+mahlow	Mahlow		52.360	13.410	13828	DE
+altyn asyr	Altyn asyr		37.282	60.704	13660	TM
+terebovlia	Terebovlia		49.300	25.689	13425	UA
+znamenskoye	Znamenskoye		57.127	73.826	13300	RU
+santa tereza do oeste	Santa Tereza do Oeste		-25.053	-53.617	13174	BR
+grabiszyn grabiszynek	Grabiszyn-Grabiszynek		51.094	16.982	13170	PL
+liuli	Liuli		-11.083	34.633	13119	TZ
+tabi	Tabi		-8.180	13.357	13016	AO
+connersville	Connersville		39.641	-85.141	13010	US
+rio de contas	Rio de Contas		-13.585	-41.816	12878	BR
+las rosas	Las Rosas		-32.475	-61.577	12793	AR
+frimley	Frimley		51.317	-0.745	12739	GB
+dalkeith	Dalkeith		55.893	-3.068	12720	GB
+conneaut	Conneaut		41.948	-80.554	12712	US
+jadu	Jādū		31.955	12.029	12507	LY
+gisors	Gisors		49.282	1.780	12363	FR
+rognac	Rognac		43.488	5.234	12254	FR
+киристонгъæу	Digora	Киристонгъæу	43.157	44.156	11999	RU
+znamenka	Znamenka		52.898	35.977	11995	RU
+黄家	Huangjia	黄家	29.124	108.057	11900	CN
+wegorzewo	Węgorzewo		54.216	21.737	11864	PL
+graben neudorf	Graben-Neudorf		49.167	8.492	11697	DE
+rio do pires	Rio do Pires		-13.128	-42.292	11663	BR
+grabo	Grabo		4.920	-7.496	11640	CI
+mondeville	Mondeville		49.175	-0.322	11582	FR
+rajgamar	Rajgamar		22.382	82.833	11544	IN
+兴隆	Xinglong	兴隆	29.258	109.037	11543	CN
+campo do meio	Campo do Meio		-21.107	-45.830	11377	BR
+heves	Heves		47.600	20.283	11311	HU
+tatsinskaya	Tatsinskaya		48.194	41.280	11258	RU
+wrentham	Wrentham		42.067	-71.328	11251	US
+jinshan	Jinshan		29.666	105.882	11034	CN
+rio dos cedros	Rio dos Cedros		-26.738	-49.274	10865	BR
+rio do fogo	Rio do Fogo		-5.273	-35.383	10672	BR
+jinshan	Jinshan		28.931	107.104	10609	CN
+oud heverlee	Oud-Heverlee		50.835	4.664	10533	BE
+santa terezinha	Santa Terezinha		-12.772	-39.523	10441	BR
+lohian	Lohiān		31.162	75.210	10362	IN
+santa terezinha	Santa Terezinha		-7.378	-37.480	10244	BR
+іалхан гіала	Alkhan-Kala	Іалхан-ГІала	43.259	45.539	10168	RU
+mondai	Mondaí		-27.103	-53.402	10066	BR
+rebecq rognon	Rebecq-Rognon		50.651	4.107	10049	BE
+νεα χαλκηδονα	Néa Chalkidóna	Νέα Χαλκηδόνα	38.027	23.731	9760	GR
+etchojoa	Etchojoa		26.911	-109.625	9710	MX
+vila eduardo mondlane	Vila Eduardo Mondlane		-22.079	31.679	9665	MZ
+terenozek	Terenozek		45.050	64.983	9661	KZ
+znamenskoye	Znamenskoye		43.677	45.128	9641	RU
+bajwa	Bajwa		22.368	73.141	9611	IN
+ustrzyki dolne	Ustrzyki Dolne		49.430	22.594	9610	PL
+liulin	Liulin		33.874	106.170	9540	CN
+rio de loba	Rio de Loba		40.666	-7.878	9529	PT
+সঙগল	Singoli	সিঙ্গোলি	24.967	75.300	9523	IN
+ηγουμενιτσα	Igoumenítsa	Ηγουμενίτσα	39.503	20.267	9496	GR
+беленькое	Bilenke	Беленькое	48.766	37.633	9441	UA
+青龙乡	Qinglong	青龙乡	30.167	107.785	9327	CN
+rio das flores	Rio das Flores		-22.168	-43.586	9264	BR
+rio del mar	Rio Del Mar		36.968	-121.900	9216	US
+kollankoil	Kollankoil		11.128	77.744	9196	IN
+coppull	Coppull		53.625	-2.659	9014	GB
+søgne	Søgne		58.093	7.783	9000	NO
+velyka znamianka	Velyka Znamianka		47.445	34.351	8989	UA
+terengkol	Terengköl		53.066	76.105	8931	KZ
+znamenka	Znamenka		52.418	41.432	8915	RU
+copparo	Copparo		44.893	11.823	8903	IT
+іалхан юрт	Alkhan-Yurt	Іалхан-Юрт	43.232	45.572	8879	RU
+conning towers nautilus park	Conning Towers-Nautilus Park		41.385	-72.069	8834	US
+delogozda	Delogožda		41.257	20.722	8413	MK
+делогожда	Delogožda	Делогожда	41.257	20.722	8413	MK
+делогожди	Delogožda	Делогожди	41.257	20.722	8413	MK
+meget	Meget		52.415	104.049	8370	RU
+koekelare	Koekelare		51.090	2.978	8317	BE
+нижние вязовые	Nizhniye Vyazovyye	Нижние Вязовые	55.799	48.525	8290	RU
+дешлагар	Sergokala	Дешлагар	42.454	47.660	8165	RU
+vehicle factory area jabalpur	Vehicle Factory Area Jabalpur		23.227	79.977	8087	IN
+خیر اباد	Chūbīn Dar	خیر آباد	36.228	49.950	8083	IR
+santa terezinha	Santa Terezinha		-26.779	-50.008	8066	BR
+sogutlu	Söğütlü		40.906	30.474	8051	TR
+santa teresa di riva	Santa Teresa di Riva		37.946	15.367	7977	IT
+terezopolis de goias	Terezópolis de Goias		-16.481	-49.092	7944	BR
+coppenbrugge	Coppenbrügge		52.119	9.549	7901	DE
+ordnance factory itarsi	Ordnance Factory Itarsi		22.573	77.865	7878	IN
+sans souci	Sans Souci		34.878	-82.424	7869	US
+terekli mekteb	Terekli-Mekteb		44.166	45.872	7799	RU
+rio do oeste	Rio do Oeste		-27.192	-49.797	7747	BR
+biot	Biot		43.629	7.095	7737	FR
+santa terezinha	Santa Terezinha		-10.471	-50.514	7720	BR
+terenure	Terenure		53.310	-6.285	7674	IE
+musile di piave	Musile di Piave		45.621	12.542	7652	IT
+ifon	Ifon		6.930	5.774	7623	NG
+gogapur	Gogāpur		23.557	75.517	7608	IN
+рыздвяныи	Ryzdvyanyy	Рыздвяный	45.266	41.839	7602	RU
+olsztynek	Olsztynek		53.584	20.285	7591	PL
+teresva	Teresva		47.998	23.699	7547	UA
+сливница	Slivnitsa	Сливница	42.852	23.038	7545	BG
+connellsville	Connellsville		40.018	-79.589	7515	US
+mondim de basto	Mondim de Basto		41.412	-7.954	7493	PT
+белене	Belene	Белене	43.651	25.134	7487	BG
+кириллов	Kirillov	Кириллов	59.863	38.381	7468	RU
+ныроб	Nyrob	Ныроб	60.733	56.720	7314	RU
+grabovo	Grabovo		53.388	45.064	7303	RU
+курлово	Kurlovo	Курлово	55.433	40.485	7263	RU
+san francisco pujiltic	San Francisco Pujiltic		16.279	-92.453	7137	MX
+ביר אל מכסור	Bīr el Maksūr	ביר אל מכסור	32.777	35.221	7106	IL
+bad konigshofen im grabfeld	Bad Königshofen im Grabfeld		50.301	10.469	7066	DE
+islyam terek	Islyam-Terek		45.230	35.200	7064	UA
+etchujima	Etchūjima		35.667	139.794	7025	JP
+el factor	El Factor		19.318	-69.888	7014	DO
+santa teresa	Santa Teresa		20.960	-101.317	6998	MX
+azitan	Azitan		34.709	103.313	6881	CN
+nunchritz	Nünchritz		51.300	13.386	6846	DE
+baarle nassau	Baarle-Nassau		51.447	4.929	6845	NL
+ramalde do meio	Ramalde do Meio		41.176	-8.640	6839	PT
+kymi	Kými		38.635	24.103	6706	GR
+fonavi	Fonavi		-14.033	-75.737	6654	PE
+dalkey	Dalkey		53.278	-6.100	6622	IE
+terezinha	Terezinha		-9.056	-36.623	6513	BR
+rio do campo	Rio do Campo		-26.949	-50.141	6452	BR
+hever	Hever		50.995	4.551	6426	BE
+debeljaca	Debeljača		45.071	20.602	6413	RS
+grabs	Grabs		47.182	9.444	6384	CH
+mahlidih	Mahlidih		23.808	86.354	6381	IN
+tereze	Tereze		43.936	42.443	6335	RU
+sekovici	Šekovići		44.299	18.855	6315	BA
+grabow	Grabow		53.279	11.564	6268	DE
+rio das antas	Rio das Antas		-26.899	-51.074	6253	BR
+grabels	Grabels		43.648	3.801	6107	FR
+otra banda	Otra Banda		18.650	-68.663	6071	DO
+grabo	Gråbo		57.836	12.300	6021	SE
+faliraki	Faliraki		36.340	28.199	6000	GR
+terespol	Terespol		52.075	23.616	6000	PL
+tatsugo	Tatsugō		28.450	129.600	5992	JP
+knarvik	Knarvik		60.545	5.282	5875	NO
+свіслач	Svislach	Свіслач	53.034	24.097	5851	BY
+свіслоч	Svislach	Свіслоч	53.034	24.097	5851	BY
+eppertshausen	Eppertshausen		49.951	8.854	5838	DE
+kolleda	Kölleda		51.187	11.245	5824	DE
+debesy	Debësy		57.651	53.809	5800	RU
+mondelange	Mondelange		49.261	6.165	5761	FR
+frimley green	Frimley Green		51.306	-0.733	5717	GB
+monduli	Monduli		-3.300	36.450	5694	TZ
+bharthana kosad	Bharthana Kosad		21.267	72.871	5679	IN
+عبدل اباد	‘Abdolābād	عبدل آباد	35.068	58.796	5618	IR
+phuc trach	Phúc Trạch		18.133	105.767	5550	VN
+kollum	Kollum		53.277	6.153	5529	NL
+կարմիր գյուղ	Chambarak	Կարմիր գյուղ	40.597	45.355	5481	AM
+connell	Connell		46.663	-118.861	5446	US
+cuntis	Cuntis		42.634	-8.563	5398	ES
+terekti	Terekti		51.222	51.957	5338	KZ
+երանոս	Yeranos	Երանոս	40.204	45.192	5337	AM
+corigliano d otranto	Corigliano d'Otranto		40.159	18.256	5313	IT
+delong	Delong		28.912	107.261	5279	CN
+mondariz	Mondariz		42.231	-8.458	5259	ES
+tracyton	Tracyton		47.609	-122.655	5233	US
+baarlo	Baarlo		51.331	6.094	5215	NL
+mondragon	Mondragon		12.516	124.752	5198	PH
+teren ga	Teren’ga		53.716	48.369	5144	RU
+megeve	Megève		45.857	6.618	5129	FR
+tabina	Tabina		7.467	123.408	5074	PH
+jungapeo de juarez	Jungapeo de Juárez		19.459	-100.495	5073	MX
+hilgen dunweg	Hilgen - Dünweg		51.102	7.152	5040	DE
+znamyanka druha	Znamyanka Druha		48.712	32.597	5038	UA
+беленькое	Bilenke	Беленькое	47.626	35.037	4977	UA
+二郎	Erlang	二郎	33.839	105.588	4977	CN
+otranto	Otranto		40.148	18.487	4914	IT
+mondonedo	Mondoñedo		43.400	-7.400	4884	ES
+santa teresa first	Santa Teresa First		14.927	120.558	4881	PH
+zhouxi	Zhouxi		31.817	108.477	4873	CN
+eppendorf	Eppendorf		50.800	13.233	4863	DE
+baar ebenhausen	Baar-Ebenhausen		48.671	11.470	4862	DE
+စနမ	Sane	စနမြ	19.216	93.732	4821	MM
+ձորագյուղ	Dzoragyugh	Ձորագյուղ	40.168	45.194	4789	AM
+kosaka	Kosaka		40.379	140.731	4780	JP
+urjanagar	Urjanagar		19.994	79.303	4748	IN
+olszyna	Olszyna		51.067	15.372	4739	PL
+bovey tracey	Bovey Tracey		50.593	-3.675	4729	GB
+နနတ	Nan Ti	နန္တိ	17.235	96.194	4643	MM
+rio do prado	Rio do Prado		-16.608	-40.570	4639	BR
+znamensk	Znamensk		54.614	21.227	4600	RU
+eppegem	Eppegem		50.962	4.455	4597	BE
+urjala	Urjala		61.083	23.533	4495	FI
+быташ	Bytosh’	Быташ	53.819	34.091	4425	RU
+mahlberg	Mahlberg		48.286	7.814	4421	DE
+debelets	Debelets		43.033	25.617	4418	BG
+rognes	Rognes		43.664	5.347	4409	FR
+santa teresinha	Santa Teresinha		-7.039	-37.445	4402	BR
+middle sackville	Middle Sackville		44.817	-63.715	4329	CA
+santa teresa	Santa Teresa		31.856	-106.639	4258	US
+teregova	Teregova		45.150	22.283	4207	RO
+свіслач	Svislach	Свіслач	53.640	27.920	4200	BY
+ուձնա գյուղ	Odzun	Ուձնա գյուղ	41.053	44.613	4196	AM
+օձնա գյուղ	Odzun	Օձնա գյուղ	41.053	44.613	4196	AM
+օձնո գյուղ	Odzun	Օձնո գյուղ	41.053	44.613	4196	AM
+tabio	Tabio		4.917	-74.094	4180	CO
+santa teresa	Santa Teresa		20.889	-98.383	4178	MX
+debele	Débélé		10.613	-6.595	4162	CI
+grabenstatt	Grabenstätt		47.845	12.543	4152	DE
+znamyanka	Znamyanka		47.017	30.295	4134	UA
+wolpertswende	Wolpertswende		47.895	9.612	4128	DE
+чынлы	Tsil’na	Чынлы	54.595	48.141	4122	RU
+santa teresa	Santa Teresa		42.428	14.158	4116	IT
+trachoni	Trachóni		34.658	32.965	4113	CY
+teremia mare	Teremia Mare		45.935	20.525	4108	RO
+villanova mondovi	Villanova Mondovì		44.348	7.768	4101	IT
+kolliken	Kölliken		47.333	8.022	4059	CH
+coecillo	Coecillo		20.977	-101.450	4002	MX
+santa teresa	Santa Teresa		10.585	122.560	4000	PH
+mondsee	Mondsee		47.856	13.349	3955	AT
+sogucak	Soğucak		37.782	27.297	3950	TR
+mahlobyanini	Mahlobyanini		-24.901	31.394	3908	ZA
+maria teresa	María Teresa		-34.012	-61.914	3767	AR
+rognonas	Rognonas		43.900	4.804	3754	FR
+otrado kubanskoye	Otrado-Kubanskoye		45.244	40.841	3697	RU
+zugliano terenzano cargnacco	Zugliano-Terenzano-Cargnacco		46.008	13.217	3687	IT
+tereblia	Tereblia		48.113	23.595	3685	UA
+copperopolis	Copperopolis		37.981	-120.642	3671	US
+falisolle	Falisolle		50.418	4.621	3642	BE
+dreghorn	Dreghorn		55.608	-4.622	3640	GB
+haruni	Hārūnī		32.392	50.570	3601	IR
+mondragon	Mondragon		44.238	4.713	3583	FR
+tabio	Tabio		16.850	120.800	3543	PH
+tatsuiwa	Tatsuiwa		36.683	139.100	3480	JP
+кирилловка	Kyrylivka	Кирилловка	46.372	35.370	3464	UA
+кирилівка	Kyrylivka	Кирилівка	46.372	35.370	3464	UA
+opdorp	Opdorp		51.028	4.218	3459	BE
+soucieu en jarrest	Soucieu-en-Jarrest		45.678	4.704	3395	FR
+rio dell	Rio Dell		40.499	-124.106	3387	US
+букачача	Bukachacha	Букачача	52.982	116.901	3372	RU
+аикино	Aykino	Айкино	62.225	49.994	3358	RU
+rogno	Rogno		45.857	10.132	3333	IT
+mondercange	Mondercange		49.533	5.988	3306	LU
+sotto il monte giovanni xxiii	Sotto il Monte Giovanni XXIII		45.706	9.503	3305	IT
+santa tereza de goias	Santa Tereza de Goiás		-13.718	-49.016	3293	BR
+rognedino	Rognedino		53.802	33.559	3287	RU
+santa teresa gallura	Santa Teresa Gallura		41.239	9.189	3283	IT
+كشكنار	Kūshk-e Nār	كشكنار	27.251	52.867	3260	IR
+كش كنر	Kūshk-e Nār	كُّش كِنَر	27.251	52.867	3260	IR
+hilgertshausen tandern	Hilgertshausen-Tandern		48.430	11.354	3258	DE
+сливо поле	Slivo Pole	Сливо Поле	43.942	26.205	3252	BG
+graben	Graben		48.187	10.822	3250	DE
+yepleu	Yépleu		7.719	-7.821	3244	CI
+otrada	Otrada		44.068	145.865	3215	RU
+kymina	Kýmina		40.614	22.693	3210	GR
+кириковка	Kyrykivka	Кириковка	50.364	35.115	3202	UA
+кириківка	Kyrykivka	Кириківка	50.364	35.115	3202	UA
+lija	Lija		35.900	14.446	3202	MT
+tracadie sheila	Tracadie-Sheila		47.514	-64.918	3184	CA
+santa teresa	Santa Teresa		12.252	121.113	3177	PH
+tabid	Tabid		8.108	123.780	3152	PH
+bruel	Brüel		53.737	11.715	3140	DE
+debe	Debe		10.208	-61.453	3127	TT
+mondorf les bains	Mondorf-les-Bains		49.505	6.281	3113	LU
+rajgarh	Rājgarh		30.851	77.301	3083	IN
+grabovac	Grabovac		44.600	20.085	3072	RS
+mondolfo	Mondolfo		43.745	13.102	3068	IT
+عبدل خان	‘Abdol Khān-e Pā'īn	عبدل خان	31.874	48.342	3061	IR
+tiahouo	Tiahouo		7.488	-6.506	3054	CI
+tiahuanaco	Tiahuanaco		-16.552	-68.680	3037	BO
+kollumersweach	Kollumersweach		53.262	6.075	3010	NL
+wegorzyno	Węgorzyno		53.541	15.560	3009	PL
+grabownica starzenska	Grabownica Starzeńska		49.659	22.078	3000	PL
+sackville	Sackville		45.899	-64.368	2963	CA
+ձորաղբյուր	Dzoraghbyur	Ձորաղբյուր	40.200	44.634	2948	AM
+դեբեդաշեն	Bagratashen	Դեբեդաշեն	41.244	44.817	2940	AM
+դեբետաշեն	Bagratashen	Դեբետաշեն	41.244	44.817	2940	AM
+kollnburg	Kollnburg		49.047	12.861	2934	DE
+delobly	Délobly		6.880	-7.416	2923	CI
+гладковка	Hladkivka	Гладковка	46.411	32.641	2912	UA
+гладківка	Hladkivka	Гладківка	46.411	32.641	2912	UA
+coppito	Coppito		42.367	13.344	2903	IT
+mondawmin	Mondawmin		39.318	-76.659	2900	US
+caska	Čaška		41.651	21.662	2878	MK
+terezin	Terezín		50.511	14.151	2852	CZ
+santa teresita	Santa Teresita		13.866	120.981	2849	PH
+rio dos indios	Rio dos Índios		-27.300	-52.841	2835	BR
+rio dos bois	Rio dos Bois		-9.345	-48.535	2833	BR
+raaba	Raaba		47.033	15.500	2822	AT
+кактэбель	Koktebel	Кактэбель	44.965	35.248	2807	UA
+кирилівка	Shevchenkove	Кирилівка	49.192	31.090	2802	UA
+deloraine	Deloraine		-41.525	146.657	2801	AU
+debe wielkie	Dębe Wielkie		52.200	21.443	2750	PL
+وانان	Vānān	وانان	32.350	50.629	2750	IR
+hoppstadten weiersbach	Hoppstädten-Weiersbach		49.617	7.200	2749	DE
+santa teresa	Santa Teresa		36.153	-106.679	2741	US
+connerre	Connerré		48.060	0.492	2719	FR
+shramkivka	Shramkivka		50.138	32.126	2709	UA
+teresina de goias	Teresina de Goiás		-13.777	-47.263	2701	BR
+santa teresa	Santa Teresa		18.230	-99.505	2676	MX
+رشكلا	Rasht Kolā	رَشكَلا	36.477	52.409	2669	IR
+santa teresa	Santa Teresa		-34.433	-57.717	2657	UY
+mondovi	Mondovi		44.568	-91.671	2654	US
+божедарівка	Bozhedarivka	Божедарівка	48.357	34.112	2651	UA
+mondejar	Mondéjar		40.321	-3.107	2621	ES
+teresita	Teresita		6.414	124.708	2609	PH
+unidad habitacional santa teresa	Unidad Habitacional Santa Teresa		19.216	-99.552	2602	MX
+rognan	Rognan		67.100	15.391	2584	NO
+santa teresita	Santa Teresita		18.247	121.913	2576	PH
+santa terezinha do progresso	Santa Terezinha do Progresso		-26.619	-53.202	2576	BR
+kolln reisiek	Kölln-Reisiek		53.757	9.698	2541	DE
+tabinay	Tabinay		13.487	120.957	2522	PH
+香深	Kafukamura	香深	45.302	141.041	2509	JP
+teresin	Teresin		52.199	20.417	2500	PL
+marina di vasto	Marina di Vasto		42.094	14.727	2489	IT
+rio doce	Rio Doce		-20.245	-42.896	2484	BR
+гандрабури	Handrabury	Гандрабури	47.717	29.868	2477	UA
+santa tereza do tocantins	Santa Tereza do Tocantins		-10.282	-47.808	2463	BR
+ပတစယ	Peik Swei	ပိတ်စွယ်	16.726	96.069	2461	MM
+big coppitt key	Big Coppitt Key		24.597	-81.660	2458	US
+tereshky	Tereshky		49.554	34.613	2450	UA
+αραχοβα	Aráchova	Αράχοβα	38.480	22.584	2439	GR
+αραχωβα	Aráchova	Αράχωβα	38.480	22.584	2439	GR
+белегиш	Belegiš	Белегиш	45.019	20.333	2430	RS
+conner	Conner		17.796	121.328	2401	PH
+dodurga	Dodurga		39.800	29.917	2398	TR
+ախտալա	Akhtala	Ախտալա	41.150	44.782	2395	AM
+ախտալի	Akhtala	Ախտալի	41.150	44.782	2395	AM
+conneaut lakeshore	Conneaut Lakeshore		41.627	-80.310	2395	US
+tio pujio	Tío Pujio		-32.288	-63.355	2383	AR
+nova znamianka	Nova Znamianka		49.155	33.407	2379	UA
+zobia	Zobia		6.694	-6.644	2373	CI
+junglinster	Junglinster		49.707	6.253	2358	LU
+tabing	Tabing		11.400	124.350	2345	PH
+olsztyn	Olsztyn		50.752	19.267	2331	PL
+tabiauan	Tabiauan		6.028	121.894	2312	PH
+baarle hertog	Baarle-Hertog		51.405	4.892	2305	BE
+soucelles	Soucelles		47.569	-0.421	2297	FR
+santa teresita	Santa Teresita		13.479	123.419	2281	PH
+souchez	Souchez		50.393	2.740	2222	FR
+գրիբոյեդով	Griboyedov	Գրիբոյեդով	40.113	44.272	2221	AM
+debenham	Debenham		52.224	1.182	2210	GB
+hilgermissen	Hilgermissen		52.845	9.153	2208	DE
+kosa	Kosa		59.945	54.992	2199	RU
+մեծ առըխվալի	Mets Mantash	Մեծ Առըխվալի	40.644	44.057	2147	AM
+mondonville	Mondonville		43.673	1.286	2131	FR
+coppet	Coppet		46.317	6.191	2124	CH
+κυψελη	Kypséli	Κυψέλη	37.760	23.454	2124	GR
+rio de medina	Río de Medina		23.501	-103.017	2118	MX
+tracy	Tracy		44.233	-95.619	2117	US
+connerton	Connerton		28.314	-82.475	2116	US
+eppeville	Eppeville		49.741	3.051	2108	FR
+вязовая	Vyazovaya	Вязовая	54.905	58.356	2101	RU
+jinsafut	Jinşāfūţ		32.179	35.130	2089	PS
+ustronie morskie	Ustronie Morskie		54.215	15.756	2081	PL
+monda	Monda		36.630	-4.832	2078	ES
+փոքր առըխվալի	Pokr Mantash	Փոքր Առըխվալի	40.640	44.047	2068	AM
+kosawada	Kosawada		40.064	140.291	2063	JP
+wrens	Wrens		33.208	-82.392	2051	US
+wolpertshausen	Wolpertshausen		49.167	9.845	2037	DE
+mawalgama	Mawalgama		6.915	80.130	2033	LK
+zelyony gorod	Zelyony Gorod		56.178	44.074	2032	RU
+хаклаи	Mayskoye	Хакла́й	45.596	34.552	2016	UA
+obzor	Obzor		42.820	27.880	2002	BG
+puji	Puji		32.239	106.455	2000	CN
+систа палкино	Sista-Palkino	Систа-Палкино	59.800	28.910	2000	RU
+grabow nad prosna	Grabów nad Prosną		51.506	18.119	1967	PL
+znamenskoye	Znamenskoye		53.276	35.684	1950	RU
+south connellsville	South Connellsville		39.997	-79.586	1935	US
+baardegem	Baardegem		50.955	4.142	1924	BE
+eiken	Eiken		47.534	7.988	1923	CH
+կոթքենդ	Koti	Կոթքենդ	41.132	45.130	1922	AM
+vajszlo	Vajszló		45.860	17.984	1888	HU
+grabat	Grabăț		45.879	20.742	1883	RO
+elotepec	Elotepec		19.188	-97.038	1881	MX
+koekenaap	Koekenaap		-31.527	18.291	1858	ZA
+kollbrunn	Kollbrunn		47.458	8.783	1848	CH
+նոր գյուղ	Nor Gyugh	Նոր Գյուղ	40.265	44.655	1836	AM
+twijzelerheide	Twijzelerheide		53.240	6.046	1830	NL
+rio da conceicao	Rio da Conceição		-11.400	-46.883	1822	BR
+mondoukou	Mondoukou		5.189	-3.682	1814	CI
+mahlabatini	Mahlabatini		-28.259	31.441	1810	ZA
+moose factory	Moose Factory		51.267	-80.616	1807	CA
+խաչ գյուղ	Khashtarak	Խաչ գյուղ	40.937	45.182	1806	AM
+bleoulekro	Bléoulékro		5.175	-2.940	1796	CI
+kollmar	Kollmar		53.729	9.479	1793	DE
+santa teresa	Santa Teresa		20.638	-100.858	1781	MX
+connor	Connor		54.800	-6.200	1778	GB
+connaux	Connaux		44.091	4.594	1776	FR
+fonadhoo	Fonadhoo		1.832	73.503	1773	MV
+tracy le mont	Tracy-le-Mont		49.472	3.009	1772	FR
+kosava	Kosava		52.758	25.155	1770	BY
+las rosas	Las Rosas		19.546	-100.157	1763	MX
+wolpinghausen	Wölpinghausen		52.420	9.231	1754	DE
+patterson tract	Patterson Tract		36.380	-119.296	1752	US
+jungersdorf	Jüngersdorf		50.812	6.373	1750	DE
+rajgrod	Rajgród		53.731	22.705	1732	PL
+tabiago cibrone	Tabiago-Cibrone		45.756	9.267	1715	IT
+falicon	Falicon		43.749	7.279	1707	FR
+mondoubleau	Mondoubleau		47.981	0.898	1698	FR
+kgomokasitwa	Kgomokasitwa		-25.091	25.621	1669	BW
+vilna tereshkivka	Vilna Tereshkivka		49.181	33.401	1648	UA
+san gabriele mondonuovo	San Gabriele-Mondonuovo		44.667	11.583	1644	IT
+connelly springs	Connelly Springs		35.743	-81.513	1635	US
+jinshiqiao	Jinshiqiao		27.584	110.936	1630	CN
+aalden	Aalden		52.790	6.718	1625	NL
+գյուլագարակ	Gyulagarak	Գյուլագարակ	40.965	44.471	1614	AM
+գյուլաքարակ	Gyulagarak	Գյուլաքարակ	40.965	44.471	1614	AM
+աղցք	Aghdzk	Աղցք	40.314	44.256	1613	AM
+mondo	Mondo		13.782	15.535	1608	TD
+wolphaartsdijk	Wolphaartsdijk		51.532	3.819	1595	NL
+خیر اباد	Kheyrābād	خیر آباد	29.666	52.181	1589	IR
+grabenstetten	Grabenstetten		48.524	9.462	1562	DE
+santa teresa	Santa Teresa		22.497	-104.765	1558	MX
+terebesti	Terebeşti		47.683	22.717	1551	RO
+գյուլլիջա	Sarahart	Գյուլլիջա	40.870	44.214	1538	AM
+gaole graba	Gaolé-Graba		7.580	-7.360	1537	CI
+rognel heights	Rognel Heights		39.294	-76.686	1535	US
+el chinaco el pujido	El Chinaco (El Pujido)		20.522	-100.920	1534	MX
+eppenbrunn	Eppenbrunn		49.117	7.567	1530	DE
+megen	Megen		51.822	5.562	1520	NL
+уст куига	Ust-Kuyga	Уст Куйга	70.002	135.549	1517	RU
+усть куига	Ust-Kuyga	Усть-Куйга	70.002	135.549	1517	RU
+усць куига	Ust-Kuyga	Усць-Куйга	70.002	135.549	1517	RU
+уус куига	Ust-Kuyga	Уус Куйга	70.002	135.549	1517	RU
+santa maria yucunicoco	Santa María Yucunicoco		17.238	-97.917	1511	MX
+santa tereza	Santa Tereza		-29.169	-51.735	1505	BR
+prato di coppola	Prato di Coppola		41.417	12.882	1501	IT
+raab	Raab		48.352	13.647	1498	AT
+گميشلی يلقی	Gāmīshlī Yelqī	گميشلی يلقی	36.988	54.549	1490	IR
+sackets harbor	Sackets Harbor		43.946	-76.119	1490	US
+santa teresita de don diego	Santa Teresita de Don Diego		20.880	-100.779	1487	MX
+santa teresa	Santa Teresa		18.341	-100.819	1486	MX
+grabovci	Grabovci		43.493	17.201	1480	HR
+grabovci	Grabovci		44.765	19.845	1480	RS
+sekowa	Sękowa		49.622	21.198	1477	PL
+jungingen	Jungingen		48.328	9.041	1469	DE
+hilgert	Hilgert		50.456	7.687	1448	DE
+sankt ruprecht an der raab	Sankt Ruprecht an der Raab		47.153	15.663	1446	AT
+terebleche	Terebleche		48.016	26.053	1446	UA
+tracy city	Tracy City		35.260	-85.736	1440	US
+rio de la soledad	Rio de la Soledad		20.115	-98.712	1436	MX
+olszowka	Olszówka		49.615	20.029	1435	PL
+copper canyon	Copper Canyon		33.096	-97.097	1431	US
+debert	Debert		45.433	-63.465	1422	CA
+soucy	Soucy		48.250	3.324	1415	FR
+eike	Eike		59.398	5.364	1408	NO
+grabazouo	Grabazouo		5.697	-6.231	1376	CI
+rio duque	Río Duque		9.261	-79.679	1374	PA
+szlichtyngowa	Szlichtyngowa		51.712	16.244	1372	PL
+san michele mondovi	San Michele Mondovì		44.376	7.908	1368	IT
+teremendo de los reyes	Teremendo de los Reyes		19.785	-101.480	1366	MX
+سرج	Serej	سرج	37.336	46.167	1363	IR
+santa teresa	Santa Teresa		20.916	-103.892	1360	MX
+san miguel epejan	San Miguel Epejan		20.066	-101.816	1358	MX
+hauptstuhl	Hauptstuhl		49.400	7.483	1325	DE
+znamenka	Znamenka		51.882	23.655	1324	BY
+vastra hagen	Västra Hagen		57.424	11.936	1319	SE
+cazes mondenard	Cazes-Mondenard		44.227	1.202	1318	FR
+sankt margarethen an der raab	Sankt Margarethen an der Raab		47.050	15.750	1306	AT
+بنه کنار	Boneh Kenār	بنه کنار	36.653	52.505	1305	IR
+долишнии шепот	Dolishniy Shepit	Долишний Шепот	48.004	25.281	1304	UA
+grabow	Grabów		52.127	19.003	1300	PL
+progetto case coppito 3	Progetto Case Coppito 3		42.370	13.320	1294	IT
+новыи ропск	Novyy Ropsk	Новый Ропск	52.297	32.312	1293	RU
+nunchia	Nunchía		5.636	-72.195	1282	CO
+tiaha	Tiaha		5.294	-4.483	1276	CI
+santa cruz yucucani	Santa Cruz Yucucani		17.076	-98.112	1274	MX
+feternes	Féternes		46.356	6.548	1269	FR
+беленькое	Bilenke	Беленькое	46.053	30.378	1268	UA
+eppelsheim	Eppelsheim		49.706	8.165	1265	DE
+gogaran	Gogaran		40.893	44.199	1255	AM
+кирицы	Kiritsy	Кирицы	54.286	40.357	1255	RU
+copplestone	Copplestone		50.811	-3.746	1253	GB
+port o connor	Port O'Connor		28.448	-96.406	1253	US
+yepleu	Yépleu		7.239	-8.268	1250	CI
+feteira	Feteira		38.654	-27.150	1239	PT
+fetesti	Fetești		47.409	26.909	1232	RO
+haruru	Haruru		-35.281	174.054	1230	NZ
+mawai	Mawai		1.869	103.957	1229	MY
+soucht	Soucht		48.959	7.334	1227	FR
+factoryville	Factoryville		41.563	-75.783	1215	US
+lac connelly	Lac-Connelly		45.898	-73.972	1212	CA
+knared	Knäred		56.519	13.324	1211	SE
+nauzontla	Nauzontla		19.960	-97.603	1204	MX
+san terenzo	San Terenzo		44.085	9.897	1200	IT
+ձորակապ	Dzorakap	Ձորակապ	40.568	43.881	1187	AM
+букачевцы	Bukachivtsi	Букачевцы	49.254	24.496	1179	UA
+букачыуцы	Bukachivtsi	Букачыўцы	49.254	24.496	1179	UA
+букачівці	Bukachivtsi	Букачівці	49.254	24.496	1179	UA
+saint jean d aulps	Saint-Jean-d'Aulps		46.234	6.653	1177	FR
+wurtsboro	Wurtsboro		41.577	-74.487	1173	US
+ղբչախ	Harich	Ղբչախ	40.609	44.003	1171	AM
+ղբչաղ	Harich	Ղբչաղ	40.609	44.003	1171	AM
+factoryville	Factoryville		40.825	-75.210	1165	US
+etchoropo	Etchoropo		26.770	-109.683	1162	MX
+grabowo koscierskie	Grabowo Kościerskie		54.168	18.147	1159	PL
+biota	Biota		42.262	-1.187	1158	ES
+tereszpol	Tereszpol		50.584	22.880	1157	PL
+san terenziano	San Terenziano		42.867	12.473	1153	IT
+rio di pusteria	Rio di Pusteria		46.797	11.668	1151	IT
+connantre	Connantre		48.727	3.924	1149	FR
+twijzel	Twijzel		53.232	6.090	1135	NL
+iballe	Iballë		42.188	20.003	1129	AL
+grabill	Grabill		41.211	-84.967	1127	US
+sekonkaha	Sékonkaha		9.905	-5.821	1126	CI
+terento	Terento		46.830	11.783	1121	IT
+olszanica	Olszanica		51.207	15.800	1118	PL
+santa teresa	Santa Teresa		17.694	-95.673	1118	MX
+olszana	Olszana		49.567	20.521	1107	PL
+tabiog	Tabiog		17.564	120.745	1103	PH
+olszanica	Olszanica		49.477	22.444	1100	PL
+گزنك	Korang	گَزَنَك	37.222	55.769	1094	IR
+koekange	Koekange		52.699	6.317	1085	NL
+kirchberg an der raab	Kirchberg an der Raab		46.986	15.767	1084	AT
+წავკისი	Ts’avk’isi	წავკისი	41.668	44.743	1083	GE
+oliveira do mondego	Oliveira do Mondego		40.323	-8.224	1079	PT
+grabsleben	Grabsleben		50.936	10.835	1069	DE
+deloraine	Deloraine		49.191	-100.495	1068	CA
+trachselwald	Trachselwald		47.017	7.736	1068	CH
+гладковщина	Hladkivshchyna	Гладковщина	49.768	31.742	1065	UA
+гладківщина	Hladkivshchyna	Гладківщина	49.768	31.742	1065	UA
+rio de jesus	Río de Jesús		7.984	-81.161	1060	PA
+otradnoe	Otradnoe		43.274	40.281	1055	GE
+grabovica donja	Grabovica Donja		44.549	18.712	1054	BA
+sitzendorf	Sitzendorf		50.632	11.172	1051	DE
+sugar factory	Sugar Factory		17.088	-61.818	1051	AG
+dregun	Dregun		34.598	73.587	1050	PK
+las ranas	Las Ranas		20.208	-101.479	1047	MX
+grabowhofe	Grabowhöfe		53.569	12.595	1046	DE
+wurtland	Wurtland		38.550	-82.778	1043	US
+altynemel	Altynemel		44.336	78.448	1040	KZ
+upper sackville	Upper Sackville		44.819	-63.760	1035	CA
+новая эстония	Novoestoniya	Но́вая Эсто́ния	45.500	34.243	1027	UA
+krasna kosa	Krasna Kosa		46.333	30.100	1013	UA
+шелтозеро	Sheltozero	Шелтозеро	61.367	35.367	1012	RU
+عبدل فومن	‘Abd ol Mow’men	عبدل فومن	35.432	48.349	1008	IR
+roccaforte mondovi	Roccaforte Mondovì		44.317	7.744	975	IT
+bairisch kolldorf	Bairisch Kölldorf		46.867	15.933	959	AT
+mondaino	Mondaino		43.858	12.668	929	IT
+grabowiec	Grabowiec		50.821	23.551	922	PL
+mondavio	Mondavio		43.675	12.966	914	IT
+raabs an der thaya	Raabs an der Thaya		48.850	15.500	801	AT
+vastanfjard	Västanfjärd		60.050	22.683	783	FI
+fladnitz im raabtal	Fladnitz im Raabtal		46.992	15.785	778	AT
+leitersdorf im raabtal	Leitersdorf im Raabtal		46.942	15.934	753	AT
+kosakowo	Kosakowo		54.589	18.485	750	PL
+mondariz balneario	Mondariz-Balneario		42.227	-8.467	712	ES
+sitzendorf an der schmida	Sitzendorf an der Schmida		48.598	15.943	656	AT
+raabau	Raabau		46.963	15.912	607	AT
+sankt martin an der raab	Sankt Martin an der Raab		46.920	16.134	584	AT
+hofstatten an der raab	Hofstätten an der Raab		47.075	15.745	576	AT
+torre mondovi	Torre Mondovì		44.353	7.900	521	IT
+san juan yucuita	San Juan Yucuita		17.512	-97.270	517	MX
+vastogirardi	Vastogirardi		41.775	14.258	488	IT
+nueno	Nueno		42.267	-0.439	451	ES
+hohenau an der raab	Hohenau an der Raab		47.300	15.550	448	AT
+olszanka	Olszanka		50.795	17.479	447	PL
+olszowka	Olszówka		52.190	18.863	440	PL
+megeces	Megeces		41.408	-4.562	435	ES
+santa fe de mondujar	Santa Fe de Mondújar		36.975	-2.531	429	ES
+perwang am grabensee	Perwang am Grabensee		48.007	13.083	423	AT
+grabica	Grabica		51.480	19.531	390	PL
+rognano	Rognano		45.288	9.090	347	IT
+grabersdorf	Grabersdorf		46.843	15.825	318	AT
+bastia mondovi	Bastia Mondovì		44.442	7.894	316	IT
+jungholz	Jungholz		47.574	10.447	301	AT
+eppenstein	Eppenstein		47.128	14.738	281	AT
+san pedro martir yucuxaco	San Pedro Mártir Yucuxaco		17.432	-97.610	276	MX
+terelle	Terelle		41.552	13.778	266	IT
+santa maria yucuhiti	Santa María Yucuhiti		17.018	-97.770	252	MX
+mitterdorf an der raab	Mitterdorf an der Raab		47.167	15.600	222	AT
+riodeva	Riodeva		40.117	-1.150	193	ES
+collazos de boedo	Collazos de Boedo		42.620	-4.483	157	ES
+calahorra de boedo	Calahorra de Boedo		42.574	-4.385	123	ES
+montaldo di mondovi	Montaldo di Mondovì		44.322	7.867	121	IT
+paramo de boedo	Páramo de Boedo		42.578	-4.400	110	ES
+terenzo	Terenzo		44.610	10.090	74	IT
+santa cruz de boedo	Santa Cruz de Boedo		42.525	-4.374	49	ES
+olea de boedo	Olea de Boedo		42.610	-4.450	42	ES
+san cristobal de boedo	San Cristóbal de Boedo		42.542	-4.353	37	ES

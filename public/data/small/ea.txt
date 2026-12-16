@@ -1,0 +1,716 @@
+ATWN-SMALL	1	234
+thottiyam	Thottiyam		10.990	78.334	14909	IN
+agliana	Agliana		43.902	11.005	14561	IT
+koryukivka	Koryukivka		51.775	32.247	14215	UA
+mount holly	Mount Holly		35.298	-81.016	14176	US
+محله بنک	Banak	محله بنک	27.871	52.027	14126	IR
+tho tang	Thổ Tăng		21.255	105.489	14049	VN
+mount washington	Mount Washington		38.050	-85.546	14028	US
+ciudad manuel doblado	Ciudad Manuel Doblado		20.728	-101.953	13956	MX
+soalkuchi	Soalkuchi		26.168	91.571	13917	IN
+pattensen	Pattensen		52.264	9.764	13883	DE
+малая вишера	Malaya Vishera	Малая Вишера	58.845	32.222	13834	RU
+ホンコウ	Hongō	ホンゴウ	35.418	140.353	13803	JP
+провадия	Provadia	Провадия	43.179	27.442	13755	BG
+mountain home	Mountain Home		43.133	-115.691	13730	US
+gutierrez zamora	Gutiérrez Zamora		20.453	-97.086	13651	MX
+mount dora	Mount Dora		28.802	-81.645	13519	US
+ilha comprida	Ilha Comprida		-24.741	-47.540	13419	BR
+mounds view	Mounds View		45.105	-93.209	12914	US
+reliance complex	Reliance Complex		22.344	69.859	12796	IN
+حبونا	Ḩabūnā	حبونا	17.847	44.021	12738	SA
+маларыта	Malorita	Маларыта	51.795	24.075	12593	BY
+провои	Zvenigovo	Провой	55.975	48.018	12484	RU
+mount vernon	Mount Vernon		38.714	-77.101	12416	US
+soledad de doblado	Soledad de Doblado		19.046	-96.421	12398	MX
+тюп	Tyup	Тюп	42.728	78.365	12355	KG
+mount parker	Mount Parker		22.266	114.218	12348	HK
+mountain home	Mountain Home		36.335	-92.385	12330	US
+yuelai	Yuelai		30.205	108.267	12298	CN
+大周	Dazhou	大周	30.879	108.498	12184	CN
+mount sinai	Mount Sinai		40.947	-73.030	12118	US
+мала знам янка	Kamyanka-Dniprovska	Мала Знам'янка	47.496	34.410	12117	UA
+the mountain	The Mountain		19.331	-81.199	12028	KY
+mount frere	Mount Frere		-30.902	28.992	11842	ZA
+mehsari	Mehsāri		25.733	85.850	11588	IN
+mountain park	Mountain Park		33.844	-84.129	11554	US
+los corrales de buelna	Los Corrales de Buelna		43.264	-4.073	11519	ES
+dabrowa tarnowska	Dąbrowa Tarnowska		50.175	20.986	11291	PL
+محله سهلوان	Bahārān Shahr	محله سهلوان	32.512	51.542	11284	IR
+ostwald	Ostwald		48.544	7.711	11261	FR
+mountain ash	Mountain Ash		51.684	-3.380	11230	GB
+万福桥	Tonggu	万福桥	29.606	105.467	11222	CN
+mount kisco	Mount Kisco		41.204	-73.727	11145	US
+joint base lewis mcchord	Joint Base Lewis McChord		47.108	-122.577	11046	US
+mountain top	Mountain Top		41.170	-75.877	10982	US
+marmara ereglisi	Marmara Ereğlisi		40.969	27.955	10956	TR
+bukowno	Bukowno		50.265	19.460	10874	PL
+mount holly	Mount Holly		39.993	-74.788	10804	US
+kings mountain	Kings Mountain		35.245	-81.341	10760	US
+yuelai	Yuelai		29.730	106.545	10654	CN
+万灵镇	Wanling	万灵镇	29.488	105.649	10626	CN
+ثمريت	Thamarīt	ثمريت	17.670	54.033	10552	OM
+мала виска	Mala Vyska	Мала Виска	48.647	31.632	10382	UA
+малая виска	Mala Vyska	Малая Виска	48.647	31.632	10382	UA
+complexe	Complexe		7.603	-6.144	10366	CI
+mount airy	Mount Airy		36.499	-80.607	10354	US
+bokakhat	Bokākhāt		26.640	93.601	10143	IN
+مشهد ريزه	Mashhad Rīzeh	مشهد ريزه	34.792	60.505	10105	IR
+محله شیرینو	Bandar-e Shīrīnū	محله شیرینو	27.626	52.476	9976	IR
+ormesson sur marne	Ormesson-sur-Marne		48.786	2.545	9922	FR
+qazigund	Qāzigund		33.638	75.143	9871	IN
+poienile de sub munte	Poienile de sub Munte		47.817	24.433	9865	RO
+nyu york	Nyu-York		48.330	37.841	9735	UA
+patti	Patti		25.922	82.200	9685	IN
+mountain house	Mountain House		37.783	-121.543	9675	US
+велике лучке	Velyki Luchky	Велике Лучке	48.417	22.573	9650	UA
+великие лучки	Velyki Luchky	Великие Лучки	48.417	22.573	9650	UA
+великі лучки	Velyki Luchky	Великі Лучки	48.417	22.573	9650	UA
+emsburen	Emsbüren		52.394	7.304	9623	DE
+омутинскии	Omutinskoye	Омутинский	56.468	67.642	9595	RU
+омутинское	Omutinskoye	Омутинское	56.468	67.642	9595	RU
+morki	Morki		56.432	48.999	9568	RU
+куєда	Kuyeda	Куєда	56.431	55.591	9565	RU
+the blue mountains	The Blue Mountains		44.558	-80.458	9390	CA
+mount airy	Mount Airy		39.376	-77.155	9380	US
+paceco	Paceco		37.980	12.558	9358	IT
+глобине	Hlobyne	Глобине	49.379	33.276	9349	UA
+глобино	Hlobyne	Глобино	49.379	33.276	9349	UA
+mound	Mound		44.937	-93.666	9336	US
+patti	Patti		38.147	14.964	9321	IT
+pattanam	Pattanam		10.981	77.054	9196	IN
+bokaa	Bokaa		-24.450	26.017	9146	BW
+wideopen	Wideopen		55.045	-1.622	8976	GB
+eidson road	Eidson Road		28.677	-100.487	8960	US
+pattanam	Pattanam		11.473	78.211	8912	IN
+mounana	Mounana		-1.409	13.159	8780	GA
+moundsville	Moundsville		39.920	-80.743	8710	US
+pekan serkat	Pekan Serkat		1.303	103.489	8668	MY
+bokani	Bokani		9.433	5.200	8624	NG
+pace	Pacé		48.149	-1.774	8608	FR
+signal mountain	Signal Mountain		35.123	-85.344	8528	US
+mount rainier	Mount Rainier		38.941	-76.965	8475	US
+מיתר	Meitar	מֵיתָר	31.327	34.939	8438	IL
+mount pleasant	Mount Pleasant		40.964	-91.558	8433	US
+塙町	Hanawa	塙町	36.947	140.416	8369	JP
+tyn nad vltavou	Týn nad Vltavou		49.223	14.421	8296	CZ
+black mountain	Black Mountain		35.618	-82.321	8278	US
+ban sam moun	Bản Sam Moun		21.267	103.017	8183	VN
+emmer compascuum	Emmer-Compascuum		52.812	7.047	8130	NL
+mount joy	Mount Joy		40.110	-76.503	8071	US
+chain singh patti	Chain Singh Patti		26.150	86.621	8045	IN
+dabra	Dabra		21.780	83.082	7854	IN
+mount vista	Mount Vista		45.734	-122.633	7850	US
+long mountain	Long Mountain		-20.151	57.573	7775	MU
+tamborine mountain	Tamborine Mountain		-27.970	153.199	7675	AU
+ojai	Ojai		34.448	-119.243	7627	US
+brno jih	Brno-jih		49.175	16.623	7594	CZ
+iron mountain	Iron Mountain		45.820	-88.066	7504	US
+mount horeb	Mount Horeb		43.009	-89.738	7421	US
+rauenberg	Rauenberg		49.269	8.703	7411	DE
+hook	Hook		51.284	-0.960	7321	GB
+mount maunganui	Mount Maunganui		-37.642	176.186	7250	NZ
+мала данилівка	Mala Danylivka	Мала Данилівка	50.062	36.168	7211	UA
+мала даныліука	Mala Danylivka	Мала Даныліўка	50.062	36.168	7211	UA
+малая даниловка	Mala Danylivka	Малая Даниловка	50.062	36.168	7211	UA
+mount sterling	Mount Sterling		38.056	-83.943	7208	US
+mount vernon	Mount Vernon		40.669	-85.824	7208	US
+dumbrava rosie	Dumbrava Roşie		46.883	26.433	7104	RO
+mount carmel	Mount Carmel		38.411	-87.761	7027	US
+aya	Aya		31.983	131.267	7023	JP
+margny les compiegne	Margny-lès-Compiègne		49.426	2.818	7011	FR
+eagle mountain	Eagle Mountain		32.893	-97.444	7003	US
+mount moorosi	Mount Moorosi		-30.273	27.871	6992	LS
+los corralitos	Los Corralitos		-32.901	-68.698	6928	AR
+mel pattambakkam	Mel Pattāmbākkam		11.788	79.628	6887	IN
+mountainside	Mountainside		40.672	-74.357	6885	US
+mount ivy	Mount Ivy		41.187	-74.035	6878	US
+orzu iyeh	Orzū’īyeh		28.453	56.360	6868	IR
+rosice	Rosice		49.182	16.388	6825	CZ
+малая пурга	Malaya Purga	Малая Пурга	56.557	53.004	6803	RU
+mount olympus	Mount Olympus		40.685	-111.789	6748	US
+mount vernon	Mount Vernon		37.932	-87.895	6550	US
+rocky mountain house	Rocky Mountain House		52.367	-114.919	6527	CA
+mount ayliff	Mount Ayliff		-30.808	29.366	6431	ZA
+kilampadi	Kilampadi		11.204	77.843	6422	IN
+μοιραι	Moíres	Μοίραι	35.051	24.873	6379	GR
+μοιρες	Moíres	Μοίρες	35.051	24.873	6379	GR
+mount darwin	Mount Darwin		-16.773	31.584	6349	ZW
+ij	Īj		29.021	54.246	6246	IR
+kila ambur	Kila Ambur		8.761	77.401	6233	IN
+jablanica	Jablanica		43.660	17.762	6209	BA
+قشلاق مشهدی محمد	Qeshlāq-e Pā’īn	قشلاق مشهدی محمد	35.397	51.579	6177	IR
+گرجی محله	Gorjī Maḩalleh	گرجی محله	36.678	53.445	6129	IR
+stone mountain	Stone Mountain		33.808	-84.170	6109	US
+patterson	Patterson		29.693	-91.302	6106	US
+weaverham	Weaverham		53.260	-2.573	6087	GB
+dabrowa białostocka	Dąbrowa Białostocka		53.654	23.348	6044	PL
+mount healthy	Mount Healthy		39.234	-84.546	6039	US
+borgoricco san michele delle badesse sant eufemia	Borgoricco-San Michele delle Badesse-Sant'Eufemia		45.535	11.941	6036	IT
+wellesbourne mountford	Wellesbourne Mountford		52.192	-1.610	6007	GB
+φαληρακι	Faliraki	Φαληράκι	36.340	28.199	6000	GR
+peka	Peka		-28.969	27.763	5937	LS
+kfar kila	Kfar Kila		33.277	35.552	5878	LB
+mount zion	Mount Zion		39.771	-88.874	5862	US
+monte compatri	Monte Compatri		41.809	12.738	5821	IT
+fumel	Fumel		44.499	0.967	5816	FR
+rosignol	Rosignol		6.271	-57.537	5782	GY
+اسكو محله	Emāmzādeh ‘Abdollāh	اسكو محله	36.406	52.309	5768	IR
+alsgarde	Ålsgårde		56.076	12.540	5765	DK
+mount carmel	Mount Carmel		40.797	-76.412	5728	US
+мала білозерка	Mala Bilozerka	Мала Білозерка	47.244	34.931	5717	UA
+yuni	Yuni		13.412	122.485	5714	PH
+boka	Boka		5.943	-4.398	5711	CI
+исток	Istok	Исток	56.791	60.779	5670	RU
+rib mountain	Rib Mountain		44.913	-89.675	5651	US
+دهدز	Dehdez	دهدز	31.710	50.288	5490	IR
+los chavez	Los Chavez		34.726	-106.757	5446	US
+stansted mountfitchet	Stansted Mountfitchet		51.900	0.200	5429	GB
+yuni	Yuni		43.007	141.784	5426	JP
+mount carmel	Mount Carmel		36.545	-82.661	5425	US
+south hooksett	South Hooksett		43.026	-71.435	5418	US
+samrai	Samrai		31.179	75.632	5408	IN
+los copeles	Los Copeles		12.209	-85.312	5406	NI
+زرق	Zarnaq	زَرَق	38.091	47.083	5343	IR
+egletons	Égletons		45.406	2.045	5316	FR
+mount arlington	Mount Arlington		40.926	-74.635	5300	US
+mount carmel	Mount Carmel		35.498	-88.008	5298	US
+jablunkov	Jablunkov		49.577	18.765	5225	CZ
+weßling	Weßling		48.075	11.248	5172	DE
+братское	Bratske	Братское	47.867	31.575	5164	UA
+братське	Bratske	Братське	47.867	31.575	5164	UA
+بیجار پشت محله شلمان	Shalmān	بیجار پشت محله شلمان	37.155	50.215	5102	IR
+братское	Nogamerzin-Yurt	Братское	43.654	44.889	5053	RU
+mount forest	Mount Forest		43.979	-80.722	5040	CA
+ust ishim	Ust’-Ishim		57.693	71.166	4999	RU
+братське	Bratske	Братське	46.356	32.167	4953	UA
+mount albert	Mount Albert		44.133	-79.316	4925	CA
+малая сердоба	Malaya Serdoba	Малая Сердоба	52.466	44.951	4922	RU
+mount hood village	Mount Hood Village		45.355	-121.981	4864	US
+poienile	Poienile		46.933	27.183	4861	RO
+għaxaq	Għaxaq		35.849	14.517	4860	MT
+mount victoria	Mount Victoria		-41.297	174.794	4820	NZ
+maßbach	Maßbach		50.183	10.275	4819	DE
+刀告乡	Daogao	刀告乡	34.503	103.124	4813	CN
+villa aglipay	Villa Aglipay		15.466	120.453	4800	PH
+rocky mount	Rocky Mount		36.998	-79.892	4799	US
+mount pleasant	Mount Pleasant		35.534	-87.207	4790	US
+mount carmel	Mount Carmel		39.106	-84.304	4741	US
+jabłon dabrowa	Jabłoń Dąbrowa		52.910	22.697	4736	PL
+rosia	Roşia		45.817	24.317	4733	RO
+mount olive	Mount Olive		35.197	-78.066	4728	US
+刘安庄	Liu’anzhuang	刘安庄	39.239	117.198	4698	CN
+mountain grove	Mountain Grove		37.131	-92.263	4685	US
+mount repose	Mount Repose		39.201	-84.224	4672	US
+mount ephraim	Mount Ephraim		39.878	-75.093	4639	US
+cacique doble	Cacique Doble		-27.770	-51.660	4603	BR
+mount vernon	Mount Vernon		37.104	-93.819	4537	US
+mount pleasant	Mount Pleasant		39.734	-77.076	4497	US
+khislavichi	Khislavichi		54.187	32.158	4496	RU
+mount vernon	Mount Vernon		41.922	-91.417	4486	US
+быстрыи исток	Bystryy Istok	Быстрый Исток	52.373	84.386	4455	RU
+boykivske	Boykivske		47.410	38.025	4423	UA
+indian mountain lake	Indian Mountain Lake		41.003	-75.508	4372	US
+mount pleasant	Mount Pleasant		40.149	-79.541	4363	US
+mountain lakes	Mountain Lakes		40.895	-74.433	4288	US
+egg harbor city	Egg Harbor City		39.529	-74.648	4239	US
+κισσαμος	Kíssamos	Κίσσαμος	35.495	23.654	4236	GR
+κισσαμου	Kíssamos	Κισσάμου	35.495	23.654	4236	GR
+урожаиное	Urozhaynoye	Урожайное	44.788	44.923	4215	RU
+mount carmel	Mount Carmel		41.271	-82.937	4195	US
+mount coolum	Mount Coolum		-26.566	153.091	4183	AU
+kokrek	Kokrek		43.236	46.727	4181	RU
+compuertas	Compuertas		25.842	-109.019	4156	MX
+hooksett	Hooksett		43.097	-71.465	4147	US
+taman mount austin	Taman Mount Austin		1.561	103.782	4137	MY
+tynne	Tynne		50.601	26.185	4123	UA
+mount washington	Mount Washington		39.364	-76.673	4111	US
+triptis	Triptis		50.736	11.870	4097	DE
+mount olive	Mount Olive		33.671	-86.856	4079	US
+beierfeld	Beierfeld		50.565	12.790	4069	DE
+bukonyo	Bukonyo		-1.950	32.933	4051	TZ
+mount pleasant	Mount Pleasant		-43.563	172.715	4040	NZ
+mount plymouth	Mount Plymouth		28.808	-81.533	4011	US
+hohndorf	Hohndorf		50.740	12.681	3976	DE
+mount hermon	Mount Hermon		36.678	-79.422	3966	US
+drzewica	Drzewica		51.451	20.477	3958	PL
+los corrales	Los Corrales		37.099	-4.984	3958	ES
+sarju iyeh	Sarjū’īyeh		27.437	57.240	3938	IR
+weaverville	Weaverville		35.697	-82.561	3936	US
+mountain view	Mountain View		19.556	-155.108	3924	US
+mount pleasant	Mount Pleasant		19.383	-81.391	3920	KY
+佐渡	Sado	佐渡	38.798	140.220	3902	JP
+bokakokore	Bokakokoré		6.458	-3.389	3890	CI
+маладзія	Molodiia	Маладзія	48.223	26.023	3851	UA
+competa	Cómpeta		36.834	-3.974	3832	ES
+neiafu	Neiafu		-18.651	-173.984	3825	TO
+rosita north	Rosita North		28.656	-100.422	3818	US
+hohnstein	Hohnstein		50.980	14.114	3806	DE
+rosiesti	Roşieşti		46.433	27.883	3769	RO
+sihuapan	Sihuapan		18.437	-95.178	3767	MX
+jablonne v podjestedi	Jablonné v Podještědí		50.765	14.761	3704	CZ
+mosty u jablunkova	Mosty u Jablunkova		49.527	18.754	3667	CZ
+mount orab	Mount Orab		39.028	-83.920	3660	US
+mount gilead	Mount Gilead		40.549	-82.827	3653	US
+battle mountain	Battle Mountain		40.642	-116.934	3635	US
+mountain home	Mountain Home		35.370	-82.493	3622	US
+מתן	Matan	מתן	32.159	34.975	3600	IL
+weaverville	Weaverville		40.731	-122.942	3600	US
+adk complexe	ADK (Complexe		6.195	-7.096	3592	CI
+poienari	Poienari		45.217	25.050	3592	RO
+mountain view	Mountain View		35.683	-81.369	3552	US
+sant eufemia d aspromonte	Sant'Eufemia d'Aspromonte		38.263	15.857	3552	IT
+mountmellick	Mountmellick		53.114	-7.320	3547	IE
+mount uniacke	Mount Uniacke		44.900	-63.832	3501	CA
+sant eufemia della fonte	Sant'Eufemia della Fonte		45.521	10.283	3500	IT
+малая мотовиловка	Motovylivka	Малая Мотовиловка	50.158	30.074	3499	UA
+rosia de amaradia	Roşia de Amaradia		45.050	23.750	3463	RO
+santa eufemia lamezia	Santa Eufemia Lamezia		38.920	16.252	3443	IT
+mount angel	Mount Angel		45.068	-122.800	3437	US
+los charruas	Los Charrúas		-31.170	-58.186	3414	AR
+pace del mela	Pace del Mela		38.180	15.306	3376	IT
+qazi jahan	Qāẕī Jahān		37.776	45.941	3359	IR
+mount oliver	Mount Oliver		40.414	-79.988	3354	US
+урожаине	Urozhaynoye	Урожайне	45.045	34.135	3350	UA
+урожаиное	Urozhaynoye	Урожайное	45.045	34.135	3350	UA
+los chiles	Los Chiles		11.033	-84.715	3342	CR
+india hook	India Hook		35.007	-81.022	3328	US
+ormenis	Ormeniş		46.017	25.550	3325	RO
+mount pleasant	Mount Pleasant		39.547	-111.455	3299	US
+mount shasta	Mount Shasta		41.310	-122.312	3296	US
+rosina	Rosina		49.183	18.767	3283	SK
+poienari	Poienari		46.888	27.128	3273	RO
+bokassi	Bokassi		6.615	-4.201	3264	CI
+mount healthy heights	Mount Healthy Heights		39.270	-84.568	3264	US
+hohn	Höhn		50.617	7.983	3238	DE
+rositz	Rositz		51.017	12.364	3232	DE
+pattao	Pattao		18.247	121.815	3222	PH
+ormes	Ormes		47.942	1.818	3219	FR
+гусиное озеро	Gusinoye Ozero	Гусиное Озеро	51.114	106.261	3208	RU
+slesin	Ślesin		52.370	18.306	3182	PL
+mount penn	Mount Penn		40.328	-75.891	3165	US
+jablonne nad orlici	Jablonné nad Orlicí		50.030	16.601	3147	CZ
+poienesti	Poieneşti		46.617	27.533	3141	RO
+bokareguhe	Bokaréguhé		6.598	-6.857	3130	CI
+cross mountain	Cross Mountain		29.645	-98.659	3124	US
+eidsvag	Eidsvåg		60.437	5.310	3120	NO
+pattada	Pattada		40.581	9.111	3098	IT
+weaver	Weaver		33.752	-85.811	3091	US
+trippstadt	Trippstadt		49.359	7.775	3085	DE
+rosiori	Roşiori		44.800	27.383	3083	RO
+исток	Istok	Исток	52.095	106.248	3072	RU
+mount pocono	Mount Pocono		41.122	-75.365	3065	US
+los cafetales	Los Cafetales		14.867	-92.302	3054	MX
+nocupetaro de morelos	Nocupétaro de Morelos		19.044	-101.162	3054	MX
+tiguion	Tiguion		13.335	121.861	3018	PH
+rosieres en santerre	Rosières-en-Santerre		49.814	2.701	3000	FR
+morkovice slizany	Morkovice-Slížany		49.247	17.211	2998	CZ
+zhiletovo	Zhiletovo		54.692	36.022	2998	RU
+rosieres pres troyes	Rosières-près-Troyes		48.262	4.074	2995	FR
+rosiile	Roşiile		44.867	23.933	2985	RO
+grand mound	Grand Mound		46.788	-123.011	2981	US
+ugarchin	Ugarchin		43.100	24.417	2965	BG
+mount morris	Mount Morris		43.119	-83.695	2964	US
+n djorekro	N'Djorekro		7.175	-3.601	2959	CI
+aya	Aya		13.895	121.114	2924	PH
+мала такмачка	Mala Tokmachka	Мала Такмачка	47.534	35.901	2912	UA
+мала токмачка	Mala Tokmachka	Мала Токмачка	47.534	35.901	2912	UA
+малая токмачка	Mala Tokmachka	Малая Токмачка	47.534	35.901	2912	UA
+پزم تیاب	Pozm-e Tīāb	پزم تیاب	25.357	60.316	2912	IR
+mount morris	Mount Morris		42.726	-77.874	2899	US
+rosieres aux salines	Rosières-aux-Salines		48.593	6.332	2896	FR
+kilan	Kīlān		35.550	52.168	2882	IR
+mountain iron	Mountain Iron		47.532	-92.624	2880	US
+mount morris	Mount Morris		42.050	-89.431	2877	US
+aya	Aya		51.945	85.802	2876	RU
+rychnov u jablonce nad nisou	Rychnov u Jablonce nad Nisou		50.683	15.151	2865	CZ
+mountville	Mountville		40.039	-76.431	2854	US
+mountain view	Mountain View		35.868	-92.118	2837	US
+qazian bala mahalleh	Qāẕīān Bālā Maḩalleh		37.085	49.684	2836	IR
+قاضیان بالا محله	Qāẕīān Bālā Maḩalleh	قاضیان بالا محله	37.085	49.684	2836	IR
+cajahs mountain	Cajahs Mountain		35.835	-81.541	2823	US
+سر مشهد	Sar Mashhad	سر مشهد	29.291	51.703	2818	IR
+ormesby st margaret	Ormesby St Margaret		52.675	1.688	2810	GB
+kilauea	Kīlauea		22.212	-159.413	2803	US
+kaoh samraong	Kaoh Samraong		12.058	105.524	2793	KH
+los cedrales	Los Cedrales		-25.657	-54.723	2754	PY
+mount vernon	Mount Vernon		33.189	-95.221	2753	US
+hooks	Hooks		33.466	-94.289	2744	US
+korycany	Koryčany		49.106	17.164	2744	CZ
+los condores	Los Cóndores		-32.320	-64.279	2720	AR
+rosita south	Rosita South		28.624	-100.428	2704	US
+bukowina tatrzanska	Bukowina Tatrzańska		49.343	20.108	2700	PL
+mount barker	Mount Barker		-34.631	117.666	2682	AU
+saint julien les rosiers	Saint-Julien-les-Rosiers		44.174	4.108	2681	FR
+giuvarasti	Giuvărăşti		43.800	24.700	2676	RO
+mountain view	Mountain View		36.995	-91.704	2673	US
+mount brydges	Mount Brydges		42.900	-81.483	2656	CA
+мала рогань	Mala Rohan	Мала Рогань	49.938	36.489	2603	UA
+zhilevo	Zhilëvo		55.014	38.011	2600	RU
+plavecky stvrtok	Plavecký Štvrtok		48.375	16.999	2598	SK
+rosia	Roşia		46.800	22.400	2594	RO
+mount vernon	Mount Vernon		38.026	-84.495	2583	US
+rosia	Rosia		43.246	11.222	2573	IT
+tiguib	Tiguib		9.801	123.135	2573	PH
+mount buller	Mount Buller		-37.146	146.437	2568	AU
+emerald mountain	Emerald Mountain		32.448	-86.094	2561	US
+tigui	Tigui		13.268	122.041	2543	PH
+провидения	Provideniya	Провидения	64.423	-173.226	2536	RU
+провиденија	Provideniya	Провиденија	64.423	-173.226	2536	RU
+провіденія	Provideniya	Провіденія	64.423	-173.226	2536	RU
+panj peykar	Panj Peykar		36.949	54.160	2528	IR
+la compania	La Compañia		18.971	-97.723	2526	MX
+los cerrillos	Los Cerrillos		-34.605	-56.356	2508	UY
+mcchord air force base	McChord Air Force Base		47.134	-122.492	2507	US
+arcugnano torri	Arcugnano-Torri		45.496	11.548	2499	IT
+mount vernon	Mount Vernon		37.353	-84.340	2499	US
+blue mound	Blue Mound		32.857	-97.339	2490	US
+tiguisan	Tiguisan		12.839	121.461	2486	PH
+mountain city	Mountain City		36.475	-81.805	2475	US
+vaimoso	Vaimoso		-13.837	-171.777	2465	WS
+moundville	Moundville		32.998	-87.630	2460	US
+valea rosie	Valea Roșie		44.178	26.635	2456	RO
+cozieni	Cozieni		45.333	26.483	2425	RO
+los cedros	Los Cedros		20.390	-103.233	2416	MX
+morkov	Mořkov		49.537	18.060	2414	CZ
+the mountain	The Mountain		13.374	-81.361	2404	CO
+marcus hook	Marcus Hook		39.819	-75.419	2397	US
+korytne	Korytne		48.335	25.389	2396	UA
+mount union	Mount Union		40.385	-77.882	2396	US
+mirabella eclano	Mirabella Eclano		41.045	15.000	2375	IT
+mountain view	Mountain View		38.009	-122.117	2372	US
+les rosiers sur loire	Les Rosiers-sur-Loire		47.352	-0.225	2365	FR
+runding	Runding		49.215	12.762	2336	DE
+hohn	Hohn		54.300	9.505	2326	DE
+pine mountain club	Pine Mountain Club		34.846	-119.150	2315	US
+compton	Compton		51.024	-1.337	2311	GB
+mountain green	Mountain Green		41.143	-111.792	2309	US
+mount vernon	Mount Vernon		32.179	-82.595	2276	US
+hohnhorst	Hohnhorst		52.369	9.372	2262	DE
+spring mount	Spring Mount		40.276	-75.457	2259	US
+boka	Boka		45.355	20.830	2246	RS
+gsfc complex ina	GSFC Complex INA		22.373	73.155	2242	IN
+ormelle	Ormelle		45.778	12.424	2242	IT
+мала бурімка	Mala Burimka	Мала Бурімка	49.649	32.598	2239	UA
+мала перещепина	Mala Pereshchepyna	Мала Перещепина	49.388	34.580	2225	UA
+jablonica	Jablonica		48.606	17.422	2215	SK
+white mountain lake	White Mountain Lake		34.349	-109.998	2205	US
+los cerritos	Los Cerritos		20.562	-100.063	2202	MX
+bokala	Bokala		8.407	-4.606	2188	CI
+bourg des comptes	Bourg-des-Comptes		47.930	-1.743	2188	FR
+los cavazos	Los Cavazos		26.147	-98.346	2187	MX
+rosieres	Rosières		50.731	4.545	2184	BE
+santa eufemia	Santa Eufemia		-33.176	-63.283	2179	AR
+tigum	Tigum		10.783	122.567	2168	PH
+bukove	Bukove		48.190	23.089	2154	UA
+tiguha	Tiguha		7.704	123.211	2142	PH
+rosiori	Roşiori		46.717	27.083	2137	RO
+ανθουσα	Anthoúsa	Ανθούσα	38.025	23.876	2132	GR
+παναγια ανθουσης	Anthoúsa	Παναγιά Ανθούσης	38.025	23.876	2132	GR
+mountain lake	Mountain Lake		43.939	-94.930	2117	US
+mountain lake park	Mountain Lake Park		39.398	-79.382	2111	US
+rosiori	Roșiori		44.613	26.535	2107	RO
+jasienica rosielna	Jasienica Rosielna		49.751	21.942	2100	PL
+morkhoven	Morkhoven		51.119	4.819	2092	BE
+compiobbi	Compiobbi		43.785	11.359	2085	IT
+شير محله	Shīr Maḩalleh	شير محله	36.630	52.499	2073	IR
+siyah banu iyeh	Sīyah Banū’īyeh		29.344	56.923	2060	IR
+san piero patti	San Piero Patti		38.052	14.968	2056	IT
+mount jackson	Mount Jackson		38.746	-78.642	2042	US
+mount holly springs	Mount Holly Springs		40.118	-77.190	2037	US
+samrari	Samrāri		31.098	75.856	2024	IN
+beech mountain lakes	Beech Mountain Lakes		41.042	-75.935	2022	US
+boykoponura	Boykoponura		45.349	38.771	2018	RU
+poieni solca	Poieni-Solca		47.686	25.894	2018	RO
+agua comprida	Água Comprida		-20.056	-48.109	2018	BR
+mount olive	Mount Olive		39.072	-89.727	2013	US
+los cordobas	Los Córdobas		8.894	-76.355	2007	CO
+jablunka	Jablůnka		49.384	17.950	2004	CZ
+κισσονεργα	Kissonerga	Κισσόνεργα	34.823	32.401	2004	CY
+උණවටන	Unawatuna	උණවටන	6.021	80.250	2000	LK
+hooker	Hooker		36.860	-101.213	1996	US
+red hook	Red Hook		41.995	-73.875	1990	US
+podłeze	Podłęże		50.015	20.168	1978	PL
+عرانة	‘Arrānah	عرانة	32.497	35.323	1972	PS
+jablonec nad jizerou	Jablonec nad Jizerou		50.703	15.430	1968	CZ
+малая дубна	Malaya Dubna	Малая Дубна	55.878	38.954	1968	RU
+mount sterling	Mount Sterling		39.987	-90.763	1968	US
+njurundabommen	Njurundabommen		62.263	17.384	1959	SE
+petro chemical complex ina	Petro-Chemical Complex INA		22.375	73.118	1951	IN
+głowczyce	Główczyce		54.619	17.372	1950	PL
+mount morgan	Mount Morgan		-23.645	150.389	1926	AU
+hook norton	Hook Norton		51.996	-1.483	1919	GB
+saint hilaire du rosier	Saint-Hilaire-du-Rosier		45.099	5.249	1908	FR
+եկիլար	Arevshat	Եկիլար	40.653	44.044	1906	AM
+cle elum	Cle Elum		47.195	-120.939	1901	US
+تاج اباد پاين	Rasūlābād-e Soflá	تاج آباد پاين	34.879	48.219	1901	IR
+rauen	Rauen		52.332	14.028	1901	DE
+lookout mountain	Lookout Mountain		34.994	-85.349	1884	US
+мала добрань	Mala Dobron	Мала Добрань	48.438	22.357	1872	UA
+мала добронь	Mala Dobron	Мала Добронь	48.438	22.357	1872	UA
+малая добронь	Mala Dobron	Малая Добронь	48.438	22.357	1872	UA
+ponte pattoli	Ponte Pattoli		43.178	12.428	1869	IT
+lotfabad	Loţfābād		37.518	59.341	1865	IR
+doblas	Doblas		-37.150	-64.012	1860	AR
+bei der hohne	Bei der Höhne		53.514	9.112	1823	DE
+mount pleasant	Mount Pleasant		35.399	-80.436	1821	US
+wright patterson afb	Wright-Patterson AFB		39.811	-84.057	1821	US
+gutierrez zamora	Gutiérrez Zamora		19.724	-97.215	1809	MX
+bukovany	Bukovany		50.166	12.573	1808	CZ
+a vuong	A Vương		15.965	107.549	1806	VN
+mount cobb	Mount Cobb		41.413	-75.493	1799	US
+mount gay shamrock	Mount Gay-Shamrock		37.839	-82.030	1779	US
+gruetli laager	Gruetli-Laager		35.372	-85.618	1776	US
+stvrtok na ostrove	Štvrtok na Ostrove		48.099	17.354	1757	SK
+patterson tract	Patterson Tract		36.380	-119.296	1752	US
+pattingham	Pattingham		52.589	-2.265	1749	GB
+mount sterling	Mount Sterling		39.720	-83.265	1745	US
+mount zion	Mount Zion		33.634	-85.187	1737	US
+ma or	Ma’or		32.424	35.006	1735	IL
+bukovlje	Bukovlje		45.185	18.070	1733	HR
+wistedt	Wistedt		53.269	9.677	1732	DE
+بالا محله	Gīlovā	بالا محله	37.280	49.808	1706	IR
+joaquin miguel gutierrez	Joaquín Miguel Gutiérrez		15.814	-91.949	1701	MX
+bukowsko	Bukowsko		49.480	22.063	1700	PL
+agliano terme	Agliano Terme		44.790	8.250	1697	IT
+moundridge	Moundridge		38.203	-97.519	1696	US
+mount ayr	Mount Ayr		40.715	-94.235	1686	US
+patton	Patton		40.634	-78.650	1681	US
+los cerritos	Los Cerritos		18.079	-94.616	1670	MX
+joaquin miguel gutierrez	Joaquín Miguel Gutiérrez		16.370	-93.366	1663	MX
+mountrath	Mountrath		52.999	-7.473	1661	IE
+rosia de secas	Roşia de Secaş		46.050	23.883	1660	RO
+korytniany	Korytniany		48.552	22.299	1656	UA
+kokrica	Kokrica		46.270	14.361	1646	SI
+hohnstedt	Höhnstedt		51.503	11.738	1645	DE
+mountain ranch	Mountain Ranch		38.228	-120.541	1628	US
+los cues	Los Cues		20.502	-100.264	1622	MX
+mount carroll	Mount Carroll		42.095	-89.978	1620	US
+patton village	Patton Village		30.193	-95.169	1620	US
+comps	Comps		43.853	4.606	1617	FR
+joaquin miguel gutierrez margaritas	Joaquín Miguel Gutiérrez (Margaritas)		15.550	-93.093	1617	MX
+mowbray mountain	Mowbray Mountain		35.275	-85.222	1615	US
+aglie	Agliè		45.368	7.768	1607	IT
+mountain lodge park	Mountain Lodge Park		41.388	-74.142	1588	US
+mount vernon	Mount Vernon		44.501	-69.988	1584	US
+poienarii apostoli	Poienarii Apostoli		44.772	26.054	1577	RO
+zygos	Zygós		41.013	24.381	1574	GR
+compton	Compton		51.516	-1.255	1571	GB
+los cristales talican	Los Cristales (Talican)		19.872	-97.594	1560	MX
+mount lehman	Mount Lehman		49.117	-122.383	1558	CA
+rosia montana	Roșia Montană		46.307	23.134	1556	RO
+bowen mountain	Bowen Mountain		-33.572	150.626	1555	AU
+koryfi	Koryfí		40.603	22.507	1552	GR
+мала глуша	Mala Hlusha	Мала Глуша	51.795	24.987	1547	UA
+geest gerompont petit rosiere	Geest-Gérompont-Petit-Rosière		50.640	4.859	1545	BE
+gornja bukovica	Gornja Bukovica		44.342	19.786	1541	RS
+پايين محله	Pā’īn Maḩalleh-ye ‘Alīābād	پائين محله	36.678	52.644	1539	IR
+پايین محله علی اباد	Pā’īn Maḩalleh-ye ‘Alīābād	پائین محله علی آباد	36.678	52.644	1539	IR
+les ormes	Les Ormes		46.972	0.606	1537	FR
+екимовичи	Yekimovichi	Екимовичи	54.113	33.296	1534	RU
+بالا محله گفشه	Bālā Maḩalleh-ye Gafsheh	بالا محله گفشه	37.338	49.817	1533	IR
+mount vernon	Mount Vernon		31.085	-88.013	1518	US
+mount pulaski	Mount Pulaski		40.011	-89.282	1515	US
+mount zion	Mount Zion		33.361	-83.008	1514	US
+mount hawke	Mount Hawke		50.282	-5.209	1511	GB
+мала уголька	Mala Uholka	Мала Уголька	48.176	23.656	1503	UA
+ulaanhudag	Ulaanhudag		47.333	104.500	1500	MN
+slesin	Ślesin		53.165	17.703	1500	PL
+compreignac	Compreignac		45.992	1.275	1492	FR
+lazy mountain	Lazy Mountain		61.626	-148.946	1479	US
+dolni bukovsko	Dolní Bukovsko		49.171	14.581	1473	CZ
+mound bayou	Mound Bayou		33.878	-90.727	1473	US
+pilot mountain	Pilot Mountain		36.387	-80.469	1465	US
+agliandroni paternella	Agliandroni-Paternella		38.133	13.069	1455	IT
+lumigny nesles ormeaux	Lumigny-Nesles-Ormeaux		48.733	2.950	1448	FR
+x hazil sur	X-Hazil Sur		19.392	-88.074	1422	MX
+иверское	Iverske	Иверское	48.640	36.959	1419	UA
+los condes	Los Condes		23.839	-103.079	1418	MX
+los charcos	Los Charcos		20.266	-102.408	1406	MX
+dabrowa chełminska	Dąbrowa Chełmińska		53.175	18.305	1400	PL
+dabrowno	Dąbrówno		53.434	20.035	1400	PL
+grote spouwen	Grote-Spouwen		50.833	5.554	1400	BE
+mount compass	Mount Compass		-35.347	138.620	1397	AU
+apple mountain lake	Apple Mountain Lake		38.924	-78.101	1396	US
+mountain village	Mountain Village		37.931	-107.856	1395	US
+братовщина	Bratovshchina	Братовщина	56.050	37.883	1394	RU
+bukovec	Bukovec		49.551	18.827	1391	CZ
+jose f gutierrez	José F. Gutiérrez		18.023	-94.612	1387	MX
+trip	Trip		47.925	23.376	1387	RO
+مشهد الکوبه	Mashhad-e Elkūbeh	مشهد الکوبه	34.351	49.614	1386	IR
+مشهد الكوبه	Mashhad-e Elkūbeh	مَشهَد الكوبِه	34.351	49.614	1386	IR
+مشهد الگوبه	Mashhad-e Elkūbeh	مَشهَد الگوبِه	34.351	49.614	1386	IR
+مشهدلكوبه	Mashhad-e Elkūbeh	مَشهَدِلكوبِه	34.351	49.614	1386	IR
+mount wolf	Mount Wolf		40.063	-76.704	1382	US
+mount hope	Mount Hope		37.895	-81.164	1377	US
+rosieres	Rosières		45.133	3.988	1376	FR
+beiersdorf	Beiersdorf		51.074	14.538	1369	DE
+rosice	Rosice		49.922	15.951	1368	CZ
+rosiori	Roșiori		47.761	26.722	1366	RO
+roan mountain	Roan Mountain		36.196	-82.070	1360	US
+pine mountain	Pine Mountain		32.865	-84.854	1358	US
+bokabo	Bokabo		7.030	-5.442	1354	CI
+zadni mostek	Zadní Mostek		50.497	15.698	1350	CZ
+jablonove	Jablonové		48.348	17.099	1349	SK
+pridraga	Pridraga		44.151	15.584	1346	HR
+spisic bukovica	Špišić-Bukovica		45.857	17.299	1346	HR
+tripoli	Tripoli		42.808	-92.258	1342	US
+trulben	Trulben		49.139	7.544	1338	DE
+koryst	Koryst		50.596	26.999	1326	UA
+ignacio gutierrez gomez	Ignacio Gutiérrez Gómez		18.247	-93.398	1307	MX
+mount macedon	Mount Macedon		-37.400	144.584	1305	AU
+jablanovec	Jablanovec		45.876	15.854	1301	HR
+n da	N'Da		6.761	-5.223	1301	CI
+dabrowice	Dąbrowice		52.311	19.084	1300	PL
+мала биигань	Mala Byihan	Мала Бийгань	48.273	22.577	1300	UA
+mountain view	Mountain View		41.269	-110.340	1294	US
+mount airy	Mount Airy		34.519	-83.501	1292	US
+axia	Axia		33.821	103.750	1277	CN
+ormea	Ormea		44.149	7.912	1276	IT
+poienarii burchii	Poienarii Burchii		44.750	26.017	1269	RO
+comporta	Comporta		38.381	-8.786	1268	PT
+estacion dobladero	Estación Dobladero		18.115	-95.766	1266	MX
+мала копаня	Mala Kopania	Мала Копаня	48.168	23.094	1259	UA
+bukovik	Bukovik		41.971	21.239	1256	MK
+bull run mountain estates	Bull Run Mountain Estates		38.904	-77.662	1251	US
+محله کافی الملک	Maḩalleh-ye Kāfī ol Malek	محله کافی الملک	38.139	45.571	1251	IR
+dang phlet	Dang Phlet		13.903	105.456	1250	KH
+samraong kraom	Samraong Kraom		10.719	104.572	1250	KH
+arcus	Arcuș		45.901	25.777	1248	RO
+mount currie	Mount Currie		50.317	-122.717	1242	CA
+rosishka	Rosishka		47.988	24.069	1240	UA
+los cides	Los Cides		19.804	-98.522	1238	MX
+dyeou	Dyéou		7.119	-7.432	1234	CI
+saint aubin des ormeaux	Saint-Aubin-des-Ormeaux		46.992	-1.043	1232	FR
+poieni	Poieni		46.833	26.350	1231	RO
+mount holly	Mount Holly		43.452	-72.825	1221	US
+neu pattern	Neu-Pattern		50.889	6.277	1221	DE
+tocksfors	Töcksfors		59.508	11.844	1221	SE
+rosiori	Roșiori		44.256	22.928	1217	RO
+los conquistadores	Los Conquistadores		-30.590	-58.469	1214	AR
+bukowiec	Bukowiec		53.434	18.240	1210	PL
+pine mountain	Pine Mountain		33.676	-84.115	1210	US
+اهی محله	Āhī Maḩalleh	آهی محله	36.611	52.328	1204	IR
+kilafors	Kilafors		61.233	16.567	1197	SE
+dey oboguie	Dey-Oboguié		6.004	-4.255	1192	CI
+բողազքյասան	Dzorakap	Բողազքյասան	40.568	43.881	1187	AM
+meensel kiezegem	Meensel-Kiezegem		50.896	4.925	1186	BE
+west mountain	West Mountain		40.061	-111.788	1186	US
+mountainhome	Mountainhome		41.174	-75.271	1182	US
+sam rayburn	Sam Rayburn		31.064	-94.036	1181	US
+mount gilead	Mount Gilead		35.215	-80.002	1180	US
+mounds	Mounds		35.876	-96.061	1177	US
+el llano del compromiso	El Llano del Compromiso		19.255	-99.479	1174	MX
+muhl rosin	Mühl Rosin		53.764	12.214	1168	DE
+bukor	Bukor		44.495	19.571	1167	RS
+rosiori	Roșiori		47.257	21.952	1162	RO
+արփի	Arpi	Արփի	39.739	45.267	1161	AM
+patten	Patten		45.996	-68.446	1155	US
+мала кохновка	Mala Kokhnivka	Мала Кохновка	49.077	33.480	1154	UA
+мала кохнівка	Mala Kokhnivka	Мала Кохнівка	49.077	33.480	1154	UA
+efrain a gutierrez	Efraín A. Gutiérrez		16.344	-92.199	1153	MX
+los canos	Los Caños		21.782	-102.468	1150	MX
+pacentro	Pacentro		42.050	13.992	1149	IT
+la competencia	La Competencia		17.236	-92.757	1147	MX
+los caminos	Los Caminos		14.950	-87.975	1146	HN
+bab	Báb		48.310	17.867	1133	SK
+cozia	Cozia		47.003	27.894	1133	RO
+μοχος	Mokhós	Μοχός	35.263	25.423	1132	GR
+лучки	Luchki	Лучки	44.286	132.261	1131	RU
+мала моштаница	Mala Moštanica	Мала Моштаница	44.638	20.306	1125	RS
+utschtal	Utschtal		47.400	15.200	1123	AT
+villeneuve la comptal	Villeneuve-la-Comptal		43.287	1.921	1122	FR
+mountainaire	Mountainaire		35.085	-111.666	1119	US
+ormeignies	Ormeignies		50.595	3.752	1119	BE
+урожаине	Urozhaynoye	Урожайне	45.336	35.069	1119	UA
+урожаиное	Urozhaynoye	Урожайное	45.336	35.069	1119	UA
+czarna dabrowka	Czarna Dąbrówka		54.356	17.565	1112	PL
+blue mound	Blue Mound		39.701	-89.123	1111	US
+los conos	Los Conos		21.897	-101.996	1108	MX
+los corazones	Los Corazones		16.210	-94.074	1104	MX
+anouanze bokaha	Anouanze Bokaha		7.008	-4.842	1101	CI
+dabrowa	Dąbrowa		52.747	17.943	1101	PL
+las compuertas	Las Compuertas		17.196	-100.008	1101	MX
+dabrowa	Dąbrowa		50.684	17.750	1100	PL
+греческое	Grecheskoye	Греческое	44.431	43.008	1100	RU
+mountain road	Mountain Road		36.760	-78.987	1100	US
+ataeymir	Ataeymir		37.705	28.772	1099	TR
+widensolen	Widensolen		48.064	7.480	1097	FR
+yamhill	Yamhill		45.342	-123.187	1094	US
+zadnistryanske	Zadnistryanske		49.185	24.691	1088	UA
+poienile mogos	Poienile-Mogoş		46.283	23.283	1087	RO
+mount morris	Mount Morris		44.114	-89.191	1085	US
+rosiclare	Rosiclare		37.424	-88.346	1082	US
+la compania	La Compañía		20.375	-101.157	1078	MX
+wister	Wister		34.967	-94.725	1069	US
+مشگان	Moshkān	مشگان	30.607	52.953	1063	IR
+mountain city	Mountain City		34.918	-83.385	1061	US
+تالش محله	Tālesh Maḩalleh	تالش محله	37.185	50.103	1061	IR
+طالش محله	Tālesh Maḩalleh	طالش محله	37.185	50.103	1061	IR
+jablonec	Jablonec		48.332	17.448	1060	SK
+מתן	Mishmeret	מתן	32.227	34.919	1059	IL
+mound city	Mound City		40.131	-95.232	1059	US
+hlebine	Hlebine		46.157	16.963	1056	HR
+compertrix	Compertrix		48.942	4.346	1051	FR
+poieni	Poieni		46.919	22.858	1051	RO
+мала кардашинка	Mala Kardashynka	Мала Кардашинка	46.504	32.587	1049	UA
+малая кардашинка	Mala Kardashynka	Малая Кардашинка	46.504	32.587	1049	UA
+بالا محله مرزدشت	Marz Dasht	بالا محله مرزدشت	37.387	49.680	1049	IR
+los cenotes	Los Cenotes		17.635	-91.038	1047	MX
+gutierrez zamora	Gutiérrez Zamora		21.368	-97.799	1046	MX
+rosieres	Rosières		44.483	4.258	1044	FR
+mount melville	Mount Melville		-35.022	117.871	1039	AU
+mount hermon	Mount Hermon		37.051	-122.059	1037	US
+los cocos	Los Cocos		-30.925	-64.503	1035	AR
+kleine spouwen	Kleine-Spouwen		50.838	5.550	1034	BE
+los cajones	Los Cajones		19.209	-101.913	1029	MX
+mount ida	Mount Ida		34.557	-93.634	1025	US
+compuertas	Compuertas		25.746	-103.303	1017	MX
+poienile izei	Poienile Izei		47.700	24.117	1016	RO
+santa eufemia	Santa Eufemia		38.600	-4.900	1015	ES
+братское	Bratskoye	Братское	45.832	33.922	1005	UA
+братське	Bratskoye	Братське	45.832	33.922	1005	UA
+гречане	Hrechane	Гречане	48.737	34.507	1004	UA
+гречаное	Hrechane	Гречаное	48.737	34.507	1004	UA
+los canelos	Los Canelos		8.122	-80.705	965	PA
+agliano	Agliano		44.792	8.251	897	IT
+eidsvag	Eidsvåg		62.777	8.066	891	NO
+dabrowa zielona	Dąbrowa Zielona		50.844	19.557	881	PL
+hook	Hook		51.765	-4.932	838	GB
+танино	Sary-Bash	Та́нино	45.571	33.787	835	UA
+gutierrez	Gutiérrez		4.255	-74.002	772	CO
+korytnica	Korytnica		52.414	21.849	747	PL
+mound city	Mound City		38.143	-94.814	680	US
+veliki bukovec	Veliki Bukovec		46.294	16.713	660	HR
+гречані поди	Hrechani Pody	Гречані Поди	47.785	33.462	643	UA
+nova bukovica	Nova Bukovica		45.665	17.767	638	HR
+sandy hook	Sandy Hook		38.086	-83.126	630	US
+stara dabrowa	Stara Dąbrowa		53.422	15.144	618	PL
+mali bukovec	Mali Bukovec		46.283	16.739	616	HR
+civitella d agliano	Civitella d'Agliano		42.603	12.186	582	IT
+pattigham	Pattigham		48.155	13.484	558	AT
+mound city	Mound City		37.085	-89.163	544	US
+dabrowka	Dąbrówka		52.484	21.298	535	PL
+los cerritos	Los Cerritos		7.800	-80.606	531	PA
+poienari	Poienari		45.070	24.531	530	RO
+aglientu	Aglientu		41.079	9.113	518	IT
+los castillos	Los Castillos		8.025	-81.117	510	PA
+compton martin	Compton Martin		51.311	-2.655	508	GB
+bukovica	Bukovica		45.901	13.667	475	SI
+los castillos	Los Castillos		7.987	-80.619	400	PA
+rosignano monferrato	Rosignano Monferrato		45.081	8.400	400	IT
+tripi	Tripi		38.047	15.097	365	IT
+mount olivet	Mount Olivet		38.531	-84.037	346	US
+borgo pace	Borgo Pace		43.658	12.293	320	IT
+sant eufemia a maiella	Sant'Eufemia a Maiella		42.126	14.027	274	IT
+santa eufemia del barco	Santa Eufemia del Barco		41.678	-5.898	274	ES
+cerreto grue	Cerreto Grue		44.843	8.930	201	IT
+loscos	Loscos		41.081	-1.044	179	ES
+torre del compte	Torre del Compte		40.936	0.109	166	ES
+santa eufemia del arroyo	Santa Eufemia del Arroyo		41.895	-5.266	139	ES
+compiano	Compiano		44.496	9.662	125	IT
+gutierre munoz	Gutierre-Muñoz		40.983	-4.638	119	ES
+loscorrales	Loscorrales		42.255	-0.643	113	ES
+santibanez de ecla	Santibáñez de Ecla		42.708	-4.373	82	ES
+mound city	Mound City		45.725	-100.068	68	US
+los cerros de paja	Los Cerros de Paja		7.721	-80.671	61	PA

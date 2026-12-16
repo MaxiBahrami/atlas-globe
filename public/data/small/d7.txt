@@ -1,0 +1,716 @@
+ATWN-SMALL	1	215
+darfo boario terme	Darfo Boario Terme		45.892	10.189	14932	IT
+povoa de santo adriao	Póvoa de Santo Adrião		38.800	-9.167	14897	PT
+tabatinga	Tabatinga		-21.737	-48.686	14769	BR
+tabalosos	Tabalosos		-6.350	-76.683	14744	PE
+rajopatti urf kota bazar	Rajopatti urf Kota Bazar		26.584	85.505	14631	IN
+winterberg	Winterberg		51.192	8.535	14601	DE
+матвеев курган	Matveyev Kurgan	Матвеев Курган	47.567	38.869	14342	RU
+schleiden	Schleiden		50.529	6.477	14160	DE
+khaznah tabah	Khaznah Tabah		36.363	43.358	14075	IQ
+wadi musa	Wādī Mūsá		30.321	35.479	14000	JO
+анапская	Anapskaya	Анапская	44.897	37.386	13965	RU
+loharu	Lohāru		28.430	75.808	13937	IN
+lagoa da confusao	Lagoa da Confusão		-10.794	-49.624	13676	BR
+piove di sacco piovega	Piove di Sacco-Piovega		45.297	12.037	13287	IT
+tsivil sk	Tsivil’sk		55.870	47.479	13252	RU
+souk lahad	Souk Lahad		33.776	8.860	13218	TN
+dalcahue	Dalcahue		-42.378	-73.650	13076	CL
+bandar laguna merbok	Bandar Laguna Merbok		5.689	100.496	12940	MY
+kampong merbok	Kampong Merbok		5.717	100.417	12940	MY
+monsummano terme	Monsummano Terme		43.867	10.813	12935	IT
+rio casca	Rio Casca		-20.226	-42.651	12789	BR
+blegny	Blégny		50.673	5.725	12745	BE
+schlieren	Schlieren		47.397	8.448	12695	CH
+paita	Païta		-22.131	166.357	12617	NC
+winter hill	Winter Hill		42.396	-71.099	12613	US
+friedland	Friedland		51.419	9.918	12607	DE
+wenhua	Wenhua		30.814	107.774	12435	CN
+nobeji	Nobeji		40.867	141.126	12374	JP
+flagstaff	Flagstaff		-31.080	29.495	12280	ZA
+пивничное	Pivnichne	Пивничное	48.398	37.909	11747	UA
+検見川町	Kemigawa	検見川町	35.650	140.067	11494	JP
+friedrichsthal	Friedrichsthal		49.328	7.096	11440	DE
+huetor vega	Huétor Vega		37.145	-3.570	11324	ES
+tabapua	Tabapuã		-20.964	-49.032	11323	BR
+santa rosa de sacco	Santa Rosa de Sacco		-11.551	-75.943	11257	PE
+石垭子	Banxi	石垭子	28.734	108.817	11164	CN
+castel san pietro terme	Castel San Pietro Terme		44.399	11.585	11081	IT
+朝日町	Asahi	朝日町	35.034	136.664	11021	JP
+brumunddal	Brumunddal		60.881	10.939	11019	NO
+tyul kubas	Tyul’kubas		42.486	70.296	10802	KZ
+viera east	Viera East		28.262	-80.714	10757	US
+unidad habitacional jose maria morelos y pavon	Unidad Habitacional José María Morelos y Pavón		18.820	-99.262	10625	MX
+winton	Winton		37.389	-120.613	10613	US
+friedeburg	Friedeburg		53.454	7.831	10607	DE
+riolandia	Riolândia		-19.981	-49.682	10575	BR
+gemeinde friedland	Gemeinde Friedland		51.417	9.933	10568	DE
+al musayfirah	Al Musayfirah		32.633	36.340	10466	SY
+ribeirao cascalheira	Ribeirão Cascalheira		-12.942	-51.824	10431	BR
+montegrotto terme	Montegrotto Terme		45.331	11.786	10276	IT
+schlitz	Schlitz		50.674	9.561	10258	DE
+tyul gan	Tyul’gan		52.341	56.162	10200	RU
+grajales	Grajales		19.228	-97.803	10054	MX
+ярославскии	Yaroslavskiy	Ярославский	44.186	132.229	10010	RU
+skødstrup	Skødstrup		56.263	10.304	10000	DK
+zalukokoazhe	Zalukokoazhe		43.901	43.214	9997	RU
+tabapora	Tabaporã		-11.308	-56.819	9908	BR
+wyndham	Wyndham		37.698	-77.612	9785	US
+rafael delgado	Rafael Delgado		18.810	-97.072	9594	MX
+casca	Casca		-28.561	-51.978	9465	BR
+winterville	Winterville		35.529	-77.401	9464	US
+brumath	Brumath		48.734	7.711	9459	FR
+louvres	Louvres		49.045	2.505	9323	FR
+friendly	Friendly		38.752	-76.979	9250	US
+campo viera	Campo Viera		-27.333	-55.057	9228	AR
+falan	Falan		5.124	-74.952	9204	CO
+loharda	Loharda		22.592	76.596	9202	IN
+schlangen	Schlangen		51.810	8.846	9137	DE
+falaise	Falaise		48.892	-0.195	9107	FR
+huetor tajar	Huétor-Tájar		37.198	-4.047	9105	ES
+салаир	Salair	Салаир	54.231	85.797	9096	RU
+עילוט	‘Ilūṭ	עילוט	32.718	35.260	9077	IL
+果耶	Guoye	果耶	33.647	104.436	9063	CN
+schlaatz	Schlaatz		52.376	13.096	9056	DE
+olney	Olney		38.731	-88.085	9005	US
+schleiz	Schleiz		50.579	11.810	8976	DE
+liuduzhai	Liuduzhai		27.366	110.935	8970	CN
+povolzhskiy	Povolzhskiy		53.585	49.763	8952	RU
+musawa	Musawa		12.129	7.670	8904	NG
+picnic point	Picnic Point		47.881	-122.328	8809	US
+seyyedan	Seyyedān		30.004	53.006	8574	IR
+naurskaya	Naurskaya		43.650	45.311	8550	RU
+kosiv	Kosiv		48.321	25.091	8522	UA
+рава русская	Rava-Ruska	Рава-Русская	50.232	23.622	8494	UA
+рава руська	Rava-Ruska	Рава-Руська	50.232	23.622	8494	UA
+tionk essil	Tionk Essil		12.786	-16.522	8389	SN
+frielendorf	Frielendorf		50.971	9.323	8239	DE
+musafir khana	Musāfir-Khāna		26.378	81.796	8081	IN
+soukka	Soukka		60.142	24.671	8069	FI
+casamicciola terme	Casamicciola Terme		40.747	13.912	8011	IT
+viertola	Viertola		60.295	25.023	7974	FI
+рамонь	Ramon’	Рамонь	51.914	39.337	7928	RU
+boeung trakoun	Boeung Trakoun		13.987	102.857	7873	KH
+wintzenheim	Wintzenheim		48.073	7.291	7845	FR
+winterbach	Winterbach		48.799	9.479	7844	DE
+שאב	Sha‘ab	שאב	32.890	35.239	7789	IL
+романовка	Romanovka	Романовка	51.743	42.753	7746	RU
+rajo khanani	Rajo Khanani		24.984	68.854	7683	PK
+duvall	Duvall		47.742	-121.986	7674	US
+villa luvianos	Villa Luvianos		18.920	-100.298	7546	MX
+gogipeth	Gogipeth		16.735	76.744	7544	IN
+louveciennes	Louveciennes		48.861	2.115	7523	FR
+загорянскии	Zagoryanskiy	Загорянский	55.932	37.958	7514	RU
+draa esmar	Draâ Esmar		36.274	2.717	7465	DZ
+louvroil	Louvroil		50.264	3.963	7446	FR
+friedrichroda	Friedrichroda		50.858	10.565	7352	DE
+confins	Confins		-19.633	-43.983	7350	BR
+hilongos	Hilongos		10.374	124.750	7329	PH
+романов	Romaniv	Романов	50.147	27.931	7318	UA
+романів	Romaniv	Романів	50.147	27.931	7318	UA
+tabasco	Tabasco		21.863	-102.911	7317	MX
+minzhu	Minzhu		22.721	113.777	7290	CN
+tabaloslos	Tabaloslos		-6.386	-76.633	7282	PE
+cascade	Cascade		-4.669	55.500	7263	SC
+桑科	Sangke	桑科	35.112	102.427	7236	CN
+winterton	Winterton		-28.812	29.541	7224	ZA
+minzhu	Minzhu		29.363	107.167	7092	CN
+winters	Winters		38.525	-121.971	7034	US
+lohara	Lohāra		21.850	81.133	7017	IN
+friedland	Friedland		53.672	13.551	6966	DE
+فشم	Fasham	فشم	35.931	51.527	6945	IR
+романовская	Romanovskaya	Романовская	47.543	42.022	6885	RU
+winthrop harbor	Winthrop Harbor		42.479	-87.824	6818	US
+lohaghat	Lohaghāt		29.404	80.090	6758	IN
+winterlingen	Winterlingen		48.183	9.117	6722	DE
+viera west	Viera West		28.245	-80.734	6641	US
+naurhiya	Naurhiya		24.207	82.565	6529	IN
+olney	Olney		52.153	-0.702	6477	GB
+eelde	Eelde		53.136	6.562	6450	NL
+نسير اباد	Naşrābād	نَسير آباد	32.279	52.063	6425	IR
+schliersee	Schliersee		47.736	11.859	6416	DE
+tabagne	Tabagné		7.991	-3.069	6416	CI
+diveyevo	Diveyevo		55.041	43.248	6390	RU
+schlangenbad	Schlangenbad		50.093	8.103	6265	DE
+ормар	Urmary	Ормар	55.679	47.944	6256	RU
+san casciano in val di pesa	San Casciano in Val di Pesa		43.660	11.185	6216	IT
+souk el arba des ait baha	Souk El Arba Des Aït Baha		30.070	-9.155	6189	MA
+گوجان	Gūjān	گوجان	32.246	50.542	6179	IR
+levico terme	Levico Terme		46.012	11.304	6171	IT
+chianciano terme	Chianciano Terme		43.042	11.812	6162	IT
+sant angelo di piove di sacco	Sant'Angelo di Piove di Sacco		45.317	12.009	6128	IT
+mahdalynivka	Mahdalynivka		48.912	34.914	6119	UA
+شهرک ایت الله مدنی	Shahrak-e Madanī	شهرک آیت الله مدنی	30.547	49.259	6089	IR
+شهرک شهید مدنی	Shahrak-e Madanī	شهرک شهید مدنی	30.547	49.259	6089	IR
+شهرک مدنی	Shahrak-e Madanī	شهرک مدنی	30.547	49.259	6089	IR
+романово	Romanovo	Романово	52.618	81.228	6056	RU
+daundi lohara	Daundi Lohara		20.791	81.056	6045	IN
+dives sur mer	Dives-sur-Mer		49.282	-0.101	5906	FR
+μπαξε τσιφλικ	Néoi Epivátes	Μπαξέ-Τσιφλίκ	40.499	22.912	5882	GR
+nunkini	Nunkiní		20.401	-90.149	5859	MX
+schlusselfeld	Schlüsselfeld		49.756	10.619	5848	DE
+ruhuha	Ruhuha		-2.304	30.051	5842	RW
+schleusingen	Schleusingen		50.511	10.757	5842	DE
+tabango	Tabango		11.308	124.373	5806	PH
+涂寨	Tuzhai	涂寨	24.983	118.832	5800	CN
+shamkhal termen	Shamkhal-Termen		43.034	47.311	5774	RU
+musay id	Musay‘īd		24.992	51.551	5769	QA
+soukourougban	Soukourougban		7.849	-5.935	5747	CI
+divenie	Divenié		-2.677	12.086	5739	CG
+tolur	Tolūr		13.131	79.958	5698	IN
+unidad minera 11 de julio	Unidad Minera 11 de Julio		20.105	-98.723	5692	MX
+obsharovka	Obsharovka		53.125	48.853	5668	RU
+dhar souk	Dhar Souk		34.652	-4.279	5658	MA
+романовка	Romanovka	Романовка	60.044	30.714	5647	RU
+kosikha	Kosikha		53.362	84.582	5612	RU
+friedrichsdorf	Friedrichsdorf		51.938	8.487	5580	DE
+ак джар	Ak-Dzhar	Ак-Джар	41.174	75.789	5559	KG
+castrocaro terme e terra del sole	Castrocaro Terme e Terra del Sole		44.187	11.961	5555	IT
+gamu	Gamu		17.050	121.836	5545	PH
+bad schlema	Bad Schlema		50.603	12.673	5540	DE
+trakai	Trakai		54.638	24.934	5530	LT
+yalta	Yalta		46.961	37.274	5519	UA
+wyndmoor	Wyndmoor		40.081	-75.189	5498	US
+ярославская	Yaroslavskaya	Ярославская	44.611	40.464	5458	RU
+musaabad	Mūsáābād		31.934	51.752	5437	IR
+ilava	Ilava		48.998	18.235	5411	SK
+falam	Falam		22.913	93.678	5404	MM
+confey	Confey		53.379	-6.491	5389	IE
+fox chapel	Fox Chapel		40.513	-79.880	5383	US
+peel	Peel		54.222	-4.691	5374	IM
+brumov bylnice	Brumov-Bylnice		49.092	18.022	5372	CZ
+seyyedabad	Seyyedābād		36.748	58.956	5312	IR
+bien unido	Bien Unido		10.137	124.378	5304	PH
+լիճք	Lichk	Լիճք	40.159	45.235	5292	AM
+lijie	Lijie		33.902	104.072	5282	CN
+schlusser	Schlusser		40.242	-77.177	5265	US
+arbelaez	Arbeláez		4.273	-74.415	5252	CO
+schladen	Schladen		52.022	10.540	5251	DE
+велика єні сала	Velyka Novosilka	Велика Єні-сала	47.843	36.836	5235	UA
+салгир єні сала	Velyka Novosilka	Салгир Єні Сала	47.843	36.836	5235	UA
+schliengen	Schliengen		47.757	7.576	5208	DE
+tifesti	Ţifeşti		45.850	27.100	5202	RO
+winterset	Winterset		41.331	-94.014	5176	US
+tabalah	Tabālah		19.950	42.400	5151	SA
+telese terme	Telese Terme		41.218	14.527	5120	IT
+termi	Termi		23.770	86.062	5111	IN
+cidra	Cidra		18.176	-66.161	5067	PR
+романкивци	Romankivtsi	Романкивци	48.484	27.214	5066	UA
+романківці	Romankivtsi	Романківці	48.484	27.214	5066	UA
+povoa de lanhoso	Póvoa de Lanhoso		41.576	-8.270	5008	PT
+terme	Terme		38.136	15.157	5002	IT
+merbein	Merbein		-34.168	142.066	4976	AU
+романовская	Zakan-Yurt	Романовская	43.262	45.423	4939	RU
+winterton	Winterton		53.655	-0.599	4899	GB
+flagler beach	Flagler Beach		29.475	-81.127	4869	US
+unidad acaquilpan	Unidad Acaquilpan		19.367	-98.939	4806	MX
+friendship village	Friendship Village		38.963	-77.089	4791	US
+povo	Povo		46.067	11.155	4689	IT
+shrivenham	Shrivenham		51.599	-1.655	4676	GB
+wamego	Wamego		39.202	-96.305	4627	US
+chat trakan	Chat Trakan		17.276	100.600	4608	TH
+кневичи	Knevichi	Кневичи	43.402	132.187	4605	RU
+wenham	Wenham		42.604	-70.891	4518	US
+hartley wintney	Hartley Wintney		51.304	-0.900	4488	GB
+louvigne du desert	Louvigné-du-Désert		48.482	-1.124	4467	FR
+kiblawan	Kiblawan		6.614	125.237	4464	PH
+tabai	Tabaí		-29.643	-51.682	4461	BR
+neturhat	Neturhāt		23.475	84.268	4424	IN
+orgtrud	Orgtrud		56.183	40.615	4393	RU
+monticelli terme	Monticelli Terme		44.729	10.394	4345	IT
+riolo terme	Riolo Terme		44.276	11.727	4332	IT
+velke zaluzie	Veľké Zálužie		48.308	17.939	4315	SK
+cascas	Cascas		-7.483	-78.817	4299	PE
+schlotheim	Schlotheim		51.246	10.658	4288	DE
+schliemannstadt neubukow	Schliemannstadt Neubukow		54.032	11.673	4276	DE
+louveigne	Louveigné		50.530	5.715	4267	BE
+kosivska poliana	Kosivska Poliana		48.005	24.111	4222	UA
+mahdasht	Mahdasht		36.518	53.070	4220	IR
+vierkirchen	Vierkirchen		48.367	11.467	4216	DE
+abu musa	Abū Mūsá		25.867	55.024	4213	AE
+han pijesak	Han Pijesak		44.082	18.953	4206	BA
+mahdia	Mahdia		5.285	-59.150	4200	GY
+tabarz	Tabarz		50.875	10.516	4192	DE
+musatesti	Mușătești		45.217	24.779	4176	RO
+ecquevilly	Ecquevilly		48.952	1.923	4172	FR
+drysdale	Drysdale		-38.172	144.570	4117	AU
+colonias unidas	Colonias Unidas		-26.698	-59.630	4093	AR
+делжилер	Delzhyler	Делжилер	45.840	29.487	4071	UA
+del gallego	Del Gallego		13.922	122.595	4070	PH
+merbes le chateau	Merbes-le-Château		50.324	4.165	3999	BE
+barra dalcantara	Barra dAlcântara		-6.517	-42.114	3995	BR
+falanna	Fálanna		39.720	22.397	3987	GR
+arbent	Arbent		46.292	5.679	3986	FR
+khirbat abu falah	Khirbat Abū Falāḩ		32.017	35.301	3961	PS
+tabasalu	Tabasalu		59.426	24.553	3938	EE
+ajil	Ajil		5.083	103.086	3925	MY
+mahandiana soukourani	Mahandiana-Soukourani		10.245	-6.677	3907	CI
+weggis	Weggis		47.032	8.432	3863	CH
+olne	Olne		50.590	5.747	3836	BE
+pujaut	Pujaut		44.005	4.775	3828	FR
+san pellegrino terme	San Pellegrino Terme		45.834	9.668	3828	IT
+casciago	Casciago		45.832	8.783	3808	IT
+wintersville	Wintersville		40.375	-80.704	3795	US
+schlierbach	Schlierbach		48.674	9.518	3784	DE
+ندرلی	Naz̧arlū	نَدَرلی	38.180	45.913	3773	IR
+ohningen	Öhningen		47.662	8.887	3761	DE
+battaglia terme	Battaglia Terme		45.285	11.784	3750	IT
+tabara arriba	Tábara Arriba		18.570	-70.880	3736	DO
+duvan	Duvan		55.695	57.902	3710	RU
+икша	Iksha	Икша	56.173	37.503	3707	RU
+ga boelang	Ga-Boelang		-24.599	30.968	3696	ZA
+unidad habitacional jose maria morelos y pavon	Unidad Habitacional José María Morelos y Pavón		18.620	-99.219	3688	MX
+faladie	Faladié		13.137	-8.336	3685	ML
+viereth trunstadt	Viereth-Trunstadt		49.922	10.777	3684	DE
+schlier	Schlier		47.770	9.674	3665	DE
+saint pierre sur dives	Saint-Pierre-sur-Dives		49.017	-0.033	3658	FR
+porretta terme	Porretta Terme		44.163	10.974	3632	IT
+friedland	Friedland		52.105	14.264	3597	DE
+kosina	Kosina		50.072	22.329	3590	PL
+роман	Roman	Роман	43.150	23.917	3571	BG
+كاف الجاع	Kaff al-Jaa	كاف الجاع	35.086	36.206	3500	SY
+klein winternheim	Klein-Winternheim		49.938	8.212	3485	DE
+качэток	Kochetok	Качэток	49.880	36.737	3481	UA
+gamut	Gamut		8.532	126.241	3479	PH
+rio lindo	Río Lindo		15.046	-87.986	3479	HN
+juno beach	Juno Beach		26.880	-80.053	3474	US
+tabacao	Tabacao		15.650	120.941	3465	PH
+kampung lubok merbau	Kampung Lubok Merbau		6.020	100.729	3463	MY
+hulshout	Hulshout		51.075	4.791	3447	BE
+lebus	Lebus		52.427	14.532	3447	DE
+confignon	Confignon		46.173	6.084	3425	CH
+schladming	Schladming		47.393	13.687	3395	AT
+tabaga	Tabaga		61.855	129.600	3360	RU
+bukay pait	Bukay Pait		6.562	124.767	3356	PH
+vierema	Vieremä		63.750	27.017	3353	FI
+pujal coy	Pujal-Coy		22.176	-98.505	3346	MX
+unidad	Unidad		8.536	126.229	3344	PH
+hulste	Hulste		50.882	3.295	3338	BE
+unidades habitacionales	Unidades Habitacionales		20.064	-98.421	3333	MX
+дышне ведено	Dyshne-Vedeno	Дышне-Ведено	42.964	46.116	3330	RU
+дышни ведено	Dyshne-Vedeno	Дышни-Ведено	42.964	46.116	3330	RU
+saccolongo	Saccolongo		45.402	11.749	3326	IT
+tabaquite	Tabaquite		10.388	-61.297	3314	TT
+irateke	Iratéké		4.708	-7.259	3313	CI
+cascine la croce	Cascine-La Croce		43.729	10.615	3304	IT
+batorove kosihy	Bátorove Kosihy		47.829	18.420	3296	SK
+салаван	Novocheremshansk	Салаван	54.357	50.167	3294	RU
+старыи салаван	Novocheremshansk	Старый Салаван	54.357	50.167	3294	RU
+paitan	Paitan		6.660	124.872	3294	PH
+musaler	Musaler		40.156	44.378	3287	AM
+tione di trento	Tione di Trento		46.035	10.727	3281	IT
+grajduri	Grajduri		46.973	27.540	3264	RO
+luvia	Luvia		61.364	21.626	3260	FI
+recoaro terme	Recoaro Terme		45.704	11.222	3259	IT
+курганное	Belgatoy	Курганное	43.190	45.831	3254	RU
+красныи курган	Krasnyy Kurgan	Красный Курган	43.942	42.611	3243	RU
+天塩町	Teshio	天塩町	44.879	141.742	3241	JP
+flagler estates	Flagler Estates		29.646	-81.457	3215	US
+hulsberg	Hulsberg		50.889	5.856	3215	NL
+unidad habitacional rinconada acolapa	Unidad Habitacional Rinconada Acolapa		18.897	-99.131	3205	MX
+sant omobono terme	Sant'Omobono Terme		45.808	9.536	3184	IT
+kuba taba	Kuba-Taba		43.776	43.443	3179	RU
+olney	Olney		33.371	-98.753	3179	US
+lebur bit i	Lebur Bit ? I		14.504	80.083	3148	IN
+toluca de guadalupe	Toluca de Guadalupe		19.469	-97.956	3133	MX
+confolens	Confolens		46.013	0.672	3104	FR
+νεο τσιφλικι	Chlói	Νέο Τσιφλίκι	40.539	21.259	3079	GR
+νεον τσιφλικιον	Chlói	Νέον Τσιφλίκιον	40.539	21.259	3079	GR
+louverne	Louverné		48.123	-0.717	3077	FR
+tokpapleu	Tokpapleu		7.633	-7.842	3041	CI
+ភម កនជរ	Kien Chrey	ភូមិ កៀនជ្រៃ	12.069	105.496	3030	KH
+kuai an	Kuai’an		26.034	119.416	3000	CN
+schlieben	Schlieben		51.724	13.383	2994	DE
+կիր բզովան	Azatavan	Կիր Բզովան	39.986	44.506	2991	AM
+rapolano terme	Rapolano Terme		43.295	11.603	2989	IT
+esmatabad	‘Eşmatābād		35.848	50.065	2986	IR
+wintersdorf	Wintersdorf		51.053	12.354	2978	DE
+schleife	Schleife		51.533	14.533	2950	DE
+tyulyachi	Tyulyachi		55.889	50.234	2949	RU
+le bugue	Le Bugue		44.918	0.927	2928	FR
+hilotongan	Hilotongan		11.144	123.643	2919	PH
+سرتشنيز	Sarteshnīz	سرتشنيز	32.109	50.885	2919	IR
+unidad san miguel jagueyes	Unidad San Miguel Jagüeyes		19.824	-99.289	2919	MX
+ішунь	Ishun’	Ішунь	45.924	33.824	2913	UA
+tabaka	Tabaka		-0.747	34.667	2910	KE
+كفر مالك	Kafr Mālik	كفر مالك	31.988	35.309	2903	PS
+юрківка	Yurkivka	Юрківка	49.011	31.088	2887	UA
+soukou obou	Soukou-Obou		5.730	-4.621	2860	CI
+termeno	Termeno		46.342	11.242	2853	IT
+paitan este	Paitan Este		16.085	120.032	2826	PH
+friesack	Friesack		52.738	12.580	2814	DE
+езуполь	Yezupil	Езуполь	49.042	24.781	2792	UA
+езупіль	Yezupil	Езупіль	49.042	24.781	2792	UA
+βιολι χαρακι	Violí Charáki	Βιολί Χαράκι	35.359	24.439	2785	GR
+sao jose do povo	São José do Povo		-16.465	-54.255	2780	BR
+ابعلی	Āb‘alī	آبعلی	35.763	51.965	2758	IR
+schlettau	Schlettau		50.559	12.953	2733	DE
+cascalho rico	Cascalho Rico		-18.576	-47.877	2712	BR
+miradolo terme	Miradolo Terme		45.171	9.444	2702	IT
+ვარჭა	Varch’a	ვარჭა	42.844	41.144	2677	GE
+tabaan	Tabaan		16.300	120.517	2653	PH
+winthrop	Winthrop		44.305	-69.977	2650	US
+mtunzini	Mtunzini		-28.957	31.754	2635	ZA
+conflans en jarnisy	Conflans-en-Jarnisy		49.167	5.855	2619	FR
+cascavelle	Cascavelle		-20.287	57.407	2613	MU
+seyyed taj od din	Seyyed Tāj od Dīn		38.361	45.038	2612	IR
+unidad habitacional santa teresa	Unidad Habitacional Santa Teresa		19.216	-99.552	2602	MX
+paitan norte	Paitan Norte		15.833	120.741	2586	PH
+schluchsee	Schluchsee		47.817	8.183	2586	DE
+winters	Winters		31.957	-99.962	2563	US
+القلعة الخصباء	Kalaat Khasba	القلعة الخصباء	35.663	8.586	2558	TN
+schlins	Schlins		47.200	9.700	2551	AT
+friedrichstadt	Friedrichstadt		54.376	9.087	2548	DE
+baltasar brum	Baltasar Brum		-30.719	-57.326	2531	UY
+dover foxcroft	Dover-Foxcroft		45.183	-69.227	2528	US
+tabaky	Tabaky		45.727	28.607	2498	UA
+романовце	Romanovci	Романовце	42.095	21.693	2492	MK
+soukoussoukou	Soukoussoukou		6.475	-3.341	2485	CI
+na ura	Nā‘ūra		32.614	35.392	2481	IL
+prouvy	Prouvy		50.318	3.451	2481	FR
+casciana terme	Casciana Terme		43.527	10.618	2479	IT
+tabakoroni	Tabakoroni		10.104	-6.424	2469	CI
+fox creek	Fox Creek		54.400	-116.802	2457	CA
+ali terme	Alì Terme		38.005	15.423	2440	IT
+friedrichskoog	Friedrichskoog		54.009	8.885	2437	DE
+friedewald	Friedewald		50.883	9.867	2435	DE
+nahe	Nahe		53.794	10.136	2434	DE
+scannabue cascine capri	Scannabue-Cascine Capri		45.393	9.593	2426	IT
+rio laja	Río Laja		21.203	-100.923	2416	MX
+романовка	Romanovka	Романовка	43.234	132.456	2399	RU
+julian grajales	Julián Grajales		16.487	-92.969	2394	MX
+san giuliano terme	San Giuliano Terme		43.764	10.439	2394	IT
+orroli	Orroli		39.692	9.250	2392	IT
+шуиское	Shuyskoye	Шуйское	59.374	41.030	2389	RU
+nyzhnia duvanka	Nyzhnia Duvanka		49.586	38.172	2353	UA
+rio lajas	Río Lajas		18.395	-66.268	2349	PR
+kosino	Kosino		58.413	51.278	2330	RU
+iratosu	Iratoşu		46.317	21.200	2325	RO
+tabalong	Tabalong		9.622	123.812	2294	PH
+pueblos unidos	Pueblos Unidos		24.293	-107.151	2287	MX
+cascade	Cascade		42.299	-91.015	2271	US
+villers outreaux	Villers-Outréaux		50.036	3.299	2261	FR
+arberg	Arberg		49.144	10.617	2247	DE
+friedenweiler	Friedenweiler		47.918	8.256	2247	DE
+cascade valley	Cascade Valley		47.135	-119.328	2246	US
+gamut	Gamut		9.004	126.170	2246	PH
+poctol	Poctol		13.821	121.442	2237	PH
+louvigny	Louvigny		49.157	-0.394	2222	FR
+rio lagartos	Río Lagartos		21.594	-88.158	2218	MX
+туголесскии бор	Tugolesskiy Bor	Туголесский Бор	55.551	39.824	2217	RU
+viernau	Viernau		50.662	10.558	2209	DE
+cascioarele	Căscioarele		44.499	25.638	2201	RO
+παλαιο τσιφλικι	Palaió Tsiflíki	Παλαιό Τσιφλίκι	40.905	24.351	2195	GR
+παλαιον τσιφλικιον	Palaió Tsiflíki	Παλαιόν Τσιφλίκιον	40.905	24.351	2195	GR
+winton	Winton		-46.150	168.333	2193	NZ
+winterbourne	Winterbourne		51.446	-1.347	2168	GB
+povoacao	Povoação		37.750	-25.250	2161	PT
+weimar	Weimar		29.703	-96.781	2161	US
+la meignanne	La Meignanne		47.517	-0.669	2147	FR
+մեծ այլուր	Mets Mantash	Մեծ Այլուր	40.644	44.057	2147	AM
+sac city	Sac City		42.422	-94.990	2144	US
+le buisson de cadouin	Le Buisson-de-Cadouin		44.850	0.917	2143	FR
+cascioarele	Căscioarele		44.126	26.470	2132	RO
+wintelre	Wintelre		51.444	5.340	2125	NL
+unidad habitacional antonio osorio de leon bojay	Unidad Habitacional Antonio Osorio de León (Bojay)		20.044	-99.245	2119	MX
+unidos	Unidos		8.594	123.668	2111	PH
+angolo terme	Angolo Terme		45.892	10.150	2106	IT
+unidos	Unidos		11.907	122.001	2103	PH
+friedrichsort	Friedrichsort		54.394	10.176	2100	DE
+zoba	Zoba		7.292	-7.755	2087	CI
+tusnad	Tuşnad		46.200	25.900	2084	RO
+huete	Huete		40.145	-2.690	2075	ES
+t abakhmela	T’abakhmela		41.652	44.757	2073	GE
+irati	Irati		-26.656	-52.892	2069	BR
+փոքր այլուր	Pokr Mantash	Փոքր Այլուր	40.640	44.047	2068	AM
+winter beach	Winter Beach		27.719	-80.421	2067	US
+gambassi terme	Gambassi Terme		43.536	10.952	2061	IT
+arbeca	Arbeca		41.542	0.925	2058	ES
+høyanger	Høyanger		61.223	6.085	2051	NO
+delgado de arriba	Delgado de Arriba		20.723	-100.903	2038	MX
+riola sardo	Riola Sardo		39.994	8.541	2033	IT
+friedersdorf	Friedersdorf		51.648	12.366	2028	DE
+tabaqdeh	Ţabaqdeh		36.761	53.204	2023	IR
+աղբերք	Alapars	Աղբերք	40.422	44.633	2021	AM
+ербогачен	Yerbogachen	Ербогачен	61.280	108.015	2019	RU
+løjt kirkeby	Løjt Kirkeby		55.090	9.461	1975	DK
+casco	Casco		45.711	9.825	1969	IT
+povoletto	Povoletto		46.116	13.292	1969	IT
+бискамжа	Biskamzha	Бискамжа	53.450	89.527	1961	RU
+friesach	Friesach		46.955	14.406	1944	AT
+musabeyli	Musabeyli		36.886	36.919	1938	TR
+загорские дали	Zagorskie Dali	Загорские дали	56.391	37.992	1935	RU
+梅埔村	Meipucun	梅埔村	26.212	118.900	1930	CN
+minzapan	Minzapan		18.137	-94.726	1900	MX
+saint erme outre et ramecourt	Saint-Erme-Outre-et-Ramecourt		49.515	3.841	1885	FR
+салаш ноћајски	Salaš Noćajski	Салаш Ноћајски	44.947	19.586	1876	RS
+paitone	Paitone		45.552	10.402	1875	IT
+schlierbach	Schlierbach		47.936	14.120	1872	AT
+contursi terme	Contursi Terme		40.650	15.242	1865	IT
+schleching	Schleching		47.721	12.395	1854	DE
+юрківці	Yurkivtsi	Юрківці	48.502	25.933	1846	UA
+al musaddar	Al Muşaddar		31.411	34.378	1845	PS
+litta parodi cascinagrossa	Litta Parodi-Cascinagrossa		44.873	8.712	1839	IT
+ecques	Ecques		50.670	2.286	1834	FR
+laszki	Laszki		50.020	22.900	1827	PL
+delgosha	Delgoshā		33.406	46.595	1819	IR
+musaabad	Mūsáābād		36.635	51.517	1817	IR
+խաշթառակ	Khashtarak	Խաշթառակ	40.937	45.182	1806	AM
+խաշթառաք	Khashtarak	Խաշթառաք	40.937	45.182	1806	AM
+esman	Esman		51.770	34.065	1800	UA
+tabarasti	Tăbărăști		45.079	26.919	1793	RO
+буки	Buky	Буки	49.089	30.409	1778	UA
+musano	Musano		45.726	12.118	1768	IT
+zaluzhzhia	Zaluzhzhia		48.359	22.852	1768	UA
+schleitheim	Schleitheim		47.748	8.482	1723	CH
+tappeh ye esma ilabad	Tappeh-ye Esmā‘īlābād		37.091	46.118	1720	IR
+schlat	Schlat		48.653	9.706	1719	DE
+na an	Na‘an		31.883	34.858	1717	IL
+riola	Riola		39.200	-0.333	1706	ES
+huetor santillan	Huétor Santillán		37.221	-3.516	1701	ES
+agliano terme	Agliano Terme		44.790	8.250	1697	IT
+friesenhagen	Friesenhagen		50.904	7.810	1692	DE
+baile tusnad	Băile Tuşnad		46.144	25.857	1675	RO
+galaxias toluca	Galaxias Toluca		19.398	-99.650	1669	MX
+yaltem	Yaltem		16.844	-92.791	1664	MX
+salice terme	Salice Terme		44.915	9.026	1663	IT
+schlaitdorf	Schlaitdorf		48.604	9.223	1663	DE
+cascade chipita park	Cascade-Chipita Park		38.944	-105.002	1655	US
+jursla	Jursla		58.655	16.163	1647	SE
+орман аджи	Kalinino	Орма́н-Аджи́	45.743	33.777	1640	UA
+canada del tabaco	Cañada del Tabaco		21.710	-105.354	1636	MX
+fox chase	Fox Chase		40.396	-75.962	1622	US
+confienza	Confienza		45.331	8.559	1621	IT
+schlitters	Schlitters		47.380	11.839	1599	AT
+wamesyokaha	Wamésyokaha		8.832	-5.761	1599	CI
+tabachnoye	Tabachnoye		44.902	33.676	1597	UA
+tabadakan	Tabādakān		36.479	59.908	1596	IR
+кичера	Kichera	Кичера	55.939	110.101	1593	RU
+niujiapai	Niujiapai		39.522	117.289	1593	CN
+rocca san casciano	Rocca San Casciano		44.059	11.843	1583	IT
+middle winterslow	Middle Winterslow		51.093	-1.655	1579	GB
+termonfeckin	Termonfeckin		53.763	-6.268	1579	IE
+τσιφλικοπουλο	Tsiflikópoulo	Τσιφλικόπουλο	39.656	20.839	1571	GR
+winterhausen	Winterhausen		49.707	10.017	1558	DE
+cascia	Cascia		42.718	13.017	1555	IT
+jurske	Jurské		49.202	20.525	1545	SK
+general jose maria delgado	General José María Delgado		-27.090	-56.525	1544	PY
+mata tenatito casco hacienda	Mata Tenatito (Casco Hacienda)		18.722	-96.663	1543	MX
+tabakoro dierre	Tabakoro-Dierré		8.219	-5.628	1542	CI
+louvigne de bais	Louvigné-de-Bais		48.048	-1.332	1539	FR
+салаш црнобарски	Salaš Crnobarski	Салаш Црнобарски	44.828	19.394	1538	RS
+салаш црнобарскі	Salaš Crnobarski	Салаш Црнобарскі	44.828	19.394	1538	RS
+unidad habitacional 10 de abril	Unidad Habitacional 10 de Abril		18.754	-98.916	1531	MX
+bleggio superiore	Bleggio Superiore		46.025	10.838	1529	IT
+friedens	Friedens		40.050	-78.998	1523	US
+friesenried	Friesenried		47.875	10.535	1523	DE
+friedersdorf	Friedersdorf		51.024	14.562	1512	DE
+senieji trakai	Senieji Trakai		54.609	24.980	1501	LT
+friedelsheim	Friedelsheim		49.447	8.223	1499	DE
+fratta terme	Fratta Terme		44.142	12.102	1487	IT
+friemersheim	Friemersheim		-33.955	22.142	1479	ZA
+орман	Furmanivka	Орман	45.636	29.235	1468	UA
+termens	Térmens		41.717	0.767	1467	ES
+brumovice	Brumovice		50.015	17.750	1464	CZ
+cascinette d ivrea	Cascinette d'Ivrea		45.480	7.906	1460	IT
+schloßvippach	Schloßvippach		51.105	11.145	1459	DE
+саламонова	Solomonovo	Саламонова	48.430	22.161	1457	UA
+falaisia	Falaisía		37.287	22.173	1455	GR
+proukro	Proukro		6.972	-4.314	1444	CI
+vierset barse	Vierset-Barse		50.484	5.298	1434	BE
+фоти сала	Golubinka	Фоти́-Сала́	44.594	33.915	1433	UA
+ромашкине	Romashkino	Ромашкине	45.256	33.255	1427	UA
+ромашкино	Romashkino	Ромашкино	45.256	33.255	1427	UA
+բզովդալ	Bazum	Բզովդալ	40.868	44.440	1417	AM
+բզովդան	Bazum	Բզովդան	40.868	44.440	1417	AM
+flomaton	Flomaton		31.000	-87.261	1411	US
+arta terme	Arta Terme		46.480	13.020	1408	IT
+hulst	Hulst		51.280	4.053	1405	NL
+amica	Amica		39.601	16.667	1403	IT
+vierumaki	Vierumäki		60.359	25.037	1401	FI
+שרש	Shoresh	שרש	31.797	35.065	1399	IL
+saint prouant	Saint-Prouant		46.758	-0.956	1390	FR
+kosivka	Kosivka		48.813	33.027	1378	UA
+rio limpio	Río Limpio		19.245	-71.531	1376	DO
+ярославка	Yaroslavka	Ярославка	46.076	29.872	1376	UA
+viereck	Viereck		53.549	14.040	1375	DE
+winthrop	Winthrop		44.543	-94.366	1363	US
+friedenfels	Friedenfels		49.883	12.101	1352	DE
+seyyed nur	Seyyed Nūr		32.139	48.500	1342	IR
+романовичи	Ramanavichy	Романовичи	53.865	30.560	1341	BY
+winterport	Winterport		44.638	-68.845	1340	US
+uliveto terme	Uliveto Terme		43.696	10.517	1337	IT
+frienstedt	Frienstedt		50.953	10.906	1335	DE
+toluca	Toluca		41.002	-89.133	1330	US
+avry sur matran	Avry-sur-Matran		46.788	7.067	1326	CH
+san juan tabaa	San Juan Tabaá		17.305	-96.207	1312	MX
+hipstedt	Hipstedt		53.481	8.970	1296	DE
+okombahe	Okombahe		-21.358	15.377	1295	NA
+julian grajales	Julián Grajales		16.429	-93.714	1293	MX
+viersel	Viersel		51.188	4.649	1289	BE
+tabachnoye	Tabachnoye		45.613	34.615	1287	UA
+tabanovic	Tabanović		44.820	19.641	1286	RS
+sacca	Sacca		45.900	10.220	1284	IT
+tiongoli	Tiongoli		10.571	-6.292	1280	CI
+ajilho	Ajilhó		16.984	-92.938	1271	MX
+new winthorpes	New Winthorpes		17.146	-61.813	1266	AG
+ромашки	Romashki	Ромашки	60.721	29.808	1253	RU
+friendship	Friendship		43.984	-69.334	1252	US
+lebushe	Lëbushë		42.563	20.291	1250	XK
+riolobos	Ríolobos		39.921	-6.304	1248	ES
+علی عرب	‘Alī ‘Arab	علی عرب	32.859	50.656	1248	IR
+doncourt les conflans	Doncourt-lès-Conflans		49.142	5.934	1247	FR
+winton	Winton		-22.382	143.042	1238	AU
+san jose de abajo unidad habitacional	San José de Abajo [Unidad Habitacional]		18.920	-96.964	1236	MX
+cornillon confoux	Cornillon-Confoux		43.563	5.072	1234	FR
+cascade	Cascade		18.397	-78.103	1232	JM
+hoslwang	Höslwang		47.954	12.329	1228	DE
+la tabaquera	La Tabaquera		18.336	-96.451	1222	MX
+friendship	Friendship		42.206	-78.138	1218	US
+pujaudran	Pujaudran		43.591	1.149	1218	FR
+luvinate	Luvinate		45.840	8.772	1217	IT
+vierpolders	Vierpolders		51.879	4.179	1215	NL
+friemar	Friemar		50.977	10.789	1213	DE
+boelenslaan	Boelenslaan		53.162	6.145	1210	NL
+bevogo	Bévogo		9.669	-5.481	1210	CI
+terminal de providencia	Terminal de Providencia		24.691	-101.464	1210	MX
+schlehdorf	Schlehdorf		47.658	11.315	1203	DE
+szlachta	Szlachta		53.768	18.114	1200	PL
+friedewald	Friedewald		50.711	7.960	1198	DE
+tabakoro	Tabakoro		8.496	-6.119	1192	CI
+nauroth	Nauroth		50.699	7.875	1183	DE
+tabazin	Tabāzīn		35.527	51.346	1182	IR
+delgado de abajo	Delgado de Abajo		20.718	-100.893	1172	MX
+winterville	Winterville		33.967	-83.278	1172	US
+schleedorf	Schleedorf		47.950	13.150	1168	AT
+yengi kand e seyyedlar	Yengī Kand-e Seyyedlar		36.452	48.258	1168	IR
+בית עזרא	Bet ‘Ezra	בֵּית עֶזְרָא	31.736	34.656	1167	IL
+outrijve	Outrijve		50.758	3.430	1165	BE
+cascade locks	Cascade Locks		45.670	-121.891	1159	US
+santa ana de guerrero el cascabel	Santa Ana de Guerrero (El Cascabel)		19.276	-100.441	1158	MX
+vierlanden	Vierlanden		-33.812	18.657	1157	ZA
+divernon	Divernon		39.566	-89.657	1156	US
+morelia victorico rodolfo grajales	Morelia (Victórico Rodolfo Grajales)		16.723	-91.968	1156	MX
+proura	Proura		9.890	-3.386	1148	CI
+vallio terme	Vallio Terme		45.610	10.397	1148	IT
+банівка	Banivka	Банівка	46.751	36.378	1144	UA
+schlagsdorf	Schlagsdorf		53.734	10.826	1141	DE
+schlip	Schlip		-24.046	17.128	1141	NA
+seyyed rahman	Seyyed Raḩmān		31.976	48.438	1138	IR
+בית עריף	Bet ‘Arif	בֵּית עָרִיף	31.996	34.934	1137	IL
+schleid	Schleid		50.700	9.967	1137	DE
+la unidad huitzizilapan	La Unidad Huitzizilapan		19.425	-99.395	1132	MX
+riol	Riol		49.793	6.792	1129	DE
+cechy pod kosirem	Čechy pod Kosířem		49.551	17.038	1129	CZ
+романовка	Sofiyivka	Романовка	46.906	36.326	1128	UA
+романівка	Sofiyivka	Романівка	46.906	36.326	1128	UA
+falastoaca	Falaștoaca		44.191	26.185	1126	RO
+бия сала	Verkhorechye	Бия́-Сала́	44.697	33.987	1126	UA
+sitriyya	Sitriyya		31.891	34.843	1125	IL
+schlegel	Schlegel		50.978	14.877	1115	DE
+seyyed shavur	Seyyed Shāvūr		31.832	48.452	1114	IR
+highfield cascade	Highfield-Cascade		39.716	-77.483	1112	US
+cascano	Cascano		41.232	13.969	1102	IT
+petrella tifernina	Petrella Tifernina		41.691	14.698	1097	IT
+rokitno szlacheckie	Rokitno Szlacheckie		50.432	19.433	1094	PL
+cascinare	Cascinare		43.264	13.712	1089	IT
+hulsede	Hülsede		52.250	9.361	1087	DE
+soukourala	Soukourala		8.073	-6.164	1085	CI
+esfuerzos unidos	Esfuerzos Unidos		24.821	-104.990	1083	MX
+friedrichsbrunn	Friedrichsbrunn		51.690	11.037	1083	DE
+sajdikove humence	Šajdíkove Humence		48.654	17.268	1077	SK
+suaqui grande	Suaqui Grande		28.394	-109.888	1076	MX
+friendly village	Friendly Village		13.228	-61.128	1074	VC
+unidad grajales infonavit	Unidad Grajales INFONAVIT		19.241	-97.811	1074	MX
+tabanac	Tabanac		44.721	-0.406	1072	FR
+ψευδας	Psevdás	Ψευδάς	34.945	33.461	1070	CY
+cidreag	Cidreag		47.987	22.964	1066	RO
+tabarteh	Tabarteh		34.520	49.513	1064	IR
+ejido toluca	Ejido Toluca		32.430	-115.083	1060	MX
+louvie juzon	Louvie-Juzon		43.086	-0.419	1059	FR
+unidad habitacional mariano matamoros	Unidad Habitacional Mariano Matamoros		18.747	-98.852	1056	MX
+brumby	Brumby		51.896	11.718	1046	DE
+flomborn	Flomborn		49.691	8.149	1045	DE
+cascina elisa	Cascina Elisa		45.604	8.800	1043	IT
+godiasco salice terme	Godiasco Salice Terme		44.896	9.057	1043	IT
+caramanico terme	Caramanico Terme		42.156	14.005	1042	IT
+schleinbach	Schleinbach		48.420	16.478	1040	AT
+viersani	Vierșani		44.879	23.531	1039	RO
+meigs	Meigs		31.072	-84.089	1030	US
+ejido tabasco	Ejido Tabasco		32.562	-114.926	1029	MX
+tusnadu nou	Tușnadu Nou		46.194	25.888	1019	RO
+vieru	Vieru		43.888	25.810	1019	RO
+frieschepalen	Frieschepalen		53.109	6.206	1015	NL
+friend	Friend		40.654	-97.286	1013	US
+tabara	Tabăra		47.574	27.412	1010	RO
+grajdana	Grăjdana		45.209	26.631	1008	RO
+unidos avanzamos	Unidos Avanzamos		22.434	-97.972	1008	MX
+schlaitz	Schlaitz		51.659	12.428	1007	DE
+brumovice	Brumovice		48.961	16.896	1005	CZ
+iratzio	Iratzio		19.646	-101.412	1003	MX
+outrup	Outrup		55.719	8.345	1003	DK
+baazra	Baazra		7.458	-6.092	1002	CI
+otricoli	Otricoli		42.421	12.477	962	IT
+cascade	Cascade		44.516	-116.042	938	US
+tabara	Tábara		41.825	-5.964	931	ES
+schlusslberg	Schlüsslberg		48.219	13.872	912	AT
+sant orsola terme	Sant'Orsola Terme		46.109	11.302	906	IT
+bejsce	Bejsce		50.239	20.598	878	PL
+furore	Furore		40.621	14.549	810	IT
+drnje	Drnje		46.207	16.917	805	HR
+winton	Winton		36.396	-76.932	745	US
+conflenti	Conflenti		39.072	16.285	696	IT
+otric seoci	Otrić-Seoci		43.159	17.451	689	HR
+friendship	Friendship		43.971	-89.817	670	US
+arbesbach	Arbesbach		48.493	14.953	657	AT
+caderzone terme	Caderzone Terme		46.129	10.756	645	IT
+acquasanta terme	Acquasanta Terme		42.771	13.414	579	IT
+san casciano dei bagni	San Casciano dei Bagni		42.870	11.877	530	IT
+faramontanos de tabara	Faramontanos de Tábara		41.835	-5.889	497	ES
+confines	Confines		6.356	-73.241	472	CO
+moreruela de tabara	Moreruela de Tábara		41.796	-5.868	472	ES
+schlaiten	Schlaiten		46.879	12.654	455	AT
+tionesta	Tionesta		41.495	-79.456	451	US
+łeki szlacheckie	Łęki Szlacheckie		51.188	19.798	450	PL
+graja de iniesta	Graja de Iniesta		39.517	-1.667	444	ES
+tabaconas	Tabaconas		-5.315	-79.283	443	PE
+monte grimano terme	Monte Grimano Terme		43.868	12.471	430	IT
+dazio	Dazio		46.161	9.601	411	IT
+riolunato	Riolunato		44.231	10.653	385	IT
+jursinci	Juršinci		46.486	15.968	381	SI
+musau	Musau		47.532	10.673	380	AT
+gaverina terme	Gaverina Terme		45.756	9.887	358	IT
+φρυ	Fry	Φρυ	35.416	26.923	357	GR
+quassolo	Quassolo		45.523	7.833	350	IT
+friedberg	Friedberg		47.433	16.050	343	AT
+sacco	Sacco		40.377	15.378	331	IT
+santa cesarea terme	Santa Cesarea Terme		40.036	18.455	328	IT
+quasano	Quasano		40.967	16.574	305	IT
+confrides	Confrides		38.685	-0.269	285	ES
+grajal de campos	Grajal de Campos		42.321	-5.019	275	ES
+nespolo	Nespolo		42.157	13.069	274	IT
+monleras	Monleras		41.187	-6.226	267	ES
+friera de valverde	Friera de Valverde		41.912	-5.842	240	ES
+casca	Casca		-8.855	-77.398	212	PE
+pozuelo de tabara	Pozuelo de Tábara		41.785	-5.895	211	ES
+ярославичи	Yaroslavichi	Яросла́вичи	60.493	34.508	200	RU
+pujalt	Pujalt		41.717	1.421	197	ES
+cascapara	Cascapara		-9.226	-77.716	158	PE
+schlatt	Schlatt		48.072	13.789	156	AT
+configni	Configni		42.425	12.644	148	IT
+tabanera de cerrato	Tabanera de Cerrato		42.025	-4.124	140	ES
+tione degli abruzzi	Tione degli Abruzzi		42.204	13.636	140	IT
+graja de campalbo	Graja de Campalbo		39.900	-1.267	129	ES
+monleon	Monleón		40.582	-5.843	119	ES
+monleale	Monleale		44.884	8.974	118	IT
+grajera	Grajera		41.373	-3.613	107	ES
+cascante del rio	Cascante del Río		40.197	-1.114	96	ES
+vierlas	Vierlas		41.927	-1.681	94	ES
+tabanera la luenga	Tabanera la Luenga		41.096	-4.239	76	ES
+brumano	Brumano		45.855	9.501	71	IT
+arbeteta	Arbeteta		40.670	-2.402	59	ES
+cascajares de bureba	Cascajares de Bureba		42.679	-3.238	53	ES
+tabanera de valdavia	Tabanera de Valdavia		42.647	-4.694	48	ES
+schleben	Schleben		46.620	13.933	31	AT
+cascajares de la sierra	Cascajares de la Sierra		42.062	-3.399	29	ES
+al musaymir	Al Musaymīr		13.444	44.615	3	YE

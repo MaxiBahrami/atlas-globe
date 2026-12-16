@@ -1,0 +1,732 @@
+ATWN-SMALL	1	243
+ceccano	Ceccano		41.572	13.329	14805	IT
+الازرق الشمالي	Al Azraq ash Shamālī	الأزرق الشمالي	31.882	36.830	14800	JO
+wendong	Wendong		23.167	99.900	14517	CN
+las varas	Las Varas		21.180	-105.136	14419	MX
+saco dos limoes	Saco dos Limoes		-27.609	-48.536	14000	BR
+grafing bei munchen	Grafing bei München		48.046	11.968	13942	DE
+жибек жолы	Jıbek joly	Жибек Жолы	43.375	76.624	13616	KZ
+жібек жолы	Jıbek joly	Жібек жолы	43.375	76.624	13616	KZ
+khadkale	Khadkale		18.761	73.558	13435	IN
+עספיא	‘Isfiyā	עספיא	32.718	35.065	13403	IL
+las vegas	Las Vegas		35.594	-105.224	13386	US
+植竹	Uetake	植竹	36.214	139.099	13359	JP
+stiring wendel	Stiring-Wendel		49.202	6.932	13085	FR
+grafelfing	Gräfelfing		48.119	11.429	12978	DE
+ah twin pa dan	Ah Twin Pa Dan		16.872	96.029	12972	MM
+santa maria huexoculco	Santa María Huexoculco		19.257	-98.818	12456	MX
+كوشگ سرای	Koshksarāy	كوشگ سَرای	38.458	45.567	12250	IR
+buluangan	Buluangan		10.387	123.338	12249	PH
+khadki buzurg	Khadki Buzurg		20.668	77.022	12133	IN
+பசமர	Pachmarhi	பச்மரி	22.468	78.433	12062	IN
+ಪಚಮರಹ	Pachmarhi	ಪಚ್ಮರ್ಹಿ	22.468	78.433	12062	IN
+marwar junction	Marwar Junction		25.725	73.603	12004	IN
+koseda	Koseda		30.388	130.649	11858	JP
+nahira	Nahira		26.109	91.470	11790	IN
+spilimbergo	Spilimbergo		46.113	12.892	11789	IT
+chilla saroda khadar	Chilla Saroda Khadar		28.588	77.304	11743	IN
+jensen beach	Jensen Beach		27.254	-80.230	11707	US
+bruay sur l escaut	Bruay-sur-l'Escaut		50.399	3.544	11690	FR
+buenos aires	Buenos Aires		9.173	-83.333	11680	CR
+hauterive	Hauterive		49.196	-68.258	11549	CA
+san pedro de ycuamandyyu	San Pedro de Ycuamandyyú		-24.085	-57.087	11548	PY
+grafton	Grafton		43.320	-87.953	11527	US
+oissel sur seine	Oissel-sur-Seine		49.333	1.094	11495	FR
+phrai bueng	Phrai Bueng		14.748	104.363	11494	TH
+nowa deba	Nowa Dęba		50.430	21.751	11489	PL
+miesbach	Miesbach		47.789	11.834	11354	DE
+grafenhainichen	Gräfenhainichen		51.729	12.457	11228	DE
+divinolandia	Divinolândia		-21.661	-46.739	11158	BR
+pijino del carmen	Pijiño del Carmen		9.329	-74.453	11071	CO
+doctor phillips	Doctor Phillips		28.449	-81.492	10981	US
+obando	Obando		4.575	-75.974	10970	CO
+conjunto habitacional villas del pedregal	Conjunto Habitacional Villas del Pedregal		19.684	-101.304	10934	MX
+sidi yahya zaer	Sidi Yahya Zaer		33.830	-6.913	10926	MA
+bueno brandao	Bueno Brandão		-22.441	-46.351	10911	BR
+sussex	Sussex		43.134	-88.222	10753	US
+альбурикент	Al’burikent	Альбурикент	42.974	47.471	10591	RU
+شوكة الصوفي	Shūkat aş Şūfī	شوكة الصوفي	31.260	34.283	10566	PS
+כפר יסיף	Kfar Yasif	כַּפְר יָסִיף	32.955	35.162	10526	IL
+las veredas	Las Veredas		23.150	-109.706	10478	MX
+нова вадалага	Nova Vodolaha	Нова Вадалага	49.719	35.860	10455	UA
+нова водолага	Nova Vodolaha	Нова Водолага	49.719	35.860	10455	UA
+новая водолага	Nova Vodolaha	Новая Водолага	49.719	35.860	10455	UA
+buenavista tomatlan	Buenavista Tomatlán		19.211	-102.588	10390	MX
+বসন	Basna	বসনা	21.279	82.827	10345	IN
+چاه اکرمی	Chāh Akramī	چاه اکرمی	31.864	54.403	10311	IR
+doctor arroyo	Doctor Arroyo		23.672	-100.182	10272	MX
+divisopolis	Divisópolis		-15.726	-41.000	10213	BR
+wendeburg	Wendeburg		52.330	10.393	10147	DE
+essex junction	Essex Junction		44.491	-73.111	10111	US
+sax	Sax		38.537	-0.818	10054	ES
+khadro	Khadro		26.147	68.718	9997	PK
+san buenaventura	San Buenaventura		19.267	-99.686	9991	MX
+buenos aires	Buenos Aires		18.024	-102.286	9868	MX
+le grand saconnex	Le Grand-Saconnex		46.232	6.121	9781	CH
+bueng kan	Bueng Kan		18.363	103.652	9712	TH
+hombourg haut	Hombourg-Haut		49.128	6.771	9702	FR
+las vigas de ramirez	Las Vigas de Ramírez		19.637	-97.098	9684	MX
+ter aar	Ter Aar		52.166	4.707	9630	NL
+al khadra	Al Khaḑrā’		32.444	13.767	9521	LY
+lago do junco	Lago do Junco		-4.606	-45.054	9506	BR
+fort george g mead junction	Fort George G Mead Junction		39.126	-76.789	9505	US
+naolinco de victoria	Naolinco de Victoria		19.655	-96.873	9233	MX
+kosekoy	Köseköy		40.740	30.006	9200	TR
+buenopolis	Buenópolis		-17.873	-44.180	9150	BR
+cecchina	Cecchina		41.702	12.650	9141	IT
+tampakan	Tampakan		6.490	125.083	9048	PH
+al khadir	Al Khaḑir		31.694	35.167	9003	PS
+clapham junction	Clapham Junction		51.464	-0.168	8916	GB
+juncos	Juncos		18.227	-65.921	8905	PR
+grafenau	Grafenau		48.858	13.397	8870	DE
+spilamberto	Spilamberto		44.533	11.017	8770	IT
+san isidro buen suceso	San Isidro Buen Suceso		19.155	-98.105	8769	MX
+kose	Köse		40.207	39.646	8705	TR
+falmey	Falmey		12.595	2.851	8653	NE
+yaycı	Yaycı		38.941	45.732	8500	AZ
+casorate primo	Casorate Primo		45.311	9.017	8424	IT
+rajce	Rajcë		41.090	20.576	8421	AL
+san pedro buenavista	San Pedro Buenavista		16.083	-93.117	8390	MX
+tampakan	Tampakan		4.923	119.794	8306	PH
+oban	Oban		56.415	-5.472	8140	GB
+ramstein miesenbach	Ramstein-Miesenbach		49.445	7.555	8078	DE
+doctor alberto oviedo mota	Doctor Alberto Oviedo Mota		32.228	-115.168	8064	MX
+buenos aires	Buenos Aires		-5.267	-79.968	7932	PE
+debak	Debak		1.567	111.417	7907	MY
+le krib	Le Krib		36.328	9.136	7841	TN
+bruchmuhlbach miesau	Bruchmühlbach-Miesau		49.383	7.433	7800	DE
+falmouth	Falmouth		18.494	-77.656	7779	JM
+柏原	Kashiwabara	柏原	36.802	138.192	7739	JP
+carl junction	Carl Junction		37.177	-94.566	7729	US
+dock junction	Dock Junction		31.202	-81.517	7721	US
+عقربا	‘Aqrabā	عقربا	32.125	35.345	7707	PS
+wendover	Wendover		51.762	-0.740	7702	GB
+наві пэтрыуці	Novi Petrivtsi	Наві Пэтрыўці	50.627	30.443	7700	UA
+woltersdorf	Woltersdorf		52.456	13.750	7581	DE
+жибек жолы	Zhibek Zholy	Жибек Жолы	41.476	69.365	7537	KZ
+жібек жолы	Zhibek Zholy	Жібек Жолы	41.476	69.365	7537	KZ
+horawala junction	Horawala Junction		6.481	80.127	7500	LK
+las vegas santa barbara	Las Vegas, Santa Barbara		14.876	-88.075	7487	HN
+doctor juan leon mallorquin	Doctor Juan León Mallorquín		-25.431	-55.254	7481	PY
+twin rivers	Twin Rivers		40.264	-74.491	7443	US
+harqalah	Harqalah		36.030	10.509	7423	TN
+divinopolis do tocantins	Divinópolis do Tocantins		-9.800	-49.214	7297	BR
+divion	Divion		50.472	2.505	7290	FR
+divicani	Divičani		44.367	17.327	7251	BA
+buenavista de cuellar	Buenavista de Cuéllar		18.459	-99.408	7131	MX
+upar hali	Upar Hali		26.103	91.509	7095	IN
+soultz haut rhin	Soultz-Haut-Rhin		47.888	7.229	6963	FR
+san buenaventura	San Buenaventura		29.843	-107.461	6957	MX
+和泊	Wadomari	和泊	27.383	128.650	6929	JP
+lebyazh ye	Lebyazh’ye		55.274	66.495	6900	RU
+mega	Mēga		4.050	38.300	6884	ET
+жолымбет	Zholymbet	Жолымбет	51.743	71.710	6876	KZ
+avia terai	Avia Terai		-26.687	-60.728	6821	AR
+buena vista	Buena Vista		43.420	-83.899	6816	US
+junco do serido	Junco do Seridó		-6.997	-36.713	6793	BR
+grafenwohr	Grafenwöhr		49.717	11.906	6790	DE
+ナカトミ	Nagadomi	ナガドミ	35.429	140.231	6721	JP
+bulusan	Bulusan		12.749	124.121	6648	PH
+khadan khak	Khadan Khak		30.752	67.711	6622	PK
+buena vista	Buena Vista		37.734	-79.354	6618	US
+bnei ayish	Bnei Ayish		31.790	34.759	6579	IL
+divinolandia de minas	Divinolândia de Minas		-18.802	-42.615	6516	BR
+grafenau	Grafenau		48.714	8.912	6425	DE
+cuambog	Cuambog		7.309	125.848	6383	PH
+ciudad general teran	Ciudad General Terán		25.259	-99.683	6333	MX
+divisa alegre	Divisa Alegre		-15.722	-41.344	6321	BR
+wendell	Wendell		35.781	-78.370	6285	US
+teras	Teras		3.742	101.811	6266	MY
+shrewsbury	Shrewsbury		38.590	-90.337	6254	US
+sussuapara	Sussuapara		-7.012	-41.384	6220	BR
+erps kwerps	Erps-Kwerps		50.901	4.560	6213	BE
+grafenhausen	Gräfenhausen		49.929	8.604	6200	DE
+conjunto urbano la loma i	Conjunto Urbano la Loma I		19.326	-99.732	6192	MX
+grafton	Grafton		41.273	-82.055	6165	US
+south grafton	South Grafton		-29.708	152.926	6164	AU
+hautes terres	Hautes-Terres		47.629	-65.093	6140	CA
+buenavista	Buenavista		7.236	122.255	6131	PH
+salto da divisa	Salto da Divisa		-16.003	-39.947	6110	BR
+twin lakes	Twin Lakes		39.825	-105.005	6101	US
+twin lakes	Twin Lakes		42.531	-88.248	6094	US
+khadzhalmakhi	Khadzhalmakhi		42.420	47.182	6088	RU
+east falmouth	East Falmouth		41.578	-70.559	6038	US
+sauerlach	Sauerlach		47.972	11.654	5991	DE
+san antonio buenavista	San Antonio Buenavista		19.261	-99.712	5937	MX
+can avid	Can-Avid		11.995	125.447	5928	PH
+zaouiet ed debarh	Zaouiet ed Debarh		29.699	0.713	5915	DZ
+divisa nova	Divisa Nova		-21.511	-46.196	5851	BR
+junction city	Junction City		44.219	-123.206	5842	US
+saue	Saue		59.323	24.550	5810	EE
+buluang	Buluang		13.307	123.343	5758	PH
+lac megantic	Lac-Mégantic		45.583	-70.882	5747	CA
+ביר הדאג	Bir Hadaj	ביר הדאג'	31.024	34.709	5735	IL
+بازار جمعه	Bāzār Jom‘eh-ye Shānderman	بازار جمعه	37.405	49.119	5729	IR
+بازار جمعه شاندرمن	Bāzār Jom‘eh-ye Shānderman	بازار جمعه شاندرمن	37.405	49.119	5729	IR
+casorate sempione	Casorate Sempione		45.671	8.745	5696	IT
+lebyazh ye	Lebyazh’ye		59.962	29.415	5696	RU
+митрофановка	Mitrofanovka	Митрофановка	49.971	39.694	5643	RU
+munzenberg	Münzenberg		50.453	8.774	5619	DE
+okakarara	Okakarara		-20.588	17.459	5581	NA
+rechberghausen	Rechberghausen		48.731	9.644	5557	DE
+bad kosen	Bad Kösen		51.134	11.722	5522	DE
+flaktveit	Flaktveit		60.465	5.360	5439	NO
+grafenwald	Grafenwald		51.570	6.912	5410	DE
+پیر بازار	Pīr Bāzār	پیر بازار	37.343	49.548	5373	IR
+sussex	Sussex		45.723	-65.507	5298	CA
+haute goulaine	Haute-Goulaine		47.199	-1.430	5290	FR
+megalopoli	Megalópoli		37.401	22.142	5283	GR
+deba	Deba		43.296	-2.352	5253	ES
+buenavista del norte	Buenavista del Norte		28.375	-16.861	5231	ES
+rechka vydrino	Rechka-Vydrino		51.487	104.848	5211	RU
+casorezzo	Casorezzo		45.523	8.902	5179	IT
+arbizzano santa maria	Arbizzano-Santa Maria		45.495	10.938	5148	IT
+grafton	Grafton		39.341	-80.019	5148	US
+junco do maranhao	Junco do Maranhão		-1.879	-46.072	5146	BR
+doctor mora	Doctor Mora		21.142	-100.321	5140	MX
+wenden	Wenden		50.967	7.867	5090	DE
+divino de sao lourenco	Divino de São Lourenço		-20.620	-41.683	5083	BR
+buenavista	Buenavista		9.050	-76.003	5062	CO
+copthorne	Copthorne		51.139	-0.117	5000	GB
+bueng na rang	Bueng Na Rang		16.171	100.125	4948	TH
+twin lakes	Twin Lakes		36.967	-121.998	4917	US
+monteroni d arbia	Monteroni d'Arbia		43.230	11.422	4881	IT
+kappel grafenhausen	Kappel-Grafenhausen		48.284	7.766	4876	DE
+саихин	Saykhin	Сайхин	48.856	46.834	4825	KZ
+doctor juan manuel frutos	Doctor Juan Manuel Frutos		-25.384	-55.832	4797	PY
+concepcion de buenos aires	Concepción de Buenos Aires		19.978	-103.261	4744	MX
+luverne	Luverne		43.654	-96.213	4677	US
+بير كندوز	Bir Ganduz	بئر كندوز	21.603	-16.450	4625	EH
+buena	Buena		39.514	-74.925	4603	US
+lebyazh ye	Lebyazh’ye		53.244	83.653	4595	RU
+aguas buenas	Aguas Buenas		18.257	-66.103	4576	PR
+tenu	Tenu		23.726	85.846	4533	IN
+teralfene	Teralfene		50.892	4.099	4525	BE
+las vigas	Las Vigas		16.761	-99.228	4504	MX
+blekoum	Blékoum		6.391	-3.537	4500	CI
+jozefosław	Józefosław		52.100	21.046	4484	PL
+villa licenciado jesus teran calvillito	Villa Licenciado Jesús Terán (Calvillito)		21.825	-102.188	4481	MX
+rejowiec fabryczny	Rejowiec Fabryczny		51.114	23.247	4474	PL
+minvoul	Minvoul		2.152	12.132	4469	GA
+buenavista	Buenavista		17.917	-92.533	4468	MX
+buenavista	Buenavista		10.138	123.244	4442	PH
+sougne remouchamps	Sougné-Remouchamps		50.482	5.708	4437	BE
+عقربا	‘Aqrabā	عقربا	33.109	36.007	4413	SY
+tera kora	Tera Kora		12.224	-69.029	4388	CW
+divina pastora	Divina Pastora		-10.689	-37.148	4340	BR
+buenavista	Buenavista		9.214	-74.314	4339	CO
+north terre haute	North Terre Haute		39.528	-87.360	4305	US
+west wendover	West Wendover		40.739	-114.073	4294	US
+buena vista	Buena Vista		-17.458	-63.671	4282	BO
+tragano	Tragano		37.672	21.415	4276	GR
+traganon	Traganón		37.898	21.312	4276	GR
+falmouth	Falmouth		38.324	-77.468	4274	US
+кафыр кумух	Kafyr-Kumukh	Кафыр-Кумух	42.838	47.154	4274	RU
+buenos aires	Buenos Aires		14.890	-92.482	4260	MX
+քանաքեռավան	Kanakeravan	Քանաքեռավան	40.247	44.535	4247	AM
+grafton	Grafton		48.412	-97.411	4243	US
+nahio	Nahio		6.384	-6.227	4240	CI
+рутул	Rutul	Рутул	41.534	47.424	4237	RU
+divinesia	Divinésia		-20.990	-43.004	4226	BR
+buenavista	Buenavista		18.228	-94.933	4212	MX
+divino das laranjeiras	Divino das Laranjeiras		-18.778	-41.480	4178	BR
+صانور	Şānūr	صانور	32.356	35.245	4141	PS
+shrewsbury	Shrewsbury		40.330	-74.062	4131	US
+buenavista	Buenavista		20.824	-100.470	4115	MX
+grafenberg	Gräfenberg		49.644	11.250	4105	DE
+hauteville lompnes	Hauteville-Lompnes		45.978	5.601	4096	FR
+buenavista	Buenavista		10.701	122.627	4087	PH
+buena vista	Buena Vista		9.274	-79.696	4077	PA
+san buenaventura tecaltzingo	San Buenaventura Tecaltzingo		19.248	-98.461	4055	MX
+wenden	Wenden		52.324	10.514	4047	DE
+wenduine	Wenduine		51.298	3.082	4003	BE
+bolonchen de rejon	Bolonchén de Rejón		20.004	-89.748	3975	MX
+kampung sungai terap	Kampung Sungai Terap		5.294	100.628	3975	MY
+san buenaventura	San Buenaventura		19.822	-99.325	3949	MX
+ter apel	Ter Apel		52.877	7.060	3880	NL
+shrewsbury	Shrewsbury		39.769	-76.680	3863	US
+nobitz	Nobitz		50.976	12.486	3858	DE
+maria lombardo de caso	María Lombardo de Caso		17.449	-95.428	3857	MX
+shrewsbury	Shrewsbury		40.183	-74.529	3809	US
+салми	Salmi	Салми	61.370	31.852	3800	RU
+falmouth	Falmouth		41.551	-70.615	3799	US
+tuzi	Tuzi		42.366	19.330	3789	ME
+buenavista	Buenavista		10.799	123.554	3787	PH
+tampocon	Tampocon		9.850	123.133	3768	PH
+agua buena	Agua Buena		21.958	-99.394	3753	MX
+buensuseso	Buensuseso		15.193	120.673	3729	PH
+haut madawaska	Haut-Madawaska		47.261	-68.637	3720	CA
+casola di napoli	Casola di Napoli		40.698	14.530	3699	IT
+небуг	Nebug	Небуг	44.172	39.003	3698	RU
+saint martin en haut	Saint-Martin-en-Haut		45.660	4.562	3689	FR
+верх сыроватка	Verkhnya Syrovatka	Верх.Сыроватка	50.829	34.959	3669	UA
+ober grafendorf	Ober-Grafendorf		48.150	15.545	3668	AT
+feanwalden	Feanwâlden		53.236	5.988	3635	NL
+grafrath	Grafrath		48.117	11.167	3630	DE
+grafenroda	Gräfenroda		50.748	10.811	3615	DE
+مجومرد	Reẕvānshahr	مجومرد	32.021	54.197	3606	IR
+tampilisan	Tampilisan		8.017	122.683	3578	PH
+ockero	Öckerö		57.708	11.656	3568	SE
+mieszkowice	Mieszkowice		52.787	14.493	3562	PL
+lijesnica	Liješnica		44.495	18.076	3559	BA
+ah twin yae kyaw	Ah Twin Yae Kyaw		16.597	95.890	3558	MM
+загвоздье	Zahvizdia	Загвоздье	48.923	24.664	3546	UA
+загвіздя	Zahvizdia	Загвіздя	48.923	24.664	3546	UA
+petit rechain	Petit-Rechain		50.615	5.834	3522	BE
+сарница	Sarnitsa	Сарница	41.738	24.024	3511	BG
+sussex inlet	Sussex Inlet		-35.157	150.585	3509	AU
+долна митрополия	Dolna Mitropolia	Долна Митрополия	43.467	24.533	3479	BG
+долішня митрополія	Dolna Mitropolia	Долішня Митрополія	43.467	24.533	3479	BG
+доња митрополија	Dolna Mitropolia	Доња Митрополија	43.467	24.533	3479	BG
+ниж сыроватка	Nyzhnya Syrovatka	Ниж.Сыроватка	50.775	34.829	3477	UA
+ban nahin	Ban Nahin		18.243	104.213	3466	LA
+sao jose do divino	São José do Divino		-18.479	-41.389	3464	BR
+spilsby	Spilsby		53.174	0.094	3440	GB
+rajcza	Rajcza		49.509	19.113	3438	PL
+rechitsy	Rechitsy		55.598	38.471	3436	RU
+belaya rechka	Belaya Rechka		43.438	43.535	3424	RU
+mei king mansion	Mei King Mansion		22.316	114.190	3421	HK
+barbazan debat	Barbazan-Debat		43.196	0.121	3399	FR
+tampate	Tampate		21.636	-99.026	3359	MX
+grafenrheinfeld	Grafenrheinfeld		50.000	10.200	3342	DE
+vaulnaveys le haut	Vaulnaveys-le-Haut		45.125	5.817	3328	FR
+mingo junction	Mingo Junction		40.322	-80.610	3324	US
+nuevo tampaon	Nuevo Tampaón		22.062	-98.565	3321	MX
+lohmen	Lohmen		50.988	14.003	3298	DE
+division del norte	División del Norte		18.530	-90.766	3259	MX
+epena	Epéna		1.353	17.453	3257	CG
+cava cuculera nobile	Cava-Cuculera Nobile		38.894	16.622	3226	IT
+пыщуг	Pyshchug	Пыщуг	58.887	45.717	3226	RU
+san nicolas buenos aires	San Nicolas Buenos Aires		19.165	-97.551	3189	MX
+yerbas buenas	Yerbas Buenas		-35.748	-71.585	3169	CL
+ловћенац	Lovćenac	Ловћенац	45.682	19.692	3161	RS
+bulu	Bulu		17.333	121.767	3149	PH
+megali panagia	Megáli Panagía		40.445	23.680	3126	GR
+sacosu turcesc	Sacoşu Turcesc		45.652	21.429	3121	RO
+飯田橋	Iidabashi	飯田橋	35.700	139.749	3104	JP
+north falmouth	North Falmouth		41.646	-70.618	3084	US
+fexhe le haut clocher	Fexhe-le-Haut-Clocher		50.665	5.400	3082	BE
+imigrante	Imigrante		-29.354	-51.778	3080	BR
+tampamolon corona	Tampamolón Corona		21.559	-98.819	3079	MX
+buenavista	Buenavista		12.176	123.791	3021	PH
+rechnitz	Rechnitz		47.305	16.441	3014	AT
+buena vista 1ra seccion	Buena Vista 1ra. Sección		18.144	-92.750	3005	MX
+ныжні пэтрыуці	Nyzhni Petrivtsi	Ныжні Пэтрыўці	48.031	25.725	3004	UA
+نامیله	Nāmīleh	نامیله	34.273	48.821	2998	IR
+doctor domingo chanona	Doctor Domingo Chanona		16.346	-93.417	2962	MX
+furci siculo	Furci Siculo		37.962	15.378	2956	IT
+hajji khademi	Ḩājjī Khādemī		27.231	57.045	2955	IR
+barrio san joaquin el junco	Barrio San Joaquín el Junco		19.564	-99.773	2952	MX
+hautrage	Hautrage		50.482	3.765	2951	BE
+motrico	Motrico		15.414	120.677	2947	PH
+puerto de buenavista lazaro cardenas	Puerto de Buenavista (Lázaro Cárdenas)		19.688	-101.127	2940	MX
+swift trail junction	Swift Trail Junction		32.730	-109.714	2935	US
+san sebastian buenos aires	San Sebastián Buenos Aires		19.727	-99.604	2908	MX
+monmouth junction	Monmouth Junction		40.379	-74.547	2887	US
+ockelbo	Ockelbo		60.891	16.718	2875	SE
+twin waters	Twin Waters		-26.634	153.081	2848	AU
+tampayan	Tampayan		12.494	122.533	2839	PH
+luverne	Luverne		31.717	-86.264	2834	US
+دورودگاه	Dorūdgāh	دُورودگاه	29.335	51.112	2820	IR
+нызы	Nyzy	Нызы	50.783	34.784	2819	UA
+ភម កសរង	Kaoh Samraong	ភូមិ កោះសំរោង	12.058	105.524	2793	KH
+juan marcos san jose buenavista	Juan Marcos (San José Buenavista)		19.729	-97.197	2777	MX
+chermignon d en haut	Chermignon-d'en Haut		46.288	7.475	2773	CH
+koseca	Košeca		49.009	18.261	2766	SK
+buena vista	Buena Vista		38.842	-106.131	2760	US
+野牛沟	Yeniugou	野牛沟	38.427	99.519	2747	CN
+wendell	Wendell		42.776	-114.704	2744	US
+buenavista	Buenavista		13.255	121.941	2743	PH
+conjunto habitacional ecologico suteym	Conjunto Habitacional Ecológico SUTEYM		19.369	-99.779	2719	MX
+buenavista	Buenavista		20.453	-103.521	2711	MX
+al raafah	Al Raafah		25.551	55.686	2704	AE
+spillern	Spillern		48.383	16.250	2676	AT
+bulualto	Bulualto		15.221	120.953	2671	PH
+кумух	Kumukh	Кумух	42.170	47.116	2658	RU
+نظر اقا	Naz̧ar Āqā	نظر آقا	29.377	51.182	2649	IR
+نظر اقايی	Naz̧ar Āqā	نَظَر آقائی	29.377	51.182	2649	IR
+dalorong	Dalorong		7.586	125.133	2641	PH
+nahirne	Nahirne		45.430	28.449	2611	UA
+belaya rechka	Belaya Rechka		56.285	39.407	2603	RU
+debant	Debant		46.833	12.817	2601	AT
+bol shaya rechka	Bol’shaya Rechka		51.954	104.734	2600	RU
+vremde	Vremde		51.175	4.523	2592	BE
+yae twin kone	Yae Twin Kone		16.818	95.960	2587	MM
+nunguan	Nunguan		7.128	124.689	2584	PH
+buenavista	Buenavista		10.615	123.099	2568	PH
+buluang	Buluang		12.233	119.876	2567	PH
+buenavista	Buenavista		9.115	126.161	2564	PH
+tampico alto	Tampico Alto		22.112	-97.802	2564	MX
+buenlag	Buenlag		15.627	120.582	2545	PH
+buenavista	Buenavista		19.914	-100.232	2536	MX
+debango	Débango		8.307	-2.603	2532	CI
+buena esperanza	Buena Esperanza		-34.758	-65.254	2531	AR
+blekoua	Blékoua		6.324	-5.642	2513	CI
+casoni	Casoni		45.759	11.810	2509	IT
+rechenberg bienenmuhle	Rechenberg-Bienenmühle		50.738	13.535	2506	DE
+miescisko	Mieścisko		52.744	17.332	2500	PL
+ak bulung	Ak-Bulung		42.767	78.226	2498	KG
+buenavista	Buenavista		18.946	-99.657	2496	MX
+casoli	Casoli		42.114	14.290	2466	IT
+princeton junction	Princeton Junction		40.317	-74.620	2465	US
+buenavista	Buenavista		9.841	124.222	2454	PH
+junction	Junction		30.489	-99.772	2444	US
+buenavista	Buenavista		10.544	123.448	2428	PH
+jozefow	Józefów		50.481	23.054	2418	PL
+taverne d arbia	Taverne D'Arbia		43.295	11.395	2416	IT
+las varas	Las Varas		28.154	-105.342	2410	MX
+casole bruzio	Casole Bruzio		39.284	16.332	2404	IT
+graffignana	Graffignana		45.206	9.454	2402	IT
+tamparan	Tamparan		7.879	124.333	2396	PH
+el divisador	El Divisador		20.577	-101.158	2389	MX
+bad sauerbrunn	Bad Sauerbrunn		47.774	16.328	2387	AT
+rechlin	Rechlin		53.335	12.725	2357	DE
+buenavista	Buenavista		10.178	123.601	2351	PH
+amio	Amio		9.357	122.941	2349	PH
+megala kalyvia	Megála Kalývia		39.497	21.788	2345	GR
+mieste	Mieste		52.482	11.206	2335	DE
+sussargues	Sussargues		43.712	4.003	2326	FR
+buena vista	Buena Vista		16.962	-98.581	2324	MX
+terre haute	Terre Haute		40.439	-93.234	2320	US
+buenlag	Buenlag		15.830	120.511	2302	PH
+ockenheim	Ockenheim		49.944	7.971	2295	DE
+goxhill	Goxhill		53.676	-0.338	2290	GB
+white river junction	White River Junction		43.649	-72.319	2286	US
+white river junction va medical center	White River Junction VA Medical Center		42.830	-72.568	2286	US
+junction city	Junction City		37.587	-84.794	2283	US
+sauensiek	Sauensiek		53.383	9.601	2281	DE
+san jose buenavista el grande	San José Buenavista el Grande		19.411	-99.580	2279	MX
+davis junction	Davis Junction		42.102	-89.093	2270	US
+nunguni	Nunguni		-1.793	37.363	2266	KE
+nyborg	Nyborg		60.468	5.336	2264	NO
+oissery	Oissery		49.070	2.818	2247	FR
+buena vista de la salud	Buena Vista de la Salud		17.260	-99.502	2228	MX
+doctor rodulfo figueroa tierra blanca	Doctor Rodulfo Figueroa (Tierra Blanca)		15.851	-92.062	2218	MX
+west terre haute	West Terre Haute		39.465	-87.450	2217	US
+buena vista	Buena Vista		32.319	-84.517	2206	US
+wendake	Wendake		46.861	-71.357	2200	CA
+deba	Déba		8.345	-3.160	2199	CI
+buenavista	Buenavista		13.867	123.302	2197	PH
+san jose buenavista	San José Buenavista		18.660	-97.579	2196	MX
+hautot sur mer	Hautot-sur-Mer		49.898	1.029	2193	FR
+висунск	Vysunsk	Висунск	47.261	32.823	2191	UA
+висунськ	Vysunsk	Висунськ	47.261	32.823	2191	UA
+terang	Terang		-38.241	142.921	2188	AU
+kosecobanlı	Köseçobanlı		36.444	33.136	2186	TR
+cuamio	Cuamio		20.033	-101.150	2180	MX
+buenavista	Buenavista		20.568	-103.852	2163	MX
+buenos aires	Buenos Aires		3.014	-76.646	2144	CO
+ewuaso	Ewuaso		-1.149	36.497	2144	KE
+falmouth	Falmouth		38.677	-84.330	2127	US
+rechtsupweg	Rechtsupweg		53.526	7.324	2121	DE
+rejowiec	Rejowiec		51.091	23.282	2114	PL
+doctor gonzalez	Doctor González		25.858	-99.942	2092	MX
+nobile monguzzo	Nobile-Monguzzo		45.780	9.230	2092	IT
+buenavista	Buenavista		18.893	-97.037	2090	MX
+gamyslyja	Gamyşlyja		38.393	54.017	2086	TM
+buenavista	Buenavista		4.360	-75.738	2084	CO
+rechka	Rechka		48.280	24.933	2075	UA
+twin lakes	Twin Lakes		26.181	-80.160	2073	US
+campo de caso	Campo de Caso		43.183	-5.345	2071	ES
+divisoria	Divisoria		17.523	121.774	2068	PH
+gowrie junction	Gowrie Junction		-27.483	151.883	2068	AU
+san buenaventura atempan	San Buenaventura Atempan		19.327	-98.222	2068	MX
+sussex	Sussex		41.210	-74.608	2043	US
+buena vista	Buena Vista		17.996	-66.052	2026	PR
+puebla de obando	Puebla de Obando		39.176	-6.628	2017	ES
+otrebusy	Otrębusy		52.128	20.761	2000	PL
+buenos aires	Buenos Aires		18.465	-95.249	1998	MX
+τερψιθεα	Terpsithéa	Τερψιθέα	39.619	22.351	1992	GR
+grafentonna	Gräfentonna		51.092	10.729	1991	DE
+villa ceccolini	Villa Ceccolini		43.865	12.836	1989	IT
+wheldrake	Wheldrake		53.896	-0.963	1984	GB
+πανω δευτερα	Páno Defterá	Πάνω Δευτερά	35.078	33.266	1983	CY
+doctor cecilio baez	Doctor Cecilio Báez		-25.069	-56.243	1977	PY
+hautcharage	Hautcharage		49.575	5.910	1971	LU
+les hautes rivieres	Les Hautes-Rivières		49.886	4.842	1945	FR
+cave junction	Cave Junction		42.163	-123.648	1932	US
+calvario buenavista	Calvario Buenavista		19.702	-99.957	1928	MX
+zomplou	Zomplou		6.619	-8.155	1925	CI
+lebanon junction	Lebanon Junction		37.835	-85.732	1917	US
+ault	Ault		50.104	1.450	1914	FR
+cecilio teran	Cecilio Terán		18.814	-97.225	1914	MX
+الصورة	Aş Şūrrah	الصورة	31.471	34.999	1896	PS
+buenavista	Buenavista		20.385	-103.215	1893	MX
+munzkirchen	Münzkirchen		48.483	13.567	1893	AT
+buenavista de juarez	Buenavista de Juárez		18.945	-97.828	1892	MX
+san antonio buenavista	San Antonio Buenavista		16.152	-91.650	1887	MX
+dalovice	Dalovice		50.248	12.896	1880	CZ
+tampemoche	Tampemoche		21.689	-99.082	1868	MX
+columbus junction	Columbus Junction		41.280	-91.361	1860	US
+blekendorf	Blekendorf		54.282	10.658	1859	DE
+falmouth	Falmouth		43.730	-70.242	1855	US
+ruardean	Ruardean		51.855	-2.551	1849	GB
+union buena vista	Unión Buena Vista		16.486	-92.818	1847	MX
+buenavista de allende	Buenavista de Allende		17.001	-99.213	1841	MX
+buena vista	Buena Vista		25.852	-100.360	1833	MX
+jenstejn	Jenštejn		50.153	14.612	1826	CZ
+noel	Noel		36.546	-94.485	1824	US
+casola valsenio	Casola Valsenio		44.224	11.625	1815	IT
+tampacan	Tampacán		21.402	-98.728	1815	MX
+тегизчил	Tegizchil	Тегизчил	42.565	78.421	1791	KG
+rechtmehring	Rechtmehring		48.125	12.161	1772	DE
+jozefow	Józefów		52.194	20.696	1766	PL
+koserow	Koserow		54.052	14.002	1763	DE
+buenos aires	Buenos Aires		32.423	-116.941	1761	MX
+breznita motru	Brezniţa-Motru		44.567	23.217	1760	RO
+κοκκινη χανι	Kokkíni Cháni	Κοκκίνη Χάνι	35.328	25.258	1755	GR
+χανι του κοκκινη	Kokkíni Cháni	Χάνι του Κοκκίνη	35.328	25.258	1755	GR
+χανιον του κοκκινη	Kokkíni Cháni	Χάνιον του Κοκκίνη	35.328	25.258	1755	GR
+west falmouth	West Falmouth		41.604	-70.634	1738	US
+shrewton	Shrewton		51.192	-1.903	1723	GB
+twin lake	Twin Lake		43.363	-86.165	1720	US
+buenos aires	Buenos Aires		20.153	-97.748	1711	MX
+κατω δευτερα	Káto Defterá	Κάτω Δευτερά	35.085	33.276	1706	CY
+buenos aires	Buenos Aires		11.469	-85.817	1692	NI
+gogerendag	Gögerendag		38.883	54.332	1679	TM
+twin city	Twin City		32.583	-82.155	1674	US
+yae twin kone	Yae Twin Kone		17.117	95.913	1664	MM
+фаркаждин	Farkaždin	Фаркаждин	45.192	20.472	1662	RS
+casola	Casola		41.095	14.382	1649	IT
+twin lakes	Twin Lakes		38.249	-78.444	1647	US
+юзефівка	Yosypivka	Юзефівка	48.359	30.212	1640	UA
+buena vista apasco	Buena Vista (Apasco)		17.656	-92.444	1638	MX
+log pri brezovici	Log pri Brezovici		46.017	14.367	1634	SI
+kholodnaia rech ka	Kholodnaia-Rech’ka		43.359	40.152	1624	GE
+ault	Ault		40.582	-104.732	1622	US
+grafenwiesen	Grafenwiesen		49.200	12.883	1622	DE
+nueva division del bayo guatemala	Nueva División del Bayo (Guatemala)		17.840	-92.489	1615	MX
+tragliatella campitello	Tragliatella Campitello		42.013	12.252	1608	IT
+union buenavista	Unión Buenavista		15.794	-92.545	1600	MX
+wendisch evern	Wendisch Evern		53.216	10.471	1597	DE
+san isidro buenavista	San Isidro Buenavista		20.788	-100.449	1584	MX
+arbia	Arbia		43.293	11.410	1582	IT
+νεα σαντα	Néa Sánta	Νέα Σάντα	40.841	22.922	1582	GR
+teralba	Teralba		-32.967	151.600	1581	AU
+buena vista	Buena Vista		-26.187	-56.083	1580	PY
+kouame lekro	Kouamé-Lékro		7.316	-4.073	1565	CI
+сырово	Syrove	Сырово	47.896	30.457	1565	UA
+megalochori	Megalochóri		39.560	21.842	1564	GR
+twin grove	Twin Grove		40.493	-89.080	1564	US
+burnhaupt le haut	Burnhaupt-le-Haut		47.732	7.144	1562	FR
+tragwein	Tragwein		48.333	14.622	1555	AT
+san jose buenavista	San José Buenavista		20.735	-100.410	1554	MX
+jolotichan	Jolotichán		16.752	-98.731	1550	MX
+colonia doctor gustavo baz	Colonia Doctor Gustavo Baz		19.411	-99.922	1548	MX
+buenos aires	Buenos Aires		19.618	-99.668	1547	MX
+ault field	Ault Field		48.338	-122.674	1541	US
+buenavista de trujillo	Buenavista de Trujillo		23.151	-103.189	1541	MX
+sussex corner	Sussex Corner		45.710	-65.483	1532	CA
+тярлево	Tyarlevo	Тярлево	59.708	30.445	1523	RU
+клязьминское водохранилище	Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"	Клязьминское водохранилище	55.995	37.672	1520	RU
+пансионат клязьминское водохранилище	Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"	Пансионат «Клязьминское водохранилище»	55.995	37.672	1520	RU
+поселок пансионат клязьминское водохранилище	Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"	Поселок Пансионат «Клязьминское водохранилище»	55.995	37.672	1520	RU
+поселок туристического пансионата клязьминское водохранилище	Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"	Посёлок Туристического пансионата «Клязьминское водохранилище»	55.995	37.672	1520	RU
+falmouth foreside	Falmouth Foreside		43.735	-70.208	1511	US
+nat yae twin	Nat Yae Twin		16.608	95.969	1506	MM
+shreve	Shreve		40.681	-82.022	1497	US
+grafenworth	Grafenwörth		48.408	15.778	1486	AT
+wendene	Wendéné		8.573	-4.090	1481	CI
+yae hpyu twin	Yae Hpyu Twin		16.621	96.090	1478	MM
+grafenhain	Gräfenhain		50.817	10.700	1472	DE
+schweigen rechtenbach	Schweigen-Rechtenbach		49.053	7.956	1472	DE
+wendisch rietz	Wendisch Rietz		52.216	14.008	1466	DE
+furcenii noi	Furcenii Noi		45.811	27.340	1465	RO
+mawet	Mawet		35.901	45.414	1464	IQ
+grafendorf	Gräfendorf		50.123	9.741	1459	DE
+wendelsheim	Wendelsheim		49.767	8.000	1453	DE
+san buenaventura	San Buenaventura		15.024	-87.994	1452	HN
+san buenaventura	San Buenaventura		18.902	-97.926	1443	MX
+conjunto habitacional el trebol	Conjunto Habitacional el Trébol		19.767	-101.155	1441	MX
+hauterives	Hauterives		45.256	5.019	1438	FR
+grand rechain	Grand-Rechain		50.608	5.811	1433	BE
+las ventas de retamosa	Las Ventas de Retamosa		40.155	-4.115	1432	ES
+las virginias	Las Virginias		25.801	-103.272	1432	MX
+juncal	Juncal		39.602	-8.899	1425	PT
+las varas estacion babicora	Las Varas (Estación Babícora)		29.481	-108.026	1417	MX
+buena vista puxcatan	Buena Vista (Puxcatán)		17.731	-92.620	1415	MX
+видим	Vidim	Видим	56.409	103.111	1415	RU
+megali khora	Megáli Khóra		38.646	21.373	1408	GR
+divignano	Divignano		45.662	8.600	1407	IT
+buenavista	Buenavista		16.243	-91.988	1403	MX
+wendover	Wendover		40.737	-114.038	1400	US
+furculesti	Furculești		43.872	25.143	1393	RO
+arellano	Arellano		21.801	-102.275	1382	MX
+buenavista de cortes	Buenavista de Cortés		20.372	-101.870	1368	MX
+divisov	Divišov		49.788	14.876	1367	CZ
+buen retiro el retiro	Buen Retiro (El Retiro)		25.462	-108.478	1364	MX
+buenavista de benito juarez	Buenavista de Benito Juárez		18.460	-98.637	1359	MX
+шовковичне	Shelkovichnoye	Шовковичне	45.187	33.688	1357	UA
+buena vista	Buena Vista		20.128	-97.454	1353	MX
+kosel	Kosel		54.506	9.757	1345	DE
+новая дофиновка	Nova Dofinivka	Новая Дофиновка	46.580	30.906	1344	UA
+foz do arelho	Foz do Arelho		39.437	-9.214	1339	PT
+سولگر	Shelū Gerd	سولگر	36.573	59.235	1337	IR
+buenos aires	Buenos Aires		19.075	-102.181	1333	MX
+doctor samuel leon brindis	Doctor Samuel León Brindis		17.435	-91.932	1320	MX
+dalou	Dalou		6.751	-3.787	1319	CI
+las vegas	Las Vegas		15.017	-87.450	1308	HN
+recht	Recht		50.338	6.049	1305	BE
+jolochero 2da seccion	Jolochero 2da. Sección		18.120	-92.798	1303	MX
+wendover	Wendover		45.573	-75.128	1302	CA
+sussu yakro	Sussu Yakro		7.145	-4.523	1293	CI
+buenavista	Buenavista		19.800	-100.041	1291	MX
+naolo sobara	Naolo-Sobara		8.500	-4.617	1289	CI
+el juncal	El Juncal		15.501	-86.431	1286	HN
+نی تپه	Ney Tappeh	نی تپه	37.031	54.958	1282	IR
+kosel	Kosel		41.174	20.836	1281	MK
+saint cyrille de wendover	Saint-Cyrille-de-Wendover		45.933	-72.432	1279	CA
+san agustin buenavista	San Agustín Buenavista		20.044	-99.490	1271	MX
+рузинци	Ruzhintsi	Рузинци	43.622	22.833	1269	BG
+de graff	De Graff		40.312	-83.916	1263	US
+γραικοχωρι	Graikochóri	Γραικοχώρι	39.498	20.276	1263	GR
+γραικοχωριον	Graikochóri	Γραικοχώριον	39.498	20.276	1263	GR
+plaine haute	Plaine-Haute		48.445	-2.855	1262	FR
+tiobly	Tiobly		6.533	-8.500	1258	CI
+paso de nunez buenavista	Paso de Núñez (Buenavista)		18.895	-100.947	1250	MX
+division del norte	División del Norte		19.081	-102.612	1244	MX
+haute rivoire	Haute-Rivoire		45.716	4.396	1244	FR
+hautefort	Hautefort		45.259	1.148	1244	FR
+doctor montes de oca	Doctor Montes de Oca		20.935	-97.556	1238	MX
+koseli	Köseli		37.839	40.608	1238	TR
+san jose cuamantzingo	San José Cuamantzingo		19.516	-98.254	1237	MX
+bon aqua junction	Bon Aqua Junction		35.928	-87.311	1230	US
+buenavista	Buenavista		17.226	-92.527	1229	MX
+juncalito abajo	Juncalito Abajo		19.220	-70.819	1229	DO
+casone	Casone		45.498	8.876	1226	IT
+митрофановка	Mitrofanovka	Митрофановка	45.451	34.679	1226	UA
+митрофанівка	Mitrofanovka	Митрофанівка	45.451	34.679	1226	UA
+sacosu mare	Sacoșu Mare		45.585	21.730	1220	RO
+megadim	Megadim		32.727	34.962	1215	IL
+කඩගනනව	Kadugannawa	කඩුගන්නාව	7.255	80.524	1214	LK
+νεα σελευκεια	Néa Seléfkeia	Νέα Σελεύκεια	39.525	20.255	1213	GR
+grafton	Grafton		43.559	-71.944	1212	US
+spilinga	Spilinga		38.628	15.906	1209	IT
+tuzina	Tužina		48.895	18.616	1207	SK
+san antonio bulujib	San Antonio Bulujib		16.997	-92.297	1206	MX
+сыростан	Syrostan	Сыростан	55.063	59.900	1200	RU
+windsor junction	Windsor Junction		44.789	-63.642	1199	CA
+buenavista matasanos	Buenavista (Matasanos)		17.108	-93.067	1198	MX
+dorp tera kora	Dorp Tera Kora		12.137	-68.260	1186	BQ
+livinhac le haut	Livinhac-le-Haut		44.592	2.231	1181	FR
+aspach le haut	Aspach-le-Haut		47.777	7.131	1180	FR
+grafendorf bei hartberg	Grafendorf bei Hartberg		47.340	15.991	1178	AT
+cecchini	Cecchini		45.866	12.622	1175	IT
+buenavista tetela	Buenavista Tetela		18.920	-98.176	1172	MX
+groß munzel	Groß Munzel		52.366	9.478	1162	DE
+louzy	Louzy		47.012	-0.187	1161	FR
+saint georges haute ville	Saint-Georges-Haute-Ville		45.557	4.098	1159	FR
+fonelas	Fonelas		37.410	-3.172	1158	ES
+juncal	Juncal		18.314	-66.919	1155	PR
+חדיד	H̱adid	חדיד	31.969	34.933	1152	IL
+kampung parit belahan tampok	Kampung Parit Belahan Tampok		1.661	103.194	1147	MY
+bulutlu	Bulutlu		36.736	39.394	1146	TR
+groß ippener	Groß Ippener		52.959	8.619	1143	DE
+munzbach	Münzbach		48.267	14.710	1142	AT
+wendtorf	Wendtorf		54.412	10.290	1139	DE
+saint meme le tenu	Saint-Même-le-Tenu		47.021	-1.794	1138	FR
+buenos aires	Buenos Aires		15.033	-88.967	1131	HN
+shirokaya rechka	Shirokaya Rechka		56.799	60.485	1131	RU
+wipfeld	Wipfeld		49.917	10.167	1126	DE
+ippesheim	Ippesheim		49.602	10.226	1125	DE
+hauteville les dijon	Hauteville-lès-Dijon		47.366	4.994	1119	FR
+nzi nzi blekro	Nzi-Nzi-Blékro		7.379	-4.000	1103	CI
+ockenfels	Ockenfels		50.576	7.275	1101	DE
+kolhorn	Kolhorn		52.794	4.889	1100	NL
+casoca	Cașoca		45.489	26.267	1095	RO
+oisseau	Oisseau		48.357	-0.671	1094	FR
+arivaca junction	Arivaca Junction		31.727	-111.061	1090	US
+hautzendorf	Hautzendorf		46.983	15.400	1087	AT
+wendorf	Wendorf		54.255	13.077	1087	DE
+casoli	Casoli		42.617	13.979	1085	IT
+kampung sungai teraban	Kampung Sungai Teraban		4.584	114.181	1082	BN
+colonia doctor gustavo baz	Colonia Doctor Gustavo Baz		19.013	-99.397	1077	MX
+san jose buena vista	San José Buena Vista		18.405	-97.268	1073	MX
+hauterive	Hauterive		46.088	3.446	1072	FR
+huexotitla	Huexotitla		20.769	-98.089	1072	MX
+grafenstein	Grafenstein		46.614	14.467	1069	AT
+tampiquito	Tampiquito		23.834	-98.195	1067	MX
+isola d arbia	Isola D'Arbia		43.259	11.379	1060	IT
+kosecke podhradie	Košecké Podhradie		48.973	18.306	1060	SK
+rechthalten	Rechthalten		46.768	7.240	1058	CH
+buena vista	Buena Vista		19.043	-96.857	1054	MX
+twin lakes	Twin Lakes		35.709	-108.775	1052	US
+rumersheim le haut	Rumersheim-le-Haut		47.851	7.521	1050	FR
+grafhorst	Grafhorst		52.445	10.945	1046	DE
+rechtenbach	Rechtenbach		49.983	9.508	1046	DE
+doctor belisario dominguez la barra	Doctor Belisario Domínguez (La Barra)		15.889	-93.704	1043	MX
+buenos aires san isidro	Buenos Aires (San Isidro)		20.840	-97.601	1042	MX
+rincon de buena vista	Rincón de Buena Vista		18.756	-96.869	1041	MX
+خفر	Khafr	خفر	30.999	51.483	1034	IR
+woltersdorf	Woltersdorf		52.954	11.219	1033	DE
+jieznas	Jieznas		54.599	24.176	1032	LT
+νεα στυρα	Néa Stíra	Νέα Στύρα	38.179	24.208	1031	GR
+jozefow nad wisła	Józefów nad Wisłą		51.042	21.830	1029	PL
+buenavista	Buenavista		19.258	-97.075	1028	MX
+grafengehaig	Grafengehaig		50.203	11.594	1026	DE
+aguas buenas	Aguas Buenas		20.970	-101.373	1025	MX
+casole d elsa	Casole d'Elsa		43.341	11.048	1024	IT
+unverre	Unverre		48.198	1.092	1019	FR
+las varas	Las Varas		-31.803	-62.617	1017	AR
+guadalupe buenavista	Guadalupe Buenavista		19.612	-100.128	1016	MX
+grafhorst	Grafhorst		52.583	5.933	1015	NL
+doctor miguel silva san guillermo	Doctor Miguel Silva (San Guillermo)		19.966	-101.174	1014	MX
+нырков	Nyrkiv	Нырков	48.814	25.599	1013	UA
+agua buena	Agua Buena		7.837	-80.400	1012	PA
+ejido doctor alberto oviedo mota el indiviso	Ejido Doctor Alberto Oviedo Mota (El Indiviso)		32.024	-114.984	1009	MX
+el huexco	El Huexco		21.341	-98.754	1008	MX
+ependes	Ependes		46.754	7.146	1006	CH
+toernich	Toernich		49.652	5.777	1004	BE
+wendell	Wendell		42.548	-72.397	1003	US
+grafenschachen	Grafenschachen		47.363	16.066	992	AT
+povcha	Povcha		50.374	25.509	983	UA
+soto y amio	Soto y Amío		42.775	-5.887	980	ES
+arbizu	Arbizu		42.915	-2.039	973	ES
+camarzana de tera	Camarzana de Tera		41.995	-6.027	962	ES
+graffignano	Graffignano		42.575	12.201	939	IT
+furci	Furci		42.007	14.588	916	IT
+obanos	Obanos		42.681	-1.785	897	ES
+divisaderos	Divisaderos		29.615	-109.470	813	MX
+buenos aires	Buenos Aires		-6.794	-76.327	780	PE
+дрофине	Drofino	Дрофине	45.286	34.616	779	UA
+дрофино	Drofino	Дрофино	45.286	34.616	779	UA
+кабурчак	Michurinskoye	Кабурча́к	45.074	34.707	723	UA
+valoria la buena	Valoria la Buena		41.800	-4.531	674	ES
+buenache de alarcon	Buenache de Alarcón		39.650	-2.167	632	ES
+miesenbach	Miesenbach		47.840	15.982	630	AT
+tczow	Tczów		51.326	21.447	620	PL
+falmouth	Falmouth		17.027	-61.781	619	AG
+casorzo	Casorzo		45.022	8.338	617	IT
+santibanez de tera	Santibáñez de Tera		41.986	-5.923	592	ES
+ibahernando	Ibahernando		39.325	-5.918	587	ES
+micereces de tera	Micereces de Tera		41.989	-5.871	571	ES
+megalochori	Megalochóri		37.711	23.347	566	GR
+melgar de tera	Melgar de Tera		41.966	-6.014	514	ES
+buenaventura	Buenaventura		40.177	-4.850	500	ES
+buenos aires	Buenos Aires		8.631	-79.948	496	PA
+buendia	Buendía		40.366	-2.756	474	ES
+calzadilla de tera	Calzadilla de Tera		41.979	-6.082	459	ES
+vega de tera	Vega de Tera		41.998	-6.125	457	ES
+buenavista de valdavia	Buenavista de Valdavia		42.638	-4.614	431	ES
+wendling	Wendling		48.232	13.666	427	AT
+san buenaventura	San Buenaventura		-8.767	-77.186	420	PE
+buenos aires	Buenos Aires		8.415	-81.480	400	PA
+santa croya de tera	Santa Croya de Tera		41.983	-5.977	399	ES
+grafenschlag	Grafenschlag		48.500	15.167	380	AT
+enix	Enix		36.877	-2.602	330	ES
+costa de nobili	Costa de' Nobili		45.132	9.379	297	IT
+sussex	Sussex		36.915	-77.279	256	US
+valdeavellano de tera	Valdeavellano de Tera		41.942	-2.576	222	ES
+casola in lunigiana	Casola in Lunigiana		44.200	10.177	206	IT
+falmenta	Falmenta		46.073	8.589	187	IT
+arellano	Arellano		42.606	-2.047	186	ES
+junction	Junction		38.237	-112.220	183	US
+sinlabajos	Sinlabajos		41.077	-4.832	173	ES
+megalo chorio	Megálo Chorió		37.458	26.973	168	GR
+buenavista	Buenavista		40.768	-5.611	157	ES
+buenamadre	Buenamadre		40.857	-6.250	152	ES
+san buenaventura	San Buenaventura		-11.489	-76.662	134	PE
+weiden bei rechnitz	Weiden bei Rechnitz		47.300	16.350	113	AT
+junciana	Junciana		40.411	-5.557	81	ES
+monasterolo casotto	Monasterolo Casotto		44.328	7.943	81	IT
+buena	Bueña		40.709	-1.267	73	ES

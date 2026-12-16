@@ -1,0 +1,760 @@
+ATWN-SMALL	1	253
+பலல	Biloli	பிலோலி	18.774	77.725	14923	IN
+east highland park	East Highland Park		37.581	-77.407	14796	US
+graham	Graham		36.069	-79.401	14647	US
+红土乡	Hongtu	红土乡	31.125	109.097	14483	CN
+highland park	Highland Park		40.496	-74.424	14347	US
+high river	High River		50.583	-113.869	14324	CA
+san pedro sacatepequez	San Pedro Sacatepéquez		14.686	-90.643	14315	GT
+bollullos par del condado	Bollullos par del Condado		37.341	-6.540	14114	ES
+boeng kak muoy	Boeng Kak Muoy		11.579	104.898	13861	KH
+muscle shoals	Muscle Shoals		34.745	-87.668	13706	US
+casagiove	Casagiove		41.071	14.312	13654	IT
+coyuca de benitez	Coyuca de Benítez		17.008	-100.088	13566	MX
+sauk rapids	Sauk Rapids		45.592	-94.166	13424	US
+arklow	Arklow		52.794	-6.150	13399	IE
+三汇口乡	Sanhuikou	三汇口乡	31.255	108.100	13190	CN
+casandrino	Casandrino		40.928	14.247	13179	IT
+san javier	San Javier		-27.874	-55.135	12859	AR
+santa ana de vuelta larga	Santa Ana de Vuelta Larga		-1.208	-80.371	12833	EC
+delemont	Delémont		47.365	7.345	12682	CH
+casalpusterlengo	Casalpusterlengo		45.179	9.648	12674	IT
+rionero in vulture	Rionero in Vulture		40.923	15.671	12670	IT
+hauzenberg	Hauzenberg		48.650	13.626	12522	DE
+teror	Teror		28.061	-15.549	12449	ES
+g oliblar qishlog i	G’oliblar Qishlog’i		40.495	67.876	12300	UZ
+laguna paiva	Laguna Paiva		-31.307	-60.661	12250	AR
+sacapulas	Sacapulas		15.288	-91.089	12088	GT
+valenii de munte	Vălenii de Munte		45.183	26.033	12044	RO
+trai khoai	Trại Khoai		21.132	105.345	11833	VN
+loutraki	Loutráki		37.978	22.978	11564	GR
+七條	Shichijō	七條	34.119	134.406	11384	JP
+зимна вода	Zymna Voda	Зимна Вода	49.826	23.882	11365	UA
+otdam souriya	Otdam Souriya		11.064	104.706	11295	KH
+east renton highlands	East Renton Highlands		47.485	-122.112	11140	US
+la massimina casal lumbroso	La Massimina-Casal Lumbroso		41.873	12.357	11112	IT
+vyritsa	Vyritsa		59.408	30.348	11107	RU
+фряново	Fryanovo	Фряново	56.133	38.450	11088	RU
+claye souilly	Claye-Souilly		48.945	2.686	11069	FR
+rio novo do sul	Rio Novo do Sul		-20.863	-40.936	11069	BR
+lakeland highlands	Lakeland Highlands		27.960	-81.950	11056	US
+condega	Condega		13.365	-86.398	11000	NI
+fernando falcao	Fernando Falcão		-6.151	-44.902	10973	BR
+highgate	Highgate		51.566	-0.159	10955	GB
+highland park	Highland Park		42.406	-83.097	10949	US
+highland city	Highland City		27.965	-81.878	10834	US
+vieux conde	Vieux-Condé		50.459	3.567	10773	FR
+la palma del condado	La Palma del Condado		37.386	-6.552	10762	ES
+muscoy	Muscoy		34.154	-117.344	10644	US
+власово аюта	Ayutinskiy	Власово-Аюта	47.782	40.148	10623	RU
+altstatten	Altstätten		47.378	9.547	10574	CH
+sauk village	Sauk Village		41.488	-87.568	10493	US
+deleni	Deleni		47.467	26.883	10484	RO
+casalmaggiore	Casalmaggiore		44.990	10.421	10438	IT
+红川镇	Hongchuan	红川镇	33.751	105.891	10405	CN
+conde sur l escaut	Condé-sur-l'Escaut		50.454	3.589	10215	FR
+el casar	El Casar		38.531	-5.925	10031	ES
+dalakovo	Dalakovo		43.238	44.590	9994	RU
+newton highlands	Newton Highlands		42.321	-71.200	9976	US
+casaluce	Casaluce		40.998	14.197	9969	IT
+dalaba	Dalaba		10.692	-12.250	9925	GN
+condoto	Condoto		5.092	-76.650	9897	CO
+poienile de sub munte	Poienile de sub Munte		47.817	24.433	9865	RO
+highland	Highland		38.739	-89.671	9848	US
+tolworth	Tolworth		51.380	-0.281	9833	GB
+leers	Leers		50.682	3.244	9823	FR
+בסמה	Basma	בסמה	32.529	35.101	9779	IL
+בסמ ה	Basma	בסמ\ה	32.529	35.101	9779	IL
+munteni	Munteni		45.933	27.433	9760	RO
+kosk	Köşk		37.853	28.052	9676	TR
+monnakato	Monnakato		-25.351	27.274	9676	ZA
+皆野町	Minano	皆野町	36.074	139.100	9497	JP
+uri	Uri		34.086	74.032	9366	IN
+baia da traicao	Baía da Traição		-6.688	-34.936	9224	BR
+pavullo nel frignano	Pavullo nel Frignano		44.334	10.835	9063	IT
+amian	Amian		6.467	-3.640	8958	CI
+graham	Graham		33.107	-98.590	8865	US
+arenys de munt	Arenys de Munt		41.614	2.540	8838	ES
+valu lui traian	Valu lui Traian		44.167	28.467	8733	RO
+olho d agua do casado	Olho d'Água do Casado		-9.502	-37.834	8522	BR
+rio novo	Rio Novo		-21.477	-43.126	8518	BR
+cuacnopalan	Cuacnopalan		18.818	-97.511	8516	MX
+frignano	Frignano		40.998	14.179	8487	IT
+padre las casas	Padre Las Casas		18.732	-70.939	8485	DO
+coyutla	Coyutla		20.247	-97.658	8413	MX
+highland heights	Highland Heights		41.552	-81.478	8396	US
+ex rancho san dimas	Ex-Rancho San Dimas		19.174	-99.565	8371	MX
+itri	Itri		41.290	13.530	8360	IT
+casarsa della delizia	Casarsa della Delizia		45.951	12.842	8320	IT
+саргатски	Sargatskoye	Саргатски	55.610	73.499	8285	RU
+саргатское	Sargatskoye	Саргатское	55.610	73.499	8285	RU
+саргацкае	Sargatskoye	Саргацкае	55.610	73.499	8285	RU
+schnaittach	Schnaittach		49.560	11.343	8238	DE
+gemsbokspruit	Gemsbokspruit		-25.403	28.879	8138	ZA
+dalaguete	Dalaguete		9.761	123.535	8135	PH
+casapulla	Casapulla		41.077	14.289	8113	IT
+margineni munteni	Mărgineni-Munteni		46.600	26.900	8033	RO
+san pietro in casale	San Pietro in Casale		44.701	11.405	8022	IT
+casamicciola terme	Casamicciola Terme		40.747	13.912	8011	IT
+lipnik nad becvou	Lipník nad Bečvou		49.527	17.586	7955	CZ
+casale sul sile	Casale sul Sile		45.596	12.327	7951	IT
+el dovio	El Dovio		4.508	-76.236	7942	CO
+trail	Trail		49.100	-117.702	7920	CA
+highworth	Highworth		51.631	-1.711	7886	GB
+agou	Agou		5.983	-3.944	7823	CI
+ананьев	Ananyiv	Ананьев	47.720	29.957	7789	UA
+ананьів	Ananyiv	Ананьїв	47.720	29.957	7789	UA
+மனவநகட	Minuwangoda	மினுவந்கொட	7.166	79.953	7772	LK
+qandulah	Qandūlah		32.538	21.575	7760	LY
+condom	Condom		43.958	0.372	7732	FR
+dalavaipatti	Dalavaipatti		11.661	78.083	7732	IN
+власовка	Vlasivka	Власовка	49.118	33.280	7587	UA
+власівка	Vlasivka	Власівка	49.118	33.280	7587	UA
+highlands	Highlands		29.819	-95.056	7522	US
+dala	Dala		-11.033	20.200	7514	AO
+dala	Dala		-13.783	16.717	7514	AO
+casalgrande	Casalgrande		44.585	10.736	7451	IT
+altsasu	Altsasu		42.900	-2.165	7407	ES
+庆元乡	Qingyuan	庆元乡	28.950	107.357	7407	CN
+pompano beach highlands	Pompano Beach Highlands		26.283	-80.107	7192	US
+highland heights	Highland Heights		39.033	-84.452	7183	US
+jolalpan	Jolalpan		18.325	-98.845	7022	MX
+baltimore highlands	Baltimore Highlands		39.233	-76.637	7019	US
+coyuca de catalan	Coyuca de Catalán		18.325	-100.699	6857	MX
+benalup casas viejas	Benalup-Casas Viejas		36.344	-5.813	6754	ES
+brook highland	Brook Highland		33.436	-86.674	6746	US
+pedda bhogili	Pedda bhogili		18.661	83.378	6733	IN
+casano dogana isola	Casano-Dogana-Isola		44.076	10.034	6704	IT
+casatenovo	Casatenovo		45.695	9.313	6672	IT
+casabianca	Casabianca		5.080	-75.121	6639	CO
+san jeronimo coyula	San Jerónimo Coyula		18.894	-98.517	6622	MX
+かみほんへつ	Kamihonbetsu	かみほんべつ	43.144	143.612	6618	JP
+traiskirchen	Traiskirchen		48.015	16.293	6612	AT
+докшици	Dokshytsy	Докшици	54.891	27.767	6601	BY
+докшицы	Dokshytsy	Докшицы	54.891	27.767	6601	BY
+докшиці	Dokshytsy	Докшиці	54.891	27.767	6601	BY
+докшыцы	Dokshytsy	Докшыцы	54.891	27.767	6601	BY
+inverness highlands south	Inverness Highlands South		28.801	-82.337	6542	US
+cantagrillo casalguidi	Cantagrillo-Casalguidi		43.869	10.914	6532	IT
+kuwarbav	Kuwarbav		16.994	73.356	6497	IN
+dazkırı	Dazkırı		37.919	29.861	6450	TR
+gheraesti	Gherăeşti		47.017	26.817	6448	RO
+dalaki	Dālakī		29.429	51.293	6436	IR
+condor	Condor		-28.208	-53.487	6406	BR
+leersum	Leersum		52.012	5.428	6385	NL
+conde sur noireau	Condé-sur-Noireau		48.849	-0.552	6364	FR
+verkhniye tatyshly	Verkhniye Tatyshly		56.289	55.860	6341	RU
+casapesenna	Casapesenna		40.992	14.136	6295	IT
+seke banza	Seke-Banza		-5.338	13.281	6286	CD
+francisco javier mina	Francisco Javier Mina		27.461	-110.109	6242	MX
+higham ferrers	Higham Ferrers		52.306	-0.593	6222	GB
+требухов	Trebukhiv	Требухов	50.484	30.903	6207	UA
+требухів	Trebukhiv	Требухів	50.484	30.903	6207	UA
+javier rojo gomez	Javier Rojo Gómez		20.070	-98.418	6186	MX
+falciu	Fălciu		46.296	28.141	6178	RO
+sacalaz	Săcălaz		45.758	21.112	6176	RO
+torbole casaglia	Torbole Casaglia		45.513	10.117	6174	IT
+تفیهان	Tafīhān	تفیهان	29.421	52.664	6170	IR
+alt sanitz	Alt-Sanitz		53.814	13.588	5889	DE
+high springs	High Springs		29.827	-82.597	5831	US
+北方	Kitakata	北方	37.190	140.585	5826	JP
+اجدیر	Ajdir	اجدیر	35.195	-3.912	5802	MA
+louterwater	Louterwater		-33.800	23.664	5785	ZA
+concepcion jolalpan	Concepción Jolalpan		19.585	-98.846	5761	MX
+iskushuban	Iskushuban		10.284	50.230	5759	SO
+ca savio	Ca' Savio		45.454	12.457	5737	IT
+highland	Highland		41.721	-73.960	5647	US
+bosansko grahovo	Bosansko Grahovo		44.179	16.364	5643	BA
+сюмси	Syumsi	Сюмси	57.111	51.615	5582	RU
+falcon heights	Falcon Heights		44.992	-93.166	5571	US
+wappingers falls	Wappingers Falls		41.596	-73.911	5552	US
+hightstown	Hightstown		40.270	-74.523	5517	US
+west side highway	West Side Highway		46.184	-122.917	5517	US
+le trait	Le Trait		49.469	0.816	5506	FR
+high rock	High Rock		19.295	-81.132	5500	KY
+high rock estates	High Rock Estates		19.299	-81.147	5500	KY
+dalavaypuram	Dalavaypuram		9.392	77.498	5474	IN
+մոլլա կյոքջա	Maralik	Մոլլա Կյոքջա	40.576	43.871	5462	AM
+casarza ligure	Casarza Ligure		44.272	9.447	5439	IT
+casariche	Casariche		37.294	-4.760	5389	ES
+dowsett highlands	Dowsett Highlands		21.337	-157.834	5360	US
+highwood	Highwood		42.200	-87.809	5352	US
+ورزگان	Varazqān	وَرزَگان	38.675	46.112	5348	IR
+ورزگن	Varazqān	وِرَزگَن	38.675	46.112	5348	IR
+uporovo	Uporovo		56.312	66.270	5299	RU
+спокоиная	Spokoynaya	Спокойная	44.247	41.401	5291	RU
+west clarkston highland	West Clarkston-Highland		46.403	-117.064	5261	US
+casas grandes	Casas Grandes		30.378	-107.952	5256	MX
+الطيبة خنزيرة	Al Khinzīrah	الطيبة- خنزيرة	31.051	35.606	5231	JO
+hilmar irwin	Hilmar-Irwin		37.405	-120.850	5197	US
+south highpoint	South Highpoint		27.917	-82.713	5195	US
+vila nova de paiva	Vila Nova de Paiva		40.853	-7.728	5176	PT
+conduaga	Conduaga		8.862	117.489	5164	PH
+agoue	Agoué		6.246	1.676	5148	BJ
+пулыны	Pulyny	Пулыны	50.467	28.270	5141	UA
+khajeh nafas	Khājeh Nafas		36.994	54.095	5129	IR
+delesti	Deleşti		46.700	27.550	5122	RO
+стара выжыука	Stara Vyzhivka	Стара Выжыўка	51.437	24.440	5058	UA
+casalbordino miracoli	Casalbordino-Miracoli		42.154	14.599	5028	IT
+highland	Highland		42.285	-71.157	5016	US
+昂坪	Ngong Ping	昂坪	22.256	113.904	5001	HK
+santiago casandeje	Santiago Casandeje		19.770	-99.969	4977	MX
+koskinou	Koskinoù		36.388	28.215	4948	GR
+casaleone	Casaleone		45.168	11.194	4943	IT
+highland lake	Highland Lake		41.177	-74.457	4933	US
+zwartsluis	Zwartsluis		52.641	6.069	4890	NL
+highways	Highways		9.647	77.360	4882	IN
+highlands	Highlands		40.404	-73.992	4867	US
+عسگران	‘Asgarān	عسگران	32.865	50.853	4858	IR
+عسگران کردن	‘Asgarān	عسگران کردن	32.865	50.853	4858	IR
+عسگران کرون	‘Asgarān	عسگران کرون	32.865	50.853	4858	IR
+rio negro	Rio Negro		-19.449	-54.987	4841	BR
+altshausen	Altshausen		47.933	9.533	4832	DE
+dalarik	Dalarik		40.226	43.872	4695	AM
+դալարիկ	Dalarik	Դալարիկ	40.226	43.872	4695	AM
+власиха	Vlasikha	Власиха	53.297	83.574	4687	RU
+traian	Traian		46.633	27.033	4662	RO
+casale di scodosia	Casale di Scodosia		45.192	11.474	4661	IT
+highbridge	Highbridge		51.217	-2.983	4606	GB
+zakroguhe	Zakroguhé		6.344	-6.473	4561	CI
+seeon seebruck	Seeon-Seebruck		47.967	12.467	4513	DE
+casar de caceres	Casar de Cáceres		39.561	-6.419	4500	ES
+highland	Highland		38.048	-87.562	4489	US
+agou gadzepe	Agou Gadzépé		6.883	0.733	4485	TG
+saukville	Saukville		43.382	-87.941	4463	US
+souillac	Souillac		-20.517	57.517	4434	MU
+松坎	Songkan	松坎	28.550	106.860	4400	CN
+agoua	Agoua		6.881	-4.056	4381	CI
+casas ibanez	Casas Ibáñez		39.283	-1.467	4375	ES
+schnaittenbach	Schnaittenbach		49.547	12.002	4375	DE
+condat sur vienne	Condat-sur-Vienne		45.793	1.232	4372	FR
+sauk centre	Sauk Centre		45.737	-94.953	4357	US
+бытков	Bytkiv	Бытков	48.631	24.471	4354	UA
+atlantic highlands	Atlantic Highlands		40.408	-74.034	4311	US
+святогорск қаласы	Svyatohirsk	Святогорск қаласы	49.041	37.572	4309	UA
+high ridge	High Ridge		38.459	-90.537	4305	US
+schnapper rock	Schnapper Rock		-36.755	174.695	4300	NZ
+falcoiu	Fălcoiu		44.233	24.367	4283	RO
+neuville en condroz	Neuville-en-Condroz		50.553	5.451	4275	BE
+சரஙகர	Sringeri	சிருங்கேரி	13.417	75.253	4271	IN
+альпииское	Borzoy	Альпийское	42.841	45.627	4218	RU
+san carlo condofuri marina	San Carlo-Condofuri Marina		37.933	15.872	4161	IT
+casarrubios del monte	Casarrubios del Monte		40.187	-4.036	4102	ES
+traitsching	Traitsching		49.150	12.650	4074	DE
+condove	Condove		45.116	7.309	4057	IT
+highlands baywood park	Highlands-Baywood Park		37.523	-122.345	4027	US
+casares	Casares		36.447	-5.286	4021	ES
+debo i	Débo I		6.675	-6.777	4017	CI
+casazza	Casazza		45.749	9.906	3989	IT
+highgrove	Highgrove		34.016	-117.333	3988	US
+gherghita	Gherghiţa		44.800	26.267	3968	RO
+highland mills	Highland Mills		41.347	-74.126	3957	US
+souillac	Souillac		44.898	1.474	3947	FR
+highland lakes	Highland Lakes		33.398	-86.651	3926	US
+casalserugo	Casalserugo		45.315	11.912	3919	IT
+хумалаг	Khumalag	Хумалаг	43.240	44.475	3906	RU
+πετριτσι	Petrítsi	Πετρίτσι	37.007	21.837	3900	GR
+πετριτσιον	Petrítsi	Πετρίτσιον	37.007	21.837	3900	GR
+влас	Sveti Vlas	Влас	42.714	27.759	3875	BG
+свети влас	Sveti Vlas	Свети-Влас	42.714	27.759	3875	BG
+paivakumpu	Päiväkumpu		60.327	25.105	3856	FI
+highland falls	Highland Falls		41.369	-73.966	3841	US
+muntenii de jos	Muntenii de Jos		46.617	27.767	3826	RO
+munteni buzau	Munteni Buzău		44.633	26.983	3824	RO
+casarile	Casarile		45.317	9.104	3807	IT
+mintiu gherlii	Mintiu Gherlii		47.050	23.950	3806	RO
+vic fezensac	Vic-Fezensac		43.759	0.303	3799	FR
+tapia de casariego	Tapia de Casariego		43.570	-6.944	3795	ES
+фоки	Foki	Фоки	56.693	54.350	3792	RU
+sao bento do trairi	São Bento do Trairi		-6.342	-36.087	3792	BR
+rio negro	Río Negro		-40.796	-73.215	3779	CL
+villamanrique de la condesa	Villamanrique de la Condesa		37.245	-6.307	3779	ES
+high rock	High Rock		26.627	-78.282	3744	BS
+highland beach	Highland Beach		26.400	-80.066	3729	US
+sacalum	Sacalum		20.496	-89.590	3721	MX
+brittany farms highlands	Brittany Farms-Highlands		40.269	-75.214	3695	US
+high point	High Point		28.547	-82.525	3686	US
+traian	Traian		45.183	27.733	3684	RO
+san martin sacatepequez	San Martín Sacatepéquez		14.824	-91.642	3658	GT
+casalbuttano	Casalbuttano		45.252	9.962	3650	IT
+falciano del massico	Falciano del Massico		41.163	13.948	3640	IT
+casay	Casay		9.820	123.550	3631	PH
+condrieu	Condrieu		45.463	4.768	3615	FR
+schnelldorf	Schnelldorf		49.200	10.183	3614	DE
+pawhuska	Pawhuska		36.668	-96.337	3605	US
+casay	Casay		13.263	122.522	3596	PH
+schnaitsee	Schnaitsee		48.067	12.367	3571	DE
+high bridge	High Bridge		40.667	-74.896	3556	US
+muntele mic	Muntele Mic		45.383	22.333	3541	RO
+wordern	Wördern		48.334	16.210	3495	AT
+chipilo de francisco javier mina	Chipilo de Francisco Javier Mina		19.006	-98.331	3493	MX
+sauk city	Sauk City		43.271	-89.722	3489	US
+пичаево	Pichayevo	Пичаево	53.234	42.203	3463	RU
+highland acres	Highland Acres		39.121	-75.522	3459	US
+pistakee highlands	Pistakee Highlands		42.409	-88.206	3454	US
+waiʻalae nui country club	Waiʻalae Nui-Country Club		21.273	-157.780	3447	US
+monnaie	Monnaie		47.502	0.789	3442	FR
+condobolin	Condobolin		-33.089	147.151	3440	AU
+лютенька	Liutenka	Лютенька	50.211	34.030	3437	UA
+traisen	Traisen		48.040	15.609	3429	AT
+auburn lake trails	Auburn Lake Trails		38.914	-120.952	3426	US
+heßdorf	Heßdorf		49.627	10.910	3419	DE
+traian	Traian		44.017	24.450	3419	RO
+leernes	Leernes		50.398	4.332	3414	BE
+huevar del aljarafe	Huévar del Aljarafe		37.355	-6.277	3406	ES
+upornaya	Upornaya		44.391	41.020	3350	RU
+zakroczym	Zakroczym		52.434	20.612	3347	PL
+θεσπρωτικο	Thesprotikó	Θεσπρωτικό	39.251	20.785	3341	GR
+θεσπρωτικον	Thesprotikó	Θεσπρωτικόν	39.251	20.785	3341	GR
+casambalangan	Casambalangan		18.376	122.127	3281	PH
+casabermeja	Casabermeja		36.893	-4.429	3274	ES
+ιερισσος	Ierissós	Ιερισσός	40.397	23.875	3266	GR
+delebio	Delebio		46.136	9.462	3252	IT
+gheraseni	Gherăseni		45.026	26.791	3243	RO
+n grah	N'Grah		7.073	-3.411	3218	CI
+highland	Highland		46.132	-119.114	3197	US
+gherta mica	Gherţa Mică		47.933	23.233	3188	RO
+traian	Traian		44.764	27.343	3178	RO
+boen sur lignon	Boën-sur-Lignon		45.751	4.007	3163	FR
+high level	High Level		58.517	-117.136	3159	CA
+dalangin	Dalangin		7.851	122.578	3140	PH
+highley	Highley		52.449	-2.383	3133	GB
+wegeleben	Wegeleben		51.884	11.173	3132	DE
+conde sur vire	Condé-sur-Vire		49.050	-1.033	3114	FR
+dmanisi	Dmanisi		41.332	44.203	3099	GE
+алыка	Olyka	Алыка	50.723	25.812	3060	UA
+casasimarro	Casasimarro		39.367	-2.033	3051	ES
+cuacuila	Cuacuila		20.172	-98.031	3050	MX
+casa quemada	Casa Quemada		15.117	-88.083	3036	HN
+πετρα	Pétra	Πέτρα	39.327	26.176	3029	GR
+beechwood trails	Beechwood Trails		40.024	-82.651	3020	US
+casamarciano	Casamarciano		40.932	14.553	2998	IT
+pas de la casa	Pas de la Casa		42.543	1.734	2996	AD
+uri	Uri		40.638	8.489	2996	IT
+picior de munte	Picior de Munte		44.782	25.390	2979	RO
+trainou	Traînou		47.974	2.104	2964	FR
+traismauer	Traismauer		48.350	15.733	2961	AT
+قیزانیه کوچک	Nezeheh	قیزانیه کوچک	31.237	49.126	2947	IR
+schnecksville	Schnecksville		40.675	-75.620	2935	US
+swift trail junction	Swift Trail Junction		32.730	-109.714	2935	US
+na ale	Na'ale		31.962	35.066	2932	IL
+highlandtown	Highlandtown		39.286	-76.569	2915	US
+pozm e tiab	Pozm-e Tīāb		25.357	60.316	2912	IR
+javier rojo gomez	Javier Rojo Gómez		18.274	-88.681	2911	MX
+неиво рудянка	Neyvo-Rudyanka	Нейво-Рудянка	57.344	60.134	2895	RU
+dremil lafage	Drémil-Lafage		43.596	1.601	2894	FR
+mechouar de casablanca	Méchouar de Casablanca		33.579	-7.606	2888	MA
+grand deboua	Grand-Déboua		5.951	-5.707	2881	CI
+high prairie	High Prairie		55.433	-116.486	2878	CA
+casala an	Casala-an		9.117	123.050	2875	PH
+μουτταγιακα	Mouttagiáka	Μουτταγιάκα	34.720	33.101	2818	CY
+sacanta	Sacanta		-31.663	-63.048	2791	AR
+gherghesti	Ghergheşti		46.500	27.517	2785	RO
+dalar	Dalar		39.975	44.528	2775	AM
+դալար	Dalar	Դալար	39.975	44.528	2775	AM
+loutropoli thermis	Loutrópoli Thermís		39.180	26.486	2772	GR
+condette	Condette		50.658	1.634	2764	FR
+casali san potito	Casali-San Potito		40.764	14.675	2761	IT
+oak trail shores	Oak Trail Shores		32.489	-97.834	2755	US
+sapang dalaga	Sapang Dalaga		8.540	123.562	2742	PH
+ghergheasa	Ghergheasa		45.267	27.200	2726	RO
+los condores	Los Cóndores		-32.320	-64.279	2720	AR
+uri	Úri		47.414	19.528	2718	HU
+falck	Falck		49.227	6.634	2714	FR
+traisteni	Trăisteni		45.339	25.728	2711	RO
+πετροχωρι	Petrochóri	Πετροχώρι	41.087	24.841	2709	GR
+πετροχωριον	Petrochóri	Πετροχώριον	41.087	24.841	2709	GR
+کوچکا	Kuchka	کوچکا	37.036	43.850	2700	IQ
+puchberg am schneeberg	Puchberg am Schneeberg		47.787	15.914	2696	AT
+самза	Kommunisticheskiy	Самза	61.679	64.482	2690	RU
+sacaton	Sacaton		33.077	-111.739	2672	US
+boeng mealea	Boeng Mealea		13.471	104.229	2661	KH
+fraccionamiento mision de san javier	Fraccionamiento Misión de San Javier		25.746	-100.152	2655	MX
+deleni	Deleni		46.550	27.750	2627	RO
+de leon springs	De Leon Springs		29.120	-81.353	2614	US
+fizesu gherlii	Fizeşu Gherlii		47.017	23.983	2614	RO
+falces	Falces		42.390	-1.793	2605	ES
+πορτο χελι	Pórto Chéli	Πόρτο Χέλι	37.328	23.144	2603	GR
+πορτο χελιον	Pórto Chéli	Πόρτο Χέλιον	37.328	23.144	2603	GR
+frigiliana	Frigiliana		36.787	-3.894	2560	ES
+loutra aidhipsou	Loutrá Aidhipsoú		38.857	23.047	2560	GR
+casarea	Casarea		40.888	14.363	2548	IT
+delegyhaza	Délegyháza		47.241	19.090	2506	HU
+falcone	Falcone		38.117	15.080	2506	IT
+falcao	Falcão		41.160	-8.576	2500	PT
+净峰	Jingfeng	净峰	24.974	118.965	2500	CN
+deleni	Deleni		44.100	28.017	2492	RO
+casarabonela	Casarabonela		36.786	-4.843	2490	ES
+dalaoig	Dalaoig		17.949	121.715	2485	PH
+casabona	Casabona		39.250	16.954	2469	IT
+highcoems	Highcoems		51.339	-1.376	2463	GB
+semonte casamorcia	Semonte-Casamorcia		43.368	12.531	2459	IT
+horni becva	Horní Bečva		49.432	18.289	2420	CZ
+ejido javier rojo gomez	Ejido Javier Rojo Gómez		32.494	-116.822	2408	MX
+inverness highlands north	Inverness Highlands North		28.864	-82.377	2401	US
+rion des landes	Rion-des-Landes		43.934	-0.924	2401	FR
+ախթալա	Akhtala	Ախթալա	41.150	44.782	2395	AM
+inchenhofen	Inchenhofen		48.513	11.115	2390	DE
+highspire	Highspire		40.211	-76.791	2378	US
+desert view highlands	Desert View Highlands		34.591	-118.153	2360	US
+carrion de los condes	Carrión de los Condes		42.341	-4.601	2350	ES
+بودة	Bouda	بودة	28.003	-0.424	2349	DZ
+tocco da casauria	Tocco da Casauria		42.212	13.915	2338	IT
+falconer	Falconer		42.119	-79.198	2321	US
+casalmaiocco	Casalmaiocco		45.352	9.371	2294	IT
+towamensing trails	Towamensing Trails		41.008	-75.585	2292	US
+conde sur sarthe	Condé-sur-Sarthe		48.432	0.034	2290	FR
+condeesti	Condeești		44.628	26.691	2284	RO
+koskerler	Köşkerler		36.281	30.001	2282	TR
+лютеж	Liutizh	Лютеж	50.684	30.393	2282	UA
+high valleyfield	High Valleyfield		56.064	-3.599	2280	GB
+javier	Javier		8.489	126.085	2276	PH
+williston highlands	Williston Highlands		29.341	-82.541	2275	US
+sitpin	Sitpin		16.955	96.231	2267	MM
+susquehanna trails	Susquehanna Trails		39.759	-76.368	2264	US
+sant andrea in casale	Sant'Andrea in Casale		43.933	12.650	2263	IT
+sergio butron casas	Sergio Butrón Casas		18.514	-88.569	2235	MX
+highlands	Highlands		48.516	-123.503	2225	CA
+rusii munti	Ruşii Munţi		46.917	24.850	2216	RO
+traian vuia	Traian Vuia		45.800	22.067	2215	RO
+casa grande	Casa Grande		-20.793	-43.930	2214	BR
+တကအရ	Taw Ku Ah Shey	တော်ကူးအရှေ့	16.439	96.116	2213	MM
+el coyul	El Coyul		15.915	-95.810	2204	MX
+koski tl	Koski Tl		60.650	23.150	2182	FI
+traian	Traian		43.767	25.000	2170	RO
+ghermanesti	Ghermănești		46.830	28.081	2163	RO
+tyungyulyu	Tyungyulyu		62.191	130.713	2163	RU
+casarrubuelos	Casarrubuelos		40.171	-3.831	2155	ES
+de leon	De Leon		32.111	-98.536	2150	US
+hauge i dalane	Hauge i Dalane		58.344	6.281	2148	NO
+pimbalayan	Pimbalayan		6.869	124.672	2143	PH
+dala	Dala		33.883	103.333	2142	CN
+uniflor	Uniflor		-23.087	-52.157	2136	BR
+la monnerie le montel	La Monnerie-le-Montel		45.871	3.601	2124	FR
+high etherley	High Etherley		54.654	-1.744	2119	GB
+ביתניה הדרומית	Shtulim	ביתניה הדרומית	31.774	34.684	2116	IL
+сосково	Soskovo	Сосково	52.748	35.383	2094	RU
+عزت اباد	‘Ezzatābād	عزت آباد	29.375	55.784	2085	IR
+cedillo del condado	Cedillo del Condado		40.113	-3.921	2070	ES
+san jose casas caidas	San José Casas Caídas		20.421	-102.441	2067	MX
+hightown	Hightown		53.525	-3.062	2063	GB
+delen	Delen		45.915	29.197	2056	UA
+schneppenhausen	Schneppenhausen		49.928	8.580	2050	DE
+muscoline	Muscoline		45.562	10.462	2043	IT
+casacalenda	Casacalenda		41.738	14.847	2041	IT
+wadley	Wadley		32.867	-82.404	2031	US
+trail creek	Trail Creek		41.698	-86.859	2029	US
+casaloldo	Casaloldo		45.254	10.477	2026	IT
+monnickendam	Monnickendam		52.458	5.037	2015	NL
+bachte maria leerne	Bachte-Maria-Leerne		51.011	3.581	2006	BE
+debowiec	Dębowiec		49.684	21.461	2000	PL
+tonengo casale	Tonengo-Casale		45.286	7.940	1991	IT
+πετρουσσα	Petroússa	Πετρούσσα	41.195	24.017	1985	GR
+monnetier mornex	Monnetier-Mornex		46.160	6.207	1981	FR
+les roches de condrieu	Les Roches-de-Condrieu		45.453	4.767	1968	FR
+casalmoro	Casalmoro		45.261	10.411	1959	IT
+νεο πετριτσι	Néo Petrítsi	Νέο Πετρίτσι	41.275	23.294	1932	GR
+νεον πετριτσιον	Néo Petrítsi	Νέον Πετρίτσιον	41.275	23.294	1932	GR
+inchinnan	Inchinnan		55.890	-4.438	1910	GB
+قاسم اباد کوچک	Qāsemābād-e Kūchak	قاسم آباد کوچک	35.912	50.672	1901	IR
+velyka byihan	Velyka Byihan		48.248	22.576	1893	UA
+deleni	Deleni		46.354	26.776	1890	RO
+sacadat	Săcădat		47.033	22.150	1882	RO
+dalangbo	Dalangbo		9.066	-5.613	1877	CI
+san javier	San Javier		20.752	-99.717	1871	MX
+condon	Condon		36.181	-83.794	1866	US
+casalfiumanese	Casalfiumanese		44.297	11.624	1861	IT
+amiaes de baixo	Amiães de Baixo		39.443	-8.734	1851	PT
+dalaro	Dalarö		59.133	18.406	1849	SE
+trainer	Trainer		39.828	-75.414	1844	US
+nor gyugh	Nor Gyugh		40.265	44.655	1836	AM
+dalama	Dalama		37.790	28.066	1828	TR
+саргазы	Sargazy	Саргазы	55.021	61.250	1827	RU
+prostredni becva	Prostřední Bečva		49.436	18.252	1825	CZ
+sainte angele de monnoir	Sainte-Angèle-de-Monnoir		45.389	-73.113	1812	CA
+dolni becva	Dolní Bečva		49.455	18.194	1805	CZ
+vyrishalne	Vyrishalne		50.193	33.445	1788	UA
+debowiec	Dębowiec		49.814	18.721	1786	PL
+san javier	San Javier		-32.665	-58.133	1781	UY
+frignicourt	Frignicourt		48.700	4.592	1778	FR
+train	Train		48.733	11.833	1777	DE
+ghermanesti	Ghermănești		44.688	26.150	1770	RO
+olibribouo	Olibribouo		6.015	-5.874	1759	CI
+hustopece nad becvou	Hustopeče Nad Bečvou		49.531	17.870	1748	CZ
+casaletto vaprio	Casaletto Vaprio		45.408	9.629	1729	IT
+muntlix	Muntlix		47.283	9.659	1729	AT
+ور اینه	Varāyneh	ور آینه	34.079	48.405	1719	IR
+naupan	Naupan		20.231	-98.109	1691	MX
+high bentham	High Bentham		54.118	-2.512	1680	GB
+drnholec	Drnholec		48.857	16.486	1676	CZ
+casahuatlan	Casahuatlán		18.573	-99.390	1674	MX
+san francisco javier	San Francisco Javier		23.726	-104.034	1669	MX
+dalaware	Dalawaré		8.163	-3.834	1664	CI
+casalincontrada	Casalincontrada		42.297	14.135	1662	IT
+high halstow	High Halstow		51.448	0.556	1662	GB
+monnieres	Monnières		47.132	-1.356	1659	FR
+casas de don pedro	Casas de Don Pedro		39.108	-5.331	1658	ES
+san antonio sacatepequez	San Antonio Sacatepéquez		14.961	-91.732	1658	GT
+leerkrans	Leerkrans		-28.406	21.523	1657	ZA
+qandax	Qandax		41.475	46.541	1654	AZ
+sitpach	Sitpach		21.028	-89.520	1634	MX
+casalvecchio di puglia	Casalvecchio di Puglia		41.595	15.110	1625	IT
+zakrzewo	Zakrzewo		53.412	17.155	1620	PL
+қалаихум	Qalaikhumb	Қалаихум	38.454	70.789	1611	TJ
+қалаихумб	Qalaikhumb	Қалаихумб	38.454	70.789	1611	TJ
+casalmorano	Casalmorano		45.288	9.899	1610	IT
+terontola	Terontola		43.210	12.011	1608	IT
+racławice slaskie	Racławice Śląskie		50.312	17.775	1600	PL
+gavia de rionda	Gavia de Rionda		20.833	-101.617	1590	MX
+el muey	El Muey		20.503	-103.221	1587	MX
+casa nueva	Casa Nueva		19.833	-99.209	1578	MX
+gherta mare	Gherța Mare		47.969	23.209	1573	RO
+rions	Rions		44.664	-0.352	1571	FR
+jolanda di savoia	Jolanda di Savoia		44.883	11.979	1562	IT
+лютенські будища	Liutenski Budyshcha	Лютенські Будища	50.185	34.237	1562	UA
+лютеньские будища	Liutenski Budyshcha	Лютеньские Будища	50.185	34.237	1562	UA
+racławice	Racławice		50.193	19.677	1540	PL
+casanova	Casanova		41.193	13.963	1539	IT
+schneizlreuth	Schneizlreuth		47.683	12.800	1538	DE
+traiguera	Traiguera		40.525	0.290	1531	ES
+روشت کوچک	Ravesht-e Kūchak	روشت کوچک	37.381	46.070	1524	IR
+tyarlevo	Tyarlevo		59.708	30.445	1523	RU
+paseo de san javier	Paseo de San Javier		25.740	-100.134	1516	MX
+leers nord	Leers-Nord		50.687	3.270	1514	BE
+coyuquilla norte	Coyuquilla Norte		17.380	-101.056	1507	MX
+αγιος πετρος	Ágios Pétros	Άγιος Πέτρος	40.867	22.583	1505	GR
+πετρελι	Ágios Pétros	Πέτρελι	40.867	22.583	1505	GR
+πετροβο	Ágios Pétros	Πέτροβο	40.867	22.583	1505	GR
+highpoint	Highpoint		39.288	-84.350	1503	US
+casalazzara	Casalazzara		41.623	12.576	1496	IT
+курба	Kurba	Курба	57.561	39.498	1493	RU
+condino	Condino		45.882	10.594	1492	IT
+schnega	Schnega		52.891	10.892	1488	DE
+conde sainte libiaire	Condé-Sainte-Libiaire		48.897	2.839	1477	FR
+incheville	Incheville		50.012	1.494	1475	FR
+paiva	Paiva		-21.289	-43.416	1474	BR
+furmanivka	Furmanivka		45.636	29.235	1468	UA
+san javier	San Javier		20.668	-101.429	1462	MX
+casavieja	Casavieja		40.283	-4.767	1459	ES
+grunbach am schneeberg	Grünbach am Schneeberg		47.797	15.988	1452	AT
+monninkyla	Monninkylä		60.495	25.540	1443	FI
+емса	Yemtsa	Емса	63.073	40.333	1441	RU
+θεσπιες	Thespiés	Θεσπιές	38.303	23.150	1437	GR
+θεσπιαι	Thespiés	Θεσπιαί	38.303	23.150	1437	GR
+qandhar	Qandhār		37.034	46.189	1436	IR
+javier rojo gomez	Javier Rojo Gómez		25.495	-108.377	1429	MX
+muntenii de sus	Muntenii de Sus		46.690	27.778	1425	RO
+los condes	Los Condes		23.839	-103.079	1418	MX
+casa blanca	Casa Blanca		25.432	-108.425	1417	MX
+musci	Musci		40.879	14.366	1415	IT
+casalnuovo monterotaro	Casalnuovo Monterotaro		41.619	15.104	1407	IT
+zakrzowek	Zakrzówek		50.951	22.381	1400	PL
+casa blanca	Casa Blanca		33.120	-111.888	1388	US
+casatejada	Casatejada		39.886	-5.682	1381	ES
+highland park	Highland Park		40.621	-77.568	1380	US
+tiolasso	Tiolasso		9.787	-6.828	1375	CI
+soccher paiane casan arsie	Soccher-Paiane-Casan-Arsie		46.181	12.310	1371	IT
+el casar de escalona	El Casar de Escalona		40.046	-4.525	1367	ES
+casale	Casale		41.220	14.002	1363	IT
+osek nad becvou	Osek nad Bečvou		49.511	17.528	1358	CZ
+casalarreina	Casalarreina		42.549	-2.910	1336	ES
+condembaro	Condémbaro		19.293	-102.303	1335	MX
+muntschemier	Müntschemier		46.995	7.146	1333	CH
+casa del diavolo	Casa del Diavolo		43.188	12.449	1332	IT
+casale cremasco	Casale Cremasco		45.432	9.714	1326	IT
+casa blanca	Casa Blanca		20.386	-100.020	1325	MX
+casas de juan nunez	Casas de Juan Núñez		39.102	-1.558	1322	ES
+schnurpflingen	Schnürpflingen		48.273	9.993	1322	DE
+sacaseni	Săcăşeni		47.483	22.683	1319	RO
+casas de fernando alonso	Casas de Fernando Alonso		39.351	-2.324	1315	ES
+saint nauphary	Saint-Nauphary		43.965	1.428	1314	FR
+traian	Traian		45.029	28.235	1306	RO
+flookburgh	Flookburgh		54.174	-2.972	1305	GB
+mala byihan	Mala Byihan		48.273	22.577	1300	UA
+loutros	Loutrós		40.589	22.400	1296	GR
+dalachow	Dalachów		51.077	18.578	1295	PL
+conduratu	Conduratu		44.972	26.434	1290	RO
+zujince	Žujince		42.316	21.702	1284	RS
+munteni	Munteni		47.315	27.138	1271	RO
+la salvetat sur agout	La Salvetat-sur-Agout		43.600	2.703	1270	FR
+casar de palomero	Casar de Palomero		40.295	-6.257	1267	ES
+muscoda	Muscoda		43.185	-90.443	1265	US
+marina di casal velino	Marina di Casal Velino		40.177	15.122	1263	IT
+castrele traiane	Castrele Traiane		44.229	23.139	1262	RO
+brunn an der schneebergbahn	Brunn an der Schneebergbahn		47.824	16.159	1260	AT
+casalgrasso	Casalgrasso		44.818	7.625	1258	IT
+casalbore	Casalbore		41.234	15.008	1247	IT
+debow	Dębów		50.045	22.436	1244	PL
+koska	Koška		45.545	18.286	1237	HR
+racławice	Racławice		50.514	22.166	1236	PL
+tiolo	Tiolo		9.948	-6.083	1231	CI
+agouahin	Agouahin		5.976	-4.131	1223	CI
+inchture	Inchture		56.446	-3.170	1220	GB
+leerbeek	Leerbeek		50.778	4.119	1214	BE
+conde sur huisne	Condé-sur-Huisne		48.381	0.851	1202	FR
+falcau	Falcău		47.911	25.469	1202	RO
+casale corte cerro	Casale Corte Cerro		45.915	8.414	1191	IT
+casalzuigno	Casalzuigno		45.905	8.709	1185	IT
+central high	Central High		34.623	-98.090	1184	US
+yarhiv	Yarẖiv		32.154	34.969	1182	IL
+castelleone di suasa	Castelleone di Suasa		43.608	12.978	1177	IT
+krrabe	Krrabë		41.216	19.971	1177	AL
+muschwitz	Muschwitz		51.193	12.121	1176	DE
+high ongar	High Ongar		51.710	0.262	1171	GB
+schneidlingen	Schneidlingen		51.895	11.445	1169	DE
+colonia francisco javier mina	Colonia Francisco Javier Mina		20.979	-101.416	1167	MX
+san francisco javier	San Francisco Javier		17.029	-96.778	1162	MX
+schneckenlohe	Schneckenlohe		50.212	11.194	1160	DE
+high halden	High Halden		51.103	0.714	1159	GB
+casate	Casate		45.492	8.828	1154	IT
+loutraki	Loutráki		40.971	21.947	1146	GR
+casa de cerros	Casa de Cerros		22.885	-102.520	1145	MX
+high legh	High Legh		53.351	-2.454	1145	GB
+condat	Condat		45.341	2.758	1143	FR
+pie falcade	Pie' Falcade		46.357	11.872	1143	IT
+ciplet	Ciplet		50.618	5.090	1142	BE
+תרבין א צאנע יישוב	Tirabin al-Sana	תרבין א-צאנע (יישוב)	31.345	34.739	1139	IL
+zakrzow	Zakrzów		49.826	19.650	1133	PL
+ghertenis	Gherteniș		45.433	21.581	1132	RO
+meierskappel	Meierskappel		47.125	8.443	1128	CH
+potcoava falcoeni	Potcoava Fălcoeni		44.495	24.616	1126	RO
+casacorba	Casacorba		45.659	12.039	1124	IT
+san pedro coyutla	San Pedro Coyutla		21.223	-98.430	1123	MX
+deleni	Deleni		46.263	24.341	1122	RO
+emiliano zapata casahuates	Emiliano Zapata (Casahuates)		18.931	-98.959	1120	MX
+loutra	Loutrá		39.057	26.545	1116	GR
+highfield cascade	Highfield-Cascade		39.716	-77.483	1112	US
+vielmur sur agout	Vielmur-sur-Agout		43.617	2.100	1112	FR
+vicente guerrero san javier	Vicente Guerrero (San Javier)		19.950	-98.901	1105	MX
+титаренкове	Tytarenkove	Титаренкове	48.432	39.198	1103	UA
+conde sur vesgre	Condé-sur-Vesgre		48.742	1.661	1095	FR
+کندلوس	Kandolūs	کندلوس	36.324	51.568	1092	IR
+sint martens leerne	Sint-Martens-Leerne		51.016	3.581	1089	BE
+casaletto ceredano	Casaletto Ceredano		45.318	9.617	1082	IT
+ثدین یک	sedeyen-e Yek	ثدین یک	31.362	48.818	1082	IR
+wegenstetten	Wegenstetten		47.498	7.931	1080	CH
+traian	Traian		46.833	26.577	1079	RO
+tri sekery	Tři Sekery		49.942	12.617	1071	CZ
+ruhwinkel	Ruhwinkel		54.093	10.221	1069	DE
+casas de benitez	Casas de Benítez		39.367	-2.133	1058	ES
+delevan	Delevan		42.489	-78.481	1058	US
+muschenbach	Müschenbach		50.683	7.783	1057	DE
+casalini	Casalini		40.738	17.471	1056	IT
+schnersheim	Schnersheim		48.657	7.567	1055	FR
+casalromano	Casalromano		45.198	10.366	1054	IT
+highland	Highland		36.276	-91.524	1054	US
+da la ban	Da La Ban		16.944	96.360	1050	MM
+traian	Traian		46.991	26.904	1045	RO
+ភម កទរង	Phum Kaôh Trŭng	ភូមិ កោះទ្រង់	12.496	105.992	1039	KH
+falcon lake estates	Falcon Lake Estates		26.873	-99.255	1036	US
+highland	Highland		39.179	-76.957	1034	US
+drembo	Drembo		7.715	-5.395	1031	CI
+casa quemada	Casa Quemada		15.267	-88.550	1030	HN
+worden	Worden		38.931	-89.839	1028	US
+casalbuono	Casalbuono		40.214	15.687	1026	IT
+grahipla bragbrusso	Grahipla Bragbrusso		7.819	-5.895	1024	CI
+casamassella	Casamassella		40.114	18.451	1018	IT
+san nicolas de la condesa	San Nicolás de la Condesa		20.234	-100.782	1016	MX
+highland	Highland		39.860	-95.270	1010	US
+casas viejas	Casas Viejas		19.152	-100.108	1006	MX
+loutra oraias elenis	Loutrá Oraías Elénis		37.865	22.996	1005	GR
+loutro	Loutró		38.952	21.205	1002	GR
+dalaas	Dalaas		47.124	9.991	987	AT
+casale	Casale		44.917	10.432	965	IT
+casalbeltrame	Casalbeltrame		45.438	8.467	958	IT
+casale litta	Casale Litta		45.768	8.741	937	IT
+casalborgone	Casalborgone		45.130	7.940	921	IT
+casaleggio novara	Casaleggio Novara		45.488	8.493	915	IT
+casas del monte	Casas del Monte		40.203	-5.962	887	ES
+rionero sannitico	Rionero Sannitico		41.712	14.139	879	IT
+casas de haro	Casas de Haro		39.334	-2.273	837	ES
+deleitosa	Deleitosa		39.644	-5.646	836	ES
+casalvolone	Casalvolone		45.400	8.465	815	IT
+casas de ves	Casas de Ves		39.250	-1.333	801	ES
+schnifis	Schnifis		47.217	9.733	796	AT
+casacanditella	Casacanditella		42.246	14.200	789	IT
+rio nell elba	Rio nell'Elba		42.812	10.401	782	IT
+highmore	Highmore		44.521	-99.442	779	US
+casalnoceto	Casalnoceto		44.913	8.984	777	IT
+sacalaseni	Săcălășeni		47.582	23.564	755	RO
+debowa łaka	Dębowa Łąka		53.255	19.096	750	PL
+sacama	Sácama		6.099	-72.249	743	CO
+casatisma	Casatisma		45.046	9.131	727	IT
+casape	Casape		41.907	12.886	719	IT
+casal cermelli	Casal Cermelli		44.835	8.625	715	IT
+casas de millan	Casas de Millán		39.818	-6.330	709	ES
+casaletto spartano	Casaletto Spartano		40.151	15.621	703	IT
+frigento	Frigento		41.011	15.100	684	IT
+condon	Condon		45.234	-120.185	681	US
+casas	Casas		23.727	-98.737	680	MX
+casas del castanar	Casas del Castañar		40.108	-5.905	661	ES
+casal velino	Casal Velino		40.190	15.111	655	IT
+casale marittimo	Casale Marittimo		43.297	10.617	654	IT
+casargo	Casargo		46.039	9.387	649	IT
+zakrzew	Zakrzew		50.890	22.591	630	PL
+casares de las hurdes	Casares de las Hurdes		40.433	-6.283	596	ES
+monno	Monno		46.212	10.340	555	IT
+casalanguida	Casalanguida		42.038	14.496	543	IT
+casas de los pinos	Casas de los Pinos		39.334	-2.370	528	ES
+casalduni	Casalduni		41.261	14.695	512	IT
+falconara albanese	Falconara Albanese		39.275	16.088	495	IT
+camerano casasco	Camerano Casasco		44.992	8.091	494	IT
+debowa kłoda	Dębowa Kłoda		51.594	23.006	474	PL
+san javier	San Javier		28.596	-109.740	457	MX
+civitella casanova	Civitella Casanova		42.364	13.885	456	IT
+casaletto di sopra	Casaletto di Sopra		45.419	9.783	423	IT
+casalvecchio siculo	Casalvecchio Siculo		37.959	15.324	423	IT
+casapinta	Casapinta		45.616	8.196	415	IT
+casas de lazaro	Casas de Lázaro		38.771	-2.240	413	ES
+casasco intelvi	Casasco Intelvi		45.944	9.076	408	IT
+casalino	Casalino		45.358	8.524	404	IT
+condro	Condrò		38.174	15.327	402	IT
+casaprota	Casaprota		42.252	12.804	388	IT
+casalvieri	Casalvieri		41.633	13.714	386	IT
+casaletto lodigiano	Casaletto Lodigiano		45.293	9.362	377	IT
+casanova lonati	Casanova Lonati		45.094	9.213	376	IT
+casaseca de las chanas	Casaseca de las Chanas		41.439	-5.675	369	ES
+casalciprano	Casalciprano		41.580	14.528	360	IT
+casasola de arion	Casasola de Arión		41.578	-5.241	359	ES
+casas de don gomez	Casas de Don Gómez		40.009	-6.601	353	ES
+zakrzew	Zakrzew		51.441	21.001	339	PL
+castiglione a casauria	Castiglione a Casauria		42.236	13.898	281	IT
+casavecchia	Casavecchia		44.528	8.622	280	IT
+conca casale	Conca Casale		41.495	14.007	269	IT
+inchupalla	Inchupalla		-15.009	-69.683	267	PE
+schnepfau	Schnepfau		47.352	9.945	256	AT
+casanova lerrone	Casanova Lerrone		44.032	8.047	252	IT
+casarejos	Casarejos		41.797	-3.033	252	ES
+meiern	Meiern		46.565	10.783	247	IT
+casas bajas	Casas Bajas		40.017	-1.267	243	ES
+castel condino	Castel Condino		45.914	10.603	237	IT
+condofuri	Condofuri		38.004	15.858	237	IT
+casanova elvo	Casanova Elvo		45.400	8.294	232	IT
+villanueva del conde	Villanueva del Conde		40.510	-6.012	222	ES
+casali	Casali		41.378	13.755	209	IT
+casas de don antonio	Casas de Don Antonio		39.236	-6.291	209	ES
+casasbuenas	Casasbuenas		39.761	-4.126	209	ES
+casas de miravete	Casas de Miravete		39.727	-5.744	196	ES
+casa ponte	Casa Ponte		44.878	9.165	193	IT
+casas de reina	Casas de Reina		38.200	-5.967	192	ES
+condemios de arriba	Condemios de Arriba		41.216	-3.125	187	ES
+casas altas	Casas Altas		40.033	-1.267	158	ES
+coruna del conde	Coruña del Conde		41.766	-3.391	158	ES
+sacanet	Sacañet		39.867	-0.717	147	ES
+hueva	Hueva		40.462	-2.960	146	ES
+casaleggio boiro	Casaleggio Boiro		44.634	8.730	143	IT
+casaseca de campean	Casaseca de Campeán		41.374	-5.746	131	ES
+casas de guijarro	Casas de Guijarro		39.350	-2.167	130	ES
+campillo de deleitosa	Campillo de Deleitosa		39.703	-5.574	124	ES
+falcade alto	Falcade Alto		46.355	11.857	117	IT
+casa de uceda	Casa de Uceda		40.841	-3.368	114	ES
+casalattico	Casalattico		41.622	13.726	106	IT
+casafranca	Casafranca		40.593	-5.760	80	ES
+san javier de alpabamba	San Javier de Alpabamba		-15.057	-73.322	80	PE
+yarhisar	Yarhisar		40.217	29.871	79	TR
+javier	Javier		42.591	-1.209	68	ES
+casasco	Casasco		44.827	9.006	51	IT
+villanueva de la condesa	Villanueva de la Condesa		42.149	-5.096	45	ES
+casas de garcimolina	Casas de Garcimolina		40.000	-1.417	35	ES
+casas de san galindo	Casas de San Galindo		40.872	-2.958	32	ES
+condemios de abajo	Condemios de Abajo		41.217	-3.100	30	ES

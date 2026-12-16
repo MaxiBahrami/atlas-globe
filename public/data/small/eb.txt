@@ -1,0 +1,582 @@
+ATWN-SMALL	1	235
+বলল	Biloli	বিলোলি	18.774	77.725	14923	IN
+બલલ	Biloli	બિલોલી	18.774	77.725	14923	IN
+ಬಲಲ	Biloli	ಬಿಲೊಲಿ	18.774	77.725	14923	IN
+சயலகட	Sayalgudi	சாயல்குடி	9.169	78.447	14801	IN
+fenghuang	Fenghuang		31.402	109.514	14574	CN
+berre l etang	Berre-l'Étang		43.478	5.170	14062	FR
+l etang sale	L'Étang-Salé		-21.250	55.383	13836	RE
+nishimonai	Nishimonai		39.195	140.405	13825	JP
+fengsheng	Fengsheng		29.531	106.933	13649	CN
+la grange park	La Grange Park		41.835	-87.862	13608	US
+хвалинск	Khvalynsk	Хвалинск	52.491	48.106	13437	RU
+хвалинськ	Khvalynsk	Хвалинськ	52.491	48.106	13437	RU
+хвалынск	Khvalynsk	Хвалынск	52.491	48.106	13437	RU
+хвалынск балһсн	Khvalynsk	Хвалынск балһсн	52.491	48.106	13437	RU
+nishida	Nishida		36.200	133.305	13433	JP
+muisne	Muisne		0.610	-80.019	13393	EC
+la grande	La Grande		45.325	-118.088	13074	US
+macara	Macará		-4.382	-79.945	13035	EC
+ambares et lagrave	Ambarès-et-Lagrave		44.927	-0.491	12955	FR
+raghudebbati	Raghudebbati		22.526	88.196	12833	IN
+boju	Boju		7.356	7.893	12814	NG
+lorsch	Lorsch		49.650	8.567	12744	DE
+lubaczow	Lubaczów		50.157	23.123	12595	PL
+aldergrove	Aldergrove		49.058	-122.471	12363	CA
+კასპი	Kaspi	კასპი	41.928	44.424	12319	GE
+үrən	Uren’	Үrən	57.461	45.786	12309	RU
+ไชยา	Chaiya	ไชยา	9.386	99.199	12223	TH
+aldeia de paio pires	Aldeia de Paio Pires		38.617	-9.083	12179	PT
+habibpur	Habibpur		25.238	86.947	12063	IN
+nishiya	Nishiya		35.167	133.883	12062	JP
+snezhnogorsk	Snezhnogorsk		69.193	33.253	12014	RU
+pionerskiy	Pionerskiy		54.951	20.227	11856	RU
+shady hills	Shady Hills		28.410	-82.543	11523	US
+clute	Clute		29.025	-95.399	11444	US
+er regueb	Er Regueb		34.859	9.787	11420	TN
+rastrick	Rastrick		53.692	-1.788	11351	GB
+سهلوان	Bahārān Shahr	سهلوان	32.512	51.542	11284	IR
+محله سهلوان	Bahārān Shahr	محله سهلوان	32.512	51.542	11284	IR
+srirampura	Srirampura		12.255	76.622	11234	IN
+calvizzano	Calvizzano		40.908	14.186	11194	IT
+fenglai	Fenglai		29.400	107.297	11036	CN
+nowe miasto lubawskie	Nowe Miasto Lubawskie		53.421	19.595	10997	PL
+fengdie	Fengdie		33.810	104.245	10945	CN
+conjunto habitacional villas del pedregal	Conjunto Habitacional Villas del Pedregal		19.684	-101.304	10934	MX
+pulo	Pulo		15.246	120.928	10776	PH
+fengxiang	Fengxiang		32.902	105.311	10665	CN
+srirampuram	Srīrāmpuram		10.435	77.808	10653	IN
+jona pur	Jona Pur		28.466	77.154	10635	IN
+unidad habitacional jose maria morelos y pavon	Unidad Habitacional José María Morelos y Pavón		18.820	-99.262	10625	MX
+nishon tumani	Nishon Tumani		38.694	65.675	10558	UZ
+macajuba	Macajuba		-12.136	-40.360	10454	BR
+kahriz sang	Kahrīz Sang		32.627	51.482	10442	IR
+гірник	Hirnyk	Гірник	48.057	37.372	10357	UA
+la maddalena	La Maddalena		41.214	9.408	10297	IT
+brotas de macaubas	Brotas de Macaúbas		-11.999	-42.626	10130	BR
+sirpur	Sirpur		19.480	79.576	10116	IN
+rehau	Rehau		50.249	12.034	10058	DE
+bhakli	Bhākli		28.417	76.475	9970	IN
+mihail kogalniceanu	Mihail Kogălniceanu		44.368	28.460	9970	RO
+huitan	Huitán		15.049	-91.639	9958	GT
+taobly	Taobly		7.414	-7.186	9949	CI
+haelen	Haelen		51.236	5.957	9935	NL
+myrzakent	Myrzakent		40.663	68.545	9752	KZ
+maddela	Maddela		16.341	121.685	9751	PH
+huittinen	Huittinen		61.183	22.700	9618	FI
+fengmu	Fengmu		30.247	108.483	9614	CN
+dananyu	Dananyu		33.431	105.758	9520	CN
+habibabad	Ḩabībābād		32.831	51.776	9491	IR
+upi	Upi		7.026	124.167	9358	PH
+dupont	DuPont		47.097	-122.631	9356	US
+lubawa	Lubawa		53.504	19.750	9302	PL
+jati	Jati		24.355	68.267	9152	PK
+taobin	Taobin		34.552	103.690	9060	CN
+luba	Luba		3.457	8.555	8655	GQ
+migennes	Migennes		47.965	3.518	8637	FR
+la grange	La Grange		38.408	-85.379	8619	US
+fengwang	Fengwang		34.638	105.989	8540	CN
+alderwood manor	Alderwood Manor		47.808	-122.261	8442	US
+raghunandanpur	Raghunandanpur		24.651	87.973	8335	IN
+nishino	Nishino		34.169	135.353	8256	JP
+аргудан	Argudan	Аргудан	43.416	43.911	8250	RU
+santa maria maddalena	Santa Maria Maddalena		44.902	11.607	8174	IT
+calvinia	Calvinia		-31.471	19.776	8146	ZA
+jonacatepec de leandro valle	Jonacatepec de Leandro Valle		18.681	-98.804	8123	MX
+reodhar	Reodhar		24.620	72.526	8117	IN
+شطحة التحتا	Shaţḩah	شطحة التحتا	35.505	36.244	8076	SY
+soplaviento	Soplaviento		10.393	-75.141	8067	CO
+santa cruz atizapan	Santa Cruz Atizapán		19.177	-99.488	8062	MX
+别口	Biekou	别口	30.117	105.958	7879	CN
+la maddalena	La Maddalena		39.144	9.012	7877	IT
+jati	Jati		-7.689	-39.006	7861	BR
+vieux habitants	Vieux-Habitants		16.059	-61.767	7728	GP
+wahn heide	Wahn-Heide		50.859	7.107	7692	DE
+ฝาง	Fang	ฝาง	19.917	99.215	7635	TH
+дятлово	Dyatlovo	Дятлово	53.462	25.408	7596	BY
+bhakhara	Bhakhāra		20.900	81.603	7547	IN
+macaubal	Macaubal		-20.806	-49.964	7481	BR
+aldenhoven	Aldenhoven		50.900	6.283	7364	DE
+rehambal	Rehambal		32.898	75.068	7351	IN
+la grande motte	La Grande-Motte		43.561	4.085	7335	FR
+царичанка	Tsarychanka	Царичанка	48.942	34.486	7328	UA
+atizapan	Atizapán		19.250	-99.550	7243	MX
+fengtai	Fengtai		39.558	117.749	7230	CN
+سعيداباد جاجرود	Sa‘īdābād	سعيدآباد جاجرود	35.734	51.701	7200	IR
+easington	Easington		54.785	-1.359	7193	GB
+bhakarsahi	Bhakarsahi		20.186	86.010	7110	IN
+nishina	Nishina		34.775	138.775	7090	JP
+鱼仔穴	Yuzaixue	鱼仔穴	22.497	113.872	7020	CN
+calverton	Calverton		53.037	-1.083	6868	GB
+macambira	Macambira		-10.666	-37.541	6838	BR
+faaborg	Faaborg		55.095	10.242	6822	DK
+уральскии	Ural’skiy	Уральский	57.935	55.551	6626	RU
+中山	Nakayama	中山	36.687	138.368	6617	JP
+trzacka rastela	Tržačka Raštela		44.976	15.785	6617	BA
+szabadszallas	Szabadszállás		46.876	19.223	6605	HU
+uffenheim	Uffenheim		49.544	10.233	6542	DE
+calverton	Calverton		40.906	-72.743	6510	US
+fengzhou	Fengzhou		24.958	118.534	6500	CN
+fengyan	Fengyan		29.297	107.152	6473	CN
+kahriz	Kahrīz		34.383	47.055	6457	IR
+lubawka	Lubawka		50.705	16.000	6404	PL
+raghunathpur	Raghunāthpur		25.645	87.918	6355	IN
+高森	Takamori	高森	32.820	131.127	6189	JP
+mihail kogalniceanu	Mihail Kogălniceanu		44.683	27.733	6181	RO
+la aldea	La Aldea		19.743	-101.135	6162	MX
+reuver	Reuver		51.284	6.078	6140	NL
+emakhazeni b	eMakhazeni B		-24.951	31.372	6118	ZA
+denmead	Denmead		50.904	-1.067	6107	GB
+macael	Macael		37.333	-2.301	6090	ES
+okugano	Okugano		34.417	131.833	6077	JP
+halchiu	Hălchiu		45.767	25.550	6051	RO
+macalelon	Macalelon		13.747	122.139	6042	PH
+juchipila	Juchipila		21.411	-103.117	6035	MX
+saint macaire en mauges	Saint-Macaire-en-Mauges		47.124	-0.992	6033	FR
+pioner	Pioner		55.317	85.951	6015	RU
+смышляевка	Smyshlyayevka	Смышляевка	53.239	50.391	5908	RU
+appen	Appen		53.658	9.746	5838	DE
+skhour rehamna	Skhour Rehamna		32.482	-7.915	5835	MA
+guadalupe y calvo	Guadalupe y Calvo		26.094	-106.964	5816	MX
+shady side	Shady Side		38.842	-76.512	5803	US
+macalong	Macalong		16.014	120.659	5802	PH
+tuapejat	Tuapejat		-2.028	99.589	5756	ID
+jonage	Jonage		45.796	5.047	5750	FR
+lubang	Lubang		13.858	120.124	5750	PH
+գանդմա	Azatan	Գանդմա	40.720	43.827	5655	AM
+appenzell	Appenzell		47.331	9.410	5649	CH
+upi	Upi		17.083	121.835	5647	PH
+la aldea	La Aldea		20.902	-101.479	5615	MX
+san pedro zictepec	San Pedro Zictepec		19.037	-99.578	5571	MX
+ကနဘ	Kan Beit	ကန်ဘဲ့	16.725	95.994	5568	MM
+pionerskoye	Pionerskoye		44.881	34.202	5534	UA
+shadbad e mashayekh	Shādbād-e Mashāyekh		37.989	46.358	5524	IR
+san pablo huitzo	San Pablo Huitzo		17.277	-96.885	5519	MX
+calvi risorta	Calvi Risorta		41.216	14.131	5499	IT
+macachin	Macachín		-37.137	-63.667	5493	AR
+calvi	Calvi		42.566	8.757	5477	FR
+huitel	Huitel		20.165	-99.274	5390	MX
+pionerskiy	Pionerskiy		61.195	62.869	5348	RU
+meri rastila	Meri-Rastila		60.200	25.119	5327	FI
+la granja	La Granja		10.408	122.990	5277	PH
+rastignano carteria di sesto	Rastignano-Carteria di Sesto		44.436	11.357	5231	IT
+huitzila	Huitzila		19.812	-98.956	5151	MX
+puloypuloy	Puloypuloy		6.635	124.096	5130	PH
+wahneta	Wahneta		27.953	-81.727	5091	US
+dananon	Dananon		7.611	-6.363	5069	CI
+la grand croix	La Grand-Croix		45.504	4.559	5045	FR
+shady hollow	Shady Hollow		30.165	-97.862	5004	US
+oyama nishicho	Ōyama-nishichō		35.747	139.695	4992	JP
+zuolan	Zuolan		32.148	108.451	4968	CN
+wackersdorf	Wackersdorf		49.317	12.183	4900	DE
+slovenske konjice	Slovenske Konjice		46.337	15.423	4869	SI
+la grange	La Grange		29.905	-96.877	4712	US
+pulong gubat	Pulong Gubat		14.859	120.906	4697	PH
+l etang la ville	L'Étang-la-Ville		48.870	2.057	4641	FR
+huitzilac	Huitzilac		19.029	-99.268	4568	MX
+huitziltepec	Huitziltepec		17.756	-99.479	4513	MX
+szabadbattyan	Szabadbattyán		47.119	18.368	4492	HU
+general macarthur	General MacArthur		11.246	125.539	4491	PH
+villa licenciado jesus teran calvillito	Villa Licenciado Jesús Terán (Calvillito)		21.825	-102.188	4481	MX
+calvisano	Calvisano		45.345	10.343	4477	IT
+jonai bazar	Jonai Bazar		27.829	95.219	4459	IN
+macambara	Maçambara		-29.143	-56.065	4425	BR
+alderley edge	Alderley Edge		53.304	-2.238	4408	GB
+easingwold	Easingwold		54.120	-1.194	4358	GB
+baherove	Baherove		45.374	36.297	4315	UA
+calvini	Calvini		45.250	26.300	4315	RO
+بيت عور التحتا	Bayt ‘Ūr at Taḩtā	بيت عور التحتا	31.896	35.082	4313	PS
+aldersbach	Aldersbach		48.590	13.090	4293	DE
+sursko lytovske	Sursko-Lytovske		48.338	34.937	4264	UA
+lonoke	Lonoke		34.784	-91.900	4249	US
+zoola danangoro	Zoola Danangoro		7.176	-5.925	4248	CI
+rutul	Rutul		41.534	47.424	4237	RU
+kurdzhinovo	Kurdzhinovo		43.988	40.955	4234	RU
+la griega	La Griega		20.666	-100.240	4181	MX
+яськи	Yasky	Яськи	46.510	30.076	4145	UA
+danara	Danara		20.946	85.097	4144	IN
+calvario del carmen	Calvario del Carmen		19.636	-100.010	4101	MX
+jelesnia	Jeleśnia		49.642	19.327	4098	PL
+мұнаишы	Munayshy	Мұнайшы	43.500	52.097	4085	KZ
+aldeia nova	Aldeia Nova		37.926	-7.408	4040	PT
+appelscha	Appelscha		52.955	6.351	4035	NL
+lazeshchyna	Lazeshchyna		48.274	24.416	4008	UA
+raghunathpuram	Raghunāthpuram		17.677	78.962	4008	IN
+eskoriatza	Eskoriatza		43.018	-2.526	4000	ES
+k urdghelauri	K’urdghelauri		41.929	45.488	3962	GE
+هسار خروان	Ḩeşār Kharvān	هِسار خِروان	36.208	50.221	3949	IR
+baurci	Baurci		46.096	28.676	3942	MD
+dupo	Dupo		38.516	-90.210	3921	US
+calvenzano	Calvenzano		45.496	9.600	3911	IT
+marietta alderwood	Marietta-Alderwood		48.790	-122.554	3906	US
+huitzitzilingo	Huitzitzilingo		21.173	-98.656	3898	MX
+calvisson	Calvisson		43.787	4.196	3890	FR
+cavdır	Çavdır		36.366	29.352	3830	TR
+pejucara	Pejuçara		-28.423	-53.656	3745	BR
+shadyside	Shadyside		39.971	-80.751	3714	US
+unidad habitacional jose maria morelos y pavon	Unidad Habitacional José María Morelos y Pavón		18.620	-99.219	3688	MX
+calvin park	Calvin Park		44.233	-76.524	3685	CA
+macalaya	Macalaya		12.889	123.771	3673	PH
+deh shadabad e bala	Deh Shādābād-e Bālā		35.610	51.134	3651	IR
+kurdeh	Kūrdeh		27.782	54.423	3595	IR
+huitzilan	Huitzilan		19.968	-97.694	3567	MX
+ղրմըզքիլիսա	Sarnaghbyur	Ղրմըզքիլիսա	40.524	43.912	3564	AM
+fengpu	Fengpu		26.683	118.760	3560	CN
+tsybli	Tsybli		49.994	31.562	3512	UA
+中山	Nakayama	中山	36.633	138.967	3511	JP
+aldergrove east	Aldergrove East		49.056	-122.455	3491	CA
+tsybuliv	Tsybuliv		49.072	29.845	3469	UA
+juchitlan	Juchitlán		20.084	-104.098	3468	MX
+la macarena	La Macarena		2.183	-73.787	3466	CO
+wackersberg	Wackersberg		47.733	11.550	3463	DE
+ねきしちょう	Negishichō	ねぎしちょう	35.419	139.642	3438	JP
+maddingley	Maddingley		-37.685	144.432	3426	AU
+danao	Danao		9.633	124.200	3369	PH
+svrcinovec	Svrčinovec		49.481	18.796	3358	SK
+juchitan	Juchitán		16.627	-98.637	3346	MX
+rast	Rast		43.883	23.283	3343	RO
+unidades habitacionales	Unidades Habitacionales		20.064	-98.421	3333	MX
+dana	Dana		35.329	-82.375	3329	US
+denmark	Denmark		33.323	-81.142	3315	US
+علياباد گونه	‘Alīābād Gūneh	عَليابادِ گونِه	35.757	50.879	3256	IR
+ມ ນາແລ ຫລວງນາທາ	Luang Namtha	ມ. ນາແລ  ຫລວງນາທາ	20.949	101.402	3225	LA
+chvaletice	Chvaletice		50.034	15.418	3223	CZ
+macau	Macau		45.006	-0.619	3212	FR
+mihail kogalniceanu	Mihail Kogălniceanu		45.033	28.733	3210	RO
+unidad habitacional rinconada acolapa	Unidad Habitacional Rinconada Acolapa		18.897	-99.131	3205	MX
+fengolo	Fengolo		9.926	-6.905	3198	CI
+maddiston	Maddiston		55.974	-3.699	3190	GB
+pulo	Pulo		14.962	121.015	3152	PH
+lonoy	Lonoy		11.512	122.553	3076	PH
+shady spring	Shady Spring		37.706	-81.098	2998	US
+чумалеве	Chumalovo	Чумалеве	48.191	23.547	2994	UA
+чумальово	Chumalovo	Чумальово	48.191	23.547	2994	UA
+չիղդամլու	Azatavan	Չիղդամլու	39.986	44.506	2991	AM
+چلگرد	Chelgard	چلگرد	32.467	50.122	2989	IR
+appelterre eichem	Appelterre-Eichem		50.816	3.978	2981	BE
+ljig	Ljig		44.230	20.238	2979	RS
+aldeno	Aldeno		45.978	11.093	2967	IT
+szabadkigyos	Szabadkígyós		46.617	21.100	2959	HU
+ain erreggada	Ain Erreggada		34.933	-2.230	2941	MA
+macalamcam a	Macalamcam A		13.857	121.328	2931	PH
+neu	Neu		35.235	133.447	2907	JP
+shady cove	Shady Cove		42.611	-122.813	2904	US
+alderton	Alderton		47.170	-122.229	2893	US
+rastenberg	Rastenberg		51.175	11.420	2892	DE
+macalva norte	Macalva Norte		16.349	120.387	2874	PH
+ново царицыно	Sadovoye	Но́во-Цари́цыно	45.310	34.653	2874	UA
+shady shores	Shady Shores		33.165	-97.029	2866	US
+appels	Appels		51.032	4.061	2862	BE
+lubasz	Lubasz		52.852	16.523	2861	PL
+huitiupan	Huitiupán		17.172	-92.685	2857	MX
+alderholt	Alderholt		50.912	-1.831	2848	GB
+veverska bityska	Veverská Bítýška		49.276	16.437	2842	CZ
+pioneer village	Pioneer Village		38.061	-85.678	2840	US
+гірник	Hirnyk	Гірник	50.331	24.195	2820	UA
+grote brogel	Grote-Brogel		51.153	5.506	2816	BE
+la grange	La Grange		35.307	-77.788	2804	US
+culburra beach	Culburra Beach		-34.928	150.758	2784	AU
+brognoligo costalunga	Brognoligo-Costalunga		45.449	11.294	2777	IT
+juchique de ferrer	Juchique de Ferrer		19.840	-96.695	2766	MX
+clutton	Clutton		51.329	-2.543	2739	GB
+macamic	Macamic		48.750	-79.000	2734	CA
+macatbong	Macatbong		15.505	121.079	2727	PH
+conjunto habitacional ecologico suteym	Conjunto Habitacional Ecológico SUTEYM		19.369	-99.779	2719	MX
+lagrange	Lagrange		41.642	-85.417	2715	US
+dupont	Dupont		41.325	-75.745	2714	US
+huite	Huité		14.928	-89.716	2712	GT
+santa clara huitziltepec	Santa Clara Huitziltepec		18.769	-97.881	2709	MX
+macaas	Macaas		10.699	124.012	2703	PH
+macarthur	MacArthur		10.835	124.995	2668	PH
+san pedro huitzizilapan	San Pedro Huitzizilapan		19.402	-99.475	2659	MX
+wackernheim	Wackernheim		49.974	8.117	2652	DE
+easington	Easington		17.924	-76.588	2634	JM
+brogden	Brogden		35.293	-78.034	2633	US
+denmark	Denmark		-34.961	117.353	2613	AU
+unidad habitacional santa teresa	Unidad Habitacional Santa Teresa		19.216	-99.552	2602	MX
+alden	Alden		42.900	-78.492	2589	US
+iasmos	Íasmos		41.127	25.186	2586	GR
+сядовэ	Siedove	Сядовэ	47.079	38.154	2569	UA
+brogliano	Brogliano		45.589	11.365	2562	IT
+macabugos	Macabugos		13.236	123.305	2561	PH
+loutra aidhipsou	Loutrá Aidhipsoú		38.857	23.047	2560	GR
+su kahriz	Sū Kahrīz		36.207	49.084	2560	IR
+velka maca	Veľká Mača		48.241	17.690	2554	SK
+aldeanueva de ebro	Aldeanueva de Ebro		42.229	-1.887	2550	ES
+shoja	Shojā‘		38.900	45.644	2538	IR
+huitzililla	Huitzililla		18.695	-98.897	2535	MX
+calvert city	Calvert City		37.033	-88.350	2532	US
+osychky	Osychky		48.133	30.028	2531	UA
+μετσοβο	Metsovo	Μέτσοβο	39.769	21.182	2503	GR
+μετσοβον	Metsovo	Μέτσοβον	39.769	21.182	2503	GR
+baie aux huitres	Baie aux Huîtres		-19.694	63.408	2500	MU
+rastoaca	Răstoaca		45.661	27.287	2499	RO
+la grande paroisse	La Grande-Paroisse		48.387	2.902	2474	FR
+урало кавказ	Uralo-Kavkaz	Урало-Кавказ	48.321	39.801	2472	UA
+pionca	Pionca		45.466	11.962	2462	IT
+macabuboni	Macabuboni		16.191	119.780	2461	PH
+jaslovske bohunice	Jaslovské Bohunice		48.476	17.647	2458	SK
+ραχωβα	Aráchova	Ράχωβα	38.480	22.584	2439	GR
+macayug	Macayug		16.094	120.432	2432	PH
+san francisco el calvito	San Francisco (El Calvito)		16.322	-92.562	2409	MX
+la granja	La Granja		-31.009	-64.268	2406	AR
+گرجی عليا	Gorjī-ye 'Olyā	گرجی عليا	36.365	59.645	2394	IR
+مصطفى اباد	Moşţafáābād	مصطفى آباد	32.288	50.656	2379	IR
+aldeanueva de la vera	Aldeanueva de la Vera		40.127	-5.702	2352	ES
+aldeburgh	Aldeburgh		52.155	1.602	2341	GB
+pulong sampalok	Pulong Sampalok		14.961	121.061	2335	PH
+macarse	Macarse		15.425	120.775	2311	PH
+san lucas huitzilhuacan	San Lucas Huitzilhuacán		19.587	-98.883	2311	MX
+vita lytovska	Vita-Lytovska		50.326	30.551	2300	UA
+el huitusi	El Huitusi		25.510	-108.779	2286	MX
+enetai	Enetai		47.585	-122.599	2286	US
+macapsing	Macapsing		15.678	121.132	2282	PH
+pulo	Pulo		14.715	121.633	2266	PH
+baheli	Baheli		10.014	118.773	2255	PH
+seimeni	Seimeni		44.383	28.067	2239	RO
+shadbad e olya	Shādbād-e ‘Olyā		37.982	46.421	2229	IR
+macaracas	Macaracas		7.732	-80.554	2224	PA
+alderbury	Alderbury		51.044	-1.734	2223	GB
+припруття	Prypruttya	Припруття	48.255	26.168	2206	UA
+припрутье	Prypruttya	Припрутье	48.255	26.168	2206	UA
+fitero	Fitero		42.058	-1.858	2202	ES
+尼傲	Ni’ao	尼傲	33.961	103.551	2197	CN
+denmark	Denmark		44.348	-87.827	2193	US
+rastolita	Răstoliţa		46.973	24.993	2193	RO
+valle di maddaloni	Valle di Maddaloni		41.079	14.418	2188	IT
+maddarulug norte	Maddarulug Norte		17.607	121.677	2186	PH
+aldebro	Aldebrő		47.789	20.230	2178	HU
+小沙江镇	Xiaoshajiang	小沙江镇	27.521	110.748	2160	CN
+doslidne	Doslidne		48.385	35.031	2126	UA
+macario j gomez colonia	Macario J. Gómez [Colonia]		21.981	-102.251	2122	MX
+zam	Zam		46.000	22.450	2121	RO
+unidad habitacional antonio osorio de leon bojay	Unidad Habitacional Antonio Osorio de León (Bojay)		20.044	-99.245	2119	MX
+герца	Hertsa	Герца	48.148	26.262	2118	UA
+jelenec	Jelenec		48.378	18.224	2116	SK
+lagrange	Lagrange		41.237	-82.120	2103	US
+lono	Lono		11.514	122.730	2096	PH
+урал	Ural	Урал	55.905	94.754	2057	RU
+shad bay	Shad Bay		44.523	-63.787	2053	CA
+bimbini	Bimbini		-12.188	44.236	2052	KM
+aldea del rey	Aldea del Rey		38.738	-3.840	2024	ES
+ուխտ	Alapars	Ուխտ	40.422	44.633	2021	AM
+klonhtoug	Klonhtoug		15.954	98.433	2001	MM
+aldea del fresno	Aldea del Fresno		40.324	-4.203	1989	ES
+fort qu appelle	Fort Qu'Appelle		50.767	-103.801	1972	CA
+wonfurt	Wonfurt		50.017	10.467	1955	DE
+jelenca	Jelenča		44.727	19.735	1950	RS
+huitzatarito	Huitzatarito		20.498	-101.567	1936	MX
+huitchila	Huitchila		18.639	-98.925	1935	MX
+aidhausen	Aidhausen		50.150	10.433	1934	DE
+aldeamayor de san martin	Aldeamayor de San Martín		41.513	-4.640	1932	ES
+appel	Appel		53.391	9.746	1930	DE
+etang sur arroux	Étang-sur-Arroux		46.866	4.190	1929	FR
+calvario buenavista	Calvario Buenavista		19.702	-99.957	1928	MX
+lubana	Lubāna		56.904	26.716	1918	LV
+كزاز عليا	Kazzāz-e Bālā	كزاز عليا	34.003	49.438	1908	IR
+pidkamin	Pidkamin		49.945	25.318	1895	UA
+tsybulivka	Tsybulivka		48.386	29.118	1888	UA
+مسجد عليا	Masjed-e ‘Olyā	مَسجِدِ عُليا	35.543	48.264	1873	IR
+esko	Esko		46.706	-92.363	1869	US
+gosau	Gosau		47.584	13.534	1853	AT
+wacken	Wacken		54.021	9.376	1844	DE
+стара царичанка	Stara Tsarychanka	Стара Царичанка	46.289	29.867	1831	UA
+старая царичанка	Stara Tsarychanka	Старая Царичанка	46.289	29.867	1831	UA
+calvello	Calvello		40.475	15.851	1827	IT
+denman	Denman		-32.388	150.689	1815	AU
+kleine brogel	Kleine-Brogel		51.173	5.451	1812	BE
+horni jeleni	Horní Jelení		50.049	16.084	1811	CZ
+monte calvario	Monte Calvario		19.104	-99.595	1811	MX
+stare juchy	Stare Juchy		53.922	22.174	1800	PL
+tsybuleve	Tsybuleve		48.814	32.492	1797	UA
+shadeland	Shadeland		40.374	-86.949	1784	US
+saint macaire	Saint-Macaire		44.566	-0.224	1775	FR
+santiago huitlapaltepec	Santiago Huitlapaltepec		19.282	-100.209	1766	MX
+jonadi	Jonadi		38.630	16.061	1753	IT
+calvorde	Calvörde		52.396	11.295	1742	DE
+sopleu	Sopleu		7.156	-8.243	1716	CI
+la grulla	La Grulla		26.270	-98.647	1695	US
+la ferriere aux etangs	La Ferrière-aux-Étangs		48.662	-0.520	1694	FR
+el habillal	El Habillal		18.007	-102.372	1691	MX
+macandrew bay	Macandrew Bay		-45.867	170.600	1670	NZ
+konankro mizron	Konankro-Mizron		7.834	-5.079	1669	CI
+lu bagnu	Lu Bagnu		40.902	8.686	1664	IT
+rastow	Rastow		53.457	11.431	1618	DE
+chvalcov	Chvalčov		49.389	17.711	1610	CZ
+santa cruz huitziltepec	Santa Cruz Huitziltepec		18.733	-97.876	1608	MX
+vafs	Vafs		34.848	49.383	1607	IR
+san antonio huitepec	San Antonio Huitepec		16.929	-97.147	1594	MX
+santa cruz huitzizilapan	Santa Cruz Huitzizilapan		19.397	-99.448	1592	MX
+rastab	Rāstāb		32.214	50.631	1582	IR
+calvanico	Calvanico		40.776	14.827	1570	IT
+la granada	La Granada		41.378	1.719	1566	ES
+juchsen	Jüchsen		50.480	10.502	1563	DE
+уралец	Uralets	Уралец	57.661	59.650	1551	RU
+unidad habitacional 10 de abril	Unidad Habitacional 10 de Abril		18.754	-98.916	1531	MX
+aldeboarn	Aldeboarn		53.050	5.900	1515	NL
+хвалово	Khvalovo	Хвалово	59.948	32.737	1514	RU
+huitron	Huitrón		25.857	-103.348	1511	MX
+tutkabon	Tūtkābon		36.893	49.527	1510	IR
+lytovezh	Lytovezh		50.643	24.187	1507	UA
+mont sainte aldegonde	Mont-Sainte-Aldegonde		50.430	4.233	1507	BE
+macarthur	MacArthur		37.758	-81.213	1500	US
+aldeadavila de la ribera	Aldeadávila de la Ribera		41.218	-6.618	1490	ES
+saint sever calvados	Saint-Sever-Calvados		48.840	-1.048	1486	FR
+nehusha	Neẖusha		31.631	34.953	1484	IL
+wackerow	Wackerow		53.677	12.981	1445	DE
+conjunto habitacional el trebol	Conjunto Habitacional el Trébol		19.767	-101.155	1441	MX
+nishiawakura	Nishiawakura		35.179	134.350	1437	JP
+شش بهره عليا	Shesh Bahreh-ye Bālā	شش بهره عليا	31.500	50.806	1435	IR
+гірне	Hirne	Гірне	48.060	38.199	1409	UA
+san pedro juchaltengo	San Pedro Juchaltengo		16.345	-97.090	1404	MX
+pioneer	Pioneer		41.680	-84.553	1401	US
+huitepec	Huitepec		21.055	-98.723	1400	MX
+nigtevecht	Nigtevecht		52.274	5.028	1395	NL
+appenheim	Appenheim		49.930	8.033	1393	DE
+macarlar	Macarlar		39.528	27.822	1385	TR
+san agustin huitzizilapan	San Agustín Huitzizilapan		19.420	-99.463	1381	MX
+huitzmaloc	Huitzmaloc		18.456	-96.941	1376	MX
+erre	Erre		50.363	3.316	1359	FR
+corfe castle	Corfe Castle		50.639	-2.057	1355	GB
+shadwell	Shadwell		53.855	-1.473	1352	GB
+ագեար	Agarakadzor	Ագեար	39.736	45.356	1343	AM
+aldeia de joanes	Aldeia de Joanes		40.139	-7.517	1333	PT
+helgoland	Helgoland		54.181	7.886	1333	DE
+cefn cribwr	Cefn Cribwr		51.532	-3.653	1324	GB
+lagrave	Lagrave		43.898	1.993	1315	FR
+la grigonnais	La Grigonnais		47.527	-1.667	1314	FR
+habibfaki	Habibfaki		41.168	35.194	1306	TR
+saint jean de gonville	Saint-Jean-de-Gonville		46.213	5.950	1297	FR
+san pedro huitzapula norte huitzapula norte	San Pedro Huitzapula Norte (Huitzapula Norte)		17.426	-98.806	1297	MX
+calverton park	Calverton Park		38.765	-90.314	1293	US
+гірницьке	Hirnytske	Гірницьке	48.006	38.831	1290	UA
+shadoxhurst	Shadoxhurst		51.108	0.819	1287	GB
+snezhnogorsk	Snezhnogorsk		68.091	87.795	1286	RU
+ղլիչքենդ	Sarigyugh	Ղլիչքենդ	41.035	45.145	1276	AM
+kouakro mizron	Kouakro-Mizron		7.834	-5.079	1271	CI
+zapuyo	Zapuyo		21.355	-98.921	1267	MX
+el calvario	El Calvario		17.218	-92.557	1262	MX
+chvalsiny	Chvalšiny		48.854	14.211	1244	CZ
+pulot	Pulot		17.734	120.712	1236	PH
+san jose de abajo unidad habitacional	San José de Abajo [Unidad Habitacional]		18.920	-96.964	1236	MX
+uffelte	Uffelte		52.790	6.281	1235	NL
+jonacapa	Jonacapa		20.437	-99.533	1227	MX
+bimbaletes aguascalientes el alamo	Bimbaletes Aguascalientes (El Álamo)		22.234	-102.019	1223	MX
+dubynove	Dubynove		48.134	30.287	1216	UA
+jesus huitznahuac	Jesús Huitznahuac		19.343	-98.128	1216	MX
+la joya de calvillo	La Joya de Calvillo		20.748	-101.608	1215	MX
+calvatone	Calvatone		45.127	10.441	1211	IT
+broglie	Broglie		49.009	0.529	1190	FR
+huitzilac	Huitzilac		20.607	-97.742	1188	MX
+calvos	Calvos		41.948	-7.896	1187	ES
+huitzila	Huitzila		18.719	-97.170	1186	MX
+alderson	Alderson		37.726	-80.642	1182	US
+denman island trust area	Denman Island Trust Area		49.552	-124.799	1165	CA
+a ineh varzan	Ā’īneh Varzān		35.662	52.207	1156	IR
+nishor	Nishor		42.424	20.802	1154	XK
+calvert	Calvert		30.978	-96.674	1151	US
+aldershot	Aldershot		-25.463	152.663	1148	AU
+kauerndorf	Kauerndorf		51.000	12.433	1146	DE
+macastre	Macastre		39.383	-0.783	1137	ES
+la unidad huitzizilapan	La Unidad Huitzizilapan		19.425	-99.395	1132	MX
+aldea san antonio	Aldea San Antonio		-32.623	-58.705	1127	AR
+kayıs	Kayış		37.545	30.348	1127	TR
+nishiokoppe	Nishiokoppe		44.331	142.949	1120	JP
+уральське	Shyroke	Уральське	48.096	35.649	1112	UA
+aq kahrizak	Āq Kahrīzak		37.147	58.587	1106	IR
+bow	Bow		50.800	-3.817	1095	GB
+macapule	Macapule		25.886	-109.148	1095	MX
+افی	Āhaq	آفی	37.437	46.156	1095	IR
+pioneer	Pioneer		38.432	-120.572	1094	US
+sredno konjari	Sredno Konjari		41.957	21.715	1089	MK
+el fortin	El Fortín		20.179	-102.599	1088	MX
+sneznica	Snežnica		49.265	18.787	1079	SK
+kahrizak	Kahrīzak		35.825	50.709	1072	IR
+unidad habitacional mariano matamoros	Unidad Habitacional Mariano Matamoros		18.747	-98.852	1056	MX
+pionsat	Pionsat		46.110	2.693	1049	FR
+denmark	Denmark		43.970	-70.803	1044	US
+la grandeza	La Grandeza		15.511	-92.226	1044	MX
+lagrepa	Lagrépa		6.244	-5.839	1044	CI
+خانقاه عليا	Khāneqāh-e ‘Olyā	خانقاه عليا	34.254	49.350	1031	IR
+ольявидово	Ol'yavidovo	Ольявидово	56.503	37.752	1026	RU
+denman island	Denman Island		49.533	-124.820	1020	CA
+huitzoltepec	Huitzoltepec		18.768	-99.801	1010	MX
+margarita huitepec	Margarita Huitepec		16.939	-95.669	1009	MX
+calvarrasa de abajo	Calvarrasa de Abajo		40.946	-5.553	1003	ES
+kahraman	Kahraman		37.603	28.037	1003	TR
+la criba	La Criba		13.454	-87.413	1001	HN
+calvene	Calvene		45.766	11.511	980	IT
+campoli appennino	Campoli Appennino		41.735	13.683	961	IT
+klonowa	Klonowa		51.419	18.418	950	PL
+corfinio	Corfinio		42.121	13.839	940	IT
+konjscina	Konjšćina		46.052	16.173	910	HR
+maca	Maca		-15.641	-71.769	908	PE
+aldeacentenera	Aldeacentenera		39.527	-5.629	904	ES
+gosaldo	Gosaldo		46.221	11.956	884	IT
+topusko	Topusko		45.293	15.972	878	HR
+aldeatejada	Aldeatejada		40.922	-5.693	873	ES
+aldeanueva del camino	Aldeanueva del Camino		40.260	-5.929	864	ES
+κιμωλος	Kímolos	Κίμωλος	36.794	24.576	837	GR
+calvi	Calvi		41.072	14.865	827	IT
+lubanie	Lubanie		52.747	18.919	810	PL
+la granadella	la Granadella		41.350	0.667	792	ES
+aldea del cano	Aldea del Cano		39.289	-6.318	746	ES
+aldeire	Aldeire		37.160	-3.072	742	ES
+macanal	Macanal		4.972	-73.320	734	CO
+aldeanueva de barbarroya	Aldeanueva de Barbarroya		39.759	-5.023	733	ES
+calvagese della riviera	Calvagese della Riviera		45.539	10.446	728	IT
+easington	Easington		53.654	0.115	691	GB
+calvarrasa de arriba	Calvarrasa de Arriba		40.907	-5.592	671	ES
+brognaturo	Brognaturo		38.601	16.341	659	IT
+aldealengua	Aldealengua		40.981	-5.549	561	ES
+el calvario	El Calvario		4.353	-73.711	557	CO
+calvi dell umbria	Calvi dell'Umbria		42.404	12.568	548	IT
+macaravita	Macaravita		6.506	-72.593	538	CO
+soplin vargas	Soplín Vargas		-0.373	-74.676	537	PE
+la grama	La Grama		-7.464	-78.129	535	PE
+aldeaquemada	Aldeaquemada		38.412	-3.371	529	ES
+montefalcone appennino	Montefalcone Appennino		42.990	13.457	527	IT
+aldeanueva de san bartolome	Aldeanueva de San Bartolomé		39.636	-5.113	517	ES
+calvisi	Calvisi		39.127	16.306	513	IT
+aldearrubia	Aldearrubia		41.008	-5.498	509	ES
+rastenfeld	Rastenfeld		48.573	15.332	481	AT
+jasliska	Jaśliska		49.442	21.808	480	PL
+pion	Pión		-6.162	-78.483	471	PE
+macachacra	Macachacra		-12.983	-74.200	466	PE
+aldea del obispo	Aldea del Obispo		40.707	-6.793	401	ES
+jelenje	Jelenje		45.386	14.451	395	HR
+aldea real	Aldea Real		41.186	-4.166	385	ES
+aldehuela de la boveda	Aldehuela de la Bóveda		40.851	-6.053	336	ES
+aldeaseca de la frontera	Aldeaseca de la Frontera		40.942	-5.207	327	ES
+macate	Macate		-8.760	-78.060	321	PE
+calvera	Calvera		40.149	16.144	319	IT
+aldeaseca	Aldeaseca		41.049	-4.817	308	ES
+aldeanueva de figueroa	Aldeanueva de Figueroa		41.148	-5.524	303	ES
+foza	Foza		45.897	11.631	293	IT
+aldehuela de yeltes	Aldehuela de Yeltes		40.663	-6.243	243	ES
+moio de calvi	Moio de' Calvi		45.952	9.701	213	IT
+aldea de san miguel	Aldea de San Miguel		41.461	-4.616	212	ES
+castelvecchio calvisio	Castelvecchio Calvisio		42.311	13.687	198	IT
+lagran	Lagrán		42.626	-2.584	197	ES
+aldeacipreste	Aldeacipreste		40.381	-5.898	189	ES
+aldeanueva del codonal	Aldeanueva del Codonal		41.082	-4.544	189	ES
+aldearrodrigo	Aldearrodrigo		41.110	-5.807	184	ES
+lorsica	Lorsica		44.434	9.277	167	IT
+aldeanueva de santa cruz	Aldeanueva de Santa Cruz		40.382	-5.421	166	ES
+aldeavieja de tormes	Aldeavieja de Tormes		40.583	-5.617	131	ES
+aldealafuente	Aldealafuente		41.672	-2.325	122	ES
+aldeanueva de guadalajara	Aldeanueva de Guadalajara		40.680	-3.044	116	ES
+aldeanueva de la sierra	Aldeanueva de la Sierra		40.616	-6.100	115	ES
+calvignasco	Calvignasco		45.326	9.028	113	IT
+aldeaseca de alba	Aldeaseca de Alba		40.819	-5.447	104	ES
+carapelle calvisio	Carapelle Calvisio		42.299	13.686	95	IT
+aldeonte	Aldeonte		41.351	-3.678	93	ES
+aldealengua de santa maria	Aldealengua de Santa María		41.462	-3.467	80	ES
+aldeasona	Aldeasoña		41.473	-4.057	77	ES
+jatiel	Jatiel		41.220	-0.382	72	ES
+aldealsenor	Aldealseñor		41.879	-2.316	47	ES
+el macano	El Macano		7.688	-80.405	34	PA
+aldehuela de liestos	Aldehuela de Liestos		41.064	-1.701	31	ES
+aldealpozo	Aldealpozo		41.783	-2.204	26	ES
+calvignano	Calvignano		44.983	9.169	21	IT
+aldealcorvo	Aldealcorvo		41.244	-3.791	20	ES

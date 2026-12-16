@@ -1,0 +1,664 @@
+ATWN-SMALL	1	144
+buldan	Buldan		38.045	28.831	14811	TR
+kostyukovichi	Kostyukovichi		53.355	32.051	14757	BY
+caetanos	Caetanos		-14.338	-40.909	14608	BR
+coevorden	Coevorden		52.661	6.740	14600	NL
+phon	Phon		15.816	102.600	14596	TH
+murray bridge	Murray Bridge		-35.120	139.273	14491	AU
+bridgetown	Bridgetown		39.153	-84.637	14407	US
+tendukheda	Tendūkheda		23.396	79.539	14399	IN
+жалагаш	Zhalagash	Жалагаш	45.080	64.682	14226	KZ
+жалағаш	Zhalagash	Жалағаш	45.080	64.682	14226	KZ
+east bridgewater	East Bridgewater		42.033	-70.959	14021	US
+رستم اباد	Rostamābād	رستم آباد	36.902	49.497	13746	IR
+tamaraceite	Tamaraceite		28.099	-15.472	13520	ES
+phongsali	Phôngsali		21.681	102.100	13500	LA
+jinfeng	Jinfeng		31.194	108.561	13355	CN
+नगर	Nagri	नगरी	20.346	81.960	13308	IN
+шахан	Shakhan	Шахан	49.820	72.654	13273	KZ
+sebuyau	Sebuyau		1.517	110.933	13200	MY
+平安乡	Ping’an	平安乡	31.350	109.156	13161	CN
+fontanafredda	Fontanafredda		45.976	12.568	12987	IT
+travagliato	Travagliato		45.524	10.080	12828	IT
+арачиново	Арачиново		42.027	21.563	12800	MK
+bridgnorth	Bridgnorth		52.537	-2.420	12657	GB
+fontenay le fleury	Fontenay-le-Fleury		48.813	2.049	12611	FR
+fort atkinson	Fort Atkinson		42.929	-88.837	12426	US
+tamaraikkulam	Tāmaraikkulam		10.109	77.555	12372	IN
+bridport	Bridport		50.734	-2.758	12295	GB
+kostinbrod	Kostinbrod		42.817	23.217	12175	BG
+travilah	Travilah		39.069	-77.263	12159	US
+zella mehlis	Zella-Mehlis		50.656	10.660	12157	DE
+agua doce do maranhao	Água Doce do Maranhão		-2.841	-42.112	12142	BR
+পচমড সননবস	Pachmarhi	পাচমাড়ি সেনানিবাস	22.468	78.433	12062	IN
+agua doce do norte	Água Doce do Norte		-18.547	-40.979	12042	BR
+mingyu	Mingyu		29.307	107.118	11934	CN
+tamarakutamkudiyiruppu	Tamarakutamkudiyiruppu		8.101	77.494	11872	IN
+bridgeton	Bridgeton		38.767	-90.412	11786	US
+رستمکلا	Rostam Kolā	رستمکلا	36.678	53.429	11686	IR
+رستم كولا	Rostam Kolā	رُستَم كولا	36.678	53.429	11686	IR
+رستم كلا	Rostam Kolā	رُستَم كَلا	36.678	53.429	11686	IR
+رستمكلا	Rostam Kolā	رُستَمكُلا	36.678	53.429	11686	IR
+tamanar	Tamanar		31.001	-9.678	11557	MA
+kostyantynivka	Kostyantynivka		46.818	35.424	11540	UA
+caetanopolis	Caetanópolis		-19.295	-44.419	11435	BR
+loganville	Loganville		33.839	-83.901	11248	US
+金山镇	Jinshan	金山镇	29.666	105.882	11034	CN
+喀瓦克	Kawake	喀瓦克	37.660	80.080	10992	CN
+صرفند	Sarafand	صرفند	33.449	35.299	10965	LB
+alto rio doce	Alto Rio Doce		-21.026	-43.411	10891	BR
+zellik	Zellik		50.884	4.273	10874	BE
+pernes les fontaines	Pernes-les-Fontaines		43.998	5.059	10868	FR
+kolyvan	Kolyvan’		55.309	82.742	10807	RU
+tamalpais homestead valley	Tamalpais-Homestead Valley		37.878	-122.536	10735	US
+đai quang	Đại Quang		15.867	108.050	10666	VN
+金山镇	Jinshan	金山镇	28.931	107.104	10609	CN
+тінь	Hrebinka	Тінь	50.120	32.430	10541	UA
+mingoyo	Mingoyo		-10.105	39.619	10480	TZ
+rincon de tamayo	Rincón de Tamayo		20.423	-100.756	10324	MX
+龙凤	Longfeng	龙凤	33.396	105.046	10207	CN
+north logan	North Logan		41.769	-111.805	10181	US
+muang phon hong	Muang Phôn-Hông		18.495	102.415	10112	LA
+isbergues	Isbergues		50.623	2.459	10067	FR
+aulendorf	Aulendorf		47.951	9.637	10063	DE
+taman ikan emas	Taman Ikan Emas		3.116	101.720	10046	MY
+novi travnik	Novi Travnik		44.171	17.658	10006	BA
+taman rajawali	Taman Rajawali		5.895	118.046	10000	MY
+sowerby bridge	Sowerby Bridge		53.709	-1.909	9948	GB
+tamasi	Tamási		46.633	18.283	9682	HU
+meiziya	Meiziya		29.161	108.519	9643	CN
+մեծ դուզքենդ	Akhuryan	Մեծ Դուզքենդ	40.781	43.900	9619	AM
+las guaranas	Las Guáranas		19.193	-70.208	9586	DO
+fontoura xavier	Fontoura Xavier		-28.983	-52.346	9550	BR
+taman	Taman		45.212	36.716	9417	RU
+kosterevo	Kosterevo		55.930	39.614	9349	RU
+vasarosnameny	Vásárosnamény		48.125	22.313	9310	HU
+tendrara	Tendrara		33.050	-2.000	9289	MA
+fontaine les dijon	Fontaine-lès-Dijon		47.342	5.020	9234	FR
+loga	Loga		13.613	3.236	9164	NE
+damrei phong	Damrei Phong		12.169	106.080	9130	KH
+novosokol niki	Novosokol’niki		56.348	30.157	9029	RU
+lien quan	Liên Quan		21.057	105.579	8997	VN
+平安乡	Ping’an	平安乡	29.467	108.144	8986	CN
+kostrzyn	Kostrzyn		52.398	17.228	8965	PL
+logatec	Logatec		45.917	14.227	8942	SI
+tamanoi	Tamanoi		37.533	140.367	8900	JP
+altlandsberg	Altlandsberg		52.565	13.728	8804	DE
+sant cristofol de les fonts	Sant Cristòfol de les Fonts		42.170	2.499	8791	ES
+bridgewater	Bridgewater		44.379	-64.519	8790	CA
+ភម កណដលភម	Roka Khnaor	ភូមិ កណ្ដាលភូមិ	12.246	105.761	8790	KH
+fontaine l eveque	Fontaine-l'Évêque		50.409	4.324	8730	BE
+黑山镇	Heishan	黑山镇	28.917	107.001	8612	CN
+cerveny kostelec	Červený Kostelec		50.476	16.093	8441	CZ
+breaux bridge	Breaux Bridge		30.274	-91.899	8395	US
+kolyshley	Kolyshley		52.700	44.537	8371	RU
+bridgeport	Bridgeport		39.286	-80.256	8359	US
+tamaseni	Tămăşeni		46.983	26.933	8292	RO
+vigonovo fontanafredda	Vigonovo-Fontanafredda		45.989	12.547	8283	IT
+铁楼	Tielou	铁楼	32.907	104.464	8244	CN
+doue la fontaine	Doué-la-Fontaine		47.193	-0.276	8089	FR
+netherley	Netherley		53.391	-2.839	8068	GB
+zell	Zell		48.692	8.063	8043	DE
+gamharia	Gamharia		23.860	78.814	7984	IN
+tamala	Tamala		52.541	43.251	7956	RU
+bridge city	Bridge City		30.021	-93.846	7941	US
+bridgewater	Bridgewater		41.990	-70.975	7841	US
+bridge city	Bridge City		29.933	-90.170	7706	US
+jenbach	Jenbach		47.392	11.772	7669	AT
+bamun sualkuchi	Bamun Sualkuchi		26.168	91.582	7628	IN
+loukolela	Loukoléla		-1.038	17.114	7602	CG
+gamharia	Gamhāria		22.809	86.103	7505	IN
+irai	Iraí		-27.194	-53.251	7482	BR
+zell am see	Zell am See		47.323	12.798	7446	AT
+sautron	Sautron		47.263	-1.672	7405	FR
+phong chau	Phong Châu		21.239	105.432	7346	VN
+niuwan	Niuwan		22.581	113.854	7210	CN
+irai de minas	Iraí de Minas		-18.984	-47.461	7180	BR
+fontaines sur saone	Fontaines-sur-Saône		45.836	4.845	7129	FR
+logan	Logan		39.540	-82.407	7117	US
+briddhanagar	Briddhanagar		23.845	91.351	7041	IN
+гжель	Gzhel’	Гжель	55.610	38.394	7000	RU
+tamalpais valley	Tamalpais Valley		37.880	-122.546	7000	US
+fort myers beach	Fort Myers Beach		26.453	-81.950	6983	US
+ravne na koroskem	Ravne na Koroškem		46.543	14.971	6979	SI
+bridgeport	Bridgeport		43.359	-83.882	6950	US
+арнаутка	Komyshany	Арнаутка	46.640	32.503	6896	UA
+tamaqua	Tamaqua		40.797	-75.969	6829	US
+myers corner	Myers Corner		41.606	-73.873	6790	US
+atkinson	Atkinson		42.838	-71.147	6782	US
+west bridgewater	West Bridgewater		42.019	-71.008	6750	US
+khaur	Khaur		32.603	74.809	6690	IN
+margine coperta traversagna	Margine Coperta-Traversagna		43.880	10.757	6690	IT
+nenagh bridge	Nenagh Bridge		52.882	-8.196	6672	IE
+roye	Roye		49.700	2.790	6655	FR
+tamanredjo	Tamanredjo		5.786	-55.025	6601	SR
+agua doce	Água Doce		-26.998	-51.556	6508	BR
+mingtong	Mingtong		31.773	108.541	6437	CN
+tamayo	Tamayo		18.395	-71.203	6429	DO
+outokumpu	Outokumpu		62.727	29.016	6404	FI
+bridgeport	Bridgeport		33.210	-97.755	6381	US
+tamarindo	Tamarindo		10.299	-85.841	6375	CR
+zellingen	Zellingen		49.897	9.817	6365	DE
+tamasi	Tamaşi		46.483	26.983	6330	RO
+fontanka	Fontanka		46.569	30.859	6260	UA
+mila doce	Mila Doce		26.226	-97.959	6222	US
+zell im wiesental	Zell im Wiesental		47.706	7.852	6206	DE
+kostelec nad orlici	Kostelec nad Orlicí		50.123	16.213	6184	CZ
+quang loc	Quang Lộc		18.404	105.769	6084	VN
+fontaniva	Fontaniva		45.635	11.754	6081	IT
+fontanelas	Fontanelas		38.848	-9.439	6001	PT
+facaeni	Făcăeni		44.567	27.900	5893	RO
+bridgewater	Bridgewater		38.382	-78.977	5889	US
+wynyard	Wynyard		-40.990	145.726	5820	AU
+veigne	Veigné		47.286	0.741	5771	FR
+tamayo	Tamayo		15.877	120.285	5767	PH
+loukhi	Loukhi		66.075	33.049	5764	RU
+tamayong	Tamayong		7.133	125.380	5717	PH
+oye plage	Oye-Plage		50.977	2.043	5683	FR
+comandante fontana	Comandante Fontana		-25.335	-59.682	5655	AR
+orgiva	Órgiva		36.903	-3.424	5649	ES
+kybartai	Kybartai		54.639	22.763	5631	LT
+adolfo lopez mateos el tamarindo	Adolfo López Mateos (El Tamarindo)		24.896	-107.633	5546	MX
+munkebo	Munkebo		55.456	10.554	5538	DK
+fort myers shores	Fort Myers Shores		26.709	-81.746	5487	US
+石槽坝	Shangan	石槽坝	29.083	108.355	5410	CN
+los copeles	Los Copeles		12.209	-85.312	5406	NI
+traversetolo	Traversetolo		44.642	10.380	5406	IT
+eadestown	Eadestown		53.203	-6.578	5346	IE
+bridge of allan	Bridge of Allan		56.154	-3.946	5320	GB
+ming wah dai ha	Ming Wah Dai Ha		22.278	114.231	5299	HK
+sual	Sual		16.067	120.094	5290	PH
+altlußheim	Altlußheim		49.302	8.499	5289	DE
+min ga lun	Min Ga Lun		16.578	96.462	5273	MM
+appley bridge	Appley Bridge		53.578	-2.721	5270	GB
+buldern	Buldern		51.866	7.367	5230	DE
+رستم اباد	Narmāshīr	رستم آباد	28.952	58.698	5222	IR
+małkinia gorna	Małkinia Górna		52.692	22.028	5199	PL
+palmindustrie tamabo	Palmindustrie Tamabo		5.441	-4.795	5177	CI
+pocitos	Pocitos		21.922	-102.335	5169	MX
+whaley bridge	Whaley Bridge		53.330	-1.983	5140	GB
+quan hanh	Quán Hành		18.779	105.646	5114	VN
+بیجار پشت محله شلمان	Shalmān	بیجار پشت محله شلمان	37.155	50.215	5102	IR
+motca	Moţca		47.250	26.617	5095	RO
+bridgeville	Bridgeville		40.356	-80.110	5092	US
+fontenay tresigny	Fontenay-Trésigny		48.706	2.870	5047	FR
+tamazulapam villa del progreso	Tamazulapam Villa del Progreso		17.677	-97.573	5028	MX
+tamalin	Tamalín		21.339	-97.812	5019	MX
+travelers rest	Travelers Rest		34.968	-82.443	4994	US
+vila praia de ancora	Vila Praia de Âncora		41.811	-8.853	4987	PT
+tamalameque	Tamalameque		8.852	-73.812	4972	CO
+bridge of weir	Bridge of Weir		55.856	-4.579	4860	GB
+fontane zurane gresine	Fontane-Zurane-Gresine		45.633	10.047	4806	IT
+royersford	Royersford		40.184	-75.538	4771	US
+becicherecu mic	Becicherecu Mic		45.829	21.051	4765	RO
+kostajnica	Kostajnica		45.220	16.539	4739	BA
+terpinnia	Terpinnia		46.976	35.422	4656	UA
+bridgeport	Bridgeport		40.105	-75.345	4564	US
+quang nham	Quảng Nhâm		16.231	107.184	4527	VN
+san sebastian de yali	San Sebastián de Yalí		13.305	-86.186	4514	NI
+nikiski	Nikiski		60.690	-151.289	4493	US
+taman kota sarang semut	Taman Kota Sarang Semut		5.979	100.400	4479	MY
+pueai noi	Pueai Noi		15.870	102.908	4468	TH
+kostelec nad labem	Kostelec nad Labem		50.227	14.586	4459	CZ
+baxley	Baxley		31.778	-82.348	4440	US
+zell	Zell		50.029	7.182	4402	DE
+kostrena	Kostrena		45.301	14.506	4398	HR
+tamarin	Tamarin		-20.326	57.371	4371	MU
+tamasopo	Tamasopo		21.924	-99.394	4326	MX
+kostik	Kostik		47.787	87.331	4324	CN
+nikinmaki	Nikinmäki		60.341	25.139	4308	FI
+tamabo	Tamabo		5.414	-4.818	4301	CI
+paiisa	Paiisa		13.926	121.354	4275	PH
+las garcitas	Las Garcitas		-26.618	-59.801	4244	AR
+chob ta trav	Chob Ta Trav		13.626	103.817	4236	KH
+hebden bridge	Hebden Bridge		53.741	-2.013	4235	GB
+mingzhong	Mingzhong		31.733	108.815	4173	CN
+souvret	Souvret		50.449	4.346	4158	BE
+kostelec nad cernymi lesy	Kostelec nad Černými lesy		49.994	14.859	4156	CZ
+hauenstein	Hauenstein		49.192	7.855	4148	DE
+kolympari	Kolympári		35.541	23.780	4139	GR
+kostek	Kostek		43.344	46.854	4137	RU
+taman mount austin	Taman Mount Austin		1.561	103.782	4137	MY
+пландиште	Plandište	Пландиште	45.227	21.122	4122	RS
+delzhyler	Delzhyler		45.840	29.487	4071	UA
+cevicos	Cevicos		19.004	-69.979	4064	DO
+kostylivka	Kostylivka		47.993	24.201	4049	UA
+zell am main	Zell am Main		49.812	9.870	4035	DE
+fontanella	Fontanella		45.469	9.802	4028	IT
+novyy kostek	Novyy Kostek		43.335	46.825	4000	RU
+okoppe	Okoppe		44.469	143.120	3963	JP
+bad kostritz	Bad Köstritz		50.930	12.010	3924	DE
+munkedal	Munkedal		58.466	11.673	3910	SE
+yali	Yalí		6.675	-74.834	3908	CO
+taman sepang putra	Taman Sepang Putra		2.623	101.703	3900	MY
+баныліу	Banyliv	Баныліў	48.366	25.350	3897	UA
+fontanellato	Fontanellato		44.882	10.176	3897	IT
+sutton bridge	Sutton Bridge		52.770	0.185	3882	GB
+vasanello	Vasanello		42.415	12.348	3881	IT
+niki	Niki		43.150	140.767	3874	JP
+rio quente	Rio Quente		-17.774	-48.773	3864	BR
+tugos	Tugos		14.267	122.750	3818	PH
+phong lang	Phổng Lăng		21.465	103.670	3792	VN
+wadsworth	Wadsworth		42.429	-87.924	3739	US
+bridgewater	Bridgewater		-35.014	138.766	3719	AU
+houplin ancoisne	Houplin-Ancoisne		50.563	3.003	3703	FR
+tamarit de llitera tamarite de litera	Tamarit de Llitera / Tamarite de Litera		41.869	0.422	3655	ES
+ne tha mein	Ne Tha Mein		17.037	95.821	3628	MM
+ravno selo	Ravno Selo		45.450	19.621	3574	RS
+ban phonsavang nua	Ban Phônsavang-Nua		16.585	104.765	3556	LA
+high bridge	High Bridge		40.667	-74.896	3556	US
+ruacana	Ruacana		-17.428	14.415	3537	NA
+stamford bridge	Stamford Bridge		53.989	-0.915	3528	GB
+nether poppleton	Nether Poppleton		53.988	-1.151	3504	GB
+sant eufemia della fonte	Sant'Eufemia della Fonte		45.521	10.283	3500	IT
+ghemme	Ghemme		45.599	8.420	3499	IT
+плановское	Planovskoye	Плановское	43.398	44.195	3482	RU
+umabay	Umabay		12.310	123.680	3480	PH
+tlilapan	Tlilapan		18.806	-97.099	3476	MX
+dorp nikiboko	Dorp Nikiboko		12.144	-68.261	3475	BQ
+kostino	Kostino		58.910	53.269	3466	RU
+bridel	Bridel		49.656	6.080	3456	LU
+kostychany	Kostychany		48.226	26.515	3450	UA
+san paolo bel sito	San Paolo Bel Sito		40.914	14.549	3422	IT
+дилове	Dilove	Дилове	47.936	24.171	3400	UA
+wignehies	Wignehies		50.016	4.009	3386	FR
+كي سر	Kīāsar	كيَّ سَر	36.238	53.541	3384	IR
+menai bridge	Menai Bridge		53.228	-4.169	3376	GB
+tamafrou	Tamafrou		8.752	-6.194	3369	CI
+fontvieille	Fontvieille		43.728	4.710	3332	FR
+գզըլխաչ	Ashotsk	Գզըլխաչ	41.038	43.858	3325	AM
+mingo junction	Mingo Junction		40.322	-80.610	3324	US
+fontaine le comte	Fontaine-le-Comte		46.531	0.262	3316	FR
+cevizli	Cevizli		37.017	29.299	3299	TR
+fontenilles	Fontenilles		43.553	1.191	3266	FR
+fontoy	Fontoy		49.356	5.992	3250	FR
+travedona monate	Travedona Monate		45.804	8.671	3222	IT
+tamazula	Tamazula		25.446	-108.455	3217	MX
+seydiler	Seydiler		41.620	33.718	3215	TR
+adh	Ādh		28.867	77.792	3215	IN
+munka ljungby	Munka-Ljungby		56.250	12.967	3148	SE
+myerstown	Myerstown		40.375	-76.303	3140	US
+presidente echeverria laja tendida	Presidente Echeverría (Laja Tendida)		16.336	-92.669	3084	MX
+atkins	Atkins		35.246	-92.937	3051	US
+塘朗	Tanglang	塘朗	22.591	113.984	3013	CN
+veigy	Veigy		46.268	6.263	3002	FR
+kostino	Kostino		56.033	37.917	3000	RU
+tolhuin	Tolhuin		-54.511	-67.195	3000	AR
+grand motcho	Grand Motcho		5.956	-4.186	2984	CI
+zell unter aichelberg	Zell unter Aichelberg		48.649	9.571	2984	DE
+ta man gyi ta khun taing	Ta Man Gyi Ta Khun Taing		16.805	96.024	2948	MM
+tussenhausen	Tussenhausen		48.102	10.561	2921	DE
+mala tokmachka	Mala Tokmachka		47.534	35.901	2912	UA
+aparecida do rio doce	Aparecida do Rio Doce		-18.299	-51.145	2907	BR
+كفر مالك	Kafr Mālik	كفر مالك	31.988	35.309	2903	PS
+winifreda	Winifreda		-36.226	-64.234	2902	AR
+chenango bridge	Chenango Bridge		42.167	-75.862	2883	US
+fontaines saint martin	Fontaines-Saint-Martin		45.844	4.853	2873	FR
+kostelec na hane	Kostelec na Hané		49.514	17.058	2857	CZ
+velke kostolany	Veľké Kostoľany		48.510	17.722	2847	SK
+bridlicna	Břidličná		49.912	17.371	2843	CZ
+munkfors	Munkfors		59.839	13.544	2834	SE
+naast	Naast		50.554	4.101	2832	BE
+weipa	Weipa		-12.623	141.879	2830	AU
+tama	Tama		41.967	-92.577	2819	US
+zellwood	Zellwood		28.731	-81.601	2817	US
+bridge of earn	Bridge of Earn		56.348	-3.406	2790	GB
+tamazulapam del espiritu santo	Tamazulápam del Espíritu Santo		17.055	-96.065	2783	MX
+прицепка	Blizhnye	Прицепка	45.057	35.331	2779	UA
+coperchia	Coperchia		40.720	14.767	2768	IT
+bridgetown	Bridgetown		-33.962	116.136	2751	AU
+tamaghzah	Tamaghzah		34.388	7.943	2750	TN
+蓬田村	Yomogita	蓬田村	40.980	140.655	2740	JP
+kolyubakino	Kolyubakino		55.668	36.532	2724	RU
+nikiti	Níkiti		40.222	23.668	2711	GR
+kostany	Košťany		50.655	13.756	2700	CZ
+πλαακα δηλεσι	Pláka Dílesi	Πλαάκα Δήλεσι	38.349	23.651	2696	GR
+tamara	Támara		14.169	-87.341	2683	HN
+fontany	Fontany		44.897	34.073	2681	UA
+مالك اشتر	Bahādor Bayk	مالِكِ اَشتَر	34.952	48.315	2672	IR
+cunardo	Cunardo		45.934	8.808	2651	IT
+saint genis des fontaines	Saint-Génis-des-Fontaines		42.543	2.921	2643	FR
+fontanil cornillon	Fontanil-Cornillon		45.253	5.663	2642	FR
+fontaine la mallet	Fontaine-la-Mallet		49.536	0.146	2640	FR
+asnieres sur oise	Asnières-sur-Oise		49.134	2.356	2631	FR
+las grullas margen izquierda	Las Grullas Margen Izquierda		25.854	-109.329	2628	MX
+zell	Zell		47.583	12.150	2621	AT
+sant joan les fonts	Sant Joan les Fonts		42.212	2.513	2615	ES
+kostryzhivka	Kostryzhivka		48.655	25.709	2606	UA
+kostrovo	Kostrovo		55.894	36.695	2600	RU
+yalizava	Yalizava		53.399	29.005	2600	BY
+netherton	Netherton		52.483	-2.083	2587	GB
+tamadau mare	Tămădău Mare		44.467	26.570	2579	RO
+سو كهريز	Sū Kahrīz	سو كهريز	36.207	49.084	2560	IR
+travis ranch	Travis Ranch		32.804	-96.473	2556	US
+saint etienne de fontbellon	Saint-Étienne-de-Fontbellon		44.601	4.386	2543	FR
+collefontana fontana liri inferiore	Collefontana-Fontana Liri Inferiore		41.612	13.549	2532	IT
+mirim doce	Mirim Doce		-27.196	-50.077	2511	BR
+rio doce	Rio Doce		-20.245	-42.896	2484	BR
+biely kostol	Biely Kostol		48.368	17.530	2477	SK
+bridgeport	Bridgeport		48.008	-119.671	2457	US
+vu quang	Vũ Quang		18.384	105.506	2449	VN
+quanah	Quanah		34.298	-99.740	2438	US
+saint erblon	Saint-Erblon		48.020	-1.652	2431	FR
+nikinci	Nikinci		44.850	19.823	2425	RS
+اخی جهان	Ākhī Jahān	آخی جهان	37.789	45.944	2424	IR
+nikitinskiy	Nikitinskiy		54.584	86.011	2419	RU
+el recuerdo de ancon xoconoxtle de arriba	El Recuerdo de Ancón (Xoconoxtle de Arriba)		20.638	-101.127	2405	MX
+brid	Brid		48.348	23.005	2384	UA
+kostoliste	Kostolište		48.450	16.983	2379	SK
+bridgeport	Bridgeport		34.948	-85.714	2355	US
+kamyanyi brid	Kamyanyi Brid		50.416	27.840	2355	UA
+taman naga emas	Taman Naga Emas		3.078	101.698	2350	MY
+tamazula de victoria	Tamazula de Victoria		24.969	-106.966	2337	MX
+povrly	Povrly		50.673	14.160	2305	CZ
+хватовка	Khvatovka	Хватовка	52.352	46.563	2301	RU
+minglanilla	Minglanilla		39.533	-1.600	2300	ES
+nauort	Nauort		50.467	7.633	2299	DE
+cailloux sur fontaines	Cailloux-sur-Fontaines		45.853	4.875	2269	FR
+los pocitos	Los Pocitos		20.800	-100.315	2264	MX
+bridgman	Bridgman		41.943	-86.557	2258	US
+nikita	Nikita		44.513	34.235	2257	UA
+bridgeville	Bridgeville		38.743	-75.604	2256	US
+тіньки	Tinky	Тіньки	49.189	32.626	2255	UA
+ruoms	Ruoms		44.453	4.342	2241	FR
+nikisiani	Nikísiani		40.947	24.143	2236	GR
+روشت بزرغ	Ravesht-e Bozorg	روشت بزرغ	37.373	46.111	2231	IR
+sauta	Sauta		21.721	-105.143	2220	MX
+tugolesskiy bor	Tugolesskiy Bor		55.551	39.824	2217	RU
+taman dusun setia	Taman Dusun Setia		2.714	101.964	2215	MY
+bridgeview	Bridgeview		44.671	-63.656	2206	CA
+logan lake	Logan Lake		50.492	-120.815	2190	CA
+min ga lun kya khat kone lay	Min Ga Lun Kya Khat Kone Lay		16.359	96.125	2172	MM
+fontaines	Fontaines		46.849	4.770	2166	FR
+travesseiro	Travesseiro		-29.294	-52.055	2152	BR
+چاه کبکان	Chāh Kabkān	چاه کبکان	27.709	52.617	2150	IR
+لاهرود	Lāhrūd	لاهرود	38.509	47.832	2149	IR
+kostyantynivka	Kostyantynivka		47.831	31.152	2142	UA
+nesmy	Nesmy		46.591	-1.402	2131	FR
+гукливии	Huklyvyi	Гукливий	48.709	23.246	2109	UA
+гукливыи	Huklyvyi	Гукливый	48.709	23.246	2109	UA
+fontcouverte	Fontcouverte		45.772	-0.591	2100	FR
+卓洛回族乡	Zhuoluo	卓洛回族乡	34.732	103.340	2100	CN
+munkzwalm	Munkzwalm		50.877	3.735	2092	BE
+kostakioi	Kostakioí		39.137	20.958	2078	GR
+bridgton	Bridgton		44.055	-70.713	2071	US
+քուչակ	Kuchak	Քուչակ	40.519	44.391	2058	AM
+下川内	Shimokawauchi	下川内	37.333	140.833	2044	JP
+hyskov	Hýskov		49.991	14.051	2042	CZ
+la font de la figuera	La Font de la Figuera		38.800	-0.883	2038	ES
+fontanarosa	Fontanarosa		41.018	15.021	2008	IT
+tamara	Támara		5.830	-72.163	2007	CO
+santiago tamazola	Santiago Tamazola		17.670	-98.220	2001	MX
+tamassint	Tamassint		35.072	-3.961	1999	MA
+ភម កណតលក	Kaoh Kaev	ភូមិ កណ្តាលកោះ	11.440	105.226	1995	KH
+terpsithea	Terpsithéa		39.619	22.351	1992	GR
+nethen	Nethen		50.783	4.675	1987	BE
+souvigny	Souvigny		46.535	3.192	1987	FR
+δηλεσι	Dílesi	Δήλεσι	38.338	23.671	1976	GR
+prohn	Prohn		54.369	13.024	1970	DE
+almirante tamandare do sul	Almirante Tamandaré do Sul		-28.114	-52.912	1969	BR
+saint martin de fontenay	Saint-Martin-de-Fontenay		49.115	-0.374	1962	FR
+seydougou	Seydougou		9.512	-7.976	1961	CI
+tende	Tende		44.088	7.594	1953	FR
+terpezita	Terpeziţa		44.292	23.506	1952	RO
+altleiningen	Altleiningen		49.508	8.073	1950	DE
+travaco siccomario	Travacò Siccomario		45.149	9.160	1949	IT
+zell	Zell		47.137	7.925	1943	CH
+fontwell	Fontwell		50.855	-0.648	1941	GB
+kostohryzove	Kostohryzove		46.499	32.859	1931	UA
+sai	Sai		41.430	140.864	1930	JP
+kostomlaty nad labem	Kostomlaty nad Labem		50.187	14.956	1914	CZ
+orgiano	Orgiano		45.334	11.460	1914	IT
+estey s bridge	Estey's Bridge		46.035	-66.714	1908	CA
+font romeu odeillo via	Font-Romeu-Odeillo-Via		42.506	2.040	1889	FR
+kostice	Kostice		48.747	16.979	1872	CZ
+لطف اباد	Loţfābād	لطف آباد	37.518	59.341	1865	IR
+zell im fichtelgebirge	Zell im Fichtelgebirge		50.135	11.823	1857	DE
+saint stanislas de kostka	Saint-Stanislas-de-Kostka		45.181	-74.131	1852	CA
+cevio	Cevio		46.315	8.603	1844	CH
+east bridgford	East Bridgford		52.980	-0.966	1814	GB
+fontenay en parisis	Fontenay-en-Parisis		49.054	2.452	1806	FR
+rairiz de veiga	Rairiz de Veiga		42.084	-7.835	1798	ES
+fontenay les briis	Fontenay-lès-Briis		48.620	2.153	1797	FR
+atkins	Atkins		41.997	-91.862	1795	US
+bridgeport	Bridgeport		40.070	-80.740	1794	US
+bridgeport	Bridgeport		38.706	-87.760	1792	US
+loukouayo	Loukouayo		6.460	-6.264	1786	CI
+zell am ziller	Zell am Ziller		47.233	11.883	1786	AT
+tamai	Tamai		45.924	12.572	1783	IT
+vamos tamaulipas	Vamos Tamaulipas		25.987	-98.222	1774	MX
+minga pora	Minga Porá		-24.875	-54.934	1770	PY
+fontanelle	Fontanelle		45.833	12.466	1766	IT
+fontaine etoupefour	Fontaine-Étoupefour		49.146	-0.455	1762	FR
+bridgehampton	Bridgehampton		40.938	-72.301	1756	US
+fonte umano san martino alta	Fonte Umano-San Martino Alta		42.521	14.108	1743	IT
+wynyard	Wynyard		51.767	-104.184	1732	CA
+poquonock bridge	Poquonock Bridge		41.345	-72.025	1727	US
+zemianske kostolany	Zemianske Kostoľany		48.688	18.527	1725	SK
+fontana	Fontana		42.551	-88.575	1720	US
+marion bridge	Marion Bridge		45.981	-60.212	1711	CA
+conon bridge	Conon Bridge		57.566	-4.437	1710	GB
+myersville	Myersville		39.505	-77.566	1708	US
+syniukhyn brid	Syniukhyn Brid		48.145	30.819	1708	UA
+serrara fontana	Serrara Fontana		40.715	13.896	1697	IT
+fontaine notre dame	Fontaine-Notre-Dame		50.167	3.158	1693	FR
+ravnje	Ravnje		44.943	19.423	1692	RS
+hemby bridge	Hemby Bridge		35.104	-80.628	1676	US
+بندر رستمی	Bandar-e Rostamī	بندر رستمی	28.573	51.085	1671	IR
+رستمی	Bandar-e Rostamī	رستمی	28.573	51.085	1671	IR
+kostalov	Košťálov		50.572	15.404	1671	CZ
+agios loukas	Ágios Loukás		40.718	22.295	1665	GR
+ravni topolovac	Ravni Topolovac		45.461	20.569	1656	RS
+logan	Logan		37.849	-81.993	1649	US
+fontainemelon	Fontainemelon		47.055	6.887	1647	CH
+nether heyford	Nether Heyford		52.221	-1.035	1637	GB
+goldens bridge	Goldens Bridge		41.293	-73.677	1630	US
+copeland	Copeland		36.656	-94.828	1629	US
+sautens	Sautens		47.208	10.865	1624	AT
+terpni	Terpní		40.916	23.481	1593	GR
+bridge	Bridge		51.245	1.126	1576	GB
+auletta	Auletta		40.561	15.423	1567	IT
+tamaulipas	Tamaulipas		15.772	-93.407	1567	MX
+logansport	Logansport		31.975	-93.998	1564	US
+santo tomas tamazulapam	Santo Tomás Tamazulapam		16.271	-96.582	1559	MX
+haydon bridge	Haydon Bridge		54.975	-2.247	1557	GB
+ta mar ta kaw ah htet	Ta Mar Ta Kaw Ah Htet		16.821	96.047	1554	MM
+маргита	Margita	Маргита	45.216	21.175	1550	RS
+awala yalimapo	Awala-Yalimapo		5.736	-53.909	1549	GF
+el tamarindo	El Tamarindo		21.958	-105.232	1548	MX
+tsikalaria	Tsikalariá		35.476	24.063	1545	GR
+colombier fontaine	Colombier-Fontaine		47.452	6.690	1538	FR
+fontenay le marmion	Fontenay-le-Marmion		49.093	-0.353	1530	FR
+fontenay sur loing	Fontenay-sur-Loing		48.104	2.775	1529	FR
+kostomłoty drugie	Kostomłoty Drugie		50.927	20.565	1522	PL
+bridgeport	Bridgeport		41.665	-103.099	1521	US
+zell arzberg	Zell-Arzberg		47.952	14.793	1503	AT
+tsikhisdziri	Tsikhisdziri		41.767	41.755	1500	GE
+fontevraud l abbaye	Fontevraud-l'Abbaye		47.183	0.049	1497	FR
+pociovalistea	Pociovaliștea		45.153	23.644	1494	RO
+fontaine le bourg	Fontaine-le-Bourg		49.565	1.164	1492	FR
+la horqueta poblado doce	La Horqueta (Poblado Doce)		17.210	-94.202	1492	MX
+bridgeport	Bridgeport		43.155	-75.969	1490	US
+bridgeport	Bridgeport		42.916	-76.752	1479	US
+norrent fontes	Norrent-Fontes		50.583	2.400	1479	FR
+fontaine les luxeuil	Fontaine-lès-Luxeuil		47.856	6.335	1477	FR
+ravna gora	Ravna Gora		45.373	14.935	1477	HR
+la saletta tamara	La Saletta-Tamara		44.882	11.772	1469	IT
+tamandaro	Tamándaro		19.949	-102.285	1469	MX
+kolychivka	Kolychivka		51.416	31.303	1468	UA
+logan	Logan		41.643	-95.789	1465	US
+gemla	Gemla		56.868	14.644	1462	SE
+tamazulita	Tamazulita		20.203	-103.970	1457	MX
+قية باشي بزرغ	Qayah Bāshī	قية باشي بزرغ	39.110	47.218	1456	IR
+rabbi fonti	Rabbi Fonti		46.399	10.850	1456	IT
+kostyantynivka	Kostyantynivka		46.827	33.869	1455	UA
+villa fontana	Villa Fontana		44.495	11.609	1453	IT
+mylor bridge	Mylor Bridge		50.185	-5.080	1443	GB
+hrvatska kostajnica	Hrvatska Kostajnica		45.232	16.539	1439	HR
+bridport	Bridport		-41.000	147.392	1438	AU
+pateley bridge	Pateley Bridge		54.086	-1.760	1432	GB
+beciu	Beciu		44.004	24.666	1430	RO
+kostolne kracany	Kostolné Kračany		47.983	17.576	1429	SK
+կուրդան	Kurtan	Կուրդան	40.957	44.556	1425	AM
+կուրթան	Kurtan	Կուրթան	40.957	44.556	1425	AM
+կուրտան	Kurtan	Կուրտան	40.957	44.556	1425	AM
+գյառգյառ	Gargar	Գյառգյառ	40.958	44.442	1414	AM
+հայկական գյառգյառ	Gargar	Հայկական Գյառգյառ	40.958	44.442	1414	AM
+հայոց գյառգյառ	Gargar	Հայոց Գյառգյառ	40.958	44.442	1414	AM
+zyrzyn	Żyrzyn		51.499	22.092	1400	PL
+au leon	Au Leon		13.946	-60.908	1393	LC
+fontanar	Fontanar		40.725	-3.173	1393	ES
+tamasi	Tamași		44.584	26.007	1390	RO
+las grullas margen derecha	Las Grullas Margen Derecha		25.878	-109.338	1383	MX
+bad zell	Bad Zell		48.349	14.669	1381	AT
+el copetillo	El Copetillo		22.143	-102.001	1373	MX
+nether stowey	Nether Stowey		51.151	-3.157	1373	GB
+герпегеж	Gerpegezh	Герпегеж	43.374	43.652	1364	RU
+santa cruz pocitos	Santa Cruz Pocitos		19.379	-97.761	1363	MX
+zona tenda	Zona Tenda		15.136	-23.540	1357	CV
+saint genies de fontedit	Saint-Geniès-de-Fontedit		43.469	3.179	1351	FR
+пиріжна	Pyrizhna	Пиріжна	48.162	29.099	1322	UA
+monticelli fontana	Monticelli-Fontana		45.430	11.137	1321	IT
+netheravon	Netheravon		51.236	-1.791	1321	GB
+sauteurs	Sauteurs		12.218	-61.639	1320	GD
+altlichtenberg	Altlichtenberg		48.360	14.258	1308	AT
+fontannes	Fontannes		45.301	3.764	1308	FR
+dikodougou	Dikodougou		8.500	-5.867	1306	CI
+урик	Urik	Урик	52.461	104.240	1300	RU
+fontenais	Fontenais		47.403	7.081	1289	CH
+albert bridge	Albert Bridge		46.017	-60.060	1285	CA
+مانکیش عراق	Mangêsh	مانکیش، عراق	37.036	43.096	1285	IQ
+rancheria de pocitos	Ranchería de Pocitos		19.394	-97.759	1284	MX
+travesia	Travesía		15.863	-87.905	1283	HN
+fonte bastardo	Fonte Bastardo		38.692	-27.079	1278	PT
+משמר העמק	Mishmar Ha‘Emeq	מִשְׁמַר הָעֵמֶק	32.610	35.143	1271	IL
+tre fontane	Tre Fontane		37.570	12.724	1263	IT
+tamazula	Tamazula		20.440	-101.550	1261	MX
+fontevivo	Fontevivo		44.859	10.173	1254	IT
+רמות השבים	Ramat HaKovesh	רָמוֹת הַשָּׁבִים	32.217	34.938	1246	IL
+kostyntsi	Kostyntsi		48.280	25.636	1244	UA
+achada tenda	Achada Tenda		15.248	-23.660	1242	CV
+atkinson	Atkinson		42.531	-98.978	1241	US
+san juan sautla	San Juan Sautla		17.858	-96.674	1239	MX
+fontezuelas	Fontezuelas		20.489	-98.874	1236	MX
+travers	Travers		46.940	6.676	1233	CH
+loganville	Loganville		39.856	-76.707	1232	US
+cunac	Cunac		43.928	2.221	1227	FR
+davydiv brid	Davydiv Brid		47.239	33.191	1223	UA
+կազանչի	Meghrashen	Կազանչի	40.670	43.957	1223	AM
+logan	Logan		55.455	-4.235	1220	GB
+bridport	Bridport		43.985	-73.313	1215	US
+tamania	Tamania		10.534	-6.367	1214	CI
+fontanelice	Fontanelice		44.259	11.559	1207	IT
+zell an der pram	Zell an der Pram		48.316	13.629	1205	AT
+fontaneto d agogna	Fontaneto D'Agogna		45.643	8.479	1204	IT
+roye	Roye		47.670	6.541	1195	FR
+taman	Tamán		21.232	-98.879	1195	MX
+altlengbach	Altlengbach		48.154	15.926	1191	AT
+kostendorf	Köstendorf		47.950	13.200	1187	AT
+fontanetto po	Fontanetto Po		45.194	8.192	1181	IT
+shediac bridge shediac river	Shediac Bridge-Shediac River		46.269	-64.600	1177	CA
+el cope	El Copé		8.620	-80.584	1176	PA
+la bridoire	La Bridoire		45.525	5.741	1170	FR
+աղբուլաղ	Lusaghbyur	Աղբուլաղ	40.861	44.035	1170	AM
+uhyst	Uhyst		51.365	14.506	1169	DE
+zwochau	Zwochau		51.465	12.268	1167	DE
+chenehutte treves cunault	Chênehutte-Trèves-Cunault		47.311	-0.160	1164	FR
+loukisia	Loukísia		38.479	23.448	1161	GR
+רמות מנשה	Ramot Menashe	רָמוֹת מְנַשֶּׁה	32.597	35.057	1159	IL
+tamasda	Tămașda		46.645	21.557	1159	RO
+loma tendida	Loma Tendida		20.376	-101.311	1152	MX
+zalha	Zalha		47.183	23.533	1152	RO
+atkins	Atkins		36.867	-81.423	1143	US
+zellerndorf	Zellerndorf		48.697	15.958	1141	AT
+sitovo	Sitovo		44.027	27.020	1140	BG
+las golondrinas fraccionamiento	Las Golondrinas [Fraccionamiento]		22.105	-103.254	1135	MX
+fontaine au pire	Fontaine-au-Pire		50.133	3.377	1130	FR
+کریک	Kerīk	کریک	37.577	56.950	1122	IR
+logan elm village	Logan Elm Village		39.570	-82.952	1118	US
+funny river	Funny River		60.502	-150.762	1103	US
+fontaine la guyon	Fontaine-la-Guyon		48.473	1.314	1100	FR
+ravne	Ravne		46.414	15.061	1092	SI
+auleben	Auleben		51.426	10.930	1089	DE
+fonteblanda	Fonteblanda		42.565	11.173	1088	IT
+travanca	Travanca		40.324	-8.187	1079	PT
+dikouehipalenyoa	Dikouéhipalényoa		6.053	-5.872	1078	CI
+vasad	Vășad		47.519	22.257	1078	RO
+munkbrarup	Munkbrarup		54.803	9.565	1073	DE
+fontaine valmont	Fontaine-Valmont		50.320	4.215	1071	BE
+tamasane	Tamasane		-22.418	27.401	1070	BW
+fontenay	Fontenay		49.560	0.184	1069	FR
+tamaryne	Tamaryne		47.019	33.002	1066	UA
+neuvy sautour	Neuvy-Sautour		48.042	3.795	1064	FR
+facai	Făcăi		44.274	23.820	1061	RO
+asnieres sur nouere	Asnières-sur-Nouère		45.711	0.047	1052	FR
+docelles	Docelles		48.145	6.613	1043	FR
+seyda	Seyda		51.882	12.908	1043	DE
+ancone	Ancône		44.581	4.727	1042	FR
+гиряві ісківці	Hyriavi Iskivtsi	Гиряві Ісківці	50.426	33.310	1040	UA
+loukouyakro	Loukouyakro		6.577	-4.875	1040	CI
+bridgewater	Bridgewater		43.638	-71.736	1037	US
+رستم اباد	Rostamābād	رستم آباد	32.089	50.547	1037	IR
+fontignano	Fontignano		43.024	12.192	1029	IT
+fontaine le dun	Fontaine-le-Dun		49.812	0.851	1025	FR
+kamyanyi brid	Kamyanyi Brid		49.263	30.683	1021	UA
+los pocitos	Los Pocitos		20.538	-103.938	1019	MX
+prohozesti	Prohozești		46.482	26.552	1018	RO
+motcombe	Motcombe		51.029	-2.216	1014	GB
+tamahu	Tamahú		15.309	-90.236	1012	GT
+fonteana	Fonteana		15.115	-23.677	1008	CV
+tamapatz	Tamápatz		21.567	-99.078	1004	MX
+fontanars dels alforins	Fontanars dels Alforins		38.784	-0.787	996	ES
+tamaseu	Tămășeu		47.221	21.928	991	RO
+tamames	Tamames		40.657	-6.105	984	ES
+fontiveros	Fontiveros		40.930	-4.964	935	ES
+fontana	Fontana		36.038	14.236	922	MT
+kostochkovka	Kostochkovka		45.317	34.674	892	UA
+travesio	Travesio		46.197	12.867	875	IT
+coper	Coper		5.477	-74.044	814	CO
+fontellas	Fontellas		42.027	-1.576	810	ES
+altlichtenwarth	Altlichtenwarth		48.644	16.797	736	AT
+cevizli	Cevizli		37.197	31.763	735	TR
+nikitsch	Nikitsch		47.536	16.660	714	AT
+travo	Travo		44.863	9.544	708	IT
+fontegreca	Fontegreca		41.457	14.184	707	IT
+kostanjevica na krki	Kostanjevica na Krki		45.846	15.420	695	SI
+fonteno	Fonteno		45.759	10.019	665	IT
+zell am moos	Zell am Moos		47.900	13.317	663	AT
+kostel	Kostel		45.508	14.909	637	SI
+bridgeport	Bridgeport		38.256	-119.231	575	US
+cevico de la torre	Cevico de la Torre		41.851	-4.410	562	ES
+traves	Traves		45.268	7.431	545	IT
+klwow	Klwów		51.534	20.636	528	PL
+sankt kathrein am hauenstein	Sankt Kathrein am Hauenstein		47.489	15.694	496	AT
+mingorria	Mingorría		40.752	-4.666	465	ES
+fontanella ozino	Fontanella-Ozino		45.620	8.169	444	IT
+las guias abajo	Las Guías Abajo		8.198	-80.757	416	PA
+zellberg	Zellberg		47.233	11.850	387	AT
+fontanile	Fontanile		44.753	8.421	369	IT
+cidones	Cidones		41.814	-2.640	367	ES
+becilla de valderaduey	Becilla de Valderaduey		42.099	-5.218	359	ES
+santa maria yalina	Santa María Yalina		17.240	-96.262	354	MX
+tendilla	Tendilla		40.544	-2.958	345	ES
+fontecchio	Fontecchio		42.230	13.606	323	IT
+sebulcor	Sebúlcor		41.271	-3.884	299	ES
+fontanarejo	Fontanarejo		39.220	-4.518	291	ES
+fontana delle monache	Fontana delle Monache		44.114	10.279	266	IT
+cevico navero	Cevico Navero		41.861	-4.185	251	ES
+fontechiari	Fontechiari		41.668	13.675	241	IT
+fontanafredda	Fontanafredda		45.292	11.662	236	IT
+naas	Naas		47.254	15.601	232	AT
+fontana nuova bevia	Fontana Nuova-Bevia		46.412	10.968	222	IT
+zell am pettenfirst	Zell am Pettenfirst		48.080	13.599	219	AT
+tamajon	Tamajón		40.999	-3.247	216	ES
+traversella	Traversella		45.509	7.749	212	IT
+las guabas	Las Guabas		7.815	-80.502	192	PA
+el cope	El Copé		8.439	-80.680	190	PA
+fontanigorda	Fontanigorda		44.545	9.305	182	IT
+las guabas	Las Guabas		7.911	-80.805	165	PA
+fontainemore	Fontainemore		45.647	7.860	121	IT
+tamariz de campos	Tamariz de Campos		41.977	-5.023	95	ES
+fontioso	Fontioso		41.943	-3.739	65	ES
+fontihoyuelo	Fontihoyuelo		42.162	-5.058	43	ES
+tamaron	Tamarón		42.274	-3.992	43	ES
+copernal	Copernal		40.865	-3.054	21	ES

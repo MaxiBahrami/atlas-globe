@@ -1,0 +1,726 @@
+ATWN-SMALL	1	199
+藤崎町	Fujisaki	藤崎町	40.653	140.500	14921	JP
+bouly	Bouly		15.318	-11.801	14906	MR
+welby	Welby		39.837	-104.959	14846	US
+purisima de la concepcion	Purísima de la Concepción		9.237	-75.722	14705	CO
+stadtbergen	Stadtbergen		48.366	10.846	14705	DE
+gussago	Gussago		45.584	10.157	14502	IT
+ปง	Pong	ปง	19.149	100.275	14392	TH
+razole	Rāzole		16.476	81.839	14204	IN
+uhingen	Uhingen		48.705	9.586	14031	DE
+lopik	Lopik		51.972	4.949	14013	NL
+vianopolis	Vianópolis		-16.742	-48.516	13977	BR
+palos verdes estates	Palos Verdes Estates		33.801	-118.392	13682	US
+betanzos	Betanzos		43.280	-8.215	13680	ES
+bargteheide	Bargteheide		53.730	10.267	13640	DE
+donskoy	Donskoy		47.414	40.257	13627	RU
+slobozhanske	Slobozhanske		48.532	35.071	13556	UA
+ozdere	Özdere		38.016	27.128	13500	TR
+bargoed	Bargoed		51.683	-3.233	13412	GB
+九龙湾	Kowloon Bay	九龙湾	22.327	114.208	13200	HK
+梁山	Liangshan	梁山	35.073	105.974	12894	CN
+tempio pausania	Tempio Pausania		40.901	9.105	12706	IT
+paloh	Paloh		2.190	103.196	12677	MY
+kentville	Kentville		45.077	-64.496	12636	CA
+palolo	Palolo		21.313	-157.780	12620	US
+西河	Xihe	西河	29.574	105.923	12567	CN
+palos heights	Palos Heights		41.668	-87.796	12545	US
+tempoal de sanchez	Tempoal de Sánchez		21.520	-98.388	12526	MX
+босилово	Bosilovo	Босилово	41.441	22.728	12447	MK
+don sak	Don Sak		9.317	99.692	12422	TH
+saint martin boulogne	Saint-Martin-Boulogne		50.727	1.619	12414	FR
+kafr buhum	Kafr Buhum		35.060	36.699	12194	SY
+гнивань	Hnivan	Гнивань	49.094	28.338	12191	UA
+barghat	Barghāt		22.031	79.733	12100	IN
+palompon	Palompon		11.051	124.384	12087	PH
+ettenheim	Ettenheim		48.257	7.812	11995	DE
+liedekerke	Liedekerke		50.869	4.087	11980	BE
+betania	Betânia		-8.275	-38.034	11961	BR
+bolkhov	Bolkhov		53.443	36.005	11904	RU
+betare oya	Bétaré Oya		5.600	14.083	11866	CM
+cottonwood	Cottonwood		34.739	-112.010	11818	US
+fatima	Fátima		39.621	-8.652	11798	PT
+喀拉亚尕奇	Kalayagaqi	喀拉亚尕奇	44.058	81.476	11766	CN
+odzak	Odžak		45.025	18.321	11621	BA
+herk de stad	Herk-de-Stad		50.940	5.166	11566	BE
+troy	Troy		38.979	-90.981	11542	US
+hanyuan	Hanyuan		33.955	104.689	11463	CN
+kampung kundassang	Kampung Kundassang		5.982	116.571	11251	MY
+aurelino leal	Aurelino Leal		-14.317	-39.327	11179	BR
+palos de la frontera	Palos de la Frontera		37.235	-6.895	11112	ES
+raha	Rahā		26.233	92.517	11030	IN
+rahanal	Rahanal		19.270	73.027	10928	IN
+staden	Staden		50.975	3.015	10786	BE
+sainte anne des plaines	Sainte-Anne-des-Plaines		45.765	-73.812	10680	CA
+rurki	Rurki		30.370	76.474	10509	IN
+mithapur	Mithapur		22.414	69.009	10508	IN
+godofredo viana	Godofredo Viana		-1.415	-45.772	10186	BR
+воздвиженское укрепление	Staryye Atagi	Воздвиженское укрепление	43.120	45.741	10183	RU
+villers cotterets	Villers-Cotterêts		49.253	3.090	10068	FR
+troy	Troy		38.729	-89.883	10036	US
+sascut	Sascut		46.200	27.100	10031	RO
+new lambton	New Lambton		-32.928	151.708	10016	AU
+ar rahaibat	Ar-Raḥaībāt		31.846	11.844	9989	LY
+cottage grove	Cottage Grove		43.798	-123.060	9969	US
+津川	Tsugawa	津川	37.681	139.458	9965	JP
+naqneh	Naqneh		31.932	51.329	9923	IR
+lurate caccivio	Lurate Caccivio		45.767	8.999	9776	IT
+кобеляки	Kobelyaky	Кобеляки	49.149	34.202	9772	UA
+fingeshwar	Fingeshwar		20.969	82.040	9752	IN
+santo nino	Santo Niño		6.435	124.698	9662	PH
+santo nino	Santo Niño		7.624	125.625	9611	PH
+icmeler	İçmeler		36.799	28.226	9604	TR
+sokolovo kundryuchenskiy	Sokolovo-Kundryuchenskiy		47.835	39.947	9585	RU
+سيلة الحارثية	Sīlat al Ḩārithīyah	سيلة الحارثية	32.508	35.228	9557	PS
+zheshart	Zheshart		62.073	49.573	9534	RU
+newlands	Newlands		19.285	-81.302	9409	KY
+kundiawa	Kundiawa		-6.020	144.969	9383	PG
+sloboda	Sloboda		49.373	32.157	9333	UA
+veshenskaya	Vëshenskaya		49.631	41.725	9303	RU
+bargaon	Bargaon		24.632	73.683	9193	IN
+имени свердлова	Imeni Sverdlova	Имени Свердлова	59.796	30.666	9151	RU
+поселок имени свердлова	Imeni Sverdlova	Посёлок имени Свердлова	59.796	30.666	9151	RU
+свердлова	Imeni Sverdlova	Свердлова	59.796	30.666	9151	RU
+свердловљева варош	Imeni Sverdlova	Свердловљева Варош	59.796	30.666	9151	RU
+palocabildo	Palocabildo		5.117	-75.017	9120	CO
+valley cottage	Valley Cottage		41.118	-73.955	9107	US
+dion	Díon		40.172	22.485	9067	GR
+troya	Troya		6.252	-7.495	9014	CI
+el nino	El Niño		32.508	-116.792	8999	MX
+tujering	Tujering		13.319	-16.785	8866	GM
+ребриха	Rebrikha	Ребриха	53.079	82.339	8858	RU
+жима атагіа	Novyye Atagi	Жима АтагІа	43.135	45.773	8760	RU
+potanino	Potanino		55.179	61.622	8717	RU
+岸门口镇	Anmenkou	岸门口镇	33.278	105.627	8677	CN
+bargawan	Bargāwān		23.319	85.390	8615	IN
+liederbach	Liederbach		50.122	8.494	8602	DE
+temperance	Temperance		41.779	-83.569	8517	US
+passa tempo	Passa Tempo		-20.651	-44.496	8473	BR
+little cottonwood creek valley	Little Cottonwood Creek Valley		40.604	-111.829	8285	US
+kenton	Kenton		40.647	-83.610	8211	US
+bargara	Bargara		-24.815	152.463	8170	AU
+boulder hill	Boulder Hill		41.713	-88.336	8108	US
+tazirbu	Tāzirbū		25.673	21.073	8085	LY
+なかみ	Nakami	なかみ	38.797	140.510	8080	JP
+laihia	Laihia		62.976	22.011	8020	FI
+nova fatima	Nova Fátima		-11.608	-39.630	7967	BR
+purihasa	Purihasa		22.745	86.193	7897	IN
+temple hills	Temple Hills		38.814	-76.946	7852	US
+obluch ye	Obluch’ye		49.016	131.054	7831	RU
+بيت يافا	Bayt Yāfā	بيت يافا	32.523	35.786	7788	JO
+boulemane	Boulemane		33.364	-4.729	7757	MA
+bargas	Bargas		39.941	-4.020	7731	ES
+palod	Palod		21.385	72.958	7698	IN
+templeton	Templeton		35.550	-120.706	7674	US
+puri	Puri		-7.695	15.654	7598	AO
+tiverton	Tiverton		41.626	-71.213	7557	US
+семибратово	Semibratovo	Семибратово	57.305	39.537	7511	RU
+rurka kalan	Rurka Kalān		31.123	75.700	7467	IN
+badja kunda	Badja Kunda		13.467	-14.050	7403	GM
+caccamo	Caccamo		37.934	13.668	7241	IT
+nova fatima	Nova Fátima		-23.432	-50.564	7225	BR
+ust barguzin	Ust’-Barguzin		53.411	109.031	7195	RU
+rybnaya sloboda	Rybnaya Sloboda		55.462	50.144	7190	RU
+new london	New London		44.393	-88.740	7172	US
+सबरम	Sabroom	सबरूम	23.002	91.724	7142	IN
+সবরম	Sabroom	সাব্রুম	23.002	91.724	7142	IN
+સબરમ	Sabroom	સબરૂમ	23.002	91.724	7142	IN
+సబరమ	Sabroom	సబ్రూమ్	23.002	91.724	7142	IN
+ಸಬರಮ	Sabroom	ಸಬ್ರೂಮ್	23.002	91.724	7142	IN
+cottesloe	Cottesloe		-31.994	115.758	7136	AU
+とみおか	Tomioka	とみおか	32.519	130.036	7114	JP
+זמר	Zemer	זמר	32.365	35.038	7094	IL
+veshkayma	Veshkayma		54.050	47.122	7087	RU
+ان ګیزام	In Guezzam	ان ګیزام	19.574	5.768	7045	DZ
+potam	Pótam		27.626	-110.418	7044	MX
+templeton	Templeton		42.556	-72.068	6918	US
+گلوگاه	Galūgāh	گلوگاه	36.310	52.626	6908	IR
+maxdorf	Maxdorf		49.488	8.292	6882	DE
+cottage grove	Cottage Grove		43.076	-89.200	6854	US
+dionisio	Dionísio		-19.841	-42.778	6847	BR
+bargersville	Bargersville		39.521	-86.168	6846	US
+paloor	Paloor		8.243	77.236	6818	IN
+manoel viana	Manoel Viana		-29.589	-55.483	6801	BR
+bargaal	Bargaal		11.286	51.077	6798	SO
+jansenville	Jansenville		-32.943	24.672	6723	ZA
+stadtroda	Stadtroda		50.857	11.727	6695	DE
+san cristobal nexquipayac	San Cristóbal Nexquipayac		19.581	-98.930	6661	MX
+kentfield	Kentfield		37.952	-122.557	6485	US
+palora	Palora		-1.701	-77.966	6472	EC
+ettelbruck	Ettelbruck		49.847	6.104	6364	LU
+طیس	Ţīs	طیس	25.357	60.621	6348	IR
+byron bay	Byron Bay		-28.650	153.612	6330	AU
+templer bestari	Templer Bestari		3.291	101.638	6300	MY
+دير يوسف	Dayr Yūsuf	دير يوسف	32.487	35.796	6223	JO
+betania do piaui	Betânia do Piauí		-8.148	-40.796	6220	BR
+donsol	Donsol		12.905	123.595	6198	PH
+stadtoldendorf	Stadtoldendorf		51.882	9.627	6082	DE
+سيلة الظهر	Sīlat az̧ Z̧ahr	سيلة الظهر	32.319	35.184	6079	PS
+barguzin	Barguzin		53.617	109.632	6052	RU
+palombara sabina	Palombara Sabina		42.069	12.767	6044	IT
+turinskaya sloboda	Turinskaya Sloboda		57.621	64.383	6023	RU
+кив кулатка	Staraya Kulatka	Кив Кулатка	52.729	47.621	6022	RU
+dugrek	Düğrek		37.206	28.410	5973	TR
+pavlovskaya sloboda	Pavlovskaya Sloboda		55.815	37.082	5937	RU
+cottenham	Cottenham		52.287	0.125	5903	GB
+templeuve en pevele	Templeuve-en-Pévèle		50.523	3.178	5901	FR
+كانی چوار	Chavār	كانی چَوار	33.695	46.298	5831	IR
+چوار	Chavār	چوار	33.695	46.298	5831	IR
+byron center	Byron Center		42.812	-85.723	5822	US
+sasciori	Săsciori		45.867	23.583	5822	RO
+анчокрак	Bessarabske	Анчокрак	46.188	29.146	5692	UA
+annezin	Annezin		50.532	2.618	5672	FR
+puerto palomas de villa	Puerto Palomas de Villa		31.778	-107.635	5659	MX
+dionysos	Diónysos		38.105	23.879	5651	GR
+annepe	Annépé		5.906	-3.770	5648	CI
+свердловскии	Sverdlovskiy	Свердловский	55.910	38.150	5636	RU
+sainte anne des monts	Sainte-Anne-des-Monts		49.124	-66.492	5602	CA
+tseri	Tséri		35.073	33.323	5498	CY
+orbottyan	Őrbottyán		47.687	19.282	5495	HU
+san dionisio ocotepec	San Dionisio Ocotepec		16.797	-96.396	5459	MX
+palo alto	Palo Alto		21.917	-101.963	5399	MX
+fatikrai	Fatikrāi		24.183	92.018	5371	IN
+donske	Donske		47.514	37.537	5362	UA
+julayjilah	Julayjilah		25.500	49.600	5359	SA
+newlands	Newlands		-33.978	18.448	5343	ZA
+byron	Byron		44.033	-92.645	5328	US
+pengkalan kundor	Pengkalan Kundor		6.078	100.360	5328	MY
+palo santo	Palo Santo		-25.565	-59.338	5324	AR
+sidi allal tazi	Sidi Allal Tazi		34.523	-6.322	5317	MA
+bolkow	Bolków		50.922	16.101	5304	PL
+donsohouo	Donsohouo		6.450	-5.696	5288	CI
+boulevard park	Boulevard Park		47.513	-122.317	5287	US
+stadtilm	Stadtilm		50.776	11.083	5265	DE
+palosco	Palosco		45.589	9.836	5233	IT
+viherlaakso	Viherlaakso		60.229	24.741	5206	FI
+sainte anne de bellevue	Sainte-Anne-de-Bellevue		45.406	-73.946	5197	CA
+aliveri	Alivéri		38.417	24.033	5184	GR
+troyitske	Troyitske		46.542	30.023	5178	UA
+көкпекті	Kokpekty	Көкпекті	48.750	82.400	5165	KZ
+bet arye	Bet Arye		32.033	35.050	5139	PS
+dos palos	Dos Palos		36.986	-120.627	5125	US
+byron	Byron		32.654	-83.760	5105	US
+molfsee	Molfsee		54.264	10.066	5086	DE
+baie sainte anne	Baie Sainte Anne		-4.320	55.753	5063	SC
+slobozia bradului	Slobozia Bradului		45.500	27.050	5060	RO
+slobozia	Slobozia		44.525	25.243	5045	RO
+ქვიშიანი	Tetritsqaro	ქვიშიანი	41.544	44.462	5041	GE
+josenii bargaului	Josenii Bârgăului		47.217	24.683	5006	RO
+tres palos	Tres Palos		16.830	-99.778	5001	MX
+hanychi	Hanychi		48.127	23.821	4986	UA
+le boulou	Le Boulou		42.524	2.833	4952	FR
+νεγριτα	Nigríta	Νεγρίτα	40.905	23.499	4947	GR
+vadi	Vadi		9.472	77.876	4937	IN
+boulder creek	Boulder Creek		37.126	-122.122	4923	US
+حنا	Ḩannā	حنّا	31.199	51.723	4922	IR
+santo nino	Santo Niño		17.886	121.569	4915	PH
+palos park	Palos Park		41.667	-87.830	4888	US
+kundam	Kundam		23.219	80.350	4856	IN
+betanzos	Betanzos		-19.553	-65.454	4847	BO
+palomar	Palomar		20.593	-103.461	4837	MX
+великии вурлук	Velykyi Burluk	Великий Вурлук	50.061	37.384	4821	UA
+demba kunda	Demba Kunda		13.250	-14.267	4817	GM
+palomares del rio	Palomares del Río		37.322	-6.059	4782	ES
+purificacion	Purificación		19.717	-104.605	4740	MX
+new lexington	New Lexington		39.714	-82.208	4727	US
+cottleville	Cottleville		38.746	-90.654	4723	US
+vadinsk	Vadinsk		53.692	43.057	4708	RU
+norena	Noreña		43.394	-5.707	4647	ES
+knevichi	Knevichi		43.402	132.187	4605	RU
+gueya	Guéya		6.554	-7.957	4587	CI
+boulay moselle	Boulay-Moselle		49.183	6.500	4583	FR
+askola	Askola		60.533	25.600	4515	FI
+stadtlauringen	Stadtlauringen		50.187	10.362	4496	DE
+campestre las palomas fraccionamiento	Campestre las Palomas [Fraccionamiento]		20.818	-103.452	4488	MX
+morro cabeca no tempo	Morro Cabeça no Tempo		-9.726	-43.909	4458	BR
+stadecken elsheim	Stadecken-Elsheim		49.912	8.125	4438	DE
+la paloma del espiritu santo	La Paloma del Espíritu Santo		-24.130	-54.614	4383	PY
+prundu bargaului	Prundu Bârgăului		47.220	24.741	4345	RO
+bargo	Bargo		-34.293	150.578	4335	AU
+tiha bargaului	Tiha Bârgăului		47.233	24.767	4332	RO
+temple	Temple		33.737	-85.032	4313	US
+sainte anne	Sainte-Anne		14.435	-60.881	4306	MQ
+donskoye	Donskoye		52.775	41.478	4305	RU
+kundl	Kundl		47.467	11.983	4297	AT
+east troy	East Troy		42.785	-88.405	4295	US
+tazian	Tāzīān		27.317	56.175	4263	IR
+novi troyany	Novi Troyany		45.943	28.859	4234	UA
+paganica tempera	Paganica-Tempera		42.357	13.471	4205	IT
+семилетка	Semiletka	Семилетка	55.360	54.615	4163	RU
+saint chely d apcher	Saint-Chély-d'Apcher		44.803	3.276	4160	FR
+slobozia mandra	Slobozia-Mândra		43.917	24.700	4159	RO
+tejupa	Tejupá		-23.343	-49.376	4127	BR
+cupra marittima	Cupra Marittima		43.019	13.862	4107	IT
+new lebanon	New Lebanon		39.745	-84.385	4001	US
+stadl traun	Stadl-Traun		48.080	13.861	4001	AT
+kunda	Kunda		59.483	26.533	3996	EE
+careva cuprija	Careva Ćuprija		44.266	18.430	3954	BA
+barge	Barge		44.728	7.323	3950	IT
+san dionisio	San Dionisio		12.760	-85.850	3910	NI
+zwettl stadt	Zwettl Stadt		48.607	15.167	3900	AT
+pena flores palo verde	Peña Flores (Palo Verde)		18.867	-98.968	3867	MX
+alquerias del nino perdido	Alquerías del Niño Perdido		39.895	-0.129	3866	ES
+sainte anne des lacs	Sainte-Anne-des-Lacs		45.854	-74.137	3862	CA
+donskoye	Donskoye		52.617	38.974	3860	RU
+cottonwood	Cottonwood		38.658	-121.971	3850	US
+ninotsminda	Ninotsminda		41.267	43.590	3844	GE
+浜頓別町	Hamatonbetsu	浜頓別町	45.133	142.383	3841	JP
+potamos	Potamós		39.624	19.878	3840	GR
+potala pastillo	Potala Pastillo		17.991	-66.497	3819	PR
+betania	Betania		5.746	-75.978	3800	CO
+la purificacion tepetitla	La Purificación Tepetitla		19.523	-98.815	3790	MX
+santo nino	Santo Niño		7.328	125.705	3787	PH
+palomares	Palomares		17.138	-95.062	3760	MX
+helmstadt bargen	Helmstadt-Bargen		49.314	8.997	3718	DE
+anneyron	Anneyron		45.272	4.886	3697	FR
+σοροβιτς	Amýntaio	Σόροβιτς	40.690	21.680	3671	GR
+santiago puriatzicuaro	Santiago Puriatzícuaro		19.883	-100.589	3660	MX
+byron	Byron		42.127	-89.256	3648	US
+cottage	Cottage		-20.063	57.636	3646	MU
+templeuve	Templeuve		50.644	3.280	3627	BE
+cupramontana	Cupramontana		43.450	13.113	3617	IT
+græsted	Græsted		56.066	12.285	3596	DK
+san antonio palopo	San Antonio Palopó		14.692	-91.116	3588	GT
+stadtsteinach	Stadtsteinach		50.164	11.503	3563	DE
+bouliac	Bouliac		44.819	-0.503	3558	FR
+zapotitlan de vadillo	Zapotitlán de Vadillo		19.549	-103.811	3530	MX
+fatima	Fátima		-10.759	-48.908	3520	BR
+templemars	Templemars		50.574	3.054	3513	FR
+colonia lealtad	Colonia Lealtad		17.963	-94.903	3507	MX
+les noes pres troyes	Les Noës-près-Troyes		48.304	4.046	3502	FR
+la paloma	La Paloma		-34.663	-54.165	3495	UY
+ninoy	Ninoy		15.860	120.248	3443	PH
+troy	Troy		35.358	-79.894	3427	US
+annen	Annen		53.057	6.719	3405	NL
+leoberto leal	Leoberto Leal		-27.507	-49.287	3330	BR
+la purisima	La Purísima		18.830	-97.573	3322	MX
+cottonwood	Cottonwood		40.386	-122.281	3316	US
+princess anne	Princess Anne		38.203	-75.692	3303	US
+veshchevo	Veshchevo		60.731	29.183	3300	RU
+ασσηρος	Ássiros	Άσσηρος	40.821	23.031	3290	GR
+palos	Palos		40.316	69.737	3288	TJ
+bouloc	Bouloc		43.782	1.405	3280	FR
+sadzhavka	Sadzhavka		48.567	24.800	3278	UA
+dion le mont	Dion-le-Mont		50.697	4.667	3277	BE
+texan de palomeque	Texan de Palomeque		20.938	-89.833	3264	MX
+slovenska lupca	Slovenská Ľupča		48.765	19.275	3260	SK
+barga	Barga		44.073	10.478	3255	IT
+donskoye	Donskoye		54.938	19.968	3212	RU
+fatis	Fatis		29.734	0.659	3209	DZ
+mbonouan	Mbonouan		5.552	-4.229	3209	CI
+rurka khurd	Rūrka Khurd		31.121	75.795	3194	IN
+igmaya an	Igmaya-an		10.550	123.221	3164	PH
+slobozia campineanca	Slobozia-Câmpineanca		45.700	27.133	3158	RO
+san dionisio del mar	San Dionisio del Mar		16.324	-94.758	3140	MX
+slobozia	Slobozia		46.849	26.533	3136	RO
+san dionisio	San Dionisio		11.271	123.096	3134	PH
+barger oosterveld	Barger-Oosterveld		52.770	6.958	3090	NL
+santo nino	Santo Niño		13.849	121.133	3054	PH
+slobozia conachi	Slobozia Conachi		45.583	27.783	3050	RO
+andorno cacciorna	Andorno Cacciorna		45.611	8.056	3024	IT
+bila tserkva	Bila Tserkva		47.950	23.896	3024	UA
+خالد اباد	Khāledābād	خالد آباد	33.701	51.988	3023	IR
+dunieres	Dunières		45.216	4.345	3016	FR
+kozłowo	Kozłowo		53.307	20.291	3000	PL
+жилетово	Zhiletovo	Жилетово	54.692	36.022	2998	RU
+rosieres pres troyes	Rosières-près-Troyes		48.262	4.074	2995	FR
+santo nino	Santo Niño		15.334	120.626	2966	PH
+troyebratskiy	Troyebratskiy		54.443	66.080	2951	KZ
+sloboda	Sloboda		51.198	33.607	2949	UA
+بيتين	Baytīn	بيتين	31.927	35.241	2948	PS
+santa catarina palopo	Santa Catarina Palopó		14.723	-91.134	2948	GT
+семиполки	Semypolky	Семиполки	50.726	30.934	2939	UA
+bargfeld stegen	Bargfeld-Stegen		53.768	10.188	2917	DE
+мала токмачка	Mala Tokmachka	Мала Токмачка	47.534	35.901	2912	UA
+малая токмачка	Mala Tokmachka	Малая Токмачка	47.534	35.901	2912	UA
+la paloma	La Paloma		26.046	-97.667	2903	US
+les lucs sur boulogne	Les Lucs-sur-Boulogne		46.844	-1.494	2892	FR
+ste anne	Ste. Anne		49.670	-96.650	2891	CA
+պանիկ	Panik	Պանիկ	40.664	43.971	2883	AM
+santo nino	Santo Niño		11.926	124.449	2864	PH
+saint molf	Saint-Molf		47.392	-2.426	2860	FR
+kent	Kent		41.725	-73.477	2858	US
+admannshagen bargeshagen	Admannshagen-Bargeshagen		54.130	11.999	2855	DE
+ganløse	Ganløse		55.791	12.264	2843	DK
+theale	Theale		51.437	-1.077	2833	GB
+низи	Nyzy	Низи	50.783	34.784	2819	UA
+ocotlan de betancourt	Ocotlán de Betancourt		19.798	-97.537	2806	MX
+slobozhanske	Slobozhanske		49.367	35.869	2800	UA
+les fins	Les Fins		47.078	6.630	2797	FR
+gussola	Gussola		45.012	10.349	2789	IT
+new leyte	New Leyte		7.500	125.750	2788	PH
+betania	Betania		20.581	-102.380	2782	MX
+annet sur marne	Annet-sur-Marne		48.927	2.720	2759	FR
+bouligny	Bouligny		49.292	5.742	2758	FR
+paloma creek south	Paloma Creek South		33.211	-96.936	2753	US
+mcgovern	McGovern		40.229	-80.216	2742	US
+sainte anne de sorel	Sainte-Anne-de-Sorel		46.052	-73.070	2731	CA
+tando mitha khan	Tando Mitha Khan		25.996	69.203	2723	PK
+la purisima	La Purísima		18.829	-97.794	2717	MX
+stadtlengsfeld	Stadtlengsfeld		50.783	10.129	2698	DE
+hinapalanan	Hinapalanan		8.640	124.873	2695	PH
+palo blanco	Palo Blanco		17.404	-99.466	2695	MX
+пятовскии	Pyatovskiy	Пятовский	54.689	36.056	2692	RU
+palomas	Palomas		22.481	-99.849	2676	MX
+purisima concepcion mayorazgo	Purísima Concepción Mayorazgo		19.694	-100.002	2676	MX
+bargeddie	Bargeddie		55.854	-4.078	2670	GB
+tejutla	Tejutla		15.123	-91.806	2653	GT
+troyel ga	Troyel’ga		57.464	56.536	2650	RU
+slobozia	Slobozia		43.850	25.900	2626	RO
+жилево	Zhilëvo	Жилево	55.014	38.011	2600	RU
+gussing	Güssing		47.059	16.324	2596	AT
+dunipace	Dunipace		56.027	-3.915	2580	GB
+tejupa	Tejupa		18.855	-98.541	2543	MX
+puricay	Puricay		6.686	124.070	2537	PH
+feluy	Feluy		50.563	4.251	2536	BE
+vizal santo nino	Vizal Santo Niño		15.029	120.905	2529	PH
+dogtown	Dogtown		38.214	-121.089	2506	US
+paloma creek	Paloma Creek		33.225	-96.937	2501	US
+fort kent	Fort Kent		47.259	-68.589	2488	US
+new lisbon	New Lisbon		43.879	-90.165	2486	US
+poplar cotton center	Poplar-Cotton Center		36.056	-119.149	2470	US
+new llano	New Llano		31.115	-93.272	2468	US
+longueil annel	Longueil-Annel		49.469	2.865	2453	FR
+fushe arrez	Fushë-Arrëz		42.062	20.017	2438	AL
+santiago de puringla	Santiago de Puringla		14.358	-87.904	2433	HN
+خانه برق جديد	Khāneh-ye Barq-e Mojarlū	خانه برق جديد	37.305	46.021	2426	IR
+palo alto	Palo Alto		20.541	-100.221	2399	MX
+santo nino	Santo Niño		15.237	120.712	2390	PH
+palombaio	Palombaio		41.070	16.610	2386	IT
+new london	New London		41.085	-82.400	2381	US
+byron	Byron		43.080	-78.064	2369	US
+santiago temple	Santiago Temple		-31.386	-63.420	2358	AR
+fornaci di barga	Fornaci di Barga		44.049	10.471	2357	IT
+mismaloya fraccionamiento pedregal de santa martha	Mismaloya (Fraccionamiento Pedregal de Santa Martha)		20.607	-103.171	2356	MX
+sainte anne d auray	Sainte-Anne-d'Auray		47.704	-2.954	2347	FR
+kentwood	Kentwood		30.938	-90.509	2340	US
+slobozia moara	Slobozia Moara		44.600	25.717	2340	RO
+santa nino	Santa Nino		10.689	123.788	2339	PH
+cotton tree	Cotton Tree		17.274	-88.714	2338	BZ
+slobidka	Slobidka		47.884	29.344	2336	UA
+evilard	Evilard		47.150	7.239	2328	CH
+palomas	Palomas		18.014	-66.873	2321	PR
+troyitske	Troyitske		47.639	30.290	2314	UA
+puente jula	Puente Jula		19.201	-96.349	2306	MX
+purisima de arista	Purísima de Arista		21.312	-99.512	2304	MX
+توره	Tūreh	توره	34.045	49.288	2302	IR
+betania	Betania		16.606	-92.522	2274	MX
+tool	Tool		32.268	-96.170	2268	US
+rimforsa	Rimforsa		58.136	15.687	2259	SE
+dyaplean	Dyapléan		7.135	-7.395	2254	CI
+santo nino	Santo Niño		13.702	121.095	2247	PH
+stari troyany	Stari Troyany		45.673	29.179	2225	UA
+new lagao	New Lagao		6.702	124.641	2223	PH
+boulieu les annonay	Boulieu-lès-Annonay		45.271	4.666	2222	FR
+vianden	Vianden		49.935	6.209	2203	LU
+новы свержань	Novy Svyerzhan’	Новы Свержань	53.454	26.730	2200	BY
+новыи свержень	Novy Svyerzhan’	Новый Свержень	53.454	26.730	2200	BY
+annequin	Annequin		50.505	2.720	2198	FR
+lanmeur	Lanmeur		48.647	-3.716	2195	FR
+sascut sat	Sascut-Sat		46.187	27.069	2178	RO
+orbost	Orbost		-37.696	148.457	2164	AU
+santo nino aguanaval	Santo Niño Aguanaval		25.431	-103.279	2164	MX
+akumal	Akumal		20.397	-87.314	2154	MX
+insjon	Insjön		64.400	17.483	2150	SE
+palomoc	Palomoc		7.915	122.583	2147	PH
+bouloupari	Bouloupari		-21.862	166.051	2146	NC
+lanmeur	Lanmeur		47.833	-3.717	2145	FR
+insjon	Insjön		60.677	15.095	2141	SE
+bargstedt	Bargstedt		53.459	9.444	2117	DE
+les forges	Les Forges		48.177	6.388	2113	FR
+dioni	Dióni		38.023	23.933	2111	GR
+van stadensrus	Van Stadensrus		-29.987	27.016	2090	ZA
+sainte anne sur brivet	Sainte-Anne-sur-Brivet		47.461	-2.004	2086	FR
+temploux	Temploux		50.486	4.755	2080	BE
+slobozia ciorasti	Slobozia-Ciorăşti		45.617	27.200	2077	RO
+sainte anne de sabrevois	Sainte-Anne-de-Sabrevois		45.207	-73.230	2074	CA
+seis de octubre santo nino	Seis de Octubre (Santo Niño)		25.764	-103.239	2053	MX
+santo nino	Santo Niño		13.104	123.968	2040	PH
+janschwalde	Jänschwalde		51.861	14.498	2031	DE
+sainte anne de la perade	Sainte-Anne-de-la-Pérade		46.583	-72.199	2031	CA
+bouloire	Bouloire		47.974	0.548	2029	FR
+palos amarillos palos amarillos yebucivi	Palos Amarillos (Palos Amarillos Yebuciví)		19.539	-99.917	2017	MX
+santo nino	Santo Niño		11.063	124.562	2012	PH
+ganle	Ganlé		7.666	-7.510	2010	CI
+saschiz	Saschiz		46.183	24.967	2009	RO
+еиское укрепление	Yeyskoye Ukrepleniye	Ейское Укрепление	46.707	38.613	2000	RU
+donske	Donske		45.045	34.214	1997	UA
+baro kunda	Baro Kunda		13.483	-15.267	1991	GM
+разумовка	Rozumivka	Разумовка	47.754	35.139	1989	UA
+puriton	Puriton		51.169	-2.972	1968	GB
+cottonport	Cottonport		30.984	-92.053	1953	US
+стари жедник	Stari Žednik	Стари Жедник	45.949	19.630	1947	RS
+старии жедник	Stari Žednik	Старий Жедник	45.949	19.630	1947	RS
+templemore	Templemore		52.795	-7.834	1939	IE
+mithymna	Míthymna		39.368	26.176	1933	GR
+purisima del progreso	Purísima del Progreso		20.793	-101.330	1932	MX
+no kunda	No Kunda		13.567	-15.833	1913	GM
+templeton	Templeton		-43.550	172.467	1910	NZ
+boulenouar	Boulenouar		21.290	-16.524	1901	MR
+viane	Viane		50.742	3.925	1892	BE
+kent acres	Kent Acres		39.132	-75.525	1890	US
+zoziv	Zoziv		49.316	29.012	1883	UA
+new london	New London		40.927	-91.400	1882	US
+temple	Temple		40.409	-75.922	1877	US
+mukim tioman	Mukim Tioman		2.783	104.170	1874	MY
+boulange	Boulange		49.382	5.950	1844	FR
+new line	New Line		-24.639	31.005	1843	ZA
+troy	Troy		31.207	-97.303	1843	US
+dionkro	Dionkro		7.786	-3.986	1836	CI
+smoke rise	Smoke Rise		33.892	-86.820	1825	US
+fingolo	Fingolo		8.888	-6.746	1818	CI
+degbezere	Degbézéré		6.989	-5.656	1817	CI
+kent	Kent		8.333	-13.067	1804	SL
+viana de cega	Viana de Cega		41.529	-4.752	1794	ES
+bargagli	Bargagli		44.447	9.094	1781	IT
+кожанка	Kozhanka	Кожанка	49.972	29.764	1778	UA
+slobozia	Slobozia		46.475	27.311	1774	RO
+purisima	Purísima		25.679	-103.321	1771	MX
+palomas	Palomas		18.232	-66.256	1742	PR
+mijlocenii bargaului	Mijlocenii Bârgăului		47.216	24.689	1736	RO
+stadt wehlen	Stadt Wehlen		50.958	14.031	1733	DE
+horny vadicov	Horný Vadičov		49.275	18.894	1729	SK
+stadtprozelten	Stadtprozelten		49.785	9.412	1702	DE
+кожан городок	Kazhan-Haradok	Кожан-Городок	52.207	27.009	1700	BY
+ქვიშხეთი	Kvishkheti	ქვიშხეთი	41.968	43.502	1699	GE
+kentland	Kentland		40.770	-87.445	1698	US
+le temple de bretagne	Le Temple-de-Bretagne		47.329	-1.791	1665	FR
+boulogne sur gesse	Boulogne-sur-Gesse		43.288	0.648	1662	FR
+palotas	Palotás		47.795	19.596	1662	HU
+port byron	Port Byron		41.606	-90.335	1649	US
+palos blancos	Palos Blancos		17.557	-101.331	1644	MX
+fingal bay	Fingal Bay		-32.750	152.171	1636	AU
+fryeburg	Fryeburg		44.016	-70.981	1631	US
+templepatrick	Templepatrick		54.683	-6.083	1627	GB
+south dos palos	South Dos Palos		36.964	-120.653	1620	US
+stadtkyll	Stadtkyll		50.350	6.533	1600	DE
+corsanico bargecchia	Corsanico-Bargecchia		43.908	10.306	1595	IT
+la capelle les boulogne	La Capelle-lès-Boulogne		50.733	1.701	1591	FR
+семигорскии	Semigorskiy	Семигорский	44.884	37.606	1589	RU
+boulbon	Boulbon		43.862	4.694	1587	FR
+viani	Vianí		4.874	-74.562	1586	CO
+kozatska sloboda	Kozatska Sloboda		47.119	33.856	1583	UA
+семисотка	Semisotka	Семисотка	45.247	35.565	1583	UA
+mithra	Mithra		31.118	75.652	1579	IN
+راهدار	Rāhdār	راهدار	29.336	51.264	1574	IR
+smokey point	Smokey Point		48.152	-122.183	1572	US
+nova sloboda	Nova Sloboda		51.375	34.129	1568	UA
+la paloma	La Paloma		-32.727	-55.583	1567	UY
+свердлове	Ivanove	Свердлове	46.677	30.885	1560	UA
+templecombe	Templecombe		50.999	-2.416	1560	GB
+creney pres troyes	Creney-près-Troyes		48.333	4.133	1551	FR
+palomas	Palomas		17.655	-92.478	1544	MX
+sant anna arresi	Sant'Anna Arresi		39.006	8.642	1543	IT
+esquipulas palo gordo	Esquipulas Palo Gordo		14.941	-91.826	1533	GT
+bouleu	Bouleu		7.185	-8.144	1529	CI
+troyitske	Troyitske		47.335	31.738	1518	UA
+saint jans cappel	Saint-Jans-Cappel		50.764	2.722	1513	FR
+семиозерье	Semiozerje	Семиозерье	60.320	29.297	1506	RU
+auas	Auas		15.483	-84.333	1505	HN
+susenii bargaului	Susenii Bârgăului		47.223	24.707	1496	RO
+семикозовка	Semykozivka	Семикозовка	49.241	39.571	1492	UA
+семикозівка	Semykozivka	Семикозівка	49.241	39.571	1492	UA
+villa de los ninos	Villa de los Niños		20.407	-103.542	1490	MX
+purisima de cubos la purisima	Purísima de Cubos (La Purísima)		20.600	-100.118	1476	MX
+etten	Etten		51.917	6.336	1470	NL
+ماوت	Mawet	ماوت	35.901	45.414	1464	IQ
+troy	Troy		40.915	-78.216	1454	US
+saint viance	Saint-Viance		45.218	1.453	1453	FR
+bargeh	Bargeh		36.800	53.213	1447	IR
+donso	Donsö		57.600	11.799	1446	SE
+annetta	Annetta		32.709	-97.676	1442	US
+temple view	Temple View		-37.821	175.226	1440	NZ
+sohland am rotstein	Sohland am Rotstein		51.116	14.784	1433	DE
+villers le temple	Villers-le-Temple		50.509	5.371	1431	BE
+south temple	South Temple		40.400	-75.922	1424	US
+свердлове	Kholodne	Свердлове	48.030	38.064	1423	UA
+свердлово	Kholodne	Свердлово	48.030	38.064	1423	UA
+sloboda	Sloboda		48.278	26.197	1423	UA
+boulleret	Boulleret		47.424	2.873	1420	FR
+gueyeguhe	Guéyéguhé		6.605	-6.852	1420	CI
+yomya	Yomya		7.817	-2.933	1419	CI
+rots	Rots		49.212	-0.473	1417	FR
+new london	New London		43.414	-71.985	1415	US
+palo mulato	Palo Mulato		18.021	-93.776	1415	MX
+welberg	Welberg		51.577	4.331	1410	NL
+palo alto	Palo Alto		20.867	-100.401	1402	MX
+anneberg	Anneberg		60.242	18.417	1398	SE
+gueydan	Gueydan		30.026	-92.508	1396	US
+vian	Vian		35.498	-94.970	1396	US
+temple	Temple		42.818	-71.851	1381	US
+palo gacho	Palo Gacho		19.391	-96.636	1378	MX
+palos verdes	Palos Verdes		25.379	-108.458	1377	MX
+slobozia	Slobozia		47.058	27.414	1376	RO
+stadensen	Stadensen		52.876	10.556	1374	DE
+tyelivogo	Tyélivogo		9.522	-5.733	1372	CI
+cottage city	Cottage City		38.938	-76.948	1370	US
+icmeler	İçmeler		40.846	29.309	1367	TR
+boult sur suippe	Boult-sur-Suippe		49.371	4.146	1366	FR
+st adolphe	St. Adolphe		49.674	-97.111	1362	CA
+bouleurs	Bouleurs		48.882	2.907	1358	FR
+تازة كند خوشة مهر	Tāzeh Kand-e Khūsheh Mehr	تازة كند خوشة مهر	37.294	46.098	1358	IR
+koffie kpri	Koffié-Kpri		7.579	-3.862	1352	CI
+udhailiyah	Udhailiyah		25.141	49.300	1350	SA
+annesse et beaulieu	Annesse-et-Beaulieu		45.164	0.572	1349	FR
+lazaro cardenas la purisima	Lázaro Cárdenas (La Purísima)		19.870	-101.023	1348	MX
+si kunda	Si Kunda		13.433	-15.567	1344	GM
+troyitsko safonove	Troyitsko-Safonove		47.676	32.866	1335	UA
+new london	New London		45.301	-94.944	1328	US
+arre	Arre		45.217	11.929	1327	IT
+cottingham	Cottingham		52.502	-0.755	1320	GB
+baie ste anne	Baie Ste. Anne		47.052	-64.954	1319	CA
+troy	Troy		36.339	-89.164	1318	US
+bargemon	Bargemon		43.619	6.550	1316	FR
+sara kunda	Sara Kunda		13.533	-15.417	1316	GM
+slobodnica	Slobodnica		45.162	17.933	1314	HR
+gueyede	Guéyédé		6.554	-8.543	1313	CI
+templiner vorstadt	Templiner Vorstadt		52.385	13.045	1307	DE
+annekrou	Annékrou		6.751	-4.111	1306	CI
+sun kunda	Sun Kunda		13.383	-13.850	1306	GM
+daba kunda	Daba Kunda		13.317	-14.300	1302	GM
+асвея	Asvieja	Асвея	56.015	28.110	1300	BY
+palo seco el gato	Palo Seco (El Gato)		22.354	-100.192	1291	MX
+mexpan	Mexpan		21.035	-104.412	1282	MX
+queen anne	Queen Anne		38.899	-76.678	1280	US
+vianne	Vianne		44.197	0.321	1280	FR
+byron	Byron		37.867	-121.638	1277	US
+boulevard gardens	Boulevard Gardens		26.123	-80.180	1274	US
+potamia	Potamiá		40.716	24.729	1274	GR
+palo cedro	Palo Cedro		40.564	-122.239	1269	US
+troy	Troy		41.786	-76.788	1269	US
+la chapelle janson	La Chapelle-Janson		48.348	-1.102	1268	FR
+casar de palomero	Casar de Palomero		40.295	-6.257	1267	ES
+slobozhanske	Slobozhanske		49.597	35.686	1266	UA
+cottonwood	Cottonwood		31.049	-85.305	1264	US
+stadelhofen	Stadelhofen		50.003	11.198	1264	DE
+saint anne	Saint Anne		41.025	-87.714	1257	US
+stadl hausruck	Stadl-Hausruck		48.083	13.852	1244	AT
+port byron	Port Byron		43.035	-76.624	1243	US
+abu fatira	Abu Fatira		29.197	48.103	1240	KW
+palo bendito	Palo Bendito		20.456	-98.499	1239	MX
+savvinskaya sloboda	Savvinskaya Sloboda		55.723	36.803	1239	RU
+annelund	Annelund		57.988	13.075	1226	SE
+kenton	Kenton		36.202	-89.012	1224	US
+troy	Troy		42.824	-72.181	1221	US
+ellignies sainte anne	Ellignies-Sainte-Anne		50.562	3.673	1220	BE
+wikon	Wikon		47.263	7.968	1218	CH
+la purisima	La Purísima		20.514	-100.672	1215	MX
+cottonwood	Cottonwood		44.609	-95.674	1212	US
+caccuri	Caccuri		39.226	16.778	1211	IT
+oliveira de fatima	Oliveira de Fátima		-10.708	-48.907	1211	BR
+boulder	Boulder		46.237	-112.121	1207	US
+laihia	Laihia		61.086	28.323	1204	FI
+purisima de covarrubias	Purísima de Covarrubias		20.619	-101.483	1202	MX
+brzoza stadnicka	Brzóza Stadnicka		50.200	22.282	1200	PL
+lavault sainte anne	Lavault-Sainte-Anne		46.310	2.600	1200	FR
+sint jansklooster	Sint Jansklooster		52.678	6.006	1190	NL
+ouyen	Ouyen		-35.071	142.320	1185	AU
+ettelgem	Ettelgem		51.180	3.029	1181	BE
+kentstown	Kentstown		53.628	-6.527	1179	IE
+slobozhanske	Slobozhanske		50.184	36.424	1173	UA
+straßburg stadt	Straßburg-Stadt		46.894	14.329	1173	AT
+palo colorado	Palo Colorado		21.008	-100.730	1172	MX
+zemo barghebi	Zemo-Barghebi		42.567	41.654	1159	GE
+cottonwood shores	Cottonwood Shores		30.556	-98.324	1158	US
+mevo betar	Mevo Betar		31.722	35.107	1153	IL
+palo seco	Palo Seco		18.007	-65.937	1152	PR
+pofoun	Pofoun		10.388	-5.709	1149	CI
+bet arif	Bet ‘Arif		31.996	34.934	1137	IL
+arkhanhelska sloboda	Arkhanhelska Sloboda		46.636	33.705	1136	UA
+slobozia	Slobozia		47.477	26.890	1136	RO
+betania	Betania		18.280	-93.321	1125	MX
+sloboda komarivtsi	Sloboda-Komarivtsi		48.228	25.628	1120	UA
+viano	Viano		44.545	10.624	1117	IT
+اراسنج جديد	Ārāsanj-e Pā’īn	آراسنج جديد	35.711	50.079	1117	IR
+zapote de palomas	Zapote de Palomas		20.584	-101.115	1108	MX
+les fourgs	Les Fourgs		46.835	6.400	1105	FR
+bubnivska slobidka	Bubnivska Slobidka		49.703	31.710	1103	UA
+kent city	Kent City		43.220	-85.751	1102	US
+mesa del huracan	Mesa del Huracán		29.668	-108.251	1102	MX
+potau	Potău		47.757	23.121	1098	RO
+joudreville	Joudreville		49.291	5.779	1095	FR
+julatten	Julatten		-16.607	145.341	1095	AU
+bargano	Bargano		45.240	9.447	1087	IT
+λειανοκλαδι	Lianokládhion	Λειανοκλάδι	38.917	22.303	1085	GR
+villeneuve les bouloc	Villeneuve-lès-Bouloc		43.769	1.426	1083	FR
+don samuel	Don Samuel		18.360	-90.857	1081	MX
+jans	Jans		47.621	-1.614	1081	FR
+kobzartsi	Kobzartsi		47.144	32.766	1081	UA
+palos altos	Palos Altos		20.872	-103.153	1080	MX
+palo blanco	Palo Blanco		-27.335	-67.755	1077	AR
+san isidro palotal	San Isidro Palotal		18.944	-96.966	1077	MX
+bet alfa	Bet Alfa		32.516	35.431	1075	IL
+cottesmore	Cottesmore		52.714	-0.663	1067	GB
+smoky lake	Smoky Lake		54.117	-112.469	1063	CA
+ააცი	Aats’i	ააცი	43.136	40.732	1061	GE
+ninos heroes	Niños Héroes		17.435	-94.500	1061	MX
+margineni slobozia	Mărgineni Slobozia		44.531	24.557	1058	RO
+stadum	Stadum		54.733	9.050	1058	DE
+rahal	Rahāl		38.479	44.875	1056	IR
+bouldercombe	Bouldercombe		-23.571	150.470	1054	AU
+малии кобелячок	Malyi Kobeliachok	Малий Кобелячок	49.344	34.218	1054	UA
+palo	Palo		42.066	-91.795	1053	US
+cabo de palos	Cabo de Palos		37.633	-0.692	1052	ES
+santa fe de la purisima	Santa Fe de la Purísima		20.496	-100.893	1030	MX
+achada fatima	Achada Fatima		15.139	-23.535	1022	CV
+palouse	Palouse		46.910	-117.076	1022	US
+kentri	Kentrí		35.033	25.753	1021	GR
+kozłow	Kozłów		50.484	20.025	1021	PL
+villa tejupam de la union	Villa Tejúpam de la Unión		17.663	-97.471	1020	MX
+askos	Askós		40.749	23.388	1014	GR
+enlow	Enlow		40.454	-80.233	1013	US
+la purisima	La Purísima		20.701	-103.032	1013	MX
+colonia palo prieto chipitongo	Colonia Palo Prieto (Chipitongo)		18.704	-99.113	1012	MX
+bargauani	Bârgăuani		46.983	26.633	1009	RO
+palo alto	Palo Alto		40.687	-76.172	1009	US
+kruzlov	Kružlov		49.309	21.134	1008	SK
+san dionisio ocotlan	San Dionisio Ocotlán		16.747	-96.680	1007	MX
+kenton	Kenton		50.640	-3.472	1005	GB
+troy	Troy		44.665	-69.241	1001	US
+troy	Troy		39.783	-95.090	988	US
+new london	New London		39.585	-91.401	969	US
+pelkosenniemi	Pelkosenniemi		67.111	27.511	922	FI
+palomares del campo	Palomares del Campo		39.947	-2.598	917	ES
+nowy duninow	Nowy Duninów		52.583	19.480	873	PL
+cottonwood falls	Cottonwood Falls		38.372	-96.543	872	US
+smokvica	Smokvica		42.931	16.896	868	HR
+tivenys	Tivenys		40.908	0.512	868	ES
+barghe	Barghe		45.678	10.408	867	IT
+palomeque	Palomeque		40.120	-3.964	835	ES
+san melchor betaza	San Melchor Betaza		17.253	-96.154	794	MX
+sasca montana	Sasca Montană		44.885	21.709	787	RO
+stadtbredimus	Stadtbredimus		49.563	6.364	749	LU
+palomas	Palomas		38.693	-6.135	731	ES
+stadtschlaining	Stadtschlaining		47.322	16.274	709	AT
+newland	Newland		36.087	-81.927	686	US
+templeton	Templeton		51.772	-4.738	627	GB
+καλπακι	Kalpáki	Καλπάκι	39.888	20.624	625	GR
+roby	Roby		32.745	-100.378	621	US
+tempsford	Tempsford		52.171	-0.296	590	GB
+arredondo	Arredondo		43.273	-3.600	572	ES
+druogno	Druogno		46.134	8.433	568	IT
+palombaro	Palombaro		42.123	14.230	549	IT
+palomero	Palomero		40.247	-6.277	503	ES
+neustift bei gussing	Neustift bei Güssing		47.025	16.260	432	AT
+oberwolz stadt	Oberwölz Stadt		47.201	14.283	420	AT
+stadl an der mur	Stadl an der Mur		47.083	13.967	410	AT
+boulaide	Boulaide		49.888	5.816	396	LU
+cotton ground	Cotton Ground		17.167	-62.617	381	KN
+bargota	Bargota		42.560	-2.311	377	ES
+vadillo de la guarena	Vadillo de la Guareña		41.282	-5.353	351	ES
+liedena	Liédena		42.619	-1.276	341	ES
+palo pinto	Palo Pinto		32.767	-98.299	333	US
+noresund	Noresund		60.180	9.624	330	NO
+viandar de la vera	Viandar de la Vera		40.122	-5.536	306	ES
+new kent	New Kent		37.518	-76.979	239	US
+palomonte	Palomonte		40.663	15.292	230	IT
+ejulve	Ejulve		40.776	-0.553	229	ES
+palomar de arroyos	Palomar de Arroyos		40.779	-0.751	218	ES
+sotillo de las palomas	Sotillo de las Palomas		40.104	-4.827	215	ES
+cottanello	Cottanello		42.408	12.686	154	IT
+vadillo	Vadillo		41.791	-3.008	136	ES
+osteria dei cacciatori stella	Osteria dei Cacciatori-Stella		44.430	8.471	122	IT
+vadillo de la sierra	Vadillo de la Sierra		40.606	-5.125	119	ES
+viana de duero	Viana de Duero		41.534	-2.461	73	ES
+viana de jadraque	Viana de Jadraque		41.026	-2.770	42	ES
+palo	Palo		42.323	0.244	29	ES

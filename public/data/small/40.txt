@@ -1,0 +1,880 @@
+ATWN-SMALL	1	64
+николаев	Mykolayiv	Николаев	49.526	23.978	14498	UA
+fucecchio	Fucecchio		43.733	10.797	14479	IT
+eustaquio lopez	Eustaquio Lopez		10.819	123.041	14408	PH
+новая ляля	Novaya Lyalya	Новая Ляля	59.052	60.593	14246	RU
+николаевка	Mykolaivka	Николаевка	48.862	37.768	14210	UA
+금산로동자구	Pukchin-rodongjagu	금산로동자구	40.202	125.748	14129	KP
+მახარაძე	Ozurgeti	მახარაძე	41.923	42.005	13935	GE
+al hayathim	Al Hayāthim		24.166	47.238	13893	SA
+solap	Solap		22.128	88.159	13751	IN
+wixom	Wixom		42.525	-83.536	13746	US
+сомово	Somovo	Сомово	51.742	39.366	13729	RU
+turpanyuzi	Turpanyüzi		43.999	81.479	13565	CN
+слобожанское	Slobozhanske	Слобожанское	48.532	35.071	13556	UA
+слобожанське	Slobozhanske	Слобожанське	48.532	35.071	13556	UA
+нова адэса	Nova Odesa	Нова Адэса	47.313	31.770	13547	UA
+нова одеса	Nova Odesa	Нова Одеса	47.313	31.770	13547	UA
+новая одесса	Nova Odesa	Новая Одесса	47.313	31.770	13547	UA
+फरखनगर	Farrukhnagar	फारुखनगर	28.447	76.824	13513	IN
+ফরখনগর	Farrukhnagar	ফারুখনগর	28.447	76.824	13513	IN
+solana beach	Solana Beach		32.991	-117.271	13449	US
+solaro	Solaro		44.880	9.173	13409	IT
+святои николе	Sveti Nikole	Святой Николе	41.870	21.953	13292	MK
+ceres	Ceres		-29.881	-61.945	13063	AR
+birbhaddar	Birbhaddar		30.071	78.282	13058	IN
+cerea	Cerea		45.189	11.217	12869	IT
+basmenj	Bāsmenj		37.996	46.475	12692	IR
+hayashima	Hayashima		34.604	133.829	12671	JP
+hornsey	Hornsey		51.588	-0.122	12659	GB
+half moon bay	Half Moon Bay		37.464	-122.429	12657	US
+darling	Darling		-33.378	18.379	12484	ZA
+camlıdere	Çamlıdere		40.490	32.475	12484	TR
+белоярская слобода	Beloyarskiy	Белоярская Слобода	56.757	61.416	12438	RU
+волоконовка	Volokonovka	Волоконовка	50.485	37.861	12413	RU
+perdigao	Perdigão		-19.953	-45.084	12268	BR
+solaro	Solaro		45.614	9.083	12105	IT
+волосово	Volosovo	Волосово	59.445	29.489	12096	RU
+el bordo	El Bordo		2.117	-76.982	12072	CO
+توکزار	Tukzār	توکزار	35.948	66.421	12021	AF
+bathurst	Bathurst		47.618	-65.651	11897	CA
+zhdanivka	Zhdanivka		48.153	38.257	11867	UA
+нижнее казанище	Nizhneye Kazanishche	Нижнее Казанище	42.764	47.160	11765	RU
+puerto armuelles	Puerto Armuelles		8.278	-82.862	11743	PA
+万朝乡	Wanchao	万朝乡	30.192	108.147	11718	CN
+زرج	Zārach	زَرِج	31.991	54.232	11691	IR
+sao sebastiao do uatuma	São Sebastião do Uatumã		-2.565	-57.873	11670	BR
+zawitah	Zāwītah		36.905	43.145	11537	IQ
+carnot moon	Carnot-Moon		40.519	-80.217	11372	US
+yazoo city	Yazoo City		32.855	-90.406	11245	US
+казарман	Kazarman	Казарман	41.405	74.028	11191	KG
+دار البي	Enfidha	دار البي	36.135	10.381	11138	TN
+dobbs ferry	Dobbs Ferry		41.015	-73.873	11131	US
+pires ferreira	Pires Ferreira		-4.247	-40.645	11001	BR
+little ferry	Little Ferry		40.853	-74.042	10963	US
+кувшиново	Kuvshinovo	Кувшиново	57.029	34.179	10960	RU
+володарск	Volodarsk	Володарск	56.225	43.176	10862	RU
+шолаккорган	Sholakkorgan	Шолаккорган	43.765	69.179	10836	KZ
+шолаққорған	Sholakkorgan	Шолаққорған	43.765	69.179	10836	KZ
+barbosa ferraz	Barbosa Ferraz		-24.030	-52.012	10795	BR
+казанская	Kazanskaya	Казанская	45.411	40.436	10794	RU
+новая игирма	Novaya Igirma	Новая Игирма	57.133	103.911	10681	RU
+νεο ψυχικο	Néo Psychikó	Νέο Ψυχικό	38.006	23.784	10671	GR
+ляховичи	Lyakhovichi	Ляховичи	53.039	26.263	10473	BY
+нова вадалага	Nova Vodolaha	Нова Вадалага	49.719	35.860	10455	UA
+нова водолага	Nova Vodolaha	Нова Водолага	49.719	35.860	10455	UA
+новая водолага	Nova Vodolaha	Новая Водолага	49.719	35.860	10455	UA
+solano	Solano		0.699	-75.254	10331	CO
+стромынь	Noginsk-9	Стромынь	56.067	38.500	10000	RU
+воложин	Volozhin	Воложин	54.089	26.527	9840	BY
+ferryhill	Ferryhill		54.683	-1.550	9805	GB
+basma	Basma		32.529	35.101	9779	IL
+ноугарадскэ	Nyu-York	Ноўгарадскэ	48.330	37.841	9735	UA
+عرابة	‘Arrābah	عرابة	32.405	35.202	9703	PS
+новая ладога	Novaya Ladoga	Новая Ладога	60.102	32.302	9680	RU
+новасямеикіна	Novosemeykino	Новасямейкіна	53.371	50.354	9646	RU
+omutinskoye	Omutinskoye		56.468	67.642	9595	RU
+ferros	Ferros		-19.232	-43.023	9590	BR
+mwatate	Mwatate		-3.505	38.377	9572	KE
+pluderhausen	Plüderhausen		48.799	9.596	9559	DE
+зеньков	Zinkiv	Зеньков	50.210	34.360	9514	UA
+володарскии	Volodarskiy	Володарский	46.404	48.539	9509	RU
+கரஃஹட	Gharghoda	காரஃஹோடா	22.174	83.352	9455	IN
+neuville en ferrain	Neuville-en-Ferrain		50.748	3.157	9428	FR
+bahia solano	Bahía Solano		6.226	-77.404	9400	CO
+north bath	North Bath		43.935	-69.816	9363	US
+слобода	Sloboda	Слобода	49.373	32.157	9333	UA
+цесарская слобода	Sloboda	Цесарская Слобода	49.373	32.157	9333	UA
+цесарська слобода	Sloboda	Цесарська Слобода	49.373	32.157	9333	UA
+червона слобода	Sloboda	Червона Слобода	49.373	32.157	9333	UA
+червоная слобода	Sloboda	Червоная Слобода	49.373	32.157	9333	UA
+володимирець	Volodymyrets	Володимирець	51.419	26.144	9315	UA
+pamel	Pamel		50.845	4.071	9241	BE
+nittendorf	Nittendorf		49.025	11.961	9226	DE
+gavirate	Gavirate		45.837	8.726	9206	IT
+bordighera	Bordighera		43.781	7.665	9016	IT
+москаленки	Moskalënki	Москаленки	54.938	71.936	8974	RU
+gurabo	Gurabo		18.254	-65.973	8973	PR
+hornu	Hornu		50.433	3.827	8793	BE
+hornby	Hornby		-43.550	172.533	8790	NZ
+ferrandina	Ferrandina		40.501	16.453	8718	IT
+san gavino monreale	San Gavino Monreale		39.550	8.791	8647	IT
+naguilian	Naguilian		17.023	121.837	8560	PH
+никольск	Nikol’sk	Никольск	59.535	45.457	8487	RU
+nittenau	Nittenau		49.194	12.267	8478	DE
+hornsea	Hornsea		53.910	-0.168	8432	GB
+basmakcı	Başmakçı		37.897	30.012	8415	TR
+миньяр	Min’yar	Миньяр	55.073	57.555	8364	RU
+half moon	Half Moon		34.826	-77.459	8352	US
+hornell	Hornell		42.328	-77.661	8336	US
+bath	Bath		43.911	-69.821	8305	US
+دیزج دیز	Dīzaj Dīz	دیزج دیز	38.462	45.024	8282	IR
+darley	Darley		-37.658	144.443	8281	AU
+isnapuram	Isnapuram		17.542	78.199	8276	IN
+basmat tab un	Basmat Ṭab‘ūn		32.739	35.157	8268	IL
+кулунду	Kulundu	Кулунду	40.106	69.641	8250	KG
+ceret	Ceret		42.485	2.748	8171	FR
+20 solagii istiklolijati tocikiston	20-solagii Istiḳlolijati Toçikiston		37.547	68.461	8000	TJ
+ferreiros	Ferreiros		41.350	-8.550	7870	PT
+володарское	Mykilske	Володарское	47.205	37.321	7801	UA
+володарське	Mykilske	Володарське	47.205	37.321	7801	UA
+никольское	Mykilske	Никольское	47.205	37.321	7801	UA
+benjamin aceval	Benjamín Aceval		-24.997	-57.552	7751	PY
+bordesholm	Bordesholm		54.176	10.031	7709	DE
+казалинск	Kazalinsk	Казалинск	45.763	62.103	7686	KZ
+nanzhushan	Nanzhushan		29.238	107.183	7657	CN
+bathurst	Bathurst		-33.500	26.829	7630	ZA
+palma sola	Palma Sola		-26.348	-53.278	7605	BR
+گل دسته	Shahrak-e Goldasteh	گل دسته	35.604	51.271	7602	IR
+camlachie	Camlachie		43.036	-82.162	7506	CA
+нова збур івка	Nova Zburivka	Нова Збур’ївка	46.455	32.453	7489	UA
+north ferriby	North Ferriby		53.721	-0.505	7416	GB
+cerese	Cerese		45.118	10.789	7368	IT
+володарка	Volodarka	Володарка	49.525	29.910	7355	UA
+володарск волынскии	Khoroshiv	Володарск-Волынский	50.595	28.445	7337	UA
+եղէգնաձոր	Yeghegnadzor	Եղէգնաձոր	39.764	45.333	7300	AM
+ferreiras	Ferreiras		37.129	-8.238	7267	PT
+solarino	Solarino		37.101	15.120	7220	IT
+el bordo	El Bordo		-24.660	-65.105	7213	AR
+muniz ferreira	Muniz Ferreira		-13.003	-39.110	7190	BR
+рыбная слобода	Rybnaya Sloboda	Рыбная Слобода	55.462	50.144	7190	RU
+خباش	Khubāsh	خباش	17.556	44.748	7182	SA
+sao pedro dos ferros	São Pedro dos Ferros		-20.170	-42.524	7166	BR
+ferreira gomes	Ferreira Gomes		0.858	-51.180	7145	BR
+николина гора	Nikolina Gora	Николина Гора	55.734	37.044	7046	RU
+mircea voda	Mircea Vodă		44.283	28.167	6983	RO
+roosevelt	Roosevelt		40.299	-109.989	6980	US
+казанка	Kazanka	Казанка	47.827	32.831	6972	UA
+кетово	Ketovo	Кетово	55.348	65.331	6966	RU
+слобода викуловская	Vikulovo	Слобода Викуловская	56.817	70.606	6952	RU
+نرماشیر	Fahraj	نرماشیر	28.950	58.885	6876	IR
+horncastle	Horncastle		53.208	-0.117	6815	GB
+нова маячка	Nova Mayachka	Нова Маячка	46.599	33.224	6811	UA
+новая маячка	Nova Mayachka	Новая Маячка	46.599	33.224	6811	UA
+mircesti	Mirceşti		47.083	26.833	6797	RO
+hornsby bend	Hornsby Bend		30.247	-97.583	6791	US
+martins ferry	Martins Ferry		40.096	-80.725	6786	US
+pacos de ferreira	Paços de Ferreira		41.277	-8.376	6782	PT
+тавдинская слобода	Nizhnyaya Tavda	Тавдинская Слобода	57.669	66.178	6711	RU
+нова прага	Nova Praha	Нова Прага	48.569	32.904	6593	UA
+новая прага	Nova Praha	Новая Прага	48.569	32.904	6593	UA
+стромынь	Stromyn’	Стромынь	56.043	38.483	6593	RU
+artigues pres bordeaux	Artigues-près-Bordeaux		44.859	-0.497	6582	FR
+hornostayivka	Hornostayivka		47.012	33.730	6541	UA
+новаваршаука	Novovarshavka	Новаваршаўка	54.169	74.698	6487	RU
+новая маина	Novaya Mayna	Новая Майна	54.150	49.750	6448	RU
+hornslet	Hornslet		56.316	10.320	6446	DK
+верхнее казанище	Verkhneye Kazanishche	Верхнее Казанище	42.735	47.138	6444	RU
+николаевка	Nikolayevka	Николаевка	53.131	47.212	6419	RU
+half moon bay	Half Moon Bay		19.297	-81.151	6408	KY
+новаваранцоука	Novovorontsovka	Новаваранцоўка	47.505	33.923	6248	UA
+никологоры	Nikologory	Никологоры	56.141	41.992	6244	RU
+higham ferrers	Higham Ferrers		52.306	-0.593	6222	GB
+البيوك	An Naşr	البيوك	31.281	34.303	6211	PS
+николаевка	Nikolayevka	Николаевка	48.557	134.784	6196	RU
+darlington	Darlington		34.300	-79.876	6155	US
+perdekop	Perdekop		-27.166	29.624	6087	ZA
+gura vaii	Gura Văii		46.333	26.733	6075	RO
+ash shuqayri	Ash Shuqayrī		17.131	42.827	6069	SA
+son ferrer	Son Ferrer		39.497	2.501	6054	ES
+володимирівка	Volodymyrivka	Володимирівка	47.734	37.388	6047	UA
+новая бухтарма	Novaya Bukhtarma	Новая Бухтарма	49.629	83.521	6026	KZ
+туринская слобода	Turinskaya Sloboda	Туринская Слобода	57.621	64.383	6023	RU
+николо березовка	Nikolo-Berëzovka	Николо-Березовка	56.124	54.156	5981	RU
+gura vitioarei	Gura Viţioarei		45.150	26.033	5947	RO
+mirchi	Mirchi		25.555	85.214	5938	IN
+павловская слобода	Pavlovskaya Sloboda	Павловская Слобода	55.815	37.082	5937	RU
+атяшево	Atyashevo	Атяшево	54.564	46.069	5935	RU
+neoi epivates	Néoi Epivátes		40.499	22.912	5882	GR
+coronel juan sola	Coronel Juan Solá		-23.467	-62.883	5876	AR
+roost warendin	Roost-Warendin		50.419	3.104	5875	FR
+scinawa	Ścinawa		51.416	16.425	5863	PL
+казанское	Kazanskoye	Казанское	55.646	69.227	5851	RU
+строганове	Balabyne	Строганове	47.737	35.214	5850	UA
+白杨	Baiyang	白杨	33.173	105.782	5847	CN
+bernardo do mearim	Bernardo do Mearim		-4.629	-44.761	5840	BR
+ferriere la grande	Ferrière-la-Grande		50.255	3.993	5834	FR
+horni slavkov	Horní Slavkov		50.139	12.808	5818	CZ
+bathmen	Bathmen		52.250	6.287	5815	NL
+մեղրուտ	Gugark	Մեղրուտ	40.805	44.540	5809	AM
+arpajon sur cere	Arpajon-sur-Cère		44.904	2.457	5744	FR
+aixe sur vienne	Aixe-sur-Vienne		45.797	1.136	5661	FR
+bath	Bath		42.337	-77.318	5635	US
+奈義町	Nagi	奈義町	35.123	134.177	5578	JP
+horneburg	Horneburg		53.507	9.575	5547	DE
+البياضة	Qaryat al Bayyāḑah	البياضة	32.565	21.254	5538	LY
+قرية البياضة	Qaryat al Bayyāḑah	قرية البياضة	32.565	21.254	5538	LY
+moraleja de enmedio	Moraleja de Enmedio		40.261	-3.860	5506	ES
+нова борова	Nova Borova	Нова Борова	50.691	28.632	5494	UA
+новая боровая	Nova Borova	Новая Боровая	50.691	28.632	5494	UA
+московское	Moskovskoye	Московское	45.284	41.910	5482	RU
+horn	Horn		48.663	15.657	5480	AT
+bomi	Bomi		7.246	-11.526	5463	SL
+gura sutii	Gura Şuţii		44.750	25.517	5355	RO
+tinpahar	Tinpahār		24.983	87.733	5336	IN
+palma sola	Palma Sola		-23.978	-64.303	5318	AR
+amaral ferrador	Amaral Ferrador		-30.878	-52.258	5310	BR
+bat hefer	Bat H̱efer		32.334	35.013	5301	IL
+եղէգնագիւղ	Lichk	Եղէգնագիւղ	40.159	45.235	5292	AM
+bordusani	Borduşani		44.483	27.900	5285	RO
+торгаи	Torghay	Торгай	49.631	63.490	5277	KZ
+крумовград	Krumovgrad	Крумовград	41.471	25.655	5271	BG
+نرماشير	Narmāshīr	نرماشير	28.952	58.698	5222	IR
+воловец	Volovets	Воловец	48.711	23.185	5128	UA
+воловець	Volovets	Воловець	48.711	23.185	5128	UA
+turpin hills	Turpin Hills		39.110	-84.380	5099	US
+николаевка	Nikolayevka	Николаевка	54.145	45.144	5081	RU
+eleanor roosevelt	Eleanor Roosevelt		18.416	-66.064	5075	PR
+benjamin hill	Benjamín Hill		30.169	-111.114	5071	MX
+старі кути	Stari Kuty	Старі Кути	48.279	25.163	5068	UA
+kiudang	Kiudang		4.750	114.733	5063	BN
+новая таволжанка	Novaya Tavolzhanka	Новая Таволжанка	50.351	36.830	5053	RU
+tetritsqaro	Tetritsqaro		41.544	44.462	5041	GE
+nuwaybi a	Nuwaybi‘a		29.047	34.663	5000	EG
+omuthiya	Omuthiya		-18.365	16.581	5000	NA
+zhdanovichy	Zhdanovichy		53.943	27.425	5000	BY
+пшехская	Pshekhskaya	Пшехская	44.696	39.797	4979	RU
+казанская	Kazanskaya	Казанская	49.791	41.147	4946	RU
+ст казанская	Kazanskaya	ст. Казанская	49.791	41.147	4946	RU
+az zawiyah	Az Zāwiyah		32.096	35.040	4917	PS
+دیزج	Dīzaj	دیزج	37.214	44.928	4907	IR
+oslavany	Oslavany		49.123	16.337	4873	CZ
+новая брянь	Novaya Bryan’	Новая Брянь	51.715	108.261	4860	RU
+новая ляда	Novaya Lyada	Новая Ляда	52.713	41.639	4851	RU
+новапакроука	Novopokrovka	Новапакроўка	49.836	36.554	4841	UA
+gurab zarmikh	Gūrāb Zarmīkh		37.293	49.238	4840	IR
+اقار	Āqār	آقار	27.539	14.163	4832	LY
+namest nad oslavou	Náměšť nad Oslavou		49.207	16.158	4738	CZ
+николо павловское	Nikolo-Pavlovskoye	Николо-Павловское	57.783	60.058	4721	RU
+gaviao peixoto	Gavião Peixoto		-21.839	-48.495	4702	BR
+красная слобода	Chyrvonaya Slabada	Красная Слобода	52.852	27.170	4700	BY
+ныжні сірагозы	Nyzhni Sirohozy	Ныжні Сірагозы	46.846	34.375	4700	UA
+ferreira do alentejo	Ferreira do Alentejo		38.060	-8.114	4689	PT
+hornachuelos	Hornachuelos		37.833	-5.233	4667	ES
+naguabo	Naguabo		18.212	-65.735	4643	PR
+מקיבלה	Muqeibila	מֻקֵיבִּלָה	32.514	35.296	4638	IL
+las perdices	Las Perdices		-32.699	-63.705	4615	AR
+новая мака	Novaya Maka	Новая Мака	41.772	48.361	4545	RU
+pilzno	Pilzno		49.979	21.292	4535	PL
+kefar adummim	Kefar Adummim		31.826	35.336	4513	PS
+hornberg	Hornberg		48.211	8.233	4482	DE
+glamang	Glamang		6.163	125.084	4467	PH
+horni briza	Horní Bříza		49.840	13.356	4463	CZ
+николаевка	Mykolaivka	Николаевка	50.941	34.374	4457	UA
+никольское	Yanino-1	Никольское	59.948	30.559	4452	RU
+ferrieres	Ferrières		50.402	5.611	4434	BE
+zawilah	Zawīlah		26.162	15.125	4434	LY
+gurahont	Gurahonţ		46.267	22.350	4427	RO
+ferreries	Ferreries		39.983	4.012	4416	ES
+erimo	Erimo		42.016	143.149	4374	JP
+новая чара	Novaya Chara	Новая Чара	56.797	118.269	4365	RU
+la ferriere	La Ferrière		46.714	-1.315	4362	FR
+gaviao	Gavião		-11.471	-39.784	4360	BR
+bili oslavy	Bili Oslavy		48.482	24.698	4351	UA
+digkilaan	Digkilaan		8.251	124.317	4349	PH
+horni sucha	Horní Suchá		49.798	18.482	4341	CZ
+ялы моинак	Zaozerne	Ялы́-Мойна́к	45.158	33.279	4332	UA
+cereso del hongo	Cereso del Hongo		32.484	-116.251	4278	MX
+دیزج مهر	Sharafkhāneh	دیزج مهر	38.177	45.488	4244	IR
+abu musa	Abū Mūsá		25.867	55.024	4213	AE
+ferreira	Ferreira		41.267	-8.344	4205	PT
+stoke poges	Stoke Poges		51.544	-0.589	4204	GB
+новая заимка	Novaya Zaimka	Новая Заимка	56.486	66.924	4202	RU
+shuqba	Shuqbā		31.987	35.040	4188	PS
+zawidow	Zawidów		51.025	15.062	4180	PL
+baz kia gurab	Bāz Kīā Gūrāb		37.221	49.960	4166	IR
+دیزج	Dīzajābād	دیزج	36.629	48.595	4157	IR
+دیزج اباد	Dīzajābād	دیزج آباد	36.629	48.595	4157	IR
+horni terlicko	Horní Těrlicko		49.752	18.483	4134	CZ
+gaviao	Gavião		39.464	-7.934	4132	PT
+волово	Volovo	Волово	53.558	38.004	4089	RU
+pwllheli	Pwllheli		52.890	-4.415	4076	GB
+нова ушиця	Nova Ushytsya	Нова Ушиця	48.837	27.271	4075	UA
+новая ушица	Nova Ushytsya	Новая Ушица	48.837	27.271	4075	UA
+دیزج حسین بیگ	Dīzaj Ḩoseyn Beyg	دیزج حسین بیگ	38.467	45.618	4060	IR
+wall ferraz	Wall Ferraz		-7.233	-41.910	4059	BR
+волово	Volovo	Волово	52.027	37.882	4036	RU
+кути	Kuty	Кути	48.262	25.179	4025	UA
+glamoc	Glamoč		44.046	16.849	4016	BA
+казачинское	Kazachinskoye	Казачинское	57.699	93.281	3987	RU
+solakut	Solakut		34.539	74.255	3973	IN
+darlawn	Darlawn		24.013	92.924	3962	IN
+王秦庄	Wangqinzhuang	王秦庄	39.229	117.090	3934	CN
+laocheng	Laocheng		37.143	115.888	3922	CN
+livorno ferraris	Livorno Ferraris		45.283	8.078	3919	IT
+saint cere	Saint-Céré		44.859	1.891	3887	FR
+bordentown	Bordentown		40.146	-74.712	3882	US
+la solana	La Solana		20.745	-100.394	3871	MX
+alquerias del nino perdido	Alquerías del Niño Perdido		39.895	-0.129	3866	ES
+gura teghii	Gura Teghii		45.483	26.417	3835	RO
+нова каракуба	Nova Karakuba	Нова Каракуба	47.558	37.075	3828	UA
+roosevelt park	Roosevelt Park		43.196	-86.272	3821	US
+քէօսէ մէհմէտ	Gandzak	Քէօսէ-Մէհմէտ	40.323	45.110	3810	AM
+sracinec	Sračinec		46.329	16.279	3807	HR
+ferrier	Ferrier		19.615	-71.778	3804	HT
+hornachos	Hornachos		38.554	-6.068	3799	ES
+naguilayan	Naguilayan		16.003	120.291	3777	PH
+մեղրի	Meghri	Մեղրի	38.901	46.243	3770	AM
+nsok	Nsok		1.130	11.266	3769	GQ
+казацкое	Kozatske	Казацкое	46.786	33.350	3746	UA
+kijini	Kijini		-5.850	39.317	3720	TZ
+prado ferreira	Prado Ferreira		-23.039	-51.442	3709	BR
+杨店	Yangdian	杨店	33.933	106.427	3695	CN
+мигове	Myhove	Мигове	48.156	25.376	3693	UA
+мигово	Myhove	Мигово	48.156	25.376	3693	UA
+николаевка	Mykolayivka	Николаевка	47.539	30.760	3629	UA
+никопол	Nikopol	Никопол	43.705	24.895	3629	BG
+никопољ	Nikopol	Никопољ	43.705	24.895	3629	BG
+solarolo	Solarolo		45.550	10.555	3614	IT
+николаевская	Nikolayevskaya	Николаевская	47.614	41.502	3613	RU
+hornbæk	Hornbæk		56.090	12.457	3605	DK
+mircea voda	Mircea Vodă		45.117	27.383	3594	RO
+казачьи лагери	Kozachi Laheri	Казачьи Лагери	46.705	32.982	3587	UA
+bomintzha	Bomintzha		20.012	-99.270	3568	MX
+darlington	Darlington		-31.919	116.081	3557	AU
+gura raului	Gura Râului		45.733	23.983	3546	RO
+орозбеков	Orozbekovo	Орозбеков	40.057	71.669	3503	KG
+орозбеково	Orozbekovo	Орозбеково	40.057	71.669	3503	KG
+володарскии	Volodarskogo	Володарский	55.503	37.942	3500	RU
+московскии	Moskovskiy	Московский	57.111	65.423	3450	RU
+ma ngay su	Ma Ngay Su		16.934	95.902	3448	MM
+les pieux	Les Pieux		49.513	-1.807	3413	FR
+gura bicului	Gura Bîcului		46.930	29.460	3401	MD
+双珠村	Shuangzhucun	双珠村	26.629	118.647	3390	CN
+ferriday	Ferriday		31.630	-91.555	3375	US
+horna poruba	Horná Poruba		48.941	18.305	3361	SK
+spaubeek	Spaubeek		50.940	5.843	3360	NL
+carignan de bordeaux	Carignan-de-Bordeaux		44.800	-0.483	3343	FR
+colonia lazaro cardenas los hornos	Colonia Lázaro Cárdenas (Los Hornos)		19.632	-99.153	3337	MX
+строгоновка	Strogonovka	Строгоновка	44.950	34.179	3337	UA
+строгонівка	Strogonovka	Строгонівка	44.950	34.179	3337	UA
+hornstein	Hornstein		47.880	16.444	3329	AT
+glamsbjerg	Glamsbjerg		55.272	10.105	3308	DK
+новая малыкла	Novaya Malykla	Новая Малыкла	54.205	49.932	3292	RU
+azay le rideau	Azay-le-Rideau		47.264	0.471	3275	FR
+horna suca	Horná Súča		48.973	17.977	3274	SK
+horne saliby	Horné Saliby		48.123	17.759	3262	SK
+solaklı	Solaklı		36.812	35.336	3244	TR
+казаки	Kazaki	Казаки	52.625	38.265	3227	RU
+darlos	Dârlos		46.183	24.400	3212	RO
+ferreiros	Ferreiros		41.631	-8.364	3212	PT
+leandro ferreira	Leandro Ferreira		-19.718	-45.025	3199	BR
+el saucito el horno	El Saucito (El Horno)		22.731	-102.095	3190	MX
+sauceda de la borda	Sauceda de La Borda		22.830	-102.503	3175	MX
+николаево	Nikolaevo	Николаево	42.633	25.800	3160	BG
+nagutskoye	Nagutskoye		44.441	42.876	3146	RU
+roossenekal	Roossenekal		-25.193	29.925	3145	ZA
+palma sola	Palma Sola		19.772	-96.432	3144	MX
+دیزج خلیل	Dīzaj Khalīl	دیزج خلیل	38.152	45.727	3137	IR
+bodnegg	Bodnegg		47.710	9.688	3136	DE
+naguelguel	Naguelguel		16.006	120.264	3124	PH
+gura calitei	Gura Caliţei		45.583	27.017	3111	RO
+тран	Tran	Тран	42.835	22.652	3102	BG
+bordany	Bordány		46.318	19.923	3097	HU
+doussard	Doussard		45.775	6.226	3076	FR
+gura ocnitei	Gura Ocniței		44.942	25.568	3073	RO
+казахстан	Kazakhstan	Казахстан	43.520	77.775	3050	KZ
+zhdankovskiy	Zhdankovskiy		53.753	38.180	3046	RU
+solarolo	Solarolo		44.359	11.847	3045	IT
+новая жизнь	Zhana-Omir	Новая Жизнь	51.060	51.567	3044	KZ
+волока	Voloka	Волока	48.197	25.937	3035	UA
+ceresane curanuova	Ceresane-Curanuova		45.524	8.007	3023	IT
+bordei verde	Bordei Verde		45.083	27.567	3016	RO
+ныжні пэтрыуці	Nyzhni Petrivtsi	Ныжні Пэтрыўці	48.031	25.725	3004	UA
+hornsheim	Hörnsheim		50.518	8.630	3000	DE
+hornaing	Hornaing		50.368	3.337	2998	FR
+ferrysburg	Ferrysburg		43.084	-86.220	2993	US
+solana	Solana		8.623	124.771	2984	PH
+новая чигла	Novaya Chigla	Новая Чигла	51.222	40.480	2978	RU
+castell de ferro	Castell de Ferro		36.726	-3.355	2964	ES
+слобода	Sloboda	Слобода	51.198	33.607	2949	UA
+павино	Pavino	Павино	59.115	46.144	2947	RU
+دیزج علیا	Dīzaj-e ‘Olyā	دیزج علیا	38.400	45.779	2925	IR
+porto ceresio	Porto Ceresio		45.913	8.897	2917	IT
+druzstevna pri hornade	Družstevná pri Hornáde		48.792	21.241	2902	SK
+bordertown	Bordertown		-36.308	140.772	2893	AU
+azay sur cher	Azay-sur-Cher		47.350	0.846	2873	FR
+нова басань	Nova Basan	Нова Басань	50.568	31.511	2869	UA
+новая басань	Nova Basan	Новая Басань	50.568	31.511	2869	UA
+ferriera	Ferriera		45.084	7.430	2860	IT
+сингапаи	Singapay	Сингапай	61.155	72.661	2837	RU
+новараичыхінск	Novoraychikhinsk	Новарайчыхінск	49.786	129.593	2835	RU
+николаевка	Nikolayevka	Николаевка	44.962	33.611	2817	UA
+orcet	Orcet		45.704	3.169	2802	FR
+слобожанське	Slobozhanske	Слобожанське	49.367	35.869	2800	UA
+дерцен	Dertsen	Дерцен	48.336	22.683	2793	UA
+litvinovice	Litvínovice		48.962	14.451	2793	CZ
+володимирівка	Volodymyrivka	Володимирівка	47.523	32.926	2793	UA
+moonachie	Moonachie		40.841	-74.045	2788	US
+нова січ	Pokrovske	Нова Січ	47.552	34.152	2774	UA
+новая сечь	Pokrovske	Новая Сечь	47.552	34.152	2774	UA
+juchique de ferrer	Juchique de Ferrer		19.840	-96.695	2766	MX
+ferrisburgh	Ferrisburgh		44.206	-73.246	2764	US
+καμενα βουρλα	Kaména Voúrla	Καμένα Βούρλα	38.778	22.786	2761	GR
+saint caprais de bordeaux	Saint-Caprais-de-Bordeaux		44.751	-0.436	2743	FR
+нова црња	Nova Crnja	Нова Црња	45.668	20.605	2739	RS
+ведмеже	Vedmezhe	Ведмеже	48.125	39.592	2727	UA
+володарск	Vedmezhe	Володарск	48.125	39.592	2727	UA
+володарськ	Vedmezhe	Володарськ	48.125	39.592	2727	UA
+строине	Stroine	Стройне	48.524	23.038	2726	UA
+kefalos	Kéfalos		36.745	26.960	2713	GR
+bordo blanco	Bordo Blanco		20.496	-99.928	2709	MX
+мошенское	Moshenskoye	Мошенское	58.513	34.581	2697	RU
+аскания нова	Askaniya-Nova	Аскания-Нова	46.454	33.871	2696	UA
+асканія нова	Askaniya-Nova	Асканія-Нова	46.454	33.871	2696	UA
+hornburg	Hornburg		52.031	10.605	2689	DE
+новая бурульча	Tsvetochnoye	Но́вая Бурульча́	45.087	34.385	2681	UA
+bath	Bath		40.726	-75.394	2667	US
+ferrel	Ferrel		39.364	-9.315	2649	PT
+horne srnie	Horné Srnie		48.992	18.100	2648	SK
+sneads ferry	Sneads Ferry		34.553	-77.397	2646	US
+bertsdorf hornitz	Bertsdorf-Hörnitz		50.886	14.737	2616	DE
+μανιακοι	Maniákoi	Μανιάκοι	40.501	21.244	2612	GR
+solana de los barros	Solana de los Barros		38.725	-6.539	2608	ES
+darlington	Darlington		-33.891	151.195	2597	AU
+horni bludovice	Horní Bludovice		49.750	18.437	2582	CZ
+казачинское	Kazachinskoye	Казачинское	56.272	107.582	2581	RU
+begendik	Beğendik		37.975	42.646	2560	TR
+bonners ferry	Bonners Ferry		48.691	-116.316	2549	US
+gaidar	Gaidar		46.108	28.766	2538	MD
+birbash	Birbash		42.527	78.360	2535	KG
+ferris	Ferris		32.534	-96.666	2534	US
+hornefors	Hörnefors		63.623	19.909	2514	SE
+ozekli	Özekli		38.228	40.395	2509	TR
+gura vadului	Gura Vadului		45.050	26.467	2508	RO
+roosevelt gardens	Roosevelt Gardens		26.141	-80.180	2456	US
+hayanist	Hayanist		40.120	44.373	2442	AM
+impalutao	Impalutao		8.258	125.028	2431	PH
+horni becva	Horní Bečva		49.432	18.289	2420	CZ
+bath	Bāth		31.078	75.504	2416	IN
+darlington	Darlington		42.683	-90.118	2405	US
+solaize	Solaize		45.640	4.840	2397	FR
+մեղրաձոր	Meghradzor	Մեղրաձոր	40.607	44.642	2393	AM
+bath	Bath		17.948	-76.349	2382	JM
+нова знам янка	Nova Znamianka	Нова Знам’янка	49.155	33.407	2379	UA
+bni hadifa	Bni Hadifa		35.023	-4.140	2370	MA
+вилояти новатси	Novaci	Вилояти Новатси	41.042	21.459	2357	MK
+новаци	Novaci	Новаци	41.042	21.459	2357	MK
+новаці	Novaci	Новаці	41.042	21.459	2357	MK
+општина новаци	Novaci	Општина Новаци	41.042	21.459	2357	MK
+vipperød	Vipperød		55.668	11.740	2345	DK
+слобидка	Slobidka	Слобидка	47.884	29.344	2336	UA
+слободка	Slobidka	Слободка	47.884	29.344	2336	UA
+слобідка	Slobidka	Слобідка	47.884	29.344	2336	UA
+dousman	Dousman		43.014	-88.473	2335	US
+lao chai	Lao Chải		22.314	103.868	2324	VN
+darlingerode	Darlingerode		51.847	10.731	2321	DE
+gura foii	Gura Foii		44.750	25.283	2319	RO
+gavi	Gavi		44.686	8.807	2317	IT
+нова дмитрівка	Nova Dmytrivka	Нова Дмитрівка	49.691	32.010	2305	UA
+енина	Enina	Енина	42.667	25.400	2283	BG
+rouans	Rouans		47.185	-1.860	2283	FR
+solarussa	Solarussa		39.955	8.674	2280	IT
+moonta bay	Moonta Bay		-34.050	137.567	2279	AU
+волот	Volot	Волот	57.928	30.703	2276	RU
+horn	Horn		47.494	9.462	2274	CH
+ботьке	Dubky	Ботьке	44.936	34.024	2256	UA
+новавасыліука	Novovasylivka	Новавасыліўка	46.826	35.756	2253	UA
+ahwahnee	Ahwahnee		37.365	-119.726	2246	US
+cereso 14 el amate	Cereso 14 (El Amate)		16.595	-93.803	2243	MX
+zbehy	Zbehy		48.366	18.018	2238	SK
+goolwa	Goolwa		-35.502	138.782	2225	AU
+ситковцы	Sytkivtsi	Ситковцы	48.909	29.199	2223	UA
+ситківці	Sytkivtsi	Ситківці	48.909	29.199	2223	UA
+rusii munti	Ruşii Munţi		46.917	24.850	2216	RO
+la bathie	La Bâthie		45.628	6.449	2215	FR
+horni benesov	Horní Benešov		49.967	17.603	2214	CZ
+ixcuinquitlapilco	Ixcuinquitlapilco		20.111	-98.939	2210	MX
+plan de las hayas	Plan de las Hayas		19.761	-96.676	2199	MX
+нова галещина	Nova Haleshchyna	Нова Галещина	49.171	33.756	2195	UA
+новая галещина	Nova Haleshchyna	Новая Галещина	49.171	33.756	2195	UA
+austins ferry	Austins Ferry		-42.767	147.250	2185	AU
+rusinovo	Rusinovo		41.687	22.808	2173	MK
+san vicente ferrer	San Vicente Ferrer		20.727	-100.346	2173	MX
+aix en othe	Aix-en-Othe		48.224	3.734	2167	FR
+biars sur cere	Biars-sur-Cère		44.928	1.847	2165	FR
+нова гута	Novaya Huta	Нова Гута	52.103	30.984	2159	BY
+новая гута	Novaya Huta	Новая Гута	52.103	30.984	2159	BY
+tetra	Tetra		22.871	84.759	2154	IN
+saint jean cap ferrat	Saint-Jean-Cap-Ferrat		43.688	7.334	2149	FR
+ნარუჯა	Naruja	ნარუჯა	41.907	41.954	2148	GE
+jo ngay	Jơ Ngây		15.929	107.773	2130	VN
+ahmad sar gurab	Aḩmad Sar Gūrāb		37.131	49.365	2128	IR
+capitan solari	Capitán Solari		-26.802	-59.557	2123	AR
+orcera	Orcera		38.317	-2.665	2116	ES
+horna poton	Horná Potôň		48.039	17.490	2111	SK
+bording kirkeby	Bording Kirkeby		56.169	9.244	2104	DK
+bordes	Bordes		43.236	-0.282	2093	FR
+bath	Bath		42.819	-84.449	2083	US
+benjamin constant do sul	Benjamin Constant do Sul		-27.510	-52.598	2082	BR
+darliston	Darliston		18.237	-77.976	2076	JM
+володарское	Saumalkol’	Володарское	53.293	68.105	2074	KZ
+orcenico inferiore	Orcenico Inferiore		45.950	12.765	2062	IT
+bordelum	Bordelum		54.633	8.933	2053	DE
+нова астрахань	Huziyivka	Нова Астрахань	49.128	38.605	2052	UA
+သခ	Thon Gwa	သုံးခွ	16.420	95.993	2052	MM
+нова некрасивка	Nova Nekrasivka	Нова Некрасивка	45.355	28.697	2051	UA
+нова некрасівка	Nova Nekrasivka	Нова Некрасівка	45.355	28.697	2051	UA
+новая некрасовка	Nova Nekrasivka	Новая Некрасовка	45.355	28.697	2051	UA
+cade gaida	Cadè-Gaida		44.739	10.516	2049	IT
+igloolik	Igloolik		69.378	-81.800	2049	CA
+ferrum	Ferrum		36.923	-80.013	2043	US
+perdasdefogu	Perdasdefogu		39.680	9.441	2042	IT
+bettancourt la ferree	Bettancourt-la-Ferrée		48.649	4.970	2033	FR
+нова іванівка	Nova Ivanivka	Нова Іванівка	45.916	29.081	2018	UA
+новая ивановка	Nova Ivanivka	Новая Ивановка	45.916	29.081	2018	UA
+ninguno cereso	Ninguno [CERESO]		28.610	-105.940	2010	MX
+solak	Solak		40.463	44.707	2002	AM
+drotyntsi	Drotyntsi		48.108	22.987	2000	UA
+husow	Husów		49.980	22.286	2000	PL
+کوچنی راضی	Rāẕay Balochi	کوچنی راضی	31.464	62.700	2000	AF
+bordeasca veche	Bordeasca Veche		45.544	27.317	1996	RO
+moonee beach	Moonee Beach		-30.206	153.153	1985	AU
+san miguel cerezo el cerezo	San Miguel Cerezo (El Cerezo)		20.159	-98.729	1981	MX
+goolwa beach	Goolwa Beach		-35.517	138.767	1975	AU
+hutisko solanec	Hutisko-Solanec		49.429	18.218	1974	CZ
+ferragudo	Ferragudo		37.125	-8.519	1973	PT
+kefar vitqin	Kefar Vitqin		32.380	34.875	1973	IL
+волочаевка вторая	Volochayevka Vtoraya	Волочаевка Вторая	48.569	134.580	1971	RU
+wabush	Wabush		52.900	-66.865	1964	CA
+horni jiretin	Horní Jiřetín		50.573	13.547	1963	CZ
+buvrinnes	Buvrinnes		50.389	4.205	1955	BE
+нова прилука	Nova Pryluka	Нова Прилука	49.375	28.700	1947	UA
+новая прилука	Nova Pryluka	Новая Прилука	49.375	28.700	1947	UA
+horni plana	Horní Planá		48.767	14.033	1943	CZ
+van buren	Van Buren		47.157	-67.935	1937	US
+vic sur cere	Vic-sur-Cère		44.980	2.625	1936	FR
+horne oresany	Horné Orešany		48.467	17.441	1934	SK
+gabbio cereda ramate	Gabbio-Cereda-Ramate		45.910	8.421	1929	IT
+oxiacaque	Oxiacaque		18.215	-92.946	1928	MX
+van horn	Van Horn		31.040	-104.831	1928	US
+nittel	Nittel		49.650	6.450	1920	DE
+rinn	Rinn		47.250	11.500	1908	AT
+roosbeek	Roosbeek		50.836	4.863	1908	BE
+جیان	Jīān	جیان	30.017	52.283	1905	IR
+dousseba	Dousséba		6.114	-5.677	1904	CI
+santa maria batha	Santa María Batha		20.226	-99.251	1902	MX
+ferri	Ferri		-38.888	-68.008	1884	AR
+horna kralova	Horná Kráľová		48.245	17.913	1879	SK
+horni cerekev	Horní Cerekev		49.320	15.328	1872	CZ
+zawichost	Zawichost		50.807	21.854	1853	PL
+villa sola de vega	Villa Sola de Vega		16.518	-96.978	1846	MX
+labastide rouairoux	Labastide-Rouairoux		43.476	2.639	1831	FR
+bomizambo	Bomizambo		7.102	-5.234	1827	CI
+озерицкая слобода	Slabada	Озерицкая Слобода	54.009	27.887	1819	BY
+слобода	Slabada	Слобода	54.009	27.887	1819	BY
+mircha	Mircha		25.547	85.219	1816	IN
+horni jeleni	Horní Jelení		50.049	16.084	1811	CZ
+ferrieres en brie	Ferrières-en-Brie		48.824	2.707	1810	FR
+bordesti	Bordeşti		45.550	27.050	1806	RO
+cerences	Cérences		48.917	-1.435	1802	FR
+guraidhoo	Guraidhoo		2.325	73.318	1800	MV
+guraidhoo	Guraidhoo		3.900	73.466	1800	MV
+horni branna	Horní Branná		50.608	15.571	1798	CZ
+pluduno	Pluduno		48.531	-2.268	1798	FR
+новапакроука	Novopokrovka	Новапакроўка	48.058	34.608	1796	UA
+bathsheba	Bathsheba		13.211	-59.526	1765	BB
+cerenany	Čereňany		48.645	18.487	1757	SK
+horni sloupnice	Horní Sloupnice		49.921	16.339	1742	CZ
+moita dos ferreiros	Moita dos Ferreiros		39.248	-9.224	1734	PT
+слобода іванівка	Ivanivs'ke	слобода Іванівка	48.572	37.917	1732	UA
+horny vadicov	Horný Vadičov		49.275	18.894	1729	SK
+barrio bordo nuevo	Barrio Bordo Nuevo		19.379	-99.673	1718	MX
+hornbach	Hornbach		49.188	7.369	1717	DE
+hornhausen	Hornhausen		52.045	11.171	1716	DE
+solalpan 1ra seccion	Solalpan 1ra. Sección		19.493	-99.574	1699	MX
+la ferriere aux etangs	La Ferrière-aux-Étangs		48.662	-0.520	1694	FR
+calichar palma sola	Calichar Palma Sola		20.442	-97.551	1689	MX
+николаевка	Mykolayivka	Николаевка	46.373	29.405	1678	UA
+horni mostenice	Horní Moštěnice		49.412	17.459	1676	CZ
+solagna	Solagna		45.820	11.718	1659	IT
+santa ana batha	Santa Ana Batha		20.380	-99.191	1651	MX
+west horndon	West Horndon		51.570	0.340	1650	GB
+مخت	Mokht	مخت	26.150	60.104	1647	IR
+dolores cuadrilla de enmedio	Dolores Cuadrilla de Enmedio		20.352	-100.079	1642	MX
+никольское на черемшане	Nikol’skoye-na-Cheremshane	Никольское На Черемшане	54.050	49.233	1640	RU
+bordenii mari	Bordenii Mari		45.090	25.870	1638	RO
+hornsyld	Hornsyld		55.756	9.856	1634	DK
+gura padinii	Gura Padinii		43.757	24.316	1620	RO
+gura vaii	Gura Văii		44.667	22.556	1613	RO
+brande hornerkirchen	Brande-Hörnerkirchen		53.850	9.717	1606	DE
+azay le brule	Azay-le-Brûlé		46.401	-0.247	1604	FR
+horndon on the hill	Horndon on the Hill		51.524	0.405	1596	GB
+gavia de rionda	Gavia de Rionda		20.833	-101.617	1590	MX
+козацька слобода	Kozatska Sloboda	Козацька Слобода	47.119	33.856	1583	UA
+ανω βολοβοτ	Néa Sánta	Άνω Βολοβότ	40.841	22.922	1582	GR
+βολοβοτ	Néa Sánta	Βολοβότ	40.841	22.922	1582	GR
+волочаевское	Volochayevskoye	Волочаевское	54.700	20.220	1582	RU
+el cereso	El CERESO		21.022	-101.689	1581	MX
+sakvice	Šakvice		48.897	16.714	1574	CZ
+казацкое	Kozatske	Казацкое	49.099	31.145	1569	UA
+нов слобода	Nova Sloboda	Нов.Слобода	51.375	34.129	1568	UA
+нова слобода	Nova Sloboda	Нова Слобода	51.375	34.129	1568	UA
+новая слобода	Nova Sloboda	Новая Слобода	51.375	34.129	1568	UA
+ferron	Ferron		39.094	-111.133	1562	US
+волошка	Voloshka	Волошка	61.331	40.086	1562	RU
+horni stropnice	Horní Stropnice		48.761	14.735	1560	CZ
+ucrainca	Ucrainca		46.432	29.275	1559	MD
+казацкое	Kozatske	Казацкое	46.349	30.045	1550	UA
+строинцы	Stroyntsi	Строинцы	48.246	26.256	1547	UA
+строінці	Stroyntsi	Строїнці	48.246	26.256	1547	UA
+perdika	Pérdika		39.370	20.304	1543	GR
+arroyo de enmedio	Arroyo de Enmedio		18.497	-96.547	1541	MX
+ninguno cereso	Ninguno [CERESO]		20.674	-100.360	1539	MX
+ceresara	Ceresara		45.262	10.570	1522	IT
+saint priest sous aixe	Saint-Priest-sous-Aixe		45.817	1.100	1521	FR
+николаевка	Mykolayivka	Николаевка	45.907	30.222	1516	UA
+gura suhasului	Gura Suhașului		45.088	24.299	1513	RO
+gaviotas sur el cedral	Gaviotas Sur (El Cedral)		17.954	-92.891	1508	MX
+gurabjir e sahra	Gūrābjīr-e Şaḩrā		37.446	49.631	1507	IR
+առափի	Arapi	Առափի	40.783	43.806	1501	AM
+guran	Guran		54.761	100.644	1500	RU
+николаевскии	Nikolayevskiy	Николаевский	51.655	107.801	1500	RU
+никольск	Nikol’sk	Никольск	51.190	108.326	1500	RU
+rusiec	Rusiec		51.324	18.985	1500	PL
+шеберта	Sheberta	Шеберта	54.642	99.892	1500	RU
+erimi	Erími		34.678	32.918	1493	CY
+ferrybridge	Ferrybridge		53.711	-1.279	1491	GB
+hornoy le bourg	Hornoy-le-Bourg		49.850	1.900	1489	FR
+mircze	Mircze		50.652	23.896	1480	PL
+west ferriday	West Ferriday		31.640	-91.573	1478	US
+кудара сомон	Kudara-Somon	Кудара-Сомон	50.160	107.396	1475	RU
+le fauga	Le Fauga		43.397	1.294	1472	FR
+cereda cozza cornedo	Cereda-Cozza Cornedo		45.602	11.367	1465	IT
+jorlanda	Jörlanda		57.986	11.829	1465	SE
+gabriel leyva solano zapotillo dos	Gabriel Leyva Solano (Zapotillo Dos)		25.883	-109.009	1450	MX
+bordils	Bordils		42.043	2.911	1434	ES
+la gavia	La Gavia		20.394	-100.881	1432	MX
+nuevo pumpuapa cereso	Nuevo Pumpuapa (Cereso)		14.926	-92.365	1431	MX
+polska cerekiew	Polska Cerekiew		50.228	18.127	1429	PL
+dedrad	Dedrad		46.826	24.658	1424	RO
+слобода	Sloboda	Слобода	48.278	26.197	1423	UA
+nagu	Nagu		60.194	21.910	1410	FI
+la amistad	La Amistad		20.008	-99.320	1401	MX
+stoke ferry	Stoke Ferry		52.571	0.513	1389	GB
+ceredo	Ceredo		38.396	-82.559	1388	US
+ubuyama	Ubuyama		33.000	131.239	1382	JP
+ojo de agua de solano	Ojo de Agua de Solano		21.985	-100.079	1373	MX
+gura ialomitei	Gura Ialomiței		44.716	27.753	1372	RO
+perdikkas	Perdíkkas		40.560	21.698	1372	GR
+волосское	Voloske	Волосское	48.310	35.139	1362	UA
+волоське	Voloske	Волоське	48.310	35.139	1362	UA
+santiago ixcuintepec	Santiago Ixcuintepec		16.935	-95.622	1361	MX
+llano de enmedio	Llano de Enmedio		20.783	-98.014	1355	MX
+cerello battuello	Cerello-Battuello		45.447	8.931	1346	IT
+нова дофінівка	Nova Dofinivka	Нова Дофінівка	46.580	30.906	1344	UA
+новая дофиновка	Nova Dofinivka	Новая Дофиновка	46.580	30.906	1344	UA
+orce	Orce		37.721	-2.478	1336	ES
+pamece	Pameče		46.534	15.079	1333	SI
+sainte solange	Sainte-Solange		47.136	2.550	1328	FR
+ceresole alba	Ceresole Alba		44.800	7.822	1321	IT
+gura vulcanei	Gura Vulcanei		45.024	25.396	1320	RO
+нова дача	Nova Dacha	Нова Дача	48.557	36.216	1319	UA
+новая дача	Nova Dacha	Новая Дача	48.557	36.216	1319	UA
+horni lidec	Horní Lideč		49.181	18.061	1317	CZ
+camlık	Çamlık		37.493	30.703	1311	TR
+нова долина	Nova Dolyna	Нова Долина	46.401	30.583	1304	UA
+новая долина	Nova Dolyna	Новая Долина	46.401	30.583	1304	UA
+oko	Oko		7.548	-4.955	1301	CI
+fauglia	Fauglia		43.571	10.514	1297	IT
+zusamaltheim	Zusamaltheim		48.531	10.636	1290	DE
+nanzdietschweiler	Nanzdietschweiler		49.450	7.450	1276	DE
+hornstorf	Hornstorf		53.910	11.532	1268	DE
+newton ferrers	Newton Ferrers		50.315	-4.039	1268	GB
+слобожанское	Slobozhanske	Слобожанское	49.597	35.686	1266	UA
+слобожанське	Slobozhanske	Слобожанське	49.597	35.686	1266	UA
+николаевка	Mykolaivka	Николаевка	47.753	32.847	1264	UA
+horny bar	Horný Bar		47.948	17.463	1263	SK
+ano komi	Áno Kómi		40.227	21.828	1263	GR
+володимирівка	Vladimirovka	Володимирівка	45.148	33.576	1261	UA
+ceregnano	Ceregnano		45.048	11.868	1253	IT
+wijer	Wijer		50.899	5.224	1252	BE
+почетне	Pochetnoye	Почетне	45.995	33.766	1247	UA
+почетное	Pochetnoye	Почётное	45.995	33.766	1247	UA
+yastrubynove	Yastrubynove		47.506	31.393	1243	UA
+see	See		47.083	10.467	1242	AT
+саввино	Savvinskaya Sloboda	Саввино	55.723	36.803	1239	RU
+саввинская слобода	Savvinskaya Sloboda	Саввинская Слобода	55.723	36.803	1239	RU
+gura putnei	Gura Putnei		47.900	25.595	1236	RO
+балка волошська	Khreshchatytske	Балка Волошська	47.233	37.927	1235	UA
+dolni cerekev	Dolní Cerekev		49.344	15.457	1233	CZ
+an nuway imah	An Nuway‘imah		31.892	35.435	1229	PS
+glenns ferry	Glenns Ferry		42.955	-115.301	1229	US
+cereso nuevo	CERESO Nuevo		25.891	-109.042	1227	MX
+camlıca	Çamlıca		36.393	32.428	1224	TR
+մեղրաշեն	Meghrashen	Մեղրաշեն	40.670	43.957	1223	AM
+lucio blanco los gavilanes	Lucio Blanco (Los Gavilanes)		21.115	-101.551	1218	MX
+николаевка новороссииская	Mykolayivka-Novorosiyska	Николаевка-Новороссийская	46.134	29.904	1218	UA
+cereste	Céreste		43.856	5.587	1213	FR
+москаленки	Moskalenky	Москаленки	49.449	32.513	1212	UA
+saint eustache la foret	Saint-Eustache-la-Forêt		49.551	0.456	1210	FR
+solara	Solara		44.772	11.093	1210	IT
+bords	Bords		45.897	-0.795	1209	FR
+westhaven moonstone	Westhaven-Moonstone		41.045	-124.102	1205	US
+казачья лопань	Kozacha Lopan	Казачья Лопань	50.332	36.198	1200	UA
+никола ленивец	Nikola-Lenivets	Никола-Ленивец	54.749	35.601	1200	RU
+николо ленивец	Nikola-Lenivets	Николо-Ленивец	54.749	35.601	1200	RU
+wijewo	Wijewo		51.916	16.186	1200	PL
+cerelles	Cerelles		47.502	0.683	1196	FR
+nova cerekev	Nová Cerekev		49.417	15.117	1196	CZ
+moone	Moone		52.976	-6.815	1195	IE
+rinnatya	Rinnatya		32.044	34.928	1195	IL
+cerexhe heuseux	Cerexhe-Heuseux		50.654	5.726	1189	BE
+cerenzia	Cerenzia		39.246	16.788	1188	IT
+apecchio	Apecchio		43.559	12.422	1186	IT
+bath	Bath		44.183	-76.783	1180	CA
+hornitos	Hornitos		19.461	-96.421	1177	MX
+川合	Kawai	川合	34.247	135.859	1176	JP
+mooncoin	Mooncoin		52.289	-7.248	1175	IE
+nsoko	Nsoko		-27.029	31.942	1175	SZ
+слобожанське	Slobozhanske	Слобожанське	50.184	36.424	1173	UA
+owston ferry	Owston Ferry		53.494	-0.780	1172	GB
+sola	Sola		-13.876	167.552	1171	VU
+taher gurab	Ţāher Gūrāb		37.383	49.227	1168	IR
+gavarno rinnovata	Gavarno Rinnovata		45.725	9.763	1164	IT
+gales ferry	Gales Ferry		41.430	-72.082	1162	US
+darlington point	Darlington Point		-34.569	145.999	1159	AU
+nuevo cereso regional de altamira	Nuevo Cereso Regional de Altamira		22.461	-98.008	1158	MX
+kefar ezyon	Kefar ‘Eẕyon		31.650	35.117	1152	PS
+benjamin	Benjamin		40.098	-111.731	1145	US
+عين البيضا	‘Ayn al Bayḑā	عين البيضا	32.381	35.508	1145	PS
+horni pocaply	Horní Počaply		50.424	14.390	1141	CZ
+архангельська слобода	Arkhanhelska Sloboda	Архангельська Слобода	46.636	33.705	1136	UA
+архангельськая слобода	Arkhanhelska Sloboda	Архангельськая Слобода	46.636	33.705	1136	UA
+нова березівка	Nova Berezivka	Нова Березівка	49.890	36.101	1128	UA
+roosteren	Roosteren		51.083	5.818	1125	NL
+horndal	Horndal		60.300	16.417	1120	SE
+слобода комаровцы	Sloboda-Komarivtsi	Слобода-Комаровцы	48.228	25.628	1120	UA
+слобода комарівці	Sloboda-Komarivtsi	Слобода-Комарівці	48.228	25.628	1120	UA
+hayakawa	Hayakawa		35.242	139.142	1112	JP
+gura caluiu	Gura Căluiu		44.459	24.035	1108	RO
+sudche	Sudche		51.735	25.585	1105	UA
+бубновская слобода	Bubnivska Slobidka	Бубновская Слобода	49.703	31.710	1103	UA
+бубнівська слобідка	Bubnivska Slobidka	Бубнівська Слобідка	49.703	31.710	1103	UA
+hornby island	Hornby Island		49.534	-124.669	1100	CA
+николаевка	Nikolayevka	Николаевка	51.926	79.416	1100	RU
+moonbi	Moonbi		-31.018	151.071	1099	AU
+тоба	Toba	Тоба	45.689	20.557	1099	RS
+hayakawa	Hayakawa		35.450	138.350	1098	JP
+horning	Horning		52.705	1.463	1098	GB
+armutlu	Armutlu		38.194	33.895	1091	TR
+mircestii noi	Mirceștii Noi		45.751	27.273	1091	RO
+saint benjamin	Saint-Benjamin		46.284	-70.594	1090	CA
+надднепрянское	Naddnipryanske	Надднепрянское	46.736	32.705	1088	UA
+наддніпрянське	Naddnipryanske	Наддніпрянське	46.736	32.705	1088	UA
+saint perdon	Saint-Perdon		43.866	-0.591	1087	FR
+ciudad guzman cereso	Ciudad Guzmán [CERESO]		19.652	-103.500	1086	MX
+petit bordel	Petit Bordel		13.287	-61.245	1084	VC
+casaletto ceredano	Casaletto Ceredano		45.318	9.617	1082	IT
+darlington	Darlington		-35.032	138.555	1080	AU
+володимирівка	Volodymyrivka	Володимирівка	48.288	33.439	1080	UA
+ferrals les corbieres	Ferrals-les-Corbières		43.148	2.728	1071	FR
+saint fiacre sur maine	Saint-Fiacre-sur-Maine		47.142	-1.417	1071	FR
+dousoulekana	Dousoulékana		8.907	-5.137	1069	CI
+san francisco sola	San Francisco Sola		16.516	-96.974	1069	MX
+новаки	Novaky	Новаки	50.068	32.917	1068	UA
+solanas	Solanas		39.930	8.553	1068	IT
+аидар николаевка	Aidar-Mykolaivka	Айдар-Николаевка	48.975	38.969	1067	UA
+gurak sadat	Gūrak Sādāt		28.946	51.053	1066	IR
+ca di sola	Ca' di Sola		44.530	10.954	1061	IT
+hornowek	Hornówek		52.286	20.808	1054	PL
+hornepayne	Hornepayne		49.215	-84.776	1050	CA
+ново никольское	Novo-Nikol’skoye	Ново-Никольское	56.567	37.533	1048	RU
+ferrette	Ferrette		47.494	7.314	1047	FR
+казачка	Kazachka	Казачка	53.364	38.069	1042	RU
+ferrera erbognone	Ferrera Erbognone		45.115	8.865	1039	IT
+ajain	Ajain		46.207	1.997	1033	FR
+hornostaypil	Hornostaypil		51.069	30.251	1033	UA
+володимирівка	Volodymyrivka	Володимирівка	46.661	35.158	1033	UA
+новая эстония	Novoestoniya	Но́вая Эсто́ния	45.500	34.243	1027	UA
+jausiers	Jausiers		44.417	6.729	1026	FR
+московське	Kulykivske	Московське	48.109	38.543	1025	UA
+sola boni broukro	Sola-Boni-Broukro		7.585	-5.224	1018	CI
+el rusio	El Rusio		14.467	-86.367	1016	HN
+horni cermna	Horní Čermná		49.971	16.608	1016	CZ
+никольское	Mykilske	Никольское	48.967	33.050	1012	UA
+kralice nad oslavou	Kralice nad Oslavou		49.199	16.202	1010	CZ
+horni mesto	Horní Město		49.908	17.211	1009	CZ
+николаевское	Mykolayivske	Николаевское	46.929	32.126	1006	UA
+zhdany	Zhdany		50.201	33.212	1004	UA
+santa maria de enmedio	Santa María de Enmedio		21.419	-102.222	1003	MX
+azay le ferron	Azay-le-Ferron		46.851	1.071	1001	FR
+darlaston	Darlaston		52.567	-2.033	1001	GB
+flirsch	Flirsch		47.150	10.400	1001	AT
+zawidz	Zawidz		52.827	19.874	956	PL
+черкез тобаи	Chapayevka	Черке́з-Тоба́й	45.281	34.894	930	UA
+roos	Roos		53.753	-0.045	846	GB
+perdaxius	Perdaxius		39.160	8.611	842	IT
+van buren	Van Buren		36.996	-91.015	834	US
+solarolo rainerio	Solarolo Rainerio		45.081	10.357	831	IT
+ocuviri	Ocuviri		-15.114	-70.909	823	PE
+gavignano	Gavignano		41.699	13.050	815	IT
+rusinow	Rusinów		51.437	20.587	751	PL
+turpo	Turpo		-13.786	-73.474	739	PE
+gavilanes	Gavilanes		40.278	-4.853	686	ES
+monterrubio de armuna	Monterrubio de Armuña		41.027	-5.644	673	ES
+san andres solaga	San Andrés Solaga		17.271	-96.237	657	MX
+ferrazzano	Ferrazzano		41.530	14.672	638	IT
+bordolano	Bordolano		45.292	9.987	621	IT
+ferrada	Ferrada		44.420	9.210	621	IT
+ferreras de abajo	Ferreras de Abajo		41.897	-6.079	618	ES
+никольское	Nikol’skoye	Никольское	55.197	165.998	613	RU
+perdiguera	Perdiguera		41.755	-0.631	610	ES
+turpay	Turpay		-14.228	-72.622	603	PE
+bordano	Bordano		46.315	13.105	602	IT
+ferrera di varese	Ferrera di Varese		45.933	8.789	586	IT
+ferreruela	Ferreruela		41.767	-6.072	580	ES
+villanova solaro	Villanova Solaro		44.730	7.574	552	IT
+santa maria sola	Santa María Sola		16.566	-97.013	548	MX
+ferreras de arriba	Ferreras de Arriba		41.899	-6.195	513	ES
+ferrere	Ferrere		44.876	7.994	507	IT
+sot de ferrer	Sot de Ferrer		39.800	-0.400	504	ES
+armungia	Armungia		39.522	9.381	488	IT
+san roman de hornija	San Román de Hornija		41.481	-5.285	432	ES
+казантип	Mysovoe	Казанти́п	45.448	35.835	429	UA
+perdifumo	Perdifumo		40.267	15.017	418	IT
+cerete alto	Cerete Alto		45.867	9.995	412	IT
+penaflor de hornija	Peñaflor de Hornija		41.712	-4.983	409	ES
+ceres	Ceres		45.313	7.390	405	IT
+gurasada	Gurasada		45.955	22.595	395	RO
+darligen	Därligen		46.662	7.808	390	CH
+cerecinos de campos	Cerecinos de Campos		41.900	-5.486	388	ES
+siapiccia	Siapiccia		39.928	8.763	362	IT
+sankt leonhard am hornerwald	Sankt Leonhard am Hornerwald		48.600	15.533	353	AT
+ferreira	Ferreira		37.172	-3.035	336	ES
+armuna de almanzora	Armuña de Almanzora		37.350	-2.412	315	ES
+ferriere	Ferriere		44.644	9.497	314	IT
+ferruzzano	Ferruzzano		38.037	16.089	302	IT
+cereseto	Cereseto		45.087	8.318	279	IT
+benjamin	Benjamin		33.584	-99.792	267	US
+armuna	Armuña		41.077	-4.319	244	ES
+cubo de la solana	Cubo de la Solana		41.602	-2.422	225	ES
+santa cruz de grio	Santa Cruz de Grío		41.370	-1.430	213	ES
+cerezo de abajo	Cerezo de Abajo		41.218	-3.591	200	ES
+cerezo	Cerezo		40.237	-6.228	197	ES
+amavida	Amavida		40.574	-5.065	190	ES
+cerezo de arriba	Cerezo de Arriba		41.239	-3.558	186	ES
+ceretto lomellina	Ceretto Lomellina		45.245	8.672	180	IT
+ano kalentini	Áno Kalentíni		39.250	21.185	172	GR
+cerecinos del carrizal	Cerecinos del Carrizal		41.684	-5.653	157	ES
+gallegos de hornija	Gallegos de Hornija		41.610	-5.098	153	ES
+bordon	Bordón		40.687	-0.322	142	ES
+armuna de tajuna	Armuña de Tajuña		40.529	-3.028	129	ES
+navares de enmedio	Navares de Enmedio		41.381	-3.723	129	ES
+cerezal de penahorcada	Cerezal de Peñahorcada		41.131	-6.654	127	ES
+solanillos del extremo	Solanillos del Extremo		40.751	-2.698	120	ES
+hornillos de cerrato	Hornillos de Cerrato		41.988	-4.272	119	ES
+solarana	Solarana		41.972	-3.659	102	ES
+cereceda de la sierra	Cereceda de la Sierra		40.566	-6.091	97	ES
+hornos de moncalvillo	Hornos de Moncalvillo		42.392	-2.586	94	ES
+bordalba	Bordalba		41.417	-2.067	92	ES
+ferrara di monte baldo	Ferrara di Monte Baldo		45.674	10.859	89	IT
+anquela del ducado	Anquela del Ducado		40.971	-2.131	87	ES
+ferreruela de huerva	Ferreruela de Huerva		41.063	-1.234	74	ES
+ferriere	Ferriere		44.443	9.137	73	IT
+hornillos del camino	Hornillos del Camino		42.339	-3.926	70	ES
+sant ferriol	Sant Ferriol		42.200	2.667	61	ES
+ceresole reale	Ceresole Reale		45.432	7.235	46	IT
+anquela del pedregal	Anquela del Pedregal		40.743	-1.737	21	ES
+chequilla	Chequilla		40.606	-1.828	19	ES
+hornillos de cameros	Hornillos de Cameros		42.210	-2.420	15	ES

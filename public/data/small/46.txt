@@ -1,0 +1,741 @@
+ATWN-SMALL	1	70
+bou salem	Bou Salem		36.607	8.970	14571	TN
+el llano	El Llano		20.057	-99.318	14559	MX
+desamparados	Desamparados		9.947	-84.506	14448	CR
+llantrisant	Llantrisant		51.540	-3.374	14422	GB
+llantwit major	Llantwit Major		51.411	-3.486	14384	GB
+nova bandeirantes	Nova Bandeirantes		-9.850	-57.811	14160	BR
+nwe khway	Nwe Khway		17.023	96.146	14159	MM
+jefferson valley yorktown	Jefferson Valley-Yorktown		41.318	-73.801	14142	US
+kasdol	Kasdol		21.619	82.425	14071	IN
+santa izabel do oeste	Santa Izabel do Oeste		-25.821	-53.484	14070	BR
+llanera	Llanera		43.440	-5.851	13948	ES
+governador eugenio barros	Governador Eugênio Barros		-5.323	-44.247	13930	BR
+bandarbeyla	Bandarbeyla		9.494	50.812	13753	SO
+llanes	Llanes		43.420	-4.755	13639	ES
+bandar e asaluyah	Bandar-e ‘Asalūyah		27.474	52.608	13557	IR
+catemu	Catemu		-32.633	-71.033	13285	CL
+bolton upon dearne	Bolton upon Dearne		53.517	-1.317	13236	GB
+bandh dih	Bandh Dih		23.659	86.017	13192	IN
+santa tereza do oeste	Santa Tereza do Oeste		-25.053	-53.617	13174	BR
+bandabou	Bandabou		12.272	-69.065	13125	CW
+alvorada d oeste	Alvorada d'Oeste		-11.341	-62.286	13117	BR
+aracatu	Aracatu		-14.428	-41.462	13045	BR
+三元镇	Sanyuan	三元镇	30.105	107.652	12943	CN
+bandar laguna merbok	Bandar Laguna Merbok		5.689	100.496	12940	MY
+uzwil	Uzwil		47.437	9.134	12885	CH
+york beach	York Beach		43.171	-70.609	12854	US
+bandora	Bandora		15.408	73.981	12819	IN
+nieuw nickerie	Nieuw Nickerie		5.926	-56.973	12818	SR
+bandlaguda	Bandlaguda		17.351	78.391	12734	IN
+ban dong phra ram	Ban Dong Phra Ram		14.067	101.400	12703	TH
+hukumati azrah	Ḩukūmatī Azrah		34.174	69.646	12526	AF
+німан	Neman	Німан	55.031	22.026	12507	RU
+tecalitlan	Tecalitlán		19.472	-103.307	12411	MX
+ganserndorf	Gänserndorf		48.339	16.720	12348	AT
+itapejara d oeste	Itapejara d’Oeste		-25.966	-52.816	12344	BR
+wanchao	Wanchao		26.600	107.850	12067	CN
+arachchalur	Arachchalūr		11.163	77.701	12034	IN
+bandar 16 sierra	Bandar 16 Sierra		2.971	101.655	12000	MY
+governador dix sept rosado	Governador Dix-Sept Rosado		-5.459	-37.521	11938	BR
+شرافت	Sharāfat	شرافت	32.088	48.768	11757	IR
+شهرک شهید شرافت	Sharāfat	شهرک شهید شرافت	32.088	48.768	11757	IR
+edeia	Edéia		-17.338	-49.931	11747	BR
+wanchao	Wanchao		30.192	108.147	11718	CN
+bandar baru enstek	Bandar Baru Enstek		2.751	101.765	11591	MY
+aracas	Araçás		-12.211	-38.203	11557	BR
+ওডছ	Orchha	ওড়ছা	25.352	78.640	11511	IN
+syston	Syston		52.683	-1.067	11508	GB
+bandarulanka	Bandarulanka		16.583	81.962	11470	IN
+kirs	Kirs		59.338	52.244	11385	RU
+crumlin	Crumlin		53.322	-6.314	11294	IE
+vetralla	Vetralla		42.318	12.073	11231	IT
+yorktown	Yorktown		40.174	-85.494	11231	US
+ಕವರಟಟ	Kavaratti	ಕವರಟ್ಟಿ	10.567	72.642	11210	IN
+governador lindenberg	Governador Lindenberg		-19.253	-40.460	11099	BR
+isola di capo rizzuto	Isola di Capo Rizzuto		38.958	17.092	11045	IT
+bandar springhill	Bandar Springhill		2.601	101.864	11000	MY
+李家镇	Jijia	李家镇	29.632	105.535	10941	CN
+nieuwpoort	Nieuwpoort		51.130	2.751	10845	BE
+isola del liri	Isola del Liri		41.687	13.597	10805	IT
+trofarello	Trofarello		44.982	7.747	10763	IT
+governador newton bello	Governador Newton Bello		-3.426	-45.676	10713	BR
+aklim	Aklim		34.920	-2.430	10586	MA
+ulft	Ulft		51.890	6.378	10440	NL
+ujezd nad lesy	Újezd nad Lesy		50.076	14.659	10429	CZ
+елхово	Elhovo	Елхово	42.167	26.567	10424	BG
+senhora dos remedios	Senhora dos Remédios		-21.028	-43.583	10384	BR
+bandar baru ayer itam	Bandar Baru Ayer Itam		5.389	100.282	10290	MY
+durbuy	Durbuy		50.353	5.456	10251	BE
+governador archer	Governador Archer		-5.022	-44.271	10231	BR
+amneville	Amnéville		49.257	6.134	10162	FR
+bandar penawar	Bandar Penawar		1.551	104.226	10000	MY
+miadanandriana	Miadanandriana		-19.033	47.783	10000	MG
+nieuwerkerk aan den ijssel	Nieuwerkerk aan den IJssel		51.968	4.610	10000	NL
+bandar e shirinu	Bandar-e Shīrīnū		27.626	52.476	9976	IR
+santa maria do oeste	Santa Maria do Oeste		-24.939	-51.871	9934	BR
+oytal	Oytal		42.906	73.270	9821	KZ
+kobelyaky	Kobelyaky		49.149	34.202	9772	UA
+bandbahal	Bandbahāl		21.749	83.878	9735	IN
+nyu york	Nyu-York		48.330	37.841	9735	UA
+llano bonito	Llano Bonito		7.974	-80.421	9716	PA
+桃源	Taoyuan	桃源	22.580	113.961	9715	CN
+skidel	Skidel’		53.590	24.248	9707	BY
+шырокэ	Shyroke	Шырокэ	47.685	33.261	9623	UA
+rudnya	Rudnya		54.947	31.092	9615	RU
+nieuw lekkerland	Nieuw-Lekkerland		51.889	4.687	9535	NL
+estrela d oeste	Estrela d'Oeste		-20.288	-50.401	9417	BR
+sao jorge d oeste	São Jorge d'Oeste		-25.706	-52.918	9378	BR
+شهر مجلسی	Majlesī	شهر مجلسی	32.199	51.500	9363	IR
+rosario do catete	Rosário do Catete		-10.696	-37.031	9295	BR
+多良	Tara	多良	33.024	130.178	9125	JP
+markaz e hukumat e darweshan	Markaz-e Ḩukūmat-e Darwēshān		31.132	64.193	9012	AF
+bandar parklands	Bandar Parklands		2.975	101.457	9000	MY
+kobenni	Kobenni		15.817	-9.365	8979	MR
+мамедкала	Mamedkala	Мамедкала	42.168	48.117	8965	RU
+palmeira d oeste	Palmeira d'Oeste		-20.416	-50.762	8903	BR
+puigcerda	Puigcerdà		42.432	1.928	8845	ES
+sint martens lennik	Sint-Martens-Lennik		50.812	4.170	8818	BE
+sao sebastiao do oeste	São Sebastião do Oeste		-20.276	-45.005	8815	BR
+dake onsen	Dake-onsen		37.606	140.355	8781	JP
+east york	East York		39.974	-76.686	8777	US
+ciudad insurgentes	Ciudad Insurgentes		25.263	-111.774	8741	MX
+bandau	Bandau		6.521	116.753	8716	MY
+pomuch	Pomuch		20.137	-90.174	8694	MX
+limeira do oeste	Limeira do Oeste		-19.551	-50.581	8687	BR
+bandar botanic	Bandar Botanic		2.988	101.440	8670	MY
+desaguadero	Desaguadero		-16.568	-69.034	8635	BO
+bandhi	Bandhi		26.588	68.302	8608	PK
+bandiay	Bandiay		7.200	-6.183	8575	CI
+itapua do oeste	Itapuã do Oeste		-9.186	-63.185	8548	BR
+bandol	Bandol		43.142	5.747	8546	FR
+nossa senhora dos remedios	Nossa Senhora dos Remédios		-3.979	-42.621	8525	BR
+vrable	Vráble		48.244	18.308	8432	SK
+官清	Guanqing	官清	28.619	108.687	8415	CN
+santo antonio do aracangua	Santo Antônio do Aracanguá		-20.937	-50.496	8379	BR
+desamangalam	Dēsamangalam		10.755	76.232	8355	IN
+isola della scala	Isola della Scala		45.269	11.008	8348	IT
+skidaway island	Skidaway Island		31.935	-81.047	8341	US
+शमलगड	Simaluguri	शिमलुगुड़ी	26.919	94.757	8286	IN
+শমলগৰ	Simaluguri	শিমলুগুৰি	26.919	94.757	8286	IN
+sade	Sade		11.360	10.673	8223	NG
+vera cruz do oeste	Vera Cruz do Oeste		-25.058	-53.877	8215	BR
+tuneiras do oeste	Tuneiras do Oeste		-23.871	-52.876	8067	BR
+rudnya	Rudnya		50.806	44.556	8062	RU
+new square	New Square		41.140	-74.029	8057	US
+moulay bousselham	Moulay Bousselham		34.882	-6.295	8050	MA
+york	York		34.994	-81.242	8009	US
+governador jorge teixeira	Governador Jorge Teixeira		-10.525	-62.644	8001	BR
+jhulasan	Jhulasan		23.329	72.473	8000	IN
+白糠町	Shiranuka	白糠町	42.963	144.089	7972	JP
+lenningen	Lenningen		48.550	9.477	7955	DE
+bandeirantes	Bandeirantes		-19.918	-54.364	7940	BR
+pizzo	Pizzo		38.753	16.187	7918	IT
+bandraboua	Bandraboua		-12.704	45.122	7880	YT
+york	York		40.868	-97.592	7864	US
+bandhgora	Bandhgora		23.621	86.147	7859	IN
+canto del llano	Canto del Llano		8.123	-80.964	7854	PA
+puig	Puig		39.589	-0.303	7851	ES
+rio do oeste	Rio do Oeste		-27.192	-49.797	7747	BR
+gilau	Gilău		46.732	23.362	7745	RO
+novo horizonte do oeste	Novo Horizonte do Oeste		-11.710	-62.000	7667	BR
+valle de banderas	Valle de Banderas		20.807	-105.248	7666	MX
+formosa do oeste	Formosa do Oeste		-24.293	-53.312	7635	BR
+zheleznodorozhnyy	Zheleznodorozhnyy		57.905	102.778	7629	RU
+bous	Bous		49.277	6.801	7605	DE
+band	Band		46.583	24.383	7599	RO
+terno d isola	Terno d'Isola		45.685	9.531	7596	IT
+trofaiach	Trofaiach		47.425	15.007	7556	AT
+yorkshire	Yorkshire		38.793	-77.448	7541	US
+bousteila	Bousteila		15.575	-8.086	7520	MR
+sunbury york south	Sunbury-York South		45.838	-66.610	7455	CA
+santa luzia d oeste	Santa Luzia d'Oeste		-11.908	-61.779	7419	BR
+rheden	Rheden		52.005	6.029	7400	NL
+setana	Setana		42.451	139.851	7398	JP
+aracena	Aracena		37.894	-6.561	7351	ES
+rudne	Rudne		49.833	23.900	7350	UA
+new shagunnu	New Shagunnu		10.340	4.469	7349	NG
+zheleznodorozhnyy	Zheleznodorozhnyy		55.102	61.549	7337	RU
+красни баки	Krasnye Baki	Красни Баки	57.131	45.160	7312	RU
+красные баки	Krasnye Baki	Красные Баки	57.131	45.160	7312	RU
+красні баки	Krasnye Baki	Красні Баки	57.131	45.160	7312	RU
+insuratei	Însurăţei		44.917	27.600	7309	RO
+klicau	Kličaŭ		53.492	29.336	7249	BY
+標茶	Shibecha	標茶	43.278	144.563	7230	JP
+isola delle femmine	Isola delle Femmine		38.191	13.247	7100	IT
+чаадаевка	Chaadayevka	Чаадаевка	53.143	45.912	7072	RU
+金洞	Jindong	金洞	29.203	108.847	7070	CN
+governador luiz rocha	Governador Luiz Rocha		-5.469	-44.074	7036	BR
+bolton le sands	Bolton le Sands		54.096	-2.800	6995	GB
+bandar e siraf	Bandar-e Sīraf		27.666	52.346	6992	IR
+bandon	Bandon		51.747	-8.742	6957	IE
+yabucoa	Yabucoa		18.051	-65.879	6952	PR
+central york	Central York		46.005	-66.908	6930	CA
+gibong	Gibong		11.863	122.039	6919	PH
+շլորուտ	Berd	Շլորուտ	40.881	45.389	6900	AM
+boussy saint antoine	Boussy-Saint-Antoine		48.691	2.531	6786	FR
+ouro verde do oeste	Ouro Verde do Oeste		-24.773	-53.904	6785	BR
+rudnik nad sanem	Rudnik nad Sanem		50.442	22.249	6770	PL
+casano dogana isola	Casano-Dogana-Isola		44.076	10.034	6704	IT
+cateel	Cateel		7.791	126.453	6624	PH
+banda	Banda		15.812	73.861	6611	IN
+temozon	Temozon		20.804	-88.202	6553	MX
+yorketown	Yorketown		40.308	-74.338	6535	US
+jokela	Jokela		60.554	24.963	6500	FI
+nieuwerkerken	Nieuwerkerken		50.864	5.195	6466	BE
+remedios	Remedios		7.028	-74.694	6415	CO
+bandrele	Bandrele		-12.913	45.193	6350	YT
+aual	Aual		-1.446	5.627	6335	GQ
+lennox head	Lennox Head		-28.791	153.592	6315	AU
+tseminyu	Tseminyu		25.925	94.216	6315	IN
+sao joao do oeste	São João do Oeste		-27.099	-53.592	6295	BR
+bandar e rig	Bandar-e Rīg		29.488	50.627	6252	IR
+remetea	Remetea		46.783	25.450	6225	RO
+perola d oeste	Pérola d'Oeste		-25.825	-53.741	6221	BR
+oestrich	Oestrich		51.564	7.371	6210	DE
+nieuwerkerken	Nieuwerkerken		50.924	4.004	6174	BE
+nieuwkerken waas	Nieuwkerken-Waas		51.194	4.178	6082	BE
+otra banda	Otra Banda		18.650	-68.663	6071	DO
+nieul sur mer	Nieul-sur-Mer		46.204	-1.168	6058	FR
+vetraz monthoux	Vétraz-Monthoux		46.174	6.259	5991	FR
+tsementnyy	Tsementnyy		57.469	60.154	5972	RU
+nieuw loosdrecht	Nieuw-Loosdrecht		52.199	5.139	5970	NL
+crumlin	Crumlin		51.678	-3.135	5947	GB
+bandeira do sul	Bandeira do Sul		-21.728	-46.386	5943	BR
+palpa	Palpa		-14.534	-75.186	5883	PE
+sint kwintens lennik	Sint-Kwintens-Lennik		50.804	4.155	5856	BE
+bandar al muktafi billah shah	Bandar Al-Muktafi Billah Shah		4.611	103.209	5853	MY
+temoac	Temoac		18.772	-98.778	5799	MX
+ban dan lan hoi	Ban Dan Lan Hoi		17.007	99.575	5791	TH
+bol shiye dvory	Bol’shiye Dvory		55.820	38.645	5790	RU
+тюменцево	Tyumentsevo	Тюменцево	53.324	81.502	5759	RU
+llanharan	Llanharan		51.538	-3.439	5755	GB
+arac	Araç		41.242	33.328	5590	TR
+gaanderen	Gaanderen		51.929	6.346	5575	NL
+boltiere	Boltiere		45.601	9.578	5568	IT
+rudna	Rudná		50.035	14.234	5560	CZ
+rudnichnyy	Rudnichnyy		59.617	52.470	5555	RU
+los llanos	Los Llanos		18.620	-69.496	5529	DO
+santa caterina villarmosa	Santa Caterina Villarmosa		37.590	14.036	5507	IT
+enguera	Enguera		38.980	-0.687	5484	ES
+va boston healthcare system brockton campus	VA Boston Healthcare System, Brockton Campus		42.366	-71.059	5474	US
+金洞	Jindong	金洞	33.906	106.309	5470	CN
+采日玛	Cairima	采日玛	33.361	102.097	5463	CN
+new stevenston	New Stevenston		55.817	-3.974	5450	GB
+下市町	Shimoichi	下市町	34.371	135.788	5378	JP
+pelton	Pelton		54.873	-1.609	5366	GB
+рожнов	Rozhniv	Рожнов	48.365	25.228	5351	UA
+рожнів	Rozhniv	Рожнів	48.365	25.228	5351	UA
+рожніу	Rozhniv	Рожніў	48.365	25.228	5351	UA
+ورزغن دزمر	Varazqān	وَرزَغَن دِزمَر	38.675	46.112	5348	IR
+san pablo tecalco	San Pablo Tecalco		19.672	-98.958	5344	MX
+desaguadero	Desaguadero		-16.566	-69.042	5329	PE
+llandrindod wells	Llandrindod Wells		52.242	-3.379	5309	GB
+nieuw bergen	Nieuw-Bergen		51.603	6.054	5270	NL
+sao felipe d oeste	São Felipe d'Oeste		-11.902	-61.502	5258	BR
+zhelezinka	Zhelezinka		53.539	75.313	5225	KZ
+hukuntsi	Hukuntsi		-23.999	21.780	5224	BW
+tecali	Tecali		18.901	-97.971	5156	MX
+crumlin	Crumlin		54.621	-6.214	5149	GB
+llanera	Llanera		15.664	121.018	5121	PH
+bandoli	Bandoli		8.592	-2.708	5073	CI
+setamai	Setamai		39.133	141.583	5045	JP
+gansing	Gansing		6.719	124.653	5031	PH
+dvory nad zitavou	Dvory nad Žitavou		47.989	18.267	5015	SK
+syenitsa	Syenitsa		53.831	27.534	5000	BY
+desa	Desa		43.867	23.033	4981	RO
+nova araca	Nova Araçá		-28.659	-51.745	4954	BR
+pagudpud	Pagudpud		18.562	120.787	4945	PH
+nieuw amsterdam	Nieuw Amsterdam		5.886	-55.089	4935	SR
+llanca	Llançà		42.362	3.152	4868	ES
+llangefni	Llangefni		53.256	-4.311	4864	GB
+rudnany	Rudňany		48.882	20.680	4838	SK
+坪垭藏族乡	Pingya	坪垭藏族乡	33.509	104.669	4808	CN
+band e zarak	Band-e Zarak		27.067	56.976	4796	IR
+band	Band		37.499	45.001	4769	IR
+bandeira	Bandeira		-15.885	-40.559	4741	BR
+nieuw amsterdam	Nieuw-Amsterdam		52.712	6.856	4730	NL
+nieuw buinen	Nieuw-Buinen		52.962	6.950	4705	NL
+cwmtillery	Cwmtillery		51.745	-3.132	4703	GB
+bandar e laft	Bandar-e Lāft		26.896	55.758	4668	IR
+temora	Temora		-34.448	147.536	4622	AU
+bandakanyi sokoura	Bandakanyi-Sokoura		8.111	-3.628	4577	CI
+entre rios do oeste	Entre Rios do Oeste		-24.706	-54.245	4575	BR
+west york	West York		39.953	-76.751	4569	US
+diamante d oeste	Diamante d’Oeste		-24.945	-54.104	4557	BR
+potrero del llano	Potrero del Llano		21.073	-97.733	4498	MX
+стіжківське	Stizhkivske	Стіжківське	48.119	38.467	4480	UA
+лосево	Losevo	Лосево	50.677	40.049	4476	RU
+catenanuova	Catenanuova		37.569	14.691	4447	IT
+rudnogorsk	Rudnogorsk		57.264	103.752	4441	RU
+تيط	Tit	تيط	26.936	1.492	4417	DZ
+crumstadt	Crumstadt		49.812	8.511	4400	DE
+dunvant	Dunvant		51.625	-4.035	4383	GB
+isola vicentina	Isola Vicentina		45.629	11.446	4340	IT
+san bernabe temoxtitla	San Bernabé Temoxtitla		18.997	-98.331	4338	MX
+rudnichnyy	Rudnichnyy		56.085	86.250	4308	RU
+gilandeh	Gīlāndeh		36.985	50.557	4273	IR
+bousbecque	Bousbecque		50.771	3.085	4245	FR
+bolton	Bolton		42.433	-71.608	4220	US
+pizzighettone	Pizzighettone		45.187	9.788	4205	IT
+remetea	Remetea		46.574	24.514	4201	RO
+rudnichnyy	Rudnichnyy		59.701	60.288	4201	RU
+шалинское	Shalinskoye	Шалинское	55.717	93.752	4198	RU
+sao francisco do oeste	São Francisco do Oeste		-5.975	-38.152	4161	BR
+kostelec nad cernymi lesy	Kostelec nad Černými lesy		49.994	14.859	4156	CZ
+zro	Zro		6.303	-7.512	4146	CI
+vetroz	Vétroz		46.222	7.279	4137	CH
+aparecida d oeste	Aparecida d'Oeste		-20.449	-50.880	4124	BR
+seßlach	Seßlach		50.190	10.842	4088	DE
+santa maria del llano	Santa María del Llano		19.634	-99.725	4078	MX
+bandar e charak	Bandar-e Chārak		26.730	54.275	4066	IR
+rhede	Rhede		53.060	7.269	4063	DE
+lennoxtown	Lennoxtown		55.973	-4.200	4060	GB
+san buenaventura tecaltzingo	San Buenaventura Tecaltzingo		19.248	-98.461	4055	MX
+llantwit fardre	Llantwit Fardre		51.555	-3.332	3992	GB
+iana	Iana		46.383	27.550	3936	RO
+nieuwe pekela	Nieuwe Pekela		53.079	6.965	3895	NL
+durbach	Durbach		48.494	8.017	3880	DE
+ban don kaeo	Ban Don Kaeo		19.223	100.322	3874	TH
+conquista d oeste	Conquista d'Oeste		-14.541	-59.541	3874	BR
+рожнятов	Rozhniativ	Рожнятов	48.940	24.156	3874	UA
+рожнятів	Rozhniativ	Рожнятів	48.940	24.156	3874	UA
+vetrni	Větřní		48.774	14.286	3870	CZ
+bandakagni tomora	Bandakagni-Tomora		8.007	-3.303	3848	CI
+mevalurkuppam	Mevalūrkuppam		13.032	80.000	3805	IN
+aracu	Araçu		-16.358	-49.681	3799	BR
+sant andrea pizzone ciamprisco	Sant'Andrea-Pizzone-Ciamprisco		41.150	14.033	3763	IT
+llanbradach	Llanbradach		51.606	-3.230	3746	GB
+san jose de llanos	San José de Llanos		20.855	-101.310	3732	MX
+san juan del llanito	San Juan del Llanito		20.513	-100.541	3729	MX
+cateasca	Căteasca		44.767	25.083	3713	RO
+iksha	Iksha		56.173	37.503	3707	RU
+ghasam	Ghaşam		32.546	36.375	3666	SY
+bousval	Bousval		50.617	4.508	3661	BE
+nieuwendijk	Nieuwendijk		51.775	4.921	3659	NL
+llanfairfechan	Llanfairfechan		53.258	-3.974	3637	GB
+сабнова	Sabnova	Сабнова	42.063	48.253	3598	RU
+boussois	Boussois		50.289	4.041	3553	FR
+bandeirantes do tocantins	Bandeirantes do Tocantins		-7.756	-48.584	3534	BR
+nieuw beijerland	Nieuw-Beijerland		51.812	4.343	3510	NL
+remetea mare	Remetea Mare		45.779	21.376	3473	RO
+llangollen	Llangollen		52.968	-3.171	3466	GB
+dona remedios trinidad	Doña Remedios Trinidad		15.000	121.083	3463	PH
+vetrisoaia	Vetrişoaia		46.430	28.208	3452	RO
+rukshyn	Rukshyn		48.489	26.400	3438	UA
+llangeler	Llangeler		52.028	-4.372	3427	GB
+pizzoli	Pizzoli		42.436	13.299	3413	IT
+نارستان	Anārestān	نارستان	28.031	52.062	3400	IR
+gilazi	Gilazi		40.874	49.344	3400	AZ
+skidway lake	Skidway Lake		44.183	-84.035	3392	US
+leasso	Léasso		7.732	-5.921	3378	CI
+frankisch crumbach	Fränkisch-Crumbach		49.746	8.859	3353	DE
+llano	Llano		30.759	-98.675	3341	US
+tur i remety	Tur'i Remety		48.715	22.591	3340	UA
+llanrwst	Llanrwst		53.140	-3.795	3323	GB
+new york mills	New York Mills		43.105	-75.291	3308	US
+hukumati dahanah ye ghori	Ḩukūmatī Dahanah-ye Ghōrī		35.906	68.489	3307	AF
+kobern gondorf	Kobern-Gondorf		50.302	7.456	3306	DE
+temoaya	Temoaya		19.470	-99.594	3301	MX
+ရဘ	Sha Bwa	ရှာဘွား	16.609	95.938	3295	MM
+goven	Goven		48.006	-1.847	3291	FR
+dvorichna	Dvorichna		49.851	37.685	3290	UA
+zsombo	Zsombó		46.326	19.975	3268	HU
+nieuwe niedorp	Nieuwe Niedorp		52.740	4.899	3265	NL
+рихтичи	Rykhtychi	Рихтичи	49.387	23.563	3244	UA
+рихтичі	Rykhtychi	Рихтичі	49.387	23.563	3244	UA
+ябланица	Yablanitsa	Ябланица	43.028	24.102	3237	BG
+san giovanni suergiu	San Giovanni Suergiu		39.110	8.520	3198	IT
+koberice	Kobeřice		49.985	18.052	3194	CZ
+динівці	Dynivtsy	Динівці	48.318	26.294	3193	UA
+tecaxic	Tecaxic		19.323	-99.715	3177	MX
+vila dos remedios	Vila dos Remédios		-3.842	-32.411	3167	BR
+nentershausen	Nentershausen		51.017	9.933	3166	DE
+bandeirante	Bandeirante		-26.769	-53.638	3144	BR
+lennec	Lennec		15.684	120.734	3142	PH
+елховка	Yelkhovka	Елховка	53.867	50.284	3142	RU
+bandon	Bandon		43.119	-124.408	3115	US
+araceli	Araceli		10.553	119.991	3111	PH
+浯屿村	Wuyucun	浯屿村	24.336	118.145	3100	CN
+tywyn	Tywyn		52.586	-4.093	3097	GB
+remetea	Remetea		46.733	22.350	3084	RO
+mitwitz	Mitwitz		50.251	11.208	3076	DE
+ka xihosana	Ka-Xihosana		-23.164	30.582	3050	ZA
+llanharry	Llanharry		51.514	-3.432	3035	GB
+york harbor	York Harbor		43.137	-70.646	3033	US
+шалигине	Shalyhyne	Шалигине	51.570	34.125	3031	UA
+llano grande	Llano Grande		26.130	-97.968	3008	US
+remedello	Remedello		45.278	10.372	3006	IT
+remeti	Remeţi		47.983	23.633	3001	RO
+bandar e shenas	Bandar-e Shenās		26.525	54.797	2998	IR
+zheleznodorozhnyy	Zheleznodorozhnyy		54.360	21.306	2984	RU
+remetea chioarului	Remetea Chioarului		47.533	23.550	2965	RO
+chernichenskiye dvory	Chernichenskiye Dvory		51.507	36.051	2959	RU
+remeniv	Remeniv		49.952	24.209	2953	UA
+chignolo d isola	Chignolo d'Isola		45.668	9.528	2943	IT
+keti bandar	Keti Bandar		24.144	67.451	2934	PK
+llanidloes	Llanidloes		52.450	-3.540	2929	GB
+bandar permaisuri	Bandar Permaisuri		5.522	102.749	2900	MY
+llanfairpwllgwyngyll	Llanfairpwllgwyngyll		53.221	-4.203	2900	GB
+gloria d oeste	Glória d’Oeste		-15.769	-58.310	2899	BR
+san mateo tecalco	San Mateo Tecalco		19.053	-98.796	2897	MX
+копривштица	Koprivshtitsa	Копривштица	42.633	24.350	2885	BG
+копривштиця	Koprivshtitsa	Копривштиця	42.633	24.350	2885	BG
+копривщица	Koprivshtitsa	Копривщица	42.633	24.350	2885	BG
+դվին	Dvin	Դվին	40.020	44.584	2884	AM
+llandybie	Llandybie		51.820	-4.007	2813	GB
+nieuwrode	Nieuwrode		50.950	4.833	2796	BE
+tucquegnieux	Tucquegnieux		49.310	5.894	2791	FR
+uniao do oeste	União do Oeste		-26.761	-52.855	2774	BR
+airuno	Airuno		45.754	9.428	2762	IT
+złoty stok	Złoty Stok		50.445	16.876	2758	PL
+kafr misr	Kafr Miṣr		32.645	35.421	2750	IL
+la llanada	La Llanada		1.473	-77.580	2747	CO
+santa rita d oeste	Santa Rita d'Oeste		-20.144	-50.830	2733	BR
+pinto bandeira	Pinto Bandeira		-29.097	-51.451	2723	BR
+zehra	Žehra		48.980	20.792	2707	SK
+zhelyabovka	Zhelyabovka		45.399	34.758	2669	UA
+rudnik	Rudnik		49.852	19.847	2641	PL
+yorkville	Yorkville		43.113	-75.271	2634	US
+rancho alegre d oeste	Rancho Alegre d'Oeste		-24.307	-52.954	2618	BR
+kirschau	Kirschau		51.093	14.428	2607	DE
+santa clara d oeste	Santa Clara d'Oeste		-20.094	-50.926	2598	BR
+ostseebad boltenhagen	Ostseebad Boltenhagen		53.988	11.202	2574	DE
+el llano	El Llano		21.944	-102.323	2571	MX
+lawigan	Lawigan		10.486	122.044	2571	PH
+rudnyy	Rudnyy		44.278	134.962	2567	RU
+мазанка	Mazanka	Мазанка	45.005	34.256	2564	UA
+llano de la y	Llano de la Y		19.403	-99.616	2554	MX
+boussay	Boussay		47.044	-1.187	2553	FR
+tecario	Tecario		19.233	-101.545	2549	MX
+nenton	Nentón		15.801	-91.754	2530	GT
+ganse	Gansé		8.620	-3.914	2514	CI
+klichka	Klichka		50.443	117.996	2514	RU
+des allemands	Des Allemands		29.824	-90.475	2505	US
+york	York		-31.888	116.768	2472	AU
+new llano	New Llano		31.115	-93.272	2468	US
+llano suchiapa	Llano Suchiapa		16.866	-95.054	2465	MX
+arachova	Aráchova		38.480	22.584	2439	GR
+el llano	El Llano		18.817	-71.633	2438	DO
+catelu	Cățelu		44.403	26.220	2422	RO
+złotniki kujawskie	Złotniki Kujawskie		52.899	18.146	2400	PL
+york	York		32.486	-88.296	2399	US
+isola rizza	Isola Rizza		45.292	11.199	2387	IT
+gus zheleznyy	Gus’-Zheleznyy		55.058	41.166	2381	RU
+bogyiszlo	Bogyiszló		46.386	18.830	2348	HU
+san bartolo del llano san isidro	San Bartolo del Llano (San Isidro)		19.305	-99.828	2348	MX
+iracema do oeste	Iracema do Oeste		-24.428	-53.355	2343	BR
+santa caterina d este	Santa Caterina D'este		45.196	11.621	2340	IT
+remedello di sopra	Remedello di Sopra		45.279	10.371	2336	IT
+purvis	Purvis		31.143	-89.410	2335	US
+rudnaya pristan	Rudnaya Pristan’		44.358	135.811	2332	RU
+prutting	Prutting		47.893	12.202	2325	DE
+dzoncauich	Dzoncauich		21.129	-88.891	2318	MX
+bande	Bande		42.031	-7.975	2310	ES
+new sibonga	New Sibonga		7.561	125.930	2310	PH
+bousse	Bousse		49.278	6.197	2306	FR
+los llanos	Los Llanos		18.055	-66.406	2301	PR
+carrion de los cespedes	Carrión de los Céspedes		37.370	-6.329	2285	ES
+tecamalucan	Tecamalucan		18.761	-97.226	2277	MX
+dolni bousov	Dolní Bousov		50.438	15.128	2275	CZ
+nieuwerkerk	Nieuwerkerk		51.651	4.001	2275	NL
+lennox	Lennox		43.354	-96.892	2272	US
+копривка	Koprinka	Копривка	42.633	25.333	2264	BG
+balibagan oeste	Balibagan Oeste		10.800	122.517	2263	PH
+boussoukro	Boussoukro		5.884	-4.695	2250	CI
+el pont de suert	el Pont de Suert		42.408	0.742	2216	ES
+ilmmunster	Ilmmünster		48.483	11.500	2204	DE
+caterman	Caterman		17.217	120.424	2195	PH
+llano largo	Llano Largo		20.301	-99.766	2191	MX
+bom jesus do oeste	Bom Jesus do Oeste		-26.690	-53.098	2187	BR
+dzonot carretero	Dzonot Carretero		21.403	-87.878	2184	MX
+aracai	Araçaí		-19.199	-44.248	2181	BR
+pizzano	Pizzano		44.355	11.415	2170	IT
+bandito	Bandito		44.723	7.824	2164	IT
+isola del gran sasso d italia	Isola del Gran Sasso d'Italia		42.503	13.657	2162	IT
+агвали	Agvali	Агвали	42.540	46.122	2158	RU
+yorktown	Yorktown		28.981	-97.503	2145	US
+nieuwkuijk	Nieuwkuijk		51.690	5.182	2140	NL
+tsementnozavodskiy	Tsementnozavodskiy		67.628	64.090	2135	RU
+new stanton	New Stanton		40.219	-79.609	2129	US
+zoagli	Zoagli		44.337	9.267	2126	IT
+raquira	Ráquira		5.538	-73.632	2120	CO
+mevagissey	Mevagissey		50.273	-4.792	2117	GB
+la couture boussey	La Couture-Boussey		48.896	1.405	2069	FR
+temoris	Témoris		27.277	-108.279	2053	MX
+aracitaba	Aracitaba		-21.343	-43.378	2049	BR
+nentershausen	Nentershausen		50.417	7.933	2048	DE
+isola d asti	Isola d'Asti		44.833	8.180	2041	IT
+ab bandan sar	Āb Bandān Sar		36.553	53.110	2040	IR
+north york	North York		39.978	-76.733	2029	US
+gila bend	Gila Bend		32.948	-112.717	2025	US
+раинце	Rajince	Раинце	42.379	21.696	2020	RS
+варяжскии ручеи	Abram Mys	Варяжский Ручей	68.978	33.019	2000	RU
+rudnik	Rudník		50.595	15.734	1993	CZ
+llandovery	Llandovery		51.994	-3.796	1985	GB
+nieul le dolent	Nieul-le-Dolent		46.575	-1.510	1981	FR
+nieuw vossemeer	Nieuw-Vossemeer		51.590	4.218	1975	NL
+guarani d oeste	Guarani d'Oeste		-20.075	-50.339	1968	BR
+tyeserila	Tyésérila		9.943	-7.645	1963	CI
+san jeronimo de araceo	San Jerónimo de Araceo		20.326	-101.182	1960	MX
+llano de zacapexco	Llano de Zacapexco		19.704	-99.485	1942	MX
+llano grande	Llano Grande		23.864	-105.206	1938	MX
+bandamadji domba	Bandamadji-Domba		-11.788	43.454	1929	KM
+el llano	El Llano		15.179	-87.880	1923	HN
+llanrug	Llanrug		53.148	-4.196	1916	GB
+վերին դվին	Verin Dvin	Վերին Դվին	40.024	44.592	1913	AM
+yorklyn	Yorklyn		39.992	-76.646	1912	US
+prutz	Prutz		47.083	10.667	1882	AT
+santiago llano grande	Santiago Llano Grande		16.488	-98.290	1880	MX
+araches la frasse	Arâches-la-Frasse		46.043	6.631	1879	FR
+rudnitz	Rüdnitz		52.721	13.625	1875	DE
+hacienda tecate	Hacienda Tecate		32.565	-116.525	1871	MX
+ban dansavan	Ban Dansavan		16.625	106.578	1868	LA
+estancia del llano	Estancia del Llano		20.511	-100.727	1863	MX
+llansantffraid glan conwy	Llansantffraid Glan Conwy		53.267	-3.800	1862	GB
+pipavav bandar	Pipāvāv Bandar		20.973	71.558	1858	IN
+los remedios	Los Remedios		19.977	-102.679	1854	MX
+nieu bethesda	Nieu-Bethesda		-31.867	24.555	1845	ZA
+llanberis	Llanberis		53.118	-4.129	1844	GB
+temosachic	Temósachic		28.954	-107.830	1841	MX
+le syndicat	Le Syndicat		48.017	6.684	1837	FR
+lenno	Lenno		45.973	9.191	1833	IT
+magdalena de araceo	Magdalena de Araceo		20.310	-101.181	1830	MX
+bandajou	Bandajou		-12.192	44.287	1816	KM
+desantne	Desantne		45.574	29.540	1816	UA
+nieuwenrode	Nieuwenrode		50.980	4.353	1810	BE
+smotrych	Smotrych		48.947	26.559	1806	UA
+llandeilo	Llandeilo		51.885	-3.992	1795	GB
+nieuwerbrug aan den rijn	Nieuwerbrug aan den Rijn		52.078	4.814	1790	NL
+yorktown heights	Yorktown Heights		41.271	-73.778	1781	US
+tovtry	Tovtry		48.567	25.867	1758	UA
+llano marin	Llano Marín		8.488	-80.329	1757	PA
+bandar sungai mati	Bandar Sungai Mati		2.147	102.566	1737	MY
+rudniki	Rudniki		50.879	19.246	1726	PL
+bousies	Bousies		50.151	3.618	1722	FR
+dvorovi	Dvorovi		44.808	19.260	1710	BA
+ungersheim	Ungersheim		47.878	7.308	1705	FR
+durbheim	Dürbheim		48.056	8.793	1694	DE
+brdarica	Brdarica		44.554	19.771	1690	RS
+el llano santa maria	El Llano Santa María		19.784	-99.086	1685	MX
+tullnerbach lawies	Tullnerbach-Lawies		48.189	16.091	1682	AT
+ערב אל ערמשה	‘Aramsha	עַרַבּ אל-עַרָמִשָׁה	33.087	35.227	1682	IL
+ערמשה	‘Aramsha	ערמשה	33.087	35.227	1682	IL
+dorowa mining lease	Dorowa Mining Lease		-19.067	31.750	1676	ZW
+bandar e rostami	Bandar-e Rostamī		28.573	51.085	1671	IR
+gilat	Gilat		31.328	34.652	1666	IL
+גילת	Gilat	גילת	31.328	34.652	1666	IL
+tecajec	Tecajec		18.798	-98.815	1665	MX
+peltre	Peltre		49.075	6.227	1654	FR
+llano de la cruz	LLano de La Cruz		13.125	-86.009	1643	NI
+wanchese	Wanchese		35.843	-75.639	1642	US
+des arc	Des Arc		34.977	-91.495	1639	US
+barxeta	Barxeta		39.017	-0.417	1619	ES
+rudna	Rudna		51.510	16.264	1619	PL
+kamenne zehrovice	Kamenné Žehrovice		50.127	14.018	1616	CZ
+le bousquet d orb	Le Bousquet-d'Orb		43.693	3.166	1601	FR
+engure	Engure		57.161	23.225	1600	LV
+leasingham	Leasingham		53.026	-0.426	1584	GB
+llano de la lima	Llano de la Lima		14.866	-92.297	1579	MX
+dyaondi	Dyaondi		7.185	-7.357	1555	CI
+san pablo de los remedios	San Pablo de los Remedios		19.641	-99.838	1555	MX
+kenkhi	Kenkhi		42.640	45.949	1552	RU
+catena	Catena		43.843	11.017	1542	IT
+llano grande	Llano Grande		25.752	-108.085	1540	MX
+remelfing	Rémelfing		49.089	7.088	1527	FR
+שפיים	Shefayim	שְׁפָיִים	32.217	34.825	1514	IL
+puigpunyent	Puigpunyent		39.625	2.528	1513	ES
+tyesan	Tyésan		7.359	-7.380	1502	CI
+dvortsy	Dvortsy		54.617	35.997	1492	RU
+llandysul	Llandysul		52.042	-4.309	1484	GB
+nieuwehorne	Nieuwehorne		52.951	6.063	1480	NL
+nieuwkerke	Nieuwkerke		50.747	2.829	1474	BE
+new sarpy	New Sarpy		29.978	-90.390	1464	US
+boltaq	Bolţāq		33.155	49.996	1462	IR
+oestii pamanteni	Oeștii Pământeni		45.252	24.657	1448	RO
+boltigen	Boltigen		46.628	7.391	1443	CH
+bandpey	Bandpey		36.609	51.585	1436	IR
+now band	Now Band		27.263	57.032	1436	IR
+banderalo	Banderaló		-35.015	-63.376	1424	AR
+barx	Barx		39.017	-0.300	1423	ES
+nieuwkoop	Nieuwkoop		52.151	4.776	1410	NL
+isola del giglio	Isola del Giglio		42.358	10.907	1406	IT
+llano grande	Llano Grande		19.370	-96.884	1405	MX
+crump	Crump		35.222	-88.318	1400	US
+nieuwland	Nieuwland		51.902	5.014	1400	NL
+nieuwpoort	Nieuwpoort		51.936	4.868	1390	NL
+tecalpulco	Tecalpulco		18.488	-99.602	1386	MX
+nieul	Nieul		45.927	1.175	1385	FR
+san andres enguaro	San Andrés Enguaro		20.195	-101.236	1385	MX
+boussac	Boussac		46.348	2.220	1380	FR
+banatski dvor	Banatski Dvor		45.519	20.511	1374	RS
+araci	Araci		45.812	25.655	1373	RO
+tecacahuaco	Tecacahuaco		20.942	-98.339	1371	MX
+nieuw dordrecht	Nieuw-Dordrecht		52.748	6.968	1370	NL
+vetrino	Vetrino		43.317	27.433	1368	BG
+złota	Złota		49.881	20.693	1368	PL
+velke dvorniky	Veľké Dvorníky		48.001	17.656	1364	SK
+llano de enmedio	Llano de Enmedio		20.783	-98.014	1355	MX
+villa insurgentes el calabazal	Villa Insurgentes (El Calabazal)		23.743	-103.843	1355	MX
+فرخة	Farkhah	فرخة	32.069	35.153	1351	PS
+remetinec	Remetinec		46.185	16.328	1351	HR
+holnon	Holnon		49.861	3.215	1348	FR
+llano grande	Llano Grande		16.939	-99.433	1348	MX
+new sharon	New Sharon		44.639	-70.016	1348	US
+lanrivoare	Lanrivoaré		48.473	-4.639	1346	FR
+rudniki	Rudniki		50.521	19.431	1338	PL
+san jose el llanito	San José el Llanito		19.302	-99.479	1333	MX
+1ra seccion de izapa	1ra. Sección de Izapa		14.921	-92.171	1329	MX
+nieuwveen	Nieuwveen		52.197	4.757	1325	NL
+llano de la puerta	Llano de la Puerta		16.743	-99.527	1322	MX
+rudna wielka	Rudna Wielka		50.088	21.948	1318	PL
+umeda	Umeda		34.703	135.498	1316	JP
+banderas	Banderas		20.991	-97.394	1312	MX
+santa caterina dello ionio marina	Santa Caterina dello Ionio Marina		38.527	16.571	1311	IT
+san isidro las banderas	San Isidro las Banderas		17.230	-93.060	1309	MX
+nieuw roden	Nieuw-Roden		53.132	6.397	1300	NL
+nieuw wehl	Nieuw-Wehl		51.968	6.174	1300	NL
+estacion llano	Estación Llano		30.362	-111.103	1292	MX
+new sharon	New Sharon		41.470	-92.651	1291	US
+llano del beal	Llano del Beal		37.624	-0.836	1289	ES
+banderas del aguila	Banderas del Águila		23.926	-105.341	1274	MX
+nieuwoord	Nieuwoord		52.467	6.550	1265	NL
+imeni zhelyabova	Imeni Zhelyabova		58.954	36.596	1261	RU
+llano grande	Llano Grande		18.828	-99.767	1258	MX
+rheden	Rheden		52.058	9.787	1256	DE
+banderas guatacalca 2da seccion	Banderas (Guatacalca 2da. Sección)		18.152	-92.899	1255	MX
+smotrych	Smotrych		48.661	26.560	1254	UA
+dolni dvoriste	Dolní Dvořiště		48.656	14.452	1235	CZ
+ban de laveline	Ban-de-Laveline		48.245	7.066	1234	FR
+new york mills	New York Mills		46.518	-95.376	1225	US
+puerta del llano	Puerta del Llano		20.785	-103.461	1224	MX
+el cesped	El Césped		19.883	-100.140	1217	MX
+dvorce	Dvorce		49.833	17.548	1212	CZ
+colonia los remedios	Colonia los Remedios		19.734	-98.791	1206	MX
+rudnik	Rudnik		44.140	20.494	1201	RS
+złota	Złota		50.382	20.594	1200	PL
+ban dansavan	Ban Dansavan		18.441	102.560	1196	LA
+pizzoni	Pizzoni		38.623	16.249	1187	IT
+el llanito	El Llanito		21.123	-100.951	1186	MX
+el llano	El Llano		21.418	-105.179	1184	MX
+yorkshire	Yorkshire		42.530	-78.473	1180	US
+isola dovarese	Isola Dovarese		45.173	10.309	1176	IT
+el llano del compromiso	El Llano del Compromiso		19.255	-99.479	1174	MX
+catenoy	Catenoy		49.368	2.511	1172	FR
+kirschweiler	Kirschweiler		49.750	7.250	1169	DE
+עין דור	‘En Dor	עֵין דּוֹר	32.657	35.416	1165	IL
+sanogobra mafele	Sanogobra-Mafélé		9.857	-7.692	1161	CI
+kobersdorf	Kobersdorf		47.596	16.392	1158	AT
+isolaccia	Isolaccia		46.489	10.294	1147	IT
+piano molini d isola	Piano-Molini d'Isola		44.832	8.181	1146	IT
+barrio costa oeste	Barrio Costa Oeste		-39.028	-67.841	1141	AR
+boussoit	Boussoit		50.459	4.082	1141	BE
+nieuw en sint joosland	Nieuw- en Sint Joosland		51.483	3.657	1140	NL
+desaignes	Désaignes		44.995	4.517	1139	FR
+gniazdow	Gniazdów		50.596	19.111	1137	PL
+lanrodec	Lanrodec		48.517	-3.031	1133	FR
+llanerchymedd	Llanerchymedd		53.331	-4.377	1133	GB
+βαρεια	Vareiá	Βαρειά	39.079	26.578	1133	GR
+rudnytsya	Rudnytsya		48.260	28.934	1132	UA
+skidby	Skidby		53.789	-0.461	1132	GB
+nieuwenhoorn	Nieuwenhoorn		51.854	4.143	1130	NL
+remerton	Remerton		30.844	-83.310	1127	US
+ovayenice	Ovayenice		41.100	28.419	1125	TR
+new summerfield	New Summerfield		31.981	-95.094	1111	US
+nieuwolda	Nieuwolda		53.244	6.975	1110	NL
+llano de agua	Llano de Agua		18.106	-96.811	1108	MX
+llanfyllin	Llanfyllin		52.766	-3.272	1105	GB
+cislita prut	Cîşliţa-Prut		45.539	28.171	1104	MD
+san antonio el llanito	San Antonio el Llanito		19.277	-99.495	1102	MX
+potok złoty	Potok Złoty		50.707	19.431	1101	PL
+złotniki	Złotniki		52.494	16.845	1100	PL
+bandar e mo allem	Bandar-e Mo‘allem		26.658	55.050	1086	IR
+tecama	Tecama		19.004	-96.985	1086	MX
+llanilar	Llanilar		52.357	-4.026	1085	GB
+boussieres	Boussières		47.159	5.903	1065	FR
+la boussac	La Boussac		48.513	-1.661	1062	FR
+isola d arbia	Isola D'Arbia		43.259	11.379	1060	IT
+llanera de ranes	Llanera de Ranes		38.995	-0.575	1059	ES
+nieuw namen	Nieuw-Namen		51.292	4.161	1057	NL
+nieul les saintes	Nieul-lès-Saintes		45.760	-0.732	1056	FR
+ungerhausen	Ungerhausen		48.006	10.267	1056	DE
+llanfair caereinion	Llanfair Caereinion		52.648	-3.327	1055	GB
+llano de piedra	Llano de Piedra		7.666	-80.563	1054	PA
+malyi kobeliachok	Malyi Kobeliachok		49.344	34.218	1054	UA
+new shoreham	New Shoreham		41.172	-71.558	1047	US
+setaq	Setaq		35.047	49.295	1046	IR
+san francisco koben	San Francisco Kobén		19.915	-90.415	1045	MX
+yorkville	Yorkville		40.155	-80.710	1044	US
+los llanitos	Los Llanitos		13.287	-87.334	1040	HN
+llano de las flores barrio del hueso	Llano de las Flores (Barrio del Hueso)		19.436	-99.323	1039	MX
+colonia el mirador llano del ejido	Colonia el Mirador (Llano del Ejido)		19.676	-100.554	1038	MX
+llano del tigre	Llano del Tigre		22.128	-105.305	1038	MX
+llangynidr	Llangynidr		51.867	-3.228	1036	GB
+azeglio	Azeglio		45.423	7.992	1029	IT
+rudna mała	Rudna Mała		50.099	21.960	1023	PL
+ungerdorf	Ungerdorf		47.083	15.667	1022	AT
+mafe	Mafé		7.345	-5.050	1021	CI
+desana	Desana		45.269	8.358	1019	IT
+gepiu	Gepiu		46.930	21.790	1017	RO
+los remedios	Los Remedios		21.185	-100.199	1015	MX
+san rafael tecario	San Rafael Tecario		19.212	-101.506	1015	MX
+llano largo	Llano Largo		7.909	-80.424	1013	PA
+rancho nuevo del llanito	Rancho Nuevo del Llanito		20.824	-101.369	1004	MX
+zheleznodorozhnoye	Zheleznodorozhnoye		44.717	33.804	970	UA
+isola del cantone	Isola del Cantone		44.648	8.957	943	IT
+villagarcia del llano	Villagarcía del Llano		39.317	-1.833	939	ES
+rudnik	Rudnik		50.127	18.186	916	PL
+boltana	Boltaña		42.446	0.068	897	ES
+bandera	Bandera		29.727	-99.074	877	US
+llangwm	Llangwm		51.748	-4.914	875	GB
+llangoed	Llangoed		53.294	-4.088	849	GB
+trofors	Trofors		65.533	13.406	835	NO
+remedios	Remedios		8.225	-81.829	829	PA
+dvor	Dvor		45.070	16.378	809	HR
+kobenz	Kobenz		47.250	14.850	794	AT
+puigpelat	Puigpelat		41.279	1.297	765	ES
+santa caterina dello ionio	Santa Caterina dello Ionio		38.533	16.522	733	IT
+radauti prut	Rădăuți-Prut		48.233	26.800	704	RO
+san sebastian del oeste	San Sebastián del Oeste		20.762	-104.853	672	MX
+torricella del pizzo	Torricella del Pizzo		45.020	10.295	596	IT
+pizzale	Pizzale		45.039	9.050	573	IT
+bous	Bous		49.554	6.329	560	LU
+rudnik	Rudnik		50.880	22.973	543	PL
+lenna	Lenna		45.943	9.679	516	IT
+llanarth	Llanarth		52.194	-4.308	503	GB
+isolabona	Isolabona		43.881	7.640	502	IT
+enguidanos	Enguídanos		39.667	-1.600	454	ES
+llangybi	Llangybi		51.666	-2.908	444	GB
+llano grande	Llano Grande		8.635	-80.440	438	PA
+llansteffan	Llansteffan		51.772	-4.391	424	GB
+palpacachi	Palpacachi		-13.872	-72.508	423	PE
+pizzoferrato	Pizzoferrato		41.922	14.236	415	IT
+isola sant antonio	Isola Sant'Antonio		45.030	8.849	412	IT
+llanrhaeadr ym mochnant	Llanrhaeadr-ym-Mochnant		52.825	-3.302	408	GB
+llanbedr	Llanbedr		52.817	-4.100	385	GB
+isolabella	Isolabella		44.906	7.909	382	IT
+isola del piano	Isola del Piano		43.738	12.784	379	IT
+isole tremiti	Isole Tremiti		42.121	15.504	367	IT
+lenningen	Lenningen		49.600	6.367	338	LU
+raquia	Raquía		-10.158	-77.470	332	PE
+santa caterina albanese	Santa Caterina Albanese		39.586	16.070	329	IT
+llano grande	Llano Grande		8.076	-81.135	328	PA
+llano abajo	Llano Abajo		7.794	-80.408	304	PA
+pizzone	Pizzone		41.673	14.037	301	IT
+capraia isola	Capraia Isola		43.051	9.843	295	IT
+cervera del llano	Cervera del Llano		39.783	-2.420	294	ES
+llano nopo	Llano Ñopo		8.424	-81.616	289	PA
+serradilla del llano	Serradilla del Llano		40.500	-6.357	217	ES
+isola	Isola		46.256	13.179	203	IT
+llano grande	Llano Grande		7.974	-80.709	203	PA
+yorktown	Yorktown		37.239	-76.509	195	US
+llano de la cruz	Llano de La Cruz		7.956	-80.641	188	PA
+ungenach	Ungenach		48.048	13.615	187	AT
+isola di fondra	Isola di Fondra		45.979	9.747	184	IT
+villalba de los llanos	Villalba de los Llanos		40.800	-5.976	182	ES
+los llanitos	Los Llanitos		8.599	-80.093	146	PA
+gove	Gove		38.958	-100.489	99	US
+torre d isola	Torre d'Isola		45.218	9.077	94	IT
+llano de bureba	Llano de Bureba		42.624	-3.459	81	ES
+llano de olmedo	Llano de Olmedo		41.267	-4.614	79	ES
+monreal del llano	Monreal del Llano		39.569	-2.760	74	ES

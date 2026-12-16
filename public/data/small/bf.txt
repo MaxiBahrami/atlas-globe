@@ -1,0 +1,883 @@
+ATWN-SMALL	1	191
+nohsar	Nohsar		30.241	66.891	25116	PK
+powder springs	Powder Springs		33.860	-84.684	14826	US
+黑溪镇	Heixi	黑溪镇	29.621	108.541	14810	CN
+springdale	Springdale		39.881	-74.970	14518	US
+miami springs	Miami Springs		25.822	-80.290	14490	US
+sarasota springs	Sarasota Springs		27.309	-82.480	14395	US
+grunberg	Grünberg		50.594	8.959	14233	DE
+storozhynets	Storozhynets		48.159	25.721	14198	UA
+oldsmar	Oldsmar		28.034	-82.665	14170	US
+grunstadt	Grünstadt		49.563	8.163	14169	DE
+rocky point	Rocky Point		40.953	-72.925	14014	US
+allahganj	Allāhganj		27.545	79.687	13824	IN
+homosassa springs	Homosassa Springs		28.804	-82.576	13791	US
+quicunzo	Quicunzo		-8.182	14.451	13761	AO
+irupi	Irupi		-20.345	-41.641	13710	BR
+moss point	Moss Point		30.412	-88.534	13654	US
+raunheim	Raunheim		50.013	8.453	13622	DE
+priozersk	Priozersk		46.031	73.702	13457	KZ
+голишманово	Golyshmanovo	Голишманово	56.399	68.376	13424	RU
+western springs	Western Springs		41.810	-87.901	13369	US
+spring lake	Spring Lake		35.168	-78.973	13234	US
+fruitville	Fruitville		27.330	-82.458	13224	US
+plac grunwaldzki	Plac Grunwaldzki		51.112	17.060	13187	PL
+antsirabe afovoany	Antsirabe Afovoany		-15.950	48.967	13000	MG
+sprimont	Sprimont		50.509	5.660	12945	BE
+beinamar	Beïnamar		8.670	15.381	12901	TD
+constant spring	Constant Spring		18.051	-76.794	12830	JM
+hot springs village	Hot Springs Village		34.672	-92.999	12807	US
+fruita	Fruita		39.159	-108.729	12795	US
+vaghapur	Vāghāpur		20.395	78.111	12684	IN
+steamboat springs	Steamboat Springs		40.485	-106.832	12435	US
+spring creek	Spring Creek		40.727	-115.586	12361	US
+kings point	Kings Point		26.445	-80.140	12201	US
+ալլահվերդի	Alaverdi	Ալլահվերդի	41.098	44.673	12152	AM
+ալլահվէրտի	Alaverdi	Ալլահվէրտի	41.098	44.673	12152	AM
+stony point	Stony Point		41.230	-73.987	12147	US
+santiago del teide	Santiago del Teide		28.294	-16.816	12050	ES
+satraud kalan	Sātraud Kalān		29.103	75.815	11932	IN
+storesti	Storeşti		47.550	26.867	11806	RO
+rosbach vor der hohe	Rosbach vor der Höhe		50.303	8.690	11741	DE
+priolo gargallo	Priolo Gargallo		37.155	15.182	11724	IT
+poing	Poing		48.170	11.819	11592	DE
+nova laranjeiras	Nova Laranjeiras		-25.307	-52.541	11507	BR
+chesapeake ranch estates drum point	Chesapeake Ranch Estates-Drum Point		38.350	-76.419	11503	US
+excelsior springs	Excelsior Springs		39.339	-94.226	11486	US
+田上	Tagami	田上	37.711	139.072	11481	JP
+laracha	Laracha		43.254	-8.585	11302	ES
+箱根	Hakone	箱根	35.189	139.026	11293	JP
+grosse pointe park	Grosse Pointe Park		42.376	-82.937	11220	US
+बरखर	Barkhera Kalān	बर्खेरा	28.452	79.807	11209	IN
+বরখর	Barkhera Kalān	বারখেরা	28.452	79.807	11209	IN
+springdale	Springdale		39.287	-84.485	11182	US
+lighthouse point	Lighthouse Point		26.276	-80.087	11104	US
+laranja da terra	Laranja da Terra		-19.899	-41.057	11094	BR
+чорноморське	Chornomorske	Чорноморське	45.507	32.698	11039	UA
+diamond springs	Diamond Springs		38.695	-120.815	11037	US
+al lagowa	Al Lagowa		11.400	29.133	11024	SD
+satrikh	Satrikh		26.860	81.196	11023	IN
+bandar springhill	Bandar Springhill		2.601	101.864	11000	MY
+west point	West Point		33.608	-88.650	10990	US
+satrod khas	Satrod Khas		29.131	75.792	10932	IN
+storm lake	Storm Lake		42.641	-95.210	10910	US
+quicabo	Quicabo		-8.309	13.832	10852	AO
+grunwald	Grünwald		48.039	11.523	10836	DE
+allapalli	Allāpalli		19.432	80.064	10772	IN
+huong khe	Hương Khê		18.177	105.700	10768	VN
+holly springs	Holly Springs		34.174	-84.501	10719	US
+somers point	Somers Point		39.318	-74.595	10688	US
+hajeb el aioun	Hajeb el Aïoun		35.396	9.544	10631	TN
+хілок	Khilok	Хілок	51.359	110.462	10627	RU
+old saybrook	Old Saybrook		41.292	-72.376	10627	US
+allah abad	Allah Abad		28.933	70.967	10530	PK
+springbok	Springbok		-29.664	17.887	10438	ZA
+yamchi	Yāmchī		38.523	45.638	10392	IR
+west point	West Point		41.118	-112.084	10345	US
+silver springs	Silver Springs		29.217	-82.058	10334	US
+denham springs	Denham Springs		30.487	-90.958	10125	US
+冶力关	Yeliguan	冶力关	34.964	103.660	10066	CN
+hijuelas	Hijuelas		-32.798	-71.146	10005	CL
+satra	Sätra		60.691	17.110	10000	SE
+nyurba	Nyurba		63.284	118.350	9972	RU
+glenwood springs	Glenwood Springs		39.551	-107.325	9906	US
+hohenhameln	Hohenhameln		52.258	10.064	9815	DE
+hohenmolsen	Hohenmölsen		51.158	12.100	9772	DE
+storkow	Storkow		52.257	13.933	9550	DE
+hohenkirchen siegertsbrunn	Höhenkirchen-Siegertsbrunn		48.019	11.719	9465	DE
+springfield	Springfield		30.153	-85.611	9442	US
+nianba	Nianba		33.306	105.469	9431	CN
+viktring	Viktring		46.592	14.269	9407	AT
+gloucester point	Gloucester Point		37.254	-76.497	9402	US
+tsafe	Tsafe		11.958	6.921	9367	NG
+sebastiao laranjeiras	Sebastião Laranjeiras		-14.573	-42.940	9360	BR
+华兴	Huaxing	华兴	29.600	106.070	9316	CN
+grosse pointe farms	Grosse Pointe Farms		42.409	-82.892	9232	US
+olds	Olds		51.783	-114.102	9209	CA
+rocca priora	Rocca Priora		41.766	12.766	9034	IT
+чорнобаівка	Chornobaivka	Чорнобаївка	46.696	32.545	8954	UA
+чорнобајивка	Chornobaivka	Чорнобајивка	46.696	32.545	8954	UA
+金溪镇	Jinxi	金溪镇	29.392	108.687	8940	CN
+caowei	Caowei		22.623	113.840	8915	CN
+eagle point	Eagle Point		42.473	-122.803	8902	US
+jeffries point	Jeffries Point		42.365	-71.033	8823	US
+picnic point	Picnic Point		47.881	-122.328	8809	US
+竜舞町	Ryūmaichō	竜舞町	36.283	139.417	8741	JP
+raunds	Raunds		52.344	-0.537	8641	GB
+citrus springs	Citrus Springs		28.997	-82.471	8622	US
+storrington	Storrington		50.918	-0.455	8618	GB
+hohenbrunn	Hohenbrunn		48.048	11.702	8590	DE
+cold springs	Cold Springs		39.680	-119.977	8544	US
+троіцка пячорск	Troitsko-Pechorsk	Троіцка-Пячорск	62.719	56.172	8414	RU
+троіцько печорськ	Troitsko-Pechorsk	Троїцько-Печорськ	62.719	56.172	8414	RU
+ocean pointe	Ocean Pointe		21.311	-158.036	8361	US
+ortuella	Ortuella		43.311	-3.056	8360	ES
+پل سفيد	Pol-e Sefīd	پل سفيد	36.118	53.055	8294	IR
+spring valley lake	Spring Valley Lake		34.494	-117.268	8220	US
+boiling springs	Boiling Springs		35.047	-81.982	8219	US
+priol	Priol		15.417	73.983	8164	IN
+білки	Bilky	Білки	48.314	23.133	8064	UA
+dietmannsried	Dietmannsried		47.808	10.289	8044	DE
+storozhevaya	Storozhevaya		43.879	41.451	7986	RU
+suya	Suya		9.469	3.183	7936	NG
+holly springs	Holly Springs		31.316	-89.978	7901	US
+ده بزرگ سيساخت	Sīsakht	دِه بُزُرگِ سيساخت	30.864	51.456	7855	IR
+ده بزرگ سيسخت	Sīsakht	دِه بُزُرگِ سيسَخت	30.864	51.456	7855	IR
+plyeshchanitsy	Plyeshchanitsy		54.423	27.830	7800	BY
+sant egidio alla vibrata	Sant'Egidio alla Vibrata		42.817	13.722	7753	IT
+pointe noire	Pointe-Noire		16.232	-61.789	7749	GP
+nero	Néro		4.508	-7.521	7724	CI
+fruitvale	Fruitvale		39.082	-108.497	7675	US
+holly springs	Holly Springs		34.768	-89.449	7610	US
+bonner springs	Bonner Springs		39.060	-94.884	7606	US
+grunheide	Grünheide		52.423	13.813	7599	DE
+pointe aux piments	Pointe aux Piments		-20.065	57.523	7556	MU
+chester springs	Chester Springs		40.095	-75.617	7520	US
+stornoway	Stornoway		58.209	-6.386	7500	GB
+priob ye	Priob’ye		62.521	65.596	7400	RU
+carneys point	Carneys Point		39.711	-75.470	7382	US
+la rambla	La Rambla		37.608	-4.740	7374	ES
+ikem	Ikem		6.780	7.715	7282	NG
+green cove springs	Green Cove Springs		29.992	-81.678	7277	US
+north springfield	North Springfield		38.804	-77.205	7274	US
+clifton springs	Clifton Springs		-38.157	144.555	7264	AU
+suyan	Suyan		6.060	125.385	7229	PH
+чорнобаи	Chornobay	Чорнобай	49.671	32.324	7162	UA
+heber springs	Heber Springs		35.491	-92.031	7156	US
+троіцьке	Troitske	Троїцьке	49.912	38.284	7144	UA
+pointe du lac	Pointe-du-Lac		48.500	-71.782	7104	CA
+чорноморское	Chornomorske	Чорноморское	46.584	30.931	7020	UA
+чорноморське	Chornomorske	Чорноморське	46.584	30.931	7020	UA
+sanctuary point	Sanctuary Point		-35.104	150.627	7020	AU
+natividade da serra	Natividade da Serra		-23.376	-45.442	6999	BR
+fam el hisn	Fam El Hisn		29.019	-8.891	6937	MA
+la ravoire	La Ravoire		45.563	5.958	6768	FR
+west point	West Point		41.391	-73.956	6763	US
+fox point	Fox Point		43.158	-87.902	6755	US
+saint sulpice la pointe	Saint-Sulpice-la-Pointe		43.775	1.685	6714	FR
+boyes hot springs	Boyes Hot Springs		38.314	-122.482	6656	US
+dietenheim	Dietenheim		48.211	10.072	6630	DE
+springs	Springs		41.016	-72.159	6592	US
+silver springs shores	Silver Springs Shores		29.104	-82.021	6539	US
+loshnitsa	Loshnitsa		54.280	28.765	6524	BY
+prior velho	Prior Velho		38.792	-9.121	6500	PT
+spring lake park	Spring Lake Park		45.108	-93.238	6473	US
+zhabari i ulte	Zhabari i Ultë		42.871	20.841	6470	XK
+beinasco	Beinasco		45.025	7.586	6469	IT
+pointe calumet	Pointe-Calumet		45.500	-73.966	6396	CA
+花田乡	Huatian	花田乡	28.954	108.705	6378	CN
+storvreta	Storvreta		59.959	17.706	6340	SE
+poputnaya	Poputnaya		44.513	41.439	6279	RU
+santa maria nativitas	Santa María Nativitas		19.211	-99.629	6258	MX
+骑龙	Qilong	骑龙	29.355	107.221	6249	CN
+hohenlockstedt	Hohenlockstedt		53.968	9.620	6224	DE
+cold spring	Cold Spring		39.022	-84.440	6170	US
+dietfurt	Dietfurt		49.036	11.586	6161	DE
+dietlikon dietlikon dorf	Dietlikon / Dietlikon (Dorf)		47.418	8.619	6149	CH
+hofors	Hofors		60.546	16.287	6090	SE
+allangbakro	Allangbakro		6.753	-4.412	6088	CI
+fruit heights	Fruit Heights		41.032	-111.902	6072	US
+spring hill	Spring Hill		38.743	-94.826	5981	US
+laranjal	Laranjal		-21.374	-42.477	5963	BR
+бердигестях	Berdigestyakh	Бердигестях	62.098	126.702	5948	RU
+vidigueira	Vidigueira		38.210	-7.801	5932	PT
+carrizo springs	Carrizo Springs		28.522	-99.861	5898	US
+high springs	High Springs		29.827	-82.597	5831	US
+natividad	Natividad		16.044	120.799	5828	PH
+fruitridge pocket	Fruitridge Pocket		38.533	-121.456	5800	US
+defuniak springs	DeFuniak Springs		30.721	-86.115	5795	US
+spring ridge	Spring Ridge		39.401	-77.352	5795	US
+boiling spring lakes	Boiling Spring Lakes		34.030	-78.067	5789	US
+tynec nad sazavou	Týnec nad Sázavou		49.833	14.590	5732	CZ
+spring grove	Spring Grove		42.444	-88.236	5711	US
+dietenhofen	Dietenhofen		49.400	10.690	5709	DE
+чорнухине	Chornukhyne	Чорнухине	48.323	38.517	5703	UA
+willow springs	Willow Springs		41.741	-87.860	5695	US
+point vernon	Point Vernon		-25.257	152.817	5693	AU
+бердяуш	Berdyaush	Бердяуш	55.162	59.146	5631	RU
+ashton sandy spring	Ashton-Sandy Spring		39.150	-77.005	5628	US
+mavrodin	Mavrodin		44.033	25.250	5628	RO
+umka	Umka		44.678	20.305	5618	RS
+laranjal	Laranjal		-24.887	-52.469	5600	BR
+nerokouros	Nerokoúros		35.476	24.040	5593	GR
+three points	Three Points		32.077	-111.314	5581	US
+weldon spring	Weldon Spring		38.713	-90.689	5575	US
+satraud khurd	Sātraud Khurd		29.131	75.788	5568	IN
+dwaraka tirumala	Dwāraka Tirumala		16.954	81.256	5543	IN
+ascoli satriano	Ascoli Satriano		41.204	15.566	5518	IT
+tufilandia	Tufilândia		-3.673	-45.635	5507	BR
+murzzuschlag	Mürzzuschlag		47.607	15.672	5408	AT
+allariz	Allariz		42.190	-7.802	5392	ES
+nkove	Nkove		-7.950	30.850	5389	TZ
+point hill	Point Hill		18.090	-77.108	5344	JM
+ភម កញជរ	Kanhchor	ភូមិ កញ្ជរ	12.307	106.041	5343	KH
+manitou springs	Manitou Springs		38.860	-104.917	5334	US
+bridge of allan	Bridge of Allan		56.154	-3.946	5320	GB
+sidi allal tazi	Sidi Allal Tazi		34.523	-6.322	5317	MA
+spring valley	Spring Valley		41.328	-89.200	5314	US
+hohenau	Hohenau		-27.073	-55.642	5306	PY
+silver springs	Silver Springs		39.415	-119.225	5296	US
+zhigalovo	Zhigalovo		54.810	105.159	5272	RU
+uhlingen birkendorf	Ühlingen-Birkendorf		47.717	8.317	5269	DE
+palm springs north	Palm Springs North		25.935	-80.334	5253	US
+dietramszell	Dietramszell		47.849	11.595	5252	DE
+bennett springs	Bennett Springs		-31.859	115.945	5246	AU
+салгір єнісал	Velyka Novosilka	Салгір-Єнісал	47.843	36.836	5235	UA
+grosse pointe	Grosse Pointe		42.386	-82.912	5232	US
+fruitland	Fruitland		38.322	-75.620	5215	US
+rizokarpaso	Rizokárpaso		35.597	34.379	5215	CY
+springfield	Springfield		42.326	-85.239	5192	US
+троіцьке	Troyitske	Троїцьке	46.542	30.023	5178	UA
+bear valley springs	Bear Valley Springs		35.159	-118.628	5172	US
+stornara	Stornara		41.287	15.770	5144	IT
+kings point	Kings Point		40.820	-73.735	5131	US
+le poinconnet	Le Poinçonnet		46.764	1.718	5120	FR
+jordan springs	Jordan Springs		-33.721	150.729	5111	AU
+ခလပ	Ka Lok	ခလုပ်	16.674	95.923	5100	MM
+springhill	Springhill		33.006	-93.467	5097	US
+али бердуковскии	Ali-Berdukovskiy	Али-Бердуковский	43.990	41.742	5093	RU
+hohenwestedt	Hohenwestedt		54.089	9.654	5092	DE
+fruitland	Fruitland		44.008	-116.917	5087	US
+boiling springs	Boiling Springs		33.135	-81.431	5076	US
+cold spring harbor	Cold Spring Harbor		40.871	-73.457	5070	US
+warm mineral springs	Warm Mineral Springs		27.060	-82.260	5061	US
+стара вижівка	Stara Vyzhivka	Стара Вижівка	51.437	24.440	5058	UA
+fells point	Fells Point		39.283	-76.593	5057	US
+atany	Átány		47.616	20.362	5044	HU
+beinleu	Béinleu		7.228	-7.883	5042	CI
+poindimie	Poindimié		-20.937	165.331	5006	NC
+معلولا	Ma‘lūlā	معلولا	33.845	36.545	5000	SY
+stornarella	Stornarella		41.256	15.730	4992	IT
+stafford springs	Stafford Springs		41.954	-72.302	4988	US
+crystal springs	Crystal Springs		31.987	-90.357	4939	US
+running springs	Running Springs		34.208	-117.109	4862	US
+jaibon	Jaibón		19.612	-71.148	4853	DO
+massanetta springs	Massanetta Springs		38.400	-78.834	4833	US
+blue point	Blue Point		40.744	-73.035	4773	US
+allahou bazi	Allahou-Bazi		7.035	-5.533	4767	CI
+vidigulfo	Vidigulfo		45.292	9.235	4735	IT
+kiyevskoye	Kiyevskoye		45.038	37.888	4727	RU
+spring lake heights	Spring Lake Heights		40.152	-74.039	4713	US
+boiling springs	Boiling Springs		35.254	-81.667	4674	US
+فيل اباد	Fīlābād	فيل آباد	32.303	50.497	4656	IR
+iroquois point	Iroquois Point		21.328	-157.983	4553	US
+point pleasant beach	Point Pleasant Beach		40.091	-74.048	4552	US
+rochling hohe	Röchling-Höhe		49.271	6.835	4550	DE
+設楽町	Shitara	設楽町	35.100	137.567	4531	JP
+church point	Church Point		30.403	-92.215	4521	US
+larabanga	Larabanga		9.219	-1.860	4500	GH
+илисхан юрт	Ilaskhan-Yurt	Илисхан-Юрт	43.279	46.102	4496	RU
+fruitland park	Fruitland Park		28.861	-81.906	4483	US
+tambach dietharz	Tambach-Dietharz		50.792	10.616	4474	DE
+hohentengen	Hohentengen		48.029	9.377	4453	DE
+キコナイ	Kikonai	キコナイ	41.683	140.430	4448	JP
+osage beach	Osage Beach		38.130	-92.653	4433	US
+shingle springs	Shingle Springs		38.666	-120.926	4432	US
+springfontein	Springfontein		-30.264	25.704	4431	ZA
+bopolu	Bopolu		7.067	-10.488	4396	LR
+えりも町	Erimo	えりも町	42.016	143.149	4374	JP
+thaur	Thaur		47.295	11.475	4374	AT
+springville	Springville		42.508	-78.667	4339	US
+larap	Larap		14.299	122.650	4329	PH
+loiza	Loíza		18.431	-65.880	4311	PR
+jack s point	Jack's Point		-45.074	168.748	4300	NZ
+point pleasant	Point Pleasant		38.845	-82.137	4276	US
+springville	Springville		33.775	-86.472	4198	US
+divino das laranjeiras	Divino das Laranjeiras		-18.778	-41.480	4178	BR
+morgans point resort	Morgans Point Resort		31.148	-97.463	4170	US
+fetters hot springs agua caliente	Fetters Hot Springs-Agua Caliente		38.321	-122.487	4144	US
+populina	Populina		-19.933	-50.538	4127	BR
+larap	Larap		4.762	119.405	4113	PH
+sinking spring	Sinking Spring		40.327	-76.011	4101	US
+cold spring	Cold Spring		45.456	-94.429	4094	US
+pilot point	Pilot Point		33.397	-96.961	4093	US
+boca pointe	Boca Pointe		26.333	-80.159	4073	US
+очеретине	Ocheretyne	Очеретине	48.244	37.616	4068	UA
+очеретино	Ocheretyne	Очеретино	48.244	37.616	4068	UA
+san giovanni al natisone	San Giovanni al Natisone		45.971	13.402	4067	IT
+basse pointe	Basse-Pointe		14.869	-61.115	4037	MQ
+seremange erzange	Serémange-Erzange		49.321	6.091	4030	FR
+baxter springs	Baxter Springs		37.024	-94.736	4028	US
+crescent springs	Crescent Springs		39.051	-84.582	4010	US
+springfield	Springfield		43.298	-72.482	3979	US
+war ba lauk thauk	War Ba Lauk Thauk		16.517	96.171	3968	MM
+vaghashen	Vaghashen		40.136	45.331	3964	AM
+castle point	Castle Point		38.758	-90.248	3962	US
+dietingen	Dietingen		48.205	8.649	3953	DE
+hohenpeißenberg	Hohenpeißenberg		47.800	11.000	3924	DE
+south point	South Point		38.418	-82.586	3924	US
+union springs	Union Springs		32.144	-85.715	3919	US
+grunuovo campomaggiore san luca	Grunuovo-Campomaggiore San Luca		41.272	13.807	3912	IT
+atan	Atan		6.665	3.092	3907	NG
+allakro	Allakro		5.294	-2.891	3870	CI
+tuitjenhorn	Tuitjenhorn		52.737	4.750	3865	NL
+аджамка	Adzhamka	Аджамка	48.542	32.537	3859	UA
+spring house	Spring House		40.185	-75.228	3804	US
+grunsfeld	Grünsfeld		49.609	9.747	3799	DE
+yellow springs	Yellow Springs		39.806	-83.887	3793	US
+national harbor	National Harbor		38.783	-77.015	3788	US
+голинки	Golynki	Голинки	54.870	31.386	3782	RU
+fruit hill	Fruit Hill		39.076	-84.364	3755	US
+pointe la rue	Pointe La Rue		-4.673	55.513	3750	SC
+hohenthann	Hohenthann		48.661	12.093	3741	DE
+west point	West Point		32.878	-85.183	3728	US
+машовка	Mashivka	Машовка	49.444	34.872	3721	UA
+վորդկան	Jrashen	Վորդկան	40.790	44.187	3706	AM
+վորդնավ	Jrashen	Վորդնավ	40.790	44.187	3706	AM
+high point	High Point		28.547	-82.525	3686	US
+store heddinge	Store Heddinge		55.310	12.389	3668	DK
+hohenwald	Hohenwald		35.548	-87.552	3667	US
+osage	Osage		43.284	-92.811	3654	US
+allacapan	Allacapan		18.226	121.556	3645	PH
+storobaneasa	Storobăneasa		43.883	25.450	3645	RO
+cedar springs	Cedar Springs		43.223	-85.551	3624	US
+magallon cadre	Magallon Cadre		10.289	123.092	3622	PH
+los helechos	Los Helechos		-27.557	-55.076	3616	AR
+satrup	Satrup		54.692	9.605	3581	DE
+el dorado springs	El Dorado Springs		37.877	-94.021	3564	US
+pont nero	Pont-Néro		4.750	-6.935	3563	CI
+hohentengen	Hohentengen		47.570	8.432	3556	DE
+laragne monteglin	Laragne-Montéglin		44.317	5.817	3556	FR
+valley springs	Valley Springs		38.192	-120.829	3553	US
+wills point	Wills Point		32.709	-96.008	3547	US
+hohenau	Hohenau		48.850	13.488	3536	DE
+hot springs	Hot Springs		43.432	-103.474	3532	US
+fruitvale	Fruitvale		49.117	-117.552	3491	CA
+storvorde	Storvorde		57.004	10.101	3491	DK
+allassac	Allassac		45.258	1.476	3476	FR
+левиха	Levikha	Левиха	57.584	59.900	3452	RU
+story city	Story City		42.187	-93.596	3438	US
+red springs	Red Springs		34.815	-79.183	3433	US
+borrego springs	Borrego Springs		33.256	-116.375	3429	US
+allaire	Allaire		47.637	-2.165	3427	FR
+nianda	Nianda		5.537	-4.892	3423	CI
+la popular	La Popular		25.679	-103.466	3406	MX
+obodivka	Obodivka		48.405	29.247	3378	UA
+springdale	Springdale		40.541	-79.784	3375	US
+ortum	Ortum		1.437	35.356	3372	KE
+west point	West Point		41.842	-96.709	3368	US
+чорнянка	Chornianka	Чорнянка	46.652	33.360	3363	UA
+larabia	Larabia		5.339	-3.457	3350	CI
+oak point	Oak Point		33.190	-96.992	3349	US
+west point	West Point		37.532	-76.796	3333	US
+spring city	Spring City		40.177	-75.548	3322	US
+springvale	Springvale		43.467	-70.794	3292	US
+nero brousse	Nero-Brousse		4.806	-6.926	3282	CI
+gastao vidigal	Gastão Vidigal		-20.799	-50.187	3252	BR
+الغريبة	Ghraiba	الغريبة‬	34.496	10.211	3251	TN
+west point	West Point		32.793	-83.807	3238	US
+oliver springs	Oliver Springs		36.045	-84.344	3237	US
+zhigansk	Zhigansk		66.768	123.377	3237	RU
+boiling springs	Boiling Springs		40.150	-77.128	3225	US
+el tuito	El Tuito		20.320	-105.324	3211	MX
+velky tynec	Velký Týnec		49.550	17.334	3211	CZ
+chapada da natividade	Chapada da Natividade		-11.613	-47.750	3182	BR
+tecoac santa maria nativitas	Tecoac (Santa María Nativitas)		19.789	-99.853	3175	MX
+oxoboxo river	Oxoboxo River		41.444	-72.125	3165	US
+rocky point	Rocky Point		17.774	-77.261	3152	JM
+sandy point town	Sandy Point Town		17.359	-62.849	3140	KN
+dietersburg	Dietersburg		48.492	12.925	3132	DE
+uhlia	Uhlia		48.151	23.628	3117	UA
+niantic	Niantic		41.325	-72.193	3114	US
+uhlirske janovice	Uhlířské Janovice		49.880	15.065	3114	CZ
+ကကကဒင	Kyauk Ku Din	​ကျောက်ကုဒင်	17.171	96.218	3102	MM
+tiger point	Tiger Point		30.379	-87.056	3090	US
+grunkraut	Grünkraut		47.744	9.656	3078	DE
+cave springs	Cave Springs		36.263	-94.232	3076	US
+springfield	Springfield		37.685	-85.222	3055	US
+hiju maco	Hiju, Maco		7.385	125.828	3014	PH
+old stores	Old Stores		19.393	-81.394	3008	KY
+ultimo ulten	Ultimo - Ulten		46.548	11.004	3006	IT
+grunji	Grunji		45.500	26.650	3005	RO
+priozyornoye	Priozyornoye		45.270	36.334	3005	UA
+warm springs	Warm Springs		46.181	-112.785	3000	US
+national park	National Park		39.866	-75.179	2999	US
+shady spring	Shady Spring		37.706	-81.098	2998	US
+springs	Springs		-26.258	28.472	2996	ZA
+springdale	Springdale		38.938	-76.839	2994	US
+point baker	Point Baker		30.690	-87.054	2991	US
+чорнолізці	Chornoliztsi	Чорнолізці	48.832	24.899	2965	UA
+spring lake	Spring Lake		40.153	-74.028	2965	US
+warm springs	Warm Springs		44.763	-121.266	2945	US
+soda springs	Soda Springs		42.654	-111.605	2944	US
+erlands point kitsap lake	Erlands Point-Kitsap Lake		47.597	-122.702	2935	US
+beindersheim	Beindersheim		49.561	8.319	2923	DE
+mineral springs	Mineral Springs		34.938	-80.669	2908	US
+springfield	Springfield		32.372	-81.311	2889	US
+spring arbor	Spring Arbor		42.205	-84.553	2881	US
+santa maria nativitas	Santa María Nativitas		20.039	-98.297	2878	MX
+wolf point	Wolf Point		48.091	-105.641	2850	US
+stora hoga	Stora Höga		58.017	11.833	2846	SE
+osage city	Osage City		38.634	-95.826	2844	US
+shell point	Shell Point		32.789	-80.107	2817	US
+springtown	Springtown		32.966	-97.684	2811	US
+los hidalgos	Los Hidalgos		19.733	-71.033	2805	DO
+чорногузи	Chornohuzy	Чорногузи	48.271	25.229	2804	UA
+غیزانیه بزرگ	Gheyzānīyeh	غیزانیه بزرگ	31.222	49.177	2794	IR
+قیزانیه بزرگ	Gheyzānīyeh	قیزانیّه بزرگ	31.222	49.177	2794	IR
+alsleben	Alsleben		51.702	11.676	2786	DE
+springdale	Springdale		33.959	-81.109	2783	US
+midway point	Midway Point		-42.795	147.529	2780	AU
+kingston springs	Kingston Springs		36.102	-87.115	2770	US
+hohenlinden	Hohenlinden		48.156	11.995	2769	DE
+القرية البدوية المسلخ	Umm an Naşr	القرية البدوية المسلخ	31.561	34.519	2763	PS
+castiglione dei pepoli	Castiglione dei Pepoli		44.143	11.160	2761	IT
+sands point	Sands Point		40.852	-73.719	2752	US
+чорна тиса	Chorna Tysa	Чорна Тиса	48.307	24.334	2746	UA
+allandale a	Allandale A		-24.710	31.276	2743	ZA
+springhill	Springhill		45.650	-64.049	2743	CA
+dawson springs	Dawson Springs		37.167	-87.693	2737	US
+hohenau an der march	Hohenau an der March		48.604	16.905	2737	AT
+elsipogtog first nation	Elsipogtog First Nation		46.585	-64.986	2736	CA
+drum point	Drum Point		38.327	-76.426	2731	US
+grosse pointe shores	Grosse Pointe Shores		42.437	-82.877	2718	US
+grundy center	Grundy Center		42.362	-92.769	2714	US
+kablalan	Kablalan		5.780	125.198	2698	PH
+rizos de la joya rizos del saucillo	Rizos de la Joya (Rizos del Saucillo)		21.149	-101.762	2694	MX
+grundbacka	Grundbacka		60.289	24.727	2685	FI
+obodroupa	Obodroupa		6.044	-5.796	2676	CI
+huonville	Huonville		-43.031	147.048	2666	AU
+beinette	Beinette		44.364	7.645	2658	IT
+اراللوی بزرگ	Ārāllū	آراللوی بزرگ	38.144	48.424	2650	IR
+ارالوی بزرگ	Ārāllū	ارالوی بزرگ	38.144	48.424	2650	IR
+csaszartoltes	Császártöltés		46.422	19.184	2649	HU
+storozhnytsia	Storozhnytsia		48.604	22.233	2623	UA
+de leon springs	De Leon Springs		29.120	-81.353	2614	US
+grunhain	Grünhain		50.580	12.807	2602	DE
+sankt lorenzen im murztal	Sankt Lorenzen im Mürztal		47.483	15.367	2586	AT
+springdale	Springdale		34.689	-80.786	2574	US
+чорноморка	Chornomorka	Чорноморка	46.640	31.498	2564	UA
+hohenleipisch	Hohenleipisch		51.500	13.550	2562	DE
+mcqueeney	McQueeney		29.592	-98.033	2545	US
+cambridge springs	Cambridge Springs		41.804	-80.056	2538	US
+roaring spring	Roaring Spring		40.336	-78.391	2537	US
+indian springs village	Indian Springs Village		33.355	-86.754	2523	US
+center point	Center Point		42.191	-91.785	2521	US
+myrtle point	Myrtle Point		43.065	-124.139	2514	US
+tufino	Tufino		40.956	14.566	2514	IT
+russell springs	Russell Springs		37.056	-85.089	2511	US
+el azar	El‘azar		31.660	35.143	2510	IL
+ohorn	Ohorn		51.172	14.047	2500	DE
+abita springs	Abita Springs		30.479	-90.040	2499	US
+mineral point	Mineral Point		42.860	-90.180	2494	US
+spring	Şpring		45.967	23.783	2492	RO
+чорнухи	Chornukhy	Чорнухи	50.268	32.936	2491	UA
+чорнухы	Chornukhy	Чорнухы	50.268	32.936	2491	UA
+point lonsdale	Point Lonsdale		-38.282	144.611	2490	AU
+stallion springs	Stallion Springs		35.089	-118.643	2488	US
+dripping springs	Dripping Springs		30.190	-98.087	2483	US
+spring lake	Spring Lake		43.077	-86.197	2480	US
+куца бердянка	Azovs'ke	Куца Бердянка	46.804	36.679	2473	UA
+grand point	Grand Point		30.061	-90.753	2473	US
+dwarahat	Dwārāhāt		29.778	79.427	2443	IN
+white sulphur springs	White Sulphur Springs		37.797	-80.298	2438	US
+indian springs	Indian Springs		33.243	-83.921	2413	US
+spring valley	Spring Valley		43.687	-92.389	2413	US
+dietersdorf	Dietersdorf		47.208	14.663	2402	AT
+bad grund	Bad Grund		51.810	10.237	2393	DE
+storo	Storo		45.849	10.580	2390	IT
+tupsan	Tupsan		9.199	124.777	2370	PH
+stormstown	Stormstown		40.793	-78.017	2366	US
+barbers point housing	Barbers Point Housing		21.321	-158.081	2364	US
+чорнівка	Chornivka	Чорнівка	48.418	26.012	2364	UA
+breezy point	Breezy Point		46.590	-94.220	2350	US
+pylos	Pýlos		36.913	21.697	2345	GR
+shell point	Shell Point		32.384	-80.736	2336	US
+popua	Popua		-21.153	-175.179	2335	TO
+allakro	Allakro		6.329	-4.548	2332	CI
+river springs	River Springs		49.283	-122.767	2325	CA
+nørre alslev	Nørre Alslev		54.898	11.884	2324	DK
+троіцьке	Troyitske	Троїцьке	47.639	30.290	2314	UA
+cadrete	Cadrete		41.556	-0.960	2296	ES
+hohenthurm	Hohenthurm		51.518	12.097	2285	DE
+y felinheli	Y Felinheli		53.187	-4.205	2284	GB
+hidden spring	Hidden Spring		43.722	-116.251	2280	US
+փշատավան	Pshatavan	Փշատավան	40.039	44.067	2274	AM
+spring mount	Spring Mount		40.276	-75.457	2259	US
+store	Štore		46.221	15.314	2257	SI
+hohenkammer	Hohenkammer		48.424	11.525	2256	DE
+storvik	Storvik		65.150	20.733	2251	SE
+indian springs	Indian Springs		34.958	-85.164	2241	US
+чорнотисов	Chornotysiv	Чорнотисов	48.077	23.054	2232	UA
+чорнотисів	Chornotysiv	Чорнотисів	48.077	23.054	2232	UA
+روشت بزرگ	Ravesht-e Bozorg	روشت بزرگ	37.373	46.111	2231	IR
+ценово	Tsenovo	Ценово	43.536	25.658	2229	BG
+pola de allande	Pola de Allande		43.273	-6.622	2223	ES
+los hueros	Los Hueros		40.444	-3.350	2220	ES
+allangigan primero	Allangigan Primero		17.174	120.492	2219	PH
+storfors	Storfors		59.532	14.272	2218	SE
+tynec nad labem	Týnec nad Labem		50.042	15.358	2211	CZ
+north rock springs	North Rock Springs		41.644	-109.266	2207	US
+storvik	Storvik		60.583	16.533	2202	SE
+cadreita	Cadreita		42.217	-1.683	2191	ES
+storuman	Storuman		65.096	17.117	2188	SE
+rouses point	Rouses Point		44.994	-73.365	2169	US
+spring grove	Spring Grove		39.875	-76.866	2168	US
+mittel grundau	Mittel-Gründau		50.229	9.110	2165	DE
+чорна	Chorna	Чорна	47.620	29.338	2157	UA
+hohenfels	Hohenfels		49.204	11.848	2156	DE
+willow springs	Willow Springs		36.992	-91.970	2150	US
+sewall s point	Sewall's Point		27.199	-80.202	2149	US
+werda	Werda		-25.267	23.283	2149	BW
+elm springs	Elm Springs		36.206	-94.234	2147	US
+dietersheim	Dietersheim		49.556	10.541	2138	DE
+le dorat	Le Dorat		46.215	1.082	2134	FR
+hohenwarth	Hohenwarth		49.200	12.933	2132	DE
+point clear	Point Clear		30.474	-87.919	2125	US
+gakovo	Gakovo		45.901	19.061	2122	RS
+cisse	Cissé		46.646	0.228	2115	FR
+djoyezi	Djoyézi		-12.306	43.774	2096	KM
+clifton springs	Clifton Springs		42.962	-77.140	2092	US
+hohenrain	Hohenrain		47.181	8.318	2090	CH
+hohenaspe	Hohenaspe		53.989	9.528	2089	DE
+eureka springs	Eureka Springs		36.401	-93.738	2083	US
+malem niani	Malèm Niani		13.933	-14.300	2080	SN
+springdale	Springdale		49.500	-56.065	2080	CA
+elk point	Elk Point		42.683	-96.684	2075	US
+heritage pointe	Heritage Pointe		50.842	-114.005	2075	CA
+springfield	Springfield		44.239	-94.976	2068	US
+borstel hohenraden	Borstel-Hohenraden		53.683	9.817	2064	DE
+sar korreh	Sar Korreh		29.195	51.209	2062	IR
+grunendeich	Grünendeich		53.570	9.612	2061	DE
+grunau im almtal	Grünau im Almtal		47.855	13.956	2050	AT
+estill springs	Estill Springs		35.271	-86.128	2044	US
+old saybrook center	Old Saybrook Center		41.291	-72.372	2039	US
+mount holly springs	Mount Holly Springs		40.118	-77.190	2037	US
+dolan springs	Dolan Springs		35.592	-114.273	2033	US
+fruitland	Fruitland		35.397	-82.393	2031	US
+el suyatal	El Suyatal		14.517	-87.217	2027	HN
+stormsrivier	Stormsrivier		-33.970	23.882	2000	ZA
+spring city	Spring City		35.692	-84.861	1995	US
+valle huejucar fraccionamiento popular fraccionamiento	Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]		21.831	-102.750	1991	MX
+niandian	Niandian		6.605	-4.300	1976	CI
+stora	Storå		59.714	15.132	1967	SE
+cold spring	Cold Spring		41.420	-73.955	1964	US
+manu bans grunt	Manu Bans Grunt		29.990	77.935	1962	IN
+springerville	Springerville		34.134	-109.288	1954	US
+springfield	Springfield		42.854	-97.897	1953	US
+allangouassou	Allangouassou		7.509	-4.582	1950	CI
+desert springs	Desert Springs		-23.716	133.888	1950	AU
+santa maria nativitas	Santa María Nativitas		19.579	-99.609	1943	MX
+anchor point	Anchor Point		59.777	-151.831	1930	US
+grunbach	Grünbach		50.450	12.362	1927	DE
+dietiguisso	Diétiguisso		8.380	-5.770	1923	CI
+csaszar	Császár		47.498	18.143	1922	HU
+mitterdorf im murztal	Mitterdorf im Mürztal		47.533	15.517	1916	AT
+harrison hot springs	Harrison Hot Springs		49.300	-121.786	1905	CA
+teko springs	Teko Springs		-32.377	28.303	1905	ZA
+crown point	Crown Point		43.950	-73.437	1903	US
+فشتكه	Fashtakeh	فشتكه	37.428	49.661	1901	IR
+hrochuv tynec	Hrochův Týnec		49.959	15.911	1899	CZ
+laurel springs	Laurel Springs		39.820	-75.006	1884	US
+عنزة	‘Anzah	عنزة	32.359	35.220	1851	PS
+stony point	Stony Point		42.497	-85.427	1849	US
+patrick springs	Patrick Springs		36.642	-80.195	1845	US
+hohendodeleben	Hohendodeleben		52.104	11.505	1834	DE
+tizi ouzli	Tizi Ouzli		34.762	-3.796	1831	MA
+five points	Five Points		39.569	-84.193	1824	US
+zolfo springs	Zolfo Springs		27.493	-81.796	1803	US
+chouzy sur cisse	Chouzy-sur-Cisse		47.526	1.247	1798	FR
+cienega springs	Cienega Springs		34.189	-114.225	1798	US
+burnt store marina	Burnt Store Marina		26.765	-82.051	1793	US
+pepowo	Pępowo		51.766	17.127	1780	PL
+hohenleuben	Hohenleuben		50.711	12.054	1778	DE
+hughes springs	Hughes Springs		32.998	-94.631	1776	US
+werda	Werda		50.438	12.305	1774	DE
+virserum	Virserum		57.317	15.583	1769	SE
+berrien springs	Berrien Springs		41.946	-86.339	1764	US
+stoke prior	Stoke Prior		52.300	-2.080	1762	GB
+ortucchio	Ortucchio		41.955	13.647	1757	IT
+pagosa springs	Pagosa Springs		37.269	-107.010	1756	US
+hain grundau	Hain-Gründau		50.243	9.143	1753	DE
+nieder grundau	Nieder-Gründau		50.211	9.108	1749	DE
+bay springs	Bay Springs		31.979	-89.287	1738	US
+idaho springs	Idaho Springs		39.742	-105.514	1728	US
+stony point	Stony Point		41.941	-83.265	1724	US
+giovi ponte alla chiassa	Giovi-Ponte alla Chiassa		43.526	11.866	1715	IT
+wind point	Wind Point		42.784	-87.766	1710	US
+union point	Union Point		33.616	-83.075	1709	US
+runovic	Runović		43.387	17.239	1706	HR
+spring park	Spring Park		44.935	-93.632	1705	US
+hemdingen	Hemdingen		53.765	9.842	1700	DE
+radium springs	Radium Springs		32.501	-106.928	1699	US
+satriano di lucania	Satriano di Lucania		40.543	15.640	1697	IT
+grunthal	Grunthal		49.407	-96.859	1680	CA
+priocca	Priocca		44.786	8.064	1668	IT
+upper fruitland	Upper Fruitland		36.716	-108.314	1662	US
+allangba konankro	Allangba-Konankro		6.948	-5.765	1650	CI
+spring green	Spring Green		43.175	-90.068	1648	US
+nueva tenochtitlan rizo de oro	Nueva Tenochtitlán (Rizo de Oro)		16.476	-94.081	1640	MX
+cadrezzate	Cadrezzate		45.799	8.643	1636	IT
+connelly springs	Connelly Springs		35.743	-81.513	1635	US
+nerondes	Nérondes		46.998	2.818	1615	FR
+commercial point	Commercial Point		39.768	-83.057	1611	US
+niangourala tiene	Niangourala-Tiéné		8.265	-5.820	1611	CI
+rocky point	Rocky Point		34.435	-77.888	1602	US
+cadro	Cadro		46.046	8.987	1596	CH
+alland	Alland		48.058	16.079	1593	AT
+niangourougbono	Niangourougbono		8.666	-4.663	1589	CI
+storebø	Storebø		60.095	5.227	1588	NO
+zhiguli	Zhiguli		53.358	49.301	1588	RU
+springfield	Springfield		41.082	-96.134	1584	US
+powhatan point	Powhatan Point		39.860	-80.815	1573	US
+larajasse	Larajasse		45.614	4.501	1572	FR
+mavrothalassa	Mavrothálassa		40.894	23.750	1572	GR
+smokey point	Smokey Point		48.152	-122.183	1572	US
+hohenberg an der eger	Hohenberg an der Eger		50.095	12.220	1567	DE
+los herreras	Los Herreras		25.908	-99.406	1565	MX
+rocky point	Rocky Point		47.593	-122.668	1564	US
+hohenwarsleben	Hohenwarsleben		52.179	11.500	1550	DE
+усть чорна	Ust-Chorna	Усть-Чорна	48.325	23.934	1547	UA
+усць чорна	Ust-Chorna	Усць-Чорна	48.325	23.934	1547	UA
+hohenburg	Hohenburg		49.295	11.799	1544	DE
+stockton springs	Stockton Springs		44.490	-68.857	1540	US
+sankt marein im murztal	Sankt Marein im Mürztal		47.467	15.367	1524	AT
+sylvan springs	Sylvan Springs		33.516	-87.015	1524	US
+springfield downtown	Springfield Downtown		40.705	-74.317	1520	US
+троіцьке	Troyitske	Троїцьке	47.335	31.738	1518	UA
+allan	Allan		44.497	4.791	1517	FR
+poce sur cisse	Pocé-sur-Cisse		47.443	0.991	1516	FR
+hohenfurch	Hohenfurch		47.850	10.900	1512	DE
+верхня білка	Verkhnia Bilka	Верхня Білка	49.816	24.303	1508	UA
+springbrook	Springbrook		52.179	-113.880	1507	CA
+голица	Holytsya	Голица	45.749	28.986	1506	UA
+голиця	Holytsya	Голиця	45.749	28.986	1506	UA
+springfield lake	Springfield Lake		44.813	-63.745	1500	CA
+مهدی اباد بزرگ	Mehdīābād	مهدی آباد بزرگ	36.171	49.880	1494	IR
+murzasichle	Murzasichle		49.302	20.040	1485	PL
+rizomylos	Rizómylos		39.428	22.747	1482	GR
+allansford	Allansford		-38.386	142.594	1478	AU
+hohenwarthe	Hohenwarthe		52.230	11.715	1475	DE
+santa maria nativitas	Santa María Nativitas		20.092	-99.798	1474	MX
+dietach	Dietach		48.090	14.416	1472	AT
+la raya zaragoza	La Raya Zaragoza		17.405	-92.684	1471	MX
+pleasant point	Pleasant Point		-44.267	171.133	1470	NZ
+vana antsla	Vana-Antsla		57.866	26.532	1468	EE
+sweet springs	Sweet Springs		38.964	-93.415	1467	US
+point of rocks	Point of Rocks		39.276	-77.539	1466	US
+اللبن الغربي	Al Lubban al Gharbī	اللبن الغربي	32.035	35.039	1456	PS
+قيه باشي بزرگ	Qayah Bāshī	قَيَه باشئ بُزُرگ	39.110	47.218	1456	IR
+storslett	Storslett		69.768	21.025	1455	NO
+glade spring	Glade Spring		36.791	-81.771	1453	US
+grunbach am schneeberg	Grünbach am Schneeberg		47.797	15.988	1452	AT
+левинцы	Livyntsi	Левинцы	48.408	26.610	1452	UA
+lempdes sur allagnon	Lempdes-sur-Allagnon		45.383	3.283	1450	FR
+seven points	Seven Points		32.320	-96.213	1447	US
+san pietro al natisone	San Pietro al Natisone		46.114	13.483	1445	IT
+stornstein	Störnstein		49.732	12.205	1445	DE
+قندهار	Qandhār	قندهار	37.034	46.189	1436	IR
+rizo de oro	Rizo de Oro		15.971	-92.483	1434	MX
+satroko	Satroko		5.939	-5.534	1428	CI
+mavrommati	Mavrommáti		39.424	21.694	1426	GR
+ixpila	Ixpila		19.120	-96.964	1424	MX
+ရခင	Ye Chaung	ရဲချောင်း	16.715	96.153	1424	MM
+nativitas	Natívitas		19.233	-98.315	1421	MX
+vidim	Vidim		56.409	103.111	1415	RU
+ulster spring	Ulster Spring		18.315	-77.521	1411	JM
+hohenpolding	Hohenpolding		48.383	12.133	1410	DE
+hohenweiler	Hohenweiler		47.584	9.780	1406	AT
+hofoa	Hōfoa		-21.131	-175.227	1404	TO
+elk point	Elk Point		53.900	-110.902	1399	CA
+springfield	Springfield		37.408	-102.614	1396	US
+stoney point pointe aux roches	Stoney Point/Pointe-aux-Roches		42.305	-82.549	1394	CA
+nora springs	Nora Springs		43.143	-93.004	1389	US
+allai yaokro	Allai-Yaokro		6.977	-5.495	1383	CI
+grunhainichen	Grünhainichen		50.767	13.154	1383	DE
+mavrochori	Mavrochóri		40.512	21.320	1379	GR
+dietachdorf	Dietachdorf		48.084	14.429	1377	AT
+south point	South Point		25.869	-97.384	1376	US
+grundisburgh	Grundisburgh		52.112	1.246	1375	GB
+springville	Springville		37.197	-81.403	1371	US
+کنار سر بزرگ	Kenār Sar-e Bozorg	کنار سر بزرگ	37.309	49.791	1369	IR
+grunenbach	Grünenbach		47.629	10.008	1364	DE
+russells point	Russells Point		40.471	-83.893	1360	US
+ahougnassou allahou	Ahougnassou-Allahou		7.162	-5.062	1350	CI
+loshchynivka	Loshchynivka		45.474	28.821	1350	UA
+colonia ecologica asociacion de lucha social lucha social	Colonia Ecológica Asociación de Lucha Social (Lucha Social)		19.688	-100.609	1349	MX
+чорноголова	Chornoholova	Чорноголова	48.850	22.603	1348	UA
+miguel hidalgo 2da seccion b la natividad	Miguel Hidalgo 2da. Sección B (La Natividad)		18.079	-93.351	1346	MX
+mouen	Mouen		49.147	-0.484	1344	FR
+pointe a la croix	Pointe-à-la-Croix		48.016	-66.682	1344	CA
+spring valley	Spring Valley		44.845	-92.239	1342	US
+radium hot springs	Radium Hot Springs		50.617	-116.069	1339	CA
+троіцько сафонове	Troyitsko-Safonove	Троїцько-Сафонове	47.676	32.866	1335	UA
+green springs	Green Springs		41.256	-83.052	1332	US
+crystal springs	Crystal Springs		28.181	-82.158	1327	US
+north oyster yellow point	North Oyster/Yellow Point		49.048	-123.834	1320	CA
+allaha	Allaha		7.196	-5.110	1319	CI
+stony point	Stony Point		35.863	-81.047	1317	US
+point roberts	Point Roberts		48.985	-123.078	1314	US
+spring hope	Spring Hope		35.945	-78.112	1313	US
+springfield	Springfield		42.836	-74.853	1312	US
+black point green point	Black Point-Green Point		38.115	-122.513	1306	US
+jichisu de jos	Jichişu de Jos		47.117	23.800	1305	RO
+cedar point	Cedar Point		34.688	-77.072	1304	US
+پهلوان كشي بزرگ	Pahlavān Koshī	پَهلِوان كُشئ بُزُرگ	28.911	51.038	1296	IR
+spring grove	Spring Grove		43.561	-91.636	1293	US
+maoyon	Maoyon		10.006	118.897	1281	PH
+arthurs point	Arthurs Point		-44.983	168.667	1280	NZ
+rush springs	Rush Springs		34.783	-97.957	1275	US
+la pointe	La Pointe		13.846	-60.902	1274	LC
+le doulieu	Le Doulieu		50.682	2.717	1267	FR
+allanton	Allanton		55.783	-2.217	1266	GB
+five points	Five Points		30.209	-82.637	1265	US
+hay point	Hay Point		-21.296	149.274	1263	AU
+dieta	Diéta		7.281	-8.328	1260	CI
+springside	Springside		55.615	-4.591	1260	GB
+crezancy	Crézancy		49.048	3.510	1257	FR
+ortueri	Ortueri		40.035	8.986	1255	IT
+anbi	Anbī		37.516	44.766	1254	IR
+rawls springs	Rawls Springs		31.381	-89.371	1254	US
+hoheinod	Höheinöd		49.290	7.607	1253	DE
+чорнопілля	Chernopolye	Чорнопілля	45.044	34.639	1251	UA
+dietwiller	Dietwiller		47.693	7.403	1246	FR
+conway springs	Conway Springs		37.390	-97.642	1237	US
+natile nuovo	Natile Nuovo		38.186	16.085	1236	IT
+strawberry point	Strawberry Point		42.684	-91.534	1236	US
+ortuluce	Örtülüce		40.382	27.206	1229	TR
+fort clark springs	Fort Clark Springs		29.306	-100.422	1228	US
+muff	Muff		55.067	-7.267	1226	IE
+richfield springs	Richfield Springs		42.853	-74.985	1225	US
+point lookout	Point Lookout		40.592	-73.581	1219	US
+dollar point	Dollar Point		39.188	-120.100	1215	US
+saint georges de pointindoux	Saint-Georges-de-Pointindoux		46.645	-1.623	1214	FR
+krotz springs	Krotz Springs		30.537	-91.753	1203	US
+pointe michel	Pointe Michel		15.260	-61.375	1202	DM
+harbor springs	Harbor Springs		45.432	-84.992	1201	US
+satriano	Satriano		38.666	16.480	1200	IT
+browns point	Browns Point		47.300	-122.441	1198	US
+banks springs	Banks Springs		32.082	-92.093	1192	US
+hohenbocka	Hohenbocka		51.431	14.010	1192	DE
+le donjon	Le Donjon		46.351	3.793	1191	FR
+zetan	Zetan		31.976	34.889	1191	IL
+store merløse	Store Merløse		55.544	11.713	1188	DK
+beauty point	Beauty Point		-41.162	146.821	1183	AU
+niangomani	Niangomani		8.284	-3.070	1183	CI
+sao atan	Sao-Atan		17.574	120.620	1181	PH
+allanton	Allanton		55.799	-3.835	1180	GB
+antsahe	Antsahé		-12.356	44.523	1180	KM
+hanmer springs	Hanmer Springs		-42.517	172.817	1180	NZ
+fruitdale	Fruitdale		42.422	-123.308	1177	US
+cave spring	Cave Spring		34.108	-85.336	1175	US
+greenwell point	Greenwell Point		-34.908	150.731	1175	AU
+union springs	Union Springs		42.840	-76.693	1175	US
+mineral springs	Mineral Springs		33.875	-93.914	1161	US
+darlington point	Darlington Point		-34.569	145.999	1159	AU
+rizomata	Rizómata		40.351	22.211	1157	GR
+franklin springs	Franklin Springs		34.285	-83.144	1154	US
+spring valley	Spring Valley		34.345	-112.159	1148	US
+τουζλα	Paralía Ofryníou	Τούζλα	40.767	23.900	1146	GR
+los hucuares	Los Hucuares		19.898	-102.496	1144	MX
+point marion	Point Marion		39.739	-79.899	1140	US
+red boiling springs	Red Boiling Springs		36.533	-85.850	1140	US
+springville	Springville		42.059	-91.443	1139	US
+todenbuttel	Todenbüttel		54.130	9.558	1134	DE
+spring glen	Spring Glen		39.659	-110.853	1126	US
+camp point	Camp Point		40.039	-91.069	1125	US
+allanche	Allanche		45.229	2.934	1122	FR
+friars point	Friars Point		34.371	-90.638	1120	US
+abo	Abo		-8.633	126.567	1118	TL
+saas grund	Saas-Grund		46.123	7.937	1116	CH
+springsure	Springsure		-24.115	148.088	1115	AU
+fruitport	Fruitport		43.132	-86.155	1111	US
+mavrodin	Mavrodin		44.649	25.717	1109	RO
+rizo	Rizó		40.733	22.137	1106	GR
+hohenfelde	Hohenfelde		54.370	10.497	1104	DE
+јакимово	Jakimovo	Јакимово	41.900	22.512	1101	MK
+sulphur springs	Sulphur Springs		34.181	-92.123	1101	US
+едогон	Yedogon	Едогон	54.255	100.239	1100	RU
+tynec	Týnec		48.779	17.013	1099	CZ
+los hinojosos	Los Hinojosos		39.604	-2.826	1098	ES
+peach springs	Peach Springs		35.529	-113.425	1090	US
+niani	Niani		4.981	-6.069	1087	CI
+stoney point	Stoney Point		44.267	-79.533	1087	CA
+dieterskirchen	Dieterskirchen		49.417	12.417	1082	DE
+yarrow point	Yarrow Point		47.646	-122.217	1081	US
+los hoyos	Los Hoyos		30.124	-109.782	1080	MX
+allambres	Allambres		40.703	19.802	1079	AL
+rum point	Rum Point		19.364	-81.261	1079	KY
+كرده ده	Kordeh Deh	كرده ده	38.167	48.049	1077	IR
+storsteinnes	Storsteinnes		69.241	19.234	1076	NO
+чорнии потик	Chornyi Potik	Чорний Потик	48.183	22.902	1074	UA
+чорнии потік	Chornyi Potik	Чорний Потік	48.183	22.902	1074	UA
+خشک اسطلخ	Khoshk Esţalkh	خشک اسطلخ	37.437	49.836	1072	IR
+mavrovouni	Mavrovoúni		40.782	22.156	1067	GR
+sand point	Sand Point		55.336	-160.501	1064	US
+todendorf	Todendorf		53.695	10.348	1062	DE
+велики геивци	Velyki Heyivtsi	Велики Геивци	48.509	22.331	1062	UA
+nianoufla	Nianoufla		7.347	-6.180	1061	CI
+saint gengoux le national	Saint-Gengoux-le-National		46.615	4.663	1059	FR
+double springs	Double Springs		34.146	-87.402	1056	US
+stornesti	Stornești		47.117	27.183	1049	RO
+zetaquira	Zetaquira		5.282	-73.169	1047	CO
+viktoriia	Viktoriia		50.241	32.284	1042	UA
+todesfelde	Todesfelde		53.894	10.179	1040	DE
+mavrinci	Mavrinci		45.348	14.502	1035	HR
+eagle point	Eagle Point		-37.900	147.683	1034	AU
+ဆကလက	Hsu Ka Lat	ဆူးကလက်	16.454	95.959	1033	MM
+dietzhausen	Dietzhausen		50.601	10.595	1032	DE
+lamlash	Lamlash		55.534	-5.130	1030	GB
+hoheischweiler	Höheischweiler		49.233	7.550	1018	DE
+obodnica donja	Obodnica Donja		44.612	18.640	1017	BA
+чорнии потік	Chornyi Potik	Чорний Потік	48.403	22.997	1013	UA
+murzhofen	Mürzhofen		47.483	15.383	1013	AT
+kittery point	Kittery Point		43.083	-70.710	1012	US
+storebro	Storebro		57.583	15.850	1011	SE
+grunburg	Grünburg		47.972	14.265	1010	AT
+نیوان بزرگ	Nīvān Nār	نیوان بزرگ	33.459	50.380	1010	IR
+webster springs	Webster Springs		38.479	-80.413	1009	US
+springfield	Springfield		43.495	-72.033	1007	US
+чорнорудка	Chornorudka	Чорнорудка	49.843	29.061	1005	UA
+spring ridge	Spring Ridge		40.353	-75.990	1003	US
+spring city	Spring City		39.482	-111.496	1002	US
+grundy	Grundy		37.278	-82.099	978	US
+hoheneich	Hoheneich		48.772	15.029	963	AT
+hohenruppersdorf	Hohenruppersdorf		48.464	16.652	945	AT
+blowing point village	Blowing Point Village		18.176	-63.094	942	AI
+ledoy	Ledoy		-7.129	-76.649	922	PE
+wessington springs	Wessington Springs		44.079	-98.570	919	US
+white sulphur springs	White Sulphur Springs		46.548	-110.902	910	US
+nerola	Nerola		42.160	12.785	906	IT
+hohenberg	Hohenberg		47.907	15.620	813	AT
+чорноземне	Chernozemnoye	Чорноземне	45.408	34.820	801	UA
+laramarca	Laramarca		-13.948	-75.035	796	PE
+poggio nativo	Poggio Nativo		42.218	12.797	786	IT
+berkeley springs	Berkeley Springs		39.625	-78.225	766	US
+sharon springs	Sharon Springs		38.898	-101.752	761	US
+la raya de santa maria	La Raya de Santa María		8.166	-80.816	757	PA
+hot sulphur springs	Hot Sulphur Springs		40.073	-106.103	677	US
+quichuas	Quichuas		-12.469	-74.771	661	PE
+abfaltersbach	Abfaltersbach		46.757	12.528	641	AT
+quiches	Quiches		-8.395	-77.491	627	PE
+puebla del prior	Puebla del Prior		38.570	-6.196	557	ES
+sandy point	Sandy Point		26.021	-77.390	547	BS
+laraos	Laraos		-12.348	-75.787	530	PE
+tufillo	Tufillo		41.917	14.626	462	IT
+hohenau an der raab	Hohenau an der Raab		47.300	15.550	448	AT
+viktorsberg	Viktorsberg		47.301	9.675	441	AT
+prioro	Prioro		42.895	-4.963	433	ES
+black point	Black Point		24.090	-76.391	414	BS
+zetale	Žetale		46.274	15.827	392	SI
+dizzasco biazzeno	Dizzasco-Biazzeno		45.944	9.100	371	IT
+dietersdorf am gnasbach	Dietersdorf am Gnasbach		46.809	15.812	360	AT
+allai	Allai		39.957	8.864	354	IT
+quicacha	Quicacha		-15.626	-73.798	312	PE
+hohentauern	Hohentauern		47.433	14.483	296	AT
+quicena	Quicena		42.148	-0.360	271	ES
+priola	Priola		44.245	8.021	245	IT
+springview	Springview		42.824	-99.749	236	US
+la raya de calobre	La Raya de Calobre		8.221	-80.826	233	PA
+sufli	Suflí		37.339	-2.388	228	ES
+hohenthurn	Hohenthurn		46.558	13.660	217	AT
+borgo priolo	Borgo Priolo		44.966	9.148	205	IT
+santa maria nativitas	Santa María Nativitas		17.662	-97.335	197	MX
+juzcar	Júzcar		36.624	-5.170	193	ES
+sotobanado y priorato	Sotobañado y Priorato		42.590	-4.442	175	ES
+los higos	Los Higos		8.206	-80.860	127	PA
+warm springs	Warm Springs		38.046	-79.791	123	US
+murzsteg	Mürzsteg		47.676	15.491	106	AT
+spriana	Spriana		46.220	9.864	86	IT
+san millan de lara	San Millán de Lara		42.136	-3.345	83	ES
+mambrillas de lara	Mambrillas de Lara		42.094	-3.462	68	ES
+pazuengos	Pazuengos		42.318	-2.925	42	ES
+cissone	Cissone		44.563	8.030	31	IT

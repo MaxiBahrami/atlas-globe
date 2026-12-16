@@ -1,0 +1,617 @@
+ATWN-SMALL	1	0
+manorville	Manorville		40.874	-72.808	14314	US
+salon	Salon		26.029	81.454	14312	IN
+нижня кринка	Nyzhnya Krynka	Нижня Кринка	48.114	38.160	14253	UA
+нижняя кринка	Nyzhnya Krynka	Нижняя Кринка	48.114	38.160	14253	UA
+canelas	Canelas		41.083	-8.600	14247	PT
+manoel ribas	Manoel Ribas		-24.516	-51.668	14240	BR
+赤平	Akabira	赤平	43.551	142.053	14214	JP
+astolfo dutra	Astolfo Dutra		-21.315	-42.862	14138	BR
+saloa	Saloá		-8.976	-36.688	14125	BR
+canet de mar	Canet de Mar		41.591	2.581	14123	ES
+manoharpur	Manoharpur		23.722	91.213	14105	IN
+radhakishorenagar	Radhakishorenagar		23.868	91.343	13866	IN
+камские поляны	Kamskiye Polyany	Камские Поляны	55.431	51.417	13849	RU
+clemencia	Clemencia		10.566	-75.325	13821	CO
+serui	Serui		-1.880	136.243	13568	ID
+couvin	Couvin		50.053	4.495	13518	BE
+tuqiao	Tuqiao		29.770	106.013	13496	CN
+跑马地	Happy Valley	跑马地	22.269	114.186	13248	HK
+manoharpur	Manoharpur		22.375	85.192	13189	IN
+manoel vitorino	Manoel Vitorino		-14.148	-40.241	13087	BR
+stjørdal	Stjørdal		63.468	10.918	13032	NO
+червен брег	Cherven Bryag	Червен Брег	43.279	24.083	13000	BG
+serula	Serula		15.548	73.843	12908	IN
+canelinha	Canelinha		-27.265	-48.768	12821	BR
+salobrena	Salobreña		36.743	-3.587	12747	ES
+gnouboyo	Gnouboyo		5.878	-6.401	12611	CI
+puente nacional	Puente Nacional		5.877	-73.678	12586	CO
+wilton manors	Wilton Manors		26.160	-80.139	12385	US
+canegrate	Canegrate		45.568	8.927	12322	IT
+acatenango	Acatenango		14.555	-90.944	12136	GT
+sibirskiy	Sibirskiy		53.580	83.767	11952	RU
+mykhaylivka	Mykhaylivka		47.269	35.222	11949	UA
+gole	Göle		40.787	42.606	11943	TR
+acatic	Acatic		20.781	-102.911	11890	MX
+enumclaw	Enumclaw		47.204	-121.992	11609	US
+شهر امام خمینی	Shahr-e Emām	شهر امام خمینی	32.228	48.426	11393	IR
+manohar thana	Manohar Thāna		24.240	76.802	11292	IN
+ogano	Ogano		36.022	139.003	11192	JP
+tundhul	Tundhul		23.325	85.245	11190	IN
+san clemente del tuyu	San Clemente del Tuyú		-36.354	-56.726	11174	AR
+canet en roussillon	Canet-en-Roussillon		42.700	3.017	11148	FR
+sarlat la caneda	Sarlat-la-Canéda		44.889	1.217	11126	FR
+междуреченскии	Mezhdurechenskiy	Междуреченский	59.600	65.933	11121	RU
+ain cheggag	Aïn Cheggag		33.893	-5.037	11055	MA
+canecas	Caneças		38.813	-9.227	10978	PT
+prien am chiemsee	Prien am Chiemsee		47.856	12.346	10915	DE
+alassio	Alassio		44.004	8.167	10623	IT
+salo	Salò		45.607	10.521	10576	IT
+steenokkerzeel	Steenokkerzeel		50.919	4.510	10566	BE
+frenstat pod radhostem	Frenštát pod Radhoštěm		49.548	18.211	10495	CZ
+acatlan de juarez	Acatlán de Juárez		20.422	-103.591	10461	MX
+mohgaon	Mohgaon		21.639	78.736	10446	IN
+key largo	Key Largo		25.087	-80.447	10433	US
+manor	Manor		19.724	72.910	10421	IN
+qushui	Qushui		30.683	108.021	10359	CN
+selkirk	Selkirk		50.144	-96.885	10278	CA
+edwards	Edwards		39.645	-106.594	10266	US
+междугорье	Alkhan-Kala	Междугорье	43.259	45.539	10168	RU
+库尔特乡	Kürti	库尔特乡	47.200	89.305	10093	CN
+fort salonga	Fort Salonga		40.913	-73.301	10008	US
+jocon	Jocón		15.283	-86.967	9659	HN
+manoel urbano	Manoel Urbano		-8.839	-69.260	9581	BR
+khokhamoya	Khokhamoya		-24.954	31.321	9466	ZA
+пустомити	Pustomyty	Пустомити	49.717	23.907	9434	UA
+пустомыты	Pustomyty	Пустомыты	49.717	23.907	9434	UA
+canela	Canela		-31.583	-70.850	9182	CL
+magtymguly	Magtymguly		37.883	58.516	9173	TM
+dom inocencio	Dom Inocêncio		-9.005	-41.975	9159	BR
+kapsowar	Kapsowar		0.979	35.559	9152	KE
+torbeyevo	Torbeyevo		54.077	43.250	9138	RU
+radhakishorepur	Rādhākishorepur		23.537	91.492	9052	IN
+canelli	Canelli		44.721	8.293	8805	IT
+bosque de saloya	Bosque de Saloya		18.016	-92.958	8600	MX
+alashankou	Alashankou		45.170	82.570	8525	CN
+alderwood manor	Alderwood Manor		47.808	-122.261	8442	US
+inocencia	Inocência		-19.726	-51.930	8404	BR
+丁山镇	Dingshan	丁山镇	28.709	106.588	8396	CN
+jocotan	Jocotán		14.821	-89.390	8387	GT
+aydıncık	Aydıncık		36.144	33.320	8385	TR
+lei yue mun	Lei Yue Mun		22.519	113.897	8372	CN
+tha pyay kone	Tha Pyay Kone		16.733	96.141	8342	MM
+san luis acatlan	San Luis Acatlán		16.809	-98.734	8276	MX
+西野	Nishino	西野	34.169	135.353	8256	JP
+frei inocencio	Frei Inocêncio		-18.565	-41.914	8226	BR
+tundra	Tundra		21.677	82.609	8211	IN
+vogosca	Vogošća		43.902	18.344	8180	BA
+sbikha	Sbikha		35.933	10.021	8036	TN
+briarcliff manor	Briarcliff Manor		41.146	-73.824	8028	US
+houghton	Houghton		47.122	-88.569	7970	US
+khokhol skiy	Khokhol’skiy		51.570	38.771	7963	RU
+aydıntepe	Aydıntepe		40.383	40.143	7961	TR
+inami	Inami		33.809	135.221	7949	JP
+acate	Acate		37.023	14.493	7919	IT
+wilmington manor	Wilmington Manor		39.687	-75.584	7889	US
+torbay	Torbay		47.667	-52.731	7852	CA
+manoufla	Manoufla		6.620	-5.627	7818	CI
+юго камскии	Yugo-Kamskiy	Юго-Камский	57.703	55.590	7779	RU
+santiago acatlan	Santiago Acatlán		18.993	-97.934	7601	MX
+manor	Manor		30.341	-97.557	7587	US
+уласівка	Vlasivka	Уласівка	49.118	33.280	7587	UA
+ciudad de jocotitlan	Ciudad de Jocotitlán		19.711	-99.786	7575	MX
+sunari kalan	Sunāri Kalān		28.861	76.569	7506	IN
+norton canes	Norton Canes		52.671	-1.963	7479	GB
+питрәч	Pestretsy	Питрәч	55.754	49.651	7311	RU
+هربال	Beyẕā	هربال	30.009	52.361	7252	IR
+oinam	Oinām		24.689	93.813	7161	IN
+kapsokwony	Kapsokwony		0.852	34.702	7077	KE
+ναξος	Náxos	Νάξος	37.106	25.376	7070	GR
+χωρα ναξου	Náxos	Χώρα Νάξου	37.106	25.376	7070	GR
+мурино	Murino	Мурино	60.048	30.452	7023	RU
+golem	Golem		40.968	19.685	6994	AL
+clementina	Clementina		-21.560	-50.449	6982	BR
+chiepo	Chiépo		5.695	-5.063	6963	CI
+sibirtsevo	Sibirtsevo		44.202	132.461	6908	RU
+staroyur yevo	Staroyur’yevo		53.319	40.702	6900	RU
+馬橋	Mabashi	馬橋	35.812	139.921	6894	JP
+port edward	Port Edward		-31.051	30.228	6872	ZA
+manoel viana	Manoel Viana		-29.589	-55.483	6801	BR
+san clemente	San Clemente		39.404	-2.428	6765	ES
+aydıncık	Aydıncık		40.127	35.288	6760	TR
+chong chien court wyler gardens	Chong Chien Court - Wyler Gardens		22.318	114.192	6746	HK
+manorhaven	Manorhaven		40.843	-73.715	6744	US
+ديلبران	Delbarān	ديلبَران	35.246	47.986	6713	IR
+oak ridge	Oak Ridge		36.173	-79.989	6671	US
+bernau am chiemsee	Bernau am Chiemsee		47.812	12.376	6645	DE
+visina	Vişina		44.583	25.333	6604	RO
+αγιος κωνσταντινος	Áyios Konstandínos	Άγιος Κωνσταντίνος	38.633	21.399	6534	GR
+kajaran	Kajaran		39.151	46.157	6519	AM
+radhakund	Rādhākund		27.524	77.491	6420	IN
+golere	Goléré		16.256	-14.102	6373	SN
+san jose acatempa	San José Acatempa		14.265	-90.127	6367	GT
+sunakhala	Sunākhala		20.167	85.332	6299	IN
+speichersdorf	Speichersdorf		49.871	11.781	6284	DE
+caneva	Caneva		45.971	12.453	6224	IT
+buguias	Buguias		16.723	120.828	6192	PH
+torbole casaglia	Torbole Casaglia		45.513	10.117	6174	IT
+բաշ ապարան	Aparan	Բաշ Ապարան	40.593	44.359	6167	AM
+віньківці	Vinkivtsi	Віньківці	49.034	27.231	6127	UA
+chievres	Chièvres		50.588	3.807	6045	BE
+acatlan de perez figueroa	Acatlán de Pérez Figueroa		18.539	-96.605	6040	MX
+manoc manoc	Manoc-Manoc		11.942	121.943	5991	PH
+magtaking	Magtaking		15.985	120.183	5946	PH
+steelton	Steelton		40.235	-76.841	5932	US
+токсово	Toksovo	Токсово	60.153	30.516	5863	RU
+چترود	Chatrūd	چترود	30.604	56.910	5860	IR
+lutjenburg	Lütjenburg		54.292	10.589	5814	DE
+مسيعيد	Musay‘īd	مسيعيد	24.992	51.551	5769	QA
+prairie du chien	Prairie du Chien		43.052	-91.141	5757	US
+selkirk	Selkirk		55.547	-2.839	5730	GB
+chietla	Chietla		18.520	-98.579	5726	MX
+oleiros	Oleiros		39.919	-7.914	5721	PT
+tundla	Tūndla		30.380	76.857	5658	IN
+косиха	Kosikha	Косиха	53.362	84.582	5612	RU
+pelham manor	Pelham Manor		40.895	-73.807	5594	US
+naples manor	Naples Manor		26.089	-81.726	5562	US
+canejan	Canéjan		44.763	-0.654	5513	FR
+san juan bautista valle nacional	San Juan Bautista Valle Nacional		17.775	-96.304	5488	MX
+torban	Torban		24.768	93.947	5459	IN
+kajatian	Kajatian		6.031	120.992	5436	PH
+aschau im chiemgau	Aschau im Chiemgau		47.777	12.323	5410	DE
+sherwood manor	Sherwood Manor		42.013	-72.564	5410	US
+سفید دله	Shotor Khār	سفید دله	35.461	51.114	5360	IR
+سفیدار	Shotor Khār	سفیدار	35.461	51.114	5360	IR
+شتر خان	Shotor Khār	شتر خان	35.461	51.114	5360	IR
+velyka mykhaylivka	Velyka Mykhaylivka		47.078	29.853	5303	UA
+bawakaha	Bawakaha		9.499	-5.410	5270	CI
+пустошка	Pustoshka	Пустошка	56.335	29.369	5253	RU
+shkotovo	Shkotovo		43.321	132.354	5221	RU
+khutir mykhaylivskyi	Khutir-Mykhaylivskyi		52.048	33.945	5220	UA
+saint clement de riviere	Saint-Clément-de-Rivière		43.683	3.833	5216	FR
+manoel emidio	Manoel Emídio		-8.013	-43.872	5209	BR
+couva	Couva		10.422	-61.467	5178	TT
+двуреченск	Dvurechensk	Двуреченск	56.598	61.095	5121	RU
+قشلاق ملارد	Qeshlāq-e Malārd	قشلاق ملارد	35.642	50.978	5110	IR
+dib dibba	Dib Dibba		26.198	56.258	5000	OM
+nu uuli	Nu‘uuli		-14.316	-170.697	5000	AS
+αταλαντη	Atalánti	Αταλάντη	38.651	22.999	4978	GR
+clementon	Clementon		39.812	-74.983	4947	US
+schitu golesti	Schitu-Goleşti		45.200	25.000	4945	RO
+arsen yevo	Arsen’yevo		53.738	36.667	4915	RU
+san clemente	San Clemente		20.515	-100.086	4852	MX
+aqar	Āqār		27.539	14.163	4832	LY
+dacono	Dacono		40.085	-104.939	4792	US
+edwardsville	Edwardsville		41.270	-75.916	4732	US
+acatari	Acăţari		46.480	24.633	4719	RO
+vicente dutra	Vicente Dutra		-27.162	-53.405	4665	BR
+el caney	El Caney		21.300	-78.483	4597	CU
+лугини	Luhyny	Лугини	51.079	28.399	4561	UA
+zyukayka	Zyukayka		58.204	54.708	4556	RU
+hajji qushan	Ḩājjī Qūshān		37.428	55.361	4546	IR
+кринична	Krynychna	Кринична	48.128	38.026	4530	UA
+ridge manor	Ridge Manor		28.508	-82.170	4513	US
+chieming	Chieming		47.893	12.540	4503	DE
+timiaouine	Timiaouine		20.441	1.806	4493	DZ
+saloh	Saloh		31.106	76.132	4481	IN
+san acateno	San Acateno		19.875	-97.367	4481	MX
+edwardsville	Edwardsville		39.061	-94.820	4390	US
+криничне	Krynychne	Криничне	45.538	28.666	4348	UA
+криничное	Krynychne	Криничное	45.538	28.666	4348	UA
+etoile sur rhone	Étoile-sur-Rhône		44.839	4.891	4345	FR
+jocoro	Jocoro		13.617	-88.017	4298	SV
+salouel	Salouël		49.870	2.243	4235	FR
+khokhol	Khokhol		51.569	38.758	4215	RU
+manowa	Manowa		8.174	-10.748	4214	SL
+steeton	Steeton		53.883	-1.950	4196	GB
+steenvoorde	Steenvoorde		50.810	2.582	4175	FR
+voueboufla	Vouéboufla		7.623	-5.949	4158	CI
+ciriaco	Ciríaco		-28.344	-51.876	4149	BR
+timiryazevo	Timiryazevo		53.749	66.489	4147	KZ
+goleszow	Goleszów		49.736	18.737	4045	PL
+la canela	La Canela		19.473	-70.816	4026	DO
+վերին արտաշատ	Verin Artashat	Վերին Արտաշատ	39.999	44.582	4022	AM
+ocna sibiului	Ocna Sibiului		45.883	24.050	4021	RO
+кыһыл хонуу	Krasnaya Polyana	Кыһыл Хонуу	43.680	40.204	4020	RU
+timisesti	Timişeşti		47.233	26.550	4004	RO
+lisov	Lišov		49.016	14.608	3989	CZ
+speicher	Speicher		47.411	9.443	3985	CH
+miercurea sibiului	Miercurea Sibiului		45.883	23.800	3981	RO
+ban khok mai lai	Ban Khok Mai Lai		14.144	101.308	3977	TH
+кринички	Krynychky	Кринички	48.374	34.462	3970	UA
+خربة ابو فلاح	Khirbat Abū Falāḩ	خربة أبو فلاح	32.017	35.301	3961	PS
+криничне	Krynychne	Криничне	47.956	39.738	3951	UA
+campamento colquiri	Campamento Colquiri		-17.392	-67.125	3933	BO
+oinacu	Oinacu		43.950	26.017	3892	RO
+cane	Cane		14.279	-87.658	3859	HN
+golega	Golegã		39.405	-8.486	3830	PT
+plobsheim	Plobsheim		48.470	7.724	3829	FR
+شهراباد	Shahrabad	شهرآباد	29.025	51.253	3787	IR
+vildbjerg	Vildbjerg		56.200	8.767	3773	DK
+bibrka	Bibrka		49.639	24.294	3761	UA
+hjuvik	Hjuvik		57.702	11.716	3754	SE
+manoleasa	Manoleasa		47.983	27.067	3705	RO
+zagyvarekas	Zagyvarékas		47.267	20.133	3700	HU
+nea manolada	Néa Manoláda		38.054	21.382	3696	GR
+canet d en berenguer	Canet d'En Berenguer		39.683	-0.217	3669	ES
+parhadi	Parhadi		8.460	-3.537	3659	CI
+manoppello scalo	Manoppello Scalo		42.308	14.054	3641	IT
+speightstown	Speightstown		13.251	-59.644	3634	BB
+көктөбе	Koktobe	Көктөбе	51.530	77.471	3610	KZ
+saloya 2da seccion	Saloya 2da. Sección		18.053	-92.936	3595	MX
+golf manor	Golf Manor		39.187	-84.446	3583	US
+kazımkarabekir	Kazımkarabekir		37.230	32.959	3563	TR
+kapsoit	Kapsoit		-0.320	35.218	3545	KE
+khokhryaki	Khokhryaki		56.916	53.322	3544	RU
+acatlan	Acatlán		17.657	-99.169	3526	MX
+steendorp	Steendorp		51.127	4.270	3492	BE
+свень	Sven’	Свень	53.182	34.551	3491	RU
+междуреченск	Mezhdurechensk	Междуреченск	53.267	49.112	3454	RU
+междурэчанск	Mezhdurechensk	Междурэчанск	53.267	49.112	3454	RU
+golesti	Goleşti		45.667	27.165	3446	RO
+pine manor	Pine Manor		26.573	-81.878	3428	US
+houghton lake	Houghton Lake		44.315	-84.765	3427	US
+san jose acateno	San José Acateno		20.131	-97.210	3352	MX
+steenwerck	Steenwerck		50.702	2.778	3331	FR
+կիզիլկոչ	Ashotsk	Կիզիլկոչ	41.038	43.858	3325	AM
+mykhaylivka	Mykhaylivka		45.113	33.611	3325	UA
+visina	Vişina		43.867	24.450	3311	RO
+terrington st clement	Terrington St Clement		52.758	0.297	3301	GB
+el brus	El’brus		43.258	42.644	3300	RU
+manor	Manor		40.334	-79.670	3299	US
+acatepec	Acatepec		16.738	-98.427	3296	MX
+uggiano la chiesa	Uggiano la Chiesa		40.101	18.449	3294	IT
+двуречная	Dvorichna	Двуречная	49.851	37.685	3290	UA
+двурична	Dvorichna	Двурична	49.851	37.685	3290	UA
+fort edward	Fort Edward		43.267	-73.585	3277	US
+riva presso chieri	Riva Presso Chieri		44.983	7.873	3272	IT
+豊頃町	Toyokoro	豊頃町	42.826	143.552	3262	JP
+sunapee	Sunapee		43.388	-72.088	3254	US
+てしお	Teshio	てしお	44.879	141.742	3241	JP
+sabbio chiese	Sabbio Chiese		45.656	10.422	3231	IT
+oakridge	Oakridge		43.747	-122.462	3211	US
+大洞河乡	Tiekuang	大洞河乡	29.240	107.438	3210	CN
+parfen yevo	Parfen’yevo		58.483	43.406	3200	RU
+canete de las torres	Cañete de las Torres		37.867	-4.318	3192	ES
+plobannalec lesconil	Plobannalec-Lesconil		47.817	-4.217	3182	FR
+oak ridge north	Oak Ridge North		30.160	-95.444	3161	US
+timiryazevskiy	Timiryazevskiy		54.929	60.763	3153	RU
+buguey	Buguey		18.288	121.833	3111	PH
+manorota	Manorota		9.211	-4.540	3107	CI
+buguggiate	Buguggiate		45.782	8.811	3092	IT
+irschenberg	Irschenberg		47.833	11.917	3079	DE
+acatepec	Acatepec		18.372	-97.037	3066	MX
+chiesa	Chiesa		45.690	9.913	3057	IT
+jocoqui	Jocoqui		20.582	-100.699	3056	MX
+golema recica	Golema Rečica		41.988	20.945	3050	MK
+lutjensee	Lütjensee		53.646	10.365	3046	DE
+slatina timis	Slatina-Timiş		45.250	22.283	3037	RO
+viznah	Vīznah		38.259	48.878	3022	IR
+san clemente	San Clemente		15.712	120.359	3019	PH
+saint clement	Saint-Clément		48.217	3.296	3016	FR
+ramchah	Ramchāh		26.910	56.136	3004	IR
+رمچا	Ramchāh	رمچا	26.910	56.136	3004	IR
+رمچاه	Ramchāh	رمچاه	26.910	56.136	3004	IR
+salome	Salomé		50.534	2.847	2984	FR
+speicher	Speicher		49.933	6.633	2970	DE
+luftkurort arendsee	Luftkurort Arendsee		52.881	11.486	2962	DE
+αγιος κωνσταντινος	Áyios Konstandínos	Άγιος Κωνσταντίνος	38.756	22.858	2952	GR
+acatlan	Acatlán		19.697	-96.842	2929	MX
+le bugue	Le Bugue		44.918	0.927	2928	FR
+steenhuffel	Steenhuffel		50.995	4.268	2919	BE
+canepina	Canepina		42.383	12.232	2916	IT
+брегово	Bregovo	Брегово	44.152	22.639	2892	BG
+toygarlı	Toygarlı		36.213	36.073	2875	TR
+کوه سفید	Kūh Sefīd	کوه سفید	29.276	56.801	2850	IR
+семхоз	Semkhoz	Семхоз	56.283	38.067	2838	RU
+manom	Manom		49.371	6.183	2822	FR
+couvet	Couvet		46.925	6.633	2811	CH
+mykhailo kotsiubynske	Mykhailo-Kotsiubynske		51.451	31.078	2797	UA
+salorno	Salorno		46.241	11.212	2783	IT
+san miguel acatan	San Miguel Acatán		15.704	-91.598	2773	GT
+poiana sibiului	Poiana Sibiului		45.800	23.733	2748	RO
+mano	Maño		11.042	123.945	2737	PH
+လကခက	Let Khaik	လက်ခိုက်	16.522	96.070	2731	MM
+chiepetepec	Chiepetepec		17.566	-98.733	2718	MX
+aydınpınar	Aydınpınar		40.760	31.111	2712	TR
+eboko	Eboko		5.149	-3.087	2684	CI
+manogpi	Manogpi		13.311	121.204	2683	PH
+nago torbole	Nago-Torbole		45.876	10.891	2679	IT
+vra	Vrå		57.354	9.942	2662	DK
+seminole manor	Seminole Manor		26.584	-80.100	2621	US
+chiesd	Chieşd		47.383	22.883	2577	RO
+mykhaylivka	Mykhaylivka		45.950	29.697	2577	UA
+san nicolas zecalacoayan	San Nicolás Zecalacoayan		19.199	-98.488	2575	MX
+سو كهريز	Sū Kahrīz	سو كهريز	36.207	49.084	2560	IR
+sursko mykhaylivka	Sursko-Mykhaylivka		48.274	34.727	2552	UA
+رامجرد	Rāmjerd	رامجرد	30.075	52.593	2550	IR
+горни брег	Gornji Breg	Горни-Брег	45.920	20.018	2536	RS
+горнии брег	Gornji Breg	Горний Брег	45.920	20.018	2536	RS
+горньи брег	Gornji Breg	Горньи Брег	45.920	20.018	2536	RS
+горњи брег	Gornji Breg	Горњи Брег	45.920	20.018	2536	RS
+nazar yevo	Nazar'yevo		55.674	37.040	2500	RU
+khokhlovo	Khokhlovo		59.149	37.400	2478	RU
+great houghton	Great Houghton		53.554	-1.350	2475	GB
+nacip raydan	Nacip Raydan		-18.457	-42.249	2459	BR
+ittlingen	Ittlingen		49.191	8.931	2457	DE
+ermatingen	Ermatingen		47.671	9.086	2453	CH
+hampton manor	Hampton Manor		42.621	-73.728	2417	US
+lake nacimiento	Lake Nacimiento		35.728	-120.880	2411	US
+irsch	Irsch		49.726	6.698	2400	DE
+suna	Suna		57.832	50.059	2400	RU
+visinesti	Vişineşti		45.100	25.550	2372	RO
+agullent	Agullent		38.823	-0.548	2352	ES
+mykhailivka	Mykhailivka		48.498	38.900	2350	UA
+косино	Kosino	Косино	58.413	51.278	2330	RU
+acquanegra sul chiese	Acquanegra sul Chiese		45.164	10.433	2327	IT
+великі кринки	Velyki Krynky	Великі Кринки	49.457	33.486	2319	UA
+salogon	Salogon		13.659	123.522	2239	PH
+acatepec	Acatepec		17.325	-98.909	2238	MX
+chiefland	Chiefland		29.475	-82.860	2218	US
+lutjebroek	Lutjebroek		52.697	5.204	2205	NL
+magtangol	Magtangol		15.758	120.916	2204	PH
+chiesa in valmalenco	Chiesa in Valmalenco		46.267	9.849	2203	IT
+chieve	Chieve		45.340	9.616	2200	IT
+bad bibra	Bad Bibra		51.208	11.585	2192	DE
+chiesina uzzanese	Chiesina Uzzanese		43.839	10.720	2186	IT
+visina noua	Vișina Nouă		43.874	24.418	2171	RO
+ribbesbuttel	Ribbesbüttel		52.434	10.510	2156	DE
+mykhailivka	Mykhailivka		46.281	32.653	2152	UA
+gumlog	Gumlog		34.492	-83.097	2146	US
+saint vaast la hougue	Saint-Vaast-la-Hougue		49.586	-1.264	2144	FR
+sao manoel do parana	São Manoel do Paraná		-23.396	-52.647	2138	BR
+erma	Erma		38.988	-74.902	2134	US
+steeple claydon	Steeple Claydon		51.936	-0.983	2114	GB
+lisovi hrynivtsi	Lisovi Hrynivtsi		49.481	27.021	2108	UA
+баидары	Orlyne	Байда́ры	44.447	33.776	2106	UA
+steele	Steele		36.084	-89.829	2103	US
+canena	Canena		38.049	-3.483	2093	ES
+sibinj	Sibinj		45.192	17.908	2088	HR
+admont	Admont		47.575	14.461	2085	AT
+caney	Caney		37.011	-95.935	2080	US
+canete la real	Cañete la Real		36.952	-5.024	2069	ES
+zagyvaszanto	Zagyvaszántó		47.777	19.671	2067	HU
+edwards air force base	Edwards Air Force Base		34.916	-117.935	2063	US
+alashkert	Alashkert		40.107	44.051	2034	AM
+βεργινα	Vergína	Βεργίνα	40.487	22.317	2034	GR
+cirimido	Cirimido		45.700	9.013	2028	IT
+trinita d agultu e vignola	Trinità d'Agultu e Vignola		40.984	8.916	2026	IT
+san vito chietino	San Vito Chietino		42.290	14.443	2009	IT
+acatempa	Acatempa		17.643	-99.366	2008	MX
+رامجین	Rāmjīn	رامجین	35.835	50.766	1999	IR
+steeleville	Steeleville		38.007	-89.658	1993	US
+pteleos	Pteleós		39.053	22.953	1990	GR
+παραλια βεργας	Paralía Vérgas	Παραλία Βέργας	37.007	22.157	1966	GR
+steenderen	Steenderen		52.064	6.188	1950	NL
+acatzingo acatzingo de la piedra	Acatzingo (Acatzingo de la Piedra)		18.924	-99.589	1949	MX
+سفیده خان	Sefīdeh Khān	سفیده خان	37.831	46.402	1929	IR
+mykhaylo laryne	Mykhaylo-Laryne		47.108	32.204	1918	UA
+torbeck	Torbeck		18.163	-73.809	1918	HT
+stewart manor	Stewart Manor		40.719	-73.688	1914	US
+el nacimiento	El Nacimiento		20.540	-102.549	1898	MX
+colquitt	Colquitt		31.171	-84.733	1886	US
+paso nacional	Paso Nacional		18.766	-95.749	1884	MX
+междуреченск	Mezhdurechensk	Междуреченск	63.246	48.553	1855	RU
+steenhuize wijnhuize	Steenhuize-Wijnhuize		50.840	3.888	1850	BE
+clemencia	Clémencia		-20.264	57.706	1835	MU
+golestanak	Golestānak		35.776	50.902	1827	IR
+clemency	Clemency		49.597	5.876	1821	LU
+la goleta	La Goleta		19.739	-101.083	1815	MX
+canet	Canet		43.228	2.847	1801	FR
+saloghlu	Saloghlu		41.275	45.353	1800	AZ
+santiago jocotepec	Santiago Jocotepec		16.128	-97.438	1767	MX
+port edwards	Port Edwards		44.351	-89.865	1740	US
+ачи	Achisu	Ачи	42.652	47.683	1737	RU
+hall bei admont	Hall bei Admont		47.587	14.464	1736	AT
+estell manor	Estell Manor		39.412	-74.742	1731	US
+wickerham manor fisher	Wickerham Manor-Fisher		40.177	-79.907	1728	US
+pont salomon	Pont-Salomon		45.338	4.248	1725	FR
+steenwijkerwold	Steenwijkerwold		52.804	6.064	1720	NL
+feroleto della chiesa	Feroleto della Chiesa		38.466	16.070	1709	IT
+colquechaca	Colquechaca		-18.700	-66.004	1706	BO
+menetou salon	Menetou-Salon		47.232	2.487	1706	FR
+steelville	Steelville		37.968	-91.355	1699	US
+visim	Visim		57.649	59.501	1699	RU
+houghton	Houghton		42.423	-78.157	1693	US
+couvron et aumencourt	Couvron-et-Aumencourt		49.645	3.519	1682	FR
+fua amotu	Fua'amotu		-21.264	-175.139	1675	TO
+steenbecque	Steenbecque		50.674	2.484	1674	FR
+նոր արտագերս	Nor Artagers	Նոր Արտագերս	40.070	44.006	1663	AM
+sibinal	Sibinal		15.150	-92.049	1657	GT
+jocoli	Jocolí		-32.584	-68.666	1640	AR
+neagra sarului	Neagra Șarului		47.239	25.329	1639	RO
+ふるかまや	Furukamaya	ふるかまや	41.511	140.963	1636	JP
+フルカマヤ	Furukamaya	フルカマヤ	41.511	140.963	1636	JP
+נוה עובד	Poriyya	נוה עובד	32.744	35.539	1630	IL
+פוריה נוה עובד	Poriyya	פּוֹרִיָּה - נְוֵה עוֹבֵד	32.744	35.539	1630	IL
+san bartolome jocotenango	San Bartolomé Jocotenango		15.192	-91.078	1620	GT
+gorgo della chiesa	Gorgo della Chiesa		45.787	12.563	1618	IT
+burford	Burford		43.103	-80.429	1615	CA
+el nacimiento	El Nacimiento		20.536	-100.610	1608	MX
+mykhaylivka	Mykhaylivka		47.137	31.625	1574	UA
+luftenberg an der donau	Luftenberg an der Donau		48.275	14.413	1556	AT
+cautano	Cautano		41.150	14.644	1552	IT
+irsch	Irsch		49.605	6.595	1538	DE
+верхня криниця	Verkhnia Krynytsia	Верхня Криниця	47.483	35.282	1534	UA
+salome	Salome		33.781	-113.615	1530	US
+belforte del chienti	Belforte del Chienti		43.164	13.243	1528	IT
+odaia manolache	Odaia Manolache		45.549	27.991	1526	RO
+steeden	Steeden		50.415	8.127	1526	DE
+gole	Golé		7.250	-7.633	1524	CI
+houghton on the hill	Houghton on the Hill		52.627	-0.995	1524	GB
+sesto imolese	Sesto Imolese		44.460	11.729	1513	IT
+achotal de moreno	Achotal de Moreno		17.737	-95.134	1505	MX
+chieuti	Chieuti		41.845	15.167	1504	IT
+سفیدار مرکزی	Sepīdār	سفیدار مرکزی	30.596	51.363	1503	IR
+mykhalcha	Mykhalcha		48.248	25.852	1490	UA
+santa maria visitacion	Santa María Visitación		14.717	-91.308	1487	GT
+safa manois	Safa-Manois		5.134	-6.035	1484	CI
+reichenbach steegen	Reichenbach-Steegen		49.500	7.550	1474	DE
+colmar manor	Colmar Manor		38.933	-76.946	1469	US
+manorhamilton	Manorhamilton		54.306	-8.176	1466	IE
+saint clement de la place	Saint-Clément-de-la-Place		47.526	-0.747	1463	FR
+saint martin du manoir	Saint-Martin-du-Manoir		49.532	0.238	1460	FR
+nyzhnia viznytsia	Nyzhnia Viznytsia		48.516	22.762	1453	UA
+manolada	Manoláda		38.047	21.348	1448	GR
+vogogna	Vogogna		46.010	8.291	1434	IT
+nor yedesia	Nor Yedesia		40.222	44.133	1432	AM
+steeple bumpstead	Steeple Bumpstead		52.043	0.448	1432	GB
+langhorne manor	Langhorne Manor		40.167	-74.918	1431	US
+gleason	Gleason		36.214	-88.613	1407	US
+acatempan	Acatempan		18.318	-99.883	1391	MX
+houghton	Houghton		52.333	-0.121	1391	GB
+بناجوی شمالی	Banājūy-e Shomālī	بناجوی شمالی	37.300	46.022	1366	IR
+paso nacional	Paso Nacional		25.264	-104.019	1366	MX
+kyi	Kyi		21.696	95.374	1358	MM
+gstadt am chiemsee	Gstadt am Chiemsee		47.885	12.418	1355	DE
+amotfors	Åmotfors		59.762	12.362	1347	SE
+ban acholaosa	Ban Acholaosa		21.319	102.161	1341	LA
+valea canepii	Valea Cânepii		45.075	27.802	1340	RO
+orud yevo	Orud’yevo		56.433	37.533	1334	RU
+криничанське	Krynychanske	Криничанське	48.591	38.753	1328	UA
+tidnish	Tidnish		45.994	-64.009	1327	CA
+sibirikaha	Sibirikaha		9.361	-5.427	1326	CI
+steelpoort	Steelpoort		-24.731	30.206	1323	ZA
+houghton conquest	Houghton Conquest		52.062	-0.478	1311	GB
+la calera nacimientos	La Calera (Nacimientos)		20.275	-101.576	1302	MX
+cocle	Coclé		8.465	-80.415	1298	PA
+dopleu	Dopleu		6.824	-8.314	1296	CI
+bosco chiesanuova	Bosco Chiesanuova		45.621	11.032	1289	IT
+trinita d agultu	Trinità d'Agultu		40.986	8.914	1287	IT
+steensel	Steensel		51.377	5.353	1280	NL
+acatla	Acatla		18.749	-97.218	1272	MX
+mykhailivka	Mykhailivka		49.299	34.865	1264	UA
+agulo	Agulo		28.188	-17.197	1252	ES
+st clements	St. Clements		43.517	-80.650	1240	CA
+kojonup	Kojonup		-33.831	117.159	1235	AU
+kojori	Kojori		41.659	44.700	1232	GE
+edwardsburg	Edwardsburg		41.796	-86.081	1227	US
+chiesino collodi	Chiesino-Collodi		43.680	10.611	1222	IT
+livingston manor	Livingston Manor		41.900	-74.828	1221	US
+sainte marie salome	Sainte-Marie-Salomé		45.932	-73.497	1221	CA
+белая криница	Bila Krynytsya	Белая Криница	47.349	33.197	1218	UA
+біла криниця	Bila Krynytsya	Біла Криниця	47.349	33.197	1218	UA
+manoharpur	Manoharpur		23.235	89.241	1218	BD
+steene	Steene		50.952	2.368	1212	FR
+manocalzati	Manocalzati		40.942	14.848	1211	IT
+viuz la chiesaz	Viuz-la-Chiésaz		45.812	6.066	1208	FR
+արտագյուղ	Hartagyugh	Արտագյուղ	40.835	44.046	1207	AM
+sibiril	Sibiril		48.665	-4.064	1207	FR
+joconal	Joconal		15.355	-88.633	1206	HN
+le houga	Le Houga		43.775	-0.181	1200	FR
+alasht	Ālāsht		36.067	52.837	1193	IR
+αλαμπρα	Alámpra	Αλάμπρα	34.989	33.399	1192	CY
+dampierre sur salon	Dampierre-sur-Salon		47.557	5.680	1192	FR
+paso nacional	Paso Nacional		19.144	-97.358	1185	MX
+burford	Burford		51.809	-1.636	1184	GB
+san clemente	San Clemente		20.084	-104.251	1182	MX
+ירחיב	Yarẖiv	יַרְחִיב	32.154	34.969	1182	IL
+aydınkonak	Aydınkonak		37.895	41.164	1181	TR
+speinshart	Speinshart		49.790	11.819	1181	DE
+sibilia	Sibilia		14.994	-91.624	1180	GT
+santa maria acatepec	Santa María Acatepec		16.148	-97.513	1171	MX
+արտաշար	Artashar	Արտաշար	40.111	44.183	1169	AM
+bagıllı	Bağıllı		38.137	31.045	1168	TR
+пустовоитово	Pustoviitove	Пустовойтово	49.339	33.378	1164	UA
+пустовіитове	Pustoviitove	Пустовійтове	49.339	33.378	1164	UA
+parhauti	Părhăuți		47.711	26.090	1163	RO
+los achotes	Los Achotes		17.601	-101.418	1161	MX
+ایوق	Eyvaq	ایوق	37.866	47.138	1157	IR
+նոր արտամետ	Nor Artamet	Նոր Արտամետ	40.300	44.558	1146	AM
+steep falls	Steep Falls		43.794	-70.653	1139	US
+lisove	Lisove		48.842	32.332	1137	UA
+لالون	Lālān	لالون	35.993	51.578	1135	IR
+qalqas	Qalqas		31.492	35.095	1132	PS
+chier	Chier		46.342	21.825	1130	RO
+blue ridge manor	Blue Ridge Manor		33.860	-84.600	1128	US
+santa cruz acatepec	Santa Cruz Acatepec		18.164	-96.875	1127	MX
+رود برده	Rūd Bardeh	رود برده	37.188	49.697	1120	IR
+cane savannah	Cane Savannah		33.902	-80.450	1117	US
+alas i cerc	Alàs i Cerc		42.350	1.517	1112	ES
+los reyes acatlixhuayan	Los Reyes Acatlixhuayan		19.209	-98.883	1105	MX
+seupleu	Seupleu		7.404	-7.476	1100	CI
+canesti	Căneşti		45.400	26.600	1090	RO
+salomonsborn	Salomonsborn		51.000	10.948	1081	DE
+cauterets	Cauterets		42.889	-0.114	1080	FR
+steele	Steele		33.940	-86.202	1078	US
+golesti	Golești		44.840	24.965	1073	RO
+banco nacional	Banco Nacional		25.871	-103.357	1072	MX
+canewdon	Canewdon		51.618	0.745	1072	GB
+saint clement des levees	Saint-Clément-des-Levées		47.332	-0.184	1068	FR
+joconoxtle la tuna	Joconoxtle (La Tuna)		20.452	-102.676	1059	MX
+north edwards	North Edwards		35.017	-117.833	1058	US
+aydınocak	Aydınocak		38.393	42.843	1055	TR
+saybrook manor	Saybrook Manor		41.285	-72.399	1052	US
+le manoir	Le Manoir		49.314	1.205	1051	FR
+alaska	Alaska		16.381	120.337	1048	PH
+chierry	Chierry		49.039	3.430	1047	FR
+кринички	Krynychky	Кринички	47.072	31.733	1045	UA
+sibirinakaha	Sibirinakaha		9.002	-6.092	1043	CI
+padurea neagra	Pădurea Neagră		47.166	22.413	1040	RO
+san pedro jocopilas	San Pédro Jocopilas		15.095	-91.151	1040	GT
+sunar khurd	Sunār Khurd		31.157	75.703	1040	IN
+saint clement	Saint-Clément		45.342	1.685	1037	FR
+elbridge	Elbridge		43.035	-76.448	1035	US
+біла криниця	Bila Krynytsia	Біла Криниця	50.640	29.470	1029	UA
+acatepec	Acatepec		20.953	-98.274	1028	MX
+косино	Kosyno	Косино	48.513	22.793	1026	UA
+kapsweyer	Kapsweyer		49.044	8.022	1021	DE
+san clemente de lima	San Clemente de Lima		20.737	-105.271	1021	MX
+edwards	Edwards		32.330	-90.606	1019	US
+коси	Kosy	Коси	47.679	29.498	1012	UA
+луги	Luhy	Луги	48.064	24.441	1008	UA
+chambon sur voueize	Chambon-sur-Voueize		46.190	2.425	1007	FR
+старыи яланташ	Bratskoye	Ста́рый Яла́нташ	45.832	33.922	1005	UA
+ялантуш	Bratskoye	Яланту́ш	45.832	33.922	1005	UA
+san andres timilpan	San Andrés Timilpan		19.876	-99.734	978	MX
+parham	Parham		17.097	-61.770	969	AG
+los canelos	Los Canelos		8.122	-80.705	965	PA
+poggio di chiesanuova	Poggio di Chiesanuova		43.905	12.421	951	SM
+ronzo chienis	Ronzo-Chienis		45.890	10.950	949	IT
+chiesa	Chiesa		45.564	10.462	918	IT
+canet lo roig	Canet lo Roig		40.551	0.243	903	ES
+криничне	Krinichnoye	Криничне	45.024	34.612	898	UA
+криничное	Krinichnoye	Криничное	45.024	34.612	898	UA
+manoppello	Manoppello		42.259	14.060	889	IT
+san clemente	San Clemente		41.340	13.956	883	IT
+canete	Cañete		40.050	-1.650	872	ES
+ocros	Ocros		-10.403	-77.397	840	PE
+salorino	Salorino		39.480	-7.008	796	ES
+viznar	Víznar		37.231	-3.554	776	ES
+agullana	Agullana		42.394	2.847	769	ES
+canelas	Canelas		25.125	-106.546	734	MX
+steele	Steele		46.855	-99.916	709	US
+chienes	Chienes		46.807	11.840	688	IT
+visnjan visignano	Višnjan - Visignano		45.276	13.721	664	HR
+salobre	Salobre		38.593	-2.550	621	ES
+san clemente	San Clemente		43.933	12.627	602	IT
+ocros	Ocros		-13.391	-73.915	592	PE
+colquepata	Colquepata		-13.360	-71.673	559	PE
+serravalle di chienti	Serravalle di Chienti		43.072	12.952	457	IT
+canencia	Canencia		40.907	-3.735	442	ES
+salovci	Šalovci		46.824	16.298	426	SI
+alıcık	Alıcık		40.803	35.323	410	TR
+acatlan	Acatlán		20.146	-98.439	405	MX
+burfjord	Burfjord		69.938	22.052	405	NO
+irschen	Irschen		46.757	13.025	401	AT
+cocle del norte	Coclé del Norte		9.075	-80.572	388	PA
+hrib loski potok	Hrib-Loški Potok		45.707	14.617	373	SI
+salomo	Salomó		41.230	1.374	341	ES
+cirigliano	Cirigliano		40.394	16.172	329	IT
+chiesa nuova	Chiesa Nuova		44.370	9.312	302	IT
+ciricito de los sotos	Ciricito de Los Sotos		8.976	-80.093	250	PA
+steeg	Steeg		47.244	10.294	243	AT
+chiesa	Chiesa		44.078	8.109	218	IT
+santiago apoala	Santiago Apoala		17.648	-97.136	186	MX
+visiedo	Visiedo		40.686	-1.097	186	ES
+salobral	Salobral		40.612	-4.810	118	ES
+ciria	Ciria		41.618	-1.966	100	ES
+zorita de los canes	Zorita de los Canes		40.331	-2.888	99	ES
+ciriza	Ciriza		42.790	-1.828	70	ES
+chiesanuova	Chiesanuova		45.417	7.656	60	IT
+cuevas de san clemente	Cuevas de San Clemente		42.130	-3.568	56	ES
+puhret	Pühret		48.035	13.723	55	AT
+callabiana chiesa	Callabiana - Chiesa		45.631	8.097	43	IT
+frazione chiesa	Frazione Chiesa		45.694	8.212	43	IT
+el cocla	El Cocla		8.322	-80.918	32	PA
+chiesa di macra	Chiesa di Macra		44.483	7.181	9	IT

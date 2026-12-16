@@ -151,3 +151,95 @@ def decode_names(data: bytes) -> list[tuple[str, ...]]:
     if len(rows) != int(n):
         raise ValueError(f"{len(rows)} lines for {n} towns")
     return [tuple(r.split("\t")) if r else () for r in rows]
+
+
+# ---- the smaller towns, for search only ----
+#
+# Towns of 1,000 to 15,000 people (GeoNames' cities1000, less those already in towns.bin) are only searched, never
+# drawn, so they are not fetched with the globe. They are split into SMALL_BUCKETS files, public/data/small/xx.txt
+# (xx = the bucket in hex), by the head of each name: its first 4 letters, spaces left out ("San José" is "sanj").
+# A word inside a name of 4 letters or more is a head too, so "york" finds "New York". A search fetches only the
+# file of what was typed (about 18 KB gzipped, 60 KB at most), from its 4th letter; a name shorter than that has
+# its whole self as head, so "ely" still finds Ely.
+#
+#     ATWN-SMALL<TAB>1<TAB>bucket                         first line: what it is, the version, which bucket
+#     key<TAB>name<TAB>as<TAB>lat<TAB>lon<TAB>people<TAB>CC   one row per name of a town in this bucket
+#
+# key is the name searched (simplify()d), name the town's own name, as the other name it was found by (empty when
+# it is the own name), lat and lon in degrees to 3 decimals (about 100 m), CC the country (ISO 3166 alpha-2).
+# Rows are largest town first.
+
+SMALL_MAGIC = "ATWN-SMALL"
+SMALL_VERSION = 1
+SMALL_BUCKETS = 256
+
+
+HEAD = 4
+
+
+def head_of(key: str) -> str:
+    """The first HEAD letters of a simplified name, spaces left out; the same as headOf() in src/small.ts."""
+    return key.replace(" ", "")[:HEAD]
+
+
+def bucket_of(head: str) -> int:
+    """FNV-1a over a head's code points; the same as bucketOf() in src/small.ts."""
+    h = 0x811C9DC5
+    for c in head:
+        h = ((h ^ ord(c)) * 0x01000193) & 0xFFFFFFFF
+    return h % SMALL_BUCKETS
+
+
+def heads(key: str) -> set[str]:
+    """Where a name is found: its own head, and the head of each later word of HEAD letters or more."""
+    return {head_of(key)} | {w[:HEAD] for w in key.split(" ")[1:] if len(w) >= HEAD}
+
+
+@dataclass(frozen=True)
+class SmallRow:
+    key: str
+    name: str
+    found_as: str
+    lat: float
+    lon: float
+    population: int
+    country: str
+
+
+def small_rows(t: Town) -> list[SmallRow]:
+    """One row per name of the town (its own first), each name once."""
+    rows, seen = [], set()
+    for name, found_as in [(t.name, "")] + [(n, n) for n in t.local_names]:
+        key = simplify(name)
+        if not key or key in seen:
+            continue
+        seen.add(key)
+        rows.append(SmallRow(key, t.name, found_as, round(t.lat, 3), round(t.lon, 3), t.population, t.country))
+    return rows
+
+
+def encode_small(towns: list[Town]) -> dict[int, bytes]:
+    """The small towns' files, by bucket; every bucket has a file, empty ones too (so a search never gets a 404)."""
+    lines: dict[int, list[str]] = {b: [f"{SMALL_MAGIC}\t{SMALL_VERSION}\t{b}"] for b in range(SMALL_BUCKETS)}
+    for t in in_file_order(towns):
+        for r in small_rows(t):
+            for v in (r.key, r.name, r.found_as):
+                if "\t" in v or "\n" in v:
+                    raise ValueError(f"a small town's name cannot hold a tab or line break: {v!r}")
+            text = f"{r.key}\t{r.name}\t{r.found_as}\t{r.lat:.3f}\t{r.lon:.3f}\t{r.population}\t{r.country}"
+            for b in sorted({bucket_of(h) for h in heads(r.key)}):
+                lines[b].append(text)
+    return {b: "\n".join(rows).encode("utf-8") for b, rows in lines.items()}
+
+
+def decode_small(data: bytes) -> tuple[int, list[SmallRow]]:
+    """Reads one small towns file back: its bucket and its rows."""
+    head, *rows = data.decode("utf-8").split("\n")
+    magic, version, bucket = head.split("\t")
+    if magic != SMALL_MAGIC or int(version) != SMALL_VERSION:
+        raise ValueError(f"not a small towns file, or a version this reader does not know: {head!r}")
+    out = []
+    for r in rows:
+        key, name, found_as, lat, lon, people, cc = r.split("\t")
+        out.append(SmallRow(key, name, found_as, float(lat), float(lon), int(people), cc))
+    return int(bucket), out

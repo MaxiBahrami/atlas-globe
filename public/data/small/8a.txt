@@ -1,0 +1,859 @@
+ATWN-SMALL	1	138
+balneario pinhal	Balneário Pinhal		-30.259	-50.239	14955	BR
+nowy dwor	Nowy Dwór		51.115	16.956	14832	PL
+sierra vista southeast	Sierra Vista Southeast		31.454	-110.216	14797	US
+itamonte	Itamonte		-22.284	-44.870	14786	BR
+doembang nangbuat	Doembang Nangbuat		14.833	100.100	14671	TH
+matsushige	Matsushige		34.134	134.581	14583	JP
+zemamra	Zemamra		32.623	-8.702	14500	MA
+広馬場	Hirobaba	広馬場	36.423	138.970	14216	JP
+sefwi	Sefwi		6.523	-1.636	14206	GH
+和気町	Wake	和気町	34.812	134.143	14191	JP
+ភម ពរធន	Ou Char	ភូមិ ព្រៃធិន	13.107	103.187	14182	KH
+мақат	Maqat	Мақат	47.650	53.343	14082	KZ
+شهرک احمد اباد مستوفی	Aḥmad Ābād Mostūfī	شهرک احمد آباد مستوفی	35.640	51.213	14077	IR
+समरय	Simaria	सेमरिया	24.795	81.152	14045	IN
+সমরয	Simaria	সেমারিয়া	24.795	81.152	14045	IN
+carovigno	Carovigno		40.706	17.658	14043	IT
+neuenkirchen	Neuenkirchen		52.245	7.372	13953	DE
+hekimhan	Hekimhan		38.816	37.929	13946	TR
+damodarpur	Damodarpur		26.140	85.351	13884	IN
+saboeiro	Saboeiro		-6.542	-39.907	13854	BR
+kadaura	Kadaura		25.985	79.838	13784	IN
+galehdar	Galehdār		27.660	52.657	13448	IR
+старовеличковская	Starovelichkovskaya	Старовеличковская	45.429	38.733	13111	RU
+santiago tianguistenco de galeana	Santiago Tianguistenco de Galeana		19.181	-99.468	13106	MX
+medway	Medway		42.142	-71.397	13042	US
+شهر کیان	Kīān	شهر کیان	32.284	50.892	12948	IR
+شهرک	Kīān	شهرک	32.284	50.892	12948	IR
+стародеревянковская	Staroderevyankovskaya	Стародеревянковская	46.128	38.967	12918	RU
+chasong	Chasŏng		41.461	126.641	12736	KP
+kadaiya	Kadaiya		20.465	72.854	12717	IN
+belle chasse	Belle Chasse		29.855	-89.991	12679	US
+pola de siero	Pola de Siero		43.392	-5.663	12615	ES
+neuenrade	Neuenrade		51.283	7.782	12602	DE
+старотитаровская	Starotitarovskaya	Старотитаровская	45.219	37.155	12351	RU
+старотитаровскаја	Starotitarovskaya	Старотитаровскаја	45.219	37.155	12351	RU
+старотитарівська	Starotitarovskaya	Старотитарівська	45.219	37.155	12351	RU
+chasiv yar	Chasiv Yar		48.588	37.834	12250	UA
+opwijk	Opwijk		50.967	4.184	12045	BE
+bandar 16 sierra	Bandar 16 Sierra		2.971	101.655	12000	MY
+наріманов	Narimanov	Наріманов	46.693	47.851	11905	RU
+umrala	Umrāla		21.844	71.803	11874	IN
+mount frere	Mount Frere		-30.902	28.992	11842	ZA
+tomesti	Tomeşti		47.117	27.683	11828	RO
+شهرک شهید شرافت	Sharāfat	شهرک شهید شرافت	32.088	48.768	11757	IR
+velke mezirici	Velké Meziříčí		49.355	16.012	11709	CZ
+neuenburg am rhein	Neuenburg am Rhein		47.814	7.560	11682	DE
+kavkazskaya	Kavkazskaya		45.444	40.667	11680	RU
+ochsenfurt	Ochsenfurt		49.664	10.062	11492	DE
+mudgee	Mudgee		-32.594	149.587	11457	AU
+bowen	Bowen		-20.014	148.248	11417	AU
+شهرک امام خمینی	Shahr-e Emām	شهرک امام خمینی	32.228	48.426	11393	IR
+kadattur	Kadattūr		12.086	78.293	11382	IN
+三溪	Sanxi	三溪	30.064	107.454	11327	CN
+khenichet sur ouerrha	Khenichet-sur Ouerrha		34.440	-5.679	11241	MA
+kadambuttur	Kadambuttūr		13.098	79.862	11235	IN
+sierra madre	Sierra Madre		34.162	-118.053	11163	US
+старокорсунская	Starokorsunskaya	Старокорсунская	45.057	39.316	10915	RU
+brou akpaousso	Brou akpaousso		6.909	-4.056	10914	CI
+matsuda soryo	Matsuda-sōryō		35.351	139.139	10836	JP
+itamogi	Itamogi		-21.078	-47.048	10770	BR
+neuenhaus	Neuenhaus		52.497	6.967	10732	DE
+san nicolas galeana	San Nicolás Galeana		18.639	-99.212	10726	MX
+qoroq	Qoroq		36.591	53.055	10704	IR
+старыe дароги	Staryye Dorogi	Старыe Дароги	53.040	28.267	10683	BY
+старые дороги	Staryye Dorogi	Старые Дороги	53.040	28.267	10683	BY
+старыя дарогі	Staryye Dorogi	Старыя Дарогі	53.040	28.267	10683	BY
+caroebe	Caroebe		0.884	-59.696	10656	BR
+старомышастовская	Staromyshastovskaya	Старомышастовская	45.343	39.076	10625	RU
+заюково	Zayukovo	Заюково	43.616	43.334	10559	RU
+старонижестеблиевская	Staronizhestebliyevskaya	Старонижестеблиевская	45.383	38.443	10478	RU
+старонижестеблијевскаја	Staronizhestebliyevskaya	Старонижестеблијевскаја	45.383	38.443	10478	RU
+старонижестебліівська	Staronizhestebliyevskaya	Старонижестебліївська	45.383	38.443	10478	RU
+kadannappalli	Kadannappalli		12.100	75.276	10430	IN
+umrangso	Umrangso		25.512	92.738	10376	IN
+itamati	Itāmāti		20.138	85.152	10317	IN
+bandar baru ayer itam	Bandar Baru Ayer Itam		5.389	100.282	10290	MY
+інжавіна	Inzhavino	Інжавіна	52.320	42.492	10278	RU
+старые атаги	Staryye Atagi	Старые Атаги	43.120	45.741	10183	RU
+старые отаги	Staryye Atagi	Старые Отаги	43.120	45.741	10183	RU
+ג לג וליה	Jaljūlya	גַ׳לְג׳וּלְיָה	32.152	34.955	10148	IL
+ciurea	Ciurea		47.050	27.567	10110	RO
+شهرک ايت الله طالقانی	Mīānrūd	شهرک آيت الله طالقانی	32.154	48.440	10110	IR
+شهرک طالقانی	Mīānrūd	شهرک طالقانی	32.154	48.440	10110	IR
+ottendorf okrilla	Ottendorf-Okrilla		51.183	13.833	10093	DE
+شیخ اباد	Anār Darah	شیخ آباد	32.759	61.654	10023	AF
+sao tome	São Tomé		-5.973	-36.075	9972	BR
+la sierra	La Sierra		2.178	-76.763	9935	CO
+شهرک دکتر علی شریعتی	Şafīābād	شهرک دکتر علی شریعتی	32.263	48.419	9879	IR
+شهرک شریعتی	Şafīābād	شهرک شریعتی	32.263	48.419	9879	IR
+nowy dwor gdanski	Nowy Dwór Gdański		54.213	19.118	9822	PL
+старые озинки	Staryye Ozinki	Старые Озинки	51.179	49.677	9733	RU
+mudgere	Mudgere		13.134	75.642	9677	IN
+ភម ពរកខសយ	Preaek Khsay Kha	ភូមិ ព្រែកខ្សាយ	11.262	105.286	9668	KH
+खरगपर	Khargupur	खरगूपुर	27.376	81.988	9576	IN
+খরগপর	Khargupur	খরগুপুর	27.376	81.988	9576	IN
+kadaparai	Kadaparai		10.999	78.082	9574	IN
+chevy chase	Chevy Chase		38.981	-77.083	9545	US
+شهرک جعفریه	Shahrak-e Ja‘farīyeh	شهرک جعفریه	35.663	50.997	9452	IR
+chassieu	Chassieu		45.746	4.971	9412	FR
+старии крим	Staryi Krym	Старий Крим	45.029	35.092	9370	UA
+старыи крым	Staryi Krym	Старый Крым	45.029	35.092	9370	UA
+neuenstadt am kocher	Neuenstadt am Kocher		49.235	9.332	9312	DE
+जक	Joka	जोका	22.453	88.302	9302	IN
+জক	Joka	জোকা	22.453	88.302	9302	IN
+тисмениця	Tysmenytsia	Тисмениця	48.904	24.847	9287	UA
+bni tajjit	Bni Tajjit		32.289	-3.466	9269	MA
+aken	Aken		51.853	12.045	9240	DE
+иртышск	Irtyshsk	Иртышск	53.334	75.458	9216	KZ
+qorovulbozor	Qorovulbozor		39.501	64.794	9200	UZ
+علاقه داری دیشو	‘Alāqahdārī Dīshū	علاقه‌داری دیشو	30.432	63.298	9196	AF
+علاقہ داری دیشو	‘Alāqahdārī Dīshū	علاقہ داری دیشو	30.432	63.298	9196	AF
+старица	Staritsa	Старица	56.505	34.934	9134	RU
+старице	Staritsa	Старице	56.505	34.934	9134	RU
+стариця	Staritsa	Стариця	56.505	34.934	9134	RU
+старыца	Staritsa	Старыца	56.505	34.934	9134	RU
+chasetown	Chasetown		52.672	-1.925	9000	GB
+ochsenhausen	Ochsenhausen		48.070	9.950	8950	DE
+knyaze volkonskoye	Knyaze-Volkonskoye		48.465	135.455	8936	RU
+bayanga	Bayanga		2.905	16.260	8920	CF
+ភម ពរកសមន	Preaek Saman	ភូមិ ព្រែកសាម៉ាន់	12.284	106.027	8876	KH
+carousel view	Carousel View		-25.323	28.290	8875	ZA
+damonojodi	Damonojodi		18.763	82.919	8862	IN
+galela	Galela		1.823	127.789	8760	ID
+ryumaicho	Ryūmaichō		36.283	139.417	8741	JP
+yel sk	Yel’sk		51.814	29.154	8623	BY
+sychevka	Sychëvka		55.830	34.277	8510	RU
+жабаљ	Žabalj	Жабаљ	45.372	20.064	8503	RS
+рава русская	Rava-Ruska	Рава-Русская	50.232	23.622	8494	UA
+аққыстау	Akkistau	Аққыстау	47.221	51.006	8486	KZ
+trescore balneario	Trescore Balneario		45.694	9.842	8479	IT
+nowy port	Nowy Port		54.402	18.668	8465	PL
+старая станица	Staraya Stanitsa	Старая Станица	48.346	40.294	8284	RU
+kelme	Kelmė		55.630	22.935	8245	LT
+yavuzeli	Yavuzeli		37.318	37.568	8170	TR
+savsat	Şavşat		41.253	42.355	8151	TR
+ярега	Yarega	Ярега	63.435	53.577	8092	RU
+bierun nowy	Bieruń Nowy		50.073	19.182	8000	PL
+neuenhof	Neuenhof		47.450	8.327	7957	CH
+старая сунжа	Staraya Sunzha	Старая Сунжа	43.335	45.744	7860	RU
+memphis	Memphis		27.536	-82.561	7848	US
+neuendettelsau	Neuendettelsau		49.283	10.783	7836	DE
+itamarati	Itamarati		-6.425	-68.253	7814	BR
+neuenburg	Neuenbürg		48.845	8.596	7780	DE
+русская поляна	Ruska Poliana	Русская Поляна	49.417	31.920	7780	UA
+asturias	Asturias		10.567	123.716	7779	PH
+waarschoot	Waarschoot		51.153	3.605	7762	BE
+شهرک زرگان	Zargān-e Karāneh	شهرک زرگان	31.366	48.760	7744	IR
+niquinohomo	Niquinohomo		11.905	-86.094	7732	NI
+kodok	Kodok		9.889	32.109	7709	SS
+hubbard	Hubbard		41.156	-80.569	7650	US
+شهرک گلدسته	Shahrak-e Goldasteh	شهرک گلدسته	35.604	51.271	7602	IR
+chashniki	Chashniki		54.851	29.166	7573	BY
+valguarnera caropepe	Valguarnera Caropepe		37.495	14.390	7453	IT
+شهرک شهید چمران	Ṣāleḥ Shahr	شهرک شهید چمران	32.213	48.672	7309	IR
+гизель	Gizel’	Гизель	43.040	44.571	7256	RU
+kelmentsi	Kelmentsi		48.466	26.833	7211	UA
+anse a galets	Anse à Galets		18.834	-72.866	7178	HT
+شهرک شاطره	Shahrak-e Shāţarreh	شهرک شاطره	35.588	51.287	7150	IR
+старая станция	Staraya Stanitsa	Старая Станция	45.010	41.151	7145	RU
+sierakowice	Sierakowice		54.346	17.893	7068	PL
+itamari	Itamari		-13.778	-39.684	7051	BR
+alta sierra	Alta Sierra		35.731	-118.554	7047	US
+in guezzam	In Guezzam		19.574	5.768	7045	DZ
+blapleu	Blapleu		7.639	-7.737	7026	CI
+galeana	Galeana		24.825	-100.076	7024	MX
+miraflores de la sierra	Miraflores de la Sierra		40.816	-3.762	6990	ES
+sierra grande	Sierra Grande		-41.605	-65.357	6978	AR
+kipekyuzi	Kipekyüzi		43.950	81.390	6972	CN
+concepcion de la sierra	Concepción de la Sierra		-27.982	-55.521	6933	AR
+старая маина	Staraya Mayna	Старая Майна	54.606	48.925	6927	RU
+knyaginino	Knyaginino		55.822	45.035	6923	RU
+alta sierra	Alta Sierra		39.142	-121.054	6911	US
+староюрьево	Staroyur’yevo	Староюрьево	53.319	40.702	6900	RU
+tomelilla	Tomelilla		55.543	13.955	6826	SE
+guadalix de la sierra	Guadalix de la Sierra		40.785	-3.693	6813	ES
+aaitanit	Aaïtanît		33.561	35.670	6800	LB
+balnearia	Balnearia		-31.013	-62.665	6747	AR
+carosino	Carosino		40.465	17.399	6742	IT
+neue kolonie westhausen	Neue Kolonie Westhausen		51.550	7.367	6735	DE
+ჩაქვი	Chakvi	ჩაქვი	41.725	41.733	6720	GE
+старыи черек	Staryy Cherek	Старый Черек	43.471	43.856	6702	RU
+qoroq	Qoroq		36.890	54.713	6701	IR
+старчево	Starčevo	Старчево	44.807	20.705	6661	RS
+matsubara	Matsubara		38.028	139.991	6613	JP
+lettelingen	Lettelingen		50.683	4.083	6611	BE
+старое аракчино	Staroye Arakchino	Старое Аракчино	55.804	48.971	6587	RU
+matsuzaki	Matsuzaki		34.753	138.776	6563	JP
+deh pahn	Deh Pahn		34.346	47.138	6548	IR
+zougouzoa	Zougouzoa		6.212	-6.592	6504	CI
+φεραι	Féres	Φέραι	40.893	26.172	6500	GR
+bagong bayan ii a	Bagong Bayan II-A		14.068	121.319	6471	PH
+русская поляна	Russkaya Polyana	Русская Поляна	53.780	73.884	6454	RU
+kadakola	Kadakola		12.192	76.666	6436	IN
+شهرک سلمان فارسی	Shahrak-e Salmān Fārsī	شهرک سلمان فارسی	32.202	48.281	6418	IR
+ភមដណកចស	Damnak Khchas	ភូមិដំណាក់ចាស់	13.496	103.410	6381	KH
+dumari urf damodarpur shahjahan	Dumari urf Damodarpur Shahjahan		26.105	85.358	6301	IN
+coxcatlan	Coxcatlán		18.267	-97.151	6300	MX
+大町町	Ōmachi	大町町	33.219	130.120	6293	JP
+becerril de la sierra	Becerril de la Sierra		40.717	-3.989	6267	ES
+san matias cuijingo	San Matías Cuijingo		19.085	-98.853	6263	MX
+matsumae	Matsumae		41.427	140.103	6260	JP
+урмари	Urmary	Урмари	55.679	47.944	6256	RU
+урмары	Urmary	Урмары	55.679	47.944	6256	RU
+podborany	Podbořany		50.229	13.412	6253	CZ
+chastre villeroux blanmont	Chastre-Villeroux-Blanmont		50.609	4.642	6243	BE
+neuenstein	Neuenstein		49.205	9.580	6240	DE
+bayang	Bayang		7.793	124.192	6176	PH
+carolina beach	Carolina Beach		34.035	-77.894	6137	US
+itambe	Itambé		-23.661	-51.990	6111	BR
+sierakow	Sieraków		52.651	16.080	6090	PL
+شهرک ایت الله مدنی	Shahrak-e Madanī	شهرک آیت الله مدنی	30.547	49.259	6089	IR
+شهرک شهید مدنی	Shahrak-e Madanī	شهرک شهید مدنی	30.547	49.259	6089	IR
+شهرک مدنی	Shahrak-e Madanī	شهرک مدنی	30.547	49.259	6089	IR
+старобешеве	Starobesheve	Старобешеве	47.751	38.030	6044	UA
+старобешево	Starobesheve	Старобешево	47.751	38.030	6044	UA
+стар кулатка	Staraya Kulatka	Стар.Кулатка	52.729	47.621	6022	RU
+стара кулатка	Staraya Kulatka	Стара Кулатка	52.729	47.621	6022	RU
+старая кулатка	Staraya Kulatka	Старая Кулатка	52.729	47.621	6022	RU
+bowen	Bowen		-35.000	-67.510	6005	AR
+старобин	Starobin	Старобин	52.727	27.461	6000	BY
+старобін	Starobin	Старобін	52.727	27.461	6000	BY
+старии крим	Staryi Krym	Старий Крим	47.161	37.488	5977	UA
+старыи крым	Staryi Krym	Старый Крым	47.161	37.488	5977	UA
+neuenkirch	Neuenkirch		47.100	8.204	5963	CH
+itambaraca	Itambaracá		-23.018	-50.406	5908	BR
+شهرک صعنتی طولا	Ţūlā	شهرک صعنتی طولا	26.979	56.211	5874	IR
+هلو	Halor	هلو	26.967	56.083	5828	IR
+شهرک امام	Emām Shahr	شهرک امام	28.447	53.153	5803	IR
+pasuquin	Pasuquin		18.333	120.618	5768	PH
+большое полпино	Bol’shoye Polpino	Большое Полпино	53.244	34.505	5766	RU
+старолеушковская	Staroleushkovskaya	Старолеушковская	45.987	39.760	5733	RU
+بازار جمعه	Bāzār Jom‘eh-ye Shānderman	بازار جمعه	37.405	49.119	5729	IR
+بازار جمعه شاندرمن	Bāzār Jom‘eh-ye Shānderman	بازار جمعه شاندرمن	37.405	49.119	5729	IR
+شهرک قمصر	Shahrak-e Qamşar	شهرک قمصر	35.508	51.402	5717	IR
+bayanaul	Bayanaul		50.793	75.701	5700	KZ
+neuenkirchen	Neuenkirchen		53.033	9.706	5693	DE
+明日香村	Asuka	明日香村	34.481	135.820	5681	JP
+старокучергановка	Starokucherganovka	Старокучергановка	46.325	47.956	5658	RU
+bayat	Bayat		40.646	34.261	5613	TR
+старобалтачево	Starobaltachevo	Старобалтачево	56.001	55.916	5612	RU
+lettere	Lettere		40.705	14.545	5605	IT
+старии самбір	Staryi Sambir	Старий Самбір	49.440	23.001	5603	UA
+старыи самбор	Staryi Sambir	Старый Самбор	49.440	23.001	5603	UA
+старая вичуга	Staraya Vichuga	Старая Вичуга	57.268	41.879	5599	RU
+միխաելովկա միխայելովկա միխայլովկա	Chambarak	Միխաելովկա  Միխայելովկա  Միխայլովկա	40.597	45.355	5481	AM
+kadaiyam	Kadaiyam		8.820	77.373	5430	IN
+bayanpur	Bayānpur		28.963	77.008	5406	IN
+galegos	Galegos		41.563	-8.572	5404	PT
+شهرک امام حسن	Shahrak-e Emām Ḩasan	شهرک امام حسن	35.488	51.346	5394	IR
+شهرک امام حسن مجتبی	Shahrak-e Emām Ḩasan	شهرک امام حسن مجتبی	35.488	51.346	5394	IR
+witu	Witu		-2.389	40.438	5380	KE
+savsjo	Sävsjö		57.403	14.662	5374	SE
+старомихаиловка	Staromykhailivka	Старомихайловка	47.993	37.586	5333	UA
+старомихаилівка	Staromykhailivka	Старомихайлівка	47.993	37.586	5333	UA
+стара синява	Stara Synyava	Стара Синява	49.597	27.615	5311	UA
+старая синява	Stara Synyava	Старая Синява	49.597	27.615	5311	UA
+русскии камешкир	Russkiy Kameshkir	Русский Камешкир	52.860	46.089	5305	RU
+sao tome	São Tomé		-23.538	-52.591	5232	BR
+chasse sur rhone	Chasse-sur-Rhône		45.578	4.810	5229	FR
+knyazhichi	Knyazhichi		50.463	30.784	5207	UA
+matsavana	Matsavana		-24.822	31.260	5157	ZA
+freren	Freren		52.487	7.544	5150	DE
+黎香湖	Lixianghu	黎香湖	29.359	106.974	5149	CN
+старожилово	Starozhilovo	Старожилово	54.233	39.909	5147	RU
+староказачье	Starokozache	Староказачье	46.336	29.989	5108	UA
+старокозаче	Starokozache	Старокозаче	46.336	29.989	5108	UA
+bayanga	Bayanga		7.521	124.252	5087	PH
+русскии	Russkiy	Русский	43.022	131.860	5080	RU
+le cendre	Le Cendre		45.722	3.187	5072	FR
+宁厂	Ningchang	宁厂	31.482	109.640	5068	CN
+старі кути	Stari Kuty	Старі Кути	48.279	25.163	5068	UA
+старачаркаская	Starocherkasskaya	Старачаркаская	47.241	40.042	5060	RU
+старочеркасская	Starocherkasskaya	Старочеркасская	47.241	40.042	5060	RU
+старочеркасская станицаһы	Starocherkasskaya	Старочеркасская станицаһы	47.241	40.042	5060	RU
+старочеркаська	Starocherkasskaya	Старочеркаська	47.241	40.042	5060	RU
+стара вижівка	Stara Vyzhivka	Стара Вижівка	51.437	24.440	5058	UA
+стара выжыука	Stara Vyzhivka	Стара Выжыўка	51.437	24.440	5058	UA
+старая выжевка	Stara Vyzhivka	Старая Выжевка	51.437	24.440	5058	UA
+стари выжевка	Stara Vyzhivka	Стари Выжевка	51.437	24.440	5058	UA
+cobquecura	Cobquecura		-36.133	-72.794	5043	CL
+староалеиское	Staroaleyskoye	Староалейское	51.008	81.995	5037	RU
+русская лозовая	Ruska Lozova	Русская Лозовая	50.142	36.286	5018	UA
+старь	Star’	Старь	53.624	34.152	4994	RU
+شهرک ازادی	Āzādī	شهرک آزادی	32.404	48.252	4957	IR
+شهرک بابک	Āzādī	شهرک بابک	32.404	48.252	4957	IR
+alua	Alua		15.312	120.894	4943	PH
+fregenal de la sierra	Fregenal de la Sierra		38.169	-6.654	4918	ES
+国頭村	Kunigami	国頭村	26.759	128.163	4908	JP
+chastyye	Chastyye		57.292	54.972	4907	RU
+caronno varesino	Caronno Varesino		45.736	8.832	4873	IT
+شهرک بابا سلمان	Shahrak-e Bābā Salmān	شهرک بابا سلمان	35.664	51.115	4859	IR
+sierra view	Sierra View		41.012	-75.459	4813	US
+vimy	Vimy		50.372	2.810	4797	FR
+bayat	Bayat		38.983	30.925	4790	TR
+нов стародуб	Novyi Starodub	Нов.Стародуб	48.515	33.171	4777	UA
+новии стародуб	Novyi Starodub	Новий Стародуб	48.515	33.171	4777	UA
+новыи стародуб	Novyi Starodub	Новый Стародуб	48.515	33.171	4777	UA
+ensues la redonne	Ensuès-la-Redonne		43.355	5.204	4746	FR
+русско высоцкое	Russko-Vysotskoye	Русско-Высоцкое	59.700	29.944	4711	RU
+vitry en artois	Vitry-en-Artois		50.327	2.980	4692	FR
+galeville	Galeville		43.090	-76.173	4617	US
+старобачаты	Starobachaty	Старобачаты	54.242	86.207	4608	RU
+sliwice	Śliwice		53.709	18.174	4600	PL
+mezibori	Meziboři		50.621	13.599	4597	CZ
+san nicolas tlazala	San Nicolás Tlazala		19.225	-99.461	4578	MX
+neuenkirchen	Neuenkirchen		52.138	8.388	4569	DE
+kadambur	Kadambūr		8.997	77.862	4512	IN
+rietz neuendorf	Rietz Neuendorf		52.228	14.175	4473	DE
+старая	Staraya	Старая	59.927	30.628	4444	RU
+иртышскии	Irtyshskiy	Иртышский	58.333	68.133	4434	RU
+старое миатли	Miatli	Старое-Миатли	43.082	46.829	4424	RU
+nowy staw	Nowy Staw		54.136	19.009	4403	PL
+инзер	Inzer	Инзер	54.217	57.556	4388	RU
+sabo	Sabo		23.215	81.567	4366	IN
+baya	Baya		9.905	-6.248	4364	CI
+høng	Høng		55.507	11.289	4355	DK
+старосубхангулово	Starosubkhangulovo	Старосубхангулово	53.104	57.429	4351	RU
+chasseneuil du poitou	Chasseneuil-du-Poitou		46.651	0.372	4306	FR
+sierning	Sierning		48.043	14.309	4298	AT
+ponte galeria la pisana	Ponte Galeria-La Pisana		41.846	12.339	4292	IT
+carobbio	Carobbio		45.664	9.830	4263	IT
+bowen island	Bowen Island		49.385	-123.336	4256	CA
+شهرک شهيد محمد نوری	Shahrak-e Shahīd Moḩammad Nūrī	شهرک شهيد محمد نوری	32.006	48.830	4256	IR
+شهرک شهید پور محمدی	Shahrak-e Shahīd Moḩammad Nūrī	شهرک شهید پور محمّدی	32.006	48.830	4256	IR
+شهرک نور محمدی	Shahrak-e Shahīd Moḩammad Nūrī	شهرک نور محمدی	32.006	48.830	4256	IR
+hovtashat	Hovtashat		40.097	44.344	4242	AM
+matsieng	Matsieng		-29.617	27.566	4197	LS
+русскии акташ	Russkiy Aktash	Русский Акташ	55.038	52.121	4195	RU
+старо нагоричане	Старо Нагоричане		42.198	21.829	4112	MK
+стародубское	Starodubskoye	Стародубское	44.563	44.015	4104	RU
+caro	Caro		43.491	-83.399	4099	US
+شهرک شباب	Shabāb	شهرک شباب	33.748	46.638	4088	IR
+стар полтавка	Staraya Poltavka	Стар.Полтавка	50.477	46.483	4068	RU
+старая полтавка	Staraya Poltavka	Старая Полтавка	50.477	46.483	4068	RU
+старацімошкіна	Starotimoshkino	Старацімошкіна	53.719	47.531	4061	RU
+старотимошкино	Starotimoshkino	Старотимошкино	53.719	47.531	4061	RU
+bela vista da caroba	Bela Vista da Caroba		-25.881	-53.665	4031	BR
+александро невскии	Aleksandro-Nevskiy	Александро-Невский	53.475	40.210	4030	RU
+podbrdo	Podbrdo		44.442	17.015	4028	BA
+bakkum	Bakkum		52.559	4.657	3985	NL
+hubbardston	Hubbardston		42.474	-72.006	3977	US
+greußen	Greußen		51.230	10.944	3962	DE
+شهرک قلات	Qalāt	شهرک قلات	28.369	53.155	3959	IR
+santo antonio do itambe	Santo Antônio do Itambé		-18.466	-43.307	3915	BR
+elche de la sierra	Elche de la Sierra		38.451	-2.048	3894	ES
+старыи урух	Staryy Urukh	Старый Урух	43.340	44.019	3848	RU
+eynatten	Eynatten		50.692	6.084	3817	BE
+la meziere	La Mézière		48.218	-1.755	3808	FR
+شهرک شهید محمد منتظری	Montazeran	شهرک شهید محمد منتظری	32.269	48.384	3804	IR
+شهرک مطهری	Montazeran	شهرک مطهری	32.269	48.384	3804	IR
+شهرک وحدت	Montazeran	شهرک وحدت	32.269	48.384	3804	IR
+podbrezova	Podbrezová		48.809	19.526	3795	SK
+стар салтов	Staryi Saltiv	Стар.Салтов	50.072	36.785	3776	UA
+старии салтів	Staryi Saltiv	Старий Салтів	50.072	36.785	3776	UA
+старыи салтов	Staryi Saltiv	Старый Салтов	50.072	36.785	3776	UA
+شهرک مهاجران	Shahrak-e Mohājerīn	شهرک مهاجران	32.350	48.461	3774	IR
+شهرک مهاجرین	Shahrak-e Mohājerīn	شهرک مهاجرین	32.350	48.461	3774	IR
+مورموری	Mūrmūrī	مورموری	32.726	47.678	3768	IR
+carolina shores	Carolina Shores		33.901	-78.581	3767	US
+егиндыколь	Egindiköl	Егиндыколь	51.052	69.475	3751	KZ
+itamarati de minas	Itamarati de Minas		-21.417	-42.816	3690	BR
+matsumaru	Matsumaru		33.227	132.708	3674	JP
+pasur	Pāsūr		11.230	77.861	3670	IN
+zougounefla	Zougounéfla		7.710	-5.929	3645	CI
+olbronn durrn	Ölbronn-Dürrn		48.967	8.750	3627	DE
+cuijk	Cuijk		51.731	5.879	3610	NL
+le cellier	Le Cellier		47.320	-1.347	3596	FR
+стара кресна	Stara Kresna	Стара Кресна	41.800	23.183	3586	BG
+bayanan	Bayanan		13.359	121.170	3579	PH
+batu itam	Batu Itam		5.395	100.217	3574	MY
+старопестерево	Staropesterevo	Старопестерево	54.500	86.409	3554	RU
+mezieres sur seine	Mézières-sur-Seine		48.961	1.792	3543	FR
+староверовка	Starovirivka	Староверовка	49.555	35.748	3543	UA
+старовірівка	Starovirivka	Старовірівка	49.555	35.748	3543	UA
+урма	Urma	Урма	42.539	47.286	3515	RU
+старыи кулчук	Rodnikovo	Старый Кулчу́к	45.043	33.954	3492	UA
+အဖက	Ah Hpyauk	အဖျောက်	16.616	96.047	3458	MM
+старые богородчаны	Stari Bohorodchany	Старые Богородчаны	48.829	24.526	3426	UA
+старі богородчани	Stari Bohorodchany	Старі Богородчани	48.829	24.526	3426	UA
+neuental	Neuental		51.000	9.217	3420	DE
+tygelsjo	Tygelsjö		55.517	13.000	3420	SE
+quruqsoy	Quruqsoy		40.576	69.380	3400	TJ
+старомлинівка	Staromlynivka	Старомлинівка	47.697	36.827	3373	UA
+старомлыновка	Staromlynivka	Старомлыновка	47.697	36.827	3373	UA
+san marcos sierra	San Marcos Sierra		-30.783	-64.641	3355	AR
+стар доиран	Star Dojran	Стар Дойран	41.187	22.719	3348	MK
+стар дојран	Star Dojran	Стар Дојран	41.187	22.719	3348	MK
+старое дрожжаное	Staroye Drozhzhanoye	Старое Дрожжаное	54.724	47.557	3338	RU
+carobbio degli angeli	Carobbio degli Angeli		45.665	9.829	3317	IT
+sierra de yeguas	Sierra de Yeguas		37.124	-4.868	3311	ES
+caromb	Caromb		44.111	5.107	3309	FR
+ភម ពរកសរង	Khsach Andaet	ភូមិ ព្រែកសំរោង	12.252	105.867	3309	KH
+حكومتی دهنه يه غوري	Ḩukūmatī Dahanah-ye Ghōrī	حكومتی دهنه يه غوري	35.906	68.489	3307	AF
+chashnikovo	Chashnikovo		56.033	37.167	3300	RU
+galena	Galena		42.417	-90.429	3299	US
+hubbard	Hubbard		45.182	-122.808	3299	US
+старыи салаван	Novocheremshansk	Старый Салаван	54.357	50.167	3294	RU
+старичи	Starychi	Старичи	49.980	23.558	3293	UA
+старичі	Starychi	Старичі	49.980	23.558	3293	UA
+старычы	Starychi	Старычы	49.980	23.558	3293	UA
+иртышскии	Irtyshskiy	Иртышский	54.814	73.587	3284	RU
+puerto galera	Puerto Galera		13.502	120.952	3274	PH
+mezica	Mežica		46.520	14.853	3254	SI
+tlazazalca	Tlazazalca		19.972	-102.056	3228	MX
+شهرک طالقان	Ţāleqān	شهرک طالقان	36.174	50.769	3211	IR
+старауткінск	Staroutkinsk	Старауткінск	57.230	59.335	3188	RU
+староуткинск	Staroutkinsk	Староуткинск	57.230	59.335	3188	RU
+староуткинськ	Staroutkinsk	Староуткинськ	57.230	59.335	3188	RU
+carolina	Carolina		6.724	-75.282	3160	CO
+chasseneuil sur bonnieure	Chasseneuil-sur-Bonnieure		45.817	0.450	3156	FR
+neuenmarkt	Neuenmarkt		50.092	11.580	3145	DE
+хамби ирзи	Khambi-Irze	Хамби-Ирзи	43.235	45.453	3130	RU
+copandaro de galeana	Copándaro de Galeana		19.893	-101.214	3112	MX
+староджерелиевская	Starodzhereliyevskaya	Староджерелиевская	45.476	38.297	3106	RU
+kipen	Kipen’		59.674	29.850	3098	RU
+bayaoas	Bayaoas		15.834	120.265	3088	PH
+شهرک تخت	Takht	شهرک تخت	27.499	56.640	3082	IR
+старопавловская	Staropavlovskaya	Старопавловская	43.849	43.633	3081	RU
+kavkazskiy	Kavkazskiy		44.267	42.232	3052	RU
+стара некрасивка	Stara Nekrasivka	Стара Некрасивка	45.337	28.923	3050	UA
+стара некрасівка	Stara Nekrasivka	Стара Некрасівка	45.337	28.923	3050	UA
+старая некрасовка	Stara Nekrasivka	Старая Некрасовка	45.337	28.923	3050	UA
+фролы	Froly	Фролы	57.921	56.273	3047	RU
+lettomanoppello	Lettomanoppello		42.243	14.038	3019	IT
+brgy new buswang kalibo	Brgy. New Buswang, Kalibo		11.712	122.385	3000	PH
+sychevo	Sychëvo		55.062	38.714	3000	RU
+bayasong	Bayasong		6.649	124.873	2990	PH
+tomelopitos	Tomelopitos		20.595	-101.368	2981	MX
+oteoa i	Otéoa I		6.257	-6.361	2978	CI
+sierra bullones	Sierra Bullones		9.808	124.292	2978	PH
+rekola	Rekola		60.331	25.073	2969	FI
+galeana	Galeana		20.035	-101.572	2962	MX
+sychevo	Sychëvo		55.958	36.228	2947	RU
+damolog	Damolog		10.773	124.006	2946	PH
+тисменичани	Tysmenychany	Тисменичани	48.771	24.664	2944	UA
+carot	Carot		16.345	119.980	2939	PH
+kubschutz	Kubschütz		51.167	14.500	2932	DE
+galena	Galena		37.076	-94.640	2930	US
+jetzendorf	Jetzendorf		48.433	11.417	2919	DE
+nadrag	Nădrag		45.650	22.183	2897	RO
+galesti	Găleşti		46.517	24.750	2894	RO
+старе село	Stare Selo	Старе Село	51.613	27.131	2880	UA
+старое село	Stare Selo	Старое Село	51.613	27.131	2880	UA
+siershahn	Siershahn		50.486	7.780	2879	DE
+bayanday	Bayanday		53.061	105.507	2854	RU
+guejar sierra	Güéjar-Sierra		37.160	-3.439	2849	ES
+розтоки	Roztoky	Розтоки	48.066	24.291	2803	UA
+ruien	Ruien		50.769	3.486	2795	BE
+تاخێ چێیا	Taxa Cheya	تاخێ چێیا	37.035	43.761	2790	IQ
+ناف دوسکیا	Taxa Cheya	ناف دوسکیا	37.035	43.761	2790	IQ
+lecelles	Lecelles		50.468	3.401	2788	FR
+mezimesti	Meziměstí		50.625	16.242	2784	CZ
+tomesti	Tomești		46.556	25.779	2773	RO
+siersdorf	Siersdorf		50.898	6.227	2768	DE
+старыи надым	Staryy Nadym	Старый Надым	65.612	72.684	2766	RU
+nowy wisnicz	Nowy Wiśnicz		49.915	20.461	2751	PL
+chasselay	Chasselay		45.874	4.772	2746	FR
+kadarkut	Kadarkút		46.236	17.620	2740	HU
+limbadi caroni	Limbadi-Caroni		38.559	15.964	2727	IT
+damolandia	Damolândia		-16.253	-49.370	2724	BR
+neuenkirchen	Neuenkirchen		52.510	8.064	2714	DE
+asturga	Asturga		11.254	122.802	2702	PH
+شهرک لومار	Lūmār	شهرک لومار	33.565	46.814	2696	IR
+waarland	Waarland		52.727	4.832	2695	NL
+galekro	Galékro		5.685	-3.430	2689	CI
+ညငပငသ	Nyaung Pin Thar	​ညောင်ပင်သာ	16.487	96.124	2684	MM
+nutfield	Nutfield		51.245	-0.143	2673	GB
+старажныця	Storozhnytsia	Старажныця	48.604	22.233	2623	UA
+coxcatlan	Coxcatlán		21.541	-98.907	2605	MX
+caronoan west	Caronoan West		16.263	120.446	2593	PH
+стара збур івка	Stara Zburivka	Стара Збур’ївка	46.472	32.424	2572	UA
+godstone	Godstone		51.248	-0.069	2564	GB
+sierentz	Sierentz		47.658	7.454	2559	FR
+gopoupleu	Gopoupleu		7.435	-8.285	2538	CI
+リクヘツ	Rikubetsu	リクベツ	43.471	143.746	2528	JP
+старые лезы	Skvortsovo	Ста́рые Ле́зы	45.075	33.821	2517	UA
+старыи лез	Skvortsovo	Ста́рый Лез	45.075	33.821	2517	UA
+sabodougou	Sabodougou		8.371	-8.122	2513	CI
+урман	Urman	Урман	54.883	56.874	2509	RU
+старые бросковцы	Stari Broskivtsi	Старые Бросковцы	48.239	25.747	2503	UA
+старі бросківці	Stari Broskivtsi	Старі Бросківці	48.239	25.747	2503	UA
+старии білоус	Staryi Bilous	Старий Білоус	51.492	31.212	2502	UA
+bay ang	Bay-ang		11.035	122.942	2477	PH
+uralo kavkaz	Uralo-Kavkaz		48.321	39.801	2472	UA
+chase	Chase		50.816	-119.686	2471	CA
+le center	Le Center		44.389	-93.730	2459	US
+شهرک توحید	Shahrak-e Towḩīd	شهرک توحید	32.287	48.428	2451	IR
+san marcos tlazalpan	San Marcos Tlazalpan		19.806	-99.718	2441	MX
+la suiza	La Suiza		9.851	-83.617	2434	CR
+vitry sur orne	Vitry-sur-Orne		49.266	6.111	2403	FR
+neuensalz	Neuensalz		50.500	12.217	2400	DE
+стара жадова	Stara Zhadova	Стара Жадова	48.200	25.517	2392	UA
+старая жадова	Stara Zhadova	Старая Жадова	48.200	25.517	2392	UA
+zougoussou	Zougoussou		6.922	-5.576	2392	CI
+yelshanka	Yelshanka		51.814	46.400	2372	RU
+qurujan	Qūrūjān		37.173	46.130	2371	IR
+galeras	Galeras		20.618	-100.157	2358	MX
+شهرک گلريز	Khalāzīr	شهرک گلريز	35.608	51.362	2356	IR
+شهرک خیبر	Shahrak-e Kheybar	شهرک خیبر	32.152	48.530	2301	IR
+chase city	Chase City		36.799	-78.458	2296	US
+matsamo	Matsamo		-25.719	31.614	2289	ZA
+bayas	Bayas		11.434	123.182	2275	PH
+santo tome	Santo Tomé		38.029	-3.101	2273	ES
+damortis	Damortis		16.241	120.406	2272	PH
+bayard	Bayard		32.762	-108.131	2264	US
+alto de la sierra	Alto de la Sierra		-22.742	-62.498	2263	AR
+kodoum	Kodoum		8.405	-6.131	2240	CI
+стара торопа	Staraya Toropa	Стара Торопа	56.280	31.670	2232	RU
+старая таропа	Staraya Toropa	Старая Таропа	56.280	31.670	2232	RU
+старая торопа	Staraya Toropa	Старая Торопа	56.280	31.670	2232	RU
+стараја торопа	Staraya Toropa	Стараја Торопа	56.280	31.670	2232	RU
+zougourouta	Zougourouta		6.646	-5.824	2230	CI
+tomesti	Tomeşti		45.783	22.300	2226	RO
+twain harte	Twain Harte		38.040	-120.233	2226	US
+стари трояни	Stari Troyany	Стари Трояни	45.673	29.179	2225	UA
+старые трояныy	Stari Troyany	Старые Трояныy	45.673	29.179	2225	UA
+старі трояни	Stari Troyany	Старі Трояни	45.673	29.179	2225	UA
+kadarvogo	Kadarvogo		10.291	-5.160	2206	CI
+sychevka	Sychëvka		52.051	84.779	2200	RU
+zougounou	Zougounou		6.870	-5.473	2195	CI
+bayabas	Bayabas		16.450	120.517	2165	PH
+itambe do mato dentro	Itambé do Mato Dentro		-19.414	-43.321	2142	BR
+memphis	Memphis		34.725	-100.534	2138	US
+старе село	Stare Selo	Старе Село	49.708	24.193	2119	UA
+старое село	Stare Selo	Старое Село	49.708	24.193	2119	UA
+старэ сэло	Stare Selo	Старэ Сэло	49.708	24.193	2119	UA
+mezinovskiy	Mezinovskiy		55.504	40.359	2116	RU
+waardamme	Waardamme		51.111	3.223	2103	BE
+nadrala	Nadrālā		27.418	79.152	2101	IN
+стара ушиця	Stara Ushytsya	Стара Ушиця	48.594	27.075	2097	UA
+старая ушица	Stara Ushytsya	Старая Ушица	48.594	27.075	2097	UA
+מעגן מיכאל	Ma‘agan Mikha’el	מַעֲגַן מִיכָאֵל	32.555	34.916	2093	IL
+galeata	Galeata		43.996	11.911	2090	IT
+старе село	Stare Selo	Старе Село	50.826	34.809	2079	UA
+стари село	Stare Selo	Стари Село	50.826	34.809	2079	UA
+старэ сэло	Stare Selo	Старэ Сэло	50.826	34.809	2079	UA
+chevy chase village	Chevy Chase Village		38.969	-77.079	2060	US
+ညငပင	Nyaung Pin	ညောင်ပင်	16.922	96.327	2049	MM
+borgo sabotino foce verde	Borgo Sabotino-Foce Verde		41.417	12.833	2045	IT
+galesburg	Galesburg		42.289	-85.418	2043	US
+inguiniel	Inguiniel		47.977	-3.282	2042	FR
+старии вовчинець	Staryy Vovchynets	Старий Вовчинець	48.005	25.933	2039	UA
+старыи волчинец	Staryy Vovchynets	Старый Волчинец	48.005	25.933	2039	UA
+شهرک چغا میش	Choghāmīsh	شهرک چغا میش	32.209	48.546	2013	IR
+sierra de guadalupe	Sierra de Guadalupe		19.593	-99.159	2011	MX
+okrisky	Okříšky		49.245	15.770	2007	CZ
+tlazala de fabela	Tlazala de Fabela		19.557	-99.416	2002	MX
+شهرک اصلاح بذر	Shahrak-e Nahāl Va Baz̄r	شهرک اصلاح بذر	35.790	50.950	2001	IR
+شهرک اصلاح و تهی نهال و بذر	Shahrak-e Nahāl Va Baz̄r	شهرک اصلاح و تهی نهال و بذر	35.790	50.950	2001	IR
+شهرک نهال و بذر	Shahrak-e Nahāl Va Baz̄r	شهرک نهال و بذر	35.790	50.950	2001	IR
+стар ладога	Staraya Ladoga	Стар.Ладога	59.999	32.294	2000	RU
+старая ладога	Staraya Ladoga	Старая Ладога	59.999	32.294	2000	RU
+жабаглы	Zhabagly	Жабаглы	42.438	70.478	2000	KZ
+жабағылы	Zhabagly	Жабағылы	42.438	70.478	2000	KZ
+sierra de fuentes	Sierra de Fuentes		39.440	-6.272	1996	ES
+cuijiamatou	Cuijiamatou		39.075	117.301	1990	CN
+старая чара	Chara	Старая Чара	56.903	118.259	1974	RU
+south bowenfels	South Bowenfels		-33.517	150.117	1971	AU
+sierra de agua	Sierra de Agua		19.604	-97.202	1970	MX
+стари жедник	Stari Žednik	Стари Жедник	45.949	19.630	1947	RS
+старии жедник	Stari Žednik	Старий Жедник	45.949	19.630	1947	RS
+شهرک کلولی	Shahrak-e Kūlūrī	شهرک کلولی	32.353	48.471	1941	IR
+شهرک کولوری	Shahrak-e Kūlūrī	شهرک کولوری	32.353	48.471	1941	IR
+sierck les bains	Sierck-les-Bains		49.439	6.358	1926	FR
+south nutfield	South Nutfield		51.017	-0.133	1920	GB
+русскии кукмор	Russkiy Kukmor	Русский Кукмор	56.672	48.141	1895	RU
+bakkeveen	Bakkeveen		53.081	6.257	1890	NL
+hermenegildo galeana 2da seccion	Hermenegildo Galeana 2da. Sección		18.171	-93.135	1881	MX
+старченкове	Temriuk	Старченкове	47.265	36.980	1876	UA
+старченково	Temriuk	Старченково	47.265	36.980	1876	UA
+knyazhdvir	Knyazhdvir		48.559	24.924	1875	UA
+tome	Tome		34.741	-106.728	1867	US
+perez de galeana	Pérez de Galeana		19.979	-99.141	1844	MX
+старые шули	Ternivka	Ста́рые Шули́	44.579	33.751	1843	UA
+довск	Dowsk	Довск	53.157	30.460	1840	BY
+старии чорторииськ	Staryi Chortoryisk	Старий Чорторийськ	51.225	25.879	1840	UA
+старыи чорторииськ	Staryi Chortoryisk	Старый Чорторийськ	51.225	25.879	1840	UA
+quintanar de la sierra	Quintanar de la Sierra		41.983	-3.038	1831	ES
+стара царичанка	Stara Tsarychanka	Стара Царичанка	46.289	29.867	1831	UA
+старая царичанка	Stara Tsarychanka	Старая Царичанка	46.289	29.867	1831	UA
+memphis	Memphis		40.458	-92.171	1829	US
+caronia	Caronia		38.024	14.441	1825	IT
+sierra de la ventana	Sierra de la Ventana		-38.138	-61.795	1819	AR
+vitry aux loges	Vitry-aux-Loges		47.933	2.267	1819	FR
+galena	Galena		38.352	-85.942	1818	US
+draxini	Draxini		47.650	26.817	1815	RO
+waarloos	Waarloos		51.106	4.455	1808	BE
+oneaga	Oneaga		47.576	26.732	1791	RO
+nusco	Nusco		40.888	15.092	1783	IT
+segura de la sierra	Segura de la Sierra		38.298	-2.652	1782	ES
+kato glykovrysi	Káto Glykóvrysi		36.828	22.777	1753	GR
+waardenburg	Waardenburg		51.833	5.257	1740	NL
+sychavka	Sychavka		46.642	31.105	1722	UA
+deh pish e sofla	Deh Pīsh-e Soflá		28.558	57.764	1719	IR
+стар мерчик	Staryy Merchyk	Стар.Мерчик	49.981	35.759	1709	UA
+старии мерчик	Staryy Merchyk	Старий Мерчик	49.981	35.759	1709	UA
+sierakow slaski	Sieraków Śląski		50.803	18.575	1704	PL
+bayamon	Bayamon		18.178	-66.113	1699	PR
+русскинская	Russkinskiye	Русскинская	62.154	73.601	1691	RU
+русскинские	Russkinskiye	Русскинские	62.154	73.601	1691	RU
+sierra colorada	Sierra Colorada		-40.586	-67.757	1690	AR
+alu ak	Ālū’ak		35.455	51.730	1681	IR
+старопышминск	Staropyshminsk	Старопышминск	56.939	60.903	1679	RU
+သရတန	Tha Yaw Tan	သရောတန်း	16.652	96.093	1673	MM
+старии любар	Staryi Liubar	Старий Любар	49.926	27.737	1658	UA
+старыи любар	Staryi Liubar	Старый Любар	49.926	27.737	1658	UA
+matshaye	Matshaye		-24.810	31.314	1640	ZA
+староселье	Starosillya	Староселье	46.331	29.469	1634	UA
+старосілля	Starosillya	Старосілля	46.331	29.469	1634	UA
+greußenheim	Greußenheim		49.817	9.767	1628	DE
+vitrival	Vitrival		50.393	4.658	1624	BE
+κληρου	Klírou	Κλήρου	35.020	33.178	1623	CY
+fox chase	Fox Chase		40.396	-75.962	1622	US
+старии кодак	Stari Kodaky	Старий Кодак	48.377	35.124	1619	UA
+старі каидаки	Stari Kodaky	Старі Кайдаки	48.377	35.124	1619	UA
+старі кодаки	Stari Kodaky	Старі Кодаки	48.377	35.124	1619	UA
+русскоивановка	Ruskoivanivka	Русскоивановка	46.369	29.766	1613	UA
+ceske mezirici	České Meziříčí		50.287	16.044	1603	CZ
+turets bayary	Turets-Bayary		54.379	26.658	1602	BY
+turnu ruieni	Turnu Ruieni		45.391	22.336	1599	RO
+лозянскии	Lozianskyi	Лозянский	48.548	23.467	1592	UA
+лозянськии	Lozianskyi	Лозянський	48.548	23.467	1592	UA
+apa asau	Apa Asău		46.497	26.374	1579	RO
+siersleben	Siersleben		51.604	11.543	1575	DE
+neuenkirchen	Neuenkirchen		53.231	8.523	1572	DE
+ka dang	Ka Dăng		15.881	107.808	1569	VN
+bowen mountain	Bowen Mountain		-33.572	150.626	1555	AU
+pewel slemienska	Pewel Ślemieńska		49.690	19.334	1555	PL
+galecio narcia	Galecio Narcia		16.588	-93.021	1553	MX
+galesville	Galesville		44.082	-91.349	1551	US
+medway	Medway		45.609	-68.531	1548	US
+pewel wielka	Pewel Wielka		49.675	19.375	1548	PL
+neuerburg	Neuerburg		50.001	6.948	1545	DE
+vitrianka	Vitrianka		48.541	27.248	1542	UA
+sierndorf	Sierndorf		48.430	16.167	1535	AT
+pewee valley	Pewee Valley		38.311	-85.487	1529	US
+saint gelais	Saint-Gelais		46.383	-0.390	1528	FR
+թաթլի	Paravakar	Թաթլի	40.982	45.367	1523	AM
+թաթլու	Paravakar	Թաթլու	40.982	45.367	1523	AM
+mezin	Mézin		44.057	0.259	1519	FR
+ciurila	Ciurila		46.650	23.550	1506	RO
+chevy chase heights	Chevy Chase Heights		40.637	-79.144	1502	US
+стар тогул	Staryy Togul	Стар.Тогул	53.429	85.901	1500	RU
+старыи тогул	Staryy Togul	Старый Тогул	53.429	85.901	1500	RU
+وادي النخيل	Wed Alnkil	وادي النخيل	25.427	42.834	1500	SA
+розтоки	Roztoky	Розтоки	48.174	25.133	1496	UA
+nadrichne	Nadrichne		46.370	29.106	1493	UA
+sierksdorf	Sierksdorf		54.066	10.770	1489	DE
+bayard sur marne	Bayard-sur-Marne		48.554	5.077	1480	FR
+старобелокуриха	Starobelokurikha	Старобелокуриха	52.052	85.088	1480	RU
+matsliah	Matsliaẖ		31.907	34.873	1478	IL
+la roca de la sierra	La Roca de la Sierra		39.110	-6.689	1473	ES
+quruq	Qūrūq		38.464	44.930	1471	IR
+zougban	Zougban		7.703	-4.755	1464	CI
+godshill	Godshill		50.633	-1.255	1459	GB
+prix les mezieres	Prix-lès-Mézières		49.755	4.691	1438	FR
+شهرک شهید نامجو	Shahrak-e Nāmjū	شهرک شهید نامجو	27.339	56.334	1438	IR
+شهرک نامجو	Shahrak-e Nāmjū	شهرک نامجو	27.339	56.334	1438	IR
+veckenstedt	Veckenstedt		51.901	10.732	1433	DE
+bayangol	Bayangol		50.698	103.466	1432	RU
+фролищи	Frolishchi	Фролищи	56.422	42.652	1422	RU
+شهرک سرطاف	Sarţāf	شهرک سرطاف	33.589	46.379	1413	IR
+nowy zmigrod	Nowy Żmigród		49.604	21.524	1406	PL
+justo sierra	Justo Sierra		16.542	-92.057	1386	MX
+duruelo de la sierra	Duruelo de la Sierra		41.954	-2.931	1384	ES
+saboya	Saboyá		5.696	-73.769	1375	CO
+hubbard	Hubbard		31.848	-96.797	1370	US
+galesh pol	Gālesh Pol		36.583	52.286	1368	IR
+شهر کلا	Shahr Kolā	شهر کلا	36.548	51.998	1367	IR
+galera de panales	Galera de Panales		20.295	-100.815	1362	MX
+panbang	Panbang		26.867	90.983	1360	BT
+zvanivka	Zvanivka		48.812	38.078	1345	UA
+այար	Agarakadzor	Այար	39.736	45.356	1343	AM
+այարի	Agarakadzor	Այարի	39.736	45.356	1343	AM
+meziad	Meziad		46.741	22.428	1342	RO
+شهرک سید نور	Seyyed Nūr	شهرک سیّد نور	32.139	48.500	1342	IR
+galende	Galende		42.104	-6.663	1336	ES
+ciuruleasa	Ciuruleasa		46.250	23.033	1333	RO
+waarder	Waarder		52.061	4.821	1330	NL
+carolei	Carolei		39.255	16.220	1320	IT
+fie allo sciliar	Fiè Allo Sciliar		46.517	11.501	1316	IT
+mezire	Méziré		47.533	6.921	1296	FR
+tomendan	Tomendán		19.311	-101.861	1291	MX
+zemaiciu naumiestis	Žemaičių Naumiestis		55.359	21.704	1284	LT
+старі санжари	Stari Sanzhary	Старі Санжари	49.425	34.453	1283	UA
+tomesti	Tomeşti		46.217	22.650	1279	RO
+taugl	Taugl		47.647	13.203	1270	AT
+розтока	Roztoka	Розтока	48.895	22.878	1264	UA
+старая аккермановка	Staraya Akkermanovka	Старая Аккермановка	51.247	58.239	1264	RU
+neuenkirchen	Neuenkirchen		53.597	13.369	1248	DE
+letterston	Letterston		51.928	-4.991	1245	GB
+saboukba	Saboukba		8.583	-3.250	1241	CI
+upie	Upie		44.803	4.977	1239	FR
+zougoussi	Zougoussi		6.255	-5.026	1239	CI
+itamar	Itamar		32.175	35.309	1238	PS
+chasne sur illet	Chasné-sur-Illet		48.240	-1.564	1236	FR
+santiago bayacora	Santiago Bayacora		23.896	-104.614	1218	MX
+letterhoutem	Letterhoutem		50.928	3.880	1206	BE
+swepsonville	Swepsonville		36.021	-79.361	1204	US
+galewice	Galewice		51.345	18.258	1200	PL
+старии добротвір	Staryi Dobrotvir	Старий Добротвір	50.232	24.377	1200	UA
+matsuva	Matsuva		33.064	35.158	1196	IL
+galebo	Galébo		7.034	-4.923	1195	CI
+yavuzlu	Yavuzlu		36.696	37.272	1190	TR
+antofagasta de la sierra	Antofagasta de la Sierra		-26.060	-67.406	1185	AR
+astudillo	Astudillo		42.193	-4.294	1185	ES
+memphis	Memphis		42.896	-82.769	1182	US
+ليوار	Līvār-e Bālā	ليوار	38.551	45.677	1178	IR
+μορια	Mória	Μόρια	39.132	26.517	1176	GR
+همگین	Hamgīn	همگین	31.911	51.472	1171	IR
+kadaya	Kadaya		50.932	119.296	1167	RU
+savska ves	Savska Ves		46.372	16.427	1165	HR
+caro	Caro		47.864	-2.319	1164	FR
+gales ferry	Gales Ferry		41.430	-72.082	1162	US
+hermenegildo galeana	Hermenegildo Galeana		15.553	-93.007	1158	MX
+mezieres en brenne	Mézières-en-Brenne		46.820	1.211	1158	FR
+c a rosetti	C.A. Rosetti		45.300	29.567	1157	RO
+bayard	Bayard		41.755	-103.324	1148	US
+sieradza	Sieradza		50.135	20.929	1143	PL
+sierra de agua	Sierra de Agua		18.750	-97.242	1143	MX
+hovtashen	Hovtashen		40.025	44.450	1141	AM
+ညငပင	Nyaung Pin	ညောင်ပင်	16.625	96.151	1141	MM
+سید رحیمه	Seyyed Raḩmān	سید رحیمه	31.976	48.438	1138	IR
+سید رحمان	Seyyed Raḩmān	سیّد رحمان	31.976	48.438	1138	IR
+galeton	Galeton		41.733	-77.642	1124	US
+maxtleca de galeana	Maxtleca de Galeana		19.029	-99.557	1124	MX
+bayan kol	Bayan-Kol		51.580	93.553	1122	RU
+chassagny	Chassagny		45.607	4.732	1122	FR
+njivice	Njivice		45.158	14.539	1115	HR
+neuenkirchen	Neuenkirchen		52.776	8.750	1114	DE
+діксон	Dikson	Діксон	73.508	80.529	1113	RU
+galera	Galera		37.743	-2.552	1112	ES
+jehnice	Jehnice		49.272	16.595	1112	CZ
+sierra papacal	Sierra Papacal		21.124	-89.730	1108	MX
+concepcion caro	Concepción Caro		19.771	-99.909	1102	MX
+chassors	Chassors		45.697	-0.210	1096	FR
+mezieres en drouais	Mézières-en-Drouais		48.724	1.424	1096	FR
+bufleben	Bufleben		51.000	10.733	1081	DE
+waarde	Waarde		51.417	4.068	1080	NL
+старогорожене	Starohorozhene	Старогорожене	47.497	32.342	1077	UA
+старогорожено	Starohorozhene	Старогорожено	47.497	32.342	1077	UA
+стара сіль	Stara Sil	Стара Сіль	49.489	22.966	1074	UA
+старая соль	Stara Sil	Старая Соль	49.489	22.966	1074	UA
+sierra gorda	Sierra Gorda		-22.891	-69.320	1069	CL
+hermenegildo galeana	Hermenegildo Galeana		16.577	-93.359	1068	MX
+sierra engarceran	Sierra-Engarcerán		40.269	-0.019	1068	ES
+стара кульна	Stara Kulna	Стара Кульна	47.695	29.315	1067	UA
+شهرک مهر	Mehr	شهرک مهر	33.429	46.465	1060	IR
+mezieres	Mézières		46.680	6.926	1060	CH
+the galena territory	The Galena Territory		42.393	-90.326	1058	US
+balnaca	Bălnaca		46.944	22.572	1056	RO
+станция старица	Stantsia Staritsa	Станция Старица	56.532	34.773	1053	RU
+bodonal de la sierra	Bodonal de la Sierra		38.148	-6.559	1052	ES
+olbramovice	Olbramovice		48.985	16.402	1048	CZ
+hermenegildo galeana	Hermenegildo Galeana		18.257	-98.102	1047	MX
+чокул русскии	Vynohradne	Чоку́л ру́сский	45.293	35.845	1044	UA
+duagbo	Duagbo		6.465	-5.725	1039	CI
+nowy korczyn	Nowy Korczyn		50.301	20.808	1032	PL
+tomerong	Tomerong		-35.052	150.587	1032	AU
+hovtamej	Hovtamej		40.182	44.254	1024	AM
+стара миколаівка	Stara Mykolayivka	Стара Миколаївка	50.221	25.768	1024	UA
+el cuije	El Cuije		25.696	-103.341	1015	MX
+marina di caronia	Marina di Caronia		38.035	14.442	1015	IT
+sieroszewice	Sieroszewice		51.633	17.972	1014	PL
+podborki	Podborki		54.181	35.931	1012	RU
+ayzan kouamikro	Ayzan-Kouamikro		7.478	-3.918	1011	CI
+старии угринів	Staryi Uhryniv	Старий Угринів	48.947	24.371	1010	UA
+старыи яланташ	Bratskoye	Ста́рый Яла́нташ	45.832	33.922	1005	UA
+hubbard lake	Hubbard Lake		44.760	-83.544	1002	US
+neue heimat	Neue Heimat		48.246	13.042	1002	AT
+старобогдановка	Starobohdanivka	Старобогдановка	47.115	35.489	1001	UA
+старобогданівка	Starobohdanivka	Старобогданівка	47.115	35.489	1001	UA
+c a rosetti	C.a. Rosetti		45.046	27.166	959	RO
+carovilli	Carovilli		41.713	14.294	947	IT
+valli del pasubio	Valli del Pasubio		45.740	11.264	927	IT
+кокеи русскии	Rusakovka	Коке́й Ру́сский	45.124	34.475	918	UA
+almonacid de la sierra	Almonacid de la Sierra		41.398	-1.324	904	ES
+palacios de la sierra	Palacios de la Sierra		41.964	-3.128	875	ES
+nowy duninow	Nowy Duninów		52.583	19.480	873	PL
+filzmoos	Filzmoos		47.433	13.517	776	AT
+lecera	Lécera		41.205	-0.711	766	ES
+mondariz balneario	Mondariz-Balneario		42.227	-8.467	712	ES
+lakatoro	Lakatoro		-16.100	167.416	705	VU
+villalba de la sierra	Villalba de la Sierra		40.234	-2.089	659	ES
+kopstal	Kopstal		49.664	6.073	657	LU
+cabanillas de la sierra	Cabanillas de la Sierra		40.820	-3.624	621	ES
+santa cristina gela	Santa Cristina Gela		37.985	13.327	616	IT
+villarroya de la sierra	Villarroya de la Sierra		41.463	-1.784	612	ES
+sankt margarethen an der sierning	Sankt Margarethen an der Sierning		48.159	15.491	609	AT
+canicosa de la sierra	Canicosa de la Sierra		41.937	-3.041	565	ES
+villanueva de la sierra	Villanueva de la Sierra		40.202	-6.406	563	ES
+sierra blanca	Sierra Blanca		31.175	-105.357	553	US
+honduras de la sierra	Honduras de la Sierra		15.589	-92.476	507	MX
+sierra mojada	Sierra Mojada		27.289	-103.701	478	MX
+regumiel de la sierra	Regumiel de la Sierra		41.956	-2.988	466	ES
+podbablje gornje	Podbablje Gornje		43.393	17.180	459	HR
+bayamon	Bayamón		7.968	-78.216	457	PA
+sierro	Sierro		37.322	-2.398	452	ES
+hasmas	Hășmaș		46.500	22.083	444	RO
+san esteban de la sierra	San Esteban de la Sierra		40.507	-5.906	415	ES
+inguilpata	Inguilpata		-6.241	-77.957	410	PE
+galena	Galena		36.805	-93.467	409	US
+lettopalena	Lettopalena		42.003	14.157	362	IT
+tomepampa	Tomepampa		-15.173	-72.831	357	PE
+carona	Carona		46.021	9.785	348	IT
+saborsko	Saborsko		44.983	15.478	331	HR
+asturianos	Asturianos		42.052	-6.489	327	ES
+santa cruz de la sierra	Santa Cruz de la Sierra		39.336	-5.846	311	ES
+bayarcal	Bayárcal		37.031	-2.996	296	ES
+escurial de la sierra	Escurial de la Sierra		40.617	-5.955	294	ES
+herguijuela de la sierra	Herguijuela de la Sierra		40.445	-6.074	294	ES
+chasno	Chąśno		52.195	19.943	287	PL
+sierra de luna	Sierra de Luna		42.048	-0.910	286	ES
+sexi	Sexi		-6.564	-79.051	279	PE
+bayarque	Bayarque		37.331	-2.436	257	ES
+frades de la sierra	Frades de la Sierra		40.657	-5.782	256	ES
+santibanez de la sierra	Santibáñez de la Sierra		40.495	-5.916	242	ES
+conquista de la sierra	Conquista de la Sierra		39.351	-5.735	238	ES
+bayano	Bayano		7.638	-80.385	224	PA
+san pedro coxcaltepec cantaros	San Pedro Coxcaltepec Cántaros		17.500	-97.138	207	MX
+valdepenas de la sierra	Valdepeñas de la Sierra		40.906	-3.384	187	ES
+lecevica	Lećevica		43.642	16.350	177	HR
+poveda de la sierra	Poveda de la Sierra		40.643	-2.029	173	ES
+villafranca de la sierra	Villafranca de la Sierra		40.498	-5.230	172	ES
+valdemoro sierra	Valdemoro-Sierra		40.100	-1.767	168	ES
+camarena de la sierra	Camarena de la Sierra		40.150	-1.033	166	ES
+bonilla de la sierra	Bonilla de la Sierra		40.531	-5.265	161	ES
+arnreit	Arnreit		48.525	13.995	152	AT
+monterrubio de la sierra	Monterrubio de la Sierra		40.756	-5.693	151	ES
+pineda de la sierra	Pineda de la Sierra		42.216	-3.297	126	ES
+vadillo de la sierra	Vadillo de la Sierra		40.606	-5.125	119	ES
+aldeanueva de la sierra	Aldeanueva de la Sierra		40.616	-6.100	115	ES
+fresneda de la sierra tiron	Fresneda de la Sierra Tirón		42.315	-3.136	113	ES
+santo tome de zabarcos	Santo Tomé de Zabarcos		40.787	-4.910	112	ES
+kaweczyn nowy	Kawęczyn Nowy		51.886	20.247	110	PL
+arcos de la sierra	Arcos de la Sierra		40.347	-2.113	109	ES
+membribe de la sierra	Membribe de la Sierra		40.691	-5.806	109	ES
+cereceda de la sierra	Cereceda de la Sierra		40.566	-6.091	97	ES
+arevalo de la sierra	Arévalo de la Sierra		41.947	-2.400	95	ES
+monforte de la sierra	Monforte de la Sierra		40.483	-6.057	91	ES
+canales de la sierra	Canales de la Sierra		42.142	-3.025	90	ES
+valdemorillo de la sierra	Valdemorillo de la Sierra		40.033	-1.783	79	ES
+campillos sierra	Campillos-Sierra		40.100	-1.700	76	ES
+fresneda de la sierra	Fresneda de la Sierra		40.391	-2.142	73	ES
+palazuelos de la sierra	Palazuelos de la Sierra		42.212	-3.460	72	ES
+riocavado de la sierra	Riocavado de la Sierra		42.152	-3.198	72	ES
+umraniye	Umraniye		39.175	31.234	67	TR
+ausejo de la sierra	Ausejo de la Sierra		41.895	-2.374	65	ES
+cabezon de la sierra	Cabezón de la Sierra		41.934	-3.242	64	ES
+rueda de la sierra	Rueda de la Sierra		40.918	-1.854	55	ES
+villanueva del rebollar de la sierra	Villanueva del Rebollar de la Sierra		40.891	-1.008	51	ES
+monasterio de la sierra	Monasterio de la Sierra		42.052	-3.193	46	ES
+castillejo sierra	Castillejo-Sierra		40.375	-2.140	44	ES
+villamiel de la sierra	Villamiel de la Sierra		42.191	-3.418	39	ES
+cascajares de la sierra	Cascajares de la Sierra		42.062	-3.399	29	ES
+castilfrio de la sierra	Castilfrío de la Sierra		41.919	-2.305	26	ES
+veguillas de la sierra	Veguillas de la Sierra		40.150	-1.400	22	ES
+carrascosa de la sierra	Carrascosa de la Sierra		41.895	-2.280	14	ES

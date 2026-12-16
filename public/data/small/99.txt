@@ -1,0 +1,423 @@
+ATWN-SMALL	1	153
+gammel virum	Gammel Virum		55.790	12.470	15000	DK
+rakvere	Rakvere		59.348	26.358	14984	EE
+dieren	Dieren		52.051	6.103	14842	NL
+quierschied	Quierschied		49.317	7.050	14545	DE
+killarney	Killarney		52.060	-9.509	14504	IE
+immenstadt im allgau	Immenstadt im Allgäu		47.560	10.214	14431	DE
+roxas	Roxas		12.584	121.518	14335	PH
+cerro largo	Cerro Largo		-28.149	-54.738	13705	BR
+killai	Killai		11.449	79.767	13608	IN
+прыазерск	Priozersk	Прыазёрск	46.031	73.702	13457	KZ
+joaquim nabuco	Joaquim Nabuco		-8.624	-35.533	13416	BR
+calle larga	Calle Larga		-32.855	-70.626	13366	CL
+yundum	Yundum		13.346	-16.673	13162	GM
+eggenfelden	Eggenfelden		48.405	12.758	12860	DE
+santa ana de vuelta larga	Santa Ana de Vuelta Larga		-1.208	-80.371	12833	EC
+amuquhu	Amuquhu		34.811	102.687	12623	CN
+мехомија	Razlog	Мехомија	41.886	23.467	12486	BG
+rialma	Rialma		-15.315	-49.584	12165	BR
+pachmarhi	Pachmarhi		22.468	78.433	12062	IN
+পচমড সননবস	Pachmarhi	পাচমাড়ি সেনানিবাস	22.468	78.433	12062	IN
+hata	Hātā		26.741	83.745	12050	IN
+mubarakpur dobas	Mubārakpur Dobās		28.710	77.039	12043	IN
+old yundum	Old Yundum		13.363	-16.686	12042	GM
+vikravandi	Vikravāndi		12.037	79.546	12022	IN
+снєжногорськ	Snezhnogorsk	Снєжногорськ	69.193	33.253	12014	RU
+kortemark	Kortemark		51.030	3.041	11937	BE
+rosdorf	Rosdorf		51.500	9.900	11840	DE
+ijara	Ijara		-1.595	40.514	11792	KE
+aduthurai	Aduthurai		11.015	79.481	11705	IN
+ದಲಮಮವ	Dalmau	ದಲ್ಮ್ಮಾವ್	26.065	81.030	11432	IN
+левокумское	Levokumskoye	Левокумское	44.822	44.661	11377	RU
+largs	Largs		55.796	-4.863	11030	GB
+bebeji	Bebeji		11.668	8.262	10987	NG
+vidor	Vidor		30.132	-94.015	10945	US
+terra roxa	Terra Roxa		-23.856	-50.031	10911	BR
+president roxas	President Roxas		7.154	125.056	10879	PH
+campo largo	Campo Largo		-26.800	-60.839	10743	AR
+largo	Largo		38.888	-76.836	10709	US
+exeter	Exeter		36.296	-119.142	10548	US
+key largo	Key Largo		25.087	-80.447	10433	US
+ritchie	Ritchie		-29.038	24.603	9960	ZA
+ribeirao do largo	Ribeirão do Largo		-15.459	-40.741	9740	BR
+чӏулга юрт	Znamenskoye	Чӏулга-Юрт	43.677	45.128	9641	RU
+killamarsh	Killamarsh		53.324	-1.317	9625	GB
+鰺ヶ沢町	Ajigasawa	鰺ヶ沢町	40.774	140.203	9613	JP
+大桥	Daqiao	大桥	33.746	105.279	9593	CN
+lubok antu	Lubok Antu		1.042	111.834	9542	MY
+pepinster	Pepinster		50.566	5.804	9530	BE
+sigefredo pacheco	Sigefredo Pacheco		-4.914	-41.732	9460	BR
+верхние ачалуки	Verkhniye Achaluki	Верхние Ачалуки	43.347	44.697	9393	RU
+میرجاوه	Mīrjāveh	میرجاوه	29.015	61.450	9359	IR
+exeter	Exeter		42.981	-70.948	9242	US
+fontaine les dijon	Fontaine-lès-Dijon		47.342	5.020	9234	FR
+praia bebe	Praia Bebe		-12.410	13.503	9082	AO
+antunez morelos	Antúnez (Morelos)		19.013	-102.204	9044	MX
+puente viru	Puente Viru		-8.425	-78.781	8995	PE
+afanyangan	Afanyangan		6.483	1.650	8912	TG
+mberubu	Mberubu		6.173	7.630	8904	NG
+hałcnow	Hałcnów		49.850	19.100	8867	PL
+նոր խարբերդ	Nor Kharberd	Նոր Խարբերդ	40.092	44.481	8766	AM
+ntossoni	Ntossoni		12.530	-5.770	8700	ML
+pachelma	Pachelma		53.244	43.352	8620	RU
+antunez	Antúnez		19.016	-102.206	8591	MX
+beihuaidian	Beihuaidian		39.259	117.564	8520	CN
+धलवन	Dhilwan	धिल्वन	31.514	75.346	8447	IN
+金家坝	Guanqing	金家坝	28.619	108.687	8415	CN
+jaba	Jaba‘		32.324	35.221	8391	PS
+antu	Antu		26.057	81.903	8316	IN
+कलभलर	Kilvelur	किल्भेलुर	10.767	79.742	8272	IN
+east foothills	East Foothills		37.381	-121.817	8269	US
+vehicle factory area jabalpur	Vehicle Factory Area Jabalpur		23.227	79.977	8087	IN
+kortessem	Kortessem		50.859	5.390	8042	BE
+hatava	Hatava		53.783	27.641	8000	BY
+terra roxa	Terra Roxa		-20.789	-48.330	7904	BR
+laguna larga	Laguna Larga		-31.776	-63.800	7854	AR
+黄田	Huangtian	黄田	22.629	113.839	7841	CN
+nkubu	Nkubu		-0.069	37.666	7675	KE
+virudampattu	Virudampattu		12.959	79.144	7662	IN
+หมบานเทพธาน	Muban Thep Thani	หมู่บ้านเทพธานี	13.699	100.694	7613	TH
+santa maria xadani	Santa María Xadani		16.362	-95.018	7613	MX
+dobanovci	Dobanovci		44.826	20.225	7592	RS
+campo largo do piaui	Campo Largo do Piauí		-3.811	-42.629	7419	BR
+kortenaken	Kortenaken		50.909	5.060	7374	BE
+president roxas	President Roxas		11.431	122.928	7240	PH
+nabulao	Nabulao		9.662	122.458	7059	PH
+kill devil hills	Kill Devil Hills		36.031	-75.676	7058	US
+suomussalmi	Suomussalmi		64.887	28.908	7001	FI
+stotfold	Stotfold		52.016	-0.232	6838	GB
+igis	Igis		46.945	9.572	6828	CH
+siculeni	Siculeni		46.417	25.750	6807	RO
+nerinjippettai	Nerinjippettai		11.654	77.759	6791	IN
+kortenhoef	Kortenhoef		52.239	5.107	6570	NL
+iscar	Iscar		41.361	-4.533	6567	ES
+quievrain	Quiévrain		50.407	3.684	6560	BE
+exeter	Exeter		41.578	-71.538	6426	US
+hudesti	Hudeşti		48.150	26.500	6360	RO
+nohur	Nohur		38.482	57.033	6258	TM
+quievrechain	Quiévrechain		50.392	3.668	6201	FR
+killingworth	Killingworth		41.358	-72.564	6174	US
+pachuquilla	Pachuquilla		20.073	-98.697	6139	MX
+dierdorf	Dierdorf		50.546	7.653	6023	DE
+orzysz	Orzysz		53.810	21.948	5998	PL
+ralston	Ralston		41.205	-96.043	5994	US
+vikramgad	Vikramgad		19.797	73.095	5991	IN
+kekaha waimea	Kekaha-Waimea		21.972	-159.693	5971	US
+sattiyavijayanagaram	Sattiyavijayanagaram		12.676	79.318	5894	IN
+ubinskoye	Ubinskoye		55.307	79.682	5882	RU
+plewiska	Plewiska		52.367	16.810	5861	PL
+голованевск	Holovanivsk	Голованевск	48.387	30.459	5857	UA
+голованівськ	Holovanivsk	Голованівськ	48.387	30.459	5857	UA
+runiz	Rūnīz		29.192	53.769	5760	IR
+dowzeyn	Dowzeyn		37.126	55.579	5737	IR
+левокумка	Levokumka	Левокумка	44.232	43.150	5651	RU
+eggesin	Eggesin		53.678	14.085	5598	DE
+exeter	Exeter		41.321	-75.819	5596	US
+nato	Nato		13.611	123.536	5583	PH
+afantou	Afántou		36.294	28.162	5562	GR
+гоичу	Goy-Chu	Гоичу	43.056	45.607	5559	RU
+гои чу	Goy-Chu	Гой-Чу	43.056	45.607	5559	RU
+परनम	Pernem	परनेम	15.723	73.795	5555	IN
+পরনম	Pernem	পেরেনেম	15.723	73.795	5555	IN
+પરનમ	Pernem	પર્નેમ	15.723	73.795	5555	IN
+ಪರನಮ	Pernem	ಪೆರ್ನೆಮ್	15.723	73.795	5555	IN
+paty	Páty		47.517	18.829	5475	HU
+kekava	Ķekava		56.827	24.230	5446	LV
+головчино	Golovchino	Головчино	50.535	35.806	5356	RU
+neilston	Neilston		55.786	-4.426	5310	GB
+jaba	Jabā		33.163	35.926	5281	SY
+нижние ачалуки	Nizhniye Achaluki	Нижние Ачалуки	43.403	44.759	5247	RU
+satteldorf	Satteldorf		49.170	10.080	5176	DE
+eggendorf	Eggendorf		47.858	16.322	5110	AT
+کمشچه	Komeshcheh	کمشچه	32.905	51.810	5100	IR
+killester	Killester		53.373	-6.204	5099	IE
+hikpo xikpo	Hikpo / Xikpo		6.049	0.730	5000	GH
+pacho viejo	Pacho Viejo		19.481	-96.918	4965	MX
+el largo	El Largo		29.686	-108.275	4964	MX
+san antonio enchisi	San Antonio Enchisi		19.755	-99.817	4870	MX
+潘庄	Panzhuang	潘庄	39.339	117.468	4864	CN
+exeter	Exeter		43.344	-81.479	4863	CA
+dve mogili	Dve Mogili		43.593	25.875	4526	BG
+siculiana	Siculiana		37.335	13.424	4504	IT
+sicula	Şicula		46.433	21.750	4503	RO
+manuel roxas	Manuel Roxas		6.442	124.666	4482	PH
+kortkeros	Kortkeros		61.813	51.577	4429	RU
+m berie	M’bérié		6.027	-4.132	4378	CI
+голоби	Holoby	Голоби	51.088	25.009	4203	UA
+голобы	Holoby	Голобы	51.088	25.009	4203	UA
+сахарна головка	Sakharna Holovka	Сахарна Головка	44.584	33.644	4146	UA
+сахарная головка	Sakharna Holovka	Сахарная Головка	44.584	33.644	4146	UA
+上松	Agematsu	上松	35.785	137.693	4131	JP
+jermuk	Jermuk		39.839	45.671	4095	AM
+大桥	Daqiao	大桥	26.615	118.906	4000	CN
+tespe	Tespe		53.396	10.411	3987	DE
+loma larga	Loma Larga		19.628	-99.346	3945	MX
+vidosi	Vidoši		43.771	17.028	3905	BA
+pepillo salcedo	Pepillo Salcedo		19.698	-71.745	3866	DO
+antuco	Antuco		-37.330	-71.675	3862	CL
+vagney	Vagney		48.006	6.717	3860	FR
+straz pod ralskem	Stráž pod Ralskem		50.703	14.801	3773	CZ
+شیشوان	Shīshavān	شیشوان	37.464	45.889	3737	IR
+forjadores de pachuca	Forjadores de Pachuca		20.055	-98.763	3706	MX
+pacheco	Pacheco		37.984	-122.075	3685	US
+o neill	O'Neill		42.458	-98.648	3653	US
+werbach	Werbach		49.671	9.639	3589	DE
+los naranjos	Los Naranjos		18.354	-96.165	3573	MX
+тюбук	Tyubuk	Тюбук	56.055	60.941	3573	RU
+nato	Nato		10.149	122.862	3548	PH
+hatalia	Hatalia		22.468	89.994	3542	BD
+kekaha	Kekaha		21.967	-159.712	3537	US
+vidor	Vidor		45.867	12.045	3509	IT
+立岩	Tatsuiwa	立岩	36.683	139.100	3480	JP
+гусевскии	Gusevskiy	Гусевский	55.662	40.563	3473	RU
+largo	Largo		8.279	-12.158	3441	SL
+vagnharad	Vagnhärad		58.946	17.488	3397	SE
+kill	Kill		53.251	-6.592	3348	IE
+novyye vikri	Novyye Vikri		42.301	47.994	3338	RU
+stotternheim	Stotternheim		51.055	11.042	3338	DE
+pivonhon	Pivonhon		9.454	-6.034	3290	CI
+auma	Auma		50.700	11.900	3235	DE
+thasos	Thásos		40.778	24.709	3234	GR
+jaba	Jaba‘		31.857	35.259	3214	PS
+castellana sicula	Castellana Sicula		37.787	14.039	3178	IT
+головне	Holovne	Головне	51.337	24.079	3155	UA
+головно	Holovne	Головно	51.337	24.079	3155	UA
+pobednoye	Pobednoye		45.701	34.448	3108	UA
+eggenburg	Eggenburg		48.639	15.819	3050	AT
+los negros	Los Negros		-17.733	-63.433	3046	BO
+laguna larga de cortes	Laguna Larga de Cortés		20.396	-101.938	3040	MX
+werbkowice	Werbkowice		50.754	23.764	3030	PL
+bao	Bao		13.641	122.831	3006	PH
+ksamil	Ksamil		39.769	20.000	2994	AL
+головино	Golovino	Головино	55.961	40.425	2990	RU
+furci siculo	Furci Siculo		37.962	15.378	2956	IT
+lemforde	Lemförde		52.466	8.376	2936	DE
+ديزج اليا	Dīzaj-e ‘Olyā	ديزَجِ اُليا	38.400	45.779	2925	IR
+dobarceni	Dobârceni		47.817	27.067	2897	RO
+كيلان	Kīlān	كيلان	35.550	52.168	2882	IR
+ალახაძი	Alakhadzi	ალახაძი	43.218	40.288	2876	GE
+riale	Riale		44.483	11.233	2869	IT
+niahirio	Niahirio		5.900	-5.950	2841	CI
+黄田	Huangtian	黄田	26.439	118.624	2820	CN
+neris les bains	Néris-les-Bains		46.287	2.659	2818	FR
+coronel pacheco	Coronel Pacheco		-21.588	-43.266	2762	BR
+los navalmorales	Los Navalmorales		39.725	-4.642	2759	ES
+satteins	Satteins		47.217	9.667	2759	AT
+los navalucillos	Los Navalucillos		39.667	-4.642	2748	ES
+վանաշեն	Vanashen	Վանաշեն	39.900	44.689	2739	AM
+անավանք	Ohanavan	Անավանք	40.349	44.387	2738	AM
+doba	Doba		47.733	22.717	2727	RO
+aumale	Aumale		49.770	1.756	2705	FR
+plombieres les dijon	Plombières-lès-Dijon		47.333	4.967	2688	FR
+pacho nuevo	Pacho Nuevo		19.475	-96.878	2673	MX
+mouchamps	Mouchamps		46.781	-1.063	2628	FR
+eggebek	Eggebek		54.617	9.367	2622	DE
+pivovarikha	Pivovarikha		52.271	104.446	2600	RU
+killyleagh	Killyleagh		54.401	-5.648	2591	GB
+verkh usugli	Verkh-Usugli		52.700	115.167	2573	RU
+بيت مقدوم	Bayt Maqdum	بيت مقدوم	31.535	34.972	2568	PS
+jaban	Jābān		35.646	52.252	2500	IR
+la roxas	La Roxas		7.864	124.887	2456	PH
+pyli	Pylí		36.845	27.159	2430	GR
+neillsville	Neillsville		44.560	-90.596	2409	US
+kortesjarvi	Kortesjärvi		63.300	23.167	2400	FI
+стара жадова	Stara Zhadova	Стара Жадова	48.200	25.517	2392	UA
+старая жадова	Stara Zhadova	Старая Жадова	48.200	25.517	2392	UA
+jabalquinto	Jabalquinto		38.019	-3.725	2390	ES
+neringa	Neringa		55.372	21.065	2380	LT
+sennecey les dijon	Sennecey-lès-Dijon		47.290	5.105	2375	FR
+killarney	Killarney		49.183	-99.664	2362	CA
+roxana	Roxana		10.267	-83.751	2351	CR
+los naranjos	Los Naranjos		17.264	-92.620	2348	MX
+pachalum	Pachalum		14.925	-90.663	2344	GT
+dobarlau	Dobârlău		45.733	25.883	2301	RO
+rakvice	Rakvice		48.858	16.813	2267	CZ
+ig	Ig		45.959	14.528	2262	SI
+λυμπια	Lýmpia	Λύμπια	34.999	33.462	2262	CY
+largan	Lārgān		32.494	51.513	2259	IR
+bœrsch	Bœrsch		48.477	7.440	2256	FR
+beberon	Beberon		13.544	123.141	2250	PH
+ralsko	Ralsko		50.613	14.789	2220	CZ
+головковка	Holovkivka	Головковка	48.576	33.071	2217	UA
+головківка	Holovkivka	Головківка	48.576	33.071	2217	UA
+eggersriet	Eggersriet		47.442	9.469	2209	CH
+neuilly les dijon	Neuilly-lès-Dijon		47.279	5.106	2204	FR
+killorglin	Killorglin		52.100	-9.783	2199	IE
+loma larga barrio de loma larga	Loma Larga (Barrio de Loma Larga)		19.867	-99.116	2196	MX
+dayr al hatab	Dayr al Ḩaţab		32.217	35.321	2194	PS
+llano largo	Llano Largo		20.301	-99.766	2191	MX
+luddenden foot	Luddenden Foot		53.719	-1.946	2190	GB
+eggersdorf bei graz	Eggersdorf bei Graz		47.123	15.601	2156	AT
+largentiere	Largentière		44.543	4.293	2126	FR
+жадовка	Zhadovka	Жадовка	53.575	46.950	2098	RU
+jermyn	Jermyn		41.531	-75.545	2096	US
+antunovac	Antunovac		45.491	18.675	2036	HR
+pobershau	Pobershau		50.641	13.218	2031	DE
+нижнии архыз	Nizhniy Arkhyz	Нижний Архыз	43.678	41.460	2000	RU
+south roxana	South Roxana		38.829	-90.063	1997	US
+el jabali	El Jabalí		21.884	-100.053	1994	MX
+חרבת מיסר	Meisir	חרבת מיסר	32.445	35.042	1952	IL
+מיסר	Meisir	מֵיסִר	32.445	35.042	1952	IL
+lucca sicula	Lucca Sicula		37.578	13.306	1917	IT
+ledinci	Ledinci		45.187	19.806	1912	RS
+valea larga	Valea Largă		46.623	24.078	1897	RO
+werben	Werben		51.817	14.183	1891	DE
+runiz e sofla	Rūnīz-e Soflá		29.205	53.671	1880	IR
+wrzasowice	Wrząsowice		49.959	19.947	1865	PL
+stotten am auerberg	Stötten am Auerberg		47.739	10.689	1856	DE
+stottwang	Stöttwang		47.883	10.717	1847	DE
+شینقر	Shenqar	شینقر	36.289	50.136	1823	IR
+geraci siculo	Geraci Siculo		37.859	14.153	1815	IT
+eggermuhlen	Eggermühlen		52.569	7.818	1792	DE
+pyli	Pýli		39.458	21.619	1790	GR
+вирішальне	Vyrishalne	Вирішальне	50.193	33.445	1788	UA
+natoye	Natoye		50.343	5.058	1786	BE
+головине	Holovyne	Головине	50.471	28.825	1785	UA
+головино	Holovyne	Головино	50.471	28.825	1785	UA
+killwangen	Killwangen		47.432	8.351	1783	CH
+largu	Largu		44.967	27.150	1769	RO
+tiur	Tiur		46.160	23.889	1765	RO
+quievy	Quiévy		50.168	3.428	1757	FR
+sicuicho	Sicuicho		19.662	-102.333	1755	MX
+santa rosa loma larga	Santa Rosa Loma Larga		18.230	-95.088	1737	MX
+kortrijk dutsel	Kortrijk-Dutsel		50.927	4.808	1722	BE
+perrigny les dijon	Perrigny-lès-Dijon		47.266	5.006	1703	FR
+san jose neria	San José Neria		18.993	-96.999	1698	MX
+ostseebad dierhagen	Ostseebad Dierhagen		54.292	12.358	1691	DE
+los naranjos	Los Naranjos		14.944	-88.037	1684	HN
+hemby bridge	Hemby Bridge		35.104	-80.628	1676	US
+کلستان	Kelestān	کلستان	29.885	52.307	1673	IR
+killearn	Killearn		56.042	-4.368	1670	GB
+los nietos	Los Nietos		37.649	-0.785	1660	ES
+calzada larga	Calzada Larga		9.174	-79.563	1656	PA
+baqat al hatab	Bāqat al Ḩaţab		32.204	35.114	1624	PS
+sattel	Sattel		47.082	8.636	1597	CH
+کلجاه	Kalajāh	کلجاه	37.933	46.087	1593	IR
+priiskovyy	Priiskovyy		51.919	116.621	1578	RU
+սպանդարյան	Spandaryan	Սպանդարյան	40.661	44.016	1573	AM
+tabakoro dierre	Tabakoro-Dierré		8.219	-5.628	1542	CI
+pobezovice	Poběžovice		49.510	12.803	1541	CZ
+شبیلو سفلی	Shabīlū-ye Soflá	شبیلو سفلی	37.006	46.145	1533	IR
+nuevo torno largo	Nuevo Torno Largo		18.432	-93.164	1511	MX
+elb el jmel	’Elb el Jmel		17.011	-13.971	1500	MR
+شبیلو علیا	Shabīlū-ye ‘Olyā	شبیلو علیا	37.004	46.150	1494	IR
+killaloe	Killaloe		52.807	-8.444	1484	IE
+roxana	Roxana		38.848	-90.076	1483	US
+los nicolases	Los Nicolases		20.858	-101.317	1481	MX
+ayl	Ayl		49.633	6.550	1479	DE
+mouchard	Mouchard		46.973	5.796	1464	FR
+jermenovci	Jermenovci		45.186	21.046	1454	RS
+monte largo 1ra seccion	Monte Largo 1ra. Sección		17.836	-92.607	1446	MX
+армань	Arman’	Армань	59.671	150.131	1411	RU
+las higueras de los natoches	Las Higueras de los Natoches		25.956	-108.977	1402	MX
+losne	Losne		47.099	5.262	1391	FR
+villafranca sicula	Villafranca Sicula		37.588	13.290	1383	IT
+stottville	Stottville		42.286	-73.739	1375	US
+mouchin	Mouchin		50.516	3.296	1371	FR
+killucan	Killucan		53.514	-7.142	1370	IE
+los nogales	Los Nogales		19.857	-102.157	1360	MX
+sproatley	Sproatley		53.794	-0.191	1350	GB
+dobadougou	Dobadougou		8.067	-6.158	1341	CI
+felipe neri cuatepec	Felipe Neri (Cuatepec)		19.039	-98.944	1338	MX
+kretzschau	Kretzschau		51.050	12.067	1335	DE
+nijemci	Nijemci		45.140	19.036	1330	HR
+sattledt	Sattledt		48.074	14.055	1326	AT
+иличанка	Ilichanka	Иличанка	46.612	30.812	1321	UA
+ledi	Lédi		8.250	-3.124	1320	CI
+suomusjarvi	Suomusjärvi		60.350	23.650	1310	FI
+dobarce	Dobarce		41.955	21.089	1306	MK
+killian	Killian		30.359	-90.586	1304	US
+eggenthal	Eggenthal		47.917	10.517	1299	DE
+saint jean de losne	Saint-Jean-de-Losne		47.102	5.266	1298	FR
+larga	Larga		46.351	26.533	1295	RO
+eggendorf	Eggendorf		48.131	15.620	1278	AT
+rio pachine	Río Pachiñe		16.969	-95.065	1275	MX
+sant alessio siculo	Sant'Alessio Siculo		37.925	15.350	1265	IT
+vidovci	Vidovci		45.333	17.715	1264	HR
+yen thuong	Yên Thượng		18.883	105.283	1264	VN
+killdeer	Killdeer		47.372	-102.754	1254	US
+жадове	Zhadove	Жадове	52.053	32.692	1246	UA
+жадове друге	Zhadove	Жадове Друге	52.053	32.692	1246	UA
+жадове перше	Zhadove	Жадове Перше	52.053	32.692	1246	UA
+жадово	Zhadove	Жадово	52.053	32.692	1246	UA
+north key largo	North Key Largo		25.267	-80.323	1244	US
+killybegs	Killybegs		54.633	-8.450	1236	IE
+dierissonkaha	Diérissonkaha		9.470	-5.536	1234	CI
+վանանդ	Vanand	Վանանդ	40.103	43.815	1234	AM
+pobegi	Pobegi		45.539	13.796	1228	SI
+enchenberg	Enchenberg		49.014	7.339	1227	FR
+irrsdorf	Irrsdorf		47.967	13.283	1227	AT
+eggersdorf	Eggersdorf		51.976	11.710	1224	DE
+quebrada larga	Quebrada Larga		14.100	-86.367	1217	HN
+isca marina	Isca Marina		38.603	16.557	1204	IT
+donji vidovec	Donji Vidovec		46.329	16.787	1197	HR
+natoro	Natoro		10.180	-5.520	1196	CI
+izlake	Izlake		46.150	14.950	1181	SI
+laguna larga	Laguna Larga		20.541	-101.484	1167	MX
+noqreh deh	Noqreh Deh		37.371	49.935	1162	IR
+pachiquitla	Pachiquitla		20.846	-98.334	1158	MX
+النبي الياس	An Nabī Ilyās	النبي إلياس	32.185	35.018	1157	PS
+голофастов	Novofastiv	Голофастов	49.579	29.454	1154	UA
+голофастів	Novofastiv	Голофастів	49.579	29.454	1154	UA
+san martin pachivia pachivia	San Martín Pachivia (Pachivia)		18.409	-99.788	1141	MX
+תרבין א צאנע יישוב	Tirabin al-Sana	תרבין א-צאנע (יישוב)	31.345	34.739	1139	IL
+los naranjos esquipulas	Los Naranjos Esquipulas		15.982	-96.459	1136	MX
+killumney	Killumney		51.872	-8.648	1132	IE
+los naranjos	Los Naranjos		18.331	-95.242	1132	MX
+pobedim	Pobedim		48.650	17.801	1129	SK
+hauteville les dijon	Hauteville-lès-Dijon		47.366	4.994	1119	FR
+eggelsberg	Eggelsberg		48.079	12.990	1118	AT
+ολυνθος	Ólynthos	Όλυνθος	40.291	23.342	1111	GR
+νεα ολυνθος	Ólynthos	Νέα Όλυνθος	40.291	23.342	1111	GR
+pachni	Páchni		41.305	24.894	1110	GR
+afanas yeva	Afanas’yeva		54.640	100.618	1100	RU
+dierks	Dierks		34.119	-94.017	1092	US
+ledignan	Lédignan		43.989	4.107	1090	FR
+peklenica	Peklenica		46.497	16.473	1072	HR
+pepieux	Pépieux		43.298	2.678	1072	FR
+hude	Hüde		52.495	8.360	1070	DE
+kortowo	Kortowo		53.757	20.456	1070	PL
+saint usuge	Saint-Usuge		46.679	5.251	1059	FR
+killam	Killam		52.783	-111.852	1056	CA
+tierra larga campo nuevo	Tierra Larga (Campo Nuevo)		18.864	-98.948	1052	MX
+calzada larga	Calzada Larga		16.351	-93.315	1049	MX
+santa maria xadani	Santa María Xadani		15.949	-96.073	1042	MX
+quiers sur bezonde	Quiers-sur-Bézonde		47.996	2.441	1039	FR
+la union paso largo	La Unión Paso Largo		20.143	-96.999	1038	MX
+խոնախխրան	Shirak	Խոնախխրան	40.840	43.916	1038	AM
+killem	Killem		50.958	2.561	1031	FR
+stotzheim	Stotzheim		48.379	7.492	1014	FR
+llano largo	Llano Largo		7.909	-80.424	1013	PA
+pachna	Páchna		34.779	32.794	1008	CY
+pachavita	Pachavita		5.140	-73.397	959	CO
+stotzing	Stotzing		47.907	16.546	839	AT
+santa maria quiegolani	Santa María Quiegolani		16.277	-96.052	830	MX
+vidovec	Vidovec		46.283	16.241	769	HR
+san pedro martir quiechapa	San Pedro Mártir Quiechapa		16.415	-96.246	753	MX
+pachaconas	Pachaconas		-14.223	-73.016	723	PE
+tufo	Tufo		41.013	14.818	691	IT
+zławies wielka	Zławieś Wielka		53.096	18.329	682	PL
+monte vidon combatte	Monte Vidon Combatte		43.049	13.631	511	IT
+ubinas	Ubinas		-16.400	-70.867	498	PE
+morfovouni	Morfovoúni		39.352	21.750	485	GR
+eggern	Eggern		48.908	15.149	465	AT
+los naranjos	Los Naranjos		8.794	-82.446	452	PA
+casalvecchio siculo	Casalvecchio Siculo		37.959	15.324	423	IT
+isca sullo ionio	Isca sullo Ionio		38.601	16.520	386	IT
+pachia	Pachía		-17.897	-70.155	380	PE
+jaidhof	Jaidhof		48.533	15.483	376	AT
+nerito	Nerito		42.548	13.478	354	IT
+monte vidon corrado	Monte Vidon Corrado		43.121	13.489	352	IT
+perchau am sattel	Perchau am Sattel		47.100	14.450	294	AT
+mioglia	Mioglia		44.492	8.414	282	IT
+neila	Neila		42.060	-2.997	249	ES
+morfasso	Morfasso		44.723	9.702	200	IT
+oberhofen am irrsee	Oberhofen am Irrsee		47.950	13.300	193	AT
+cerro largo	Cerro Largo		7.839	-80.831	170	PA
+jabat	Jabat		7.750	168.975	112	MH
+neila de san miguel	Neila de San Miguel		40.424	-5.651	99	ES
+ledigos	Ledigos		42.355	-4.865	92	ES
+jabaloyas	Jabaloyas		40.240	-1.409	81	ES
+rialto	Rialto		44.227	8.261	66	IT
+tiurana	Tiurana		41.975	1.256	41	ES

@@ -1,0 +1,822 @@
+ATWN-SMALL	1	165
+rodrigues alves	Rodrigues Alves		-7.736	-72.651	14938	BR
+平桥	Pingqiao	平桥	29.374	107.338	14926	CN
+ma anshan	Ma’anshan		22.721	113.811	14924	CN
+sidhpura	Sidhpura		27.633	78.869	14815	IN
+san ramon	San Ramón		-11.124	-75.357	14708	PE
+मख	Makhu	मखु	31.103	74.996	14658	IN
+মখ	Makhu	মাখু	31.103	74.996	14658	IN
+ਮਖ	Makhu	ਮਖੂ	31.103	74.996	14658	IN
+sai wan	Sai Wan		22.281	114.126	14650	HK
+shirley	Shirley		51.378	-0.050	14296	GB
+al mayah	Al Māyah		32.802	12.879	14203	LY
+ocean grove	Ocean Grove		-38.258	144.519	14165	AU
+fourmies	Fourmies		50.015	4.048	14151	FR
+fort payne	Fort Payne		34.444	-85.720	14150	US
+indiana	Indiana		40.621	-79.153	14100	US
+高升镇	Gaosheng	高升镇	29.718	105.578	13995	CN
+kralapur	Krālapur		34.000	74.813	13889	IN
+hochstadt an der aisch	Höchstadt an der Aisch		49.706	10.813	13867	DE
+flores de goias	Flores de Goiás		-14.457	-47.040	13744	BR
+zivinice	Živinice		44.449	18.650	13641	BA
+qinting	Qinting		34.733	106.354	13478	CN
+чугуевка	Chuguyevka	Чугуевка	44.163	133.866	13354	RU
+несебар	Nesebar	Несебар	42.659	27.736	13347	BG
+несебр	Nesebar	Несебр	42.659	27.736	13347	BG
+несебър	Nesebar	Несебър	42.659	27.736	13347	BG
+несебыр	Nesebar	Несебыр	42.659	27.736	13347	BG
+tagtabazar	Tagtabazar		35.955	62.917	13312	TM
+нови пазар	Novi Pazar	Нови Пазар	43.350	27.200	13276	BG
+ovidiu	Ovidiu		44.258	28.561	13257	RO
+dingle	Dingle		53.379	-2.960	13246	GB
+meckenbeuren	Meckenbeuren		47.700	9.567	13183	DE
+treuchtlingen	Treuchtlingen		48.955	10.908	13141	DE
+goiatins	Goiatins		-7.710	-47.314	13095	BR
+ried im innkreis	Ried im Innkreis		48.211	13.489	12965	AT
+لنده	Landeh	لنده	30.982	50.421	12772	IR
+riedisheim	Riedisheim		47.748	7.367	12724	FR
+shirwal	Shirwal		18.151	73.978	12703	IN
+embhojeni	Embhojeni		-25.718	31.479	12589	ZA
+san rafael	San Rafael		6.294	-75.026	12578	CO
+neustadt an der aisch	Neustadt an der Aisch		49.580	10.611	12448	DE
+four corners	Four Corners		29.669	-95.658	12382	US
+часов яр	Chasiv Yar	Часов Яр	48.588	37.834	12250	UA
+ullo	Üllő		47.388	19.355	12185	HU
+rafina	Rafína		38.018	24.006	12168	GR
+бєломорськ	Belomorsk	Бєломорськ	64.530	34.763	12165	RU
+승지백암	Sŭngjibaegam	승지백암	41.243	128.799	11786	KP
+ocean pines	Ocean Pines		38.395	-75.156	11710	US
+luiz alves	Luiz Alves		-26.721	-48.933	11684	BR
+marly	Marly		50.346	3.550	11681	FR
+akseki	Akseki		37.049	31.790	11616	TR
+pampa del indio	Pampa del Indio		-26.050	-59.937	11588	AR
+ovidiopol	Ovidiopol		46.247	30.437	11572	UA
+herk de stad	Herk-de-Stad		50.940	5.166	11566	BE
+d iberville	D'Iberville		30.426	-88.891	11400	US
+shirud	Shīrūd		36.850	50.803	11377	IR
+sanrha	Sānrha		25.798	84.750	11362	IN
+ocean city	Ocean City		39.278	-74.575	11355	US
+belcesti	Belceşti		47.300	27.083	11335	RO
+goianapolis	Goianápolis		-16.511	-49.024	11224	BR
+corumba de goias	Corumbá de Goiás		-15.924	-48.809	11169	BR
+marly	Marly		49.064	6.154	10997	FR
+sturgis	Sturgis		41.799	-85.419	10896	US
+shirebrook	Shirebrook		53.203	-1.213	10885	GB
+mayapur	Māyāpur		22.417	88.117	10871	IN
+сулебкент	Mayrtup	Сулебкент	43.203	46.132	10778	RU
+san ramon	San Ramón		10.088	-84.470	10765	CR
+kraluv dvur	Králův Dvůr		49.950	14.034	10677	CZ
+oud heverlee	Oud-Heverlee		50.835	4.664	10533	BE
+las veredas	Las Veredas		23.150	-109.706	10478	MX
+melvindale	Melvindale		42.283	-83.175	10404	US
+saint brevin les pins	Saint-Brevin-les-Pins		47.247	-2.166	10396	FR
+riedlingen	Riedlingen		48.155	9.476	10394	DE
+slavyanka	Slavyanka		42.862	131.389	10375	RU
+udono	Udono		33.737	136.011	10321	JP
+alto paraiso de goias	Alto Paraíso de Goiás		-14.136	-47.522	10306	BR
+кратово	Kratovo	Кратово	42.079	22.182	10288	MK
+san roque	San Roque		-33.029	-68.597	10199	AR
+marlton	Marlton		39.891	-74.922	10133	US
+шерегеш	Sheregesh	Шерегеш	52.921	87.987	10114	RU
+clinton	Clinton		36.103	-84.132	10049	US
+قانا	Qâna	قانا	33.209	35.299	10000	LB
+bandar e shirinu	Bandar-e Shīrīnū		27.626	52.476	9976	IR
+нюрба	Nyurba	Нюрба	63.284	118.350	9972	RU
+fife	Fife		47.239	-122.357	9970	US
+صوفیان	Şūfīān	صوفیان	38.278	45.981	9963	IR
+indianola	Indianola		33.451	-90.655	9943	US
+soquel	Soquel		36.988	-121.957	9644	US
+san roque dau first	San Roque Dau First		14.977	120.577	9621	PH
+大堡	Dabao	大堡	33.471	105.577	9601	CN
+petrolina de goias	Petrolina de Goiás		-16.095	-49.338	9573	BR
+clinton	Clinton		35.516	-98.967	9565	US
+蒲莲	Pulian	蒲莲	31.301	109.560	9443	CN
+marlboro village	Marlboro Village		38.831	-76.770	9438	US
+papireddippatti	Pāpireddippatti		11.918	78.369	9369	IN
+sturovo	Štúrovo		47.795	18.718	9361	SK
+shira	Shira		54.494	89.970	9358	RU
+general alvear	General Alvear		-36.022	-60.014	9209	AR
+treuen	Treuen		50.542	12.303	9189	DE
+cachoeira dos indios	Cachoeira dos Índios		-6.927	-38.674	9151	BR
+kpote	Kpotè		4.871	-6.534	9122	CI
+marlton	Marlton		38.774	-76.790	9031	US
+atripalda	Atripalda		40.919	14.827	8974	IT
+sturgeon bay	Sturgeon Bay		44.834	-87.377	8956	US
+clinton	Clinton		38.369	-93.778	8899	US
+san rafael	San Rafael		10.018	-84.095	8887	CR
+san isidro buen suceso	San Isidro Buen Suceso		19.155	-98.105	8769	MX
+clinton	Clinton		34.998	-78.323	8767	US
+montes claros de goias	Montes Claros de Goiás		-16.008	-51.397	8756	BR
+dusti	Dŭstí		37.348	68.664	8700	TJ
+san raimundo	San Raimundo		14.765	-90.595	8689	GT
+ansheng	Ansheng		30.690	107.721	8675	CN
+treuenbrietzen	Treuenbrietzen		52.098	12.873	8675	DE
+clinton	Clinton		34.473	-81.881	8637	US
+alvesta	Alvesta		56.899	14.556	8627	SE
+gokul shirgaon	Gokul Shirgaon		16.643	74.274	8623	IN
+鹅池镇	Echi	鹅池镇	29.138	108.590	8581	CN
+mayanhe	Mayanhe		34.072	105.737	8497	CN
+indian harbour beach	Indian Harbour Beach		28.149	-80.588	8471	US
+shirud	Shirud		20.735	74.892	8455	IN
+лановцы	Lanivtsi	Лановцы	49.861	26.091	8434	UA
+троицко печерск	Troitsko-Pechorsk	Троицко-Печерск	62.719	56.172	8414	RU
+dingshan	Dingshan		28.709	106.588	8396	CN
+marlborough	Marlborough		51.420	-1.729	8395	GB
+keppapularu	Keppapularu		9.275	80.755	8361	LK
+ocean pointe	Ocean Pointe		21.311	-158.036	8361	US
+intendente alvear	Intendente Alvear		-35.235	-63.592	8295	AR
+adoru	Adoru		6.977	7.163	8203	NG
+sapli	Sapli		8.145	-2.986	8164	CI
+crozon	Crozon		48.246	-4.490	8123	FR
+francisco alves	Francisco Alves		-24.066	-53.848	8116	BR
+campo limpo de goias	Campo Limpo de Goiás		-16.293	-49.091	8081	BR
+nuapatna	Nuapatna		20.446	85.469	8057	IN
+shiranuka	Shiranuka		42.963	144.089	7972	JP
+le roeulx	Le Roeulx		50.504	4.112	7968	BE
+san rafael	San Rafael		-35.306	-71.519	7964	CL
+four corners	Four Corners		39.020	-77.013	7945	US
+terezopolis de goias	Terezópolis de Goias		-16.481	-49.092	7944	BR
+vere	Verê		-25.881	-52.908	7932	BR
+alvear	Alvear		-29.097	-56.550	7917	AR
+bom jardim de goias	Bom Jardim de Goiás		-16.210	-52.172	7826	BR
+marly	Marly		46.776	7.165	7653	CH
+shiravagilu	Shiravāgilu		12.549	74.988	7630	IN
+dinghaicun	Dinghaicun		26.280	119.790	7620	CN
+sausset les pins	Sausset-les-Pins		43.331	5.104	7619	FR
+maya	Maya		11.274	124.055	7572	PH
+mayakoffikro	Mayakoffikro		6.275	-6.996	7523	CI
+herkimer	Herkimer		43.026	-74.986	7519	US
+pinson	Pinson		33.689	-86.683	7438	US
+campo alegre de goias	Campo Alegre de Goiás		-17.633	-47.778	7422	BR
+kralovsky chlmec	Kráľovský Chlmec		48.423	21.979	7391	SK
+clinton	Clinton		42.417	-71.683	7389	US
+santo antonio de goias	Santo Antônio de Goiás		-16.484	-49.311	7386	BR
+sturry	Sturry		51.301	1.122	7386	GB
+boajibu	Boajibu		8.188	-11.340	7384	SL
+booda	Booda		6.361	-5.688	7351	CI
+dingalan	Dingalan		15.390	121.393	7315	PH
+slavkov u brna	Slavkov u Brna		49.153	16.876	7294	CZ
+oceano	Oceano		35.099	-120.612	7286	US
+the belcher s	The Belcher's		22.285	114.133	7265	HK
+toudu	Toudu		28.938	107.182	7255	CN
+san ramon	San Ramón		-34.292	-55.956	7133	UY
+anabta	‘Anabtā		32.308	35.117	7106	PS
+veresti	Vereşti		47.600	26.433	7089	RO
+santa ana maya	Santa Ana Maya		20.007	-101.021	7087	MX
+ocean city	Ocean City		38.337	-75.085	7055	US
+clinton	Clinton		40.154	-88.965	7048	US
+lakes of the four seasons	Lakes of the Four Seasons		41.410	-87.213	7033	US
+долгодеревенское	Dolgoderevenskoye	Долгодеревенское	55.350	61.342	6976	RU
+sturtevant	Sturtevant		42.698	-87.895	6960	US
+wiwili	Wiwilí		13.627	-85.825	6955	NI
+shiromoto	Shiromoto		31.241	130.789	6944	JP
+sturgeon falls	Sturgeon Falls		46.367	-79.916	6939	CA
+חורפיש	Ḥurfeish	חורפיש	33.018	35.348	6877	IL
+dingras	Dingras		18.103	120.697	6866	PH
+slave lake	Slave Lake		55.283	-114.769	6836	CA
+nova mayachka	Nova Mayachka		46.599	33.224	6811	UA
+кратово	Kratovo	Кратово	55.597	38.177	6799	RU
+monte alegre de goias	Monte Alegre de Goiás		-13.260	-46.888	6692	BR
+sturgis	Sturgis		44.410	-103.509	6688	US
+dust mohammad khan	Dūst Moḩammad Khān		31.145	61.792	6621	IR
+polch	Polch		50.300	7.313	6590	DE
+bom sucesso	Bom Sucesso		-23.710	-51.764	6581	BR
+mayabon	Mayabon		9.096	123.174	6521	PH
+san rafael	San Rafael		20.189	-96.867	6515	MX
+шереметьевскии	Sheremet’yevskiy	Шереметьевский	55.976	37.494	6500	RU
+mayakonda	Māyakonda		14.289	76.083	6445	IN
+raon l etape	Raon-l'Étape		48.404	6.839	6420	FR
+cocal dos alves	Cocal dos Alves		-3.601	-41.443	6386	BR
+sao francisco de goias	São Francisco de Goiás		-15.931	-49.261	6378	BR
+riedenberg	Riedenberg		48.737	9.214	6342	DE
+suce sur erdre	Sucé-sur-Erdre		47.333	-1.533	6335	FR
+mayantoc	Mayantoc		15.620	120.377	6250	PH
+indian river estates	Indian River Estates		27.364	-80.310	6220	US
+marles les mines	Marles-les-Mines		50.505	2.509	6198	FR
+sanri	Sānri		23.683	85.506	6186	IN
+dingle	Dingle		10.999	122.671	6172	PH
+indianopolis	Indianópolis		-19.039	-47.917	6171	BR
+slavicin	Slavičín		49.088	17.873	6168	CZ
+santa barbara de goias	Santa Bárbara de Goiás		-16.578	-49.698	6149	BR
+indiantown	Indiantown		27.027	-80.486	6083	US
+mayar	Māyar		29.105	75.864	6039	IN
+marly la ville	Marly-la-Ville		49.082	2.503	6034	FR
+bietigheim	Bietigheim		48.909	8.252	6026	DE
+vereda	Vereda		-17.223	-40.085	6003	BR
+shirgaon	Shirgaon		19.696	72.715	5971	IN
+port clinton	Port Clinton		41.512	-82.938	5957	US
+mayaky	Mayaky		46.413	30.267	5937	UA
+atri	Atri		42.576	13.989	5854	IT
+shirochanka	Shirochanka		46.656	38.337	5853	RU
+simsbury center	Simsbury Center		41.881	-72.811	5836	US
+كانی چوار	Chavār	كانی چَوار	33.695	46.298	5831	IR
+horni slavkov	Horní Slavkov		50.139	12.808	5818	CZ
+adorf	Adorf		50.320	12.260	5806	DE
+the village of indian hill	The Village of Indian Hill		39.179	-84.335	5798	US
+oceanport	Oceanport		40.318	-74.015	5739	US
+pavlodol skaya	Pavlodol’skaya		43.719	44.478	5731	RU
+ocean shores	Ocean Shores		46.974	-124.156	5699	US
+belle fourche	Belle Fourche		44.671	-103.852	5696	US
+riedenburg	Riedenburg		48.964	11.689	5689	DE
+bazel	Bazel		51.147	4.301	5687	BE
+marlin	Marlin		31.306	-96.898	5682	US
+four marks	Four Marks		51.107	-1.049	5674	GB
+indian hills	Indian Hills		39.086	-119.784	5627	US
+marlow heights	Marlow Heights		38.833	-76.952	5618	US
+долгоруково	Dolgorukovo	Долгоруково	52.323	38.354	5599	RU
+issum	Issum		51.533	6.433	5590	DE
+chak sixty eight four right	Chak Sixty-eight-Four Right		30.752	73.203	5589	PK
+san roque	San Roque		6.485	-75.020	5576	CO
+crozet	Crozet		38.070	-78.701	5565	US
+san roque	San Roque		20.599	-101.341	5563	MX
+ocean city	Ocean City		30.441	-86.614	5550	US
+chak fifty six four right	Chak Fifty-six -Four Right		30.740	73.093	5480	PK
+datas	Datas		-18.446	-43.656	5465	BR
+san rafael del norte	San Rafael del Norte		13.212	-86.111	5458	NI
+gronau	Gronau		52.085	9.777	5444	DE
+chak one hundred four nine left	Chak One Hundred Four -Nine Left		30.595	73.030	5429	PK
+ajab shir military garrison	Ajab Shir Military Garrison		37.491	45.926	5423	IR
+meckesheim	Meckesheim		49.322	8.819	5409	DE
+sao jose do goiabal	São José do Goiabal		-19.929	-42.705	5396	BR
+dingwall	Dingwall		57.595	-4.427	5360	GB
+亭江	Tingjiang	亭江	26.074	119.506	5320	CN
+riedering	Riedering		47.839	12.208	5315	DE
+indian wells	Indian Wells		33.718	-116.343	5289	US
+san rafael del yuma	San Rafael del Yuma		18.430	-68.674	5285	DO
+shiriya	Shiriya		12.633	74.931	5277	IN
+besnate	Besnate		45.699	8.767	5272	IT
+slavsk	Slavsk		55.042	21.677	5248	RU
+печенежин	Pechenizhyn	Печенежин	48.517	24.883	5240	UA
+печеніжин	Pechenizhyn	Печеніжин	48.517	24.883	5240	UA
+dingden	Dingden		51.770	6.613	5220	DE
+ibertioga	Ibertioga		-21.430	-43.963	5198	BR
+veredinha	Veredinha		-17.399	-42.736	5181	BR
+ocean shores	Ocean Shores		-28.509	153.538	5145	AU
+печенеги	Pechenihy	Печенеги	49.869	36.939	5112	UA
+печеніги	Pechenihy	Печеніги	49.869	36.939	5112	UA
+坪定	Pingding	坪定	33.825	104.311	5091	CN
+indiana	Indiana		-22.174	-51.252	5090	BR
+сулея	Mezhevoy	Сулея	55.171	58.781	5053	RU
+بني زيد الشرقية	Banī Zayd ash Shārqīyah	بني زيد الشرقية	32.049	35.166	5015	PS
+sturlic	Šturlić		45.064	15.778	5014	BA
+clinceni	Clinceni		44.373	25.955	4995	RO
+kdyne	Kdyně		49.391	13.040	4985	CZ
+goiandira	Goiandira		-18.132	-48.085	4973	BR
+ocean bluff brant rock	Ocean Bluff-Brant Rock		42.102	-70.657	4970	US
+agua fria de goias	Água Fria de Goiás		-14.979	-47.782	4954	BR
+вышнее долгое	Vyshneye Dolgoye	Вышнее Долгое	52.063	37.405	4953	RU
+santa fe de goias	Santa Fé de Goiás		-15.769	-51.106	4951	BR
+san roque	San Roque		15.009	120.938	4930	PH
+vereya	Vereya		55.345	36.172	4916	RU
+alveringem	Alveringem		51.012	2.711	4910	BE
+la hestre	La Hestre		50.476	4.247	4890	BE
+shiremoor	Shiremoor		55.035	-1.510	4889	GB
+marlow	Marlow		54.154	12.573	4881	DE
+dingelstadt	Dingelstädt		51.315	10.317	4878	DE
+fourchambault	Fourchambault		47.017	3.083	4874	FR
+firmino alves	Firmino Alves		-14.985	-39.924	4873	BR
+goianorte	Goianorte		-8.776	-48.932	4840	BR
+clinton	Clinton		39.657	-87.398	4811	US
+slavyanovo	Slavyanovo		43.467	24.867	4793	BG
+chak one hundred four seven right	Chak One Hundred Four Seven Right		30.619	72.824	4765	PK
+كوزه كنان	Kūzeh Kanān	كوزِه كَنان	38.191	45.580	4730	IR
+plopii slavitesti	Plopii Slăviţeştí		43.967	24.683	4716	RO
+chyrvonaya slabada	Chyrvonaya Slabada		52.852	27.170	4700	BY
+нижни сиргози	Nyzhni Sirohozy	Нижни Сиргози	46.846	34.375	4700	UA
+te aroha	Te Aroha		-37.528	175.710	4700	NZ
+san roque	San Roque		13.284	123.742	4698	PH
+anse aux pins	Anse aux Pins		-4.686	55.522	4685	SC
+sint lambrechts herk	Sint-Lambrechts-Herk		50.899	5.308	4676	BE
+yrghyz	Yrghyz		48.620	61.261	4673	KZ
+bom sucesso	Bom Sucesso		-6.445	-37.929	4661	BR
+gornje zivinice	Gornje Živinice		44.429	18.617	4661	BA
+indipur	Indipur		20.661	85.525	4656	IN
+厚坪	Houping	厚坪	31.740	108.937	4645	CN
+le port marly	Le Port-Marly		48.890	2.111	4640	FR
+dinganen	Dinganen		7.328	124.378	4623	PH
+marlow	Marlow		34.648	-97.958	4594	US
+marlieria	Marliéria		-19.712	-42.732	4592	BR
+поназырево	Ponazyrevo	Поназырево	58.358	46.316	4568	RU
+pervoye maya	Pervoye Maya		50.891	39.593	4512	RU
+clintonville	Clintonville		44.621	-88.762	4455	US
+indianopolis	Indianópolis		-23.476	-52.696	4448	BR
+东泥沽	Dongnigu	东泥沽	39.017	117.444	4447	CN
+hawaiian ocean view	Hawaiian Ocean View		19.069	-155.765	4437	US
+المزرعة الشرقية	Al Mazra‘ah ash Sharqīyah	المزرعة الشرقية	32.000	35.282	4435	PS
+fourqueux	Fourqueux		48.887	2.064	4433	FR
+riederich	Riederich		48.560	9.269	4395	DE
+san ramon	San Ramón		-13.266	-64.615	4389	BO
+iberia	Iberia		-11.406	-69.493	4386	PE
+san rafael ixtapalucan	San Rafael Ixtapalucan		19.292	-98.558	4379	MX
+west ocean city	West Ocean City		38.331	-75.107	4375	US
+bubq	Bubq		41.474	19.652	4374	AL
+indian mountain lake	Indian Mountain Lake		41.003	-75.508	4372	US
+san rocco	San Rocco		43.823	10.861	4353	IT
+ठयग	Theog	ठियोग	31.122	77.358	4353	IN
+san rafael pie de la cuesta	San Rafael Pie de la Cuesta		14.931	-91.914	4320	GT
+le roy	Le Roy		42.978	-77.984	4288	US
+terrasse des pins	Terrasse-des-Pins		45.864	-74.066	4268	CA
+اشیک اغاسی	Ḩavīq	اشیک آغاسی	38.148	48.891	4261	IR
+la herradura	La Herradura		36.735	-3.738	4248	ES
+sint pieters voeren	Sint-Pieters-Voeren		50.739	5.822	4235	BE
+aston clinton	Aston Clinton		51.800	-0.725	4216	GB
+groningen	Gröningen		51.937	11.216	4166	DE
+باقة الشرقية	Bāqah ash Sharqīyah	باقة الشرقية	32.410	35.071	4165	PS
+indian river shores	Indian River Shores		27.717	-80.384	4156	US
+fouras	Fouras		45.988	-1.093	4127	FR
+melville	Melville		50.917	-102.801	4127	CA
+برطعة الشرقية	Barţa‘ah ash Sharqīyah	برطعة الشرقية	32.473	35.094	4126	PS
+indian rocks beach	Indian Rocks Beach		27.875	-82.851	4113	US
+kraliky	Králíky		50.084	16.761	4097	CZ
+maloye verevo	Maloye Verevo		59.614	30.173	4088	RU
+guarani de goias	Guarani de Goiás		-13.936	-46.480	4085	BR
+le rove	Le Rove		43.370	5.251	4084	FR
+is sur tille	Is-sur-Tille		47.527	5.106	4082	FR
+ouro verde de goias	Ouro Verde de Goiás		-16.220	-49.193	4057	BR
+san ramon	San Ramon		17.413	120.708	4054	PH
+goiana	Goianá		-21.537	-43.202	4053	BR
+indiapora	Indiaporã		-19.980	-50.290	4035	BR
+taquaral de goias	Taquaral de Goiás		-16.054	-49.603	4026	BR
+печерск	Pechersk	Печерск	54.854	32.032	4000	RU
+war ba lauk thauk	War Ba Lauk Thauk		16.517	96.171	3968	MM
+village shires	Village Shires		40.203	-74.970	3949	US
+shirahama	Shirahama		24.361	123.748	3942	JP
+herkenbosch	Herkenbosch		51.153	6.064	3935	NL
+dusty place	Dusty Place		19.379	-81.395	3920	KY
+cuges les pins	Cuges-les-Pins		43.276	5.700	3919	FR
+vereya	Vereya		55.615	38.039	3900	RU
+mulfingen	Mulfingen		49.340	9.801	3874	DE
+indian head	Indian Head		38.600	-77.156	3857	US
+san rafael	San Rafael		13.217	123.600	3846	PH
+cazouls les beziers	Cazouls-lès-Béziers		43.392	3.101	3837	FR
+warboys	Warboys		52.404	-0.079	3825	GB
+indian head park	Indian Head Park		41.770	-87.902	3824	US
+san remigio	San Remigio		11.081	123.938	3806	PH
+presidente alves	Presidente Alves		-22.100	-49.438	3804	BR
+san rafael	San Rafael		14.128	121.415	3792	PH
+tibshelf	Tibshelf		53.144	-1.341	3787	GB
+campestre de goias	Campestre de Goiás		-16.762	-49.694	3755	BR
+melverode	Melverode		52.230	10.525	3748	DE
+北山	Beishancun	北山	26.437	119.634	3720	CN
+zivinice	Živinice		44.548	17.374	3718	BA
+dingli	Dingli		35.861	14.382	3711	MT
+verenchanka	Verenchanka		48.546	25.741	3701	UA
+slavgorodskoye	Slavgorodskoye		53.021	78.644	3683	RU
+marlboro meadows	Marlboro Meadows		38.836	-76.715	3672	US
+marlboro	Marlboro		41.606	-73.972	3669	US
+dorum	Dorum		53.688	8.567	3658	DE
+san rafael	San Rafael		10.064	-84.474	3624	CR
+villeneuve les beziers	Villeneuve-lès-Béziers		43.315	3.280	3607	FR
+kozachi laheri	Kozachi Laheri		46.705	32.982	3587	UA
+le roy	Le Roy		40.352	-88.764	3582	US
+le rouret	Le Rouret		43.679	7.015	3575	FR
+калга	Kalga	Калга	50.925	118.899	3573	RU
+marlenheim	Marlenheim		48.621	7.491	3559	FR
+bom sucesso de itarare	Bom Sucesso de Itararé		-24.319	-49.144	3555	BR
+slavske	Slavske		48.845	23.446	3537	UA
+alvechurch	Alvechurch		52.352	-1.965	3534	GB
+butka	Butka		56.718	63.787	3510	RU
+бутка	Butka	Бутка	56.718	63.787	3510	RU
+mayachnyy	Mayachnyy		52.684	55.685	3506	RU
+groß gronau	Groß Grönau		53.800	10.754	3502	DE
+sturminster newton	Sturminster Newton		50.927	-2.305	3501	GB
+indianola	Indianola		47.747	-122.526	3500	US
+san rafael	San Rafael		11.178	122.827	3492	PH
+gameleira de goias	Gameleira de Goiás		-16.487	-48.646	3456	BR
+kralovice	Kralovice		49.982	13.487	3450	CZ
+shirland	Shirland		53.122	-1.405	3447	GB
+warburton	Warburton		-26.229	30.476	3411	ZA
+nans les pins	Nans-les-Pins		43.371	5.782	3409	FR
+dingleydale a	Dingleydale A		-24.701	31.117	3401	ZA
+грахово	Grakhovo	Грахово	56.050	51.968	3400	RU
+san ramon	San Ramon		13.722	123.540	3382	PH
+mareil marly	Mareil-Marly		48.882	2.074	3381	FR
+meckenheim	Meckenheim		49.404	8.239	3376	DE
+clinton	Clinton		41.279	-72.528	3368	US
+тишковка	Tyshkivka	Тишковка	48.496	30.942	3368	UA
+тишківка	Tyshkivka	Тишківка	48.496	30.942	3368	UA
+data kakus	Data Kakus		2.655	113.622	3350	MY
+ocean grove	Ocean Grove		40.212	-74.007	3342	US
+india hook	India Hook		35.007	-81.022	3328	US
+گاو خانه	Gāv Khāneh	گاو خانه	34.146	49.724	3296	IR
+santa tereza de goias	Santa Tereza de Goiás		-13.718	-49.016	3293	BR
+paynesville	Paynesville		-37.919	147.719	3285	AU
+shiramin	Shīrāmīn		37.640	45.869	3282	IR
+mayapan	Mayapan		20.468	-89.214	3263	MX
+とままえ	Tomamae	とままえ	44.305	141.654	3261	JP
+トママエ	Tomamae	トママエ	44.305	141.654	3261	JP
+خوزی	Khūzī	خوزی	27.448	52.973	3245	IR
+veretz	Véretz		47.357	0.806	3227	FR
+ma yan chaung	Ma Yan Chaung		17.405	96.214	3217	MM
+groningen	Groningen		5.800	-55.467	3216	SR
+rieden an der kotz	Rieden an der Kötz		48.385	10.257	3213	DE
+bom sucesso do sul	Bom Sucesso do Sul		-26.075	-52.834	3202	BR
+nyoroninge	Nyoroningé		9.982	-5.221	3195	CI
+clinton corners	Clinton Corners		41.830	-73.762	3168	US
+waischenfeld	Waischenfeld		49.846	11.348	3167	DE
+urdari	Urdari		44.800	23.300	3162	RO
+nalsian norte	Nalsian Norte		15.845	120.451	3157	PH
+four corners	Four Corners		45.660	-111.185	3146	US
+palestina de goias	Palestina de Goiás		-16.733	-51.532	3132	BR
+urda	Urda		39.412	-3.715	3123	ES
+clinton	Clinton		43.617	-81.533	3113	CA
+rzyki	Rzyki		49.811	19.396	3105	PL
+momotombo	Momotombo		12.405	-86.615	3103	NI
+dorf mecklenburg	Dorf Mecklenburg		53.843	11.463	3088	DE
+indiantown	Indiantown		45.275	-66.078	3078	CA
+দরব	Dariba	দারিবা	24.949	74.134	3076	IN
+pratantico indicatore	Pratantico-Indicatore		43.481	11.805	3067	IT
+ust maya	Ust-Maya		60.416	134.544	3062	RU
+bourron marlotte	Bourron-Marlotte		48.341	2.700	3061	FR
+colonia vista bella lomas del peaje	Colonia Vista Bella (Lomas del Peaje)		19.491	-101.594	3040	MX
+san rafael	San Rafael		13.094	122.960	3036	PH
+voerendaal	Voerendaal		50.883	5.930	3035	NL
+nio	Nío		25.625	-108.400	3032	MX
+indian heights	Indian Heights		40.427	-86.126	3011	US
+nova iguacu de goias	Nova Iguaçu de Goiás		-14.288	-49.388	3010	BR
+santa cruz de goias	Santa Cruz de Goiás		-17.316	-48.482	3002	BR
+modderfontein	Modderfontein		-26.089	28.165	3000	ZA
+ried	Ried		48.477	11.261	2987	DE
+rieden	Rieden		49.324	11.942	2983	DE
+indian hills	Indian Hills		38.273	-85.663	2959	US
+ipiranga de goias	Ipiranga de Goiás		-15.173	-49.672	2919	BR
+mestec kralove	Městec Králové		50.207	15.298	2913	CZ
+rodersheim gronau	Rödersheim-Gronau		49.430	8.261	2903	DE
+belchertown	Belchertown		42.277	-72.401	2899	US
+straßlach dingharting	Straßlach-Dingharting		48.005	11.514	2899	DE
+mayanalan	Mayanalán		18.172	-99.433	2898	MX
+sainte bazeille	Sainte-Bazeille		44.531	0.094	2885	FR
+san rocco al porto	San Rocco al Porto		45.082	9.697	2883	IT
+indialantic	Indialantic		28.089	-80.566	2837	US
+rio dos indios	Rio dos Índios		-27.300	-52.841	2835	BR
+goiabeira	Goiabeira		-18.982	-41.222	2830	BR
+san ramon	San Ramón		12.923	-85.839	2827	NI
+dorudgah	Dorūdgāh		29.335	51.112	2820	IR
+santa rosa de goias	Santa Rosa de Goiás		-16.085	-49.494	2820	BR
+san raffaele cimena	San Raffaele Cimena		45.147	7.849	2815	IT
+ocean grove	Ocean Grove		41.729	-71.209	2811	US
+san roque	San Roque		11.050	125.017	2811	PH
+belcista	Belčišta		41.303	20.830	2804	MK
+murviel les beziers	Murviel-lès-Béziers		43.433	3.133	2796	FR
+fourques	Fourques		43.694	4.609	2791	FR
+печенга	Pechenga	Печенга	69.526	31.170	2791	RU
+nedoboyvtsi	Nedoboyvtsi		48.432	26.367	2789	UA
+san rafael	San Rafael		14.899	120.694	2777	PH
+полігон	Polihon	Полігон	46.978	32.129	2750	UA
+buriti de goias	Buriti de Goiás		-16.181	-50.431	2732	BR
+guinayangan fourth district of quezon	Guinayangan, Fourth District of Quezon		13.900	122.448	2732	PH
+saint etienne de tulmont	Saint-Etienne-de-Tulmont		44.050	1.467	2731	FR
+san rafael	San Rafael		12.890	123.682	2720	PH
+eymet	Eymet		44.667	0.399	2718	FR
+riede	Riede		52.967	8.950	2716	DE
+slavonice	Slavonice		48.998	15.352	2706	CZ
+teresina de goias	Teresina de Goiás		-13.777	-47.263	2701	BR
+san rafael tenanyecac	San Rafael Tenanyecac		19.248	-98.371	2699	MX
+clinton	Clinton		40.637	-74.910	2657	US
+alveston	Alveston		51.588	-2.531	2656	GB
+bezimenne	Bezimenne		47.107	37.940	2638	UA
+dingouin	Dingouin		7.663	-7.606	2630	CI
+ulloa	Ulloa		4.703	-75.738	2621	CO
+pinsaguel	Pinsaguel		43.510	1.388	2609	FR
+indian hills	Indian Hills		26.213	-97.916	2591	US
+datagon	Datagon		9.446	123.089	2584	PH
+sucevita	Suceviţa		47.783	25.717	2584	RO
+san roque	San Roque		10.092	124.323	2580	PH
+san rafael las flores	San Rafael Las Flores		14.476	-90.179	2572	GT
+luuk datan	Luuk Datan		4.812	119.845	2567	PH
+marle	Marle		49.740	3.771	2561	FR
+clinton	Clinton		35.591	-92.460	2538	US
+mayapusi	Mayapusi		9.624	123.019	2538	PH
+saint nazaire les eymes	Saint-Nazaire-les-Eymes		45.249	5.853	2531	FR
+indian springs village	Indian Springs Village		33.355	-86.754	2523	US
+пески радьковские	Pisky-Radkivski	Пески-Радьковские	49.267	37.607	2507	UA
+піски радьківські	Pisky-Radkivski	Піски-Радьківські	49.267	37.607	2507	UA
+san ricardo	San Ricardo		15.596	120.973	2501	PH
+malri	Mālri		31.166	75.466	2469	IN
+morro agudo de goias	Morro Agudo de Goiás		-15.321	-50.057	2456	BR
+alveslohe	Alveslohe		53.790	9.915	2449	DE
+west simsbury	West Simsbury		41.873	-72.858	2447	US
+اللبن الشرقية	Al Lubban ash Sharqīyah	اللبن الشرقية	32.070	35.240	2439	PS
+thezan les beziers	Thézan-lès-Béziers		43.422	3.169	2439	FR
+bertsch oceanview	Bertsch-Oceanview		41.752	-124.159	2436	US
+paynesville	Paynesville		45.381	-94.712	2433	US
+dingtoucun	Dingtoucun		26.840	119.661	2430	CN
+dust e iran	Dūst-e Īrān		29.785	51.784	2424	IR
+kraljevica	Kraljevica		45.274	14.568	2415	HR
+indian springs	Indian Springs		33.243	-83.921	2413	US
+doruchow	Doruchów		51.417	18.077	2400	PL
+zau de campie	Zau de Câmpie		46.614	24.131	2393	RO
+gronsveld	Gronsveld		50.811	5.731	2380	NL
+san rafael	San Rafael		25.029	-100.554	2379	MX
+kage	Kåge		64.836	20.985	2376	SE
+shiringushi	Shiringushi		53.849	42.768	2369	RU
+pinseque	Pinseque		41.737	-1.100	2367	ES
+mayakovski	Mayakovski		40.244	44.634	2341	AM
+pilar de goias	Pilar de Goiás		-14.764	-49.578	2328	BR
+belciugatele	Belciugatele		44.483	26.433	2322	RO
+bood	Bood		9.745	123.828	2320	PH
+mayana	Mayana		9.756	124.352	2305	PH
+oy	Oy		61.541	129.175	2302	RU
+malyi mayak	Malyi Mayak		44.614	34.365	2298	UA
+datangzhuang	Datangzhuang		39.399	117.434	2294	CN
+kralova pri senci	Kráľová pri Senci		48.196	17.450	2279	SK
+clinton	Clinton		42.072	-83.972	2272	US
+izvoarele sucevei	Izvoarele Sucevei		47.750	25.183	2262	RO
+խաչափարախ	Khachpar	Խաչափարախ	40.125	44.406	2262	AM
+sturbridge	Sturbridge		42.108	-72.079	2253	US
+indian springs	Indian Springs		34.958	-85.164	2241	US
+deschambault grondines	Deschambault-Grondines		46.648	-71.927	2235	CA
+san rafael caleria	San Rafael Calería		18.940	-96.944	2233	MX
+sturefors	Sturefors		58.333	15.733	2228	SE
+four seasons	Four Seasons		38.198	-92.711	2217	US
+san roque	San Roque		12.739	124.084	2213	PH
+besne	Besné		47.397	-2.091	2212	FR
+pervoye maya	Pervoye Maya		56.416	43.652	2210	RU
+la herradura	La Herradura		23.028	-101.745	2199	MX
+san roman village	San Roman Village		16.653	-88.474	2195	BZ
+san roque	San Roque		15.261	120.652	2195	PH
+indiavai	Indiavaí		-15.494	-58.573	2194	BR
+marlborough	Marlborough		38.570	-90.337	2191	US
+lahe	Lahe		52.420	9.824	2189	DE
+bezirgan	Bezirgân		36.275	29.460	2180	TR
+slavhorod	Slavhorod		48.100	35.517	2178	UA
+pervoye maya	Pervoye Maya		56.164	44.720	2173	RU
+san rafael	San Rafael		27.489	-107.890	2160	MX
+suceveni	Suceveni		46.012	28.018	2160	RO
+san roque	San Roque		10.604	123.744	2154	PH
+san ramon	San Ramon		13.618	123.038	2149	PH
+san remigio	San Remigio		6.923	125.776	2147	PH
+shirakamut	Shirakamut		40.853	44.164	2142	AM
+clinton	Clinton		42.558	-88.865	2140	US
+fife heights	Fife Heights		47.259	-122.346	2137	US
+slavkov	Slavkov		49.922	17.836	2131	CZ
+san rafael	San Rafael		7.764	126.456	2126	PH
+محجن اباد	Bahmanābād	محجن آباد	30.339	52.190	2112	IR
+nedozery brezany	Nedožery-Brezany		48.824	18.645	2112	SK
+bazeilles	Bazeilles		49.676	4.978	2108	FR
+xinkaikou	Xinkaikou		39.679	117.190	2101	CN
+dingelsdorf	Dingelsdorf		47.739	9.156	2098	DE
+shirvaneh	Shīrvāneh		34.795	46.964	2092	IR
+бєлоостров	Beloostrov	Бєлоостров	60.151	30.002	2080	RU
+belcourt	Belcourt		48.839	-99.745	2078	US
+ныда	Nyda	Ныда	66.625	72.923	2078	RU
+shir mahalleh	Shīr Maḩalleh		36.630	52.499	2073	IR
+dingle	Dingle		52.141	-10.269	2050	IE
+four oaks	Four Oaks		35.445	-78.427	2050	US
+grone	Grône		46.253	7.459	2039	CH
+ocean view	Ocean View		38.545	-75.089	2035	US
+rieder	Rieder		51.733	11.167	2026	DE
+protasio alves	Protásio Alves		-28.757	-51.473	2025	BR
+ribeirao dos indios	Ribeirão dos Índios		-21.838	-51.602	2025	BR
+maya balam	Maya Balam		18.939	-88.400	2018	MX
+verendin	Verendin		45.078	22.239	2016	RO
+kraljevec kupinecki	Kraljevec Kupinečki		45.683	15.850	2015	HR
+ocean gate	Ocean Gate		39.927	-74.134	2010	US
+san rafael tepatlaxco	San Rafael Tepatlaxco		19.298	-98.120	2003	MX
+fournes en weppes	Fournes-en-Weppes		50.585	2.888	1997	FR
+shiraz	Shīrāz		37.434	45.910	1995	IR
+san roman	San Román		42.869	-7.063	1987	ES
+dingbe	Dingbé		7.071	-3.957	1974	CI
+седкыркещ	Sedkyrkeshch	Седкыркещ	61.724	50.952	1973	RU
+vereya	Vereya		55.774	39.098	1973	RU
+momo	Momo		45.574	8.554	1971	IT
+khosrow shirin	Khosrow Shīrīn		30.900	52.005	1969	IR
+indian river	Indian River		45.413	-84.613	1959	US
+marlengo	Marlengo		46.653	11.145	1942	IT
+san rafael	San Rafael		20.753	-100.286	1914	MX
+sturgis	Sturgis		37.547	-87.984	1912	US
+ocean ridge	Ocean Ridge		26.527	-80.048	1904	US
+ma yan	Ma Yan		16.463	96.004	1893	MM
+clinton	Clinton		43.048	-75.379	1891	US
+san raymundo jalpan	San Raymundo Jalpan		16.971	-96.756	1882	MX
+horna kralova	Horná Kráľová		48.245	17.913	1879	SK
+slavniy	Slavniy		53.547	36.474	1870	RU
+san roque de montes	San Roque de Montes		21.010	-101.811	1841	MX
+marldon	Marldon		50.455	-3.597	1838	GB
+goli maya	Goli-Maya		8.095	-5.457	1836	CI
+sturno	Sturno		41.022	15.112	1834	IT
+akoye ndenou	Akoye Ndénou		7.238	-5.071	1831	CI
+kralova nad vahom	Kráľová nad Váhom		48.169	17.842	1824	SK
+shirokovskiy	Shirokovskiy		58.841	57.785	1823	RU
+notre dame des pins	Notre-Dame-des-Pins		46.188	-70.709	1812	CA
+marlette	Marlette		43.327	-83.080	1801	US
+lipinki łuzyckie	Lipinki Łużyckie		51.640	14.999	1800	PL
+pinsolodougou	Pinsolodougou		8.439	-4.577	1792	CI
+اسنجان	Asenjān	اسنجان	37.953	46.231	1745	IR
+indios	Indios		17.994	-66.819	1739	PR
+nedoharky	Nedoharky		49.170	33.264	1738	UA
+sturgeon	Sturgeon		40.385	-80.211	1710	US
+veresayevo	Veresayevo		45.306	33.500	1708	UA
+kralice na hane	Kralice na Hané		49.463	17.180	1707	CZ
+pinsdorf	Pinsdorf		47.930	13.771	1683	AT
+saint jacut les pins	Saint-Jacut-les-Pins		47.685	-2.215	1677	FR
+ein vered	Ein Vered		32.267	34.933	1673	IL
+riedlingsdorf	Riedlingsdorf		47.350	16.133	1664	AT
+makwata	Makwata		-23.283	27.300	1660	BW
+indian head	Indian Head		50.533	-103.668	1642	CA
+γουρνες	Goúrnes	Γούρνες	35.326	25.277	1628	GR
+γουρνες πεδιαδας	Goúrnes	Γούρνες Πεδιάδας	35.326	25.277	1628	GR
+γουρνες πεδιαδος	Goúrnes	Γούρνες Πεδιάδος	35.326	25.277	1628	GR
+slaveni	Slăveni		44.086	24.528	1620	RO
+beziaka	Béziaka		7.456	-6.140	1619	CI
+brette les pins	Brette-les-Pins		47.912	0.336	1618	FR
+marloffstein	Marloffstein		49.618	11.063	1612	DE
+ovid	Ovid		43.006	-84.372	1612	US
+bazemont	Bazemont		48.927	1.867	1610	FR
+doruneh	Dorūneh		35.178	57.415	1603	IR
+gronowo elblaskie	Gronowo Elbląskie		54.086	19.306	1600	PL
+papineauville	Papineauville		45.617	-75.016	1600	CA
+alverna	Alverna		51.804	5.760	1595	NL
+shiremanstown	Shiremanstown		40.223	-76.954	1580	US
+alveley	Alveley		52.457	-2.354	1578	GB
+clinton	Clinton		30.866	-91.016	1577	US
+mata de indio	Mata de Indio		19.231	-96.841	1576	MX
+riedholz	Riedholz		47.232	7.568	1576	CH
+تل اخری	Bāghān	تل آخری	28.210	51.882	1574	IR
+ocean park	Ocean Park		46.492	-124.052	1573	US
+shirvaneh deh	Shīrvāneh Deh		37.729	46.908	1573	IR
+ried im traunkreis	Ried im Traunkreis		48.026	14.075	1540	AT
+belcodene	Belcodène		43.426	5.589	1533	FR
+belchite	Belchite		41.306	-0.754	1528	ES
+san rafael petzal	San Rafael Petzal		15.405	-91.665	1525	GT
+san roque	San Roque		15.787	-96.463	1525	MX
+slava rusa	Slava Rusă		44.850	28.606	1524	RO
+new marlborough	New Marlborough		42.123	-73.229	1520	US
+shirokiy	Shirokiy		49.757	129.517	1519	RU
+kagerod	Kågeröd		56.000	13.088	1516	SE
+le roux	Le Roux		50.389	4.624	1510	BE
+النزلة الشرقية	An Nazlah ash Sharqīyah	النزلة الشرقية	32.411	35.109	1500	PS
+little marlow	Little Marlow		51.584	-0.740	1500	GB
+shirokoye	Shirokoye		45.200	34.051	1491	UA
+sturminster marshall	Sturminster Marshall		50.800	-2.076	1490	GB
+sant albano stura	Sant'Albano Stura		44.508	7.723	1480	IT
+marles en brie	Marles-en-Brie		48.728	2.880	1476	FR
+polcenigo	Polcenigo		46.038	12.503	1474	IT
+indian shores	Indian Shores		27.863	-82.848	1470	US
+san rafael rio seco	San Rafael Río Seco		18.876	-96.881	1468	MX
+adzaneta	Adzaneta		40.216	-0.170	1462	ES
+marlhes	Marlhes		45.283	4.396	1462	FR
+clintondale	Clintondale		41.695	-74.051	1452	US
+dinge	Dingé		48.357	-1.716	1452	FR
+dingleydale b	Dingleydale B		-24.677	31.136	1444	ZA
+shirley	Shirley		42.544	-71.650	1441	US
+ried	Ried		46.930	11.524	1440	IT
+four crosses	Four Crosses		52.759	-3.081	1438	GB
+fourouna	Fourouna		8.134	-6.624	1436	CI
+san romano in garfagnana	San Romano in Garfagnana		44.169	10.347	1432	IT
+general alvear	General Alvear		-27.426	-55.169	1431	AR
+dingbi	Dingbi		8.104	-3.037	1420	CI
+clinton	Clinton		44.638	-69.503	1419	US
+עין ראפה	‘Ein Rāfa	עין ראפה	31.790	35.115	1417	IL
+four lanes	Four Lanes		50.202	-5.240	1416	GB
+lerouville	Lérouville		48.793	5.541	1408	FR
+donji kraljevec	Donji Kraljevec		46.367	16.649	1407	HR
+cachoeira de goias	Cachoeira de Goiás		-16.668	-50.647	1405	BR
+verea	Verea		42.107	-8.001	1403	ES
+łapsze nizne	Łapsze Niżne		49.398	20.243	1403	PL
+shiravand	Shīrāvand		33.760	47.089	1391	IR
+san roque de torres	San Roque de Torres		20.971	-101.853	1390	MX
+נוה ימין	Neve Yamin	נוה ימין	32.172	34.940	1377	IL
+ried im oberinntal	Ried im Oberinntal		47.050	10.650	1365	AT
+ciomagesti	Ciomăgeşti		44.833	24.450	1362	RO
+treuddyn	Treuddyn		53.115	-3.120	1360	GB
+fertilizer corporation of india township	Fertilizer Corporation of India Township		20.907	85.172	1359	IN
+ried in der riedmark	Ried in der Riedmark		48.271	14.528	1358	AT
+san rafael	San Rafael		25.493	-108.305	1351	MX
+ador	Ador		38.918	-0.222	1346	ES
+shir kola	Shīr Kolā		36.517	52.218	1342	IR
+bazet	Bazet		43.291	0.071	1331	FR
+دريزين	Darjazīn	دَريَزين	35.361	49.076	1331	IR
+clintwood	Clintwood		37.150	-82.456	1325	US
+sturko	Sturkö		56.083	15.700	1325	SE
+cefn cribwr	Cefn Cribwr		51.532	-3.653	1324	GB
+melville	Melville		41.587	-71.283	1320	US
+clinton	Clinton		36.667	-88.993	1318	US
+sde warburg	Sde Warburg		32.204	34.907	1318	IL
+gronwohld	Grönwohld		53.642	10.408	1311	DE
+la iberica la gotera	La Ibérica (La Gotera)		19.165	-101.916	1308	MX
+petro slavyanka	Petro-Slavyanka		59.802	30.507	1308	RU
+rieden	Rieden		50.400	7.183	1307	DE
+мынарал	Mynaral	Мынарал	45.443	73.655	1303	KZ
+oceana	Oceana		37.692	-81.624	1302	US
+ocean drive in	Ocean Drive-In		-29.590	31.147	1299	ZA
+papignies	Papignies		50.686	3.818	1297	BE
+san remo	San Remo		-38.525	145.376	1286	AU
+vernoil le fourrier	Vernoil-le-Fourrier		47.387	0.079	1285	FR
+san roque	San Roque		19.480	-99.961	1283	MX
+indian hills	Indian Hills		39.617	-105.237	1280	US
+xuchapa	Xuchapa		18.526	-98.457	1278	MX
+san rafael	San Rafael		17.227	-98.424	1274	MX
+zivinice	Živinice		44.963	17.941	1274	BA
+gronowo gorne	Gronowo Górne		54.139	19.460	1270	PL
+shirasawa	Shirasawa		40.590	140.284	1265	JP
+gronant	Gronant		53.337	-3.360	1258	GB
+dingolshausen	Dingolshausen		49.907	10.390	1256	DE
+fourques sur garonne	Fourques-sur-Garonne		44.449	0.158	1254	FR
+maya tecun i	Maya Tecún I		19.153	-90.506	1254	MX
+san rafael	San Rafael		20.704	-90.158	1252	MX
+la herradura	La Herradura		21.442	-98.949	1249	MX
+dorumali	Dorumali		36.805	38.853	1243	TR
+խաչաղբյուր	Khachaghbyur	Խաչաղբյուր	40.168	45.693	1242	AM
+piane crati	Piane Crati		39.235	16.323	1242	IT
+beg	Beg		27.433	79.440	1237	IN
+ried im zillertal	Ried im Zillertal		47.300	11.867	1237	AT
+gron	Gron		48.160	3.263	1232	FR
+долгополье	Dovhopillya	Долгополье	48.072	24.980	1227	UA
+san rafael zaragoza	San Rafael Zaragoza		18.641	-99.005	1226	MX
+усово тупік	Usovo-Tupik	Усово-Тупік	55.730	37.220	1223	RU
+rieden	Rieden		47.950	10.650	1222	DE
+san romano	San Romano		43.689	10.769	1215	IT
+clinton	Clinton		40.927	-81.630	1214	US
+נוה ירק	Neve Yaraq	נְוֵה יָרָק	32.133	34.924	1210	IL
+san rocco	San Rocco		44.397	7.472	1205	IT
+adorjan	Adorjan		46.003	20.040	1203	RS
+kfar warburg	Kfar Warburg		31.719	34.724	1199	IL
+marloth park	Marloth Park		-25.365	31.785	1198	ZA
+slavyanskoye	Slavyanskoye		45.728	33.322	1194	UA
+aische en refail	Aische-en-Refail		50.600	4.838	1189	BE
+bezibouo	Bézibouo		6.668	-6.504	1188	CI
+سه تولون	Seh Talvan	سه تولون	31.200	49.896	1182	IR
+suceagu	Suceagu		46.784	23.465	1170	RO
+la regrippiere	La Regrippière		47.181	-1.176	1167	FR
+clere les pins	Cléré-les-Pins		47.425	0.390	1158	FR
+se	Sé		47.243	16.556	1156	HU
+belcastro	Belcastro		39.018	16.786	1155	IT
+payne	Payne		41.078	-84.727	1155	US
+clint	Clint		31.592	-106.224	1146	US
+cakajovce	Čakajovce		48.372	18.038	1140	SK
+dingsheim	Dingsheim		48.631	7.669	1134	FR
+bofoue ngatakro	Bofoué-Ngatakro		7.398	-3.991	1131	CI
+shirokaya rechka	Shirokaya Rechka		56.799	60.485	1131	RU
+los indios	Los Indios		26.049	-97.745	1114	US
+eshta ol	Eshta’ol		31.781	35.010	1112	IL
+blokzijl	Blokzijl		52.727	5.961	1110	NL
+kralovicove kracany	Kráľovičove Kračany		47.985	17.551	1107	SK
+ayyelet hashahar	Ayyelet HaShaẖar		33.023	35.577	1105	IL
+les fourgs	Les Fourgs		46.835	6.400	1105	FR
+clingen	Clingen		51.232	10.933	1103	DE
+marlborough	Marlborough		42.904	-72.208	1094	US
+riedenberg	Riedenberg		50.320	9.861	1090	DE
+paso de indios	Paso de Indios		-43.864	-69.047	1087	AR
+cahuzac sur vere	Cahuzac-sur-Vère		43.983	1.910	1084	FR
+indian creek	Indian Creek		17.752	-88.719	1080	BZ
+branka u opavy	Branka u Opavy		49.888	17.883	1077	CZ
+parcay les pins	Parçay-les-Pins		47.437	0.163	1069	FR
+grong	Grong		64.465	12.316	1065	NO
+akoyate	Akoyaté		5.386	-3.847	1060	CI
+san rafael la independencia	San Rafael La Independencia		15.701	-91.536	1059	GT
+la herradura	La Herradura		19.040	-99.585	1058	MX
+lieuran les beziers	Lieuran-lès-Béziers		43.419	3.237	1054	FR
+payns	Payns		48.383	3.978	1054	FR
+поліампіль	Dolynivka	Поліампіль	48.382	29.918	1053	UA
+clinton	Clinton		46.769	-113.713	1052	US
+melville	Melville		30.693	-91.744	1050	US
+τσαδα	Tsáda	Τσάδα	34.839	32.475	1043	CY
+cabecera de indigenas	Cabecera de Indígenas		19.371	-100.139	1042	MX
+mount melville	Mount Melville		-35.022	117.871	1039	AU
+shirak	Shirak		40.840	43.916	1038	AM
+slavonski kobas	Slavonski Kobaš		45.106	17.746	1034	HR
+raon aux bois	Raon-aux-Bois		48.057	6.521	1033	FR
+marlinton	Marlinton		38.223	-80.095	1029	US
+clinchamps sur orne	Clinchamps-sur-Orne		49.079	-0.402	1025	FR
+dingtuna	Dingtuna		59.573	16.387	1021	SE
+san rafael tecario	San Rafael Tecario		19.212	-101.506	1015	MX
+dingy saint clair	Dingy-Saint-Clair		45.907	6.226	1014	FR
+boeil bezing	Boeil-Bezing		43.222	-0.267	1013	FR
+indian hills cherokee section	Indian Hills Cherokee Section		38.280	-85.650	1011	US
+сыня	Synya	Сыня	65.372	58.039	1011	RU
+kralice nad oslavou	Kralice nad Oslavou		49.199	16.202	1010	CZ
+ejido doctor alberto oviedo mota el indiviso	Ejido Doctor Alberto Oviedo Mota (El Indiviso)		32.024	-114.984	1009	MX
+papile	Papilė		56.151	22.795	1007	LT
+گرگر	Gargūr	گَرگُّر	28.871	51.047	1002	IR
+papiu ilarian	Papiu Ilarian		46.560	24.199	997	RO
+grontardo	Grontardo		45.201	10.152	929	IT
+slavnoye	Slavnoye		45.722	33.237	914	UA
+castelletto stura	Castelletto Stura		44.444	7.639	907	IT
+verano voeran	Verano - Voeran		46.605	11.226	880	IT
+slava cercheza	Slava Cercheză		44.901	28.548	852	RO
+piubega	Piubega		45.227	10.532	835	IT
+alberndorf in der riedmark	Alberndorf in der Riedmark		48.406	14.414	784	AT
+slavonski samac	Slavonski Šamac		45.067	18.489	768	HR
+san rocco	San Rocco		42.243	14.129	703	IT
+deiva marina	Deiva Marina		44.219	9.521	700	IT
+san rufo	San Rufo		40.435	15.464	670	IT
+upper marlboro	Upper Marlboro		38.816	-76.750	667	US
+shirac	Shirac		-7.349	-78.048	626	PE
+grone	Grone		45.727	9.909	598	IT
+san roman de hornija	San Román de Hornija		41.481	-5.285	432	ES
+joarilla de las matas	Joarilla de las Matas		42.288	-5.179	404	ES
+załuski	Załuski		52.512	20.529	402	PL
+anabar	Anabar		-0.508	166.953	378	NR
+urdazubi urdax	Urdazubi / Urdax		43.267	-1.504	367	ES
+ala di stura	Ala di Stura		45.315	7.303	328	IT
+kraljevec na sutli	Kraljevec na Sutli		45.991	15.725	318	HR
+san roberto	San Roberto		38.211	15.736	316	IT
+san romano	San Romano		44.170	10.346	284	IT
+san rocco	San Rocco		45.009	9.162	262	IT
+mayalde	Mayalde		41.251	-5.798	222	ES
+grondona	Grondona		44.696	8.965	189	IT
+san roman de cameros	San Román de Cameros		42.233	-2.474	154	ES
+zenevredo	Zenevredo		45.054	9.327	141	IT
+marliana	Marliana		43.934	10.770	134	IT
+san roman de la cuba	San Román de la Cuba		42.263	-4.857	108	ES

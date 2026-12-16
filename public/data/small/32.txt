@@ -1,0 +1,718 @@
+ATWN-SMALL	1	50
+lyasny	Lyasny		54.007	27.696	15000	BY
+namanga	Namanga		-2.551	36.784	14922	TZ
+ialoveni	Ialoveni		46.944	28.782	14915	MD
+pratteln	Pratteln		47.521	7.694	14877	CH
+corinth	Corinth		34.934	-88.522	14866	US
+namaacha	Namaacha		-25.975	32.019	14781	MZ
+beaucaire	Beaucaire		43.808	4.644	14766	FR
+үshkˌorgan	Uch-Korgon	Үshkˌorgan	40.229	72.059	14708	KG
+mos	Mos		43.161	-7.543	14650	ES
+namakgale	Namakgale		-23.934	31.031	14588	ZA
+oulad frej	Oulad Frej		32.960	-8.227	14492	MA
+bissendorf	Bissendorf		52.233	8.167	14402	DE
+城北	Chengbei	城北	30.721	107.785	14306	CN
+mosty	Mosty		53.412	24.539	14239	BY
+yereymentau	Yereymentau		51.624	73.103	14169	KZ
+coribe	Coribe		-13.829	-44.454	14149	BR
+ahmad abad mostufi	Aḥmad Ābād Mostūfī		35.640	51.213	14077	IR
+hall in tirol	Hall in Tirol		47.283	11.517	13985	AT
+pratapgarh	Pratāpgarh		25.895	81.942	13672	IN
+sanski most	Sanski Most		44.767	16.667	13551	BA
+hawick	Hawick		55.423	-2.787	13512	GB
+shaktinagar	Shaktinagar		22.200	69.659	13463	IN
+bhadarwah	Bhadarwāh		32.979	75.717	13429	IN
+beausoleil	Beausoleil		43.743	7.423	13376	FR
+konedougou	Konédougou		6.040	-6.666	13354	CI
+beaufort	Beaufort		32.432	-80.670	13306	US
+shakhan	Shakhan		49.820	72.654	13273	KZ
+amberieu en bugey	Ambérieu-en-Bugey		45.959	5.352	13260	FR
+ol kalau south settlement	Ol Kalau South Settlement		-0.274	36.340	13234	KE
+bhadkodara	Bhadkodara		21.604	73.015	13233	IN
+buco	Buco		-9.558	16.146	13217	AO
+buco	Buco		14.083	120.990	13217	PH
+境	Sakai	境	34.955	133.912	13053	JP
+coria	Coria		39.984	-6.536	12896	ES
+mostardas	Mostardas		-31.107	-50.917	12847	BR
+pratapsasan	Pratapsasan		20.205	85.872	12830	IN
+nova prata do iguacu	Nova Prata do Iguaçu		-25.633	-53.347	12699	BR
+bissora	Bissorã		12.223	-15.447	12688	GW
+jem at oulad abbou	Jem’at Oulad ’Abbou		33.115	-7.934	12338	MA
+beaumont	Beaumont		45.752	3.083	12295	FR
+พยหะคร	Phayuha Khiri	พยุหะคีรี	15.455	100.135	12271	TH
+kyo kone west	Kyo Kone West		16.873	96.113	12256	MM
+min kone	Min Kone		17.352	96.210	12127	MM
+san francisco de mostazal	San Francisco de Mostazal		-33.982	-70.710	12010	CL
+bissora	Bissorã		12.040	-15.428	11964	GW
+鸣玉镇	Mingyu	鸣玉镇	29.307	107.118	11934	CN
+kozy	Kozy		49.848	19.149	11920	PL
+beauharnois	Beauharnois		45.313	-73.873	11918	CA
+majengo	Majengo		0.049	34.725	11913	KE
+oulad embarek	Oulad Embarek		32.272	-6.450	11840	MA
+марха	Markha	Марха	62.115	129.744	11648	RU
+arganil	Arganil		40.218	-8.054	11596	PT
+namalenga	Namalenga		-10.950	39.100	11204	TZ
+dohrighat	Dohrighāt		26.272	83.509	11180	IN
+north saanich	North Saanich		48.666	-123.419	11089	CA
+pratap singhwala	Pratāp Singhwāla		30.928	75.779	10843	IN
+chapali bhadrakali	Chapali̇̄ Bhaḍrakāli̇̄		27.782	85.374	10827	NP
+hallstahammar	Hallstahammar		59.614	16.228	10787	SE
+jahri	Jahri		39.348	45.416	10700	AZ
+shakawe	Shakawe		-18.365	21.842	10589	BW
+oulad yaich	Oulad Yaïch		32.435	-6.324	10560	MA
+ননদগও	Nandgaon	নন্দগাঁও	27.711	77.387	10449	IN
+dannhauser	Dannhauser		-28.015	30.057	10378	ZA
+shakhovskaya	Shakhovskaya		56.031	35.506	10353	RU
+wunsiedel	Wunsiedel		50.039	12.003	10295	DE
+bucov	Bucov		44.967	26.083	10279	RO
+kearsley	Kearsley		53.533	-2.383	10127	GB
+shakhtersk	Shakhtërsk		49.168	142.116	10100	RU
+argayash	Argayash		55.488	60.874	10096	RU
+pakuranga	Pakuranga		-36.883	174.917	10040	NZ
+سراجيق	Sarājīq	سراجيق	34.024	44.742	10000	IQ
+majengo	Majengo		-5.150	38.983	9874	TZ
+bjarred	Bjärred		55.717	13.017	9844	SE
+中松	Nakamatsu	中松	32.835	131.045	9836	JP
+edgware	Edgware		51.613	-0.275	9832	GB
+war net kone	War Net Kone		17.130	96.269	9683	MM
+thi tran muong khuong	Thị Trấn Mường Khương		22.761	104.122	9680	VN
+ao luek	Ao Luek		8.378	98.721	9628	TH
+silat al harithiyah	Sīlat al Ḩārithīyah		32.508	35.228	9557	PS
+brock hall	Brock Hall		38.850	-76.761	9552	US
+beauchamp	Beauchamp		49.017	2.200	9532	FR
+oulad m rah	Oulad M'Rah		32.913	-7.264	9496	MA
+kearney	Kearney		39.368	-94.362	9423	US
+境	Sakai	境	35.353	139.210	9300	JP
+guifoes	Guifões		41.197	-8.669	9231	PT
+זרזיר	Zarzir	זרזיר	32.728	35.214	9149	IL
+steinbach hallenberg	Steinbach-Hallenberg		50.696	10.565	9130	DE
+kwatarkwashi	Kwatarkwashi		12.141	6.822	9084	NG
+la victoria de acentejo	La Victoria de Acentejo		28.432	-16.462	9040	ES
+smizany	Smižany		48.954	20.523	9023	SK
+beaumont sur oise	Beaumont-sur-Oise		49.142	2.287	9011	FR
+odugattur	Odugattūr		12.768	78.883	8998	IN
+otaki	Ōtaki		35.288	140.244	8982	JP
+gig harbor	Gig Harbor		47.329	-122.580	8753	US
+beausoleil	Beausoleil		46.298	-64.603	8620	CA
+beaumont	Beaumont		53.387	-6.227	8609	IE
+bosque de saloya	Bosque de Saloya		18.016	-92.958	8600	MX
+le beausset	Le Beausset		43.198	5.803	8568	FR
+nogales	Nogales		-32.717	-71.233	8547	CL
+denbigh	Denbigh		53.183	-3.417	8514	GB
+lyaskovets	Lyaskovets		43.111	25.728	8488	BG
+hallstadt	Hallstadt		49.929	10.875	8485	DE
+dannenberg	Dannenberg		53.097	11.090	8413	DE
+pratapolis	Pratápolis		-20.745	-46.861	8406	BR
+bissamcuttack	Bissamcuttack		19.512	83.506	8399	IN
+lauwe	Lauwe		50.795	3.187	8392	BE
+tha pyay kone	Tha Pyay Kone		16.733	96.141	8342	MM
+capanne prato cinquale	Capanne-Prato-Cinquale		43.997	10.156	8270	IT
+beauraing	Beauraing		50.110	4.956	8242	BE
+hallsberg	Hallsberg		59.065	15.110	8146	SE
+hallbergmoos	Hallbergmoos		48.327	11.751	8074	DE
+namane	Namane		6.422	-6.682	8064	CI
+rose hall	Rose Hall		6.256	-57.355	8000	GY
+приаргунск	Priargunsk	Приаргунск	50.365	119.095	7902	RU
+ambert	Ambert		45.549	3.742	7901	FR
+sao joao da pesqueira	São João da Pesqueira		41.148	-7.405	7874	PT
+підволочиськ	Pidvolochysk	Підволочиськ	49.531	26.144	7843	UA
+la matanza de acentejo	La Matanza de Acentejo		28.452	-16.447	7709	ES
+coristanco	Coristanco		43.200	-8.750	7674	ES
+namayan	Namayan		14.578	121.023	7670	PH
+beaugency	Beaugency		47.780	1.627	7659	FR
+ol gino	Ol’gino		59.837	29.923	7600	RU
+aguas da prata	Águas da Prata		-21.937	-46.717	7470	BR
+kurkhera	Kurkhera		20.618	80.209	7430	IN
+beaumont	Beaumont		53.350	-113.419	7366	CA
+kwathandeka	KwaThandeka		-26.654	30.678	7289	ZA
+bhadson	Bhādson		30.507	76.247	7260	IN
+dannstadt schauernheim	Dannstadt-Schauernheim		49.440	8.309	7228	DE
+halle	Halle		51.241	4.643	7200	BE
+hnahthial	Hnahthial		22.966	92.930	7187	IN
+hallein	Hallein		47.683	13.100	7168	AT
+pratola peligna	Pratola Peligna		42.097	13.875	7043	IT
+beau vallon	Beau Vallon		-20.423	57.704	7016	MU
+nogara	Nogara		45.181	11.060	7003	IT
+beaupreau	Beaupréau		47.202	-0.995	6932	FR
+argamasilla de alba	Argamasilla de Alba		39.129	-3.092	6902	ES
+թովուզ	Berd	Թովուզ	40.881	45.389	6900	AM
+թովուզկալա	Berd	Թովուզկալա	40.881	45.389	6900	AM
+թովուզկալե	Berd	Թովուզկալե	40.881	45.389	6900	AM
+թովուզղալա	Berd	Թովուզղալա	40.881	45.389	6900	AM
+oulainen	Oulainen		64.267	24.800	6887	FI
+bucovice	Bučovice		49.149	17.002	6859	CZ
+pratt	Pratt		37.644	-98.738	6849	US
+مهمنددره	Muhmand Dara	مهمنددره	34.247	70.872	6835	AF
+石墙镇	Shiqiang	石墙镇	29.274	107.204	6832	CN
+khemis sahel	Khemis Sahel		35.253	-6.080	6816	MA
+kyaung kone	Kyaung Kone		17.001	96.083	6809	MM
+chong chien court wyler gardens	Chong Chien Court - Wyler Gardens		22.318	114.192	6746	HK
+beaubassin east	Beaubassin East		46.209	-64.418	6718	CA
+oulad el rhadabne	Oulad El Rhadabne		33.175	-8.606	6717	MA
+yanuah jat	Yanuah Jat		32.980	35.238	6679	IL
+beaumont	Beaumont		50.237	4.239	6645	BE
+ріпки	Ripky	Ріпки	51.802	31.086	6643	UA
+saanen	Saanen		46.489	7.260	6621	CH
+上本別	Kamihonbetsu	上本別	43.144	143.612	6618	JP
+yanuh jat	Yanuh-Jat		32.985	35.249	6614	IL
+приазовское	Pryazovske	Приазовское	46.731	35.641	6578	UA
+приазовське	Pryazovske	Приазовське	46.731	35.641	6578	UA
+lake hallie	Lake Hallie		44.876	-91.441	6535	US
+zmeyskaya	Zmeyskaya		43.336	44.157	6533	RU
+den burg	Den Burg		53.054	4.797	6485	NL
+silaiman	Silaimān		9.873	78.191	6436	IN
+jogeva	Jõgeva		58.747	26.394	6396	EE
+cori	Cori		41.644	12.911	6376	IT
+beaudesert	Beaudesert		-27.987	152.997	6364	AU
+beauceville	Beauceville		46.218	-70.779	6354	CA
+afis	Afis		35.907	36.804	6338	SY
+beauvechain	Beauvechain		50.782	4.772	6334	BE
+west hallam	West Hallam		52.971	-1.358	6314	GB
+velyki mosty	Velyki Mosty		50.243	24.140	6286	UA
+nat sin kone	Nat Sin Kone		16.597	96.051	6272	MM
+san giorgio di nogaro	San Giorgio di Nogaro		45.827	13.211	6219	IT
+madkai	Madkai		15.414	73.940	6215	IN
+guglingen	Güglingen		49.066	9.002	6198	DE
+beaurivage	Beaurivage		46.682	-64.960	6160	CA
+argao	Argao		9.879	123.596	6108	PH
+had oulad zbair	Had Oulad Zbair		34.289	-4.320	6099	MA
+otaki	Otaki		-40.758	175.150	6086	NZ
+silat az zahr	Sīlat az̧ Z̧ahr		32.319	35.184	6079	PS
+beauzelle	Beauzelle		43.667	1.375	6043	FR
+eixo	Eixo		40.628	-8.569	5978	PT
+kurkino	Kurkino		53.426	38.656	5944	RU
+агеево	Ageyevo	Агеево	54.159	36.469	5934	RU
+nagrota bagwan	Nagrota Bagwān		32.107	76.377	5900	IN
+bad hall	Bad Hall		48.038	14.208	5899	AT
+ginoza	Ginoza		26.483	127.978	5833	JP
+isla del bosque	Isla del Bosque		22.733	-105.846	5820	MX
+pesqueira	Pesqueira		29.380	-110.896	5699	MX
+beaufort en vallee	Beaufort-en-Vallée		47.440	-0.217	5677	FR
+dannevirke	Dannevirke		-40.205	176.101	5640	NZ
+imelda	Imelda		7.647	122.953	5640	PH
+ixiamas	Ixiamas		-13.768	-68.128	5625	BO
+beaucourt	Beaucourt		47.489	6.922	5565	FR
+beaufays	Beaufays		50.559	5.639	5489	BE
+pesqueria	Pesquería		25.786	-100.051	5465	MX
+pasian di prato	Pasian di Prato		46.047	13.188	5447	IT
+adiekro	Adiékro		7.067	-3.693	5441	CI
+hallanikro	Hallanikro		6.853	-5.640	5440	CI
+au in der hallertau	Au in der Hallertau		48.558	11.741	5427	DE
+чока	Čoka	Чока	45.943	20.143	5414	RS
+corigliano calabro	Corigliano Calabro		39.596	16.519	5402	IT
+argamasilla de calatrava	Argamasilla de Calatrava		38.730	-4.076	5371	ES
+corigliano d otranto	Corigliano d'Otranto		40.159	18.256	5313	IT
+bissegem	Bissegem		50.824	3.228	5310	BE
+grove hall	Grove Hall		42.311	-71.075	5245	US
+niz bahjani	Niz-Bahjani		26.381	91.416	5183	IN
+white hall	White Hall		34.274	-92.091	5180	US
+el bosque	El Bosque		17.062	-92.721	5155	MX
+oula	Oula		34.077	101.722	5142	CN
+pratania	Pratânia		-22.808	-48.666	5126	BR
+doschatoye	Doschatoye		55.389	42.103	5125	RU
+nogamerzin yurt	Nogamerzin-Yurt		43.654	44.889	5053	RU
+ambepur	Ambepur		18.688	72.986	5035	IN
+深镇镇	Shenzhen	深镇镇	22.182	111.118	5029	CN
+saint joseph de beauce	Saint-Joseph-de-Beauce		46.300	-70.867	5014	CA
+marina di ginosa	Marina di Ginosa		40.428	16.880	4989	IT
+zee hpyu kone	Zee Hpyu Kone		25.990	95.697	4960	MM
+unkel	Unkel		50.597	7.219	4938	DE
+waha	Waha		50.209	5.342	4923	BE
+ronfe	Ronfe		41.441	-8.384	4888	PT
+guglionesi	Guglionesi		41.921	14.916	4844	IT
+كهک	Kahak	كهک	34.394	50.864	4837	IR
+beaurains	Beaurains		50.266	2.795	4801	FR
+thar yar kone	Thar Yar Kone		21.857	96.063	4777	MM
+كزه كنن	Kūzeh Kanān	كُّزِه كَنَن	38.191	45.580	4730	IR
+店子	Dianzi	店子	34.631	103.665	4722	CN
+hallenberg	Hallenberg		51.111	8.620	4694	DE
+silale	Šilalė		55.490	22.187	4640	LT
+ohn hne kone	Ohn Hne Kone		17.107	96.256	4620	MM
+most pri bratislave	Most pri Bratislave		48.142	17.271	4608	SK
+prata di pordenone	Prata di Pordenone		45.894	12.588	4608	IT
+kone	Koné		-21.060	164.866	4572	NC
+ukromnoye	Ukromnoye		45.043	34.003	4567	UA
+hallstavik	Hallstavik		60.050	18.600	4536	SE
+beaucouze	Beaucouzé		47.475	-0.632	4534	FR
+silandro	Silandro		46.628	10.768	4517	IT
+نعلين	Ni‘līn	نعلين	31.947	35.020	4512	PS
+hallefors	Hällefors		59.784	14.522	4449	SE
+mils bei solbad hall	Mils bei Solbad Hall		47.283	11.533	4377	AT
+店子	Dianzi	店子	33.220	105.501	4334	CN
+баннаускае	Svyatohirsk	Баннаўскае	49.041	37.572	4309	UA
+банне	Svyatohirsk	Банне	49.041	37.572	4309	UA
+банно тетянівка	Svyatohirsk	Банно-Тетянівка	49.041	37.572	4309	UA
+баннівське	Svyatohirsk	Баннівське	49.041	37.572	4309	UA
+yerebaye	Yérébaye		8.346	-2.813	4289	CI
+szamocin	Szamocin		53.028	17.127	4258	PL
+beaurepaire	Beaurepaire		45.337	5.049	4213	FR
+beaufort	Beaufort		34.718	-76.662	4212	US
+підвиноградів	Pidvynohradiv	Підвиноградів	48.138	22.973	4206	UA
+puch bei hallein	Puch bei Hallein		47.715	13.093	4200	AT
+bucovat	Bucovăţ		44.300	23.750	4175	RO
+beau vallon	Beau Vallon		-4.621	55.430	4142	SC
+برطعة الشرقية	Barţa‘ah ash Sharqīyah	برطعة الشرقية	32.473	35.094	4126	PS
+gozee	Gozée		50.335	4.353	4107	BE
+hallsville	Hallsville		32.504	-94.574	4065	US
+cursi	Cursi		40.148	18.316	4013	IT
+el salto de eyipantla	El Salto de Eyipantla		18.390	-95.203	4011	MX
+gornje mostre	Gornje Moštre		44.019	18.155	4009	BA
+shakar	Shakar		31.972	75.064	4001	IN
+beaumont les valence	Beaumont-lès-Valence		44.862	4.943	3982	FR
+trivero prativero ponzone	Trivero-Prativero-Ponzone		45.660	8.174	3970	IT
+站儿巷	Zhan’erxiang	站儿巷	33.780	106.300	3947	CN
+teaoraereke village	Teaoraereke Village		1.333	173.012	3939	KI
+hallerndorf	Hallerndorf		49.759	10.979	3928	DE
+prata	Prata		-7.691	-37.080	3915	BR
+bucovineni	Bucovineni		47.850	26.333	3885	RO
+hallennes lez haubourdin	Hallennes-lez-Haubourdin		50.613	2.966	3872	FR
+damnak sokram	Damnak Sokram		10.742	104.451	3847	KH
+bosque farms	Bosque Farms		34.855	-106.705	3838	US
+ka nyin kone	Ka Nyin Kone		16.337	96.125	3825	MM
+beaulieu sur mer	Beaulieu-sur-Mer		43.707	7.331	3824	FR
+върбица	Varbitsa	Върбица	42.993	26.672	3803	BG
+mignaloux beauvoir	Mignaloux-Beauvoir		46.543	0.414	3784	FR
+cachoeira da prata	Cachoeira da Prata		-19.524	-44.453	3693	BR
+tien oula	Tién Oula		6.742	-7.041	3688	CI
+bissingen an der teck	Bissingen an der Teck		48.599	9.491	3687	DE
+nizhniy kurkuzhin	Nizhniy Kurkuzhin		43.748	43.350	3674	RU
+mosty u jablunkova	Mosty u Jablunkova		49.527	18.754	3667	CZ
+lalpania	Lālpania		23.739	85.750	3659	IN
+beaumont de lomagne	Beaumont-de-Lomagne		43.883	0.988	3655	FR
+culmore	Culmore		55.050	-7.267	3645	GB
+dannemora	Dannemora		44.721	-73.724	3629	US
+augrabies	Augrabies		-28.633	20.350	3627	ZA
+beauvoir sur mer	Beauvoir-sur-Mer		46.915	-2.041	3625	FR
+gighera	Gighera		43.850	23.800	3609	RO
+bissingen	Bissingen		48.717	10.618	3605	DE
+amberley	Amberley		39.205	-84.428	3591	US
+lyaskelya	Lyaskelya		61.763	31.006	3571	RU
+приамурскии	Priamurskiy	Приамурский	48.527	134.907	3560	RU
+pratinha	Pratinha		-19.751	-46.378	3559	BR
+kozyn	Kozyn		50.222	30.653	3536	UA
+sieblo oula	Siéblo Oula		5.667	-7.383	3523	CI
+piddig	Piddig		18.166	120.718	3508	PH
+vallelunga pratameno	Vallelunga Pratameno		37.682	13.832	3508	IT
+hallaar	Hallaar		51.084	4.729	3506	BE
+ynysybwl	Ynysybwl		51.639	-3.360	3503	GB
+crocetta nogare	Crocetta-Nogarè		45.827	12.030	3486	IT
+town hall crescent	Town Hall Crescent		19.375	-81.407	3479	KY
+imelda	Imelda		14.033	122.883	3466	PH
+hrytsiv	Hrytsiv		49.972	27.217	3454	UA
+beauvoisin	Beauvoisin		43.719	4.323	3426	FR
+spezzano della sila	Spezzano della Sila		39.300	16.339	3419	IT
+ticala an	Ticala-an		8.035	124.621	3389	PH
+auning	Auning		56.431	10.378	3383	DK
+оек	Oyëk	Оек	52.586	104.456	3380	RU
+trivalea mosteni	Trivalea-Moşteni		44.267	25.233	3359	RO
+oulad said	Oulad Saïd		29.421	0.239	3357	DZ
+nhulunbuy	Nhulunbuy		-12.182	136.778	3350	AU
+hallbybrunn	Hällbybrunn		59.392	16.422	3323	SE
+шатурторф	Shaturtorf	Шатурторф	55.567	39.421	3312	RU
+silab	Silab		9.438	123.179	3296	PH
+prato perillo	Prato Perillo		40.397	15.525	3263	IT
+wunschendorf	Wünschendorf		50.797	12.098	3257	DE
+wyspa sobieszewska	Wyspa Sobieszewska		54.333	18.891	3255	PL
+ezy sur eure	Ézy-sur-Eure		48.867	1.417	3248	FR
+kurkent	Kurkent		41.712	48.115	3224	RU
+kearney lake	Kearney Lake		44.687	-63.685	3220	CA
+marble hall	Marble Hall		-24.966	29.291	3219	ZA
+pu law kone	Pu Law Kone		13.014	98.680	3209	MM
+fort hall	Fort Hall		43.033	-112.438	3201	US
+hallglen	Hallglen		55.986	-3.785	3200	GB
+bol shoe isakovo	Bol'shoe Isakovo		54.718	20.603	3187	RU
+oula xiuma	Oula Xiuma		34.243	101.120	3183	CN
+corinto	Corinto		13.811	-87.971	3160	SV
+torre di mosto	Torre di Mosto		45.686	12.700	3143	IT
+verkhniy kurkuzhin	Verkhniy Kurkuzhin		43.696	43.275	3129	RU
+beausejour	Beausejour		50.062	-96.517	3126	CA
+rural hall	Rural Hall		36.240	-80.293	3126	US
+saheb	Şāḩeb		36.203	46.461	3101	IR
+cogollo del cengio	Cogollo del Cengio		45.784	11.425	3095	IT
+bissaguhe	Bissaguhé		6.653	-6.564	3090	CI
+pratantico indicatore	Pratantico-Indicatore		43.481	11.805	3067	IT
+عبدالخان الوان	‘Abdol Khān-e Pā'īn	عبدالخان الوان	31.874	48.342	3061	IR
+ambes	Ambès		45.011	-0.532	3058	FR
+denby dale	Denby Dale		53.572	-1.659	3043	GB
+prata do piaui	Prata do Piauí		-5.667	-42.207	3042	BR
+bucosnita	Bucoşniţa		45.300	22.267	3025	RO
+کوتیج	Kotīj	کوتیج	26.723	59.135	3016	IR
+nehzatabad	Nehẕatābād		32.666	51.197	3016	IR
+beautor	Beautor		49.652	3.345	3005	FR
+esh sheikh dannun	Esh Sheikh Dannūn		32.994	35.148	2996	IL
+א שיח דאוד	Esh Sheikh Dannūn	א שיח’ דאוד	32.994	35.148	2996	IL
+א שיח דנון	Esh Sheikh Dannūn	א שיח’ דנון	32.994	35.148	2996	IL
+beaumont le roger	Beaumont-le-Roger		49.078	0.781	2981	FR
+konevo	Konëvo		62.117	39.331	2951	RU
+beaumont en veron	Beaumont-en-Véron		47.194	0.184	2933	FR
+pratole	Pratole		40.626	14.926	2923	IT
+namassi	Namassi		7.947	-3.443	2899	CI
+rehna	Rehna		53.780	11.052	2897	DE
+konekesir	Könekesir		38.220	56.925	2846	TM
+le pont de beauvoisin	Le Pont-de-Beauvoisin		45.537	5.673	2829	FR
+گری دوجی	Gerī Dowjī	گری دوجی	37.080	54.726	2826	IR
+beaupre	Beaupré		47.044	-70.895	2803	CA
+bosques de la magdalena	Bosques de la Magdalena		19.358	-98.948	2803	MX
+gerwisch	Gerwisch		52.177	11.740	2791	DE
+amberley	Amberley		-43.156	172.730	2780	NZ
+shakhta	Shakhta		59.090	57.657	2767	RU
+bjarnum	Bjärnum		56.290	13.711	2755	SE
+velika mostanica	Velika Moštanica		44.665	20.354	2751	RS
+壮瞥町	Sōbetsu	壮瞥町	42.556	140.886	2743	JP
+wahagnies	Wahagnies		50.487	3.034	2736	FR
+kurkimaki	Kurkimäki		60.233	25.067	2731	FI
+prata camportaccio	Prata Camportaccio		46.307	9.395	2727	IT
+el boxtha	El Boxtha		20.260	-98.974	2708	MX
+praticello	Praticello		44.804	10.473	2704	IT
+gosnell	Gosnell		35.960	-89.972	2689	US
+hallam	Hallam		40.005	-76.604	2665	US
+brohl lutzing	Brohl-Lützing		50.483	7.329	2654	DE
+prato allo stelvio	Prato Allo Stelvio		46.619	10.591	2640	IT
+argavand	Argavand		40.061	44.094	2617	AM
+scutelnici	Scutelnici		44.850	26.917	2615	RO
+corinaldo	Corinaldo		43.641	13.060	2614	IT
+hallum	Hallum		53.307	5.784	2605	NL
+saint martin le beau	Saint-Martin-le-Beau		47.356	0.910	2594	FR
+hallettsville	Hallettsville		29.444	-96.941	2592	US
+yae twin kone	Yae Twin Kone		16.818	95.960	2587	MM
+فیروز سالار	Fīrūz Sālār	فیروز سالار	37.789	45.933	2582	IR
+zwe bar kone tan	Zwe Bar Kone Tan		16.532	96.358	2560	MM
+تير تاش	Tīr Tāsh	تير تاش	36.711	53.741	2551	IR
+هوره	Hūreh	هوره	32.561	50.853	2548	IR
+bissen	Bissen		49.787	6.065	2547	LU
+huguley	Huguley		32.835	-85.230	2540	US
+аркуль	Arkul’	Аркуль	57.281	50.044	2537	RU
+dasyu narayanpur	Dasyu Nārāyanpur		24.135	90.544	2524	BD
+corinth	Corinth		43.245	-73.832	2516	US
+bucovat	Bucovăț		45.756	21.383	2512	RO
+beaumont	Beaumont		-34.949	138.662	2508	AU
+bissasse	Bissassé		7.514	-3.049	2508	CI
+sokrogbo	Sokrogbo		6.044	-4.965	2477	CI
+kurkculer	Kürkçüler		40.733	32.213	2470	TR
+beaune la rolande	Beaune-la-Rolande		48.071	2.431	2462	FR
+zmeyka	Zmeyka		44.143	43.121	2455	RU
+bol shakovo	Bol’shakovo		54.880	21.649	2448	RU
+dahiepa kehi	Dahiépa-Kéhi		6.213	-5.846	2437	CI
+white hall	White Hall		39.437	-90.403	2410	US
+oulad said	Oulad Saïd		32.968	-7.813	2407	MA
+βλαχιωτης	Vlachiótis	Βλαχιώτης	36.861	22.708	2404	GR
+ကနဗ	Cangva	ကျန်ဗား	22.268	93.839	2380	MM
+mostafaabad	Moşţafáābād		32.288	50.656	2379	IR
+coriano	Coriano		43.969	12.601	2359	IT
+nama	Nama		16.141	120.543	2355	PH
+horse shoe	Horse Shoe		35.343	-82.557	2351	US
+silanga	Silanga		11.818	124.843	2350	PH
+kya khat kone gyi	Kya Khat Kone Gyi		16.390	96.177	2348	MM
+pein hne kone	Pein Hne Kone		16.638	96.030	2345	MM
+edgworth	Edgworth		53.646	-2.394	2321	GB
+acle	Acle		52.637	1.548	2317	GB
+hallowell	Hallowell		44.286	-69.791	2315	US
+vojnik	Vojnik		46.293	15.304	2292	SI
+beauval	Beauval		50.108	2.333	2277	FR
+silago	Silago		10.529	125.162	2276	PH
+prata di principato ultra	Prata di Principato Ultra		40.986	14.838	2273	IT
+danndorf	Danndorf		52.425	10.913	2239	DE
+pugmil	Pugmil		-10.425	-48.898	2231	BR
+corinna	Corinna		44.921	-69.262	2230	US
+taung kone	Taung Kone		16.457	96.315	2222	MM
+silae	Silae		8.159	125.282	2215	PH
+traian vuia	Traian Vuia		45.800	22.067	2215	RO
+silakoro	Silakoro		8.361	-6.579	2214	CI
+crimora	Crimora		38.154	-78.850	2209	US
+beautiran	Beautiran		44.704	-0.452	2202	FR
+tha yet kone	Tha Yet Kone		24.828	96.365	2201	MM
+beaumes de venise	Beaumes-de-Venise		44.122	5.031	2182	FR
+halls	Halls		35.876	-89.396	2178	US
+min ga lun kya khat kone lay	Min Ga Lun Kya Khat Kone Lay		16.359	96.125	2172	MM
+beaufort	Beaufort		45.719	6.573	2170	FR
+锡溪	Xixi	锡溪	27.694	110.953	2170	CN
+beauzac	Beauzac		45.259	4.099	2162	FR
+pratovecchio	Pratovecchio		43.787	11.724	2154	IT
+pratola serra	Pratola Serra		40.987	14.851	2146	IT
+croissy beaubourg	Croissy-Beaubourg		48.828	2.670	2135	FR
+ladrillera entronque pesqueria	Ladrillera (Entronque Pesquería)		25.803	-100.101	2133	MX
+nogaro	Nogaro		43.758	-0.034	2120	FR
+otaki beach	Otaki Beach		-40.750	175.117	2120	NZ
+saint beauzire	Saint-Beauzire		45.850	3.179	2114	FR
+coripata	Coripata		-16.300	-67.600	2107	BO
+silanus	Silanus		40.287	8.892	2092	IT
+adiekro	Adiékro		7.800	-5.196	2090	CI
+silacayoapam	Silacayoápam		17.502	-98.142	2090	MX
+szamosszeg	Szamosszeg		48.046	22.366	2084	HU
+ambelokipoi	Ambelókipoi		37.758	20.872	2082	GR
+beaumont sur sarthe	Beaumont-sur-Sarthe		48.227	0.129	2080	FR
+dannemarie	Dannemarie		47.630	7.119	2078	FR
+daikan yamacho	Daikan’yamachō		35.651	139.705	2073	JP
+altus bosques	Altus Bosques		20.568	-103.373	2067	MX
+官渡	Guandu	官渡	28.568	106.103	2064	CN
+beaurainville	Beaurainville		50.424	1.899	2062	FR
+roche lez beaupre	Roche-lez-Beaupré		47.283	6.117	2051	FR
+beauvois en cambresis	Beauvois-en-Cambrésis		50.137	3.379	2047	FR
+mosteiro	Mosteirô		40.898	-8.532	2043	PT
+argavand	Argavand		40.153	44.439	2041	AM
+kearny	Kearny		33.057	-110.911	2038	US
+beaujeu	Beaujeu		46.154	4.588	2027	FR
+mostove	Mostove		47.418	30.992	2008	UA
+hallau	Hallau		47.696	8.458	2000	CH
+el bosque	El Bosque		36.758	-5.505	1984	ES
+fraccionamiento hacienda del bosque	Fraccionamiento Hacienda del Bosque		19.727	-98.969	1983	MX
+halle booienhoven	Halle-Booienhoven		50.805	5.112	1978	BE
+imel	Imeľ		47.904	18.142	1972	SK
+konefla	Konéfla		6.817	-5.777	1966	CI
+oulad amrane	Oulad Amrane		32.393	-8.520	1964	MA
+argalant	Argalant		47.942	105.896	1955	MN
+lauwin planque	Lauwin-Planque		50.390	3.045	1944	FR
+fluhli	Flühli		46.884	8.016	1937	CH
+mosteni	Moșteni		44.198	25.509	1937	RO
+lubniewice	Lubniewice		52.516	15.250	1924	PL
+pratau	Pratau		51.842	12.644	1861	DE
+kyun kone	Kyun Kone		17.075	96.264	1851	MM
+halling	Halling		51.351	0.445	1848	GB
+deh e namak	Deh-e Namak		34.242	49.870	1846	IR
+سراج كلا	Serāj Kolā	سراج كلا	36.483	52.813	1845	IR
+سراجکلا پایین	Serāj Kolā	سراجکلا پایین	36.483	52.813	1845	IR
+beaulieu sous la roche	Beaulieu-sous-la-Roche		46.677	-1.611	1843	FR
+mosty	Mosty		54.612	18.496	1830	PL
+beaulieu les loches	Beaulieu-lès-Loches		47.125	1.016	1824	FR
+beauvallon	Beauvallon		44.856	4.908	1818	FR
+bosques de san pedro	Bosques de San Pedro		25.601	-100.180	1817	MX
+бии су ковче	Yarkoye	Бий-Су-Ковче́	45.691	34.263	1807	UA
+hallabrottet	Hällabrottet		59.117	15.200	1806	SE
+namasigue	Namasigüe		13.205	-87.139	1804	HN
+gbemazo	Gbémazo		8.513	-6.940	1790	CI
+halle	Halle		51.991	9.565	1779	DE
+fitjar	Fitjar		59.918	5.317	1751	NO
+hall bei admont	Hall bei Admont		47.587	14.464	1736	AT
+gerwen	Gerwen		51.490	5.562	1735	NL
+halls creek	Halls Creek		-18.225	127.666	1734	AU
+beausejour	Beauséjour		16.304	-61.074	1716	GP
+beausejour	Beauséjour		14.075	-60.944	1685	LC
+beaurepaire	Beaurepaire		46.910	-1.089	1676	FR
+horni mostenice	Horní Moštěnice		49.412	17.459	1676	CZ
+shakhi	Shakhi		53.336	83.362	1675	RU
+namahounondougou	Namahounondougou		8.127	-4.133	1669	CI
+yae twin kone	Yae Twin Kone		17.117	95.913	1664	MM
+san giuseppe le prata cotropagno	San Giuseppe le Prata-Cotropagno		41.678	13.397	1655	IT
+grand hallet	Grand-Hallet		50.695	5.036	1650	BE
+mostkovice	Mostkovice		49.472	17.052	1646	CZ
+amberd	Amberd		40.242	44.271	1645	AM
+beaumont	Beaumont		46.737	0.430	1636	FR
+vershino shakhtaminskiy	Vershino-Shakhtaminskiy		51.299	117.888	1633	RU
+gontaud de nogaret	Gontaud-de-Nogaret		44.450	0.300	1626	FR
+halleforsnas	Hälleforsnäs		59.152	16.497	1624	SE
+mill hall	Mill Hall		41.107	-77.484	1615	US
+beauchastel	Beauchastel		44.826	4.803	1614	FR
+mostyn	Mostyn		53.313	-3.268	1606	GB
+bucovat	Bucovăţ		47.191	28.458	1600	MD
+kemajuan tanah simpang waha	Kemajuan Tanah Simpang Waha		1.762	104.074	1600	MY
+beaumont sur leze	Beaumont-sur-Lèze		43.381	1.357	1590	FR
+vista alegre do prata	Vista Alegre do Prata		-28.808	-51.787	1590	BR
+pratissolo	Pratissolo		44.604	10.674	1586	IT
+beaulon	Beaulon		46.602	3.673	1581	FR
+prato sesia	Prato Sesia		45.651	8.373	1578	IT
+corinthe	Corinthe		14.045	-60.961	1576	LC
+beaulieu	Beaulieu		43.729	4.022	1573	FR
+hallwang	Hallwang		47.850	13.083	1572	AT
+saanichton	Saanichton		48.600	-123.417	1565	CA
+hallsville	Hallsville		39.117	-92.221	1551	US
+gac	Gać		50.027	22.359	1550	PL
+dexheim	Dexheim		49.847	8.317	1547	DE
+hallevik	Hällevik		56.017	14.700	1545	SE
+namatanai	Namatanai		-3.664	152.441	1542	PG
+beaufort	Beaufort		-37.430	143.383	1539	AU
+amberieux en dombes	Ambérieux-en-Dombes		45.999	4.901	1529	FR
+saint sauveur d aunis	Saint-Sauveur-d'Aunis		46.216	-0.888	1528	FR
+do shakhkharat	Do Shakhkharāţ		33.149	50.446	1526	IR
+waharoa	Waharoa		-37.767	175.767	1521	NZ
+beaurevoir	Beaurevoir		49.997	3.309	1511	FR
+prato di coppola	Prato di Coppola		41.417	12.882	1501	IT
+gosne	Gosné		48.247	-1.465	1499	FR
+وکیلی	Gāmīshlī Yelqī	وکیلی	36.988	54.549	1490	IR
+yeretiele	Yérétiélé		9.123	-6.365	1488	CI
+corio	Corio		45.312	7.534	1482	IT
+hallamish	H̱allamish		32.004	35.124	1478	PS
+bagworth	Bagworth		52.673	-1.343	1472	GB
+թովուզ	Tavush	Թովուզ	40.918	45.405	1458	AM
+թովուզքենդ	Tavush	Թովուզքենդ	40.918	45.405	1458	AM
+seibersbach	Seibersbach		49.967	7.717	1457	DE
+قيه باشی	Qayah Bāshī	قيه باشی	39.110	47.218	1456	IR
+قيه باشي بزرگ	Qayah Bāshī	قَيَه باشئ بُزُرگ	39.110	47.218	1456	IR
+dannemarie sur crete	Dannemarie-sur-Crête		47.205	5.870	1441	FR
+hallines	Hallines		50.711	2.226	1436	FR
+saing di kone	Saing Di Kone		17.123	96.350	1434	MM
+beaumont	Beaumont		46.104	6.121	1432	FR
+charlotte hall	Charlotte Hall		38.481	-76.778	1420	US
+mosty	Mosty		53.548	14.956	1420	PL
+beaufort	Beaufort		49.836	6.292	1418	LU
+beaumont hague	Beaumont-Hague		49.664	-1.838	1413	FR
+таигинка	Tayginka	Тайгинка	55.624	60.508	1413	RU
+beaucamps le vieux	Beaucamps-le-Vieux		49.846	1.783	1411	FR
+coripe	Coripe		36.973	-5.440	1411	ES
+кіреші	Kireshi	Кіреші	48.185	23.343	1404	UA
+savigny les beaune	Savigny-lès-Beaune		47.064	4.818	1402	FR
+dil sher brohi	Dil Sher Brohi		28.045	68.071	1400	PK
+saint ephrem de beauce	Saint-Éphrem-de-Beauce		46.067	-70.949	1385	CA
+argasi	Argási		37.763	20.924	1379	GR
+beauvoir sur niort	Beauvoir-sur-Niort		46.182	-0.474	1377	FR
+gura ialomitei	Gura Ialomiței		44.716	27.753	1372	RO
+hallencourt	Hallencourt		49.992	1.876	1372	FR
+shoemakersville	Shoemakersville		40.501	-75.970	1369	US
+brohouan	Brohouan		6.767	-6.513	1365	CI
+عبدالله اباد	‘Abdollāhābād	عبدالله آباد	36.502	52.127	1365	IR
+beauly	Beauly		57.483	-4.461	1360	GB
+los nogales	Los Nogales		19.857	-102.157	1360	MX
+little hallingbury	Little Hallingbury		51.833	0.182	1352	GB
+oulad aissa	Oulad Aïssa		29.418	-0.088	1350	DZ
+zadni mostek	Zadní Mostek		50.497	15.698	1350	CZ
+annesse et beaulieu	Annesse-et-Beaulieu		45.164	0.572	1349	FR
+beaucroissant	Beaucroissant		45.343	5.471	1348	FR
+oulai taibli	Oulaï-Taibli		6.360	-8.124	1345	CI
+grand halleux	Grand-Halleux		50.326	5.907	1329	BE
+beaulieu sur dordogne	Beaulieu-sur-Dordogne		44.978	1.838	1326	FR
+amberg	Amberg		48.067	10.683	1323	DE
+konekouamekro	Konékouamékro		7.219	-3.651	1319	CI
+dos ceibas	Dos Ceibas		18.041	-93.036	1314	MX
+thorigny sur oreuse	Thorigny-sur-Oreuse		48.293	3.401	1308	FR
+beaufay	Beaufay		48.147	0.362	1305	FR
+rock hall	Rock Hall		39.138	-76.235	1303	US
+وانلو جق	Vānlūjeq	وانلو جق	38.451	45.527	1302	IR
+cengilli	Çengilli		40.124	42.915	1300	TR
+dannes	Dannes		50.588	1.614	1286	FR
+argalasti	Argalastí		39.226	23.219	1285	GR
+lyashchivka	Lyashchivka		49.544	32.678	1281	UA
+beauquesne	Beauquesne		50.085	2.393	1273	FR
+wouldham	Wouldham		51.350	0.458	1253	GB
+colloredo di prato	Colloredo di Prato		46.051	13.144	1249	IT
+beausemblant	Beausemblant		45.217	4.832	1246	FR
+hallstead	Hallstead		41.961	-75.743	1246	US
+centre hall	Centre Hall		40.848	-77.686	1243	US
+kozyrevsk	Kozyrevsk		56.049	159.871	1241	RU
+oulai	Oulaï		7.210	-7.786	1236	CI
+moste	Moste		46.195	14.551	1234	SI
+bligny les beaune	Bligny-lès-Beaune		46.986	4.826	1230	FR
+beaupuy	Beaupuy		43.647	1.555	1227	FR
+prata centro	Prata Centro		46.308	9.396	1224	IT
+beaumont du perigord	Beaumont-du-Périgord		44.770	0.767	1222	FR
+hallow	Hallow		52.223	-2.255	1219	GB
+prato	Prato		44.716	10.748	1218	IT
+gosnay	Gosnay		50.506	2.589	1215	FR
+oulayably	Oulayably		7.283	-7.459	1215	CI
+банновка	Bannivka	Банновка	45.689	28.923	1211	UA
+баннівка	Bannivka	Баннівка	45.689	28.923	1211	UA
+quincie en beaujolais	Quincié-en-Beaujolais		46.119	4.616	1202	FR
+oulaikpabli	Oulaikpabli		6.585	-8.105	1197	CI
+prats de mollo	Prats de Molló		42.404	2.479	1191	FR
+za yat kone	Za Yat Kone		16.647	96.023	1187	MM
+beauty point	Beauty Point		-41.162	146.821	1183	AU
+beauce	Beaucé		48.339	-1.157	1178	FR
+shakar pur baramad	Shakar Pur Baramad		28.621	77.279	1178	IN
+mostek	Mostek		50.486	15.696	1176	CZ
+cire d aunis	Ciré-d'Aunis		46.055	-0.931	1175	FR
+mosterhamn	Mosterhamn		59.699	5.386	1167	NO
+saint narcisse de beaurivage	Saint-Narcisse-de-Beaurivage		46.483	-71.233	1152	CA
+shaki	Shaki		39.565	45.999	1152	AM
+union hall	Union Hall		37.019	-79.686	1138	US
+argancy	Argancy		49.195	6.202	1130	FR
+dohren	Dohren		52.650	7.583	1127	DE
+beaulieu sur layon	Beaulieu-sur-Layon		47.311	-0.590	1126	FR
+mala mostanica	Mala Moštanica		44.638	20.306	1125	RS
+mosteiros	Mosteiros		37.893	-25.821	1123	PT
+beaumaris	Beaumaris		53.263	-4.092	1121	GB
+nogales	Nogales		24.979	-104.721	1117	MX
+epieds en beauce	Épieds-en-Beauce		47.951	1.617	1101	FR
+bucova	Bucova		45.509	22.637	1100	RO
+kozyrka	Kozyrka		46.810	31.880	1099	UA
+vojnic	Vojnić		45.324	15.699	1099	HR
+santa corinna	Santa Corinna		45.340	9.089	1098	IT
+beaupuy	Beaupuy		44.535	0.149	1095	FR
+hall park	Hall Park		35.237	-97.406	1095	US
+beaumont du gatinais	Beaumont-du-Gâtinais		48.139	2.479	1088	FR
+majetin	Majetín		49.498	17.333	1087	CZ
+hawi	Hāwī		20.241	-155.834	1081	US
+argaka	Argáka		35.066	32.492	1078	CY
+seibli	Séibli		6.495	-8.436	1078	CI
+dannewerk	Dannewerk		54.485	9.506	1075	DE
+orgeres en beauce	Orgères-en-Beauce		48.146	1.684	1072	FR
+escuadron doscientos uno	Escuadrón Doscientos Uno		25.675	-103.349	1066	MX
+prato carnico	Prato Carnico		46.520	12.809	1065	IT
+konegummez	Könegümmez		38.384	56.958	1064	TM
+culmea	Culmea		44.258	28.466	1059	RO
+kearney park	Kearney Park		32.589	-90.315	1054	US
+prat	Prat		48.677	-3.298	1049	FR
+dageling	Dägeling		53.878	9.532	1048	DE
+rinconadas del bosque	Rinconadas del Bosque		20.085	-101.198	1044	MX
+namaselekaha	Namasélékaha		8.885	-5.750	1043	CI
+beaumont la ronce	Beaumont-la-Ronce		47.569	0.670	1034	FR
+lauw	Lauw		50.739	5.413	1031	BE
+kamenny most	Kamenný Most		47.851	18.656	1030	SK
+beauvoir de marc	Beauvoir-de-Marc		45.520	5.079	1028	FR
+beauchamps	Beauchamps		50.012	1.518	1020	FR
+chanos curson	Chanos-Curson		45.061	4.924	1018	FR
+beaumont monteux	Beaumont-Monteux		45.020	4.919	1016	FR
+labastide beauvoir	Labastide-Beauvoir		43.482	1.665	1016	FR
+box	Box		60.310	25.400	1011	FI
+beaumetz les loges	Beaumetz-lès-Loges		50.239	2.658	1010	FR
+ribeira da prata	Ribeira da Prata		15.229	-23.745	1009	CV
+beaumont de pertuis	Beaumont-de-Pertuis		43.737	5.690	1008	FR
+chapdes beaufort	Chapdes-Beaufort		45.893	2.864	1008	FR
+عبد المومن	‘Abd ol Mow’men	عبد المومن	35.432	48.349	1008	IR
+kozyryany	Kozyryany		48.368	26.646	1005	UA
+boxted	Boxted		51.949	0.910	1004	GB
+دستگرد مهر اوران	Dastgerd-e Mehr Āvarān	دستگرد مهر آوران	32.408	51.585	1004	IR
+miranda de arga	Miranda de Arga		42.483	-1.828	993	ES
+nogaredo	Nogaredo		45.913	11.024	974	IT
+prati	Prati		46.900	11.465	965	IT
+hallock	Hallock		48.774	-96.946	953	US
+prata sannita centro	Prata Sannita Centro		41.433	14.203	937	IT
+pfarrkirchen bei bad hall	Pfarrkirchen bei Bad Hall		48.030	14.199	904	AT
+san jeronimo silacayoapilla	San Jerónimo Silacayoapilla		17.811	-97.845	903	MX
+shakhove	Shakhove		48.460	37.350	899	UA
+pieve di coriano	Pieve di Coriano		45.034	11.108	895	IT
+san pedro de coris	San Pedro de Coris		-12.579	-74.410	894	PE
+arganza	Arganza		42.641	-6.686	861	ES
+ortignano raggiolo	Ortignano Raggiolo		43.680	11.749	852	IT
+hontoria del pinar	Hontoria del Pinar		41.848	-3.162	786	ES
+ticaco	Ticaco		-17.448	-70.047	741	PE
+raggal	Raggal		47.211	9.837	712	AT
+sobienie jeziory	Sobienie Jeziory		51.933	21.303	700	PL
+nogales	Nogales		38.586	-6.749	689	ES
+deutsch jahrndorf	Deutsch Jahrndorf		48.011	17.106	647	AT
+nogarole rocca	Nogarole Rocca		45.290	10.883	638	IT
+villa pesqueira	Villa Pesqueira		29.118	-109.967	629	MX
+seibersdorf	Seibersdorf		47.959	16.518	617	AT
+unken	Unken		47.650	12.729	562	AT
+pratella	Pratella		41.406	14.179	547	IT
+prati	Prati		44.383	9.376	540	IT
+casillas de coria	Casillas de Coria		39.965	-6.637	492	ES
+coris	Coris		-9.833	-77.750	453	PE
+hontanaya	Hontanaya		39.716	-2.835	425	ES
+prato	Prato		46.374	13.307	423	IT
+hontalbilla	Hontalbilla		41.346	-4.121	382	ES
+gallegos de arganan	Gallegos de Argañán		40.631	-6.702	359	ES
+płoniawy bramura	Płoniawy-Bramura		52.978	21.072	359	PL
+san esteban de nogales	San Esteban de Nogales		42.160	-5.931	351	ES
+pieria prato carnico	Pieria-Prato Carnico		46.520	12.803	335	IT
+ambel	Ambel		41.795	-1.615	332	ES
+prata d ansidonia	Prata d'Ansidonia		42.278	13.608	330	IT
+pratiglione	Pratiglione		45.353	7.596	323	IT
+logresti mosteni	Logrești Moșteni		44.907	23.705	308	RO
+nogarole vicentino	Nogarole Vicentino		45.560	11.288	304	IT
+hontanares de eresma	Hontanares de Eresma		40.983	-4.204	288	ES
+hontoria de valdearados	Hontoria de Valdearados		41.745	-3.520	256	ES
+guijo de coria	Guijo de Coria		40.101	-6.464	254	ES
+hontoba	Hontoba		40.454	-3.039	229	ES
+alcubilla de nogales	Alcubilla de Nogales		42.128	-5.922	183	ES
+hontanar	Hontanar		39.613	-4.497	148	ES
+hontoria de la cantera	Hontoria de la Cantera		42.189	-3.643	141	ES
+hontangas	Hontangas		41.582	-3.796	129	ES
+argavieso	Argavieso		42.053	-0.278	125	ES
+villanueva de argano	Villanueva de Argaño		42.380	-3.934	124	ES
+hontoria de cerrato	Hontoria de Cerrato		41.911	-4.442	111	ES
+hontecillas	Hontecillas		39.700	-2.183	98	ES
+arganin	Argañín		41.439	-6.208	86	ES
+pesquera	Pesquera		43.082	-4.079	84	ES
+hontanas	Hontanas		42.313	-4.045	72	ES
+nogal de las huertas	Nogal de las Huertas		42.393	-4.642	59	ES
+cengio alto	Cengio Alto		44.384	8.198	58	IT
+cursolo	Cursolo		46.099	8.568	46	IT
+rutzenham	Rutzenham		48.061	13.719	33	AT

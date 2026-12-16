@@ -1,0 +1,851 @@
+ATWN-SMALL	1	83
+binh long	Bình Long		11.647	106.606	15000	VN
+輋下	Che Ha	輋下	22.430	114.263	14753	HK
+lubin	Lubin		51.938	13.888	14713	DE
+longwy	Longwy		49.522	5.762	14695	FR
+broome	Broome		-17.955	122.239	14660	AU
+dos de mayo	Dos de Mayo		-27.020	-54.685	14544	AR
+brooks	Brooks		50.583	-111.885	14451	CA
+brooklyn park	Brooklyn Park		39.228	-76.616	14373	US
+brookside	Brookside		39.667	-75.727	14353	US
+alto longa	Alto Longá		-5.251	-42.210	14339	BR
+longwood	Longwood		28.703	-81.338	14085	US
+guia	Guia		28.140	-15.633	14031	ES
+prasadampadu	Prasadampadu		16.612	80.684	13941	IN
+米心	Mixin	米心	30.380	105.768	13854	CN
+santo augusto	Santo Augusto		-27.851	-53.777	13848	BR
+longuenesse	Longuenesse		50.734	2.235	13838	FR
+stony brook	Stony Brook		40.926	-73.141	13740	US
+jiujing	Jiujing		22.447	99.975	13716	CN
+moss point	Moss Point		30.412	-88.534	13654	US
+ash shallal	Ash Shallāl		11.800	34.400	13638	SD
+жібек жолы	Jıbek joly	Жібек жолы	43.375	76.624	13616	KZ
+mossend	Mossend		55.817	-4.000	13480	GB
+氷川台	Hikawadai	氷川台	35.755	139.668	13410	JP
+longtanzi	Longtanzi		29.501	105.797	13258	CN
+saddle brook	Saddle Brook		40.899	-74.093	13130	US
+saint augustine	Saint Augustine		29.895	-81.315	12975	US
+shaliuhe	Shaliuhe		37.326	100.134	12964	CN
+curtorim	Curtorim		15.276	74.022	12886	IN
+port augusta	Port Augusta		-32.496	137.773	12788	AU
+sulz am neckar	Sulz am Neckar		48.362	8.633	12763	DE
+longxi	Longxi		29.470	108.516	12692	CN
+el fuerte	El Fuerte		26.417	-108.618	12566	MX
+shalateen	Shalateen		23.132	35.591	12443	EG
+shalatin	Shalātīn		23.139	35.598	12421	EG
+brookhaven	Brookhaven		31.579	-90.441	12414	US
+four corners	Four Corners		29.669	-95.658	12382	US
+cornelius	Cornelius		45.520	-123.060	12317	US
+big bear city	Big Bear City		34.261	-116.845	12304	US
+buchach	Buchach		49.062	25.395	12171	UA
+mossley hill	Mossley Hill		53.377	-2.913	12041	GB
+jataizinho	Jataizinho		-23.254	-50.980	11996	BR
+buchloe	Buchloe		48.037	10.725	11978	DE
+byureghavan	Byureghavan		40.313	44.597	11819	AM
+long	Long		18.074	99.831	11802	TH
+shalushka	Shalushka		43.532	43.566	11577	RU
+gundelfingen	Gundelfingen		48.042	7.866	11563	DE
+moss bluff	Moss Bluff		30.303	-93.191	11557	US
+praskoveya	Praskoveya		44.744	44.203	11420	RU
+中塘乡	Zhongtang	中塘乡	29.611	108.825	11324	CN
+鰂魚涌	Quarry Bay	鰂魚涌	22.288	114.213	11198	HK
+keskal	Keskāl		20.084	81.587	11115	IN
+joniskis	Joniškis		56.239	23.615	11113	LT
+longtai	Longtai		34.599	104.896	11063	CN
+longford	Longford		53.725	-7.798	10952	IE
+brooklyn	Brooklyn		41.440	-81.735	10899	US
+corning	Corning		42.143	-77.055	10897	US
+methil	Methil		56.185	-3.022	10890	GB
+elsternwick	Elsternwick		-37.886	145.002	10887	AU
+longdong	Longdong		34.626	106.191	10814	CN
+broomall	Broomall		39.981	-75.357	10789	US
+bound brook	Bound Brook		40.568	-74.538	10497	US
+longshi	Longshi		29.559	105.617	10477	CN
+buchs	Buchs		47.167	9.478	10418	CH
+macin	Măcin		45.244	28.136	10295	RO
+longfeng	Longfeng		33.396	105.046	10207	CN
+danielskuil	Daniëlskuil		-28.189	23.540	10123	ZA
+longji	Longji		29.462	105.405	10111	CN
+guia lopes da laguna	Guia Lopes da Laguna		-21.458	-56.114	9940	BR
+mossley	Mossley		53.515	-2.035	9929	GB
+augustdorf	Augustdorf		51.909	8.732	9889	DE
+moncks corner	Moncks Corner		33.196	-80.014	9873	US
+燕山	Yanshan	燕山	30.554	108.309	9845	CN
+hoevelaken	Hoevelaken		52.175	5.458	9800	NL
+elsterwerda	Elsterwerda		51.460	13.520	9694	DE
+longsha	Longsha		30.135	108.184	9648	CN
+curtici	Curtici		46.350	21.300	9615	RO
+rye brook	Rye Brook		41.019	-73.683	9611	US
+longveaek	Longveaek		11.869	104.754	9606	KH
+brooklyn	Brooklyn		39.230	-76.602	9549	US
+longvic	Longvic		47.288	5.063	9527	FR
+longido	Longido		-2.733	36.698	9403	TZ
+augusta	Augusta		37.687	-96.977	9299	US
+bells corners	Bells Corners		45.316	-75.830	9272	CA
+seven corners	Seven Corners		38.872	-77.155	9255	US
+brookdale	Brookdale		40.834	-74.183	9239	US
+σπατα	Spáta	Σπάτα	37.962	23.915	9198	GR
+denekamp	Denekamp		52.377	7.007	9125	NL
+santa sylvina	Santa Sylvina		-27.832	-61.136	9040	AR
+cornate d adda	Cornate d'Adda		45.628	9.474	8905	IT
+longdendale	Longdendale		53.467	-2.000	8873	GB
+sulzbach	Sulzbach		50.134	8.528	8846	DE
+imeko	Imeko		7.449	2.843	8627	NG
+gundardehi	Gundardehi		20.946	81.289	8614	IN
+longqiao	Longqiao		30.615	109.364	8609	CN
+helotes	Helotes		29.578	-98.690	8591	US
+hoevenen	Hoevenen		51.306	4.402	8473	BE
+moss vale	Moss Vale		-34.554	150.371	8430	AU
+longxing	Longxing		33.599	105.193	8410	CN
+yerbabuena	Yerbabuena		20.963	-101.274	8399	MX
+august	August		37.979	-121.262	8390	US
+brookland	Brookland		38.933	-76.984	8259	US
+seiersberg	Seiersberg		47.000	15.400	8255	AT
+long grove	Long Grove		42.178	-87.998	8166	US
+praszka	Praszka		51.054	18.453	8150	PL
+oak brook	Oak Brook		41.833	-87.929	8091	US
+brookhaven	Brookhaven		39.869	-75.382	8078	US
+west haven sylvan	West Haven-Sylvan		45.516	-122.768	8001	US
+cuggiono	Cuggiono		45.507	8.816	7997	IT
+west long branch	West Long Branch		40.290	-74.018	7994	US
+four corners	Four Corners		39.020	-77.013	7945	US
+dania	Dania		7.151	-6.841	7908	CI
+brooke	Brooke		-0.334	35.325	7896	KE
+gundelfingen	Gundelfingen		48.553	10.372	7889	DE
+brooksville	Brooksville		28.556	-82.390	7854	US
+jhakal mandi	Jhakal Mandi		29.808	75.825	7788	IN
+long mountain	Long Mountain		-20.151	57.573	7775	MU
+hales corners	Hales Corners		42.938	-88.049	7759	US
+мартук	Martuk	Мартук	50.747	56.506	7756	KZ
+太原镇	Taiyuan	太原镇	29.694	108.280	7745	CN
+qarne shomeron	Qarne Shomeron		32.167	35.083	7713	PS
+general daniel cerri	General Daniel Cerri		-38.719	-62.395	7704	AR
+habay la vieille	Habay-la-Vieille		49.723	5.620	7704	BE
+vypasne	Vypasne		46.191	30.256	7675	UA
+sylva	Sylva		58.033	56.771	7655	RU
+cornedo vicentino	Cornedo Vicentino		45.616	11.332	7654	IT
+cornesti	Corneşti		44.783	25.867	7616	RO
+longleng	Longleng		26.490	94.818	7613	IN
+डलहस	Dalhousie	डलहौसी	32.552	75.947	7601	IN
+ডলহস	Dalhousie	ডালহৌসি	32.552	75.947	7601	IN
+cornillon	Cornillon		18.675	-71.953	7572	HT
+bahman	Bahman		31.193	52.484	7568	IR
+gundelsheim	Gundelsheim		49.283	9.160	7551	DE
+corning	Corning		39.928	-122.179	7548	US
+жібек жолы	Zhibek Zholy	Жібек Жолы	41.476	69.365	7537	KZ
+longridge	Longridge		53.832	-2.600	7526	GB
+tłuszcz	Tłuszcz		52.431	21.436	7482	PL
+slovenska bistrica	Slovenska Bistrica		46.393	15.573	7454	SI
+montalbano jonico	Montalbano Jonico		40.286	16.570	7427	IT
+honselersdijk	Honselersdijk		52.007	4.224	7366	NL
+saint augustine shores	Saint Augustine Shores		29.811	-81.310	7359	US
+cornu luncii	Cornu Luncii		47.467	26.150	7288	RO
+longboat key	Longboat Key		27.413	-82.659	7266	US
+kurlovo	Kurlovo		55.433	40.485	7263	RU
+kurl husen	Kurl-Husen		51.556	7.595	7235	DE
+augusto pestana	Augusto Pestana		-28.515	-53.993	7149	BR
+curti	Curti		41.076	14.280	7073	IT
+видјајево	Vidyayevo	Видјајево	69.319	32.805	7062	RU
+sulzbach am main	Sulzbach am Main		49.911	9.153	7057	DE
+dixcove	Dixcove		4.795	-1.947	7000	GH
+longtian	Longtian		31.974	108.635	6983	CN
+shalamzar	Shalamzār		32.047	50.816	6899	IR
+nam fung sun chuen	Nam Fung Sun Chuen		22.282	114.215	6877	HK
+myers corner	Myers Corner		41.606	-73.873	6790	US
+brook highland	Brook Highland		33.436	-86.674	6746	US
+σπατες	Trílofos	Σπάτες	40.469	22.972	6727	GR
+longwa	Longwa		26.662	95.220	6703	MM
+san daniele del friuli	San Daniele del Friuli		46.157	13.007	6700	IT
+shalya	Shalya		57.247	58.730	6689	RU
+buchs	Buchs		47.394	8.082	6599	CH
+kfar habad	Kfar H̱abad		31.990	34.850	6598	IL
+svinninge	Svinninge		55.721	11.465	6588	DK
+longsheng	Longsheng		30.775	107.550	6576	CN
+cornwall	Cornwall		46.227	-63.218	6574	CA
+brook farm	Brook Farm		42.289	-71.163	6551	US
+corni	Corni		47.650	26.583	6521	RO
+brookings	Brookings		42.053	-124.284	6476	US
+gundelen	Gundelen		43.597	43.172	6363	RU
+long ditton	Long Ditton		51.384	-0.320	6343	GB
+草津	Kusatsu	草津	36.617	138.600	6255	JP
+saint augustine beach	Saint Augustine Beach		29.851	-81.265	6176	US
+longpont sur orge	Longpont-sur-Orge		48.642	2.293	6149	FR
+εξαπλατανος	Exaplátanos	Εξαπλάτανος	40.976	22.130	6105	GR
+sylvester	Sylvester		31.531	-83.837	6049	US
+danilovka	Danilovka		50.358	44.115	5956	RU
+жангала	Zhangaqala	Жангала	49.215	50.290	5954	KZ
+brookville	Brookville		39.837	-84.411	5900	US
+orerokpe	Orerokpe		5.637	5.890	5893	NG
+sørumsand	Sørumsand		59.986	11.242	5878	NO
+long lama	Long Lama		3.767	114.400	5870	MY
+macia	Maciá		-32.173	-59.401	5806	AR
+gundogmus	Gündoğmuş		36.811	32.000	5792	TR
+longuyon	Longuyon		49.442	5.605	5773	FR
+sokur	Sokur		55.209	83.319	5753	RU
+မပ	Mee Pya	မီးပြ	16.545	96.321	5740	MM
+beardstown	Beardstown		40.018	-90.424	5738	US
+augusta	Augusta		39.295	-78.638	5734	US
+cornuda	Cornuda		45.832	12.006	5699	IT
+barra longa	Barra Longa		-20.283	-43.041	5666	BR
+ачисаи	Ashchysay	Ачисай	43.554	68.898	5635	KZ
+erdweg	Erdweg		48.332	11.303	5629	DE
+vigia del fuerte	Vigía del Fuerte		6.589	-76.896	5624	CO
+long beach	Long Beach		33.910	-78.118	5618	US
+bearspaw	Bearspaw		51.133	-114.302	5567	CA
+fussels corner	Fussels Corner		28.054	-81.861	5561	US
+nguti	Nguti		5.330	9.418	5498	CM
+siem reab	Siem Reab		11.400	104.864	5480	KH
+sulzbach an der murr	Sulzbach an der Murr		49.003	9.500	5469	DE
+buchen	Büchen		53.480	10.618	5442	DE
+мартан чу	Martan-Chu	Мартан-Чу	43.064	45.562	5385	RU
+longmen	Longmen		24.960	118.089	5370	CN
+macieira de cambra	Macieira de Cambra		40.859	-8.373	5348	PT
+buchrain	Buchrain		47.096	8.347	5341	CH
+habartov	Habartov		50.183	12.551	5337	CZ
+shalazhi	Shalazhi		43.095	45.359	5319	RU
+bliss corner	Bliss Corner		41.612	-70.938	5280	US
+longtang	Longtang		29.068	107.987	5280	CN
+cornebarrieu	Cornebarrieu		43.650	1.326	5256	FR
+buchenbach	Büchenbach		49.268	11.059	5255	DE
+long ashton	Long Ashton		51.430	-2.661	5254	GB
+salies de bearn	Salies-de-Béarn		43.474	-0.924	5235	FR
+big bear lake	Big Bear Lake		34.244	-116.911	5213	US
+gundorovskiy	Gundorovskiy		46.780	41.897	5210	RU
+danilovgrad	Danilovgrad		42.554	19.146	5208	ME
+augustusburg	Augustusburg		50.812	13.102	5202	DE
+anlong reab	Anlong Reab		12.279	103.017	5198	KH
+coolidge corner	Coolidge Corner		42.346	-71.124	5197	US
+гюльдендорф	Krasnosilka	Гюльдендорф	46.623	30.770	5187	UA
+longueau	Longueau		49.872	2.359	5180	FR
+bear valley springs	Bear Valley Springs		35.159	-118.628	5172	US
+brookhaven	Brookhaven		39.612	-79.905	5171	US
+elsterberg	Elsterberg		50.608	12.168	5153	DE
+brookshire	Brookshire		29.786	-95.951	5120	US
+longba	Longba		33.625	105.294	5111	CN
+shalman	Shalmān		37.155	50.215	5102	IR
+xipo	Xipo		33.848	106.430	5075	CN
+cornetu	Cornetu		44.342	25.941	5063	RO
+newton corner	Newton Corner		42.361	-71.195	5042	US
+普兰	Burang	普兰	30.296	81.175	5026	CN
+au long	Au Long		4.850	100.717	5000	MY
+saint augustine south	Saint Augustine South		29.842	-81.314	4998	US
+pont de roide	Pont-de-Roide		47.387	6.768	4989	FR
+плотниково	Plotnikovo	Плотниково	55.025	85.944	4983	RU
+bistra	Bistra		46.378	23.101	4942	RO
+سيريس	Sīrīs	سيريس	32.328	35.291	4898	PS
+hoeven	Hoeven		51.579	4.583	4895	NL
+brookdale	Brookdale		33.507	-80.823	4873	US
+longview	Longview		35.729	-81.383	4871	US
+south bound brook	South Bound Brook		40.553	-74.532	4863	US
+kurland	Kurland		-33.945	23.493	4832	ZA
+وار	Vār	وار	38.530	44.808	4808	IR
+bistrica	Bistrica		40.979	21.366	4798	MK
+odoreu	Odoreu		47.800	23.000	4765	RO
+poarta alba	Poarta Albă		44.217	28.400	4739	RO
+trhove sviny	Trhové Sviny		48.842	14.639	4705	CZ
+dagba	Dagba		9.245	-5.965	4679	CI
+sulzfeld	Sulzfeld		49.105	8.856	4677	DE
+mossamedes	Mossâmedes		-16.127	-50.215	4654	BR
+la reole	La Réole		44.582	-0.039	4651	FR
+brookline	Brookline		42.735	-71.658	4650	US
+long sutton	Long Sutton		51.220	-0.943	4633	GB
+rona de sus	Rona de Sus		47.900	24.050	4630	RO
+بير كندوز	Bir Ganduz	بئر كندوز	21.603	-16.450	4625	EH
+lubica	Ľubica		49.117	20.450	4610	SK
+sulzberg	Sulzberg		47.660	10.350	4587	DE
+curtisoara	Curtişoara		44.500	24.333	4583	RO
+nuland	Nuland		51.726	5.435	4554	NL
+ilirska bistrica	Ilirska Bistrica		45.568	14.246	4553	SI
+uphams corner	Uphams Corner		42.317	-71.061	4549	US
+augusto de lima	Augusto de Lima		-18.109	-44.267	4538	BR
+longo	Longo		8.976	-5.399	4534	CI
+saint lubin des joncherets	Saint-Lubin-des-Joncherets		48.767	1.217	4513	FR
+fenouillet	Fenouillet		43.680	1.392	4504	FR
+the long beach	The Long Beach		22.319	114.156	4472	HK
+long stratton	Long Stratton		52.488	1.235	4434	GB
+brookridge	Brookridge		28.551	-82.492	4420	US
+cornu de sus	Cornu de Sus		45.167	25.700	4402	RO
+жангизтобе	Zhalghyztobe	Жангизтобе	49.211	81.216	4400	KZ
+port augusta west	Port Augusta West		-32.486	137.758	4380	AU
+buchanan	Buchanan		41.827	-86.361	4362	US
+brookfield	Brookfield		39.784	-93.074	4358	US
+pakruojis	Pakruojis		55.979	23.855	4352	LT
+byurakan	Byurakan		40.339	44.273	4334	AM
+curtesti	Curteşti		47.717	26.650	4331	RO
+ah lan ga po	Ah Lan Ga Po		17.123	96.344	4330	MM
+bistra	Bistra		47.867	24.200	4330	RO
+izon	Izon		44.921	-0.362	4317	FR
+longding	Longding		26.884	95.319	4234	IN
+cornwall	Cornwall		40.274	-76.406	4226	US
+cornelia	Cornelia		34.511	-83.527	4223	US
+long hill	Long Hill		41.354	-72.052	4205	US
+shalinskoye	Shalinskoye		55.717	93.752	4198	RU
+hryshkivtsi	Hryshkivtsi		49.934	28.608	4175	UA
+guia	Guia		37.130	-8.300	4173	PT
+scanzano jonico	Scanzano Jonico		40.251	16.698	4154	IT
+pakrac	Pakrac		45.436	17.189	4151	HR
+targu bujor	Târgu Bujor		45.867	27.900	4121	RO
+мартюш	Martyush	Мартюш	56.400	61.882	4110	RU
+long bedian	Long Bedian		3.800	114.733	4107	MY
+rydal	Rydal		34.335	-84.715	4087	US
+bad buchau	Bad Buchau		48.062	9.612	4040	DE
+cetraro marina	Cetraro Marina		39.517	15.935	4019	IT
+longjing	Longjing		22.564	113.968	4016	CN
+龙井	Longjing	龙井	22.564	113.968	4016	CN
+south brooksville	South Brooksville		28.536	-82.384	4007	US
+brookmans park	Brookmans Park		51.720	-0.202	4000	GB
+shallotte	Shallotte		33.973	-78.386	3991	US
+szajol	Szajol		47.183	20.300	3991	HU
+danielson	Danielson		41.803	-71.886	3987	US
+buchlberg	Büchlberg		48.671	13.521	3984	DE
+longoni	Longoni		-12.734	45.163	3983	YT
+wielopole skrzynskie	Wielopole Skrzyńskie		49.946	21.615	3982	PL
+longeville les metz	Longeville-lès-Metz		49.114	6.136	3970	FR
+cornimont	Cornimont		47.960	6.830	3966	FR
+saint augustin	Saint-Augustin		51.226	-58.650	3961	CA
+otobe	Otobe		41.968	140.138	3925	JP
+buchenberg	Buchenberg		47.696	10.239	3898	DE
+longeville les saint avold	Longeville-lès-Saint-Avold		49.117	6.643	3872	FR
+brookville	Brookville		41.161	-79.083	3868	US
+brooklyn	Brooklyn		-41.306	174.763	3855	NZ
+longview heights	Longview Heights		46.180	-122.957	3851	US
+bujoreni	Bujoreni		45.143	24.359	3830	RO
+shalqiya	Shalqīya		44.009	67.411	3822	KZ
+longbranch	Longbranch		47.209	-122.757	3784	US
+kaumakani hanapepe	Kaumakani-Hanapepe		21.924	-159.543	3769	US
+longford	Longford		-41.605	147.119	3769	AU
+curtis bay	Curtis Bay		39.227	-76.588	3759	US
+long buckby	Long Buckby		52.303	-1.081	3759	GB
+gundershoffen	Gundershoffen		48.906	7.661	3710	FR
+buch	Buch		48.225	10.181	3709	DE
+longreach	Longreach		-23.442	144.249	3690	AU
+দঘ	Digha	দীঘা	21.628	87.520	3667	IN
+skrzyszow	Skrzyszów		49.994	21.061	3656	PL
+bad elster	Bad Elster		50.282	12.234	3617	DE
+တကလ	Ta Ge Hle	တကလှဲ့	16.746	95.988	3612	MM
+metheringham	Metheringham		53.140	-0.404	3605	GB
+two harbors	Two Harbors		47.023	-91.671	3578	US
+brookville	Brookville		40.813	-73.567	3566	US
+cornelia	Cornelia		-27.232	28.852	3551	ZA
+kahaluu keauhou	Kahaluu-Keauhou		19.572	-155.962	3549	US
+north brooksville	North Brooksville		28.573	-82.408	3544	US
+lubicz gorny	Lubicz Górny		53.027	18.771	3520	PL
+long lake	Long Lake		42.371	-88.128	3515	US
+longtan	Longtan		29.839	108.266	3510	CN
+brookmont	Brookmont		38.942	-77.120	3468	US
+brookhaven	Brookhaven		40.779	-72.915	3451	US
+eigeltingen	Eigeltingen		47.858	8.898	3444	DE
+le fenouiller	Le Fenouiller		46.719	-1.900	3430	FR
+skrzyszow	Skrzyszów		49.949	18.489	3429	PL
+cornu de jos	Cornu de Jos		45.157	25.705	3410	RO
+buch	Buch		48.652	12.163	3405	DE
+danischenhagen	Dänischenhagen		54.428	10.126	3402	DE
+beresti bistrita	Bereşti-Bistriţa		46.717	26.833	3377	RO
+rzgow	Rzgów		51.663	19.492	3370	PL
+buchenbach	Buchenbach		47.961	8.009	3364	DE
+long prairie	Long Prairie		45.975	-94.866	3347	US
+konbolokoura	Konbolokoura		9.331	-5.886	3345	CI
+habay la neuve	Habay-la-Neuve		49.728	5.647	3344	BE
+saint augusta	Saint Augusta		45.479	-94.154	3317	US
+gundelsheim	Gundelsheim		49.937	10.920	3292	DE
+cornereva	Cornereva		45.067	22.417	3291	RO
+cornville	Cornville		34.718	-111.922	3280	US
+brooktrails	Brooktrails		39.444	-123.385	3235	US
+lubien	Lubień		49.719	19.978	3200	PL
+elstra	Elstra		51.222	14.132	3176	DE
+danipleu	Danipleu		7.497	-8.408	3172	CI
+yerbas buenas	Yerbas Buenas		-35.748	-71.585	3169	CL
+clinton corners	Clinton Corners		41.830	-73.762	3168	US
+augustenborg	Augustenborg		54.952	9.872	3164	DK
+corning	Corning		36.408	-90.580	3162	US
+shalanky	Shalanky		48.228	22.882	3152	UA
+four corners	Four Corners		45.660	-111.185	3146	US
+buchbach	Buchbach		48.312	12.273	3128	DE
+ap long tho	Ấp Long Thọ		10.133	106.033	3126	VN
+moss beach	Moss Beach		37.527	-122.513	3103	US
+guiamapleu	Guiamapleu		6.654	-8.327	3072	CI
+shalyhyne	Shalyhyne		51.570	34.125	3031	UA
+bad sulza	Bad Sulza		51.089	11.625	3027	DE
+pulgon	Pulgon		40.147	71.730	3014	KG
+long lawford	Long Lawford		52.382	-1.307	3007	GB
+corno di rosazzo	Corno di Rosazzo		45.991	13.444	3005	IT
+longtown	Longtown		55.009	-2.967	3000	GB
+bistrica pri trzicu	Bistrica pri Tržiču		46.355	14.292	2996	SI
+boe sowada	Boé Sowada		6.355	-5.673	2995	CI
+somes odorhei	Someş-Odorhei		47.317	23.267	2993	RO
+brookland	Brookland		35.900	-90.582	2977	US
+cornwall	Cornwall		41.445	-74.016	2966	US
+sowa	Sowa		-20.564	26.224	2914	BW
+long melford	Long Melford		52.075	0.716	2898	GB
+svinninge	Svinninge		55.883	11.610	2891	DK
+gundsømagle	Gundsømagle		55.736	12.152	2877	DK
+23 august	23 August		43.917	28.583	2849	RO
+curtuiseni	Curtuișeni		47.546	22.203	2839	RO
+yook	Yook		13.226	121.964	2820	PH
+longtan	Longtan		27.411	110.536	2800	CN
+longtou an	Longtou’an		27.670	110.336	2790	CN
+skippers corner	Skippers Corner		34.339	-77.903	2785	US
+røyken	Røyken		59.747	10.388	2775	NO
+laupen	Laupen		46.902	7.240	2774	CH
+longongara	Longongara		8.514	-3.426	2745	CI
+longtown	Longtown		35.245	-95.513	2739	US
+munsons corners	Munsons Corners		42.582	-76.209	2728	US
+sulzburg	Sulzburg		47.841	7.708	2717	DE
+sulz	Sulz		47.287	9.652	2713	AT
+corne	Corné		47.471	-0.350	2706	FR
+lauperswil	Lauperswil		46.966	7.742	2700	CH
+lubicz dolny	Lubicz Dolny		53.032	18.746	2700	PL
+west longview	West Longview		46.168	-122.999	2698	US
+kang sahbu	Kang Sahbu		31.216	75.515	2694	IN
+shalakusha	Shalakusha		62.225	40.254	2684	RU
+long coc	Long Cốc		21.118	105.060	2658	VN
+мартинівське	Martynivske	Мартинівське	47.471	31.277	2654	UA
+мартыновское	Martynivske	Мартыновское	47.471	31.277	2654	UA
+fontanil cornillon	Fontanil-Cornillon		45.253	5.663	2642	FR
+elster	Elster		51.830	12.824	2638	DE
+longos	Longos		16.107	120.397	2638	PH
+ловлинская	Lovlinskaya	Ловлинская	45.516	40.240	2638	RU
+sylva	Sylva		35.374	-83.226	2617	US
+paramount long meadow	Paramount-Long Meadow		39.680	-77.693	2571	US
+longare	Longare		45.477	11.607	2568	IT
+brookville	Brookville		39.423	-85.013	2566	US
+muzza di cornegliano laudense	Muzza di Cornegliano Laudense		45.285	9.472	2562	IT
+fuerte	Fuerte		17.534	120.370	2558	PH
+elstead	Elstead		51.185	-0.705	2557	GB
+shallowater	Shallowater		33.689	-101.998	2555	US
+buch in tirol	Buch in Tirol		47.374	11.754	2548	AT
+broons	Broons		48.317	-2.261	2542	FR
+sylvania	Sylvania		32.750	-81.637	2538	US
+sieu odorhei	Şieu-Odorhei		47.152	24.292	2526	RO
+sulzemoos	Sulzemoos		48.291	11.264	2507	DE
+cornforth	Cornforth		54.703	-1.519	2501	GB
+longobucco	Longobucco		39.448	16.610	2501	IT
+macieira da maia	Macieira da Maia		41.342	-8.665	2491	PT
+buchlovice	Buchlovice		49.086	17.339	2487	CZ
+corni	Corni		45.850	27.767	2481	RO
+fuerte olimpo	Fuerte Olimpo		-21.042	-57.874	2475	PY
+galatii bistritei	Galaţii Bistriţei		46.983	24.400	2458	RO
+longlaville	Longlaville		49.534	5.800	2457	FR
+باغ بهزاد	Bāgh-e Behzād	باغ بهزاد	31.450	51.170	2454	IR
+کدوگلی باغ بهزاد	Bāgh-e Behzād	کدوگلی باغ بهزاد	31.450	51.170	2454	IR
+longueil annel	Longueil-Annel		49.469	2.865	2453	FR
+longlisuo	Longlisuo		26.414	109.102	2450	CN
+bistret	Bistreț		43.900	23.500	2445	RO
+lubigan	Lubigan		13.742	122.937	2444	PH
+longniddry	Longniddry		55.975	-2.896	2430	GB
+abapo viejo	Abapó Viejo		-18.886	-63.383	2419	BO
+brooks	Brooks		38.061	-85.710	2401	US
+buch am ahorn	Buch am Ahorn		49.539	9.556	2372	DE
+el fuerte de la union	El Fuerte de la Unión		19.431	-97.561	2356	MX
+kingston bagpuize	Kingston Bagpuize		51.681	-1.420	2349	GB
+long crendon	Long Crendon		51.773	-0.997	2335	GB
+toivakka	Toivakka		62.100	26.083	2333	FI
+longara	Longara		44.571	11.304	2326	IT
+buchelay	Buchelay		48.979	1.670	2325	FR
+salmon brook	Salmon Brook		41.956	-72.795	2324	US
+neve daniel	Neve Daniel		31.677	35.144	2315	PS
+el curtidor	El Curtidor		19.292	-99.835	2301	MX
+иня	Inya	Иня	53.504	82.671	2300	RU
+longstanton	Longstanton		52.281	0.046	2294	GB
+lubichowo	Lubichowo		53.851	18.399	2276	PL
+buchanan	Buchanan		41.262	-73.938	2268	US
+north brookfield	North Brookfield		42.267	-72.083	2265	US
+eigenbilzen	Eigenbilzen		50.875	5.576	2261	BE
+longperrier	Longperrier		49.048	2.666	2260	FR
+opfenbach	Opfenbach		47.633	9.833	2260	DE
+la longueville	La Longueville		50.289	3.857	2256	FR
+lubiana	Lubiana		54.114	17.870	2254	PL
+canillas de aceituno	Canillas de Aceituno		36.873	-4.083	2241	ES
+cornas	Cornas		44.964	4.848	2222	FR
+old brookville	Old Brookville		40.832	-73.605	2214	US
+agua longa	Água Longa		41.250	-8.493	2207	PT
+longarone	Longarone		46.266	12.300	2191	IT
+nueva fuerza	Nueva Fuerza		9.846	124.167	2191	PH
+saint sylvestre sur lot	Saint-Sylvestre-sur-Lot		44.399	0.805	2181	FR
+longeville sur mer	Longeville-sur-Mer		46.417	-1.500	2171	FR
+august pine ridge	August Pine Ridge		17.973	-88.725	2160	BZ
+methoni	Methóni		36.820	21.705	2157	GR
+longages	Longages		43.355	1.240	2141	FR
+methven	Methven		-43.633	171.650	2130	NZ
+cetronia	Cetronia		40.587	-75.530	2115	US
+hryshyne	Hryshyne		48.328	37.081	2115	UA
+bahmanabad	Bahmanābād		30.339	52.190	2112	IR
+orlyne	Orlyne		44.447	33.776	2106	UA
+halkapınar	Halkapınar		37.434	34.187	2101	TR
+cornea	Cornea		45.033	22.317	2098	RO
+mossblown	Mossblown		55.489	-4.528	2090	GB
+جنصافوط	Jinşāfūţ	جنصافوط	32.179	35.130	2089	PS
+rona de jos	Rona de Jos		47.917	24.017	2089	RO
+mossman	Mossman		-16.463	145.371	2084	AU
+macieira de rates	Macieira de Rates		41.441	-8.634	2083	PT
+valle mosso	Valle Mosso		45.631	8.148	2079	IT
+buchin	Buchin		45.367	22.250	2073	RO
+longtown	Longtown		51.950	-2.983	2064	GB
+augusta	Augusta		35.282	-91.365	2051	US
+saint paul de fenouillet	Saint-Paul-de-Fenouillet		42.811	2.504	2049	FR
+wesoła	Wesoła		49.800	22.100	2048	PL
+augusta	Augusta		42.975	-75.501	2041	US
+buchholz	Buchholz		53.011	9.561	2023	DE
+san antonio ilotenango	San Antonio Ilotenango		15.055	-91.230	2021	GT
+yerbogachen	Yerbogachen		61.280	108.015	2019	RU
+bujoru	Bujoru		43.717	25.567	2018	RO
+long bennington	Long Bennington		52.993	-0.758	2018	GB
+xarardheere	Xarardheere		4.654	47.858	2018	SO
+buchten	Buchten		51.043	5.810	2015	NL
+sulzheim	Sulzheim		49.950	10.333	2014	DE
+san augustine	San Augustine		31.530	-94.106	2009	US
+le longeron	Le Longeron		47.018	-1.058	2004	FR
+иня	Inya	Иня	50.456	86.627	2000	RU
+maciejowice	Maciejowice		51.692	21.553	2000	PL
+еиское укрепление	Yeyskoye Ukrepleniye	Ейское Укрепление	46.707	38.613	2000	RU
+bearna	Bearna		53.252	-9.150	1998	IE
+bucy le long	Bucy-le-Long		49.391	3.396	1996	FR
+brookdale	Brookdale		37.106	-122.106	1991	US
+ronan	Ronan		47.529	-114.102	1981	US
+long neck	Long Neck		38.620	-75.151	1980	US
+qarnabad	Qarnābād		36.822	54.592	1961	IR
+hoeven	Hoeven		51.672	5.634	1960	NL
+bear creek	Bear Creek		60.164	-149.395	1956	US
+corneno galliano carella mariaga	Corneno-Galliano-Carella Mariaga		45.817	9.267	1946	IT
+bad sulze	Bad Sülze		54.111	12.661	1938	DE
+brooklawn	Brooklawn		39.878	-75.121	1933	US
+macine borgo loreto	Macine-Borgo Loreto		43.486	13.087	1923	IT
+ceiba 1ra seccion jahuactal	Ceiba 1ra. Sección (Jahuactal)		18.062	-93.113	1912	MX
+praslin	Praslin		13.875	-60.897	1906	LC
+تاج اباد پاين	Rasūlābād-e Soflá	تاج آباد پاين	34.879	48.219	1901	IR
+تاجاباد سفلى	Rasūlābād-e Soflá	تاجابادِ سُفلَى	34.879	48.219	1901	IR
+تاجاباد پايين	Rasūlābād-e Soflá	تاجابادِ پائين	34.879	48.219	1901	IR
+daniels	Daniels		37.743	-81.124	1881	US
+long valley	Long Valley		40.786	-74.780	1879	US
+longueville	Longueville		48.515	3.247	1862	FR
+sylvania	Sylvania		34.562	-85.812	1854	US
+newton longville	Newton Longville		51.976	-0.766	1846	GB
+guianle	Guianlé		7.338	-7.598	1842	CI
+cornetu	Cornetu		45.505	27.053	1839	RO
+elstree	Elstree		51.640	-0.297	1835	GB
+brookwood	Brookwood		33.256	-87.321	1822	US
+long beach	Long Beach		38.461	-76.469	1821	US
+sulzfeld	Sulzfeld		50.260	10.405	1808	DE
+corny sur moselle	Corny-sur-Moselle		49.036	6.061	1806	FR
+mosso	Mosso		45.650	8.138	1802	IT
+long lake	Long Lake		44.987	-93.572	1800	US
+sulzbach	Sülzbach		49.147	9.340	1800	DE
+cornesti	Corneşti		47.033	23.683	1797	RO
+sylvan lake	Sylvan Lake		42.611	-83.329	1785	US
+macieira	Macieira		-26.856	-51.378	1778	BR
+bohinjska bistrica	Bohinjska Bistrica		46.272	13.954	1767	SI
+honey brook	Honey Brook		40.094	-75.911	1758	US
+orlyk	Orlyk		48.860	34.233	1754	UA
+longone al segrino	Longone al Segrino		45.814	9.251	1753	IT
+upper brookville	Upper Brookville		40.839	-73.565	1753	US
+cornatelu	Cornăţelu		44.750	25.667	1751	RO
+corneilhan	Corneilhan		43.400	3.192	1747	FR
+el fuerte	El Fuerte		21.713	-100.664	1744	MX
+جانان لو	Jānān Lū	جانان لو	39.121	46.882	1742	IR
+جانانلو	Jānān Lū	جانانلو	39.121	46.882	1742	IR
+جانانلی	Jānān Lū	جانانلی	39.121	46.882	1742	IR
+جاناں لو	Jānān Lū	جاناں لو	39.121	46.882	1742	IR
+ачису	Achisu	Ачису	42.652	47.683	1737	RU
+ah lat chaung	Ah Lat Chaung		16.798	96.107	1735	MM
+мартинівка	Martynivka	Мартинівка	49.516	35.290	1722	UA
+gundagai	Gundagai		-35.064	148.104	1715	AU
+bistrita	Bistrița		46.949	26.296	1711	RO
+corneliano d alba	Corneliano d'Alba		44.736	7.957	1692	IT
+cornholme	Cornholme		53.732	-2.139	1690	GB
+aceitunas	Aceitunas		18.443	-67.065	1688	PR
+long itchington	Long Itchington		52.284	-1.392	1683	GB
+danikon	Dänikon		47.447	8.406	1682	CH
+sankt oswald bei freistadt	Sankt Oswald bei Freistadt		48.500	14.583	1674	AT
+gornja bistra	Gornja Bistra		45.917	15.900	1671	HR
+laupersdorf	Laupersdorf		47.313	7.655	1670	CH
+dos de abril	Dos de Abril		25.912	-108.940	1669	MX
+gundersheim	Gundersheim		49.696	8.203	1668	DE
+mossa	Mossa		45.937	13.549	1659	IT
+skomlin	Skomlin		51.171	18.387	1656	PL
+dagbaboua	Dagbaboua		6.736	-6.470	1651	CI
+mundys corner	Mundys Corner		40.445	-78.841	1651	US
+buchenbeuren	Büchenbeuren		49.921	7.280	1647	DE
+corneilla del vercol	Corneilla-del-Vercol		42.625	2.952	1646	FR
+curtin	Curtin		45.644	5.490	1644	FR
+habanero 1ra seccion venustiano carranza	Habanero 1ra. Sección (Venustiano Carranza)		17.968	-93.328	1641	MX
+east brooklyn	East Brooklyn		41.797	-71.897	1638	US
+longny au perche	Longny-au-Perche		48.530	0.752	1630	FR
+cornberg	Cornberg		51.042	9.861	1621	DE
+buchdorf	Buchdorf		48.783	10.833	1619	DE
+sulzano	Sulzano		45.687	10.100	1614	IT
+gundinci	Gundinci		45.158	18.491	1610	HR
+brooklyn	Brooklyn		39.539	-86.369	1601	US
+arthez de bearn	Arthez-de-Béarn		43.465	-0.615	1599	FR
+حاجی بهزاد	Ḩājjī Behzād	حاجی بهزاد	37.021	46.093	1597	IR
+svinna	Svinná		48.788	18.164	1596	SK
+longpre les corps saints	Longpré-les-Corps-Saints		50.012	1.993	1591	FR
+rydaholm	Rydaholm		56.984	14.308	1587	SE
+longwood	Longwood		53.454	-6.922	1581	IE
+cornaiano	Cornaiano		46.463	11.281	1576	IT
+brookside village	Brookside Village		29.587	-95.325	1570	US
+longlier	Longlier		49.854	5.450	1564	BE
+cornaux	Cornaux		47.040	7.019	1557	CH
+cetraro	Cetraro		39.517	15.942	1555	IT
+мартоноша	Martonosha	Мартоноша	48.763	31.790	1554	UA
+elstertrebnitz	Elstertrebnitz		51.150	12.233	1549	DE
+la membrolle sur longuenee	La Membrolle-sur-Longuenée		47.561	-0.673	1548	FR
+sauveterre de bearn	Sauveterre-de-Béarn		43.399	-0.940	1547	FR
+dagbaple	Dagbaplé		9.574	-5.821	1546	CI
+saint augustin	Saint-Augustin		48.783	3.030	1545	FR
+brooklyn heights	Brooklyn Heights		41.425	-81.688	1543	US
+xonrupt longemer	Xonrupt-Longemer		48.082	6.929	1542	FR
+古莲	Gulian	古莲	52.952	122.341	1540	CN
+corneilla la riviere	Corneilla-la-Rivière		42.697	2.730	1538	FR
+corning	Corning		40.990	-94.741	1537	US
+brookston	Brookston		40.603	-86.867	1534	US
+augusta	Augusta		44.680	-91.120	1532	US
+sussex corner	Sussex Corner		45.710	-65.483	1532	CA
+keskastel	Keskastel		48.971	7.044	1527	FR
+curtice	Curtice		41.618	-83.368	1526	US
+sylvan springs	Sylvan Springs		33.516	-87.015	1524	US
+lubina	Lubina		48.784	17.736	1523	SK
+zagoue guiane	Zagoué-Guiané		7.868	-7.431	1521	CI
+buchanan dam	Buchanan Dam		30.740	-98.431	1519	US
+longueil sainte marie	Longueil-Sainte-Marie		49.357	2.718	1516	FR
+longi	Longi		38.026	14.753	1514	IT
+crossen an der elster	Crossen an der Elster		50.975	11.978	1509	DE
+crystal brook	Crystal Brook		-33.353	138.210	1508	AU
+gundremmingen	Gundremmingen		48.500	10.400	1502	DE
+goz beida	Goz Béïda		13.946	20.547	1500	TD
+buchholterberg	Buchholterberg		46.814	7.675	1498	CH
+el fuerte	El Fuerte		23.854	-103.121	1498	MX
+dailpara	Dailpāra		20.814	92.310	1493	BD
+corni albesti	Corni-Albești		46.518	27.872	1486	RO
+saint martin longueau	Saint-Martin-Longueau		49.343	2.603	1476	FR
+praslavice	Přáslavice		49.586	17.382	1473	CZ
+habas	Habas		43.572	-0.930	1470	FR
+denee	Denée		47.379	-0.608	1467	FR
+cereda cozza cornedo	Cereda-Cozza Cornedo		45.602	11.367	1465	IT
+lake waccamaw	Lake Waccamaw		34.319	-78.500	1465	US
+sulzberg	Sulzberg		47.522	9.914	1461	AT
+brooklet	Brooklet		32.380	-81.663	1457	US
+donja bistra	Donja Bistra		45.908	15.854	1455	HR
+brooklyn	Brooklyn		42.854	-89.370	1449	US
+longford	Longford		-38.162	147.086	1444	AU
+sankt leonhard am wonneberg	Sankt Leonhard am Wonneberg		47.915	12.719	1443	DE
+cornell	Cornell		45.167	-91.149	1440	US
+brookside	Brookside		44.554	-63.724	1439	CA
+longnes	Longnes		48.920	1.587	1435	FR
+longvilly	Longvilly		50.026	5.838	1432	BE
+teahupoo	Teahupoo		-17.846	-149.267	1422	PF
+brooklyn	Brooklyn		41.734	-92.445	1420	US
+west brookfield	West Brookfield		42.235	-72.141	1413	US
+мартыново	Martynovo	Мартыново	53.267	85.883	1400	RU
+skomielna czarna	Skomielna Czarna		49.727	19.836	1400	PL
+longchamps	Longchamps		50.053	5.690	1398	BE
+pulgar	Pulgar		39.694	-4.152	1393	ES
+zlatar bistrica	Zlatar bistrica		46.050	16.086	1393	HR
+cornil	Cornil		45.211	1.692	1392	FR
+cornwells heights	Cornwells Heights		40.077	-74.949	1391	US
+плотича	Plotycha	Плотича	49.624	25.563	1390	UA
+doanca	Doanca		43.849	24.649	1388	RO
+longhoughton	Longhoughton		55.431	-1.617	1383	GB
+boswell s corner	Boswell's Corner		38.505	-77.373	1375	US
+bucheres	Buchères		48.235	4.113	1375	FR
+bistrita	Bistrița		44.585	22.788	1370	RO
+bistrica ob dravi	Bistrica ob Dravi		46.554	15.549	1368	SI
+gerpegezh	Gerpegezh		43.374	43.652	1364	RU
+long beach	Long Beach		46.352	-124.054	1364	US
+augusta	Augusta		-34.316	115.159	1362	AU
+long beach	Long Beach		-35.701	150.215	1362	AU
+xochicalco cirenio longares	Xochicalco (Cirenio Longares)		18.787	-99.299	1361	MX
+buch am buchrain	Buch am Buchrain		48.215	11.995	1355	DE
+اشاقاچوان	Chavān-e Soflá	اشاقاچوان	37.489	46.171	1354	IR
+two hills	Two Hills		53.710	-111.746	1352	CA
+նիզամի	Nizami	Նիզամի	40.092	44.406	1332	AM
+sylva	Sylva		57.309	58.773	1330	RU
+brookside	Brookside		33.638	-86.917	1329	US
+gundogan	Gündoğan		40.170	27.631	1328	TR
+bistrita	Bistrița		45.186	24.040	1325	RO
+cornesti	Cornești		46.292	24.213	1324	RO
+east brookfield	East Brookfield		42.228	-72.047	1323	US
+gundes	Gündeş		37.307	43.447	1323	TR
+cornish	Cornish		43.805	-70.801	1319	US
+longlac	Longlac		49.782	-86.535	1316	CA
+curtea	Curtea		45.817	22.300	1310	RO
+чумикан	Chumikan	Чумикан	54.718	135.316	1305	RU
+long creek	Long Creek		39.812	-88.848	1302	US
+bistrinci	Bistrinci		45.692	18.399	1301	HR
+lubien kujawski	Lubień Kujawski		52.406	19.164	1293	PL
+sulzfeld am main	Sulzfeld am Main		49.707	10.132	1293	DE
+كندو	Kandor	كَندو	34.691	48.270	1289	IR
+sulzdorf	Sulzdorf		49.650	9.904	1287	DE
+konbalasso	Konbalasso		8.062	-4.207	1285	CI
+longeville en barrois	Longeville-en-Barrois		48.742	5.209	1285	FR
+کانی سور	Kānī Sūr	کانی سور	36.058	45.748	1284	IR
+saint bauzille de putois	Saint-Bauzille-de-Putois		43.896	3.736	1283	FR
+bistagno	Bistagno		44.661	8.372	1281	IT
+通古孜巴斯特	Darya Boyi	通古孜巴斯特	38.383	82.000	1281	CN
+longastrino	Longastrino		44.588	12.010	1280	IT
+longiano	Longiano		44.074	12.330	1270	IT
+cavle	Čavle		45.352	14.484	1269	HR
+buchy	Buchy		49.585	1.359	1267	FR
+cornville	Cornville		44.837	-69.673	1256	US
+poljanica bistranska	Poljanica Bistranska		45.901	15.876	1254	HR
+foster brook	Foster Brook		41.975	-78.617	1251	US
+ronago	Ronago		45.832	8.984	1251	IT
+lubietova	Ľubietová		48.745	19.361	1251	SK
+longfosse	Longfossé		50.652	1.807	1250	FR
+la haba	La Haba		38.919	-5.800	1247	ES
+sulz	Sulz		47.540	8.789	1244	CH
+saint sylvain	Saint-Sylvain		49.056	-0.218	1242	FR
+augustinusga	Augustinusga		53.218	6.162	1240	NL
+cornillon confoux	Cornillon-Confoux		43.563	5.072	1234	FR
+longuich	Longuich		49.808	6.768	1233	DE
+santa maria la longa	Santa Maria la Longa		45.934	13.289	1229	IT
+longecourt en plaine	Longecourt-en-Plaine		47.198	5.150	1226	FR
+cornersville	Cornersville		35.361	-86.840	1222	US
+fuerte del rey	Fuerte del Rey		37.875	-3.884	1220	ES
+рибне	Rybne	Рибне	48.353	25.281	1219	UA
+adibrebo	Adibrébo		6.513	-4.609	1215	CI
+brooke	Brooke		52.542	1.371	1215	GB
+curtarolo	Curtarolo		45.524	11.837	1215	IT
+sulz	Sulz		47.536	8.096	1215	CH
+bucha	Bucha		50.882	11.509	1211	DE
+longforgan	Longforgan		56.457	-3.114	1210	GB
+augustin	Augustin		46.046	25.553	1207	RO
+brookfield center	Brookfield Center		41.241	-80.558	1207	US
+byuravan	Byuravan		40.016	44.519	1206	AM
+la palmita y anexos la presita	La Palmita y Anexos (La Presita)		24.909	-107.452	1203	MX
+las yerbitas aserradero	Las Yerbitas [Aserradero]		26.080	-106.780	1200	MX
+methven	Methven		56.417	-3.578	1200	GB
+shal skiy	Shal’skiy		61.797	36.017	1200	RU
+brooklyn	Brooklyn		42.106	-84.248	1198	US
+macin chico	Macín Chico		18.068	-96.272	1195	MX
+avtopoligon	Avtopoligon		56.350	37.323	1194	RU
+methley	Methley		53.729	-1.403	1184	GB
+longkamp	Longkamp		49.890	7.118	1182	DE
+buchanan	Buchanan		37.527	-79.680	1178	US
+corneville sur risle	Corneville-sur-Risle		49.341	0.586	1177	FR
+brooksville	Brooksville		33.235	-88.582	1173	US
+guiapleu	Guiapleu		7.294	-7.675	1173	CI
+suure jaani	Suure-Jaani		58.536	25.471	1173	EE
+longchamp	Longchamp		47.260	5.287	1171	FR
+augusta	Augusta		38.772	-84.006	1163	US
+long beach	Long Beach		41.739	-86.857	1162	US
+elst	Elst		50.830	3.739	1157	BE
+buchanan	Buchanan		33.803	-85.189	1156	US
+silly le long	Silly-le-Long		49.107	2.792	1155	FR
+laupahoehoe	Laupāhoehoe		19.987	-155.237	1147	US
+el habal	El Habal		23.350	-106.418	1144	MX
+buchel	Büchel		50.173	7.083	1143	DE
+longwick	Longwick		51.736	-0.857	1143	GB
+san daniele po	San Daniele Po		45.067	10.176	1141	IT
+sankt oswald	Sankt Oswald		48.267	15.033	1141	AT
+longchaumois	Longchaumois		46.462	5.931	1138	FR
+gundaroo	Gundaroo		-35.033	149.250	1134	AU
+buchholz	Buchholz		53.988	9.224	1128	DE
+long whatton	Long Whatton		52.806	-1.285	1124	GB
+south corning	South Corning		42.122	-77.037	1124	US
+brookneal	Brookneal		37.050	-78.944	1119	US
+марто іванівка	Marto-Ivanivka	Марто-Іванівка	48.642	33.099	1117	UA
+марто ивановка	Marto-Ivanivka	Марто-Ивановка	48.642	33.099	1117	UA
+habach	Habach		47.733	11.283	1116	DE
+ladignac le long	Ladignac-le-Long		45.583	1.114	1116	FR
+shalivand	Shalīvand		37.387	46.440	1114	IR
+cornatel	Cornățel		44.580	24.955	1112	RO
+habach	Habach		47.818	13.163	1110	AT
+yerbabuena	Yerbabuena		21.686	-100.767	1110	MX
+dollar corner	Dollar Corner		45.780	-122.600	1108	US
+saint sylvestre cappel	Saint-Sylvestre-Cappel		50.776	2.556	1107	FR
+svinita	Sviniţa		44.500	22.106	1105	RO
+skrzydlna	Skrzydlna		49.753	20.186	1100	PL
+longhope	Longhope		51.867	-2.450	1092	GB
+bistra	Bistra		47.255	22.423	1088	RO
+saint amand longpre	Saint-Amand-Longpré		47.683	1.017	1083	FR
+bistra muresului	Bistra Mureșului		46.961	24.906	1079	RO
+loma de yerbabuena	Loma de Yerbabuena		21.061	-101.449	1073	MX
+cornutel	Cornuțel		45.435	22.096	1067	RO
+long clawson	Long Clawson		52.837	-0.929	1066	GB
+curtisville	Curtisville		40.642	-79.851	1064	US
+brooks	Brooks		44.550	-69.121	1063	US
+buchbrunn	Buchbrunn		49.760	10.137	1061	DE
+sulzheim	Sulzheim		49.843	8.092	1059	DE
+sylvan beach	Sylvan Beach		42.465	-77.108	1059	US
+upper bear creek	Upper Bear Creek		39.624	-105.418	1059	US
+daniel	Daniel		40.471	-111.415	1058	US
+english corner	English Corner		44.733	-63.782	1058	CA
+jarva jaani	Järva-Jaani		59.039	25.886	1051	EE
+augusto gomez villanueva	Augusto Gómez Villanueva		19.021	-104.003	1048	MX
+bear rocks	Bear Rocks		40.123	-79.462	1048	US
+bear creek	Bear Creek		34.275	-87.701	1047	US
+lucq de bearn	Lucq-de-Béarn		43.287	-0.659	1047	FR
+بهزاد كلا	Behzād Kolā	بهزاد كلا	36.712	53.313	1046	IR
+marija bistrica	Marija Bistrica		46.006	16.111	1045	HR
+سمل	Samal-e Shomālī	سَمَل	29.107	51.226	1044	IR
+corno giovine	Corno Giovine		45.134	9.758	1041	IT
+guiaguien	Guiaguien		7.167	-8.045	1040	CI
+cornier	Cornier		46.093	6.299	1039	FR
+curtina	Curtina		-32.150	-56.117	1037	UY
+fozi ao	Fozi'ao		22.649	113.832	1024	CN
+halkirk	Halkirk		58.512	-3.492	1020	GB
+saint sylvestre	Saint-Sylvestre		46.363	-71.227	1019	CA
+mosso santa maria	Mosso Santa Maria		45.650	8.137	1016	IT
+lubiewo	Lubiewo		53.465	18.030	1012	PL
+augustowka	Augustówka		51.986	21.496	1011	PL
+нові мартиновичі	Novi Martynovychi	Нові Мартиновичі	50.377	32.437	1005	UA
+braman corners	Braman Corners		42.809	-74.219	1001	US
+longar	Longar		-6.385	-77.546	957	PE
+longhorsley	Longhorsley		55.246	-1.769	887	GB
+longares	Longares		41.403	-1.169	850	ES
+lubiszyn	Lubiszyn		52.781	14.948	800	PL
+buchkirchen	Buchkirchen		48.224	14.022	758	AT
+sankt oswald bei plankenwarth	Sankt Oswald bei Plankenwarth		47.087	15.277	754	AT
+cornale	Cornale		45.043	8.911	707	IT
+kaumberg	Kaumberg		48.024	15.898	672	AT
+new augusta	New Augusta		31.203	-89.037	641	US
+brooksville	Brooksville		38.683	-84.066	638	US
+bujoreni	Bujoreni		44.117	25.633	638	RO
+aceituna	Aceituna		40.150	-6.333	629	ES
+rzgow pierwszy	Rzgów Pierwszy		52.151	18.050	627	PL
+camerata cornello	Camerata Cornello		45.900	9.656	626	IT
+shalfleet	Shalfleet		50.701	-1.420	605	GB
+longhena	Longhena		45.438	10.060	586	IT
+danielsville	Danielsville		34.124	-83.221	577	US
+shalbourne	Shalbourne		51.364	-1.551	558	GB
+cornago	Cornago		42.064	-2.095	535	ES
+las guias abajo	Las Guías Abajo		8.198	-80.757	416	PA
+longano	Longano		41.522	14.247	390	IT
+moss	Moss		53.617	-1.100	389	GB
+lubian	Lubián		42.036	-6.905	368	ES
+gundogdu	Gündoğdu		40.264	27.093	344	TR
+corna imagna	Corna Imagna		45.831	9.545	337	IT
+azutan	Azután		39.786	-5.127	324	ES
+mossano	Mossano		45.420	11.554	324	IT
+praso	Praso		45.950	10.636	309	IT
+sankt oswald ob eibiswald	Sankt Oswald ob Eibiswald		46.708	15.147	288	AT
+longobardi	Longobardi		39.211	16.075	283	IT
+gundersdorf	Gundersdorf		46.950	15.233	277	AT
+joniec	Joniec		52.601	20.582	270	PL
+buchbach	Buchbach		47.696	15.984	263	AT
+montebello jonico	Montebello Jonico		37.983	15.758	259	IT
+prascorsano	Prascorsano		45.367	7.617	259	IT
+cornalba	Cornalba		45.849	9.746	251	IT
+bistrica ob sotli	Bistrica ob Sotli		46.058	15.663	235	SI
+luelmo	Luelmo		41.440	-6.133	222	ES
+corniglio	Corniglio		44.474	10.090	217	IT
+longhi	Longhi		45.907	11.311	211	IT
+longuita	Longuita		-6.414	-77.969	198	PE
+malpartida de corneja	Malpartida de Corneja		40.522	-5.350	177	ES
+ahigal de los aceiteros	Ahigal de los Aceiteros		40.872	-6.747	164	ES
+cornovecchio	Cornovecchio		45.137	9.799	163	IT
+navacepedilla de corneja	Navacepedilla de Corneja		40.486	-5.184	155	ES
+orera	Orera		41.298	-1.478	132	ES
+fuertescusa	Fuertescusa		40.476	-2.176	126	ES
+sulztal an der weinstraße	Sulztal an der Weinstraße		46.676	15.549	114	AT
+longone sabino	Longone Sabino		42.273	12.967	102	IT
+san miguel de corneja	San Miguel de Corneja		40.487	-5.287	100	ES
+orero	Orero		44.408	9.267	97	IT
+mesegar de corneja	Mesegar de Corneja		40.502	-5.301	95	ES
+calice al cornoviglio	Calice al Cornoviglio		44.243	9.837	84	IT
+prasco	Prasco		44.639	8.552	78	IT
+san bartolome de corneja	San Bartolomé de Corneja		40.493	-5.385	74	ES
+bagpınar	Bağpınar		37.591	38.319	73	TR
+villar de corneja	Villar de Corneja		40.475	-5.433	72	ES
+longas	Longás		42.481	-0.934	57	ES
+cornedo all isarco	Cornedo All'Isarco		46.490	11.406	23	IT

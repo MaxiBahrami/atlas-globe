@@ -1,0 +1,759 @@
+ATWN-SMALL	1	33
+crofton park	Crofton Park		51.451	-0.034	14937	GB
+san nicolas de bari	San Nicolás de Bari		22.784	-81.913	14914	CU
+simoes	Simões		-7.599	-40.818	14649	BR
+ammapettai	Ammāpettai		10.795	79.320	14572	IN
+кораблино	Korablino	Кораблино	53.927	40.024	14469	RU
+кораблино балһсн	Korablino	Кораблино балһсн	53.927	40.024	14469	RU
+cittadella	Cittadella		45.645	11.785	14421	IT
+caykara	Çaykara		40.743	40.232	14398	TR
+san nicolas	San Nicolas		12.436	-69.907	14175	AW
+five forks	Five Forks		34.805	-82.230	14140	US
+zunil	Zunil		14.785	-91.483	14118	GT
+ibenga	Ibenga		-13.367	28.433	14056	ZM
+kiashahr	Kīāshahr		37.420	49.947	14022	IR
+saint simon mills	Saint Simon Mills		31.171	-81.407	13915	US
+laterza	Laterza		40.629	16.799	13879	IT
+nova veneza	Nova Veneza		-28.637	-49.498	13664	BR
+pinos puente	Pinos Puente		37.251	-3.750	13515	ES
+sannieshof	Sannieshof		-26.529	25.809	13198	ZA
+sagana	Sagana		-0.668	37.209	13000	KE
+saint simons island	Saint Simons Island		31.151	-81.370	13000	US
+marple	Marple		53.395	-2.063	12970	GB
+sannicolau mare	Sânnicolau Mare		46.083	20.633	12888	RO
+fraccionamiento geovillas los pinos	Fraccionamiento Geovillas los Pinos		19.217	-96.226	12840	MX
+joanopolis	Joanópolis		-22.930	-46.276	12815	BR
+isagarh	Isāgarh		24.839	77.883	12583	IN
+hadiaya	Hadiāya		30.328	75.502	12507	IN
+zaspa młyniec	Zaspa-Młyniec		54.391	18.598	12376	PL
+oud turnhout	Oud-Turnhout		51.320	4.984	12354	BE
+zeregbo	Zérégbo		7.071	-7.910	12334	CI
+дарагабуж	Dorogobuzh	Дарагабуж	54.915	33.299	12293	RU
+senjan	Senjān		34.053	49.621	12249	IR
+кам янка на дніпрі	Kamyanka-Dniprovska	Кам'янка-на-Дніпрі	47.496	34.410	12117	UA
+кам янка дніпровська	Kamyanka-Dniprovska	Кам’янка-Дніпровська	47.496	34.410	12117	UA
+湯浅町	Yuasa	湯浅町	34.037	135.180	11960	JP
+신도	Sindo	신도	39.806	124.233	11810	KP
+신도리	Sindo	신도리	39.806	124.233	11810	KP
+신도읍	Sindo	신도읍	39.806	124.233	11810	KP
+ussel	Ussel		45.548	2.309	11384	FR
+marpingen	Marpingen		49.452	7.058	11358	DE
+vitoria do jari	Vitória do Jari		-0.807	-52.453	11291	BR
+progreso industrial	Progreso Industrial		19.634	-99.356	11289	MX
+atru	Atru		24.877	76.661	11141	IN
+san narciso	San Narciso		13.568	122.567	11118	PH
+shin imazato	Shin’imazato		34.662	135.548	10986	JP
+gudlavalleru	Gudlavalleru		16.350	81.050	10902	IN
+ponto dos volantes	Ponto dos Volantes		-16.753	-41.504	10883	BR
+sant joan de vilatorrada	Sant Joan de Vilatorrada		41.745	1.805	10779	ES
+simojovel de allende	Simojovel de Allende		17.140	-92.714	10762	MX
+ammavarikuppam	Ammavarikuppam		13.178	79.413	10750	IN
+immingham	Immingham		53.614	-0.216	10750	GB
+san nicolas galeana	San Nicolás Galeana		18.639	-99.212	10726	MX
+đai quang	Đại Quang		15.867	108.050	10666	VN
+борщев	Borshchiv	Борщёв	48.803	26.032	10632	UA
+борщів	Borshchiv	Борщів	48.803	26.032	10632	UA
+сольцы	Sol’tsy	Сольцы	58.122	30.318	10625	RU
+خليل اباد	Khalīlābād	خليل آباد	36.809	49.415	10504	IR
+favaro veneto	Favaro Veneto		45.504	12.279	10491	IT
+kusavampatti	Kusavampatti		11.219	78.181	10356	IN
+ниҷони	Nijoní	Ниҷонӣ	39.959	68.924	10350	TJ
+venecia	Venecia		5.963	-75.738	10280	CO
+induno olona	Induno Olona		45.846	8.841	10258	IT
+sagarejo	Sagarejo		41.737	45.326	10166	GE
+ipupiara	Ipupiara		-11.820	-42.614	9935	BR
+sankt johann in tirol	Sankt Johann in Tirol		47.523	12.423	9908	AT
+plastunovskaya	Plastunovskaya		45.294	39.265	9604	RU
+haolin	Haolin		33.768	105.213	9531	CN
+san nicolas	San Nicolas		15.584	120.677	9526	PH
+nova veneza	Nova Veneza		-16.371	-49.323	9481	BR
+cittanova	Cittanova		38.354	16.079	9368	IT
+shinkafi	Shinkafi		13.073	6.506	9324	NG
+fiume veneto	Fiume Veneto		45.929	12.738	9313	IT
+sannicandro di bari	Sannicandro di Bari		41.000	16.797	9261	IT
+后坪	Houping	后坪	28.696	108.398	9202	CN
+zaadi	Zaadi		6.333	-5.737	9158	CI
+уус ньара	Ust-Nera	Уус Ньара	64.570	143.237	9148	RU
+sannohe	Sannohe		40.373	141.257	9082	JP
+anzola dell emilia	Anzola dell'Emilia		44.542	11.205	8927	IT
+saikubo	Saikubo		36.522	138.540	8850	JP
+sann	Sann		26.040	68.138	8834	PK
+олекминск	Olyokminsk	Олёкминск	60.374	120.420	8813	RU
+east grand forks	East Grand Forks		47.930	-97.025	8643	US
+huinca renanco	Huinca Renancó		-34.841	-64.375	8637	AR
+san giorgio del sannio	San Giorgio del Sannio		41.068	14.853	8579	IT
+ammapettai	Ammāpettai		11.620	77.743	8552	IN
+hadibu	Hadibu		12.649	54.019	8545	YE
+ভলপই	Valpoi	ভাল্পোই	15.532	74.137	8532	IN
+san nicolo a trebbia	San Nicolò a Trebbia		45.057	9.605	8497	IT
+олександрівка	Oleksandrivka	Олександрівка	48.968	32.240	8464	UA
+अमरकटक	Amarkantak	अमरकंटक	22.675	81.759	8416	IN
+अमरकनठक	Amarkantak	अमरकन्ठक	22.675	81.759	8416	IN
+অমরকণটক	Amarkantak	অমরকণ্টক	22.675	81.759	8416	IN
+অমরকনটক	Amarkantak	অমরকন্টকা	22.675	81.759	8416	IN
+dahali	Dahali		26.097	91.498	8397	IN
+天星寺	Tianxingsi	天星寺	29.352	106.761	8383	CN
+الشحانية	Ash Shīḩānīyah	الشحانية	25.371	51.223	8380	QA
+el pino	El Pino		19.351	-98.948	8332	MX
+fountain inn	Fountain Inn		34.689	-82.196	8317	US
+sint martens latem	Sint-Martens-Latem		51.015	3.638	8303	BE
+doylestown	Doylestown		40.310	-75.130	8301	US
+sappemeer	Sappemeer		53.164	6.790	8298	NL
+湛普镇	Zhanpu	湛普镇	29.844	107.637	8249	CN
+shinkoyasu	Shinkoyasu		35.490	139.655	8227	JP
+simonkyla	Simonkylä		60.310	25.030	8191	FI
+sagang	Sagang		10.361	123.072	8136	PH
+makkinayakkinpatti	Mākkināyakkinpatti		10.645	77.029	8134	IN
+dahab	Dahab		28.482	34.495	8000	EG
+youghal	Youghal		51.950	-7.851	7963	IE
+олексієво дружківка	Oleksiyevo-Druzhkivka	Олексієво-Дружківка	48.579	37.609	7959	UA
+karbala tea garden	Karbala Tea Garden		26.794	89.070	7958	IN
+san nicolas	San Nicolás		27.989	-15.781	7950	ES
+simoca	Simoca		-27.263	-65.358	7939	AR
+boa vista da aparecida	Boa Vista da Aparecida		-25.436	-53.408	7924	BR
+venelles	Venelles		43.599	5.480	7917	FR
+krapivinskiy	Krapivinskiy		55.003	86.800	7909	RU
+хисаря	Hisarya	Хисаря	42.500	24.700	7903	BG
+joane	Joane		41.439	-8.408	7869	PT
+pinoso	Pinoso		38.402	-1.042	7845	ES
+дарасун	Darasun	Дарасун	51.659	113.974	7755	RU
+ammanur	Ammanūr		13.065	79.653	7731	IN
+和田町	Wada	和田町	35.037	140.016	7717	JP
+banar haola	Bānār Hāola		24.110	90.565	7675	BD
+олександирвка	Oleksandrivka	Олександирвка	46.329	30.636	7600	UA
+олександрівка	Oleksandrivka	Олександрівка	46.329	30.636	7600	UA
+santa venera	Santa Venera		35.890	14.473	7590	MT
+sappington	Sappington		38.537	-90.380	7580	US
+boa vista do gurupi	Boa Vista do Gurupi		-1.788	-46.303	7574	BR
+rossano veneto	Rossano Veneto		45.703	11.804	7572	IT
+dahay	Dahay		6.391	124.715	7567	PH
+johannesvorstadt	Johannesvorstadt		50.992	11.035	7525	DE
+shinmachi	Shinmachi		35.187	140.358	7523	JP
+el pinon	El Piñón		10.403	-74.824	7481	CO
+dusheti	Dusheti		42.086	44.695	7389	GE
+nyons	Nyons		44.361	5.141	7330	FR
+pinon hills	Piñon Hills		34.433	-117.647	7272	US
+saint renan	Saint-Renan		48.431	-4.622	7231	FR
+xinwucun	Xinwucun		22.570	113.967	7231	CN
+san nicolas de los agustinos	San Nicolás de los Agustinos		20.246	-100.966	7148	MX
+boa vista do burica	Boa Vista do Buricá		-27.669	-54.110	6966	BR
+guillermo zuniga	Guillermo Zúñiga		24.020	-99.193	6961	MX
+pino torinese	Pino Torinese		45.040	7.777	6930	IT
+renascenca	Renascença		-26.158	-52.969	6845	BR
+marco simone	Marco Simone		41.955	12.648	6839	IT
+foundiougne	Foundiougne		14.123	-16.469	6824	SN
+san nicolas tolentino	San Nicolás Tolentino		19.359	-99.572	6798	MX
+chynadiyovo	Chynadiyovo		48.487	22.834	6762	UA
+tancitaro	Tancítaro		19.337	-102.363	6747	MX
+galliera veneta	Galliera Veneta		45.667	11.822	6729	IT
+велика олександривка	Velyka Oleksandrivka	Велика Олександривка	47.319	33.291	6654	UA
+велика олександрівка	Velyka Oleksandrivka	Велика Олександрівка	47.319	33.291	6654	UA
+ammapattinam	Ammāpattinam		10.015	79.231	6652	IN
+north anston	North Anston		53.355	-1.223	6610	GB
+renaico	Renaico		-37.671	-72.584	6576	CL
+treillieres	Treillières		47.331	-1.627	6572	FR
+софиевская борщаговка	Sofiyivska Borschagivka	Софиевская Борщаговка	50.410	30.367	6571	UA
+simon s town	Simon's Town		-34.193	18.436	6569	ZA
+anstey	Anstey		52.674	-1.188	6528	GB
+abi beyglu	Ābī Beyglū		38.281	48.551	6515	IR
+олександрія	Skole	Олександрія	49.038	23.514	6491	UA
+петропавловская борщаговка	Petropavlivska Borshchahivka	Петропавловская Борщаговка	50.434	30.329	6485	UA
+петропавлівська борщагівка	Petropavlivska Borshchahivka	Петропавлівська Борщагівка	50.434	30.329	6485	UA
+вершино дарасунскии	Vershino-Darasunskiy	Вершино-Дарасунский	52.366	115.530	6451	RU
+san vicente tancuayalab	San Vicente Tancuayalab		21.719	-98.588	6444	MX
+олександрівськ	Oleksandrivsk	Олександрівськ	48.586	39.189	6401	UA
+venegono superiore	Venegono Superiore		45.752	8.897	6393	IT
+boa ventura de sao roque	Boa Ventura de São Roque		-24.881	-51.545	6378	BR
+boa vista	Boa Vista		-7.259	-36.240	6377	BR
+zuni pueblo	Zuni Pueblo		35.073	-108.851	6302	US
+shintoku	Shintoku		43.075	142.835	6285	JP
+kusatsu	Kusatsu		36.617	138.600	6255	JP
+коранева	Korenevo	Коранева	51.411	34.900	6236	RU
+烏来区	Wulai	烏来区	24.864	121.551	6182	TW
+exaplatanos	Exaplátanos		40.976	22.130	6105	GR
+plastun	Plastun		44.760	136.284	6082	RU
+venegono inferiore	Venegono Inferiore		45.736	8.895	6065	IT
+vila da lixa	Vila da Lixa		41.323	-8.147	6000	PT
+yougu	Yougu		35.184	76.159	6000	PK
+jarikaba	Jarikaba		5.808	-55.327	5963	SR
+san nicolas guadalupe	San Nicolás Guadalupe		19.615	-100.031	5905	MX
+aljezur	Aljezur		37.317	-8.801	5884	PT
+zuni	Zuni		41.217	14.131	5856	IT
+chateau renault	Château-Renault		47.592	0.911	5789	FR
+simolandia	Simolândia		-14.474	-46.483	5742	BR
+олександрівка	Oleksandrivka	Олександрівка	48.707	36.913	5740	UA
+олександрівка	Oleksandrivka	Олександрівка	47.921	37.579	5740	UA
+pinotepa de don luis	Pinotepa de Don Luis		16.428	-97.977	5692	MX
+san nicolas de los ranchos	San Nicolás de los Ranchos		19.071	-98.486	5685	MX
+fountainhead orchard hills	Fountainhead-Orchard Hills		39.686	-77.719	5666	US
+onze lieve vrouw waver	Onze-Lieve-Vrouw-Waver		51.063	4.579	5621	BE
+gouabafla	Gouabafla		7.321	-6.561	5619	CI
+pinos	Pinos		22.299	-101.575	5611	MX
+san nicolas	San Nicolás		20.478	-99.940	5576	MX
+johanngeorgenstadt	Johanngeorgenstadt		50.433	12.711	5573	DE
+kuzniki	Kuźniki		51.125	16.951	5569	PL
+дніпровське	Dniprovske	Дніпровське	48.590	34.414	5554	UA
+cawayan	Cawayan		13.367	122.509	5549	PH
+kuznia raciborska	Kuźnia Raciborska		50.201	18.311	5472	PL
+قرة تشبق	Qarah Chopoq	قرة تشبق	37.315	46.021	5456	IR
+郎溪	Langxi	郎溪	29.071	108.138	5372	CN
+poggio renatico	Poggio Renatico		44.766	11.487	5306	IT
+jebel	Jebel		45.556	21.214	5298	RO
+crofton	Crofton		53.656	-1.430	5258	GB
+forked river	Forked River		39.840	-74.190	5244	US
+taghazout	Taghazout		30.544	-9.707	5233	MA
+sannazzaro de burgondi	Sannazzaro de' Burgondi		45.102	8.906	5232	IT
+хуцір мыхаиліускі	Khutir-Mykhaylivskyi	Хуцір-Мыхайліўскі	52.048	33.945	5220	UA
+boa ventura	Boa Ventura		-7.414	-38.216	5207	BR
+олександрівка	Oleksandrivka	Олександрівка	47.690	31.278	5200	UA
+tancacha	Tancacha		-32.238	-63.980	5184	AR
+sankt johann	Sankt Johann		48.454	9.344	5181	DE
+chyne	Chýně		50.061	14.227	5168	CZ
+setor de industria e abastecimiento	Setor de Indústria e Abastecimiento		-15.807	-47.958	5131	BR
+قميم	Qumaym	قميم	32.572	35.735	5111	JO
+san nicolo a tordino	San Nicolò a Tordino		42.696	13.797	5092	IT
+veneux les sablons	Veneux-les-Sablons		48.379	2.795	5091	FR
+корап	Korop	Корап	51.567	32.952	5071	UA
+simod	Simod		7.476	125.341	5068	PH
+santa venerina	Santa Venerina		37.691	15.139	5000	IT
+san simon de la laguna	San Simón de la Laguna		19.290	-100.084	4996	MX
+san simon	San Simón		18.967	-97.712	4980	MX
+sankt johann im pongau	Sankt Johann im Pongau		47.350	13.200	4929	AT
+sannicola	Sannicola		40.092	18.068	4895	IT
+qasr abu hadi	Qasr Abu Hadi		31.059	16.659	4890	LY
+后坪	Houping	后坪	29.602	108.030	4853	CN
+karbi	Karbi		40.331	44.378	4851	AM
+sant joan de labritja	Sant Joan de Labritja		39.079	1.514	4838	ES
+cologna veneta	Cologna Veneta		45.308	11.380	4807	IT
+malnas	Malnaş		46.017	25.833	4804	RO
+veneta	Veneta		44.049	-123.351	4800	US
+олександріиське	Oleksandriyske	Олександрійське	48.604	32.989	4718	UA
+kuznechnoye	Kuznechnoye		61.115	29.875	4714	RU
+simonton lake	Simonton Lake		41.754	-85.975	4678	US
+robecchetto con induno	Robecchetto Con Induno		45.528	8.771	4634	IT
+fountain hill	Fountain Hill		40.601	-75.395	4629	US
+san nicolas tlazala	San Nicolás Tlazala		19.225	-99.461	4578	MX
+plasnica	Plasnica		41.468	21.123	4574	MK
+san nicolas peralta	San Nicolás Peralta		19.360	-99.485	4573	MX
+simontornya	Simontornya		46.755	18.555	4536	HU
+pinokawan	Pinokawan		10.341	123.294	4489	PH
+лермонтовка	Lermontovka	Лермонтовка	47.146	134.339	4479	RU
+nalobikha	Nalobikha		53.201	84.600	4451	RU
+shingle springs	Shingle Springs		38.666	-120.926	4432	US
+joanesia	Joanésia		-19.172	-42.679	4329	BR
+renazzo	Renazzo		44.765	11.286	4307	IT
+santa venetia	Santa Venetia		37.999	-122.525	4292	US
+malpartida de plasencia	Malpartida de Plasencia		39.980	-6.046	4275	ES
+ummendorf	Ummendorf		48.067	9.833	4254	DE
+ақкөл	Akkol’	Ақкөл	48.774	53.182	4245	KZ
+rohia	Rohia		35.651	9.053	4231	TN
+krapina	Krapina		46.161	15.874	4201	HR
+omsukchan	Omsukchan		62.515	155.794	4201	RU
+renate	Renate		45.724	9.280	4177	IT
+дніпряни	Dnipryany	Дніпряни	46.748	33.266	4172	UA
+senj	Senj		44.989	14.906	4164	HR
+dayr jarir	Dayr Jarīr		31.966	35.293	4156	PS
+rybie	Rybie		52.152	20.937	4100	PL
+jaristea	Jariştea		45.783	27.067	4088	RO
+grand forks	Grand Forks		49.033	-118.436	4049	CA
+viejo daan banua	Viejo Daan Banua		10.904	123.060	4036	PH
+khaneh zenyan	Khāneh Zenyān		29.672	52.148	4027	IR
+papudo	Papudo		-32.508	-71.444	4015	CL
+mugur aksy	Mugur-Aksy		50.381	90.437	4012	RU
+liopetri	Liopétri		35.009	33.893	4005	CY
+sagan nur	Sagan-Nur		51.344	108.445	4000	RU
+shingli bala	Shingli Bala		34.679	72.985	4000	PK
+salaise sur sanne	Salaise-sur-Sanne		45.351	4.811	3981	FR
+leuville sur orge	Leuville-sur-Orge		48.617	2.267	3952	FR
+sagasa	Sagasa		10.468	122.894	3952	PH
+makkaveyevo	Makkaveyevo		51.753	113.941	3922	RU
+pu ohala village	Pū‘ōhala Village		21.408	-157.796	3921	US
+johannesberg	Johannesberg		50.032	9.143	3914	DE
+karbinci	Karbinci		41.818	22.233	3900	MK
+дніпровка	Dniprovka	Дніпровка	47.428	34.618	3873	UA
+cittiglio	Cittiglio		45.896	8.666	3861	IT
+shinshimokawa	Shinshimokawa		44.245	142.677	3836	JP
+adony	Adony		47.119	18.865	3812	HU
+el jebel	El Jebel		39.395	-107.090	3801	US
+ngata dorikro	Ngata Dorikro		7.288	-5.152	3791	CI
+zeredoukou	Zérédoukou		5.927	-5.046	3791	CI
+saga	Saga		29.324	85.226	3765	CN
+boavita	Boavita		6.330	-72.585	3749	CO
+forks	Forks		47.950	-124.385	3747	US
+venersborg	Venersborg		45.774	-122.425	3745	US
+volary	Volary		48.909	13.887	3692	CZ
+simonesti	Simoneşti		46.333	25.100	3685	RO
+khovu aksy	Khovu-Aksy		51.133	93.713	3675	RU
+олександрівка	Oleksandrivka	Олександрівка	46.611	30.864	3660	UA
+sagamore	Sagamore		41.770	-70.528	3623	US
+cawayan bugtong	Cawayan Bugtong		15.634	120.777	3605	PH
+генуб	Gimry	Генуб	42.760	46.840	3599	RU
+renage	Renage		45.333	5.489	3593	FR
+sant joan de les abadesses	Sant Joan de les Abadesses		42.233	2.285	3593	ES
+san nicolas zoyapetlayoca	San Nicolás Zoyapetlayoca		18.924	-97.865	3579	MX
+san nicolas	San Nicolás		14.942	-88.328	3522	HN
+bilca	Bilca		47.917	25.750	3460	RO
+n zerekou	N'Zérékou		5.647	-3.417	3458	CI
+zeregouine	Zérégouiné		7.565	-7.968	3422	CI
+anstruther	Anstruther		56.223	-2.703	3420	GB
+san simon atzitzintla	San Simón Atzitzintla		19.263	-98.476	3404	MX
+indulang	Indulang		8.090	124.584	3387	PH
+kiasar	Kīāsar		36.238	53.541	3384	IR
+sagasa	Sagasa		6.774	124.574	3379	PH
+citta della pieve	Città della Pieve		42.959	12.007	3360	IT
+jari	Jari		-29.291	-54.224	3349	BR
+venetico marina	Venetico Marina		38.219	15.366	3322	IT
+n gouanda	N'Gouanda		6.522	-3.342	3308	CI
+hukumati dahanah ye ghori	Ḩukūmatī Dahanah-ye Ghōrī		35.906	68.489	3307	AF
+pinoma	Pinoma		16.874	121.707	3305	PH
+makkum	Makkum		53.055	5.402	3285	NL
+курорт дарасун	Kurort-Darasun	Курорт Дарасун	51.202	113.714	3275	RU
+san nicolas	San Nicolás		16.417	-98.518	3267	MX
+sagay	Sagay		9.106	124.724	3256	PH
+глебычево	Glebychevo	Глебычево	60.439	28.718	3243	RU
+kuznechikha	Kuznechikha		57.216	42.335	3227	RU
+san nicolas buenos aires	San Nicolas Buenos Aires		19.165	-97.551	3189	MX
+борщовка	Borshchivka	Борщовка	49.503	36.971	3139	UA
+борщівка	Borshchivka	Борщівка	49.503	36.971	3139	UA
+uvarovka	Uvarovka		55.529	35.607	3136	RU
+лермонтов юрт	Khambi-Irze	Лермонтов-Юрт	43.235	45.453	3130	RU
+la tessoualle	La Tessoualle		47.005	-0.851	3128	FR
+cawayan	Cawayan		11.624	122.465	3122	PH
+doylestown	Doylestown		40.970	-81.697	3075	US
+volano	Volano		45.917	11.064	3068	IT
+skaerbaek	Skaerbaek		55.157	8.769	3062	DK
+sug aksy	Sug-Aksy		51.404	91.279	3051	RU
+simon sarlat	Simón Sarlat		18.342	-92.807	3044	MX
+papun	Papun		18.062	97.442	3028	MM
+pannill fork	Pannill Fork		36.709	-80.013	3027	US
+el pino	El Pino		15.700	-86.933	3004	HN
+بندر شناس	Bandar-e Shenās	بندر شناس	26.525	54.797	2998	IR
+شناس	Bandar-e Shenās	شناس	26.525	54.797	2998	IR
+kalaeloa campbell industrial park	Kalaeloa-Campbell Industrial Park		21.314	-158.088	2971	US
+renaze	Renazé		47.793	-1.057	2940	FR
+anguillara veneta	Anguillara Veneta		45.142	11.885	2938	IT
+tancanhuitz	Tancanhuitz		21.598	-98.968	2933	MX
+บานวดโบสถ	Ban Wat Bot	บ้านวัดโบสถ์	14.036	101.335	2922	TH
+bald knob	Bald Knob		35.310	-91.568	2908	US
+cawayan	Cawayan		12.656	121.546	2892	PH
+plasy	Plasy		49.934	13.390	2888	CZ
+sannirya	Sannīryā		32.129	35.047	2887	PS
+gouabo	Gouabo		5.997	-4.321	2883	CI
+venette	Venette		49.417	2.803	2883	FR
+san nicolas tolentino	San Nicolás Tolentino		18.551	-98.504	2862	MX
+sagard	Sagard		54.526	13.554	2859	DE
+san nicolas	San Nicolas		14.949	120.077	2844	PH
+sagada	Sagada		17.084	120.900	2830	PH
+renaison	Renaison		46.050	3.924	2828	FR
+venetian village	Venetian Village		42.399	-88.053	2826	US
+олександрталь	Brytivka	Олександрталь	46.174	30.280	2818	UA
+san simon tlatlahuquitepec	San Simón Tlatlahuquitepec		19.398	-98.224	2817	MX
+san narciso	San Narciso		18.304	-88.521	2784	BZ
+boa vista do sul	Boa Vista do Sul		-29.351	-51.676	2779	BR
+νεα κιος	Néa Kíos	Νέα Κίος	37.590	22.743	2778	GR
+knob noster	Knob Noster		38.767	-93.559	2762	US
+pozuelo de calatrava	Pozuelo de Calatrava		38.583	-3.833	2762	ES
+simo	Simo		65.667	25.050	2753	FI
+zunilito	Zunilito		14.613	-91.510	2745	GT
+san nicolo	San Nicolò		46.463	10.410	2742	IT
+daharpara	Dahārpāra		23.243	89.184	2738	BD
+annone veneto	Annone Veneto		45.790	12.686	2730	IT
+san nicolas	San Nicolás		-36.501	-72.216	2722	CL
+ازباران	Ezbārān	ازباران	36.650	52.489	2719	IR
+marpent	Marpent		50.293	4.079	2715	FR
+cawayan	Cawayan		9.804	123.532	2705	PH
+regnitzlosau	Regnitzlosau		50.300	12.050	2648	DE
+shinuhayr	Shinuhayr		39.437	46.318	2646	AM
+san simon el alto	San Simón el Alto		18.995	-99.504	2643	MX
+san martino di venezze	San Martino di Venezze		45.125	11.870	2641	IT
+san nicolas obispo	San Nicolás Obispo		19.652	-101.316	2638	MX
+venerque	Venerque		43.434	1.443	2633	FR
+nucleo industriale di bazzano	Nucleo Industriale di Bazzano		42.336	13.468	2619	IT
+sant joan les fonts	Sant Joan les Fonts		42.212	2.513	2615	ES
+fizesu gherlii	Fizeşu Gherlii		47.017	23.983	2614	RO
+ақкөл	Akkol	Ақкөл	51.994	70.947	2605	KZ
+krupski młyn	Krupski Młyn		50.573	18.623	2598	PL
+johannedal	Johannedal		62.434	17.373	2592	SE
+sannikovo	Sannikovo		53.345	83.975	2592	RU
+elkford	Elkford		50.015	-114.923	2585	CA
+san nicolo d arcidano	San Nicolò d'Arcidano		39.684	8.644	2580	IT
+san nicolas zecalacoayan	San Nicolás Zecalacoayan		19.199	-98.488	2575	MX
+tekal de venegas	Tekal de Venegas		21.016	-88.947	2562	MX
+treize septiers	Treize-Septiers		46.985	-1.230	2561	FR
+jose maria pino suarez nuevo nahuapa	José María Pino Suárez (Nuevo Nahuapa)		19.949	-105.328	2554	MX
+west fork	West Fork		35.924	-94.189	2543	US
+foungouesso	Foungouésso		7.949	-7.677	2538	CI
+sagana	Sagana		15.569	121.152	2496	PH
+chynov	Chýnov		49.407	14.811	2472	CZ
+johanniskirchen	Johanniskirchen		48.533	12.950	2470	DE
+сольвычегодск	Sol’vychegodsk	Сольвычегодск	61.330	46.916	2465	RU
+олександрівка	Oleksandrivka	Олександрівка	45.891	28.947	2457	UA
+citta sant angelo	Città Sant'Angelo		42.513	14.062	2451	IT
+gouabouo ii	Gouabouo II		6.219	-6.519	2435	CI
+tenango de doria	Tenango de Doria		20.339	-98.227	2433	MX
+cittaducale	Cittaducale		42.387	12.955	2411	IT
+汉沟	Hangou	汉沟	39.291	117.090	2400	CN
+o c l industrial township	O.C.L. Industrial Township		22.206	84.592	2397	IN
+олександрия	Oleksandriya	Олександрия	50.735	26.347	2397	UA
+олександрія	Oleksandriya	Олександрія	50.735	26.347	2397	UA
+san nicolas	San Nicolas		10.684	122.496	2396	PH
+volakas	Vólakas		41.317	24.002	2378	GR
+san nicolas tecomatlan	San Nicolás Tecomatlán		20.179	-99.036	2375	MX
+bni hadifa	Bni Hadifa		35.023	-4.140	2370	MA
+passo di treia	Passo di Treia		43.286	13.332	2368	IT
+grand forks air force base	Grand Forks Air Force Base		47.955	-97.387	2367	US
+san nicolas	San Nicolas		11.321	122.518	2364	PH
+el volador	El Volador		20.643	-97.249	2343	MX
+san nicolas	San Nicolas		13.928	120.951	2340	PH
+treis karden	Treis-Karden		50.172	7.302	2332	DE
+herwijnen	Herwijnen		51.827	5.129	2305	NL
+dorifla	Dorifla		7.525	-5.888	2303	CI
+treia	Treia		43.309	13.310	2299	IT
+sagana	Sagana		12.723	121.487	2298	PH
+chateau renard	Château-Renard		47.933	2.933	2296	FR
+демир хисар	Demir Hisar	Демир Хисар	41.220	21.204	2283	MK
+shingletown	Shingletown		40.492	-121.889	2283	US
+олександровка	Oleksandrivka	Олександровка	48.134	23.509	2279	UA
+олександрівка	Oleksandrivka	Олександрівка	48.134	23.509	2279	UA
+boa vista do incra	Boa Vista do Incra		-28.818	-53.388	2271	BR
+accadia	Accadia		41.158	15.331	2262	IT
+founex	Founex		46.333	6.192	2254	CH
+san nicolas	San Nicolás		15.003	-88.752	2231	HN
+anzoategui	Anzoátegui		4.631	-75.095	2229	CO
+boa vista do cadeado	Boa Vista do Cadeado		-28.577	-53.814	2229	BR
+rena	Rena		61.132	11.372	2216	NO
+kpafonon	Kpafonon		9.689	-6.499	2206	CI
+ac cahrij	Aç-çahrij		31.805	-7.146	2195	MA
+shinnecock hills	Shinnecock Hills		40.891	-72.464	2188	US
+shinnston	Shinnston		39.396	-80.300	2171	US
+san nicolas	San Nicolas		15.042	120.794	2169	PH
+la terrasse	La Terrasse		45.321	5.928	2159	FR
+shiner	Shiner		29.429	-97.171	2139	US
+colonia el renacimiento	Colonia el Renacimiento		19.219	-96.216	2129	MX
+marpara north	Marpara North		23.270	92.404	2129	IN
+payrin augmontel	Payrin-Augmontel		43.544	2.354	2123	FR
+szihalom	Szihalom		47.767	20.483	2120	HU
+ol joro orok	Ol Joro Orok		-0.075	36.363	2116	KE
+jarigue	Jarigue		11.865	121.440	2105	PH
+jose maria pino suarez	José María Pino Suárez		16.506	-93.739	2091	MX
+da an sur	Da-an Sur		11.261	122.420	2085	PH
+san simon	San Simón		8.350	-71.851	2085	VE
+citta giardino	Città Giardino		37.104	15.212	2082	IT
+sagacad	Sagacad		7.686	123.341	2073	PH
+дніпровка	Dniprovka	Дніпровка	45.714	34.363	2068	UA
+makkari	Makkari		42.758	140.803	2045	JP
+rolling fork	Rolling Fork		32.907	-90.878	2038	US
+san simonito	San Simonito		18.991	-99.540	2028	MX
+nofoali i	Nofoali‘i		-13.822	-171.959	2018	WS
+jose maria pino suarez	José María Pino Suárez		23.877	-104.491	2014	MX
+aardenburg	Aardenburg		51.273	3.447	2005	NL
+bilche zolote	Bilche-Zolote		48.775	25.877	2002	UA
+brgy nalook kalibo	Brgy. Nalook, kalibo		11.686	122.369	2000	PH
+sanniki	Sanniki		52.330	19.868	2000	PL
+cerreto sannita	Cerreto Sannita		41.283	14.561	1998	IT
+north fork village	North Fork Village		39.336	-83.029	1991	US
+villaggio del pino le ginestre	Villaggio del Pino-Le Ginestre		37.583	15.004	1980	IT
+sant joan de mediona	Sant Joan de Mediona		41.479	1.612	1943	ES
+boa vista das missoes	Boa Vista das Missões		-27.663	-53.314	1933	BR
+ديوان	Dīvān	ديوان	26.581	54.585	1931	IR
+three forks	Three Forks		45.892	-111.552	1926	US
+venecia	Venecia		25.780	-103.353	1861	MX
+industry	Industry		40.265	-79.792	1846	US
+muros de nalon	Muros de Nalón		43.543	-6.103	1846	ES
+chynava	Chyňava		50.027	14.074	1839	CZ
+dorio	Dório		37.288	21.856	1839	GR
+олександрівка	Oleksandrivka	Олександрівка	46.443	29.455	1834	UA
+bilciuresti	Bilciureşti		44.733	25.800	1824	RO
+олексіівка	Oleksiivka	Олексіївка	49.398	36.287	1820	UA
+młynary	Młynary		54.187	19.721	1815	PL
+сая	Sizovka	Сая	45.349	33.877	1814	UA
+บานวงหมน	Ban Wang Man	บ้านวังหมัน	17.206	99.091	1806	TH
+bynum	Bynum		33.613	-85.961	1795	US
+industry	Industry		40.645	-80.416	1791	US
+croft	Croft		52.557	-1.246	1770	GB
+pinofranqueado	Pinofranqueado		40.304	-6.332	1748	ES
+kuznica	Kuźnica		53.511	23.650	1740	PL
+gouane	Gouané		7.816	-7.420	1733	CI
+pinon	Pinon		49.489	3.447	1726	FR
+san juan volador	San Juan Volador		18.263	-94.651	1725	MX
+борщи	Borshchi	Борщи	47.868	29.487	1724	UA
+борщі	Borshchi	Борщі	47.868	29.487	1724	UA
+kusak	Kusak		53.224	78.934	1722	RU
+shindisi	Shindisi		41.665	44.768	1722	GE
+nalogo	Nalogo		10.150	-5.692	1720	CI
+san nicolas temascatio	San Nicolás Temascatío		20.725	-101.249	1699	MX
+олексиевка	Oleksiivka	Олексиевка	46.121	30.062	1695	UA
+олексіівка	Oleksiivka	Олексіївка	46.121	30.062	1695	UA
+sannat	Sannat		36.025	14.243	1681	MT
+teglio veneto	Teglio Veneto		45.816	12.884	1678	IT
+лермонтово	Lermontovo	Лермонтово	52.993	43.661	1649	RU
+regny	Régny		45.991	4.217	1642	FR
+boavista dos pinheiros	Boavista dos Pinheiros		37.581	-8.664	1633	PT
+tibolon	Tibolón		20.666	-88.940	1633	MX
+ummern	Ummern		52.591	10.432	1625	DE
+venegazzu	Venegazzù		45.779	12.091	1613	IT
+san leucio del sannio cavuoti	San Leucio del Sannio-Cavuoti		41.074	14.757	1606	IT
+tierra blanca booxter	Tierra Blanca Booxter		20.994	-97.718	1602	MX
+san nicola	San Nicola		40.611	8.988	1598	IT
+san nicolas	San Nicolás		18.933	-99.568	1594	MX
+gouaix	Gouaix		48.485	3.293	1582	FR
+san nicolas parangueo	San Nicolás Parangueo		20.394	-101.254	1581	MX
+san nicolas del carmen	San Nicolás del Cármen		21.274	-100.550	1554	MX
+tancoco	Tancoco		21.286	-97.791	1548	MX
+sannerville	Sannerville		49.180	-0.224	1540	FR
+villar de rena	Villar de Rena		39.077	-5.811	1540	ES
+elkfork	Elkfork		37.965	-83.133	1539	US
+joanna	Joanna		34.415	-81.812	1539	US
+mirabello sannitico	Mirabello Sannitico		41.516	14.673	1538	IT
+venezzano	Venezzano		44.683	11.333	1531	IT
+el pino	El Pino		19.435	-71.475	1529	DO
+rybitvi	Rybitví		50.060	15.705	1529	CZ
+caykoy	Çayköy		36.342	29.387	1519	TR
+伊是名	Izena	伊是名	26.917	127.931	1518	JP
+treia	Treia		54.516	9.316	1514	DE
+بجگرد	Bejgerd	بجگرد	32.484	51.517	1511	IR
+χιλιομοδι	Khiliomódhi	Χιλιομόδι	37.810	22.870	1510	GR
+χιλιομοδιον	Khiliomódhi	Χιλιομόδιον	37.810	22.870	1510	GR
+doringbaai	Doringbaai		-31.817	18.237	1509	ZA
+gouakatouo	Gouakatouo		6.976	-8.084	1503	CI
+indura	Indura		53.461	23.882	1500	BY
+treignac	Treignac		45.537	1.795	1500	FR
+francisco rueda	Francisco Rueda		17.829	-93.934	1499	MX
+nueva jarilla	Nueva Jarilla		36.758	-6.031	1496	ES
+croft	Croft		53.433	-2.550	1492	GB
+montefalcone nel sannio	Montefalcone nel Sannio		41.867	14.638	1480	IT
+zona industriale	Zona Industriale		43.262	13.488	1478	IT
+rueda	Rueda		41.412	-4.959	1476	ES
+جدول ترکی	Jadval-e Torkī	جدول ترکی	29.270	51.908	1471	IR
+youguzhuang	Youguzhuang		39.906	117.246	1470	CN
+san nicolao	San-Nicolao		42.370	9.514	1462	FR
+duizel	Duizel		51.368	5.297	1460	NL
+santiago undameo	Santiago Undameo		19.595	-101.285	1455	MX
+venets	Venets		43.550	26.933	1450	BG
+crofton	Crofton		48.866	-123.653	1446	CA
+san nicolas el oro	San Nicolás el Oro		19.805	-100.119	1435	MX
+la tesorera	La Tesorera		22.697	-102.117	1418	MX
+north fork	North Fork		34.002	-109.964	1417	US
+saint simon	Saint-Simon		45.734	-72.873	1413	CA
+kusapin	Kusapín		9.182	-81.888	1408	PA
+karbach	Karbach		49.867	9.638	1403	DE
+san nicolas tolentino	San Nicolás Tolentino		19.185	-100.241	1399	MX
+ansted	Ansted		38.136	-81.100	1397	US
+sappaac	Sappaac		17.512	120.651	1385	PH
+shell knob	Shell Knob		36.632	-93.634	1379	US
+san nicolas de ibarra	San Nicolás de Ibarra		20.330	-103.130	1369	MX
+san nicolas	San Nicolás		20.322	-98.187	1368	MX
+krapivna	Krapivna		53.942	37.157	1367	RU
+sappada	Sappada		46.567	12.684	1359	IT
+indurkani	Indurkani		22.488	89.969	1350	BD
+олександрівка	Oleksandrivka	Олександрівка	46.838	32.763	1336	UA
+گوک تپه	Gūk Tappeh	گوک تپه	39.335	48.229	1335	IR
+oßmannstedt	Oßmannstedt		51.018	11.427	1334	DE
+aldeia de joanes	Aldeia de Joanes		40.139	-7.517	1333	PT
+gouagonople	Gouagonoplé		7.299	-7.718	1327	CI
+general simon bolivar	General Simón Bolívar		24.688	-103.226	1321	MX
+laterina	Laterina		43.502	11.717	1320	IT
+kusano	Kusano		37.700	140.750	1318	JP
+jaripeo	Jaripeo		19.680	-101.085	1315	MX
+sagalee	Sagalee		27.234	93.497	1315	IN
+tancazahuela	Tancazahuela		21.183	-98.435	1315	MX
+san nicolas	San Nicolás		14.550	-86.250	1313	HN
+simon	Șimon		45.485	25.357	1312	RO
+san nicola arcella	San Nicola Arcella		39.843	15.786	1309	IT
+sannicoara	Sânnicoară		46.790	23.726	1309	RO
+duzce	Düzce		38.242	26.816	1307	TR
+venecia	Venecia		4.088	-74.477	1307	CO
+олександрівка	Aleksandrovka	Олександрівка	45.577	34.099	1301	UA
+իմըխան	Saratak	Իմըխան	40.671	43.872	1298	AM
+blowing rock	Blowing Rock		36.135	-81.678	1292	US
+colonia renacimiento	Colonia Renacimiento		16.763	-98.182	1290	MX
+foussais payre	Foussais-Payré		46.533	-0.683	1283	FR
+dushnik	Dushnik		40.732	19.953	1282	AL
+san simon almolongas	San Simón Almolongas		16.407	-96.719	1269	MX
+tancarville	Tancarville		49.486	0.458	1267	FR
+los pinos	Los Pinos		18.444	-95.243	1265	MX
+rybi	Rybí		49.601	18.076	1263	CZ
+umm el qutuf	Umm el Quṭūf		32.467	35.058	1259	IL
+krapinske toplice	Krapinske Toplice		46.093	15.843	1257	HR
+بساتين	Besātīn	بساتين	27.385	52.661	1244	IR
+gesees	Gesees		50.032	11.666	1244	DE
+lac simon	Lac-Simon		46.157	-74.741	1243	CA
+s agaro	S'Agaró		41.794	3.054	1237	ES
+pinos genil	Pinos Genil		37.163	-3.502	1236	ES
+adonkoua	Adonkoua		5.414	-4.210	1235	CI
+henry fork	Henry Fork		36.966	-79.870	1234	US
+blowatz	Blowatz		53.990	11.534	1233	DE
+coal fork	Coal Fork		38.318	-81.521	1233	US
+volargne	Volargne		45.537	10.818	1230	IT
+veneza	Veneza		15.193	-23.597	1228	CV
+bezu saint eloi	Bézu-Saint-Éloi		49.295	1.704	1225	FR
+boaventura	Boaventura		32.818	-16.973	1221	PT
+pozo de jarillas	Pozo de Jarillas		22.653	-102.198	1221	MX
+neydens	Neydens		46.122	6.104	1220	FR
+sannicolau roman	Sânnicolau Român		46.961	21.715	1218	RO
+rio seco puente de doria	Río Seco Puente de Doria		20.211	-98.501	1215	MX
+anstaing	Anstaing		50.605	3.191	1205	FR
+colle sannita	Colle Sannita		41.364	14.835	1204	IT
+roclenge sur geer	Roclenge-sur-Geer		50.757	5.594	1203	BE
+jask e kohneh	Jāsk-e Kohneh		25.743	57.773	1202	IR
+xiajiang	Xiajiang		25.756	108.692	1198	CN
+brush fork	Brush Fork		37.281	-81.256	1197	US
+jebel tiskaouine	Jebel Tiskaouine		31.027	-5.116	1197	MA
+locust fork	Locust Fork		33.908	-86.615	1192	US
+trei sate	Trei Sate		46.476	24.899	1189	RO
+doria	Doria		39.730	16.356	1173	IT
+san juan jaripeo	San Juan Jaripeo		20.005	-100.761	1173	MX
+boa vista	Boa Vista		39.784	-8.752	1168	PT
+ینگی کند سیدلر	Yengī Kand-e Seyyedlar	ینگی کند سیدلر	36.452	48.258	1168	IR
+рингач	Rynhach	Рингач	48.310	26.244	1165	UA
+cittadella del capo	Cittadella del Capo		39.559	15.876	1163	IT
+lunca jaristei	Lunca Jariștei		45.482	26.255	1163	RO
+hadid	H̱adid		31.969	34.933	1152	IL
+лозно олександрівка	Lozno-Oleksandrivka	Лозно-Олександрівка	49.840	38.741	1149	UA
+venejan	Vénéjan		44.197	4.657	1145	FR
+la croft	La Croft		40.646	-80.598	1144	US
+олексіівка	Oleksiyvka	Олексіївка	48.410	27.263	1142	UA
+san potito sannitico	San Potito Sannitico		41.337	14.392	1136	IT
+uvarovka	Uvarovka		45.451	34.788	1136	UA
+san simon	San Simón		18.237	-93.034	1131	MX
+badia al pino	Badia al Pino		43.404	11.772	1127	IT
+san nicolas el chico	San Nicolás el Chico		20.096	-98.390	1126	MX
+pesco sannita	Pesco Sannita		41.233	14.811	1125	IT
+اودلا	Ūdalah	أودلا	32.154	35.276	1123	PS
+даранд	Darband	Даранд	38.868	69.966	1115	TJ
+shinpokh	Shinpokh		34.330	71.179	1111	PK
+san nicola da crissa	San Nicola da Crissa		38.664	16.286	1110	IT
+桑木镇	Sangmu	桑木镇	28.215	106.269	1110	CN
+zereguhe	Zéréguhé		6.432	-6.543	1110	CI
+treixedo	Treixedo		40.432	-8.094	1104	PT
+лермонтово	Lermontovo	Лермонтово	44.304	38.757	1100	RU
+clirim	Çlirim		40.810	19.784	1097	AL
+issikro	Issikro		7.922	-3.318	1095	CI
+pozuelos	Pozuelos		22.089	-101.115	1094	MX
+shinglehouse	Shinglehouse		41.964	-78.191	1093	US
+san niccolo di celle	San Niccolò di Celle		43.017	12.383	1086	IT
+fountain green	Fountain Green		39.630	-111.635	1083	US
+ummendorf	Ummendorf		52.156	11.182	1082	DE
+gouarec	Gouarec		48.227	-3.180	1081	FR
+sydney forks	Sydney Forks		46.060	-60.304	1081	CA
+олександрівка	Oleksandrivka	Олександрівка	46.117	33.478	1075	UA
+старая соль	Stara Sil	Старая Соль	49.489	22.966	1074	UA
+jose maria pino suarez	José María Pino Suárez		20.247	-99.421	1073	MX
+los pinos	Los Pinos		16.921	-92.109	1073	MX
+pino suarez	Pino Suárez		20.247	-99.421	1073	MX
+san nicolo	San Nicolò		38.634	15.851	1073	IT
+fizes	Fizeș		45.364	21.595	1072	RO
+san nicolas amealco	San Nicolás Amealco		19.326	-99.871	1069	MX
+prices fork	Prices Fork		37.210	-80.490	1066	US
+san nicolas solis	San Nicolás Solís		19.992	-100.025	1063	MX
+pozuelos	Pozuelos		20.494	-99.060	1061	MX
+san nicolas de la torre	San Nicolás de la Torre		20.078	-100.101	1058	MX
+sankt johann	Sankt Johann		46.817	14.867	1057	AT
+олександрівка	Oleksandrivka	Олександрівка	46.537	35.487	1049	UA
+san nicolas quialana	San Nicolás Quialana		16.843	-96.779	1042	MX
+вікторія	Viktoriia	Вікторія	50.241	32.284	1042	UA
+jarillas	Jarillas		22.296	-102.063	1041	MX
+saint simon	Saint-Simon		44.963	2.490	1037	FR
+uvary	Uvary		46.046	48.036	1034	RU
+plaski	Plaški		45.076	15.368	1031	HR
+ludasi	Ludași		46.620	26.579	1027	RO
+олексиевка	Oleksiivka	Олексиевка	46.288	32.239	1027	UA
+олексіівка	Oleksiivka	Олексіївка	46.288	32.239	1027	UA
+san nico	San Nico		39.669	16.432	1026	IT
+nuevo renacer	Nuevo Renacer		12.482	-86.478	1024	NI
+san simon de guerrero	San Simón de Guerrero		19.023	-100.008	1022	MX
+saint andre treize voies	Saint-André-Treize-Voies		46.934	-1.412	1019	FR
+colle del pino	Colle del Pino		41.742	12.496	1018	IT
+san nicolas de la condesa	San Nicolás de la Condesa		20.234	-100.782	1016	MX
+san nicolas	San Nicolás		21.677	-98.778	1015	MX
+crofty	Crofty		51.634	-4.129	1012	GB
+le sappey en chartreuse	Le Sappey-en-Chartreuse		45.262	5.775	1007	FR
+dahaneh sar e shijan	Dahaneh Sar-e Shījān		37.428	49.575	1004	IR
+dush	Dūsh		37.388	46.137	1003	IR
+plaster rock	Plaster Rock		46.907	-67.390	1002	CA
+sankt johann in der haide	Sankt Johann in der Haide		47.281	16.026	978	AT
+blowing point village	Blowing Point Village		18.176	-63.094	942	AI
+prata sannita centro	Prata Sannita Centro		41.433	14.203	937	IT
+олексіівка	Alekseyevka	Олексіївка	45.582	33.630	913	UA
+canosa sannita	Canosa Sannita		42.296	14.305	899	IT
+казенно торсько олексіівське	Shakhove	Казенно-Торсько-Олексіївське	48.460	37.350	899	UA
+san nicola dell alto	San Nicola dell'Alto		39.291	16.972	898	IT
+rionero sannitico	Rionero Sannitico		41.712	14.139	879	IT
+uvarovo	Uvarovo		45.263	35.665	855	UA
+guarda veneta	Guarda Veneta		44.982	11.802	845	IT
+marpod	Marpod		45.867	24.500	840	RO
+san nicolo gerrei	San Nicolo'Gerrei		39.498	9.306	828	IT
+gioia sannitica	Gioia Sannitica		41.300	14.444	814	IT
+latera	Latera		42.629	11.829	806	IT
+san nicolas	San Nicolás		16.416	-96.740	797	MX
+san nazzaro	San Nazzaro		41.052	14.857	791	IT
+cinco pinos	Cinco Pinos		13.230	-86.868	784	NI
+san nicola	San Nicola		38.212	15.694	739	IT
+san nazario	San Nazario		45.840	11.689	737	IT
+san nicola manfredi	San Nicola Manfredi		41.075	14.824	735	IT
+san nicolas de carretas	San Nicolás de Carretas		28.250	-106.510	726	MX
+pozuelo	Pozuelo		38.810	-2.101	673	ES
+san nicola baronia	San Nicola Baronia		41.058	15.200	668	IT
+san nazzaro sesia	San Nazzaro Sesia		45.438	8.425	667	IT
+san nicolas tolentino	San Nicolás Tolentino		22.249	-100.552	659	MX
+civitanova del sannio	Civitanova del Sannio		41.668	14.403	650	IT
+rena	Rena		39.053	-5.809	646	ES
+torella del sannio	Torella del Sannio		41.639	14.520	642	IT
+san giuliano del sannio	San Giuliano del Sannio		41.458	14.642	610	IT
+santa croce del sannio	Santa Croce del Sannio		41.388	14.732	599	IT
+pozuelo de zarzon	Pozuelo de Zarzón		40.148	-6.415	598	ES
+cubillas de rueda	Cubillas de Rueda		42.656	-5.175	581	ES
+plasenzuela	Plasenzuela		39.382	-6.048	543	ES
+pozuelo del paramo	Pozuelo del Páramo		42.171	-5.768	537	ES
+poggio sannita	Poggio Sannita		41.779	14.415	534	IT
+casas de los pinos	Casas de los Pinos		39.334	-2.370	528	ES
+forli del sannio	Forlì del Sannio		41.696	14.180	525	IT
+belmonte del sannio	Belmonte del Sannio		41.824	14.423	491	IT
+morrone del sannio	Morrone del Sannio		41.711	14.781	471	IT
+anzola d ossola	Anzola d'Ossola		45.989	8.345	438	IT
+terranova sappo minulio	Terranova Sappo Minulio		38.322	16.007	433	IT
+sankt johann im saggautal	Sankt Johann im Saggautal		46.701	15.399	408	AT
+asigliano veneto	Asigliano Veneto		45.305	11.446	406	IT
+chynow	Chynów		51.904	21.082	400	PL
+kappel am krappfeld	Kappel am Krappfeld		46.839	14.486	400	AT
+plasencia de jalon	Plasencia de Jalón		41.682	-1.230	366	ES
+sankt johann bei herberstein	Sankt Johann bei Herberstein		47.200	15.800	344	AT
+regnow	Regnów		51.748	20.387	340	PL
+issiglio	Issiglio		45.446	7.753	337	IT
+pozuelo de aragon	Pozuelo de Aragón		41.764	-1.423	332	ES
+dorio	Dorio		46.100	9.319	323	IT
+pozuelo del rey	Pozuelo del Rey		40.365	-3.317	323	ES
+gordaliza del pino	Gordaliza del Pino		42.344	-5.157	301	ES
+ngchesar hamlet	Ngchesar Hamlet		7.469	134.610	300	PW
+san martino sannita	San Martino Sannita		41.065	14.835	298	IT
+treiso	Treiso		44.690	8.088	293	IT
+san nazzaro val cavargna	San Nazzaro Val Cavargna		46.089	9.127	286	IT
+venetico superiore	Venetico Superiore		38.193	15.381	273	IT
+ngchemiangel	Ngchemiangel		7.446	134.477	270	PW
+pino del rio	Pino del Río		42.645	-4.808	265	ES
+oliva de plasencia	Oliva de Plasencia		40.112	-6.086	260	ES
+pino sulla sponda del lago maggiore	Pino sulla Sponda del Lago Maggiore		46.101	8.739	247	IT
+villar de plasencia	Villar de Plasencia		40.138	-6.028	242	ES
+autilla del pino	Autilla del Pino		41.992	-4.634	240	ES
+sant elena sannita	Sant'Elena Sannita		41.575	14.471	236	IT
+młynarze	Młynarze		52.954	21.411	227	PL
+las plassas	Las Plassas		39.680	8.984	223	IT
+sagama	Sagama		40.262	8.578	213	IT
+san miguel del pino	San Miguel del Pino		41.509	-4.911	212	ES
+pino d asti	Pino d'Asti		45.057	7.986	211	IT
+pozuelo de tabara	Pozuelo de Tábara		41.785	-5.895	211	ES
+cantalupo nel sannio	Cantalupo nel Sannio		41.522	14.393	208	IT
+zuniga	Zúñiga		42.692	-2.300	191	ES
+cittareale	Cittareale		42.616	13.158	158	IT
+issime	Issime		45.685	7.854	143	IT
+usseglio	Usseglio		45.233	7.220	142	IT
+sagas	Sagàs		42.050	1.967	135	ES
+monteleone rocca doria	Monteleone Rocca Doria		40.472	8.561	134	IT
+pozuel del campo	Pozuel del Campo		40.771	-1.506	111	ES
+renau	Renau		41.224	1.311	103	ES
+san nicolo comelico	San Nicolò Comelico		46.583	12.527	90	IT
+san nicolas	San Nicolás		24.693	-98.830	87	MX
+pozuelo de la orden	Pozuelo de la Orden		41.821	-5.259	78	ES
+usseaux	Usseaux		45.049	7.029	56	IT
+rueda de la sierra	Rueda de la Sierra		40.918	-1.854	55	ES
+pozuel de ariza	Pozuel de Ariza		41.350	-2.150	31	ES

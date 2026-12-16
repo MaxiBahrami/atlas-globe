@@ -1,0 +1,823 @@
+ATWN-SMALL	1	27
+حقل الرعاة	Bayt Sāḩūr	حقل الرعاة	31.701	35.226	14921	PS
+san miguel canoa	San Miguel Canoa		19.152	-98.103	14863	MX
+петров вал	Petrov Val	Петров Вал	50.143	45.210	14853	RU
+петров вал балһсн	Petrov Val	Петров Вал балһсн	50.143	45.210	14853	RU
+shatian	Shatian		21.519	109.656	14686	CN
+general miguel aleman	General Miguel Alemán		18.892	-96.797	14287	MX
+novaya lyalya	Novaya Lyalya		59.052	60.593	14246	RU
+frei miguelinho	Frei Miguelinho		-7.940	-35.912	14055	BR
+بندر کیاشهر	Kīāshahr	بندر کیاشهر	37.420	49.947	14022	IR
+کیاشهر	Kīāshahr	کیاشهر	37.420	49.947	14022	IR
+петроварадин	Petrovaradin	Петроварадин	45.247	19.879	13917	RS
+san miguel chicaj	San Miguel Chicaj		15.095	-90.394	13747	GT
+halswell	Halswell		-43.583	172.567	13620	NZ
+miguel auza	Miguel Auza		24.294	-103.451	13551	MX
+lalo	Lalo		6.929	1.890	13451	BJ
+brownhills	Brownhills		52.633	-1.933	13441	GB
+hunasamaranahalli	Hunasamaranahalli		13.144	77.617	13389	IN
+петровская	Petrovskaya	Петровская	45.431	37.955	13340	RU
+san miguel octopan	San Miguel Octopan		20.574	-100.748	13303	MX
+baghamara	Bāghamāra		25.190	90.648	13131	IN
+ratannagar	Ratannagar		28.213	74.955	12841	IN
+sao miguel	São Miguel		-5.467	-35.367	12838	BR
+serra azul	Serra Azul		-21.311	-47.566	12746	BR
+tavistock	Tavistock		50.549	-4.144	12675	GB
+петрово красносілля	Petrovo-Krasnosillya	Петрово-Красносілля	48.297	38.879	12642	UA
+петровское	Petrovo-Krasnosillya	Петровское	48.297	38.879	12642	UA
+петровське	Petrovo-Krasnosillya	Петровське	48.297	38.879	12642	UA
+grumo appula	Grumo Appula		41.011	16.708	12618	IT
+san miguel de bolivar	San Miguel de Bolívar		-1.709	-79.042	12575	EC
+brønderslev	Brønderslev		57.270	9.941	12549	DK
+qarah bagh	Qarah Bāgh		34.940	61.776	12412	AF
+sao miguel do tocantins	São Miguel do Tocantins		-5.552	-47.578	12294	BR
+петрокрепость	Shlissel’burg	Петрокрепость	59.947	31.038	12115	RU
+brown deer	Brown Deer		43.163	-87.965	12102	US
+کهسان	Kuhsān	کهسان	34.654	61.198	12087	AF
+bagh e ma ruf	Bāgh-e Ma‘rūf		38.043	46.107	12068	IR
+capo d orlando	Capo d'Orlando		38.143	14.733	12038	IT
+пограничныи	Pogranichnyy	Пограничный	44.410	131.378	11930	RU
+brøndby strand	Brøndby Strand		55.618	12.422	11915	DK
+hirao	Hirao		33.938	132.072	11914	JP
+halstead	Halstead		51.945	0.639	11906	GB
+dubinino	Dubinino		55.619	89.091	11841	RU
+ceu azul	Céu Azul		-25.147	-53.849	11819	BR
+shatou residential	Shatou Residential		22.528	114.043	11738	CN
+sao miguel das matas	São Miguel das Matas		-13.048	-39.456	11704	BR
+taviano	Taviano		39.982	18.082	11560	IT
+lorch	Lorch		48.798	9.691	11418	DE
+hirao	Hirao		36.747	138.419	11352	JP
+ইযল	Yol	ইয়ল	32.164	76.196	11314	IN
+san miguel xoxtla	San Miguel Xoxtla		19.168	-98.308	11269	MX
+browns mills	Browns Mills		39.973	-74.583	11223	US
+कवरतत	Kavaratti	कवरत्ती	10.567	72.642	11210	IN
+ਕਵਰਤ	Kavaratti	ਕਵਰੱਤੀ	10.567	72.642	11210	IN
+கவரதத	Kavaratti	கவரத்தி	10.567	72.642	11210	IN
+കവരതത	Kavaratti	കവരത്തി	10.567	72.642	11210	IN
+faxinal dos guedes	Faxinal dos Guedes		-26.853	-52.260	11192	BR
+دار البي	Enfidha	دار البي	36.135	10.381	11138	TN
+атамановка	Atamanovka	Атамановка	51.929	113.644	10904	RU
+атаманская	Atamanovka	Атаманская	51.929	113.644	10904	RU
+san miguel	San Miguel		-1.046	-78.590	10838	EC
+hiranai	Hiranai		40.920	140.956	10800	JP
+курчатов	Kurchatov	Курчатов	50.756	78.542	10747	KZ
+香春町	Kawara	香春町	33.669	130.843	10657	JP
+appukkudal	Āppukkudal		11.468	77.577	10610	IN
+floresta azul	Floresta Azul		-14.860	-39.660	10575	BR
+rute	Rute		37.327	-4.368	10559	ES
+kwaksan	Kwaksan		39.688	125.083	10478	KP
+kacoukro	Kacoukro		5.296	-3.378	10475	CI
+gottmadingen	Gottmadingen		47.735	8.777	10452	DE
+baghin	Bāghīn		30.182	56.803	10407	IR
+bagh e bahadoran	Bāgh-e Bahādorān		32.377	51.188	10279	IR
+петриков	Petrikov	Петриков	52.130	28.496	10278	BY
+петрыкау	Petrikov	Петрыкаў	52.130	28.496	10278	BY
+bahua	Bahua		25.839	80.623	10243	IN
+rutesheim	Rutesheim		48.808	8.945	10222	DE
+sao miguel do gostoso	São Miguel do Gostoso		-5.123	-35.637	10221	BR
+alkhan kala	Alkhan-Kala		43.259	45.539	10168	RU
+kurti	Kürti		47.200	89.305	10093	CN
+kozarska dubica	Kozarska Dubica		45.177	16.809	9959	BA
+бүлүү	Vilyuysk	Бүлүү	63.751	121.633	9948	RU
+kurthaur	Kurthaur		25.562	85.122	9880	IN
+brownsville	Brownsville		35.594	-89.262	9876	US
+halsteren	Halsteren		51.528	4.268	9850	NL
+brownfield	Brownfield		33.181	-102.274	9736	US
+topes de collantes	Topes de Collantes		21.914	-80.015	9729	CU
+uqlat as suqur	‘Uqlat aş Şuqūr		25.829	42.201	9717	SA
+قهجاورستان	Qahjāvarestān	قهجاورستان	32.702	51.839	9712	IR
+మసల	Mhasla	మాస్ల	18.133	73.112	9679	IN
+погребище	Pohrebyshche	Погребище	49.485	29.260	9620	UA
+сосьва	Sos’va	Сосьва	59.177	61.856	9595	RU
+al khadra	Al Khaḑrā’		32.444	13.767	9521	LY
+la londe les maures	La Londe-les-Maures		43.138	6.234	9471	FR
+hiranagar	Hirānagar		32.455	75.272	9446	IN
+shatale	Shatale		-24.796	31.047	9155	ZA
+томот	Tommot	Томот	58.957	126.292	9034	RU
+al khadir	Al Khaḑir		31.694	35.167	9003	PS
+moskalenki	Moskalënki		54.938	71.936	8974	RU
+бачко петрово село	Bačko Petrovo Selo	Бачко Петрово Село	45.707	20.079	8959	RS
+شهر پیر	Shahr-e Pīr	شهر پیر	28.310	54.335	8927	IR
+alkhan yurt	Alkhan-Yurt		43.232	45.572	8879	RU
+курчум	Kurchum	Курчум	48.566	83.661	8800	KZ
+shatki	Shatki		55.188	44.121	8773	RU
+kryzhopil	Kryzhopil		48.382	28.868	8754	UA
+sao miguel dos milagres	São Miguel dos Milagres		-9.266	-35.373	8687	BR
+атамекен	Leninskiy	Атамекен	52.253	76.782	8646	KZ
+joita	Joiţa		44.494	25.854	8616	RO
+кузоватово	Kuzovatovo	Кузоватово	53.547	47.686	8607	RU
+kwakta	Kwakta		24.448	93.730	8579	IN
+miguel ahumada	Miguel Ahumada		30.619	-106.512	8575	MX
+san miguel	San Miguel		10.780	122.466	8438	PH
+la loggia	La Loggia		44.955	7.669	8433	IT
+san miguel duenas	San Miguel Dueñas		14.522	-90.799	8424	GT
+san miguel	San Miguel		-13.012	-73.981	8400	PE
+yanjia	Yanjia		34.923	106.374	8325	CN
+петровец	Петровец		41.939	21.615	8298	MK
+东岱镇	Dongdai	东岱镇	26.244	119.616	8240	CN
+san miguel totocuitlapilco	San Miguel Totocuitlapilco		19.229	-99.594	8207	MX
+dubi	Dubí		50.686	13.786	8148	CZ
+barra de sao miguel	Barra de São Miguel		-9.840	-35.908	8118	BR
+shathah	Shaţḩah		35.505	36.244	8076	SY
+ratangarh	Ratangarh		24.817	75.117	7994	IN
+san miguel vindho	San Miguel Vindho		19.990	-99.326	7988	MX
+mol	Mol		45.765	20.133	7950	RS
+кармаскалы	Karmaskaly	Кармаскалы	54.366	56.171	7858	RU
+miranda do corvo	Miranda do Corvo		40.093	-8.333	7857	PT
+новые петровцы	Novi Petrivtsi	Новые Петровцы	50.627	30.443	7700	UA
+нові петрівці	Novi Petrivtsi	Нові Петрівці	50.627	30.443	7700	UA
+alkhan churt	Alkhan-Churt		43.352	44.787	7666	RU
+kessel	Kessel		51.139	4.630	7591	BE
+петропавловка	Petropavlovka	Петропавловка	50.612	105.324	7582	RU
+san miguel siguila	San Miguel Sigüilá		14.895	-91.615	7551	GT
+orland	Orland		39.747	-122.196	7550	US
+san miguel cuyutlan	San Miguel Cuyutlán		20.417	-103.389	7533	MX
+kwakoa	Kwakoa		-3.767	37.717	7514	TZ
+san miguel	San Miguel		-27.998	-57.587	7396	AR
+суронь веле	Surskoye	Суронь веле	54.480	46.721	7324	RU
+neustadt an der orla	Neustadt an der Orla		50.736	11.746	7282	DE
+كفر راعي	Kafr Rā‘ī	كفر راعي	32.374	35.155	7276	PS
+orland hills	Orland Hills		41.585	-87.843	7249	US
+бачки петровац	Bački Petrovac	Бачки Петровац	45.361	19.592	7229	RS
+elsloo	Elsloo		50.949	5.771	7220	NL
+петрове	Petrove	Петрове	48.338	33.265	7150	UA
+петрово	Petrove	Петрово	48.338	33.265	7150	UA
+shahrak e shatarreh	Shahrak-e Shāţarreh		35.588	51.287	7150	IR
+sao miguel de taipu	São Miguel de Taipu		-7.250	-35.210	7066	BR
+san miguel tlaixpan	San Miguel Tlaixpan		19.508	-98.813	7064	MX
+sao miguel das missoes	São Miguel das Missões		-28.563	-54.554	7056	BR
+tanah rata	Tanah Rata		4.464	101.376	7000	MY
+kurttepe	Kurttepe		37.055	35.276	6978	TR
+colmenar de oreja	Colmenar de Oreja		40.107	-3.385	6968	ES
+петропавловка	Petropavlivka	Петропавловка	48.464	36.431	6944	UA
+петропавлівка	Petropavlivka	Петропавлівка	48.464	36.431	6944	UA
+lalogo	Lalogo		8.833	-6.357	6893	CI
+legnaro	Legnaro		45.342	11.965	6813	IT
+san giorgio su legnano	San Giorgio Su Legnano		45.574	8.914	6725	IT
+петровка	Petrovka	Петровка	45.498	34.288	6714	UA
+петрівка	Petrovka	Петрівка	45.498	34.288	6714	UA
+faxinal do soturno	Faxinal do Soturno		-29.575	-53.445	6702	BR
+петра дубрава	Petra-Dubrava	Петра Дубрава	53.296	50.366	6699	RU
+петра дубрава	Petrova Dubrava	Петра Дубрава	53.300	50.367	6699	RU
+петрова дубрава	Petrova Dubrava	Петрова Дубрава	53.300	50.367	6699	RU
+au	Au		47.431	9.634	6673	CH
+brownsburg chatham	Brownsburg-Chatham		45.683	-74.416	6664	CA
+петропавловская	Petropavlovskaya	Петропавловская	45.082	40.451	6632	RU
+hiramandalam	Hiramandalam		18.671	83.951	6603	IN
+курчанская	Kurchanskaya	Курчанская	45.222	37.572	6600	RU
+петриківка	Nova Praha	Петриківка	48.569	32.904	6593	UA
+петриківськии зимівник	Nova Praha	Петриківський зимівник	48.569	32.904	6593	UA
+винча	Vinča	Винча	44.759	20.617	6580	RS
+سنابس	Sanābis	سَنَابِس	26.227	50.551	6564	BH
+петропавловская борщаговка	Petropavlivska Borshchahivka	Петропавловская Борщаговка	50.434	30.329	6485	UA
+петропавлівська борщагівка	Petropavlivska Borshchahivka	Петропавлівська Борщагівка	50.434	30.329	6485	UA
+barrio de san miguel	Barrio de San Miguel		18.885	-98.690	6478	MX
+ဘရကစ	Hpa Yar Gyi Su	ဘုရားကြီးစု	16.740	96.059	6349	MM
+sao miguel do anta	São Miguel do Anta		-20.707	-42.719	6334	BR
+pona vahi	Pona-Vahi		6.947	-7.161	6333	CI
+calheta de sao miguel	Calheta de São Miguel		15.186	-23.592	6329	CV
+hirapur	Hirāpur		21.842	80.240	6315	IN
+shatrovo	Shatrovo		56.520	64.633	6295	RU
+tsyrkuny	Tsyrkuny		50.084	36.387	6284	UA
+san miguel de salinas	San Miguel de Salinas		37.980	-0.789	6281	ES
+yerzovka	Yërzovka		48.937	44.646	6161	RU
+tavildara	Tavildara		38.695	70.484	6071	TJ
+hirapur hamesha	Hīrāpur Hamesha		21.555	79.786	6069	IN
+vahibe	Vahibé		-12.790	45.177	6067	YT
+san miguel zapotitlan	San Miguel Zapotitlán		25.948	-109.047	6048	MX
+erdokertes	Erdőkertes		47.673	19.308	5996	HU
+dulce grande	Dulce Grande		23.002	-102.174	5967	MX
+agua dulce	Agua Dulce		20.363	-97.293	5910	MX
+barra de sao miguel	Barra de São Miguel		-7.751	-36.318	5906	BR
+петрівка	Balabyne	Петрівка	47.737	35.214	5850	UA
+петрівське	Balabyne	Петрівське	47.737	35.214	5850	UA
+orla	Orla		23.723	85.489	5809	IN
+san miguel tenochtitlan	San Miguel Tenochtitlán		19.760	-99.922	5805	MX
+taormina	Taormina		37.854	15.289	5790	IT
+san miguel contla	San Miguel Contla		19.361	-98.132	5761	MX
+shatsk	Shatsk		54.024	41.717	5686	RU
+san miguel panixtlahuaca	San Miguel Panixtlahuaca		16.260	-97.377	5682	MX
+claxton bay	Claxton Bay		10.366	-61.460	5679	TT
+பழய கவ	Goa Velha	பழைய கோவா	15.444	73.886	5656	IN
+кегичевка	Kehychivka	Кегичевка	49.287	35.762	5628	UA
+кегичівка	Kehychivka	Кегичівка	49.287	35.762	5628	UA
+cenxi	Cenxi		28.338	109.109	5611	CN
+алтуд	Altud	Алтуд	43.722	43.866	5578	RU
+ospedaletto euganeo	Ospedaletto Euganeo		45.218	11.603	5494	IT
+moskovskoye	Moskovskoye		45.284	41.910	5482	RU
+san miguel totoltepec	San Miguel Totoltepec		19.326	-99.579	5471	MX
+alkhazurovo	Alkhazurovo		43.064	45.651	5452	RU
+بني زيد	Banī Zayd	بني زيد	32.039	35.103	5441	PS
+jilikul	Jilikŭl		37.492	68.531	5434	TJ
+sao miguel do couto	São Miguel do Couto		41.332	-8.462	5416	PT
+baghaula	Baghaula		28.209	77.308	5413	IN
+brownsfield	Brownsfield		30.547	-91.121	5401	US
+miguel hidalgo	Miguel Hidalgo		18.255	-93.306	5397	MX
+san miguel ameyalco	San Miguel Ameyalco		19.306	-99.458	5387	MX
+jezowe	Jeżowe		50.375	22.127	5358	PL
+san miguel de cauri	San Miguel de Cauri		-10.138	-76.623	5326	PE
+петровск	Petrovsk	Петровск	57.010	39.269	5324	RU
+петровское	Petrovsk	Петровское	57.010	39.269	5324	RU
+cerro azul	Cerro Azul		-27.634	-55.497	5323	AR
+shatsk	Shatsk		51.499	23.936	5266	UA
+داراب كلا	Dārāb Kolā	داراب كلا	36.561	53.252	5262	IR
+نوک اباد	Nūkābād	نوک آباد	28.540	60.760	5261	IR
+lazuri	Lazuri		47.850	22.867	5237	RO
+al khinzirah	Al Khinzīrah		31.051	35.606	5231	JO
+хутир михајливски	Khutir-Mykhaylivskyi	Хутир-Михајливски	52.048	33.945	5220	UA
+miguel esteban	Miguel Esteban		39.524	-3.076	5170	ES
+villa huidobro	Villa Huidobro		-34.838	-64.587	5155	AR
+san jose agua azul	San José Agua Azul		20.486	-100.656	5139	MX
+chandrapur baghicha	Chandrapur Baghicha		26.238	91.929	5106	IN
+атамекен	Atameken	Атамекен	44.213	80.206	5081	KZ
+san miguel	San Miguel		8.030	124.754	5054	PH
+brønnøysund	Brønnøysund		65.475	12.213	5045	NO
+بني زيد الشرقية	Banī Zayd ash Shārqīyah	بني زيد الشرقية	32.049	35.166	5015	PS
+sha tau kok	Sha Tau Kok		22.546	114.224	5001	HK
+hal shany	Hal’shany		54.258	26.014	5000	BY
+san miguel mimiapan	San Miguel Mimiapan		19.440	-99.472	4949	MX
+san miguel almaya	San Miguel Almaya		19.210	-99.441	4941	MX
+ilola	Ilola		60.327	25.013	4923	FI
+петриковка	Petrykivka	Петриковка	48.726	34.619	4896	UA
+петриківка	Petrykivka	Петриківка	48.726	34.619	4896	UA
+sao miguel de rio torto	São Miguel de Rio Torto		39.433	-8.217	4881	PT
+san miguel balderas	San Miguel Balderas		19.109	-99.655	4866	MX
+dulcesti	Dulceşti		46.967	26.767	4856	RO
+au	Au		47.242	8.644	4844	CH
+brownsweg	Brownsweg		5.004	-55.153	4793	SR
+mugia	Mugia		43.104	-9.218	4736	ES
+skoura	Skoura		31.063	-6.553	4730	MA
+угра	Ugra	Угра	54.778	34.327	4721	RU
+skoutari	Skoútari		41.019	23.520	4666	GR
+otatitlan	Otatitlán		18.177	-96.034	4659	MX
+суроватиха	Surovatikha	Суроватиха	55.765	43.898	4644	RU
+gozzano	Gozzano		45.743	8.437	4596	IT
+петрівка	Buialyk	Петрівка	46.911	30.720	4595	UA
+бони эвла	Novolakskoye	Бони-Эвла	43.121	46.483	4463	RU
+gottolengo	Gottolengo		45.293	10.269	4456	IT
+san miguel	San Miguel		10.596	122.590	4455	PH
+上木島	Kamikijima	上木島	36.835	138.408	4375	JP
+san miguel hila	San Miguel Hila		19.594	-99.325	4373	MX
+kimende	Kimende		-0.983	36.631	4356	KE
+san miguel	San Miguel		6.492	124.696	4345	PH
+kessingland	Kessingland		52.420	1.709	4327	GB
+san miguel totolapan	San Miguel Totolapan		18.160	-100.390	4319	MX
+brownsville	Brownsville		32.487	-92.154	4317	US
+банно тетянівка	Svyatohirsk	Банно-Тетянівка	49.041	37.572	4309	UA
+san miguel tenextatiloyan	San Miguel Tenextatiloyan		19.710	-97.598	4209	MX
+kamieniec zabkowicki	Kamieniec Ząbkowicki		50.525	16.879	4200	PL
+jonquieres	Jonquières		44.116	4.900	4195	FR
+san miguelito	San Miguelito		11.403	-84.900	4181	NI
+زحر	Zaḩar	زحر	32.567	35.778	4150	JO
+тимирязево	Timiryazevo	Тимирязево	53.749	66.489	4147	KZ
+daitari	Daitari		21.100	85.750	4146	IN
+shatalovo	Shatalovo		54.334	32.447	4142	RU
+suquamish	Suquamish		47.731	-122.552	4140	US
+ульма	Uljma	Ульма	45.042	21.154	4115	RS
+ruy	Ruy		45.586	5.321	4090	FR
+мотоль	Motal’	Мотоль	52.314	25.607	4079	BY
+la loma	La Loma		25.464	-103.673	4045	MX
+sulbiate	Sulbiate		45.640	9.428	4021	IT
+атаманская	Atamanskaya	Атаманская	46.177	39.636	3930	RU
+курчии	Vynohradivka	Курчий	45.679	28.576	3923	UA
+la loupe	La Loupe		48.473	1.016	3918	FR
+kurttila	Kurttila		60.178	24.603	3917	FI
+guayabo dulce	Guayabo Dulce		18.650	-69.283	3897	DO
+san miguel quetzaltepec	San Miguel Quetzaltepec		16.976	-95.762	3860	MX
+el tiemblo	El Tiemblo		40.415	-4.502	3837	ES
+kurtun	Kürtün		40.695	39.095	3834	TR
+hiram	Hiram		33.876	-84.762	3792	US
+serra azul de minas	Serra Azul de Minas		-18.363	-43.170	3792	BR
+san miguel	San Miguel		10.415	123.021	3783	PH
+broward estates	Broward Estates		26.126	-80.193	3777	US
+de kwakel	De Kwakel		52.239	4.793	3770	NL
+mugiura	Mugiura		33.666	134.423	3743	JP
+воивож	Voyvozh	Войвож	62.892	54.963	3727	RU
+san esteban san miguel tateposco	San Esteban (San Miguel Tateposco)		20.799	-103.374	3726	MX
+campo azul	Campo Azul		-16.504	-44.811	3714	BR
+петрокаменское	Petrokamenskoye	Петрокаменское	57.716	60.648	3688	RU
+петропавловская	Petropavlovskaya	Петропавловская	43.380	45.828	3686	RU
+san miguel jaltocan	San Miguel Jaltocan		19.723	-99.050	3681	MX
+петрівка	Kurisove	Петрівка	46.969	30.959	3676	UA
+松丸	Matsumaru	松丸	33.227	132.708	3674	JP
+san miguel ixtahuacan	San Miguel Ixtahuacán		15.272	-91.748	3662	GT
+gonfaron	Gonfaron		43.320	6.289	3636	FR
+новыи некоуз	Novyy Nekouz	Новый Некоуз	57.904	38.067	3629	RU
+halsbrucke	Halsbrücke		50.950	13.350	3619	DE
+dulce nombre	Dulce Nombre		14.848	-88.832	3589	HN
+پرک	Parak	پرک	27.651	52.416	3582	IR
+pozo azul	Pozo Azul		-26.346	-54.152	3548	AR
+sribne	Sribne		50.663	32.919	3534	UA
+snejbjerg	Snejbjerg		56.133	8.904	3513	DK
+казенна мотовилівка	Motovylivka	Казенна Мотовилівка	50.158	30.074	3499	UA
+малая мотовиловка	Motovylivka	Малая Мотовиловка	50.158	30.074	3499	UA
+мотовиловка	Motovylivka	Мотовиловка	50.158	30.074	3499	UA
+мотовилівка	Motovylivka	Мотовилівка	50.158	30.074	3499	UA
+червона мотовилівка	Motovylivka	Червона Мотовилівка	50.158	30.074	3499	UA
+чернеча мотовилівка	Motovylivka	Чернеча Мотовилівка	50.158	30.074	3499	UA
+donja dubica	Donja Dubica		45.076	18.410	3489	BA
+lueta	Lueta		46.267	25.483	3473	RO
+otatara	Otatara		-46.433	168.300	3460	NZ
+moskovskiy	Moskovskiy		57.111	65.423	3450	RU
+woustviller	Woustviller		49.076	7.005	3442	FR
+sao miguel do aleixo	São Miguel do Aleixo		-10.388	-37.381	3434	BR
+dubino	Dubino		46.167	9.430	3418	IT
+gacko	Gacko		43.167	18.535	3417	BA
+шелопугино	Shelopugino	Шелопугино	51.652	117.562	3416	RU
+san miguel	San Miguel		11.267	124.832	3401	PH
+el ticui	El Ticui		17.216	-100.445	3389	MX
+mugi	Mugi		42.299	47.421	3377	RU
+dayal bagh	Dayāl Bāgh		27.221	78.011	3367	IN
+prakovce	Prakovce		48.816	20.896	3344	SK
+agua dulce	Agua Dulce		34.496	-118.326	3342	US
+loerieheuwel	Loerieheuwel		-33.876	25.021	3339	ZA
+shaturtorf	Shaturtorf		55.567	39.421	3312	RU
+san miguel tianguistenco	San Miguel Tianguistenco		19.294	-98.531	3306	MX
+saint symphorien sur coise	Saint-Symphorien-sur-Coise		45.632	4.457	3284	FR
+петровское	Petrivske	Петровское	49.174	36.895	3275	UA
+петрівське	Petrivske	Петрівське	49.174	36.895	3275	UA
+san miguel de la victoria	San Miguel de la Victoria		20.067	-99.592	3238	MX
+erdotelek	Erdőtelek		47.683	20.317	3212	HU
+kryzhanivka	Kryzhanivka		46.563	30.795	3195	UA
+orlat	Orlat		45.750	23.967	3193	RO
+san miguel tecomatlan	San Miguel Tecomatlán		18.978	-99.529	3180	MX
+taxco el viejo	Taxco el Viejo		18.484	-99.584	3172	MX
+baghramyan	Baghramyan		40.193	44.369	3166	AM
+san miguel almoloyan	San Miguel Almoloyán		19.356	-99.800	3165	MX
+san miguel tilquiapam	San Miguel Tilquiápam		16.782	-96.581	3153	MX
+тимирязвскии	Timiryazevskiy	Тимирязвский	54.929	60.763	3153	RU
+тимирязевскии	Timiryazevskiy	Тимирязевский	54.929	60.763	3153	RU
+san miguel	San Miguel		13.420	123.408	3149	PH
+playa azul	Playa Azul		17.983	-102.350	3139	MX
+san miguelito	San Miguelito		20.736	-100.502	3133	MX
+bagh anar e milas	Bāgh Anār-e Mīlās		31.482	50.765	3132	IR
+сурок	Surok	Сурок	56.447	48.121	3126	RU
+lazurne	Lazurne		46.083	32.526	3119	UA
+петродолинське	Petrodolynske	Петродолинське	46.434	30.404	3118	UA
+παραλια αυλιδας	Paralía Avlídhos	Παραλία Αυλίδας	38.380	23.628	3115	GR
+παραλια αυλιδος	Paralía Avlídhos	Παραλία Αυλίδος	38.380	23.628	3115	GR
+shata	Shata		-24.772	31.039	3073	ZA
+sha tin pass estate	Sha Tin Pass Estate		22.350	114.195	3063	HK
+gberia fotombu	Gberia Fotombu		9.879	-11.165	3034	SL
+петриків	Petrykiv	Петриків	49.528	25.581	3033	UA
+nuevo san miguel	Nuevo San Miguel		25.963	-109.054	3025	MX
+kessel	Kessel		51.292	6.054	3020	NL
+agua dulce	Agua Dulce		31.655	-106.139	3014	US
+нижние петровцы	Nyzhni Petrivtsi	Нижние Петровцы	48.031	25.725	3004	UA
+нижні петрівці	Nyzhni Petrivtsi	Нижні Петрівці	48.031	25.725	3004	UA
+петровка роменская	Petrivka-Romenska	Петровка-Роменская	50.370	33.747	3003	UA
+петрівка роменська	Petrivka-Romenska	Петрівка-Роменська	50.370	33.747	3003	UA
+san miguel	San Miguel		13.874	121.198	2997	PH
+san miguel	San Miguel		8.969	125.945	2983	PH
+san miguel	San Miguel		11.492	119.870	2972	PH
+tavistock	Tavistock		43.317	-80.833	2955	CA
+петроверовка	Petrovirivka	Петроверовка	47.238	30.327	2954	UA
+петровірівка	Petrovirivka	Петровірівка	47.238	30.327	2954	UA
+brownstown	Brownstown		38.879	-86.042	2952	US
+петровскии	Petrovskiy	Петровский	56.642	40.320	2943	RU
+bayerisch gmain	Bayerisch Gmain		47.717	12.900	2940	DE
+jonquieres saint vincent	Jonquières-Saint-Vincent		43.828	4.563	2930	FR
+петранка	Petranka	Петранка	48.905	24.306	2929	UA
+unidad san miguel jagueyes	Unidad San Miguel Jagüeyes		19.824	-99.289	2919	MX
+san juan de otates	San Juan de Otates		21.112	-101.560	2905	MX
+puylaurens	Puylaurens		43.572	2.011	2888	FR
+san miguel	San Miguel		7.485	125.676	2875	PH
+bosnjaci	Bošnjaci		45.050	18.756	2868	HR
+ігнатаука	Ignatovka	Ігнатаўка	53.948	47.654	2853	RU
+ігнатовка	Ignatovka	Ігнатовка	53.948	47.654	2853	RU
+taviran	Taviran		7.123	124.320	2851	PH
+miguel hidalgo	Miguel Hidalgo		28.154	-105.394	2850	MX
+петрово дальнее	Petrovo-Dal’neye	Петрово-Дальнее	55.747	37.173	2850	RU
+петропавловское	Petropavlovskoye	Петропавловское	52.073	84.109	2839	RU
+sul brasil	Sul Brasil		-26.736	-52.965	2832	BR
+sao miguel do fidalgo	São Miguel do Fidalgo		-7.584	-42.371	2829	BR
+san miguel del valle	San Miguel del Valle		17.021	-96.417	2818	MX
+brownstown	Brownstown		40.124	-76.214	2816	US
+εχινος	Echínos	Εχίνος	41.276	24.972	2780	GR
+san miguel acatan	San Miguel Acatán		15.704	-91.598	2773	GT
+san miguel	San Miguel		9.224	123.285	2769	PH
+san miguel	San Miguel		19.869	-99.133	2754	MX
+san miguel de la paz	San Miguel de la Paz		20.371	-102.663	2754	MX
+montalto uffugo	Montalto Uffugo		39.403	16.155	2751	IT
+baghan	Bāghān		29.299	52.649	2744	IR
+dulce	Dulce		36.934	-106.999	2743	US
+よもきた	Yomogita	よもぎだ	40.980	140.655	2740	JP
+bislig	Bislig		11.072	125.034	2704	PH
+fraccionamiento san miguel	Fraccionamiento San Miguel		20.071	-102.687	2692	MX
+петрушов	Petrushiv	Петрушов	48.076	23.779	2687	UA
+петрушів	Petrushiv	Петрушів	48.076	23.779	2687	UA
+sarab bagh	Sarāb Bāgh		32.898	47.574	2659	IR
+なかせ	Nagase	ながせ	35.230	139.716	2658	JP
+san miguel	San Miguel		7.648	123.267	2656	PH
+lalosu	Laloşu		44.550	24.017	2606	RO
+san miguel	San Miguel		14.201	121.373	2599	PH
+baghkomish	Bāghkomīsh		35.702	51.785	2566	IR
+いまへつ	Imabetsu	いまべつ	41.175	140.484	2562	JP
+jim brown	Jim Brown		-24.980	31.088	2552	ZA
+ак булун	Akbulun	Ак-Булун	42.626	78.822	2546	KG
+акбулун	Akbulun	Акбулун	42.626	78.822	2546	KG
+trafla gottron	Trafla-Gottron		7.504	-6.377	2538	CI
+faxinalzinho	Faxinalzinho		-27.424	-52.673	2520	BR
+gerhardshofen	Gerhardshofen		49.631	10.691	2510	DE
+椎葉村	Shība	椎葉村	32.467	131.158	2503	JP
+san miguel agua bendita	San Miguel Agua Bendita		19.626	-100.083	2500	MX
+ак булунг	Ak-Bulung	Ак-Булунг	42.767	78.226	2498	KG
+ак булуң	Ak-Bulung	Ак-Булуң	42.767	78.226	2498	KG
+ак булак	Akbulek	Ак-Булак	42.615	78.819	2498	KG
+акбулек	Akbulek	Акбулек	42.615	78.819	2498	KG
+စမ	San	စမ်း	16.698	96.012	2492	MM
+петропавловка	Petropavlivka	Петропавловка	49.721	37.709	2486	UA
+петропавлівка	Petropavlivka	Петропавлівка	49.721	37.709	2486	UA
+skoura	Skoura		33.519	-4.544	2479	MA
+gottenheim	Gottenheim		48.050	7.733	2456	DE
+bagh e behzad	Bāgh-e Behzād		31.450	51.170	2454	IR
+ontur	Ontur		38.615	-1.497	2431	ES
+miguel hidalgo	Miguel Hidalgo		16.104	-91.778	2428	MX
+san miguel	San Miguel		9.885	124.326	2414	PH
+baghdati	Baghdati		42.069	42.825	2412	GE
+san miguel enyege	San Miguel Enyege		19.574	-99.859	2410	MX
+north browning	North Browning		48.570	-113.010	2408	US
+san miguel del progreso	San Miguel del Progreso		19.990	-97.667	2408	MX
+bossut gottechain	Bossut-Gottechain		50.758	4.695	2407	BE
+hals	Hals		56.996	10.308	2388	DK
+miguel riglos	Miguel Riglos		-36.854	-63.689	2385	AR
+brownville	Brownville		40.401	-74.295	2383	US
+san miguel	San Miguel		9.987	124.341	2375	PH
+san miguel tianguizolco	San Miguel Tianguizolco		19.159	-98.441	2364	MX
+szarliget	Szárliget		47.516	18.495	2337	HU
+san miguel	San Miguel		35.752	-120.696	2336	US
+claxton	Claxton		32.162	-81.904	2334	US
+видричка	Vydrychka	Видричка	48.054	24.313	2300	UA
+corvera	Corvera		37.831	-1.157	2299	ES
+kesses	Kesses		0.302	35.314	2293	KE
+brownsville	Brownsville		40.024	-79.884	2292	US
+sao miguel da baixa grande	São Miguel da Baixa Grande		-5.865	-42.187	2269	BR
+san miguel espejo	San Miguel Espejo		19.095	-98.067	2267	MX
+bagh e abar	Bāgh-e Abar		29.537	56.746	2263	IR
+agua azul	Agua Azul		20.603	-100.204	2258	MX
+la longueville	La Longueville		50.289	3.857	2256	FR
+نجم اباد	Najmābād	نجم آباد	35.500	51.459	2249	IR
+san miguel zapotitlan	San Miguel Zapotitlán		20.391	-102.994	2225	MX
+orland	Orland		44.570	-68.736	2219	US
+los azulitos	Los Azulitos		21.846	-101.965	2217	MX
+sjuntorp	Sjuntorp		58.200	12.217	2213	SE
+el tigre	El Tigre		18.102	-92.942	2209	MX
+san miguel tlalpoalan	San Miguel Tlalpoalán		19.740	-97.227	2205	MX
+san miguel mecatepec	San Miguel Mecatepec		20.530	-97.487	2197	MX
+νεα λαμψακος	Néa Lámpsakos	Νέα Λάμψακος	38.437	23.628	2196	GR
+dohma	Dohma		50.917	13.933	2190	DE
+cavtat	Cavtat		42.581	18.218	2189	HR
+san miguel	San Miguel		10.539	123.083	2171	PH
+gottfrieding	Gottfrieding		48.637	12.536	2160	DE
+gottignies	Gottignies		50.495	4.060	2159	BE
+puy l eveque	Puy-l'Évêque		44.505	1.138	2159	FR
+մանթաշ	Mets Mantash	Մանթաշ	40.644	44.057	2147	AM
+մեծ մանթաշ	Mets Mantash	Մեծ Մանթաշ	40.644	44.057	2147	AM
+ion corvin	Ion Corvin		44.117	27.800	2137	RO
+san miguel xochitecatitla	San Miguel Xochitecatitla		19.239	-98.354	2124	MX
+payrin augmontel	Payrin-Augmontel		43.544	2.354	2123	FR
+las acequias	Las Acequias		-33.281	-63.976	2116	AR
+migues	Migues		-34.488	-55.628	2109	UY
+brownlee park	Brownlee Park		42.319	-85.142	2108	US
+san miguel	San Miguel		11.215	122.543	2099	PH
+halstead	Halstead		38.001	-97.509	2093	US
+san miguel atlamajac	San Miguel Atlamajac		19.750	-98.934	2088	MX
+погреби	Pohreby	Погреби	50.555	30.645	2087	UA
+погребы	Pohreby	Погребы	50.555	30.645	2087	UA
+sugod	Sugod		12.987	124.081	2080	PH
+փոքր մանթաշ	Pokr Mantash	Փոքր Մանթաշ	40.640	44.047	2068	AM
+петрове	Pyiterfolvo	Петрове	48.067	22.923	2064	UA
+browns lake	Browns Lake		42.693	-88.231	2039	US
+san miguel panan	San Miguel Panán		14.529	-91.367	2024	GT
+taxco	Taxco		18.139	-93.005	2016	MX
+egmating	Egmating		48.004	11.795	2008	DE
+петрашовка	Petrashivka	Петрашовка	48.100	26.100	2008	UA
+петрашівка	Petrashivka	Петрашівка	48.100	26.100	2008	UA
+konza	Konza		-1.739	37.132	2004	KE
+san miguel tlacamama	San Miguel Tlacamama		16.415	-98.063	2004	MX
+gllogjan	Gllogjan		42.507	20.363	2000	XK
+san miguel cerezo el cerezo	San Miguel Cerezo (El Cerezo)		20.159	-98.729	1981	MX
+погреби	Pohreby	Погреби	49.252	33.319	1969	UA
+погребы	Pohreby	Погребы	49.252	33.319	1969	UA
+san miguel ahuehuetitlan	San Miguel Ahuehuetitlán		17.671	-98.320	1969	MX
+سر اسیاب شش	Sar Āsīab-e Shesh	سر آسیاب شش	30.534	56.960	1968	IR
+петришки	Pyatryshki	Петришки	54.069	27.218	1946	BY
+san miguel coatlan	San Miguel Coatlán		16.196	-96.694	1938	MX
+lazuri	Lazuri		44.879	25.550	1931	RO
+tavilzhanka	Tavilzhanka		49.844	37.779	1924	UA
+kessenich	Kessenich		51.151	5.823	1917	BE
+алтухово	Altukhovo	Алтухово	52.676	34.367	1908	RU
+bagh malek	Bāgh Malek		32.396	51.597	1901	IR
+enbacka	Enbacka		60.410	15.596	1899	SE
+ubala	Ubalá		4.748	-72.537	1886	CO
+fraccionamiento san miguel	Fraccionamiento San Miguel		17.213	-96.787	1884	MX
+nor yerznka	Nor Yerznka		40.300	44.389	1861	AM
+castiglion fibocchi	Castiglion Fibocchi		43.527	11.762	1858	IT
+san miguel monteverde	San Miguel Monteverde		17.531	-97.793	1857	MX
+baghramyan	Baghramyan		39.981	44.514	1841	AM
+lazuri de beius	Lazuri de Beiuş		46.583	22.400	1840	RO
+rasdorf	Rasdorf		50.717	9.900	1833	DE
+baghela	Bāghela		31.005	75.521	1822	IN
+pejelagartero 1ra seccion plataforma	Pejelagartero 1ra. Sección (Plataforma)		18.055	-93.825	1817	MX
+san miguel de cruces	San Miguel de Cruces		24.412	-105.837	1816	MX
+konzell	Konzell		49.072	12.711	1810	DE
+baghdadeh	Baghdādeh		33.772	58.317	1808	IR
+fulacunda	Fulacunda		11.777	-15.172	1804	GW
+jezow sudecki	Jeżów Sudecki		50.935	15.743	1800	PL
+san miguel suchixtepec	San Miguel Suchixtepec		16.094	-96.469	1798	MX
+san miguel ocotenco	San Miguel Ocotenco		19.067	-97.452	1788	MX
+south browning	South Browning		48.546	-113.014	1785	US
+sao miguel da boa vista	São Miguel da Boa Vista		-26.690	-53.251	1781	BR
+upper pohatcong	Upper Pohatcong		40.677	-75.156	1781	US
+shatoy	Shatoy		42.872	45.691	1775	RU
+gottlob	Gottlob		45.936	20.712	1769	RO
+мичуринское	Michurinskoye	Мичуринское	60.564	29.862	1755	RU
+san miguel del centro	San Miguel del Centro		19.721	-100.109	1741	MX
+brownsville	Brownsville		44.393	-122.985	1738	US
+san miguel tetepelcingo	San Miguel Tetepelcingo		16.398	-97.901	1738	MX
+furth bei gottweig	Furth bei Göttweig		48.374	15.614	1734	AT
+shatin	Shatin		39.836	45.303	1734	AM
+otatitlan	Otatitlán		20.636	-98.140	1727	MX
+corvaro	Corvaro		42.205	13.265	1715	IT
+joaquin miguel gutierrez	Joaquín Miguel Gutiérrez		15.814	-91.949	1701	MX
+kazhan haradok	Kazhan-Haradok		52.207	27.009	1700	BY
+barra do rio azul	Barra do Rio Azul		-27.409	-52.410	1696	BR
+san jeronimo taviche	San Jerónimo Taviche		16.714	-96.594	1688	MX
+петровцы	Petrivtsi	Петровцы	49.878	33.516	1685	UA
+петрівці	Petrivtsi	Петрівці	49.878	33.516	1685	UA
+san miguel emenguaro	San Miguel Eménguaro		20.164	-100.886	1682	MX
+san miguel aloapam	San Miguel Aloápam		17.413	-96.692	1680	MX
+loma de san miguel	Loma de San Miguel		19.342	-99.792	1676	MX
+ვლადიმიროვკა	Vladimirovka	ვლადიმიროვკა	42.889	41.230	1676	GE
+петровское	Leninskoye	Петро́вское	45.254	35.920	1671	UA
+azriqam	‘Azriqam		31.751	34.695	1671	IL
+joaquin miguel gutierrez	Joaquín Miguel Gutiérrez		16.370	-93.366	1663	MX
+high halstow	High Halstow		51.448	0.556	1662	GB
+puyloubier	Puyloubier		43.525	5.676	1661	FR
+barrio san miguel dorami	Barrio San Miguel Dorami		19.446	-99.343	1649	MX
+xbacab	Xbacab		18.941	-90.722	1649	MX
+la lobera	La Lobera		20.359	-101.541	1631	MX
+san miguel tlacotepec	San Miguel Tlacotepec		17.456	-98.005	1621	MX
+joaquin miguel gutierrez margaritas	Joaquín Miguel Gutiérrez (Margaritas)		15.550	-93.093	1617	MX
+верхние петровцы	Verkhni Petrivtsi	Верхние Петровцы	48.067	25.705	1610	UA
+верхні петрівці	Verkhni Petrivtsi	Верхні Петрівці	48.067	25.705	1610	UA
+honkajoki	Honkajoki		61.983	22.267	1595	FI
+петровка	Petrivka	Петровка	49.743	34.984	1584	UA
+петрівка	Petrivka	Петрівка	49.743	34.984	1584	UA
+rumney	Rumney		43.805	-71.813	1576	US
+baghan	Bāghān		28.210	51.882	1574	IR
+san miguel tecuiciapan	San Miguel Tecuiciapan		17.962	-99.414	1574	MX
+san miguel	San Miguel		18.994	-99.666	1571	MX
+konzo	Konzo		7.462	-5.063	1568	CI
+prakro	Prakro		6.507	-3.406	1565	CI
+νεα ποτειδαια	Néa Poteídaia	Νέα Ποτείδαια	40.194	23.328	1543	GR
+la loma	La Loma		8.166	-80.636	1542	PA
+lake brownwood	Lake Brownwood		31.824	-99.099	1532	US
+miguel valdez quintero el corazon	Miguel Valdez Quintero (El Corazón)		24.494	-107.318	1530	MX
+san miguel papaxtla	San Miguel Papaxtla		19.063	-98.390	1526	MX
+la loma de los negritos	La Loma de los Negritos		21.871	-102.350	1519	MX
+el tio	El Tío		-31.385	-62.828	1510	AR
+ab tavil	Āb Ţavīl		29.101	51.121	1507	IR
+აღაიანი	Aghaiani	აღაიანი	41.914	44.543	1505	GE
+san miguel tecpan	San Miguel Tecpan		19.532	-99.399	1495	MX
+ucum	Ucum		18.503	-88.518	1495	MX
+kessin	Kessin		53.729	13.307	1489	DE
+san miguel analco	San Miguel Analco		19.181	-98.339	1482	MX
+hiram	Hiram		43.879	-70.803	1479	US
+san miguel yuxtepec	San Miguel Yuxtepec		19.541	-99.713	1473	MX
+costa azul	Costa Azul		25.102	-108.137	1466	MX
+bitica	Bitica		1.426	9.623	1464	GQ
+saint ubalde	Saint-Ubalde		46.750	-72.266	1456	CA
+jupare	Júpare		26.803	-109.702	1451	MX
+laloubere	Laloubère		43.204	0.073	1450	FR
+flor azul	Flor Azul		25.869	-109.009	1446	MX
+san miguel chimalapa	San Miguel Chimalapa		16.714	-94.748	1444	MX
+san miguel tecuitlapa	San Miguel Tecuitlapa		19.121	-97.547	1442	MX
+san miguel axoxuca	San Miguel Axoxuca		17.549	-98.662	1441	MX
+au	Au		47.700	13.067	1435	AT
+el tigre	El Tigre		14.933	-87.983	1435	HN
+kurtan	Kurtan		40.957	44.556	1425	AM
+tlaltetelco san miguel tlaltetelco	Tlaltetelco (San Miguel Tlaltetelco)		18.952	-98.888	1424	MX
+петрищеве	Iverske	Петрищеве	48.640	36.959	1419	UA
+browntown	Browntown		41.310	-75.787	1418	US
+san miguel xooltepec	San Miguel Xooltepec		19.252	-100.087	1417	MX
+עין ראפה	‘Ein Rāfa	עין ראפה	31.790	35.115	1417	IL
+עין רפה	‘Ein Rāfa	עין רפה	31.790	35.115	1417	IL
+ကရငခင	Kayin Chaung	ကရင်ချောင်	16.570	96.412	1415	MM
+петровск	Petrivsk	Петровск	46.447	28.970	1410	UA
+петрівськ	Petrivsk	Петрівськ	46.447	28.970	1410	UA
+el tizate	El Tizate		21.802	-105.117	1408	MX
+джадра	Lobanovo	Джадра́	45.776	34.242	1402	UA
+jezow	Jeżów		51.814	19.969	1400	PL
+san miguel de meruelo	San Miguel de Meruelo		43.462	-3.589	1398	ES
+san miguel atlapulco	San Miguel Atlapulco		18.792	-98.195	1391	MX
+shattuck	Shattuck		36.276	-99.883	1385	US
+la haye pesnel	La Haye-Pesnel		48.796	-1.397	1379	FR
+san miguel	San Miguel		17.363	-92.008	1373	MX
+la loma la loma de quila	La Loma (La Loma de Quila)		24.381	-107.226	1362	MX
+san miguel epejan	San Miguel Epejan		20.066	-101.816	1358	MX
+kurtulus	Kurtuluş		37.943	28.617	1353	TR
+miguel hidalgo 2da seccion b la natividad	Miguel Hidalgo 2da. Sección B (La Natividad)		18.079	-93.351	1346	MX
+gberekoro noumousso	Gbérékoro-Noumousso		8.273	-4.299	1345	CI
+szarow	Szarów		49.995	20.270	1337	PL
+absberg	Absberg		49.144	10.881	1336	DE
+t loo	t Loo		52.444	5.951	1330	NL
+erdogmus	Erdoğmuş		38.953	29.409	1325	TR
+jonquerettes	Jonquerettes		43.947	4.933	1325	FR
+barrio de san miguel	Barrio de San Miguel		19.643	-97.124	1323	MX
+miguel leao	Miguel Leão		-5.681	-42.739	1318	BR
+dulcesti	Dulcești		43.905	28.548	1315	RO
+au	Au		47.950	7.833	1312	DE
+ponte di legno	Ponte di Legno		46.259	10.510	1312	IT
+brownville	Brownville		45.307	-69.033	1309	US
+петра славянка	Petro-Slavyanka	Петра-Славянка	59.802	30.507	1308	RU
+петро славянка	Petro-Slavyanka	Петро-Славянка	59.802	30.507	1308	RU
+петровскии	Petrovskiy	Петровский	52.242	40.650	1304	RU
+поселок совхоза петровскии	Petrovskiy	Посёлок Совхоза Петровский	52.242	40.650	1304	RU
+los bahuises	Los Bahuises		27.117	-109.467	1303	MX
+brownfield	Brownfield		43.938	-70.909	1301	US
+halsenbach	Halsenbach		50.172	7.557	1301	DE
+legnickie pole	Legnickie Pole		51.144	16.242	1301	PL
+lyalichi	Lyalichi		44.073	132.387	1300	RU
+łubowo	Łubowo		53.586	16.392	1300	PL
+kurtistown	Kurtistown		19.604	-155.057	1298	US
+եմրխան	Saratak	Եմրխան	40.671	43.872	1298	AM
+pozo dulce	Pozo Dulce		26.845	-109.753	1295	MX
+lazur	Lazūr		35.873	52.569	1288	IR
+cerro azul	Cerro Azul		9.157	-79.421	1287	PA
+la loma	La Loma		20.600	-100.239	1287	MX
+orlamunde	Orlamünde		50.775	11.519	1283	DE
+самсоновка	Samsonivka	Самсоновка	48.370	39.621	1282	UA
+самсонівка	Samsonivka	Самсонівка	48.370	39.621	1282	UA
+otatlan	Otatlán		20.441	-102.804	1280	MX
+ղըլըջքենդ	Sarigyugh	Ղըլըջքենդ	41.035	45.145	1276	AM
+brown city	Brown City		43.212	-82.990	1274	US
+la loma	La Loma		20.020	-100.012	1274	MX
+san miguel	San Miguel		25.699	-102.951	1268	MX
+gotteszell	Gotteszell		48.967	12.967	1267	DE
+san miguel oxtotilpan	San Miguel Oxtotilpan		19.144	-99.896	1264	MX
+hiram	Hiram		41.313	-81.144	1263	US
+san miguel tenango	San Miguel Tenango		19.909	-97.935	1263	MX
+cuapinolito azulillo	Cuapinolito (Azulillo)		15.822	-96.318	1259	MX
+אום אל קוטוף	Umm el Quṭūf	אום אל-קוטוף	32.467	35.058	1259	IL
+gottelsberg	Göttelsberg		47.217	15.600	1258	AT
+los dulces nombres	Los Dulces Nombres		20.648	-100.965	1258	MX
+san miguel ixtapan	San Miguel Ixtapan		18.807	-100.151	1251	MX
+baghu kenareh	Bāghū Kenāreh		36.793	54.031	1242	IR
+san miguel del arenal	San Miguel del Arenal		20.991	-101.486	1236	MX
+la loubiere	La Loubière		44.371	2.667	1235	FR
+dubivtsi	Dubivtsi		48.354	25.714	1232	UA
+san miguel atepoxco	San Miguel Atepoxco		19.746	-98.742	1231	MX
+miguel hidalgo	Miguel Hidalgo		19.758	-97.282	1212	MX
+moskalenky	Moskalenky		49.449	32.513	1212	UA
+san miguel	San Miguel		-26.536	-57.039	1210	PY
+tsyr	Tsyr		51.821	25.286	1207	UA
+topeka	Topeka		41.539	-85.540	1200	US
+los otates	Los Otates		20.400	-101.482	1199	MX
+browns point	Browns Point		47.300	-122.441	1198	US
+torre de miguel sesmero	Torre de Miguel Sesmero		38.619	-6.796	1197	ES
+san miguel de las palmas	San Miguel de las Palmas		18.252	-99.201	1194	MX
+cabanas de tavira	Cabanas de Tavira		37.135	-7.600	1181	PT
+lower halstow	Lower Halstow		51.374	0.668	1180	GB
+miguel hidalgo	Miguel Hidalgo		16.351	-92.629	1178	MX
+topen	Töpen		50.391	11.873	1175	DE
+tavier	Tavier		50.496	5.471	1173	BE
+զանգակատուն	Zangakatun	Զանգակատուն	39.822	45.042	1170	AM
+san miguel peras	San Miguel Peras		16.939	-97.011	1169	MX
+colonia miguel hidalgo	Colonia Miguel Hidalgo		19.786	-101.101	1164	MX
+петровка	Petrivka	Петровка	46.998	31.764	1160	UA
+петрівка	Petrivka	Петрівка	46.998	31.764	1160	UA
+skrben	Skrbeň		49.641	17.177	1158	CZ
+san miguel amazcala	San Miguel Amazcala		20.751	-100.236	1157	MX
+brownville	Brownville		44.007	-75.984	1156	US
+san miguel	San Miguel		32.155	-106.735	1153	US
+dubiecko	Dubiecko		49.826	22.391	1150	PL
+challenge brownsville	Challenge-Brownsville		39.464	-121.263	1148	US
+sde nehemya	Sde Neẖemya		33.188	35.624	1147	IL
+barrio de san miguel	Barrio de San Miguel		18.931	-97.125	1145	MX
+san miguel el grande	San Miguel el Grande		17.245	-98.236	1145	MX
+au	Au		47.322	9.981	1143	AT
+san miguel figueroa	San Miguel Figueroa		15.786	-96.404	1137	MX
+otates	Otates		19.521	-96.716	1136	MX
+乙母	Otomo	乙母	36.085	138.774	1128	JP
+jupanesti	Jupânești		45.067	24.850	1123	RO
+kurtulus	Kurtuluş		36.633	33.551	1121	TR
+kurtulus	Kurtuluş		36.341	34.010	1121	TR
+pohan	Pohan		6.588	-8.093	1121	CI
+петропавловка	Petropavlivka	Петропавловка	46.342	29.560	1120	UA
+петропавлівка	Petropavlivka	Петропавлівка	46.342	29.560	1120	UA
+valea dulce	Valea Dulce		45.114	26.208	1119	RO
+barranca de otates barranca de otatan	Barranca de Otates (Barranca de Otatán)		20.268	-103.665	1117	MX
+san miguel del milagro	San Miguel del Milagro		19.241	-98.334	1117	MX
+el bellote miguel de la madrid	El Bellote (Miguel de la Madrid)		18.425	-93.151	1113	MX
+miguel utrilla los chorros	Miguel Utrilla (Los Chorros)		16.943	-92.480	1113	MX
+san pablo yaganiza	San Pablo Yaganiza		17.145	-96.230	1108	MX
+san miguel aguacomulican	San Miguel Aguacomulican		18.822	-98.551	1107	MX
+san miguel la sardina	San Miguel la Sardina		17.294	-93.353	1106	MX
+miguel hidalgo	Miguel Hidalgo		20.553	-97.502	1101	MX
+пникут	Pnikut	Пникут	49.710	23.133	1101	UA
+al khasha upper	AL-khashā upper		14.340	46.714	1100	YE
+la loma	La Loma		20.169	-99.376	1100	MX
+orla	Orla		52.705	23.332	1100	PL
+przedmiescie dubieckie	Przedmieście Dubieckie		49.837	22.372	1100	PL
+huepalcalco san miguel	Huepalcalco (San Miguel)		18.909	-98.750	1094	MX
+izvoru dulce	Izvoru Dulce		45.342	26.777	1093	RO
+corvino san quirico	Corvino San Quirico		45.011	9.162	1092	IT
+costa azul	Costa Azul		-34.629	-54.153	1090	UY
+teapleu cavally	Téapleu-Cavally		7.260	-8.071	1090	CI
+san pedro taviche	San Pedro Taviche		16.638	-96.537	1089	MX
+петровское	Kozatske	Петровское	48.337	33.462	1088	UA
+петрівське	Kozatske	Петрівське	48.337	33.462	1088	UA
+la zumbadora	La Zumbadora		15.014	-88.901	1086	HN
+la loma cuexcontitlan	La Loma Cuexcontitlán		19.380	-99.649	1084	MX
+dubicko	Dubicko		49.828	16.963	1082	CZ
+lelkowo	Lelkowo		54.325	20.225	1080	PL
+agua azul	Agua Azul		14.917	-87.967	1079	HN
+погреби	Pohreby	Погреби	50.092	32.190	1079	UA
+погребы	Pohreby	Погребы	50.092	32.190	1079	UA
+san miguel zoapan	San Miguel Zoapan		19.084	-97.354	1077	MX
+barrio de san miguel	Barrio de San Miguel		19.513	-99.955	1074	MX
+el tintal	El Tintal		20.892	-87.466	1074	MX
+brownsboro	Brownsboro		32.302	-95.614	1073	US
+fenwick	Fenwick		55.658	-4.443	1070	GB
+san miguelito	San Miguelito		17.636	-101.438	1065	MX
+agua azul	Agua Azul		16.814	-91.524	1064	MX
+miguel hidalgo	Miguel Hidalgo		17.906	-93.118	1056	MX
+san miguel laderas	San Miguel Laderas		18.881	-99.694	1050	MX
+lalovo	Lalovo		48.403	22.814	1047	UA
+108 mile ranch	108 Mile Ranch		51.749	-121.369	1043	CA
+agua azul rancho	Agua Azul Rancho		14.900	-87.950	1043	HN
+dubienka	Dubienka		51.049	23.893	1042	PL
+san miguel el grande	San Miguel el Grande		17.046	-97.621	1036	MX
+ndri kwakoukro	Ndri-Kwakoukro		8.000	-5.567	1035	CI
+baghramyan	Baghramyan		40.196	43.854	1031	AM
+петровка	Petrivka	Петровка	46.313	29.953	1031	UA
+петрівка	Petrivka	Петрівка	46.313	29.953	1031	UA
+rataje	Rataje		49.271	17.336	1031	CZ
+el tigre segunda manzana de crescencio morales	El Tigre (Segunda Manzana de Crescencio Morales)		19.474	-100.244	1029	MX
+browning	Browning		48.557	-113.013	1027	US
+el moreno san miguel moreno	El Moreno (San Miguel Moreno)		20.301	-99.174	1024	MX
+brownville	Brownville		41.800	-74.381	1023	US
+miguel negrete	Miguel Negrete		18.952	-97.829	1022	MX
+bahuang	Bahuang		27.718	109.019	1021	CN
+coise	Coise		45.528	6.144	1018	FR
+el agua dulcita	El Agua Dulcita		14.700	-87.750	1017	HN
+doctor miguel silva san guillermo	Doctor Miguel Silva (San Guillermo)		19.966	-101.174	1014	MX
+sulbiny gorne	Sulbiny Górne		51.873	21.632	1014	PL
+zaperedillia	Zaperedillia		48.477	23.508	1011	UA
+el huidero	El Huidero		18.387	-95.179	1010	MX
+san miguel tlamahuco	San Miguel Tlamahuco		19.324	-98.240	1010	MX
+los otates	Los Otates		21.703	-105.376	1009	MX
+петровка	Novospaske	Петровка	48.387	37.783	1009	UA
+петрівка	Novospaske	Петрівка	48.387	37.783	1009	UA
+halsua	Halsua		63.467	24.167	993	FI
+san miguel	San Miguel		8.457	-78.937	967	PA
+łubowo	Łubowo		52.512	17.453	951	PL
+pesnica	Pesnica		46.607	15.677	913	SI
+brownsville	Brownsville		37.193	-86.268	826	US
+tavigliano	Tavigliano		45.622	8.052	806	IT
+san miguel ejutla	San Miguel Ejutla		16.580	-96.739	803	MX
+san miguel del arroyo	San Miguel del Arroyo		41.443	-4.460	792	ES
+челябинцево	Chelyadinovo	Челя́бинцево	45.207	36.376	785	UA
+челядиново	Chelyadinovo	Челядиново	45.207	36.376	785	UA
+челядінове	Chelyadinovo	Челядінове	45.207	36.376	785	UA
+san miguel del puerto	San Miguel del Puerto		15.922	-96.175	779	MX
+hrvatska dubica	Hrvatska Dubica		45.191	16.800	774	HR
+san miguel mixtepec	San Miguel Mixtepec		16.778	-96.957	758	MX
+corvara in badia	Corvara in Badia		46.550	11.873	756	IT
+les	Les		42.811	0.711	755	ES
+мичуринское	Michurinskoye	Мичуринское	45.074	34.707	723	UA
+san miguel de sema	San Miguel de Sema		5.518	-73.722	647	CO
+san miguel tenango	San Miguel Tenango		16.267	-95.593	640	MX
+san miguel	San Miguel		6.576	-72.646	624	CO
+torre de don miguel	Torre de Don Miguel		40.223	-6.577	608	ES
+san miguel ixitlan	San Miguel Ixitlán		18.001	-97.775	565	MX
+san miguel huautla	San Miguel Huautla		17.740	-97.143	508	MX
+santiago lalopa	Santiago Lalopa		17.418	-96.249	496	MX
+san miguel de horcasitas	San Miguel de Horcasitas		29.487	-110.725	476	MX
+volturara appula	Volturara Appula		41.496	15.052	421	IT
+san miguel de valero	San Miguel de Valero		40.544	-5.923	382	ES
+bahia azul	Bahía Azul		9.142	-81.894	379	PA
+san miguel de la ribera	San Miguel de la Ribera		41.333	-5.577	371	ES
+jilili	Jilili		-4.583	-79.797	351	PE
+san miguel achiutla	San Miguel Achiutla		17.306	-97.489	342	MX
+sankt gotthard im muhlkreis	Sankt Gotthard im Mühlkreis		48.380	14.132	322	AT
+gottlieben	Gottlieben		47.664	9.134	290	CH
+san miguel chicahua	San Miguel Chicahua		17.637	-97.195	251	MX
+kurtkale	Kurtkale		41.265	43.126	213	TR
+aldea de san miguel	Aldea de San Miguel		41.461	-4.616	212	ES
+san miguel del pino	San Miguel del Pino		41.509	-4.911	212	ES
+san miguel tecomatlan	San Miguel Tecomatlán		17.394	-97.269	210	MX
+martin miguel	Martín Miguel		40.952	-4.272	178	ES
+san miguel de serrezuela	San Miguel de Serrezuela		40.671	-5.289	174	ES
+miguelanez	Migueláñez		41.122	-4.364	171	ES
+uterga	Uterga		42.710	-1.760	170	ES
+san miguel de aguayo	San Miguel de Aguayo		43.054	-4.026	148	ES
+gottasecca	Gottasecca		44.460	8.168	103	IT
+san miguel de corneja	San Miguel de Corneja		40.487	-5.287	100	ES
+neila de san miguel	Neila de San Miguel		40.424	-5.651	99	ES
+bosnasco	Bosnasco		45.064	9.357	76	IT
+puebla de san miguel	Puebla de San Miguel		40.050	-1.133	68	ES
+hoyos de miguel munoz	Hoyos de Miguel Muñoz		40.392	-5.067	50	ES
+corvara	Corvara		42.275	13.874	15	IT
+al khaniq	Al Khāniq		15.503	44.182	2	YE

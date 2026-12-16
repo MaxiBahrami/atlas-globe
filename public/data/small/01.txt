@@ -1,0 +1,620 @@
+ATWN-SMALL	1	1
+nongoa	Nongoa		9.983	-10.150	14959	GN
+bayt sahur	Bayt Sāḩūr		31.701	35.226	14921	PS
+anklam	Anklam		53.856	13.690	14694	DE
+калязин	Kalyazin	Калязин	57.240	37.833	14655	RU
+kysucke nove mesto	Kysucké Nové Mesto		49.300	18.783	14350	SK
+los osos	Los Osos		35.311	-120.832	14276	US
+လက	Hlaw Kar	လှော်ကား	17.000	96.070	14162	MM
+nong bua	Nong Bua		15.865	100.586	14160	TH
+lincoln	Lincoln		40.148	-89.365	13966	US
+l etang sale	L'Étang-Salé		-21.250	55.383	13836	RE
+port lincoln	Port Lincoln		-34.726	135.874	13810	AU
+mascote	Mascote		-15.563	-39.303	13717	BR
+रदर	Radaur	रादौर	30.027	77.152	13690	IN
+nong ki	Nong Ki		14.687	102.538	13592	TH
+بندر عسلویه	Bandar-e ‘Asalūyah	بندر عسلویه	27.474	52.608	13557	IR
+بندر عسلو	Bandar-e ‘Asalūyah	بَندَرِ عَسَلو	27.474	52.608	13557	IR
+عسلويه	Bandar-e ‘Asalūyah	عسلويه	27.474	52.608	13557	IR
+宜居乡	Yiju	宜居乡	28.877	108.591	13557	CN
+ara	Arā		23.760	85.541	13547	IN
+용강읍	Ryonggang-ŭp	용강읍	38.856	125.424	13440	KP
+ρετζικι	Péfka	Ρετζίκι	40.658	22.994	13435	GR
+filomeno mata	Filomeno Mata		20.200	-97.704	13304	MX
+galpadar	Galpadar		23.097	70.125	13155	IN
+溪口乡	Xikou	溪口乡	28.601	108.919	13059	CN
+dicle	Dicle		38.366	40.065	13017	TR
+baytunya	Baytūnyā		31.897	35.170	12822	PS
+lincolnwood	Lincolnwood		42.004	-87.730	12646	US
+بلدية زيامة منصورية	Ziama Mansouria	بلدية زيامة منصورية	36.673	5.481	12642	DZ
+زيامة	Ziama Mansouria	زيامة	36.673	5.481	12642	DZ
+زيامة المنصورية	Ziama Mansouria	زيامة المنصورية	36.673	5.481	12642	DZ
+زيامة منصورية	Ziama Mansouria	زيامة منصورية	36.673	5.481	12642	DZ
+san pedro apatlaco	San Pedro Apatlaco		18.793	-98.960	12630	MX
+اسفرورین	Asfarvarīn	اسفرورین	35.935	49.749	12371	IR
+santa filomena	Santa Filomena		-8.162	-40.616	12360	BR
+duartina	Duartina		-22.414	-49.404	12328	BR
+bayt ummar	Bayt Ūmmar		31.623	35.104	12238	PS
+uberherrn	Überherrn		49.242	6.698	12071	DE
+mazha	Mazha		43.853	81.937	12069	CN
+faruj	Fārūj		37.231	58.219	12061	IR
+鸣玉	Mingyu	鸣玉	29.307	107.118	11934	CN
+taurianova	Taurianova		38.355	16.013	11676	IT
+nong chik	Nong Chik		6.844	101.178	11385	TH
+усть донецкии	Ust’-Donetskiy	Усть-Донецкий	47.644	40.872	11357	RU
+kinna	Kinna		0.319	38.205	11175	KE
+meßstetten	Meßstetten		48.183	8.966	11132	DE
+fløng	Fløng		55.662	12.187	11108	DK
+lighthouse point	Lighthouse Point		26.276	-80.087	11104	US
+ivangorod	Ivangorod		59.372	28.216	11074	RU
+чегем второи	Chegem Vtoroy	Чегем Второй	43.596	43.599	10951	RU
+lincolnton	Lincolnton		35.474	-81.255	10900	US
+sweetwater	Sweetwater		32.471	-100.406	10809	US
+taurisano	Taurisano		39.957	18.215	10799	IT
+đai đong	Đại Đồng		15.874	108.021	10659	VN
+bayt fajjar	Bayt Fajjār		31.624	35.155	10579	PS
+建平乡	Jianping	建平乡	31.045	109.925	10464	CN
+lincoln park	Lincoln Park		40.924	-74.302	10405	US
+kinnelon	Kinnelon		41.002	-74.367	10392	US
+ყვარელი	Kvareli	ყვარელი	41.955	45.817	10177	GE
+heubach	Heubach		48.793	9.934	10167	DE
+bayt furik	Bayt Fūrīk		32.177	35.335	10108	PS
+apatou	Apatou		5.155	-54.343	10059	GF
+ivankiv	Ivankiv		50.940	29.902	9993	UA
+lingwu nongchang	Lingwu Nongchang		38.133	106.300	9949	CN
+ivancice	Ivančice		49.101	16.378	9898	CZ
+la labor	La Labor		14.486	-89.003	9838	HN
+залари	Zalari	Залари	53.559	102.509	9781	RU
+ivanovskaya	Ivanovskaya		45.276	38.464	9729	RU
+ad dawhah	Ad Dawḩah		31.699	35.180	9631	PS
+kulhudhuffushi	Kulhudhuffushi		6.622	73.070	9500	MV
+hohenkirchen siegertsbrunn	Höhenkirchen-Siegertsbrunn		48.019	11.719	9465	DE
+wasilkow	Wasilków		53.199	23.208	9440	PL
+mascali	Mascali		37.758	15.197	9377	IT
+moka	Moka		-20.219	57.511	9364	MU
+நடமஙகலம	Needamangalam	நீடாமங்கலம்	10.774	79.419	9336	IN
+wasilla	Wasilla		61.581	-149.441	9284	US
+sweet home	Sweet Home		44.398	-122.736	9270	US
+lincoln	Lincoln		-43.650	172.483	9180	NZ
+bayt ula	Bayt Ūlā		31.596	35.030	9159	PS
+bermejillo	Bermejillo		25.888	-103.621	9149	MX
+nongoma	Nongoma		-27.910	31.648	9140	ZA
+石耶镇	Shiye	石耶镇	28.382	109.057	9069	CN
+lincoln village	Lincoln Village		39.955	-83.131	9032	US
+navia	Navia		43.535	-6.719	9006	ES
+acucena	Açucena		-19.073	-42.546	8943	BR
+донец	Donets	Донец	49.508	36.566	8893	UA
+донець	Donets	Донець	49.508	36.566	8893	UA
+червонии донець	Donets	Червоний Донець	49.508	36.566	8893	UA
+червоныи донец	Donets	Червоный Донец	49.508	36.566	8893	UA
+lincoln heights	Lincoln Heights		38.895	-76.929	8858	US
+mascota	Mascota		20.525	-104.785	8801	MX
+zaza del medio	Zaza del Medio		21.997	-79.367	8667	CU
+tuy	Tuy		14.018	120.730	8603	PH
+memel	Memel		-27.682	29.567	8556	ZA
+lincoln city	Lincoln City		44.958	-124.018	8536	US
+bayta al fawqa	Baytā al Fawqā		32.143	35.288	8535	PS
+le taillan medoc	Le Taillan-Médoc		44.904	-0.670	8505	FR
+khledia	Khledia		36.646	10.193	8470	TN
+ivanic grad	Ivanić-Grad		45.708	16.397	8452	HR
+ban nong pradu	Ban Nong Pradu		14.491	99.707	8375	TH
+el galpon	El Galpón		-25.381	-64.652	8357	AR
+garni	Garni		40.119	44.734	8347	AM
+ozalp	Özalp		38.655	43.989	8249	TR
+bedwas	Bedwas		51.592	-3.199	8242	GB
+peinnegon	Peinnegon		16.882	96.103	8233	MM
+siegsdorf	Siegsdorf		47.823	12.643	8230	DE
+lincoln	Lincoln		42.426	-71.304	8197	US
+mascoutah	Mascoutah		38.490	-89.793	7975	US
+bayt awwa	Bayt ‘Awwā		31.509	34.949	7943	PS
+nanliang nongchang	Nanliang Nongchang		38.667	106.200	7810	CN
+bayt liqya	Bayt Liqyā		31.870	35.065	7795	PS
+penkridge	Penkridge		52.726	-2.116	7791	GB
+bayt yafa	Bayt Yāfā		32.523	35.786	7788	JO
+sretensk	Sretensk		52.249	117.709	7698	RU
+labodougou	Labodougou		5.714	-5.413	7563	CI
+garnet	Garnet		33.927	-116.477	7543	US
+nong wua so	Nong Wua So		17.163	102.573	7503	TH
+tuding	Tuding		16.411	120.642	7491	PH
+nongumlong	Nongumlong		25.564	91.831	7381	IN
+filothei	Filothéi		38.025	23.783	7370	GR
+ivanivka	Ivanivka		48.243	38.945	7333	UA
+bermuda dunes	Bermuda Dunes		33.743	-116.289	7282	US
+lincolnshire	Lincolnshire		42.190	-87.908	7282	US
+セキチョウフルマヤ	Sekichō-furumaya	セキチョウフルマヤ	34.850	136.400	7277	JP
+клічау	Kličaŭ	Клічаў	53.492	29.336	7249	BY
+ivanka pri dunaji	Ivanka pri Dunaji		48.187	17.255	7175	SK
+la bouverie	La Bouverie		50.405	3.874	7169	BE
+letavertes	Létavértes		47.383	21.900	7157	HU
+ivanovskoye	Ivanovskoye		44.580	41.876	7003	RU
+santa filomena do maranhao	Santa Filomena do Maranhão		-5.498	-44.559	6839	BR
+石墙	Shiqiang	石墙	29.274	107.204	6832	CN
+lightwater	Lightwater		51.348	-0.671	6791	GB
+fregene	Fregene		41.851	12.197	6727	IT
+laborie	Laborie		13.750	-60.983	6701	LC
+pryazovske	Pryazovske		46.731	35.641	6578	UA
+krasno nad kysucou	Krásno nad Kysucou		49.396	18.834	6563	SK
+nqutu	Nqutu		-28.212	30.675	6533	ZA
+lincoln	Lincoln		33.613	-86.118	6524	US
+քչանանց	Kajaran	Քչանանց	39.151	46.157	6519	AM
+totkomlos	Tótkomlós		46.417	20.733	6497	HU
+laktasi	Laktaši		44.909	17.301	6464	BA
+tzimol	Tzimol		16.179	-92.185	6441	MX
+fort lincoln	Fort Lincoln		38.922	-76.956	6367	US
+duarte	Duarte		21.087	-101.524	6261	MX
+ivano frankove	Ivano-Frankove		49.922	23.725	6223	UA
+بالا ده	Bālā Deh	بالا ده	27.402	53.580	6162	IR
+khlevnoye	Khlevnoye		52.195	39.089	6150	RU
+lincroft	Lincroft		40.331	-74.121	6135	US
+ivanteyevka	Ivanteyevka		52.268	49.105	6127	RU
+радашковічы	Radaškovičy	Радашковічы	54.155	27.241	6100	BY
+santa filomena	Santa Filomena		-9.112	-45.922	6087	BR
+بالا ده	Vālāshāhr	بالا ده	29.287	51.943	5972	IR
+sweetwater	Sweetwater		35.601	-84.461	5931	US
+niz mankata	Niz - Mankata		27.464	94.921	5924	IN
+faruq	Fārūq		29.964	53.045	5860	IR
+concepcion del bermejo	Concepción del Bermejo		-26.600	-60.946	5830	AR
+valle de lincoln	Valle de Lincoln		25.793	-100.478	5759	MX
+bayt lid	Bayt Līd		32.261	35.132	5740	PS
+gelterkinden	Gelterkinden		47.465	7.852	5709	CH
+溪口乡	Xikou	溪口乡	30.610	108.339	5695	CN
+ржакса	Rzhaksa	Ржакса	52.139	42.028	5692	RU
+bayt kahil	Bayt Kāḩil		31.570	35.065	5663	PS
+齐哈玛乡	Qihama	齐哈玛乡	33.381	101.986	5658	CN
+blaenavon	Blaenavon		51.774	-3.085	5647	GB
+filottrano	Filottrano		43.436	13.351	5637	IT
+верх тула	Verkh-Tula	Верх-Тула	54.884	82.776	5625	RU
+okeechobee	Okeechobee		27.244	-80.830	5608	US
+laborde	Laborde		-33.155	-62.857	5492	AR
+geltendorf	Geltendorf		48.117	11.032	5490	DE
+mascotte	Mascotte		28.578	-81.887	5473	US
+چماز كتی	Chamāz Kotī	چماز كتی	36.488	52.871	5436	IR
+tudi	Tudi		29.505	107.900	5433	CN
+pitiquito	Pitiquito		30.677	-112.055	5410	MX
+laboe	Laboe		54.403	10.226	5315	DE
+смалянінава	Smolyaninovo	Смалянінава	43.287	132.455	5277	RU
+deh e mohsen	Deh-e Moḩsen		33.430	48.330	5216	IR
+княжичи	Knyazhichi	Княжичи	50.463	30.784	5207	UA
+княжичі	Knyazhichi	Княжичі	50.463	30.784	5207	UA
+فیروز اباد بالا	Fīrūzān	فیروز آباد بالا	34.361	48.115	5173	IR
+nong truong tran phu	Nông Trường Trần Phú		21.482	104.729	5132	VN
+la bouilladisse	La Bouilladisse		43.396	5.593	5122	FR
+pryamitsyno	Pryamitsyno		51.656	35.937	5120	RU
+رضی اباد بالا	Raẕīābād-e Bālā	رضی آباد بالا	35.684	51.072	5111	IR
+олењино	Olenino	Олењино	56.209	33.489	5079	RU
+ivankovo	Ivankovo		45.289	18.684	5076	HR
+kippenheim	Kippenheim		48.296	7.825	5040	DE
+深镇	Shenzhen	深镇	22.182	111.118	5029	CN
+kyzyl mazhalyk	Kyzyl-Mazhalyk		51.147	90.583	5004	RU
+ivanec	Ivanec		46.223	16.120	4997	HR
+گشت بالا	Gosht	گشت بالا	27.787	61.955	4992	IR
+serra do navio	Serra do Navio		0.896	-52.002	4986	BR
+fregenal de la sierra	Fregenal de la Sierra		38.169	-6.654	4918	ES
+частые	Chastyye	Частые	57.292	54.972	4907	RU
+ubersee	Übersee		47.817	12.483	4896	DE
+nadgaon tarf birwadi	Nadgaon Tarf Birwadi		18.101	73.456	4871	IN
+tompa	Tompa		46.206	19.539	4844	HU
+жарковскии	Zharkovskiy	Жарковский	55.849	32.267	4833	RU
+bayt idis	Bayt Īdis		32.438	35.698	4723	JO
+l etang la ville	L'Étang-la-Ville		48.870	2.057	4641	FR
+пеледуи	Peleduy	Пеледуй	59.629	112.741	4556	RU
+كفار ادوميم	Kefar Adummim	كفار أدوميم	31.826	35.336	4513	PS
+ivanhoe	Ivanhoe		36.387	-119.218	4495	US
+san zeno naviglio	San Zeno Naviglio		45.493	10.218	4490	IT
+ivanivka	Ivanivka		46.713	34.550	4410	UA
+ridkivtsi	Ridkivtsi		48.339	26.073	4376	UA
+канеловская	Kanelovskaya	Канеловская	46.590	39.194	4332	RU
+barra de navidad	Barra de Navidad		19.208	-104.681	4324	MX
+bayt ur at tahta	Bayt ‘Ūr at Taḩtā		31.896	35.082	4313	PS
+buzescu	Buzescu		44.017	25.233	4243	RO
+теньгушево	Ten’gushevo	Теньгушево	54.769	42.720	4231	RU
+ozuluama de mascarenas	Ozuluama de Mascareñas		21.660	-97.850	4225	MX
+豊浦町	Toyoura	豊浦町	42.573	140.708	4205	JP
+шеметово	Shemëtovo	Шемётово	56.528	38.075	4200	RU
+robecco sul naviglio	Robecco sul Naviglio		45.437	8.886	4176	IT
+pryazha	Pryazha		61.698	33.629	4156	RU
+deh e nowmilas e sofla	Deh-e Nowmīlās-e Soflá		31.477	50.799	4131	IR
+ahi dasht	Āhī Dasht		36.524	53.069	4092	IR
+ivaniv	Ivaniv		49.488	28.345	4087	UA
+fleetwood	Fleetwood		40.454	-75.818	4085	US
+nong ha	Nong Hạ		21.950	105.800	4062	VN
+pitigliano	Pitigliano		43.450	11.933	4055	IT
+kiganjo	Kiganjo		-0.396	37.000	4009	KE
+blaenau ffestiniog	Blaenau-Ffestiniog		52.995	-3.937	4005	GB
+شنگلی بالا	Shingli Bala	شنگلی بالا	34.679	72.985	4000	PK
+bad uberkingen	Bad Überkingen		48.600	9.796	3987	DE
+la bouexiere	La Bouëxière		48.184	-1.438	3960	FR
+bayt anan	Bayt ‘Anān		31.851	35.112	3946	PS
+سرجوييه بالا	Sarjū’īyeh	سرجوئيه بالا	27.437	57.240	3938	IR
+زرین اباد بالا	Pahleh	زرّین آباد بالا	33.010	46.884	3870	IR
+mascherode	Mascherode		52.223	10.567	3851	DE
+lincoln heights	Lincoln Heights		40.771	-82.484	3831	US
+la garnache	La Garnache		46.892	-1.832	3826	FR
+thi tran đinh ca	Thị Trấn Đình Cả		21.752	106.075	3810	VN
+sweeny	Sweeny		29.039	-95.699	3771	US
+اراسنج بالا	Ārāsanj-e Bālā	آراسنج بالا	35.697	50.090	3740	IR
+deh e sorkh	Deh-e Sorkh		32.410	51.665	3713	IR
+bermatingen	Bermatingen		47.733	9.350	3711	DE
+bayt surik	Bayt Sūrīk		31.824	35.149	3705	PS
+ده شاد اباد بالا	Deh Shādābād-e Bālā	ده شاد آباد بالا	35.610	51.134	3651	IR
+ده شاد بالا	Deh Shādābād-e Bālā	ده شاد بالا	35.610	51.134	3651	IR
+ده شاه بالا	Deh Shādābād-e Bālā	ده شاه بالا	35.610	51.134	3651	IR
+ده شاهی بالا	Deh Shādābād-e Bālā	دِه شاهی بالا	35.610	51.134	3651	IR
+lincoln	Lincoln		43.513	-111.964	3647	US
+بالا دزا	Bālā Dezā	بالا دزا	36.511	53.074	3632	IR
+apateu	Apateu		46.617	21.783	3622	RO
+بالا جاده	Bālā Jāddeh	بالا جاده	36.759	54.177	3604	IR
+lincoln park	Lincoln Park		38.429	-105.220	3546	US
+dehesa	Dehesa		17.942	-94.998	3534	MX
+lincoln	Lincoln		46.762	-100.700	3519	US
+донецкии	Donetskyi	Донецкий	48.700	38.676	3509	UA
+донецькии	Donetskyi	Донецький	48.700	38.676	3509	UA
+nowlamary	Nowlamary		23.673	88.989	3500	BD
+masca	Mâsca		46.296	21.672	3498	RO
+هفت چشمه	Haft Cheshmeh	هفت چشمه	33.627	46.359	3497	IR
+bayt dajan	Bayt Dajan		32.193	35.371	3487	PS
+دهرم	Dehram	دهرم	28.491	52.303	3468	IR
+labog	Labog		9.056	118.049	3466	PH
+matfors	Matfors		62.349	17.032	3437	SE
+hamm sieg	Hamm (Sieg)		50.765	7.678	3406	DE
+siegenburg	Siegenburg		48.754	11.848	3376	DE
+lincoln heights	Lincoln Heights		39.239	-84.456	3357	US
+tom price	Tom Price		-22.694	117.793	3313	AU
+klostar ivanic	Kloštar Ivanić		45.741	16.424	3263	HR
+garnett	Garnett		38.281	-95.242	3258	US
+ivanivtsi	Ivanivtsi		48.489	27.034	3253	UA
+busby	Busby		55.780	-4.277	3220	GB
+铁匠沟	Tiekuang	铁匠沟	29.240	107.438	3210	CN
+bayt iba	Bayt Ībā		32.237	35.210	3175	PS
+sordio	Sordio		45.342	9.364	3149	IT
+天星	Tianxing	天星	31.471	109.540	3121	CN
+hagdan	Hagdan		11.333	123.900	3120	PH
+garner	Garner		43.102	-93.602	3107	US
+ivanivske	Ivanivske		48.529	38.918	3096	UA
+far un	Far‘ūn		32.286	35.023	3072	PS
+pitigliano	Pitigliano		42.636	11.675	3040	IT
+شميل بالا	Shamīl-e Bālā	شميل بالا	28.145	56.093	3028	IR
+kampung labohan dagang	Kampung Labohan Dagang		2.802	101.620	3000	MY
+ivanovice na hane	Ivanovice na Hané		49.305	17.093	2996	CZ
+vysoka nad kysucou	Vysoká nad Kysucou		49.379	18.544	2984	SK
+かなうら	Kanaura	かなうら	44.707	141.789	2966	JP
+カナウラ	Kanaura	カナウラ	44.707	141.789	2966	JP
+угърчин	Ugarchin	Угърчин	43.100	24.417	2965	BG
+siegendorf im burgenland	Siegendorf im Burgenland		47.781	16.542	2963	AT
+la boisse	La Boisse		45.843	5.036	2958	FR
+baytin	Baytīn		31.927	35.241	2948	PS
+chaffee	Chaffee		37.180	-89.655	2943	US
+ivanopil	Ivanopil		49.861	28.216	2937	UA
+santa filomena	Santa Filomena		9.752	123.345	2932	PH
+apata	Apaţa		45.950	25.517	2929	RO
+ديزج بالا	Dīzaj-e ‘Olyā	ديزَجِ بالا	38.400	45.779	2925	IR
+apatfalva	Apátfalva		46.167	20.583	2920	HU
+urif	‘Ūrīf		32.159	35.222	2890	PS
+lincent	Lincent		50.712	5.037	2884	BE
+lincoln	Lincoln		45.362	-68.505	2884	US
+ban nongdeun	Ban Nongdeun		16.618	104.777	2880	LA
+قاضیان بالا محله	Qāẕīān Bālā Maḩalleh	قاضیان بالا محله	37.085	49.684	2836	IR
+yliharma	Ylihärmä		63.150	22.783	2836	FI
+abr bayt sayf	‘Abr Bayt Sayf		35.378	36.317	2819	SY
+ivanka pri nitre	Ivanka pri Nitre		48.243	18.116	2818	SK
+ivancsa	Iváncsa		47.157	18.820	2807	HU
+خرجگیل بالا	Pardeh Gūsheh	خرجگیل بالا	37.709	48.892	2801	IR
+bayt imrin	Bayt Imrīn		32.293	35.216	2794	PS
+la labor	La Labor		21.372	-104.719	2774	MX
+labouheyre	Labouheyre		44.213	-0.921	2769	FR
+khebda	Khebda		42.445	46.552	2749	RU
+bayt sira	Bayt Sīrā		31.888	35.046	2744	PS
+bermo	Bermo		14.708	6.619	2702	NE
+κροκος	Krókos	Κρόκος	40.263	21.818	2687	GR
+saint priest taurion	Saint-Priest-Taurion		45.887	1.400	2678	FR
+kinnegad	Kinnegad		53.455	-7.103	2662	IE
+زاوية ام الرخم	Zāwyat Umm ar Rakham	زاوية أم الرخم	31.396	27.045	2643	EG
+lightning ridge	Lightning Ridge		-29.427	147.979	2636	AU
+ciugud	Ciugud		46.050	23.617	2613	RO
+taura	Taura		50.917	12.850	2609	DE
+ابو الوردی	Abū ol Verdī	ابو الوردی	30.216	53.158	2601	IR
+sveti ivan zelina	Sveti Ivan Zelina		45.960	16.243	2583	HR
+bayt maqdum	Bayt Maqdum		31.535	34.972	2568	PS
+bermuda run	Bermuda Run		36.004	-80.422	2561	US
+dihinebo	Dihinébo		7.355	-3.364	2516	CI
+lincoln	Lincoln		45.900	-66.582	2504	CA
+lincoln	Lincoln		35.950	-94.424	2431	US
+ivanivka	Ivanivka		46.975	30.469	2424	UA
+mascot	Mascot		36.061	-83.746	2411	US
+чиганак	Chiganak	Чиганак	44.831	70.002	2405	KZ
+podwilk	Podwilk		49.548	19.739	2396	PL
+lincoln park	Lincoln Park		41.951	-73.994	2366	US
+kysucky lieskovec	Kysucký Lieskovec		49.339	18.816	2361	SK
+cillie	Cillie		-28.740	20.589	2359	ZA
+pein hne kone	Pein Hne Kone		16.638	96.030	2345	MM
+buzet	Buzet		45.409	13.967	2339	HR
+gaukonigshofen	Gaukönigshofen		49.633	10.000	2335	DE
+siegouekou	Siégouékou		6.343	-5.898	2335	CI
+ivanino	Ivanino		51.645	35.575	2333	RU
+ivanivka	Ivanivka		47.478	34.760	2329	UA
+la bonneville sur iton	La Bonneville-sur-Iton		49.000	1.033	2311	FR
+епифань	Yepifan’	Епифань	53.825	38.552	2310	RU
+tompkinsville	Tompkinsville		36.702	-85.692	2289	US
+выгада	Vyhoda	Выгада	48.932	23.909	2283	UA
+labod	Lábod		46.205	17.454	2244	HU
+заланкои	Kholmovka	Заланко́й	44.658	33.755	2234	UA
+dihi	Dihi		27.876	83.928	2210	NP
+ivancna gorica	Ivančna Gorica		45.937	14.805	2205	SI
+ivanovka	Ivanovka		43.968	132.482	2170	RU
+la bourboule	La Bourboule		45.588	2.739	2162	FR
+ivanishchi	Ivanishchi		55.774	40.427	2149	RU
+sieghartskirchen	Sieghartskirchen		48.255	16.012	2144	AT
+κροκεες	Krokeés	Κροκεές	36.883	22.547	2138	GR
+κροκεαι	Krokeés	Κροκεαί	36.883	22.547	2138	GR
+fleet	Fleet		52.793	0.059	2136	GB
+bayt amrah	Bayt ‘Amrah		31.450	35.050	2133	PS
+ouegoa	Ouégoa		-20.350	164.433	2127	NC
+lurcy levis	Lurcy-Lévis		46.730	2.938	2124	FR
+lincolnville	Lincolnville		44.281	-69.009	2123	US
+chuzelles	Chuzelles		45.585	4.877	2119	FR
+шикотан	Shikotan	Шикотан	43.799	146.722	2100	RU
+يچ	Īch	يچ	36.453	48.212	2086	IR
+penkun	Penkun		53.298	14.237	2082	DE
+phaweni	Phaweni		-22.882	30.779	2077	ZA
+sailly labourse	Sailly-Labourse		50.501	2.697	2067	FR
+labourse	Labourse		50.499	2.681	2063	FR
+ivanovka	Ivanovka		45.072	33.661	2055	UA
+lincoln beach	Lincoln Beach		44.850	-124.047	2045	US
+ciughes	Ciugheș		46.522	26.120	2040	RO
+ivanopil	Ivanopil		50.917	28.212	2027	UA
+nova ivanivka	Nova Ivanivka		45.916	29.081	2018	UA
+赵沽里	Zhaoguli	赵沽里	39.167	117.242	2004	CN
+gjader dajc	Gjadër, Dajc		41.880	19.591	2000	AL
+la labor	La Labor		21.964	-102.696	1988	MX
+cilleros	Cilleros		40.115	-6.793	1964	ES
+ivanivka	Ivanivka		48.725	34.577	1957	UA
+oueguie	Ouéguié		5.823	-4.225	1948	CI
+недвиговка	Nedvigovka	Недвиговка	47.268	39.353	1942	RU
+ћипровци	Chiprovtsi	Ћипровци	43.384	22.881	1941	BG
+le tallud	Le Tallud		46.631	-0.298	1939	FR
+κουβαρας	Kouvarás	Κουβαράς	37.827	23.967	1932	GR
+ivanovec	Ivanovec		46.368	16.477	1922	HR
+taurasi	Taurasi		41.011	14.960	1913	IT
+کزاز بالا	Kazzāz-e Bālā	کزاز بالا	34.003	49.438	1908	IR
+اسفرجان	Esfarjān	اسفرجان	31.666	51.916	1904	IR
+княждвир	Knyazhdvir	Княждвир	48.559	24.924	1875	UA
+княждвір	Knyazhdvir	Княждвір	48.559	24.924	1875	UA
+مسجد بالا	Masjed-e ‘Olyā	مَسجِدِ بالا	35.543	48.264	1873	IR
+ivanovice	Ivanovice		49.264	16.565	1869	CZ
+gelting	Gelting		54.745	9.897	1867	DE
+deh e namak	Deh-e Namak		34.242	49.870	1846	IR
+залаззя	Zalazzia	Залаззя	51.729	25.171	1844	UA
+groß siegharts	Groß-Siegharts		48.792	15.404	1842	AT
+kippens	Kippens		48.550	-58.632	1842	CA
+puerto bermejo	Puerto Bermejo		-26.927	-58.509	1832	AR
+buzet sur tarn	Buzet-sur-Tarn		43.780	1.633	1820	FR
+африканда	Afrikanda	Африканда	67.443	32.783	1800	RU
+chuzuk	Chūzūk		36.302	48.434	1787	IR
+ათიძთა	At’idzt’a	ათიძთა	43.222	40.362	1785	GE
+bayt inun	Bayt ‘Īnūn		31.559	35.124	1782	PS
+tuolumne city	Tuolumne City		37.963	-120.241	1779	US
+filotas	Filótas		40.625	21.709	1772	GR
+kiikala	Kiikala		60.467	23.567	1771	FI
+cobden	Cobden		-38.329	143.075	1768	AU
+olm	Olm		49.657	6.000	1763	LU
+eftimie murgu	Eftimie Murgu		44.900	22.093	1761	RO
+اغد	Aqda	اَغدَ	32.441	53.630	1754	IR
+ivanja reka	Ivanja Reka		45.802	16.119	1753	HR
+fregona	Fregona		46.008	12.339	1751	IT
+keeseville	Keeseville		44.505	-73.480	1750	US
+دلدول	Deldoul	دلدول	28.768	0.053	1748	DZ
+bayt iksa	Bayt Iksā		31.817	35.179	1734	PS
+wa gauk taw	Wa Gauk Taw		16.431	95.952	1734	MM
+ivanivs ke	Ivanivs'ke		48.572	37.917	1732	UA
+buzet	Buzet		50.540	4.370	1729	BE
+saint chaffrey	Saint-Chaffrey		44.926	6.608	1716	FR
+boinesti	Boinești		47.916	23.351	1713	RO
+neupotz	Neupotz		49.118	8.319	1713	DE
+بالا محله	Gīlovā	بالا محله	37.280	49.808	1706	IR
+mcewen	McEwen		36.108	-87.633	1703	US
+apatauyan	Apatauyan		19.799	-97.444	1700	MX
+dicle	Dicle		37.289	42.067	1695	TR
+andriyevo ivanivka	Andriyevo-Ivanivka		47.503	30.462	1692	UA
+fochabers	Fochabers		57.614	-3.099	1690	GB
+la boissiere de montaigu	La Boissière-de-Montaigu		46.951	-1.192	1683	FR
+siegelsbach	Siegelsbach		49.270	9.090	1677	DE
+navia de suarna	Navia de Suarna		42.967	-7.000	1669	ES
+piti village	Piti Village		13.463	144.693	1666	GU
+сучевени	Sucheveny	Сучевени	48.056	25.840	1661	UA
+сучевены	Sucheveny	Сучевены	48.056	25.840	1661	UA
+неузина	Neuzina	Неузина	45.345	20.714	1657	RS
+puturi	Puțuri		44.138	24.010	1641	RO
+bayt duqqu	Bayt Duqqū		31.859	35.131	1637	PS
+filotion	Filótion		37.052	25.498	1617	GR
+lincoln park	Lincoln Park		40.315	-75.985	1615	US
+maschito	Maschito		40.909	15.829	1611	IT
+هفت چشمه	Haft Cheshmeh	هفت چشمه	32.967	47.450	1608	IR
+taurano	Taurano		40.884	14.634	1600	IT
+deheshk	Deheshk		33.913	58.840	1597	IR
+velika ivanca	Velika Ivanča		44.426	20.580	1585	RS
+санад	Sanad	Санад	45.976	20.108	1584	RS
+la labor	La Labor		20.533	-100.702	1579	MX
+urbach uberdorf	Urbach-Überdorf		50.557	7.587	1577	DE
+la laborcita	La Laborcita		21.107	-101.552	1567	MX
+ivanove	Ivanove		46.677	30.885	1560	UA
+la botte	La Botte		41.982	12.768	1550	IT
+zgłobien	Zgłobień		50.013	21.855	1542	PL
+bermagui	Bermagui		-36.419	150.064	1539	AU
+بالا بابل پشت	Pā’īn Maḩalleh-ye ‘Alīābād	بالا بابل پشت	36.678	52.644	1539	IR
+بالا محله گفشه	Bālā Maḩalleh-ye Gafsheh	بالا محله گفشه	37.338	49.817	1533	IR
+بالا گفشه	Bālā Maḩalleh-ye Gafsheh	بالا گفشه	37.338	49.817	1533	IR
+dolsk	Dolsk		51.982	17.063	1527	PL
+هفت چشمه	Haft Cheshmeh	هفت چشمه	37.635	45.960	1526	IR
+هفت چاشمه	Haft Cheshmeh	هَفت چاشمِه	37.635	45.960	1526	IR
+lincolndale	Lincolndale		41.323	-73.718	1521	US
+antonio j bermudez	Antonio J Bermúdez		22.150	-98.159	1516	MX
+mazhin	Māzhīn		32.955	47.789	1512	IR
+lluka e eperme	Lluka e Eperme		42.545	20.308	1500	XK
+شبيلوی بالا	Shabīlū-ye ‘Olyā	شَبيلوی بالا	37.004	46.150	1494	IR
+kinnula	Kinnula		63.383	24.950	1492	FI
+ivanivka	Ivanivka		51.376	31.290	1487	UA
+mazhuang	Mazhuang		39.209	117.133	1487	CN
+garnic	Gârnic		44.753	21.791	1480	RO
+lincolnton	Lincolnton		33.792	-82.479	1479	US
+ponte caffaro	Ponte Caffaro		45.821	10.527	1478	IT
+الورد	Alvard	الورد	35.602	51.133	1475	IR
+ap hoa thanh	Ấp Hòa Thanh		11.033	108.167	1474	VN
+sweet springs	Sweet Springs		38.964	-93.415	1467	US
+ivanopillya	Ivanopillya		48.473	37.763	1466	UA
+kamo	Kamo		40.826	43.951	1465	AM
+mcewen	McEwen		46.145	-64.786	1462	CA
+blaesheim	Blaesheim		48.506	7.609	1443	FR
+شش بهره بالا	Shesh Bahreh-ye Bālā	شش بهره بالا	31.500	50.806	1435	IR
+bayt qad	Bayt Qād		32.470	35.356	1430	PS
+santa filomena	Santa Filomena		14.896	-24.489	1423	CV
+labor de peralta	Labor de Peralta		20.409	-101.409	1418	MX
+ivana	Ivana		20.370	121.915	1407	PH
+tauriac	Tauriac		45.049	-0.500	1406	FR
+tlaola	Tlaola		20.139	-97.923	1406	MX
+великие каневцы	Velyki Kanivtsi	Великие Каневцы	49.605	32.346	1397	UA
+kinngait	Kinngait		64.234	-76.544	1396	CA
+ivankivtsi	Ivankivtsi		48.453	25.673	1388	UA
+dihintedouo	Dihintédouo		8.755	-3.039	1375	CI
+ivanovac	Ivanovac		45.486	18.637	1375	HR
+dramanekro	Dramanekro		6.711	-3.619	1370	CI
+dramalj	Dramalj		45.193	14.669	1366	HR
+blaengwynfi	Blaengwynfi		51.656	-3.604	1362	GB
+noa	Noa		7.794	-3.028	1361	CI
+filogaso	Filogaso		38.683	16.226	1353	IT
+la bocana	La Bocana		26.886	-109.669	1349	MX
+княжичи	Kniazhychi	Княжичи	50.328	30.141	1347	UA
+княжичі	Kniazhychi	Княжичі	50.328	30.141	1347	UA
+ivanivka	Ivanivka		46.654	31.665	1341	UA
+შემოქმედი	Shemokmedi	შემოქმედი	41.910	42.067	1322	GE
+kamoro	Kamoro		8.303	-5.726	1317	CI
+توتلی كوچك	Tūtlī-ye Kūchak	توتلی كوچك	37.289	55.229	1311	IR
+laboissiere en thelle	Laboissière-en-Thelle		49.293	2.162	1309	FR
+bermillo de sayago	Bermillo de Sayago		41.366	-6.112	1308	ES
+ivanesti	Ivănești		46.635	27.460	1308	RO
+buzet sur baise	Buzet-sur-Baïse		44.258	0.299	1307	FR
+la bohalle	La Bohalle		47.421	-0.397	1301	FR
+les peintures	Les Peintures		45.069	-0.098	1298	FR
+ivancea	Ivancea		47.286	28.857	1286	MD
+بالا احمد كلا	Bālā Aḩmad Kolā	بالا احمد كلا	36.649	52.668	1277	IR
+m nabha	M'Nabha		31.867	-8.182	1276	MA
+lincoln	Lincoln		39.041	-98.145	1274	US
+лантратовка	Lantrativka	Лантратовка	49.940	38.262	1268	UA
+лантратівка	Lantrativka	Лантратівка	49.940	38.262	1268	UA
+lincoln	Lincoln		44.106	-72.997	1268	US
+laboua	Laboua		6.513	-6.694	1265	CI
+essuikro	Essuikro		6.630	-4.300	1262	CI
+الحيلة	Al Ḩīlah	الحيلة	31.475	35.107	1258	PS
+hova	Hova		58.854	14.219	1254	SE
+fochriw	Fochriw		51.740	-3.299	1250	GB
+kiikoinen	Kiikoinen		61.454	22.577	1248	FI
+sordevolo	Sordevolo		45.573	7.973	1245	IT
+sieggraben	Sieggraben		47.651	16.380	1239	AT
+nongon	Nongon		10.157	-5.837	1234	CI
+deheshk	Deheshk		36.501	59.476	1223	IR
+ivanivtsi	Ivanivtsi		48.471	22.647	1222	UA
+mala ivanca	Mala Ivanča		44.590	20.616	1222	RS
+neu pattern	Neu-Pattern		50.889	6.277	1221	DE
+bayt ta mar	Bayt Ta‘mar		31.679	35.240	1214	PS
+okeene	Okeene		36.116	-98.317	1213	US
+lincolnville	Lincolnville		33.007	-80.155	1211	US
+meme	Même		7.451	-3.208	1202	CI
+كرف بالا	Karf-e ‘Olyā	كَرفِ بالا	31.521	50.712	1198	IR
+sweetser	Sweetser		40.572	-85.769	1196	US
+ococh	Ococh		16.838	-92.475	1187	MX
+مارا	Mārāb	مارا	34.761	46.828	1185	IR
+ماراب	Mārāb	ماراب	34.761	46.828	1185	IR
+لیوار بالا	Līvār-e Bālā	لیوار بالا	38.551	45.677	1178	IR
+great bedwyn	Great Bedwyn		51.380	-1.602	1175	GB
+lincoln	Lincoln		38.391	-93.335	1173	US
+ivan	Iván		47.444	16.906	1168	HU
+la boissiere des landes	La Boissière-des-Landes		46.564	-1.459	1162	FR
+carzago riviera	Carzago Riviera		45.524	10.461	1159	IT
+uberach	Uberach		48.850	7.629	1159	FR
+μοσφιλωτη	Mosfilotí	Μοσφιλωτή	34.953	33.425	1158	CY
+كفار عصيون	Kefar ‘Eẕyon	كفار عصيون	31.650	35.117	1152	PS
+chrak khley	Chrak Khley		10.685	104.526	1150	KH
+ivanovka	Ivanovka		53.347	34.219	1150	RU
+cobden	Cobden		37.531	-89.253	1139	US
+saint meme le tenu	Saint-Même-le-Tenu		47.021	-1.794	1138	FR
+lærdalsøyri	Lærdalsøyri		61.100	7.474	1135	NO
+cordry sweetwater lakes	Cordry Sweetwater Lakes		39.305	-86.118	1128	US
+san antonio la labor	San Antonio la Labor		19.029	-102.302	1128	MX
+deh e torkaman	Deh-e Torkaman		35.676	51.608	1127	IR
+مند بالا	Mand-e Bālā	مند بالا	27.120	59.561	1119	IR
+marto ivanivka	Marto-Ivanivka		48.642	33.099	1117	UA
+kippen	Kippen		56.127	-4.171	1110	GB
+bayt hasan	Bayt Ḩasan		32.238	35.404	1109	PS
+tauriano	Tauriano		46.107	12.866	1099	IT
+apatzingan	Apatzingán		17.609	-91.065	1096	MX
+kamonokaha	Kamonokaha		9.455	-4.821	1095	CI
+light street	Light Street		41.036	-76.424	1093	US
+la boveda	La Bóveda		20.125	-98.128	1091	MX
+ivanivka	Ivanivka		49.139	34.369	1090	UA
+saint meme les carrieres	Saint-Même-les-Carrières		45.644	-0.142	1084	FR
+ivanovce	Ivanovce		48.830	17.907	1080	SK
+sargento lopez 2da seccion el chuzo	Sargento López 2da. Sección (El Chuzo)		18.200	-93.292	1076	MX
+pryamobalka	Pryamobalka		45.891	29.302	1075	UA
+cobden	Cobden		45.633	-76.883	1071	CA
+dihi kanejpur	Dihi Kanejpur		23.216	89.199	1066	BD
+sooss	Sooss		47.985	16.217	1065	AT
+la boussac	La Boussac		48.513	-1.661	1062	FR
+lincoln	Lincoln		40.319	-79.855	1061	US
+كنرك بالا	Konarak-e ‘Olyā	كُنرُك بالا	31.799	51.149	1058	IR
+کنارک بالا	Konarak-e ‘Olyā	کنارک بالا	31.799	51.149	1058	IR
+lake nebagamon	Lake Nebagamon		46.515	-91.700	1058	US
+ozalj	Ozalj		45.613	15.478	1053	HR
+بالا مرزناک	Bālā Marznāk	بالا مرزناک	36.377	52.683	1052	IR
+بالا مرزناك	Bālā Marznāk	بالا مَرزناك	36.377	52.683	1052	IR
+بالا محله مرزدشت	Marz Dasht	بالا محله مرزدشت	37.387	49.680	1049	IR
+sveti ivan zabno	Sveti Ivan Žabno		45.946	16.613	1049	HR
+bayt wazan	Bayt Wazan		32.231	35.216	1046	PS
+pugchen mumuntic	Pugchén Mumuntic		16.864	-92.824	1046	MX
+dolsach	Dölsach		46.828	12.845	1043	AT
+ivand	Īvand		38.349	46.117	1043	IR
+taureni	Tăureni		46.269	25.260	1033	RO
+ivanovo	Ivanovo		43.686	25.956	1031	BG
+garnay	Garnay		48.705	1.337	1028	FR
+lincoln	Lincoln		46.955	-112.682	1013	US
+maschl	Maschl		47.367	13.200	1013	AT
+ivankovci	Ivankovci		41.849	21.820	1009	MK
+san pedro tlaolantongo	San Pedro Tlaolantongo		20.231	-97.802	1004	MX
+koprivnicki ivanec	Koprivnički Ivanec		46.203	16.817	997	HR
+бешуи иляк	Stakhanovka	Бешу́й-Иля́к	45.371	33.949	857	UA
+garnich	Garnich		49.617	5.952	824	LU
+ubersbach	Übersbach		47.023	16.055	740	AT
+oneta	Oneta		45.871	9.819	714	IT
+ubersaxen	Übersaxen		47.253	9.671	638	AT
+pitillas	Pitillas		42.422	-1.620	636	ES
+kopfing im innkreis	Kopfing im Innkreis		48.440	13.658	585	AT
+ivanska	Ivanska		45.779	16.812	564	HR
+dehesas de guadix	Dehesas de Guadix		37.589	-3.103	562	ES
+ivanhoe	Ivanhoe		44.463	-96.247	550	US
+mascaraque	Mascaraque		39.716	-3.813	475	ES
+cumignano sul naviglio	Cumignano sul Naviglio		45.355	9.836	414	IT
+ivanovka	Ivanovka		45.374	34.720	400	UA
+carzano	Carzano		46.071	11.494	397	IT
+villa d oneta	Villa d'Oneta		45.871	9.819	302	IT
+siegersdorf bei herberstein	Siegersdorf bei Herberstein		47.214	15.784	289	AT
+cilleruelo de abajo	Cilleruelo de Abajo		41.884	-3.797	283	ES
+navianos de valverde	Navianos de Valverde		41.953	-5.818	254	ES
+toza	Toza		8.345	-80.641	253	PA
+cobdar	Cóbdar		37.262	-2.211	251	ES
+taurisma	Taurisma		-15.175	-72.850	247	PE
+masciago primo	Masciago Primo		45.918	8.781	244	IT
+pitiegua	Pitiegua		41.062	-5.466	233	ES
+tompojevci	Tompojevci		45.233	19.092	227	HR
+garniga nuova	Garniga Nuova		46.003	11.087	222	IT
+lincha	Lincha		-12.799	-75.665	198	PE
+bermellar	Bermellar		40.999	-6.670	190	ES
+dehesa de montejo	Dehesa de Montejo		42.819	-4.510	188	ES
+martin munoz de la dehesa	Martín Muñoz de la Dehesa		41.067	-4.687	186	ES
+tauria	Tauria		-15.354	-73.232	182	PE
+busbanza	Busbanzá		5.830	-72.884	164	CO
+vega de ruiponce	Vega de Ruiponce		42.188	-5.115	134	ES
+cillan	Cillán		40.707	-4.981	131	ES
+cilleruelo de arriba	Cilleruelo de Arriba		41.905	-3.661	68	ES
+la bouza	La Bouza		40.836	-6.796	66	ES
+cilleruelo de san mames	Cilleruelo de San Mamés		41.432	-3.566	45	ES
+dehesa de romanos	Dehesa de Romanos		42.639	-4.435	42	ES
+cilleros de la bastida	Cilleros de la Bastida		40.576	-6.061	35	ES
+sordillos	Sordillos		42.462	-4.107	32	ES

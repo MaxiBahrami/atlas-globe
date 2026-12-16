@@ -1,0 +1,723 @@
+ATWN-SMALL	1	118
+כסלות תבור	Iksāl	כסלות תבור	32.682	35.324	14784	IL
+الطرة	Aţ Ţurrah	الطرة	32.640	35.989	14619	JO
+ban thai tan	Ban Thai Tan		14.622	100.487	14430	TH
+eghezee	Éghezée		50.591	4.912	14352	BE
+sao pedro da agua branca	São Pedro da Água Branca		-5.085	-48.429	14338	BR
+sao pedro do piaui	São Pedro do Piauí		-5.929	-42.719	14324	BR
+aliyabad	Aliyābād		12.632	79.216	14304	IN
+sukhodol	Sukhodol		53.901	51.212	14296	RU
+unguturu	Ungutūru		16.822	81.424	14280	IN
+new cassel	New Cassel		40.759	-73.570	14059	US
+ein mahil	‘Ein Māhil		32.723	35.353	14029	IL
+ban thateng	Ban Thatèng		15.433	106.383	14021	LA
+engenheiro beltrao	Engenheiro Beltrão		-23.797	-52.269	13981	BR
+cueramaro	Cuerámaro		20.626	-101.672	13948	MX
+barhi	Barhi		23.903	80.815	13946	IN
+kunkuri	Kunkuri		22.742	83.951	13846	IN
+киверцы	Kivertsi	Киверцы	50.835	25.456	13798	UA
+ipaussu	Ipaussu		-23.057	-49.626	13712	BR
+engenheiro caldas	Engenheiro Caldas		-19.200	-42.047	13622	BR
+wanseko	Wanseko		2.178	31.382	13616	UG
+the boldons	The Boldons		54.943	-1.453	13567	GB
+tucapel	Tucapel		-37.291	-71.949	13427	CL
+kastoria	Kastoria		40.522	21.263	13387	GR
+sukhpar	Sukhpar		23.216	69.609	13303	IN
+bouc bel air	Bouc-Bel-Air		43.452	5.413	13184	FR
+दनकर	Dankaur	दनकौर	28.351	77.555	13020	IN
+দনকর	Dankaur	দানকৌর	28.351	77.555	13020	IN
+kirchhundem	Kirchhundem		51.086	8.089	12966	DE
+вычегодскии	Vychegodskiy	Вычегодский	61.247	46.898	12923	RU
+bad durrheim	Bad Dürrheim		48.021	8.531	12829	DE
+new carrollton	New Carrollton		38.970	-76.880	12786	US
+engenheiro paulo de frontin	Engenheiro Paulo de Frontin		-22.550	-43.678	12648	BR
+barharwa	Barharwā		24.857	87.779	12617	IN
+ipaumirim	Ipaumirim		-6.790	-38.719	12485	BR
+sant sadurni d anoia	Sant Sadurní d'Anoia		41.426	1.785	12237	ES
+เหนอคลอง	Nuea Khlong	เหนือคลอง	8.071	98.999	12217	TH
+unguia	Unguía		8.044	-77.091	12192	CO
+bou chemma	Bou Chemma		33.902	10.060	12182	TN
+prudhoe	Prudhoe		54.962	-1.852	12075	GB
+снигиревка	Snihurivka	Снигирёвка	47.077	32.820	12045	UA
+ain boucif	’Aïn Boucif		35.891	3.159	11989	DZ
+boldaji	Boldājī		31.938	51.051	11980	IR
+nakskov	Nakskov		54.830	11.136	11969	DK
+barhi	Barhi		24.304	85.414	11867	IN
+jilotepec de molina enriquez	Jilotepec de Molina Enríquez		19.952	-99.533	11828	MX
+تيمقاد	Timgad	تيمقاد	35.493	6.470	11828	DZ
+buenos aires	Buenos Aires		9.173	-83.333	11680	CR
+高燕	Gaoyan	高燕	31.936	108.620	11655	CN
+wanstead	Wanstead		51.577	0.025	11543	GB
+bad durrenberg	Bad Dürrenberg		51.295	12.066	11521	DE
+arasur	Arasūr		11.087	77.115	11510	IN
+prudente de morais	Prudente de Morais		-19.482	-44.155	11466	BR
+boldesti scaeni	Boldeşti-Scăeni		45.033	26.033	11460	RO
+счастье	Shchastya	Счастье	48.738	39.230	11411	UA
+newcastle	Newcastle		47.539	-122.156	11370	US
+kirchhellen	Kirchhellen		51.605	6.923	11270	DE
+gengenbach	Gengenbach		48.405	8.014	11234	DE
+kirchlinde	Kirchlinde		51.526	7.367	11170	DE
+ruyigi	Ruyigi		-3.476	30.249	11046	BI
+mcleodganj	Mcleodganj		32.240	76.325	11000	IN
+saint andre lez lille	Saint-André-lez-Lille		50.667	3.050	10931	FR
+گل تپه	Gol Tappeh Kabīr	گل تپّه	35.487	51.565	10850	IR
+گل تپه کویر	Gol Tappeh Kabīr	گل تپّه کویر	35.487	51.565	10850	IR
+marquette lez lille	Marquette-lez-Lille		50.676	3.066	10832	FR
+yuzhno sukhokumsk	Yuzhno-Sukhokumsk		44.660	45.648	10665	RU
+kastsyukowka	Kastsyukowka		52.539	30.917	10552	BY
+kirchlinteln	Kirchlinteln		52.942	9.318	10487	DE
+aire sur la lys	Aire-sur-la-Lys		50.639	2.399	10397	FR
+catunda	Catunda		-4.648	-40.201	10376	BR
+roche la moliere	Roche-la-Molière		45.431	4.328	10372	FR
+sukhpur solhani	Sukhpur Solhani		26.064	86.544	10281	IN
+novo oriente de minas	Novo Oriente de Minas		-17.415	-41.215	10275	BR
+kastav	Kastav		45.375	14.349	10202	HR
+doberlug kirchhain	Doberlug-Kirchhain		51.626	13.562	10151	DE
+lillers	Lillers		50.563	2.480	10104	FR
+lieksa	Lieksa		63.317	30.017	10002	FI
+del aire	Del Aire		33.916	-118.370	10001	US
+oriental	Oriental		19.376	-97.621	9957	MX
+buenos aires	Buenos Aires		18.024	-102.286	9868	MX
+lillebonne	Lillebonne		49.520	0.536	9797	FR
+kirchzarten	Kirchzarten		47.967	7.950	9730	DE
+макушино	Makushino	Макушино	55.205	67.251	9682	RU
+stakeford	Stakeford		55.161	-1.575	9636	GB
+गरठ	Garautha	गरौठा	25.572	79.298	9489	IN
+newcastle	Newcastle		35.247	-97.600	9438	US
+kirchberg	Kirchberg		50.622	12.524	9400	DE
+molinella	Molinella		44.618	11.667	9377	IT
+kirchen	Kirchen		50.808	7.886	9342	DE
+barhi majra	Bārhi Mājra		30.114	77.305	9188	IN
+kirchseeon	Kirchseeon		48.071	11.889	9174	DE
+עלוט	‘Ilūṭ	עִלּוּט	32.718	35.260	9077	IL
+сокільники	Sokilnyky	Сокільники	49.782	23.982	9021	UA
+serebryanyye prudy	Serebryanyye Prudy		54.475	38.728	8953	RU
+olmsted falls	Olmsted Falls		41.375	-81.908	8889	US
+cuers	Cuers		43.238	6.072	8869	FR
+caturama	Caturama		-13.329	-42.291	8841	BR
+olyokminsk	Olyokminsk		60.374	120.420	8813	RU
+sao pedro do ivai	São Pedro do Ivaí		-23.865	-51.856	8690	BR
+catuipe	Catuípe		-28.250	-54.012	8674	BR
+koulaeoue	Koulaéoué		7.044	-7.886	8651	CI
+hinnerup	Hinnerup		56.735	9.059	8628	DK
+siparia	Siparia		10.145	-61.507	8568	TT
+ясиня	Yasinya	Ясиня	48.273	24.360	8559	UA
+lesigny	Lésigny		48.744	2.615	8421	FR
+molinetto	Molinetto		45.494	10.359	8296	IT
+efringen kirchen	Efringen-Kirchen		47.650	7.567	8235	DE
+hinnerup	Hinnerup		56.266	10.063	8164	DK
+kirchberg	Kirchberg		47.412	9.040	8127	CH
+torre boldone	Torre Boldone		45.717	9.708	8092	IT
+福寿乡	Fushou	福寿乡	29.272	107.074	8014	CN
+kirchheimbolanden	Kirchheimbolanden		49.662	8.015	8006	DE
+lillesand	Lillesand		58.249	8.378	7966	NO
+buenos aires	Buenos Aires		-5.267	-79.968	7932	PE
+ban thung klang	Ban Thung Klang		19.020	100.935	7857	TH
+hinna	Hinna		10.304	11.499	7826	NG
+koulouan	Koulouan		6.953	-7.699	7785	CI
+el cuervo	El Cuervo		36.853	-6.038	7745	ES
+ulmi	Ulmi		44.487	25.780	7606	RO
+ali yurt	Ali-Yurt		43.142	44.852	7593	RU
+boucau	Boucau		43.528	-1.466	7532	FR
+page	Page		36.915	-111.456	7490	US
+newcastle	Newcastle		54.218	-5.890	7444	GB
+ترکمان	Torkamān	ترکمان	37.585	47.390	7443	IR
+le plessis bouchard	Le Plessis-Bouchard		49.000	2.233	7420	FR
+双河场	Shuangshan	双河场	29.821	105.829	7329	CN
+胜利	Shengli	胜利	31.434	109.447	7328	CN
+new cumberland	New Cumberland		40.232	-76.885	7295	US
+thenzawl	Thenzawl		23.317	92.750	7259	IN
+sao pedro do turvo	São Pedro do Turvo		-22.747	-49.740	7217	BR
+lugus	Lugus		5.704	120.820	7167	PH
+sao pedro dos ferros	São Pedro dos Ferros		-20.170	-42.524	7166	BR
+মহপ	Mohpa	মোহপা	21.310	78.830	7140	IN
+cuero	Cuero		29.094	-97.289	7115	US
+sao joao do oriente	São João do Oriente		-19.339	-42.158	7070	BR
+nor geghi	Nor Geghi		40.317	44.578	7048	AM
+catuji	Catuji		-17.299	-41.517	7030	BR
+watargam	Watargām		34.319	74.374	7015	IN
+barhagarh	Barhagarh		19.645	84.408	6982	IN
+angar	Angār		25.805	85.907	6955	IN
+kastel stari	Kaštel Stari		43.550	16.350	6950	HR
+colombiera molicciara	Colombiera-Molicciara		44.087	10.010	6945	IT
+tafraout	Tafraout		29.724	-8.975	6928	MA
+fahraj	Fahraj		28.950	58.885	6876	IR
+счастливое	Shchaslyve	Счастливое	50.378	30.791	6800	UA
+lillydale	Lillydale		-24.866	31.369	6799	ZA
+banteay meas khang kaeut	Banteay Meas Khang Kaeut		10.625	104.654	6792	KH
+engen	Engen		47.855	8.773	6787	DE
+芦塘乡	Lutang	芦塘乡	29.518	108.329	6750	CN
+newcastle west	Newcastle West		52.449	-9.061	6619	IE
+kastel sucurac	Kaštel Sućurac		43.550	16.426	6544	HR
+bouchemaine	Bouchemaine		47.422	-0.609	6534	FR
+kastel novi	Kaštel Novi		43.552	16.336	6507	HR
+engenheiro navarro	Engenheiro Navarro		-17.280	-43.950	6354	BR
+klishkivtsi	Klishkivtsi		48.423	26.252	6279	UA
+eldridge	Eldridge		41.658	-90.585	6232	US
+aire sur l adour	Aire-sur-l'Adour		43.703	-0.263	6215	FR
+angagui	Angagui		5.947	-6.811	6186	CI
+kirchbichl	Kirchbichl		47.517	12.096	6131	AT
+wataradougou	Wataradougou		8.672	-5.815	6130	CI
+novo oriente do piaui	Novo Oriente do Piauí		-6.450	-41.929	6097	BR
+si pa phin	Si Pa Phìn		21.801	102.963	6090	VN
+oriente	Oriente		-22.153	-50.091	6085	BR
+geghhovit	Geghhovit		40.105	45.285	6025	AM
+mota del cuervo	Mota del Cuervo		39.502	-2.870	6020	ES
+sukhobezvodnoye	Sukhobezvodnoye		57.049	44.889	5970	RU
+lesina	Lesina		41.861	15.353	5954	IT
+mbaoussiessou	Mbaoussiéssou		6.581	-4.271	5946	CI
+tenango del aire	Tenango del Aire		19.158	-98.857	5915	MX
+шенгкар	Shenkursk	Шенгкар	62.109	42.901	5893	RU
+purfleet on thames	Purfleet-on-Thames		51.484	0.242	5883	GB
+sao paulo das missoes	São Paulo das Missões		-28.021	-54.936	5846	BR
+kampung lugu	Kampung Lugu		4.875	114.805	5795	BN
+sao pedro do iguacu	São Pedro do Iguaçu		-24.936	-53.855	5784	BR
+sao pedro dos crentes	São Pedro dos Crentes		-6.826	-46.532	5783	BR
+sao pedro	São Pedro		-5.898	-35.634	5776	BR
+sao pedro de alcantara	São Pedro de Alcântara		-27.566	-48.805	5776	BR
+angahuan	Angahuan		19.548	-102.225	5773	MX
+ביר הדאג	Bir Hadaj	ביר הדאג'	31.024	34.709	5735	IL
+碧头	Bitou	碧头	22.784	113.808	5721	CN
+riebeek kasteel	Riebeek-Kasteel		-33.384	18.900	5704	ZA
+paget parish	Paget Parish		32.280	-64.783	5702	BM
+new carlisle	New Carlisle		39.936	-84.025	5693	US
+虞关	Yuguan	虞关	33.635	106.167	5645	CN
+kastal	Kastal		36.248	36.241	5637	TR
+kirchardt	Kirchardt		49.205	8.992	5592	DE
+engel yurt	Engel’-Yurt		43.326	46.360	5508	RU
+ka abiyya tabbash hajajra	Ka‘abiyya-Tabbash-H̱ajajra		32.750	35.184	5504	IL
+sao pedro do sul	São Pedro do Sul		40.755	-8.073	5497	PT
+oodweyne	Oodweyne		9.409	45.064	5491	SO
+basse nendaz	Basse-Nendaz		46.190	7.312	5410	CH
+bantilan	Bantilan		14.758	121.669	5406	PH
+kirchentellinsfurt	Kirchentellinsfurt		48.533	9.147	5406	DE
+new castle	New Castle		39.659	-75.564	5382	US
+bantogon	Bantogon		6.533	124.033	5379	PH
+kirchdorf am inn	Kirchdorf am Inn		48.248	12.985	5366	DE
+sijsele	Sijsele		51.208	3.317	5348	BE
+kirchberg	Kirchberg		47.085	7.583	5335	CH
+kastellaun	Kastellaun		50.069	7.442	5285	DE
+kirchberg in tirol	Kirchberg in Tirol		47.445	12.316	5278	AT
+el molino	El Molino		10.653	-72.925	5265	CO
+caturite	Caturité		-7.420	-36.027	5254	BR
+kastel luksic	Kaštel Lukšić		43.555	16.367	5221	HR
+kirchheim am neckar	Kirchheim am Neckar		49.045	9.142	5193	DE
+caturai	Caturaí		-16.447	-49.494	5184	BR
+kharbatha al misbah	Kharbathā al Mişbāḩ		31.885	35.072	5141	PS
+sao pedro do suacui	São Pedro do Suaçuí		-18.366	-42.602	5103	BR
+bol shoye boldino	Bol’shoye Boldino		55.006	45.313	5100	RU
+aras asan	Aras-asan		8.888	126.311	5099	PH
+kastel kambelovac	Kaštel Kambelovac		43.550	16.383	5051	HR
+angamacutiro de la union	Angamacutiro de la Unión		20.151	-101.710	5030	MX
+kirchdorf an der krems	Kirchdorf an der Krems		47.906	14.122	5027	AT
+east boldon	East Boldon		54.945	-1.428	5001	GB
+沙头角	Sha Tau Kok	沙头角	22.546	114.224	5001	HK
+firthcliffe	Firthcliffe		41.439	-74.045	4949	US
+zubutli miatli	Zubutli-Miatli		43.202	46.809	4918	RU
+sao pedro da uniao	São Pedro da União		-21.127	-46.615	4885	BR
+durrrohrsdorf	Dürrröhrsdorf		51.034	13.997	4829	DE
+akıncılar	Akıncılar		40.072	38.343	4779	TR
+concepcion de buenos aires	Concepción de Buenos Aires		19.978	-103.261	4744	MX
+catuti	Catuti		-15.358	-42.963	4739	BR
+koulale	Koulalé		7.958	-8.069	4736	CI
+catubig	Catubig		12.410	125.055	4728	PH
+ban tha ngam	Ban Tha Ngam		14.034	101.414	4720	TH
+kastel gomilica	Kaštel Gomilica		43.550	16.400	4699	HR
+bantuanon	Bantuanon		8.015	125.071	4673	PH
+pisarzowice	Pisarzowice		49.884	19.146	4673	PL
+new castle	New Castle		39.573	-107.536	4669	US
+geghashen	Geghashen		40.228	44.725	4634	AM
+mineral de angangueo	Mineral de Angangueo		19.621	-100.284	4601	MX
+яңа чишмә	Novosheshminsk	Яңа Чишмә	55.066	51.241	4585	RU
+sukhobuzimskoye	Sukhobuzimskoye		56.501	93.273	4550	RU
+lippajarvi	Lippajärvi		60.231	24.716	4525	FI
+angadanan	Angadanan		16.755	121.748	4487	PH
+kirchberg an der jagst	Kirchberg an der Jagst		49.201	9.982	4476	DE
+fahrenzhausen	Fahrenzhausen		48.353	11.555	4466	DE
+los molinos	Los Molinos		40.716	-4.074	4452	ES
+sao pedro da cadeira	São Pedro da Cadeira		39.070	-9.372	4452	PT
+miatli	Miatli		43.082	46.829	4424	RU
+kastornoye	Kastornoye		51.830	38.131	4390	RU
+bouchain	Bouchain		50.285	3.315	4377	FR
+engelsbrand	Engelsbrand		48.833	8.650	4361	DE
+resko	Resko		53.773	15.406	4354	PL
+lillois witterzee	Lillois-Witterzée		50.645	4.367	4350	BE
+koulikoro	Koulikoro		7.808	-7.157	4336	CI
+molino abajo	Molino Abajo		19.450	-99.602	4330	MX
+ponte galeria la pisana	Ponte Galeria-La Pisana		41.846	12.339	4292	IT
+kirchberg	Kirchberg		48.900	13.182	4279	DE
+buenos aires	Buenos Aires		14.890	-92.482	4260	MX
+ceanu mare	Ceanu Mare		46.667	23.950	4247	RO
+sao pedro da cipa	São Pedro da Cipa		-16.001	-54.921	4247	BR
+banteay ampil	Banteay Ampil		14.237	103.129	4246	KH
+aniołki	Aniołki		54.359	18.633	4223	PL
+engelberg	Engelberg		46.821	8.401	4181	CH
+гришковцы	Hryshkivtsi	Гришковцы	49.934	28.608	4175	UA
+гришківці	Hryshkivtsi	Гришківці	49.934	28.608	4175	UA
+kaoh mitt	Kaoh Mitt		11.952	105.444	4143	KH
+bantog	Bantog		16.009	120.693	4111	PH
+баромля	Boromlia	Баромля	50.620	34.967	4070	UA
+aanislag	Aanislag		13.075	123.703	4061	PH
+kou loab	Kou Loab		12.541	106.062	4037	KH
+bar hill	Bar Hill		52.249	0.029	4032	GB
+kirchderne	Kirchderne		51.553	7.509	4010	DE
+parian dakula	Parian Dakula		5.557	120.772	4005	PH
+marina di pisa	Marina di Pisa		43.673	10.273	4000	IT
+baikunthpur barhanda	Baikunthpur Barhanda		25.683	85.768	3976	IN
+bantayan	Bantayan		12.524	124.828	3976	PH
+laigneville	Laigneville		49.291	2.446	3964	FR
+kirchenlamitz	Kirchenlamitz		50.152	11.948	3939	DE
+kirchheim	Kirchheim		50.833	9.567	3913	DE
+ulmi	Ulmi		44.900	25.500	3899	RO
+fahrland	Fahrland		52.469	13.012	3866	DE
+ерцава	Yertsevo	Ерцава	60.797	40.086	3860	RU
+lesignano de bagni	Lesignano de'Bagni		44.643	10.300	3825	IT
+prudy	Prudy		57.574	46.272	3806	RU
+kirchberg	Kirchberg		49.944	7.407	3797	DE
+newcomerstown	Newcomerstown		40.272	-81.606	3794	US
+lilla edet	Lilla Edet		58.133	12.133	3772	SE
+шимск	Shimsk	Шимск	58.210	30.718	3755	RU
+ومبو	Woumpou	ومبو	15.131	-12.725	3746	MR
+arasanj e bala	Ārāsanj-e Bālā		35.697	50.090	3740	IR
+gancedo	Gancedo		-27.489	-61.675	3737	AR
+bonito oriental	Bonito Oriental		15.748	-85.736	3732	HN
+мизия	Mizia	Мизия	43.686	23.854	3712	BG
+որթնավ	Jrashen	Որթնավ	40.790	44.187	3706	AM
+kirchroth	Kirchroth		48.950	12.550	3699	DE
+kirchdorf	Kirchdorf		48.077	10.126	3679	DE
+kouleyo	Kouléyo		7.167	-6.672	3672	CI
+olbronn durrn	Ölbronn-Dürrn		48.967	8.750	3627	DE
+ясиновка	Yasynivka	Ясиновка	48.132	37.945	3622	UA
+ясинівка	Yasynivka	Ясинівка	48.132	37.945	3622	UA
+de kastri	De-Kastri		51.475	140.770	3615	RU
+sukhovolya	Sukhovolya		49.824	23.838	3612	UA
+kirchberg an der murr	Kirchberg an der Murr		48.943	9.341	3593	DE
+თიანეთი	Tianeti	თიანეთი	42.110	44.968	3549	GE
+sao pedro da serra	São Pedro da Serra		-29.421	-51.513	3548	BR
+molina de aragon	Molina de Aragón		40.844	-1.888	3536	ES
+newcastle	Newcastle		43.855	-104.205	3534	US
+خوشه مهر خوجه میر	Khūsheh Mehr-e Khūjeh Mīr	خوشه مهر خوجه میر	37.310	46.140	3528	IR
+sukhaya buyvola	Sukhaya Buyvola		45.153	42.996	3525	RU
+khor angar	Khôr Angar		12.387	43.335	3500	DJ
+klis	Klis		43.559	16.519	3496	HR
+lillington	Lillington		35.399	-78.816	3476	US
+kirchenthumbach	Kirchenthumbach		49.749	11.725	3448	DE
+geghanist	Geghanist		40.146	44.430	3419	AM
+moliterno	Moliterno		40.244	15.865	3412	IT
+miatzin	Miatzin		6.044	-3.907	3402	CI
+sint huibrechts lille	Sint-Huibrechts-Lille		51.223	5.494	3354	BE
+catungawan sur	Catungawan Sur		9.782	124.469	3342	PH
+pagedale	Pagedale		38.683	-90.308	3312	US
+pomezeu	Pomezeu		46.783	22.283	3310	RO
+bantacan	Bantacan		7.604	126.130	3299	PH
+zichen zussen bolder	Zichen-Zussen-Bolder		50.794	5.625	3250	BE
+دير ماكر	Dayr Mākir	دير ماكر	33.233	36.028	3228	SY
+los molinos	Los Molinos		19.596	-97.215	3215	MX
+sao paulo	São Paulo		16.602	-22.903	3198	CV
+جيوس	Jayyūs	جيوس	32.201	35.034	3196	PS
+san nicolas buenos aires	San Nicolas Buenos Aires		19.165	-97.551	3189	MX
+boldog	Boldog		47.603	19.688	3131	HU
+mampituba	Mampituba		-29.211	-49.935	3131	BR
+مرکید	Markīd	مرکید	38.499	45.627	3104	IR
+sao pedro do butia	São Pedro do Butiá		-28.124	-54.887	3070	BR
+unguras	Unguraş		47.117	24.050	3031	RO
+polel diaoube	Polel Diaoubé		15.267	-13.000	3000	SN
+umet	Umet		54.116	42.697	3000	RU
+kirchanschoring	Kirchanschöring		47.953	12.834	2980	DE
+fahraj	Fahraj		31.763	54.579	2963	IR
+kirchdorf in tirol	Kirchdorf in Tirol		47.556	12.445	2921	AT
+licodia eubea	Licodia Eubea		37.157	14.706	2921	IT
+san sebastian buenos aires	San Sebastián Buenos Aires		19.727	-99.604	2908	MX
+rotheux rimiere	Rotheux-Rimière		50.534	5.481	2900	BE
+fahrenbach	Fahrenbach		49.431	9.151	2898	DE
+new cebu	New Cebu		7.095	125.034	2895	PH
+geghakert	Geghakert		40.185	44.245	2868	AM
+new cumnock	New Cumnock		55.396	-4.185	2840	GB
+bantay	Bantay		17.438	120.758	2838	PH
+kastel stafilic	Kaštel Štafilić		43.550	16.333	2822	HR
+engelsberg	Engelsberg		48.116	12.543	2801	DE
+kaoh samraong	Kaoh Samraong		12.058	105.524	2793	KH
+mcleansboro	McLeansboro		38.093	-88.536	2792	US
+pageland	Pageland		34.773	-80.392	2746	US
+angad	Angad		17.585	120.626	2744	PH
+bantry	Bantry		51.680	-9.453	2722	IE
+市谷	Ichigaya-honmurachō	市谷	35.694	139.729	2705	JP
+kastl	Kastl		49.370	11.683	2701	DE
+kupusina	Kupusina		45.738	19.011	2694	RS
+miłakowo	Miłakowo		54.009	20.071	2691	PL
+تالم سه شنبه	Ţālem Seh Shanbeh	تالم سه شنبه	37.170	49.690	2687	IR
+طالم سه شنبه	Ţālem Seh Shanbeh	طالم سه شنبه	37.170	49.690	2687	IR
+durrwangen	Dürrwangen		49.108	10.385	2673	DE
+sao pedro do parana	São Pedro do Paraná		-22.824	-53.220	2661	BR
+newcastle	Newcastle		53.301	-6.502	2659	IE
+вонігове	Vonihove	Вонігове	48.073	23.524	2654	UA
+kirchdorf	Kirchdorf		48.459	11.654	2652	DE
+kastl	Kastl		48.200	12.700	2651	DE
+улаган	Ulagan	Улаган	50.631	87.959	2623	RU
+усть улаган	Ulagan	Усть-Улаган	50.631	87.959	2623	RU
+lillo	Lillo		39.723	-3.306	2615	ES
+campani de pomezeu	Câmpani de Pomezeu		46.800	22.318	2608	RO
+بيت مقدوم	Bayt Maqdum	بيت مقدوم	31.535	34.972	2568	PS
+kirchheim	Kirchheim		48.175	10.475	2563	DE
+kaoh tontuem	Kaoh Tontuem		11.932	105.398	2561	KH
+kirchlindach	Kirchlindach		47.000	7.417	2553	CH
+bar harbor	Bar Harbor		44.388	-68.204	2552	US
+boldur	Boldur		45.694	21.777	2542	RO
+n gbribo	N'Gbribo		6.269	-4.446	2534	CI
+boldu	Boldu		45.333	27.233	2518	RO
+grand bouctouche	Grand-Bouctouche		46.489	-64.710	2513	CA
+alpbach	Alpbach		47.399	11.944	2510	AT
+rzezawa	Rzezawa		49.990	20.515	2500	PL
+kirchzell	Kirchzell		49.618	9.178	2468	DE
+luyksgestel	Luyksgestel		51.289	5.324	2465	NL
+саталик хаджі	Oleksandrivka	Саталик-Хаджі	45.891	28.947	2457	UA
+саталък хаджи	Oleksandrivka	Саталък Хаджи	45.891	28.947	2457	UA
+boldva	Boldva		48.217	20.800	2456	HU
+fahrdorf	Fahrdorf		54.503	9.603	2453	DE
+ngewa	Ngewa		-1.092	36.866	2452	KE
+kirchham	Kirchham		48.346	13.267	2435	DE
+moline acres	Moline Acres		38.747	-90.240	2431	US
+sadu	Sadu		45.667	24.183	2430	RO
+чішки	Chyshky	Чішки	49.991	24.946	2426	UA
+maneciu ungureni	Măneciu-Ungureni		45.317	25.983	2401	RO
+ungureni	Ungureni		47.882	26.799	2397	RO
+bouctouche	Bouctouche		46.468	-64.739	2361	CA
+angatel	Angatel		15.806	120.343	2359	PH
+сатанов	Sataniv	Сатанов	49.255	26.254	2352	UA
+сатанів	Sataniv	Сатанів	49.255	26.254	2352	UA
+el cuervero cuerveros	El Cuervero (Cuerveros)		21.861	-102.684	2350	MX
+ungus ungus	Ungus-Ungus		5.051	119.840	2344	PH
+new concord	New Concord		39.994	-81.734	2343	US
+stakcin	Stakčín		49.002	22.230	2330	SK
+unguriu	Unguriu		45.279	26.632	2329	RO
+castelbello ciardes kastelbell tschars	Castelbello-Ciardes - Kastelbell-Tschars		46.628	10.907	2328	IT
+reith im alpbachtal	Reith im Alpbachtal		47.417	11.878	2328	AT
+lillooet	Lillooet		50.686	-121.942	2324	CA
+pisaflores	Pisaflores		20.609	-97.928	2324	MX
+catungan	Catungan		10.771	122.015	2318	PH
+mampurog	Mampurog		14.046	122.884	2310	PH
+lugui	Lugui		14.113	122.793	2308	PH
+kirchehrenbach	Kirchehrenbach		49.733	11.150	2304	DE
+ban thakham	Ban Thakham		16.900	104.787	2281	LA
+t veld	t Veld		52.740	4.857	2275	NL
+kirchweidach	Kirchweidach		48.086	12.645	2274	DE
+les irois	Les Irois		18.405	-74.453	2265	HT
+albestii ungureni	Albeștii Ungureni		45.225	24.673	2251	RO
+kirchensittenbach	Kirchensittenbach		49.556	11.422	2238	DE
+گل تپه	Gol Tappeh	گل تپه	35.219	48.206	2237	IR
+san ciro ulmi filci	San Ciro-Ulmi-Filci		37.833	12.782	2214	IT
+mclendon chisholm	McLendon-Chisholm		32.842	-96.381	2210	US
+ogtongon	Ogtongon		10.773	123.520	2201	PH
+el molino	El Molino		28.166	-105.538	2191	MX
+el molino	El Molino		29.192	-107.406	2176	MX
+kirchdorf im wald	Kirchdorf im Wald		48.910	13.266	2176	DE
+kirchheim	Kirchheim		49.656	9.858	2176	DE
+prudhoe bay	Prudhoe Bay		70.255	-148.337	2174	US
+catuday	Catuday		16.292	119.806	2149	PH
+buenos aires	Buenos Aires		3.014	-76.646	2144	CO
+sao patricio	São Patrício		-15.350	-49.818	2143	BR
+centro1 santa rosa 1 baco oriental mindoro	Centro1, Santa. Rosa 1, Baco, Oriental Mindoro		13.374	121.063	2129	PH
+iboundji	Iboundji		0.870	9.586	2123	GA
+kirchgellersen	Kirchgellersen		53.231	10.293	2122	DE
+pisaflores	Pisaflores		21.195	-99.006	2119	MX
+гришине	Hryshyne	Гришине	48.328	37.081	2115	UA
+гришино	Hryshyne	Гришино	48.328	37.081	2115	UA
+kirchheim am ries	Kirchheim am Ries		48.879	10.400	2113	DE
+san juan de oriente	San Juan de Oriente		11.906	-86.073	2111	NI
+bantifla	Bantifla		6.749	-6.107	2092	CI
+angaston	Angaston		-34.501	139.046	2058	AU
+laigne en belin	Laigné-en-Belin		47.878	0.228	2043	FR
+orient hills	Orient Hills		-26.031	27.603	2043	ZA
+los molinos	Los Molinos		40.021	-122.100	2037	US
+kirchdorf	Kirchdorf		52.595	8.835	2029	DE
+bantiqui	Bantiqui		10.925	124.415	2026	PH
+shivani pisa	Shivani Pisa		20.096	76.453	2021	IN
+pisac	Pisac		-13.422	-71.847	2000	PE
+buenos aires	Buenos Aires		18.465	-95.249	1998	MX
+remus	Remuș		43.943	25.980	1996	RO
+kaoh kaev	Kaoh Kaev		11.440	105.226	1995	KH
+ungureni	Ungureni		44.578	25.500	1994	RO
+oriente 1ra seccion	Oriente 1ra. Sección		18.339	-93.201	1988	MX
+new chicago	New Chicago		41.558	-87.274	1975	US
+boldesti	Boldeşti		44.866	26.549	1952	RO
+guevejar	Güevéjar		37.258	-3.597	1943	ES
+prudianka	Prudianka		50.236	36.168	1924	UA
+pomerols	Pomérols		43.391	3.499	1909	FR
+el molino	El Molino		17.775	-97.752	1907	MX
+wanssum	Wanssum		51.536	6.076	1905	NL
+kirchberg an der iller	Kirchberg an der Iller		48.133	10.083	1901	DE
+leacaman	Leacaman		20.099	-97.643	1897	MX
+newcastle emlyn	Newcastle Emlyn		52.041	-4.467	1883	GB
+sukhoverkhiv	Sukhoverkhiv		48.462	25.754	1881	UA
+koulaere	Koulaéré		7.383	-7.206	1879	CI
+sukha	Sukha		48.432	23.301	1879	UA
+prudy	Prudy		45.239	34.702	1876	UA
+geghamavan	Geghamavan		40.562	44.889	1870	AM
+leachville	Leachville		35.936	-90.258	1868	US
+wansleben	Wansleben		51.460	11.751	1862	DE
+puget theniers	Puget-Théniers		43.956	6.894	1854	FR
+new carlisle	New Carlisle		41.700	-86.509	1853	US
+kirchberg am wechsel	Kirchberg am Wechsel		47.607	15.991	1844	AT
+kirchberg	Kirchberg		50.761	12.765	1838	DE
+obernheim kirchenarnbach	Obernheim-Kirchenarnbach		49.350	7.583	1831	DE
+kastelli	Kastélli		35.209	25.338	1828	GR
+pomeroy	Pomeroy		39.028	-82.034	1821	US
+el molino	El Molino		20.388	-103.535	1820	MX
+sao pedro de alva	São Pedro de Alva		40.300	-8.166	1818	PT
+gegharkunik	Gegharkunik		40.256	45.147	1790	AM
+koulotyokaha	Koulotyokaha		9.608	-5.419	1775	CI
+laigueglia	Laigueglia		43.976	8.158	1773	IT
+buenos aires	Buenos Aires		32.423	-116.941	1761	MX
+sao pedro das missoes	São Pedro das Missões		-27.772	-53.255	1757	BR
+hipolito bouchard	Hipólito Bouchard		-34.724	-63.507	1756	AR
+les molieres	Les Molières		48.673	2.070	1756	FR
+гришине	Grishino	Гришине	45.642	33.831	1755	UA
+гришино	Grishino	Гришино	45.642	33.831	1755	UA
+l ile bouchard	L'Île-Bouchard		47.117	0.417	1754	FR
+kirchheim an der weinstraße	Kirchheim an der Weinstraße		49.537	8.181	1734	DE
+buenos aires	Buenos Aires		20.153	-97.748	1711	MX
+durrlauingen	Dürrlauingen		48.467	10.429	1710	DE
+palm aire	Palm Aire		26.206	-80.192	1702	US
+fahrenkrug	Fahrenkrug		53.944	10.253	1697	DE
+lille skensved	Lille Skensved		55.510	12.135	1696	DK
+buenos aires	Buenos Aires		11.469	-85.817	1692	NI
+hanvec	Hanvec		48.328	-4.161	1690	FR
+bement	Bement		39.922	-88.572	1683	US
+prudenville	Prudenville		44.298	-84.652	1682	US
+goalpota	Goalpota		22.679	88.105	1676	IN
+banteln	Banteln		52.067	9.750	1674	DE
+bant	Bant		52.768	5.750	1665	NL
+bantzenheim	Bantzenheim		47.825	7.514	1649	FR
+ungureni	Ungureni		47.546	23.952	1631	RO
+desert aire	Desert Aire		46.679	-119.917	1626	US
+koulopankaha	Koulopankaha		8.820	-5.741	1611	CI
+гришковка	Grishkovka	Гришковка	53.149	78.751	1607	RU
+pisarzowice	Pisarzowice		51.145	15.231	1600	PL
+koulokaha	Koulokaha		8.904	-5.035	1577	CI
+pagegiai	Pagėgiai		55.138	21.914	1576	LT
+ohakune	Ohakune		-39.408	175.400	1570	NZ
+neu fahrland	Neu Fahrland		52.447	13.043	1563	DE
+molieres sur ceze	Molières-sur-Cèze		44.260	4.159	1554	FR
+buenos aires	Buenos Aires		19.618	-99.668	1547	MX
+ներքին աղջաղալա	Nerkin Bazmaberd	Ներքին Աղջաղալա	40.339	44.014	1537	AM
+cerro del aire	Cerro del Aire		16.110	-97.204	1535	MX
+barham	Barham		-35.626	144.129	1534	AU
+via lippia	Via Lippia		43.086	12.481	1521	IT
+vieux boucau les bains	Vieux-Boucau-les-Bains		43.786	-1.404	1498	FR
+kirchberg am wagram	Kirchberg am Wagram		48.432	15.897	1496	AT
+kirchworbis	Kirchworbis		51.411	10.396	1491	DE
+klisura	Klisura		42.693	24.450	1485	BG
+groß engersdorf	Groß-Engersdorf		48.359	16.566	1478	AT
+thenezay	Thénezay		46.720	-0.028	1474	FR
+kirchschlag in der buckligen welt	Kirchschlag in der Buckligen Welt		47.503	16.297	1473	AT
+lokwabe	Lokwabe		-24.167	21.833	1473	BW
+kustolovo sukhodilka	Kustolovo-Sukhodilka		49.381	34.733	1467	UA
+el molino	El Molino		19.813	-97.580	1466	MX
+balsamo oriental	Bálsamo Oriental		15.483	-86.333	1465	HN
+ونکی	Yūnakī	وَنَکی	31.264	51.232	1449	IR
+molino del piano	Molino del Piano		43.811	11.400	1447	IT
+kirchlauter	Kirchlauter		50.044	10.718	1445	DE
+عرب الرشايدة	‘Arab ar Rashāydah	عرب الرشايدة	31.571	35.232	1435	PS
+boara pisani	Boara Pisani		45.108	11.783	1429	IT
+new castle northwest	New Castle Northwest		41.022	-80.357	1413	US
+new california	New California		40.156	-83.237	1411	US
+kastl	Kastl		49.833	11.900	1407	DE
+nendeln	Nendeln		47.198	9.543	1407	LI
+kirchenpingarten	Kirchenpingarten		49.933	11.783	1405	DE
+la pobla de mafumet	la Pobla de Mafumet		41.183	1.217	1405	ES
+oriente 6ta seccion los mulatos	Oriente 6ta. Sección (Los Mulatos)		18.167	-93.236	1398	MX
+pomeroy	Pomeroy		46.475	-117.603	1389	US
+koulousson	Koulousson		10.694	-6.368	1385	CI
+kugluktuk	Kugluktuk		67.827	-115.096	1382	CA
+kastella	Kastélla		38.570	23.631	1370	GR
+new carlisle	New Carlisle		48.010	-65.336	1358	CA
+cuerva	Cuerva		39.664	-4.211	1349	ES
+ungureni	Ungureni		45.913	27.470	1347	RO
+այառ	Agarakadzor	Այառ	39.736	45.356	1343	AM
+pomezi	Pomezí		49.710	16.317	1341	CZ
+kirchwalsede	Kirchwalsede		53.021	9.396	1334	DE
+buenos aires	Buenos Aires		19.075	-102.181	1333	MX
+lillian	Lillian		30.413	-87.437	1330	US
+lippenhuizen	Lippenhuizen		53.018	6.093	1330	NL
+sukhanivka	Sukhanivka		48.818	37.550	1325	UA
+hinnanit	H̱innanit		32.480	35.174	1323	PS
+πασιο	Pásion	Πάσιο	38.013	22.728	1298	GR
+πασιον	Pásion	Πάσιον	38.013	22.728	1298	GR
+engenho velho	Engenho Velho		-27.708	-52.913	1296	BR
+kirchdorf	Kirchdorf		48.175	12.196	1293	DE
+barhana	Barhana		8.172	-6.813	1284	CI
+molinara	Molinara		41.297	14.909	1284	IT
+kirchhaslach	Kirchhaslach		48.150	10.310	1283	DE
+thenon	Thenon		45.137	1.071	1278	FR
+molino	Molino		30.724	-87.314	1277	US
+sukhyi lyman	Sukhyi Lyman		46.392	30.646	1277	UA
+łaka prudnicka	Łąka Prudnicka		50.311	17.528	1270	PL
+angamankro	Angamankro		7.498	-5.175	1266	CI
+molinos	Molinos		-25.439	-66.294	1262	AR
+wangenbourg engenthal	Wangenbourg-Engenthal		48.628	7.305	1261	FR
+anga	Anga		5.215	-3.288	1260	CI
+kirchberg an der pielach	Kirchberg an der Pielach		48.027	15.429	1259	AT
+kirchseelte	Kirchseelte		52.950	8.683	1257	DE
+تيمقتن	Timokten	تيمقتن	27.022	1.015	1255	DZ
+oriente 1ra seccion santo domingo	Oriente 1ra. Sección (Santo Domingo)		18.264	-93.203	1244	MX
+thenac	Thénac		45.668	-0.654	1243	FR
+kircubbin	Kircubbin		54.487	-5.534	1237	GB
+molino de santa ana	Molino de Santa Ana		20.827	-101.348	1235	MX
+eldridge	Eldridge		38.340	-122.509	1233	US
+geghanist	Geghanist		40.685	44.023	1225	AM
+newcastle	Newcastle		38.874	-121.133	1224	US
+hames boucres	Hames-Boucres		50.882	1.843	1221	FR
+oriente 2da seccion palma huaca	Oriente 2da. Sección (Palma Huaca)		18.329	-93.185	1220	MX
+molinos	Molinos		22.163	-102.095	1219	MX
+ungureni	Ungureni		44.871	25.392	1218	RO
+el molino	El Molino		24.571	-107.665	1215	MX
+durrhennersdorf	Dürrhennersdorf		51.049	14.604	1213	DE
+la remuee	La Remuée		49.528	0.403	1207	FR
+lesichovo	Lesichovo		42.356	24.112	1206	BG
+oriente 2da seccion san cayetano	Oriente 2da. Sección (San Cayetano)		18.187	-93.229	1205	MX
+koulokakaha	Koulokakaha		9.466	-5.574	1200	CI
+koulinle	Koulinlé		7.150	-7.521	1196	CI
+abbazia pisani	Abbazia Pisani		45.613	11.854	1192	IT
+durrenasch	Dürrenäsch		47.321	8.159	1187	CH
+el molino	El Molino		21.916	-98.299	1186	MX
+torrecillas de la tiesa	Torrecillas de la Tiesa		39.568	-5.742	1185	ES
+molinet	Molinet		46.466	3.936	1178	FR
+kirchbrak	Kirchbrak		51.966	9.575	1176	DE
+kastraki	Kastráki		39.717	21.619	1172	GR
+engeln	Engeln		52.794	8.918	1170	DE
+ureki	Ureki		41.996	41.779	1166	GE
+angaye	Angaye		9.590	-3.289	1160	CI
+kouloura	Kouloúra		40.547	22.318	1156	GR
+saint julien molin molette	Saint-Julien-Molin-Molette		45.321	4.617	1152	FR
+molinicos	Molinicos		38.467	-2.239	1151	ES
+newcastle	Newcastle		47.000	-65.565	1149	CA
+piano molini d isola	Piano-Molini d'Isola		44.832	8.181	1146	IT
+kastorf	Kastorf		53.746	10.567	1145	DE
+lippelo	Lippelo		51.043	4.259	1136	BE
+buenos aires	Buenos Aires		15.033	-88.967	1131	HN
+lugugnana	Lugugnana		45.733	12.960	1129	IT
+kroppelshagen fahrendorf	Kröppelshagen-Fahrendorf		53.490	10.317	1128	DE
+ترکمن ده همسین	Deh-e Torkaman	ترکمن ده همسین	35.676	51.608	1127	IR
+ده ترکمن	Deh-e Torkaman	ده ترکمن	35.676	51.608	1127	IR
+sukholuzhzhia	Sukholuzhzhia		46.217	30.264	1127	UA
+dragaesti ungureni	Drăgăești Ungureni		44.946	25.310	1126	RO
+arasanj e pa in	Ārāsanj-e Pā’īn		35.711	50.079	1117	IR
+molino de camou	Molino de Camou		29.204	-110.758	1116	MX
+barham	Barham		51.206	1.157	1114	GB
+molieres	Molières		44.193	1.364	1112	FR
+mercedes de oriente	Mercedes de Oriente		13.910	-87.776	1111	HN
+kaabo	Kaabo		7.613	-5.438	1107	CI
+castello molina di fiemme	Castello Molina di Fiemme		46.282	11.433	1106	IT
+kouloukorosso	Kouloukorosso		9.474	-4.974	1104	CI
+aire la ville	Aire-la-Ville		46.191	6.043	1100	CH
+зоркино	Zorkino	Зоркино	45.548	34.710	1099	UA
+зоркіне	Zorkino	Зоркіне	45.548	34.710	1099	UA
+conde sur vesgre	Condé-sur-Vesgre		48.742	1.661	1095	FR
+engelthal	Engelthal		49.472	11.399	1093	DE
+molino mozzi bittarelli	Molino-Mozzi-Bittarelli		45.613	11.235	1086	IT
+troviggiano	Troviggiano		43.379	13.250	1085	IT
+kirchberg an der raab	Kirchberg an der Raab		46.986	15.767	1084	AT
+geghamasar	Geghamasar		40.311	45.679	1083	AM
+angan konankro	Angan-Konankro		6.778	-4.891	1081	CI
+villarino de los aires	Villarino de los Aires		41.271	-6.468	1078	ES
+new castle	New Castle		43.072	-70.717	1076	US
+saint crepin ibouvillers	Saint-Crépin-Ibouvillers		49.263	2.078	1076	FR
+new century	New Century		38.823	-94.900	1072	US
+счастливое	Shchaslyve	Счастливое	46.906	31.474	1067	UA
+molina di ledro	Molina di Ledro		45.871	10.774	1064	IT
+new cumberland	New Cumberland		40.497	-80.607	1063	US
+durrenbach	Durrenbach		48.897	7.768	1062	FR
+koulea	Kouléa		7.410	-7.399	1061	CI
+skuhrov nad belou	Skuhrov nad Bělou		50.229	16.292	1060	CZ
+sao pedro	São Pedro		16.829	-25.066	1060	CV
+saint gengoux le national	Saint-Gengoux-le-National		46.615	4.663	1059	FR
+molino de san jose	Molino de San José		21.571	-101.264	1053	MX
+kirchwald	Kirchwald		50.367	7.150	1043	DE
+buenos aires san isidro	Buenos Aires (San Isidro)		20.840	-97.601	1042	MX
+phum kaoh trung	Phum Kaôh Trŭng		12.496	105.992	1039	KH
+گل چينی	Gol Chīnī	گل چينی	36.540	53.058	1038	IR
+durrenroth	Dürrenroth		47.090	7.792	1037	CH
+tiessou	Tiéssou		7.518	-5.656	1031	CI
+gancani	Gančani		46.633	16.251	1027	SI
+san antonio molinos	San Antonio Molinos		20.077	-100.214	1023	MX
+mcleansville	McLeansville		36.107	-79.659	1021	US
+new columbia	New Columbia		41.041	-76.867	1013	US
+prudovoye	Prudovoye		44.904	33.781	1009	UA
+kirchtimke	Kirchtimke		53.252	9.152	1007	DE
+finhan	Finhan		43.913	1.221	1005	FR
+oriental de zapata	Oriental de Zapata		19.985	-99.032	1004	MX
+tzontehuitz	Tzontehuitz		16.833	-92.580	1004	MX
+angath	Angath		47.508	12.065	1003	AT
+牛栏窝	Niulanwo	牛栏窝	22.634	113.953	1002	CN
+sukhyi yelanets	Sukhyi Yelanets		47.370	31.987	1002	UA
+engelhartstetten	Engelhartstetten		48.182	16.884	970	AT
+new castle	New Castle		38.433	-85.170	926	US
+trovo	Trovo		45.283	9.035	879	IT
+kirchbach in steiermark	Kirchbach in Steiermark		46.932	15.662	868	AT
+stakhanovka	Stakhanovka		45.371	33.949	857	UA
+kirchschlag bei linz	Kirchschlag bei Linz		48.411	14.277	856	AT
+ungureni	Ungureni		46.523	27.112	848	RO
+velika pisanica	Velika Pisanica		45.802	17.066	830	HR
+kirchstetten	Kirchstetten		48.183	15.817	804	AT
+buenos aires	Buenos Aires		-6.794	-76.327	780	PE
+molinos	Molinos		-11.738	-75.446	754	PE
+molinaseca	Molinaseca		42.538	-6.520	735	ES
+sessano del molise	Sessano del Molise		41.639	14.328	711	IT
+engerwitzdorf	Engerwitzdorf		48.345	14.442	705	AT
+pisano	Pisano		45.796	8.515	700	IT
+puebla de lillo	Puebla de Lillo		43.007	-5.274	673	ES
+sipacapa	Sipacapa		15.212	-91.634	661	GT
+rau sadului	Râu Sadului		45.617	24.067	627	RO
+molino dei torti	Molino dei Torti		45.024	8.894	606	IT
+san felice del molise	San Felice del Molise		41.890	14.701	579	IT
+gornji bogicevci	Gornji Bogičevci		45.259	17.236	538	HR
+la iglesuela del cid	La Iglesuela del Cid		40.483	-0.319	513	ES
+kirchbach	Kirchbach		46.642	13.185	509	AT
+buenos aires	Buenos Aires		8.631	-79.948	496	PA
+kirchberg am walde	Kirchberg am Walde		48.725	15.088	495	AT
+newcastle	Newcastle		17.200	-62.583	493	KN
+selva dei molini	Selva dei Molini		46.890	11.858	479	IT
+kasten bei boheimkirchen	Kasten bei Böheimkirchen		48.153	15.779	478	AT
+wansford	Wansford		52.579	-0.420	472	GB
+pont de molins	Pont de Molins		42.314	2.930	443	ES
+pisarovina	Pisarovina		45.586	15.859	436	HR
+orciano pisano	Orciano Pisano		43.494	10.512	416	IT
+molina aterno	Molina Aterno		42.149	13.735	401	IT
+pedrosillo de los aires	Pedrosillo de los Aires		40.715	-5.705	401	ES
+buenos aires	Buenos Aires		8.415	-81.480	400	PA
+kirchberg ob der donau	Kirchberg ob der Donau		48.444	13.938	399	AT
+newchurch	Newchurch		50.667	-1.208	380	GB
+catunele	Cătunele		44.864	22.907	375	RO
+calzada de los molinos	Calzada de los Molinos		42.327	-4.653	374	ES
+lillianes	Lillianes		45.629	7.841	370	IT
+cino	Cino		46.158	9.485	361	IT
+pettoranello del molise	Pettoranello del Molise		41.573	14.278	351	IT
+molinos	Molinos		40.821	-0.450	319	ES
+san juan del molinillo	San Juan del Molinillo		40.459	-4.817	315	ES
+kastelir	Kaštelir		45.303	13.685	305	HR
+tieschen	Tieschen		46.786	15.942	274	AT
+pometo	Pometo		44.928	9.273	270	IT
+kirchschlag	Kirchschlag		48.393	15.223	248	AT
+santa maria del molise	Santa Maria del Molise		41.553	14.368	245	IT
+molini di triora	Molini di Triora		43.989	7.775	232	IT
+molino pera	Molino-Pera		44.488	8.309	230	IT
+aras	Aras		42.562	-2.356	221	ES
+la pieve molino	La Pieve-Molino		43.737	11.620	207	IT
+angaur state	Angaur State		6.906	134.130	188	PW
+molinos de duero	Molinos de Duero		41.886	-2.787	186	ES
+molise	Molise		41.631	14.493	167	IT
+new castle	New Castle		37.500	-80.111	152	US
+molini	Molini		43.926	7.938	133	IT
+molino del pallone	Molino del Pallone		44.100	10.961	119	IT
+genga	Genga		43.430	12.935	108	IT
+castelletto molina	Castelletto Molina		44.751	8.433	100	IT
+hoz de jaca	Hoz de Jaca		42.690	-0.306	75	ES
+noasca	Noasca		45.453	7.315	75	IT
+molinillo	Molinillo		40.469	-5.945	67	ES
+molino vecchio scapitola baio	Molino Vecchio-Scapitola-Baio		44.556	9.068	61	IT
+leache	Leache		42.607	-1.407	48	ES
+kastri	Kastrí		34.835	24.086	37	GR
+pomer	Pomer		41.638	-1.841	35	ES
+pinilla de molina	Pinilla de Molina		40.680	-1.880	26	ES
+torrecuadrada de molina	Torrecuadrada de Molina		40.749	-1.807	25	ES
+ћићевац	Ćićevac	Ћићевац	43.719	21.441	4	RS

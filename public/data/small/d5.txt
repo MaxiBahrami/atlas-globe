@@ -1,0 +1,695 @@
+ATWN-SMALL	1	213
+puerto lumbreras	Puerto Lumbreras		37.563	-1.810	14981	ES
+biloli	Biloli		18.774	77.725	14923	IN
+latiano	Latiano		40.551	17.719	14662	IT
+bilozerske	Bilozerske		48.534	37.063	14634	UA
+warrington	Warrington		30.384	-87.275	14531	US
+immenstadt im allgau	Immenstadt im Allgäu		47.560	10.214	14431	DE
+hlaw kar	Hlaw Kar		17.000	96.070	14162	MM
+yau yat chuen	Yau Yat Chuen		22.331	114.174	14059	HK
+ak suu	Ak-Suu		42.499	78.527	14009	KG
+south venice	South Venice		27.053	-82.424	13949	US
+simcoe	Simcoe		42.833	-80.300	13922	CA
+ลานสก	Lan Sak	ลานสัก	15.453	99.576	13905	TH
+biedenkopf	Biedenkopf		50.911	8.530	13788	DE
+大元邨	Tai Yuen Estate	大元邨	22.456	114.170	13614	HK
+warrensville heights	Warrensville Heights		41.435	-81.536	13542	US
+twello	Twello		52.237	6.103	13500	NL
+oxted	Oxted		51.257	-0.006	13452	GB
+warrenville	Warrenville		41.818	-88.173	13317	US
+lone tree	Lone Tree		39.552	-104.886	13175	US
+melfi	Melfi		40.996	15.656	13079	IT
+melfi	Melfi		11.060	17.936	12924	TD
+三仓	Sancang	三仓	33.014	105.115	12833	CN
+malbaza	Malbaza		13.927	5.520	12711	NE
+dores do indaia	Dores do Indaiá		-19.463	-45.602	12630	BR
+lumberton	Lumberton		39.966	-74.805	12559	US
+la tijera	La Tijera		20.582	-103.441	12425	MX
+lumberton	Lumberton		30.266	-94.200	12421	US
+pinczow	Pińczów		50.521	20.526	11806	PL
+belsize park	Belsize Park		51.548	-0.172	11600	GB
+vale do anari	Vale do Anari		-9.857	-62.176	11377	BR
+bilog bilog	Bilog-Bilog		14.114	121.089	11342	PH
+koog aan de zaan	Koog aan de Zaan		52.460	4.805	11306	NL
+warren	Warren		41.730	-71.283	11280	US
+karnawad	Karnāwad		22.736	76.244	11266	IN
+isselburg	Isselburg		51.832	6.464	11239	DE
+pincourt	Pincourt		45.383	-73.983	11197	CA
+san bartolome tlaltelulco	San Bartolomé Tlaltelulco		19.227	-99.631	11141	MX
+la massimina casal lumbroso	La Massimina-Casal Lumbroso		41.873	12.357	11112	IT
+san bernardo	San Bernardo		-27.287	-60.713	11101	AR
+חצור הגלילית	H̱atsor HaGlilit	חצור הגלילית	32.982	35.545	11013	IL
+san bartolo cuautlalpan	San Bartolo Cuautlalpan		19.815	-99.010	10989	MX
+บานหนาสตน	Ban Na Saton	บ้านหน้าสตน	8.099	100.306	10795	TH
+sanba	Sanba		29.672	107.758	10791	CN
+kosum phisai	Kosum Phisai		16.249	103.067	10672	TH
+sucupira do norte	Sucupira do Norte		-6.477	-44.192	10634	BR
+sivrihisar	Sivrihisar		39.450	31.534	10535	TR
+πορτο ραφτη	Limín Mesoyaías	Πόρτο Ράφτη	37.891	24.003	10526	GR
+aksu	Aksu		40.090	38.035	10500	TR
+belsele	Belsele		51.146	4.089	10489	BE
+shibayama	Shibayama		40.612	141.335	10447	JP
+warr acres	Warr Acres		35.523	-97.619	10431	US
+phayakkhaphum phisai	Phayakkhaphum Phisai		15.516	103.194	10212	TH
+vrnjacka banja	Vrnjačka Banja		43.627	20.896	10207	RS
+san blas	San Blas		21.541	-105.288	10187	MX
+кормиловка	Kormilovka	Кормиловка	55.003	74.103	10166	RU
+ellon	Ellon		57.364	-2.073	10070	GB
+anar darah	Anār Darah		32.759	61.654	10023	AF
+dores de campos	Dores de Campos		-21.109	-44.023	10007	BR
+san buenaventura	San Buenaventura		19.267	-99.686	9991	MX
+warrenton	Warrenton		38.713	-77.795	9897	US
+de panne	De Panne		51.098	2.594	9799	BE
+boaz	Boaz		34.201	-86.166	9688	US
+bilozerka	Bilozerka		46.627	32.444	9565	UA
+chak one hundred twelve nine left	Chak One Hundred Twelve -Nine Left		30.536	73.139	9498	PK
+গরথ	Garautha	গারথা	25.572	79.298	9489	IN
+ગરથ	Garautha	ગરુથા	25.572	79.298	9489	IN
+la huacana	La Huacana		18.962	-101.808	9395	MX
+baonfla	Baonfla		6.833	-5.498	9363	CI
+warren	Warren		41.844	-79.145	9334	US
+bubaque	Bubaque		11.283	-15.833	9244	GW
+yauya	Yauya		-8.991	-77.291	9092	PE
+aksubayevo	Aksubayevo		54.847	50.796	9078	RU
+san bernardo del viento	San Bernardo del Viento		9.353	-75.952	8967	CO
+la malbaie	La Malbaie		47.654	-70.153	8959	CA
+buba	Buba		11.589	-14.996	8952	GW
+latisana	Latisana		45.769	13.006	8896	IT
+інсар	Insar	Інсар	53.867	44.369	8837	RU
+dorentrup	Dörentrup		52.041	9.003	8713	DE
+мішкино	Mishkino	Мішкино	55.338	63.915	8712	RU
+мішкіна	Mishkino	Мішкіна	55.338	63.915	8712	RU
+bilovods k	Bilovods'k		49.208	39.590	8626	UA
+aksu	Aksu		52.444	71.958	8543	KZ
+belsor	Belsor		26.382	91.352	8523	IN
+bilozirya	Bilozirya		49.301	31.894	8506	UA
+kaure shah zerin	Kaure Shah Zerin		30.842	73.108	8475	PK
+la huaca	La Huaca		-4.912	-80.960	8468	PE
+karnplay	Karnplay		7.270	-8.504	8431	LR
+บานหนองประด	Ban Nong Pradu	บ้านหนองประดู่	14.491	99.707	8375	TH
+taiji	Taiji		29.329	108.662	8242	CN
+архипо осиповка	Arkhipo-Osipovka	Архипо-Осиповка	44.372	38.530	8170	RU
+san basilio	San Basilio		15.033	120.584	8125	PH
+abingdon	Abingdon		36.710	-81.977	8119	US
+warrenton	Warrenton		38.811	-91.142	8106	US
+old forge	Old Forge		41.371	-75.735	8048	US
+gattinara	Gattinara		45.613	8.365	8001	IT
+פרדסיה	Pardesiya	פרדסיה	32.307	34.911	7973	IL
+פרדסייה	Pardesiya	פרדסייה	32.307	34.911	7973	IL
+youkounkoun	Youkounkoun		12.531	-13.122	7952	GN
+san bartolo	San Bartolo		19.833	-99.193	7951	MX
+la huerta	La Huerta		19.484	-104.642	7891	MX
+sewai	Sewāi		23.618	85.678	7874	IN
+lumbia	Lumbia		8.396	124.594	7863	PH
+issenye	Issenye		-2.000	34.333	7778	TZ
+echt	Echt		51.106	5.874	7760	NL
+мангуш	Manhush	Мангуш	47.056	37.312	7731	UA
+رویان	Rūyān	رویان	36.569	51.963	7731	IR
+bilokurakyne	Bilokurakyne		49.533	38.728	7712	UA
+mayqayyng	Mayqayyng		51.460	75.802	7695	KZ
+warrenpoint	Warrenpoint		54.101	-6.257	7670	GB
+kusmi	Kusmi		23.284	83.908	7448	IN
+la hulpe	La Hulpe		50.731	4.486	7415	BE
+joshua tree	Joshua Tree		34.135	-116.313	7414	US
+sucua	Sucúa		-2.457	-78.171	7413	EC
+bilovec	Bílovec		49.756	18.016	7349	CZ
+immenhausen	Immenhausen		51.428	9.480	7348	DE
+latifi	Laţīfī		27.690	54.387	7300	IR
+shibecha	Shibecha		43.278	144.563	7230	JP
+seward	Seward		40.907	-97.099	7167	US
+shibayama	Shibayama		35.683	140.433	7122	JP
+venice gardens	Venice Gardens		27.073	-82.408	7104	US
+кромы	Kromy	Кромы	52.688	35.767	7098	RU
+leuze	Leuze		50.600	3.600	7095	BE
+lumbangan	Lumbangan		14.052	120.667	7071	PH
+bab anar	Bāb Anār		28.975	53.217	7061	IR
+dirceu arcoverde	Dirceu Arcoverde		-9.343	-42.434	7054	BR
+gatton	Gatton		-27.559	152.276	7003	AU
+shibam	Shibām		15.927	48.627	7000	YE
+san bernardo del tuyu	San Bernardo del Tuyú		-36.697	-56.683	6966	AR
+san buenaventura	San Buenaventura		29.843	-107.461	6957	MX
+burton latimer	Burton Latimer		52.364	-0.679	6890	GB
+dores do rio preto	Dores do Rio Preto		-20.689	-41.845	6885	BR
+ghoh	Ghoh		32.330	75.675	6883	IN
+latina scalo	Latina Scalo		41.532	12.946	6883	IT
+goumere	Gouméré		7.896	-2.980	6778	CI
+san benito	San Benito		-31.783	-60.439	6771	AR
+kusma	Kusma		28.223	83.683	6758	NP
+aksuat	Aksuat		48.717	83.700	6696	KZ
+karnaukhivka	Karnaukhivka		48.475	34.736	6634	UA
+villa verucchio	Villa Verucchio		44.005	12.436	6576	IT
+kastel sucurac	Kaštel Sućurac		43.550	16.426	6544	HR
+zeriberi	Zéribéri		5.384	-5.444	6493	CI
+san bartolo tlaxihuicalco	San Bartolo Tlaxihuicalco		19.731	-99.160	6404	MX
+mulvane	Mulvane		37.474	-97.244	6314	US
+san bartolome atlatlahuca	San Bartolomé Atlatlahuca		19.069	-99.610	6293	MX
+san bartolome milpas altas	San Bartolomé Milpas Altas		14.607	-90.678	6261	GT
+tanokuchi	Tanokuchi		35.055	138.097	6206	JP
+rozkishne	Rozkishne		48.490	39.279	6205	UA
+velyka bilozerka	Velyka Bilozerka		47.276	34.685	6200	UA
+pigeon forge	Pigeon Forge		35.788	-83.554	6171	US
+تیون	Tafīhān	تیون	29.421	52.664	6170	IR
+biloela	Biloela		-24.396	150.515	6108	AU
+latimer	Latimer		30.535	-88.867	6079	US
+san blas	San Blas		26.082	-108.761	6075	MX
+ulety	Ulety		51.356	112.484	6075	RU
+小赤沙	Siu Chik Sha	小赤沙	22.301	114.275	6005	HK
+shibli umm al ghanam	Shibli–Umm al-Ghanam		32.691	35.401	5995	IL
+immenstaad am bodensee	Immenstaad am Bodensee		47.667	9.367	5946	DE
+immendingen	Immendingen		47.933	8.733	5945	DE
+dahme	Dahme		51.870	13.427	5924	DE
+saint priest en jarez	Saint-Priest-en-Jarez		45.474	4.377	5924	FR
+oedheim	Oedheim		49.240	9.253	5921	DE
+san bartolo de berrios	San Bartolo de Berrios		21.612	-101.068	5899	MX
+νεα αγχιαλος	Néa Anchiálos	Νέα Αγχίαλος	39.280	22.818	5881	GR
+هلر	Halor	هلر	26.967	56.083	5828	IR
+գուգարք	Gugark	Գուգարք	40.805	44.540	5809	AM
+warren	Warren		33.613	-92.065	5804	US
+melfort	Melfort		52.867	-104.618	5778	CA
+san bartolo	San Bartolo		-12.383	-76.783	5733	PE
+mala bilozerka	Mala Bilozerka		47.244	34.931	5717	UA
+san bernardino	San Bernardino		19.477	-98.897	5667	MX
+duivendrecht	Duivendrecht		52.329	4.940	5665	NL
+polski trambesh	Polski Trambesh		43.372	25.635	5663	BG
+sao domingos das dores	São Domingos das Dores		-19.527	-42.011	5626	BR
+gatteo sant angelo	Gatteo-Sant'Angelo		44.112	12.391	5603	IT
+บานหาดเลก	Ban Hat Lek	บ้านหาดเล็ก	11.656	102.907	5530	TH
+гдоу	Gdov	Гдоў	58.744	27.820	5521	RU
+san bernardino	San Bernardino		14.542	-91.458	5501	GT
+長野原	Naganohara	長野原	36.550	138.633	5495	JP
+мішково погорілове	Mishkovo-Pohorilove	Мішково-Погорілове	46.995	32.110	5484	UA
+sivrice	Sivrice		38.442	39.309	5481	TR
+pinckneyville	Pinckneyville		38.080	-89.382	5385	US
+jebilat	Jebilat		-0.694	35.071	5373	KE
+san benito xaltocan	San Benito Xaltocan		19.406	-98.167	5367	MX
+san benedetto po	San Benedetto Po		45.046	10.934	5312	IT
+warrenton	Warrenton		46.165	-123.924	5282	US
+bilohirya	Bilohirya		49.999	26.414	5244	UA
+san benigno canavese	San Benigno Canavese		45.226	7.784	5214	IT
+форт шевченко	Fort-Shevchenko	Форт-Шевченко	44.507	50.264	5213	KZ
+goumenissa	Gouménissa		40.946	22.450	5157	GR
+san bartolo oxtotitlan	San Bartolo Oxtotitlán		19.621	-99.615	5155	MX
+san bartolo	San Bartolo		19.655	-98.902	5099	MX
+гоща	Hoshcha	Гоща	50.602	26.681	5084	UA
+kalparapatti	Kalparapatti		11.585	78.027	5046	IN
+dores de guanhaes	Dores de Guanhães		-19.058	-42.929	5029	BR
+san bartolome coatepec	San Bartolomé Coatepec		19.398	-99.311	5021	MX
+neustift im stubaital	Neustift im Stubaital		47.117	11.317	5012	AT
+cradley heath	Cradley Heath		52.472	-2.082	5001	GB
+bhamdoun el mhatta	Bhamdoûn el Mhatta		33.809	35.660	5000	LB
+san bartolo cuitareo	San Bartolo Cuitareo		19.651	-100.601	4989	MX
+dores do turvo	Dores do Turvo		-20.976	-43.189	4987	BR
+sucupira do riachao	Sucupira do Riachão		-6.411	-43.546	4985	BR
+green tree	Green Tree		40.412	-80.046	4968	US
+boothwyn	Boothwyn		39.830	-75.442	4933	US
+boot	Boot		14.046	121.077	4884	PH
+jaren	Jaren		60.393	10.562	4848	NO
+abingdon	Abingdon		39.462	-76.279	4826	US
+shibli	Shibli		32.694	35.392	4800	IL
+echternach	Echternach		49.812	6.418	4787	LU
+aksu ayuly	Aksu-Ayuly		48.768	73.673	4721	KZ
+lodosa	Lodosa		42.423	-2.077	4721	ES
+polson	Polson		47.694	-114.163	4707	US
+осипенко	Osypenko	Осипенко	46.913	36.822	4667	UA
+renmark	Renmark		-34.177	140.747	4665	AU
+san bernardino	San Bernardino		-25.311	-57.296	4651	PY
+吉仓	Jicang	吉仓	34.717	102.825	4650	CN
+aksuat	Aksuat		47.761	82.809	4549	KZ
+biederitz	Biederitz		52.150	11.717	4545	DE
+somme leuze	Somme-Leuze		50.337	5.367	4532	BE
+al jib	Al Jīb		31.852	35.185	4505	PS
+la tigra	La Tigra		-27.111	-60.588	4505	AR
+rietz neuendorf	Rietz Neuendorf		52.228	14.175	4473	DE
+san bartolomeo in galdo	San Bartolomeo in Galdo		41.416	15.017	4465	IT
+налобиха	Nalobikha	Налобиха	53.201	84.600	4451	RU
+gazzada schianno	Gazzada Schianno		45.780	8.833	4431	IT
+jitotol	Jitotol		17.067	-92.860	4427	MX
+kalpeni	Kalpeni		10.083	73.643	4419	IN
+isakly	Isakly		54.131	51.537	4417	RU
+al jizah	Al Jīzah		31.699	35.955	4397	JO
+рідківці	Ridkivtsi	Рідківці	48.339	26.073	4376	UA
+rietkuil	Rietkuil		-25.934	29.812	4355	ZA
+san bartolome xicomulco	San Bartolome Xicomulco		19.206	-99.068	4340	MX
+san bernabe temoxtitla	San Bernabé Temoxtitla		18.997	-98.331	4338	MX
+гаины	Gayny	Гаины	60.304	54.324	4331	RU
+гаина	Gayny	Гайна	60.304	54.324	4331	RU
+гаини	Gayny	Гайни	60.304	54.324	4331	RU
+гаинә	Gayny	Гайнә	60.304	54.324	4331	RU
+skaidiskes	Skaidiškės		54.614	25.396	4203	LT
+伊江村	Ie	伊江村	26.710	127.809	4192	JP
+दतर	Daitari	दैतारी	21.100	85.750	4146	IN
+ଦତର	Daitari	ଦୈତାରୀ	21.100	85.750	4146	IN
+jægerspris	Jægerspris		55.852	11.986	4131	DK
+peotone	Peotone		41.332	-87.785	4120	US
+tagdanua	Tagdanua		7.204	125.884	4116	PH
+epila	Épila		41.600	-1.280	4114	ES
+lumbres	Lumbres		50.707	2.121	4097	FR
+san buenaventura tecaltzingo	San Buenaventura Tecaltzingo		19.248	-98.461	4055	MX
+شهید بیرانوند	Sarāb Ḩammām	شهید بیرانوند	33.115	47.693	4054	IR
+tanosso	Tanosso		6.672	-4.267	4039	CI
+san bartolo coyotepec	San Bartolo Coyotepec		16.958	-96.709	3981	MX
+saint paul en jarez	Saint-Paul-en-Jarez		45.485	4.571	3978	FR
+san brancato	San Brancato		40.258	16.257	3978	IT
+san bovio san felice	San Bovio-San Felice		45.463	9.313	3963	IT
+san buenaventura	San Buenaventura		19.822	-99.325	3949	MX
+warren	Warren		44.120	-69.240	3945	US
+bullet tree falls	Bullet Tree Falls		17.168	-89.111	3932	BZ
+birch tree hill	Birch Tree Hill		19.385	-81.400	3920	KY
+pinchbeck	Pinchbeck		52.813	-0.163	3918	GB
+san benedetto dei marsi	San Benedetto dei Marsi		42.008	13.624	3896	IT
+velke bilovice	Velké Bílovice		48.849	16.892	3862	CZ
+pincher creek	Pincher Creek		49.483	-113.952	3855	CA
+витим	Vitim	Витим	59.443	112.570	3843	RU
+aksu	Aksu		37.799	31.071	3842	TR
+toutoubre	Toutoubré		6.084	-6.079	3833	CI
+gazzaniga	Gazzaniga		45.793	9.830	3788	IT
+san bartolome aguas calientes	San Bartolomé Aguas Calientes		20.496	-100.548	3781	MX
+chybie	Chybie		49.902	18.828	3775	PL
+forges les eaux	Forges-les-Eaux		49.614	1.544	3775	FR
+san bartolome cuahuixmatlac	San Bartolomé Cuahuixmatlac		19.293	-98.148	3774	MX
+رویان	Rūyān	رویان	36.350	55.002	3770	IR
+黄鹤	Huanghe	黄鹤	29.840	108.365	3740	CN
+clifton forge	Clifton Forge		37.816	-79.824	3739	US
+gattieres	Gattières		43.760	7.176	3732	FR
+bilovice nad svitavou	Bílovice nad Svitavou		49.247	16.672	3725	CZ
+bilolutsk	Bilolutsk		49.695	39.024	3695	UA
+forges les bains	Forges-les-Bains		48.629	2.103	3694	FR
+lumbayao	Lumbayao		8.017	125.167	3693	PH
+heda	Heda		34.963	138.785	3681	JP
+kagumo	Kagumo		-0.473	37.237	3673	KE
+al jiftlik	Al Jiftlik		32.141	35.487	3666	PS
+србиново	Srbinovo	Србиново	41.706	20.959	3629	MK
+козэльщына	Kozelshchyna	Козэльщына	49.217	33.849	3628	UA
+gattaran	Gattaran		18.062	121.644	3613	PH
+baon	Baon		6.796	126.088	3601	PH
+montemaggiore belsito	Montemaggiore Belsito		37.848	13.762	3556	IT
+مود	Mūd	مود	32.708	59.523	3477	IR
+issenheim	Issenheim		47.904	7.252	3443	FR
+東神奈川	Higashikanagawa	東神奈川	35.479	139.637	3434	JP
+lowville	Lowville		43.787	-75.492	3416	US
+anarestan	Anārestān		28.031	52.062	3400	IR
+briis sous forges	Briis-sous-Forges		48.624	2.121	3391	FR
+san baltazar guelavila	San Baltazar Guelavila		16.797	-96.303	3385	MX
+new buildings	New Buildings		54.960	-7.356	3381	GB
+san bartolo	San Bartolo		18.092	-96.108	3372	MX
+karnes city	Karnes City		28.885	-97.901	3371	US
+san biagio platani	San Biagio Platani		37.509	13.528	3370	IT
+san bartolo el viejo	San Bartolo el Viejo		19.299	-99.824	3312	MX
+the latitude	The Latitude		22.333	114.197	3264	HK
+pinch	Pinch		38.409	-81.482	3262	US
+novi bilokorovychi	Novi Bilokorovychi		51.115	28.055	3251	UA
+lahuachaca	Lahuachaca		-17.377	-67.675	3235	BO
+rietavas	Rietavas		55.727	21.923	3234	LT
+warrior	Warrior		33.814	-86.809	3199	US
+bilorichenskyi	Bilorichenskyi		48.447	39.102	3194	UA
+treeton	Treeton		53.386	-1.352	3189	GB
+tea tree gully	Tea Tree Gully		-34.817	138.733	3188	AU
+bol shoe isakovo	Bol'shoe Isakovo		54.718	20.603	3187	RU
+abingdon	Abingdon		40.804	-90.402	3182	US
+biedermannsdorf	Biedermannsdorf		48.084	16.345	3166	AT
+san bartolomeo	San Bartolomeo		41.483	13.857	3153	IT
+rozkishna	Rozkishna		49.369	30.194	3140	UA
+bagh anar e milas	Bāgh Anār-e Mīlās		31.482	50.765	3132	IR
+warrensburg	Warrensburg		43.497	-73.776	3103	US
+boothbay	Boothbay		43.876	-69.634	3077	US
+hanerau hademarschen	Hanerau-Hademarschen		54.124	9.421	3074	DE
+rietschen	Rietschen		51.400	14.783	3072	DE
+bilousivka	Bilousivka		48.536	27.339	3057	UA
+rietvlei	Rietvlei		-30.511	29.826	3006	ZA
+polson park	Polson Park		44.232	-76.530	3005	CA
+san bernardo	San Bernardo		1.515	-77.047	2988	CO
+san bartolome de la torre	San Bartolomé de la Torre		37.445	-7.106	2981	ES
+metropole building	Metropole Building		22.291	114.199	2980	HK
+gattico	Gattico		45.707	8.520	2975	IT
+feldkirchen in karnten	Feldkirchen in Kärnten		46.724	14.096	2953	AT
+fig tree	Fig Tree		17.126	-62.603	2922	KN
+long melford	Long Melford		52.075	0.716	2898	GB
+stubline	Stubline		44.575	20.135	2898	RS
+ilpoinen	Ilpoinen		60.423	22.285	2889	FI
+san basilio	San Basilio		-33.498	-64.315	2882	AR
+veniano	Veniano		45.716	8.985	2876	IT
+san bartolome ayautla	San Bartolomé Ayautla		18.032	-96.671	2858	MX
+strellc i ulet	Strellc i Ulët		42.581	20.316	2850	XK
+builth wells	Builth Wells		52.149	-3.405	2829	GB
+chatenois les forges	Châtenois-les-Forges		47.559	6.849	2798	FR
+taiji	Taiji		33.583	135.950	2791	JP
+seward	Seward		60.104	-149.444	2790	US
+tanolong	Tanolong		15.804	120.414	2779	PH
+خوی	Khowy	خوی	32.343	50.665	2772	IR
+sewaren	Sewaren		40.552	-74.259	2756	US
+sanbornton	Sanbornton		43.489	-71.582	2749	US
+markstay warren	Markstay-Warren		46.467	-80.483	2708	CA
+rietheim weilheim	Rietheim-Weilheim		48.017	8.767	2649	DE
+tano	Tano		33.417	134.017	2644	JP
+san bartolomeo al mare	San Bartolomeo al Mare		43.923	8.105	2622	IT
+malbug	Malbug		9.733	123.340	2614	PH
+zerifla	Zérifla		7.679	-5.990	2614	CI
+πορτοχελι	Pórto Chéli	Πορτοχέλι	37.328	23.144	2603	GR
+πορτοχελιον	Pórto Chéli	Πορτοχέλιον	37.328	23.144	2603	GR
+πορτο χελι	Pórto Chéli	Πόρτο Χέλι	37.328	23.144	2603	GR
+πορτο χελιον	Pórto Chéli	Πόρτο Χέλιον	37.328	23.144	2603	GR
+lativka	Lativka		46.566	30.715	2600	UA
+san biagio di callalta	San Biagio di Callalta		45.684	12.377	2584	IT
+rietz	Rietz		47.286	11.031	2568	AT
+san bartolo tutotepec	San Bartolo Tutotepec		20.398	-98.201	2568	MX
+maloye isakovo	Maloye Isakovo		54.733	20.584	2563	RU
+lumbayan	Lumbayan		6.947	122.141	2557	PH
+san benito	San Benito		14.852	120.427	2549	PH
+pincehely	Pincehely		46.681	18.439	2548	HU
+bilokorovychi	Bilokorovychi		51.107	28.016	2520	UA
+riethoven	Riethoven		51.354	5.388	2515	NL
+shiba	Shība		32.467	131.158	2503	JP
+staryi bilous	Staryi Bilous		51.492	31.212	2502	UA
+marked tree	Marked Tree		35.533	-90.421	2501	US
+имени полины осипенко	Imeni Poliny Osipenko	Имени Полины Осипенко	52.424	136.487	2479	RU
+им полины осипенко	Imeni Poliny Osipenko	им.Полины Осипенко	52.424	136.487	2479	RU
+san bernardo tlalmimilolpan	San Bernardo Tlalmimilolpan		19.561	-98.792	2472	MX
+leuze	Leuze		50.546	4.906	2454	BE
+lumbac	Lumbac		7.734	124.253	2448	PH
+malbang	Malbang		5.856	125.045	2448	PH
+pinckney	Pinckney		42.457	-83.948	2436	US
+deifontes	Deifontes		37.326	-3.596	2424	ES
+san baltazar chichicapam	San Baltazar Chichicápam		16.762	-96.490	2412	MX
+san bartolome quialana	San Bartolomé Quialana		16.902	-96.501	2390	MX
+san bartolome	San Bartolomé		19.006	-99.677	2378	MX
+warracknabeal	Warracknabeal		-36.253	142.393	2372	AU
+san bernardo	San Bernardo		17.405	121.752	2366	PH
+san bartolo	San Bartolo		19.247	-100.057	2360	MX
+san bartolo del llano san isidro	San Bartolo del Llano (San Isidro)		19.305	-99.828	2348	MX
+la tigrilla	La Tigrilla		15.987	-92.852	2346	MX
+apipilulco	Apipilulco		18.193	-99.671	2344	MX
+cotton tree	Cotton Tree		17.274	-88.714	2338	BZ
+bilolissya	Bilolissya		45.892	29.699	2335	UA
+san benito	San Benito		9.958	126.007	2334	PH
+sewanee	Sewanee		35.203	-85.921	2311	US
+west warrenton	West Warrenton		33.412	-82.675	2300	US
+toutouko	Toutouko		5.676	-5.930	2298	CI
+toutouman	Toutouman		7.792	-6.614	2298	CI
+malbug	Malbug		12.056	123.646	2292	PH
+پاتاوه فاطمی زاده	Pātāveh	پاتاوه فاطمی زاده	30.955	51.269	2284	IR
+međugorje	Međugorje		43.196	17.676	2265	BA
+lumberton	Lumberton		31.001	-89.452	2223	US
+stubbekøbing	Stubbekøbing		54.889	12.041	2204	DK
+chak eighty three twelve l	Chak Eighty Three Twelve L		30.281	72.502	2197	PK
+saignelegier	Saignelégier		47.256	6.996	2194	CH
+aissirimou	Aissirimou		-8.726	125.571	2192	TL
+beaumes de venise	Beaumes-de-Venise		44.122	5.031	2182	FR
+san baltazar loxicha	San Baltazar Loxicha		16.074	-96.790	2175	MX
+русиново	Rusinovo	Русиново	41.687	22.808	2173	MK
+gnalegribouo	Gnalégribouo		5.940	-5.939	2163	CI
+тюнгюлю	Tyungyulyu	Тюнгюлю	62.191	130.713	2163	RU
+sewall s point	Sewall's Point		27.199	-80.202	2149	US
+gattikon	Gattikon		47.284	8.548	2142	CH
+lumbog	Lumbog		7.558	123.201	2128	PH
+donja stubica	Donja Stubica		45.983	15.967	2121	HR
+les forges	Les Forges		48.177	6.388	2113	FR
+vigrestad	Vigrestad		58.571	5.682	2090	NO
+san buenaventura atempan	San Buenaventura Atempan		19.327	-98.222	2068	MX
+san bassano	San Bassano		45.244	9.810	2065	IT
+lumby	Lumby		50.250	-118.969	2063	CA
+polsingen	Polsingen		48.921	10.711	2042	DE
+san bartolomeo in bosco	San Bartolomeo In Bosco		44.731	11.636	2038	IT
+anarcs	Anarcs		48.176	22.112	2021	HU
+lumbrales	Lumbrales		40.935	-6.719	2018	ES
+hoyt lakes	Hoyt Lakes		47.520	-92.139	2004	US
+купиново	Kupinovo	Купиново	44.707	20.050	2002	RS
+ayyubiyah	Ayyūbīyah		35.033	36.736	1980	SY
+colonia latinoamericana	Colonia Latinoamericana		21.030	-101.706	1972	MX
+youkou	Youkou		5.274	-7.312	1971	CI
+сушица	Sušica	Сушица	41.440	22.837	1941	MK
+isse	Issé		47.623	-1.451	1937	FR
+north warren	North Warren		41.874	-79.152	1934	US
+łapczyca	Łapczyca		49.960	20.384	1918	PL
+venice	Venice		38.672	-90.170	1915	US
+piuro	Piuro		46.330	9.421	1913	IT
+gatteo a mare	Gatteo a Mare		44.171	12.435	1912	IT
+saint geours de maremne	Saint-Geours-de-Maremne		43.687	-1.230	1910	FR
+san bautista	San Bautista		-34.440	-55.959	1905	UY
+anarak	Anārak		33.311	53.699	1903	IR
+immenreuth	Immenreuth		49.900	11.867	1901	DE
+san bartolome hueyapan	San Bartolomé Hueyapan		19.025	-97.931	1869	MX
+san biagio	San Biagio		45.375	11.737	1865	IT
+immelborn	Immelborn		50.792	10.278	1860	DE
+san andres zautla	San Andrés Zautla		17.187	-96.864	1852	MX
+πορταρια	Portariá	Πορταριά	39.389	22.999	1849	GR
+bilohorodka	Bilohorodka		50.004	26.642	1816	UA
+warrenton	Warrenton		33.407	-82.662	1812	US
+san bartolome tenango	San Bartolomé Tenango		19.253	-98.292	1807	MX
+warroad	Warroad		48.905	-95.314	1799	US
+saint pierre des nids	Saint-Pierre-des-Nids		48.399	-0.100	1798	FR
+mont dore	Mont-Dore		45.576	2.809	1787	FR
+warren	Warren		45.819	-122.849	1787	US
+el lobo	El Lobo		20.729	-100.204	1781	MX
+volmerange les mines	Volmerange-les-Mines		49.443	6.081	1776	FR
+stubicke toplice	Stubičke Toplice		45.976	15.932	1775	HR
+santiago oxtempan	Santiago Oxtempan		19.788	-100.117	1772	MX
+san biagio	San Biagio		45.099	10.847	1762	IT
+bilozirka	Bilozirka		47.088	32.451	1757	UA
+san bartolo morelos	San Bartolo Morelos		19.786	-99.668	1737	MX
+perrecy les forges	Perrecy-les-Forges		46.615	4.214	1734	FR
+zee pin wea	Zee Pin Wea		17.084	96.220	1719	MM
+ստորին ագ պաշ	Arevshat	Ստորին Ագ-Պաշ	40.040	44.542	1717	AM
+ստորին աղ բաշ	Arevshat	Ստորին Աղ-Բաշ	40.040	44.542	1717	AM
+san bernardo mixtepec	San Bernardo Mixtepec		16.825	-96.899	1707	MX
+lumbin	Lumbin		45.310	5.915	1705	FR
+jitoucun	Jitoucun		26.477	119.605	1700	CN
+san bernabe de las canteras	San Bernabé de las Canteras		19.766	-101.163	1688	MX
+ісерлія	Vilne	Ісерлія	45.983	29.049	1685	UA
+la tinaja	La Tinaja		18.760	-96.463	1681	MX
+kagupadu	Kāgupādu		16.802	81.446	1663	IN
+wauwil	Wauwil		47.185	8.021	1657	CH
+san biagio	San Biagio		43.516	13.496	1651	IT
+bilousivka	Bilousivka		49.941	32.377	1650	UA
+sanborn	Sanborn		43.137	-78.885	1645	US
+gazzolo volpino	Gazzolo-Volpino		45.375	11.313	1636	IT
+bilovice	Bílovice		49.100	17.550	1634	CZ
+san bartolome	San Bartolomé		18.918	-97.619	1632	MX
+dirce reis	Dirce Reis		-20.466	-50.606	1620	BR
+san bartolome jocotenango	San Bartolomé Jocotenango		15.192	-91.078	1620	GT
+telfes im stubai	Telfes im Stubai		47.167	11.367	1619	AT
+диківка	Dykivka	Диківка	48.779	32.846	1615	UA
+hadersdorf am kamp	Hadersdorf am Kamp		48.458	15.721	1615	AT
+sivry	Sivry		50.166	4.184	1606	BE
+n gatta	N'Gatta		7.884	-5.148	1604	CI
+sucupira	Sucupira		-11.993	-48.971	1599	BR
+nemtisor	Nemțișor		47.240	26.272	1595	RO
+el tzay	El Tzay		16.864	-92.312	1594	MX
+duzova	Düzova		37.354	42.088	1573	TR
+warren	Warren		48.197	-96.773	1563	US
+n gatta yebouekro	N'Gatta-Yébouékro		7.172	-4.577	1556	CI
+jarebice	Jarebice		44.540	19.424	1549	RS
+gattendorf	Gattendorf		48.017	16.983	1548	AT
+venise en quebec	Venise-en-Québec		45.083	-73.132	1547	CA
+gidle	Gidle		50.962	19.472	1540	PL
+lodose	Lödöse		58.030	12.159	1540	SE
+jaresqan	Jaresqān		29.511	52.546	1539	IR
+warren park	Warren Park		39.782	-86.050	1539	US
+ստորին ագճա գալէ	Nerkin Bazmaberd	Ստորին Ագճա Գալէ	40.339	44.014	1537	AM
+ստորին ագճագալէ	Nerkin Bazmaberd	Ստորին Ագճագալէ	40.339	44.014	1537	AM
+србица	Srbica	Србица	41.587	21.030	1533	MK
+san bartolito tlaltelolco	San Bartolito Tlaltelolco		19.191	-99.562	1514	MX
+faido	Faido		46.477	8.801	1512	CH
+latingan	Latīngān		36.630	51.545	1508	IR
+karnala	Karnāla		18.855	73.090	1506	IN
+stubenberg	Stubenberg		48.317	13.083	1503	DE
+кормежка	Kormëzhka	Кормежка	51.901	48.016	1500	RU
+lumbardhi	Lumbardhi		42.547	20.347	1500	XK
+biloiarivka	Biloiarivka		47.796	38.602	1497	UA
+san bartolomeo	San Bartolomeo		41.814	12.917	1488	IT
+زنیوند	Zenīvand	زنیوند	36.795	53.321	1484	IR
+san bartolo ozocalpan	San Bartolo Ozocalpan		20.223	-99.489	1476	MX
+venizel	Venizel		49.366	3.393	1470	FR
+sivrice	Sivrice		37.277	41.336	1467	TR
+wendisch rietz	Wendisch Rietz		52.216	14.008	1466	DE
+sucullu	Sucullu		38.350	31.155	1462	TR
+doresopolis	Doresópolis		-20.287	-45.903	1461	BR
+kamienica polska	Kamienica Polska		50.671	19.123	1456	PL
+latille	Latillé		46.619	0.075	1452	FR
+san buenaventura	San Buenaventura		15.024	-87.994	1452	HN
+bubano	Bubano		44.413	11.782	1450	IT
+san buenaventura	San Buenaventura		18.902	-97.926	1443	MX
+zerind	Zerind		46.617	21.517	1442	RO
+san bernardo	San Bernardo		20.968	-101.871	1441	MX
+el lolo	El Lolo		14.134	-87.254	1438	HN
+sar howzak	Sar Ḩowẕak		35.264	58.377	1438	IR
+saint forgeux	Saint-Forgeux		45.859	4.475	1436	FR
+lumbier	Lumbier		42.653	-1.307	1435	ES
+la humedad	La Humedad		16.582	-97.667	1434	MX
+polska cerekiew	Polska Cerekiew		50.228	18.127	1429	PL
+anar marz	Anār Marz		36.706	52.852	1428	IR
+san bartolo lanzados	San Bartolo Lanzados		19.866	-99.894	1424	MX
+rietbron	Rietbron		-32.902	23.151	1418	ZA
+san biagio	San Biagio		44.587	11.869	1418	IT
+bazum	Bazum		40.868	44.440	1417	AM
+lone tree	Lone Tree		41.488	-91.426	1415	US
+osteria del gatto	Osteria del Gatto		43.285	12.745	1415	IT
+malborn	Malborn		49.717	6.983	1408	DE
+san bartolome loxicha	San Bartolomé Loxicha		15.970	-96.709	1408	MX
+warren	Warren		42.213	-72.191	1405	US
+ابو ربس	Abū Dabos	ابو ربس	31.249	48.628	1404	IR
+stubno	Stubno		49.898	22.956	1400	PL
+novyi bilous	Novyi Bilous		51.536	31.189	1394	UA
+saint christo en jarez	Saint-Christo-en-Jarez		45.545	4.488	1394	FR
+جوب شهر	Shīrāvand	جوب شَهر	33.760	47.089	1391	IR
+sanborn	Sanborn		43.182	-95.656	1385	US
+zeri	Zeri		44.354	9.763	1382	IT
+hadersworth	Haderswörth		47.737	16.223	1381	AT
+san bernardo	San Bernardo		20.474	-101.097	1377	MX
+warren	Warren		42.496	-89.990	1376	US
+yauyupe	Yauyupe		13.743	-87.060	1363	HN
+кормове	Kormovoye	Кормове	45.500	33.612	1360	UA
+кормовое	Kormovoye	Кормовое	45.500	33.612	1360	UA
+oulad aissa	Oulad Aïssa		29.418	-0.088	1350	DZ
+دوزه	Dūzeh	دوزه	28.701	52.961	1348	IR
+warren	Warren		-31.702	147.834	1348	AU
+mojzesovo	Mojzesovo		48.133	18.233	1346	SK
+บานหนแหลม	Ban Hin Laem	บ้านหินแหลม	14.639	98.682	1341	TH
+pols	Pöls		47.217	14.583	1332	AT
+دهشير	Dehshīr	دهشير	31.456	53.751	1320	IR
+la selle la forge	La Selle-la-Forge		48.733	-0.541	1320	FR
+boaz	Boaz		39.361	-81.502	1297	US
+san bernardino de milpillas chico	San Bernardino de Milpillas Chico		23.383	-105.151	1296	MX
+ehanian tanoe	Ehanian-Tanoé		5.242	-2.766	1292	CI
+san bartolo	San Bartolo		15.084	-91.456	1290	GT
+ρογιτικα	Royítika	Ρογίτικα	38.183	21.684	1288	GR
+el eden	El Edén		16.292	-91.638	1283	MX
+san bernardino lagunas	San Bernardino Lagunas		18.604	-97.266	1282	MX
+san basilio	San Basilio		39.538	9.198	1281	IT
+lisewo malborskie	Lisewo Malborskie		54.097	18.829	1280	PL
+bilousivka	Bilousivka		47.422	31.533	1274	UA
+pinconning	Pinconning		43.854	-83.965	1271	US
+el loreto occidental	El Loreto Occidental		20.343	-102.470	1266	MX
+lumber city	Lumber City		31.929	-82.680	1254	US
+la huerta	La Huerta		32.443	-104.221	1246	US
+la huanica	La Huánica		19.457	-99.503	1242	MX
+renmark west	Renmark West		-34.165	140.710	1237	AU
+warrenville	Warrenville		33.551	-81.804	1233	US
+san bernardo pena blanca	San Bernardo Peña Blanca		20.462	-101.483	1232	MX
+warragamba	Warragamba		-33.892	150.605	1223	AU
+warren	Warren		40.683	-85.427	1223	US
+gattendorf	Gattendorf		50.322	11.998	1217	DE
+lumbarda	Lumbarda		42.923	17.167	1209	HR
+zgornja polskava	Zgornja Polskava		46.426	15.612	1208	SI
+πορταρια	Portariá	Πορταριά	40.284	23.295	1202	GR
+peotillos	Peotillos		22.494	-100.611	1198	MX
+บานหวยมาลย	Ban Huai Malai	บ้านห้วยมาลัย	15.153	98.352	1192	TH
+gazzo	Gazzo		45.582	11.707	1191	IT
+ello	Ello		45.786	9.365	1187	IT
+i c bratianu	I. C. Brătianu		45.406	28.054	1187	RO
+la tour en jarez	La Tour-en-Jarez		45.483	4.391	1187	FR
+le fœil	Le Fœil		48.428	-2.915	1186	FR
+n gattakro	N'Gattakro		6.947	-5.723	1177	CI
+san benito	San Benito		19.707	-102.321	1175	MX
+pontenx les forges	Pontenx-les-Forges		44.241	-1.121	1174	FR
+شون	Samal-e Jonūbī	شوِن	29.101	51.227	1172	IR
+leuzigen	Leuzigen		47.175	7.458	1167	CH
+warrensburg	Warrensburg		39.933	-89.062	1163	US
+نقره ده	Noqreh Deh	نقره ده	37.371	49.935	1162	IR
+san bernardino verbano	San Bernardino Verbano		45.956	8.519	1152	IT
+la tiza	La Tiza		7.753	-80.288	1150	PA
+faid	Faid		50.145	7.120	1143	DE
+bilohorivka	Bilohorivka		48.926	38.247	1142	UA
+forges	Forges		50.026	4.328	1141	BE
+סתריה	Sitriyya	סִתְרִיָה	31.891	34.843	1125	IL
+סתרייה	Sitriyya	סתרייה	31.891	34.843	1125	IL
+jawornik polski	Jawornik Polski		49.891	22.289	1122	PL
+piedras de lumbre	Piedras de Lumbre		20.251	-100.600	1121	MX
+dahme	Dahme		54.222	11.085	1117	DE
+san bartolomeo	San Bartolomeo		44.674	10.539	1116	IT
+de parral	De Parral		20.456	-101.008	1114	MX
+jitonhueca	Jitonhueca		27.062	-109.605	1112	MX
+riethnordhausen	Riethnordhausen		51.083	11.000	1111	DE
+schonberg im stubaital	Schönberg im Stubaital		47.183	11.417	1108	AT
+san baltazar atlimeyaya	San Baltazar Atlimeyaya		18.987	-98.481	1104	MX
+шегини	Shehyni	Шегини	49.801	22.975	1100	UA
+шегині	Shehyni	Шегині	49.801	22.975	1100	UA
+regba	Regba		32.977	35.099	1096	IL
+زعفران تیونس	Zaafrane	زعفران، تیونس	33.443	8.921	1094	TN
+rhodt unter rietburg	Rhodt unter Rietburg		49.270	8.108	1088	DE
+boothbay harbor	Boothbay Harbor		43.852	-69.628	1086	US
+san benito encinal	San Benito Encinal		17.987	-95.911	1082	MX
+knonau	Knonau		47.224	8.462	1077	CH
+jabłonica polska	Jabłonica Polska		49.698	21.900	1076	PL
+san bartolo del progreso	San Bartolo del Progreso		19.107	-99.409	1076	MX
+san blas	San Blas		22.298	-101.955	1068	MX
+san bernardo	San Bernardo		27.399	-108.844	1067	MX
+toutainville	Toutainville		49.365	0.465	1064	FR
+tanou	Tanou		7.688	-4.926	1062	CI
+la tinaja	La Tinaja		20.490	-101.216	1059	MX
+sanbornville	Sanbornville		43.554	-71.031	1056	US
+depa	Dépa		6.446	-6.549	1051	CI
+rozkvit	Rozkvit		47.123	30.616	1050	UA
+de koog	De Koog		53.097	4.761	1040	NL
+toutlemonde	Toutlemonde		47.056	-0.768	1038	FR
+ellos	Ellös		58.183	11.467	1036	SE
+doren	Doren		47.493	9.880	1035	AT
+lodo grande	Lodo Grande		17.610	-99.212	1035	MX
+half tree hollow	Half Tree Hollow		-15.937	-5.720	1034	SH
+невицкое	Nevytske	Невицкое	48.675	22.388	1032	UA
+невицьке	Nevytske	Невицьке	48.675	22.388	1032	UA
+витилевка	Vytylivka	Витилевка	48.405	25.805	1032	UA
+витилівка	Vytylivka	Витилівка	48.405	25.805	1032	UA
+بوبوک اباد	Būbūkābād	بوبوک آباد	35.060	48.842	1027	IR
+veruno	Veruno		45.689	8.529	1025	IT
+bilovod	Bilovod		50.670	33.465	1011	UA
+echtenerbrug	Echtenerbrug		52.871	5.821	1010	NL
+saignon	Saignon		43.863	5.428	1009	FR
+tano sakassou	Tano Sakassou		7.466	-5.091	1004	CI
+san basile	San Basile		39.810	16.163	999	IT
+gazzuolo	Gazzuolo		45.062	10.572	997	IT
+karniewo	Karniewo		52.837	20.989	968	PL
+senftenberg	Senftenberg		48.452	15.545	965	AT
+nagłowice	Nagłowice		50.678	20.107	950	PL
+verucchio	Verucchio		43.982	12.423	944	IT
+san bartolomeo val cavargna	San Bartolomeo Val Cavargna		46.083	9.149	943	IT
+san biagio della cima	San Biagio della Cima		43.818	7.651	913	IT
+villa latina	Villa Latina		41.615	13.836	909	IT
+fai della paganella	Fai della Paganella		46.178	11.069	884	IT
+warrenton	Warrenton		36.398	-78.155	866	US
+gesico	Gesico		39.616	9.107	861	IT
+pincara	Pincara		45.001	11.621	858	IT
+cuddington	Cuddington		53.245	-2.619	843	GB
+yauyucan	Yauyucán		-6.677	-78.819	802	PE
+san buono	San Buono		41.981	14.568	783	IT
+forgaria nel friuli	Forgaria nel Friuli		46.220	12.975	776	IT
+karnice	Karnice		54.030	15.055	771	PL
+gornja stubica	Gornja Stubica		45.975	16.019	747	HR
+baone	Baone		45.242	11.685	728	IT
+san bellino	San Bellino		45.029	11.592	722	IT
+san bernardo	San Bernardo		26.000	-105.524	700	MX
+bilotserkivka	Bilotserkivka		49.675	33.787	699	UA
+stubenberg	Stubenberg		47.245	15.800	695	AT
+san benedetto ullano	San Benedetto Ullano		39.427	16.124	684	IT
+pinchote	Pinchote		6.532	-73.173	674	CO
+gazzo	Gazzo		45.180	10.897	666	IT
+san benedetto val di sambro	San Benedetto Val di Sambro		44.214	11.236	655	IT
+suhayl shibam	Suḩayl Shibām		15.914	48.639	645	YE
+kalpaki	Kalpáki		39.888	20.624	625	GR
+san bartolo yautepec	San Bartolo Yautepec		16.430	-95.974	614	MX
+zautla	Zautla		19.715	-97.671	614	MX
+san benito	San Benito		-7.425	-78.927	546	PE
+venialbo	Venialbo		41.390	-5.536	496	ES
+san bartolome de las abiertas	San Bartolomé de las Abiertas		39.830	-4.719	458	ES
+belsito	Belsito		39.177	16.287	435	IT
+san buenaventura	San Buenaventura		-8.767	-77.186	420	PE
+lahuaytambo	Lahuaytambo		-12.100	-76.400	383	PE
+gazzola	Gazzola		44.960	9.549	349	IT
+san bernardo	San Bernardo		46.401	10.844	323	IT
+sucuraj	Sućuraj		43.125	17.186	293	HR
+san biase	San Biase		41.715	14.590	247	IT
+malborghetto	Malborghetto		46.507	13.439	245	IT
+ludmannsdorf	Ludmannsdorf		46.541	14.134	186	AT
+σαουφτσι	Laimós	Σαούφτσι	40.836	21.141	185	GR
+san bernardino	San Bernardino		-7.169	-78.828	179	PE
+san baltazar yatzachi el bajo	San Baltazar Yatzachi el Bajo		17.227	-96.221	170	MX
+san bartolo	San Bartolo		8.213	-81.276	158	PA
+san benedetto in perillis	San Benedetto in Perillis		42.184	13.770	145	IT
+san buenaventura	San Buenaventura		-11.489	-76.662	134	PE
+lumbreras	Lumbreras		42.105	-2.622	131	ES
+san biagio saracinisco	San Biagio Saracinisco		41.613	13.928	126	IT
+san benedetto belbo	San Benedetto Belbo		44.490	8.058	104	IT
+san bartolome de corneja	San Bartolomé de Corneja		40.493	-5.385	74	ES
+adobes	Adobes		40.676	-1.679	73	ES
+san bartolo soyaltepec	San Bartolo Soyaltepec		17.590	-97.307	69	MX
+zuneda	Zuñeda		42.605	-3.226	61	ES
+san bartolome de bejar	San Bartolomé de Béjar		40.408	-5.663	52	ES

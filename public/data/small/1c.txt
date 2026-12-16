@@ -1,0 +1,1002 @@
+ATWN-SMALL	1	28
+el gouna	El Gouna		27.394	33.678	15000	EG
+saidpur	Saidpur		33.742	73.070	15000	PK
+qingshui	Qingshui		24.939	98.460	14986	CN
+billere	Billère		43.303	-0.397	14914	FR
+johnstown	Johnstown		40.337	-104.912	14896	US
+billdal	Billdal		57.567	11.933	14874	SE
+saint john	Saint John		41.450	-87.470	14850	US
+johnson city	Johnson City		42.116	-75.959	14773	US
+saint john east	Saint John East		45.288	-66.041	14579	CA
+el llano	El Llano		20.057	-99.318	14559	MX
+saidpur	Saidpur		28.611	77.909	14496	IN
+karmeta	Karmeta		23.207	79.896	14452	IN
+беинеу	Beyneu	Бейнеу	45.317	55.200	14245	KZ
+san andres de giles	San Andrés de Giles		-34.447	-59.444	13941	AR
+新盛	Xinsheng	新盛	29.105	106.633	13872	CN
+malaya vishera	Malaya Vishera		58.845	32.222	13834	RU
+san antonio suchitepequez	San Antonio Suchitepéquez		14.539	-91.414	13666	GT
+qingsheng	Qingsheng		29.318	105.511	13636	CN
+i billin	I‘billīn		32.822	35.193	13634	IL
+san andres	San Andrés		14.217	-88.550	13585	HN
+sanaswadi	Sanaswadi		18.664	74.109	13543	IN
+юнокомунарівськ	Bunhe	Юнокомунарівськ	48.221	38.284	13495	UA
+dorfen	Dorfen		48.270	12.161	13487	DE
+san antonio abad	San Antonio Abad		37.618	-0.997	13395	ES
+हनसरमरनहलल	Hunasamaranahalli	हुनासरमरनहल्ली	13.144	77.617	13389	IN
+san andres mixquic	San Andrés Mixquic		19.225	-98.964	13310	MX
+rozhyshche	Rozhyshche		50.916	25.271	13280	UA
+san agustin del guadalix	San Agustín del Guadalix		40.679	-3.616	13273	ES
+szigethalom	Szigethalom		47.322	19.003	13092	HU
+พมาย	Phimai	พิมาย	15.223	102.495	13084	TH
+malaimachchampatti	Malaimāchchampatti		10.906	77.005	12936	IN
+malandag	Malandag		6.310	125.248	12867	PH
+fraccionamiento geovillas los pinos	Fraccionamiento Geovillas los Pinos		19.217	-96.226	12840	MX
+taggia	Taggia		43.846	7.852	12762	IT
+san anselmo	San Anselmo		37.975	-122.562	12653	US
+san antonio la isla	San Antonio la Isla		19.164	-99.567	12525	MX
+san antonio	San Antonio		10.119	-63.725	12522	VE
+niefern oschelbronn	Niefern-Öschelbronn		48.917	8.783	12341	DE
+port saint john	Port Saint John		28.477	-80.789	12267	US
+johnsonville	Johnsonville		-41.221	174.803	12150	NZ
+neykkarappatti	Neykkārappatti		11.623	78.106	12090	IN
+erumaippatti	Erumaippatti		11.147	78.290	12085	IN
+yol cantonment	Yol Cantonment		32.184	76.382	12028	IN
+mala	Mala		29.283	108.850	11813	CN
+neykkarappatti	Neykkārappatti		10.449	77.463	11753	IN
+chos malal	Chos Malal		-37.378	-70.271	11721	AR
+billerbeck	Billerbeck		51.978	7.293	11699	DE
+kusnacht	Küsnacht		47.318	8.584	11525	CH
+malaya	Malaya		14.397	121.338	11442	PH
+lumaco	Lumaco		-38.165	-72.906	11405	CL
+szigetvar	Szigetvár		46.049	17.806	11267	HU
+coshocton	Coshocton		40.272	-81.860	11121	US
+seneffe	Seneffe		50.531	4.263	11025	BE
+lonate pozzolo	Lonate Pozzolo		45.592	8.752	10958	IT
+san antonio	San Antonio		9.982	-84.186	10938	CR
+shi an	Shi’an		30.590	107.977	10857	CN
+mayrtup	Mayrtup		43.203	46.132	10778	RU
+croissy sur seine	Croissy-sur-Seine		48.879	2.138	10751	FR
+mulungu do morro	Mulungu do Morro		-11.966	-41.639	10673	BR
+san alberto	San Alberto		7.761	-73.392	10627	CO
+goundi	Goundi		9.363	17.366	10577	TD
+mulungu	Mulungu		-4.306	-38.996	10569	BR
+malango	Malango		-9.695	159.717	10532	SB
+san agustin tlaxiaca	San Agustín Tlaxiaca		20.117	-98.885	10496	MX
+herxheim am berg	Herxheim am Berg		49.509	8.179	10424	DE
+mala vyska	Mala Vyska		48.647	31.632	10382	UA
+san agustin acasaguastlan	San Agustín Acasaguastlán		14.945	-89.970	10335	GT
+uyuni	Uyuni		-20.460	-66.825	10293	BO
+qashar	Qashar		53.368	62.868	10285	KZ
+cosham	Cosham		50.847	-1.063	10226	GB
+erumapalaiyam	Erumāpālaiyam		11.632	78.170	10220	IN
+saidabad	Saidabad		28.528	77.290	10168	IN
+san andres ahuashuatepec	San Andrés Ahuashuatepec		19.378	-98.107	10114	MX
+qingjiang	Qingjiang		29.283	105.473	9928	CN
+ripa pozzi querceta ponterosso	Ripa-Pozzi-Querceta-Ponterosso		43.978	10.204	9859	IT
+touwsrivier	Touwsrivier		-33.338	20.031	9735	ZA
+中里	Nakasato	中里	40.969	140.439	9657	JP
+saidia	Saidia		35.082	-2.229	9587	MA
+as sanad	As Sanad		34.463	9.264	9533	TN
+san agustin	San Agustín		1.879	-76.267	9481	CO
+malagueno	Malagueño		-31.467	-64.359	9364	AR
+qinglong	Qinglong		30.167	107.785	9327	CN
+belp	Belp		46.891	7.498	9307	CH
+stuarts draft	Stuarts Draft		38.030	-79.034	9235	US
+qingliu	Qingliu		29.591	105.327	9172	CN
+san antonio del monte	San Antonio del Monte		13.716	-89.738	9135	SV
+tekoh	Tekoh		20.744	-89.474	9134	MX
+qinglong	Qinglong		29.778	106.137	9087	CN
+বলদওগড	Baldeogarh	বালদেওগড়	24.756	79.067	9079	IN
+rocca priora	Rocca Priora		41.766	12.766	9034	IT
+ភម ពរកសមន	Preaek Saman	ភូមិ ព្រែកសាម៉ាន់	12.284	106.027	8876	KH
+san antonio del coyote	San Antonio del Coyote		25.697	-103.284	8856	MX
+mulungu	Mulungu		-7.024	-35.462	8791	BR
+malazai	Malazai		30.318	66.922	8717	PK
+billy montigny	Billy-Montigny		50.417	2.903	8533	FR
+san andres azumiatla	San Andrés Azumiatla		18.904	-98.253	8509	MX
+قفين	Qaffīn	قفين	32.433	35.083	8489	PS
+san antonio	San Antonio		9.933	-74.693	8476	CO
+malangas	Malangas		7.630	123.032	8473	PH
+sene	Séné		47.619	-2.737	8465	FR
+sagne	Sagné		15.205	-12.790	8430	MR
+sanatoga	Sanatoga		40.245	-75.595	8378	US
+johnstown	Johnstown		43.007	-74.368	8345	US
+seneca	Seneca		34.686	-82.953	8279	US
+muxima	Muxima		-9.520	13.958	8166	AO
+piovene rocchette	Piovene Rocchette		45.756	11.433	8069	IT
+lumapas	Lumapas		4.850	114.917	8058	BN
+kasbate el djena	Kasbate El Djena		27.020	1.045	8009	DZ
+san antonio del estrecho	San Antonio del Estrecho		-2.450	-72.669	8000	PE
+heeswijk dinther	Heeswijk-Dinther		51.651	5.475	7985	NL
+malagon	Malagón		39.167	-3.854	7923	ES
+深浦町	Fukaura	深浦町	40.641	139.932	7903	JP
+pfronten	Pfronten		47.582	10.550	7890	DE
+saint johns	Saint Johns		43.001	-84.559	7865	US
+karmaskaly	Karmaskaly		54.366	56.171	7858	RU
+malayadi	Malayadi		8.361	77.179	7812	IN
+san antonio aguas calientes	San Antonio Aguas Calientes		14.547	-90.781	7811	GT
+san andros	San Andros		25.067	-78.050	7800	BS
+san antonio la paz	San Antonio La Paz		14.759	-90.285	7781	GT
+am dam	Am Dam		12.767	20.483	7729	TD
+saint johns	Saint Johns		38.713	-90.343	7690	US
+melenci	Melenci		45.517	20.320	7685	RS
+st johnsbury	St Johnsbury		44.425	-72.015	7571	US
+malaudh	Malaudh		30.633	75.936	7567	IN
+shianda	Shianda		0.319	34.574	7502	KE
+aylmer	Aylmer		42.767	-80.983	7492	CA
+malanpur	Mālanpur		26.357	78.287	7492	IN
+givet	Givet		50.138	4.825	7448	FR
+qingguang	Qingguang		39.199	117.033	7448	CN
+billund	Billund		55.733	9.108	7446	DK
+sagna	Sagna		46.983	27.017	7443	RO
+qingyuan	Qingyuan		28.950	107.357	7407	CN
+saidpura	Saidpura		25.577	85.045	7392	IN
+saint gilles croix de vie	Saint-Gilles-Croix-de-Vie		46.700	-1.946	7280	FR
+san andres	San Andrés		16.969	-89.912	7235	GT
+elkins	Elkins		38.926	-79.847	7226	US
+خورين	Khūrīn	خورين	35.403	51.639	7223	IR
+mala danylivka	Mala Danylivka		50.062	36.168	7211	UA
+sa idabad	Sa‘īdābād		35.734	51.701	7200	IR
+neykuppai	Neykuppai		10.221	78.536	7165	IN
+san andres calpan	San Andrés Calpan		19.104	-98.462	7161	MX
+malangali	Malangali		-8.567	34.850	7112	TZ
+中里	Nakazato	中里	35.742	139.752	7109	JP
+baoma	Baoma		7.993	-11.715	7044	SL
+берeзов	Berëzovo	Берëзов	63.938	65.042	7034	RU
+malabrigo	Malabrigo		-29.348	-59.969	7026	AR
+malabag	Malabag		14.155	120.965	7021	PH
+meleiro	Meleiro		-28.829	-49.636	7006	BR
+south weber	South Weber		41.132	-111.930	6971	US
+badh malak	Badh Malak		28.920	77.096	6938	IN
+san agustin de las juntas	San Agustin de las Juntas		17.012	-96.712	6923	MX
+melekhovo	Melekhovo		56.277	41.293	6922	RU
+billingshurst	Billingshurst		51.023	-0.454	6911	GB
+elkins park	Elkins Park		40.077	-75.127	6901	US
+malaiba	Malaiba		10.333	123.317	6888	PH
+үрге ҡыиғы	Verkhniye Kigi	Үрге Ҡыйғы	55.408	58.601	6885	RU
+ملكة	Malkā	ملكة	32.676	35.749	6856	JO
+san antonio mihuacan	San Antonio Mihuacán		19.153	-98.305	6826	MX
+roccarainola	Roccarainola		40.972	14.543	6821	IT
+regalbuto	Regalbuto		37.652	14.639	6811	IT
+malaya purga	Malaya Purga		56.557	53.004	6803	RU
+манас	Manas	Манас	42.727	47.678	6753	RU
+манаскент	Manas	Манаскент	42.727	47.678	6753	RU
+xinxiang	Xinxiang		30.500	108.273	6683	CN
+seneca falls	Seneca Falls		42.911	-76.797	6681	US
+литин	Lityn	Литин	49.327	28.087	6652	UA
+saint john	Saint John		38.715	-90.346	6584	US
+vol no nadezhdinskoye	Vol’no-Nadezhdinskoye		43.375	131.995	6577	RU
+sanabis	Sanābis		26.227	50.551	6564	BH
+zonle i	Zonlé I		7.365	-7.769	6501	CI
+johnson lane	Johnson Lane		39.048	-119.722	6490	US
+neuhaus am rennweg	Neuhaus am Rennweg		50.510	11.138	6485	DE
+belpre	Belpre		39.274	-81.573	6476	US
+kalsdorf bei graz	Kalsdorf bei Graz		46.965	15.480	6471	AT
+san antonio	San Antonio		18.449	-66.303	6456	PR
+mele	Mele		-17.689	168.271	6453	VU
+melendugno	Melendugno		40.273	18.338	6415	IT
+karmatanr	Karmatanr		23.823	86.524	6392	IN
+roccapiemonte	Roccapiemonte		40.760	14.691	6363	IT
+甲良町	Kōra	甲良町	35.204	136.261	6362	JP
+mala strana	Malá Strana		50.088	14.404	6350	CZ
+лозен	Lozen	Лозен	42.603	23.476	6312	BG
+johnsburg	Johnsburg		42.380	-88.242	6310	US
+peasedown saint john	Peasedown Saint John		51.317	-2.424	6263	GB
+rozhdestvenskiy	Rozhdestvenskiy		54.296	37.570	6222	RU
+treffurt	Treffurt		51.137	10.234	6206	DE
+saint johnsbury	Saint Johnsbury		44.419	-72.015	6193	US
+eirol	Eirol		40.611	-8.537	6190	PT
+свэса	Svesa	Свэса	51.951	33.934	6186	UA
+malalag	Malalag		6.596	125.399	6180	PH
+san agustin tlaxco	San Agustín Tlaxco		19.056	-97.992	6163	MX
+dietlikon dietlikon dorf	Dietlikon / Dietlikon (Dorf)		47.418	8.619	6149	CH
+長和町	Nagawa	長和町	36.271	138.261	6088	JP
+san adrian	San Adrián		42.334	-1.935	6076	ES
+fordingbridge	Fordingbridge		50.927	-1.790	6066	GB
+mala kladusa	Mala Kladuša		45.134	15.852	6033	BA
+roccella ionica	Roccella Ionica		38.321	16.397	6004	IT
+san agustin	San Agustin		-11.990	-75.244	5998	PE
+malaunay	Malaunay		49.527	1.043	5943	FR
+port saint john s	Port Saint John’s		-31.623	29.545	5939	ZA
+san antonio buenavista	San Antonio Buenavista		19.261	-99.712	5937	MX
+campofelice di roccella	Campofelice di Roccella		37.993	13.876	5914	IT
+billigheim	Billigheim		49.349	9.254	5899	DE
+billinge	Billinge		53.498	-2.708	5896	GB
+karma tanr	Karma Tanr		23.919	86.718	5868	IN
+malasila	Malasila		6.944	125.129	5864	PH
+bandar al muktafi billah shah	Bandar Al-Muktafi Billah Shah		4.611	103.209	5853	MY
+volney	Volney		43.343	-76.358	5801	US
+bol shoye polpino	Bol’shoye Polpino		53.244	34.505	5766	RU
+karma	Karma		24.454	85.551	5753	IN
+mala bilozerka	Mala Bilozerka		47.244	34.931	5717	UA
+melesse	Melesse		48.218	-1.697	5675	FR
+san antonio huista	San Antonio Huista		15.650	-91.772	5669	GT
+san andres	San Andres		14.050	121.217	5527	PH
+malax	Malax		62.942	21.573	5517	FI
+qingquan	Qingquan		28.799	108.386	5459	CN
+mulur	Mulur		12.940	74.928	5445	IN
+saidapur	Saidāpur		16.564	77.265	5432	IN
+fismes	Fismes		49.308	3.686	5395	FR
+san andres ocotlan	San Andrés Ocotlán		19.193	-99.586	5388	MX
+ain karma	Ain Karma		34.007	-5.616	5372	MA
+san antonino castillo velasco	San Antonino Castillo Velasco		16.801	-96.683	5354	MX
+rozhniv	Rozhniv		48.365	25.228	5351	UA
+sanandrei	Sânandrei		45.853	21.168	5302	RO
+кропачево	Kropachëvo	Кропачево	55.011	57.990	5252	RU
+san andres ixtlan	San Andrés Ixtlán		19.820	-103.470	5230	MX
+give	Give		55.845	9.238	5215	DK
+billahio	Billahio		6.214	-6.146	5208	CI
+san andres	San Andres		13.323	122.678	5192	PH
+san antonio	San Antonio		3.914	-75.480	5185	CO
+san alejo	San Alejo		13.431	-87.963	5149	SV
+malava	Malava		0.447	34.854	5131	KE
+qeshlaq e malard	Qeshlāq-e Malārd		35.642	50.978	5110	IR
+dinteloord	Dinteloord		51.635	4.369	5105	NL
+san andres villa seca	San Andrés Villa Seca		14.578	-91.585	5102	GT
+ponte nelle alpi polpet	Ponte nelle Alpi-Polpet		46.188	12.278	5089	IT
+adh dhibiyah	Adh Dhibiyah		26.027	43.157	5068	SA
+pozzuolo martesana	Pozzuolo Martesana		45.514	9.456	5050	IT
+la grand croix	La Grand-Croix		45.504	4.559	5045	FR
+rennertshofen	Rennertshofen		48.759	11.045	5013	DE
+rozhdestveno	Rozhdestveno		53.237	50.060	5004	RU
+vol nyy aul	Vol’nyy Aul		43.479	43.627	5000	RU
+dahn	Dahn		49.151	7.778	4994	DE
+san alberto	San Alberto		-24.967	-54.900	4989	PY
+sidi bou said	Sidi Bou Said		36.869	10.342	4988	TN
+malagos	Malagos		7.185	125.422	4975	PH
+malaya serdoba	Malaya Serdoba		52.466	44.951	4922	RU
+san agustin mextepec	San Agustín Mextepec		19.633	-99.926	4920	MX
+johnstown	Johnstown		40.154	-82.685	4918	US
+san anton	San Anton		15.348	120.920	4911	PH
+san antonio enchisi	San Antonio Enchisi		19.755	-99.817	4870	MX
+karmirgyugh	Karmirgyugh		40.331	45.146	4857	AM
+san agustin	San Agustin		12.420	120.989	4808	PH
+malanka	Malanka		21.725	72.175	4765	IN
+брусилов	Brusyliv	Брусилов	50.282	29.520	4707	UA
+брусилів	Brusyliv	Брусилів	50.282	29.520	4707	UA
+malabugas	Malabugas		9.369	122.770	4646	PH
+malakpur	Malakpur		32.275	75.588	4645	IN
+rocca di neto	Rocca di Neto		39.183	17.008	4623	IT
+le croisic	Le Croisic		47.293	-2.518	4593	FR
+манаскент	Manaskent	Манаскент	42.740	47.691	4577	RU
+san agustin	San Agustin		13.326	123.418	4551	PH
+malacampa	Malacampa		15.643	120.411	4537	PH
+san andres hueyacatitla	San Andrés Hueyacatitla		19.256	-98.536	4529	MX
+sochaux	Sochaux		47.508	6.827	4500	FR
+san acateno	San Acateno		19.875	-97.367	4481	MX
+billom	Billom		45.723	3.339	4466	FR
+san antonio de pale	San Antonio de Palé		-1.407	5.632	4433	GQ
+san antonio	San Antonio		13.371	123.420	4374	PH
+malabang	Malabang		7.590	124.070	4354	PH
+san rocco	San Rocco		43.823	10.861	4353	IT
+san andres huayapam	San Andrés Huayápam		17.103	-96.665	4344	MX
+billy berclau	Billy-Berclau		50.518	2.866	4338	FR
+malamalakro	Malamalakro		5.244	-2.971	4303	CI
+san antonio	San Antonio		-28.010	-65.709	4290	AR
+ford city	Ford City		35.154	-119.456	4278	US
+san agustin	San Agustin		12.569	122.131	4258	PH
+rocca di capri leone	Rocca di Capri Leone		38.107	14.710	4248	IT
+sainte croix	Sainte-Croix		46.822	6.503	4214	CH
+san antonio cardenas	San Antonio Cárdenas		18.615	-92.224	4206	MX
+san antonio atotonilco	San Antonio Atotonilco		19.375	-98.466	4162	MX
+мліів	Mliiv	Мліїв	49.337	31.517	4158	UA
+san andres huaxpaltepec	San Andrés Huaxpaltepec		16.330	-97.916	4146	MX
+pozzolo formigaro	Pozzolo Formigaro		44.799	8.784	4110	IT
+jodłowa	Jodłowa		49.872	21.279	4100	PL
+malanay	Malanay		16.009	120.409	4098	PH
+metabetchouan lac a la croix	Metabetchouan-Lac-a-la-Croix		48.410	-71.780	4084	CA
+fderick	Fderîck		22.678	-12.711	4073	MR
+علاء مرودشت	‘Alāmardasht	علاء مرودشت	27.625	52.998	4068	IR
+elkin	Elkin		36.244	-80.848	4060	US
+la haie fouassiere	La Haie-Fouassière		47.155	-1.399	4047	FR
+billigheim ingenheim	Billigheim-Ingenheim		49.137	8.091	4038	DE
+fordyce	Fordyce		33.814	-92.413	4027	US
+san antonio de los cobres	San Antonio de los Cobres		-24.221	-66.320	4000	AR
+شنگلی بالا	Shingli Bala	شنگلی بالا	34.679	72.985	4000	PK
+sochos	Sochós		40.818	23.355	3987	GR
+san agustin	San Agustin		9.633	123.783	3982	PH
+lumas	Lumas		40.818	19.994	3981	AL
+san agustin mimbres	San Agustín Mimbres		19.454	-99.556	3977	MX
+lacson	Lacson		7.212	125.442	3970	PH
+seuzach dorf	Seuzach Dorf		47.536	8.732	3969	CH
+malabog	Malabog		13.174	123.686	3957	PH
+白浜	Shirahama	白浜	24.361	123.748	3942	JP
+karmah an nuzul	Karmah an Nuzul		19.633	30.417	3928	SD
+san agustin	San Agustin		14.933	120.150	3912	PH
+rennerod	Rennerod		50.608	8.067	3891	DE
+san antonio	San Antonio		19.667	-101.268	3890	MX
+santa maria malacatepec	Santa María Malacatepec		18.941	-98.302	3885	MX
+lumazal	Lumazal		5.885	124.849	3876	PH
+rozhniativ	Rozhniativ		48.940	24.156	3874	UA
+youhoulil	Youhoulil		5.423	-4.488	3868	CI
+sainte anne des lacs	Sainte-Anne-des-Lacs		45.854	-74.137	3862	CA
+sagnay	Sagnay		13.603	123.522	3847	PH
+rocky ford	Rocky Ford		38.053	-103.720	3827	US
+mayrhofen	Mayrhofen		47.167	11.867	3819	AT
+malabanan	Malabanan		14.000	121.133	3731	PH
+北山村	Beishancun	北山村	26.437	119.634	3720	CN
+malartic	Malartic		48.136	-78.125	3710	CA
+ікі бурул	Iki Burul	Ікі-Бурул	45.823	44.646	3709	RU
+ики бурул	Iki Burul	Ики Бурул	45.823	44.646	3709	RU
+san agustin yatareni	San Agustín Yatareni		17.082	-96.666	3709	MX
+san agustin etla	San Agustín Etla		17.187	-96.767	3708	MX
+san antonio	San Antonio		-26.060	-53.736	3700	AR
+roccalumera	Roccalumera		37.976	15.394	3696	IT
+al karmil	Al Karmil		31.423	35.133	3685	PS
+wauthier braine	Wauthier-Braine		50.682	4.298	3651	BE
+nexø	Nexø		55.061	15.131	3645	DK
+johnson	Johnson		36.133	-94.165	3634	US
+san agustin de las palmas	San Agustín de las Palmas		19.323	-100.151	3630	MX
+malabago	Malabago		15.982	120.359	3618	PH
+本山町	Motoyama	本山町	33.794	133.581	3605	JP
+luka meleshkivska	Luka-Meleshkivska		49.176	28.495	3597	UA
+san alejandro	San Alejandro		-8.829	-75.213	3594	PE
+san antonio palopo	San Antonio Palopó		14.692	-91.116	3588	GT
+muxihe	Muxihe		33.757	101.245	3578	CN
+san agustin del pulque	San Agustín del Pulque		19.962	-101.073	3561	MX
+san antonio de las huertas	San Antonio de las Huertas		19.562	-99.971	3549	MX
+любучаны	Lyubuchany	Любучаны	55.251	37.550	3537	RU
+pjanici	Pjanići		44.986	15.823	3537	BA
+san antonio portezuelo	San Antonio Portezuelo		18.999	-97.714	3515	MX
+fouanga	Fouanga		7.763	-6.088	3506	CI
+johnston city	Johnston City		37.821	-88.928	3500	US
+san andres tlalamac	San Andrés Tlalamac		18.967	-98.808	3497	MX
+zruc senec	Zruč-Senec		49.805	13.422	3494	CZ
+saint johns	Saint Johns		34.506	-109.361	3480	US
+melekli	Melekli		39.945	44.093	3452	TR
+san antonio gallardo	San Antonio Gallardo		20.628	-100.768	3438	MX
+malasin	Malasin		16.305	121.106	3396	PH
+san alfonso	San Alfonso		7.780	126.420	3386	PH
+bloxham	Bloxham		52.020	-1.373	3374	GB
+san andres payuca	San Andrés Payuca		19.526	-97.618	3372	MX
+san antonio heights	San Antonio Heights		34.156	-117.656	3371	US
+oulad said	Oulad Saïd		29.421	0.239	3357	DZ
+saint asaph	Saint Asaph		53.258	-3.445	3355	GB
+socha viejo	Socha Viejo		5.982	-72.715	3353	CO
+брусилово	Urozhaynoye	Бруси́лово	45.045	34.135	3350	UA
+san antonio	San Antonio		22.228	-102.251	3345	MX
+san antonio del cipres	San Antonio del Cipres		22.939	-102.487	3338	MX
+san andres	San Andres		15.719	120.778	3329	PH
+kuortane	Kuortane		62.800	23.500	3328	FI
+oschiri	Oschiri		40.720	9.101	3327	IT
+roccabernarda	Roccabernarda		39.133	16.861	3316	IT
+ភម ពរកសរង	Khsach Andaet	ភូមិ ព្រែកសំរោង	12.252	105.867	3309	KH
+malapag	Malapag		7.133	124.817	3306	PH
+san agustin	San Agustin		14.990	120.606	3289	PH
+uitikon	Uitikon		47.369	8.457	3282	CH
+брусянка	Brusyanka	Брусянка	53.985	38.036	3277	RU
+брусянскии	Brusyanka	Брусянский	53.985	38.036	3277	RU
+солуно дмитриевское	Soluno-Dmitriyevskoye	Солуно-Дмитриевское	44.407	42.724	3270	RU
+sanankoro	Sanankoro		8.478	-5.954	3268	CI
+san andres cacaloapan	San Andrés Cacaloapan		18.584	-97.587	3263	MX
+san lorenzo malacota	San Lorenzo Malacota		19.650	-99.614	3255	MX
+sa idabad	Sa‘īdābād		38.565	45.023	3255	IR
+hausen am albis hausen dorf	Hausen am Albis / Hausen (Dorf)		47.245	8.533	3253	CH
+hur	Ḩūr		38.202	48.653	3248	IR
+roccafranca	Roccafranca		45.464	9.913	3239	IT
+rafz	Rafz		47.604	8.543	3233	CH
+kohak	Kohak		30.827	61.758	3201	IR
+melen	Melen		50.646	5.736	3174	BE
+malaruhatan	Malaruhatan		14.031	120.680	3169	PH
+malawag	Malawag		13.383	123.283	3155	PH
+san andres	San Andrés		6.903	-75.683	3154	CO
+san aquilino	San Aquilino		12.597	121.487	3151	PH
+san antonio tlatenco	San Antonio Tlatenco		19.173	-98.500	3118	MX
+san agustin citlali	San Agustín Citlali		19.480	-99.802	3111	MX
+талшик	Talshik	Талшик	53.637	71.874	3111	KZ
+талшық	Talshik	Талшық	53.637	71.874	3111	KZ
+крево	Kreva	Крево	54.312	26.292	3100	BY
+malamote	Malamote		7.074	124.940	3098	PH
+san agustin	San Agustin		13.277	121.305	3097	PH
+dorf mecklenburg	Dorf Mecklenburg		53.843	11.463	3088	DE
+diana malari	Diana Malari		12.848	-15.250	3066	SN
+san alejandro	San Alejandro		15.561	120.849	3064	PH
+rozhdestveno	Rozhdestveno		55.854	37.049	3062	RU
+saint john	Saint John		49.246	-2.139	3051	JE
+guyam malaki	Guyam Malaki		14.152	120.861	3050	PH
+la croix valmer	La Croix-Valmer		43.208	6.568	3050	FR
+ագարակ	Agarak	Ագարակ	38.865	46.195	3035	AM
+san andres	San Andrés		6.811	-72.849	3032	CO
+roccasecca stazione	Roccasecca Stazione		41.533	13.650	3029	IT
+san antonio zaragoza	San Antonio Zaragoza		20.254	-98.998	3023	MX
+абрау дюрсо	Abrau-Dyurso	Абрау-Дюрсо	44.700	37.601	3000	RU
+fordlandia	Fordlândia		-3.830	-55.497	3000	BR
+san andres duraznal	San Andrés Duraznal		17.132	-92.804	2987	MX
+alessandria della rocca	Alessandria della Rocca		37.568	13.453	2979	IT
+malasugui	Malasugui		14.144	122.847	2978	PH
+cea	Cea		42.475	-7.987	2960	ES
+elkins	Elkins		36.001	-94.008	2946	US
+malabar	Malabar		28.004	-80.566	2936	US
+san antonio	San Antonio		14.200	121.500	2929	PH
+pozzonovo	Pozzonovo		45.196	11.792	2927	IT
+biegon	Biegon		6.801	-6.018	2921	CI
+johnson creek	Johnson Creek		43.076	-88.774	2913	US
+mala tokmachka	Mala Tokmachka		47.534	35.901	2912	UA
+biking	Biking		9.594	123.843	2907	PH
+qinglang	Qinglang		27.125	108.733	2895	CN
+ko kood	Ko Kood		11.656	102.541	2894	TH
+san rocco al porto	San Rocco al Porto		45.082	9.697	2883	IT
+pozza	Pozza		44.526	10.892	2882	IT
+ford city	Ford City		40.772	-79.530	2878	US
+san agustin	San Agustín		-31.977	-64.374	2870	AR
+malayo an	Malayo-an		11.098	123.009	2868	PH
+vervins	Vervins		49.835	3.909	2846	FR
+san antonio alpanocan	San Antonio Alpanocan		18.877	-98.711	2828	MX
+malamig	Malamig		12.950	121.367	2824	PH
+johnsonburg	Johnsonburg		40.886	-78.878	2818	US
+malainen luma	Malainen Luma		14.270	120.788	2813	PH
+malabuyoc	Malabuyoc		9.652	123.325	2812	PH
+malayal	Malayal		7.208	121.942	2811	PH
+pozzo d adda	Pozzo d'Adda		45.573	9.503	2810	IT
+san antonio	San Antonio		17.273	121.791	2810	PH
+tekovske luzany	Tekovské Lužany		48.099	18.538	2810	SK
+san antonio zoyatzingo	San Antonio Zoyatzingo		19.091	-98.784	2795	MX
+billesholm	Billesholm		56.050	13.000	2794	SE
+san andreas	San Andreas		38.196	-120.680	2783	US
+ford heights	Ford Heights		41.506	-87.592	2773	US
+პირველი ოტობაია	P’irveli Ot’obaia	პირველი ოტობაია	42.486	41.623	2772	GE
+san antonio bonixi	San Antonio Bonixi		19.492	-99.725	2768	MX
+hlathikhulu	Hlathikhulu		-26.980	31.326	2748	SZ
+taggi	Taggì		45.461	11.819	2744	IT
+san antonio	San Antonio		17.079	-89.024	2738	BZ
+qarah qashli	Qarah Qāshlī		36.897	54.174	2731	IR
+ejido loma de malacota	Ejido Loma de Malacota		19.658	-99.671	2729	MX
+volketswil volketswil dorf	Volketswil / Volketswil (Dorf)		47.390	8.691	2723	CH
+malaucene	Malaucène		44.174	5.132	2721	FR
+san antonio de la cal	San Antonio de la Cal		20.767	-99.938	2721	MX
+fordham	Fordham		52.311	0.391	2712	GB
+pozzomaggiore	Pozzomaggiore		40.398	8.659	2712	IT
+mulu	Mulu		1.683	111.383	2706	MY
+santa cruz mulua	Santa Cruz Muluá		14.582	-91.624	2706	GT
+lumar	Lūmār		33.565	46.814	2696	IR
+malabor	Malabor		11.273	122.047	2690	PH
+roccadaspide	Roccadaspide		40.423	15.191	2686	IT
+новая бурульча	Tsvetochnoye	Но́вая Бурульча́	45.087	34.385	2681	UA
+san antonio	San Antonio		10.800	122.450	2646	PH
+malabon	Malabon		15.636	119.938	2640	PH
+san antonio tepetlapa	San Antonio Tepetlapa		16.543	-98.066	2621	MX
+san antonio villalongin	San Antonio Villalongín		19.533	-100.753	2621	MX
+sochtenau	Söchtenau		47.931	12.230	2616	DE
+san antonio	San Antonio		14.967	120.612	2607	PH
+san andres semetabaj	San Andrés Semetabaj		14.745	-91.133	2605	GT
+mala rohan	Mala Rohan		49.938	36.489	2603	UA
+marstetten dorf	Märstetten-Dorf		47.593	9.069	2600	CH
+kpogrobouo	Kpogrobouo		6.253	-6.125	2584	CI
+el llano	El Llano		21.944	-102.323	2571	MX
+san antonio	San Antonio		15.286	120.672	2568	PH
+ζαρος	Zarós	Ζαρός	35.130	24.904	2565	GR
+lumangbayan	Lumangbayan		13.048	121.499	2552	PH
+tekom	Tekom		20.602	-88.265	2540	MX
+gounga	Gounga		7.736	-5.999	2525	CI
+san antonio	San Antonio		16.350	121.109	2488	PH
+meledo	Meledo		45.438	11.416	2484	IT
+pozzolengo	Pozzolengo		45.405	10.630	2477	IT
+roccagorga	Roccagorga		41.525	13.155	2477	IT
+apison	Apison		35.024	-85.024	2469	US
+szigetcsep	Szigetcsép		47.265	18.970	2455	HU
+roccavione	Roccavione		44.314	7.478	2454	IT
+el llano	El Llano		18.817	-71.633	2438	DO
+san antonio de las alazanas	San Antonio de las Alazanas		25.271	-100.579	2425	MX
+malangabang	Malangabang		11.237	123.206	2421	PH
+sainte croix en plaine	Sainte-Croix-en-Plaine		48.009	7.386	2416	FR
+oulad said	Oulad Saïd		32.968	-7.813	2407	MA
+river john	River John		45.750	-63.049	2399	CA
+seneca	Seneca		36.841	-94.611	2397	US
+ախդալա	Akhtala	Ախդալա	41.150	44.782	2395	AM
+san antonio	San Antonio		25.639	-100.058	2391	MX
+malasin	Malasin		16.804	121.784	2379	PH
+treffiagat	Treffiagat		47.804	-4.264	2376	FR
+johnsonburg	Johnsonburg		41.491	-78.675	2371	US
+san antonio el rico	San Antonio el Rico		20.823	-101.373	2358	MX
+san antonio	San Antonio		7.120	125.740	2356	PH
+sainte croix	Sainte-Croix		46.624	-71.733	2352	CA
+billingstad	Billingstad		59.875	10.482	2349	NO
+johnston	Johnston		33.832	-81.801	2348	US
+roccamonfina	Roccamonfina		41.287	13.979	2338	IT
+san antonio	San Antonio		15.153	120.688	2332	PH
+san antonio	San Antonio		11.277	125.011	2325	PH
+koani ndogo	Koani Ndogo		-6.133	39.283	2311	TZ
+корпе	Kalinovka	Корпе́	45.317	35.746	2302	UA
+san andres zirondaro	San Andrés Ziróndaro		19.670	-101.633	2302	MX
+roccastrada	Roccastrada		43.009	11.168	2301	IT
+san antonio	San Antonio		18.492	-67.099	2300	PR
+san andres	San Andrés		19.790	-97.339	2299	MX
+malakoff	Malakoff		32.170	-96.012	2296	US
+seneca	Seneca		41.311	-88.610	2292	US
+treffort cuisiat	Treffort-Cuisiat		46.267	5.367	2287	FR
+san antonio el grande	San Antonio el Grande		20.457	-98.035	2284	MX
+cabin john	Cabin John		38.975	-77.158	2280	US
+san antonio de rivas	San Antonio de Rivas		20.350	-102.428	2274	MX
+san agustin loxicha	San Agustín Loxicha		16.017	-96.616	2266	MX
+djenzoukro	Djénzoukro		7.130	-4.568	2265	CI
+san antonio	San Antonio		13.897	121.290	2259	PH
+san andres	San Andres		13.261	123.779	2250	PH
+vaculesti	Văculeşti		47.883	26.417	2247	RO
+san antonio canada	San Antonio Cañada		18.516	-97.294	2242	MX
+mala burimka	Mala Burimka		49.649	32.598	2239	UA
+san agustin	San Agustin		13.574	123.264	2236	PH
+qingshancun	Qingshancun		36.154	120.683	2233	CN
+lumangbayan	Lumangbayan		13.419	121.035	2227	PH
+mala pereshchepyna	Mala Pereshchepyna		49.388	34.580	2225	UA
+san andres coru	San Andrés Coru		19.467	-101.944	2223	MX
+bil loca	Bil-Loca		18.087	120.569	2219	PH
+koani	Koani		-6.133	39.283	2211	TZ
+malajog	Malajog		12.110	124.479	2196	PH
+san antonio del monte	San Antonio del Monte		16.760	-92.653	2196	MX
+bubbiano	Bubbiano		45.327	9.015	2190	IT
+phippsburg	Phippsburg		43.821	-69.815	2190	US
+tanlad	Tanlad		6.602	125.445	2184	PH
+roccapalumba	Roccapalumba		37.808	13.637	2175	IT
+lumatil	Lumatil		5.875	124.888	2172	PH
+malaklar	Malaklar		36.130	32.846	2160	TR
+szigetujfalu	Szigetújfalu		47.234	18.927	2158	HU
+malatap	Malatap		14.187	122.512	2157	PH
+malaga	Malaga		12.237	124.375	2156	PH
+san agustin	San Agustín		13.433	-88.600	2149	SV
+san antonio de penuelas	San Antonio de Peñuelas		21.675	-102.297	2147	MX
+wautoma	Wautoma		44.075	-89.288	2136	US
+croissy beaubourg	Croissy-Beaubourg		48.828	2.670	2135	FR
+saint croix falls	Saint Croix Falls		45.410	-92.640	2133	US
+ohuatipa	Ohuatipa		20.893	-98.261	2130	MX
+sainte croix aux mines	Sainte-Croix-aux-Mines		48.262	7.227	2122	FR
+malacatancito	Malacatancito		15.245	-91.499	2121	GT
+givenchy en gohelle	Givenchy-en-Gohelle		50.391	2.773	2114	FR
+malawa	Malawa		15.958	120.278	2102	PH
+la croix en touraine	La Croix-en-Touraine		47.340	0.990	2094	FR
+брусница	Brusnytsia	Брусница	48.356	25.613	2088	UA
+брусниця	Brusnytsia	Брусниця	48.356	25.613	2088	UA
+calinaoan malasin	Calinaoan Malasin		17.352	121.741	2083	PH
+san andres del pedregal	San Andrés del Pedregal		19.581	-99.868	2073	MX
+sanagochi	Sanagōchi		33.993	134.453	2058	JP
+malans	Malans		46.981	9.575	2051	CH
+malad city	Malad City		42.192	-112.251	2050	US
+billinghay	Billinghay		53.080	-0.277	2046	GB
+forderstedt	Förderstedt		51.897	11.633	2045	DE
+mala	Malå		65.185	18.742	2043	SE
+malansac	Malansac		47.677	-2.297	2041	FR
+seneca	Seneca		39.834	-96.064	2034	US
+san antonio ilotenango	San Antonio Ilotenango		15.055	-91.230	2021	GT
+senemoglu	Senemoğlu		40.781	42.664	2021	TR
+seneca knolls	Seneca Knolls		43.120	-76.286	2011	US
+kpogouin	Kpogouin		7.599	-7.941	2010	CI
+san augustine	San Augustine		31.530	-94.106	2009	US
+malanda	Malanda		-17.352	145.595	2004	AU
+mala mana	Malá Maňa		48.145	18.265	2004	SK
+san agustin chayuco	San Agustín Chayuco		16.403	-97.808	2004	MX
+ագարակ	Agarak	Ագարակ	40.302	44.279	1998	AM
+san agustin	San Agustín		20.286	-102.633	1995	MX
+san antonio soledad	San Antonio Soledad		18.784	-97.407	1990	MX
+schmiedefeld am rennsteig	Schmiedefeld am Rennsteig		50.609	10.813	1989	DE
+san andres sajcabaja	San Andrés Sajcabajá		15.176	-90.942	1988	GT
+san agustin atzompa	San Agustín Atzompa		19.202	-98.514	1986	MX
+san antonio tecolco	San Antonio Tecolco		18.852	-97.778	1984	MX
+vol noye	Vol’noye		45.566	34.304	1982	UA
+громовка	Hromivka	Громовка	46.312	34.096	1980	UA
+громівка	Hromivka	Громівка	46.312	34.096	1980	UA
+san andres hidalgo	San Andrés Hidalgo		18.137	-96.806	1970	MX
+malaya dubna	Malaya Dubna		55.878	38.954	1968	RU
+rozhdestveno	Rozhdestveno		59.325	29.949	1968	RU
+fords prairie	Fords Prairie		46.741	-122.995	1959	US
+johnson city	Johnson City		30.277	-98.412	1959	US
+malavicina	Malavicina		45.299	10.787	1952	IT
+sochocin	Sochocin		52.687	20.473	1945	PL
+johnston	Johnston		51.756	-4.997	1941	GB
+rocca imperiale marina	Rocca Imperiale Marina		40.100	16.613	1939	IT
+さい	Sai	さい	41.430	140.864	1930	JP
+サイ	Sai	サイ	41.430	140.864	1930	JP
+san antolin	San Antolín		43.038	-6.874	1925	ES
+el llano	El Llano		15.179	-87.880	1923	HN
+qal eh ye shian	Qal‘eh-ye Shīān		34.066	46.698	1923	IR
+παληοχωρα	Avía	Παληόχωρα	36.966	22.143	1915	GR
+roccelletta	Roccelletta		38.811	16.598	1914	IT
+san antonio calichar	San Antonio Calichar		20.497	-100.517	1914	MX
+san agustin oapan	San Agustín Oapan		17.953	-99.438	1912	MX
+dorfprozelten	Dorfprozelten		49.781	9.380	1911	DE
+qingxi	Qingxi		26.431	110.355	1910	CN
+teko springs	Teko Springs		-32.377	28.303	1905	ZA
+san antonio juarez	San Antonio Juárez		18.794	-97.990	1899	MX
+new johnsonville	New Johnsonville		36.021	-87.967	1897	US
+بهرام اباد	Bahrāmābād	بهرام آباد	35.572	51.260	1889	IR
+san antonio buenavista	San Antonio Buenavista		16.152	-91.650	1887	MX
+malaia	Malaia		45.350	24.033	1886	RO
+mala dobron	Mala Dobron		48.438	22.357	1872	UA
+rocchetta sant antonio	Rocchetta Sant'Antonio		41.103	15.460	1870	IT
+san antonio la portilla	San Antonio la Portilla		18.796	-97.763	1870	MX
+san antonio sahcabchen	San Antonio Sahcabchén		20.307	-90.138	1858	MX
+malalbergo	Malalbergo		44.719	11.532	1854	IT
+san andres zautla	San Andrés Zautla		17.187	-96.864	1852	MX
+malakasa	Malakása		38.238	23.801	1851	GR
+san antonio de chico	San Antonio de Chico		20.628	-101.283	1850	MX
+pont croix	Pont-Croix		48.041	-4.487	1849	FR
+san atenogenes la villita	San Atenógenes (La Villita)		23.991	-104.017	1844	MX
+san pedro sochiapam	San Pedro Sochiápam		17.825	-96.664	1843	MX
+νεα βρασνα	Néa Vrasná	Νέα Βρασνά	40.706	23.698	1841	GR
+seneghe	Seneghe		40.081	8.614	1840	IT
+billingborough	Billingborough		52.894	-0.342	1837	GB
+انوج	Anūch	اَنوج	34.108	48.574	1833	IR
+jodłowka	Jodłówka		49.894	22.467	1822	PL
+san antonio tlacamilco	San Antonio Tlacamilco		19.063	-97.930	1820	MX
+san antonio de las huertas	San Antonio de las Huertas		18.282	-100.518	1816	MX
+san antonio de morales	San Antonio de Morales		20.581	-100.910	1808	MX
+dorfchemnitz	Dorfchemnitz		50.664	12.837	1803	DE
+san giorgio al tagliamento pozzi	San Giorgio al Tagliamento-Pozzi		45.796	12.964	1782	IT
+pozzilli	Pozzilli		41.511	14.063	1778	IT
+san agustin	San Agustín		14.820	-88.936	1777	HN
+san antonio tlaltecahuacan	San Antonio Tlaltecahuacán		19.158	-98.769	1771	MX
+mala subotica	Mala Subotica		46.376	16.529	1766	HR
+кропоткин	Kropotkin	Кропоткин	58.509	115.322	1765	RU
+san andres tepetitlan	San Andrés Tepetitlán		18.898	-99.920	1760	MX
+geovillas laureles del campanario	Geovillas Laureles del Campanario		21.331	-101.924	1755	MX
+johnsonville	Johnsonville		36.060	-87.953	1748	US
+roccaforzata	Roccaforzata		40.437	17.390	1746	IT
+pirtleville	Pirtleville		31.357	-109.564	1744	US
+terrington saint john	Terrington Saint John		52.705	0.274	1740	GB
+schinznach dorf	Schinznach Dorf		47.447	8.141	1736	CH
+san antonio texas	San Antonio Texas		20.986	-101.490	1735	MX
+брусарци	Brusartsi	Брусарци	43.663	23.067	1734	BG
+saint johnsville	Saint Johnsville		42.998	-74.683	1732	US
+karme yosef	Karmé Yosef		31.848	34.920	1730	IL
+san agustin del maiz	San Agustín del Maíz		19.899	-101.165	1728	MX
+san antonio	San Antonio		15.333	-87.150	1711	HN
+san andres ocotepec	San Andrés Ocotepec		18.904	-100.047	1708	MX
+billington heights	Billington Heights		42.784	-78.626	1685	US
+el llano santa maria	El Llano Santa María		19.784	-99.086	1685	MX
+pozzuolo del friuli	Pozzuolo del Friuli		45.985	13.197	1684	IT
+john day	John Day		44.416	-118.953	1680	US
+ohuapan	Ohuapan		19.252	-96.987	1666	MX
+san antonio coyahuacan	San Antonio Coyahuacán		17.862	-98.680	1666	MX
+pozzale case nuove	Pozzale-Case Nuove		43.696	10.957	1665	IT
+san antonio sacatepequez	San Antonio Sacatepéquez		14.961	-91.732	1658	GT
+san antonio de los vazquez	San Antonio de los Vázquez		20.817	-103.146	1658	MX
+san antonio	San Antonio		20.536	-99.719	1634	MX
+san antonio las palmas	San Antonio las Palmas		17.672	-96.091	1632	MX
+san andres metla	San Andrés Metla		19.217	-98.842	1629	MX
+mele	Mele		44.446	8.749	1628	IT
+maenza	Maenza		41.524	13.183	1627	IT
+sanahcat	Sanahcat		20.771	-89.214	1619	MX
+puebla de sanabria	Puebla de Sanabria		42.054	-6.633	1615	ES
+fayl billot	Fayl-Billot		47.782	5.599	1609	FR
+malay le grand	Malay-le-Grand		48.176	3.342	1609	FR
+san antonio guaracha	San Antonio Guaracha		19.946	-102.557	1608	MX
+malanow	Malanów		51.954	18.391	1607	PL
+stuart	Stuart		41.503	-94.319	1602	US
+san antonio virreyes	San Antonio Virreyes		19.410	-97.637	1600	MX
+san antonio huitepec	San Antonio Huitepec		16.929	-97.147	1594	MX
+sanad	Sanad		45.976	20.108	1584	RS
+rocca san casciano	Rocca San Casciano		44.059	11.843	1583	IT
+pfronstetten	Pfronstetten		48.276	9.360	1581	DE
+san andres	San Andrés		20.924	-104.089	1564	MX
+san angel	San Ángel		20.902	-101.919	1563	MX
+sananwele	Sananwélé		10.226	-6.336	1556	CI
+dygowo	Dygowo		54.130	15.720	1549	PL
+mala hlusha	Mala Hlusha		51.795	24.987	1547	UA
+roccamena	Roccamena		37.838	13.155	1544	IT
+trefflean	Treffléan		47.682	-2.614	1544	FR
+san andres nicolas bravo	San Andrés Nicolás Bravo		18.768	-99.465	1535	MX
+sanaba	Sanaba		9.612	-6.969	1523	CI
+clairvaux les lacs	Clairvaux-les-Lacs		46.575	5.748	1520	FR
+malataverne	Malataverne		44.485	4.753	1515	FR
+mayran	Mayrán		25.673	-102.843	1507	MX
+johnsonville	Johnsonville		33.818	-79.449	1504	US
+mala uholka	Mala Uholka		48.176	23.656	1503	UA
+san agustin	San Agustín		18.942	-99.940	1503	MX
+tekovo	Tekovo		48.125	23.097	1500	UA
+san antonio	San Antonio		19.756	-97.357	1490	MX
+roccasecca	Roccasecca		41.551	13.667	1479	IT
+verin karmiraghbyur	Verin Karmiraghbyur		40.880	45.442	1471	AM
+pozza di fassa	Pozza di Fassa		46.428	11.687	1462	IT
+roccabruna	Roccabruna		44.475	7.344	1460	IT
+billington	Billington		53.816	-2.424	1458	GB
+san antonio	San Antonio		-34.451	-56.080	1453	UY
+johnson	Johnson		44.636	-72.680	1451	US
+polpenazze del garda	Polpenazze del Garda		45.551	10.505	1449	IT
+san antonio	San Antonio		16.244	-89.024	1447	BZ
+san antonio solis	San Antonio Solís		20.000	-100.086	1447	MX
+stuart	Stuart		36.641	-80.266	1442	US
+san andres	San Andrés		20.053	-99.385	1437	MX
+san antonio de la laguna	San Antonio de la Laguna		19.300	-100.074	1436	MX
+san antonio	San Antonio		9.173	-79.547	1435	PA
+san andres teotilalpam	San Andrés Teotilalpam		17.954	-96.656	1429	MX
+atacheo de regalado	Atacheo de Regalado		20.062	-102.187	1425	MX
+san antonio rayon	San Antonio Rayón		22.420	-98.416	1425	MX
+egipto	Egipto		17.262	-91.972	1419	MX
+jugon les lacs	Jugon-les-Lacs		48.417	-2.333	1416	FR
+san antonio xoquitla	San Antonio Xoquitla		19.341	-97.165	1415	MX
+san antonio de las palmas	San Antonio de las Palmas		19.718	-98.856	1411	MX
+varano de melegari	Varano De' Melegari		44.688	10.011	1408	IT
+san alejo	San Alejo		18.837	-99.729	1404	MX
+sainte croix	Sainte-Croix		45.134	-72.801	1401	CA
+jodłowka	Jodłówka		49.993	20.548	1400	PL
+karmelava	Karmėlava		54.971	24.062	1395	LT
+دشت	Dasht	دشت	37.306	56.009	1393	IR
+abu qashsh	Abū Qashsh		31.949	35.184	1385	PS
+san andres enguaro	San Andrés Enguaro		20.195	-101.236	1385	MX
+san andres de la cal	San Andrés de la Cal		18.957	-99.114	1383	MX
+san agustin huitzizilapan	San Agustín Huitzizilapan		19.420	-99.463	1381	MX
+karmah	Karmah		31.452	35.027	1365	PS
+roccabianca	Roccabianca		45.008	10.218	1365	IT
+san agustin	San Agustín		31.517	-106.255	1359	MX
+sanarica	Sanarica		40.089	18.348	1359	IT
+san agustin atenango	San Agustín Atenango		17.612	-98.011	1358	MX
+melekyne	Melekyne		46.956	37.393	1356	UA
+san antonio del rosario	San Antonio del Rosario		18.400	-100.309	1356	MX
+san amaro	San Amaro		42.374	-8.073	1354	ES
+san antonio el paso	San Antonio el Paso		20.147	-98.616	1348	MX
+гупаловка	Hupalivka	Гупаловка	49.105	34.737	1347	UA
+гупалівка	Hupalivka	Гупалівка	49.105	34.737	1347	UA
+աշնակ	Ashnak	Աշնակ	40.331	43.917	1346	AM
+pointe a la croix	Pointe-à-la-Croix		48.016	-66.682	1344	CA
+ագարակաձոր	Agarakadzor	Ագարակաձոր	39.736	45.356	1343	AM
+ագարակի ձոր	Agarakadzor	Ագարակի ձոր	39.736	45.356	1343	AM
+san andres playa encantada el podrido	San Andrés Playa Encantada (El Podrido)		16.692	-99.634	1333	MX
+tanlajas	Tanlajás		21.665	-98.886	1331	MX
+johnson	Johnson		37.571	-101.751	1327	US
+san antonio de fernandez	San Antonio de Fernández		20.552	-102.618	1326	MX
+بهرام	Bahrām	بهرام	38.434	45.716	1322	IR
+حی	Ḩey	حی	35.657	48.710	1318	IR
+san andres cohamiata	San Andrés Cohamiata		22.189	-104.241	1317	MX
+سواد جان	Savād Jān	سواد جان	32.549	50.863	1316	IR
+san antonio	San Antonio		28.336	-82.275	1308	US
+mala byihan	Mala Byihan		48.273	22.577	1300	UA
+saint john	Saint John		38.002	-98.760	1295	US
+هيما	Haymā’	هيما	19.959	56.276	1294	OM
+هيماء	Haymā’	هيماء	19.959	56.276	1294	OM
+san agustin amatengo	San Agustín Amatengo		16.510	-96.789	1294	MX
+saint pierre du regard	Saint-Pierre-du-Regard		48.843	-0.546	1289	FR
+san agustin berros	San Agustín Berros		19.416	-100.009	1289	MX
+san asensio	San Asensio		42.497	-2.751	1281	ES
+san andres san andres chichayotla	San Andrés (San Andrés Chichayotla)		20.927	-98.563	1280	MX
+san antonio chiverias	San Antonio Chiverías		18.652	-99.221	1280	MX
+ibeas de juarros	Ibeas de Juarros		42.331	-3.535	1279	ES
+weber city	Weber City		37.755	-78.284	1276	US
+pirton	Pirton		51.971	-0.334	1274	GB
+san agustin buenavista	San Agustín Buenavista		20.044	-99.490	1271	MX
+san antonio primero	San Antonio Primero		21.094	-100.528	1264	MX
+tre fontane	Tre Fontane		37.570	12.724	1263	IT
+ανω κωμη	Áno Kómi	Άνω Κώμη	40.227	21.828	1263	GR
+weber city	Weber City		36.623	-82.562	1262	US
+кропивна	Kropyvna	Кропивна	49.636	32.165	1261	UA
+malaeimi	Malaeimi		-14.323	-170.734	1261	AS
+mala kopania	Mala Kopania		48.168	23.094	1259	UA
+dorfhain	Dorfhain		50.933	13.567	1255	DE
+san antonio de los horcones	San Antonio de los Horcones		21.996	-102.328	1254	MX
+amdalai	Amdalai		13.432	-16.723	1245	GM
+lac simon	Lac-Simon		46.157	-74.741	1243	CA
+san andres	San Andres		18.389	-88.409	1243	BZ
+san antonio de litin	San Antonio de Litín		-32.214	-62.631	1240	AR
+belpech	Belpech		43.198	1.752	1237	FR
+san antonio tedzidz	San Antonio Tedzidz		20.835	-89.975	1237	MX
+san antonio xahuento	San Antonio Xahuento		19.692	-99.107	1235	MX
+dorf	Dorf		47.239	8.736	1226	CH
+usovo tupik	Usovo-Tupik		55.730	37.220	1223	RU
+mala ivanca	Mala Ivanča		44.590	20.616	1222	RS
+ագարակ	Agarak	Ագարակ	41.011	44.468	1221	AM
+էկրեկ	Agarak	Էկրեկ	41.011	44.468	1221	AM
+roccaraso	Roccaraso		41.849	14.078	1218	IT
+san antonio matlahuacales	San Antonio Matlahuacales		19.755	-98.082	1217	MX
+zaakro	Zaakro		6.600	-5.071	1217	CI
+pozzoleone	Pozzoleone		45.650	11.671	1215	IT
+san andres de los gama	San Andrés de los Gama		19.037	-99.973	1215	MX
+polperro	Polperro		50.331	-4.522	1206	GB
+san antonio bulujib	San Antonio Bulujib		16.997	-92.297	1206	MX
+san antonio de corrales	San Antonio de Corrales		20.746	-100.964	1205	MX
+san rocco	San Rocco		44.397	7.472	1205	IT
+san agustin zapotlan	San Agustín Zapotlán		19.876	-98.714	1204	MX
+billy sur aisne	Billy-sur-Aisne		49.356	3.384	1203	FR
+san antonio	San Antonio		18.440	-66.931	1203	PR
+pozzaglio ed uniti	Pozzaglio ed Uniti		45.200	10.051	1202	IT
+san andres paxtlan	San Andrés Paxtlán		16.216	-96.508	1196	MX
+melekoukro	Mélékoukro		5.201	-3.319	1195	CI
+ban huai malai	Ban Huai Malai		15.153	98.352	1192	TH
+kohanabad	Kohanābād		35.222	52.521	1192	IR
+el llanito	El Llanito		21.123	-100.951	1186	MX
+san angel	San Ángel		17.482	-99.165	1186	MX
+sherborne st john	Sherborne St John		51.297	-1.114	1186	GB
+usov	Úsov		49.798	17.011	1186	CZ
+el llano	El Llano		21.418	-105.179	1184	MX
+san antonio nixini	San Antonio Nixini		19.675	-99.685	1182	MX
+geva karmel	Geva‘ Karmel		32.663	34.956	1179	IL
+croisilles	Croisilles		50.200	2.879	1176	FR
+el llano del compromiso	El Llano del Compromiso		19.255	-99.479	1174	MX
+santiago malacatepec	Santiago Malacatepec		17.016	-95.608	1173	MX
+громи	Hromy	Громи	48.664	30.186	1160	UA
+громы	Hromy	Громы	48.664	30.186	1160	UA
+oolitic	Oolitic		38.901	-86.525	1156	US
+san agustin del palmar	San Agustín del Palmar		18.516	-96.721	1156	MX
+mala kokhnivka	Mala Kokhnivka		49.077	33.480	1154	UA
+san andres	San Andrés		8.602	-82.724	1152	PA
+san andres de las peras	San Andrés de las Peras		19.556	-98.791	1151	MX
+san antonio	San Antonio		15.600	-87.150	1151	HN
+vapleu	Vapleu		6.825	-8.269	1151	CI
+rennerdale	Rennerdale		40.398	-80.141	1150	US
+san agustin de las flores	San Agustín de las Flores		21.007	-101.437	1149	MX
+tanlay	Tanlay		47.845	4.085	1143	FR
+roccanova	Roccanova		40.212	16.204	1142	IT
+tirabin al sana	Tirabin al-Sana		31.345	34.739	1139	IL
+la vraie croix	La Vraie-Croix		47.690	-2.544	1138	FR
+verchnia rozhanka	Verchnia Rozhanka		48.781	23.515	1134	UA
+san andres	San Andrés		20.503	-98.096	1132	MX
+στανος	Stános	Στάνος	38.805	21.175	1132	GR
+san antonio tariacuri	San Antonio Tariácuri		19.880	-101.749	1129	MX
+khmeliv	Khmeliv		50.887	33.483	1128	UA
+san antonio la labor	San Antonio la Labor		19.029	-102.302	1128	MX
+mala mostanica	Mala Moštanica		44.638	20.306	1125	RS
+san andres chicahuaxtla	San Andrés Chicahuaxtla		17.157	-97.837	1120	MX
+jodłowka wałki	Jodłówka-Wałki		50.050	21.133	1119	PL
+san antonio	San Antonio		17.630	120.604	1119	PH
+zetrud lumay	Zétrud-Lumay		50.757	4.887	1119	BE
+san antonio de los tepetates	San Antonio de los Tepetates		21.045	-101.676	1118	MX
+malachov	Malachov		48.710	19.090	1115	SK
+צלפון	Tselafon	צְלָפוֹן	31.805	34.932	1115	IL
+san antonio arrazola	San Antonio Arrazola		17.040	-96.790	1113	MX
+neustadt am rennsteig	Neustadt am Rennsteig		50.582	10.933	1111	DE
+брусенки	Brusenky	Брусенки	48.264	25.534	1110	UA
+sananferedougou	Sananférédougou		10.049	-7.533	1110	CI
+billingsfors	Billingsfors		58.983	12.250	1108	SE
+فيروز بهرام	Fīrūzbahrām	فيروز بَهرام	35.628	51.249	1103	IR
+san antonio el llanito	San Antonio el Llanito		19.277	-99.495	1102	MX
+ագարակ	Agarakavan	Ագարակ	40.331	44.072	1100	AM
+ագարակավան	Agarakavan	Ագարակավան	40.331	44.072	1100	AM
+թալիշի ագարակ	Agarakavan	Թալիշի Ագարակ	40.331	44.072	1100	AM
+խարաբա ագարակ	Agarakavan	Խարաբա Ագարակ	40.331	44.072	1100	AM
+gœrsdorf	Gœrsdorf		48.950	7.767	1097	FR
+malakonta	Malakónta		38.400	23.767	1097	GR
+sanalona	Sanalona		24.802	-107.140	1096	MX
+tekovske nemce	Tekovské Nemce		48.356	18.530	1093	SK
+qingjiangqiao	Qingjiangqiao		26.604	110.985	1090	CN
+san antonio ocotlan	San Antonio Ocotlán		16.649	-98.166	1090	MX
+billings	Billings		37.068	-93.552	1083	US
+rocchetta a volturno	Rocchetta a Volturno		41.626	14.089	1083	IT
+rocca di mezzo	Rocca di Mezzo		42.204	13.518	1082	IT
+san antonio ocopetlatlan	San Antonio Ocopetlatlán		20.247	-97.946	1082	MX
+san antonio puerta de la vega	San Antonio Puerta de la Vega		20.591	-103.898	1077	MX
+malagana san antonio del monte	Malagana (San Antonio del Monte)		21.047	-101.754	1076	MX
+san antonio	San Antonio		19.271	-97.187	1069	MX
+mala skala	Malá Skála		50.646	15.195	1067	CZ
+sochiapa	Sochiapa		19.193	-96.940	1067	MX
+seneca	Seneca		41.379	-79.704	1065	US
+san agustin huixaxtla	San Agustín Huixaxtla		18.918	-98.397	1064	MX
+nave san rocco	Nave San Rocco		46.168	11.105	1061	IT
+οξυλιθος	Oxílithos	Οξύλιθος	38.580	24.112	1061	GR
+san antonio emenguaro	San Antonio Eménguaro		20.140	-100.879	1061	MX
+bast e malakhi	Bast-e Malakhī		27.798	52.371	1058	IR
+billy white	Billy White		17.211	-89.050	1057	BZ
+malancrav	Mălâncrav		46.110	24.648	1054	RO
+lake saint croix beach	Lake Saint Croix Beach		44.921	-92.767	1051	US
+billeberga	Billeberga		55.883	13.000	1050	SE
+mala kardashynka	Mala Kardashynka		46.504	32.587	1049	UA
+bieguhe ii	Biéguhé II		6.717	-6.584	1047	CI
+roccavivi	Roccavivi		41.812	13.537	1046	IT
+dorfgastein	Dorfgastein		47.242	13.102	1044	AT
+san antonio de los rios	San Antonio de los Ríos		22.161	-102.471	1043	MX
+san andres ixtlahuaca	San Andrés Ixtlahuaca		17.071	-96.826	1041	MX
+san angel	San Angel		21.235	-87.432	1041	MX
+brloh	Brloh		48.930	14.219	1039	CZ
+san antonio de la cuesta	San Antonio de la Cuesta		14.643	-87.602	1033	HN
+treffelstein	Treffelstein		49.422	12.616	1033	DE
+بهرامیه	Bahrāmīyeh	بهرامیه	36.662	57.515	1028	IR
+isahakyan	Isahakyan		40.616	43.726	1028	AM
+pozzuolo	Pozzuolo		43.122	11.956	1028	IT
+wiley ford	Wiley Ford		39.615	-78.775	1026	US
+johnstonville	Johnstonville		40.384	-120.587	1024	US
+san antonio molinos	San Antonio Molinos		20.077	-100.214	1023	MX
+croitori	Croitori		44.575	25.414	1022	RO
+karme zur	Karme Ẕur		31.610	35.102	1021	PS
+san antonio del tequendama	San Antonio del Tequendama		4.616	-74.352	1020	CO
+dahnejerd	Dahnejerd		34.966	48.505	1019	IR
+san andres dinicuiti	San Andrés Dinicuiti		17.688	-97.727	1019	MX
+san andres yahuitlalpan	San Andrés Yahuitlalpan		19.673	-97.727	1019	MX
+san antonio del puente	San Antonio del Puente		19.418	-99.618	1017	MX
+teko	Téko		8.096	-3.759	1017	CI
+sherrills ford	Sherrills Ford		35.620	-80.986	1007	US
+johnstown	Johnstown		53.238	-6.622	1005	IE
+san antonio de romerillo	San Antonio de Romerillo		20.607	-100.948	1004	MX
+san antonio del norte	San Antonio del Norte		13.884	-87.703	1002	HN
+trefnant	Trefnant		53.225	-3.420	993	GB
+rocchetta tanaro	Rocchetta Tanaro		44.859	8.346	987	IT
+san andres timilpan	San Andrés Timilpan		19.876	-99.734	978	MX
+roccaforte mondovi	Roccaforte Mondovì		44.317	7.744	975	IT
+roccamandolfi	Roccamandolfi		41.496	14.352	913	IT
+fordongianus	Fordongianus		39.994	8.810	910	IT
+pozzaglio	Pozzaglio		45.200	10.053	894	IT
+rocca santo stefano	Rocca Santo Stefano		41.911	13.024	889	IT
+malagnino	Malagnino		45.135	10.115	858	IT
+regau	Regau		47.991	13.688	832	AT
+roccagloriosa	Roccagloriosa		40.106	15.436	816	IT
+adrara san rocco	Adrara San Rocco		45.716	9.959	799	IT
+rocca imperiale	Rocca Imperiale		40.110	16.578	799	IT
+sochau	Söchau		47.033	16.017	766	AT
+малыи бурундук	Muromskoye	Ма́лый Бурунду́к	45.091	34.849	755	UA
+roccasecca dei volsci	Roccasecca dei Volsci		41.479	13.213	740	IT
+roccavivara	Roccavivara		41.833	14.600	739	IT
+roccaspinalveti santa giusta	Roccaspinalveti-Santa Giusta		41.942	14.471	732	IT
+roccavignale	Roccavignale		44.361	8.191	710	IT
+roccavaldina	Roccavaldina		38.183	15.374	709	IT
+san rocco	San Rocco		42.243	14.129	703	IT
+ford	Ford		52.717	-2.869	697	GB
+dinton	Dinton		51.083	-1.983	696	GB
+rocca di botte	Rocca di Botte		42.031	13.072	695	IT
+roccella valdemone	Roccella Valdemone		37.933	15.010	691	IT
+rocca san giovanni	Rocca San Giovanni		42.246	14.462	666	IT
+san andres	San Andrés		28.547	-106.504	662	MX
+san andres solaga	San Andrés Solaga		17.271	-96.237	657	MX
+san andres tenejapan	San Andrés Tenejapan		18.789	-97.094	657	MX
+рози люксембург	Hrechani Pody	Рози Люксембург	47.785	33.462	643	UA
+san antonio	San Antonio		21.621	-98.903	643	MX
+nogarole rocca	Nogarole Rocca		45.290	10.883	638	IT
+rocchetta nuova	Rocchetta Nuova		41.624	14.086	608	IT
+rocca canavese	Rocca Canavese		45.309	7.579	605	IT
+san agustin de huayopampa	San Agustin de Huayopampa		-11.353	-76.824	590	PE
+pozzillo	Pozzillo		41.203	14.195	587	IT
+san andres sinaxtla	San Andrés Sinaxtla		17.469	-97.283	580	MX
+roccacasale	Roccacasale		42.122	13.888	566	IT
+sanayca	Sañayca		-14.205	-73.347	550	PE
+senerchia	Senerchia		40.741	15.205	548	IT
+roccabascerana	Roccabascerana		41.018	14.717	534	IT
+roccasicura	Roccasicura		41.697	14.231	531	IT
+roccaforte del greco	Roccaforte del Greco		38.048	15.892	520	IT
+bubbio	Bubbio		44.663	8.295	499	IT
+san andres tepetlapa	San Andrés Tepetlapa		17.666	-98.392	475	MX
+san andres yaa	San Andrés Yaá		17.293	-96.153	429	MX
+vervo	Vervò		46.310	11.120	416	IT
+roccasparvera	Roccasparvera		44.342	7.442	410	IT
+pozzol groppo	Pozzol Groppo		44.878	9.030	397	IT
+rocca massima	Rocca Massima		41.679	12.921	392	IT
+roccamorice	Roccamorice		42.213	14.025	388	IT
+meleti	Meleti		45.120	9.836	380	IT
+roccascalegna	Roccascalegna		42.062	14.308	378	IT
+drizzona	Drizzona		45.142	10.350	371	IT
+rocca san felice	Rocca San Felice		40.950	15.167	358	IT
+rennweg am katschberg	Rennweg am Katschberg		47.017	13.617	353	AT
+dorfbeuern	Dorfbeuern		48.017	13.017	339	AT
+rappottenstein	Rappottenstein		48.522	15.079	332	AT
+rocca grimalda	Rocca Grimalda		44.671	8.648	330	IT
+palacios de sanabria	Palacios de Sanabria		42.059	-6.524	321	ES
+rocca di cambio	Rocca di Cambio		42.238	13.489	320	IT
+san antonio	San Antonio		-14.170	-72.623	314	PE
+roccaromana	Roccaromana		41.274	14.222	302	IT
+roccantica	Roccantica		42.321	12.694	300	IT
+roccagiovine	Roccagiovine		42.051	12.899	280	IT
+rocca d arazzo	Rocca d'Arazzo		44.872	8.285	274	IT
+melekeok village	Melekeok Village		7.496	134.637	271	PW
+rocchetta nervina	Rocchetta Nervina		43.890	7.601	268	IT
+san rocco	San Rocco		45.009	9.162	262	IT
+roccalbegna	Roccalbegna		42.786	11.508	260	IT
+rocchetta	Rocchetta		41.237	14.158	255	IT
+trefacio	Trefacio		42.122	-6.654	251	ES
+castel rocchero	Castel Rocchero		44.718	8.415	246	IT
+pozzaglia sabina	Pozzaglia Sabina		42.159	12.964	233	IT
+roccafiorita	Roccafiorita		37.931	15.267	228	IT
+san agustin del pozo	San Agustín del Pozo		41.886	-5.594	206	ES
+rocca di cave	Rocca di Cave		41.846	12.945	200	IT
+malaga del fresno	Málaga del Fresno		40.787	-3.245	196	ES
+rocca pia	Rocca Pia		41.934	13.977	183	IT
+rocca canterano	Rocca Canterano		41.957	13.022	179	IT
+rocca pietore	Rocca Pietore		46.434	11.977	174	IT
+san antonio de ocopa	San Antonio de Ocopa		-11.836	-75.291	174	PE
+ανω καλεντινη	Áno Kalentíni	Άνω Καλεντίνη	39.250	21.185	172	GR
+rocca d arce	Rocca d'Arce		41.587	13.585	157	IT
+rocchetta di vara	Rocchetta di Vara		44.251	9.758	149	IT
+johnsbach	Johnsbach		47.533	14.583	142	AT
+rocchetta palafea	Rocchetta Palafea		44.707	8.345	139	IT
+malaguilla	Malaguilla		40.820	-3.255	136	ES
+rocca sinibalda	Rocca Sinibalda		42.272	12.925	136	IT
+monteleone rocca doria	Monteleone Rocca Doria		40.472	8.561	134	IT
+malanquilla	Malanquilla		41.569	-1.875	130	ES
+san adrian del valle	San Adrián del Valle		42.130	-5.729	129	ES
+san agustin	San Agustín		40.059	-0.693	119	ES
+rocchetta belbo	Rocchetta Belbo		44.636	8.175	115	IT
+castelvecchio di rocca barbena	Castelvecchio di Rocca Barbena		44.130	8.117	114	IT
+rocchetta ligure	Rocchetta Ligure		44.707	9.050	107	IT
+moratilla de los meleros	Moratilla de los Meleros		40.502	-2.943	101	ES
+vervio	Vervio		46.253	10.241	99	IT
+rocca de baldi	Rocca De' Baldi		44.424	7.761	93	IT
+san andres del congosto	San Andrés del Congosto		40.998	-3.024	79	ES
+roccaverano	Roccaverano		44.592	8.272	65	IT
+rocca ciglie	Rocca Cigliè		44.445	7.951	60	IT
+san adrian de juarros	San Adrián de Juarros		42.274	-3.476	52	ES
+senes de alcubierre	Senés de Alcubierre		41.907	-0.489	48	ES
+san andres del rey	San Andrés del Rey		40.638	-2.820	46	ES
+roccaforte ligure	Roccaforte Ligure		44.678	9.028	26	IT
+san antonio de esquilache	San Antonio de Esquilache		-16.102	-70.286	17	PE

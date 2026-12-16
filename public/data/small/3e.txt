@@ -1,0 +1,944 @@
+ATWN-SMALL	1	62
+shek pai wan estate	Shek Pai Wan Estate		22.249	114.158	14927	HK
+neustadt bei coburg	Neustadt bei Coburg		50.330	11.121	14824	DE
+santo tomas	Santo Tomás		12.069	-85.091	14809	NI
+lady lake	Lady Lake		28.917	-81.923	14717	US
+เดมบางนางบวช	Doembang Nangbuat	เดิมบางนางบวช	14.833	100.100	14671	TH
+santo tomas	Santo Tomás		13.641	-89.133	14581	SV
+七戸	Shichinohe	七戸	40.691	141.155	14556	JP
+taucha	Taucha		51.383	12.483	14552	DE
+lake saint louis	Lake Saint Louis		38.798	-90.786	14545	US
+scott lake	Scott Lake		25.941	-80.232	14425	US
+солнечныи	Solnechnyy	Солнечный	50.725	136.636	14227	RU
+lakeway	Lakeway		30.364	-97.980	14217	US
+ヒロハハ	Hirobaba	ヒロババ	36.423	138.970	14216	JP
+williams lake	Williams Lake		52.142	-122.145	14168	CA
+galatone	Galatone		40.147	18.069	14153	IT
+борисовка	Borisovka	Борисовка	50.599	36.017	14148	RU
+chuk yuen south estate	Chuk Yuen South Estate		22.345	114.193	14147	HK
+солнечныи	Solnechnyy	Солнечный	50.583	137.033	13993	RU
+sun lakes	Sun Lakes		33.211	-111.875	13975	US
+khe sanh	Khe Sanh		16.628	106.739	13927	VN
+covington	Covington		33.597	-83.860	13916	US
+вуктил	Vuktyl	Вуктил	63.848	57.310	13693	RU
+вуктыл	Vuktyl	Вуктыл	63.848	57.310	13693	RU
+вуктыл балһсн	Vuktyl	Вуктыл балһсн	63.848	57.310	13693	RU
+kadena	Kadena		26.365	127.759	13671	JP
+ban sam chuk	Ban Sam Chuk		14.742	100.095	13438	TH
+bedford	Bedford		38.861	-86.487	13347	US
+lake forest park	Lake Forest Park		47.757	-122.281	13243	US
+spring lake	Spring Lake		35.168	-78.973	13234	US
+yelwa	Yelwa		8.833	9.633	13234	NG
+eynesil	Eynesil		41.064	39.143	13133	TR
+солнечнодольск	Solnechnodol’sk	Солнечнодольск	45.318	41.541	13068	RU
+lakeland north	Lakeland North		47.333	-122.277	12942	US
+esenguly	Esenguly		37.468	53.980	12918	TM
+dolbeau mistassini	Dolbeau-Mistassini		48.879	-72.231	12916	CA
+pyrzyce	Pyrzyce		53.146	14.893	12893	PL
+銅鑼湾	Causeway Bay	銅鑼湾	22.282	114.185	12777	HK
+bedford	Bedford		41.393	-81.537	12747	US
+rokupr	Rokupr		8.671	-12.385	12744	SL
+bakori	Bakori		11.556	7.424	12604	NG
+galaosiyo shahri	Galaosiyo Shahri		39.857	64.446	12600	UZ
+lakeland	Lakeland		35.231	-89.740	12553	US
+elliot lake	Elliot Lake		46.383	-82.633	12508	CA
+bedford	Bedford		42.491	-71.276	12502	US
+lake arrowhead	Lake Arrowhead		34.248	-117.189	12424	US
+ashby de la zouch	Ashby-de-la-Zouch		52.746	-1.473	12370	GB
+lake los angeles	Lake Los Angeles		34.612	-117.828	12328	US
+shek wai kok	Shek Wai Kok		22.375	114.124	12198	HK
+lake city	Lake City		30.190	-82.639	12161	US
+兰桥	Lanqiao	兰桥	28.188	108.993	12135	CN
+lake station	Lake Station		41.575	-87.239	12054	US
+tomar do geru	Tomar do Geru		-11.373	-37.841	12012	BR
+cedar lake	Cedar Lake		41.365	-87.441	12000	US
+pak shek kok	Pak Shek Kok		22.427	114.204	12000	HK
+જબટ	Jobat	જોબટ	22.416	74.568	11976	IN
+zemetchino	Zemetchino		53.497	42.616	11928	RU
+lakeside	Lakeside		37.608	-77.477	11849	US
+cypress lake	Cypress Lake		26.538	-81.899	11846	US
+westwood lake	Westwood Lake		25.729	-80.373	11838	US
+tomarza	Tomarza		38.447	35.799	11753	TR
+گاوكان	Gūgān	گاوكان	37.783	45.904	11742	IR
+beyne heusay	Beyne-Heusay		50.623	5.665	11608	BE
+cold lake	Cold Lake		54.465	-110.182	11595	CA
+阳坝镇	Yangba	阳坝镇	33.010	105.766	11583	CN
+lakeland south	Lakeland South		47.278	-122.283	11574	US
+itainopolis	Itainópolis		-7.447	-41.478	11551	BR
+lakeland village	Lakeland Village		33.639	-117.344	11541	US
+itaipulandia	Itaipulândia		-25.137	-54.302	11485	BR
+sofiyivka	Sofiyivka		48.264	38.159	11458	UA
+lakes by the bay	Lakes by the Bay		25.572	-80.325	11422	US
+lakewood park	Lakewood Park		27.543	-80.402	11323	US
+lake grove	Lake Grove		40.853	-73.115	11235	US
+pompton lakes	Pompton Lakes		41.005	-74.291	11202	US
+hasir	Hasir		23.773	85.814	11195	IN
+canyon lake	Canyon Lake		33.685	-117.273	11080	US
+lakeland highlands	Lakeland Highlands		27.960	-81.950	11056	US
+vermilion on the lake	Vermilion-on-the-Lake		41.428	-82.324	11006	US
+chawang	Chawang		8.426	99.505	10923	TH
+storm lake	Storm Lake		42.641	-95.210	10910	US
+franklin lakes	Franklin Lakes		41.017	-74.206	10899	US
+nadvoitsy	Nadvoitsy		63.889	34.258	10780	RU
+солнечныи	Lokomotivnyy	Солнечный	53.045	60.616	10663	RU
+bedford heights	Bedford Heights		41.417	-81.527	10625	US
+kampung tanjung keling	Kampung Tanjung Keling		2.227	102.172	10552	MY
+fox lake	Fox Lake		42.397	-88.184	10518	US
+bedford	Bedford		-32.679	26.087	10506	ZA
+itaipe	Itaipé		-17.402	-41.669	10463	BR
+choyr	Choyr		46.361	108.361	10434	MN
+choyr	Choyr		46.133	108.650	10434	MN
+buenavista tomatlan	Buenavista Tomatlán		19.211	-102.588	10390	MX
+big lake	Big Lake		45.332	-93.746	10368	US
+jaqueira	Jaqueira		-8.727	-35.793	10247	BR
+shekhpura	Shekhpura		26.144	85.391	10204	IN
+gages lake	Gages Lake		42.352	-87.983	10198	US
+prelouc	Přelouč		50.040	15.560	10195	CZ
+lake morton berrydale	Lake Morton-Berrydale		47.333	-122.103	10160	US
+shasta lake	Shasta Lake		40.680	-122.371	10159	US
+солнечныи	Solnechniy	Солнечный	61.279	73.181	10103	RU
+tsui chuk garden	Tsui Chuk Garden		22.346	114.188	10071	HK
+galashiels	Galashiels		55.615	-2.807	10060	GB
+bussy saint georges	Bussy-Saint-Georges		48.841	2.702	10043	FR
+covington	Covington		30.475	-90.100	9928	US
+清江镇	Qingjiang	清江镇	29.283	105.473	9928	CN
+lake monticello	Lake Monticello		37.923	-78.335	9920	US
+lake mohawk	Lake Mohawk		41.018	-74.660	9916	US
+ақтас	Aktas	Ақтас	49.780	72.961	9888	KZ
+ballston lake	Ballston Lake		42.912	-73.868	9776	US
+lake arbor	Lake Arbor		38.908	-76.830	9776	US
+hluvukani	Hluvukani		-24.645	31.341	9631	ZA
+lake barcroft	Lake Barcroft		38.848	-77.156	9558	US
+ақтау	Aktau	Ақтау	50.235	73.067	9500	KZ
+lake hiawatha	Lake Hiawatha		40.883	-74.382	9360	US
+tomah	Tomah		43.979	-90.504	9357	US
+ben aoun	Ben Aoun		34.853	9.144	9297	TN
+galaxia bonito jalisco	Galaxia Bonito Jalisco		20.505	-103.205	9082	MX
+lake hopatcong	Lake Hopatcong		40.948	-74.617	9054	US
+lake lucerne	Lake Lucerne		25.965	-80.241	9044	US
+covington	Covington		35.564	-89.646	9036	US
+sheffield lake	Sheffield Lake		41.488	-82.102	9026	US
+tomatlan	Tomatlán		19.937	-105.250	9026	MX
+detroit lakes	Detroit Lakes		46.817	-95.845	9002	US
+budd lake	Budd Lake		40.871	-74.734	8968	US
+塔什库尔干	Tashqorghan	塔什库尔干	37.778	75.225	8919	CN
+塔什库尔干镇	Tashqorghan	塔什库尔干镇	37.778	75.225	8919	CN
+liberty lake	Liberty Lake		47.676	-117.118	8906	US
+lake wylie	Lake Wylie		35.108	-81.043	8841	US
+white meadow lake	White Meadow Lake		40.924	-74.511	8836	US
+lake villa	Lake Villa		42.417	-88.074	8821	US
+pine lake park	Pine Lake Park		40.003	-74.257	8707	US
+asbury lake	Asbury Lake		30.049	-81.821	8700	US
+heusden	Heusden		51.028	3.804	8606	BE
+lake park	Lake Park		26.800	-80.066	8538	US
+bussero	Bussero		45.534	9.372	8529	IT
+albro lake	Albro Lake		44.684	-63.581	8503	CA
+ниж ингаш	Nizhniy Ingash	Ниж.Ингаш	56.200	96.537	8458	RU
+tomazina	Tomazina		-23.778	-49.950	8426	BR
+lake elmo	Lake Elmo		44.996	-92.879	8406	US
+gulubovo	Gŭlŭbovo		42.133	25.850	8400	BG
+rice lake	Rice Lake		45.506	-91.738	8391	US
+lakes	Lakes		61.607	-149.309	8364	US
+kadeko	Kadéko		6.098	-5.584	8283	CI
+lake carmel	Lake Carmel		41.461	-73.671	8282	US
+spring valley lake	Spring Valley Lake		34.494	-117.268	8220	US
+pewaukee	Pewaukee		43.081	-88.261	8208	US
+island lake	Island Lake		42.276	-88.192	8080	US
+west busselton	West Busselton		-33.658	115.323	8072	AU
+cheat lake	Cheat Lake		39.672	-79.853	7988	US
+mammoth lakes	Mammoth Lakes		37.649	-118.972	7946	US
+tomarovka	Tomarovka		50.683	36.234	7916	RU
+lake dallas	Lake Dallas		33.119	-97.026	7892	US
+别口乡	Biekou	别口乡	30.117	105.958	7879	CN
+lake purdy	Lake Purdy		33.430	-86.681	7857	US
+santo tomas chiconautla	Santo Tomás Chiconautla		19.639	-99.008	7844	MX
+lake geneva	Lake Geneva		42.592	-88.433	7778	US
+lake stickney	Lake Stickney		47.877	-122.262	7777	US
+kirkland lake	Kirkland Lake		48.145	-80.038	7775	CA
+clear lake	Clear Lake		43.138	-93.379	7590	US
+fletcher	Fletcher		35.431	-82.501	7582	US
+meadow lakes	Meadow Lakes		61.625	-149.601	7570	US
+سلامه	Salāmī	سلامه	34.744	59.976	7555	IR
+سلامی	Salāmī	سلامی	34.744	59.976	7555	IR
+itaicaba	Itaiçaba		-4.674	-37.822	7536	BR
+mentor on the lake	Mentor-on-the-Lake		41.705	-81.360	7443	US
+round lake park	Round Lake Park		42.357	-88.077	7426	US
+bussigny	Bussigny		46.551	6.556	7408	CH
+devils lake	Devils Lake		48.113	-98.865	7351	US
+lake of the woods	Lake of the Woods		38.334	-77.760	7177	US
+富岡	Tomioka	富岡	32.519	130.036	7114	JP
+walled lake	Walled Lake		42.538	-83.481	7110	US
+zemer	Zemer		32.365	35.038	7094	IL
+santo tomas la union	Santo Tomás La Unión		14.632	-91.411	7081	GT
+cuincy	Cuincy		50.379	3.053	7048	FR
+lakes of the four seasons	Lakes of the Four Seasons		41.410	-87.213	7033	US
+lake lorraine	Lake Lorraine		30.442	-86.565	7010	US
+orange lake	Orange Lake		41.540	-74.098	6982	US
+portage lakes	Portage Lakes		41.007	-81.527	6968	US
+پشم	Fasham	پَشَم	35.931	51.527	6945	IR
+galashki	Galashki		43.117	44.991	6928	RU
+galax	Galax		36.661	-80.924	6914	US
+esens	Esens		53.649	7.613	6856	DE
+krsko	Krško		45.959	15.492	6852	SI
+slave lake	Slave Lake		55.283	-114.769	6836	CA
+tomakivka	Tomakivka		47.811	34.743	6828	UA
+rokucho	Rokuchō		35.783	139.820	6805	JP
+lake city	Lake City		33.871	-79.755	6788	US
+sao tomas de aquino	São Tomás de Aquino		-20.784	-47.098	6740	BR
+blatna	Blatná		49.425	13.882	6679	CZ
+la toma	La Toma		-33.054	-65.623	6663	AR
+lacy lakeview	Lacy-Lakeview		31.629	-97.103	6604	US
+sofiyivka	Sofiyivka		48.047	33.872	6601	UA
+lake shore	Lake Shore		45.691	-122.691	6571	US
+sofiyivska borschagivka	Sofiyivska Borschagivka		50.410	30.367	6571	UA
+bedford	Bedford		37.334	-79.523	6561	US
+seota	Seota		23.668	85.521	6554	IN
+lehliu gara	Lehliu-Gară		44.433	26.850	6538	RO
+lake hallie	Lake Hallie		44.876	-91.441	6535	US
+山王坪镇	Shanwangping	山王坪镇	29.147	107.312	6532	CN
+assie akpesse	Assié Akpessé		6.465	-4.336	6514	CI
+φερες	Féres	Φέρες	40.893	26.172	6500	GR
+tomala	Tomalá		14.226	-88.784	6495	HN
+spring lake park	Spring Lake Park		45.108	-93.238	6473	US
+whitmore lake	Whitmore Lake		42.440	-83.745	6423	US
+oyotun	Oyotún		-6.844	-79.301	6330	PE
+toma	Tōma		43.821	142.518	6319	JP
+galanesti	Gălăneşti		47.917	25.800	6211	RO
+akpessekro	Akpessékro		6.725	-5.306	6176	CI
+sky lake	Sky Lake		28.457	-81.391	6153	US
+twin lakes	Twin Lakes		39.825	-105.005	6101	US
+twin lakes	Twin Lakes		42.531	-88.248	6094	US
+lakemoor	Lakemoor		42.329	-88.199	6015	US
+lake mohegan	Lake Mohegan		41.318	-73.846	6010	US
+боринское	Borinskoye	Боринское	52.457	39.371	5998	RU
+masratu	Masrātu		23.983	85.324	5996	IN
+fraccionamiento galaxia tarimbaro	Fraccionamiento Galaxia Tarímbaro		19.762	-101.194	5989	MX
+galaxia	Galaxia		22.341	114.202	5964	HK
+ភម តរពងចន	Trapeang Chan	ភូមិ ត្រពាំងចាន់	12.472	104.410	5931	KH
+woodcliff lake	Woodcliff Lake		41.023	-74.067	5917	US
+lecanto	Lecanto		28.852	-82.488	5882	US
+dzilam gonzalez	Dzilam González		21.281	-88.930	5875	MX
+plumas lake	Plumas Lake		39.021	-121.558	5853	US
+борисоглебскии	Borisoglebskiy	Борисоглебский	57.262	39.154	5832	RU
+lake mills	Lake Mills		43.081	-88.912	5798	US
+boiling spring lakes	Boiling Spring Lakes		34.030	-78.067	5789	US
+mo ezzabad e jaberi	Mo‘ezzābād-e Jāberī		29.482	53.368	5785	IR
+grand lake	Grand Lake		46.113	-65.957	5725	CA
+galaxia la noria	Galaxia la Noria		20.457	-103.419	5681	MX
+blatnica	Blatnica		44.487	17.823	5676	BA
+lake bluff	Lake Bluff		42.279	-87.834	5674	US
+algodonales	Algodonales		36.880	-5.405	5672	ES
+covington	Covington		37.793	-79.994	5658	US
+іspаs	Ispas	Іspаs	48.299	25.269	5625	UA
+lakeview	Lakeview		42.432	-75.865	5625	US
+silver lakes	Silver Lakes		34.746	-117.341	5623	US
+lakeview	Lakeview		40.682	-73.654	5615	US
+silver lake	Silver Lake		34.149	-77.914	5598	US
+hidden valley lake	Hidden Valley Lake		38.808	-122.558	5579	US
+lake fenton	Lake Fenton		42.846	-83.708	5559	US
+ухолово	Ukholovo	Ухолово	53.792	40.487	5558	RU
+tomas romero pereira	Tomás Romero Pereira		-26.531	-55.260	5533	PY
+crystal lake	Crystal Lake		28.036	-81.908	5514	US
+lake murray of richland	Lake Murray of Richland		34.120	-81.264	5484	US
+lake alfred	Lake Alfred		28.092	-81.723	5475	US
+algona	Algona		43.070	-94.233	5470	US
+tomashpil	Tomashpil		48.537	28.513	5463	UA
+chukhloma	Chukhloma		58.753	42.686	5430	RU
+расоны	Rossony	Расоны	55.906	28.813	5400	BY
+bussoleno	Bussoleno		45.140	7.144	5396	IT
+bakov nad jizerou	Bakov nad Jizerou		50.482	14.941	5355	CZ
+wind lake	Wind Lake		42.829	-88.159	5342	US
+oettingen in bayern	Oettingen in Bayern		48.953	10.605	5336	DE
+deer lake	Deer Lake		49.167	-57.432	5319	CA
+new ipswich	New Ipswich		42.748	-71.854	5283	US
+opishnya	Opishnya		49.959	34.606	5278	UA
+saranac lake	Saranac Lake		44.330	-74.131	5274	US
+meadow lake	Meadow Lake		54.133	-108.435	5266	CA
+磨坝	Moba	磨坝	33.229	105.018	5265	CN
+big bear lake	Big Bear Lake		34.244	-116.911	5213	US
+gelendost	Gelendost		38.121	31.015	5172	TR
+zemes	Zemeş		46.583	26.417	5171	RO
+bonzi	Bonzi		6.917	-5.534	5161	CI
+lakehills	Lakehills		29.605	-98.943	5150	US
+santo tomas	Santo Tomas		15.750	120.962	5138	PH
+bayevo	Bayevo		53.271	80.779	5134	RU
+lakema	Lakema		25.567	93.761	5084	IN
+lake norman of catawba	Lake Norman of Catawba		35.587	-80.960	5075	US
+kipalbig	Kipalbig		6.411	124.926	5070	PH
+gagliano del capo	Gagliano del Capo		39.843	18.370	5042	IT
+seshcha	Seshcha		53.736	33.339	5038	RU
+lake city	Lake City		44.450	-92.268	5027	US
+spirit lake	Spirit Lake		43.422	-95.102	5018	US
+lakeburn	Lakeburn		46.100	-64.682	5014	CA
+lake wildwood	Lake Wildwood		39.233	-121.201	4991	US
+lake barrington	Lake Barrington		42.213	-88.153	4973	US
+yosemite lakes	Yosemite Lakes		37.191	-119.773	4952	US
+winona lake	Winona Lake		41.227	-85.822	4951	US
+medical lake	Medical Lake		47.573	-117.682	4942	US
+rekkem	Rekkem		50.784	3.163	4938	BE
+highland lake	Highland Lake		41.177	-74.457	4933	US
+kulykivka	Kulykivka		51.373	31.646	4928	UA
+twin lakes	Twin Lakes		36.967	-121.998	4917	US
+tomari	Tomari		47.766	142.066	4910	RU
+haßmersheim	Haßmersheim		49.300	9.150	4892	DE
+seven lakes	Seven Lakes		35.278	-79.564	4888	US
+los algodones	Los Algodones		32.700	-114.733	4874	MX
+gelenau	Gelenau		50.712	12.967	4869	DE
+bakoumba	Bakoumba		-1.827	13.021	4861	GA
+kani keli	Kani-Kéli		-12.954	45.103	4854	YT
+lakes entrance	Lakes Entrance		-37.867	148.002	4850	AU
+lakeland	Lakeland		39.258	-76.651	4848	US
+lakeview	Lakeview		34.979	-85.259	4839	US
+lake worth	Lake Worth		32.805	-97.445	4822	US
+lakeport	Lakeport		39.043	-122.916	4807	US
+mvouni	Mvouni		-11.720	43.275	4791	KM
+lake holiday	Lake Holiday		41.613	-88.672	4761	US
+vandercook lake	Vandercook Lake		42.193	-84.391	4721	US
+spring lake heights	Spring Lake Heights		40.152	-74.039	4713	US
+busseto	Busseto		44.979	10.043	4711	IT
+meadow lake	Meadow Lake		34.801	-106.544	4708	US
+lake montezuma	Lake Montezuma		34.632	-111.778	4706	US
+lake sarasota	Lake Sarasota		27.293	-82.438	4679	US
+simonton lake	Simonton Lake		41.754	-85.975	4678	US
+sievi	Sievi		63.900	24.500	4654	FI
+surovatikha	Surovatikha		55.765	43.898	4644	RU
+zamaka	Zamaka		6.911	-3.415	4622	CI
+le cap d agde	Le Cap d'Agde		43.278	3.514	4600	FR
+general panfilo natera	General Pánfilo Natera		22.665	-102.110	4599	MX
+lake darby	Lake Darby		39.957	-83.229	4592	US
+ebes	Ebes		47.467	21.500	4468	HU
+lake lalla takerkoust	Lake Lalla Takerkoust		31.362	-8.134	4455	MA
+okauchee lake	Okauchee Lake		43.123	-88.441	4422	US
+moses lake north	Moses Lake North		47.194	-119.317	4418	US
+tit	Tit		26.936	1.492	4417	DZ
+tivolille pasquali merenzata	Tivolille Pasquali-Merenzata		39.280	16.207	4381	IT
+солнцево	Solntsevo	Солнцево	51.416	36.757	4374	RU
+indian mountain lake	Indian Mountain Lake		41.003	-75.508	4372	US
+lakenheath	Lakenheath		52.418	0.522	4369	GB
+red lake	Red Lake		51.017	-93.827	4366	CA
+થયગ	Theog	થિયોગ	31.122	77.358	4353	IN
+ಥಯಗ	Theog	ಥಿಯೋಗ್	31.122	77.358	4353	IN
+tomatlan	Tomatlán		19.031	-97.010	4348	MX
+pinetop lakeside	Pinetop-Lakeside		34.143	-109.960	4345	US
+ердек бурну	Utkonosivka	Ердек-Бурну	45.495	28.960	4318	UA
+wolverine lake	Wolverine Lake		42.560	-83.489	4312	US
+តរពងសលខងលច	Trapeang Sala Khang Lech	តរពាងសាលាខាងលច	10.717	104.600	4294	KH
+mountain lakes	Mountain Lakes		40.895	-74.433	4288	US
+emerald lake hills	Emerald Lake Hills		37.465	-122.268	4278	US
+शगर	Sringeri	शृंगेरी	13.417	75.253	4271	IN
+శగర	Sringeri	శృంగేరి	13.417	75.253	4271	IN
+phoenix lake	Phoenix Lake		38.006	-120.307	4269	US
+blaton	Blaton		50.500	3.660	4258	BE
+chawand	Chawand		24.188	73.811	4252	IN
+de rijp	De Rijp		52.557	4.846	4245	NL
+ipswich	Ipswich		42.679	-70.841	4222	US
+lake wisconsin	Lake Wisconsin		43.374	-89.576	4189	US
+general galarza	General Galarza		-32.720	-59.396	4150	AR
+medford lakes	Medford Lakes		39.858	-74.803	4146	US
+tauche	Tauche		52.150	14.167	4140	DE
+santo tomas	Santo Tomas		-14.446	-72.084	4134	PE
+sorup	Sörup		54.717	9.667	4118	DE
+ita ibate	Itá Ibaté		-27.426	-57.338	4115	AR
+le castellet	Le Castellet		43.203	5.777	4114	FR
+wolf lake	Wolf Lake		43.255	-86.110	4104	US
+lake of the woods	Lake of the Woods		34.164	-109.990	4094	US
+νεα μαγνησια	Néa Magnisía	Νέα Μαγνησία	40.688	22.846	4088	GR
+តរពងសលខងកត	Trapeang Sala Khang Kaeut	តរពាងសាលាខាងកើត	10.704	104.620	4087	KH
+frevent	Frévent		50.276	2.287	4077	FR
+la galarza	La Galarza		18.668	-98.455	4063	MX
+algonac	Algonac		42.619	-82.532	4055	US
+prelog	Prelog		46.335	16.616	4042	HR
+wonder lake	Wonder Lake		42.385	-88.347	4026	US
+солнечное	Solnechnoye	Солнечное	43.276	46.507	4024	RU
+haguimit	Haguimit		10.400	123.018	4008	PH
+cmolas	Cmolas		50.295	21.744	4000	PL
+zamanabad	Zamānābād		35.548	51.516	4000	IR
+llantwit fardre	Llantwit Fardre		51.555	-3.332	3992	GB
+xpujil	Xpujil		18.503	-89.396	3984	MX
+le cannet des maures	Le Cannet-des-Maures		43.392	6.340	3980	FR
+layo	Layo		-14.494	-71.155	3978	PE
+kulykiv	Kulykiv		49.980	24.078	3963	UA
+bedford garden	Bedford Garden		22.290	114.205	3950	HK
+country lake estates	Country Lake Estates		39.943	-74.544	3943	US
+highland lakes	Highland Lakes		33.398	-86.651	3926	US
+lake of the pines	Lake of the Pines		39.040	-121.057	3917	US
+shawnigan lake	Shawnigan Lake		48.651	-123.645	3908	CA
+lake erie beach	Lake Erie Beach		42.624	-79.067	3872	US
+treasure lake	Treasure Lake		41.173	-78.716	3861	US
+putnam lake	Putnam Lake		41.462	-73.546	3844	US
+lakewood	Lakewood		42.229	-88.355	3843	US
+esentepe	Esentepe		41.005	36.140	3825	TR
+lake tansi	Lake Tansi		35.873	-85.054	3803	US
+carter lake	Carter Lake		41.291	-95.918	3791	US
+lake park	Lake Park		35.086	-80.635	3789	US
+kulykiv	Kulykiv		50.314	24.818	3763	UA
+козацьке	Kozatske	Козацьке	46.786	33.350	3746	UA
+algood	Algood		36.196	-85.449	3725	US
+pell lake	Pell Lake		42.538	-88.351	3722	US
+placid lakes	Placid Lakes		27.241	-81.407	3716	US
+porters lake	Porters Lake		44.738	-63.313	3716	CA
+lake providence	Lake Providence		32.805	-91.171	3715	US
+penzing	Penzing		48.075	10.927	3707	DE
+jaquirana	Jaquirana		-28.885	-50.358	3690	BR
+toflea	Toflea		46.064	27.334	3667	RO
+camp lake	Camp Lake		42.535	-88.144	3665	US
+taylor lake village	Taylor Lake Village		29.575	-95.050	3656	US
+eagle lake	Eagle Lake		29.590	-96.334	3650	US
+desoto lakes	Desoto Lakes		27.371	-82.490	3646	US
+neualm	Neualm		47.693	13.088	3641	AT
+козачі лагері	Kozachi Laheri	Козачі Лагері	46.705	32.982	3587	UA
+tupper lake	Tupper Lake		44.224	-74.464	3577	US
+country squire lakes	Country Squire Lakes		39.035	-85.699	3571	US
+lake clarke shores	Lake Clarke Shores		26.645	-80.076	3552	US
+lake panasoffkee	Lake Panasoffkee		28.777	-82.120	3551	US
+gaglianico	Gaglianico		45.537	8.078	3549	IT
+osobnica	Osobnica		49.709	21.402	3536	PL
+long lake	Long Lake		42.371	-88.128	3515	US
+paw paw lake	Paw Paw Lake		42.212	-86.272	3511	US
+leisure village west pine lake park	Leisure Village West-Pine Lake Park		40.004	-74.266	3493	US
+sofiyivka	Sofiyivka		45.095	34.001	3481	UA
+lake isabella	Lake Isabella		35.618	-118.473	3466	US
+lake pocotopaug	Lake Pocotopaug		41.598	-72.510	3436	US
+gagliano castelferrato	Gagliano Castelferrato		37.710	14.535	3427	IT
+houghton lake	Houghton Lake		44.315	-84.765	3427	US
+auburn lake trails	Auburn Lake Trails		38.914	-120.952	3426	US
+skidway lake	Skidway Lake		44.183	-84.035	3392	US
+lake lakengren	Lake Lakengren		39.688	-84.693	3383	US
+stillwater lake	Stillwater Lake		44.699	-63.835	3379	CA
+aounienfoutou	Aounienfoutou		6.781	-4.376	3365	CI
+big lake	Big Lake		61.521	-149.954	3350	US
+esentepe	Esentepe		37.042	35.227	3350	TR
+lake cathie	Lake Cathie		-31.552	152.855	3342	AU
+lake belvedere estates	Lake Belvedere Estates		26.689	-80.133	3334	US
+weidhausen bei coburg	Weidhausen bei Coburg		50.204	11.140	3331	DE
+lakeland	Lakeland		31.041	-83.075	3322	US
+west lake hills	West Lake Hills		30.298	-97.802	3317	US
+big lake	Big Lake		31.192	-101.460	3315	US
+north lakeport	North Lakeport		39.088	-122.905	3314	US
+let pan gwa	Let Pan Gwa		16.762	96.067	3309	MM
+blato	Blato		42.941	16.792	3282	HR
+zuyivka	Zuyivka		48.060	38.249	3269	UA
+le casine perignano spinelli	Le Casine-Perignano-Spinelli		43.600	10.583	3263	IT
+tomamae	Tomamae		44.305	141.654	3261	JP
+lake cowichan	Lake Cowichan		48.825	-124.055	3226	CA
+tomahawk	Tomahawk		45.471	-89.730	3223	US
+kearney lake	Kearney Lake		44.687	-63.685	3220	CA
+three lakes	Three Lakes		47.945	-122.012	3184	US
+bakonycsernye	Bakonycsernye		47.324	18.075	3177	HU
+galateni	Gălăţeni		44.217	25.350	3175	RO
+galatas	Galatás		35.499	23.963	3166	GR
+esen	Esen		51.029	2.902	3152	BE
+этока	Etoka	Этока	43.913	43.037	3152	RU
+maple heights lake desire	Maple Heights-Lake Desire		47.444	-122.097	3152	US
+algona	Algona		47.279	-122.252	3144	US
+корсунь	Korsun	Корсунь	48.204	38.083	3127	UA
+surok	Surok		56.447	48.121	3126	RU
+wildwood lake	Wildwood Lake		35.092	-84.854	3124	US
+greenwood lake	Greenwood Lake		41.223	-74.294	3113	US
+algoma	Algoma		44.609	-87.433	3094	US
+clear lake riviera	Clear Lake Riviera		38.954	-122.721	3090	US
+борино	Borino	Борино	41.685	24.290	3084	BG
+lake arrowhead	Lake Arrowhead		43.664	-70.735	3071	US
+pfatter	Pfatter		48.963	12.383	3059	DE
+santo tomas	Santo Tomas		8.186	125.804	3055	PH
+lake orion	Lake Orion		42.784	-83.240	3051	US
+lake success	Lake Success		40.771	-73.718	3050	US
+lakemore	Lakemore		41.021	-81.436	3048	US
+oketo	Oketo		43.680	143.590	3042	JP
+jaquimeyes	Jaquimeyes		18.312	-71.161	3038	DO
+santa sofia	Santa Sofia		43.947	11.909	3037	IT
+lakewood	Lakewood		33.847	-80.350	3032	US
+tomai	Tomai		46.185	28.766	3026	MD
+paddock lake	Paddock Lake		42.578	-88.105	3014	US
+bedford hills	Bedford Hills		41.237	-73.695	3001	US
+yubilyeyny	Yubilyeyny		53.819	27.521	3000	BY
+coventry lake	Coventry Lake		41.772	-72.333	2990	US
+laurel lake	Laurel Lake		39.340	-75.030	2989	US
+kulynychi	Kulynychi		49.982	36.383	2981	UA
+lake delton	Lake Delton		43.601	-89.794	2967	US
+osobowice redzin	Osobowice-Rędzin		51.167	16.983	2966	PL
+lake city	Lake City		42.014	-80.345	2965	US
+spring lake	Spring Lake		40.153	-74.028	2965	US
+ipswich	Ipswich		-27.623	152.761	2958	AU
+algodao de jandaira	Algodão de Jandaíra		-6.904	-36.008	2953	BR
+lehliu	Lehliu		44.467	26.817	2953	RO
+san piero a sieve	San Piero a Sieve		43.963	11.324	2951	IT
+algoz	Algoz		37.163	-8.304	2946	PT
+bayerisch gmain	Bayerisch Gmain		47.717	12.900	2940	DE
+erlands point kitsap lake	Erlands Point-Kitsap Lake		47.597	-122.702	2935	US
+lakewood	Lakewood		42.104	-79.333	2914	US
+lake of the woods	Lake of the Woods		40.206	-88.369	2912	US
+emerald lakes	Emerald Lakes		41.088	-75.420	2886	US
+heritage lake	Heritage Lake		39.728	-86.710	2880	US
+tomas gomensoro	Tomás Gomensoro		-30.429	-57.436	2872	UY
+tomasov	Tomášov		48.142	17.336	2851	SK
+galaxia la calera	Galaxia la Calera		18.999	-98.153	2850	MX
+eagle lake	Eagle Lake		44.165	-93.881	2841	US
+duacı	Duacı		36.974	30.652	2837	TR
+santo tomas la concordia	Santo Tomás la Concordia		19.229	-98.319	2798	MX
+harveys lake	Harveys Lake		41.383	-76.025	2791	US
+lakeland	Lakeland		43.090	-76.240	2786	US
+on wo yuen	On Wo Yuen		22.317	114.191	2781	HK
+lakeside park	Lakeside Park		39.036	-84.569	2779	US
+bedfordale	Bedfordale		-32.174	116.050	2776	AU
+holly lake ranch	Holly Lake Ranch		32.713	-95.198	2774	US
+santo tomas	Santo Tomas		17.400	121.765	2772	PH
+buckeye lake	Buckeye Lake		39.934	-82.472	2760	US
+canadian lakes	Canadian Lakes		43.579	-85.302	2756	US
+lakefield	Lakefield		44.433	-78.266	2753	CA
+moose lake	Moose Lake		46.454	-92.762	2748	US
+bedford	Bedford		40.019	-78.504	2742	US
+lake arthur	Lake Arthur		30.081	-92.672	2742	US
+lake wissota	Lake Wissota		44.926	-91.301	2738	US
+lake junaluska	Lake Junaluska		35.528	-82.960	2734	US
+lake city	Lake City		33.606	-84.335	2727	US
+round lake heights	Round Lake Heights		42.380	-88.104	2718	US
+acurenam	Acurenam		1.032	10.649	2714	GQ
+novy hrozenkov	Nový Hrozenkov		49.337	18.198	2714	CZ
+galateo	Galateo		18.362	-66.259	2705	PR
+lakeview estates	Lakeview Estates		33.707	-84.032	2695	US
+lakehurst	Lakehurst		40.015	-74.311	2694	US
+aroeiras do itaim	Aroeiras do Itaim		-7.280	-41.564	2690	BR
+bedford park	Bedford Park		-35.022	138.568	2689	AU
+lake helen	Lake Helen		28.981	-81.233	2687	US
+bedford	Bedford		45.117	-72.982	2684	CA
+lakeside	Lakeside		48.019	-114.225	2669	US
+west sand lake	West Sand Lake		42.643	-73.609	2660	US
+hrvatski leskovac	Hrvatski Leskovac		45.743	15.890	2659	HR
+khesht sar	Khesht Sar		36.613	52.198	2656	IR
+lake wazeecha	Lake Wazeecha		44.371	-89.757	2651	US
+delavan lake	Delavan Lake		42.584	-88.633	2649	US
+lake wynonah	Lake Wynonah		40.599	-76.164	2640	US
+cordes lakes	Cordes Lakes		34.308	-112.103	2633	US
+north lakeville	North Lakeville		41.858	-70.942	2630	US
+covington	Covington		40.117	-84.354	2625	US
+galautas	Gălăuţaş		46.912	25.401	2618	RO
+tomado	Tomado		7.192	124.608	2610	PH
+galaxidhion	Galaxídhion		38.381	22.380	2597	GR
+fox lake hills	Fox Lake Hills		42.408	-88.132	2591	US
+palmer lake	Palmer Lake		39.122	-104.917	2590	US
+mets masrik	Mets Masrik		40.219	45.764	2589	AM
+weston lakes	Weston Lakes		29.683	-95.936	2589	US
+layog	Layog		7.077	124.731	2588	PH
+lake village	Lake Village		33.329	-91.282	2575	US
+covington	Covington		40.142	-87.395	2568	US
+lake meade	Lake Meade		39.985	-77.037	2563	US
+galatista	Galátista		40.468	23.280	2537	GR
+penzlin	Penzlin		53.504	13.085	2532	DE
+lake crystal	Lake Crystal		44.106	-94.219	2527	US
+silver lake	Silver Lake		41.159	-81.454	2523	US
+le cailar	Le Cailar		43.676	4.236	2517	FR
+bonzi	Bonzi		6.824	-5.329	2504	CI
+santo domingo tomaltepec	Santo Domingo Tomaltepec		17.061	-96.623	2483	MX
+bayegan	Bāyegān		28.866	52.425	2481	IR
+silver lake	Silver Lake		44.055	-89.226	2480	US
+spring lake	Spring Lake		43.077	-86.197	2480	US
+eagle lake	Eagle Lake		27.978	-81.756	2474	US
+lake placid	Lake Placid		44.280	-73.982	2465	US
+galatades	Galatádes		40.756	22.281	2459	GR
+galatii bistritei	Galaţii Bistriţei		46.983	24.400	2458	RO
+lakeland ridges	Lakeland Ridges		45.971	-67.490	2450	CA
+santo tomas	Santo Tomas		14.183	121.500	2446	PH
+tomas oppus	Tomas Oppus		10.251	124.983	2446	PH
+bohners lake	Bohners Lake		42.623	-88.280	2444	US
+tomashhorod	Tomashhorod		51.370	27.068	2442	UA
+vatne	Vatne		62.558	6.617	2439	NO
+bussi sul tirino	Bussi sul Tirino		42.213	13.825	2432	IT
+jalbun	Jalbūn		32.460	35.415	2421	PS
+silver lake	Silver Lake		42.546	-88.166	2417	US
+lake nacimiento	Lake Nacimiento		35.728	-120.880	2411	US
+lake katrine	Lake Katrine		41.986	-73.988	2397	US
+conneaut lakeshore	Conneaut Lakeshore		41.627	-80.310	2395	US
+كوينك	Jā’īnak	كويِنَك	28.788	51.069	2387	IR
+dzilam de bravo	Dzilam de Bravo		21.392	-88.894	2374	MX
+bonzo	Bonzo		8.160	-7.265	2365	CI
+lake echo	Lake Echo		44.733	-63.382	2365	CA
+presidential lakes estates	Presidential Lakes Estates		39.914	-74.565	2365	US
+bako	Bako		9.139	-7.610	2328	CI
+lake city	Lake City		35.816	-90.434	2324	US
+lakewood	Lakewood		36.243	-86.636	2302	US
+lakeview	Lakeview		42.189	-120.346	2296	US
+orchard lake	Orchard Lake		42.583	-83.359	2245	US
+pequot lakes	Pequot Lakes		46.603	-94.309	2243	US
+zhniatyno	Zhniatyno		48.354	22.594	2243	UA
+beaver dam lake	Beaver Dam Lake		41.447	-74.115	2242	US
+beaverdam lake salisbury mills	Beaverdam Lake-Salisbury Mills		41.442	-74.116	2242	US
+tainter lake	Tainter Lake		44.989	-91.848	2242	US
+zamardi	Zamárdi		46.885	17.954	2211	HU
+prypruttya	Prypruttya		48.255	26.168	2206	UA
+white mountain lake	White Mountain Lake		34.349	-109.998	2205	US
+galatas	Galatás		37.496	23.449	2195	GR
+hmaw daw	Hmaw Daw		16.485	95.893	2191	MM
+lake hawea	Lake Hawea		-44.608	169.260	2190	NZ
+logan lake	Logan Lake		50.492	-120.815	2190	CA
+lake placid	Lake Placid		27.298	-81.371	2164	US
+hroznetin	Hroznětín		50.309	12.872	2162	CZ
+santo tomas	Santo Tomás		19.904	-98.568	2155	MX
+santo tomas atzingo	Santo Tomás Atzingo		19.172	-98.779	2151	MX
+tomasevac	Tomaševac		45.269	20.623	2149	RS
+lake hamilton	Lake Hamilton		34.425	-93.095	2135	US
+mountain lake	Mountain Lake		43.939	-94.930	2117	US
+lake view	Lake View		33.281	-87.138	2114	US
+hrozyntsi	Hrozyntsi		48.425	26.149	2113	UA
+လညဆပ	Hle Seik	လှည်းဆိပ်	17.244	95.882	2112	MM
+algorfa	Algorfa		38.086	-0.796	2111	ES
+mountain lake park	Mountain Lake Park		39.398	-79.382	2111	US
+victory lakes	Victory Lakes		39.633	-74.966	2111	US
+корсунци	Korsuntsi	Корсунци	46.591	30.765	2107	UA
+корсунці	Korsuntsi	Корсунці	46.591	30.765	2107	UA
+zemen	Zemen		42.479	22.749	2107	BG
+lakeview	Lakeview		33.839	-117.118	2104	US
+maple lake	Maple Lake		45.229	-94.002	2092	US
+spirit lake	Spirit Lake		47.966	-116.869	2086	US
+galatini	Galatiní		40.320	21.551	2085	GR
+twin lakes	Twin Lakes		26.181	-80.160	2073	US
+ucluelet	Ucluelet		48.942	-125.546	2066	CA
+baker lake	Baker Lake		64.320	-96.021	2061	CA
+lake mills	Lake Mills		43.419	-93.533	2060	US
+galati mamertino	Galati Mamertino		38.032	14.771	2058	IT
+mvouti	Mvouti		-4.246	12.489	2052	CG
+lake summerset	Lake Summerset		42.454	-89.390	2048	US
+santo tomas huatzindeo	Santo Tomás Huatzindeo		20.222	-100.921	2044	MX
+browns lake	Browns Lake		42.693	-88.231	2039	US
+howard lake	Howard Lake		45.061	-94.073	2039	US
+lake odessa	Lake Odessa		42.785	-85.138	2029	US
+berkeley lake	Berkeley Lake		33.984	-84.187	2024	US
+blatec	Blatec		41.837	22.579	2024	MK
+beech mountain lakes	Beech Mountain Lakes		41.042	-75.935	2022	US
+manitou beach devils lake	Manitou Beach-Devils Lake		41.976	-84.286	2019	US
+cross lake 19a	Cross Lake 19A		54.651	-97.768	2018	CA
+lake lotawana	Lake Lotawana		38.923	-94.244	2018	US
+lezzeno	Lezzeno		45.944	9.185	2012	IT
+tomatlan	Tomatlán		19.894	-97.973	2006	MX
+hoyt lakes	Hoyt Lakes		47.520	-92.139	2004	US
+penz	Penz		48.033	14.483	1987	AT
+zemenefla	Zéménéfla		6.641	-5.832	1952	CI
+crystal lake	Crystal Lake		41.932	-72.378	1945	US
+chateauneuf de galaure	Châteauneuf-de-Galaure		45.230	4.958	1941	FR
+lake dunlap	Lake Dunlap		29.676	-98.072	1934	US
+choya	Choya		52.011	86.548	1930	RU
+lakeshore	Lakeshore		32.535	-92.030	1930	US
+bakonyszentlaszlo	Bakonyszentlászló		47.389	17.803	1913	HU
+lake kiowa	Lake Kiowa		33.577	-97.013	1906	US
+blatnice pod svatym antoninkem	Blatnice pod Svatým Antonínkem		48.947	17.464	1900	CZ
+fardea	Fârdea		45.733	22.167	1900	RO
+αδενδρο	Ádendro	Άδενδρο	40.671	22.605	1889	GR
+αδενδρον	Ádendro	Άδενδρον	40.671	22.605	1889	GR
+silver lake	Silver Lake		28.842	-81.798	1879	US
+china lake acres	China Lake Acres		35.641	-117.764	1876	US
+lakemont	Lakemont		40.473	-78.388	1868	US
+lakesite	Lakesite		35.209	-85.127	1865	US
+busserach	Büsserach		47.394	7.541	1863	CH
+hide a way lake	Hide-A-Way Lake		30.565	-89.640	1859	US
+seshote	Seshote		-29.271	28.549	1858	LS
+galafi	Gâlâfi		11.716	41.836	1849	DJ
+weatherby lake	Weatherby Lake		39.238	-94.696	1848	US
+lake butler	Lake Butler		30.023	-82.340	1845	US
+preljina	Preljina		43.915	20.407	1840	RS
+lakeland	Lakeland		44.956	-92.766	1839	US
+swetes	Swetes		17.050	-61.801	1837	AG
+big lake	Big Lake		48.403	-122.241	1835	US
+bedford	Bedford		41.204	-73.644	1834	US
+gold key lake	Gold Key Lake		41.306	-74.939	1830	US
+tomasikovo	Tomášikovo		48.084	17.691	1824	SK
+борисовка	Borysivka	Борисовка	45.790	29.638	1803	UA
+борисівка	Borysivka	Борисівка	45.790	29.638	1803	UA
+bussang	Bussang		47.884	6.853	1803	FR
+long lake	Long Lake		44.987	-93.572	1800	US
+blatne	Blatné		48.267	17.419	1788	SK
+sylvan lake	Sylvan Lake		42.611	-83.329	1785	US
+burns lake	Burns Lake		54.230	-125.761	1779	CA
+lake ripley	Lake Ripley		43.006	-88.986	1779	US
+sour lake	Sour Lake		30.140	-94.411	1773	US
+galatro	Galatro		38.461	16.108	1769	IT
+lake ozark	Lake Ozark		38.199	-92.639	1761	US
+lake como	Lake Como		40.160	-74.028	1759	US
+tomari	Tomari		43.067	140.500	1750	JP
+belo blato	Belo Blato		45.273	20.375	1746	RS
+lakeside	Lakeside		43.576	-124.175	1737	US
+מאור	Ma’or	מָאוֹר	32.424	35.006	1735	IL
+bayerbach	Bayerbach		48.705	12.297	1733	DE
+red lake	Red Lake		47.876	-95.017	1731	US
+crooked lake park	Crooked Lake Park		27.829	-81.584	1722	US
+αθυρα	Áthyra	Άθυρα	40.826	22.593	1722	GR
+twin lake	Twin Lake		43.363	-86.165	1720	US
+солнечныи	Sonyachnyi	Солнечный	44.787	33.618	1718	UA
+хижа	Khyzha	Хижа	48.109	23.208	1714	UA
+esenboga	Esenboğa		40.134	32.985	1712	TR
+collings lakes	Collings Lakes		39.596	-74.882	1706	US
+курячьи лозы	Kuriachi Lozy	Курячьи Лозы	48.084	30.348	1698	UA
+cuinchy	Cuinchy		50.517	2.749	1696	FR
+lake camelot	Lake Camelot		40.631	-89.742	1686	US
+zemenefla	Zéménéfla		6.543	-5.789	1681	CI
+yves gomezee	Yves-Gomezée		50.239	4.493	1680	BE
+sofikon	Sofikón		37.794	23.052	1679	GR
+esen	Esen		48.392	22.273	1677	UA
+angola on the lake	Angola on the Lake		42.655	-79.049	1675	US
+lake city	Lake City		42.267	-94.734	1670	US
+galaxias toluca	Galaxias Toluca		19.398	-99.650	1669	MX
+channel lake	Channel Lake		42.479	-88.138	1664	US
+аип	Botanicheskoye	Аи́п	45.787	33.549	1661	UA
+forest lake	Forest Lake		42.208	-88.056	1659	US
+seeley lake	Seeley Lake		47.179	-113.485	1659	US
+lakefield	Lakefield		43.677	-95.172	1656	US
+yubileynyy	Yubileynyy		58.779	57.782	1656	RU
+sieverstedt	Sieverstedt		54.641	9.469	1653	DE
+lake isabella	Lake Isabella		43.644	-84.997	1652	US
+lake mohawk	Lake Mohawk		40.667	-81.199	1652	US
+bayerbach	Bayerbach		48.410	13.144	1651	DE
+twin lakes	Twin Lakes		38.249	-78.444	1647	US
+peach lake	Peach Lake		41.368	-73.578	1629	US
+policastro bussentino	Policastro Bussentino		40.075	15.522	1625	IT
+powers lake	Powers Lake		42.554	-88.295	1615	US
+rijpwetering	Rijpwetering		52.193	4.583	1605	NL
+aounze	Aounzé		7.751	-5.399	1600	CI
+random lake	Random Lake		43.552	-87.962	1594	US
+козацька слобода	Kozatska Sloboda	Козацька Слобода	47.119	33.856	1583	UA
+soap lake	Soap Lake		47.389	-119.491	1580	US
+bad neualbenreuth	Bad Neualbenreuth		49.980	12.444	1572	DE
+козацьке	Kozatske	Козацьке	49.099	31.145	1569	UA
+santo tomas tamazulapam	Santo Tomás Tamazulapam		16.271	-96.582	1559	MX
+koontz lake	Koontz Lake		41.418	-86.486	1557	US
+козацьке	Kozatske	Козацьке	46.349	30.045	1550	UA
+kelieguhe	Kéliéguhé		6.565	-6.848	1549	CI
+watson lake	Watson Lake		60.063	-128.709	1547	CA
+choctaw lake	Choctaw Lake		39.960	-83.485	1546	US
+lake brownwood	Lake Brownwood		31.824	-99.099	1532	US
+greater lakeburn	Greater Lakeburn		46.077	-64.668	1529	CA
+солнечная долина	Sonyachna Dolyna	Солнечная Долина	44.872	35.106	1526	UA
+legend lake	Legend Lake		44.891	-88.544	1525	US
+western lake	Western Lake		32.623	-97.812	1525	US
+թաթըլու	Paravakar	Թաթըլու	40.982	45.367	1523	AM
+heritage lake	Heritage Lake		40.547	-89.326	1520	US
+bakow	Bąków		49.893	18.715	1517	PL
+aounyassou	Aounyassou		7.168	-5.059	1514	CI
+anahim lake	Anahim Lake		52.467	-125.307	1500	CA
+springfield lake	Springfield Lake		44.813	-63.745	1500	CA
+kadenbach	Kadenbach		50.383	7.733	1494	DE
+erce pres liffre	Ercé-près-Liffré		48.256	-1.517	1493	FR
+bakovci	Bakovci		46.619	16.150	1491	SI
+santo tomas	Santo Tomás		18.042	-96.514	1490	MX
+ames lake	Ames Lake		47.633	-121.966	1486	US
+velyka rublivka	Velyka Rublivka		49.896	34.801	1485	UA
+crystal lakes	Crystal Lakes		39.889	-84.027	1483	US
+hrvace	Hrvace		43.763	16.615	1483	HR
+bakoubli	Bakoubli		6.463	-8.403	1480	CI
+fox lake	Fox Lake		43.566	-88.906	1478	US
+bakoro sobara	Bakoro-Sobara		8.390	-4.727	1476	CI
+jaque	Jaqué		7.518	-78.163	1466	PA
+корсаково	Korsakovo	Корсаково	53.268	37.358	1465	RU
+lake waccamaw	Lake Waccamaw		34.319	-78.500	1465	US
+zrub komarivskyy	Zrub-Komarivskyy		48.159	25.569	1451	UA
+lake cargelligo	Lake Cargelligo		-33.299	146.373	1445	AU
+hrvatska kostajnica	Hrvatska Kostajnica		45.232	16.539	1439	HR
+burrill lake	Burrill Lake		-35.387	150.450	1433	AU
+silver lake	Silver Lake		39.104	-95.859	1430	US
+bereketli zaman	Bereketli zaman		37.799	58.710	1429	TM
+lakeshire	Lakeshire		38.539	-90.335	1428	US
+bussiere galant	Bussière-Galant		45.627	1.036	1426	FR
+cedar glen lakes	Cedar Glen Lakes		39.952	-74.400	1421	US
+tri lakes	Tri-Lakes		41.246	-85.442	1421	US
+bedford	Bedford		40.667	-94.721	1415	US
+heusden	Heusden		51.384	5.764	1415	NL
+beaumont hague	Beaumont-Hague		49.664	-1.838	1413	FR
+sand lake	Sand Lake		44.319	-83.685	1412	US
+zamachihue	Zamachihue		22.510	-99.656	1408	MX
+red lake falls	Red Lake Falls		47.882	-96.274	1406	US
+уди	Udy	Уди	50.391	36.055	1402	UA
+sharbot lake	Sharbot Lake		44.774	-76.687	1400	CA
+apple mountain lake	Apple Mountain Lake		38.924	-78.101	1396	US
+nueil sur layon	Nueil-sur-Layon		47.118	-0.366	1395	FR
+sunrise lake	Sunrise Lake		41.310	-74.967	1387	US
+birchwood lakes	Birchwood Lakes		41.255	-74.918	1386	US
+santo tomas	Santo Tomás		19.845	-102.086	1386	MX
+lakeside	Lakeside		32.822	-97.493	1385	US
+lake catherine	Lake Catherine		42.479	-88.133	1379	US
+бориня	Borynia	Бориня	49.066	23.015	1377	UA
+jicaro galan	Jícaro Galán		13.532	-87.439	1370	HN
+солнечное	Solnechnoye	Солнечное	60.156	29.948	1370	RU
+galar	Galar		42.761	-1.699	1368	ES
+lake dalecarlia	Lake Dalecarlia		41.331	-87.395	1355	US
+aouniafoutou	Aouniafoutou		7.690	-5.322	1349	CI
+lakewood shores	Lakewood Shores		41.282	-88.145	1347	US
+lake hamilton	Lake Hamilton		28.044	-81.628	1346	US
+sofiivka	Sofiivka		48.081	31.066	1343	UA
+lake heritage	Lake Heritage		39.810	-77.184	1333	US
+princes lakes	Princes Lakes		39.354	-86.098	1330	US
+christina lake	Christina Lake		49.040	-118.208	1329	CA
+bussieres	Bussières		45.836	4.271	1326	FR
+bayerisch eisenstein	Bayerisch Eisenstein		49.117	13.200	1318	DE
+san juan tomasquillo herradura	San Juan Tomasquillo Herradura		19.172	-99.404	1315	MX
+shell lake	Shell Lake		45.739	-91.925	1315	US
+saint etienne de cuines	Saint-Etienne-de-Cuines		45.350	6.283	1311	FR
+lake panorama	Lake Panorama		41.711	-94.391	1309	US
+awirs	Awirs		50.600	5.406	1308	BE
+fort covington hamlet	Fort Covington Hamlet		44.972	-74.508	1308	US
+heusden	Heusden		51.734	5.139	1300	NL
+hudson lake	Hudson Lake		41.710	-86.534	1297	US
+conashaugh lakes	Conashaugh Lakes		41.306	-74.990	1294	US
+lower lake	Lower Lake		38.910	-122.610	1294	US
+sofiyivka	Sofiyivka		47.683	32.362	1289	UA
+lakewood club	Lakewood Club		43.371	-86.260	1288	US
+esenpınar	Esenpınar		36.590	34.114	1287	TR
+heustreu	Heustreu		50.355	10.261	1287	DE
+жуиинце	Žujince	Жуйинце	42.316	21.702	1284	RS
+tower lake	Tower Lake		42.232	-88.152	1283	US
+wallenpaupack lake estates	Wallenpaupack Lake Estates		41.399	-75.274	1279	US
+zamarski	Zamarski		49.783	18.670	1279	PL
+lake marcel stillwater	Lake Marcel-Stillwater		47.693	-121.915	1277	US
+clear lake	Clear Lake		44.746	-96.683	1273	US
+big bass lake	Big Bass Lake		41.254	-75.476	1270	US
+erce en lamee	Ercé-en-Lamée		47.830	-1.560	1260	FR
+lake telemark	Lake Telemark		40.957	-74.498	1255	US
+santa sofia d epiro	Santa Sofia d'Epiro		39.546	16.328	1255	IT
+σκαραμαγκας	Skarmagkás	Σκαραμαγκάς	38.011	23.603	1255	GR
+σκαρμαγκας	Skarmagkás	Σκαρμαγκάς	38.011	23.603	1255	GR
+blue lake	Blue Lake		40.883	-123.984	1252	US
+algonquin	Algonquin		38.583	-76.106	1241	US
+tomaquilapa	Tomaquilapa		19.756	-97.322	1240	MX
+hrvatini	Hrvatini		45.583	13.757	1232	SI
+солнечныи	Solnechnyy	Солнечный	60.302	137.556	1230	RU
+bakopla	Bakopla		7.767	-5.883	1228	CI
+lake luzerne	Lake Luzerne		43.313	-73.835	1227	US
+sofibouafla	Sofibouafla		7.463	-5.979	1227	CI
+kolikro aounienou	Kolikro Aouniénou		7.814	-5.445	1226	CI
+ladrilleras de ocoro	Ladrilleras de Ocoro		25.598	-108.449	1226	MX
+moose lake	Moose Lake		49.206	-95.306	1225	CA
+rubla	Rubla		45.353	27.075	1219	RO
+lake michigan beach	Lake Michigan Beach		42.221	-86.369	1216	US
+bussac sur charente	Bussac-sur-Charente		45.783	-0.633	1215	FR
+geneva on the lake	Geneva-on-the-Lake		41.859	-80.954	1214	US
+dolbau	Dölbau		51.467	12.057	1209	DE
+lake koshkonong	Lake Koshkonong		42.910	-88.920	1204	US
+козача лопань	Kozacha Lopan	Козача Лопань	50.332	36.198	1200	UA
+солнечныи	Sonechny	Солнечный	53.970	27.621	1200	BY
+stykkisholmur	Stykkishólmur		65.075	-22.730	1200	IS
+smiths lake	Smiths Lake		-32.380	152.503	1198	AU
+bass lake	Bass Lake		41.207	-86.602	1195	US
+eagle lake	Eagle Lake		42.707	-88.128	1192	US
+cerexhe heuseux	Cerexhe-Heuseux		50.654	5.726	1189	BE
+third lake	Third Lake		42.374	-88.011	1189	US
+lake lure	Lake Lure		35.428	-82.205	1184	US
+south gull lake	South Gull Lake		42.388	-85.397	1182	US
+zamarovce	Zamarovce		48.911	18.050	1182	SK
+crandon lakes	Crandon Lakes		41.124	-74.840	1178	US
+barranca de upia	Barranca de Upía		4.570	-72.967	1177	CO
+geleyerd	Geleyerd		36.536	52.287	1174	IR
+clear lake shores	Clear Lake Shores		29.547	-95.032	1169	US
+fletcher	Fletcher		34.823	-98.244	1169	US
+grass lake	Grass Lake		42.251	-84.213	1166	US
+holiday lakes	Holiday Lakes		29.210	-95.517	1166	US
+cultus lake	Cultus Lake		49.067	-121.967	1164	CA
+sievershutten	Sievershütten		53.842	10.112	1161	DE
+hroznova lhota	Hroznová Lhota		48.908	17.417	1153	CZ
+солнечногорское	Sonyachnohirske	Солнечногорское	44.747	34.540	1150	UA
+mazy	Mazy		50.511	4.674	1146	BE
+prelipca	Prelipca		47.611	26.354	1146	RO
+elbow lake	Elbow Lake		45.994	-95.977	1144	US
+lake winnebago	Lake Winnebago		38.831	-94.359	1144	US
+foam lake	Foam Lake		51.650	-103.534	1138	CA
+lake park	Lake Park		43.456	-95.321	1137	US
+osoblaha	Osoblaha		50.275	17.715	1136	CZ
+бурнаш	Uvarovka	Бурна́ш	45.451	34.788	1136	UA
+prellenkirchen	Prellenkirchen		48.074	16.952	1132	AT
+vecoux	Vecoux		47.978	6.637	1132	FR
+cordry sweetwater lakes	Cordry Sweetwater Lakes		39.305	-86.118	1128	US
+sofiyivka	Sofiyivka		46.906	36.326	1128	UA
+yves	Yves		46.019	-1.048	1128	FR
+beaulieu sur layon	Beaulieu-sur-Layon		47.311	-0.590	1126	FR
+lake view	Lake View		42.312	-95.053	1125	US
+galan	Galán		6.638	-73.289	1122	CO
+santo tomas jalieza	Santo Tomás Jalieza		16.844	-96.671	1118	MX
+lakeview	Lakeview		42.298	-85.211	1115	US
+uxem	Uxem		51.022	2.484	1114	FR
+balje	Balje		53.828	9.133	1109	DE
+potter lake	Potter Lake		42.822	-88.349	1107	US
+le castella	Le Castella		38.910	17.022	1102	IT
+hilltop lakes	Hilltop Lakes		31.079	-96.204	1101	US
+bussiere dunoise	Bussière-Dunoise		46.258	1.762	1095	FR
+madison lake	Madison Lake		44.204	-93.816	1094	US
+barnes lake millers lake	Barnes Lake-Millers Lake		43.180	-83.312	1093	US
+козацьке	Kozatske	Козацьке	48.337	33.462	1088	UA
+snow lake	Snow Lake		54.879	-100.037	1088	CA
+tomakin	Tomakin		-35.823	150.188	1088	AU
+algolsheim	Algolsheim		48.006	7.559	1084	FR
+hillside lake	Hillside Lake		41.615	-73.798	1084	US
+lake secession	Lake Secession		34.285	-82.595	1083	US
+βρανας	Vraná	Βρανάς	38.125	23.952	1082	GR
+little round lake	Little Round Lake		45.965	-91.368	1081	US
+busso	Busso		41.554	14.561	1066	IT
+harbour main chapel s cove lakeview	Harbour Main-Chapel's Cove-Lakeview		47.417	-53.165	1065	CA
+la toma	La Toma		19.453	-97.194	1064	MX
+smoky lake	Smoky Lake		54.117	-112.469	1063	CA
+layo	Layo		5.327	-4.316	1062	CI
+lake nebagamon	Lake Nebagamon		46.515	-91.700	1058	US
+santa sofia	Santa Sofía		5.709	-73.604	1058	CO
+el galaneno	El Galaneño		25.761	-97.544	1057	MX
+galatas	Galatás		38.357	21.562	1057	GR
+coburg	Coburg		44.137	-123.066	1055	US
+twin lakes	Twin Lakes		35.709	-108.775	1052	US
+upper lake	Upper Lake		39.165	-122.911	1052	US
+lake saint croix beach	Lake Saint Croix Beach		44.921	-92.767	1051	US
+imsbach	Imsbach		49.583	7.883	1049	DE
+lakeview	Lakeview		40.485	-83.923	1047	US
+yopi	Yopi		19.827	-97.380	1045	MX
+sievern	Sievern		53.649	8.602	1042	DE
+otter lake	Otter Lake		45.850	-76.433	1041	CA
+clear lake	Clear Lake		45.252	-92.271	1040	US
+falcon lake estates	Falcon Lake Estates		26.873	-99.255	1036	US
+turtle lake	Turtle Lake		45.394	-92.142	1033	US
+борисова грива	Borisova Griva	Борисова Грива	60.089	30.977	1032	RU
+lily lake	Lily Lake		41.949	-88.478	1032	US
+galasesti	Gălășești		44.956	24.786	1028	RO
+kulykivske	Kulykivske		48.109	38.543	1025	UA
+lake shore	Lake Shore		46.486	-94.361	1023	US
+zeme	Zeme		45.197	8.667	1023	IT
+سلامين	Lislāmīn	سلامين	35.857	36.904	1022	SY
+leskovec pri krskem	Leskovec pri Krškem		45.936	15.472	1021	SI
+mccullom lake	McCullom Lake		42.368	-88.293	1021	US
+fish lake	Fish Lake		41.567	-86.552	1016	US
+солнечное	Solnechnoye	Солнечное	45.048	34.084	1015	UA
+lake latonka	Lake Latonka		41.290	-80.181	1012	US
+east gull lake	East Gull Lake		46.408	-94.356	1011	US
+lake mack forest hills	Lake Mack-Forest Hills		29.001	-81.424	1010	US
+lakeview	Lakeview		43.446	-85.274	1010	US
+bussiere poitevine	Bussière-Poitevine		46.235	0.905	1007	FR
+clear lake	Clear Lake		48.464	-122.234	1002	US
+hubbard lake	Hubbard Lake		44.760	-83.544	1002	US
+balsam lake	Balsam Lake		45.452	-92.455	991	US
+green lake	Green Lake		43.844	-88.960	984	US
+ipswich	Ipswich		45.444	-99.029	959	US
+santiago textitlan	Santiago Textitlán		16.692	-97.259	850	MX
+lake city	Lake City		44.335	-85.215	843	US
+lake andes	Lake Andes		43.156	-98.541	840	US
+galapagos	Galápagos		40.693	-3.335	833	ES
+hrvatska dubica	Hrvatska Dubica		45.191	16.800	774	HR
+santo tomas de los platanos	Santo Tomás de los Plátanos		19.183	-100.260	766	MX
+lake pleasant	Lake Pleasant		43.471	-74.413	762	US
+santo tomas	Santo Tomás		8.397	-82.648	653	PA
+bedford	Bedford		38.593	-85.318	608	US
+santo tomas del norte	Santo Tomás del Norte		13.186	-86.923	608	NI
+tomaszkowice	Tomaszkowice		49.979	20.100	600	PL
+fardella	Fardella		40.114	16.170	572	IT
+santo tomas de pata	Santo Tomás de Pata		-13.113	-74.419	556	PE
+timber lake	Timber Lake		45.429	-101.074	483	US
+tomashivka	Tomashivka		50.198	29.827	455	UA
+gagliato	Gagliato		38.676	16.461	437	IT
+lake city	Lake City		38.030	-107.315	367	US
+layos	Layos		39.777	-4.064	365	ES
+tomas	Tomas		-12.239	-75.745	358	PE
+sveti tomaz	Sveti Tomaž		46.484	16.079	284	SI
+gagliano aterno	Gagliano Aterno		42.126	13.700	255	IT
+san panfilo d ocre	San Panfilo d'Ocre		42.286	13.475	254	IT
+zamayon	Zamayón		41.149	-5.831	190	ES
+algodre	Algodre		41.566	-5.604	182	ES
+coviriali	Coviriali		-11.291	-74.627	175	PE
+ocoruro	Ocoruro		-15.053	-71.129	158	PE
+layou	Layou		13.202	-61.270	140	VC
+zamarra	Zamarra		40.519	-6.452	136	ES
+gagliole	Gagliole		43.238	13.068	130	IT
+algora	Algora		40.963	-2.667	109	ES
+celat san tomaso agordino	Celat-San Tomaso Agordino		46.381	11.974	80	IT
+rublacedo de abajo	Rublacedo de Abajo		42.553	-3.502	43	ES
+blato	Blato		42.763	17.482	31	HR
+prela castello	Prelà Castello		43.940	7.944	20	IT

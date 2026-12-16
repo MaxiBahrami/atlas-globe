@@ -1,0 +1,969 @@
+ATWN-SMALL	1	147
+candoi	Candói		-25.571	-52.051	14973	BR
+candido de abreu	Cândido de Abreu		-24.567	-51.333	14809	BR
+sayalgudi	Sayalgudi		9.169	78.447	14801	IN
+kumarapuram	Kumārapuram		8.292	77.321	14728	IN
+thornton heath	Thornton Heath		51.399	-0.099	14669	GB
+plochingen	Plochingen		48.711	9.419	14611	DE
+west nipissing	West Nipissing		46.372	-79.925	14583	CA
+frei paulo	Frei Paulo		-10.549	-37.534	14530	BR
+patrocinio paulista	Patrocínio Paulista		-20.639	-47.282	14512	BR
+candiba	Candiba		-14.411	-42.867	14368	BR
+kysucke nove mesto	Kysucké Nové Mesto		49.300	18.783	14350	SK
+saint just saint rambert	Saint-Just-Saint-Rambert		45.500	4.241	14313	FR
+paripueira	Paripueira		-9.465	-35.552	14176	BR
+макат	Maqat	Макат	47.650	53.343	14082	KZ
+candangolandia	Candangolândia		-15.852	-47.947	14040	BR
+kumagawa	Kumagawa		35.444	135.901	14003	JP
+candeias	Candeias		-20.767	-45.276	14001	BR
+velykodolynske	Velykodolynske		46.346	30.579	13856	UA
+malaya vishera	Malaya Vishera		58.845	32.222	13834	RU
+kumaralingam	Kumaralingam		10.489	77.350	13642	IN
+seyssinet pariset	Seyssinet-Pariset		45.177	5.694	13473	FR
+kumaragiri	Kumaragiri		8.745	78.052	13344	IN
+domzale	Domžale		46.138	14.594	13204	SI
+paulpietersburg	Paulpietersburg		-27.424	30.817	13123	ZA
+kumarghat	Kumarghat		24.160	92.033	13054	IN
+florida paulista	Flórida Paulista		-21.615	-51.172	12958	BR
+candelaria	Candelaria		22.739	-82.960	12675	CU
+engenheiro paulo de frontin	Engenheiro Paulo de Frontin		-22.550	-43.678	12648	BR
+dutsin ma	Dutsin-Ma		12.454	7.497	12595	NG
+nachnapara	Nachnapāra		22.172	89.969	12484	BD
+burgstadt	Burgstädt		50.913	12.806	12477	DE
+magude	Magude		-25.023	32.648	12419	MZ
+ibrahimpatan	Ibrāhīmpatan		17.196	78.651	12349	IN
+paris	Paris		43.200	-80.383	12310	CA
+shlissel burg	Shlissel’burg		59.947	31.038	12115	RU
+rambha	Rambha		19.517	85.100	12111	IN
+burglengenfeld	Burglengenfeld		49.204	12.045	12095	DE
+سوكنة	Sūknah	سوكنة	29.069	15.783	12077	LY
+goldenrod	Goldenrod		28.610	-81.289	12039	US
+ain boucif	’Aïn Boucif		35.891	3.159	11989	DZ
+luza	Luza		60.626	47.264	11935	RU
+тюкалинск	Tyukalinsk	Тюкалинск	55.872	72.198	11935	RU
+ad duraykish	Ad Duraykīsh		34.895	36.143	11918	SY
+saint paul les dax	Saint-Paul-lès-Dax		43.726	-1.053	11839	FR
+paulista	Paulista		-6.594	-37.624	11834	BR
+jilotepec de molina enriquez	Jilotepec de Molina Enríquez		19.952	-99.533	11828	MX
+nachane	Nachane		16.984	73.339	11688	IN
+veeraganur	Veeraganur		11.477	78.735	11624	IN
+alard	Ālārd		35.513	51.060	11616	IR
+burgthann	Burgthann		49.352	11.312	11567	DE
+north saint paul	North Saint Paul		45.012	-92.992	11460	US
+d iberville	D'Iberville		30.426	-88.891	11400	US
+candon	Candon		17.195	120.452	11236	PH
+candelaria	Candelaria		-27.462	-55.745	11039	AR
+burgkirchen an der alz	Burgkirchen an der Alz		48.168	12.732	11006	DE
+چندار	Kuhsar	چِندار	35.965	50.791	10940	IR
+paullo	Paullo		45.418	9.400	10877	IT
+pariconha	Pariconha		-9.253	-38.005	10803	BR
+vauvert	Vauvert		43.694	4.276	10798	FR
+psebay	Psebay		44.123	40.811	10700	RU
+piplya kumar	Pīplya Kumar		22.768	75.912	10684	IN
+klahanie	Klahanie		47.571	-122.008	10674	US
+ibrahimpur	Ibrāhīmpur		28.776	77.178	10614	IN
+محویت	Al Maḩwīt	محویت	15.470	43.545	10593	YE
+heath	Heath		40.023	-82.445	10489	US
+novellara	Novellara		44.845	10.727	10393	IT
+burgum	Burgum		53.192	5.990	10190	NL
+gold camp	Gold Camp		33.294	-111.304	10159	US
+gold canyon	Gold Canyon		33.371	-111.437	10159	US
+paris	Paris		36.302	-88.327	10150	US
+serra caiada	Serra Caiada		-6.104	-35.711	10125	BR
+goldbach	Goldbach		50.000	9.184	10044	DE
+parit jawa	Parit Jawa		1.958	102.640	10000	MY
+paris	Paris		38.210	-84.253	9870	US
+elivala	Elivāla		12.358	76.541	9826	IN
+san enrique	San Enrique		10.416	122.850	9818	PH
+candelaria	Candelaria		18.187	-91.040	9812	MX
+nove mesto na morave	Nové Město na Moravě		49.561	16.074	9716	CZ
+nove mesto nad metuji	Nové Město nad Metují		50.345	16.151	9716	CZ
+candiota	Candiota		-31.558	-53.672	9707	BR
+neves paulista	Neves Paulista		-20.846	-49.630	9699	BR
+enrile	Enrile		17.560	121.697	9650	PH
+palmares paulista	Palmares Paulista		-21.083	-48.801	9650	BR
+velyki luchky	Velyki Luchky		48.417	22.573	9650	UA
+vale parish	Vale Parish		49.494	-2.518	9646	GG
+velyka dymerka	Velyka Dymerka		50.591	30.901	9606	UA
+макарів	Makariv	Макарів	50.457	29.815	9589	UA
+burgau	Burgau		48.432	10.410	9576	DE
+santa catarina yecahuizotl	Santa Catarina Yecahuizotl		19.312	-98.965	9563	MX
+deutsch wagram	Deutsch-Wagram		48.300	16.567	9389	AT
+magurele	Măgurele		44.350	26.033	9375	RO
+старии крим	Staryi Krym	Старий Крим	45.029	35.092	9370	UA
+cristais paulista	Cristais Paulista		-20.405	-47.418	9272	BR
+velykyy bychkiv	Velykyy Bychkiv		47.968	24.011	9255	UA
+candolim	Candolim		15.518	73.763	9197	IN
+清流	Qingliu	清流	29.591	105.327	9172	CN
+al artawiyah	Al Arţāwīyah		26.504	45.348	9152	SA
+noventa	Noventa		45.414	11.951	9131	IT
+radishani	Radishani		42.061	21.448	9123	MK
+goldenstedt	Goldenstedt		52.788	8.432	9110	DE
+ex hacienda de xalpa	Ex-Hacienda de Xalpa		19.822	-99.183	9105	MX
+sayaxche	Sayaxché		16.524	-90.188	9100	GT
+goldach	Goldach		47.474	9.467	9094	CH
+paulo lopes	Paulo Lopes		-27.962	-48.684	9063	BR
+kumarmunda	Kumārmunda		22.300	84.783	9043	IN
+velyka znamianka	Velyka Znamianka		47.445	34.351	8989	UA
+кубрат	Kubrat	Кубрат	43.797	26.501	8980	BG
+ibradı	İbradı		37.097	31.599	8883	TR
+anna paulowna	Anna Paulowna		52.861	4.836	8845	NL
+sayadpur	Sayadpur		20.728	86.401	8798	IN
+六塘乡	Liutang	六塘乡	29.932	108.277	8788	CN
+paula candido	Paula Cândido		-20.874	-42.980	8659	BR
+golden hills	Golden Hills		35.142	-118.490	8656	US
+warwick parish	Warwick Parish		32.266	-64.809	8615	BM
+nove	Nove		48.527	32.122	8533	UA
+yapleu	Yapleu		7.091	-7.710	8519	CI
+pauli brousse	Pauli-Brousse		4.963	-6.190	8464	CI
+puerto vilelas	Puerto Vilelas		-27.511	-58.942	8455	AR
+deutschlandsberg	Deutschlandsberg		46.816	15.215	8452	AT
+paris	Paris		39.611	-87.696	8432	US
+velyka berezovytsya	Velyka Berezovytsya		49.499	25.612	8391	UA
+golden valley	Golden Valley		35.223	-114.223	8370	US
+villeneuve les maguelone	Villeneuve-lès-Maguelone		43.532	3.860	8343	FR
+monsenhor paulo	Monsenhor Paulo		-21.758	-45.541	8340	BR
+fair oaks	Fair Oaks		33.916	-84.545	8225	US
+heath	Heath		32.837	-96.475	8211	US
+pampa del infierno	Pampa del Infierno		-26.504	-61.177	8176	AR
+st paul parish	St. Paul Parish		17.023	-61.769	8128	AG
+gokak falls	Gokak Falls		16.188	74.778	8080	IN
+tuneiras do oeste	Tuneiras do Oeste		-23.871	-52.876	8067	BR
+iver heath	Iver Heath		51.536	-0.518	8065	GB
+kumar kaibarta gaon	Kumar Kaibarta Gaon		26.751	94.236	8056	IN
+st george parish	St. George Parish		17.117	-61.796	8055	AG
+velyka lepetykha	Velyka Lepetykha		47.171	33.931	8047	UA
+saint paul trois chateaux	Saint-Paul-Trois-Châteaux		44.346	4.764	8028	FR
+pariz	Pārīz		29.872	55.750	8005	IR
+pauliceia	Paulicéia		-21.318	-51.831	7955	BR
+mannedorf	Männedorf		47.257	8.699	7951	CH
+euclides da cunha paulista	Euclides da Cunha Paulista		-22.557	-52.590	7924	BR
+gold river	Gold River		38.626	-121.247	7912	US
+poggio a caiano	Poggio A Caiano		43.814	11.052	7863	IT
+mykilske	Mykilske		47.205	37.321	7801	UA
+candeal	Candeal		-11.808	-39.119	7772	BR
+candelo	Candelo		45.541	8.107	7750	IT
+river oaks	River Oaks		32.777	-97.394	7724	US
+velykyy bereznyy	Velykyy Bereznyy		48.893	22.461	7713	UA
+velykyi dalnyk	Velykyi Dalnyk		46.472	30.563	7655	UA
+sandys parish	Sandys Parish		32.296	-64.869	7653	BM
+burgersfort	Burgersfort		-24.676	30.329	7630	ZA
+shahrak e goldasteh	Shahrak-e Goldasteh		35.604	51.271	7602	IR
+макарьев	Makar’yev	Макарьев	57.885	43.806	7600	RU
+noventa vicentina	Noventa Vicentina		45.294	11.548	7588	IT
+kumaranellur	Kumaranellūr		10.670	76.248	7553	IN
+nachiyar koil	Nachiyar Koil		10.920	79.446	7505	IN
+fair oaks ranch	Fair Oaks Ranch		29.746	-98.643	7407	US
+kuma	Kuma		33.657	132.902	7404	JP
+paulo de faria	Paulo de Faria		-20.032	-49.406	7400	BR
+parichha	Pārīchha		25.508	78.760	7399	IN
+la rambla	La Rambla		37.608	-4.740	7374	ES
+paul roux	Paul Roux		-28.297	27.950	7370	ZA
+st mary parish	St. Mary Parish		17.072	-61.874	7341	AG
+devonshire parish	Devonshire Parish		32.306	-64.757	7330	BM
+ramban	Rāmban		33.243	75.235	7317	IN
+haine saint paul	Haine-Saint-Paul		50.455	4.189	7268	BE
+candas	Candás		43.589	-5.767	7193	ES
+kumarpur	Kumārpur		24.681	87.841	7153	IN
+baie saint paul	Baie-Saint-Paul		47.441	-70.499	7146	CA
+пусулмонгъæу	Chikola	Пусулмонгъæу	43.195	43.920	7142	RU
+קצרין	Katzrin	קַצְרִין	32.992	35.691	7132	IL
+repatriacion	Repatriación		-25.535	-55.992	7085	PY
+межевая	Mezhova	Межевая	48.254	36.732	7022	UA
+межеви	Mezhova	Межеви	48.254	36.732	7022	UA
+vishnyeva	Vishnyeva		54.710	26.523	7000	BY
+burgkunstadt	Burgkunstadt		50.141	11.252	6991	DE
+ołtaszyn	Ołtaszyn		51.062	17.029	6948	PL
+ibrany	Ibrány		48.123	21.710	6880	HU
+kumalarang	Kumalarang		7.748	123.144	6869	PH
+nachrodt wiblingwerde	Nachrodt-Wiblingwerde		51.317	7.617	6860	DE
+tunes	Tunes		37.166	-8.259	6837	PT
+kumakwane	Kumakwane		-24.655	25.699	6826	BW
+velyki komiaty	Velyki Komiaty		48.237	22.977	6772	UA
+burghaun	Burghaun		50.697	9.725	6713	DE
+paulo jacinto	Paulo Jacinto		-9.366	-36.370	6697	BR
+west st paul	West St. Paul		50.010	-97.142	6682	CA
+ollon	Ollon		46.295	6.993	6665	CH
+макаров	Makarov	Макаров	48.626	142.779	6663	RU
+ancient oaks	Ancient Oaks		40.547	-75.589	6661	US
+velyka oleksandrivka	Velyka Oleksandrivka		47.319	33.291	6654	UA
+southampton parish	Southampton Parish		32.252	-64.855	6633	BM
+כפר חבד	Kfar H̱abad	כְּפַר חַבָּד	31.990	34.850	6598	IL
+כפר חב ד	Kfar H̱abad	כפר חב’’ד	31.990	34.850	6598	IL
+burgos	Burgos		17.089	121.703	6581	PH
+paringao	Paringao		16.572	120.324	6570	PH
+heathridge	Heathridge		-31.762	115.759	6534	AU
+magureni	Măgureni		45.067	25.733	6515	RO
+den burg	Den Burg		53.054	4.797	6485	NL
+acaua	Acauã		-8.215	-41.082	6420	BR
+burgebrach	Burgebrach		49.828	10.743	6412	DE
+stockton heath	Stockton Heath		53.371	-2.574	6396	GB
+chidiga	Chidiga		16.963	82.212	6365	IN
+paulo frontin	Paulo Frontin		-26.040	-50.836	6343	BR
+candelaria de la frontera	Candelaria de La Frontera		14.117	-89.650	6301	SV
+candido godoi	Cândido Godói		-27.952	-54.752	6294	BR
+velyki mosty	Velyki Mosty		50.243	24.140	6286	UA
+vora	Vörå		63.136	22.252	6264	FI
+villers saint paul	Villers-Saint-Paul		49.289	2.490	6216	FR
+velyka bilozerka	Velyka Bilozerka		47.276	34.685	6200	UA
+sayan	Sayán		-11.133	-77.195	6196	PE
+candoni	Candoni		9.817	122.604	6191	PH
+sao francisco de paula	São Francisco de Paula		-20.710	-44.985	6187	BR
+rambervillers	Rambervillers		48.342	6.636	6182	FR
+pauls valley	Pauls Valley		34.740	-97.222	6152	US
+kaprijke	Kaprijke		51.217	3.615	6114	BE
+enrique villanueva	Enrique Villanueva		9.276	123.647	6104	PH
+駒場	Komaba	駒場	35.433	137.733	6068	JP
+anjepy	Anjepy		-18.850	47.717	6000	MG
+walhain saint paul	Walhain-Saint-Paul		50.626	4.698	5992	BE
+paulsboro	Paulsboro		39.830	-75.240	5989	US
+старии крим	Staryi Krym	Старий Крим	47.161	37.488	5977	UA
+gas city	Gas City		40.487	-85.613	5968	US
+духовницки	Dukhovnitskoye	Духовницки	52.479	48.209	5943	RU
+духовницкое	Dukhovnitskoye	Духовницкое	52.479	48.209	5943	RU
+духовницкои	Dukhovnitskoye	Духовницкой	52.479	48.209	5943	RU
+духовницьке	Dukhovnitskoye	Духовницьке	52.479	48.209	5943	RU
+ramblewood	Ramblewood		39.929	-74.944	5907	US
+flackwell heath	Flackwell Heath		51.598	-0.706	5900	GB
+heathrow	Heathrow		28.763	-81.372	5896	US
+sertao santana	Sertão Santana		-30.460	-51.603	5863	BR
+hamilton parish	Hamilton Parish		32.342	-64.730	5862	BM
+candelaria arenas	Candelaria Arenas		18.417	-66.217	5854	PR
+sao paulo das missoes	São Paulo das Missões		-28.021	-54.936	5846	BR
+heathcote	Heathcote		40.389	-74.576	5821	US
+khojaly	Khojaly		39.914	46.792	5810	AZ
+vishnevogorsk	Vishnëvogorsk		55.991	60.658	5800	RU
+veerle	Veerle		51.070	4.988	5748	BE
+шчырэць	Shchyrets	Шчырэць	49.653	23.858	5733	UA
+st paul	St. Paul		53.983	-111.285	5728	CA
+paget parish	Paget Parish		32.280	-64.783	5702	BM
+le touquet paris plage	Le Touquet-Paris-Plage		50.524	1.586	5696	FR
+manningtree	Manningtree		51.945	1.061	5696	GB
+nove straseci	Nové Strašecí		50.153	13.900	5686	CZ
+tune	Tune		55.593	12.170	5681	DK
+субханкулово	Subkhankulovo	Субханкулово	54.557	53.812	5674	RU
+paula freitas	Paula Freitas		-26.208	-50.938	5666	BR
+אל סייד	AlSayid Tribe	אל סייד	31.283	34.915	5663	IL
+st george s parish	St George's Parish		32.372	-64.698	5659	BM
+bracebridge heath	Bracebridge Heath		53.196	-0.534	5656	GB
+serta	Sertã		39.802	-8.096	5636	PT
+sertaneja	Sertaneja		-23.037	-50.817	5616	BR
+uddingston	Uddingston		55.820	-4.084	5610	GB
+velyka dobron	Velyka Dobron		48.420	22.389	5607	UA
+sertao	Sertão		-27.980	-52.260	5541	BR
+vilela	Vilela		41.225	-7.603	5540	PT
+amourj	Amourj		16.109	-7.214	5509	MR
+la candelaria tlapala	La Candelaria Tlapala		19.240	-98.847	5506	MX
+داوود اباد	Dāvūdābād	داوود آباد	34.294	49.856	5491	IR
+velyka bahachka	Velyka Bahachka		49.798	33.720	5488	UA
+velyki kopani	Velyki Kopani		46.489	32.972	5464	UA
+олхазар кіотар	Alkhazurovo	Олхазар-КІотар	43.064	45.651	5452	RU
+олхазаран кіотар	Alkhazurovo	Олхазаран-КІотар	43.064	45.651	5452	RU
+candiolo	Candiolo		44.959	7.598	5452	IT
+maguyam	Maguyam		14.263	121.005	5437	PH
+adduru	Addūru		12.920	74.957	5426	IN
+enriquillo	Enriquillo		17.900	-71.233	5423	DO
+smith s parish	Smith's Parish		32.314	-64.739	5406	BM
+ထနနစပင	Htein Hnit Pin	ထိန်နှစ်ပင်	16.967	95.991	5383	MM
+mibrigue	Mibrigué		10.285	-5.795	5380	CI
+candola	Candola		15.521	73.964	5354	IN
+caianu mic	Căianu Mic		47.233	24.150	5340	RO
+st peter parish	St. Peter Parish		17.085	-61.712	5325	AG
+макане кіотар	Shalazhi	Макане-КІотар	43.095	45.359	5319	RU
+azovo	Azovo		54.705	73.024	5311	RU
+caiana	Caiana		-20.696	-41.925	5304	BR
+velyka mykhaylivka	Velyka Mykhaylivka		47.078	29.853	5303	UA
+goldau	Goldau		47.048	8.546	5285	CH
+saint paul park	Saint Paul Park		44.842	-92.991	5279	US
+folkston	Folkston		30.831	-82.011	5247	US
+kumana	Kumana		-24.750	31.221	5235	ZA
+velyka novosilka	Velyka Novosilka		47.843	36.836	5235	UA
+velyka pysarivka	Velyka Pysarivka		50.423	35.483	5235	UA
+sannazzaro de burgondi	Sannazzaro de' Burgondi		45.102	8.906	5232	IT
+paulden	Paulden		34.886	-112.468	5231	US
+noventa di piave	Noventa di Piave		45.660	12.533	5154	IT
+torchiarolo	Torchiarolo		40.483	18.051	5136	IT
+waldfischbach burgalben	Waldfischbach-Burgalben		49.283	7.667	5111	DE
+khojasan	Khojasan		40.413	49.769	5089	AZ
+paris	Paris		44.260	-70.501	5073	US
+paulesti	Păuleşti		45.001	25.960	5069	RO
+candeleda	Candeleda		40.155	-5.240	5062	ES
+el burgo de osma	El Burgo de Osma		41.586	-3.065	5054	ES
+sertaozinho	Sertãozinho		-6.751	-35.442	5054	BR
+межевои	Mezhevoy	Межевой	55.171	58.781	5053	RU
+le puy sainte reparade	Le Puy-Sainte-Réparade		43.664	5.435	5041	FR
+sao jose de caiana	São José de Caiana		-7.249	-38.301	5034	BR
+ex hacienda santa ines	Ex-Hacienda Santa Inés		19.707	-99.073	5013	MX
+san juan de la rambla	San Juan de la Rambla		28.393	-16.650	5007	ES
+cradley heath	Cradley Heath		52.472	-2.082	5001	GB
+donington le heath	Donington le Heath		52.708	-1.378	5001	GB
+north oaks	North Oaks		45.103	-93.079	4968	US
+san francisco magu	San Francisco Magú		19.689	-99.356	4962	MX
+scenic oaks	Scenic Oaks		29.711	-98.676	4957	US
+شهرک بابک	Āzādī	شهرک بابک	32.404	48.252	4957	IR
+paria	Paria		25.281	86.581	4922	IN
+арсеньево	Arsen’yevo	Арсеньево	53.738	36.667	4915	RU
+campos novos paulista	Campos Novos Paulista		-22.603	-50.002	4888	BR
+paulton	Paulton		51.305	-2.500	4873	GB
+candarlı	Çandarlı		38.935	26.934	4858	TR
+radishchevo	Radishchevo		52.852	47.864	4845	RU
+kumardubhi	Kumardubhi		23.742	86.779	4832	IN
+velykyi burluk	Velykyi Burluk		50.061	37.384	4821	UA
+magurele	Măgurele		45.100	26.033	4812	RO
+nachalovo	Nachalovo		46.338	48.198	4808	RU
+burg stargard	Burg Stargard		53.495	13.310	4780	DE
+ploce	Ploče		43.056	17.433	4711	HR
+alaro	Alaró		39.704	2.792	4707	ES
+akkupalle gokavaram	Akkupalle Gokavaram		16.838	81.349	4673	IN
+magura	Măgura		45.267	26.583	4657	RO
+dorna candrenilor	Dorna Cândrenilor		47.350	25.250	4650	RO
+noves	Noves		43.877	4.902	4650	FR
+burgheim	Burgheim		48.700	11.016	4616	DE
+houffalize	Houffalize		50.132	5.790	4614	BE
+nove	Nove		45.722	11.678	4599	IT
+maraba paulista	Marabá Paulista		-22.108	-51.962	4573	BR
+liadjenoufla	Liadjénoufla		6.811	-5.777	4569	CI
+torchyn	Torchyn		50.766	25.001	4555	UA
+burg	Burg		51.834	14.149	4549	DE
+новая мака	Novaya Maka	Новая Мака	41.772	48.361	4545	RU
+velykyi rakovets	Velykyi Rakovets		48.274	23.149	4545	UA
+sayaq	Sayaq		47.000	77.267	4543	KZ
+velykyi liubin	Velykyi Liubin		49.722	23.734	4528	UA
+vizovice	Vizovice		49.223	17.855	4518	CZ
+духовшина	Dukhovshchina	Духовшина	55.192	32.411	4494	RU
+духовшчина	Dukhovshchina	Духовшчина	55.192	32.411	4494	RU
+духовщина	Dukhovshchina	Духовщина	55.192	32.411	4494	RU
+candia	Candia		43.078	-71.277	4405	US
+paulistas	Paulistas		-18.427	-42.868	4389	BR
+sikolo	Sikolo		9.442	-4.715	4386	CI
+burgstadt	Bürgstadt		49.715	9.269	4342	DE
+burg	Burg		53.998	9.257	4321	DE
+kumane	Kumane		45.539	20.229	4321	RS
+bernardo sayao	Bernardo Sayão		-7.874	-48.888	4316	BR
+candating	Candating		15.151	120.818	4307	PH
+itapirapua paulista	Itapirapuã Paulista		-24.574	-49.171	4306	BR
+cabralia paulista	Cabrália Paulista		-22.456	-49.337	4299	BR
+aiginio	Aigínio		40.501	22.540	4275	GR
+parikkala	Parikkala		61.550	29.500	4274	FI
+paulesti	Păuleşti		47.783	22.917	4258	RO
+zuzwil	Zuzwil		47.475	9.112	4226	CH
+daqdaqabad	Dāqdāqābād		35.183	48.788	4208	IR
+sutri	Sutri		42.246	12.217	4162	IT
+luzarches	Luzarches		49.113	2.422	4149	FR
+golden triangle	Golden Triangle		39.928	-75.039	4145	US
+登瀛	Qiandengyingcun	登瀛	36.139	120.574	4140	CN
+candijay	Candijay		9.818	124.498	4125	PH
+burguillos	Burguillos		37.584	-5.967	4116	ES
+burgaw	Burgaw		34.552	-77.926	4100	US
+parika	Parika		6.837	-58.429	4081	GY
+radisici	Radišići		43.223	17.541	4072	BA
+velyki sorochyntsi	Velyki Sorochyntsi		50.024	33.943	4050	UA
+davan	Davan		6.915	126.153	4048	PH
+golden	Golden		51.300	-116.969	4038	CA
+manning	Manning		33.695	-80.211	4037	US
+paulis	Păuliş		46.117	21.583	4036	RO
+мугур аксы	Mugur-Aksy	Мугур-Аксы	50.381	90.437	4012	RU
+parian dakula	Parian Dakula		5.557	120.772	4005	PH
+pamyat parizhskoy kommuny	Pamyat’ Parizhskoy Kommuny		56.105	44.495	4003	RU
+burglen	Bürglen		46.876	8.665	3996	CH
+dickens heath	Dickens Heath		52.386	-1.839	3992	GB
+saint paul en jarez	Saint-Paul-en-Jarez		45.485	4.571	3978	FR
+sayansk	Sayansk		54.150	91.885	3962	RU
+azovskaya	Azovskaya		44.791	38.626	3960	RU
+magura	Măgura		46.567	26.850	3936	RO
+quinze de novembro	Quinze de Novembro		-28.748	-53.094	3910	BR
+candoso	Candoso		41.428	-8.322	3893	PT
+forest oaks	Forest Oaks		35.988	-79.706	3890	US
+general enrique estrada	General Enrique Estrada		22.997	-102.743	3887	MX
+nove davydkovo	Nove Davydkovo		48.441	22.623	3853	UA
+green oaks	Green Oaks		42.290	-87.903	3837	US
+parincea	Parincea		46.483	27.100	3836	RO
+general enrique godoy	General Enrique Godoy		-39.079	-67.158	3823	AR
+tireo arriba	Tireo Arriba		18.935	-70.689	3816	DO
+golden beach	Golden Beach		38.490	-76.682	3796	US
+wola zarczycka	Wola Żarczycka		50.291	22.250	3793	PL
+goldberg	Goldberg		53.589	12.088	3767	DE
+magura ilvei	Măgura Ilvei		47.383	24.800	3767	RO
+vistas del maguey fraccionamiento	Vistas del Maguey [Fraccionamiento]		20.528	-102.523	3765	MX
+lom	Lom		50.593	13.657	3762	CZ
+burgos	Burgos		16.072	121.050	3727	PH
+deutsch evern	Deutsch Evern		53.201	10.433	3727	DE
+чамлыкская	Chamlykskaya	Чамлыкская	44.716	40.879	3722	RU
+burg	Burg		52.404	9.693	3717	DE
+nove mesto pod smrkem	Nové Město pod Smrkem		50.925	15.229	3713	CZ
+caiabu	Caiabu		-22.012	-51.236	3712	BR
+goldkronach	Goldkronach		50.011	11.688	3711	DE
+khojavend	Khojavend		39.795	47.112	3700	AZ
+хову аксы	Khovu-Aksy	Хову-Аксы	51.133	93.713	3675	RU
+azovske	Azovske		45.586	34.567	3656	UA
+radibor	Radibor		51.245	14.398	3651	DE
+inubia paulista	Inúbia Paulista		-21.770	-50.962	3615	BR
+red oaks mill	Red Oaks Mill		41.656	-73.875	3613	US
+tunelu teliu	Tunelu-Teliu		45.700	25.850	3610	RO
+mweiga	Mweiga		-0.320	36.902	3609	KE
+cawayan bugtong	Cawayan Bugtong		15.634	120.777	3605	PH
+three oaks	Three Oaks		26.470	-81.794	3592	US
+mannersdorf am leithagebirge	Mannersdorf am Leithagebirge		47.967	16.600	3574	AT
+burgrieden	Burgrieden		48.233	9.933	3573	DE
+сатул ноу	Novosilske	Сатул-Ноу	45.334	28.572	3572	UA
+meiners oaks	Meiners Oaks		34.447	-119.279	3571	US
+unzad	Unzad		15.919	120.539	3570	PH
+zarcero	Zarcero		10.185	-84.392	3559	CR
+burgstetten	Burgstetten		48.928	9.372	3515	DE
+parista	Parista		15.854	120.928	3515	PH
+burgos	Burgos		9.266	126.188	3513	PH
+paulding	Paulding		41.138	-84.581	3488	US
+釜塚	Kamatsuka	釜塚	34.797	135.909	3478	JP
+velyka kopanya	Velyka Kopanya		48.193	23.129	3457	UA
+burgfried	Burgfried		47.680	13.112	3454	AT
+sawkta	Sawkta		8.632	-13.203	3452	SL
+paulba	Paulba		13.714	123.250	3447	PH
+paris	Paris		35.292	-93.730	3443	US
+raditsa krylovka	Raditsa-Krylovka		53.316	34.358	3443	RU
+goldendale	Goldendale		45.821	-120.822	3435	US
+puerto magu	Puerto Magú		19.684	-99.376	3433	MX
+candarave	Candarave		-17.268	-70.249	3415	PE
+velyki birky	Velyki Birky		49.525	25.755	3395	UA
+burgoberbach	Burgoberbach		49.233	10.583	3391	DE
+burgel	Bürgel		50.942	11.756	3351	DE
+st philip parish	St. Philip Parish		17.054	-61.727	3347	AG
+velykoploske	Velykoploske		47.014	29.669	3344	UA
+burgbrohl	Burgbrohl		50.455	7.277	3332	DE
+kapreme	Kaprémé		9.147	-5.734	3304	CI
+velykyi kliuchiv	Velykyi Kliuchiv		48.464	24.942	3290	UA
+lutkun	Lutkun		41.481	47.686	3264	RU
+nachig	Nachig		16.731	-92.725	3260	MX
+fernhill heath	Fernhill Heath		52.230	-2.197	3256	GB
+koffi amoukro	Koffi Amoukro		7.468	-3.961	3240	CI
+paulhan	Paulhan		43.540	3.460	3232	FR
+bosisio parini	Bosisio Parini		45.801	9.290	3223	IT
+sao paulo	São Paulo		16.602	-22.903	3198	CV
+maguiayo	Maguiayo		6.094	-6.128	3179	CI
+burguillos del cerro	Burguillos del Cerro		38.380	-6.590	3170	ES
+burglen	Bürglen		47.549	9.149	3149	CH
+kaprun	Kaprun		47.272	12.760	3144	AT
+burgberg	Burgberg		47.537	10.289	3124	DE
+mannford	Mannford		36.133	-96.354	3121	US
+arvert	Arvert		45.741	-1.128	3112	FR
+uddiawan	Uddiawan		16.559	121.151	3112	PH
+nove misto	Nove Misto		48.981	29.828	3109	UA
+padre burgos	Padre Burgos		13.923	121.812	3080	PH
+magura	Măgura		44.033	25.400	3070	RO
+paris leona	Paris Léona		6.351	-7.528	3065	CI
+torcy	Torcy		46.769	4.453	3065	FR
+nova candelaria	Nova Candelária		-27.611	-54.106	3061	BR
+zitiste	Žitište		45.485	20.550	3060	RS
+golden grove	Golden Grove		17.934	-76.273	3058	JM
+burgbernheim	Burgbernheim		49.451	10.324	3055	DE
+суг аксы	Sug-Aksy	Суг-Аксы	51.404	91.279	3051	RU
+raymundo enriquez	Raymundo Enríquez		14.867	-92.314	3049	MX
+el hielo	El Hielo		19.426	-99.356	3020	MX
+cleland	Cleland		55.802	-3.914	3000	GB
+сатуново	Novoselivka	Сатуново	46.002	29.615	3000	UA
+saint paul de vence	Saint-Paul-de-Vence		43.700	7.117	2984	FR
+maguinao	Maguinao		15.022	120.934	2978	PH
+siegendorf im burgenland	Siegendorf im Burgenland		47.781	16.542	2963	AT
+apurawan	Apurawan		9.599	118.349	2943	PH
+sao vicente do paul	São Vicente do Paul		39.349	-8.622	2917	PT
+urzuf	Urzuf		46.915	37.104	2904	UA
+lisnaskea	Lisnaskea		54.250	-7.450	2895	GB
+maguilling	Maguilling		17.770	121.498	2892	PH
+parisi	Parisi		-20.304	-50.015	2892	BR
+candido rodrigues	Cândido Rodrigues		-21.325	-48.631	2889	BR
+parion	Parion		11.475	122.697	2889	PH
+saint paul d abbotsford	Saint-Paul-d'Abbotsford		45.435	-72.883	2886	CA
+novedrate	Novedrate		45.698	9.121	2872	IT
+parita	Parita		7.996	-80.520	2864	PA
+alari isadan	Alari-Isadan		6.734	2.788	2853	NG
+νεο ρυσι	Néo Rýsi	Νέο Ρύσι	40.496	22.988	2845	GR
+νεον ρυσιον	Néo Rýsi	Νέον Ρύσιον	40.496	22.988	2845	GR
+новии яричів	Novyi Yarychiv	Новий Яричів	49.905	24.305	2841	UA
+kumalisquis	Kumalisquis		10.507	123.203	2837	PH
+amoukoukro	Amoukoukro		7.116	-3.628	2829	CI
+torchione moia	Torchione-Moia		46.155	9.860	2816	IT
+san raffaele cimena	San Raffaele Cimena		45.147	7.849	2815	IT
+tekovske luzany	Tekovské Lužany		48.099	18.538	2810	SK
+pedrinhas paulista	Pedrinhas Paulista		-22.815	-50.792	2804	BR
+deutschkreutz	Deutschkreutz		47.600	16.633	2786	AT
+velyka dolyna	Velyka Dolyna		47.534	33.720	2784	UA
+velyki berehy	Velyki Berehy		48.232	22.746	2766	UA
+torchiati	Torchiati		40.818	14.802	2762	IT
+cande	Candé		47.561	-1.037	2755	FR
+parioc segundo	Parioc Segundo		17.175	120.466	2718	PH
+heathcote	Heathcote		-36.922	144.708	2712	AU
+burgsinn	Burgsinn		50.150	9.651	2709	DE
+sankt margarethen im burgenland	Sankt Margarethen im Burgenland		47.803	16.609	2705	AT
+burgio	Burgio		37.601	13.288	2697	IT
+mannum	Mannum		-34.915	139.303	2679	AU
+caiazzo	Caiazzo		41.184	14.359	2669	IT
+francisco zarco	Francisco Zarco		32.095	-116.572	2664	MX
+san enrique	San Enrique		11.071	122.656	2620	PH
+saint vincent de paul	Saint-Vincent-de-Paul		43.744	-1.007	2604	FR
+nove hrady	Nové Hrady		48.790	14.778	2590	CZ
+մեծ մասրիկ	Mets Masrik	Մեծ Մասրիկ	40.219	45.764	2589	AM
+ecilda paullier	Ecilda Paullier		-34.358	-57.049	2585	UY
+burgos	Burgos		15.495	120.405	2578	PH
+eddyville	Eddyville		37.094	-88.080	2577	US
+inobulan	Inobulan		8.886	124.795	2561	PH
+caianu mic	Căianu Mic		46.795	23.893	2536	RO
+nove sedlo	Nové Sedlo		50.206	12.738	2527	CZ
+the oaks	The Oaks		-34.080	150.570	2516	AU
+burghaslach	Burghaslach		49.733	10.601	2514	DE
+dezesseis de novembro	Dezesseis de Novembro		-28.225	-55.046	2507	BR
+villars sur ollon	Villars-sur-Ollon		46.298	7.056	2500	CH
+idlewood	Idlewood		39.370	-76.589	2495	US
+velyka vyska	Velyka Vyska		48.561	31.853	2491	UA
+azovs ke	Azovs'ke		46.804	36.679	2473	UA
+paulba	Paulba		13.179	123.463	2468	PH
+golden grove	Golden Grove		34.734	-82.444	2467	US
+saint paul s	Saint Paul’s		17.406	-62.836	2460	KN
+hato candal	Hato Candal		18.374	-65.787	2453	PR
+goldlauter	Goldlauter		50.629	10.743	2450	DE
+meadow oaks	Meadow Oaks		28.346	-82.603	2442	US
+pehcevo	Pehčevo		41.763	22.890	2440	MK
+el burgo de ebro	El Burgo de Ebro		41.572	-0.741	2432	ES
+heathcote valley	Heathcote Valley		-43.578	172.712	2430	NZ
+eddystone	Eddystone		39.860	-75.344	2407	US
+candabong	Candabong		9.734	124.536	2405	PH
+deutschfeistritz	Deutschfeistritz		47.199	15.336	2399	AT
+magugnano	Magugnano		45.701	10.762	2390	IT
+velyka burimka	Velyka Burimka		49.611	32.641	2380	UA
+sayat nova	Sayat-Nova		40.075	44.400	2376	AM
+infiernillo morelos de infiernillo	Infiernillo (Morelos de Infiernillo)		18.282	-101.901	2363	MX
+maguling	Maguling		6.095	124.403	2361	PH
+clearlake oaks	Clearlake Oaks		39.026	-122.672	2359	US
+sayat	Sayat		45.826	3.053	2359	FR
+soveria mannelli	Soveria Mannelli		39.078	16.377	2328	IT
+paulilatino	Paulilatino		40.085	8.764	2326	IT
+پشت پیان	Posht-e Pīān	پشت پیان	31.966	49.776	2325	IR
+candiis	Candiis		8.970	125.184	2323	PH
+velyki krynky	Velyki Krynky		49.457	33.486	2319	UA
+exhall	Exhall		52.465	-1.481	2317	GB
+tiream	Tiream		47.617	22.467	2317	RO
+pauleoula	Pauléoula		5.821	-7.401	2303	CI
+ბესლეთი	Besleti	ბესლეთი	43.012	41.048	2290	GE
+saint paul	Saint Paul		41.215	-98.458	2290	US
+el maguey	El Maguey		20.980	-101.847	2289	MX
+paricuaro	Parícuaro		19.261	-100.458	2284	MX
+san candido	San Candido		46.732	12.279	2282	IT
+ahuzzat baraq	Aẖuzzat Baraq		32.643	35.338	2279	IL
+gold beach	Gold Beach		42.407	-124.422	2279	US
+candelaria	Candelaria		-32.061	-65.825	2269	AR
+south paris	South Paris		44.224	-70.513	2267	US
+azovske	Azovske		46.264	34.864	2263	UA
+новое будке	Dubky	Но́вое Будке́	44.936	34.024	2256	UA
+panschwitz kuckau	Panschwitz-Kuckau		51.234	14.198	2242	DE
+nachterstedt	Nachterstedt		51.801	11.335	2232	DE
+chiddingfold	Chiddingfold		51.119	-0.623	2211	GB
+parizh	Parizh		53.297	60.100	2200	RU
+candela	Candela		41.136	15.515	2197	IT
+velyki mezhyrichi	Velyki Mezhyrichi		50.654	26.866	2192	UA
+saint rambert en bugey	Saint-Rambert-en-Bugey		45.947	5.436	2191	FR
+ajofrin	Ajofrín		39.711	-3.982	2183	ES
+candelaria	Candelaria		11.289	122.523	2178	PH
+deutzen	Deutzen		51.112	12.425	2176	DE
+saint paulien	Saint-Paulien		45.136	3.813	2162	FR
+saint amour	Saint-Amour		46.436	5.344	2161	FR
+hudson oaks	Hudson Oaks		32.757	-97.707	2160	US
+mannsworth	Mannswörth		48.145	16.514	2153	AT
+velyki korovyntsi	Velyki Korovyntsi		49.982	28.295	2152	UA
+paulo bento	Paulo Bento		-27.702	-52.422	2144	BR
+elsburg gold mine	Elsburg Gold Mine		-26.410	27.681	2141	ZA
+saint paul de l ile aux noix	Saint-Paul-de-l'Île-aux-Noix		45.129	-73.279	2141	CA
+burgos	Burgos		16.825	121.733	2139	PH
+al araqa	Al ‘Araqa		32.471	35.200	2135	PS
+magula	Magula		44.932	26.301	2122	RO
+مجدل بني فاضل	Majdal Banī Fāḑil	مجدل بني فاضل	32.084	35.364	2122	PS
+jose enrique rodo	José Enrique Rodó		-33.696	-57.532	2120	UY
+gold bar	Gold Bar		47.857	-121.697	2112	US
+张家坪	Shuangyang	张家坪	31.477	109.823	2111	CN
+лісові гринівці	Lisovi Hrynivtsi	Лісові Гринівці	49.481	27.021	2108	UA
+tireli	Tīreļi		56.840	23.589	2103	LV
+goldsby	Goldsby		35.141	-97.477	2102	US
+khojarhat	Khojārhāt		23.228	89.197	2099	BD
+paulistania	Paulistânia		-22.578	-49.403	2090	BR
+saint paris	Saint Paris		40.128	-83.960	2089	US
+senov u noveho jicina	Šenov u Nového Jičína		49.613	17.995	2088	CZ
+mannington	Mannington		39.531	-80.343	2077	US
+candelaria loxicha	Candelaria Loxicha		15.927	-96.492	2072	MX
+былым	Bylym	Былым	43.463	43.043	2064	RU
+golden meadow	Golden Meadow		29.379	-90.260	2060	US
+ex hacienda el hospital	Ex-Hacienda el Hospital		18.831	-98.997	2053	MX
+velyka uholka	Velyka Uholka		48.197	23.655	2052	UA
+four oaks	Four Oaks		35.445	-78.427	2050	US
+saint paul de fenouillet	Saint-Paul-de-Fenouillet		42.811	2.504	2049	FR
+golden shores	Golden Shores		34.782	-114.478	2047	US
+achna	Áchna		35.055	33.784	2043	CY
+saint pauls	Saint Pauls		34.807	-78.971	2035	US
+nova canaa paulista	Nova Canaã Paulista		-20.386	-50.949	2032	BR
+burgh le marsh	Burgh le Marsh		53.162	0.245	2026	GB
+enrique estrada	Enrique Estrada		22.240	-100.889	2023	MX
+rode heath	Rode Heath		53.114	-2.292	2019	GB
+saint pierre du bois parish	Saint Pierre du Bois Parish		49.454	-2.638	2001	GG
+big eddy	Big Eddy		51.000	-118.217	2000	CA
+порт катон	Port-Katon	Порт-Катон	46.879	38.756	2000	RU
+bois des amourettes	Bois des Amourettes		-20.363	57.731	1986	MU
+radisnyy sad	Radisnyy Sad		46.901	31.988	1978	UA
+saint paul de varces	Saint-Paul-de-Varces		45.072	5.642	1978	FR
+мятлево	Myatlevo	Мятлево	54.897	35.676	1969	RU
+velykomykhaylivka	Velykomykhaylivka		47.967	36.471	1963	UA
+bad deutsch altenburg	Bad Deutsch-Altenburg		48.134	16.906	1960	AT
+la candelaria	La Candelaria		16.743	-92.522	1955	MX
+velykyi khutir	Velykyi Khutir		49.857	32.100	1948	UA
+nea fokaia	Néa Fókaia		40.133	23.398	1944	GR
+lifau	Lifau		-9.203	124.309	1938	TL
+luong bang	Lương Bằng		21.648	105.029	1937	VN
+colpo	Colpo		47.819	-2.810	1922	FR
+manners sutton	Manners Sutton		45.689	-67.040	1920	CA
+velyka byihan	Velyka Byihan		48.248	22.576	1893	UA
+velyka krucha	Velyka Krucha		50.193	32.565	1886	UA
+мирково	Mirkovo	Мирково	42.700	23.983	1882	BG
+saint paul en chablais	Saint-Paul-en-Chablais		46.380	6.625	1876	FR
+caianello	Caianello		41.305	14.085	1871	IT
+noveant sur moselle	Novéant-sur-Moselle		49.024	6.048	1867	FR
+goldthwaite	Goldthwaite		31.450	-98.571	1860	US
+pianello val tidone	Pianello Val Tidone		44.947	9.405	1856	IT
+burgfried	Burgfried		48.520	14.296	1855	AT
+maguey blanco	Maguey Blanco		20.424	-99.170	1852	MX
+goldbach	Goldbach		51.046	11.433	1846	DE
+gasca	Gasca		20.604	-100.856	1843	MX
+burghead	Burghead		57.701	-3.490	1840	GB
+uhroidy	Uhroidy		50.863	35.278	1837	UA
+gold key lake	Gold Key Lake		41.306	-74.939	1830	US
+saint paul	Saint Paul		38.861	-90.742	1829	US
+velyka palad	Velyka Palad		48.000	22.881	1824	UA
+борівські будки	Borove	Борівські Будки	51.117	27.300	1822	UA
+кримське	Krymskoye	Кримське	45.188	33.801	1822	UA
+зразкове	Zrazkove	Зразкове	48.560	39.221	1820	UA
+кримне	Krymne	Кримне	51.511	24.275	1815	UA
+velyka pavlivka	Velyka Pavlivka		50.239	34.269	1813	UA
+yaplassou	Yaplassou		7.483	-5.270	1812	CI
+fontenay en parisis	Fontenay-en-Parisis		49.054	2.452	1806	FR
+arveyres	Arveyres		44.884	-0.284	1793	FR
+west paris	West Paris		44.324	-70.574	1790	US
+infiesto	Infiesto		43.348	-5.364	1789	ES
+flor do sertao	Flor do Sertão		-26.777	-53.347	1783	BR
+badyokaha	Badyokaha		8.820	-5.198	1781	CI
+aigialousa	Aigialoúsa		35.535	34.189	1774	CY
+vishnyakovskiye dachi	Vishnyakovskiye Dachi		55.765	38.133	1773	RU
+colonia nicolas bravo kilometro noventa y dos	Colonia Nicolás Bravo (Kilómetro Noventa y Dos)		28.092	-105.528	1772	MX
+jaltepec de candoyoc	Jaltepec de Candoyoc		17.354	-95.414	1770	MX
+adde vishwanathapura	Adde Vishwanathapura		13.206	77.547	1762	IN
+guadalupe enriquez	Guadalupe Enríquez		18.894	-97.588	1757	MX
+макарове	Makarovo	Макарове	48.329	22.799	1756	UA
+макарьово	Makarovo	Макарьово	48.329	22.799	1756	UA
+кримська роза	Krymskaya Roza	Кримська Роза	45.058	34.356	1755	UA
+vishennoye	Vishennoye		45.145	34.597	1753	UA
+parigny	Parigny		48.594	-1.079	1751	FR
+saint paulet de caisson	Saint-Paulet-de-Caisson		44.263	4.597	1745	FR
+nove selo	Nove Selo		48.118	22.886	1741	UA
+kortrijk dutsel	Kortrijk-Dutsel		50.927	4.808	1722	BE
+hatfield heath	Hatfield Heath		51.812	0.212	1717	GB
+stedesdorf	Stedesdorf		53.625	7.666	1715	DE
+pauleni ciuc	Păuleni-Ciuc		46.400	25.833	1711	RO
+burguillos de toledo	Burguillos de Toledo		39.796	-3.993	1708	ES
+sayabec	Sayabec		48.562	-67.687	1706	CA
+radium springs	Radium Springs		32.501	-106.928	1699	US
+radizel	Radizel		46.474	15.656	1698	SI
+ocote paulino	Ocote Paulino		15.417	-87.600	1697	HN
+velykyi buialyk	Velykyi Buialyk		46.939	30.650	1694	UA
+qusin	Qūşīn		32.238	35.183	1691	PS
+del rey oaks	Del Rey Oaks		36.593	-121.835	1688	US
+burggen	Burggen		47.777	10.817	1686	DE
+stoke golding	Stoke Golding		52.571	-1.411	1684	GB
+ramblewood	Ramblewood		39.363	-76.587	1670	US
+кримське	Krymske	Кримське	48.752	38.792	1662	UA
+sankt paul im lavanttal	Sankt Paul im Lavanttal		46.701	14.876	1662	AT
+burglauer	Burglauer		50.276	10.179	1658	DE
+burgaz	Burgaz		40.883	29.065	1655	TR
+saint just luzac	Saint-Just-Luzac		45.800	-1.033	1653	FR
+chruszczobrod	Chruszczobród		50.415	19.327	1648	PL
+la candelaria	La Candelaria		17.218	-95.933	1641	MX
+veere	Veere		51.548	3.667	1640	NL
+wayeri	Wayèri		9.405	-5.964	1635	CI
+barbuda parish	Barbuda Parish		17.624	-61.777	1634	AG
+contamine sur arve	Contamine-sur-Arve		46.142	6.332	1634	FR
+goldens bridge	Goldens Bridge		41.293	-73.677	1630	US
+wallern im burgenland	Wallern im Burgenland		47.728	16.937	1629	AT
+forest parish	Forest Parish		49.430	-2.602	1624	GG
+saint paul les romans	Saint-Paul-lès-Romans		45.067	5.132	1613	FR
+seggebruch	Seggebruch		52.300	9.095	1611	DE
+velyka hlusha	Velyka Hlusha		51.816	25.052	1610	UA
+hockley heath	Hockley Heath		52.353	-1.778	1604	GB
+uniao paulista	União Paulista		-20.888	-49.898	1603	BR
+el rincon de la candelaria	El Rincón de la Candelaria		19.790	-99.843	1600	MX
+nizhniy sayantuy	Nizhniy Sayantuy		51.738	107.513	1600	RU
+velyka andrusivka	Velyka Andrusivka		49.058	32.947	1600	UA
+nea flogita	Néa Flogitá		40.261	23.221	1595	GR
+amou	Amou		43.593	-0.747	1587	FR
+la candelaria teotlalpan	La Candelaria Teotlalpan		19.333	-98.226	1585	MX
+new paris	New Paris		39.857	-84.793	1580	US
+three oaks	Three Oaks		41.799	-86.611	1579	US
+velyatyno	Velyatyno		48.108	23.315	1576	UA
+radisne	Radisne		47.000	30.339	1574	UA
+golden valley	Golden Valley		39.615	-119.827	1556	US
+bischleben stedten	Bischleben-Stedten		50.930	10.979	1554	DE
+parialpur	Pariālpur		25.801	88.427	1542	BD
+ex hacienda de guadalupe	Ex-Hacienda de Guadalupe		19.809	-98.972	1532	MX
+dakshin magura	Dakshin Māgura		23.778	89.008	1522	BD
+lisnyky	Lisnyky		50.304	30.520	1513	UA
+кримка	Krymka	Кримка	45.705	34.188	1510	UA
+saint paul	Saint-Paul		49.430	2.008	1509	FR
+candia lomellina	Candia Lomellina		45.177	8.595	1504	IT
+paularo	Paularo		46.531	13.119	1504	IT
+kamyennyya lavy	Kamyennyya Lavy		54.090	30.296	1500	BY
+sayani	Sayani		23.791	90.170	1500	BD
+bruceville eddy	Bruceville-Eddy		31.305	-97.252	1497	US
+agua zarca	Agua Zarca		15.634	-92.145	1495	MX
+new paris	New Paris		41.500	-85.828	1494	US
+candela	Candela		26.838	-100.666	1492	MX
+velykotsk	Velykotsk		49.348	40.033	1492	UA
+velyka rublivka	Velyka Rublivka		49.896	34.801	1485	UA
+taza de agua ojo zarco	Taza de Agua Ojo Zarco		18.783	-97.202	1482	MX
+burgpreppach	Burgpreppach		50.141	10.650	1480	DE
+nipigon	Nipigon		49.017	-88.267	1473	CA
+paulx	Paulx		46.963	-1.755	1473	FR
+manning	Manning		41.909	-95.065	1472	US
+макаров яр	Makariv Yar	Макаров Яр	48.577	39.717	1470	UA
+макарів яр	Makariv Yar	Макарів Яр	48.577	39.717	1470	UA
+burgwindheim	Burgwindheim		49.827	10.596	1465	DE
+velyka chernihivka	Velyka Chernihivka		48.962	39.420	1460	UA
+velyka kardashynka	Velyka Kardashynka		46.509	32.659	1443	UA
+folkling	Folkling		49.148	6.895	1439	FR
+kampung parit panjang	Kampung Parit Panjang		5.706	100.746	1434	MY
+ex hacienda del copal	Ex-Hacienda del Copal		20.741	-101.335	1431	MX
+general enrique martinez	General Enrique Martínez		-33.204	-53.805	1430	UY
+vestric et candiac	Vestric-et-Candiac		43.741	4.259	1429	FR
+velyki lazy	Velyki Lazy		48.558	22.392	1426	UA
+san francisco de paula	San Francisco de Paula		23.063	-82.296	1425	CU
+velykyy kuchuriv	Velykyy Kuchuriv		48.190	25.896	1422	UA
+el maguey	El Maguey		18.833	-96.734	1413	MX
+saint pierre du vauvray	Saint-Pierre-du-Vauvray		49.232	1.221	1412	FR
+orba infiernito	Orba (Infiernito)		25.689	-108.363	1407	MX
+burgos	Burgos		24.947	-98.800	1404	MX
+sonzoriso	Sonzoriso		9.023	-5.886	1398	CI
+velyki kanivtsi	Velyki Kanivtsi		49.605	32.346	1397	UA
+тубинскии	Tubinskiy	Тубинский	52.889	58.222	1388	RU
+boca de parita	Boca de Parita		8.011	-80.451	1381	PA
+ho olehua	Ho‘olehua		21.168	-157.070	1370	US
+sayalonga	Sayalonga		36.798	-4.013	1366	ES
+manning	Manning		56.922	-117.631	1359	CA
+ollolai	Ollolai		40.168	9.178	1354	IT
+saint paul	Saint-Paul		45.398	4.226	1353	FR
+velyka mechetnya	Velyka Mechetnya		48.087	30.590	1353	UA
+burgettstown	Burgettstown		40.382	-80.393	1352	US
+candelero arriba	Candelero Arriba		18.102	-65.837	1346	PR
+heath and reach	Heath and Reach		51.945	-0.657	1346	GB
+vorau	Vorau		47.405	15.888	1345	AT
+paulesti	Păulești		45.892	26.689	1344	RO
+radis	Radis		51.752	12.515	1342	DE
+ex hacienda la concepcion	Ex-hacienda la Concepción		18.849	-96.824	1339	MX
+radium hot springs	Radium Hot Springs		50.617	-116.069	1339	CA
+vay	Vay		47.555	-1.702	1333	FR
+paulinenaue	Paulinenaue		52.677	12.711	1327	DE
+hollandsche rading	Hollandsche Rading		52.175	5.178	1325	NL
+goldbeck	Goldbeck		52.717	11.861	1318	DE
+lisne	Lisne		46.468	29.350	1318	UA
+tanjung rambutan	Tanjung Rambutan		4.671	101.155	1311	MY
+bermillo de sayago	Bermillo de Sayago		41.366	-6.112	1308	ES
+burgeo	Burgeo		47.617	-57.615	1307	CA
+saint parize le chatel	Saint-Parize-le-Châtel		46.854	3.183	1307	FR
+agua zarca	Agua Zarca		21.218	-99.097	1306	MX
+saint paul de jarrat	Saint-Paul-de-Jarrat		42.914	1.660	1302	FR
+saint paul de varax	Saint-Paul-de-Varax		46.097	5.130	1297	FR
+velyka buda	Velyka Buda		48.148	26.097	1291	UA
+loipersbach im burgenland	Loipersbach im Burgenland		47.697	16.479	1286	AT
+velykokomarivka	Velykokomarivka		47.086	29.648	1278	UA
+candillargues	Candillargues		43.620	4.068	1273	FR
+urzulei	Urzulei		40.093	9.508	1272	IT
+myllymaki	Myllymäki		60.962	28.030	1269	FI
+gold hill	Gold Hill		42.432	-123.051	1266	US
+nove sady	Nové Sady		48.417	17.982	1263	SK
+burgsalach	Burgsalach		49.033	11.098	1262	DE
+radimer	Radiměř		49.699	16.441	1260	CZ
+cande sur beuvron	Candé-sur-Beuvron		47.495	1.259	1258	FR
+gold river	Gold River		49.781	-126.050	1246	CA
+yad rambam	Yad Rambam		31.900	34.900	1246	IL
+bevil oaks	Bevil Oaks		30.150	-94.270	1245	US
+parigne	Parigné		48.428	-1.193	1241	FR
+nove veseli	Nové Veselí		49.520	15.909	1236	CZ
+saint paul en foret	Saint-Paul-en-Forêt		43.567	6.692	1232	FR
+bligny les beaune	Bligny-lès-Beaune		46.986	4.826	1230	FR
+velyka luka	Velyka Luka		49.448	25.591	1225	UA
+vilenka	Vilenka		54.269	38.917	1224	RU
+vishow	Vishow		53.980	29.992	1224	BY
+ygos saint saturnin	Ygos-Saint-Saturnin		43.977	-0.738	1223	FR
+cerrito de gasca	Cerrito de Gasca		20.619	-101.063	1214	MX
+velyka balka	Velyka Balka		46.561	30.609	1212	UA
+radim	Radim		50.070	15.012	1206	CZ
+кримка	Krymka	Кримка	47.938	30.765	1204	UA
+מצובה	Matsuva	מַצּוּבָה	33.064	35.158	1196	IL
+deutsch kaltenbrunn	Deutsch Kaltenbrunn		47.089	16.107	1194	AT
+paul	Paul		42.608	-113.783	1192	US
+כפר חטים	Kfar H̱ittim	כפר חטים	32.800	35.503	1190	IL
+kumari	Kumari		47.936	30.669	1186	UA
+seljord	Seljord		59.485	8.630	1185	NO
+burgohondo	Burgohondo		40.414	-4.785	1180	ES
+paulina	Paulina		30.026	-90.713	1178	US
+burgh by sands	Burgh by Sands		54.922	-3.057	1176	GB
+paris	Paris		39.481	-92.001	1176	US
+sonzay	Sonzay		47.527	0.462	1172	FR
+alar del rey	Alar del Rey		42.660	-4.313	1169	ES
+saint paul	Saint-Paul		45.751	1.432	1166	FR
+candia canavese	Candia Canavese		45.327	7.884	1165	IT
+gaschurn	Gaschurn		46.986	10.027	1158	AT
+ruppach goldhausen	Ruppach-Goldhausen		50.467	7.883	1155	DE
+golden	Golden		51.059	-93.736	1154	CA
+agua zarca	Agua Zarca		16.623	-98.701	1149	MX
+հաղթանակ	Haghtanak	Հաղթանակ	41.217	44.914	1149	AM
+kampung parit belahan tampok	Kampung Parit Belahan Tampok		1.661	103.194	1147	MY
+ex hacienda de guadalupe	Ex-Hacienda de Guadalupe		19.784	-101.215	1146	MX
+burgschwalbach	Burgschwalbach		50.283	8.083	1142	DE
+saint vincent de paul	Saint-Vincent-de-Paul		44.954	-0.469	1139	FR
+лісове	Lisove	Лісове	48.842	32.332	1137	UA
+velykyi trostianets	Velykyi Trostianets		49.498	34.537	1137	UA
+amougies	Amougies		50.744	3.507	1132	BE
+burgeta	Burgeta		32.324	34.962	1130	IL
+myki	Mýki		41.244	24.921	1130	GR
+deutsch schutzen eisenberg	Deutsch Schützen-Eisenberg		47.167	16.450	1126	AT
+sutrio	Sutrio		46.512	12.993	1126	IT
+saint paul des landes	Saint-Paul-des-Landes		44.944	2.314	1124	FR
+velyki budyshcha	Velyki Budyshcha		49.857	34.578	1124	UA
+blindley heath	Blindley Heath		51.193	-0.051	1123	GB
+cando	Cando		48.487	-99.210	1122	US
+candiana	Candiana		45.222	11.993	1115	IT
+stedten	Stedten		51.443	11.693	1115	DE
+schachen bei vorau	Schachen bei Vorau		47.380	15.858	1113	AT
+maguilla	Maguilla		38.367	-5.833	1112	ES
+velyki budyshcha	Velyki Budyshcha		50.463	34.147	1110	UA
+yecapixteca	Yecapixteca		18.882	-98.903	1110	MX
+radinghem en weppes	Radinghem-en-Weppes		50.619	2.909	1108	FR
+arvenza uno	Arvenza Uno		16.780	-92.720	1107	MX
+kilometro noventa y nueve	Kilómetro Noventa y Nueve		28.127	-105.580	1092	MX
+manneville sur risle	Manneville-sur-Risle		49.352	0.545	1089	FR
+pariswani	Pariswani		34.060	74.486	1088	IN
+chrustenice	Chrustenice		50.006	14.152	1083	CZ
+rambin	Rambin		54.356	13.204	1081	DE
+slovenske nove mesto	Slovenské Nové Mesto		48.401	21.667	1074	SK
+candelu	Candelù		45.735	12.372	1071	IT
+saint paul	Saint Paul		33.041	-96.550	1066	US
+burgau	Burgau		47.143	16.096	1064	AT
+davan	Dāvān		37.937	48.893	1064	IR
+el magueyal	El Magueyal		19.925	-99.580	1063	MX
+burgwerben	Burgwerben		51.223	11.984	1062	DE
+velyki heyivtsi	Velyki Heyivtsi		48.509	22.331	1062	UA
+burgistein	Burgistein		46.785	7.500	1058	CH
+san enrique de guadiaro	San Enrique de Guadiaro		36.305	-5.291	1051	ES
+hyde heath	Hyde Heath		51.693	-0.654	1047	GB
+velyka bakta	Velyka Bakta		48.162	22.663	1047	UA
+stedman	Stedman		35.014	-78.694	1045	US
+cimelice	Čimelice		49.466	14.069	1045	CZ
+paulhaguet	Paulhaguet		45.208	3.513	1040	FR
+olloniego	Olloniego		43.299	-5.824	1039	ES
+maguri	Măguri		46.628	23.103	1033	RO
+paulhac	Paulhac		43.756	1.557	1032	FR
+saint paul	Saint Paul		39.428	-85.628	1031	US
+loipersdorf im burgenland	Loipersdorf im Burgenland		47.333	16.083	1029	AT
+vilemov	Vilémov		49.816	15.536	1029	CZ
+parigne le polin	Parigné-le-Pôlin		47.850	0.108	1028	FR
+candelario	Candelario		40.368	-5.745	1026	ES
+candida	Candida		40.941	14.872	1026	IT
+derramadero segundo infiernillo	Derramadero Segundo (Infiernillo)		21.098	-100.514	1023	MX
+velykosillya	Velykosillya		48.157	26.300	1019	UA
+candioti	Candioti		-31.401	-60.748	1018	AR
+ramberg	Ramberg		49.260	8.008	1018	DE
+paullina	Paullina		42.979	-95.688	1017	US
+saint paul cap de joux	Saint-Paul-Cap-de-Joux		43.647	1.975	1015	FR
+vilemov	Vilémov		49.536	15.383	1014	CZ
+candelaria portezuelo	Candelaria Portezuelo		19.042	-97.701	1013	MX
+goldingen	Goldingen		47.265	8.962	1013	CH
+eddyville	Eddyville		41.157	-92.637	1012	US
+mykilske	Mykilske		48.967	33.050	1012	UA
+vilemov	Vilémov		50.991	14.335	1008	CZ
+torce	Torcé		48.062	-1.267	1007	FR
+saint paul en pareds	Saint-Paul-en-Pareds		46.824	-0.986	1005	FR
+velyki prokhody	Velyki Prokhody		50.202	36.333	1003	UA
+mannheim	Mannheim		43.398	-80.545	1002	CA
+heathfield	Heathfield		50.967	0.256	1001	GB
+vishnyovka	Vishnyovka		45.960	33.953	995	UA
+chavin de pariarca	Chavin de Pariarca		-9.423	-76.771	977	PE
+klein sankt paul	Klein Sankt Paul		46.836	14.541	976	AT
+oberdorf im burgenland	Oberdorf im Burgenland		47.217	16.217	959	AT
+ollersdorf im burgenland	Ollersdorf im Burgenland		47.183	16.167	959	AT
+burgos	Burgos		40.391	8.996	935	IT
+neuberg im burgenland	Neuberg im Burgenland		47.169	16.261	935	AT
+paris	París		8.053	-80.554	894	PA
+maguri racatau	Măguri-Răcătău		46.645	23.197	889	RO
+villalbilla de burgos	Villalbilla de Burgos		42.348	-3.781	866	ES
+ceminac	Čeminac		45.686	18.668	865	HR
+burganes de valverde	Burganes de Valverde		41.921	-5.782	845	ES
+candide	Candide		46.589	12.515	836	IT
+san pietro infine	San Pietro Infine		41.446	13.960	823	IT
+maguarichi	Maguarichi		27.859	-107.994	801	MX
+sankt michael im burgenland	Sankt Michael im Burgenland		47.129	16.271	783	AT
+sayapullo	Sayapullo		-7.596	-78.468	764	PE
+goldworth	Goldwörth		48.327	14.101	724	AT
+canda	Canda		45.036	11.503	658	IT
+radicofani	Radicofani		42.896	11.768	655	IT
+deutsch jahrndorf	Deutsch Jahrndorf		48.011	17.106	647	AT
+buenache de alarcon	Buenache de Alarcón		39.650	-2.167	632	ES
+pauli arbarei	Pauli Arbarei		39.662	8.922	611	IT
+alaraz	Alaraz		40.749	-5.288	610	ES
+paritilla	Paritilla		7.629	-80.174	608	PA
+caianu	Căianu		46.785	23.919	588	RO
+mannersdorf an der rabnitz	Mannersdorf an der Rabnitz		47.428	16.527	580	AT
+stoke goldington	Stoke Goldington		52.131	-0.778	575	GB
+novello	Novello		44.589	7.926	563	IT
+seggauberg	Seggauberg		46.767	15.517	547	AT
+torchiara	Torchiara		40.322	15.054	516	IT
+radicondoli	Radicondoli		43.260	11.046	510	IT
+paris	Paris		42.227	-111.401	506	US
+seggiano	Seggiano		42.929	11.557	485	IT
+muga de sayago	Muga de Sayago		41.388	-6.198	460	ES
+candasnos	Candasnos		41.502	0.064	449	ES
+torcegno	Torcegno		46.074	11.450	449	IT
+lukovica pri domzalah	Lukovica pri Domžalah		46.170	14.692	419	SI
+tires	Tires		46.468	11.527	406	IT
+rambrouch	Rambrouch		49.831	5.845	401	LU
+candin	Candín		42.817	-6.728	394	ES
+cimego	Cimego		45.912	10.613	376	IT
+colpas	Colpas		-10.269	-76.414	361	PE
+rohr im burgenland	Rohr im Burgenland		47.117	16.167	358	AT
+deutsch goritz	Deutsch Goritz		46.751	15.829	354	AT
+deutsch griffen	Deutsch Griffen		46.856	14.075	349	AT
+moral de sayago	Moral de Sayago		41.470	-6.101	341	ES
+mannsdorf an der donau	Mannsdorf an der Donau		48.152	16.665	340	AT
+valverde de burguillos	Valverde de Burguillos		38.327	-6.536	325	ES
+saeul	Saeul		49.727	5.986	316	LU
+moraleja de sayago	Moraleja de Sayago		41.169	-6.004	288	ES
+san mames de burgos	San Mamés de Burgos		42.337	-3.794	285	ES
+candidoni	Candidoni		38.505	16.086	268	IT
+goldfield	Goldfield		37.709	-117.236	268	US
+unon	Uñón		-15.728	-72.433	263	PE
+carcedo de burgos	Carcedo de Burgos		42.287	-3.623	252	ES
+fresno de sayago	Fresno de Sayago		41.318	-5.971	232	ES
+nove	Nove		46.783	35.277	227	UA
+արևուտ	Arevut	Արևուտ	40.364	43.810	226	AM
+davagna	Davagna		44.466	9.087	218	IT
+valverde enrique	Valverde-Enrique		42.305	-5.300	208	ES
+candilichera	Candilichera		41.704	-2.301	198	ES
+alarcon	Alarcón		39.550	-2.083	187	ES
+gascones	Gascones		41.018	-3.642	178	ES
+cabanas de sayago	Cabañas de Sayago		41.333	-5.783	172	ES
+freiland bei deutschlandsberg	Freiland bei Deutschlandsberg		46.833	15.133	156	AT
+gascuena	Gascueña		40.299	-2.519	150	ES
+olmedilla de alarcon	Olmedilla de Alarcón		39.617	-2.100	145	ES
+heathsville	Heathsville		37.918	-76.472	142	US
+alarba	Alarba		41.205	-1.613	141	ES
+sayaton	Sayatón		40.376	-2.853	131	ES
+saldana de burgos	Saldaña de Burgos		42.258	-3.697	128	ES
+san torcuato	San Torcuato		42.482	-2.889	122	ES
+torre del burgo	Torre del Burgo		40.792	-3.077	122	ES
+alarilla	Alarilla		40.847	-3.103	121	ES
+manning	Manning		48.089	13.667	116	AT
+luzaga	Luzaga		40.973	-2.445	105	ES
+castejon de alarba	Castejón de Alarba		41.184	-1.636	96	ES
+manning	Manning		47.230	-102.770	74	US
+ollomont	Ollomont		45.850	7.311	62	IT
+gascuena de bornova	Gascueña de Bornova		41.142	-3.019	54	ES
+vilena	Vileña		42.622	-3.323	29	ES

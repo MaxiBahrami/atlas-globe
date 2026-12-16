@@ -1,0 +1,530 @@
+ATWN-SMALL	1	52
+qishan	Qishan		34.233	105.395	14945	CN
+orikhiv	Orikhiv		47.576	35.783	14479	UA
+jawf al maqbabah	Jawf al Maqbābah		13.838	45.835	14175	YE
+xiuqi	Xiuqi		31.877	108.782	13874	CN
+барадзянка	Borodianka	Барадзянка	50.643	29.923	13832	UA
+jaguapita	Jaguapitã		-23.113	-51.532	13742	BR
+pont sainte maxence	Pont-Sainte-Maxence		49.302	2.605	13732	FR
+feltre	Feltre		46.021	11.900	13643	IT
+opochka	Opochka		56.714	28.663	13548	RU
+boumalne dades	Boumalne Dades		31.380	-5.988	13461	MA
+vetlanda	Vetlanda		57.429	15.078	13430	SE
+галышманава	Golyshmanovo	Галышманава	56.399	68.376	13424	RU
+inskoy	Inskoy		54.430	86.440	13326	RU
+moldova noua	Moldova Nouă		44.737	21.667	13263	RO
+勐往乡	Mengwang	勐往乡	22.450	101.383	13255	CN
+vetluzhskiy	Vetluzhskiy		58.390	45.465	13229	RU
+九龍灣	Kowloon Bay	九龍灣	22.327	114.208	13200	HK
+nordestina	Nordestina		-10.822	-39.427	13164	BR
+nordstemmen	Nordstemmen		52.162	9.784	13148	DE
+nogent le rotrou	Nogent-le-Rotrou		48.322	0.822	13128	FR
+sipocot	Sipocot		13.768	122.976	12916	PH
+lilburn	Lilburn		33.890	-84.143	12655	US
+orikkai	Orīkkai		12.802	79.711	12638	IN
+kafin hausa	Kafin Hausa		12.239	9.911	12609	NG
+strasshof an der nordbahn	Strasshof an der Nordbahn		48.317	16.667	12324	AT
+newman	Newman		-23.356	119.736	12316	AU
+g oliblar qishlog i	G’oliblar Qishlog’i		40.495	67.876	12300	UZ
+темирлановка	Temirlanovka	Темирлановка	42.600	69.258	12245	KZ
+amper	Amper		9.355	9.701	12212	NG
+aniassue	Aniassué		6.654	-3.681	12088	CI
+banza damba	Banza Damba		-6.888	15.015	12000	AO
+ارکواز	Arkavaz	ارکواز	33.383	46.598	11977	IR
+ارکواز ملکشاهی	Arkavaz	ارکواز ملکشاهی	33.383	46.598	11977	IR
+banzae	Banzaê		-10.577	-38.615	11958	BR
+saint louis du nord	Saint-Louis du Nord		19.934	-72.721	11849	HT
+യർകകട	Yercaud	യേർക്കാട്	11.776	78.209	11582	IN
+рэдкіна	Redkino	Рэдкіна	56.648	36.297	11507	RU
+jaguaribara	Jaguaribara		-5.460	-38.463	11492	BR
+tassila	Tassila		29.971	-9.642	11419	MA
+resende costa	Resende Costa		-20.922	-44.237	11230	BR
+баранаука	Baranivka	Баранаўка	50.297	27.662	11161	UA
+барановка	Baranivka	Барановка	50.297	27.662	11161	UA
+баранівка	Baranivka	Баранівка	50.297	27.662	11161	UA
+бараніука	Baranivka	Бараніўка	50.297	27.662	11161	UA
+баранчински	Baranchinskiy	Баранчински	58.162	59.699	10970	RU
+баранчинскии	Baranchinskiy	Баранчинский	58.162	59.699	10970	RU
+баранчинськии	Baranchinskiy	Баранчинський	58.162	59.699	10970	RU
+zurrieq	Żurrieq		35.830	14.476	10962	MT
+蚌岗	Benggang	蚌岗	22.754	113.846	10928	CN
+newman	Newman		37.314	-121.021	10899	US
+sipovo	Šipovo		44.282	17.086	10738	BA
+montigny en gohelle	Montigny-en-Gohelle		50.425	2.939	10713	FR
+jaguari	Jaguari		-29.497	-54.690	10579	BR
+trou du nord	Trou du Nord		19.617	-72.024	10569	HT
+nishon tumani	Nishon Tumani		38.694	65.675	10558	UZ
+nordkirchen	Nordkirchen		51.738	7.522	10231	DE
+барань	Baran’	Барань	54.477	30.309	10131	BY
+koubia	Koubia		11.586	-11.895	9909	GN
+frydlant nad ostravici	Frýdlant nad Ostravicí		49.593	18.360	9839	CZ
+баишинтаи	Gorodovikovsk	Байшинтай	46.088	41.933	9809	RU
+reserve	Reserve		30.054	-90.552	9766	US
+ဝနကကန	War Net Kone	ဝါးနက်ကုန်း	17.130	96.269	9683	MM
+nordwalde	Nordwalde		52.083	7.483	9453	DE
+maxeville	Maxéville		48.713	6.167	9226	FR
+后坪坝	Houping	后坪坝	28.696	108.398	9202	CN
+new mill	New Mill		53.575	-1.750	9197	GB
+mukharram al fawqani	Mukharram al Fawqānī		34.815	37.087	9112	SY
+hammam el rhezez	Hammam el Rhezez		36.875	11.108	9087	TN
+tazhakudi	Tāzhakudi		8.235	77.453	8992	IN
+subic	Subic		13.949	120.940	8881	PH
+tasso fragoso	Tasso Fragoso		-8.475	-45.743	8862	BR
+grande riviere du nord	Grande Rivière du Nord		19.577	-72.169	8836	HT
+peumo	Peumo		-34.387	-71.176	8667	CL
+angola	Angola		41.635	-84.999	8644	US
+темиргоевская	Temirgoyevskaya	Темиргоевская	45.114	40.280	8588	RU
+boumagueur	Boumagueur		35.505	5.553	8474	DZ
+vetluga	Vetluga		57.855	45.778	8455	RU
+lobva	Lobva		59.185	60.518	8403	RU
+фeдоров	Fyodorov	Фëдоров	53.638	62.697	8317	KZ
+aruana	Aruanã		-14.920	-51.083	8300	BR
+il inskiy	Il’inskiy		55.619	38.118	8284	RU
+akridou	Akridou		5.627	-5.607	8274	CI
+tumayr	Tumayr		25.703	45.868	8246	SA
+абатскии	Abatskoye	Абатский	56.288	70.454	8195	RU
+абатское	Abatskoye	Абатское	56.288	70.454	8195	RU
+qaryat umar al mukhtar	Qaryat ‘Umar al Mukhtār		32.630	21.677	8031	LY
+nordenstadt	Nordenstadt		50.065	8.343	7829	DE
+nordholz	Nordholz		53.784	8.614	7616	DE
+villa la angostura	Villa La Angostura		-40.762	-71.646	7526	AR
+ده قايد	Deh Qā’ed	ده قائد	29.298	51.194	7509	IR
+ده قاعد	Deh Qā’ed	ده قاعد	29.298	51.194	7509	IR
+nordheim	Nordheim		49.109	9.128	7440	DE
+saint genis pouilly	Saint-Genis-Pouilly		46.244	6.021	7428	FR
+frydlant	Frýdlant		50.921	15.080	7332	CZ
+веиделевка	Veydelevka	Вейделевка	50.151	38.449	7280	RU
+веиделєвка	Veydelevka	Вейделєвка	50.151	38.449	7280	RU
+веидзелеука	Veydelevka	Вейдзелеўка	50.151	38.449	7280	RU
+νεα περαμος	Néa Péramos	Νέα Πέραμος	38.006	23.423	7260	GR
+ampelona	Ampelóna		39.745	22.366	7257	GR
+標茶町	Shibecha	標茶町	43.278	144.563	7230	JP
+loos en gohelle	Loos-en-Gohelle		50.458	2.792	7150	FR
+西海镇	Xihai Town	西海镇	36.955	100.900	7100	CN
+ampelakia	Ampelákia		37.951	23.528	6985	GR
+вилино	Vilino	Вилино	44.846	33.672	6960	UA
+小厂	Xiaochang	小厂	29.343	108.512	6902	CN
+welcome	Welcome		34.827	-82.439	6668	US
+小南海	Xiaonanhai	小南海	29.661	108.763	6662	CN
+домна	Domna	Домна	51.894	113.152	6576	RU
+грицовскии	Gritsovskiy	Грицовский	54.138	38.160	6568	RU
+鷹栖町	Takasu	鷹栖町	43.843	142.354	6567	JP
+reserva do iguacu	Reserva do Iguaçu		-25.837	-52.027	6553	BR
+new milford	New Milford		41.577	-73.408	6523	US
+cinarlı	Çinarlı		41.470	46.916	6508	AZ
+tuma	Tuma		55.148	40.554	6432	RU
+olgiate molgora	Olgiate Molgora		45.730	9.403	6311	IT
+seke banza	Seke-Banza		-5.338	13.281	6286	CD
+sains en gohelle	Sains-en-Gohelle		50.445	2.683	6196	FR
+свеса	Svesa	Свеса	51.951	33.934	6186	UA
+свесса	Svesa	Свесса	51.951	33.934	6186	UA
+mukhiguda	Mukhiguda		19.440	82.851	6155	IN
+misliyah	Mislīyah		17.460	42.557	6117	SA
+темижбекская	Temizhbekskaya	Темижбекская	45.446	40.845	6111	RU
+темижбекскаја	Temizhbekskaya	Темижбекскаја	45.446	40.845	6111	RU
+subiaco	Subiaco		41.926	13.089	6025	IT
+사탄	Satan	사탄	42.482	130.143	5961	KP
+사탄동	Satan	사탄동	42.482	130.143	5961	KP
+norderney	Norderney		53.708	7.157	5949	DE
+reservoir	Reservoir		42.335	-71.148	5904	US
+sao joao do jaguaribe	São João do Jaguaribe		-5.271	-38.274	5855	BR
+sipote	Şipote		47.467	27.217	5800	RO
+khush rudpey	Khūsh Rūdpey		36.370	52.565	5742	IR
+newmains	Newmains		55.785	-3.875	5710	GB
+angovia	Angovia		7.033	-5.537	5680	CI
+nordborg	Nordborg		55.057	9.741	5661	DK
+dunholme	Dunholme		53.301	-0.465	5625	GB
+sasbach	Sasbach		48.640	8.094	5599	DE
+henties bay	Henties Bay		-22.116	14.284	5594	NA
+ekali	Ekáli		38.110	23.835	5574	GR
+王家	Wangjia	王家	30.346	108.312	5503	CN
+mukhorshibir	Mukhorshibir’		51.050	107.830	5500	RU
+нава барава	Nova Borova	Нава Барава	50.691	28.632	5494	UA
+урвань	Urvan’	Урвань	43.489	43.764	5484	RU
+cortina d ampezzo	Cortina d'Ampezzo		46.537	12.139	5423	IT
+barf anbar	Barf Anbār		33.003	50.194	5382	IR
+jawala mukhi	Jawāla Mukhi		31.875	76.320	5361	IN
+vetluzhskiy	Vetluzhskiy		57.174	45.123	5340	RU
+cotusca	Coţuşca		48.133	26.850	5333	RO
+звечка	Zvečka	Звечка	44.640	20.164	5321	RS
+newmarket	Newmarket		43.083	-70.935	5297	US
+pisogne	Pisogne		45.808	10.110	5248	IT
+великии янісоль	Velyka Novosilka	Великий Янісоль	47.843	36.836	5235	UA
+new martinsville	New Martinsville		39.645	-80.858	5218	US
+chehimet nord	Chehimet Nord		35.434	10.394	5120	TN
+angostura	Angostura		25.366	-108.161	5086	MX
+saint genis les ollieres	Saint-Genis-les-Ollières		45.757	4.726	5029	FR
+барауляны	Borovlyany	Бараўляны	54.002	27.675	5000	BY
+a rua	A Rúa		42.400	-7.103	4975	ES
+περαια	Kálamos	Περαία	38.284	23.863	4941	GR
+nordeste	Nordeste		37.833	-25.150	4937	PT
+gieten	Gieten		53.005	6.764	4885	NL
+san felipe usila	San Felipe Usila		17.885	-96.527	4838	MX
+темиртау	Temirtau	Темиртау	53.138	87.454	4723	RU
+ripponden	Ripponden		53.674	-1.942	4665	GB
+new minas	New Minas		45.069	-64.470	4662	CA
+mukhen	Mukhen		48.198	136.124	4617	RU
+figino serenza	Figino Serenza		45.710	9.131	4610	IT
+eforie nord	Eforie Nord		44.065	28.632	4598	RO
+mukhtolovo	Mukhtolovo		55.468	43.200	4578	RU
+τηνος	Tínos	Τήνος	37.538	25.163	4573	GR
+میامی	Meyami	میامی	36.411	55.650	4566	IR
+vesilahti	Vesilahti		61.317	23.617	4550	FI
+две могили	Dve Mogili	Две Могили	43.593	25.875	4526	BG
+كفار ادوميم	Kefar Adummim	كفار أدوميم	31.826	35.336	4513	PS
+могила	Mogila	Могила	41.108	21.379	4392	MK
+uinskoye	Uinskoye		56.881	56.581	4340	RU
+bou merdes	Bou Merdès		35.457	10.728	4327	TN
+il inskoye	Il’inskoye		55.249	37.958	4320	RU
+genio civile	Genio Civile		41.548	12.692	4298	IT
+城门镇	Chengmen	城门镇	25.993	119.361	4280	CN
+mosnita noua	Moşniţa Nouă		45.717	21.325	4268	RO
+burago di molgora	Burago di Molgora		45.596	9.382	4221	IT
+cotulla	Cotulla		28.437	-99.235	4216	US
+welcome	Welcome		35.903	-80.257	4162	US
+new maryland	New Maryland		45.897	-66.682	4153	CA
+nouamghar	Nouâmghâr		19.356	-16.514	4151	MR
+juuka	Juuka		63.233	29.250	4118	FI
+kafine	Kafiné		8.508	-5.311	4102	CI
+могилев	Mohyliv	Могилев	48.867	34.487	4097	UA
+могилів	Mohyliv	Могилів	48.867	34.487	4097	UA
+ပနတ	Pan Taw	ပန်းတော	16.627	96.346	4060	MM
+felton	Felton		37.051	-122.073	4057	US
+il inskiy pogost	Il’inskiy Pogost		55.478	38.909	4000	RU
+boljevci	Boljevci		44.724	20.223	3990	RS
+nature reserve	Nature Reserve		1.373	103.776	3980	SG
+angoda	Angoda		6.678	-5.023	3903	CI
+saint laurent nouan	Saint-Laurent-Nouan		47.717	1.600	3830	FR
+темижбекская	Temizhbekskaya	Темижбекская	45.451	41.039	3811	RU
+темижбекскии	Temizhbekskaya	Темижбекский	45.451	41.039	3811	RU
+fathabad	Fatḩābād		29.273	52.652	3804	IR
+air khas	Air Khās		25.932	79.515	3798	IN
+галынкі	Golynki	Галынкі	54.870	31.386	3782	RU
+πανω πολεμιδια	Páno Polemídia	Πάνω Πολεμίδια	34.706	32.993	3781	CY
+cruseilles	Cruseilles		46.030	6.108	3757	FR
+subiakro	Subiakro		6.700	-5.272	3729	CI
+cupseni	Cupşeni		47.550	23.933	3727	RO
+nordstranda	Nordstranda		62.514	6.132	3700	NO
+tumalim	Tumalim		14.080	120.723	3692	PH
+angoulins	Angoulins		46.105	-1.107	3682	FR
+барашево	Barashevo	Барашево	54.532	42.879	3651	RU
+angostura	Angostura		6.885	-75.335	3639	CO
+ania assikasso	Ania-Assikasso		7.110	-4.066	3627	CI
+барабаш	Barabash	Барабаш	43.199	131.492	3603	RU
+tumauini	Tumauini		17.277	121.809	3573	PH
+il inskoye khovanskoye	Il’inskoye-Khovanskoye		56.973	39.766	3562	RU
+isorella	Isorella		45.309	10.323	3561	IT
+miłosław	Miłosław		52.203	17.490	3560	PL
+riviere du nord	Rivière-du-Nord		47.723	-65.184	3530	CA
+νεα περαμος	Néa Péramos	Νέα Πέραμος	40.839	24.301	3516	GR
+περασμα	Pérasma	Πέρασμα	40.753	21.468	3478	GR
+dunham	Dunham		45.133	-72.799	3471	CA
+acul du nord	Acul du Nord		19.681	-72.320	3454	HT
+грицев	Hrytsiv	Грицев	49.972	27.217	3454	UA
+гриців	Hrytsiv	Гриців	49.972	27.217	3454	UA
+хамит ергалиев	Xamït Erğalïyev awılı	Хамит Ергалиев	47.353	51.201	3451	KZ
+хамит ерғалиев ауылы	Xamït Erğalïyev awılı	Хамит Ерғалиев ауылы	47.353	51.201	3451	KZ
+хамит ерғалииев	Xamït Erğalïyev awılı	Хамит Ерғалийев	47.353	51.201	3451	KZ
+monticelli d ongina	Monticelli d'Ongina		45.089	9.934	3443	IT
+sasbach	Sasbach		48.138	7.616	3369	DE
+темир аул	Temiraul	Темир-Аул	43.253	46.825	3331	RU
+темираул	Temiraul	Темираул	43.253	46.825	3331	RU
+boljoon	Boljoon		9.628	123.478	3314	PH
+new marske	New Marske		54.578	-1.042	3271	GB
+jaguey de tellez estacion tellez	Jagüey de Téllez (Estación Téllez)		19.981	-98.788	3266	MX
+angoakro	Angoakro		7.361	-4.316	3261	CI
+tumarbong	Tumarbong		10.377	119.458	3261	PH
+катунино	Katunino	Катунино	64.392	40.627	3255	RU
+орхон	Orhon	Орхон	49.833	106.136	3245	MN
+debnica kaszubska	Dębnica Kaszubska		54.378	17.161	3220	PL
+opocno	Opočno		50.267	16.115	3177	CZ
+cotu vames	Cotu Vameș		46.906	26.955	3168	RO
+resende	Resende		41.106	-7.966	3166	PT
+cajetina	Čajetina		43.750	19.713	3162	RS
+jaguaracu	Jaguaraçu		-19.649	-42.750	3092	BR
+orikhove	Orikhove		45.129	33.632	3049	UA
+sains du nord	Sains-du-Nord		50.094	4.009	3042	FR
+уланов	Ulaniv	Уланов	49.695	28.133	3038	UA
+уланів	Ulaniv	Уланів	49.695	28.133	3038	UA
+darova noua	Darova Nouă		45.633	21.767	3028	RO
+klein nordende	Klein Nordende		53.722	9.654	3027	DE
+new madrid	New Madrid		36.586	-89.528	3011	US
+watonga	Watonga		35.845	-98.413	3008	US
+newmilns	Newmilns		55.608	-4.324	2980	GB
+nordfjordeid	Nordfjordeid		61.912	5.986	2974	NO
+il insko podomskoye	Il’insko-Podomskoye		61.120	47.976	2973	RU
+tass	Tass		47.021	19.030	2963	HU
+kafine	Kafiné		8.948	-5.615	2951	CI
+dizaj e olya	Dīzaj-e ‘Olyā		38.400	45.779	2925	IR
+unidad san miguel jagueyes	Unidad San Miguel Jagüeyes		19.824	-99.289	2919	MX
+haag an der amper	Haag an der Amper		48.458	11.828	2909	DE
+byrnes mill	Byrnes Mill		38.438	-90.582	2888	US
+subingen	Subingen		47.199	7.619	2852	CH
+23 august	23 August		43.917	28.583	2849	RO
+angoubekoua	Angoubékoua		5.672	-3.910	2845	CI
+kaalheide	Kaalheide		50.865	6.036	2840	NL
+subirats	Subirats		41.400	1.833	2801	ES
+frydrychowice	Frydrychowice		49.905	19.419	2799	PL
+nouamou	Nouamou		5.181	-2.898	2767	CI
+nordhastedt	Nordhastedt		54.173	9.181	2764	DE
+newmarket	Newmarket		-36.870	174.776	2750	NZ
+nordby	Nordby		55.446	8.398	2736	DK
+zanjireh ye olya	Zanjīreh-ye ‘Olyā		33.809	46.567	2724	IR
+بدر الجنوب	Badr al-Janūb	بدر الجنوب	17.885	43.714	2709	SA
+негровець	Nehrovets	Негровець	48.454	23.649	2700	UA
+nordmaling	Nordmaling		63.569	19.502	2671	SE
+tassara	Tassara		16.805	5.644	2659	NE
+saint genis des fontaines	Saint-Génis-des-Fontaines		42.543	2.921	2643	FR
+feltwell	Feltwell		52.486	0.519	2635	GB
+црна бара	Crna Bara	Црна Бара	44.874	19.395	2606	RS
+orikum	Orikum		40.325	19.471	2604	AL
+ucu	Ucú		21.032	-89.746	2601	MX
+nouaille maupertuis	Nouaillé-Maupertuis		46.508	0.414	2567	FR
+темир	Temir	Темир	49.143	57.127	2560	KZ
+sasbachwalden	Sasbachwalden		48.617	8.133	2541	DE
+newmacher	Newmacher		57.267	-2.183	2510	GB
+geilo	Geilo		60.534	8.205	2500	NO
+plaine du nord	Plaine du Nord		19.677	-72.270	2492	HT
+tumak	Tumak		46.234	48.506	2488	RU
+newmanstown	Newmanstown		40.350	-76.213	2478	US
+nouan le fuzelier	Nouan-le-Fuzelier		47.536	2.036	2469	FR
+jaguimitan	Jaguimitan		11.140	122.724	2461	PH
+orikhivka	Orikhivka		45.807	28.903	2426	UA
+a ngo	A Ngo		16.258	107.244	2404	VN
+reserve mines	Reserve Mines		46.180	-60.020	2402	CA
+gorji ye olya	Gorjī-ye 'Olyā		36.365	59.645	2394	IR
+جوانمردی	Javānmardī	جوانمردی	31.459	51.146	2385	IR
+сатовча	Satovcha	Сатовча	41.617	23.983	2382	BG
+cotuit	Cotuit		41.617	-70.437	2364	US
+aniane	Aniane		43.686	3.586	2362	FR
+tumalaytay	Tumalaytay		12.276	123.232	2340	PH
+lupburg	Lupburg		49.155	11.756	2336	DE
+miłomłyn	Miłomłyn		53.764	19.838	2336	PL
+bad rippoldsau schapbach	Bad Rippoldsau-Schapbach		48.429	8.326	2326	DE
+new miami	New Miami		39.435	-84.537	2316	US
+աքոռի	Akori	Աքոռի	41.090	44.617	2314	AM
+nordendorf	Nordendorf		48.595	10.832	2274	DE
+peggau	Peggau		47.200	15.350	2270	AT
+kampung padang cina	Kampung Padang Cina		5.438	100.579	2252	MY
+banzkow	Banzkow		53.525	11.523	2249	DE
+sipotu	Șipotu		45.041	26.017	2241	RO
+shadbad e olya	Shādbād-e ‘Olyā		37.982	46.421	2229	IR
+new market	New Market		38.648	-78.671	2208	US
+misliyah	Mislīyah		32.386	35.288	2187	PS
+visina noua	Vișina Nouă		43.874	24.418	2171	RO
+jagupit	Jagupit		9.242	125.558	2157	PH
+rud pish	Rūd Pīsh		37.233	49.388	2140	IR
+العرقة	Al ‘Araqa	العرقة	32.471	35.200	2135	PS
+امان اباد	Amānābād	امان آباد	34.008	49.915	2135	IR
+giethoorn	Giethoorn		52.740	6.079	2130	NL
+nordiya	Nordiya		32.314	34.896	2128	IL
+angola	Angola		42.638	-79.028	2114	US
+givenchy en gohelle	Givenchy-en-Gohelle		50.391	2.773	2114	FR
+mislea	Mislea		45.097	25.824	2110	RO
+angolo terme	Angolo Terme		45.892	10.150	2106	IT
+banzano	Banzano		40.843	14.802	2102	IT
+охримовка	Okhrimivka	Охримовка	46.507	35.288	2094	UA
+san isidro el reservado	San Isidro (El Reservado)		19.307	-99.779	2088	MX
+nordhalben	Nordhalben		50.374	11.510	2077	DE
+resetari	Rešetari		45.262	17.423	2072	HR
+saint geniez d olt	Saint-Geniez-d'Olt		44.466	2.974	2068	FR
+kaszaper	Kaszaper		46.467	20.833	2063	HU
+reserva do cabacal	Reserva do Cabaçal		-15.122	-58.383	2062	BR
+poix du nord	Poix-du-Nord		50.189	3.610	2056	FR
+slochteren	Slochteren		53.221	6.805	2055	NL
+maxenu	Maxenu		45.052	26.855	2042	RO
+nordrach	Nordrach		48.400	8.083	2027	DE
+great barford	Great Barford		52.158	-0.352	2003	GB
+insko	Ińsko		53.436	15.550	2002	PL
+saint genies de malgoires	Saint-Geniès-de-Malgoirès		43.946	4.216	2001	FR
+al wiqan	Al Wiqan		23.754	55.327	2000	AE
+კაცხი	K’atskhi	კაცხი	42.284	43.209	2000	GE
+tses	Tses		-25.885	18.125	2000	NA
+верх катунское	Verkh-Katunskoye	Верх-Катунское	52.450	85.432	2000	RU
+saint genies bellevue	Saint-Geniès-Bellevue		43.683	1.486	1994	FR
+banos de molgas	Baños de Molgas		42.241	-7.672	1992	ES
+mislesevo	Mislesevo		41.185	20.709	1988	MK
+πανω δευτερα	Páno Defterá	Πάνω Δευτερά	35.078	33.266	1983	CY
+lesga	Les̄gā’		34.990	48.544	1973	IR
+welch	Welch		37.433	-81.585	1973	US
+slocomb	Slocomb		31.108	-85.594	1972	US
+zherebkove	Zherebkove		47.840	29.875	1967	UA
+brie et angonnes	Brié-et-Angonnes		45.124	5.784	1965	FR
+genissieux	Génissieux		45.084	5.081	1958	FR
+saint genix sur guiers	Saint-Genix-sur-Guiers		45.599	5.636	1958	FR
+kaszow	Kaszów		50.039	19.719	1956	PL
+preara moraro leva nord	Preara-Moraro-Levà Nord		45.680	11.543	1953	IT
+genissea	Genisséa		41.062	24.962	1935	GR
+kaala gomen	Kaala-Gomén		-20.667	164.400	1897	NC
+masjed e olya	Masjed-e ‘Olyā		35.543	48.264	1873	IR
+баишонас	Baychunas	Байшонас	47.240	52.940	1864	KZ
+mislinja	Mislinja		46.441	15.200	1862	SI
+նոր երզնկա	Nor Yerznka	Նոր Երզնկա	40.300	44.389	1861	AM
+les grandes ventes	Les Grandes-Ventes		49.785	1.229	1859	FR
+περαμα	Pérama	Πέραμα	39.693	20.847	1841	GR
+bourg de joue sur erdre	Bourg de Joué-sur-Erdre		47.496	-1.420	1834	FR
+saint genies de comolas	Saint-Geniès-de-Comolas		44.065	4.722	1833	FR
+vetly	Vetly		51.886	25.131	1826	UA
+natta nord	Natta-Nord		6.936	-8.105	1807	CI
+anialesso	Anialesso		6.524	-4.319	1801	CI
+cocorastii mislii	Cocorăștii Mislii		45.085	25.922	1797	RO
+блонь	Blon’	Блонь	53.527	28.173	1780	BY
+les gonds	Les Gonds		45.715	-0.617	1779	FR
+newmarket on fergus	Newmarket on Fergus		52.760	-8.896	1773	IE
+mukhayla	Mukhaylá		32.160	22.278	1764	LY
+norddeich	Norddeich		53.613	7.160	1759	DE
+sodus	Sodus		43.238	-77.061	1755	US
+san jose del jaguey	San José del Jagüey		20.737	-99.924	1725	MX
+koubi	Koubi		7.128	-5.181	1724	CI
+watou	Watou		50.859	2.621	1713	BE
+saint genies des mourgues	Saint-Geniès-des-Mourgues		43.698	4.036	1699	FR
+angola on the lake	Angola on the Lake		42.655	-79.049	1675	US
+suello	Suello		45.817	9.312	1671	IT
+lanli	Lanli		27.887	109.919	1660	CN
+баранда	Baranda	Баранда	45.085	20.443	1656	RS
+orikhivka	Orikhivka		48.291	39.203	1656	UA
+mortagne du nord	Mortagne-du-Nord		50.504	3.454	1646	FR
+crusnes	Crusnes		49.434	5.916	1642	FR
+orikhivka	Orikhivka		49.970	33.273	1628	UA
+frydman	Frydman		49.449	20.230	1622	PL
+komoe noua	Komoé-Noua		7.194	-3.608	1620	CI
+el jaguey	El Jaguey		20.915	-101.634	1613	MX
+баранинци	Baranyntsi	Баранинци	48.576	22.327	1609	UA
+баранинці	Baranyntsi	Баранинці	48.576	22.327	1609	UA
+il inskoye	Il’inskoye		56.967	37.183	1607	RU
+new montrose	New Montrose		13.163	-61.231	1598	VC
+new market	New Market		34.910	-86.428	1597	US
+saze	Saze		43.941	4.682	1590	FR
+new middletown	New Middletown		40.961	-80.558	1576	US
+angolokaha	Angolokaha		8.518	-5.176	1565	CI
+tassullo	Tassullo		46.343	11.045	1554	IT
+crusovu	Crușovu		43.925	24.415	1552	RO
+kouban	Kouban		10.244	-7.415	1546	CI
+барадзіно	Budzhak	Барадзіно	46.302	29.240	1545	UA
+nordhouse	Nordhouse		48.448	7.673	1541	FR
+angoikoi	Angoikoi		5.527	-3.875	1533	CI
+барабои	Baraboi	Барабой	46.288	30.514	1533	UA
+شيوخ العروب	Shuyūkh al ‘Arrūb	شيوخ العروب	31.617	35.144	1527	PS
+genille	Genillé		47.183	1.100	1526	FR
+new market	New Market		39.383	-77.269	1525	US
+new marlborough	New Marlborough		42.123	-73.229	1520	US
+jouet sur l aubois	Jouet-sur-l'Aubois		47.046	2.987	1516	FR
+la subida	La Subida		21.905	-99.099	1515	MX
+leers nord	Leers-Nord		50.687	3.270	1514	BE
+dauendorf	Dauendorf		48.830	7.655	1504	FR
+shabilu ye olya	Shabīlū-ye ‘Olyā		37.004	46.150	1494	IR
+ларце	Larce	Ларце	41.933	21.126	1489	MK
+грязновское	Gryaznovskoye	Грязновское	56.782	61.705	1486	RU
+rancho tehama reserve	Rancho Tehama Reserve		40.016	-122.401	1485	US
+genissac	Génissac		44.859	-0.257	1471	FR
+la angostura	La Angostura		20.196	-102.442	1467	MX
+sinca noua	Șinca Nouă		45.695	25.243	1466	RO
+les geneveys sur coffrane	Les Geneveys-sur-Coffrane		47.015	6.851	1458	CH
+macerata feltria	Macerata Feltria		43.803	12.442	1456	IT
+tumanyan	Tumanyan		41.002	44.649	1456	AM
+cotumba	Cotumba		46.497	26.191	1451	RO
+kafingue	Kafingué		9.689	-6.916	1440	CI
+бараннє	Ulashanivka	Бараннє	50.342	26.858	1433	UA
+бараннє улашанівка	Ulashanivka	Бараннє-Улашанівка	50.342	26.858	1433	UA
+նոր եդեսիա	Nor Yedesia	Նոր Եդեսիա	40.222	44.133	1432	AM
+mexquitic de carmona	Mexquitic de Carmona		22.266	-101.113	1428	MX
+drajna noua	Drajna Nouă		44.423	27.380	1422	RO
+la angostura	La Angostura		20.278	-101.110	1410	MX
+koubeba	Koubéba		6.263	-4.555	1409	CI
+felton	Felton		39.008	-75.578	1402	US
+jagual	Jagual		18.162	-65.995	1402	PR
+niekerk	Niekerk		53.225	6.353	1390	NL
+چلندر	Chalandar	چلندر	36.574	51.688	1383	IR
+banzi	Banzi		40.861	16.010	1381	IT
+cajelitos	Cajelitos		17.268	-99.493	1376	MX
+new market	New Market		36.104	-83.553	1365	US
+subirana	Subirana		15.200	-87.450	1362	HN
+angobila	Angobila		8.470	-3.562	1355	CI
+saint genies de fontedit	Saint-Geniès-de-Fontedit		43.469	3.179	1351	FR
+les gets	Les Gets		46.155	6.665	1331	FR
+maxela	Maxela		18.054	-99.595	1318	MX
+boumango	Boumango		-2.227	13.614	1316	GA
+el jaguey	El Jagüey		20.241	-99.608	1298	MX
+ebrahimabad e olya	Ebrāhīmābād-e ‘Olyā		36.415	55.724	1284	IR
+navailles angos	Navailles-Angos		43.414	-0.342	1276	FR
+boggabri	Boggabri		-30.710	150.041	1266	AU
+mahalleh ye kafi ol malek	Maḩalleh-ye Kāfī ol Malek		38.139	45.571	1251	IR
+лукянци	Lukiantsi	Лукянци	50.247	36.507	1242	UA
+лук янці	Lukiantsi	Лук’янці	50.247	36.507	1242	UA
+sabi sand game reserve	Sabi-Sand Game Reserve		-24.799	31.499	1242	ZA
+pinos genil	Pinos Genil		37.163	-3.502	1236	ES
+oupohio	Oupohio		5.840	-5.976	1235	CI
+иошева	Joševa	Йошева	44.588	19.410	1228	RS
+henty	Henty		-35.521	147.034	1211	AU
+letca noua	Letca Nouă		44.235	25.743	1205	RO
+tyemorokaha	Tyémorokaha		8.499	-5.203	1202	CI
+karf e olya	Karf-e ‘Olyā		31.521	50.712	1198	IR
+el xhitey	El Xhitey		19.982	-99.528	1189	MX
+santiago mexquititlan barrio 4to	Santiago Mexquititlán Barrio 4to.		20.063	-100.068	1186	MX
+nordleda	Nordleda		53.768	8.821	1184	DE
+markt nordheim	Markt Nordheim		49.591	10.356	1182	DE
+бараба	Baraba	Бараба	56.750	61.767	1153	RU
+jaguey blanco	Jagüey Blanco		20.276	-99.152	1152	MX
+yainville	Yainville		49.454	0.829	1150	FR
+angouassi	Angouassi		7.001	-5.404	1144	CI
+барак	Sinitsyno	Бара́к	45.239	35.247	1142	UA
+περαχωρα	Perachóra	Περαχώρα	38.030	22.949	1141	GR
+maxent	Maxent		47.983	-2.034	1140	FR
+lilbourn	Lilbourn		36.592	-89.615	1137	US
+new matamoras	New Matamoras		39.525	-81.067	1135	US
+chavan e olya	Chavān-e ‘Olyā		37.510	46.191	1134	IR
+lopadea noua	Lopadea Nouă		46.291	23.819	1132	RO
+αγκιστρι	Agkístri	Αγκίστρι	37.692	23.346	1131	GR
+felton	Felton		55.298	-1.711	1126	GB
+suelli	Suelli		39.563	9.132	1125	IT
+welcome beach	Welcome Beach		49.480	-123.892	1125	CA
+негрово	Nehrovo	Негрово	48.371	22.909	1116	UA
+miłoradz	Miłoradz		54.014	18.918	1114	PL
+akrini	Akriní		40.435	21.906	1113	GR
+темир ага	Sovkhoznoye	Теми́р-Ага́	45.031	34.011	1109	UA
+nexpan	Nexpan		19.884	-97.423	1095	MX
+loma angosta	Loma Angosta		18.782	-96.671	1094	MX
+баратовка	Barativka	Баратовка	46.946	32.779	1088	UA
+баратівка	Barativka	Баратівка	46.946	32.779	1088	UA
+saint genis de saintonge	Saint-Genis-de-Saintonge		45.482	-0.568	1086	FR
+samary orikhovi	Samary-Orikhovi		51.845	24.675	1082	UA
+nordseeheilbad wangerooge	Nordseeheilbad Wangerooge		53.790	7.901	1081	DE
+ampeleies	Ampeleíes		40.834	22.388	1070	GR
+gietrzwałd	Gietrzwałd		53.746	20.237	1070	PL
+genivolta	Genivolta		45.333	9.877	1065	IT
+περα	Péra	Πέρα	35.033	33.254	1060	CY
+comisarovca noua	Comisarovca Nouă		47.331	29.347	1059	MD
+konarak e olya	Konarak-e ‘Olyā		31.799	51.149	1058	IR
+orlea noua	Orlea Nouă		43.755	24.358	1047	RO
+bayt wazan	Bayt Wazan		32.231	35.216	1046	PS
+mariscal subikuski	Mariscal Subikuski		17.332	-92.381	1036	MX
+ninnekah	Ninnekah		34.948	-97.924	1036	US
+khaneqah e olya	Khāneqāh-e ‘Olyā		34.254	49.350	1031	IR
+نانوا	Nānvā	نانوا	36.666	57.500	1030	IR
+ol yavidovo	Ol'yavidovo		56.503	37.752	1026	RU
+περαμα	Perama	Πέραμα	39.583	19.912	1021	GR
+frydek	Frydek		49.996	19.073	1019	PL
+tyemasoba	Tyémasoba		7.815	-6.453	1015	CI
+nordheim	Nordheim		49.859	10.185	1012	DE
+irdning	Irdning		47.505	14.102	918	AT
+sant agata feltria	Sant'Agata Feltria		43.863	12.207	909	IT
+bruzzano zeffirio	Bruzzano Zeffirio		38.013	16.083	894	IT
+la jagua del pilar	La Jagua del Pilar		10.510	-73.072	894	CO
+luyego	Luyego		42.367	-6.233	865	ES
+ampezzo	Ampezzo		46.415	12.796	813	IT
+pisoniano	Pisoniano		41.908	12.958	772	IT
+llapa	Llapa		-6.980	-78.807	732	PE
+جوان قلعه	Javān Qal‘eh	جوان قلعه	37.497	45.973	700	IR
+llapo	Llapo		-8.514	-78.042	679	PE
+αγκιστρι	Megalochóri	Αγκίστρι	37.711	23.347	566	GR
+αγκιστριον	Megalochóri	Αγκίστριον	37.711	23.347	566	GR
+cruset	Crușeț		44.633	23.667	555	RO
+tassarolo	Tassarolo		44.728	8.772	504	IT
+miazzina	Miazzina		45.976	8.523	369	IT
+ekalaka	Ekalaka		45.889	-104.553	345	US
+uaboe	Uaboe		-0.514	166.924	330	NR
+cinaglio	Cinaglio		44.975	8.100	290	IT
+reserve	Reserve		33.713	-108.758	272	US
+vesime	Vesime		44.635	8.227	267	IT
+oprtalj	Oprtalj		45.382	13.826	75	HR
+suellacabras	Suellacabras		41.853	-2.224	30	ES

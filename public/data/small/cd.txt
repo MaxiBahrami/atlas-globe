@@ -1,0 +1,555 @@
+ATWN-SMALL	1	205
+tonawanda	Tonawanda		43.020	-78.880	14907	US
+breo	Breo		44.399	7.819	14772	IT
+agusan	Agusan		8.491	124.737	14756	PH
+słupca	Słupca		52.287	17.872	14476	PL
+પવઇ	Pawai	પવાઇ	24.266	80.162	14465	IN
+бабаюрт	Babayurt	Бабаюрт	43.600	46.778	13857	RU
+акулаука	Okulovka	Акулаўка	58.408	33.289	13852	RU
+ryonggang up	Ryonggang-ŭp		38.856	125.424	13440	KP
+san agustin del guadalix	San Agustín del Guadalix		40.679	-3.616	13273	ES
+زيامة المنصورية	Ziama Mansouria	زيامة المنصورية	36.673	5.481	12642	DZ
+gaffney	Gaffney		35.072	-81.650	12566	US
+kisarawe	Kisarawe		-6.900	39.067	12507	TZ
+stezzano	Stezzano		45.650	9.652	12316	IT
+бабаева	Babayevo	Бабаева	59.394	35.937	12300	RU
+бабаево	Babayevo	Бабаево	59.394	35.937	12300	RU
+blue ash	Blue Ash		39.232	-84.378	12159	US
+รองกวาง	Rong Kwang	ร้องกวาง	18.339	100.317	12087	TH
+lomas de san agustin	Lomas de San Agustín		20.527	-103.468	11836	MX
+svedala	Svedala		55.508	13.235	11796	SE
+salpara molandubi pt i	Salpara Molandubi Pt.-I		26.028	90.673	11709	IN
+puente de hierro	Puente de Hierro		-32.866	-68.674	11683	AR
+阳坝	Yangba	阳坝	33.010	105.766	11583	CN
+couillet	Couillet		50.391	4.459	11365	BE
+קרית עקרון	Qiryat ‘Eqron	קִרְיַת עֶקְרוֹן	31.861	34.823	11283	IL
+铜鼓镇	Tonggu	铜鼓镇	29.606	105.467	11222	CN
+bad gandersheim	Bad Gandersheim		51.872	10.025	11099	DE
+houxi	Houxi		28.893	109.127	11097	CN
+clermont	Clermont		49.379	2.413	11025	FR
+kisanga	Kisanga		-7.436	37.703	10978	TZ
+высоковск	Vysokovsk	Высоковск	56.317	36.550	10772	RU
+высоковск балһсн	Vysokovsk	Высоковск балһсн	56.317	36.550	10772	RU
+высоковскаи	Vysokovsk	Высоковскай	56.317	36.550	10772	RU
+petal	Petal		31.347	-89.260	10701	US
+san agustin tlaxiaca	San Agustín Tlaxiaca		20.117	-98.885	10496	MX
+san agustin acasaguastlan	San Agustín Acasaguastlán		14.945	-89.970	10335	GT
+bluefield	Bluefield		37.270	-81.222	10323	US
+salpazarı	Şalpazarı		40.938	39.190	10254	TR
+чахкер юрт	Staryye Atagi	Чахкер-Юрт	43.120	45.741	10183	RU
+kyomendao	Kyōmendao		34.883	132.433	10163	JP
+olevsk	Olevsk		51.225	27.652	10032	UA
+kisasa	Kisasa		-6.175	35.793	10000	TZ
+清江	Qingjiang	清江	29.283	105.473	9928	CN
+puchezh	Puchezh		56.976	43.167	9881	RU
+petaquillas	Petaquillas		17.486	-99.456	9801	MX
+london colney	London Colney		51.725	-0.296	9800	GB
+hainichen	Hainichen		50.970	13.123	9511	DE
+san agustin	San Agustín		1.879	-76.267	9481	CO
+the blue mountains	The Blue Mountains		44.558	-80.458	9390	CA
+haing ku	Haing Ku		17.277	96.190	9093	MM
+関町	Sekimachi	関町	33.063	130.543	8979	JP
+серебряные пруды	Serebryanyye Prudy	Серебряные Пруды	54.475	38.728	8953	RU
+khotyn	Khotyn		48.506	26.490	8936	UA
+attnang puchheim	Attnang-Puchheim		48.008	13.717	8908	AT
+puchenii mari	Puchenii Mari		44.817	26.083	8869	RO
+parwanoo	Parwanoo		30.837	76.961	8758	IN
+mentone	Mentone		34.070	-117.134	8720	US
+bandar botanic	Bandar Botanic		2.988	101.440	8670	MY
+santa lucia di piave	Santa Lucia di Piave		45.862	12.294	8581	IT
+кодима	Kodyma	Кодима	48.103	29.126	8514	UA
+bad griesbach	Bad Griesbach		48.452	13.193	8431	DE
+buryn	Buryn		51.199	33.833	8359	UA
+鞆浦	Tomoura	鞆浦	33.590	134.360	8358	JP
+hobart	Hobart		44.499	-88.150	8283	US
+nevada	Nevada		37.839	-94.355	8253	US
+selters	Selters		50.517	8.290	8235	DE
+высокая гора	Vysokaya Gora	Высокая Гора	55.910	49.313	8013	RU
+muzhucode	Muzhucode		8.362	77.228	8000	IN
+адамовка	Adamovka	Адамовка	51.520	59.937	7994	RU
+ده بزرگ سيسخت	Sīsakht	دِه بُزُرگِ سيسَخت	30.864	51.456	7855	IR
+pardi sondhpur	Pardi Sondhpur		20.620	72.940	7833	IN
+کوهنانی	Kūhnānī	کوهنانی	33.403	47.327	7768	IR
+варва	Varva	Варва	50.499	32.723	7689	UA
+haine saint pierre	Haine-Saint-Pierre		50.457	4.207	7662	BE
+musile di piave	Musile di Piave		45.621	12.542	7652	IT
+manpur	Mānpur		22.432	75.621	7621	IN
+san gaspar tonatico	San Gaspar Tonatico		18.807	-99.669	7565	MX
+kaplice	Kaplice		48.739	14.494	7531	CZ
+mentor on the lake	Mentor-on-the-Lake		41.705	-81.360	7443	US
+al alamayn	Al ‘Alamayn		30.830	28.955	7400	EG
+石碇區	Shiding	石碇區	24.993	121.655	7370	TW
+mareno di piave	Mareno di Piave		45.846	12.337	7369	IT
+бабаи	Babayi	Бабаи	49.896	36.193	7304	UA
+бабаі	Babayi	Бабаї	49.896	36.193	7304	UA
+haine saint paul	Haine-Saint-Paul		50.455	4.189	7268	BE
+santo domingo zanatepec	Santo Domingo Zanatepec		16.483	-94.348	7249	MX
+pyhaselka	Pyhäselkä		62.433	29.967	7210	FI
+petange	Pétange		49.558	5.881	7187	LU
+san nicolas de los agustinos	San Nicolás de los Agustinos		20.246	-100.966	7148	MX
+hainburg an der donau	Hainburg an der Donau		48.146	16.945	7055	AT
+inari	Inari		68.906	27.029	7049	FI
+bluewater	Bluewater		43.467	-81.600	7044	CA
+chizu	Chizu		35.267	134.233	7031	JP
+urazovo	Urazovo		50.084	38.039	6966	RU
+tona	Tona		41.848	2.228	6955	ES
+san agustin de las juntas	San Agustin de las Juntas		17.012	-96.712	6923	MX
+sondu	Sondu		-0.391	35.013	6869	KE
+высокии	Vysokiy	Высокий	68.136	33.419	6860	RU
+ひかしえみ	Higashiemi	ひがしえみ	35.064	140.062	6841	JP
+nevada	Nevada		42.023	-93.452	6831	US
+petalcingo	Petalcingo		17.227	-92.415	6775	MX
+santa maria tonanitla	Santa María Tonanitla		19.688	-99.054	6774	MX
+khvoynaya	Khvoynaya		58.897	34.512	6637	RU
+telenesti	Teleneşti		47.502	28.365	6633	MD
+takhlibilar pathar	Takhlibilar Pathar		26.500	90.935	6611	IN
+山王坪	Shanwangping	山王坪	29.147	107.312	6532	CN
+высокии мыс	Vysokiy Mys	Высокий Мыс	61.227	72.137	6522	RU
+tarcento	Tarcento		46.213	13.215	6485	IT
+lihue	Lihue		21.981	-159.372	6455	US
+oakmont	Oakmont		40.522	-79.842	6443	US
+olevano sul tusciano	Olevano sul Tusciano		40.657	15.023	6399	IT
+yapraklı	Yapraklı		40.758	33.778	6394	TR
+telega	Telega		45.133	25.783	6358	RO
+असरगज	Asarganj	असरगंज	25.150	86.686	6327	IN
+असरगञज	Asarganj	असरगञ्ज	25.150	86.686	6327	IN
+অসরগঞজ	Asarganj	অসারগঞ্জ	25.150	86.686	6327	IN
+ਅਸਰਗਜ	Asarganj	ਅਸਰਗੰਜ	25.150	86.686	6327	IN
+અસરગજ	Asarganj	અસરગંજ	25.150	86.686	6327	IN
+tonacatepeque	Tonacatepeque		13.781	-89.119	6245	SV
+hobart	Hobart		47.422	-121.973	6221	US
+san agustin tlaxco	San Agustín Tlaxco		19.056	-97.992	6163	MX
+pyhajarvi	Pyhäjärvi		67.070	27.218	6094	FI
+blue bell	Blue Bell		40.152	-75.266	6067	US
+dynow	Dynów		49.815	22.234	6065	PL
+san agustin	San Agustin		-11.990	-75.244	5998	PE
+zanaga	Zanaga		-2.850	13.826	5941	CG
+huai khot	Huai Khot		15.291	99.617	5940	TH
+golzar	Golzār		35.452	51.711	5897	IR
+villa san agustin	Villa San Agustín		-30.635	-67.468	5682	AR
+olevano romano	Olevano Romano		41.859	13.036	5614	IT
+colnbrook	Colnbrook		51.484	-0.521	5528	GB
+selty	Selty		57.313	52.135	5523	RU
+santo domingo petapa	Santo Domingo Petapa		16.818	-95.140	5429	MX
+puchuncavi	Puchuncaví		-32.726	-71.415	5353	CL
+keyser	Keyser		39.441	-78.974	5248	US
+valchedram	Valchedram		43.693	23.445	5207	BG
+noventa di piave	Noventa di Piave		45.660	12.533	5154	IT
+takhtamukay	Takhtamukay		44.922	38.995	5120	RU
+telese terme	Telese Terme		41.218	14.527	5120	IT
+canzo	Canzo		45.849	9.271	5109	IT
+khotran	Khotran		31.201	75.801	5046	IN
+ye mun	Ye Mun		17.143	96.283	5013	MM
+vouziers	Vouziers		49.398	4.701	4946	FR
+высокае	Vysokaye	Высокае	52.371	23.371	4940	BY
+высокое	Vysokaye	Высокое	52.371	23.371	4940	BY
+clerkenwell	Clerkenwell		51.524	-0.110	4934	GB
+san agustin mextepec	San Agustín Mextepec		19.633	-99.926	4920	MX
+khvorostyanka	Khvorostyanka		52.611	48.960	4899	RU
+kisante	Kisante		6.923	125.155	4815	PH
+san agustin	San Agustin		12.420	120.989	4808	PH
+blue point	Blue Point		40.744	-73.035	4773	US
+seltjarnarnes	Seltjarnarnes		64.153	-21.995	4726	IS
+русско высоцкое	Russko-Vysotskoye	Русско-Высоцкое	59.700	29.944	4711	RU
+klavdiievo tarasove	Klavdiievo-Tarasove		50.584	30.011	4685	UA
+pyhajarvi	Pyhäjärvi		63.681	25.981	4639	FI
+kaplan	Kaplan		29.998	-92.285	4617	US
+kucukkumla	Küçükkumla		40.470	29.102	4578	TR
+khotiv	Khotiv		50.331	30.468	4569	UA
+san agustin	San Agustin		13.326	123.418	4551	PH
+bois d haine	Bois-d'Haine		50.502	4.216	4467	BE
+apulia	Apúlia		41.485	-8.764	4394	PT
+inarcs	Inárcs		47.262	19.327	4262	HU
+san agustin	San Agustin		12.569	122.131	4258	PH
+puch bei hallein	Puch bei Hallein		47.715	13.093	4200	AT
+khotynets	Khotynets		53.129	35.397	4182	RU
+maserada sul piave	Maserada sul Piave		45.752	12.318	4181	IT
+ngohinou	Ngohinou		6.543	-4.508	4171	CI
+botayurt	Botayurt		43.319	46.684	4093	RU
+apulo	Apulo		4.520	-74.593	4084	CO
+پیر یوسفیان	Pīr Yūsefīān	پیر یوسفیان	36.159	50.025	4071	IR
+los botados	Los Botados		18.732	-69.995	4054	DO
+высокополье	Vysokopillya	Высокополье	47.489	33.531	4035	UA
+gnojnica	Gnojnica		44.621	18.447	3985	BA
+san agustin	San Agustin		9.633	123.783	3982	PH
+san agustin mimbres	San Agustín Mimbres		19.454	-99.556	3977	MX
+botabano	Botabano		19.377	-81.385	3975	KY
+высокогорныи	Vysokogornyy	Высокогорный	50.099	139.123	3926	RU
+san agustin	San Agustin		14.933	120.150	3912	PH
+tarczyn	Tarczyn		51.982	20.834	3904	PL
+bad gastein	Bad Gastein		47.115	13.135	3883	AT
+earls colne	Earls Colne		51.927	0.701	3862	GB
+fossalta di piave	Fossalta di Piave		45.645	12.509	3842	IT
+пруды	Prudy	Пруды	57.574	46.272	3806	RU
+rujayb	Rūjayb		32.191	35.293	3805	PS
+botashyurt	Botashyurt		43.308	46.510	3786	RU
+kisa	Kisa		57.988	15.633	3776	SE
+valcanneto	Valcanneto		41.951	12.157	3764	IT
+san agustin yatareni	San Agustín Yatareni		17.082	-96.666	3709	MX
+san agustin etla	San Agustín Etla		17.187	-96.767	3708	MX
+броска	Broska	Броска	45.369	28.788	3704	UA
+valchidol	Valchidol		43.400	27.550	3697	BG
+hainesville	Hainesville		42.345	-88.068	3668	US
+valcele	Vâlcele		45.850	25.683	3646	RO
+san agustin de las palmas	San Agustín de las Palmas		19.323	-100.151	3630	MX
+hobart	Hobart		35.029	-99.093	3621	US
+aina haina hawaii loa ridge	Aina Haina-Hawaii Loa Ridge		21.291	-157.756	3608	US
+valcheta	Valcheta		-40.680	-66.163	3596	AR
+دير بلوط	Dayr Ballūţ	دير بلوط	32.066	35.025	3566	PS
+san agustin del pulque	San Agustín del Pulque		19.962	-101.073	3561	MX
+aina haina	Aina Haina		21.282	-157.752	3558	US
+petajavesi	Petäjävesi		62.250	25.200	3548	FI
+аршань	Arshan’	Аршань	46.273	44.220	3542	RU
+montereale valcellina	Montereale Valcellina		46.151	12.648	3541	IT
+amtzell	Amtzell		47.700	9.750	3530	DE
+ponte di piave	Ponte di Piave		45.719	12.462	3529	IT
+tarcau	Tarcău		46.867	26.133	3504	RO
+tonaya	Tonaya		19.786	-103.971	3497	MX
+kock	Kock		51.640	22.444	3484	PL
+vonkoro	Vonkoro		9.171	-2.745	3436	CI
+clermont	Clermont		-22.824	147.636	3401	AU
+haina	Haina		51.028	8.974	3395	DE
+sossego	Sossêgo		-6.769	-36.253	3345	BR
+san agustin	San Agustin		14.990	120.606	3289	PH
+tarcal	Tarcal		48.133	21.350	3283	HU
+کوهنجان	Kūhanjān	کوهنجان	29.230	52.959	3281	IR
+hierden	Hierden		52.358	5.678	3240	NL
+blue earth	Blue Earth		43.637	-94.102	3236	US
+valcau de jos	Valcău de Jos		47.127	22.742	3232	RO
+muzhi	Muzhi		65.400	64.703	3209	RU
+milbank	Milbank		45.219	-96.636	3192	US
+rønde	Rønde		56.301	10.475	3191	DK
+seltz	Seltz		48.895	8.108	3171	FR
+برغان	Bahreghān	برغان	30.213	52.018	3167	IR
+nevada city	Nevada City		39.262	-121.018	3152	US
+mentrida	Méntrida		40.239	-4.193	3143	ES
+san agustin citlali	San Agustín Citlali		19.480	-99.802	3111	MX
+san agustin	San Agustin		13.277	121.305	3097	PH
+высокое	Vysokoye	Высокое	43.463	39.967	3090	RU
+east gaffney	East Gaffney		35.080	-81.633	3085	US
+blue ridge	Blue Ridge		37.378	-79.807	3084	US
+takht	Takht		27.499	56.640	3082	IR
+высоцкое	Vysotskoye	Высоцкое	45.025	42.906	3078	RU
+bunesti	Buneşti		46.832	27.968	3070	RO
+inarajan village	Inarajan Village		13.274	144.748	3052	GU
+bury	Bury		49.313	2.344	3027	FR
+fedorovskoye	Fëdorovskoye		59.663	30.532	3013	RU
+clery saint andre	Cléry-Saint-André		47.822	1.751	2975	FR
+pyhajoki	Pyhäjoki		64.467	24.233	2970	FI
+san polo di piave	San Polo di Piave		45.790	12.393	2945	IT
+sossano	Sossano		45.358	11.508	2902	IT
+blue hills	Blue Hills		41.813	-72.698	2901	US
+san agustin	San Agustín		-31.977	-64.374	2870	AR
+petacciato	Petacciato		42.008	14.860	2858	IT
+gimont	Gimont		43.626	0.876	2852	FR
+bluefields	Bluefields		18.166	-78.027	2828	JM
+milborne port	Milborne Port		50.966	-2.462	2802	GB
+puchavicy	Puchavičy		53.530	28.247	2800	BY
+telesti	Teleşti		45.000	23.083	2779	RO
+krozalie	Krozalié		6.853	-8.145	2754	CI
+ofeherto	Ófehértó		47.933	22.050	2727	HU
+kampung tebong	Kampung Tebong		2.438	102.327	2725	MY
+botao	Botao		15.917	120.417	2719	PH
+petacalco	Petacalco		17.981	-102.109	2715	MX
+selters	Selters		50.533	7.756	2711	DE
+santo domingo tonala	Santo Domingo Tonalá		17.675	-97.964	2704	MX
+gimo	Gimo		60.173	18.185	2698	SE
+puchberg am schneeberg	Puchberg am Schneeberg		47.787	15.914	2696	AT
+puchenau	Puchenau		48.312	14.236	2680	AT
+tarcea	Tarcea		47.450	22.183	2652	RO
+sondalo	Sondalo		46.330	10.327	2642	IT
+k i sawyer air force base	K. I. Sawyer Air Force Base		46.332	-87.366	2624	US
+bunesti	Buneşti		45.117	24.183	2620	RO
+zanaplidougou	Zanaplidougou		10.102	-5.181	2602	CI
+petalidi	Petalídi		36.958	21.927	2555	GR
+meyenburg	Meyenburg		53.045	14.237	2511	DE
+старые бросковцы	Stari Broskivtsi	Старые Бросковцы	48.239	25.747	2503	UA
+старі бросківці	Stari Broskivtsi	Старі Бросківці	48.239	25.747	2503	UA
+menteroda	Menteroda		51.308	10.563	2494	DE
+blue mound	Blue Mound		32.857	-97.339	2490	US
+valcourt	Valcourt		45.500	-72.316	2451	CA
+radwanice	Radwanice		51.054	17.109	2446	PL
+clermont	Clermont		50.659	5.885	2439	BE
+bunesti	Buneşti		46.100	25.050	2435	RO
+عنجر	Aanjar	عنجر	33.728	35.931	2400	LB
+bad grund	Bad Grund		51.810	10.237	2393	DE
+luopioinen	Luopioinen		61.363	24.668	2381	FI
+ширингуши	Shiringushi	Ширингуши	53.849	42.768	2369	RU
+fains veel	Fains-Véel		48.783	5.133	2361	FR
+domdidier	Domdidier		46.867	7.013	2353	CH
+gnojnik	Gnojnik		49.894	20.609	2344	PL
+santa maria petapa	Santa María Petapa		16.820	-95.119	2322	MX
+reepham	Reepham		52.763	1.111	2319	GB
+zoerle parwijs	Zoerle-Parwijs		51.090	4.871	2292	BE
+khotin	Khotin		51.080	34.773	2290	UA
+san agustin loxicha	San Agustín Loxicha		16.017	-96.616	2266	MX
+ghiffa	Ghiffa		45.953	8.604	2241	IT
+san agustin	San Agustin		13.574	123.264	2236	PH
+takhtaulove	Takhtaulove		49.661	34.534	2231	UA
+tarcienne	Tarcienne		50.312	4.497	2229	BE
+fedorivka	Fedorivka		47.547	36.548	2214	UA
+agustin de iturbide	Agustín de Iturbide		15.076	-92.199	2211	MX
+pucheni	Pucheni		45.183	25.283	2201	RO
+stezyca	Stężyca		54.206	17.956	2200	PL
+frasso telesino	Frasso Telesino		41.157	14.528	2199	IT
+paurito	Paurito		-17.881	-62.941	2191	BO
+wewelsburg	Wewelsburg		51.606	8.653	2190	DE
+бабанка	Babanka	Бабанка	48.710	30.440	2187	UA
+bluewell	Bluewell		37.313	-81.260	2184	US
+san salvatore telesino	San Salvatore Telesino		41.235	14.498	2184	IT
+tonala	Tonalá		16.862	-99.054	2176	MX
+vauhallan	Vauhallan		48.734	2.203	2175	FR
+reepham	Reepham		53.233	-0.433	2172	GB
+kwa hnee	Kwa Hnee		16.551	96.382	2169	MM
+falze di piave	Falzè di Piave		45.868	12.179	2160	IT
+afa	Afa		41.984	8.798	2157	FR
+san agustin	San Agustín		13.433	-88.600	2149	SV
+saint germain du puch	Saint-Germain-du-Puch		44.856	-0.323	2148	FR
+ეშერა	Eshera	ეშერა	43.041	40.936	2141	GE
+bad goisern	Bad Goisern		47.643	13.616	2114	AT
+weweantic	Weweantic		41.735	-70.732	2105	US
+tarcaia	Tărcaia		46.633	22.367	2104	RO
+radwanice	Radwanice		51.571	15.948	2100	PL
+gittelde	Gittelde		51.798	10.188	2087	DE
+muzhiievo	Muzhiievo		48.179	22.702	2086	UA
+meyersdale	Meyersdale		39.814	-79.025	2082	US
+tonara	Tonara		40.025	9.172	2038	IT
+couilly pont aux dames	Couilly-Pont-aux-Dames		48.885	2.857	2033	FR
+velgast	Velgast		54.272	12.811	2016	DE
+hainfeld	Hainfeld		48.034	15.774	2005	AT
+tonala	Tonalá		18.207	-94.143	2005	MX
+san agustin chayuco	San Agustín Chayuco		16.403	-97.808	2004	MX
+san agustin	San Agustín		20.286	-102.633	1995	MX
+zanasso	Zanasso		10.597	-6.395	1995	CI
+san agustin atzompa	San Agustín Atzompa		19.202	-98.514	1986	MX
+кодино	Kodino	Кодино	63.720	39.645	1970	RU
+clerieux	Clérieux		45.076	4.960	1963	FR
+peta	Péta		39.167	21.035	1952	GR
+чипровци	Chiprovtsi	Чипровци	43.384	22.881	1941	BG
+чипровці	Chiprovtsi	Чипровці	43.384	22.881	1941	BG
+высокиничи	Vysokinichi	Высокиничи	54.909	36.931	1931	RU
+прудянка	Prudianka	Прудянка	50.236	36.168	1924	UA
+san agustin oapan	San Agustín Oapan		17.953	-99.438	1912	MX
+варваровка	Varvarivka	Варваровка	49.538	35.202	1912	UA
+варварівка	Varvarivka	Варварівка	49.538	35.202	1912	UA
+leiferde	Leiferde		52.204	10.508	1911	DE
+pyharanta	Pyhäranta		60.950	21.450	1910	FI
+mvangue	Mvangué		2.967	11.517	1908	CM
+stezyca	Stężyca		51.582	21.771	1900	PL
+ville sur haine	Ville-sur-Haine		50.477	4.064	1888	BE
+valcelele	Vâlcelele		45.344	27.349	1887	RO
+urazovka	Urazovka		55.401	45.616	1884	RU
+пруди	Prudy	Пруди	45.239	34.702	1876	UA
+пруды	Prudy	Пруды	45.239	34.702	1876	UA
+высоцк	Vysotsk	Высоцк	60.625	28.568	1873	RU
+menthon saint bernard	Menthon-Saint-Bernard		45.860	6.196	1864	FR
+santa maria tonameca	Santa María Tonameca		15.747	-96.546	1850	MX
+hainewalde	Hainewalde		50.910	14.704	1826	DE
+valcele	Vâlcele		45.087	26.634	1811	RO
+houxiang	Houxiang		39.513	117.116	1800	CN
+san agustin	San Agustín		14.820	-88.936	1777	HN
+neuilly sous clermont	Neuilly-sous-Clermont		49.344	2.410	1765	FR
+adi yaprikro	Adi-Yaprikro		7.559	-4.310	1755	CI
+hain grundau	Hain-Gründau		50.243	9.143	1753	DE
+высоцк	Vysotsk	Высоцк	51.724	26.660	1746	UA
+svedernik	Svederník		49.265	18.647	1733	SK
+san agustin del maiz	San Agustín del Maíz		19.899	-101.165	1728	MX
+pulau untung jawa	Pulau Untung Jawa		-5.978	106.707	1726	ID
+haines	Haines		59.236	-135.445	1713	US
+zanakaha	Zanakaha		9.639	-5.637	1685	CI
+san canzian d isonzo	San Canzian d'Isonzo		45.797	13.466	1679	IT
+blue grass	Blue Grass		41.509	-90.766	1676	US
+pyhanta	Pyhäntä		64.100	26.317	1674	FI
+bom sossego	Bom Sossego		16.177	-22.918	1671	CV
+puchersreuth	Püchersreuth		49.750	12.233	1667	DE
+botanicheskoye	Botanicheskoye		45.787	33.549	1661	UA
+san michele dei mucchietti	San Michele dei Mucchietti		44.508	10.747	1649	IT
+בית אלעזרי	Bet El‘azari	בית אלעזרי	31.844	34.804	1629	IL
+telebopri	Télébopri		7.772	-5.157	1629	CI
+stezery	Stěžery		50.216	15.748	1625	CZ
+clermont en argonne	Clermont-en-Argonne		49.107	5.070	1621	FR
+łopuszka wielka	Łopuszka Wielka		49.935	22.393	1621	PL
+aghdzk	Aghdzk		40.314	44.256	1613	AM
+leifear	Leifear		54.832	-7.484	1613	IE
+ahu dasht	Āhū Dasht		36.501	52.151	1594	IR
+bad gleichenberg	Bad Gleichenberg		46.876	15.909	1593	AT
+fedorivka	Fedorivka		49.388	35.121	1592	UA
+telen	Telén		-36.264	-65.510	1549	AR
+kisac	Kisač		45.354	19.730	1545	RS
+wewelsfleth	Wewelsfleth		53.845	9.405	1538	DE
+kucukkendirci	Küçükkendirci		36.906	38.346	1535	TR
+apulco	Apulco		21.388	-102.682	1526	MX
+alano di piave	Alano di Piave		45.907	11.908	1518	IT
+oar	Oar		47.806	22.731	1512	RO
+łopuszna	Łopuszna		49.473	20.130	1508	PL
+los organos de san agustin	Los Órganos de San Agustín		16.935	-99.824	1506	MX
+muzhyliv	Muzhyliv		49.307	25.100	1504	UA
+san agustin	San Agustín		18.942	-99.940	1503	MX
+khoteshiv	Khoteshiv		51.718	24.802	1501	UA
+słupno	Słupno		52.384	21.156	1500	PL
+hainsfarth	Hainsfarth		48.958	10.625	1486	DE
+yaprakbası	Yaprakbaşı		37.654	40.546	1483	TR
+aubry du hainaut	Aubry-du-Hainaut		50.367	3.467	1480	FR
+новые бросковцы	Novi Broskivtsi	Новые Бросковцы	48.220	25.705	1469	UA
+нові бросківці	Novi Broskivtsi	Нові Бросківці	48.220	25.705	1469	UA
+kaplivka	Kaplivka		48.447	26.511	1461	UA
+afshan	Afshān		26.651	61.691	1459	IR
+lihula	Lihula		58.681	23.845	1457	EE
+قشلاق یوسف رضا	Yūsef Reẕā	قشلاق یوسف رضا	35.358	51.693	1453	IR
+یوسف رضا	Yūsef Reẕā	یوسف رضا	35.358	51.693	1453	IR
+saint cyr sur menthon	Saint-Cyr-sur-Menthon		46.275	4.972	1452	FR
+tonayan	Tonayán		19.683	-96.921	1446	MX
+puchenii mosneni	Puchenii Moșneni		44.812	26.087	1439	RO
+estacion de apulco	Estación de Apulco		20.286	-98.347	1438	MX
+słupia pod kepnem	Słupia pod Kępnem		51.239	18.043	1436	PL
+valcelele	Vâlcelele		44.388	27.150	1434	RO
+weißandt golzau	Weißandt-Gölzau		51.671	12.073	1434	DE
+keystone heights	Keystone Heights		29.786	-82.031	1433	US
+lututow	Lututów		51.370	18.435	1432	PL
+nowa słupia	Nowa Słupia		50.864	21.090	1422	PL
+seltisberg	Seltisberg		47.462	7.720	1412	CH
+golzow	Golzow		52.276	12.601	1409	DE
+clermont	Clermont		39.810	-86.322	1408	US
+адамовка	Adamivka	Адамовка	48.324	34.211	1406	UA
+адамівка	Adamivka	Адамівка	48.324	34.211	1406	UA
+el mentidero	El Mentidero		19.770	-104.293	1406	MX
+el botadero	El Botadero		21.754	-105.286	1396	MX
+san agustin huitzizilapan	San Agustín Huitzizilapan		19.420	-99.463	1381	MX
+san agustin	San Agustín		31.517	-106.255	1359	MX
+san agustin atenango	San Agustín Atenango		17.612	-98.011	1358	MX
+βεζνικιοι	Ágio Pnévma	Βεζνίκιοϊ	41.101	23.680	1353	GR
+βεζνικον	Ágio Pnévma	Βεζνίκον	41.101	23.680	1353	GR
+urspringen	Urspringen		49.902	9.671	1350	DE
+ohlungen	Ohlungen		48.814	7.702	1347	FR
+telebokan	Télébokan		7.779	-5.153	1345	CI
+nova dofinivka	Nova Dofinivka		46.580	30.906	1344	UA
+blue ridge	Blue Ridge		32.493	-86.191	1341	US
+piavon	Piavon		45.764	12.527	1338	IT
+axaxacualco	Axaxacualco		17.804	-99.461	1331	MX
+milbridge	Milbridge		44.535	-67.881	1330	US
+占冠	Shimukappu	占冠	43.000	142.417	1306	JP
+blue valley	Blue Valley		4.583	101.414	1301	MY
+ភម លបកខចរ	Nokor Pheas	ភូមិ ល្បើកខ្ចារ	13.647	103.734	1300	KH
+cleres	Clères		49.600	1.117	1298	FR
+san agustin amatengo	San Agustín Amatengo		16.510	-96.789	1294	MX
+tonalixco	Tonalixco		19.981	-97.839	1293	MX
+san agustin berros	San Agustín Berros		19.416	-100.009	1289	MX
+blue ridge	Blue Ridge		34.864	-84.324	1286	US
+couiza	Couiza		42.943	2.256	1281	FR
+valcani	Vălcani		46.004	20.399	1279	RO
+łopuszno	Łopuszno		50.949	20.251	1279	PL
+սըռի	Sarigyugh	Սըռի	41.035	45.145	1276	AM
+san agustin buenavista	San Agustín Buenavista		20.044	-99.490	1271	MX
+takht e qeysar	Takht-e Qeyşar		32.059	48.868	1266	IR
+tonalapan	Tonalapan		18.468	-95.220	1257	MX
+lake telemark	Lake Telemark		40.957	-74.498	1255	US
+blue lake	Blue Lake		40.883	-123.984	1252	US
+vouzon	Vouzon		47.645	2.056	1249	FR
+tonalixco	Tonalixco		20.232	-98.255	1245	MX
+la ville aux clercs	La Ville-aux-Clercs		47.918	1.085	1237	FR
+teleormanu	Teleormanu		43.963	25.459	1225	RO
+rowde	Rowde		51.363	-2.031	1223	GB
+tonadico	Tonadico		46.181	11.839	1223	IT
+dolne kockovce	Dolné Kočkovce		49.094	18.325	1214	SK
+omvriaki	Omvriakí		39.101	22.271	1210	GR
+zanakaha	Zanakaha		8.702	-5.535	1208	CI
+san agustin zapotlan	San Agustín Zapotlán		19.876	-98.714	1204	MX
+tonalaco	Tonalaco		19.429	-97.132	1202	MX
+donaciano ojeda	Donaciano Ojeda		19.491	-100.284	1180	MX
+hoback	Hoback		43.282	-110.784	1176	US
+dolne obdokovce	Dolné Obdokovce		48.313	18.210	1175	SK
+axvall	Axvall		58.383	13.567	1164	SE
+meyerode	Meyerode		50.328	6.188	1164	BE
+clere les pins	Cléré-les-Pins		47.425	0.390	1158	FR
+blue hills settlements	Blue Hills Settlements		21.807	-72.277	1156	TC
+san agustin del palmar	San Agustín del Palmar		18.516	-96.721	1156	MX
+san agustin de las flores	San Agustín de las Flores		21.007	-101.437	1149	MX
+אפיקים	Afiqim	אֲפִיקִים	32.681	35.577	1140	IL
+meyenheim	Meyenheim		47.914	7.356	1136	FR
+tebosa	Tebosa		41.483	-8.484	1129	PT
+blue ridge manor	Blue Ridge Manor		33.860	-84.600	1128	US
+takhtamygda	Takhtamygda		54.110	123.610	1125	RU
+san michele di piave	San Michele di Piave		45.797	12.346	1122	IT
+bluewater	Bluewater		-19.182	146.558	1119	AU
+słupiec	Słupiec		50.328	21.194	1118	PL
+burylove	Burylove		48.021	30.375	1117	UA
+madrano canzolino	Madrano-Canzolino		46.084	11.217	1113	IT
+blue mound	Blue Mound		39.701	-89.123	1111	US
+clermont creans	Clermont-Créans		47.718	-0.015	1107	FR
+clerval	Clerval		47.392	6.499	1107	FR
+clervaux	Clervaux		50.055	6.031	1103	LU
+valcele	Vâlcele		44.283	24.544	1097	RO
+tonalixco	Tonalixco		18.782	-97.060	1095	MX
+arivaca junction	Arivaca Junction		31.727	-111.061	1090	US
+zenson di piave	Zenson di Piave		45.680	12.489	1086	IT
+hieres sur amby	Hières-sur-Amby		45.797	5.293	1082	FR
+haina	Haina		50.990	10.518	1079	DE
+keystone	Keystone		39.599	-105.987	1079	US
+בית אלפא	Bet Alfa	בית אלפא	32.516	35.431	1075	IL
+clermont sous huy	Clermont-sous-Huy		50.570	5.392	1075	BE
+san agustin huixaxtla	San Agustín Huixaxtla		18.918	-98.397	1064	MX
+milborne st andrew	Milborne St Andrew		50.778	-2.281	1062	GB
+valcelele de sus	Vâlcelele de Sus		44.285	24.558	1062	RO
+ზემო ეშერა	Zemo Eshera	ზემო ეშერა	43.075	40.879	1052	GE
+sveti petar u sumi	Sveti Petar u Šumi		45.184	13.868	1051	HR
+tonalapa del sur	Tonalapa del Sur		18.097	-99.560	1041	MX
+inarzo	Inarzo		45.786	8.736	1038	IT
+hiersac	Hiersac		45.669	0.004	1037	FR
+puchkirchen am trattberg	Puchkirchen am Trattberg		48.045	13.572	1036	AT
+cambronne les clermont	Cambronne-lès-Clermont		49.330	2.399	1034	FR
+blue ball	Blue Ball		40.119	-76.047	1031	US
+высокое	Vysoke	Высокое	46.920	33.096	1030	UA
+tonalapa	Tonalapa		17.491	-99.242	1026	MX
+sondheim vor der rhon	Sondheim vor der Rhön		50.465	10.157	1025	DE
+tonasket	Tonasket		48.705	-119.439	1016	US
+nuevo carmen tonapac	Nuevo Carmen Tonapac		16.697	-92.956	1010	MX
+прудове	Prudovoye	Прудове	44.904	33.781	1009	UA
+прудовое	Prudovoye	Прудовое	44.904	33.781	1009	UA
+nevada	Nevada		33.042	-96.374	1008	US
+xiteje de zapata	Xiteje de Zapata		20.099	-99.381	1004	MX
+clerac	Clérac		45.182	-0.227	1002	FR
+sondor	Sondor		-5.315	-79.411	987	PE
+hum na sutli	Hum na Sutli		46.211	15.691	957	HR
+san sossio baronia	San Sossio Baronia		41.071	15.201	938	IT
+słupia	Słupia		50.601	19.974	937	PL
+botarell	Botarell		41.136	0.989	933	ES
+puchaczow	Puchaczów		51.310	22.974	817	PL
+słupia	Słupia		51.855	19.970	812	PL
+vega de valcarce	Vega de Valcarce		42.661	-6.938	802	ES
+słupno	Słupno		52.506	19.837	790	PL
+hainzenberg	Hainzenberg		47.218	11.900	749	AT
+olevano di lomellina	Olevano di Lomellina		45.213	8.717	745	IT
+arivechi	Arivechi		28.928	-109.187	743	MX
+gnojno	Gnojno		50.603	20.849	721	PL
+salpo	Salpo		-8.005	-78.606	709	PE
+bedero valcuvia	Bedero Valcuvia		45.911	8.796	664	IT
+ширин новыи	Prostornoye	Шири́н Но́вый	45.656	34.698	635	UA
+tona	Tona		7.202	-72.965	627	CO
+puch bei weiz	Puch bei Weiz		47.224	15.725	623	AT
+bad gams	Bad Gams		46.871	15.225	612	AT
+muccia	Muccia		43.082	13.043	590	IT
+san agustin de huayopampa	San Agustin de Huayopampa		-11.353	-76.824	590	PE
+bunesti	Bunești		47.525	26.288	570	RO
+rancio valcuvia	Rancio Valcuvia		45.916	8.772	548	IT
+canzano	Canzano		42.646	13.804	424	IT
+cassano valcuvia	Cassano Valcuvia		45.932	8.768	405	IT
+valcabado	Valcabado		41.549	-5.749	337	ES
+kraljevec na sutli	Kraljevec na Sutli		45.991	15.725	318	HR
+sondorillo	Sondorillo		-5.339	-79.429	311	PE
+słupia	Słupia		51.014	20.141	290	PL
+hainersdorf	Hainersdorf		47.115	15.944	289	AT
+olmos de ojeda	Olmos de Ojeda		42.723	-4.424	287	ES
+sveti petar orehovec	Sveti Petar Orehovec		46.079	16.454	226	HR
+san agustin del pozo	San Agustín del Pozo		41.886	-5.594	206	ES
+pradanos de ojeda	Prádanos de Ojeda		42.682	-4.347	204	ES
+bascones de ojeda	Báscones de Ojeda		42.671	-4.527	196	ES
+santibanez de valcorba	Santibáñez de Valcorba		41.570	-4.449	190	ES
+puchenstuben	Puchenstuben		47.928	15.287	158	AT
+san agustin	San Agustín		40.059	-0.693	119	ES
+hainsdorf im schwarzautal	Hainsdorf im Schwarzautal		46.836	15.641	116	AT
+derovere	Derovere		45.110	10.248	109	IT
+micieces de ojeda	Micieces de Ojeda		42.691	-4.462	102	ES
+alobras	Alobras		40.182	-1.387	86	ES
+payo de ojeda	Payo de Ojeda		42.719	-4.478	84	ES
+cueva del hierro	Cueva del Hierro		40.583	-2.036	50	ES
+mentone	Mentone		31.705	-103.599	19	US

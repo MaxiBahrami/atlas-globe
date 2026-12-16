@@ -1,0 +1,615 @@
+ATWN-SMALL	1	89
+general mariano alvarez	General Mariano Alvarez		14.293	121.003	33768	PH
+grojec	Grójec		51.863	20.868	14880	PL
+omegna	Omegna		45.880	8.407	14868	IT
+marhamat	Marhamat		40.480	72.314	14646	UZ
+rajopatti urf kota bazar	Rajopatti urf Kota Bazar		26.584	85.505	14631	IN
+bloomsburg	Bloomsburg		41.004	-76.455	14585	US
+松茂町	Matsushige	松茂町	34.134	134.581	14583	JP
+porto barra do ivinheima	Pôrto Barra do Ivinheima		-22.967	-53.667	14527	BR
+san vicente	San Vicente		20.749	-105.250	14324	MX
+vera	Vera		37.243	-1.859	13985	ES
+shivaji nagar	Shivaji Nagar		20.126	79.034	13877	IN
+wauconda	Wauconda		42.259	-88.139	13814	US
+boa nova	Boa Nova		-14.363	-40.208	13690	BR
+forster	Forster		-32.181	152.517	13660	AU
+жибек жолы	Jıbek joly	Жибек Жолы	43.375	76.624	13616	KZ
+arti	Arti		56.420	58.539	13564	RU
+يعبد	Ya‘bad	يعبد	32.446	35.168	13477	PS
+筲箕灣	Shau Kei Wan	筲箕灣	22.278	114.229	13442	HK
+pefka	Péfka		40.658	22.994	13435	GR
+san cipriano d aversa	San Cipriano d'Aversa		40.999	14.132	13416	IT
+vera	Vera		-12.306	-55.317	13389	BR
+souk lahad	Souk Lahad		33.776	8.860	13218	TN
+ranir bazar	Rānīr Bāzār		23.835	91.366	13104	IN
+مراد اباد	Komb-e Morādābād	مراد آباد	25.284	60.698	12906	IR
+کمب مراد اباد	Komb-e Morādābād	کمب مراد آباد	25.284	60.698	12906	IR
+deir el asad	Deir el Asad		32.936	35.264	12619	IL
+baoziba	Baoziba		33.058	104.623	12604	CN
+san vito al tagliamento	San Vito al Tagliamento		45.917	12.859	12599	IT
+meco	Meco		40.553	-3.329	12419	ES
+ayyampalaiyam	Ayyampālaiyam		10.225	77.748	12175	IN
+angra do heroismo	Angra do Heroísmo		38.654	-27.218	12045	PT
+poßneck	Pößneck		50.694	11.592	11960	DE
+heroica villa de san blas atempa	Heroica Villa de San Blas Atempa		16.326	-95.227	11959	MX
+墩麻扎	Dongmazar	墩麻扎	43.831	81.851	11932	CN
+上岩西	Huangjia	上岩西	29.124	108.057	11900	CN
+lahaina	Lahaina		20.875	-156.680	11704	US
+belgrave	Belgrave		52.650	-1.117	11558	GB
+san vicente de chucuri	San Vicente de Chucurí		6.881	-73.410	11265	CO
+shivatkar	Shivatkar		18.102	74.214	11228	IN
+石峡	Shixia	石峡	33.783	105.388	11072	CN
+横山镇	Hengshan	横山镇	29.113	106.672	11063	CN
+zimatlan de alvarez	Zimatlán de Álvarez		16.867	-96.785	10986	MX
+gola bazar	Gola Bāzār		26.345	83.353	10936	IN
+malvern	Malvern		34.362	-92.813	10928	US
+meconta	Meconta		-14.992	39.847	10891	MZ
+deir hanna	Deir Ḥannā		32.862	35.364	10762	IL
+vera cruz	Vera Cruz		-6.044	-35.428	10735	BR
+быково	Bykovo	Быково	55.636	38.080	10700	RU
+betul bazar	Betūl Bazār		21.856	77.929	10630	IN
+gricignano di aversa	Gricignano di Aversa		40.980	14.231	10559	IT
+aver o mar	Aver-o-Mar		41.406	-8.780	10501	PT
+saph	Saph		5.133	-6.727	10471	CI
+bazarnyy karabulak	Bazarnyy Karabulak		52.272	46.417	10389	RU
+melres	Melres		41.070	-8.401	10328	PT
+lahauran bara	Lāhauran Bara		30.397	76.156	10218	IN
+vera cruz	Vera Cruz		-22.220	-49.819	10176	BR
+kaldenkirchen	Kaldenkirchen		51.320	6.198	10090	DE
+samonta bazar	Samonta Bazar		23.248	88.784	10000	BD
+bazargan	Bāzargān		39.392	44.388	9979	IR
+bloomingdale	Bloomingdale		36.585	-82.489	9888	US
+heroica ciudad de ejutla de crespo	Heroica Ciudad de Ejutla de Crespo		16.565	-96.732	9748	MX
+vinings	Vinings		33.865	-84.464	9734	US
+malveira	Malveira		38.932	-9.258	9647	PT
+الدوحة	Ad Dawḩah	الدوحة	31.699	35.180	9631	PS
+maksatikha	Maksatikha		57.797	35.883	9441	RU
+مرتوبة	Martūbah	مرتوبة	32.574	22.764	9357	LY
+секава	Sloboda	Секава	49.373	32.157	9333	UA
+san valentino torio	San Valentino Torio		40.791	14.603	9300	IT
+luxeuil les bains	Luxeuil-les-Bains		47.817	6.365	9200	FR
+verano brianza	Verano Brianza		45.689	9.225	9021	IT
+deforest	DeForest		43.248	-89.344	8936	US
+deputado irapuan pinheiro	Deputado Irapuan Pinheiro		-5.917	-39.268	8932	BR
+aksay	Aksay		43.373	46.445	8924	RU
+χρυσουπολη	Chrysoúpolis	Χρυσούπολη	40.986	24.694	8885	GR
+χρυσουπολης	Chrysoúpolis	Χρυσούπολης	40.986	24.694	8885	GR
+karzin	Kārzīn		28.409	53.108	8841	IR
+alvaro obregon	Álvaro Obregón		19.825	-101.039	8807	MX
+alvarado	Alvarado		4.568	-74.952	8796	CO
+san vendemiano	San Vendemiano		45.887	12.352	8776	IT
+malvinas argentinas	Malvinas Argentinas		-31.382	-64.055	8628	AR
+omega gardens	Omega Gardens		19.292	-81.327	8589	KY
+bubuieci	Bubuieci		46.987	28.940	8586	MD
+malverne	Malverne		40.679	-73.674	8571	US
+craponne	Craponne		45.745	4.723	8460	FR
+انجاكو	Ndiago	انجاكو	16.168	-16.510	8440	MR
+منطقة انجاكو	Ndiago	منطقة انجاكو	16.168	-16.510	8440	MR
+polgar	Polgár		47.867	21.117	8347	HU
+быково	Bykovo	Быково	49.765	45.387	8268	RU
+hopkinton	Hopkinton		41.461	-71.778	8261	US
+san vittore olona	San Vittore Olona		45.586	8.941	8225	IT
+bloomingdale	Bloomingdale		41.002	-74.327	8215	US
+vera cruz do oeste	Vera Cruz do Oeste		-25.058	-53.877	8215	BR
+اق قايه	Āq Qāyeh	آق قايِه	37.275	55.159	8148	IR
+wytheville	Wytheville		36.948	-81.085	8115	US
+kia kola	Kīā Kolā		36.686	51.314	8040	IR
+kia kola	Kīā Kolā		36.580	52.813	8040	IR
+belgrade	Belgrade		45.776	-111.177	8029	US
+kouassi datekro	Kouassi-Datékro		7.817	-3.526	7965	CI
+ivins	Ivins		37.169	-113.679	7876	US
+volya	Volya		51.770	39.536	7869	RU
+tuli	Tuli		26.664	94.642	7864	IN
+tuek kraham	Tuek Kraham		14.215	104.947	7809	KH
+bloomingdale	Bloomingdale		40.498	-74.647	7714	US
+alik ghund	Alik Ghund		30.490	67.522	7630	PK
+чашники	Chashniki	Чашники	54.851	29.166	7573	BY
+чашнікі	Chashniki	Чашнікі	54.851	29.166	7573	BY
+forst	Forst		49.159	8.581	7539	DE
+жибек жоли	Zhibek Zholy	Жибек Жоли	41.476	69.365	7537	KZ
+жибек жолы	Zhibek Zholy	Жибек Жолы	41.476	69.365	7537	KZ
+melrose park	Melrose Park		26.113	-80.193	7492	US
+heroldsberg	Heroldsberg		49.532	11.156	7429	DE
+bloomfield	Bloomfield		36.711	-107.985	7314	US
+veydelevka	Veydelevka		50.151	38.449	7280	RU
+sucaf ci village	Sucaf Ci Village		9.298	-5.293	7252	CI
+шербакуль	Sherbakul’	Шербакуль	54.631	72.397	7251	RU
+ciacova	Ciacova		45.508	21.129	7205	RO
+لشكر اباد	Lashkarābād	لَشكَر آباد	35.855	50.746	7198	IR
+san vicente pacaya	San Vicente Pacaya		14.415	-90.636	7162	GT
+aksakovo	Aksakovo		43.259	27.818	7132	BG
+bir el maksur	Bīr el Maksūr		32.777	35.221	7106	IL
+ayyanur teppakkuttai	Ayyānūr Teppakkuttai		11.596	77.984	6986	IN
+leuna	Leuna		51.318	12.016	6929	DE
+alvar e pa in	Alvār-e Pā’īn		38.145	46.147	6916	IR
+villa alberto andres alvarado aramburo	Villa Alberto Andrés Alvarado Arámburo		27.644	-113.385	6902	MX
+boneh ye alvan	Boneh-ye ‘Alvān		32.112	48.459	6860	IR
+kagal nitskaya	Kagal’nitskaya		46.881	40.148	6848	RU
+san vicente	San Vicente		15.213	120.819	6835	PH
+хандига	Khandyga	Хандига	62.653	135.566	6796	RU
+хандыга	Khandyga	Хандыга	62.653	135.566	6796	RU
+monte vera	Monte Vera		-31.518	-60.678	6737	AR
+shivrajpur	Shivrājpur		22.423	73.609	6705	IN
+jaraiz de la vera	Jaraíz de la Vera		40.060	-5.754	6672	ES
+спирово	Spirovo	Спирово	57.420	34.981	6640	RU
+bui xa	Bùi Xá		18.390	105.825	6634	VN
+artigues pres bordeaux	Artigues-près-Bordeaux		44.859	-0.497	6582	FR
+shivnandanpur	Shivnandanpur		23.190	82.953	6567	IN
+polgardi	Polgárdi		47.061	18.302	6564	HU
+givrag	Givrag		39.399	45.115	6500	AZ
+sravana belgola	Srāvana Belgola		12.857	76.489	6485	IN
+san vicente	San Vicente		14.946	120.749	6449	PH
+san vicente tancuayalab	San Vicente Tancuayalab		21.719	-98.588	6444	MX
+龙家水井屋基	Gulong	龙家水井屋基	29.705	106.004	6442	CN
+malvik	Malvik		63.433	10.683	6419	NO
+forshaga	Forshaga		59.525	13.481	6361	SE
+haoti	Haoti		33.974	104.762	6308	CN
+ciaculli	Ciaculli		38.075	13.407	6307	IT
+wauchope	Wauchope		-31.458	152.726	6252	AU
+belgioioso	Belgioioso		45.159	9.313	6209	IT
+алнаши	Alnashi	Алнаши	56.187	52.479	6205	RU
+san vincenzo	San Vincenzo		43.091	10.542	6178	IT
+leun	Leun		50.551	8.358	6116	DE
+san vitaliano	San Vitaliano		40.924	14.475	6072	IT
+bazarnyy syzgan	Bazarnyy Syzgan		53.750	46.759	6039	RU
+san vendemiano fossamerlo	San Vendemiano-Fossamerlo		45.892	12.330	6034	IT
+artist village	Artist Village		19.032	73.043	6000	IN
+deir el ahmar	Deïr el Ahmar		34.125	36.131	5947	LB
+geoagiu	Geoagiu		45.917	23.200	5919	RO
+undy	Undy		51.575	-2.815	5914	GB
+villa general belgrano	Villa General Belgrano		-31.978	-64.556	5888	AR
+veragua arriba	Veragua Arriba		19.583	-70.333	5858	DO
+santa cruz verapaz	Santa Cruz Verapaz		15.373	-90.429	5843	GT
+fiesso d artico	Fiesso d'Artico		45.421	12.029	5779	IT
+pal lahara	Pāl Laharā		21.434	85.192	5749	IN
+bazar jom eh ye shanderman	Bāzār Jom‘eh-ye Shānderman		37.405	49.119	5729	IR
+citluk	Čitluk		43.229	17.701	5718	BA
+alvaro obregon	Álvaro Obregón		14.923	-92.378	5717	MX
+hopkinton	Hopkinton		43.191	-71.675	5676	US
+bububu	Bububu		-6.100	39.217	5646	TZ
+vinita	Vinita		36.639	-95.154	5643	US
+san victor arriba	San Víctor Arriba		19.477	-70.536	5624	DO
+ira	Ira		5.354	-4.659	5558	CI
+heron bay	Heron Bay		48.022	-66.396	5536	CA
+la belgica	La Bélgica		-17.550	-63.217	5501	BO
+la habra heights	La Habra Heights		33.961	-117.951	5454	US
+pir bazar	Pīr Bāzār		37.343	49.548	5373	IR
+bazarnyye mataki	Bazarnyye Mataki		54.907	49.934	5339	RU
+кырен	Kyren	Кырен	51.682	102.140	5334	RU
+el rincon citlaltepetl	El Rincón Citlaltépetl		19.156	-97.894	5326	MX
+елань колено	Yelan’-Koleno	Елань-Колено	51.152	41.231	5270	RU
+коленковцы	Kolinkivtsy	Коленковцы	48.413	26.125	5245	UA
+plakhtiyivka	Plakhtiyivka		46.095	29.719	5237	UA
+alva	Alva		36.805	-98.667	5180	US
+belgern	Belgern		51.483	13.124	5148	DE
+bazas	Bazas		44.432	-0.213	5131	FR
+liqvan	Līqvān		37.834	46.430	5122	IR
+прямицыно	Pryamitsyno	Прямицыно	51.656	35.937	5120	RU
+sanvordem	Sanvordem		15.263	74.120	5103	IN
+saphane	Şaphane		39.027	29.222	5085	TR
+heroldsbach	Heroldsbach		49.693	10.999	5058	DE
+bazang	Bazang		33.901	104.037	5040	CN
+citlaltepec	Citlaltépec		21.329	-97.879	5005	MX
+oparino	Oparino		59.851	48.286	4986	RU
+bloomingdale	Bloomingdale		38.917	-77.011	4980	US
+wauchula	Wauchula		27.547	-81.811	4935	US
+alvaro de carvalho	Álvaro de Carvalho		-22.089	-49.719	4896	BR
+ბზიბთა	Bzibta	ბზიბთა	43.247	40.358	4835	GE
+teyran	Teyran		43.685	3.929	4773	FR
+tulia	Tulia		34.536	-101.759	4760	US
+alvangen	Älvängen		57.959	12.123	4759	SE
+belgrade	Belgrade		50.471	4.829	4756	BE
+sucany	Sučany		49.100	18.991	4722	SK
+alva	Alva		56.153	-3.805	4720	GB
+быков	Bykov	Быков	47.318	142.566	4672	RU
+san vicente	San Vicente		21.950	-105.297	4583	MX
+san vicente	San Vicente		10.530	119.254	4576	PH
+san vicente	San Vicente		14.106	122.873	4523	PH
+усть омчуг	Ust’-Omchug	Усть-Омчуг	61.137	149.633	4515	RU
+jonai bazar	Jonai Bazar		27.829	95.219	4459	IN
+łabiszyn	Łabiszyn		52.952	17.920	4454	PL
+reyhanabad	Reyḩānābād		35.379	51.639	4439	IR
+asagıerhacı	Aşağıerhacı		39.886	44.084	4392	TR
+marhi	Marhi		33.110	74.842	4392	IN
+спиридоновка	Spiridonovka	Спиридоновка	53.092	50.646	4387	RU
+kaganieze	Kaganiézé		5.931	-4.792	4382	CI
+san vicente	San Vicente		31.326	-116.248	4362	MX
+sanvignes les mines	Sanvignes-les-Mines		46.664	4.292	4359	FR
+sidlamafa	Sidlamafa		-25.670	31.690	4316	ZA
+heron	Héron		50.547	5.098	4305	BE
+san vicente	San Vicente		13.408	123.419	4297	PH
+aversa	Aversa		14.733	74.300	4286	IN
+san vicente de la barquera	San Vicente de la Barquera		43.385	-4.399	4158	ES
+el verano	El Verano		38.298	-122.492	4123	US
+empfingen	Empfingen		48.393	8.710	4123	DE
+елань коленовскии	Yelan’-Kolenovskiy	Елань-Коленовский	51.163	41.151	4112	RU
+hauteville lompnes	Hauteville-Lompnes		45.978	5.601	4096	FR
+ջերմուկ	Jermuk	Ջերմուկ	39.839	45.671	4095	AM
+general artigas	General Artigas		-26.935	-56.222	4073	PY
+la haie fouassiere	La Haie-Fouassière		47.155	-1.399	4047	FR
+alvarado	Alvarado		32.407	-97.212	4015	US
+forsyth	Forsyth		33.034	-83.938	4013	US
+bloomfield hills	Bloomfield Hills		42.584	-83.245	4004	US
+san vito	San Vito		8.821	-82.971	3981	CR
+alvares florence	Álvares Florence		-20.321	-49.911	3978	BR
+mulberry	Mulberry		27.895	-81.973	3976	US
+alvarenga	Alvarenga		-19.417	-41.729	3975	BR
+mayeoua	Mayéoua		6.202	-6.455	3873	CI
+colonia alvaro obregon tlalmimilolpan	Colonia Álvaro Obregón Tlalmimilolpan		19.377	-99.494	3843	MX
+avermes	Avermes		46.588	3.307	3833	FR
+քյոսա մահմադ քյոսա մահմատ քյոսամանմեդ քյոսա մամադ քյոսա մամեդ քյոսա մուհամեդ	Gandzak	Քյոսա Մահմադ  Քյոսա Մահմատ  Քյոսամանմեդ  Քյոսա Մամադ  Քյոսա Մամեդ  Քյոսա Մուհամեդ	40.323	45.110	3810	AM
+emblem	Emblem		51.162	4.605	3796	BE
+givry	Givry		46.782	4.743	3741	FR
+la hacienda	La Hacienda		9.882	124.392	3726	PH
+بنداروز	Bondārūz	بنداروز	29.226	51.213	3724	IR
+turmus ayya	Turmus‘ayyā		32.035	35.286	3686	PS
+tuli	Tuli		7.233	125.417	3643	PH
+melrose	Melrose		45.675	-94.808	3616	US
+san vicente coatlan	San Vicente Coatlán		16.389	-96.844	3606	MX
+san vicente centenario	San Vicente Centenario		14.890	-88.285	3601	HN
+five cays settlement	Five Cays Settlement		21.757	-72.268	3592	TC
+icking	Icking		47.950	11.433	3586	DE
+forsyth	Forsyth		39.933	-88.951	3584	US
+tuliman	Tulimán		18.030	-99.256	3570	MX
+alvaro obregon	Álvaro Obregón		16.298	-95.084	3558	MX
+bloomer	Bloomer		45.100	-91.489	3520	US
+belgershain	Belgershain		51.233	12.550	3503	DE
+福宝	Fubao	福宝	28.769	106.077	3500	CN
+deputatsky	Deputatsky		69.310	139.976	3484	RU
+forstinning	Forstinning		48.169	11.912	3473	DE
+saphaisri	Sāphāisri		24.115	90.574	3472	BD
+butoiesti	Butoieşti		44.583	23.367	3438	RO
+речицы	Rechitsy	Речицы	55.598	38.471	3436	RU
+malvern	Malvern		40.036	-75.514	3430	US
+piglio	Piglio		41.830	13.133	3399	IT
+averbode	Averbode		51.029	4.981	3396	BE
+san vito	San Vito		39.441	9.541	3396	IT
+san vigilio	San Vigilio		45.608	10.194	3380	IT
+gouy lez pieton	Gouy-lez-Piéton		50.491	4.329	3378	BE
+gouyave	Gouyave		12.165	-61.730	3378	GD
+tuliszkow	Tuliszków		52.077	18.295	3371	PL
+artix	Artix		43.397	-0.573	3356	FR
+san vito romano	San Vito Romano		41.880	12.978	3337	IT
+aksarayskiy	Aksarayskiy		46.792	48.012	3323	RU
+mulberry	Mulberry		39.193	-84.242	3323	US
+mulbarton	Mulbarton		52.559	1.233	3315	GB
+чашниково	Chashnikovo	Чашниково	56.033	37.167	3300	RU
+malvern	Malvern		17.967	-77.700	3291	JM
+grojdibodu	Grojdibodu		43.750	24.267	3282	RO
+san valentino	San Valentino		45.790	13.412	3277	IT
+horna suca	Horná Súča		48.973	17.977	3274	SK
+malville	Malville		47.360	-1.863	3271	FR
+san vicente	San Vicente		18.507	122.150	3269	PH
+belgatoy	Belgatoy		43.190	45.831	3254	RU
+san vicente	San Vicente		6.454	124.780	3247	PH
+san vito di leguzzano	San Vito di Leguzzano		45.685	11.389	3218	IT
+south blooming grove	South Blooming Grove		41.373	-74.178	3188	US
+vera mendes	Vera Mendes		-7.603	-41.483	3185	BR
+aksakovo	Aksakovo		54.033	54.150	3179	RU
+фраидорф	Novoselovskoye	Фрайдорф	45.443	33.598	3179	UA
+san vicente	San Vicente		13.897	122.205	3159	PH
+хандагаиты	Khandagayty	Хандагайты	50.733	92.076	3146	RU
+losar de la vera	Losar de la Vera		40.122	-5.605	3146	ES
+san agustin citlali	San Agustín Citlali		19.480	-99.802	3111	MX
+jarandilla de la vera	Jarandilla de la Vera		40.129	-5.661	3104	ES
+butor	Butor		47.042	29.405	3102	MD
+ivington	Ivington		52.205	-2.773	3100	GB
+belgrade	Belgrade		44.447	-69.833	3096	US
+голема речица	Golema Rečica	Голема Речица	41.988	20.945	3050	MK
+mayet	Mayet		47.759	0.275	3048	FR
+жидівська гребля	Kalynove	Жидівська Гребля	49.380	30.441	3042	UA
+volyne	Volyně		49.166	13.886	3036	CZ
+lushkan	Lūshkān		35.910	49.715	3028	IR
+ဝငဖပန	Papun	ဝေင်ꩻဖာပွန်	18.062	97.442	3028	MM
+dolna suca	Dolná Súča		48.961	18.032	3024	SK
+vark etili	Vark’etili		41.699	44.882	3004	GE
+abrau dyurso	Abrau-Dyurso		44.700	37.601	3000	RU
+san vicente la mesilla	San Vicente la Mesilla		16.179	-92.293	2971	MX
+verajamaki	Veräjämäki		60.227	24.975	2958	FI
+ivinghoe	Ivinghoe		51.836	-0.630	2939	GB
+grojec	Grojec		49.981	19.238	2923	PL
+пинюг	Pinyug	Пинюг	60.251	47.784	2915	RU
+pozm e tiab	Pozm-e Tīāb		25.357	60.316	2912	IR
+hopkins	Hopkins		33.904	-80.877	2882	US
+часка	Čaška	Часка	41.651	21.662	2878	MK
+san vicente	San Vicente		13.574	123.053	2871	PH
+alvaro obregon	Álvaro Obregón		18.299	-88.651	2869	MX
+vinicne	Viničné		48.272	17.302	2816	SK
+craponne sur arzon	Craponne-sur-Arzon		45.331	3.848	2794	FR
+bloomingdale	Bloomingdale		32.132	-81.299	2764	US
+coacoyula de alvarez	Coacoyula de Álvarez		18.077	-99.630	2744	MX
+san vito lo capo	San Vito Lo Capo		38.174	12.736	2730	IT
+san vincente	San Vincente		13.407	121.175	2718	PH
+san vicente	San Vicente		13.700	123.200	2705	PH
+быковня	Bykivnia	Быковня	50.473	30.671	2700	UA
+plaka dilesi	Pláka Dílesi		38.349	23.651	2696	GR
+san vicente boqueron	San Vicente Boquerón		18.280	-98.055	2661	MX
+lacdayan	Lacdayan		13.600	122.533	2642	PH
+macuilxochitl de artigas carranza	Macuilxóchitl de Artigas Carranza		17.016	-96.540	2633	MX
+bloomfield	Bloomfield		40.752	-92.415	2617	US
+san vicente chimalhuacan	San Vicente Chimalhuacán		19.025	-98.802	2616	MX
+alva	Alva		26.716	-81.610	2596	US
+arola preazzano	Arola-Preazzano		40.633	14.433	2583	IT
+aksarka	Aksarka		66.561	67.797	2576	RU
+седово	Siedove	Седово	47.079	38.154	2569	UA
+luxemburg	Luxemburg		44.539	-87.704	2556	US
+hopkinton	Hopkinton		42.229	-71.523	2550	US
+dentlein am forst	Dentlein am Forst		49.148	10.423	2520	DE
+laharijan natun bosti	Laharijan Natun Bosti		25.912	93.691	2508	IN
+جابان	Jābān	جابان	35.646	52.252	2500	IR
+melrose	Melrose		55.600	-2.728	2500	GB
+san vicente	San Vicente		12.271	124.100	2478	PH
+bloomington	Bloomington		28.648	-96.892	2459	US
+forsyth	Forsyth		36.685	-93.120	2431	US
+lompret	Lompret		50.669	2.990	2406	FR
+colonia las malvinas colonia antorcha	Colonia las Malvinas (Colonia Antorcha)		19.878	-102.226	2397	MX
+vutcani	Vutcani		46.467	27.967	2391	RO
+forslov	Förslöv		56.350	12.817	2386	SE
+san vicente	San Vicente		13.261	123.433	2355	PH
+cortes de baza	Cortes de Baza		37.655	-2.772	2354	ES
+aldeanueva de la vera	Aldeanueva de la Vera		40.127	-5.702	2352	ES
+bloomfield	Bloomfield		39.027	-86.938	2336	US
+san vicente	San Vicente		7.651	125.034	2335	PH
+mulberry	Mulberry		36.240	-81.181	2332	US
+sucaf cite	Sucaf Cité		9.303	-5.320	2329	CI
+namche bazaar	Namche Bazaar		27.805	86.711	2324	NP
+kagay	Kagay		6.009	120.907	2318	PH
+رادکان	Rādekān	رادکان	35.989	49.579	2306	IR
+melrose park	Melrose Park		42.909	-76.540	2294	US
+pai	Pai		19.362	98.440	2284	TH
+mecoacan	Mecoacán		18.237	-93.082	2281	MX
+leunen	Leunen		51.510	5.979	2270	NL
+sa phin	Sà Phìn		23.267	105.250	2264	VN
+belgium	Belgium		43.500	-87.850	2261	US
+tulipanes	Tulipanes		20.060	-98.767	2260	MX
+asagıısıklı	Aşağıışıklı		39.053	43.347	2240	TR
+verapaz	Verapaz		15.711	-92.062	2237	MX
+مرادة	Marādah	مرادة	29.221	19.205	2229	LY
+pefkochori	Pefkochóri		39.988	23.612	2228	GR
+shooli bazar	Shooli Bazar		25.568	62.144	2219	PK
+san vicente ferrer	San Vicente Ferrer		20.727	-100.346	2173	MX
+maksymilyanivka	Maksymilyanivka		47.975	37.393	2171	UA
+ira	Ira		43.221	-76.556	2145	US
+artimet	Artimet		40.150	44.267	2098	AM
+бочар	Bočar	Бочар	45.770	20.284	2095	RS
+san vicente	San Vicente		11.118	124.566	2081	PH
+forserum	Forserum		57.700	14.467	2080	SE
+san vero milis	San Vero Milis		40.014	8.598	2072	IT
+maksymivka	Maksymivka		49.185	33.174	2052	UA
+villanueva de la vera	Villanueva de la Vera		40.130	-5.463	2046	ES
+اب بندان سر	Āb Bandān Sar	آب بندان سر	36.553	53.110	2040	IR
+san vicente	San Vicente		12.978	123.822	2038	PH
+oud loosdrecht	Oud-Loosdrecht		52.207	5.081	2035	NL
+нов быков	Novyi Bykiv	Нов.Быков	50.601	31.672	2024	UA
+shivani pisa	Shivani Pisa		20.096	76.453	2021	IN
+san vito chietino	San Vito Chietino		42.290	14.443	2009	IT
+asagıokcular	Aşağıokçular		36.178	36.140	2008	TR
+melrose	Melrose		-20.270	57.632	2002	MU
+blooming prairie	Blooming Prairie		43.867	-93.051	1993	US
+фраилебен	Vol’noye	Фрайле́бен	45.566	34.304	1982	UA
+lac du flambeau	Lac du Flambeau		45.970	-89.892	1969	US
+bazancourt	Bazancourt		49.366	4.171	1954	FR
+les martres d artiere	Les Martres-d'Artière		45.833	3.267	1953	FR
+avery creek	Avery Creek		35.463	-82.583	1950	US
+warffum	Warffum		53.392	6.558	1950	NL
+colonia agricola alvaro obregon	Colonia Agrícola Álvaro Obregón		19.228	-99.556	1922	MX
+san vincenzo	San Vincenzo		44.739	11.437	1920	IT
+san vicente zoyatlan	San Vicente Zoyatlán		17.323	-98.364	1911	MX
+bloomfield	Bloomfield		36.886	-89.929	1903	US
+mayer	Mayer		44.885	-93.888	1903	US
+forsyth	Forsyth		46.266	-106.678	1892	US
+o paramo	O Páramo		42.947	-7.296	1892	ES
+san vicente	San Vicente		17.513	-99.684	1888	MX
+vinita park	Vinita Park		38.690	-90.343	1886	US
+الفنيطيس	Al Funayţīs	الفنيطيس	29.225	48.102	1878	KW
+belgentier	Belgentier		43.245	5.999	1867	FR
+san jeronimo tulija	San Jerónimo Tulijá		17.224	-91.790	1859	MX
+south bloomfield	South Bloomfield		39.718	-82.987	1851	US
+depue	Depue		41.324	-89.307	1838	US
+χρυσοχωρι	Chrysochóri	Χρυσοχώρι	40.933	24.711	1818	GR
+χρυσοχωριον	Chrysochóri	Χρυσοχώριον	40.933	24.711	1818	GR
+sao pedro de alva	São Pedro de Alva		40.300	-8.166	1818	PT
+lidecko	Lidečko		49.203	18.051	1813	CZ
+la haye du puits	La Haye-du-Puits		49.290	-1.543	1810	FR
+mecoacan 2da seccion san lorenzo	Mecoacán 2da. Sección (San Lorenzo)		18.278	-93.091	1807	MX
+el alvareno	El Alvareño		20.302	-102.439	1800	MX
+ဒငက	Daunt Gyi	​ဒေါင့်ကြီး	17.001	95.884	1791	MM
+alvaro obregon	Álvaro Obregón		16.095	-91.843	1790	MX
+hopkins	Hopkins		16.863	-88.284	1767	BZ
+forsbacka	Forsbacka		60.617	16.883	1754	SE
+warfield	Warfield		49.096	-117.745	1753	CA
+forsbacka	Forsbacka		64.767	20.500	1748	SE
+bilska volya	Bilska Volya		51.457	25.812	1741	UA
+heroyske	Heroyske		45.139	33.747	1740	UA
+madrigal de la vera	Madrigal de la Vera		40.148	-5.368	1722	ES
+san pedro tulixtlahuaca	San Pedro Tulixtlahuaca		16.540	-98.035	1717	MX
+averill park	Averill Park		42.634	-73.554	1693	US
+san vicente	San Vicente		20.828	-101.342	1673	MX
+san vittore	San Vittore		46.308	9.383	1670	IT
+ποντισμενο	Pontisméno	Ποντισμένο	41.209	23.283	1666	GR
+ποντισμενον	Pontisméno	Ποντισμένον	41.209	23.283	1666	GR
+προμαχοι	Prómachoi	Πρόμαχοι	41.025	22.004	1654	GR
+heroes de chapultepec rodeo de san antonio	Héroes de Chapultepec (Rodeo de San Antonio)		20.311	-101.502	1651	MX
+alvaro obregon	Álvaro Obregón		19.028	-97.902	1641	MX
+san venanzio	San Venanzio		44.745	11.437	1637	IT
+međa	Međa		45.538	20.807	1636	RS
+mulberry	Mulberry		35.501	-94.052	1634	US
+melrand	Melrand		47.980	-3.111	1631	FR
+sankt leonhard am forst	Sankt Leonhard am Forst		48.142	15.285	1626	AT
+san vito sullo ionio	San Vito Sullo Ionio		38.707	16.409	1619	IT
+saint verand	Saint-Vérand		45.173	5.333	1579	FR
+asagı karaman	Aşağı Karaman		36.912	30.573	1577	TR
+χρυσο	Chrysó	Χρυσό	41.058	23.651	1571	GR
+χρυσον	Chrysó	Χρυσόν	41.058	23.651	1571	GR
+porto vera cruz	Porto Vera Cruz		-27.736	-54.901	1560	BR
+san vito	San Vito		46.463	12.206	1548	IT
+san vito	San Vito		45.755	11.916	1543	IT
+asagı kocayatak	Aşağı Kocayatak		36.910	30.959	1530	TR
+la haye malherbe	La Haye-Malherbe		49.226	1.068	1520	FR
+forsheda	Forsheda		57.164	13.830	1510	SE
+султан бочала	Krymka	Султа́н-Бочала́	45.705	34.188	1510	UA
+geddington	Geddington		52.438	-0.690	1503	GB
+mayer	Mayer		34.398	-112.236	1497	US
+givry	Givry		50.378	4.029	1496	BE
+bazaliya	Bazaliya		49.711	26.466	1484	UA
+fontaine les luxeuil	Fontaine-lès-Luxeuil		47.856	6.335	1477	FR
+alvard	Alvard		35.602	51.133	1475	IR
+heroumbili	Héroumbili		-11.544	43.380	1463	KM
+le mayet de montagne	Le Mayet-de-Montagne		46.071	3.667	1457	FR
+malvern	Malvern		31.139	-85.519	1446	US
+san vigilio	San Vigilio		46.699	11.931	1446	IT
+xylagani	Xylaganí		40.974	25.420	1445	GR
+shiveh	Shīveh		36.338	48.392	1439	IR
+san vicente el alto	San Vicente el Alto		20.568	-100.165	1438	MX
+elephant butte	Elephant Butte		33.149	-107.185	1431	US
+fors	Fors		46.236	-0.410	1406	FR
+givrand	Givrand		46.671	-1.886	1400	FR
+asagıyakacık	Aşağıyakacık		38.086	28.491	1397	TR
+vinicne sumice	Viničné Šumice		49.214	16.825	1381	CZ
+san vito al mantico	San Vito al Mantico		45.472	10.892	1380	IT
+la haye pesnel	La Haye-Pesnel		48.796	-1.397	1379	FR
+san vicente de juarez	San Vicente de Juárez		18.683	-98.984	1375	MX
+martigne sur mayenne	Martigné-sur-Mayenne		48.200	-0.667	1370	FR
+oparany	Opařany		49.397	14.481	1365	CZ
+articulo primero constitucional	Artículo Primero Constitucional		18.974	-98.158	1360	MX
+alvaro obregon	Álvaro Obregón		25.514	-103.505	1359	MX
+artiguelouve	Artiguelouve		43.318	-0.476	1346	FR
+herouxville	Hérouxville		46.666	-72.625	1340	CA
+mayerthorpe	Mayerthorpe		53.950	-115.135	1320	CA
+horni lidec	Horní Lideč		49.181	18.061	1317	CZ
+arenal de alvarez arenal de paco	Arenal de Álvarez (Arenal de Paco)		17.126	-100.455	1311	MX
+san vito cerreto	San Vito-Cerreto		44.023	10.172	1311	IT
+gouy sous bellonne	Gouy-sous-Bellonne		50.311	3.057	1308	FR
+bazainville	Bazainville		48.804	1.667	1304	FR
+alvaro obregon santa cruz	Álvaro Obregón (Santa Cruz)		18.394	-92.800	1304	MX
+asagı kungut	Aşağı Küngüt		41.065	47.255	1298	AZ
+san vicente coyotepec	San Vicente Coyotepec		18.404	-97.829	1296	MX
+el tulin	El Tulín		18.246	-94.954	1295	MX
+san vicente lachixio	San Vicente Lachixío		16.704	-97.019	1295	MX
+malvaglia	Malvaglia		46.406	8.982	1290	CH
+etriche	Étriché		47.651	-0.444	1272	FR
+herolds bay	Herolds Bay		-34.048	22.397	1268	ZA
+en ayyala	‘En Ayyala		32.629	34.945	1260	IL
+grojec	Grojec		50.090	19.557	1259	PL
+saint jean sur mayenne	Saint-Jean-sur-Mayenne		48.133	-0.753	1256	FR
+la haba	La Haba		38.919	-5.800	1247	ES
+low bradley	Low Bradley		53.932	-1.996	1244	GB
+mulberry	Mulberry		40.344	-86.665	1242	US
+omega	Omega		31.341	-83.594	1230	US
+colonia alvaro obregon	Colonia Álvaro Obregón		22.252	-99.674	1221	MX
+خاجکین	Khvāchekīn	خاجکین	37.378	49.650	1216	IR
+βοσταρανη	Melíti	Βοσταράνη	40.834	21.584	1212	GR
+βοστερανη	Melíti	Βοστεράνη	40.834	21.584	1212	GR
+san vicente de la sonsierra	San Vicente de la Sonsierra		42.563	-2.761	1212	ES
+san vicente calpulalpan tercera manzana	San Vicente (Calpulalpan Tercera Manzana)		20.037	-99.642	1201	MX
+la harpe	La Harpe		40.583	-90.969	1197	US
+sagy	Sagy		49.050	1.952	1189	FR
+chlebicov	Chlebičov		49.959	17.967	1188	CZ
+tulimanca	Tulimanca		18.469	-97.140	1183	MX
+herouvillette	Hérouvillette		49.221	-0.243	1168	FR
+bazanowice	Bażanowice		49.738	18.703	1161	PL
+malvern	Malvern		40.692	-81.181	1155	US
+heroes de chapultepec	Héroes de Chapultepec		16.069	-92.286	1154	MX
+bazaryanka	Bazaryanka		45.887	30.146	1153	UA
+kaldırım	Kaldırım		36.690	35.537	1146	TR
+ارزنق	Arzanaq	ارزنق	37.992	47.217	1139	IR
+asagı karafakılı	Aşağı Karafakılı		36.779	36.558	1138	TR
+lompico	Lompico		37.105	-122.053	1137	US
+san vicente palapa	San Vicente Palapa		18.324	-99.410	1130	MX
+alvaro obregon	Álvaro Obregón		16.844	-93.193	1126	MX
+wester ohrstedt	Wester-Ohrstedt		54.508	9.186	1124	DE
+sagy	Sagy		46.601	5.310	1121	FR
+tulillo de abajo	Tulillo de Abajo		21.086	-100.484	1121	MX
+goiesti	Goiești		44.483	23.767	1120	RO
+asagı begdes	Aşağı Beğdeş		36.815	38.919	1119	TR
+malvern	Malvern		41.003	-95.585	1117	US
+libertad alvaro obregon	Libertad Álvaro Obregón		19.135	-97.767	1096	MX
+bloomfield	Bloomfield		40.461	-79.951	1095	US
+san victor	San Victor		18.259	-88.576	1094	BZ
+san vito	San Vito		44.558	10.974	1091	IT
+chlewiska	Chlewiska		51.244	20.769	1089	PL
+lac du bonnet	Lac du Bonnet		50.254	-96.061	1089	CA
+san vito	San Vito		45.419	11.962	1086	IT
+san vicente	San Vicente		20.428	-102.655	1083	MX
+san vito al torre	San Vito al Torre		45.896	13.376	1083	IT
+new bloomfield	New Bloomfield		40.420	-77.186	1080	US
+прямобалка	Pryamobalka	Прямобалка	45.891	29.302	1075	UA
+veracruz	Veracruz		16.404	-91.999	1062	MX
+ninos heroes	Niños Héroes		17.435	-94.500	1061	MX
+les artigues de lussac	Les Artigues-de-Lussac		44.972	-0.140	1060	FR
+alvaro obregon 2da seccion el lechugal	Álvaro Obregón 2da. Sección (El Lechugal)		18.393	-92.791	1059	MX
+bloomfield	Bloomfield		37.910	-85.317	1052	US
+saint verand	Saint-Vérand		45.919	4.528	1047	FR
+marhana	Marhana		7.872	-6.338	1046	CI
+san valentino in abruzzo citeriore	San Valentino in Abruzzo Citeriore		42.233	13.986	1046	IT
+veracruz	Veracruz		14.917	-88.783	1045	HN
+san vicente	San Vicente		19.649	-103.251	1044	MX
+naya bazar	Naya Bāzār		27.131	88.240	1035	IN
+alvaro obregon	Álvaro Obregón		20.707	-99.373	1032	MX
+zena	Zena		42.017	-74.076	1031	US
+otivar	Otívar		36.816	-3.680	1029	ES
+bubukabad	Būbūkābād		35.060	48.842	1027	IR
+saint berain sous sanvignes	Saint-Berain-sous-Sanvignes		46.707	4.294	1025	FR
+χρυσοχωραφα	Chrysochórafa	Χρυσοχώραφα	41.181	23.236	1023	GR
+lahavot haviva	Lahavot H̱aviva		32.395	35.009	1021	IL
+onesse laharie	Onesse-Laharie		44.062	-1.070	1020	FR
+χρυσαυγη	Chrysavgí	Χρυσαυγή	40.765	23.081	1017	GR
+alvand	Alvand		40.107	47.874	1012	AZ
+anhiers	Anhiers		50.407	3.155	1004	FR
+san vicente pinas	San Vicente Piñas		16.785	-98.060	1003	MX
+san vicente de flores	San Vicente de Flores		20.622	-101.254	1001	MX
+san venanzo	San Venanzo		42.869	12.269	980	IT
+vinica	Vinica		46.336	16.149	965	HR
+san vito di fagagna	San Vito di Fagagna		46.091	13.066	959	IT
+san vittore del lazio	San Vittore del Lazio		41.462	13.934	939	IT
+steinakirchen am forst	Steinakirchen am Forst		48.070	15.048	910	AT
+verano voeran	Verano - Voeran		46.605	11.226	880	IT
+фраидорф	Chernovo	Фрайдорф	45.508	33.934	843	UA
+heroica san martin de los cansecos	Heroica San Martín de los Cansecos		16.656	-96.729	816	MX
+новыи керлеут	Chernozemnoye	Но́вый Керлеу́т	45.408	34.820	801	UA
+malvagna	Malvagna		37.918	15.055	794	IT
+north hero	North Hero		44.831	-73.273	793	US
+далеке	Dalekoye	Далеке	45.660	33.081	782	UA
+далекое	Dalekoye	Далёкое	45.660	33.081	782	UA
+belgida	Bèlgida		38.850	-0.467	719	ES
+valverde de la vera	Valverde de la Vera		40.123	-5.495	706	ES
+san vincenzo la costa	San Vincenzo la Costa		39.365	16.151	684	IT
+san vitero	San Vitero		41.777	-6.349	668	ES
+lac des aigles	Lac-des-Aigles		47.990	-68.678	629	CA
+don alvaro	Don Álvaro		38.848	-6.275	625	ES
+pirching am traubenberg	Pirching am Traubenberg		46.950	15.600	611	AT
+жидівці	Kvitneve	Жидівці	49.992	29.517	609	UA
+forstau	Forstau		47.378	13.556	558	AT
+jarque	Jarque		41.556	-1.676	558	ES
+arroyomolinos de la vera	Arroyomolinos de la Vera		40.053	-5.851	553	ES
+mayersville	Mayersville		32.902	-91.051	553	US
+san vicente de la cabeza	San Vicente de la Cabeza		41.807	-6.250	543	ES
+jayton	Jayton		33.248	-100.574	500	US
+pirca	Pirca		-11.234	-76.656	489	PE
+trequanda	Trequanda		43.187	11.668	452	IT
+malvito	Malvito		39.601	16.053	426	IT
+vera de moncayo	Vera de Moncayo		41.824	-1.688	419	ES
+embleton	Embleton		55.496	-1.636	412	GB
+belgirate	Belgirate		45.841	8.571	387	IT
+verano	Verano		46.604	11.226	365	IT
+malvas	Malvas		-9.930	-77.658	362	PE
+san vicente nunu	San Vicente Nuñú		17.456	-97.443	334	MX
+oicata	Oicatá		5.595	-73.308	327	CO
+robledillo de la vera	Robledillo de la Vera		40.101	-5.589	314	ES
+viandar de la vera	Viandar de la Vera		40.122	-5.536	306	ES
+arola	Arola		45.809	8.358	232	IT
+san vicente del palacio	San Vicente del Palacio		41.219	-4.852	232	ES
+san vicente de arevalo	San Vicente de Arévalo		40.968	-4.802	223	ES
+san vincenzo valle roveto	San Vincenzo Valle Roveto		41.845	13.536	213	IT
+malva	Malva		41.655	-5.487	207	ES
+favale di malvaro	Favale di Malvaro		44.452	9.260	201	IT
+ion neculce	Ion Neculce		47.203	27.053	184	RO
+averara	Averara		45.988	9.632	166	IT
+hinojosa de jarque	Hinojosa de Jarque		40.690	-0.785	152	ES
+abizanda	Abizanda		42.242	0.197	130	ES
+mezquita de jarque	Mezquita de Jarque		40.721	-0.867	118	ES
+viniegra de abajo	Viniegra de Abajo		42.151	-2.889	110	ES
+jarque de la val	Jarque de la Val		40.703	-0.801	94	ES
+san vicente del valle	San Vicente del Valle		42.338	-3.162	61	ES
+viniegra de arriba	Viniegra de Arriba		42.095	-2.833	45	ES
+malvicino	Malvicino		44.559	8.413	31	IT

@@ -1,0 +1,833 @@
+ATWN-SMALL	1	211
+guayos	Guayos		22.049	-79.461	15000	CU
+peresvet	Peresvet		56.423	38.176	15000	RU
+sudbury	Sudbury		51.555	-0.324	14950	GB
+первомаиск	Pervomaysk	Первомайск	54.869	43.803	14810	RU
+первомаиское	Bachi-Yurt	Первомайское	43.224	46.194	14788	RU
+at turrah	Aţ Ţurrah		32.640	35.989	14619	JO
+clondalkin	Clondalkin		53.324	-6.397	14508	IE
+darmanesti	Dărmăneşti		46.367	26.483	14290	RO
+west wickham	West Wickham		51.367	-0.017	14276	GB
+pengkalan chepa	Pengkalan Chepa		6.175	102.288	14000	MY
+san pietro vernotico	San Pietro Vernotico		40.489	17.998	13667	IT
+kletnya	Kletnya		53.390	33.217	13658	RU
+horodyshche	Horodyshche		49.291	31.440	13609	UA
+কলমঙগলম	Kelamangalam	কেলামঙ্গলম	12.603	77.852	13321	IN
+கலமஙகலம	Kelamangalam	கெலமங்கலம்	12.603	77.852	13321	IN
+le raincy	Le Raincy		48.899	2.523	13246	FR
+первомаискии	Pervomayskiy	Первомайский	53.246	40.289	13196	RU
+первомаискии	Pervomayskiy	Первомайский	51.663	115.624	13141	RU
+agios athanasios	Ágios Athanásios		40.716	22.728	13026	GR
+wicklow	Wicklow		52.975	-6.049	12957	IE
+chepo	Chepo		9.170	-79.101	12912	PA
+armthorpe	Armthorpe		53.535	-1.053	12911	GB
+guayape	Guayape		14.717	-86.833	12907	HN
+lao bao	Lao Bảo		16.614	106.601	12862	VN
+lagoa dourada	Lagoa Dourada		-20.914	-44.078	12769	BR
+मर	Muri	मुरी	23.371	85.862	12744	IN
+মর	Muri	মুরি	23.371	85.862	12744	IN
+ମର	Muri	ମୁରି	23.371	85.862	12744	IN
+nyazepetrovsk	Nyazepetrovsk		56.037	59.599	12717	RU
+perehinske	Perehinske		48.811	24.192	12681	UA
+wickliffe	Wickliffe		41.605	-81.453	12545	US
+wickede	Wickede		51.496	7.866	12504	DE
+rainham	Rainham		51.517	0.194	12482	GB
+野辺地	Nobeji	野辺地	40.867	141.126	12374	JP
+roque perez	Roque Pérez		-35.401	-59.335	12273	AR
+le pont de claix	Le Pont-de-Claix		45.123	5.698	11963	FR
+attur	Attūr		8.322	77.256	11910	IN
+chepstow	Chepstow		51.641	-2.677	11900	GB
+drouin	Drouin		-38.137	145.858	11887	AU
+borek	Borek		51.084	17.009	11883	PL
+ceu azul	Céu Azul		-25.147	-53.849	11819	BR
+ciudad gustavo diaz ordaz	Ciudad Gustavo Díaz Ordaz		26.232	-98.596	11523	MX
+horodnia	Horodnia		51.891	31.596	11506	UA
+ponte san pietro	Ponte San Pietro		45.706	9.591	11256	IT
+phumi angkor borei	Phumĭ Ângkôr Borei		10.995	104.975	11134	KH
+le portel	Le Portel		50.706	1.576	11100	FR
+castel san pietro terme	Castel San Pietro Terme		44.399	11.585	11081	IT
+kletsk	Kletsk		53.064	26.639	11072	BY
+benkanhalli	Benkanhalli		15.864	74.457	10999	IN
+rainhill	Rainhill		53.416	-2.766	10853	GB
+имени морозова	Imeni Morozova	Имени Морозова	59.976	31.038	10623	RU
+поселок имени морозова	Imeni Morozova	Посёлок имени Морозова	59.976	31.038	10623	RU
+pavuluru	Pavuluru		15.853	80.165	10524	IN
+رودبار	Khalīlābād	رودبار	36.809	49.415	10504	IR
+رودبار کوهپایه	Khalīlābād	رودبار کوهپایه	36.809	49.415	10504	IR
+sarpang	Sarpang		26.864	90.267	10416	BT
+dourdan	Dourdan		48.528	2.011	10261	FR
+hampton wick	Hampton Wick		51.420	-0.315	10221	GB
+tinqueux	Tinqueux		49.250	3.983	10197	FR
+pajacuaran	Pajacuarán		20.117	-102.564	10014	MX
+абуково	Zalukokoazhe	Абуково	43.901	43.214	9997	RU
+birchington on sea	Birchington-on-Sea		51.376	1.305	9827	GB
+grindsted	Grindsted		55.757	8.928	9750	DK
+孙家镇	Sunjia	孙家镇	30.730	108.014	9737	CN
+pereshchepyne	Pereshchepyne		49.025	35.369	9720	UA
+zahed shahr	Zāhed Shahr		28.750	53.802	9719	IR
+perevolotskiy	Perevolotskiy		51.878	54.190	9667	RU
+вэлыка дымэрка	Velyka Dymerka	Вэлыка Дымэрка	50.591	30.901	9606	UA
+bodo	Bodo		11.787	15.715	9598	TD
+соколово кундрюченскии	Sokolovo-Kundryuchenskiy	Соколово-Кундрюченский	47.835	39.947	9585	RU
+rainbow city	Rainbow City		33.955	-86.042	9580	US
+первомаискии	Pervomayskiy	Первомайский	54.866	61.170	9524	RU
+horodenka	Horodenka		48.669	25.503	9508	UA
+ighram laalam	Ighram Laalam		32.524	-6.150	9467	MA
+pajaros	Pájaros		18.369	-66.217	9466	PR
+白羊镇	Baiyang	白羊镇	29.961	106.082	9284	CN
+rinopolis	Rinópolis		-21.726	-50.722	9259	BR
+perevoz	Perevoz		55.596	44.545	9228	RU
+котар юрт	Katyr-Yurt	Котар-Юрт	43.172	45.370	9202	RU
+котарин юрт	Katyr-Yurt	Котарин-Юрт	43.172	45.370	9202	RU
+spata	Spáta		37.962	23.915	9198	GR
+pajan	Paján		-1.553	-80.428	9183	EC
+batibo	Batibo		5.836	9.855	9163	CM
+douradina	Douradina		-23.381	-53.292	9161	BR
+имени свердлова	Imeni Sverdlova	Имени Свердлова	59.796	30.666	9151	RU
+поселок имени свердлова	Imeni Sverdlova	Посёлок имени Свердлова	59.796	30.666	9151	RU
+grinnell	Grinnell		41.743	-92.722	9141	US
+al qbab	Al Qbab		32.741	-5.520	9112	MA
+moyeuvre grande	Moyeuvre-Grande		49.253	6.045	9099	FR
+первомаиское	Pervomayskoye	Первомайское	43.919	46.710	9073	RU
+pavullo nel frignano	Pavullo nel Frignano		44.334	10.835	9063	IT
+la alameda	La Alameda		20.495	-103.248	9013	MX
+草川铺	Caochuanpu	草川铺	34.649	106.066	9012	CN
+لپویی	Lapū’ī	لپویی	29.800	52.653	8985	IR
+первомаиское	Pervomayskoye	Первомайское	42.496	47.896	8930	RU
+ak ordat	Ak’ordat		15.548	37.883	8857	ER
+swissvale	Swissvale		40.424	-79.883	8855	US
+pereiras	Pereiras		-23.076	-47.976	8737	BR
+in buri	In Buri		15.007	100.325	8586	TH
+des peres	Des Peres		38.601	-90.433	8572	US
+bodoquena	Bodoquena		-20.539	-56.715	8567	BR
+pereyaslovskaya	Pereyaslovskaya		45.841	39.024	8542	RU
+hammam righa	Hammam Righa		36.380	2.399	8488	DZ
+pietra ligure	Pietra Ligure		44.149	8.282	8478	IT
+mount rainier	Mount Rainier		38.941	-76.965	8475	US
+первомаиское	Pervomayske	Первомайское	45.717	33.856	8470	UA
+первомаиське	Pervomayske	Первомайське	45.717	33.856	8470	UA
+horokhiv	Horokhiv		50.502	24.757	8444	UA
+rain	Rain		48.690	10.916	8438	DE
+pajapan	Pajapan		18.263	-94.692	8434	MX
+надежда	Nadezhda	Надежда	44.100	44.600	8426	RU
+birch bay	Birch Bay		48.918	-122.745	8413	US
+五桂	Wugui	五桂	29.819	105.756	8341	CN
+липки	Lipki	Липки	54.326	37.520	8277	RU
+horovice	Hořovice		49.836	13.903	8245	CZ
+pajapita	Pajapita		14.722	-92.035	8164	GT
+dourado	Dourado		-22.100	-48.318	8096	BR
+campo limpo de goias	Campo Limpo de Goiás		-16.293	-49.091	8081	BR
+jauru	Jauru		-15.342	-58.866	8076	BR
+san pietro in casale	San Pietro in Casale		44.701	11.405	8022	IT
+gorzyce	Gorzyce		50.667	21.840	8009	PL
+bircotes	Bircotes		53.419	-1.049	7948	GB
+darmanesti	Dărmăneşti		44.917	25.783	7919	RO
+первомаика	Pervomayka	Первомайка	43.374	76.940	7874	KZ
+первомаискии	Pervomayka	Первомайский	43.374	76.940	7874	KZ
+первомаиское	Pervomayka	Первомайское	43.374	76.940	7874	KZ
+la almunia de dona godina	La Almunia de Doña Godina		41.477	-1.375	7819	ES
+peretu	Peretu		44.050	25.083	7816	RO
+pereyaslavka	Pereyaslavka		47.965	135.064	7815	RU
+cachoeira dourada	Cachoeira Dourada		-18.492	-49.475	7782	BR
+имени карла либкнехта	Imeni Karla Libknekhta	Имени Карла Либкнехта	51.620	35.476	7773	RU
+perenchies	Pérenchies		50.670	2.970	7761	FR
+at tubi	At Tūbī		26.558	49.992	7740	SA
+сретенск	Sretensk	Сретенск	52.249	117.709	7698	RU
+rainworth	Rainworth		53.119	-1.119	7693	GB
+bhugor	Bhūgor		27.517	76.610	7666	IN
+sao joao batista do gloria	São João Batista do Glória		-20.641	-46.506	7652	BR
+grinon	Griñón		40.212	-3.855	7484	ES
+miranda do douro	Miranda do Douro		41.497	-6.273	7482	PT
+globe	Globe		33.394	-110.787	7396	US
+horomui	Horomui		43.067	141.650	7319	JP
+mappano	Mappano		45.148	7.708	7292	IT
+peremyshliany	Peremyshliany		49.669	24.558	7284	UA
+ljusdal	Ljusdal		61.829	16.091	7259	SE
+wick	Wick		58.439	-3.094	7140	GB
+关面乡	Guanmian	关面乡	31.552	108.670	7127	CN
+angkor meas	Angkor Meas		10.769	104.376	7108	KH
+тербуны	Terbuny	Тербуны	52.145	38.281	6936	RU
+la alianza	La Alianza		13.512	-87.724	6923	HN
+peresichna	Peresichna		50.025	35.979	6894	UA
+san pietro clarenza	San Pietro Clarenza		37.569	15.023	6886	IT
+perene	Perené		-10.949	-75.226	6844	PE
+wickenburg	Wickenburg		33.969	-112.730	6806	US
+pietraperzia	Pietraperzia		37.419	14.137	6798	IT
+banteay meas khang kaeut	Banteay Meas Khang Kaeut		10.625	104.654	6792	KH
+scionzier	Scionzier		46.060	6.553	6766	FR
+adazi	Ādaži		57.071	24.337	6734	LV
+perechyn	Perechyn		48.735	22.477	6683	UA
+espirito santo do dourado	Espírito Santo do Dourado		-22.046	-45.951	6611	BR
+вольно надеждинское	Vol’no-Nadezhdinskoye	Вольно-Надеждинское	43.375	131.995	6577	RU
+chak one hundred three seven right	Chak One Hundred Three Seven Right		30.617	72.845	6540	PK
+sarpara	Sarpara		26.095	91.518	6529	IN
+pereiro	Pereiro		41.174	-8.655	6501	PT
+cofradia	Cofradía		19.433	-103.550	6495	MX
+нов бурасы	Novyye Burasy	Нов.Бурасы	52.130	46.076	6469	RU
+nuevo cuscatlan	Nuevo Cuscatlán		13.649	-89.265	6469	SV
+rainham	Rainham		51.363	0.609	6394	GB
+wimauma	Wimauma		27.713	-82.299	6373	US
+settimo san pietro	Settimo San Pietro		39.291	9.186	6361	IT
+asmanabad	Āsmānābād		33.853	46.461	6280	IR
+le poire sur vie	Le Poiré-sur-Vie		46.769	-1.509	6273	FR
+abadia dos dourados	Abadia dos Dourados		-18.486	-47.403	6272	BR
+土城乡	Tucheng	土城乡	31.634	109.226	6245	CN
+chepica	Chépica		-34.727	-71.273	6237	CL
+guaymate	Guaymate		18.588	-68.979	6224	DO
+cofradia de juarez	Cofradía de Juárez		18.961	-103.956	6202	MX
+la aldea	La Aldea		19.743	-101.135	6162	MX
+rainford	Rainford		53.502	-2.788	6131	GB
+san pietro in cariano	San Pietro in Cariano		45.518	10.886	6119	IT
+luis gil perez	Luis Gil Pérez		17.876	-93.072	6083	MX
+rushville	Rushville		39.609	-85.446	6077	US
+peresecina	Peresecina		47.255	28.769	6076	MD
+acatlan de perez figueroa	Acatlán de Pérez Figueroa		18.539	-96.605	6040	MX
+ղոշաքիլիսա	Metsavan	Ղոշաքիլիսա	41.202	44.229	6020	AM
+կէչէրլու	Mrgashat	Կէչէրլու	40.123	44.066	6004	AM
+ordaklu	Ordaklū		38.425	45.808	5985	IR
+حصارکلک	Golzār	حصارکلک	35.452	51.711	5897	IR
+vancleave	Vancleave		30.540	-88.688	5886	US
+zilair	Zilair		52.233	57.442	5872	RU
+pietrosani	Pietroşani		45.183	24.850	5871	RO
+кызбурун первыи	Kyzburun Pervyy	Кызбурун Первый	43.652	43.395	5833	RU
+darmanesti	Dărmăneşti		47.733	26.150	5817	RO
+первомаиское	Pervomayskoye	Первомайское	57.075	86.241	5817	RU
+اسك مهله	Emāmzādeh ‘Abdollāh	اُسكُّ مَهَلِّه	36.406	52.309	5768	IR
+dourges	Dourges		50.436	2.986	5761	FR
+nagtipunan	Nagtipunan		16.217	121.600	5682	PH
+sumirago	Sumirago		45.737	8.784	5655	IT
+cammarata	Cammarata		37.634	13.627	5646	IT
+la aldea	La Aldea		20.902	-101.479	5615	MX
+chak sixty eight four right	Chak Sixty-eight-Four Right		30.752	73.203	5589	PK
+horomerice	Horoměřice		50.132	14.339	5586	CZ
+bodo	Bodo		5.910	-4.685	5579	CI
+douradina	Douradina		-22.040	-54.613	5578	BR
+perelyub	Perelyub		51.863	50.354	5549	RU
+tomas romero pereira	Tomás Romero Pereira		-26.531	-55.260	5533	PY
+shupenze	Shupenzë		41.530	20.424	5503	AL
+chak fifty six four right	Chak Fifty-six -Four Right		30.740	73.093	5480	PK
+chepelare	Chepelare		41.733	24.683	5478	BG
+pereiro de aguiar	Pereiro de Aguiar		42.345	-7.800	5443	ES
+le pouliguen	Le Pouliguen		47.272	-2.433	5438	FR
+єрофеи павлович	Yerofey Pavlovich	Єрофей Павлович	53.961	121.958	5409	RU
+mir bachah kot	Mīr Bachah Kōṯ		34.750	69.119	5405	AF
+perezville	Perezville		26.225	-98.401	5376	US
+bodokro	Bodokro		7.861	-5.477	5365	CI
+kletskaya	Kletskaya		49.314	43.063	5362	RU
+первомаиское	Pervomayskoye	Первомайское	43.938	42.476	5345	RU
+guayabal	Guayabal		5.031	-74.887	5339	CO
+sumilao	Sumilao		8.287	124.946	5339	PH
+имени воровского	Imeni Vorovskogo	Имени Воровского	55.732	38.324	5303	RU
+fudaba	Fudaba		33.450	133.200	5291	JP
+chak eighty eight six right	Chak Eighty-eight -Six Right		30.717	73.082	5288	PK
+orda	Orda		57.192	56.905	5270	RU
+horodnytsia	Horodnytsia		50.807	27.314	5238	UA
+первомаискии	Pervomayskiy	Первомайский	52.917	81.662	5238	RU
+боз бешик	Boz-Beshik	Боз-Бешик	42.432	77.952	5237	KG
+guayanilla	Guayanilla		18.019	-66.792	5213	PR
+irba	Irbā		23.455	85.440	5210	IN
+measham	Measham		52.706	-1.506	5209	GB
+zahesi	Zahesi		41.825	44.754	5200	GE
+sumiswald	Sumiswald		47.027	7.745	5159	CH
+сеченово	Sechenovo	Сеченово	55.224	45.889	5151	RU
+دستنا	Dastnā’	دستنا	32.058	50.771	5143	IR
+دستناء	Dastnā’	دستناء	32.058	50.771	5143	IR
+horodkivka	Horodkivka		48.379	28.693	5138	UA
+perez millan	Pérez Millán		-33.770	-60.094	5137	AR
+horodnic de sus	Horodnic de Sus		47.840	25.824	5136	RO
+cerda	Cerda		37.906	13.815	5129	IT
+le poinconnet	Le Poinçonnet		46.764	1.718	5120	FR
+boretto	Boretto		44.902	10.551	5106	IT
+horodnye	Horodnye		45.892	28.849	5104	UA
+pound ridge	Pound Ridge		41.209	-73.575	5104	US
+первомаиское	Pervomayskoye	Первомайское	53.721	84.018	5103	RU
+chak ninety nine six right	Chak Ninety-nine -Six Right		30.636	73.002	5076	PK
+sumiyoshi	Sumiyoshi		35.689	139.815	5055	JP
+первомаискии	Pervomayskiy	Первомайский	59.064	49.288	5054	RU
+tqvarch eli	Tqvarch'eli		42.840	41.680	5044	GE
+rainsville	Rainsville		34.494	-85.848	5031	US
+kutztown	Kutztown		40.517	-75.777	5028	US
+первомаиская	Pervomayskaya	Первомайская	43.403	45.523	5026	RU
+pereybere	Péreybère		-19.999	57.589	5000	MU
+水沢	Mizusawa	水沢	38.434	140.101	4956	JP
+pieta	Pietà		35.893	14.494	4892	MT
+san pietro di feletto	San Pietro di Feletto		45.914	12.251	4890	IT
+leporano marina	Leporano Marina		40.379	17.310	4887	IT
+perez	Perez		14.195	121.926	4788	PH
+chak one hundred four seven right	Chak One Hundred Four Seven Right		30.619	72.824	4765	PK
+kotla nihang	Kotla Nihang		30.953	76.538	4715	IN
+شىينگەتتىي قالاسى	Chingueṭṭi	شىينگەتتىي قالاسى	20.463	-12.362	4711	MR
+la aljorra	La Aljorra		37.691	-1.069	4673	ES
+le port marly	Le Port-Marly		48.890	2.111	4640	FR
+おうむ	Ōmu	おうむ	44.578	142.961	4596	JP
+clonakilty	Clonakilty		51.623	-8.871	4592	IE
+апас	Apastovo	Апас	55.201	48.511	4575	RU
+апастава	Apastovo	Апастава	55.201	48.511	4575	RU
+апастово	Apastovo	Апастово	55.201	48.511	4575	RU
+имени первого мая	Pervoye Maya	Имени Первого Мая	50.891	39.593	4512	RU
+первое мая	Pervoye Maya	Первое Мая	50.891	39.593	4512	RU
+horonda	Horonda		48.381	22.565	4500	UA
+топлы	Krym	Топлы	47.304	39.516	4475	RU
+первомаиское	Pervomayskoye	Первомайское	60.359	29.742	4473	RU
+turquel	Turquel		39.464	-8.977	4434	PT
+cheptai	Cheptai		0.800	34.478	4419	KE
+fershampenuaz	Fershampenuaz		53.524	59.818	4403	RU
+pietrzykowice	Pietrzykowice		49.696	19.160	4339	PL
+رزوه	Rezveh	رزوه	32.836	50.570	4332	IR
+tuk meas khang kaeut	Tuk Meas Khang Kaeut		10.665	104.609	4285	KH
+култаево	Kultayevo	Култаево	57.895	55.938	4235	RU
+sint pieters voeren	Sint-Pieters-Voeren		50.739	5.822	4235	BE
+peredovaya	Peredovaya		44.117	41.476	4204	RU
+култук	Kultuk	Култук	51.721	103.696	4151	RU
+umm batin	Umm Batin		31.277	34.882	4093	IL
+тыреть первая	Tyret’ Pervaya	Тыреть Первая	53.670	102.311	4082	RU
+rushon	Rŭshon		37.945	71.557	4031	TJ
+pleumeur bodou	Pleumeur-Bodou		48.773	-3.517	4027	FR
+имени бабушкина	Imeni Babushkina	Имени Бабушкина	59.757	43.128	4026	RU
+san pietro a maida	San Pietro a Maida		38.847	16.341	4019	IT
+peremetnoe	Peremetnoe		51.198	50.853	4003	KZ
+sumidero	Sumidero		18.904	-97.022	3959	MX
+jaurian	Jauriān		32.833	74.576	3952	IN
+حصار خروان	Ḩeşār Kharvān	حصار خروان	36.208	50.221	3949	IR
+имени цюрупы	Imeni Tsyurupy	Имени Цюрупы	55.496	38.651	3926	RU
+birch tree hill	Birch Tree Hill		19.385	-81.400	3920	KY
+guayabo dulce	Guayabo Dulce		18.650	-69.283	3897	DO
+pietramelara	Pietramelara		41.271	14.187	3894	IT
+saint pere en retz	Saint-Père-en-Retz		47.207	-2.045	3882	FR
+nihalpur simba	Nihālpur Simba		32.624	74.782	3869	IN
+аdzаmkа	Adzhamka	Аdžаmkа	48.542	32.537	3859	UA
+шалқия	Shalqīya	Шалқия	44.009	67.411	3822	KZ
+pereleshino	Perelëshino		51.738	40.138	3795	RU
+wickham bishops	Wickham Bishops		51.778	0.668	3788	GB
+horodyshche	Horodyshche		50.640	26.366	3757	UA
+limpapa	Limpapa		7.120	121.911	3751	PH
+lafi	Lafi		9.683	-6.150	3735	CI
+sumisip	Sumisip		6.420	121.971	3735	PH
+grindelwald	Grindelwald		46.624	8.036	3730	CH
+ain dourij	Ain Dourij		34.614	-5.287	3706	MA
+horodniceni	Horodniceni		47.533	26.167	3699	RO
+wima	Wima		8.301	-11.205	3691	SL
+pietroasele	Pietroasele		45.100	26.567	3690	RO
+darmanesti	Dărmăneşti		45.017	24.900	3676	RO
+поселок имени тельмана	Im. Telmana Posyolok	Поселок имени Тельмана	55.564	38.039	3673	RU
+istrana	Istrana		45.677	12.101	3665	IT
+pavussu	Pavussu		-7.966	-43.222	3628	BR
+menzel fersi	Menzel Fersi		35.551	10.870	3603	TN
+san pietro in lama	San Pietro in Lama		40.307	18.128	3600	IT
+campo limpido favale	Campo Limpido-Favale		41.967	12.770	3528	IT
+нов буян	Novyy Buyan	Нов. Буян	53.686	50.047	3508	RU
+bernardino batista	Bernardino Batista		-6.452	-38.551	3504	BR
+yasukand	Yāsūkand		36.284	47.746	3490	IR
+rush	Rush		42.996	-77.646	3478	US
+رودبنه	Rūdboneh	رودبنه	37.256	50.008	3441	IR
+le fenouiller	Le Fenouiller		46.719	-1.900	3430	FR
+perevalne	Perevalne		44.848	34.313	3426	UA
+agios athanasios	Ágios Athanásios		41.075	24.245	3419	GR
+abrigada	Abrigada		39.144	-9.019	3416	PT
+lepoglava	Lepoglava		46.211	16.036	3400	HR
+pietroasa	Pietroasa		46.583	22.550	3386	RO
+gouy lez pieton	Gouy-lez-Piéton		50.491	4.329	3378	BE
+perehonivka	Perehonivka		48.532	30.522	3354	UA
+pietrosani	Pietroşani		43.714	25.644	3351	RO
+moyenmoutier	Moyenmoutier		48.377	6.900	3340	FR
+pieterlen	Pieterlen		47.175	7.338	3317	CH
+gorzkowice	Gorzkowice		51.215	19.596	3310	PL
+batitang	Batitang		15.400	120.803	3306	PH
+pietrosita	Pietroşiţa		45.183	25.433	3298	RO
+rushnavand	Rūshnāvand		34.467	58.912	3272	IR
+киясово	Kiyasovo	Киясово	56.349	53.124	3265	RU
+boreham	Boreham		51.199	-2.166	3259	GB
+pereleshinskiy	Perelëshinskiy		51.718	40.196	3257	RU
+pietrari	Pietrari		45.100	24.133	3257	RO
+boreham	Boreham		51.760	0.541	3244	GB
+batinci	Batinci		41.919	21.480	3239	MK
+peremyshl	Peremyshl’		54.264	36.160	3199	RU
+perepravnaya	Perepravnaya		44.337	40.785	3186	RU
+hodenhagen	Hodenhagen		52.765	9.595	3168	DE
+cloncurry	Cloncurry		-20.707	140.513	3167	AU
+gaienhofen	Gaienhofen		47.683	8.983	3157	DE
+peresadivka	Peresadivka		47.114	32.191	3141	UA
+santiago perez	Santiago Pérez		3.398	-75.605	3115	CO
+tybee island	Tybee Island		32.000	-80.846	3102	US
+bodolz	Bodolz		47.567	9.667	3086	DE
+la alameda de la sagra	La Alameda de la Sagra		40.012	-3.793	3076	ES
+rush city	Rush City		45.686	-92.965	3072	US
+pajaro	Pajaro		36.904	-121.749	3070	US
+первомаиское	Pervomayskyi	Первомайское	47.973	38.790	3045	UA
+первомаиськии	Pervomayskyi	Первомайський	47.973	38.790	3045	UA
+новая жизнь	Zhana-Omir	Новая Жизнь	51.060	51.567	3044	KZ
+rushville	Rushville		40.121	-90.563	2972	US
+athabasca	Athabasca		54.717	-113.285	2965	CA
+αλεα	Aléa	Αλέα	37.455	22.421	2959	GR
+simao pereira	Simão Pereira		-21.964	-43.312	2947	BR
+borensberg	Borensberg		58.567	15.283	2942	SE
+san pietro in gu	San Pietro in Gu		45.609	11.674	2927	IT
+batiovo	Batiovo		48.364	22.399	2914	UA
+el perello	El Perelló		39.277	-0.276	2903	ES
+san pietro	San Pietro		40.824	14.785	2898	IT
+el perello	El Perelló		40.874	0.711	2895	ES
+имени владимира ильича ленина	Imeni Vladimira Il’icha Lenina	Имени Владимира Ильича Ленина	53.564	46.980	2889	RU
+первомаиское	Pervomayskoye	Первомайское	45.062	35.164	2880	UA
+первомаиське	Pervomayskoye	Первомайське	45.062	35.164	2880	UA
+нов басань	Nova Basan	Нов.Басань	50.568	31.511	2869	UA
+puebla de sancho perez	Puebla de Sancho Pérez		38.400	-6.400	2861	ES
+guayata	Guayatá		4.964	-73.487	2857	CO
+grindavik	Grindavík		63.838	-22.439	2856	IS
+le pouzin	Le Pouzin		44.752	4.748	2849	FR
+el guayabal	El Guayabal		18.750	-70.837	2835	DO
+le pont de beauvoisin	Le Pont-de-Beauvoisin		45.537	5.673	2829	FR
+ecuelles	Écuelles		48.356	2.823	2815	FR
+horodok	Horodok		50.595	29.461	2801	UA
+лагішын	Lahishyn	Лагішын	52.339	25.987	2800	BY
+ruleville	Ruleville		33.726	-90.551	2790	US
+horoatu crasnei	Horoatu Crasnei		47.133	22.883	2789	RO
+первомаиское	Pervomayske	Первомайское	47.043	32.440	2763	UA
+первомаиське	Pervomayske	Первомайське	47.043	32.440	2763	UA
+pedra dourada	Pedra Dourada		-20.830	-42.154	2757	BR
+villa diaz ordaz	Villa Díaz Ordaz		16.996	-96.433	2747	MX
+pietranera	Pietranera		42.723	9.456	2743	FR
+borezli	Börezli		39.498	27.027	2729	TR
+guayalejo	Guayalejo		22.383	-98.483	2723	MX
+horodok	Horodok		50.688	26.171	2719	UA
+borebi	Borebi		-22.569	-48.971	2713	BR
+ζιπαρι	Zipári	Ζιπάρι	36.877	27.205	2706	GR
+ζιπαριον	Zipári	Ζιπάριον	36.877	27.205	2706	GR
+قلعە گوربند	Gūrband	قَلعِۀ گوربَند	27.326	56.980	2692	IR
+گوربند	Gūrband	گوربند	27.326	56.980	2692	IR
+گوربد	Gūrband	گَوَربَّد	27.326	56.980	2692	IR
+октиси	Oktisi	Октиси	41.233	20.607	2692	MK
+mevo horon	Mevo H̱oron		31.849	35.036	2669	PS
+san pietro	San Pietro		45.442	11.130	2667	IT
+vanchikivtsi	Vanchikivtsi		48.216	26.449	2656	UA
+rain	Rain		48.905	12.469	2642	DE
+awsworth	Awsworth		52.989	-1.284	2634	GB
+pietramontecorvino	Pietramontecorvino		41.542	15.129	2615	IT
+yasuda	Yasuda		33.436	133.985	2614	JP
+pouniakele	Pouniakélé		10.133	-6.517	2613	CI
+abdon batista	Abdon Batista		-27.611	-51.023	2598	BR
+leporano	Leporano		40.382	17.334	2598	IT
+wickham	Wickham		-20.675	117.138	2594	AU
+istria	Istria		44.567	28.717	2591	RO
+первороссииское	Pervorossiyskoye	Первороссийское	49.717	83.849	2583	KZ
+grinties	Grinţieş		47.050	25.867	2573	RO
+ак булун	Akbulun	Ак-Булун	42.626	78.822	2546	KG
+guaytalpa	Guaytalpa		18.215	-93.032	2544	MX
+chepintsi	Chepintsi		42.758	23.426	2532	BG
+borek wielkopolski	Borek Wielkopolski		51.917	17.241	2527	PL
+pietrosani	Pietroșani		44.840	26.104	2516	RO
+ак булунг	Ak-Bulung	Ак-Булунг	42.767	78.226	2498	KG
+ак булуң	Ak-Bulung	Ак-Булуң	42.767	78.226	2498	KG
+fudai	Fudai		40.000	141.883	2487	JP
+benkovac	Benkovac		44.034	15.613	2484	HR
+kutzenhausen	Kutzenhausen		48.342	10.695	2482	DE
+имени полины осипенко	Imeni Poliny Osipenko	Имени Полины Осипенко	52.424	136.487	2479	RU
+bodoc	Bodoc		45.950	25.850	2466	RO
+زنوز	Zonūz	زنوز	38.588	45.830	2465	IR
+shahrak e towhid	Shahrak-e Towḩīd		32.287	48.428	2451	IR
+pietragalla	Pietragalla		40.746	15.874	2439	IT
+gorzyce	Gorzyce		49.959	18.399	2435	PL
+timbauba dos batistas	Timbaúba dos Batistas		-6.465	-37.274	2420	BR
+benken	Benken		47.199	9.007	2419	CH
+sumiton	Sumiton		33.756	-87.050	2418	US
+horonobe	Horonobe		45.017	141.851	2415	JP
+имени степана разина	Imeni Stepana Razina	Имени Степана Разина	54.893	44.296	2415	RU
+імя сцяпана разіна	Imeni Stepana Razina	імя Сцяпана Разіна	54.893	44.296	2415	RU
+abulug	Abulug		18.445	121.453	2412	PH
+grindu	Grindu		44.767	26.917	2412	RO
+batiano	Batiano		7.553	126.491	2410	PH
+pieton	Piéton		50.440	4.298	2404	BE
+horodyshche	Horodyshche		48.322	38.639	2386	UA
+guayabal	Guayabal		18.081	-66.501	2377	PR
+poungbe	Poungbè		9.900	-5.776	2372	CI
+ерастівка	Vyshneve	Ерастівка	48.437	33.912	2340	UA
+cofradia de morelos	Cofradía de Morelos		18.868	-103.836	2339	MX
+west rainton	West Rainton		54.817	-1.500	2316	GB
+kanluran	Kanluran		14.417	120.850	2312	PH
+bodo	Bodó		-5.988	-36.413	2306	BR
+port saint pere	Port-Saint-Père		47.134	-1.749	2306	FR
+gorzow slaski	Gorzów Śląski		51.029	18.423	2300	PL
+perebykivtsi	Perebykivtsi		48.587	26.138	2292	UA
+turquzabad	Ţūrqūzābād		35.504	51.291	2278	IR
+sant pere de torello	Sant Pere de Torelló		42.076	2.295	2271	ES
+первомаиское	Pervomayskoye	Первомайское	45.112	34.065	2247	UA
+первомаиське	Pervomayskoye	Первомайське	45.112	34.065	2247	UA
+pietrowice wielkie	Pietrowice Wielkie		50.085	18.091	2239	PL
+mala pereshchepyna	Mala Pereshchepyna		49.388	34.580	2225	UA
+kanlagay	Kanlagay		5.876	121.291	2211	PH
+первое мая	Pervoye Maya	Первое Мая	56.416	43.652	2210	RU
+первомаиське	Avdiyivske	Первомайське	48.100	37.595	2208	UA
+pietravairano	Pietravairano		41.325	14.166	2201	IT
+первое мая	Pervoye Maya	Первое Мая	56.164	44.720	2173	RU
+texcaltitan xoteapan texcaltitan	Texcaltitán Xoteapan (Texcaltitán)		18.447	-95.253	2167	MX
+horom	Horom		40.660	43.890	2162	AM
+wickham market	Wickham Market		52.153	1.363	2156	GB
+horousany	Horoušany		50.106	14.741	2155	CZ
+castel san pietro	Castel San Pietro		45.862	9.008	2150	CH
+اسكمان	Eskamān	اسكمان	35.612	51.117	2143	IR
+اسكمون	Eskamān	اِسكَمون	35.612	51.117	2143	IR
+la alianza	La Alianza		18.397	-66.602	2139	PR
+mirboo north	Mirboo North		-38.401	146.161	2120	AU
+sant pere de riudebitlles	Sant Pere de Riudebitlles		41.450	1.700	2113	ES
+имени воровского	Imeni Vorovskogo	Имени Воровского	55.724	41.119	2110	RU
+nyazura	Nyazura		-18.706	32.168	2110	ZW
+dudchany	Dudchany		47.186	33.764	2102	UA
+moggio udinese	Moggio Udinese		46.411	13.201	2095	IT
+gorzyczki	Gorzyczki		49.949	18.403	2088	PL
+chak seventy five five right	Chak Seventy-five - Five Right		30.726	73.250	2081	PK
+gorzyce wielkie	Gorzyce Wielkie		51.637	17.730	2076	PL
+aicurzio	Aicurzio		45.640	9.415	2067	IT
+el guayabo	El Guayabo		25.941	-109.140	2065	MX
+heriberto valdez romero el guayabo	Heriberto Valdez Romero (El Guayabo)		25.941	-109.137	2065	MX
+benkro	Benkro		6.479	-5.556	2063	CI
+wickham	Wickham		50.899	-1.188	2060	GB
+xoteapan	Xoteapan		18.434	-95.266	2033	MX
+pajala	Pajala		67.213	23.366	2032	SE
+eton wick	Eton Wick		51.497	-0.634	2029	GB
+la albuera	La Albuera		38.718	-6.823	2029	ES
+нов быков	Novyi Bykiv	Нов.Быков	50.601	31.672	2024	UA
+guayabetal	Guayabetal		4.215	-73.817	2017	CO
+имени м и калинина	Imeni M. I. Kalinina	Имени М. И. Калинина	56.179	44.331	2012	RU
+birchis	Birchiş		45.967	22.167	2009	RO
+saint pere marc en poulet	Saint-Père-Marc-en-Poulet		48.588	-1.924	2008	FR
+horodnic de jos	Horodnic de Jos		47.865	25.819	2003	RO
+pajas blancas	Pajas Blancas		-34.802	-56.334	2000	UY
+wick	Wick		51.453	-2.424	1989	GB
+ਮਰ	Moron	ਮੋਰੋਂ	31.086	75.917	1987	IN
+rainier	Rainier		46.888	-122.688	1985	US
+piet plessis	Piet Plessis		-26.164	24.412	1982	ZA
+rincon de guayabitos	Rincón de Guayabitos		21.024	-105.268	1979	MX
+jean lafitte	Jean Lafitte		29.736	-90.127	1972	US
+ma sumiyeh	Ma‘şūmīyeh		34.089	49.906	1959	IR
+wickham	Wickham		51.443	-1.432	1958	GB
+ljusne	Ljusne		61.212	17.128	1946	SE
+borello	Borello		44.058	12.180	1945	IT
+saint loup cammas	Saint-Loup-Cammas		43.698	1.481	1927	FR
+rainier	Rainier		46.089	-122.936	1920	US
+serra nova dourada	Serra Nova Dourada		-12.091	-51.400	1901	BR
+horoshova	Horoshova		48.546	26.104	1892	UA
+clones	Clones		54.183	-7.233	1885	IE
+ferschnitz	Ferschnitz		48.094	14.985	1867	AT
+agua limpa	Água Limpa		-18.074	-48.762	1858	BR
+perez de galeana	Pérez de Galeana		19.979	-99.141	1844	MX
+rainbow	Rainbow		33.410	-117.148	1832	US
+douradoquara	Douradoquara		-18.431	-47.609	1829	BR
+la batie neuve	La Bâtie-Neuve		44.567	6.196	1821	FR
+grinzane cavour	Grinzane Cavour		44.653	7.995	1812	IT
+bellver de cerdanya	Bellver de Cerdanya		42.367	1.783	1809	ES
+la alberca de zancara	La Alberca de Záncara		39.515	-2.493	1806	ES
+chepa	Chepa		48.071	23.019	1803	UA
+olathe	Olathe		38.605	-107.982	1798	US
+monte san pietrangeli	Monte San Pietrangeli		43.190	13.577	1788	IT
+sudbrooke	Sudbrooke		53.267	-0.450	1788	GB
+horodyshche	Horodyshche		49.055	39.649	1777	UA
+ignacio perez	Ignacio Pérez		20.520	-100.112	1773	MX
+cofradia	Cofradía		20.473	-103.558	1772	MX
+peregu mare	Peregu Mare		46.233	20.900	1770	RO
+sumice	Šumice		49.029	17.722	1764	CZ
+villa san pietro	Villa San Pietro		39.036	8.997	1756	IT
+perelhal	Perelhal		41.531	-8.690	1749	PT
+cofradia de suchitlan	Cofradía de Suchitlán		19.410	-103.702	1746	MX
+wijdewormer	Wijdewormer		52.500	4.892	1730	NL
+wickerham manor fisher	Wickerham Manor-Fisher		40.177	-79.907	1728	US
+ca rainati	Ca' Rainati		45.758	11.851	1719	IT
+wickwar	Wickwar		51.594	-2.400	1717	GB
+rushford	Rushford		43.808	-91.753	1712	US
+san pietro capofiume	San Pietro Capofiume		44.650	11.648	1708	IT
+axpe san bartolome	Axpe-San Bartolome		43.384	-2.698	1699	ES
+husnicioara	Husnicioara		44.678	22.843	1699	RO
+sovramonte	Sovramonte		46.059	11.787	1697	IT
+la finca	La Finca		18.890	-99.640	1680	MX
+первоавгустовскии	Pervoavgustovskiy	Первоавгустовский	52.226	35.055	1677	RU
+chepachet	Chepachet		41.915	-71.671	1675	US
+dos de abril	Dos de Abril		25.912	-108.940	1669	MX
+dhokimion	Dhokímion		38.614	21.381	1664	GR
+ceuasu de campie	Ceuașu de Câmpie		46.633	24.517	1656	RO
+le val saint pere	Le Val-Saint-Père		48.662	-1.377	1656	FR
+le porge	Le Porge		44.873	-1.093	1641	FR
+guayameo	Guayameo		18.304	-101.262	1627	MX
+pietrain	Piétrain		50.725	4.920	1619	BE
+abridge	Abridge		51.650	0.120	1613	GB
+san pietro in vincoli	San Pietro In Vincoli		44.301	12.146	1609	IT
+yasuf	Yāsūf		32.108	35.238	1604	PS
+pietrarii de sus	Pietrarii de Sus		45.117	24.093	1599	RO
+laguna limpia	Laguna Limpia		-26.495	-59.681	1594	AR
+pietrelcina	Pietrelcina		41.199	14.844	1566	IT
+grindu	Grindu		45.400	28.217	1561	RO
+gregoria perez de denis	Gregoria Pérez de Denis		-28.227	-61.527	1560	AR
+la batie montgascon	La Bâtie-Montgascon		45.577	5.529	1556	FR
+rainbow beach	Rainbow Beach		-25.904	153.092	1556	AU
+gjern	Gjern		56.230	9.739	1553	DK
+cheptainville	Cheptainville		48.551	2.277	1543	FR
+yasuoka	Yasuoka		35.378	137.846	1542	JP
+gorzyca	Górzyca		52.494	14.655	1539	PL
+cerdido	Cerdido		43.621	-8.000	1535	ES
+unidad habitacional 10 de abril	Unidad Habitacional 10 de Abril		18.754	-98.916	1531	MX
+grindrod	Grindrod		50.633	-119.119	1526	CA
+gorzke	Görzke		52.172	12.375	1526	DE
+первомаискии	Pervomayskiy	Первомайский	56.615	43.358	1526	RU
+wijdenes	Wijdenes		52.635	5.157	1525	NL
+le pouget	Le Pouget		43.592	3.525	1521	FR
+guaymango	Guaymango		13.750	-89.842	1517	SV
+vance	Vance		33.174	-87.234	1513	US
+guayabal	Guayabal		18.598	-71.642	1504	DO
+san pietro belvedere	San Pietro Belvedere		43.570	10.666	1504	IT
+cofradia de navolato cofradia de los rocha	Cofradía de Navolato (Cofradía de los Rocha)		24.768	-107.648	1503	MX
+grinzens	Grinzens		47.229	11.253	1495	AT
+limpias	Limpias		43.364	-3.418	1487	ES
+rainelle	Rainelle		37.969	-80.767	1481	US
+birch run	Birch Run		43.251	-83.794	1479	US
+santa maria de guaymas	Santa María de Guaymas		28.140	-110.693	1469	MX
+new sarpy	New Sarpy		29.978	-90.390	1464	US
+san pietro apostolo	San Pietro Apostolo		39.004	16.468	1463	IT
+abriz	Ābrīz		37.892	46.880	1463	IR
+darmstadt	Darmstadt		38.099	-87.579	1462	US
+pietrele	Pietrele		44.063	26.120	1462	RO
+տավուշ	Tavush	Տավուշ	40.918	45.405	1458	AM
+gorzano	Gorzano		44.516	10.880	1455	IT
+vanceburg	Vanceburg		38.599	-83.319	1448	US
+san pietro al natisone	San Pietro al Natisone		46.114	13.483	1445	IT
+cheponosy	Cheponosy		48.484	26.354	1441	UA
+شهرک شهید نامجو	Shahrak-e Nāmjū	شهرک شهید نامجو	27.339	56.334	1438	IR
+شهرک نامجو	Shahrak-e Nāmjū	شهرک نامجو	27.339	56.334	1438	IR
+sciolze	Sciolze		45.095	7.878	1432	IT
+gorze	Gorze		49.052	6.001	1424	FR
+sint pieters kapelle	Sint-Pieters-Kapelle		50.708	3.990	1421	BE
+buena vista puxcatan	Buena Vista (Puxcatán)		17.731	-92.620	1415	MX
+κοιμηση	Koímisi	Κοίμηση	41.213	23.300	1414	GR
+κοιμησις	Koímisi	Κοίμησις	41.213	23.300	1414	GR
+el guayabito	El Guayabito		14.833	-86.033	1404	HN
+le champ saint pere	Le Champ-Saint-Père		46.508	-1.346	1404	FR
+nepezzano	Nepezzano		42.690	13.757	1403	IT
+lafigue	Lafigué		8.293	-4.622	1400	CI
+pietriceaua	Pietriceaua		45.219	25.809	1395	RO
+licenciado gustavo diaz ordaz	Licenciado Gustavo Díaz Ordaz		30.975	-116.156	1394	MX
+grins	Grins		47.140	10.514	1391	AT
+clonas sur vareze	Clonas-sur-Varèze		45.414	4.791	1387	FR
+birchwood lakes	Birchwood Lakes		41.255	-74.918	1386	US
+vinicne sumice	Viničné Šumice		49.214	16.825	1381	CZ
+pietrafitta	Pietrafitta		39.261	16.339	1377	IT
+rio limpio	Río Limpio		19.245	-71.531	1376	DO
+horokanai	Horokanai		44.012	142.152	1370	JP
+stare hodejovice	Staré Hodějovice		48.946	14.521	1370	CZ
+jauregui	Jáuregui		20.593	-100.721	1369	MX
+san pietro in guarano	San Pietro in Guarano		39.342	16.313	1355	IT
+gorzno	Górzno		53.198	19.643	1352	PL
+spatarei	Spătărei		43.888	25.137	1346	RO
+pietrosu	Pietrosu		45.059	26.758	1345	RO
+ecueille	Écueillé		47.085	1.347	1343	FR
+sumiac	Šumiac		48.840	20.130	1335	SK
+klettbach	Klettbach		50.917	11.150	1334	DE
+san pietro di morubio	San Pietro di Morubio		45.242	11.227	1332	IT
+деньги	Denhy	Деньги	49.604	32.161	1326	UA
+chepy	Chépy		50.064	1.647	1319	FR
+rushworth	Rushworth		-36.587	145.018	1315	AU
+gorzyce	Gorzyce		50.128	22.579	1311	PL
+pietrosu	Pietrosu		47.341	26.608	1306	RO
+cofradia	Cofradía		14.224	-87.180	1301	HN
+guaymitas	Guaymitas		27.110	-109.438	1301	MX
+nokor pheas	Nokor Pheas		13.647	103.734	1300	KH
+boretice	Bořetice		48.913	16.853	1297	CZ
+gorzig	Görzig		51.664	11.998	1295	DE
+ervedosa do douro	Ervedosa do Douro		41.166	-7.473	1294	PT
+baratili san pietro	Baratili San Pietro		39.992	8.556	1290	IT
+дегтяри	Dihtiari	Дегтяри	50.583	32.770	1289	UA
+dourgne	Dourgne		43.485	2.138	1288	FR
+puxcatan	Puxcatán		17.451	-92.687	1288	MX
+abriaqui	Abriaquí		6.631	-76.064	1281	CO
+perego	Perego		45.738	9.363	1280	IT
+kvanum	Kvänum		58.300	13.183	1278	SE
+sant llorenc de cerdans	Sant Llorenç de Cerdans		42.385	2.613	1278	FR
+pietralunga	Pietralunga		43.436	12.429	1276	IT
+rush springs	Rush Springs		34.783	-97.957	1275	US
+имени желябова	Imeni Zhelyabova	Имени Желябова	58.954	36.596	1261	RU
+pietracatella	Pietracatella		41.581	14.873	1261	IT
+pajarito	Pajarito		5.293	-72.703	1258	CO
+san isidro xoteapan san isidro texcaltitan	San Isidro Xoteapan (San Isidro Texcaltitán)		18.468	-95.238	1256	MX
+sumiainen	Sumiainen		62.657	26.046	1251	FI
+san pietro val lemina	San Pietro Val Lemina		44.907	7.311	1247	IT
+高武	Gaowu	高武	25.562	108.908	1246	CN
+les abricots	Les Abricots		18.649	-74.308	1245	HT
+licenciado gustavo diaz ordaz 18 de marzo	Licenciado Gustavo Díaz Ordaz (18 de Marzo)		18.632	-91.003	1239	MX
+pietre	Pietre		40.700	14.620	1237	IT
+bircii	Bircii		44.517	24.603	1230	RO
+степановка первая	Stepanivka Persha	Степановка Первая	46.476	35.548	1227	UA
+رودبال	Rūdbāl	رودبال	28.719	52.621	1222	IR
+fioletovo	Fioletovo		40.724	44.717	1219	AM
+east rainton	East Rainton		54.825	-1.480	1213	GB
+sant julia de cerdanyola	Sant Julià de Cerdanyola		42.224	1.893	1212	ES
+abriola	Abriola		40.507	15.813	1210	IT
+once de abril	Once de Abril		15.053	-92.142	1209	MX
+pietrebais	Piétrebais		50.728	4.765	1209	BE
+peremyliv	Peremyliv		49.257	25.929	1202	UA
+borek	Borek		50.018	20.531	1200	PL
+san jose de bernalejo el guayabo	San José de Bernalejo (El Guayabo)		20.640	-101.401	1200	MX
+la paz de ordaz	La Paz de Ordaz		20.345	-102.531	1196	MX
+автополигон	Avtopoligon	Автополигон	56.350	37.323	1194	RU
+gustavo diaz ordaz	Gustavo Díaz Ordaz		25.267	-108.096	1193	MX
+zaherpur	Zaherpur		24.682	91.180	1186	BD
+pietrari	Pietrari		45.094	25.293	1184	RO
+боз булун	Bozbulun	Боз-Булун	42.578	78.370	1183	KG
+baslow	Baslow		53.248	-1.622	1178	GB
+vance	Vance		49.672	5.666	1177	BE
+nargis	Nargis		48.111	2.756	1176	FR
+pietroasa	Pietroasa		45.833	22.400	1162	RO
+bodossipa	Bodossipa		6.337	-5.953	1161	CI
+droue sur drouette	Droue-sur-Drouette		48.601	1.701	1158	FR
+batilly	Batilly		49.174	5.969	1157	FR
+borek	Borek		49.023	14.501	1157	CZ
+pounie	Pounié		4.538	-7.380	1156	CI
+اينه ورزان	Ā’īneh Varzān	آينه ورزان	35.662	52.207	1156	IR
+san pietro viminario	San Pietro Viminario		45.245	11.820	1153	IT
+pietrisu	Pietrișu		43.725	25.675	1148	RO
+limpezis	Limpeziș		44.954	26.705	1146	RO
+sumidero	Sumidero		18.219	-66.129	1145	PR
+droue	Droué		48.040	1.075	1143	FR
+san pietro in volta	San Pietro in Volta		45.315	12.315	1140	IT
+birchwood	Birchwood		45.061	-92.976	1139	US
+obrsani	Obršani		41.282	21.361	1138	MK
+hodejice	Hodějice		49.141	16.914	1135	CZ
+sint pieters rode	Sint-Pieters-Rode		50.932	4.822	1135	BE
+perevoloki	Perevoloki		53.246	49.179	1130	RU
+la albarrada san francisco la albarrada	La Albarrada (San Francisco la Albarrada)		19.067	-100.075	1129	MX
+ղոշավանք	Gosh	Ղոշավանք	40.731	45.000	1123	AM
+շեն ղոշավանք	Gosh	Շեն Ղոշավանք	40.731	45.000	1123	AM
+رود برده	Rūd Bardeh	رود برده	37.188	49.697	1120	IR
+asagı begdes	Aşağı Beğdeş		36.815	38.919	1119	TR
+horodło	Horodło		50.895	24.037	1119	PL
+san pietro al tanagro	San Pietro al Tanagro		40.455	15.487	1117	IT
+beit horon	Beit Horon		31.876	35.130	1115	IL
+первомаискии	Pervomayskiy	Первомайский	55.067	38.665	1103	RU
+керамзавода имени воикова	Kopani	Керамзавода имени Войкова	47.760	38.338	1102	UA
+horoshivtsi	Horoshivtsi		48.478	25.980	1096	UA
+mezieres en drouais	Mézières-en-Drouais		48.724	1.424	1096	FR
+limpley stoke	Limpley Stoke		51.345	-2.314	1092	GB
+maria rain	Maria Rain		46.554	14.296	1090	AT
+nargana	Narganá		9.444	-78.587	1090	PA
+san jose de guaymas	San José de Guaymas		27.987	-110.880	1088	MX
+horodok	Horodok		51.371	25.474	1086	UA
+la alberca	La Alberca		40.489	-6.111	1085	ES
+sciotodale	Sciotodale		38.755	-82.869	1081	US
+pietrosella	Pietrosella		41.836	8.846	1080	FR
+aplington	Aplington		42.584	-92.884	1079	US
+zilacayotitlan	Zilacayotitlán		17.295	-98.549	1079	MX
+vert en drouais	Vert-en-Drouais		48.760	1.295	1076	FR
+chepareria	Chepareria		1.306	35.204	1073	KE
+первозвановка	Pershozvanivka	Первозвановка	48.338	39.426	1071	UA
+dourougbe	Dourougbé		8.439	-6.968	1069	CI
+cerdon	Cerdon		47.636	2.363	1068	FR
+rain	Rain		46.605	14.386	1067	AT
+birchwil	Birchwil		47.454	8.635	1066	CH
+pietipssi	Pietipssi		7.639	-5.148	1065	CI
+hodeige	Hodeige		50.696	5.342	1063	BE
+saint pere sur loire	Saint-Père-sur-Loire		47.767	2.367	1062	FR
+pietreni	Pietreni		44.096	28.068	1061	RO
+laguna del cofre	Laguna del Cofre		15.628	-92.642	1055	MX
+pietradefusi	Pietradefusi		41.043	14.884	1054	IT
+bodonal de la sierra	Bodonal de la Sierra		38.148	-6.559	1052	ES
+10 de abril	10 de Abril		16.829	-99.741	1051	MX
+guayabal de siquima	Guayabal de Síquima		4.877	-74.467	1051	CO
+sveti petar u sumi	Sveti Petar u Šumi		45.184	13.868	1051	HR
+лалове	Lalovo	Лалове	48.403	22.814	1047	UA
+лалово	Lalovo	Лалово	48.403	22.814	1047	UA
+peregu mic	Peregu Mic		46.250	20.949	1047	RO
+hepstedt	Hepstedt		53.259	9.082	1046	DE
+вознесенка первая	Voznesenka Persha	Вознесенка-Первая	46.132	29.479	1044	UA
+poundiou	Poundiou		9.467	-6.317	1042	CI
+peremyl	Peremyl		50.394	25.157	1041	UA
+manzana la cofradia	Manzana la Cofradía		19.549	-100.356	1040	MX
+pavia di udine	Pavia di Udine		45.995	13.304	1037	IT
+rainbach im muhlkreis	Rainbach im Mühlkreis		48.558	14.474	1037	AT
+perekhrestove	Perekhrestove		47.435	29.798	1035	UA
+beuna	Beuna		51.317	11.950	1032	DE
+ejido la guayana rancho seco	Ejido la Guayana (Rancho Seco)		21.980	-102.273	1028	MX
+sainte genevieve de batiscan	Sainte-Geneviève-de-Batiscan		46.530	-72.339	1028	CA
+horokhivske	Horokhivske		46.957	32.704	1022	UA
+moye	Moye		45.876	5.913	1022	FR
+rushmere	Rushmere		37.067	-76.676	1018	US
+pietracuta	Pietracuta		43.954	12.371	1016	IT
+pietramurata	Pietramurata		46.020	10.943	1016	IT
+san pietro mussolino	San Pietro Mussolino		45.584	11.259	1014	IT
+teococuilco de marcos perez	Teococuilco de Marcos Pérez		17.352	-96.615	1013	MX
+asmalı	Asmalı		36.757	35.533	1011	TR
+saint cyr sous dourdan	Saint-Cyr-sous-Dourdan		48.567	2.033	1005	FR
+le poujol sur orb	Le Poujol-sur-Orb		43.580	3.060	1003	FR
+нов боровичи	Novi Borovychi	Нов.Боровичи	51.935	31.865	1001	UA
+bircza	Bircza		49.692	22.479	1000	PL
+ono san pietro	Ono San Pietro		46.017	10.328	990	IT
+повча	Povcha	Повча	50.374	25.509	983	UA
+pietrapertosa	Pietrapertosa		40.517	16.062	961	IT
+cofrentes	Cofrentes		39.229	-1.061	948	ES
+trivignano udinese	Trivignano Udinese		45.946	13.340	944	IT
+boville ernica	Boville Ernica		41.643	13.473	918	IT
+pajarillo	Pajarillo		-7.179	-76.688	912	PE
+san pietro di cadore	San Pietro di Cadore		46.572	12.587	853	IT
+rushville	Rushville		42.718	-102.464	850	US
+benkelman	Benkelman		40.049	-101.533	840	US
+solarolo rainerio	Solarolo Rainerio		45.081	10.357	831	IT
+san pietro infine	San Pietro Infine		41.446	13.960	823	IT
+gjerbes	Gjerbës		40.629	20.251	813	AL
+pietrastornina	Pietrastornina		40.995	14.718	807	IT
+pietra marazzi	Pietra Marazzi		44.943	8.669	783	IT
+abrikosovo	Abrikosovo		45.692	34.102	778	UA
+san pietro mosezzo	San Pietro Mosezzo		45.455	8.544	776	IT
+wick	Wick		51.439	-3.549	698	GB
+pereto	Pereto		42.058	13.102	693	IT
+wickliffe	Wickliffe		36.965	-89.089	685	US
+pereruela	Pereruela		41.416	-5.878	660	ES
+gorzno	Górzno		51.847	21.709	647	PL
+silvano pietra	Silvano Pietra		45.039	8.946	641	IT
+san pietro di carida	San Pietro di Caridà		38.524	16.135	622	IT
+san pietro	San Pietro		46.641	11.683	614	IT
+omia	Omia		-6.468	-77.396	604	PE
+coll de nargo	Coll de Nargó		42.175	1.317	601	ES
+diano san pietro	Diano San Pietro		43.930	8.072	551	IT
+pietrabbondante	Pietrabbondante		41.745	14.385	542	IT
+беши	Okunevka	Беши́	45.369	32.764	522	UA
+hernan perez	Hernán-Pérez		40.212	-6.465	503	ES
+domingo perez	Domingo Pérez		39.977	-4.506	501	ES
+pajares de la lampreana	Pajares de la Lampreana		41.716	-5.694	495	ES
+cusca	Cusca		-8.513	-77.865	494	PE
+san pietro valdastico	San Pietro Valdastico		45.887	11.362	494	IT
+san pietro avellana	San Pietro Avellana		41.789	14.183	488	IT
+guayabito	Guayabito		8.540	-81.482	420	PA
+castel san pietro romano	Castel San Pietro Romano		41.846	12.895	411	IT
+pajares de los oteros	Pajares de los Oteros		42.330	-5.473	409	ES
+pietrabruna	Pietrabruna		43.889	7.903	365	IT
+santa maria de ordas	Santa María de Ordás		42.727	-5.823	364	ES
+pietraroja	Pietraroja		41.348	14.550	335	IT
+bore	Bore		44.719	9.792	326	IT
+pietrapaola	Pietrapaola		39.487	16.816	316	IT
+pietra de giorgi	Pietra de' Giorgi		45.021	9.230	292	IT
+cerda	Cerdà		38.983	-0.567	291	ES
+gjerstad	Gjerstad		58.881	9.019	289	NO
+pietranico	Pietranico		42.276	13.911	277	IT
+gorzkow	Gorzków		50.948	23.013	264	PL
+berzano di san pietro	Berzano di San Pietro		45.094	7.954	263	IT
+globasnitz	Globasnitz		46.557	14.703	256	AT
+chepillo	Chepillo		8.954	-79.129	255	PA
+san pietro in cerro	San Pietro in Cerro		45.021	9.950	254	IT
+lles de cerdanya	Lles de Cerdanya		42.390	1.687	236	ES
+guayabal	Guayabal		8.618	-82.579	220	PA
+san pietro d olba	San Pietro d'Olba		44.488	8.590	206	IT
+san pietro in amantea	San Pietro in Amantea		39.137	16.112	206	IT
+palu del fersina	Palù del Fersina		46.130	11.351	195	IT
+pajares de adaja	Pajares de Adaja		40.924	-4.640	185	ES
+asquipata	Asquipata		-14.055	-73.910	178	PE
+niharra	Niharra		40.589	-4.839	178	ES
+rocca pietore	Rocca Pietore		46.434	11.977	174	IT
+shupluy	Shupluy		-9.217	-77.694	173	PE
+pietracupa	Pietracupa		41.683	14.519	170	IT
+pietracamela	Pietracamela		42.523	13.554	162	IT
+paja de sombrero	Paja de Sombrero		8.686	-82.322	157	PA
+gorzegno	Gorzegno		44.512	8.135	153	IT
+pietraferrazzana	Pietraferrazzana		41.969	14.375	152	IT
+pajares de la laguna	Pajares de la Laguna		41.088	-5.509	146	ES
+villalba de perejil	Villalba de Perejil		41.327	-1.548	130	ES
+pajaron	Pajarón		39.950	-1.783	113	ES
+el pajaro	El Pájaro		7.957	-81.118	112	PA
+pajaroncillo	Pajaroncillo		39.950	-1.733	96	ES
+sales de llierca	Sales de Llierca		42.233	2.650	92	ES
+guayabito	Guayabito		8.550	-80.013	89	PA
+pietraporzio	Pietraporzio		44.344	7.034	82	IT
+los cerros de paja	Los Cerros de Paja		7.721	-80.671	61	PA
+pajarejos	Pajarejos		41.390	-3.590	37	ES

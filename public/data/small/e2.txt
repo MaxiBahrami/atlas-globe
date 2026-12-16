@@ -1,0 +1,634 @@
+ATWN-SMALL	1	226
+katir	Katir		30.342	66.922	16116	PK
+binh long	Bình Long		11.647	106.606	15000	VN
+el gouna	El Gouna		27.394	33.678	15000	EG
+kerkici	Kerkiçi		37.851	65.243	14996	TM
+valle de guanape	Valle de Guanape		9.910	-65.674	14983	VE
+chegdomyn	Chegdomyn		51.131	133.002	14855	RU
+黑溪	Heixi	黑溪	29.621	108.541	14810	CN
+guanyang	Guanyang		31.342	109.905	14762	CN
+vanthli	Vanthli		21.477	70.331	14554	IN
+σεδες	Thérmi	Σέδες	40.547	23.020	14373	GR
+przedmiescie swidnickie	Przedmieście Świdnickie		51.101	17.035	13870	PL
+আততযমপতত	Attayampatti	আত্তয়ামপাত্তি	11.533	78.054	13852	IN
+princeton meadows	Princeton Meadows		40.332	-74.564	13834	US
+白桥乡	Baiqiao	白桥乡	31.282	108.594	13796	CN
+san ferdinando di puglia	San Ferdinando di Puglia		41.303	16.070	13734	IT
+голышманово	Golyshmanovo	Голышманово	56.399	68.376	13424	RU
+nyambunwa	Nyambunwa		-0.678	34.707	13405	KE
+bellair meadowbrook terrace	Bellair-Meadowbrook Terrace		30.179	-81.743	13343	US
+thi tran binh lieu	Thị Trấn Bình Liêu		21.524	107.398	13330	VN
+north adams	North Adams		42.701	-73.109	13263	US
+uklana	Uklāna		29.511	75.878	13219	IN
+завітінськ	Zavitinsk	Завітінськ	50.111	129.440	13198	RU
+завіцінск	Zavitinsk	Завіцінск	50.111	129.440	13198	RU
+تالودی	Talodi	تالودی	10.632	30.380	13188	SD
+sovetskoye	Sovetskoye		41.052	72.740	13178	KG
+guansheng	Guansheng		29.578	105.438	13103	CN
+meadville	Meadville		41.641	-80.151	13061	US
+沙柳河	Shaliuhe	沙柳河	37.326	100.134	12964	CN
+guano	Guano		-1.607	-78.637	12659	EC
+guanglu	Guanglu		39.175	122.378	12449	CN
+mutoko	Mutoko		-17.397	32.227	12336	ZW
+thi tran yen binh	Thị Trấn Yên Bình		21.726	104.963	12282	VN
+kati	Kāti		17.961	75.889	12022	IN
+al qurayn	Al Qurayn		25.483	49.600	12013	SA
+ջալալօղլը	Stepanavan	Ջալալօղլը	41.010	44.385	11982	AM
+ջալալօղլի	Stepanavan	Ջալալօղլի	41.010	44.385	11982	AM
+ջալալօղլու	Stepanavan	Ջալալօղլու	41.010	44.385	11982	AM
+udiyavara	Udiyāvara		13.302	74.739	11854	IN
+diplo	Diplo		24.467	69.581	11575	PK
+mejaniga	Mejaniga		45.458	11.906	11434	IT
+sargur	Sargūr		12.000	76.396	11425	IN
+ahmetli	Ahmetli		38.520	27.939	11377	TR
+gloucester city	Gloucester City		39.893	-75.120	11329	US
+hua sai	Hua Sai		8.044	100.306	11236	TH
+guangxing	Guangxing		29.056	106.555	11222	CN
+elgoibar	Elgoibar		43.216	-2.413	11220	ES
+pillanallur	Pillānallūr		11.432	78.133	11181	IN
+l isle adam	L'Isle-Adam		49.107	2.228	11160	FR
+ain cheggag	Aïn Cheggag		33.893	-5.037	11055	MA
+aoshi	Aoshi		26.402	109.071	11032	CN
+perrelos	Perrelos		10.117	123.674	10971	PH
+chegem vtoroy	Chegem Vtoroy		43.596	43.599	10951	RU
+ฉวาง	Chawang	ฉวาง	8.426	99.505	10923	TH
+adda doueni	Adda-Douéni		-12.293	44.497	10858	KM
+sovetskiy	Sovetskiy		56.762	48.476	10674	RU
+katipunan	Katipunan		7.582	122.831	10637	PH
+west perrine	West Perrine		25.606	-80.363	10602	US
+oued laou	Oued Laou		35.448	-5.096	10553	MA
+kyjov	Kyjov		49.010	17.123	10537	CZ
+nyamti	Nyāmti		14.149	75.576	10338	IN
+sovetskaya	Sovetskaya		44.777	41.172	10166	RU
+guanting	Guanting		33.817	104.532	10064	CN
+ap binh chanh	Ấp Bình Chánh		10.553	105.258	10000	VN
+اسلام اباد	Eslāmābād	اسلام آباد	35.560	51.519	9999	IR
+meadela	Meadela		41.707	-8.796	9981	PT
+yakasse feyasse	Yakassé-Feyassé		6.956	-3.413	9934	CI
+l ile perrot	L'Île-Perrot		45.383	-73.949	9927	CA
+notre dame de l ile perrot	Notre-Dame-de-l'Île-Perrot		45.367	-73.933	9885	CA
+bin houye	Bin-Houyé		6.782	-8.313	9879	CI
+xa binh gia	Xã Bình Giả		10.650	107.267	9780	VN
+中寮	Zhongliao	中寮	24.114	120.539	9668	TW
+darzab	Darzāb		35.977	65.378	9642	AF
+narpes	Närpes		62.473	21.337	9559	FI
+port perry	Port Perry		44.107	-78.944	9553	CA
+bhilakhedi	Bhilakhedi		22.599	77.704	9540	IN
+fort george g mead junction	Fort George G Mead Junction		39.126	-76.789	9505	US
+loc binh	Lộc Bình		21.759	106.923	9427	VN
+gloucester point	Gloucester Point		37.254	-76.497	9402	US
+fort meade	Fort Meade		39.108	-76.743	9327	US
+大鰐	Ōwani	大鰐	40.520	140.569	9322	JP
+perryton	Perryton		36.400	-100.803	9252	US
+guanica	Guánica		17.972	-66.908	9224	PR
+katiali	Katiali		9.823	-5.934	9193	CI
+eschenbach	Eschenbach		47.240	8.922	9175	CH
+finale emilia	Finale Emilia		44.834	11.294	9044	IT
+thi tran binh minh	Thị Trấn Bình Minh		19.991	106.063	9040	VN
+bhilad	Bhilad		20.277	72.886	9022	IN
+huasco	Huasco		-28.466	-71.223	8977	CL
+bagneres de bigorre	Bagnères-de-Bigorre		43.065	0.149	8967	FR
+金溪	Jinxi	金溪	29.392	108.687	8940	CN
+anzola dell emilia	Anzola dell'Emilia		44.542	11.205	8927	IT
+white meadow lake	White Meadow Lake		40.924	-74.511	8836	US
+ozzano dell emilia	Ozzano dell'Emilia		44.444	11.476	8825	IT
+紫照乡	Zizhao	紫照乡	30.533	107.938	8791	CN
+meadowbrook	Meadowbrook		33.402	-86.697	8769	US
+emiliano zapata	Emiliano Zapata		19.654	-98.544	8722	MX
+sovet	Sovet		38.047	69.588	8695	TJ
+pippara	Pippara		16.717	81.550	8581	IN
+laouamra	Laouamra		35.069	-6.088	8509	MA
+montecchio emilia	Montecchio Emilia		44.699	10.452	8482	IT
+perry heights	Perry Heights		40.795	-81.473	8441	US
+guanqing	Guanqing		28.619	108.687	8415	CN
+perryville	Perryville		37.724	-89.861	8398	US
+sargatskoye	Sargatskoye		55.610	73.499	8285	RU
+van tung	Vân Tùng		22.431	105.997	8260	VN
+colonia emiliano zapata	Colonia Emiliano Zapata		28.371	-105.612	8161	MX
+guanshan	Guanshan		23.048	121.163	8160	TW
+नगनमर	Naginimora	नागानीमोरा	26.815	94.811	8116	IN
+doue la fontaine	Doué-la-Fontaine		47.193	-0.276	8089	FR
+perry	Perry		41.839	-94.107	8089	US
+perros guirec	Perros-Guirec		48.814	-3.444	8062	FR
+iaras	Iaras		-22.871	-49.163	8010	BR
+adamovka	Adamovka		51.520	59.937	7994	RU
+архонская	Arkhonskaya	Архонская	43.110	44.513	7991	RU
+el golaa	El Golaa		33.485	9.007	7912	TN
+sovetskaya	Sovetskaya		44.027	44.050	7886	RU
+nanliang nongchang	Nanliang Nongchang		38.667	106.200	7810	CN
+sidi ahmed	Sidi Ahmed		32.208	-8.491	7781	MA
+borrazopolis	Borrazópolis		-23.941	-51.587	7735	BR
+زویان	Rūyān	زویان	36.569	51.963	7731	IR
+meadow lakes	Meadow Lakes		61.625	-149.601	7570	US
+sovetsk	Sovetsk		53.936	37.628	7556	RU
+lomas de sargentillo	Lomas de Sargentillo		-1.881	-80.084	7542	EC
+sargaon	Sargaon		21.901	81.977	7484	IN
+kerker	Kerker		35.482	10.642	7478	TN
+pillaro	Píllaro		-1.174	-78.551	7462	EC
+kleczkow	Kleczków		51.128	17.028	7418	PL
+al quwayrah	Al Quwayrah		29.800	35.312	7372	JO
+kiuruvesi	Kiuruvesi		63.650	26.617	7338	FI
+emiliano zapata santo domingo	Emiliano Zapata (Santo Domingo)		19.580	-99.788	7331	MX
+ergue gaberic	Ergué-Gabéric		47.997	-4.024	7326	FR
+mead	Mead		47.767	-117.355	7275	US
+homestead meadows south	Homestead Meadows South		31.811	-106.164	7247	US
+united townships of dysart dudley harcourt guilford harburn bruton havelock eyre and clyde	United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde		45.200	-78.417	7182	CA
+east perrine	East Perrine		25.609	-80.339	7156	US
+guanmian	Guanmian		31.552	108.670	7127	CN
+اسلامیه	Eslāmīyeh	اسلامیه	34.046	58.220	7108	IR
+tsz hong estate	Tsz Hong Estate		22.347	114.203	7079	HK
+laouda	Laouda		6.208	-5.702	7070	CI
+perry	Perry		30.118	-83.583	7055	US
+عين قزام	In Guezzam	عين قزام	19.574	5.768	7045	DZ
+soverato marina	Soverato Marina		38.685	16.550	6990	IT
+guanzhou	Guanzhou		28.416	109.018	6978	CN
+hassi chegar	Hassi Chegar		15.366	-12.087	6960	MR
+мелехово	Melekhovo	Мелехово	56.277	41.293	6922	RU
+al qurayya	Al Qurayyā		32.543	36.598	6789	SY
+秸柑	Jiegan	秸柑	33.289	105.096	6592	CN
+thi tran nguyen binh	Thị Trấn Nguyên Bình		22.650	105.960	6586	VN
+kerkdriel	Kerkdriel		51.772	5.335	6580	NL
+ceiba	Ceiba		18.446	-66.351	6576	PR
+sovetskiy	Sovetskiy		60.539	28.678	6574	RU
+քաջարան	Kajaran	Քաջարան	39.151	46.157	6519	AM
+քաջարանց	Kajaran	Քաջարանց	39.151	46.157	6519	AM
+piechowice	Piechowice		50.850	15.599	6496	PL
+οβρια	Ovriá	Οβριά	38.189	21.729	6424	GR
+اسلاندوز تپ	Aşlān Dūz	اَسلاندوز تِپِ	39.444	47.406	6348	IR
+ceiba	Ceiba		18.264	-65.648	6277	PR
+qilong	Qilong		29.355	107.221	6249	CN
+պռոշյան	Proshyan	Պռոշյան	40.247	44.419	6238	AM
+le perray en yvelines	Le Perray-en-Yvelines		48.694	1.856	6206	FR
+katirail t e	Katirail T.E.		24.909	92.580	6182	IN
+emiliano zapata	Emiliano Zapata		25.910	-100.281	6174	MX
+saint pierre du perray	Saint-Pierre-du-Perray		48.611	2.494	6140	FR
+sargans	Sargans		47.049	9.441	6134	CH
+naval station guantanamo bay	Naval Station Guantanamo Bay		19.916	-75.144	6100	CU
+silat az zahr	Sīlat az̧ Z̧ahr		32.319	35.184	6079	PS
+زاویه	Zāviyeh	زاویه	35.381	50.568	6027	IR
+katikati	Katikati		-37.550	175.917	6000	NZ
+fort meade	Fort Meade		27.752	-81.802	5975	US
+yazykovo	Yazykovo		55.220	56.135	5929	RU
+اسلام اباد	Miyanshahr	اسلام آباد	28.718	53.858	5912	IR
+adamus	Adămuş		46.300	24.233	5905	RO
+perrenjas	Përrenjas		41.073	20.549	5847	AL
+菅稲田堤	Suga-inadazutsumi	菅稲田堤	35.635	139.540	5842	JP
+guantou	Guantou		26.136	119.562	5790	CN
+gloubli	Gloubli		6.898	-7.778	5786	CI
+emiliano zapata	Emiliano Zapata		30.754	-116.003	5756	MX
+chegunta	Chegunta		17.971	78.459	5747	IN
+borrowash	Borrowash		52.907	-1.384	5746	GB
+villa emilio carranza	Villa Emilio Carranza		19.970	-96.612	5727	MX
+niz katigorah pt iii	Niz Katigorah Pt III		24.877	92.570	5687	IN
+vrbove	Vrbové		48.620	17.723	5637	SK
+granarolo dell emilia e viadagola	Granarolo dell'Emilia e Viadagola		44.553	11.443	5633	IT
+اسلام اباد	Eslāmābād	اسلام آباد	27.384	57.162	5618	IR
+guanzate	Guanzate		45.728	9.020	5548	IT
+guanaja	Guanaja		16.442	-85.887	5538	HN
+adams	Adams		42.624	-73.118	5515	US
+douekpe	Douékpé		7.136	-7.328	5511	CI
+sovetskoye	Sovetskoye		52.288	85.412	5441	RU
+la guancha	La Guancha		28.373	-16.652	5424	ES
+бишкуль	Bishkul	Бишкуль	54.778	69.100	5423	KZ
+new gloucester	New Gloucester		43.963	-70.283	5389	US
+vic en bigorre	Vic-en-Bigorre		43.387	0.055	5375	FR
+اسلام اباد	Eslāmābād	اسلام آباد	32.303	48.516	5298	IR
+meadow lake	Meadow Lake		54.133	-108.435	5266	CA
+ouolo	Ouolo		9.548	-5.425	5208	CI
+huasahuasi	Huasahuasi		-11.265	-75.647	5146	PE
+shuganu	Shuganu		24.295	93.874	5132	IN
+homestead meadows north	Homestead Meadows North		31.850	-106.173	5124	US
+katito	Katito		-0.269	34.972	5098	KE
+perry	Perry		36.289	-97.288	5097	US
+guanabo	Guanabo		23.168	-82.137	5087	CU
+әчет	Achit	Әчет	56.800	57.902	5036	RU
+dores de guanhaes	Dores de Guanhães		-19.058	-42.929	5029	BR
+اسلام چمگر	Islām Chumgar	اسلام چمگر	37.301	66.462	5000	AF
+nava bhildi	Nava Bhildi		24.191	72.006	4994	IN
+okinawa numero uno	Okinawa Número Uno		-17.233	-62.817	4944	BO
+yazykovo	Yazykovo		54.292	47.389	4918	RU
+istebna	Istebna		49.563	18.906	4895	PL
+laureana di borrello	Laureana di Borrello		38.492	16.084	4852	IT
+sovere	Sovere		45.812	10.034	4838	IT
+ბზიფი	Bzipi	ბზიფი	43.233	40.377	4820	GE
+اسلام اباد	Eslāmābād	اسلام آباد	35.626	51.299	4820	IR
+اسلاماباد خشكه	Eslāmābād	اِسلامابادِ خُشكِه	35.626	51.299	4820	IR
+cap malheureux	Cap Malheureux		-19.984	57.614	4803	MU
+اسلام اباد	Nīmbelūk	اسلام آباد	33.914	58.931	4762	IR
+meadows place	Meadows Place		29.651	-95.588	4759	US
+talheim	Talheim		49.083	9.193	4758	DE
+yahseli	Yahşeli		38.615	27.112	4718	TR
+katidtuan	Katidtuan		7.189	124.315	4710	PH
+meadow lake	Meadow Lake		34.801	-106.544	4708	US
+perry	Perry		41.465	-112.032	4702	US
+witry les reims	Witry-lès-Reims		49.292	4.119	4666	FR
+iara	Iara		46.550	23.517	4660	RO
+ခတတယရသစ	Khat Hti Ya Ywar Thit	ခတ္တိယရွာသစ်	16.885	95.846	4650	MM
+eschau	Eschau		48.489	7.716	4641	FR
+adamov	Adamov		49.302	16.653	4564	CZ
+vrbovec	Vrbovec		45.883	16.422	4551	HR
+stigliano	Stigliano		40.402	16.230	4520	IT
+campagnola emilia	Campagnola Emilia		44.839	10.765	4483	IT
+supino	Supino		41.621	13.235	4482	IT
+mead	Mead		40.233	-104.999	4476	US
+van thanh	Vạn Thạnh		12.671	109.404	4476	VN
+villa emiliano zapata	Villa Emiliano Zapata		19.364	-96.658	4469	MX
+eschen	Eschen		47.211	9.522	4459	LI
+moyross	Moyross		52.682	-8.640	4448	IE
+perryville	Perryville		39.560	-76.071	4437	US
+adamsville	Adamsville		33.601	-86.956	4400	US
+pampa de los guanacos	Pampa de los Guanacos		-26.230	-61.838	4393	AR
+adamuz	Adamuz		38.027	-4.522	4383	ES
+adam sohaba	Adam Sohaba		28.364	70.194	4321	PK
+borriol	Borriol		40.042	-0.070	4321	ES
+sovetabad	Sovetabad		39.337	49.214	4308	AZ
+alei zahav	Alei Zahav		32.072	35.063	4280	PS
+حویق	Ḩavīq	حویق	38.148	48.891	4261	IR
+kleczew	Kleczew		52.371	18.177	4217	PL
+sovetskoye	Sovetskoye		41.730	48.327	4217	RU
+katipunan	Katipunan		8.514	123.283	4172	PH
+eschau	Eschau		49.819	9.259	4129	DE
+spackenkill	Spackenkill		41.656	-73.913	4123	US
+adamagui	Adamagui		5.858	-6.822	4122	CI
+katiuzhanka	Katiuzhanka		50.806	30.138	4046	UA
+dysart	Dysart		-22.588	148.349	4039	AU
+اسلام اباد	Eslāmābād	اسلام آباد	34.299	48.854	4031	IR
+perrenjas fshat	Përrenjas-Fshat		41.067	20.535	4015	AL
+adamakro	Adamakro		6.301	-3.257	4003	CI
+klecany	Klecany		50.176	14.411	3997	CZ
+the meadows	The Meadows		27.362	-82.469	3994	US
+katico	Katico		6.760	124.732	3932	PH
+custonaci	Custonaci		38.079	12.686	3910	IT
+san ferdinando	San Ferdinando		38.484	15.919	3908	IT
+eschede	Eschede		52.735	10.235	3894	DE
+alquerias	Alquerías		38.012	-1.031	3890	ES
+saint pere en retz	Saint-Père-en-Retz		47.207	-2.045	3882	FR
+katieplenou	Katièplénou		7.087	-4.283	3878	CI
+alquerias del nino perdido	Alquerías del Niño Perdido		39.895	-0.129	3866	ES
+pippu	Pippu		43.869	142.474	3845	JP
+քյոսա մահմադ քյոսա մահմատ քյոսամանմեդ քյոսա մամադ քյոսա մամեդ քյոսա մուհամեդ	Gandzak	Քյոսա Մահմադ  Քյոսա Մահմատ  Քյոսամանմեդ  Քյոսա Մամադ  Քյոսա Մամեդ  Քյոսա Մուհամեդ	40.323	45.110	3810	AM
+eschershausen	Eschershausen		51.927	9.643	3794	DE
+голынки	Golynki	Голынки	54.870	31.386	3782	RU
+baiima	Baiima		8.108	-11.848	3771	SL
+emilio portes gil	Emilio Portes Gil		19.644	-99.917	3737	MX
+emiliano zapata	Emiliano Zapata		19.992	-102.614	3687	MX
+marlboro meadows	Marlboro Meadows		38.836	-76.715	3672	US
+sarge les le mans	Sargé-lès-le-Mans		48.035	0.240	3656	FR
+drobysheve	Drobysheve		49.042	37.730	3635	UA
+лука мелешкивская	Luka-Meleshkivska	Лука-Мелешкивская	49.176	28.495	3597	UA
+лука мелешківська	Luka-Meleshkivska	Лука-Мелешківська	49.176	28.495	3597	UA
+sultepec de pedro ascencio de alquisiras	Sultepec de Pedro Ascencio de Alquisiras		18.859	-99.966	3595	MX
+eschlkam	Eschlkam		49.299	12.916	3575	DE
+fu keung court	Fu Keung Court		22.340	114.185	3557	HK
+perry	Perry		42.716	-78.006	3516	US
+jemielnica	Jemielnica		50.546	18.378	3500	PL
+sovetskoye	Sovetskoye		51.443	46.743	3490	RU
+hidden meadows	Hidden Meadows		33.225	-117.113	3485	US
+三ヶ所	Sankasho	三ヶ所	32.682	131.208	3472	JP
+istead rise	Istead Rise		51.406	0.351	3437	GB
+sao miguel do aleixo	São Miguel do Aleixo		-10.388	-37.381	3434	BR
+borrego springs	Borrego Springs		33.256	-116.375	3429	US
+eschlikon	Eschlikon		47.464	8.964	3425	CH
+обшорон	Quruqsoy	Обшорон	40.576	69.380	3400	TJ
+spacince	Špačince		48.440	17.607	3370	SK
+emiliano zapata	Emiliano Zapata		16.172	-94.064	3353	MX
+coonabarabran	Coonabarabran		-31.277	149.279	3350	AU
+vandenberg space force base	Vandenberg Space Force Base		34.748	-120.518	3338	US
+diplahan	Diplahan		7.717	123.017	3337	PH
+川本町	Kawamoto	川本町	34.983	132.500	3331	JP
+piecki	Piecki		53.758	21.339	3320	PL
+varhaug	Varhaug		58.618	5.657	3314	NO
+san esteban de gormaz	San Esteban de Gormaz		41.574	-3.204	3268	ES
+meadow vista	Meadow Vista		39.001	-121.022	3217	US
+colonia emiliano zapata	Colonia Emiliano Zapata		19.391	-99.525	3213	MX
+perranporth	Perranporth		50.344	-5.156	3210	GB
+escholzmatt	Escholzmatt		46.913	7.934	3192	CH
+meadowbrook	Meadowbrook		33.726	-117.285	3185	US
+ferdinandshof	Ferdinandshof		53.661	13.887	3165	DE
+almoloya de alquisiras	Almoloya de Alquisiras		18.867	-99.894	3153	MX
+ванавара	Vanavara	Ванавара	60.347	102.284	3090	RU
+اسلام اباد	Eslāmābād	اسلام آباد	39.583	47.715	3068	IR
+اسلام اباد قدیم	Eslāmābād	اسلام اباد قدیم	39.583	47.715	3068	IR
+custines	Custines		48.791	6.145	3056	FR
+մահմդջուղ	Pemzashen	Մահմդջուղ	40.586	43.943	3055	AM
+մահմուղջուղ	Pemzashen	Մահմուղջուղ	40.586	43.943	3055	AM
+մահմուտճուղ	Pemzashen	Մահմուտճուղ	40.586	43.943	3055	AM
+froly	Froly		57.921	56.273	3047	RU
+eschollbrucken	Eschollbrücken		49.811	8.567	3020	DE
+emilianopolis	Emilianópolis		-21.833	-51.483	3014	BR
+belle meade	Belle Meade		36.096	-86.857	3004	US
+perre	Perre		50.889	3.861	3000	BE
+тав бодрак	Skalistoye	Тав-Бодра́к	44.817	33.978	2997	UA
+emiliano zapata	Emiliano Zapata		22.106	-102.300	2995	MX
+escheburg	Escheburg		53.467	10.309	2988	DE
+emilio portes gil	Emilio Portes Gil		19.308	-97.510	2985	MX
+gloucester courthouse	Gloucester Courthouse		37.410	-76.527	2951	US
+drobin	Drobin		52.738	19.989	2938	PL
+auzeville tolosane	Auzeville-Tolosane		43.528	1.483	2933	FR
+dar haj ahmed ben ameur	Dar Haj Ahmed Ben Ameur		35.666	9.967	2921	TN
+wolframs eschenbach	Wolframs-Eschenbach		49.227	10.728	2911	DE
+guanacevi	Guanaceví		25.932	-105.955	2908	MX
+gloucester	Gloucester		-32.008	151.963	2891	AU
+arthon en retz	Arthon-en-Retz		47.117	-1.939	2888	FR
+vantaanlaakso	Vantaanlaakso		60.290	24.878	2888	FI
+ahmetli	Ahmetli		41.146	29.578	2875	TR
+villa emiliano zapata	Villa Emiliano Zapata		20.166	-102.992	2869	MX
+rinxent	Rinxent		50.807	1.729	2848	FR
+emiliano zapata	Emiliano Zapata		19.559	-97.917	2843	MX
+guanagazapa	Guanagazapa		14.226	-90.643	2842	GT
+nyampleu	Nyampleu		7.140	-8.137	2828	CI
+meadowdale	Meadowdale		47.858	-122.313	2826	US
+ushumun	Ushumun		52.786	126.542	2808	RU
+laouridou	Laouridou		5.617	-6.042	2780	CI
+puerto ceiba	Puerto Ceiba		18.411	-93.179	2780	MX
+stigler	Stigler		35.254	-95.123	2766	US
+coonamble	Coonamble		-30.954	148.389	2747	AU
+cloyes sur le loir	Cloyes-sur-le-Loir		47.997	1.237	2741	FR
+kerksken	Kerksken		50.890	3.991	2740	BE
+zuienkerke	Zuienkerke		51.265	3.155	2736	BE
+реттиховка	Rettikhovka	Реттиховка	44.170	132.770	2712	RU
+meadowood	Meadowood		40.842	-79.894	2693	US
+научныи городок	Nauchnyy Gorodok	Научный Городок	53.420	83.521	2687	RU
+el varal san sebastian numero uno	El Varal (San Sebastián Número Uno)		25.643	-108.425	2677	MX
+dixon lane meadow creek	Dixon Lane-Meadow Creek		37.386	-118.415	2645	US
+emiliano zapata	Emiliano Zapata		17.995	-92.963	2633	MX
+guananico	Guananico		19.727	-70.923	2620	DO
+jemison	Jemison		32.960	-86.747	2619	US
+saint emilion	Saint-Émilion		44.893	-0.156	2619	FR
+bourgneuf en retz	Bourgneuf-en-Retz		47.043	-1.953	2591	FR
+eschelbronn	Eschelbronn		49.319	8.865	2572	DE
+paramount long meadow	Paramount-Long Meadow		39.680	-77.693	2571	US
+lake meade	Lake Meade		39.985	-77.037	2563	US
+meadow glade	Meadow Glade		45.758	-122.560	2541	US
+katimasso	Katimasso		7.342	-3.574	2504	CI
+san jose de guanajuato	San José de Guanajuato		20.556	-100.893	2500	MX
+katipunan	Katipunan		7.320	125.620	2468	PH
+colonia emiliano zapata ejido de tenancingo	Colonia Emiliano Zapata Ejido de Tenancingo		18.954	-99.559	2461	MX
+wydminy	Wydminy		53.982	22.032	2448	PL
+perreux	Perreux		46.040	4.127	2444	FR
+meadow oaks	Meadow Oaks		28.346	-82.603	2442	US
+sovetskiy	Sovetskiy		67.483	64.417	2415	RU
+eschenau	Eschenau		49.138	9.401	2400	DE
+retz	Retz		48.757	15.955	2388	AT
+adamstown	Adamstown		39.311	-77.475	2372	US
+نو بهار	Now Bahār	نو بهار	36.589	59.218	2367	IR
+perryman	Perryman		39.470	-76.204	2342	US
+soveria mannelli	Soveria Mannelli		39.078	16.377	2328	IT
+green meadows	Green Meadows		39.869	-83.944	2327	US
+eschenbach	Eschenbach		48.653	9.670	2316	DE
+vanttila	Vanttila		60.187	24.621	2314	FI
+hayward	Hayward		46.013	-91.485	2296	US
+la bernerie en retz	La Bernerie-en-Retz		47.081	-2.037	2296	FR
+sovetskaya	Sovetskaya		49.009	42.122	2293	RU
+աբլքենդ	Noramarg	Աբլքենդ	40.022	44.425	2291	AM
+emu park	Emu Park		-23.257	150.827	2258	AU
+adamclisi	Adamclisi		44.083	27.950	2247	RO
+shugurovo	Shugurovo		54.508	52.133	2243	RU
+adamsville	Adamsville		35.236	-88.391	2239	US
+كرد	Kord	كرد	37.018	54.646	2234	IR
+завіт ленінськии	Zavet-Leninskiy	Завіт-Ленінський	45.863	34.392	2222	UA
+douedy	Douédy		7.359	-7.310	2212	CI
+emiliano zapata san jose bata	Emiliano Zapata (San José Bata)		19.911	-99.007	2207	MX
+ferdinand	Ferdinand		38.224	-86.862	2200	US
+adams	Adams		18.467	120.900	2189	PH
+klecza dolna	Klecza Dolna		49.883	19.538	2188	PL
+stige	Stige		55.439	10.409	2182	DK
+plan guanajuato la sandia	Plan Guanajuato (La Sandía)		20.922	-101.697	2136	MX
+adamow	Adamów		51.743	22.264	2100	PL
+perry	Perry		42.826	-84.219	2100	US
+doue	Doué		7.812	-7.649	2090	CI
+nyamanari	Nyamanari		13.333	-13.867	2090	GM
+nanlourougokaha	Nanlourougokaha		9.526	-5.612	2085	CI
+cefereso numero 3	CEFERESO Número 3		25.847	-97.633	2082	MX
+guandu	Guandu		28.568	106.103	2064	CN
+ahmetli	Ahmetli		37.752	40.948	2061	TR
+golden meadow	Golden Meadow		29.379	-90.260	2060	US
+emiliano zapata	Emiliano Zapata		23.716	-103.194	2055	MX
+douele	Douélé		7.212	-7.580	2050	CI
+emiliano zapata	Emiliano Zapata		24.443	-103.889	2050	MX
+cers	Cers		43.323	3.305	2037	FR
+al qubaybah	Al Qubaybah		31.839	35.137	2008	PS
+伊根町	Kameshima	伊根町	35.666	135.292	1986	JP
+potrerillos guanajal	Potrerillos (Guanajal)		21.082	-101.870	1976	MX
+emiliano zapata	Emiliano Zapata		20.548	-97.525	1965	MX
+custer	Custer		43.767	-103.599	1952	US
+stigtomta	Stigtomta		58.800	16.783	1949	SE
+sankt ulrich am pillersee	Sankt Ulrich am Pillersee		47.527	12.572	1938	AT
+ceiba 1ra seccion jahuactal	Ceiba 1ra. Sección (Jahuactal)		18.062	-93.113	1912	MX
+laoudi	Laoudi		8.290	-2.962	1896	CI
+adams	Adams		43.956	-89.818	1893	US
+colonia emiliano zapata san juan zitacuaro	Colonia Emiliano Zapata (San Juan Zitácuaro)		19.448	-100.306	1887	MX
+aozou	Aozou		21.837	17.427	1880	TD
+eschach	Eschach		48.888	9.870	1874	DE
+meadowlakes	Meadowlakes		30.562	-98.299	1872	US
+တခလ	Taw Kha Lu	တော်ခလူး	16.486	96.278	1872	MM
+darza	Dârza		44.602	25.950	1869	RO
+perriers sur andelle	Perriers-sur-Andelle		49.415	1.371	1865	FR
+emilio carranza	Emilio Carranza		24.103	-103.667	1849	MX
+great haywood	Great Haywood		52.808	-2.000	1844	GB
+adamstown	Adamstown		40.241	-76.056	1840	US
+прелина	Preljina	Прелина	43.915	20.407	1840	RS
+прельина	Preljina	Прельина	43.915	20.407	1840	RS
+emiliano zapata	Emiliano Zapata		23.573	-103.301	1832	MX
+emiliano zapata el ranchito	Emiliano Zapata (El Ranchito)		19.244	-104.719	1831	MX
+adams	Adams		43.809	-76.024	1829	US
+sargazy	Sargazy		55.021	61.250	1827	RU
+esch	Esch		51.611	5.290	1820	NL
+cloyne	Cloyne		51.863	-8.124	1803	IE
+ahl mohammed bin ahmed	Ahl Mohammed bin Ahmed		13.277	45.390	1800	YE
+glouster	Glouster		39.503	-82.085	1797	US
+perrigny	Perrigny		46.667	5.585	1762	FR
+ejido cajon ojo de agua numero dos	Ejido Cajón Ojo de Agua Número Dos		22.900	-105.971	1750	MX
+perrecy les forges	Perrecy-les-Forges		46.615	4.214	1734	FR
+perryopolis	Perryopolis		40.087	-79.751	1728	US
+lodrone darzo	Lodrone-Darzo		45.830	10.536	1713	IT
+perrigny les dijon	Perrigny-lès-Dijon		47.266	5.006	1703	FR
+emiliano zapata	Emiliano Zapata		21.365	-104.914	1697	MX
+nyambadao	Nyambadao		-12.893	45.202	1692	YT
+colonia emiliano zapata	Colonia Emiliano Zapata		21.829	-105.220	1657	MX
+wijshagen	Wijshagen		51.105	5.558	1655	BE
+soverato superiore	Soverato Superiore		38.690	16.534	1649	IT
+eschenlohe	Eschenlohe		48.017	12.030	1647	DE
+perry park	Perry Park		39.257	-104.992	1646	US
+esch	Esch		47.840	13.092	1639	AT
+stigliano	Stigliano		45.524	12.044	1632	IT
+завітне	Zavetnoye	Завітне	45.327	34.808	1628	UA
+perry	Perry		41.760	-81.141	1627	US
+le perrier	Le Perrier		46.820	-1.993	1625	FR
+meade	Meade		37.286	-100.340	1624	US
+retzstadt	Retzstadt		49.913	9.882	1622	DE
+deddington	Deddington		51.981	-1.321	1594	GB
+adams center	Adams Center		43.860	-76.005	1568	US
+alqu	Ālqū		37.426	46.092	1564	IR
+sar gol	Sar Gol		35.380	51.668	1563	IR
+huascato	Huáscato		20.480	-102.247	1561	MX
+emilio carranza santa cruz	Emilio Carranza (Santa Cruz)		19.713	-97.653	1554	MX
+qafemal	Qafëmal		42.093	20.091	1548	AL
+bigolino	Bigolino		45.867	12.017	1541	IT
+soveria simeri	Soveria Simeri		38.950	16.679	1525	IT
+talhanly	Talhanly		38.108	58.202	1525	TM
+vrbov	Vrbov		49.088	20.425	1525	SK
+perrusson	Perrusson		47.099	1.014	1511	FR
+лок	Lok	Лок	45.216	20.212	1509	RS
+eschenz	Eschenz		47.648	8.875	1508	CH
+emiliano zapata	Emiliano Zapata		16.727	-93.810	1507	MX
+ersigen	Ersigen		47.094	7.595	1507	CH
+perrignier	Perrignier		46.306	6.439	1504	FR
+emiliano zapata	Emiliano Zapata		20.379	-97.184	1501	MX
+saint quay perros	Saint-Quay-Perros		48.792	-3.446	1501	FR
+гадалеи	Gadaley	Гадалей	54.403	100.741	1500	RU
+wed alnkil	Wed Alnkil		25.427	42.834	1500	SA
+emiliano zapata	Emiliano Zapata		16.162	-93.262	1496	MX
+hnojnik	Hnojník		49.682	18.541	1492	CZ
+yuregil	Yüreğil		39.025	31.027	1491	TR
+گامیشلی یلقی	Gāmīshlī Yelqī	گامیشلی یلقی	36.988	54.549	1490	IR
+puxtla	Puxtla		18.810	-98.983	1476	MX
+kati	Kati		6.515	-7.526	1464	CI
+emiliano zapata	Emiliano Zapata		21.921	-100.914	1460	MX
+katienou	Katiénou		7.409	-5.124	1444	CI
+perryville	Perryville		35.005	-92.803	1432	US
+frolishchi	Frolishchi		56.422	42.652	1422	RU
+l alqueria de la comtessa	L'Alqueria de la Comtessa		38.933	-0.150	1418	ES
+bigouin	Bigouin		7.378	-7.511	1414	CI
+emiliano zapata	Emiliano Zapata		20.863	-97.721	1411	MX
+adamivka	Adamivka		48.324	34.211	1406	UA
+ceibas	Ceibas		-33.499	-58.800	1405	AR
+خامسان	Khāmesān	خامسان	34.983	47.098	1405	IR
+vrbovce	Vrbovce		48.799	17.469	1401	SK
+adamowizna	Adamowizna		52.076	20.623	1400	PL
+swidnica	Świdnica		51.888	15.390	1400	PL
+aboindoukpinkro	Aboindoukpinkro		7.203	-4.066	1396	CI
+rabastens de bigorre	Rabastens-de-Bigorre		43.388	0.151	1391	FR
+saint pe de bigorre	Saint-Pé-de-Bigorre		43.104	-0.160	1391	FR
+la ceiba	La Ceiba		18.144	-92.778	1389	MX
+ejido los huastecos	Ejido los Huastecos		21.959	-98.650	1380	MX
+emiliano zapata	Emiliano Zapata		19.338	-101.935	1367	MX
+bachomobampo numero dos	Bachomobampo Número Dos		25.739	-109.146	1365	MX
+sovetskoye	Sovetskoye		43.410	46.344	1362	RU
+saint jean de niost	Saint-Jean-de-Niost		45.833	5.217	1357	FR
+мелекине	Melekyne	Мелекине	46.956	37.393	1356	UA
+мелекино	Melekyne	Мелекино	46.956	37.393	1356	UA
+мелекіне	Melekyne	Мелекіне	46.956	37.393	1356	UA
+dysart	Dysart		42.172	-92.306	1354	US
+ferdinandovac	Ferdinandovac		46.061	17.192	1352	HR
+emiliano zapata	Emiliano Zapata		20.227	-89.467	1350	MX
+tu	Tư		16.017	107.910	1349	VN
+colonia emiliano zapata	Colonia Emiliano Zapata		19.124	-99.581	1348	MX
+reimlingen	Reimlingen		48.817	10.517	1345	DE
+meadows	Meadows		-35.180	138.762	1342	AU
+douene	Douéné		7.542	-7.319	1340	CI
+emiliano zapata	Emiliano Zapata		19.385	-104.966	1339	MX
+gairo sant elena	Gairo Sant'Elena		39.850	9.505	1321	IT
+perroy	Perroy		46.467	6.353	1315	CH
+dos ceibas	Dos Ceibas		18.041	-93.036	1314	MX
+colonia emiliano zapata	Colonia Emiliano Zapata		18.665	-92.311	1311	MX
+زاویه حسن خان	Zāvīyeh-e Ḩasan Khān	زاویّه حسن خان	38.562	44.878	1311	IR
+eschentzwiller	Eschentzwiller		47.713	7.398	1309	FR
+messigny et vantoux	Messigny-et-Vantoux		47.407	5.017	1298	FR
+umbita	Úmbita		5.220	-73.457	1295	CO
+qilong	Qilong		22.601	113.896	1294	CN
+plurien	Plurien		48.626	-2.404	1283	FR
+la ceiba	La Ceiba		17.134	-92.519	1275	MX
+sargezeh	Sargezeh		37.400	46.409	1271	IR
+coon rapids	Coon Rapids		41.871	-94.677	1269	US
+adamas	Adámas		36.725	24.447	1268	GR
+pill	Pill		47.324	11.680	1267	AT
+vrbovsko	Vrbovsko		45.369	15.078	1257	HR
+arturo martinez adame	Arturo Martínez Adame		25.832	-103.385	1251	MX
+forest meadows	Forest Meadows		38.169	-120.407	1249	US
+auzebosc	Auzebosc		49.596	0.729	1242	FR
+باغو كناره	Bāghū Kenāreh	باغو كِنارِه	36.793	54.031	1242	IR
+باغو کناره	Bāghū Kenāreh	باغو کناره	36.793	54.031	1242	IR
+pillichsdorf	Pillichsdorf		48.350	16.533	1235	AT
+emiliano zapata	Emiliano Zapata		16.182	-91.968	1234	MX
+cernay les reims	Cernay-lès-Reims		49.264	4.102	1233	FR
+emiliano zapata	Emiliano Zapata		15.669	-92.239	1232	MX
+kerkom	Kerkom		50.856	4.874	1230	BE
+sudugunu	Sudugunu		39.047	40.432	1226	TR
+meadview	Meadview		36.002	-114.068	1224	US
+el guantillo	El Guantillo		14.600	-87.300	1223	HN
+ярівка	Yarivka	Ярівка	48.359	26.530	1223	UA
+alqueidao da serra	Alqueidão da Serra		39.615	-8.783	1208	PT
+perranwell	Perranwell		50.213	-5.121	1207	GB
+adamowka	Adamówka		50.259	22.696	1205	PL
+ersingen	Ersingen		48.293	9.855	1200	DE
+talheim	Talheim		48.017	8.667	1195	DE
+noria del borrego norias	Noria del Borrego (Norias)		22.287	-102.042	1186	MX
+san pablo de pillao	San Pablo de Pillao		-9.787	-75.999	1182	PE
+завітне	Zavetnoye	Завітне	45.123	36.400	1175	UA
+campo jemini	Campo Jemini		41.627	12.513	1173	IT
+grand meadow	Grand Meadow		43.706	-92.572	1149	US
+moyrazes	Moyrazès		44.343	2.439	1146	FR
+les moutiers en retz	Les Moutiers-en-Retz		47.064	-1.999	1145	FR
+guandaro	Guándaro		20.193	-101.874	1143	MX
+saint perreux	Saint-Perreux		47.669	-2.108	1136	FR
+emiliano zapata casahuates	Emiliano Zapata (Casahuates)		18.931	-98.959	1120	MX
+doueleu	Douéleu		6.960	-8.306	1118	CI
+בית חורון	Beit Horon	בֵּית חוֹרוֹן	31.876	35.130	1115	IL
+fraccionamiento villas de guanajuato	Fraccionamiento Villas de Guanajuato		20.960	-101.298	1114	MX
+esches	Esches		49.221	2.166	1113	FR
+vrbovec	Vrbovec		48.800	16.101	1103	CZ
+iresti	Irești		45.930	26.944	1100	RO
+emil racovita	Emil Racoviță		46.871	27.679	1094	RO
+borrentin	Borrentin		53.810	12.967	1089	DE
+le perreon	Le Perréon		46.063	4.600	1085	FR
+guanajuatillo	Guanajuatillo		22.714	-102.143	1083	MX
+el guante	El Guante		14.550	-87.100	1082	HN
+emiliano zapata	Emiliano Zapata		16.289	-90.621	1082	MX
+sargento lopez 2da seccion el chuzo	Sargento López 2da. Sección (El Chuzo)		18.200	-93.292	1076	MX
+yahsiler	Yahşiler		37.645	28.881	1070	TR
+تالور	Talūr	تالور	36.731	53.889	1067	IR
+васьково	Vas’kovo	Васьково	64.412	40.464	1057	RU
+رهال	Rahāl	رهال	38.479	44.875	1056	IR
+supitca	Șupitca		47.609	26.784	1052	RO
+gorman	Gorman		32.214	-98.671	1051	US
+kerkehout	Kerkehout		52.110	4.380	1045	NL
+kot garewal	Kot Garewāl		31.152	75.840	1045	IN
+barrio tepetitlan emilio portes gil	Barrio Tepetitlán Emilio Portes Gil		19.653	-99.887	1032	MX
+doue	Doue		48.866	3.163	1029	FR
+չիրախլու	Jrarat	Չիրախլու	40.738	44.028	1029	AM
+eschbach	Eschbach		48.875	7.736	1012	FR
+gormin	Görmin		53.991	13.271	1012	DE
+sarge sur braye	Sargé-sur-Braye		47.924	0.853	1012	FR
+gorman	Gorman		36.037	-78.823	1011	US
+pie creek	Pie Creek		-26.230	152.608	1008	AU
+kerkhove	Kerkhove		50.799	3.503	1004	BE
+maccoli perrillo	Maccoli-Perrillo		41.088	14.806	1004	IT
+huasabas	Huásabas		29.908	-109.301	935	MX
+alquife	Alquife		37.180	-3.116	813	ES
+san emiliano	San Emiliano		42.972	-6.001	762	ES
+borriana	Borriana		45.508	8.039	755	IT
+luka vrbovecka	Luka Vrbovečka		45.878	16.382	737	HR
+stignano	Stignano		38.417	16.470	715	IT
+cersosimo	Cersosimo		40.047	16.351	706	IT
+huasicancha	Huasicancha		-12.332	-75.282	691	PE
+huasta	Huasta		-10.124	-77.146	681	PE
+lucma	Lucma		-7.641	-78.551	652	PE
+pillpinto	Pillpinto		-13.953	-71.762	587	PE
+borrassa	Borrassà		42.223	2.926	581	ES
+eschenau	Eschenau		48.048	15.567	567	AT
+huasca de ocampo	Huasca de Ocampo		20.204	-98.576	538	MX
+capmany	Capmany		42.374	2.920	487	ES
+pilluana	Pilluana		-6.777	-76.291	486	PE
+borrenes	Borrenes		42.490	-6.723	452	ES
+meadville	Meadville		31.472	-90.897	431	US
+lucma	Lucma		-13.053	-72.937	395	PE
+borrello	Borrello		41.917	14.305	355	IT
+esch sur sure	Esch-sur-Sûre		49.911	5.936	333	LU
+soverzene	Soverzene		46.203	12.303	314	IT
+alquezar	Alquézar		42.173	0.026	307	ES
+huaso	Huaso		-8.225	-78.414	301	PE
+retznei	Retznei		46.733	15.567	298	AT
+sover	Sover		46.222	11.316	270	IT
+maria laach am jauerling	Maria Laach am Jauerling		48.304	15.345	269	AT
+perrero	Perrero		44.938	7.113	243	IT
+elgorriaga	Elgorriaga		43.139	-1.687	229	ES
+huasmin	Huasmín		-6.838	-78.245	216	PE
+lucmapampa	Lucmapampa		-6.941	-78.092	214	PE
+sargentes de la lora	Sargentes de la Lora		42.769	-3.873	204	ES
+quintanas de gormaz	Quintanas de Gormaz		41.509	-2.976	196	ES
+lucma	Lucma		-8.919	-77.411	146	PE
+san jose de ushua	San José de Ushua		-15.225	-73.227	127	PE
+doues	Doues		45.819	7.306	114	IT
+villanueva de gormaz	Villanueva de Gormaz		41.467	-3.062	22	ES
+gormaz	Gormaz		41.492	-3.005	19	ES

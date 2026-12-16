@@ -1,0 +1,571 @@
+ATWN-SMALL	1	151
+tump	Tump		26.101	62.366	49269	PK
+برکی	Barakī	برکی	33.939	68.922	15000	AF
+suffolk downs station	Suffolk Downs Station		42.390	-70.998	15000	US
+restinga seca	Restinga Sêca		-29.813	-53.375	14939	BR
+bankner	Bānkner		28.853	77.079	14788	IN
+trou aux biches	Trou aux Biches		-20.033	57.550	14706	MU
+goascoran	Goascorán		13.583	-87.617	14342	HN
+sassenberg	Sassenberg		51.992	8.041	14273	DE
+बकवर	Bakewar	बकेवर	26.662	79.176	14217	IN
+勐卡镇	Mengka	勐卡镇	22.750	99.483	14096	CN
+statte	Statte		40.529	17.201	13867	IT
+altınoluk	Altınoluk		39.579	26.737	13800	TR
+太子	Taishi	太子	34.520	135.636	13634	JP
+ban khlong bang phrom	Ban Khlong Bang Phrom		13.758	100.411	13553	TH
+hola prystan	Hola Prystan		46.530	32.524	13544	UA
+yıldızlı	Yıldızlı		41.001	39.607	13443	TR
+shi yomi	Shi Yomi		28.530	94.373	13310	IN
+soddy daisy	Soddy-Daisy		35.236	-85.191	13171	US
+altınekin	Altınekin		38.308	32.869	13090	TR
+นครไทย	Nakhon Thai	นครไทย	17.101	100.837	12345	TH
+tumpat	Tumpat		6.198	102.171	12280	MY
+red bank	Red Bank		40.347	-74.064	12204	US
+lake station	Lake Station		41.575	-87.239	12054	US
+մարտունի	Martuni	Մարտունի	40.140	45.302	12034	AM
+fairfax station	Fairfax Station		38.801	-77.326	12030	US
+تکزار	Tukzār	تکزار	35.948	66.421	12021	AF
+gueifaes	Gueifães		41.217	-8.600	11964	PT
+bankimnagar	Bankimnagar		23.819	91.431	11949	IN
+茂木	Motegi	茂木	36.517	140.183	11891	JP
+kep	Kép		21.400	106.267	11832	VN
+red bank	Red Bank		35.112	-85.294	11769	US
+durmersheim	Durmersheim		48.933	8.267	11675	DE
+bad sassendorf	Bad Sassendorf		51.583	8.167	11659	DE
+robinson	Robinson		31.468	-97.115	11484	US
+eisenberg	Eisenberg		50.969	11.902	11438	DE
+asyqata	Asyqata		40.895	68.364	11378	KZ
+zymna voda	Zymna Voda		49.826	23.882	11365	UA
+yol	Yol		32.164	76.196	11314	IN
+oporapa	Oporapa		2.024	-75.996	11111	CO
+pola de lena	Pola de Lena		43.161	-5.829	11086	ES
+troitskiy	Troitskiy		57.060	63.748	11081	RU
+hani	Hani		38.407	40.386	11055	TR
+lipova	Lipova		46.091	21.696	11041	RO
+lokhvytsya	Lokhvytsya		50.364	33.272	11014	UA
+ripanj	Ripanj		44.639	20.521	11000	RS
+sassenburg	Sassenburg		52.517	10.633	10982	DE
+buanoy	Buanoy		10.467	123.700	10955	PH
+troitskoye	Troitskoye		52.983	84.680	10887	RU
+sassnitz	Sassnitz		54.516	13.645	10779	DE
+aral moreira	Aral Moreira		-22.934	-55.635	10748	BR
+tielt winge	Tielt-Winge		50.917	4.884	10707	BE
+sassenage	Sassenage		45.213	5.663	10641	FR
+wanling	Wanling		29.488	105.649	10626	CN
+joutseno	Joutseno		61.118	28.508	10603	FI
+noale	Noale		45.546	12.064	10500	IT
+eisenstadt	Eisenstadt		47.846	16.523	10492	AT
+nova vodolaha	Nova Vodolaha		49.719	35.860	10455	UA
+bichhia	Bichhiā		22.450	80.702	10427	IN
+wells beach station	Wells Beach Station		43.324	-70.591	10162	US
+ban ko kaeo	Ban Ko Kaeo		7.936	98.397	10136	TH
+troitskoye	Troitskoye		46.413	44.258	10025	RU
+eisenberg	Eisenberg		49.559	8.072	10006	DE
+sassier	Sassier		18.583	-74.118	10000	HT
+ban khlong chak phra	Ban Khlong Chak Phra		13.771	100.447	9982	TH
+balari urf jagdishpur deal	Balari urf Jagdishpur Deal		25.812	85.808	9957	IN
+kendallville	Kendallville		41.441	-85.265	9927	US
+epanomi	Epanomí		40.426	22.928	9910	GR
+kendall square	Kendall Square		42.365	-71.086	9861	US
+ripa pozzi querceta ponterosso	Ripa-Pozzi-Querceta-Ponterosso		43.978	10.204	9859	IT
+banket	Banket		-17.383	30.400	9845	ZW
+red bank	Red Bank		33.932	-81.238	9617	US
+bichura	Bichura		50.590	107.598	9559	RU
+restrepo	Restrepo		3.822	-76.523	9545	CO
+smørumnedre	Smørumnedre		55.742	12.303	9507	DK
+hani i elezit	Hani i Elezit		42.150	21.297	9389	XK
+kendall park	Kendall Park		40.421	-74.561	9339	US
+mamontovo	Mamontovo		52.709	81.624	9275	RU
+ban khao nang sang hua	Ban Khao Nang Sang Hua		14.543	99.768	9256	TH
+بيت اولا	Bayt Ūlā	بيت أولا	31.596	35.030	9159	PS
+troina draginai	Troina / Draginai		37.784	14.596	9081	IT
+kenduadih	Kenduadīh		23.736	86.374	9032	IN
+тячів	Tyachiv	Тячів	48.011	23.572	9019	UA
+гостагаевская	Gostagayevskaya	Гостагаевская	45.023	37.505	9000	RU
+barwala	Barwāla		28.761	77.063	8948	IN
+инсар	Insar	Инсар	53.867	44.369	8837	RU
+инсар балһсн	Insar	Инсар балһсн	53.867	44.369	8837	RU
+инсар ош	Insar	Инсар ош	53.867	44.369	8837	RU
+mamontovka	Mamontovka		55.981	37.820	8817	RU
+trois rivieres	Trois-Rivières		15.976	-61.645	8812	GP
+bicholi hapsi	Bicholi Hapsi		22.715	75.939	8774	IN
+maløv	Måløv		55.755	12.323	8663	DK
+马武	Mawu	马武	29.787	108.345	8646	CN
+bankeryd	Bankeryd		57.860	14.124	8506	SE
+orizania	Orizânia		-20.506	-42.210	8437	BR
+troitsko pechorsk	Troitsko-Pechorsk		62.719	56.172	8414	RU
+verkhniy mamon	Verkhniy Mamon		50.164	40.389	8278	RU
+tielou	Tielou		32.907	104.464	8244	CN
+чонтаул	Chontaul	Чонтаул	43.305	46.860	8241	RU
+groot bijgaarden	Groot-Bijgaarden		50.872	4.250	8145	BE
+diape	Diapé		6.014	-3.927	8029	CI
+saint paul trois chateaux	Saint-Paul-Trois-Châteaux		44.346	4.764	8028	FR
+ashaghi guzdak	Ashaghi Guzdak		40.481	49.666	7900	AZ
+barwadih	Barwādih		23.848	84.110	7888	IN
+port jefferson station	Port Jefferson Station		40.925	-73.047	7838	US
+robinson	Robinson		39.005	-87.739	7631	US
+sadjoavato	Sadjoavato		-12.617	49.350	7600	MG
+somcuta mare	Şomcuta Mare		47.517	23.467	7584	RO
+trn	Trn		44.858	17.236	7553	BA
+лысые горы	Lysyye Gory	Лысые Горы	51.551	44.840	7501	RU
+lemoore station	Lemoore Station		36.263	-119.905	7438	US
+kende	Kende		11.520	4.260	7395	NG
+միկոյան	Yeghegnadzor	Միկոյան	39.764	45.333	7300	AM
+միկոյեան	Yeghegnadzor	Միկոյեան	39.764	45.333	7300	AM
+mamonovo	Mamonovo		54.464	19.938	7271	RU
+troitske	Troitske		49.912	38.284	7144	UA
+les trois bassins	Les Trois-Bassins		-21.100	55.300	7114	RE
+ban karon	Ban Karon		7.848	98.299	7094	TH
+severo vostotchnyi bank	Severo-Vostotchnyi Bank		39.411	49.248	7075	AZ
+ytyk kyuyel	Ytyk-Kyuyël’		62.362	133.562	7023	RU
+stratham station	Stratham Station		43.053	-70.895	6949	US
+robinwood	Robinwood		39.637	-77.657	6918	US
+desna	Desna		50.927	30.767	6906	UA
+bank town	Bank Town		23.821	90.260	6903	BD
+югары кыигы	Verkhniye Kigi	Югары Кыйгы	55.408	58.601	6885	RU
+psyzh	Psyzh		44.233	42.018	6840	RU
+chandan hola	Chandan Hola		28.469	77.183	6780	IN
+bankul	Bankul		22.669	88.116	6779	IN
+la reforma	La Reforma		25.082	-108.056	6743	MX
+san felipe orizatlan	San Felipe Orizatlán		21.171	-98.608	6686	MX
+sint lenaarts	Sint-Lenaarts		51.349	4.680	6685	BE
+carlos tejedor	Carlos Tejedor		-35.392	-62.420	6671	AR
+troia	Troia		41.364	15.317	6614	IT
+lipovtsy	Lipovtsy		44.200	131.723	6581	RU
+alifakı	Alifakı		36.883	34.995	6551	TR
+bich chu	Bích Chu		21.207	105.475	6500	VN
+troitskaya	Troitskaya		45.135	38.125	6479	RU
+yıldızeli	Yıldızeli		39.866	36.599	6420	TR
+ar rujban	Ar Rujbān		31.950	12.167	6419	LY
+iitti	Iitti		60.895	26.339	6410	FI
+restinga	Restinga		-20.603	-47.483	6404	BR
+ramotswa station taung	Ramotswa Station/Taung		-24.978	25.678	6286	BW
+troitskiy	Troitskiy		51.359	37.525	6236	RU
+arruda dos vinhos	Arruda dos Vinhos		38.984	-9.077	6170	PT
+sasso marconi	Sasso Marconi		44.401	11.252	6115	IT
+naval station guantanamo bay	Naval Station Guantanamo Bay		19.916	-75.144	6100	CU
+kendu bay	Kendu Bay		-0.362	34.653	6064	KE
+ponte sasso	Ponte Sasso		43.799	13.095	6060	IT
+nua	Nūa		28.044	75.272	6049	IN
+hanigsen	Hänigsen		52.485	10.085	6033	DE
+иске кулаткы	Staraya Kulatka	Иске Кулаткы	52.729	47.621	6022	RU
+beaver bank	Beaver Bank		44.825	-63.681	6000	CA
+mamonas	Mamonas		-15.050	-42.949	5997	BR
+知名	China	知名	27.333	128.567	5976	JP
+dunyamalılar	Dünyamalılar		39.773	47.759	5968	AZ
+大毕庄	Dabizhuang	大毕庄	39.193	117.256	5818	CN
+aralık	Aralık		39.873	44.519	5809	TR
+bankim	Bankim		6.083	11.491	5727	CM
+altınyayla	Altınyayla		39.272	36.751	5674	TR
+kazlu ruda	Kazlų Rūda		54.749	23.490	5666	LT
+les trois ilets	Les Trois-Îlets		14.539	-61.034	5657	MQ
+गआ वलह	Goa Velha	गोआ वेल्हा	15.444	73.886	5656	IN
+lenauheim	Lenauheim		45.872	20.799	5605	RO
+شادباد مشایخ	Shādbād-e Mashāyekh	شادباد مشایخ	37.989	46.358	5524	IR
+altınkum	Altınkum		37.358	27.288	5516	TR
+lipomo	Lipomo		45.793	9.120	5508	IT
+浜中桜南	Hamanaka-sakuraminami	浜中桜南	43.153	145.103	5507	JP
+bankilare	Bankilaré		14.577	0.727	5347	NE
+bankoli	Bānkoli		28.812	77.141	5339	IN
+smiths station	Smiths Station		32.540	-85.099	5300	US
+kenderes	Kenderes		47.250	20.683	5243	HU
+三义	Sanyi	三义	29.724	108.383	5153	CN
+ryhill	Ryhill		53.622	-1.411	5150	GB
+whaley bridge	Whaley Bridge		53.330	-1.983	5140	GB
+тэхъутэмыкъуаи	Takhtamukay	Тэхъутэмыкъуай	44.922	38.995	5120	RU
+olyphant	Olyphant		41.468	-75.603	5111	US
+tielt	Tielt		50.942	4.905	5053	BE
+refojos de basto	Refojos de Basto		41.513	-7.995	5037	PT
+robinwood	Robinwood		38.954	-76.515	5024	US
+nyrsko	Nýrsko		49.294	13.144	5023	CZ
+altınsu	Altınsu		37.322	44.552	5004	TR
+ban kata	Ban Kata		7.821	98.307	5000	TH
+banki	Banki		11.662	14.020	5000	NG
+travelers rest	Travelers Rest		34.968	-82.443	4994	US
+jay	Jay		44.504	-70.216	4988	US
+oblesevo	Oblesevo		41.883	22.334	4972	MK
+ищерская	Ishcherskaya	Ищерская	43.714	45.134	4941	RU
+ureterp	Ureterp		53.092	6.167	4930	NL
+la reforma	La Reforma		14.801	-91.822	4905	GT
+san pietro di feletto	San Pietro di Feletto		45.914	12.251	4890	IT
+lord s bank	Lord’s Bank		17.545	-88.333	4876	BZ
+altınozu	Altınözü		36.116	36.248	4844	TR
+ရလခင	Shwe Hle Gyaung	ရွှေလှေချောင	16.661	95.861	4791	MM
+vamberk	Vamberk		50.118	16.291	4768	CZ
+whalley	Whalley		53.822	-2.407	4754	GB
+troizina	Troizína		37.497	23.363	4668	GR
+aralgoria	Aralgoria		23.752	86.364	4647	IN
+san pedro nexapa	San Pedro Nexapa		19.083	-98.736	4633	MX
+grand bank	Grand Bank		47.100	-55.765	4623	CA
+troitskoye	Troitskoye		55.300	38.533	4548	RU
+lok hin terrace	Lok Hin Terrace		22.264	114.241	4425	HK
+lipovat	Lipovăţ		46.567	27.700	4403	RO
+svodna	Svodna		45.038	16.540	4388	BA
+lipowa	Lipowa		49.676	19.094	4357	PL
+bichri	Bichri		24.588	73.834	4295	IN
+orizari	Orizari		41.923	22.446	4292	MK
+smyadovo	Smyadovo		43.067	27.017	4231	BG
+altınyayla	Altınyayla		36.997	29.546	4158	TR
+el chote	El Chote		20.402	-97.344	4124	MX
+robion	Robion		43.847	5.110	4116	FR
+joutsa	Joutsa		61.733	26.117	4060	FI
+troitskoye	Troitskoye		43.762	44.684	4007	RU
+bich vinta	Bich’vinta		43.159	40.340	3986	GE
+ban khok mai lai	Ban Khok Mai Lai		14.144	101.308	3977	TH
+tielen	Tielen		51.243	4.900	3939	BE
+noupoort	Noupoort		-31.187	24.950	3924	ZA
+nizhniy mamon	Nizhniy Mamon		50.194	40.508	3914	RU
+troitsk	Troitsk		55.701	72.234	3911	RU
+bankaw	Bankaw		5.019	120.009	3908	PH
+elche de la sierra	Elche de la Sierra		38.451	-2.048	3894	ES
+altınova	Altınova		40.695	29.510	3875	TR
+troistorrents	Troistorrents		46.229	6.916	3873	CH
+sassoferrato	Sassoferrato		43.431	12.857	3806	IT
+tielrode	Tielrode		51.113	4.177	3804	BE
+thompson s station	Thompson's Station		35.802	-86.911	3801	US
+lupsanu	Lupşanu		44.383	26.900	3797	RO
+lupsa	Lupşa		46.367	23.200	3766	RO
+feleacu	Feleacu		46.717	23.617	3764	RO
+barwice	Barwice		53.745	16.355	3756	PL
+jejkowice	Jejkowice		50.108	18.468	3753	PL
+rudamina	Rudamina		54.593	25.350	3713	LT
+tejepe	Téjépé		8.462	-5.936	3699	CI
+kamenice nad lipou	Kamenice nad Lipou		49.303	15.075	3687	CZ
+barwon heads	Barwon Heads		-38.274	144.489	3685	AU
+annunziata	Annunziata		41.121	14.365	3596	IT
+campolongo maggiore liettoli	Campolongo Maggiore Liettoli		45.339	12.024	3578	IT
+banks	Banks		53.683	-2.917	3572	GB
+гостилицы	Gostilitsy	Гостилицы	59.748	29.622	3563	RU
+гостилиці	Gostilitsy	Гостилиці	59.748	29.622	3563	RU
+troianul	Troianul		44.000	25.000	3502	RO
+desna	Desná		50.760	15.303	3481	CZ
+alife	Alife		41.326	14.334	3477	IT
+robins	Robins		42.071	-91.667	3454	US
+گل سليمان اباد	Gol Soleymānābād	گل سليمان آباد	36.950	46.253	3436	IR
+guzdak	Guzdak		40.374	49.682	3400	AZ
+初步	Chubu	初步	34.618	103.292	3377	CN
+اولاد السعيد	Oulad Saïd	أولاد السعيد	29.421	0.239	3357	DZ
+qiagai	Qiagai		34.845	103.459	3353	CN
+стар дојран	Star Dojran	Стар Дојран	41.187	22.719	3348	MK
+maløy	Måløy		61.935	5.114	3343	NO
+иске чүпрәле	Staroye Drozhzhanoye	Иске Чүпрәле	54.724	47.557	3338	RU
+ar ruways	Ar Ruways		26.140	51.215	3334	QA
+lenart v slovenskih goricah	Lenart v Slovenskih Goricah		46.577	15.832	3285	SI
+eisenerz	Eisenerz		47.543	14.887	3280	AT
+глуховцы	Hlukhivtsi	Глуховцы	49.771	28.730	3277	UA
+глухівці	Hlukhivtsi	Глухівці	49.771	28.730	3277	UA
+arup	Årup		55.373	10.041	3254	DK
+ג יש	Jīsh	ג’יש	33.022	35.447	3243	IL
+lipolist	Lipolist		44.698	19.501	3212	RS
+buansa	Buansa		6.026	120.961	3196	PH
+mamou	Mamou		30.634	-92.419	3181	US
+troitskoye	Troitskoye		46.920	142.638	3176	RU
+lipovu	Lipovu		44.100	23.633	3152	RO
+zudilovo	Zudilovo		53.493	83.894	3144	RU
+جوقین	Jūqīn	جوقین	36.371	48.321	3129	IR
+trois pistoles	Trois Pistoles		48.117	-69.167	3115	CA
+catas altas da noruega	Catas Altas da Noruega		-20.690	-43.498	3110	BR
+robinvale	Robinvale		-34.584	142.772	3108	AU
+bean station	Bean Station		36.344	-83.284	3104	US
+buur gaabo	Buur Gaabo		-1.219	41.837	3096	SO
+kendall green	Kendall Green		26.254	-80.124	3048	US
+miners rest	Miners Rest		-37.481	143.801	3042	AU
+gberia fotombu	Gberia Fotombu		9.879	-11.165	3034	SL
+long lawford	Long Lawford		52.382	-1.307	3007	GB
+cut bank	Cut Bank		48.633	-112.326	3002	US
+eiselfing	Eiselfing		48.041	12.243	2956	DE
+rudabanya	Rudabánya		48.383	20.633	2941	HU
+buan	Buan		5.161	120.043	2929	PH
+lipova	Lipova		46.717	27.233	2916	RO
+ojo de agua de palmillas	Ojo de Agua de Palmillas		22.620	-105.604	2833	MX
+sidi el hani	Sidi el Hani		35.671	10.316	2820	TN
+san jose de buan	San Jose de Buan		12.053	125.025	2811	PH
+tsebrykove	Tsebrykove		47.147	30.108	2806	UA
+гофнунгсталь	Tsebrykove	Гофнунгсталь	47.147	30.108	2806	UA
+lena	Lena		42.379	-89.822	2800	US
+yomidji	Yomidji		5.539	-4.533	2793	CI
+les vans	Les Vans		44.405	4.132	2743	FR
+rødding	Rødding		55.366	9.063	2739	DK
+astwood bank	Astwood Bank		52.260	-1.938	2717	GB
+donceel	Donceel		50.648	5.320	2712	BE
+state line	State Line		39.725	-77.724	2709	US
+molvizar	Molvízar		36.786	-3.608	2704	ES
+amuco de la reforma	Amuco de la Reforma		18.294	-100.640	2703	MX
+felegara	Felegara		44.722	10.113	2702	IT
+reforma de pineda	Reforma de Pineda		16.401	-94.458	2671	MX
+чая	Zhelyabovka	Чая́	45.399	34.758	2669	UA
+aralez	Aralez		39.900	44.651	2661	AM
+mamougou	Mamougou		9.591	-5.880	2658	CI
+arallu	Ārāllū		38.144	48.424	2650	IR
+buan	Buan		5.551	120.882	2646	PH
+statham	Statham		33.965	-83.597	2624	US
+durmentingen	Dürmentingen		48.117	9.533	2609	DE
+vuolijoki	Vuolijoki		64.185	26.995	2557	FI
+epuru bit i b	Epuru Bit - I - B		14.269	80.058	2544	IN
+mamoiada	Mamoiada		40.215	9.282	2544	IT
+kuntaur	Kuntaur		13.671	-14.890	2534	GM
+trois ponts	Trois-Ponts		50.371	5.871	2533	BE
+ιχνα	Néa Zíchni	Ίχνα	41.032	23.829	2530	GR
+tommerup stationsby	Tommerup Stationsby		55.345	10.176	2518	DK
+σεληνια	Selínia	Σελήνια	37.933	23.531	2509	GR
+dezesseis de novembro	Dezesseis de Novembro		-28.225	-55.046	2507	BR
+ruda nad moravou	Ruda nad Moravou		49.981	16.878	2490	CZ
+jay	Jay		36.421	-94.797	2483	US
+el chico	El Chico		19.466	-96.837	2480	MX
+maxton	Maxton		34.735	-79.349	2451	US
+burton upon stather	Burton upon Stather		53.649	-0.685	2410	GB
+buang	Buang		13.312	123.642	2402	PH
+lesve	Lesve		50.377	4.778	2399	BE
+altınuzum	Altınüzüm		36.934	36.569	2391	TR
+el chol	El Chol		14.961	-90.488	2391	GT
+el chauz	El Cháuz		18.892	-102.041	2382	MX
+svodin	Svodín		47.911	18.500	2372	SK
+banknock	Banknock		55.990	-3.956	2370	GB
+donchery	Donchery		49.696	4.874	2369	FR
+fahmah	Faḩmah		32.383	35.179	2369	PS
+tielmes	Tielmes		40.247	-3.315	2359	ES
+tejeda	Tejeda		27.995	-15.615	2338	ES
+ojo de agua	Ojo de Agua		14.017	-86.350	2330	HN
+red bank village	Red Bank Village		16.616	-88.559	2323	BZ
+lac la biche	Lac La Biche		54.767	-111.969	2314	CA
+gueidepleu	Guéidepleu		6.726	-8.236	2291	CI
+одрадокамянка	Odradokamyanka	Одрадокамянка	46.786	33.302	2285	UA
+одрадокам янка	Odradokamyanka	Одрадокам’янка	46.786	33.302	2285	UA
+yordaneshty	Yordaneshty		48.105	25.810	2263	UA
+eisenbach	Eisenbach		47.961	8.268	2254	DE
+reforma	Reforma		18.214	-93.342	2254	MX
+ban khlong sakae	Ban Khlong Sakae		13.731	100.622	2236	TH
+gningle	Gninglé		7.599	-7.276	2228	CI
+troinex	Troinex		46.163	6.147	2192	CH
+arrufo	Arrufo		-30.233	-61.728	2190	AR
+mamonit	Mamonit		15.587	120.396	2178	PH
+feletto	Feletto		45.303	7.745	2171	IT
+bozarmut	Bozarmut		37.309	28.170	2168	TR
+isola del gran sasso d italia	Isola del Gran Sasso d'Italia		42.503	13.657	2162	IT
+noalejo	Noalejo		37.530	-3.656	2161	ES
+bozano	Bozano		-28.366	-53.772	2151	BR
+գողթ	Goght	Գողթ	40.135	44.783	2143	AM
+dautillos	Dautillos		24.722	-107.975	2109	MX
+camaron de tejeda	Camarón de Tejeda		19.022	-96.615	2106	MX
+swastika buana	Swastika Buana		-4.798	105.511	2099	ID
+whitehouse station	Whitehouse Station		40.615	-74.770	2089	US
+ojo de agua	Ojo de Agua		19.215	-99.771	2083	MX
+sassano	Sassano		40.340	15.566	2067	IT
+pilgrim s rest	Pilgrim’s Rest		-24.905	30.753	2061	ZA
+restauracion	Restauración		19.315	-71.692	2031	DO
+lipova lazne	Lipová-lázně		50.228	17.140	2020	CZ
+bichl	Bichl		47.720	11.412	2007	DE
+bozalan	Bozalan		37.328	42.264	2007	TR
+altınkum	Altınkum		38.264	41.062	2000	TR
+ban ko lan	Ban Ko Lan		12.924	100.788	2000	TH
+gorno orizari	Gorno Orizari		41.686	21.735	1999	MK
+nhacra	Nhacra		11.967	-15.550	1966	GW
+robilante	Robilante		44.293	7.514	1957	IT
+bijghir	Bijghir		46.602	27.019	1952	RO
+loucna nad desnou	Loučná nad Desnou		50.074	17.091	1949	CZ
+kriel power station	Kriel Power Station		-26.275	29.172	1939	ZA
+banks	Banks		45.619	-123.114	1934	US
+կոտ	Koti	Կոտ	41.132	45.130	1922	AM
+lipovljani	Lipovljani		45.397	16.890	1902	HR
+el chante	El Chante		19.718	-104.201	1880	MX
+bozan	Bozan		39.788	31.102	1874	TR
+ripa teatina	Ripa Teatina		42.366	14.244	1867	IT
+yomian kouadiokro	Yomian Kouadiokro		7.833	-5.165	1866	CI
+el chalten	El Chaltén		-49.330	-72.886	1861	AR
+koussorokaha	Koussorokaha		9.637	-5.123	1849	CI
+fotolivos	Fotolívos		41.060	24.047	1844	GR
+ripalta nuova	Ripalta Nuova		45.332	9.692	1828	IT
+sassako begniny	Sassako-Bégniny		5.216	-4.277	1826	CI
+авель	Krymskoye	Аве́ль	45.188	33.801	1822	UA
+mavis bank	Mavis Bank		18.031	-76.658	1821	JM
+el chayote	El Chayote		22.288	-102.239	1817	MX
+стобиховка	Stobykhivka	Стобиховка	51.373	24.982	1800	UA
+стобихівка	Stobykhivka	Стобихівка	51.373	24.982	1800	UA
+ojo de agua del refugio	Ojo de Agua del Refugio		21.014	-100.317	1796	MX
+ojo de agua de ballesteros	Ojo de Agua de Ballesteros		20.228	-100.826	1764	MX
+diapleu	Diapleu		7.207	-7.617	1761	CI
+aralık	Aralık		37.829	40.680	1756	TR
+kunten	Künten		47.389	8.330	1732	CH
+ripalimosani	Ripalimosani		41.611	14.663	1731	IT
+lietava	Lietava		49.170	18.675	1728	SK
+rudawa	Rudawa		50.122	19.712	1720	PL
+naklo	Naklo		46.273	14.317	1716	SI
+epureni	Epureni		46.708	28.038	1703	RO
+ban khao lak	Ban Khao Lak		8.615	98.240	1700	TH
+eisenharz	Eisenharz		47.689	9.958	1700	DE
+ripatransone	Ripatransone		43.000	13.762	1695	IT
+el chichicaste	El Chichicaste		14.067	-86.300	1671	HN
+ojo de agua	Ojo de Agua		19.976	-99.445	1648	MX
+reform	Reform		33.378	-88.015	1632	US
+troiandove	Troiandove		46.894	30.858	1623	UA
+statenice	Statenice		50.143	14.319	1585	CZ
+zelezna ruda	Železná Ruda		49.137	13.235	1580	CZ
+rodriguez tejeda	Rodríguez Tejeda		18.633	-96.415	1571	MX
+lietor	Liétor		38.543	-1.954	1557	ES
+sassa	Sassa		42.352	13.299	1557	IT
+mamouroula	Mamouroula		9.822	-7.637	1556	CI
+restinclieres	Restinclières		43.723	4.037	1555	FR
+тячівка	Tiachivka	Тячівка	48.039	23.587	1555	UA
+ban khangviang	Ban Khangviang		19.586	103.301	1552	LA
+el chinaco el pujido	El Chinaco (El Pujido)		20.522	-100.920	1534	MX
+shuyukh al arrub	Shuyūkh al ‘Arrūb		31.617	35.144	1527	PS
+poselok turisticheskogo pansionata klyazminskoe vodohranilische	Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"		55.995	37.672	1520	RU
+ripacandida	Ripacandida		40.913	15.726	1508	IT
+ban khlong yai tho	Ban Khlong Yai Tho		14.050	101.383	1503	TH
+eisenburg	Eisenburg		48.014	10.209	1502	DE
+օջախղուլի	Arapi	Օջախղուլի	40.783	43.806	1501	AM
+下两镇	Xialiang	下两镇	32.077	106.772	1500	CN
+santo izidoro	Santo Izidoro		41.211	-8.142	1495	PT
+naklo	Náklo		49.655	17.130	1494	CZ
+state center	State Center		42.017	-93.164	1470	US
+sassenay	Sassenay		46.831	4.925	1465	FR
+troisvierges	Troisvierges		50.121	6.000	1457	LU
+san juan atezcapan	San Juan Atezcapan		19.168	-100.186	1456	MX
+orizaba	Orizaba		23.957	-104.074	1452	MX
+sainte henedine	Sainte-Hénédine		46.559	-70.984	1440	CA
+holasice	Holasice		49.076	16.608	1422	CZ
+diula	Diula		48.034	23.080	1421	UA
+ein rafa	‘Ein Rāfa		31.790	35.115	1417	IL
+ရလခင ပ	Shwe Hlay Chaung Pa	ရွှေလှေချောင် ပ	16.667	96.146	1410	MM
+ojo de agua de la trinidad	Ojo de Agua de la Trinidad		20.393	-100.632	1408	MX
+santa lucia la reforma	Santa Lucia La Reforma		15.128	-91.236	1406	GT
+bichigiu	Bichigiu		47.425	24.339	1405	RO
+ruda	Ruda		45.840	13.402	1399	IT
+lipoyo	Lipoyo		4.995	-6.021	1398	CI
+izvin	Izvin		45.800	21.461	1396	RO
+lipov	Lipov		48.905	17.462	1395	CZ
+colonia reforma tlalmimilolpan	Colonia Reforma Tlalmimilolpan		19.388	-99.489	1389	MX
+la reforma	La Reforma		19.596	-96.633	1389	MX
+stateburg	Stateburg		33.958	-80.535	1380	US
+ojo de agua de solano	Ojo de Agua de Solano		21.985	-100.079	1373	MX
+holasovice	Holasovice		49.998	17.808	1366	CZ
+kfar rosh haniqra	Kfar Rosh HaNiqra		33.086	35.116	1363	IL
+la reforma	La Reforma		16.624	-97.845	1362	MX
+krivaya ruda	Krivaya Ruda		49.200	33.717	1345	UA
+kryva ruda	Kryva Ruda		49.513	32.984	1345	UA
+мирівка	Myrivka	Мирівка	49.930	30.622	1335	UA
+saint restitut	Saint-Restitut		44.324	4.793	1332	FR
+bayerisch eisenstein	Bayerisch Eisenstein		49.117	13.200	1318	DE
+kodiak station	Kodiak Station		57.766	-152.600	1301	US
+desna	Desna		49.282	28.540	1300	UA
+la reforma	La Reforma		21.999	-100.095	1296	MX
+kaskinen	Kaskinen		62.384	21.223	1278	FI
+obenheim	Obenheim		48.360	7.692	1276	FR
+gunung kendil	Gunung Kendil		-7.332	110.404	1273	ID
+altıntas	Altıntaş		37.619	28.309	1272	TR
+bankfoot	Bankfoot		56.501	-3.517	1270	GB
+ratho station	Ratho Station		55.937	-3.389	1270	GB
+rudak	Rūdak		35.694	49.893	1270	IR
+одрадівка	Odradivka	Одрадівка	46.378	34.446	1267	UA
+oporelu	Oporelu		44.600	24.417	1265	RO
+ojo de agua de bucio	Ojo de Agua de Bucio		19.780	-100.728	1264	MX
+de graff	De Graff		40.312	-83.916	1263	US
+saint gervais les trois clochers	Saint-Gervais-les-Trois-Clochers		46.901	0.408	1262	FR
+altınkaya	Altınkaya		38.617	33.781	1260	TR
+foto kouamekro	Foto-Kouamékro		7.568	-5.131	1248	CI
+doncourt les conflans	Doncourt-lès-Conflans		49.142	5.934	1247	FR
+lena	Lena		60.674	10.813	1245	NO
+prcanj	Prčanj		42.458	18.742	1244	ME
+laurys station	Laurys Station		40.723	-75.530	1243	US
+petrov nad desnou	Petrov nad Desnou		50.006	17.044	1237	CZ
+dolno orizari	Dolno Orizari		41.050	21.379	1236	MK
+an nuway imah	An Nuway‘imah		31.892	35.435	1229	PS
+barwies	Barwies		47.305	10.966	1218	AT
+kenduskeag	Kenduskeag		44.920	-68.932	1217	US
+hebertville station	Hébertville-Station		48.447	-71.664	1216	CA
+ojo de agua	Ojo de Agua		22.444	-100.093	1213	MX
+la reforma	La Reforma		21.074	-98.870	1212	MX
+el chacal	El Chacal		20.222	-97.460	1211	MX
+kende dan	Kendè-Dan		7.881	-5.673	1205	CI
+kunting	Kunting		13.533	-14.667	1204	GM
+адорјан	Adorjan	Адорјан	46.003	20.040	1203	RS
+castel di sasso	Castel di Sasso		41.192	14.279	1199	IT
+troissereux	Troissereux		49.480	2.045	1198	FR
+lipovec	Lipovec		49.384	16.806	1195	CZ
+molve	Molve		46.109	17.032	1195	HR
+banks springs	Banks Springs		32.082	-92.093	1192	US
+alifeira	Alífeira		37.539	21.863	1189	GR
+lokhovo	Lokhovo		48.505	22.676	1186	UA
+ojo de agua	Ojo de Agua		20.348	-100.035	1185	MX
+lenartov	Lenartov		49.310	21.021	1182	SK
+progetto case sassa nsi	Progetto Case Sassa Nsi		42.366	13.315	1180	IT
+robins air force base	Robins Air Force Base		32.609	-83.584	1170	US
+lenape heights	Lenape Heights		40.764	-79.521	1167	US
+bankolo	Bankolo		8.531	-4.209	1166	CI
+gninlnafolokaha	Gninlnafolokaha		8.621	-5.645	1156	CI
+reforma y planada	Reforma y Planada		17.387	-92.866	1156	MX
+reforma	Reforma		15.919	-92.664	1148	MX
+restigne	Restigné		47.282	0.228	1148	FR
+ohatchee	Ohatchee		33.783	-86.002	1146	US
+el chimbo	El Chimbo		14.136	-87.119	1145	HN
+las tejeras	Las Tejeras		14.804	-88.595	1140	HN
+πραμαντα	Prámanta	Πράμαντα	39.523	21.101	1137	GR
+san fele	San Fele		40.816	15.540	1137	IT
+congregacion reforma	Congregación Reforma		14.782	-92.314	1132	MX
+deutsch schutzen eisenberg	Deutsch Schützen-Eisenberg		47.167	16.450	1126	AT
+maxtleca de galeana	Maxtleca de Galeana		19.029	-99.557	1124	MX
+ojo de agua	Ojo de Agua		16.158	-91.758	1119	MX
+sassello	Sassello		44.480	8.494	1115	IT
+ojo de agua de moran	Ojo de Agua de Morán		20.595	-102.530	1113	MX
+kendall	Kendall		-31.633	152.704	1109	AU
+san gregorio da sassola	San Gregorio da Sassola		41.919	12.874	1108	IT
+straskov vodochody	Straškov-Vodochody		50.364	14.250	1108	CZ
+ojo de agua	Ojo de Agua		21.961	-99.114	1107	MX
+el chocolate	El Chocolate		16.932	-95.089	1101	MX
+milford station	Milford Station		45.041	-63.436	1100	CA
+barwedel	Barwedel		52.522	10.775	1099	DE
+lipovci	Lipovci		46.628	16.228	1097	SI
+meridian station	Meridian Station		32.550	-88.618	1090	US
+ojo de agua de mendoza	Ojo de Agua de Mendoza		20.166	-100.569	1090	MX
+kuntzig	Kuntzig		49.347	6.237	1086	FR
+تاشكوه سفلی	Tāshkūh-e Soflá	تاشكوه سفلی	36.556	51.957	1086	IR
+تاشكوه پايين	Tāshkūh-e Soflá	تاشكوه پائين	36.556	51.957	1086	IR
+la reforma	La Reforma		18.304	-96.316	1085	MX
+ojo de agua de crucitas	Ojo de Agua de Crucitas		21.964	-101.952	1078	MX
+ruda huta	Ruda-Huta		51.237	23.595	1076	PL
+kato lipochori	Káto Lipochóri		40.758	22.180	1074	GR
+sassacci	Sassacci		42.323	12.441	1073	IT
+molveno	Molveno		46.142	10.963	1063	IT
+гостинцеве	Hostyntseve	Гостинцеве	49.798	23.199	1060	UA
+ляшки гостинцеві	Hostyntseve	Ляшки-Гостинцеві	49.798	23.199	1060	UA
+ojo de rana	Ojo de Rana		20.048	-102.893	1057	MX
+bet qama	Bet Qama		31.447	34.762	1044	IL
+statenville	Statenville		30.703	-83.028	1040	US
+stathmos mourion	Stathmós Mourión		41.264	22.839	1040	GR
+calpaneria atezquilla	Calpanería Atezquilla		19.656	-97.995	1032	MX
+epureni	Epureni		46.247	27.911	1031	RO
+orizabita	Orizabita		20.583	-99.208	1029	MX
+bichis	Bichiş		46.367	24.100	1023	RO
+ripalta arpina	Ripalta Arpina		45.302	9.729	1019	IT
+valenii somcutei	Vălenii Șomcutei		47.473	23.451	1007	RO
+kaskantyu	Kaskantyú		46.672	19.387	1002	HU
+tejeda de tietar	Tejeda de Tiétar		40.018	-5.870	979	ES
+sassocorvaro	Sassocorvaro		43.783	12.499	954	IT
+sant angelo d alife	Sant'Angelo d'Alife		41.361	14.261	874	IT
+lipowiec koscielny	Lipowiec Kościelny		53.105	20.176	870	PL
+riparbella	Riparbella		43.364	10.598	834	IT
+marano equo	Marano Equo		41.995	13.015	785	IT
+sasso di castalda	Sasso di Castalda		40.485	15.676	701	IT
+vodo	Vodo		46.419	12.246	630	IT
+ruda maleniecka	Ruda Maleniecka		51.146	20.224	610	PL
+scandolara ripa d oglio	Scandolara Ripa d'Oglio		45.222	10.157	563	IT
+el chiru	El Chirú		8.403	-80.190	531	PA
+bichlbach	Bichlbach		47.420	10.790	527	AT
+ripalta guerina	Ripalta Guerina		45.306	9.704	509	IT
+arrubal	Arrúbal		42.435	-2.251	501	ES
+madonna del sasso	Madonna del Sasso		45.792	8.370	446	IT
+ripabottoni	Ripabottoni		41.690	14.809	427	IT
+sassinoro	Sassinoro		41.375	14.665	414	IT
+sassetta	Sassetta		43.129	10.644	362	IT
+statzendorf	Statzendorf		48.308	15.641	291	AT
+oporow	Oporów		52.264	19.564	280	PL
+castrillo tejeriego	Castrillo-Tejeriego		41.703	-4.371	232	ES
+altınyaka	Altınyaka		36.559	30.348	225	TR
+angaur state	Angaur State		6.906	134.130	188	PW
+soddi	Soddì		40.130	8.878	136	IT
+sassofeltrio	Sassofeltrio		43.892	12.510	134	IT
+tejeda y segoyuela	Tejeda y Segoyuela		40.632	-6.023	113	ES
+arruazu	Arruazu		42.922	-2.002	103	ES
+pie del sasso	Pie' del Sasso		42.994	12.999	83	IT
+mamolar	Mamolar		41.928	-3.362	62	ES
+liposcaki	Lipošćaki		45.400	15.280	8	HR

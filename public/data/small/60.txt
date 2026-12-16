@@ -1,0 +1,683 @@
+ATWN-SMALL	1	96
+ma anshan	Ma’anshan		22.721	113.811	14924	CN
+alfredo v bonfil	Alfredo V. Bonfil		21.088	-86.847	14900	MX
+қазығұрт	Kazygurt	Қазығұрт	41.756	69.384	14737	KZ
+қазықұрт	Kazygurt	Қазықұрт	41.756	69.384	14737	KZ
+mrkonjic grad	Mrkonjić Grad		44.417	17.083	14737	BA
+белакурыха	Belokurikha	Белакурыха	51.997	84.997	14733	RU
+mahina	Mahina		-17.506	-149.489	14369	PF
+kempele	Kempele		64.913	25.503	14293	FI
+glens falls	Glens Falls		43.310	-73.644	14291	US
+ezequiel montes	Ezequiel Montes		20.666	-99.899	14053	MX
+chippewa falls	Chippewa Falls		44.937	-91.393	14047	US
+ein mahil	‘Ein Māhil		32.723	35.353	14029	IL
+falls church	Falls Church		38.882	-77.171	13892	US
+grand falls windsor	Grand Falls-Windsor		48.933	-55.665	13853	CA
+alfredo chaves	Alfredo Chaves		-20.635	-40.750	13836	BR
+harper woods	Harper Woods		42.433	-82.924	13836	US
+jan kempdorp	Jan Kempdorp		-27.922	24.831	13485	ZA
+bad fallingbostel	Bad Fallingbostel		52.866	9.695	13473	DE
+uetake	Uetake		36.214	139.099	13359	JP
+perumahan negara panchor	Perumahan Negara Panchor		4.967	115.017	13358	BN
+fergus falls	Fergus Falls		46.283	-96.078	13281	US
+fallsburg	Fallsburg		41.732	-74.601	12773	US
+alfredo baquerizo moreno	Alfredo Baquerizo Moreno		-1.917	-79.517	12617	EC
+градска општина сурчин	Surčin	Градска општина Сурчин	44.793	20.280	12575	RS
+сурчин	Surčin	Сурчин	44.793	20.280	12575	RS
+kemp mill	Kemp Mill		39.039	-77.019	12564	US
+固戍	Gushu	固戍	22.594	113.839	12495	CN
+сосенскии	Sosenskiy	Сосенский	54.059	35.962	12484	RU
+чaваш утарe	Zvenigovo	Чăваш Утарĕ	55.975	48.018	12484	RU
+беламорск	Belomorsk	Беламорск	64.530	34.763	12165	RU
+scharbeutz	Scharbeutz		54.024	10.752	12087	DE
+cua lo	Cửa Lô		18.817	105.717	11884	VN
+schalksmuhle	Schalksmühle		51.241	7.528	11753	DE
+sajir	Sājir		25.183	44.600	11717	SA
+白石乡	Baishi	白石乡	29.684	108.563	11706	CN
+hosakote	Hosakote		14.276	77.168	11692	IN
+белая халуніца	Belaya Kholunitsa	Белая Халуніца	58.840	50.839	11658	RU
+белая холуница	Belaya Kholunitsa	Белая Холуница	58.840	50.839	11658	RU
+белаја холуница	Belaya Kholunitsa	Белаја Холуница	58.840	50.839	11658	RU
+villa vasquez	Villa Vásquez		19.741	-71.446	11642	DO
+colonia general alfredo stroessner	Colonia General Alfredo Stroessner		-25.364	-55.707	11558	PY
+valley falls	Valley Falls		41.907	-71.391	11547	US
+fall river	Fall River		44.817	-63.615	11526	CA
+kempanayakkanpalaiyam	Kempanāyakkanpālaiyam		11.531	77.301	11103	IN
+kempsey	Kempsey		-31.079	152.831	11073	AU
+белаазерск	Byelaazyorsk	Белаазёрск	52.473	25.178	10984	BY
+matias olimpio	Matias Olímpio		-3.716	-42.556	10958	BR
+mona vale	Mona Vale		-33.678	151.303	10877	AU
+monagrillo	Monagrillo		7.983	-80.433	10821	PA
+seberi	Seberi		-27.478	-53.403	10713	BR
+little falls	Little Falls		40.869	-74.208	10688	US
+бела црква	Bela Crkva	Бела Црква	44.898	21.417	10675	RS
+бела църква	Bela Crkva	Бела църква	44.898	21.417	10675	RS
+rhar el melah	Rhar el Melah		37.169	10.191	10530	TN
+alfredo wagner	Alfredo Wagner		-27.700	-49.334	10481	BR
+saude	Saúde		-10.941	-40.419	10478	BR
+坪坝	Pingba	坪坝	31.998	108.517	10342	CN
+গরন মডল টউন	Green Model Town	গ্রীন মডেল টাউন	23.728	90.452	10337	BD
+saudades	Saudades		-26.924	-53.003	10265	BR
+rio acima	Rio Acima		-20.087	-43.789	10261	BR
+monaragala	Monaragala		6.871	81.349	10236	LK
+merowe	Merowe		18.470	31.811	10234	SD
+salto do jacui	Salto do Jacuí		-29.088	-53.212	10203	BR
+sao jose do jacuipe	São José do Jacuípe		-11.504	-40.022	10187	BR
+umarizal	Umarizal		-5.991	-37.814	10078	BR
+покотиловка	Pokotylivka	Покотиловка	49.913	36.175	9962	UA
+покотилівка	Pokotylivka	Покотилівка	49.913	36.175	9962	UA
+мсцислав	Mscislau	Мсцислав	54.019	31.722	9959	BY
+пакроуск	Pokrovsk	Пакроўск	61.479	129.139	9763	RU
+fondettes	Fondettes		47.404	0.597	9684	FR
+виноградово	Vinogradovo	Виноградово	55.947	37.538	9600	RU
+сармаково	Sarmakovo	Сармаково	43.746	43.200	9588	RU
+mierlo	Mierlo		51.440	5.619	9405	NL
+fleury merogis	Fleury-Mérogis		48.637	2.364	9241	FR
+sepolno krajenskie	Sępólno Krajeńskie		53.452	17.532	9223	PL
+gstaad	Gstaad		46.472	7.287	9200	CH
+покоиное	Pokoynoye	Покойное	44.810	44.252	9175	RU
+rock falls	Rock Falls		41.780	-89.689	9087	US
+boa saude	Boa Saúde		-6.158	-35.601	9051	BR
+sint stevens woluwe	Sint-Stevens-Woluwe		50.868	4.452	9038	BE
+құбрат	Kubrat	Құбрат	43.797	26.501	8980	BG
+fallston	Fallston		39.515	-76.411	8958	US
+las tablas	Las Tablas		7.766	-80.278	8939	PA
+olmsted falls	Olmsted Falls		41.375	-81.908	8889	US
+smiths falls	Smiths Falls		44.905	-76.023	8885	CA
+amingaon	Amingaon		26.185	91.679	8855	IN
+六塘	Liutang	六塘	29.932	108.277	8788	CN
+schaafheim	Schaafheim		49.924	9.009	8784	DE
+cowplain	Cowplain		50.894	-1.018	8775	GB
+thief river falls	Thief River Falls		48.119	-96.181	8752	US
+beaver falls	Beaver Falls		40.752	-80.319	8661	US
+little falls	Little Falls		45.976	-94.362	8649	US
+monastyryshche	Monastyryshche		48.995	29.810	8647	UA
+fonde elimane	Fondé Elimane		16.317	-13.919	8500	MR
+mierzyn	Mierzyn		53.430	14.465	8494	PL
+tuscumbia	Tuscumbia		34.731	-87.703	8474	US
+fallon	Fallon		39.474	-118.777	8458	US
+glens falls north	Glens Falls North		43.335	-73.683	8443	US
+tuschen	Tuschen		6.877	-58.343	8286	GY
+prince alfred hamlet	Prince Alfred Hamlet		-33.304	19.325	8159	ZA
+gokak falls	Gokak Falls		16.188	74.778	8080	IN
+qaryat umar al mukhtar	Qaryat ‘Umar al Mukhtār		32.630	21.677	8031	LY
+mahindale	Mahindāle		20.905	74.748	7977	IN
+monaghan	Monaghan		54.246	-6.971	7894	IE
+amini	Amini		11.114	72.719	7843	IN
+sheboygan falls	Sheboygan Falls		43.732	-87.822	7840	US
+britwell	Britwell		51.536	-0.628	7800	GB
+wali djantang	Wali Djantang		15.333	-12.875	7716	MR
+monahans	Monahans		31.594	-102.893	7690	US
+velykyi dalnyk	Velykyi Dalnyk		46.472	30.563	7655	UA
+blejoi	Blejoi		45.000	26.017	7646	RO
+newton upper falls	Newton Upper Falls		42.314	-71.219	7579	US
+paiyur	Paiyūr		12.671	79.302	7555	IN
+maan	Maan		18.581	73.704	7527	IN
+jacui	Jacuí		-21.017	-46.741	7495	BR
+muslyumovo	Muslyumovo		55.307	53.189	7406	RU
+kotla mahigiran	Kotla Mahigiran		28.537	77.281	7376	IN
+gizel	Gizel’		43.040	44.571	7256	RU
+咸宜乡	Xianyi	咸宜乡	31.689	108.654	7232	CN
+dannstadt schauernheim	Dannstadt-Schauernheim		49.440	8.309	7228	DE
+tuscania	Tuscania		42.419	11.868	7226	IT
+hudson falls	Hudson Falls		43.301	-73.586	7191	US
+conkal	Conkal		21.075	-89.519	7173	MX
+tenterden	Tenterden		51.068	0.688	7118	GB
+west glens falls	West Glens Falls		43.300	-73.684	7071	US
+mahishkhalipara	Mahishkhālipāra		20.860	92.274	7063	BD
+sturgeon falls	Sturgeon Falls		46.367	-79.916	6939	CA
+alfredo vasconcelos	Alfredo Vasconcelos		-21.145	-43.777	6931	BR
+zuid scharwoude	Zuid-Scharwoude		52.687	4.808	6880	NL
+umari	Umari		-6.648	-38.700	6871	BR
+sebezh	Sebezh		56.287	28.483	6688	RU
+seneca falls	Seneca Falls		42.911	-76.797	6681	US
+kibangay	Kibangay		8.050	124.893	6539	PH
+ugu	Ugu		26.797	80.321	6518	IN
+olevano sul tusciano	Olevano sul Tusciano		40.657	15.023	6399	IT
+agapovka	Agapovka		53.297	59.134	6362	RU
+souffelweyersheim	Souffelweyersheim		48.635	7.741	6344	FR
+сарман	Sarmanovo	Сарман	55.254	52.588	6339	RU
+сарманово	Sarmanovo	Сарманово	55.254	52.588	6339	RU
+drebkau	Drebkau		51.654	14.223	6336	DE
+saint quentin fallavier	Saint-Quentin-Fallavier		45.643	5.113	6302	FR
+valley falls	Valley Falls		35.016	-81.975	6299	US
+marble falls	Marble Falls		30.578	-98.275	6281	US
+hueyapan	Hueyapán		19.883	-97.445	6227	MX
+nahhalin	Naḩḩālīn		31.686	35.121	6215	PS
+sao jose do jacuri	São José do Jacuri		-18.275	-42.670	6197	BR
+αναφλυστος	Anávyssos	Ανάφλυστος	37.734	23.944	6180	GR
+international falls	International Falls		48.601	-93.411	6158	US
+saudade do iguacu	Saudade do Iguaçu		-25.694	-52.619	6108	BR
+leksand	Leksand		60.730	15.000	6107	SE
+pimmit hills	Pimmit Hills		38.913	-77.201	6094	US
+noord scharwoude	Noord-Scharwoude		52.698	4.811	6085	NL
+十条仲原	Jūjō-nakahara	十条仲原	35.768	139.719	6006	JP
+schaan	Schaan		47.165	9.509	5998	LI
+schaijk	Schaijk		51.746	5.632	5970	NL
+زگمرز	Zāgh Marz	زَگَمَرز	36.805	53.303	5932	IR
+sajipanadu	Sajipanadu		12.854	74.996	5847	IN
+monachil	Monachil		37.133	-3.537	5843	ES
+schallstadt	Schallstadt		47.959	7.758	5841	DE
+hosanagara	Hosanagara		13.914	75.065	5839	IN
+mahino	Mahino		5.113	-7.415	5833	CI
+nova olimpia	Nova Olímpia		-23.472	-53.089	5833	BR
+tuzhai	Tuzhai		24.983	118.832	5800	CN
+fond du sac	Fond du Sac		-20.047	57.584	5796	MU
+miercurea nirajului	Miercurea Nirajului		46.533	24.800	5741	RO
+белая березка	Belaya Berëzka	Белая Берёзка	52.385	33.482	5716	RU
+santa ana hueytlalpan	Santa Ana Hueytlalpan		20.171	-98.310	5705	MX
+britania	Britânia		-15.241	-51.161	5695	BR
+monaca	Monaca		40.687	-80.271	5649	US
+monastyryska	Monastyryska		49.091	25.171	5618	UA
+trafaria	Trafaria		38.672	-9.233	5603	PT
+kolitzheim	Kolitzheim		49.917	10.233	5602	DE
+wappingers falls	Wappingers Falls		41.596	-73.911	5552	US
+ulus	Ulus		41.584	32.641	5519	TR
+lake alfred	Lake Alfred		28.092	-81.723	5475	US
+albert falls	Albert Falls		-29.440	30.433	5434	ZA
+jacuipe	Jacuípe		-8.842	-35.460	5432	BR
+паселак ерафеи паулавіч	Yerofey Pavlovich	Пасёлак Ерафей Паўлавіч	53.961	121.958	5409	RU
+monamon	Monamon		16.883	120.883	5371	PH
+umarkhanguda	Umarkhāngūda		17.265	78.673	5349	IN
+hueytamalco	Hueytamalco		19.940	-97.288	5335	MX
+harpswell center	Harpswell Center		43.802	-69.984	5281	US
+schaftlarn	Schäftlarn		47.990	11.456	5281	DE
+злинка	Zlynka	Злинка	52.427	31.739	5260	RU
+scharding	Schärding		48.453	13.437	5253	AT
+kolinkivtsy	Kolinkivtsy		48.413	26.125	5245	UA
+ikovka	Ikovka		55.609	64.938	5243	RU
+grand falls	Grand Falls		47.046	-67.742	5220	CA
+kibale	Kibale		0.800	31.067	5200	UG
+iowa falls	Iowa Falls		42.522	-93.251	5195	US
+meijel	Meijel		51.344	5.885	5180	NL
+hueyotlipan	Hueyotlipan		18.891	-97.866	5176	MX
+coronel ezequiel	Coronel Ezequiel		-6.383	-36.215	5117	BR
+columbia falls	Columbia Falls		48.372	-114.182	5093	US
+kibawe	Kibawe		7.569	124.988	5081	PH
+arempudi	Arempudi		17.270	82.375	5073	IN
+redwood falls	Redwood Falls		44.539	-95.117	5061	US
+brito	Brito		41.458	-8.361	5051	PT
+kibaya	Kibaya		-5.300	36.567	5028	TZ
+munroe falls	Munroe Falls		41.145	-81.440	5019	US
+conklin	Conklin		42.034	-75.804	5008	US
+north fond du lac	North Fond du Lac		43.811	-88.483	5004	US
+tuzha	Tuzha		57.606	47.935	5002	RU
+nao mian sahib	Nao Mian Sahib		28.154	68.637	5000	PK
+кирнасовка	Kyrnasivka	Кирнасовка	48.592	28.979	4997	UA
+кирнасівка	Kyrnasivka	Кирнасівка	48.592	28.979	4997	UA
+злинка	Zlynka	Злинка	48.484	31.538	4981	UA
+schaffen	Schaffen		51.000	5.087	4948	BE
+ст казанская	Kazanskaya	ст. Казанская	49.791	41.147	4946	RU
+закин юрт	Zakan-Yurt	Закин-Юрт	43.262	45.423	4939	RU
+tentirupperai	Tentirupperai		8.604	77.988	4934	IN
+hueyotlipan	Hueyotlipan		19.471	-98.348	4911	MX
+west kempsey	West Kempsey		-31.058	152.828	4899	AU
+schattdorf	Schattdorf		46.865	8.655	4860	CH
+tia mare	Tia Mare		43.867	24.633	4853	RO
+little falls	Little Falls		43.043	-74.860	4787	US
+mier	Mier		26.430	-99.152	4762	MX
+santa rita de jacutinga	Santa Rita de Jacutinga		-22.149	-44.095	4755	BR
+workum	Workum		52.980	5.447	4680	NL
+schacht audorf	Schacht-Audorf		54.313	9.716	4667	DE
+granite falls	Granite Falls		35.797	-81.431	4662	US
+higginsville	Higginsville		39.073	-93.717	4662	US
+newton falls	Newton Falls		41.188	-80.978	4654	US
+soufflenheim	Soufflenheim		48.830	7.963	4648	FR
+schalkhaar	Schalkhaar		52.268	6.194	4610	NL
+casnate con bernate	Casnate Con Bernate		45.756	9.073	4584	IT
+negaunee	Negaunee		46.499	-87.612	4582	US
+harpstedt	Harpstedt		52.908	8.590	4558	DE
+alfredo marcondes	Alfredo Marcondes		-21.955	-51.413	4556	BR
+san andres hueyacatitla	San Andrés Hueyacatitla		19.256	-98.536	4529	MX
+saint agapit	Saint-Agapit		46.557	-71.442	4526	CA
+agapia	Agapia		47.167	26.283	4517	RO
+monastyrshchina	Monastyrshchina		54.350	31.841	4501	RU
+muslyumovo	Muslyumovo		55.613	61.626	4500	RU
+dal neye konstantinovo	Dal’neye Konstantinovo		55.808	44.089	4484	RU
+mieroszow	Mieroszów		50.666	16.189	4480	PL
+turners falls	Turners Falls		42.604	-72.556	4470	US
+cowpen	Cowpen		55.127	-1.540	4466	GB
+tuscola	Tuscola		39.799	-88.283	4443	US
+боиковское тельманово	Boykivske	Бойковское / Тельманово	47.410	38.025	4423	UA
+боиківське	Boykivske	Бойківське	47.410	38.025	4423	UA
+виноградове	Vynohradove	Виноградове	46.369	32.938	4422	UA
+виноградово	Vynohradove	Виноградово	46.369	32.938	4422	UA
+bad schallerbach	Bad Schallerbach		48.230	13.919	4418	AT
+seben	Seben		40.411	31.574	4375	TR
+american falls	American Falls		42.786	-112.854	4321	US
+утконосовка	Utkonosivka	Утконосовка	45.495	28.960	4318	UA
+утконосівка	Utkonosivka	Утконосівка	45.495	28.960	4318	UA
+fallstaff	Fallstaff		39.368	-76.707	4313	US
+tablazo norte	Tablazo Norte		-5.384	-80.764	4303	PE
+верхнии улсон	Verkhniy Uslon	Верхний Улсон	55.768	48.978	4265	RU
+monasterevin	Monasterevin		53.141	-7.066	4246	IE
+monastir	Monastir		39.384	9.044	4246	IT
+різдвянка	Syvaske	Різдвянка	46.385	34.547	4242	UA
+sepon	Sepon		27.111	94.849	4234	IN
+iroquois falls	Iroquois Falls		48.767	-80.683	4232	CA
+britel	Brîtel		33.934	36.149	4224	LB
+auezov	Auezov		49.710	81.580	4209	KZ
+falls city	Falls City		40.061	-95.602	4198	US
+monastyrishche	Monastyrishche		44.195	132.498	4192	RU
+sauda	Sauda		59.651	6.354	4174	NO
+blejesti	Blejeşti		44.300	25.467	4149	RO
+soufli	Souflí		41.192	26.299	4149	GR
+hau ula	Hau‘ula		21.608	-157.909	4148	US
+bajram curri	Bajram Curri		42.357	20.077	4113	AL
+merone	Merone		45.787	9.244	4113	IT
+tenterfield	Tenterfield		-29.049	152.020	4107	AU
+lisbon falls	Lisbon Falls		43.996	-70.061	4100	US
+tabl	Ţabl		26.757	55.726	4069	IR
+cannon falls	Cannon Falls		44.507	-92.905	4062	US
+alfred	Alfred		42.254	-77.791	4061	US
+fußach	Fußach		47.479	9.663	4057	AT
+chagrin falls	Chagrin Falls		41.436	-81.386	4021	US
+niugan	Niugan		14.946	120.967	4014	PH
+niugan	Niugan		14.664	120.955	3997	PH
+hueypoxtla	Hueypoxtla		19.911	-99.076	3989	MX
+miercurea sibiului	Miercurea Sibiului		45.883	23.800	3981	RO
+bullet tree falls	Bullet Tree Falls		17.168	-89.111	3932	BZ
+виноградовка	Vynohradivka	Виноградовка	45.679	28.576	3923	UA
+виноградівка	Vynohradivka	Виноградівка	45.679	28.576	3923	UA
+highland falls	Highland Falls		41.369	-73.966	3841	US
+trafalgar	Trafalgar		-38.209	146.153	3774	AU
+brittnau	Brittnau		47.260	7.947	3735	CH
+brittany farms highlands	Brittany Farms-Highlands		40.269	-75.214	3695	US
+куровское	Kurovskoye	Куровское	54.543	36.003	3648	RU
+maaninka	Maaninka		63.155	27.299	3638	FI
+пауліука	Pavlivka	Паўліўка	49.443	28.465	3635	UA
+luz	Luz		37.092	-7.704	3627	PT
+эрпели	Erpeli	Эрпели	42.806	46.977	3619	RU
+hueyapan de ocampo	Hueyapan de Ocampo		18.145	-95.149	3608	MX
+south glens falls	South Glens Falls		43.299	-73.635	3580	US
+равно село	Ravno Selo	Равно-Село	45.450	19.621	3574	RS
+black river falls	Black River Falls		44.295	-90.852	3564	US
+monastier di treviso	Monastier di Treviso		45.658	12.418	3554	IT
+granite falls	Granite Falls		48.084	-121.969	3493	US
+maanas	Maanas		8.894	125.031	3477	PH
+hoisdorf	Hoisdorf		53.659	10.321	3460	DE
+белагорск	Belogorsk	Белагорск	55.018	88.490	3452	RU
+maan	Maan		5.934	124.736	3450	PH
+hoosick falls	Hoosick Falls		42.901	-73.352	3432	US
+белая речка	Belaya Rechka	Белая Речка	43.438	43.535	3424	RU
+ромны	Romny	Ромны	50.719	129.293	3413	RU
+قشلاق چلغایی	Qeshlāq-e Chelqā’ī	قشلاق چلغایی	37.320	46.101	3412	IR
+چلغایی	Qeshlāq-e Chelqā’ī	چلغایی	37.320	46.101	3412	IR
+schanis	Schänis		47.160	9.045	3404	CH
+schalkau	Schalkau		50.395	11.007	3367	DE
+паулава	Pavlovo	Паўлава	59.809	30.897	3348	RU
+jacutinga	Jacutinga		-27.729	-52.535	3338	BR
+белая	Bila	Белая	49.587	25.577	3324	UA
+виноградовка	Vynohradivka	Виноградовка	45.828	29.382	3306	UA
+виноградівка	Vynohradivka	Виноградівка	45.828	29.382	3306	UA
+falls creek	Falls Creek		-36.865	147.278	3288	AU
+курорт дарасун	Kurort-Darasun	Курорт Дарасун	51.202	113.714	3275	RU
+scharnebeck	Scharnebeck		53.292	10.502	3275	DE
+виноградныи	Vinogradnyy	Виноградный	45.056	37.321	3250	RU
+zarrentin am schaalsee	Zarrentin am Schaalsee		53.549	10.917	3243	DE
+travedona monate	Travedona Monate		45.804	8.671	3222	IT
+aviemore	Aviemore		57.196	-3.826	3150	GB
+trafford	Trafford		40.386	-79.759	3144	US
+mona	Mona		6.535	-7.543	3117	CI
+покосное	Pokosnoye	Покосное	55.526	101.054	3110	RU
+bishop s falls	Bishop's Falls		49.017	-55.481	3082	CA
+bad schandau	Bad Schandau		50.917	14.155	3078	DE
+kibangou	Kibangou		-4.167	12.067	3069	CG
+trafford park	Trafford Park		53.469	-2.312	3060	GB
+golema recica	Golema Rečica		41.988	20.945	3050	MK
+bellows falls	Bellows Falls		43.133	-72.444	3048	US
+casnigo	Casnigo		45.813	9.869	3047	IT
+new britain	New Britain		40.299	-75.181	3017	US
+kolia	Kolia		7.499	-3.221	3006	CI
+kemajuan tanah sebertak	Kemajuan Tanah Sebertak		3.256	102.597	2965	MY
+soufriere	Soufrière		13.856	-61.057	2918	LC
+kolindros	Kolindrós		40.479	22.483	2914	GR
+tablac	Tablac		17.216	120.454	2903	PH
+south fallsburg	South Fallsburg		41.708	-74.632	2870	US
+granite falls	Granite Falls		47.890	-120.214	2868	US
+fallin	Fallin		56.105	-3.876	2850	GB
+oconto falls	Oconto Falls		44.874	-88.143	2834	US
+سبسطية	Sabasţīyah	سبسطية	32.276	35.199	2823	PS
+белая	Belaya	Белая	51.059	35.711	2810	RU
+fonds verrettes	Fonds Verrettes		18.396	-71.856	2789	HT
+mahinog	Mahinog		9.158	124.787	2781	PH
+schafisheim	Schafisheim		47.377	8.143	2758	CH
+saude	Saúde		-22.898	-43.185	2749	BR
+granite falls	Granite Falls		44.810	-95.546	2747	US
+iraya	Iraya		13.250	123.517	2727	PH
+ita hakkila	Itä-Hakkila		60.292	25.114	2721	FI
+honeoye falls	Honeoye Falls		42.952	-77.590	2711	US
+lamie di olimpie selva	Lamie di Olimpie-Selva		40.817	17.335	2679	IT
+mierzecice	Mierzęcice		50.445	19.129	2676	PL
+tusculum	Tusculum		36.175	-82.759	2666	US
+fond des blancs	Fond des Blancs		18.278	-73.127	2653	HT
+hoisington	Hoisington		38.518	-98.778	2623	US
+hosangadi	Hosangadi		13.698	74.954	2609	IN
+kempsey	Kempsey		52.139	-2.218	2609	GB
+белая речка	Belaya Rechka	Белая Речка	56.285	39.407	2603	RU
+alfred	Alfred		43.476	-70.718	2596	US
+մեծ մասրիկ	Mets Masrik	Մեծ Մասրիկ	40.219	45.764	2589	AM
+monasterace marina	Monasterace Marina		38.435	16.570	2585	IT
+drebach	Drebach		50.676	13.016	2574	DE
+ovca	Ovča		44.883	20.533	2567	RS
+olimpio noronha	Olímpio Noronha		-22.068	-45.264	2555	BR
+trafla gottron	Trafla-Gottron		7.504	-6.377	2538	CI
+пяозерскии	Pyaozerskiy	Пяозерский	65.769	31.089	2534	RU
+olimpo	Olimpo		18.002	-66.108	2493	PR
+fuerte olimpo	Fuerte Olimpo		-21.042	-57.874	2475	PY
+fesenduz	Fesendūz		37.109	45.864	2461	IR
+schapen	Schapen		52.402	7.559	2444	DE
+naz sciaves natz schabs	Naz-Sciaves - Natz-Schabs		46.769	11.666	2430	IT
+opmeer	Opmeer		52.707	4.944	2405	NL
+вистина	Vistino	Вистина	59.776	28.477	2400	RU
+вистино	Vistino	Вистино	59.776	28.477	2400	RU
+вистіно	Vistino	Вистіно	59.776	28.477	2400	RU
+trafessou	Trafessou		7.753	-5.882	2396	CI
+hueytepec	Hueytepec		20.327	-97.027	2395	MX
+schashagen	Schashagen		54.135	10.883	2385	DE
+белая гора	Belaya Gora	Белая Гора	68.538	146.185	2383	RU
+φηρα	Firá	Φηρά	36.421	25.431	2376	GR
+el tablon	El Tablón		1.427	-77.097	2373	CO
+kosd	Kosd		47.808	19.178	2371	HU
+łyse	Łyse		53.364	21.565	2350	PL
+شاهرود	Kolūr	شاهرود	37.388	48.722	2347	IR
+santa clara de olimar	Santa Clara de Olimar		-32.923	-54.944	2341	UY
+tablas	Tablas		6.629	122.175	2336	PH
+park falls	Park Falls		45.934	-90.442	2334	US
+schattendorf	Schattendorf		47.710	16.510	2334	AT
+britz	Britz		52.887	13.811	2327	DE
+bad rippoldsau schapbach	Bad Rippoldsau-Schapbach		48.429	8.326	2326	DE
+schafflund	Schafflund		54.758	9.183	2323	DE
+yepifan	Yepifan’		53.825	38.552	2310	RU
+mahimagawadi	Mahimagawadi		19.511	81.363	2288	IN
+schagerbrug	Schagerbrug		52.803	4.758	2275	NL
+gragnano trebbiense	Gragnano Trebbiense		45.012	9.571	2274	IT
+cowpens	Cowpens		35.017	-81.804	2267	US
+okanagan falls	Okanagan Falls		49.350	-119.567	2266	CA
+cualedro	Cualedro		41.989	-7.595	2254	ES
+schafwiesen	Schafwiesen		48.172	14.071	2249	AT
+кирнички	Kyrnychky	Кирнички	45.705	29.069	2245	UA
+mechanic falls	Mechanic Falls		44.112	-70.392	2237	US
+kardasova recice	Kardašova Řečice		49.185	14.853	2221	CZ
+reci	Reci		45.850	25.933	2204	RO
+شاران	Sharan	شاران	33.176	68.730	2200	AF
+cavriglia monastero	Cavriglia-Monastero		43.520	11.487	2195	IT
+garbagnate monastero	Garbagnate Monastero		45.773	9.301	2186	IT
+alfredo v bonfil	Alfredo V. Bonfil		25.562	-98.240	2184	MX
+schafstadt	Schafstädt		51.381	11.773	2170	DE
+mahibadhoo	Mahibadhoo		3.757	72.969	2156	MV
+մեծ մանթաշ	Mets Mantash	Մեծ Մանթաշ	40.644	44.057	2147	AM
+виноградне	Vynohradne	Виноградне	45.808	28.995	2144	UA
+виноградное	Vynohradne	Виноградное	45.808	28.995	2144	UA
+schauenstein	Schauenstein		50.278	11.742	2142	DE
+տանձուտ	Tandzut	Տանձուտ	40.070	44.078	2142	AM
+saint croix falls	Saint Croix Falls		45.410	-92.640	2133	US
+درب گنبد	Darb-e Gonbad	درب گنبد	33.689	47.151	2131	IR
+راس عطية	Rās ‘Aţīyah	راس عطية	32.158	34.991	2129	PS
+аини	Ayní	Айни	39.394	68.538	2128	TJ
+орлине	Orlyne	Орлине	44.447	33.776	2106	UA
+орлиное	Orlyne	Орлиное	44.447	33.776	2106	UA
+fallanden	Fällanden		47.372	8.639	2100	CH
+mahio	Mahio		5.803	-6.610	2097	CI
+wynigen	Wynigen		47.106	7.667	2090	CH
+белавострау	Beloostrov	Белавостраў	60.151	30.002	2080	RU
+alfredo v bonfil chacampalco	Alfredo V. Bonfil (Chacampalco)		18.655	-99.154	2068	MX
+alfredo v bonfil	Alfredo V. Bonfil		19.529	-90.182	2060	MX
+seberuberung	Seberuberung		-26.414	27.699	2059	ZA
+rio abajo	Río Abajo		14.169	-87.205	2055	HN
+sepopol	Sępopol		54.269	21.015	2043	PL
+jacuizinho	Jacuizinho		-29.032	-53.063	2040	BR
+hueytlalpan	Hueytlalpan		20.027	-97.697	2023	MX
+gadstrup	Gadstrup		55.569	12.095	2019	DK
+боикопонура	Boykoponura	Бойкопонура	45.349	38.771	2018	RU
+spezzano piccolo	Spezzano Piccolo		39.290	16.342	2013	IT
+орлик	Orlik	Орлик	52.515	99.826	2008	RU
+hampton falls	Hampton Falls		42.916	-70.864	2002	US
+nurzec stacja	Nurzec-Stacja		52.462	23.086	2000	PL
+fall city	Fall City		47.567	-121.889	1993	US
+britt	Britt		43.098	-93.802	1973	US
+calhoun falls	Calhoun Falls		34.092	-82.596	1964	US
+great falls	Great Falls		34.575	-80.902	1932	US
+fenelon falls	Fenelon Falls		44.533	-78.750	1915	CA
+amina	Amina		19.548	-70.996	1910	DO
+britof	Britof		46.260	14.390	1908	SI
+kempenich	Kempenich		50.420	7.117	1903	DE
+moravian falls	Moravian Falls		36.097	-81.182	1901	US
+le monastere	Le Monastère		44.342	2.580	1900	FR
+san pedro jacuaro	San Pedro Jácuaro		19.715	-100.644	1896	MX
+monastyrets	Monastyrets		48.294	23.427	1891	UA
+σαμος	Samos	Σάμος	37.754	26.977	1885	GR
+san bartolome hueyapan	San Bartolomé Hueyapan		19.025	-97.931	1869	MX
+alfredo demarchi	Alfredo Demarchi		-35.292	-61.406	1853	AR
+فم الواد	Foum el Oued	فم الواد	27.174	-13.399	1844	EH
+le monastier sur gazeille	Le Monastier-sur-Gazeille		44.933	4.000	1835	FR
+mickle trafford	Mickle Trafford		53.221	-2.832	1822	GB
+monarch mill	Monarch Mill		34.716	-81.585	1811	US
+խաշդիրակ	Khashtarak	Խաշդիրակ	40.937	45.182	1806	AM
+cualac	Cualác		17.743	-98.660	1794	MX
+mikro monastiri	Mikró Monastíri		40.704	22.541	1779	GR
+hueycantenango	Hueycantenango		17.449	-99.024	1774	MX
+schalchen	Schalchen		48.119	13.157	1773	AT
+mahinadopa	Mahinadopa		6.161	-5.831	1765	CI
+monakam	Monakam		48.789	8.750	1765	DE
+mahigbeu ii	Mahigbeu II		6.756	-6.907	1764	CI
+орлик	Orlyk	Орлик	48.860	34.233	1754	UA
+виноградне	Vynohradne	Виноградне	47.094	37.686	1738	UA
+shelburne falls	Shelburne Falls		42.604	-72.739	1731	US
+zapotitlan tablas	Zapotitlán Tablas		17.424	-98.781	1713	MX
+tableguikou gopli	Tabléguikou Gopli		5.746	-5.304	1712	CI
+виноградар	Vynohradar	Виноградар	46.680	30.341	1710	UA
+schaalby	Schaalby		54.548	9.634	1700	DE
+higganum	Higganum		41.497	-72.557	1698	US
+равне	Ravnje	Равне	44.943	19.423	1692	RS
+sebewaing	Sebewaing		43.732	-83.451	1692	US
+fall river	Fall River		43.384	-89.045	1682	US
+mahibouo	Mahibouo		6.049	-5.921	1682	CI
+harpersville	Harpersville		33.344	-86.438	1681	US
+zoblitz	Zöblitz		50.659	13.230	1681	DE
+saint jacut les pins	Saint-Jacut-les-Pins		47.685	-2.215	1677	FR
+montour falls	Montour Falls		42.347	-76.845	1676	US
+sebedrazie	Sebedražie		48.729	18.623	1663	SK
+motsa illit	Motsa ‘Illit		31.794	35.158	1661	IL
+hti pha	Hti Pha		16.512	95.954	1658	MM
+cazis	Cazis		46.719	9.433	1641	CH
+schapen	Schapen		52.280	10.605	1635	DE
+gadsden	Gadsden		33.846	-80.766	1632	US
+виноградовка	Vynohradivka	Виноградовка	46.080	29.120	1629	UA
+виноградівка	Vynohradivka	Виноградівка	46.080	29.120	1629	UA
+hueyitlalpan	Hueyitlalpan		17.675	-99.296	1619	MX
+gragnague	Gragnague		43.681	1.585	1615	FR
+mona	Mona		39.816	-111.855	1598	US
+kettle falls	Kettle Falls		48.611	-118.056	1597	US
+livermore falls	Livermore Falls		44.475	-70.188	1594	US
+cowpen	Cowpen		16.567	-88.533	1582	BZ
+насыпкои	Nasypne	Насыпко́й	45.053	35.294	1581	UA
+насыпное	Nasypne	Насыпное	45.053	35.294	1581	UA
+боиківщина	Boikivshchyna	Бойківщина	49.910	32.250	1580	UA
+scharnegoutum	Scharnegoutum		53.061	5.678	1575	NL
+μαυροθαλασσα	Mavrothálassa	Μαυροθάλασσα	40.894	23.750	1572	GR
+sde uziyyahu	Sde ‘Uziyyahu		31.757	34.679	1571	IL
+stary kolin	Starý Kolín		50.010	15.294	1561	CZ
+cazilhac	Cazilhac		43.184	2.362	1545	FR
+хонхолои	Khonkholoy	Хонхолой	51.130	108.227	1539	RU
+каолиново	Kaolinovo	Каолиново	43.617	27.117	1537	BG
+kolinany	Kolíňany		48.361	18.197	1532	SK
+גשר הזיו	Gesher HaZiv	גֶּשֶׁר הַזִּיו	33.040	35.112	1513	IL
+hilbersdorf	Hilbersdorf		50.854	12.948	1500	DE
+ma an	Ma’an		26.977	110.721	1500	CN
+теково	Tekovo	Теково	48.125	23.097	1500	UA
+harplinge	Harplinge		56.745	12.728	1498	SE
+schaufling	Schaufling		48.850	13.067	1494	DE
+виноградне	Vynohradne	Виноградне	44.482	34.124	1494	UA
+kingsey falls	Kingsey Falls		45.850	-72.066	1480	CA
+hueyapa	Hueyapa		21.085	-98.689	1478	MX
+kharabeh amin	Kharābeh Amīn		36.505	59.352	1447	IR
+scharnitz	Scharnitz		47.389	11.265	1436	AT
+trafla	Trafla		7.633	-6.517	1433	CI
+μαυρομματι	Mavrommáti	Μαυρομμάτι	39.424	21.694	1426	GR
+μαυρομματιον	Mavrommáti	Μαυρομμάτιον	39.424	21.694	1426	GR
+soufriere	Soufrière		15.234	-61.359	1416	DM
+crystal falls	Crystal Falls		46.098	-88.334	1414	US
+muslimpur	Muslimpur		24.675	91.202	1409	BD
+red lake falls	Red Lake Falls		47.882	-96.274	1406	US
+schalchham	Schalchham		47.998	13.672	1406	AT
+lage mierde	Lage Mierde		51.406	5.147	1405	NL
+britten	Britten		49.521	6.677	1400	DE
+harper	Harper		37.287	-98.026	1397	US
+djanhankro	Djanhankro		7.409	-4.754	1394	CI
+kolinec	Kolinec		49.299	13.439	1388	CZ
+виноградовка	Vynohradivka	Виноградовка	47.193	32.265	1388	UA
+виноградівка	Vynohradivka	Виноградівка	47.193	32.265	1388	UA
+μαυροχωρι	Mavrochóri	Μαυροχώρι	40.512	21.320	1379	GR
+μαυροχωριον	Mavrochóri	Μαυροχώριον	40.512	21.320	1379	GR
+μαυροβο	Mavrochóri	Μαύροβο	40.512	21.320	1379	GR
+tegoleto	Tegoleto		43.395	11.785	1373	IT
+gstadt am chiemsee	Gstadt am Chiemsee		47.885	12.418	1355	DE
+alfredo v bonfil siete ejidos	Alfredo V. Bonfil (Siete Ejidos)		25.643	-108.233	1345	MX
+harpole	Harpole		52.242	-0.989	1344	GB
+san juan hueyapan	San Juan Hueyapan		20.030	-98.282	1343	MX
+scharnstein	Scharnstein		47.904	13.961	1343	AT
+aminabad	Amīnābād		36.425	59.489	1342	IR
+thompson falls	Thompson Falls		47.595	-115.338	1332	US
+smooth rock falls	Smooth Rock Falls		49.283	-81.633	1330	CA
+ehouassabo	Ehouassabo		5.385	-3.207	1315	CI
+fall creek	Fall Creek		44.764	-91.277	1315	US
+hooge mierde	Hooge Mierde		51.388	5.129	1310	NL
+hakkila	Hakkila		60.292	25.073	1306	FI
+enosburg falls	Enosburg Falls		44.907	-72.807	1305	US
+monastiraki	Monastiráki		38.851	20.945	1299	GR
+fall branch	Fall Branch		36.418	-82.624	1291	US
+schachen	Schachen		47.324	8.473	1278	CH
+tablac	Tablac		17.541	120.606	1278	PH
+dolno kolicani	Dolno Količani		41.886	21.486	1276	MK
+утковка	Utkivka	Утковка	49.794	36.019	1272	UA
+alfredo v bonfil	Alfredo V. Bonfil		25.206	-97.945	1265	MX
+cazilhac	Cazilhac		43.924	3.701	1257	FR
+kemp	Kemp		32.443	-96.230	1256	US
+خاکریز	Khākrīz	خاکریز	34.782	48.084	1253	IR
+villa san giovanni in tuscia	Villa San Giovanni in Tuscia		42.279	12.053	1251	IT
+falleron	Falleron		46.882	-1.703	1249	FR
+виноград	Vynohrad	Виноград	49.239	30.547	1248	UA
+newton lower falls	Newton Lower Falls		42.329	-71.254	1246	US
+britton	Britton		45.792	-97.751	1242	US
+dalnyk	Dalnyk		46.226	30.530	1241	UA
+fondachelli fantina	Fondachelli-Fantina		37.985	15.175	1235	IT
+falling water	Falling Water		35.203	-85.254	1232	US
+saint monans	Saint Monans		56.207	-2.768	1230	GB
+kolikro aounienou	Kolikro Aouniénou		7.814	-5.445	1226	CI
+նիկիտին	Fioletovo	Նիկիտին	40.724	44.717	1219	AM
+նիկիտինկա	Fioletovo	Նիկիտինկա	40.724	44.717	1219	AM
+նիկիտինո	Fioletovo	Նիկիտինո	40.724	44.717	1219	AM
+uthleben	Uthleben		51.449	10.838	1219	DE
+белая криница	Bila Krynytsya	Белая Криница	47.349	33.197	1218	UA
+mier y noriega	Mier y Noriega		23.423	-100.119	1214	MX
+βιρος	Virós	Βιρός	39.583	19.883	1201	GR
+monastero di vasco	Monastero di Vasco		44.340	7.823	1200	IT
+la harpe	La Harpe		40.583	-90.969	1197	US
+harper	Harper		30.300	-99.244	1192	US
+haali kolie nzikro	Haali Kolie Nzikro		7.035	-4.390	1187	CI
+виноградне	Vynohradne	Виноградне	47.225	31.099	1187	UA
+asnyezhytsy	Asnyezhytsy		52.189	26.130	1185	BY
+fond bassin bleu	Fond Bassin Bleu		19.794	-72.799	1184	HT
+koliakro	Koliakro		7.002	-4.385	1180	CI
+ղփչախ	Harich	Ղփչախ	40.609	44.003	1171	AM
+ղփչաղ	Harich	Ղփչաղ	40.609	44.003	1171	AM
+valley falls	Valley Falls		39.343	-95.460	1157	US
+trafalgar	Trafalgar		39.416	-86.151	1150	US
+griesheim sur souffel	Griesheim-sur-Souffel		48.636	7.669	1142	FR
+saint michel l observatoire	Saint-Michel-l'Observatoire		43.910	5.716	1142	FR
+millers falls	Millers Falls		42.582	-72.493	1139	US
+steep falls	Steep Falls		43.794	-70.653	1139	US
+koliko	Koliko		10.185	-7.443	1138	CI
+fondo	Fondo		46.439	11.137	1135	IT
+schaltin	Schaltin		50.360	5.125	1130	BE
+montana monarca punta altozano	Montaña Monarca (Punta Altozano)		19.661	-101.166	1128	MX
+el tablon	El Tablón		14.033	-87.167	1121	HN
+tentic	Tentic		16.863	-92.682	1121	MX
+schall circle	Schall Circle		26.716	-80.115	1117	US
+schachen bei vorau	Schachen bei Vorau		47.380	15.858	1113	AT
+трихати	Trykhaty	Трихати	47.140	31.821	1110	UA
+трихаты	Trykhaty	Трихаты	47.140	31.821	1110	UA
+hilbert	Hilbert		44.140	-88.164	1106	US
+scharendijke	Scharendijke		51.736	3.843	1105	NL
+верхнии фиагдон	Verkhniy Fiagdon	Верхний Фиагдон	42.835	44.306	1102	RU
+monash	Monash		-34.238	140.561	1097	AU
+sebesel	Sebeșel		45.888	23.566	1094	RO
+scharfenstein	Scharfenstein		50.704	13.057	1085	DE
+kempner	Kempner		31.081	-98.003	1078	US
+monasterolo di savigliano	Monasterolo di Savigliano		44.686	7.620	1071	IT
+μαυροβουνι	Mavrovoúni	Μαυροβούνι	40.782	22.156	1067	GR
+μαυροβουνιον	Mavrovoúni	Μαυροβούνιον	40.782	22.156	1067	GR
+تل نار	Talūr	تِل نار	36.731	53.889	1067	IR
+tuscarawas	Tuscarawas		40.395	-81.407	1056	US
+zede n drebo	Zédé-N'Drébo		7.509	-5.508	1055	CI
+κυνοπιασται	Kynopiástes	Κυνοπιάσται	39.568	19.884	1054	GR
+κυνοπιαστες	Kynopiástes	Κυνοπιάστες	39.568	19.884	1054	GR
+monasterolo	Monasterolo		45.235	7.508	1048	IT
+dalnic	Dalnic		45.922	25.987	1045	RO
+виноградне	Vynohradne	Виноградне	45.293	35.845	1044	UA
+виноградное	Vynohradne	Виноградное	45.293	35.845	1044	UA
+дешовки	Deshovki	Дешовки	54.002	35.788	1042	RU
+hannawa falls	Hannawa Falls		44.612	-74.971	1042	US
+шурдуҥ	Vasil’sursk	Шурдӱҥ	56.131	46.016	1038	RU
+шурдынг	Vasil’sursk	Шурдӹнг	56.131	46.016	1038	RU
+ehouman	Ehouman		6.001	-4.741	1033	CI
+tenteling	Tenteling		49.125	6.938	1033	FR
+هاشم اباد	Hāshemābād	هاشم آباد	32.670	52.975	1029	IR
+bultei	Bultei		40.457	9.064	1025	IT
+пауліука	Pavlivka	Паўліўка	47.242	29.569	1021	UA
+uthlede	Uthlede		53.311	8.579	1020	DE
+falls creek	Falls Creek		41.145	-78.804	1019	US
+taylors falls	Taylors Falls		45.402	-92.652	1014	US
+rolfs	Rolfs		65.850	23.117	1001	SE
+schardenberg	Schardenberg		48.521	13.498	949	AT
+fondon	Fondón		36.980	-2.860	947	ES
+monasterolo del castello	Monasterolo del Castello		45.763	9.932	938	IT
+виноградове	Vynohradove	Виноградове	45.393	33.647	881	UA
+виноградово	Vynohradove	Виноградово	45.393	33.647	881	UA
+cottonwood falls	Cottonwood Falls		38.372	-96.543	872	US
+scharans	Scharans		46.718	9.459	867	CH
+пауліука	Pavlivka	Паўліўка	50.626	24.459	827	UA
+sebersdorf	Sebersdorf		47.187	15.994	774	AT
+fonda	Fonda		42.955	-74.377	765	US
+σαμοθρακη	Samothráki	Σαμοθράκη	40.473	25.522	719	GR
+graglia	Graglia		45.558	7.979	717	IT
+east harptree	East Harptree		51.301	-2.622	644	GB
+picciano	Picciano		42.475	13.990	635	IT
+monastero bormida	Monastero Bormida		44.649	8.327	601	IT
+mrkopalj	Mrkopalj		45.316	14.855	557	HR
+jacurso	Jacurso		38.846	16.380	536	IT
+monasterolo	Monasterolo		45.763	9.931	534	IT
+sant agapito	Sant'Agapito		41.544	14.222	523	IT
+recica ob savinji	Rečica ob Savinji		46.317	14.917	516	SI
+monasterace	Monasterace		38.453	16.552	501	IT
+mahide	Mahide		41.869	-6.378	476	ES
+schaffern	Schäffern		47.478	16.110	469	AT
+scharndorf	Scharndorf		48.094	16.799	443	AT
+monacilioni	Monacilioni		41.611	14.810	437	IT
+schachendorf	Schachendorf		47.266	16.434	415	AT
+piccarello	Piccarello		44.484	8.966	335	IT
+schandorf	Schandorf		47.242	16.423	331	AT
+iray	Iray		-15.854	-72.630	305	PE
+royuela de rio franco	Royuela de Río Franco		42.002	-3.955	279	ES
+odalengo piccolo	Odalengo Piccolo		45.072	8.206	274	IT
+kemps bay	Kemps Bay		24.027	-77.533	273	BS
+fontana delle monache	Fontana delle Monache		44.114	10.279	266	IT
+zoblen	Zöblen		47.508	10.480	239	AT
+castiglione falletto	Castiglione Falletto		44.623	7.975	228	IT
+monale	Monale		44.938	8.072	224	IT
+royuela	Royuela		40.378	-1.513	222	ES
+monasterio de rodilla	Monasterio de Rodilla		42.458	-3.470	219	ES
+tuscumbia	Tuscumbia		38.233	-92.459	205	US
+isola di fondra	Isola di Fondra		45.979	9.747	184	IT
+fallbach	Fallbach		48.650	16.417	167	AT
+fallo	Fallo		41.938	14.324	162	IT
+valle de tabladillo	Valle de Tabladillo		41.363	-3.840	144	ES
+schattwald	Schattwald		47.514	10.461	125	AT
+brittoli	Brittoli		42.315	13.860	109	IT
+monasterio de vega	Monasterio de Vega		42.230	-5.181	109	ES
+villar de fallaves	Villar de Fallaves		41.925	-5.340	94	ES
+monasterolo casotto	Monasterolo Casotto		44.328	7.943	81	IT
+monasterio de la sierra	Monasterio de la Sierra		42.052	-3.193	46	ES
+monastero di lanzo	Monastero di Lanzo		45.302	7.440	36	IT
+monasterio	Monasterio		40.985	-3.097	27	ES

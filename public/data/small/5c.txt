@@ -1,0 +1,517 @@
+ATWN-SMALL	1	92
+bebra	Bebra		50.974	9.796	14839	DE
+demirci	Demirci		39.800	29.017	14824	TR
+hima	Hima		0.349	30.162	14700	UG
+quiroga	Quiroga		19.665	-101.523	14669	MX
+deming	Deming		32.269	-107.759	14522	US
+arcozelo	Arcozelo		41.062	-8.632	14352	PT
+harrow weald	Harrow Weald		51.611	-0.337	14300	GB
+ritterhude	Ritterhude		53.183	8.736	14192	DE
+tilbury	Tilbury		51.462	0.359	14185	GB
+ang thong	Ang Thong		14.588	100.453	13738	TH
+秦亭	Qinting	秦亭	34.733	106.354	13478	CN
+ar rommani	Ar Rommani		33.528	-6.603	13428	MA
+le chambon feugerolles	Le Chambon-Feugerolles		45.391	4.321	13371	FR
+red hill	Red Hill		34.000	-79.258	13223	US
+red hill	Red Hill		33.821	-79.019	13223	US
+stocksbridge	Stocksbridge		53.482	-1.594	13069	GB
+thonex	Thônex		46.188	6.199	13057	CH
+thonotosassa	Thonotosassa		28.061	-82.302	13014	US
+مهربان	Mehrabān	مهربان	38.081	47.132	12937	IR
+ban dong phra ram	Ban Dong Phra Ram		14.067	101.400	12703	TH
+ouzera	Ouzera		36.254	2.847	12650	DZ
+at tayyibah	Aţ Ţayyibah		32.543	35.718	12615	JO
+chom thong	Chom Thong		18.417	98.674	12488	TH
+pho thong	Pho Thong		14.666	100.409	12200	TH
+arco	Arco		45.918	10.887	12072	IT
+луза	Luza	Луза	60.626	47.264	11935	RU
+ross betio	Ross-Bétio		16.273	-16.138	11588	SN
+তটরন	Titron	তিট্রন	29.668	77.324	11569	IN
+phrai bueng	Phrai Bueng		14.748	104.363	11494	TH
+thondamuthur	Thondamuthur		10.991	76.842	11492	IN
+santa ignacia	Santa Ignacia		15.617	120.436	11477	PH
+san ignacio	San Ignacio		-27.259	-55.539	11378	AR
+ahome	Ahome		25.920	-109.173	11331	MX
+san miguel xoxtla	San Miguel Xoxtla		19.168	-98.308	11269	MX
+बरखड	Barkhera Kalān	बरखेड़ा	28.452	79.807	11209	IN
+dois irmaos do buriti	Dois Irmãos do Buriti		-20.680	-55.296	11100	BR
+thongju	Thongju		24.758	93.937	10836	IN
+oldbury	Oldbury		52.500	-2.017	10830	GB
+ross on wye	Ross on Wye		51.917	-2.567	10582	GB
+بيت فجار	Bayt Fajjār	بيت فجار	31.624	35.155	10579	PS
+rossmoor	Rossmoor		33.786	-118.085	10244	US
+καρλοβασι	Néon Karlovásion	Καρλόβασι	37.792	26.705	10220	GR
+νεον καρλοβασιον	Néon Karlovásion	Νέον Καρλοβάσιον	37.792	26.705	10220	GR
+sedgefield	Sedgefield		-34.021	22.805	10069	ZA
+san ignacio de moxo	San Ignacio de Moxo		-14.995	-65.641	10054	BO
+ban khlong chak phra	Ban Khlong Chak Phra		13.771	100.447	9982	TH
+rosso	Rosso		16.420	-15.798	9923	SN
+dois riachos	Dois Riachos		-9.393	-37.101	9906	BR
+oldbawn	Oldbawn		53.276	-6.367	9784	IE
+san ignacio cerro gordo	San Ignacio Cerro Gordo		20.743	-102.537	9774	MX
+石家	Shijia	石家	29.237	108.612	9629	CN
+rosslyn	Rosslyn		38.897	-77.072	9599	US
+山门	Shanmen	山门	34.685	106.363	9486	CN
+a pobra do caraminal	A Pobra do Caramiñal		42.603	-8.938	9440	ES
+pukkod	Pūkkōd		10.624	76.043	9366	IN
+үрге иәркәи	Verkhneyarkeyevo	Үрге Йәркәй	55.451	54.306	9357	RU
+quiruvilca	Quiruvilca		-7.967	-78.200	9226	PE
+سورک	Sūrak	سورک	36.595	53.208	9208	IR
+ростуша	Rostusa	Ростуша	41.610	20.600	9147	MK
+dabhol	Dābhol		17.590	73.180	9142	IN
+fontaine l eveque	Fontaine-l'Évêque		50.409	4.324	8730	BE
+anmenkou	Anmenkou		33.278	105.627	8677	CN
+fort stockton	Fort Stockton		30.894	-102.879	8649	US
+болгар	Bolgar	Болгар	54.974	49.031	8640	RU
+丰望	Fengwang	丰望	34.638	105.989	8540	CN
+demidov	Demidov		55.270	31.516	8516	RU
+rossmoor	Rossmoor		39.104	-77.071	8453	US
+jaisinghnagar	Jaisinghnagar		23.686	81.391	8233	IN
+usuppur	Usuppūr		11.382	79.697	8221	IN
+kokhav ya aqov	Kokhav Ya‘aqov		31.881	35.244	8194	PS
+cebazat	Cébazat		45.831	3.100	8114	FR
+new ross	New Ross		52.397	-6.937	8040	IE
+quirihue	Quirihue		-36.280	-72.541	8000	CL
+чиркеи	Chirkey	Чиркей	42.961	46.979	7959	RU
+庞家乡	Pangjia	庞家乡	34.287	104.281	7956	CN
+giriftu	Giriftu		2.000	39.752	7935	KE
+san ignacio	San Ignacio		-5.146	-79.001	7912	PE
+moutier	Moutier		47.278	7.370	7721	CH
+san ignacio rio muerto	San Ignacio Río Muerto		27.416	-110.245	7718	MX
+stockstadt am main	Stockstadt am Main		49.970	9.072	7663	DE
+sleidinge	Sleidinge		51.134	3.674	7640	BE
+rossano veneto	Rossano Veneto		45.703	11.804	7572	IT
+новыи чиркеи	Novyy Chirkey	Новый Чиркей	43.162	47.056	7556	RU
+oia	Oiã		40.543	-8.539	7118	PT
+teius	Teiuş		46.200	23.683	7112	RO
+yamrat	Yamrat		10.112	9.826	7098	NG
+dirceu arcoverde	Dirceu Arcoverde		-9.343	-42.434	7054	BR
+ληξουρι	Lixoúri	Ληξούρι	38.201	20.437	6989	GR
+ληξουριον	Lixoúri	Ληξούριον	38.201	20.437	6989	GR
+petite rosselle	Petite-Rosselle		49.212	6.856	6973	FR
+pau d arco	Pau d'Arco		-7.833	-50.044	6931	BR
+ignacio zaragoza	Ignacio Zaragoza		19.292	-97.921	6916	MX
+patnanungan	Patnanungan		14.783	122.183	6901	PH
+arcos	Arcos		41.522	-8.422	6805	PT
+arcos	Arcos		40.448	-8.442	6725	PT
+demirtas	Demirtaş		40.272	29.098	6702	TR
+rittman	Rittman		40.978	-81.782	6580	US
+rossford	Rossford		41.610	-83.564	6512	US
+arconate	Arconate		45.541	8.849	6475	IT
+stockton heath	Stockton Heath		53.371	-2.574	6396	GB
+dois irmaos do tocantins	Dois Irmãos do Tocantins		-9.258	-49.064	6395	BR
+ဘရက	Hpa Yar Gyi	ဘုရားကြီး	16.656	96.019	6349	MM
+石家	Shijia	石家	30.287	108.325	6312	CN
+rakaw	Rakaw		53.967	27.056	6300	BY
+san ignacio	San Ignacio		7.119	126.488	6300	PH
+los yebenes	Los Yébenes		39.582	-3.871	6224	ES
+ялга	Yalga	Ялга	54.126	45.130	6204	RU
+ross	Ross’		53.284	24.407	6200	BY
+korczyna	Korczyna		49.716	21.809	6100	PL
+thones	Thônes		45.881	6.326	6032	FR
+nabburg	Nabburg		49.453	12.180	5994	DE
+nthabalala	Nthabalala		-23.220	29.993	5969	ZA
+arcola	Arcola		44.118	9.912	5941	IT
+大衡村	Ōhira	大衡村	38.471	140.871	5918	JP
+girifalco	Girifalco		38.826	16.427	5874	IT
+patnongon	Patnongon		10.913	121.994	5810	PH
+الزور	Az Zawr	اَلزَّوْر	29.442	48.275	5750	KW
+stockstadt am rhein	Stockstadt am Rhein		49.809	8.473	5741	DE
+viken	Viken		56.151	12.574	5610	SE
+stochov	Stochov		50.146	13.963	5538	CZ
+old bethpage	Old Bethpage		40.763	-73.453	5523	US
+phrao	Phrao		19.366	99.202	5499	TH
+pont eveque	Pont-Évêque		45.532	4.909	5479	FR
+demikhovo	Demikhovo		55.797	38.884	5474	RU
+east tilbury	East Tilbury		51.481	0.417	5471	GB
+los arcos	Los Arcos		18.887	-99.024	5446	MX
+stockum	Stockum		51.470	7.368	5430	DE
+ростовка	Rostovka	Ростовка	55.384	71.889	5423	RU
+red hill	Red Hill		-20.317	148.500	5406	AU
+rossony	Rossony		55.906	28.813	5400	BY
+orsa	Orsa		61.120	14.616	5349	SE
+stockheim	Stockheim		50.306	11.282	5286	DE
+крушево	Krusevo	Крушево	41.369	21.249	5211	MK
+rommerskirchen	Rommerskirchen		51.033	6.683	5210	DE
+rakamaz	Rakamaz		48.124	21.464	5197	HU
+rossano	Rossano		39.576	16.634	5194	IT
+бэрэзна	Berezna	Бэрэзна	51.578	31.787	5172	UA
+eke	Eke		50.959	3.640	5168	BE
+poiana teiului	Poiana Teiului		47.100	25.967	5145	RO
+кедровыи	Kedrovyy	Кедровый	56.282	91.538	5142	RU
+ignalina	Ignalina		55.341	26.160	5106	LT
+mehinli	Mehinli		37.466	59.416	5089	TM
+todtnau	Todtnau		47.829	7.944	5072	DE
+heyi	Heyi		22.714	113.785	5061	CN
+туртас	Turtas	Туртас	58.939	69.134	5050	RU
+soave	Soave		45.420	11.246	5035	IT
+گشت بالا	Gosht	گشت بالا	27.787	61.955	4992	IR
+moutiers	Moûtiers		45.485	6.531	4936	FR
+aianteio	Aiánteio		37.921	23.459	4860	GR
+djohong	Djohong		6.833	14.700	4813	CM
+el akarta	El Akarta		32.674	-9.095	4770	MA
+pont l eveque	Pont-l'Évêque		49.289	0.192	4739	FR
+tilbury	Tilbury		42.267	-82.433	4687	CA
+فرنانة	Fernana	فرنانة	36.655	8.696	4681	TN
+ignacio de la llave	Ignacio de la Llave		18.726	-95.987	4646	MX
+клесов	Klesiv	Клесов	51.315	26.895	4600	UA
+клесів	Klesiv	Клесів	51.315	26.895	4600	UA
+himare	Himarë		40.102	19.745	4596	AL
+satchinez	Satchinez		45.938	21.041	4586	RO
+president quirino	President Quirino		6.704	124.737	4585	PH
+торчин	Torchyn	Торчин	50.766	25.001	4555	UA
+san ignacio	San Ignacio		23.940	-106.425	4543	MX
+avai	Avaí		-22.147	-49.333	4519	BR
+sedgefield	Sedgefield		54.653	-1.450	4456	GB
+demir kapija	Demir Kapija		41.406	22.243	4451	MK
+obourg	Obourg		50.474	4.009	4429	BE
+old bar	Old Bar		-31.969	152.588	4366	AU
+kokhanovo	Kokhanovo		54.461	29.999	4300	BY
+коханoвo	Kokhanovo	Коханoвo	54.461	29.999	4300	BY
+коханава	Kokhanovo	Коханава	54.461	29.999	4300	BY
+коханово	Kokhanovo	Коханово	54.461	29.999	4300	BY
+valle de ignacio allende	Valle de Ignacio Allende		26.935	-105.394	4185	MX
+бира	Bira	Бира	49.002	132.464	4176	RU
+八楞	Baleng	八楞	33.607	104.513	4141	CN
+rossland	Rossland		49.083	-117.802	4140	CA
+quiroga	Quiroga		42.477	-7.275	4122	ES
+gomfoi	Gómfoi		39.464	21.693	4097	GR
+pau d arco	Pau d'Arco		-7.540	-49.372	4085	BR
+سرب همن	Sarāb Ḩammām	سَرَب هَمَّن	33.115	47.693	4054	IR
+سرب همان	Sarāb Ḩammām	سَرَب هَمّان	33.115	47.693	4054	IR
+thon la vang chinh	Thôn La Vang Chinh		16.717	107.233	4000	VN
+rossville	Rossville		34.983	-85.286	3997	US
+meolo	Meolo		45.620	12.452	3978	IT
+rossau	Rossau		51.000	13.067	3925	DE
+stock island	Stock Island		24.567	-81.738	3919	US
+biakou	Biakou		6.342	-5.837	3914	CI
+mercatale san quirico	Mercatale-San Quirico		44.044	11.152	3910	IT
+pau d arco do piaui	Pau d’Arco do Piauí		-5.254	-42.388	3880	BR
+old basing	Old Basing		51.267	-1.033	3876	GB
+himaao	Himaao		13.545	123.300	3865	PH
+ip	Ip		47.233	22.650	3833	RO
+raldon	Raldon		45.349	11.038	3830	IT
+πανω πολεμιδια	Páno Polemídia	Πάνω Πολεμίδια	34.706	32.993	3781	CY
+colinas del aeropuerto	Colinas del Aeropuerto		25.817	-100.103	3774	MX
+viken	Viken		64.726	20.915	3753	SE
+黄鹤乡	Huanghe	黄鹤乡	29.840	108.365	3740	CN
+тээли	Teeli	Тээли	51.014	90.201	3732	RU
+ceballos	Ceballos		26.524	-104.130	3730	MX
+semlac	Semlac		46.117	20.933	3727	RO
+tsukigata	Tsukigata		43.335	141.669	3691	JP
+arcole	Arcole		45.361	11.287	3654	IT
+losynivka	Losynivka		50.844	31.918	3583	UA
+orsago	Orsago		45.930	12.427	3533	IT
+ignacio zaragoza	Ignacio Zaragoza		29.643	-107.764	3518	MX
+biakale	Biakalé		7.461	-7.695	3500	CI
+болгариика	Zaliznychne	Болгарийка	45.749	28.614	3487	UA
+vep	Vép		47.230	16.722	3460	HU
+demirtas	Demirtaş		36.426	32.193	3449	TR
+ross	Ross		39.312	-84.650	3417	US
+бэрэзынэ	Soborne	Бэрэзынэ	46.225	29.200	3410	UA
+ignacio allende	Ignacio Allende		18.383	-92.844	3408	MX
+nivnice	Nivnice		48.975	17.648	3378	CZ
+quirindi	Quirindi		-31.508	150.679	3360	AU
+giulesti	Giuleşti		47.817	23.933	3328	RO
+himaya	Himaya		10.452	122.832	3296	PH
+krechevitsy	Krechevitsy		58.617	31.401	3287	RU
+rossello	Rosselló		41.694	0.595	3278	ES
+arco da calheta	Arco da Calheta		32.715	-17.150	3241	PT
+vikersund	Vikersund		59.968	9.991	3232	NO
+nthabiseng	Nthabiseng		-23.483	29.915	3210	ZA
+rosselange	Rosselange		49.258	6.069	3167	FR
+sua	Sua		-20.050	26.200	3141	BW
+himanka	Himanka		64.062	23.654	3136	FI
+demitz thumitz	Demitz-Thumitz		51.141	14.247	3128	DE
+dois lajeados	Dois Lajeados		-28.983	-51.843	3097	BR
+san ignacio	San Ignacio		9.799	-84.162	3072	CR
+кедровыи	Kedrovyy	Кедровый	57.562	79.569	3061	RU
+giulvaz	Giulvăz		45.549	20.984	2992	RO
+san ignacio	San Ignacio		-36.800	-72.032	2990	CL
+csabrendek	Csabrendek		47.014	17.291	2948	HU
+rossbach	Rossbach		48.583	12.950	2944	DE
+nocona	Nocona		33.787	-97.726	2939	US
+arcola	Arcola		39.685	-88.306	2884	US
+soukou obou	Soukou-Obou		5.730	-4.621	2860	CI
+ignatovka	Ignatovka		53.948	47.654	2853	RU
+jerzu	Jerzu		39.793	9.518	2851	IT
+cegłow	Cegłów		52.148	21.737	2846	PL
+aiani	Aianí		40.164	21.819	2826	GR
+mouttagiaka	Mouttagiáka		34.720	33.101	2818	CY
+nowy wisnicz	Nowy Wiśnicz		49.915	20.461	2751	PL
+doische	Doische		50.134	4.735	2739	BE
+sihochac	Sihochac		19.501	-90.584	2731	MX
+stoczek łukowski	Stoczek Łukowski		51.961	21.971	2718	PL
+rossmoor	Rossmoor		40.337	-74.473	2666	US
+korcula	Korčula		42.960	17.135	2659	HR
+ခလင	Kha Laung Ywa Ma	ခလောင်	16.602	95.905	2641	MM
+stocksfield	Stocksfield		54.940	-1.904	2616	GB
+sauðarkrokur	Sauðárkrókur		65.746	-19.639	2614	IS
+ignacio allende	Ignacio Allende		24.475	-103.998	2588	MX
+spooner	Spooner		45.822	-91.889	2586	US
+rossiglione	Rossiglione		44.564	8.670	2556	IT
+нехвороща	Nekhvoroshcha	Нехвороща	49.151	34.723	2538	UA
+stockvik	Stockvik		62.337	17.366	2532	SE
+ignacio allende	Ignacio Allende		19.345	-99.361	2525	MX
+orsara di puglia	Orsara di Puglia		41.282	15.268	2522	IT
+giulianello	Giulianello		41.686	12.879	2519	IT
+замосточье	Zamostochye	Замосточье	53.820	27.869	2500	BY
+ross	Ross		37.962	-122.555	2479	US
+san quirico d orcia	San Quirico d'Orcia		43.058	11.605	2467	IT
+ignacio zaragoza	Ignacio Zaragoza		14.741	-92.171	2464	MX
+биракан	Birakan	Биракан	48.994	131.720	2463	RU
+saint ignace	Saint Ignace		45.866	-84.728	2452	US
+kei mouth	Kei Mouth		-32.682	28.376	2439	ZA
+безруки	Bezruky	Безруки	50.174	36.120	2436	UA
+безручки	Bezruky	Безручки	50.174	36.120	2436	UA
+krasnaya pahra	Krasnaya Pahra		55.432	37.270	2434	RU
+ignacio ramirez	Ignacio Ramírez		24.507	-104.087	2432	MX
+долно палчиште	Dolno Palčište	Долно Палчиште	41.969	20.929	2414	MK
+san giuliano terme	San Giuliano Terme		43.764	10.439	2394	IT
+red hill	Red Hill		40.373	-75.481	2383	US
+a pobra do brollon	A Pobra do Brollon		42.556	-7.391	2372	ES
+mouthiers sur boeme	Mouthiers-sur-Boëme		45.560	0.124	2347	FR
+ignacio zaragoza	Ignacio Zaragoza		20.015	-99.320	2337	MX
+san ignacio	San Ignacio		14.650	-87.033	2330	HN
+ignacio zaragoza	Ignacio Zaragoza		19.712	-97.225	2329	MX
+ignacio zaragoza	Ignacio Zaragoza		18.401	-92.959	2327	MX
+stockbridge	Stockbridge		42.288	-73.320	2316	US
+demir hisar	Demir Hisar		41.220	21.204	2283	MK
+luis arcos bergnes	Luis Arcos Bergnes		22.504	-79.815	2279	CU
+rossett	Rossett		53.109	-2.945	2279	GB
+los arcos	Los Arcos		8.633	125.986	2234	PH
+jerzmanowice	Jerzmanowice		50.213	19.747	2230	PL
+rossmoyne	Rossmoyne		39.214	-84.387	2230	US
+todtmoos	Todtmoos		47.740	8.002	2215	DE
+old brookville	Old Brookville		40.832	-73.605	2214	US
+ignacio zaragoza	Ignacio Zaragoza		20.882	-87.525	2213	MX
+jerzmanowo jarnołtow strachowice osiniec	Jerzmanowo-Jarnołtów-Strachowice-Osiniec		51.123	16.863	2202	PL
+san ignacio de hidalgo	San Ignacio de Hidalgo		20.912	-101.861	2199	MX
+san quirino	San Quirino		46.034	12.678	2199	IT
+pobra de trives	Pobra de Trives		42.339	-7.253	2191	ES
+patna	Patna		55.364	-4.506	2190	GB
+rossum	Rossum		51.801	5.333	2190	NL
+بخش کمه	Kommeh	بخش کمّه	31.067	51.594	2184	IR
+arconnay	Arçonnay		48.397	0.087	2166	FR
+кедровое	Kedrovoye	Кедровое	57.158	60.570	2163	RU
+puy l eveque	Puy-l'Évêque		44.505	1.138	2159	FR
+kokhav hashahar	Kokhav HaShaẖar		31.960	35.349	2122	IL
+замостя	Zamostia	Замостя	48.354	25.421	2106	UA
+dois irmaos das missoes	Dois Irmãos das Missões		-27.659	-53.531	2090	BR
+cintsa mouth west	Cintsa Mouth West		-32.845	28.116	2084	ZA
+san ignacio	San Ignacio		25.736	-103.090	2062	MX
+thon gwa	Thon Gwa		16.420	95.993	2052	MM
+saint ignace de loyola	Saint-Ignace-de-Loyola		46.063	-73.130	2048	CA
+arco iris	Arco-Íris		-21.773	-50.465	2044	BR
+xiquila	Xiquila		21.079	-98.443	2038	MX
+евенськ	Evensk	Евенськ	61.917	159.233	2024	RU
+saint pierre le moutier	Saint-Pierre-le-Moûtier		46.793	3.117	2023	FR
+aszalo	Aszaló		48.217	20.967	2008	HU
+red hook	Red Hook		41.995	-73.875	1990	US
+sleights	Sleights		54.455	-0.665	1972	GB
+moutiers	Moutiers		49.233	5.966	1970	FR
+ouhozi	Ouhozi		-11.405	43.282	1930	KM
+francisco ignacio madero	Francisco Ignacio Madero		18.493	-97.464	1925	MX
+powakka	Powakka		5.445	-55.080	1920	SR
+заможное	Chermalyk	Заможное	47.314	37.808	1908	UA
+եկինլեր	Arevshat	Եկինլեր	40.653	44.044	1906	AM
+եկինլէր	Arevshat	Եկինլէր	40.653	44.044	1906	AM
+wisniowa	Wiśniowa		49.788	20.115	1900	PL
+rittersgrun	Rittersgrün		50.480	12.793	1889	DE
+haamstede	Haamstede		51.697	3.743	1885	NL
+demirozu	Demirözü		40.160	39.892	1875	TR
+lyski	Lyski		50.120	18.391	1871	PL
+marcelino rodriguez san ignacio	Marcelino Rodríguez (San Ignacio)		18.579	-98.744	1868	MX
+arcos de jalon	Arcos de Jalón		41.216	-2.275	1867	ES
+villers l eveque	Villers-l'Évêque		50.705	5.440	1861	BE
+stockton	Stockton		37.699	-93.796	1859	US
+teiu	Teiu		44.667	25.100	1853	RO
+прељина	Preljina	Прељина	43.915	20.407	1840	RS
+δωριο	Dório	Δώριο	37.288	21.856	1839	GR
+δωριον	Dório	Δώριον	37.288	21.856	1839	GR
+el arco	El Arco		19.225	-100.132	1826	MX
+wisniowa	Wiśniowa		49.869	21.655	1826	PL
+stockton	Stockton		42.350	-90.007	1792	US
+opeinde	Opeinde		53.134	6.057	1780	NL
+serra san quirico	Serra San Quirico		43.446	13.023	1780	IT
+ignacio perez	Ignacio Pérez		20.520	-100.112	1773	MX
+aeroflotskyi	Aeroflotskyi		45.020	34.002	1768	UA
+tsukuryne	Tsukuryne		48.084	37.310	1745	UA
+giuliana	Giuliana		37.673	13.237	1742	IT
+pukkila	Pukkila		60.644	25.582	1737	FI
+romme	Romme		60.433	15.500	1735	SE
+korchivtsi	Korchivtsi		48.011	25.772	1733	UA
+крушари	Krushari	Крушари	43.817	27.756	1722	BG
+sedgwick	Sedgwick		37.917	-97.423	1707	US
+stary wisnicz	Stary Wiśnicz		49.925	20.486	1705	PL
+colonia ignacio allende	Colonia Ignacio Allende		19.357	-97.784	1693	MX
+ignacio ramirez	Ignacio Ramírez		16.111	-93.873	1689	MX
+rakaia	Rakaia		-43.750	172.017	1680	NZ
+ignacio zaragoza el morro	Ignacio Zaragoza (El Morro)		16.599	-93.351	1675	MX
+arcola	Arcola		29.496	-95.466	1668	US
+san juan de los arcos	San Juan de los Arcos		20.605	-103.719	1665	MX
+rossville	Rossville		40.417	-86.595	1631	US
+general ignacio zaragoza	General Ignacio Zaragoza		21.882	-102.465	1630	MX
+castel fusano	Castel Fusano		41.747	12.312	1623	IT
+colonia aeropuerto	Colonia Aeropuerto		17.620	-101.459	1618	MX
+ботиеве	Botiieve	Ботиеве	46.682	35.838	1615	UA
+aszar	Ászár		47.512	18.002	1610	HU
+mccrory	McCrory		35.256	-91.200	1601	US
+meslin l eveque	Meslin-l'Évêque		50.649	3.847	1586	BE
+stock	Stock		51.664	0.443	1579	GB
+ignacio lopez rayon	Ignacio López Rayón		14.622	-92.187	1573	MX
+stockdale	Stockdale		29.237	-97.960	1564	US
+demigny	Demigny		46.930	4.834	1552	FR
+rosslare	Rosslare		52.272	-6.390	1547	IE
+stockton springs	Stockton Springs		44.490	-68.857	1540	US
+san ignacio nopala	San Ignacio Nopala		19.835	-99.346	1534	MX
+moutfort	Moutfort		49.585	6.256	1524	LU
+pobrat	Pobrat		40.767	19.786	1518	AL
+ignacio zaragoza	Ignacio Zaragoza		19.569	-98.378	1512	MX
+moutiers les mauxfaits	Moutiers-les-Mauxfaits		46.494	-1.427	1508	FR
+اب طويل	Āb Ţavīl	آب طويل	29.101	51.121	1507	IR
+ابو طويل	Āb Ţavīl	اَبو طَويل	29.101	51.121	1507	IR
+red head	Red Head		45.249	-66.000	1500	CA
+надречное	Nadrichne	Надречное	46.370	29.106	1493	UA
+надрічне	Nadrichne	Надрічне	46.370	29.106	1493	UA
+tsukabaru	Tsukabaru		32.517	131.333	1486	JP
+girisu de cris	Girișu de Criș		47.064	21.761	1482	RO
+συνοικισμος χαβαριου	Synoikismós Chavaríou	Συνοικισμός Χαβαρίου	37.856	21.388	1466	GR
+todtenweis	Todtenweis		48.517	10.929	1443	DE
+west stockbridge	West Stockbridge		42.346	-73.366	1441	US
+san ignacio de tupile	San Ignacio de Tupile		9.295	-78.155	1429	PA
+дюла	Diula	Дюла	48.034	23.080	1421	UA
+зашков	Zashkiv	Зашков	49.954	23.987	1411	UA
+зашків	Zashkiv	Зашків	49.954	23.987	1411	UA
+зашкіу	Zashkiv	Зашкіў	49.954	23.987	1411	UA
+aufseß	Aufseß		49.884	11.227	1410	DE
+houtain l eveque	Houtain-l'Évêque		50.717	5.083	1409	BE
+ignacio manuel altamirano	Ignacio Manuel Altamirano		19.367	-98.583	1406	MX
+torre orsaia	Torre Orsaia		40.133	15.473	1405	IT
+patnow	Pątnów		51.144	18.617	1400	PL
+stockse	Stöckse		52.641	9.340	1400	DE
+availles limouzine	Availles-Limouzine		46.121	0.655	1399	FR
+ignacio allende	Ignacio Allende		16.526	-92.992	1396	MX
+demiryol	Demiryol		37.918	41.150	1388	TR
+ignacio zaragoza	Ignacio Zaragoza		23.944	-103.417	1386	MX
+cebadilla 1ra seccion	Cebadilla 1ra. Sección		14.864	-92.280	1384	MX
+болгарево	Balgarevo	Болгарево	43.403	28.412	1375	BG
+soave	Soave		45.195	10.724	1373	IT
+san ignacio	San Ignacio		21.892	-102.340	1360	MX
+шибалин	Shybalyn	Шибалин	49.440	25.000	1359	UA
+تازة كند خوشة مهر	Tāzeh Kand-e Khūsheh Mehr	تازة كند خوشة مهر	37.294	46.098	1358	IR
+ignacio zaragoza	Ignacio Zaragoza		17.536	-95.894	1357	MX
+rossum	Rossum		52.352	6.922	1355	NL
+agio pnevma	Ágio Pnévma		41.101	23.680	1353	GR
+stockton	Stockton		52.272	-1.361	1347	GB
+demirciler	Demirciler		36.792	31.509	1337	TR
+stockton	Stockton		39.438	-99.265	1322	US
+ignacio gutierrez gomez	Ignacio Gutiérrez Gómez		18.247	-93.398	1307	MX
+rittersdorf	Rittersdorf		50.000	6.500	1307	DE
+בוסתן הגליל	Bustan HaGalil	בוסתן הגליל	32.951	35.083	1305	IL
+ignacio zaragoza	Ignacio Zaragoza		17.411	-92.032	1303	MX
+los arcos	Los Arcos		42.571	-2.193	1295	ES
+zhujiachang	Zhujiachang		27.358	108.938	1295	CN
+rossville	Rossville		40.379	-87.669	1282	US
+крушопек	Krušopek	Крушопек	41.997	21.344	1277	MK
+quiros	Quirós		-28.786	-65.111	1275	AR
+santa giuletta	Santa Giuletta		45.034	9.181	1269	IT
+ростока	Roztoka	Ростока	48.895	22.878	1264	UA
+ינון	Yinnon	יִנּוֹן	31.742	34.782	1255	IL
+انبی	Anbī	انبی	37.516	44.766	1254	IR
+san ignacio de san jose parangueo	San Ignacio de San José Parangueo		20.414	-101.298	1246	MX
+stare krecany	Staré Křečany		50.950	14.496	1244	CZ
+powassan	Powassan		46.033	-79.350	1243	CA
+saint thonan	Saint-Thonan		48.480	-4.337	1238	FR
+stockbridge	Stockbridge		42.451	-84.181	1232	US
+ignacio zaragoza	Ignacio Zaragoza		17.290	-92.938	1222	MX
+ignace	Ignace		49.416	-91.659	1206	CA
+san ignacio	San Ignacio		21.282	-100.537	1206	MX
+lido di castel fusano	Lido di Castel Fusano		41.715	12.318	1202	IT
+orsant ia	Orsant’ia		42.468	41.674	1200	GE
+רינתיה	Rinnatya	רינתיה	32.044	34.928	1195	IL
+wisner	Wisner		41.987	-96.914	1184	US
+ignacio allende concepcion	Ignacio Allende (Concepción)		20.011	-97.634	1175	MX
+los arcos	Los Arcos		21.049	-101.687	1174	MX
+ignacio bastida santa catarina tlayca	Ignacio Bastida (Santa Catarina Tlayca)		18.940	-99.014	1164	MX
+ignacio zaragoza	Ignacio Zaragoza		22.339	-101.825	1161	MX
+mala kokhnivka	Mala Kokhnivka		49.077	33.480	1154	UA
+giri	Giri		7.225	-7.346	1149	CI
+demirli	Demirli		37.405	39.971	1147	TR
+san gabriel y san ignacio	San Gabriel y San Ignacio		20.440	-101.608	1147	MX
+san quirico	San Quirico		45.677	11.273	1146	IT
+sedgwick	Sedgwick		44.304	-68.616	1146	US
+les moutiers en retz	Les Moutiers-en-Retz		47.064	-1.999	1145	FR
+san giuliano vecchio	San Giuliano Vecchio		44.889	8.761	1145	IT
+orsan	Orsan		44.132	4.666	1143	FR
+stockheim	Stockheim		50.460	10.273	1142	DE
+san ignacio	San Ignacio		30.697	-110.922	1140	MX
+moutnice	Moutnice		49.049	16.737	1139	CZ
+rossville	Rossville		39.136	-95.952	1137	US
+болгарка	Sofiyivka	Болгарка	46.906	36.326	1128	UA
+ignacio zaragoza	Ignacio Zaragoza		16.028	-92.588	1127	MX
+revfulop	Révfülöp		46.826	17.620	1127	HU
+ross creek	Ross Creek		-37.650	143.750	1125	AU
+bailleau l eveque	Bailleau-l'Évêque		48.490	1.397	1103	FR
+corvino san quirico	Corvino San Quirico		45.011	9.162	1092	IT
+oia	Oía		36.463	25.376	1087	GR
+болган	Bolhan	Болган	48.144	28.731	1082	UA
+quiriego	Quiriego		27.519	-109.252	1064	MX
+roata rossi	Roata Rossi		44.444	7.526	1063	IT
+velyki heyivtsi	Velyki Heyivtsi		48.509	22.331	1062	UA
+ينجى كند خوشة مهر	Yengī Kand	ينجى كند خوشة مهر	37.289	46.154	1061	IR
+ينغي كند خوشة مهر	Yengī Kand	ينغي كند خوشة مهر	37.289	46.154	1061	IR
+bouvesse quirieu	Bouvesse-Quirieu		45.793	5.415	1056	FR
+ignacio zaragoza	Ignacio Zaragoza		16.372	-93.134	1055	MX
+trijueque	Trijueque		40.774	-2.993	1055	ES
+waret l eveque	Waret-l'Évêque		50.557	5.068	1055	BE
+kokhav michael sobell	Kokhav Michael Sobell		31.628	34.669	1053	IL
+ignacio zaragoza 1ra seccion	Ignacio Zaragoza 1ra. Sección		18.332	-93.335	1052	MX
+demirdoven	Demirdöven		40.037	41.736	1045	TR
+orsaria	Orsaria		46.039	13.382	1034	IT
+san felipe quiriceo	San Felipe Quiriceo		20.443	-101.289	1033	MX
+nowy korczyn	Nowy Korczyn		50.301	20.808	1032	PL
+מצפה נטופה	Mitspe Netofa	מִצְפֵּה נְטוֹפָה	32.802	35.387	1029	IL
+жуки	Zhuky	Жуки	49.675	34.502	1027	UA
+pena pobre	Peña Pobre		18.216	-65.822	1024	PR
+ignacio zaragoza	Ignacio Zaragoza		25.136	-103.384	1019	MX
+stockaryd	Stockaryd		57.317	14.593	1019	SE
+vikesa	Vikeså		58.638	6.091	1017	NO
+champagne mouton	Champagne-Mouton		45.992	0.411	1013	FR
+χαβαρι	Chávari	Χαβάρι	37.848	21.384	1012	GR
+χαβαριον	Chávari	Χαβάριον	37.848	21.384	1012	GR
+san ignacio de rivera ojo de agua	San Ignacio de Rivera (Ojo de Agua)		20.559	-101.461	1012	MX
+demirkopru	Demirköprü		36.250	36.353	1011	TR
+san giuliano di puglia	San Giuliano di Puglia		41.688	14.962	1011	IT
+ignacio zaragoza	Ignacio Zaragoza		19.279	-97.199	1004	MX
+quiruelas de vidriales	Quiruelas de Vidriales		42.018	-5.829	926	ES
+jerzens	Jerzens		47.151	10.747	923	AT
+giuliano teatino	Giuliano Teatino		42.312	14.281	908	IT
+giuliano di roma	Giuliano di Roma		41.539	13.280	900	IT
+stoczek	Stoczek		52.543	21.900	890	PL
+wisniew	Wiśniew		52.073	22.294	870	PL
+arco	Arco		43.637	-113.300	857	US
+πολεμι	Polémi	Πολέμι	34.886	32.507	848	CY
+korczew	Korczew		52.353	22.613	760	PL
+orta san giulio	Orta San Giulio		45.797	8.414	677	IT
+inndyr	Inndyr		67.034	14.027	649	NO
+rossana	Rossana		44.545	7.432	625	IT
+san giuliano del sannio	San Giuliano del Sannio		41.458	14.642	610	IT
+castel d aiano	Castel d'Aiano		44.278	11.001	581	IT
+mannersdorf an der rabnitz	Mannersdorf an der Rabnitz		47.428	16.527	580	AT
+wisniewo	Wiśniewo		53.065	20.348	473	PL
+bebrina	Bebrina		45.098	17.834	372	HR
+breitenfeld an der rittschein	Breitenfeld an der Rittschein		47.030	15.958	367	AT
+rossi	Rossi		44.000	8.059	364	IT
+demirkent	Demirkent		40.886	41.738	277	TR
+arcos de la polvorosa	Arcos de la Polvorosa		41.944	-5.697	274	ES
+arcones	Arcones		41.118	-3.724	266	ES
+orsara bormida	Orsara Bormida		44.690	8.563	228	IT
+stockenboi	Stockenboi		46.724	13.492	222	AT
+cebanico	Cebanico		42.725	-5.026	221	ES
+rittana	Rittana		44.351	7.398	149	IT
+arcos de las salinas	Arcos de las Salinas		39.983	-1.033	126	ES
+rossa	Rossa		45.833	8.124	117	IT
+arcos de la sierra	Arcos de la Sierra		40.347	-2.113	109	ES
+arconada	Arconada		42.328	-4.496	50	ES
+stockville	Stockville		40.533	-100.383	24	US
