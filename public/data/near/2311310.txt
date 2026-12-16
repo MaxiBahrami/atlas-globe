@@ -1,0 +1,225 @@
+ATWN-NEAR	1	2311310
+Brynmawr	51.800	-3.183	14924	GB
+Tredegar	51.773	-3.247	14855	GB
+Haverfordwest	51.802	-4.969	14596	GB
+Llantrisant	51.540	-3.374	14422	GB
+Llantwit Major	51.411	-3.486	14384	GB
+Chard	50.873	-2.966	14287	GB
+Whitchurch	51.512	-3.221	13974	GB
+Pyle	51.517	-3.700	13701	GB
+Abergavenny	51.821	-3.017	13695	GB
+Milford Haven	51.713	-5.034	13582	GB
+Bargoed	51.683	-3.233	13412	GB
+Nelson	51.653	-3.284	12857	GB
+Sidmouth	50.691	-3.240	12569	GB
+Treharris	51.665	-3.307	12352	GB
+Honiton	50.800	-3.189	12154	GB
+Minehead	51.205	-3.483	11757	GB
+Rhiwbina	51.528	-3.214	11369	GB
+Mountain Ash	51.684	-3.380	11230	GB
+Ilfracombe	51.209	-4.113	11042	GB
+Abertillery	51.730	-3.134	10946	GB
+Yatton	51.388	-2.824	10251	GB
+Ystalyfera	51.767	-3.781	10218	GB
+Abercarn	51.647	-3.135	10118	GB
+Aberkenfig	51.540	-3.596	10083	GB
+Pembroke Dock	51.692	-4.940	9657	GB
+Braunton	51.108	-4.161	9525	GB
+Tonyrefail	51.584	-3.430	9317	GB
+Pencoed	51.524	-3.500	9166	GB
+Pontarddulais	51.714	-4.039	9073	GB
+Launceston	50.637	-4.360	8910	GB
+Rhymney	51.760	-3.286	8537	GB
+Burry Port	51.684	-4.247	8310	GB
+Brecon	51.946	-3.389	8250	GB
+Bedwas	51.592	-3.199	8242	GB
+Beddau	51.554	-3.358	8134	GB
+Treorchy	51.660	-3.506	8105	GB
+Caerleon	51.610	-2.954	8061	GB
+Crediton	50.783	-3.650	7835	GB
+Cullompton	50.855	-3.393	7800	GB
+Dinas Powys	51.435	-3.214	7738	GB
+Northam	51.033	-4.217	7668	GB
+Okehampton	50.738	-4.002	7647	GB
+Pembroke	51.675	-4.913	7552	GB
+Ferndale	51.661	-3.447	7338	GB
+Hirwaun	51.739	-3.510	7247	GB
+Seaton	50.705	-3.070	7100	GB
+Bude	50.824	-4.541	7011	GB
+Brynna	51.538	-3.464	6686	GB
+Thornhill	51.542	-3.193	6635	GB
+Newbridge	51.667	-3.133	6509	GB
+Abertridwr	51.596	-3.268	6504	GB
+Rhoose	51.388	-3.354	6160	GB
+Abercynon	51.645	-3.327	5983	GB
+Crumlin	51.678	-3.135	5947	GB
+Magor	51.579	-2.831	5941	GB
+Undy	51.575	-2.815	5914	GB
+Ilminster	50.927	-2.910	5808	GB
+Pontyclun	51.522	-3.391	5794	GB
+Axminster	50.783	-2.998	5761	GB
+Llanharan	51.538	-3.439	5755	GB
+Great Torrington	50.953	-4.144	5714	GB
+Brynamman	51.800	-3.867	5693	GB
+Blaenavon	51.774	-3.085	5647	GB
+Pentre	51.654	-3.491	5424	GB
+Glyn-neath	51.748	-3.618	5419	GB
+Cwmafan	51.617	-3.762	5336	GB
+Budleigh Salterton	50.630	-3.322	5185	GB
+South Molton	51.017	-3.833	5108	GB
+Abercanaid	51.724	-3.366	5061	GB
+Hengoed	51.651	-3.232	5044	GB
+Ottery St Mary	50.750	-3.267	4898	GB
+Six Bells	51.723	-3.127	4797	GB
+Lyme Regis	50.727	-2.935	4712	GB
+Radyr	51.519	-3.258	4710	GB
+Cwmtillery	51.745	-3.132	4703	GB
+Tenby	51.673	-4.704	4696	GB
+Highbridge	51.217	-2.983	4606	GB
+Taibach	51.583	-3.767	4582	GB
+Cross Hands	51.793	-4.088	4549	GB
+Winscombe	51.318	-2.832	4546	GB
+Dunvant	51.625	-4.035	4383	GB
+Cwmbach	51.706	-3.409	4330	GB
+Fremington	51.070	-4.137	4310	GB
+Pontycymer	51.611	-3.584	4288	GB
+New Tredegar	51.721	-3.241	4208	GB
+Glanamman	51.800	-3.933	4168	GB
+Tumble	51.784	-4.110	4040	GB
+Llantwit Fardre	51.555	-3.332	3992	GB
+Cowbridge	51.460	-3.442	3804	GB
+Llanbradach	51.606	-3.230	3746	GB
+Neyland	51.710	-4.952	3708	GB
+Bishopston	51.578	-4.048	3647	GB
+Topsham	50.686	-3.467	3624	GB
+Watchet	51.182	-3.331	3581	GB
+Aberfan	51.689	-3.342	3547	GB
+Ynysybwl	51.639	-3.360	3503	GB
+Llangeler	52.028	-4.372	3427	GB
+Fishguard	51.994	-4.976	3419	GB
+Exminster	50.681	-3.497	3368	GB
+Saundersfoot	51.709	-4.702	3361	GB
+Willand	50.883	-3.367	3360	GB
+North Petherton	51.092	-3.015	3142	GB
+Langport	51.038	-2.828	3063	GB
+Marshfield	51.534	-3.073	3054	GB
+Llanharry	51.514	-3.432	3035	GB
+Steynton	51.729	-5.017	3000	GB
+Usk	51.703	-2.903	2834	GB
+Llandybie	51.820	-4.007	2813	GB
+Kidwelly	51.736	-4.303	2782	GB
+Cwm	51.740	-3.180	2739	GB
+Combe Martin	51.199	-4.023	2687	GB
+Colyton	50.740	-3.070	2668	GB
+Williton	51.162	-3.322	2644	GB
+Holsworthy	50.812	-4.354	2641	GB
+Gilfach Goch	51.592	-3.473	2532	GB
+Ogmore Vale	51.602	-3.542	2436	GB
+Machen	51.596	-3.142	2362	GB
+Price Town	51.618	-3.537	2348	GB
+Pentyrch	51.529	-3.295	2287	GB
+Narberth	51.798	-4.743	2265	GB
+Gilwern	51.825	-3.094	2263	GB
+Betws	51.569	-3.588	2253	GB
+Llwynypia	51.633	-3.450	2253	GB
+Flexbury	50.835	-4.545	2211	GB
+Wiveliscombe	51.041	-3.313	2178	GB
+Appledore	51.050	-4.200	2161	GB
+Tycroes	51.778	-4.020	2156	GB
+Sandford	51.332	-2.831	2135	GB
+Seven Sisters	51.767	-3.717	2123	GB
+Woolavington	51.165	-2.938	2115	GB
+Resolven	51.712	-3.697	2068	GB
+Longtown	51.950	-2.983	2064	GB
+Crickhowell	51.860	-3.138	2063	GB
+Axbridge	51.285	-2.821	2057	GB
+Bishops Lydeard	51.059	-3.188	2040	GB
+Uffculme	50.906	-3.327	2021	GB
+Southgate	51.569	-4.090	2004	GB
+Llandovery	51.994	-3.796	1985	GB
+Kilgetty	51.732	-4.720	1968	GB
+Puriton	51.169	-2.972	1968	GB
+Banwell	51.329	-2.869	1956	GB
+Johnston	51.756	-4.997	1941	GB
+Pen-clawdd	51.640	-4.099	1935	GB
+Bradninch	50.825	-3.425	1881	GB
+Curry Rivel	51.023	-2.868	1844	GB
+Creech Saint Michael	51.023	-3.038	1795	GB
+Llandeilo	51.885	-3.992	1795	GB
+Lympstone	50.648	-3.432	1763	GB
+Saint Davids	51.881	-5.266	1751	GB
+Locking	51.333	-2.914	1742	GB
+Starcross	50.627	-3.448	1737	GB
+Trebarwith	50.641	-4.750	1725	GB
+Goodwick	52.005	-4.995	1720	GB
+Newton Poppleford	50.700	-3.296	1715	GB
+Pontyberem	51.778	-4.169	1695	GB
+Westonzoyland	51.109	-2.928	1686	GB
+Pontlliw	51.691	-4.011	1645	GB
+North Tawton	50.800	-3.898	1630	GB
+Saint Clears	51.820	-4.498	1605	GB
+Woodbury	50.677	-3.402	1605	GB
+Crynant	51.729	-3.748	1602	GB
+Croeserw	51.645	-3.640	1595	GB
+Glandwr	51.928	-4.633	1586	GB
+Trimsaran	51.720	-4.242	1584	GB
+Three Crosses	51.629	-4.063	1583	GB
+Hemyock	50.912	-3.228	1519	GB
+Hatherleigh	50.821	-4.072	1518	GB
+Whitland	51.819	-4.615	1514	GB
+Pont Rhyd-y-cyff	51.587	-3.636	1505	GB
+Silverton	50.817	-3.483	1494	GB
+Pontyates	51.752	-4.217	1449	GB
+Govilon	51.819	-3.063	1447	GB
+Nether Stowey	51.151	-3.157	1373	GB
+Blaengwynfi	51.656	-3.604	1362	GB
+Dunkeswell	50.863	-3.223	1361	GB
+Charmouth	50.739	-2.901	1352	GB
+Moretonhampstead	50.661	-3.765	1339	GB
+Cefn Cribwr	51.532	-3.653	1324	GB
+Beer	50.700	-3.100	1317	GB
+Winkleigh	50.856	-3.943	1305	GB
+Sampford Peverell	50.919	-3.381	1302	GB
+Brent Knoll	51.252	-2.957	1271	GB
+Talgarth	51.996	-3.232	1268	GB
+Copplestone	50.811	-3.746	1253	GB
+Fochriw	51.740	-3.299	1250	GB
+Letterston	51.928	-4.991	1245	GB
+Porlock	51.209	-3.596	1213	GB
+Raglan	51.765	-2.853	1183	GB
+Lifton	50.644	-4.282	1180	GB
+Whimple	50.766	-3.357	1173	GB
+Witheridge	50.917	-3.704	1158	GB
+Lynton	51.230	-3.841	1157	GB
+Wenvoe	51.448	-3.264	1155	GB
+Huntspill	51.206	-2.987	1133	GB
+Grovesend	51.685	-4.038	1131	GB
+Bedlinog	51.704	-3.313	1112	GB
+Milverton	51.023	-3.252	1112	GB
+Pencader	52.001	-4.266	1107	GB
+Glyncorrwg	51.679	-3.628	1096	GB
+Bow	50.800	-3.817	1095	GB
+Morchard Bishop	50.854	-3.749	1078	GB
+Dulverton	51.040	-3.550	1052	GB
+Llangynidr	51.867	-3.228	1036	GB
+Tintagel	50.663	-4.750	1028	GB
+Chagford	50.675	-3.839	1020	GB
+Chulmleigh	50.913	-3.869	1017	GB
+Crofty	51.634	-4.129	1012	GB
+Ewyas Harold	51.954	-2.893	1007	GB
+Deri	51.708	-3.263	1006	GB
+Kenton	50.640	-3.472	1005	GB
+Bryn	51.616	-3.712	923	GB
+Bleadon	51.309	-2.947	900	GB
+Llangwm	51.748	-4.914	875	GB
+Newport	52.017	-4.833	851	GB
+Penally	51.660	-4.724	848	GB
+Hook	51.765	-4.932	838	GB
+Crymych	51.974	-4.647	704	GB
+Wick	51.439	-3.549	698	GB
+Templeton	51.772	-4.738	627	GB
+Spittal	51.869	-4.942	494	GB
+Llangybi	51.666	-2.908	444	GB
+Hundleton	51.667	-4.949	435	GB
+Llansteffan	51.772	-4.391	424	GB
+Kingston Seymour	51.398	-2.861	388	GB

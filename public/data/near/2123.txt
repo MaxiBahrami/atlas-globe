@@ -1,0 +1,58 @@
+ATWN-NEAR	1	2123
+Eastern Passage	44.617	-63.482	11738	CA
+Fall River	44.817	-63.615	11526	CA
+Spryfield	44.612	-63.618	10118	CA
+Bridgewater	44.379	-64.519	8790	CA
+Albro Lake	44.684	-63.581	8503	CA
+Burnside	44.702	-63.601	7506	CA
+Port Wallace	44.699	-63.548	6963	CA
+Yarmouth	43.833	-66.116	6829	CA
+Enfield	44.943	-63.536	6583	CA
+Hammonds Plains	44.734	-63.776	6242	CA
+Beaver Bank	44.825	-63.681	6000	CA
+Timberlea	44.662	-63.746	5627	CA
+Convoy Place	44.668	-63.614	5581	CA
+Greenwood	44.974	-64.932	5369	CA
+Middle Sackville	44.817	-63.715	4329	CA
+Windsor	44.983	-64.132	3864	CA
+Barrington	43.563	-65.562	3856	CA
+Porters Lake	44.738	-63.313	3716	CA
+Mount Uniacke	44.900	-63.832	3501	CA
+Kingston	44.992	-64.941	3466	CA
+Lawrencetown	44.660	-63.367	3402	CA
+Stillwater Lake	44.699	-63.835	3379	CA
+Preston	44.716	-63.434	3223	CA
+Kearney Lake	44.687	-63.685	3220	CA
+Herring Cove	44.570	-63.568	2790	CA
+Grand Manan	44.698	-66.821	2595	CA
+Liverpool	44.036	-64.720	2546	CA
+Waverley	44.783	-63.599	2541	CA
+Tam O'Shanter Ridge	44.689	-63.527	2519	CA
+Lunenburg	44.378	-64.317	2396	CA
+Lake Echo	44.733	-63.382	2365	CA
+Chester	44.542	-64.239	2348	CA
+Lantz	44.983	-63.482	2229	CA
+Bridgeview	44.671	-63.656	2206	CA
+Thornhill	44.603	-63.611	2188	CA
+Beechville	44.636	-63.682	2100	CA
+Shad Bay	44.523	-63.787	2053	CA
+Digby	44.622	-65.759	2001	CA
+Middleton	44.943	-65.070	1873	CA
+Upper Hammonds Plains	44.754	-63.842	1840	CA
+Musquodoboit Harbour	44.783	-63.149	1714	CA
+Cow Bay	44.631	-63.432	1619	CA
+Springfield Lake	44.813	-63.745	1500	CA
+Brookside	44.554	-63.724	1439	CA
+East Machias	44.739	-67.390	1350	US
+Shelburne	43.763	-65.324	1330	CA
+Machias	44.715	-67.461	1274	US
+Eastport	44.904	-66.984	1266	US
+Machiasport	44.699	-67.395	1206	US
+Windsor Junction	44.789	-63.642	1199	CA
+Fundy Bay	44.741	-66.760	1167	CA
+Green Acres	44.595	-63.599	1140	CA
+Mineville	44.692	-63.375	1073	CA
+Mahone Bay	44.449	-64.382	1064	CA
+English Corner	44.733	-63.782	1058	CA
+Upper Sackville	44.819	-63.760	1035	CA
+Hubley	44.673	-63.822	1029	CA

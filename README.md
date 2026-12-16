@@ -19,7 +19,7 @@ It is the front door of **Atlas**, a city exploration game on [biruni.pro](https
 - **Deep zoom, by day and by night.** Close in, NASA GIBS tiles stream in and are stitched into a detail texture, down to about 500 m per pixel: Blue Marble land where the sun is up, Black Marble city lights where it is down, both at dusk. Auto-exposure keeps a low winter sun readable.
 - **Fast first look.** A 2 MB Earth appears first; on big screens the sharp 8k Earth replaces it when it arrives.
 - **Countries you can touch.** The borders are rasterised from TopoJSON into a mask (land, border, country id), so the shader can outline and tint the country under the cursor. A click flies there.
-- **Every town on Earth.** About 150,000 towns: search them without accents ("sao paulo" finds São Paulo), by their local names ("göteborg", "москва", "京都"), and with typos ("gothenbrug", "new yrok"); as you zoom in, the biggest towns in view get a name, never on top of each other. The 119,000 smaller ones (1,000 to 15,000 people, from Skanör to Torekov) are found by search without slowing the globe's start.
+- **Every town on Earth.** About 150,000 towns: search them without accents ("sao paulo" finds São Paulo), by their local names ("göteborg", "москва", "京都"), and with typos ("gothenbrug", "new yrok"); as you zoom in, the biggest towns in view get a name, never on top of each other. The 119,000 smaller ones (1,000 to 15,000 people, from Skanör to Torekov) are found by search and, zoomed in close, named on the globe too, without slowing the globe's start.
 - **Search** for any country, town or city with stories, fly-to with eased camera paths, drag with inertia, pinch and wheel zoom, and a phone layout.
 
 ## How it works
@@ -38,6 +38,7 @@ src/
   clouds.ts    yesterday's clouds from the two satellites' pictures
   streets.ts   the address of the street map under the globe's closest view
   small.ts     the smaller towns, a file at a time as someone searches
+  near.ts      the smaller towns by area, for their names close up
   globe.ts     WebGL2 setup, textures and mipmaps, the country mask, the render call
   geo.ts       camera, rays, projection, great-circle distance
   sun.ts       Julian day and the subsolar point (NOAA)
@@ -69,6 +70,8 @@ Search (`src/towns.ts`) ranks the exact name first, then an exact local name, th
 
 The smaller towns (GeoNames' cities1000, less those already in `towns.bin`, and only those with a count of people) are only searched, never drawn, so the globe never fetches them up front. They are split into 256 files, `public/data/small/xx.txt`, by the head of each name: its first 4 letters with spaces left out ("San José" is "sanj"), and each later word of 4 letters or more, so "york" finds New York Mills. A search fetches only the file for what was typed, from its 3rd letter: about 18 KB gzipped, 60 KB at most. They keep other names only in another script (Пушкино); their Latin spellings tripled the size. Their hits are ranked the same way as the big towns' and merged into one list.
 
+For their names on the globe the same towns are also kept by area, in `public/data/near/`: the world is cut in four, and each quarter in four again, until an area holds at most 1,200 towns (268 areas, 3.9 MB, 18 KB gzipped at most). An area is named by its path of quarters, so its box follows from its name and `index.txt` only lists the names. Zoomed in close, the globe fetches the areas in view and lets the smaller towns fill the labels the big ones leave, the biggest first.
+
 ```bash
 python3 pipeline/build_towns.py --cities downloads/cities15000.zip --small downloads/cities1000.zip \
   --countries downloads/countryInfo.txt --out public/data/towns.bin
@@ -99,7 +102,7 @@ The same globe is the front page of Atlas on [EDUFY](https://biruni.pro/atlas), 
 
 ## Next
 
-- The smaller towns' names on the globe when zoomed in close (now they are only searched)
+- More cities with stories: Gothenburg, Paris, Berlin and London are pinned as coming soon
 
 ## Credits
 

@@ -1,0 +1,75 @@
+ATWN-NEAR	1	2112
+Tarrafal	15.279	-23.752	13483	CV
+Porto Novo	17.020	-25.065	11138	CV
+Sal Rei	16.176	-22.917	10936	CV
+São Filipe	14.896	-24.496	10097	CV
+Pedra Badejo	15.137	-23.531	10038	CV
+Santa Cruz	15.134	-23.559	9488	CV
+Santa Maria	16.598	-22.905	8400	CV
+Calheta de São Miguel	15.186	-23.592	6329	CV
+Chão Bom	15.256	-23.739	4856	CV
+Vila do Maio	15.138	-23.212	4472	CV
+Tarrafal de São Nicolau	16.566	-24.358	4371	CV
+Igreja	15.033	-24.333	4084	CV
+Cidade Velha	14.915	-23.605	3319	CV
+Ponta do Sol	17.202	-25.092	3300	CV
+São Paulo	16.602	-22.903	3198	CV
+Ribeira Grande	17.183	-25.065	3000	CV
+São Domingos	15.024	-23.562	2960	CV
+Ribeira Brava	16.616	-24.298	2851	CV
+Achada Fazenda	15.119	-23.519	2498	CV
+Palmeira	16.758	-22.983	2320	CV
+Nova Sintra	14.871	-24.696	2225	CV
+São Martinho Pequeno	14.945	-23.563	2178	CV
+Ribeira da Barca	15.137	-23.759	2048	CV
+Picos	15.084	-23.632	2040	CV
+Achada Riba	15.092	-23.666	2013	CV
+Santa Maria Centro	16.599	-22.904	1957	CV
+Achada Lem	15.139	-23.678	1841	CV
+Cancelo	15.149	-23.567	1811	CV
+Bom Sossego	16.177	-22.918	1671	CV
+Hortelã de Baixo	16.758	-22.939	1634	CV
+Salinas	15.134	-23.532	1604	CV
+Centro Histórico	14.895	-24.499	1493	CV
+Pombas	17.150	-25.020	1429	CV
+Santa Filomena	14.896	-24.489	1423	CV
+Rabil	16.130	-22.887	1401	CV
+Achada Monte	15.235	-23.644	1400	CV
+Nhagar	15.105	-23.673	1381	CV
+Picos Acima	15.075	-23.646	1361	CV
+Zona Tenda	15.136	-23.540	1357	CV
+Chã de Pedras	17.126	-25.114	1266	CV
+Gil Bispo	15.109	-23.660	1252	CV
+Achada Tenda	15.248	-23.660	1242	CV
+Veneza	15.193	-23.597	1228	CV
+Chã da Silva	15.115	-23.552	1211	CV
+Rincão	15.061	-23.765	1210	CV
+Cutelinho	15.138	-23.529	1208	CV
+Queimada Guincho	15.041	-24.334	1194	CV
+Principal	15.203	-23.673	1193	CV
+Calhau	16.852	-24.867	1177	CV
+Salamansa	16.903	-24.944	1172	CV
+Janela	17.120	-24.986	1167	CV
+São Francisco	14.979	-23.493	1166	CV
+Cha de Tanque	15.092	-23.702	1164	CV
+Figueira das Naus	15.182	-23.732	1157	CV
+Garça de Cima	17.114	-25.165	1138	CV
+Ponta Verde	15.199	-23.600	1117	CV
+Ribeirao Manuel	15.108	-23.705	1086	CV
+Calheta	15.230	-23.214	1081	CV
+Rui Vaz	15.035	-23.600	1078	CV
+Ponta Verde	14.982	-24.460	1072	CV
+Boa Entrada	15.115	-23.668	1071	CV
+Fundura	15.168	-23.696	1070	CV
+Ribeirão Chiqueiro	15.006	-23.524	1064	CV
+Relva	14.977	-24.298	1061	CV
+São Pedro	16.829	-25.066	1060	CV
+Cova Figueira	14.891	-24.293	1052	CV
+Achada Leitão	15.097	-23.618	1025	CV
+Achada Fatima	15.139	-23.535	1022	CV
+Salineiro	14.938	-23.603	1022	CV
+Ribeira da Prata	15.229	-23.745	1009	CV
+Fonteana	15.115	-23.677	1008	CV
+Cumbem	15.091	-23.669	1006	CV
+Alto Mira	17.100	-25.217	1003	CV
+João Teves	15.067	-23.589	627	CV

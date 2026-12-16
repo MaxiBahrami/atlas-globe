@@ -1,0 +1,807 @@
+ATWN-NEAR	1	03033
+São João do Triunfo	-25.683	-50.297	14996	BR
+Rebouças	-25.621	-50.693	14991	BR
+Candói	-25.571	-52.051	14973	BR
+Tarumã	-22.747	-50.577	14882	BR
+Alto Paraná	-23.129	-52.319	14859	BR
+Cândido de Abreu	-24.567	-51.333	14809	BR
+Capitão Leônidas Marques	-25.479	-53.614	14648	BR
+Aristóbulo del Valle	-27.096	-54.893	14608	AR
+Dos de Mayo	-27.020	-54.685	14544	AR
+Pôrto Barra do Ivinheima	-22.967	-53.667	14527	BR
+Tenente Portela	-27.371	-53.758	14497	BR
+Marmeleiro	-26.149	-53.026	14387	BR
+Planalto	-25.716	-53.766	14374	BR
+Carlópolis	-23.425	-49.721	14356	BR
+Turvo	-25.043	-51.530	14321	BR
+Imbaú	-24.445	-50.761	14249	BR
+Manoel Ribas	-24.516	-51.668	14240	BR
+São José do Cedro	-26.455	-53.494	14167	BR
+Ipiranga	-25.024	-50.584	14142	BR
+Andresito	-25.670	-54.046	14097	AR
+Itaporanga	-23.708	-49.490	14085	BR
+Santa Izabel do Oeste	-25.821	-53.484	14070	BR
+Campina da Lagoa	-24.592	-52.799	14043	BR
+Paraíso do Norte	-23.281	-52.602	14023	BR
+Peabiru	-23.913	-52.343	14007	BR
+Araruna	-23.932	-52.496	14000	BR
+Saco dos Limoes	-27.609	-48.536	14000	BR
+Engenheiro Beltrão	-23.797	-52.269	13981	BR
+Santa Branca	-23.397	-45.884	13975	BR
+Ivaí	-25.011	-50.859	13965	BR
+Rio Bonito do Iguaçu	-25.491	-52.526	13929	BR
+Santo Augusto	-27.851	-53.777	13848	BR
+Iguatemi	-23.680	-54.561	13808	BR
+Assaí	-23.373	-50.841	13797	BR
+Nova Aurora	-24.526	-53.257	13765	BR
+Jaguapitã	-23.113	-51.532	13742	BR
+Nova Trento	-27.286	-48.930	13727	BR
+Morungaba	-22.879	-46.796	13720	BR
+Nonoai	-27.362	-52.771	13719	BR
+Ipaussu	-23.057	-49.626	13712	BR
+General Carneiro	-26.427	-51.316	13685	BR
+Mallet	-25.878	-50.821	13663	BR
+Curiúva	-24.032	-50.458	13647	BR
+Mamborê	-24.319	-52.530	13452	BR
+Ilha Comprida	-24.741	-47.540	13419	BR
+Balsa Nova	-25.584	-49.636	13395	BR
+Cantagalo	-25.374	-52.126	13329	BR
+Crissiumal	-27.500	-54.101	13269	BR
+Santa Tereza do Oeste	-25.053	-53.617	13174	BR
+Bocaiúva do Sul	-25.206	-49.115	13129	BR
+Eldorado	-24.520	-48.108	13069	BR
+Palmital	-24.893	-52.203	12960	BR
+Ribeirão do Pinhal	-23.407	-50.357	12948	BR
+Costa Rica	-23.417	-54.650	12930	BR
+Nova Londrina	-22.766	-52.985	12923	BR
+Paranhos	-23.893	-55.431	12921	BR
+Piên	-26.098	-49.429	12882	BR
+Lontras	-27.166	-49.542	12873	BR
+San Javier	-27.874	-55.135	12859	AR
+Canelinha	-27.265	-48.768	12821	BR
+Joanópolis	-22.930	-46.276	12815	BR
+Cidade Gaúcha	-23.380	-52.945	12797	BR
+Sete Barras	-24.388	-47.926	12730	BR
+Nueva Esperanza	-24.508	-54.855	12717	PY
+Nova Prata do Iguaçu	-25.633	-53.347	12699	BR
+Itapeva	-22.768	-46.221	12692	BR
+Maracaí	-22.611	-50.667	12673	BR
+Taguaí	-23.452	-49.409	12669	BR
+Campo Alegre	-26.192	-49.266	12501	BR
+Piquete	-22.614	-45.176	12490	BR
+Itapejara d’Oeste	-25.966	-52.816	12344	BR
+Cananéia	-25.015	-47.927	12289	BR
+Querência do Norte	-23.084	-53.484	12232	BR
+Guaraniaçu	-25.101	-52.878	12217	BR
+Chavantes	-23.039	-49.709	12211	BR
+Moreira Sales	-24.050	-53.010	12042	BR
+Joaquim Távora	-23.499	-49.926	12009	BR
+Itacorubi	-27.583	-48.495	12000	BR
+Jataizinho	-23.254	-50.980	11996	BR
+Santa Rita	-25.796	-55.088	11823	PY
+Céu Azul	-25.147	-53.849	11819	BR
+Luiz Alves	-26.721	-48.933	11684	BR
+São Bento do Sapucaí	-22.689	-45.731	11674	BR
+Porecatu	-22.756	-51.379	11624	BR
+Santa Mariana	-23.151	-50.519	11622	BR
+Arcadas	-22.723	-46.845	11614	BR
+Bernardino de Campos	-23.013	-49.474	11607	BR
+Colonia General Alfredo Stroessner	-25.364	-55.707	11558	PY
+Nova Laranjeiras	-25.307	-52.541	11507	BR
+Alvorada do Sul	-22.780	-51.231	11503	BR
+Itaipulândia	-25.137	-54.302	11485	BR
+Lebon Régis	-26.929	-50.695	11472	BR
+Eldorado	-23.787	-54.284	11386	BR
+San Ignacio	-27.259	-55.539	11378	AR
+Santa Fé	-23.038	-51.805	11378	BR
+Pérola	-23.805	-53.684	11321	BR
+Pedro de Toledo	-24.275	-47.233	11281	BR
+Uraí	-23.198	-50.796	11273	BR
+Roncador	-24.596	-52.274	11251	BR
+Antônio Carlos	-27.517	-48.767	11224	BR
+Jardim Alegre	-24.179	-51.692	11196	BR
+Faxinal dos Guedes	-26.853	-52.260	11192	BR
+Três Barras do Paraná	-25.422	-53.183	11165	BR
+Primeiro de Maio	-22.851	-51.028	11130	BR
+San Isidro de Curuguaty	-24.472	-55.692	11095	PY
+Missal	-25.092	-54.248	11064	BR
+Candelaria	-27.462	-55.745	11039	AR
+Quilombo	-26.726	-52.721	11022	BR
+Sete Quedas	-23.970	-55.036	10994	BR
+Agrolândia	-27.412	-49.826	10990	BR
+Cunha Porã	-26.894	-53.168	10953	BR
+Terra Roxa	-23.856	-50.031	10911	BR
+Bernardo de Irigoyen	-26.255	-53.647	10889	AR
+Rio dos Cedros	-26.738	-49.274	10865	BR
+Urubici	-28.015	-49.592	10834	BR
+Roseira	-22.898	-45.305	10832	BR
+São Jerônimo da Serra	-23.716	-50.741	10830	BR
+Tacuru	-23.633	-55.016	10808	BR
+Guaraciaba	-26.599	-53.518	10796	BR
+Barbosa Ferraz	-24.030	-52.012	10795	BR
+Centenário do Sul	-22.821	-51.595	10764	BR
+Aral Moreira	-22.934	-55.635	10748	BR
+Seberi	-27.478	-53.403	10713	BR
+São João do Ivaí	-23.994	-51.819	10667	BR
+Ponte Serrada	-26.872	-52.016	10649	BR
+Ribeirão Claro	-23.194	-49.758	10645	BR
+Igaratá	-23.204	-46.156	10605	BR
+Catanduvas	-27.071	-51.662	10566	BR
+Benedito Novo	-26.783	-49.364	10520	BR
+Vargem	-22.889	-46.414	10512	BR
+Alfredo Wagner	-27.700	-49.334	10481	BR
+Bofete	-23.102	-48.258	10460	BR
+Florestópolis	-22.863	-51.387	10453	BR
+Porangaba	-23.176	-48.125	10451	BR
+Planalto	-27.329	-53.059	10406	BR
+Coronel Freitas	-26.909	-52.703	10388	BR
+Constantina	-27.735	-52.992	10385	BR
+Sarapuí	-23.641	-47.825	10369	BR
+São Luís do Paraitinga	-23.222	-45.310	10337	BR
+Irineópolis	-26.239	-50.800	10285	BR
+São Carlos	-27.078	-53.004	10282	BR
+Saudades	-26.924	-53.003	10265	BR
+Areiópolis	-22.668	-48.665	10257	BR
+Irani	-27.025	-51.902	10195	BR
+São João	-25.828	-52.725	10181	BR
+Catanduvas	-25.203	-53.157	10167	BR
+Iretama	-24.424	-52.106	10098	BR
+Campo Ramón	-27.455	-55.021	10088	AR
+Mondaí	-27.103	-53.402	10066	BR
+Residencia Moacir PU5BHV	-26.910	-49.365	10000	BR
+Porto Xavier	-27.906	-55.138	9938	BR
+Santa Maria do Oeste	-24.939	-51.871	9934	BR
+Manduri	-23.003	-49.322	9871	BR
+Mariluz	-24.002	-53.146	9847	BR
+Apiúna	-27.036	-49.390	9811	BR
+Ronda Alta	-27.767	-52.802	9777	BR
+Barracão	-26.254	-53.633	9759	BR
+Redentora	-27.664	-53.638	9738	BR
+Alto Piquiri	-24.028	-53.441	9727	BR
+Vitorino	-26.265	-52.781	9706	BR
+Ventania	-24.246	-50.243	9681	BR
+Inácio Martins	-25.571	-51.079	9670	BR
+Campo Erê	-26.394	-53.078	9623	BR
+Paranacity	-22.930	-52.151	9557	BR
+Teixeira Soares	-25.368	-50.461	9547	BR
+Chapada	-28.055	-53.068	9540	BR
+Agudos do Sul	-25.992	-49.335	9470	BR
+Cambira	-23.601	-51.580	9460	BR
+Mauá da Serra	-23.901	-51.229	9383	BR
+São Jorge d'Oeste	-25.706	-52.918	9378	BR
+Costeira do Pirajubae	-27.636	-48.521	9300	BR
+Campo Grande	-27.208	-54.980	9245	AR
+Campo Viera	-27.333	-55.057	9228	AR
+São Domingos	-26.558	-52.532	9226	BR
+Douradina	-23.381	-53.292	9161	BR
+Japurá	-23.470	-52.553	9144	BR
+Monte-Carlo	-27.223	-50.980	9117	BR
+Capitán Bado	-23.267	-55.539	9114	PY
+Rondon	-23.411	-52.761	9097	BR
+Paulo Lopes	-27.962	-48.684	9063	BR
+Salto Grande	-22.893	-49.986	9050	BR
+Icaraíma	-23.396	-53.614	8991	BR
+Rafard	-23.012	-47.527	8965	BR
+Santa Isabel do Ivaí	-23.003	-53.197	8912	BR
+Sabáudia	-23.317	-51.553	8822	BR
+Treze Tílias	-27.002	-51.406	8787	BR
+Pereiras	-23.076	-47.976	8737	BR
+Califórnia	-23.667	-51.356	8710	BR
+São José do Cerrito	-27.663	-50.580	8708	BR
+São Pedro do Ivaí	-23.865	-51.856	8690	BR
+Marilândia do Sul	-23.745	-51.308	8677	BR
+Monte Alegre do Sul	-22.682	-46.681	8627	BR
+Santa Cruz de Monte Castelo	-22.953	-53.297	8613	BR
+Puerto Piray	-26.469	-54.707	8557	AR
+Descanso	-26.826	-53.502	8530	BR
+Nova Campina	-24.121	-48.904	8479	BR
+Tomazina	-23.778	-49.950	8426	BR
+Guatambú	-27.132	-52.787	8425	BR
+Bom Retiro	-27.799	-49.489	8418	BR
+Colonia Aurora	-27.474	-54.524	8407	AR
+Tuparendi	-27.756	-54.482	8363	BR
+Jesuítas	-24.385	-53.388	8330	BR
+Nova Santa Rosa	-24.467	-53.954	8322	BR
+Congonhinhas	-23.551	-50.554	8320	BR
+Ascurra	-26.955	-49.376	8319	BR
+Anita Garibaldi	-27.689	-51.130	8285	BR
+Garuhapé	-26.821	-54.958	8259	AR
+Vera Cruz do Oeste	-25.058	-53.877	8215	BR
+Saltinho	-22.847	-47.677	8161	BR
+Japorã	-23.891	-54.404	8148	BR
+Tangará	-27.105	-51.247	8143	BR
+Francisco Alves	-24.066	-53.848	8116	BR
+Quatiguá	-23.567	-49.914	8099	BR
+Tupãssi	-24.588	-53.512	8077	BR
+Tuneiras do Oeste	-23.871	-52.876	8067	BR
+Santa Terezinha	-26.779	-50.008	8066	BR
+São Sebastião da Amoreira	-23.465	-50.761	8063	BR
+Figueira	-23.849	-50.403	8062	BR
+Iaras	-22.871	-49.163	8010	BR
+Tapiraí	-23.964	-47.507	7996	BR
+Delfim Moreira	-22.509	-45.280	7952	BR
+Laurentino	-27.217	-49.733	7932	BR
+Verê	-25.881	-52.908	7932	BR
+Boa Vista da Aparecida	-25.436	-53.408	7924	BR
+Euclides da Cunha Paulista	-22.557	-52.590	7924	BR
+San Juan Nepomuceno	-26.112	-55.939	7893	PY
+Guamiranga	-25.191	-50.805	7856	BR
+Palmitinho	-27.355	-53.555	7839	BR
+Ipumirim	-27.077	-52.136	7816	BR
+Juranda	-24.420	-52.843	7771	BR
+Rio do Oeste	-27.192	-49.797	7747	BR
+Monte Castelo	-26.462	-50.231	7736	BR
+Borrazópolis	-23.941	-51.587	7735	BR
+Ipuaçu	-26.631	-52.455	7730	BR
+Ametista do Sul	-27.361	-53.182	7650	BR
+Formosa do Oeste	-24.293	-53.312	7635	BR
+Iepê	-22.661	-51.076	7619	BR
+Palma Sola	-26.348	-53.278	7605	BR
+Iraí	-27.194	-53.251	7482	BR
+Doctor Juan León Mallorquín	-25.431	-55.254	7481	PY
+Munhoz	-22.613	-46.361	7451	BR
+Ribeirão Grande	-24.099	-48.365	7450	BR
+Guaraqueçaba	-25.307	-48.329	7430	BR
+Major Vieira	-26.368	-50.328	7425	BR
+Águas de Santa Bárbara	-22.881	-49.239	7407	BR
+Salto del Guairá	-24.063	-54.308	7385	PY
+Timbó Grande	-26.615	-50.674	7342	BR
+Trombudo Central	-27.299	-49.790	7274	BR
+Campo Belo do Sul	-27.899	-50.761	7257	BR
+Marilena	-22.736	-53.040	7253	BR
+Abatiá	-23.304	-50.312	7241	BR
+Nova Fátima	-23.432	-50.564	7225	BR
+São Pedro do Turvo	-22.747	-49.740	7217	BR
+Toledo	-22.743	-46.372	7214	BR
+Perobal	-23.896	-53.410	7189	BR
+Pardinho	-23.081	-48.374	7153	BR
+Barão de Cotegipe	-27.621	-52.380	7144	BR
+Santo Antônio do Pinhal	-22.827	-45.663	7133	BR
+Santa Ana	-27.369	-55.582	7127	AR
+Alpestre	-27.249	-53.035	7117	BR
+Repatriación	-25.535	-55.992	7085	PY
+Itá	-27.278	-52.327	7067	BR
+Campo do Tenente	-25.978	-49.683	7058	BR
+Arandu	-23.134	-49.054	7050	BR
+Ouro	-27.341	-51.618	7032	BR
+Antônio Olinto	-25.986	-50.197	7018	BR
+Lindóia	-22.523	-46.650	7014	BR
+Natividade da Serra	-23.376	-45.442	6999	BR
+Boa Vista do Buricá	-27.669	-54.110	6966	BR
+Concepción de la Sierra	-27.982	-55.521	6933	AR
+Barra do Turvo	-24.756	-48.505	6876	BR
+Taquarivaí	-23.924	-48.693	6876	BR
+Floresta	-23.611	-52.082	6851	BR
+Nova Tebas	-24.438	-51.945	6848	BR
+Renascença	-26.158	-52.969	6845	BR
+São José do Ouro	-27.769	-51.594	6834	BR
+Ivaté	-23.409	-53.369	6831	BR
+Laguna Carapã	-22.546	-55.150	6799	BR
+Nova Cantu	-24.673	-52.569	6790	BR
+Erval Seco	-27.549	-53.504	6787	BR
+Ouro Verde do Oeste	-24.773	-53.904	6785	BR
+Aurora	-27.315	-49.638	6780	BR
+Tuiuti	-22.816	-46.694	6778	BR
+Águas Mornas	-27.694	-48.824	6743	BR
+Juti	-22.861	-54.603	6729	BR
+Petrolândia	-27.535	-49.698	6716	BR
+Sapopema	-23.911	-50.580	6695	BR
+Jussara	-23.621	-52.469	6690	BR
+Luiziana	-24.286	-52.276	6690	BR
+Rodeio Bonito	-27.471	-53.169	6654	BR
+Alba Posse	-27.569	-54.684	6652	AR
+Guairaçá	-22.934	-52.686	6587	BR
+São Carlos do Ivaí	-23.315	-52.476	6587	BR
+Bom Sucesso	-23.710	-51.764	6581	BR
+Goioxim	-25.195	-51.992	6566	BR
+Pinhalão	-23.793	-50.056	6566	BR
+Pedra Bela	-22.793	-46.443	6557	BR
+Maripá	-24.418	-53.830	6555	BR
+Reserva do Iguaçu	-25.837	-52.027	6553	BR
+Água Doce	-26.998	-51.556	6508	BR
+São Jorge do Patrocínio	-23.762	-53.879	6504	BR
+Aratiba	-27.394	-52.300	6483	BR
+Rio do Campo	-26.949	-50.141	6452	BR
+San José	-27.769	-55.780	6452	AR
+Independência	-27.833	-54.188	6427	BR
+Jambeiro	-23.254	-45.688	6397	BR
+Ibirarema	-22.817	-50.072	6385	BR
+Boa Ventura de São Roque	-24.881	-51.545	6378	BR
+Mariópolis	-26.355	-52.559	6371	BR
+Obligado	-27.055	-55.627	6350	PY
+Paulo Frontin	-26.040	-50.836	6343	BR
+Alambari	-23.551	-47.899	6330	BR
+Doutor Camargo	-23.556	-52.218	6327	BR
+Gobernador Roca	-27.191	-55.469	6315	AR
+Sapucaí-Mirim	-22.748	-45.742	6311	BR
+Caibi	-27.072	-53.248	6304	BR
+São João do Oeste	-27.099	-53.592	6295	BR
+Cândido Godói	-27.952	-54.752	6294	BR
+Canitar	-23.006	-49.783	6283	BR
+Adrianópolis	-24.657	-48.991	6256	BR
+Fernandes Pinheiro	-25.413	-50.547	6255	BR
+Rio das Antas	-26.899	-51.074	6253	BR
+Pérola d'Oeste	-25.825	-53.741	6221	BR
+Tunas do Paraná	-24.974	-49.086	6219	BR
+Ibema	-25.119	-53.007	6218	BR
+Senador Amaral	-22.587	-46.177	6206	BR
+Vidal Ramos	-27.392	-49.356	6189	BR
+Santo Inácio	-22.698	-51.794	6181	BR
+Coronel Bicaco	-27.716	-53.701	6144	BR
+Puerto Libertad	-25.920	-54.582	6143	AR
+Alecrim	-27.655	-54.764	6123	BR
+Itambé	-23.661	-51.990	6111	BR
+Saudade do Iguaçu	-25.694	-52.619	6108	BR
+São Cristovão do Sul	-27.267	-50.441	6084	BR
+Agronômica	-27.265	-49.711	6055	BR
+Piranguçu	-22.528	-45.495	6041	BR
+São José da Boa Vista	-23.916	-49.652	6040	BR
+Águas de Chapecó	-27.070	-52.987	6036	BR
+Enéas Marques	-25.942	-53.164	5999	BR
+José Boiteux	-26.958	-49.628	5985	BR
+Imbuia	-27.493	-49.424	5982	BR
+Panambí	-27.722	-54.915	5970	AR
+Campina do Monte Alegre	-23.592	-48.477	5954	BR
+Anchieta	-26.534	-53.331	5943	BR
+Mercedes	-24.454	-54.162	5931	BR
+Itambaracá	-23.018	-50.406	5908	BR
+Campina das Missões	-27.991	-54.841	5882	BR
+Bela Vista do Toldo	-26.273	-50.464	5872	BR
+Janiópolis	-24.143	-52.778	5870	BR
+Maria Helena	-23.616	-53.205	5865	BR
+Capioví	-26.929	-55.058	5860	AR
+São Paulo das Missões	-28.021	-54.936	5846	BR
+Nova Olímpia	-23.472	-53.089	5833	BR
+Xambrê	-23.736	-53.490	5798	BR
+Luzerna	-27.133	-51.467	5794	BR
+São Pedro do Iguaçu	-24.936	-53.855	5784	BR
+São Pedro de Alcântara	-27.566	-48.805	5776	BR
+Piratuba	-27.420	-51.772	5769	BR
+Anhembi	-22.789	-48.127	5766	BR
+Tapira	-23.323	-53.068	5745	BR
+Pranchita	-26.020	-53.740	5737	BR
+Machadinho	-27.567	-51.668	5735	BR
+Pato Bragado	-24.626	-54.225	5733	BR
+San Pedro del Paraná	-26.834	-56.207	5722	PY
+Doutor Ulysses	-24.568	-49.420	5697	BR
+Paula Freitas	-26.208	-50.938	5666	BR
+Gaurama	-27.584	-52.094	5665	BR
+Coronel Domingos Soares	-26.228	-52.032	5649	BR
+Grandes Rios	-24.146	-51.506	5641	BR
+Sertaneja	-23.037	-50.817	5616	BR
+Laranjal	-24.887	-52.469	5600	BR
+Riversul	-23.829	-49.433	5599	BR
+Nova Esperança do Sudoeste	-25.907	-53.263	5597	BR
+São João do Caiuá	-22.852	-52.337	5586	BR
+Estação	-27.911	-52.260	5582	BR
+Tucunduva	-27.657	-54.440	5542	BR
+Sertão	-27.980	-52.260	5541	BR
+Tomás Romero Pereira	-26.531	-55.260	5533	PY
+Santana do Itararé	-23.755	-49.629	5514	BR
+São Martinho	-27.707	-53.969	5481	BR
+Veinticinco de Mayo	-27.378	-54.745	5467	AR
+Santo Pipó	-27.141	-55.409	5447	AR
+Rosário do Ivaí	-24.256	-51.249	5435	BR
+Jaboti	-23.743	-50.076	5427	BR
+Vitor Meireles	-26.882	-49.835	5370	BR
+Botuverá	-27.199	-49.075	5363	BR
+Angelina	-27.569	-48.985	5358	BR
+Iguaraçu	-23.197	-51.828	5338	BR
+Cerro Azul	-27.634	-55.497	5323	AR
+Hohenau	-27.073	-55.642	5306	PY
+Campinas do Sul	-27.716	-52.627	5284	BR
+Santa Maria da Serra	-22.567	-48.161	5243	BR
+São Tomé	-23.538	-52.591	5232	BR
+Lagoa	-27.605	-48.467	5200	BR
+Salto do Itararé	-23.601	-49.626	5192	BR
+Barra do Chapéu	-24.473	-49.024	5179	BR
+Lindoeste	-25.260	-53.576	5175	BR
+São Jorge do Ivaí	-23.433	-52.293	5168	BR
+Nova Erechim	-26.902	-52.906	5155	BR
+Diamante do Norte	-22.656	-52.860	5142	BR
+Ubirajara	-22.527	-49.663	5132	BR
+Tiradentes do Sul	-27.394	-54.087	5129	BR
+Pratânia	-22.808	-48.666	5126	BR
+Santa Monica	-27.591	-48.508	5100	BR
+Lagoinha	-23.091	-45.190	5083	BR
+Serranópolis do Iguaçu	-25.380	-54.052	5007	BR
+Quinta do Sol	-23.852	-52.130	5001	BR
+Corrego Grande	-27.601	-48.506	5000	BR
+Morro da Cruz	-27.585	-48.536	5000	BR
+Rondinha	-27.828	-52.910	4991	BR
+San Alberto	-24.967	-54.900	4989	PY
+Campo Novo	-27.675	-53.803	4975	BR
+Japira	-23.813	-50.139	4972	BR
+Honório Serpa	-26.141	-52.387	4941	BR
+Canas	-22.704	-45.055	4931	BR
+Erval Grande	-27.391	-52.571	4930	BR
+Foz do Jordão	-25.737	-52.118	4926	BR
+Tunápolis	-26.969	-53.639	4916	BR
+Campos Novos Paulista	-22.603	-50.002	4888	BR
+Erval Velho	-27.276	-51.442	4885	BR
+Tamboara	-23.200	-52.500	4880	BR
+Lunardelli	-24.078	-51.742	4872	BR
+Braganey	-24.816	-53.122	4854	BR
+Caiçara	-27.274	-53.432	4836	BR
+Barracão	-27.672	-51.461	4831	BR
+Romelândia	-26.676	-53.314	4823	BR
+Lupionópolis	-22.755	-51.657	4813	BR
+Doctor Juan Manuel Frutos	-25.384	-55.832	4797	PY
+Espigão Alto do Iguaçu	-25.425	-52.840	4797	BR
+Floraí	-23.317	-52.304	4792	BR
+Cordilheira Alta	-26.984	-52.603	4781	BR
+Liberato Salzano	-27.600	-53.073	4781	BR
+Yuty	-26.614	-56.247	4774	PY
+Viadutos	-27.569	-52.020	4769	BR
+Riqueza	-27.067	-53.322	4768	BR
+Amaporã	-23.096	-52.788	4762	BR
+Guaraci	-22.973	-51.650	4748	BR
+Gonçalves	-22.659	-45.856	4727	BR
+Novo Horizonte do Sul	-22.672	-53.861	4721	BR
+Três Palmeiras	-27.615	-52.844	4716	BR
+Puerto Mayor Otaño	-26.400	-54.700	4701	PY
+Pantanal	-27.610	-48.516	4700	BR
+Marumbi	-23.706	-51.639	4699	BR
+Humaitá	-27.563	-53.974	4681	BR
+Ribeirão do Sul	-22.784	-49.934	4677	BR
+Vicente Dutra	-27.162	-53.405	4665	BR
+Guapirama	-23.516	-50.040	4626	BR
+Caxambu do Sul	-27.160	-52.881	4614	BR
+Cacique Doble	-27.770	-51.660	4603	BR
+Lobato	-23.008	-51.951	4601	BR
+Kaloré	-23.824	-51.668	4582	BR
+Ipira	-27.404	-51.773	4578	BR
+Vargem Bonita	-27.007	-51.740	4576	BR
+Entre Rios do Oeste	-24.706	-54.245	4575	BR
+Boa Esperança	-24.242	-52.789	4558	BR
+Diamante d’Oeste	-24.945	-54.104	4557	BR
+Lindóia do Sul	-27.053	-52.067	4549	BR
+Pinheirinho do Vale	-27.210	-53.612	4540	BR
+Nova Itaberaba	-26.940	-52.812	4536	BR
+Guaraní	-27.523	-55.161	4530	AR
+Ibiaçá	-28.057	-51.855	4527	BR
+Marquinho	-25.113	-52.254	4504	BR
+Cruzeiro do Sul	-22.962	-52.161	4494	BR
+Redenção da Serra	-23.282	-45.533	4494	BR
+Fênix	-23.916	-51.979	4492	BR
+Itaguajé	-22.618	-51.966	4481	BR
+Quatro Pontes	-24.575	-53.977	4480	BR
+Cafezal do Sul	-23.902	-53.513	4473	BR
+Doutor Maurício Cardoso	-27.506	-54.361	4470	BR
+Salto Encantado	-27.087	-54.833	4466	AR
+São João do Itaperiú	-26.618	-48.768	4463	BR
+São João da Urtiga	-27.820	-51.828	4461	BR
+Indianópolis	-23.476	-52.696	4448	BR
+Ponte Alta	-27.484	-50.380	4437	BR
+Miraguaí	-27.494	-53.686	4427	BR
+Salto Veloso	-26.907	-51.406	4390	BR
+La Paloma del Espíritu Santo	-24.130	-54.614	4383	PY
+Azara	-28.061	-55.677	4382	AR
+Arabutã	-27.160	-52.142	4378	BR
+Flor da Serra do Sul	-26.260	-53.304	4364	BR
+Porto Lucena	-27.856	-55.016	4360	BR
+Presidente Castelo Branco	-23.278	-52.154	4336	BR
+Marcelino Ramos	-27.462	-51.906	4320	BR
+Jaborá	-27.176	-51.734	4310	BR
+Itapirapuã Paulista	-24.574	-49.171	4306	BR
+Coronel Macedo	-23.631	-49.314	4280	BR
+Córrego do Bom Jesus	-22.630	-46.020	4272	BR
+Novo Barreiro	-27.908	-53.112	4272	BR
+Paraíso	-26.614	-53.672	4267	BR
+Witmarsum	-26.926	-49.796	4255	BR
+Dona Emma	-26.987	-49.723	4221	BR
+Ramilândia	-25.120	-54.025	4221	BR
+Quarto Centenário	-24.279	-53.076	4201	BR
+Carmen del Paraná	-27.222	-56.152	4196	PY
+Maximiliano de Almeida	-27.632	-51.803	4191	BR
+Nova Santa Bárbara	-23.590	-50.761	4184	BR
+Espírito Santo do Turvo	-22.692	-49.430	4157	BR
+Monteiro Lobato	-22.957	-45.840	4138	BR
+Cruzeiro do Iguaçu	-25.616	-53.128	4133	BR
+Monte Verde	-22.864	-46.035	4132	BR
+Tejupá	-23.343	-49.376	4127	BR
+Porto Amazonas	-25.545	-49.890	4098	BR
+Modelo	-26.777	-53.054	4080	BR
+Salgado Filho	-26.170	-53.361	4075	BR
+General Artigas	-26.935	-56.222	4073	PY
+Katueté	-24.248	-54.760	4070	PY
+Planaltina do Paraná	-23.023	-52.916	4070	BR
+Iporanga	-24.586	-48.593	4046	BR
+Passos Maia	-26.780	-52.061	4034	BR
+Bela Vista da Caroba	-25.881	-53.665	4031	BR
+Campo Bonito	-25.031	-52.992	4027	BR
+Braço do Trombudo	-27.358	-49.886	4026	BR
+Iraceminha	-26.823	-53.274	3986	BR
+Atalaia	-23.151	-52.054	3980	BR
+Bom Jesus do Sul	-26.193	-53.600	3980	BR
+São José das Palmeiras	-24.837	-54.064	3957	BR
+Munhoz de Melo	-23.148	-51.774	3951	BR
+Lidianópolis	-24.109	-51.653	3938	BR
+Campina do Simão	-25.108	-51.808	3936	BR
+Zortéa	-27.451	-51.555	3930	BR
+Fram	-26.983	-55.883	3916	PY
+Chiapetta	-27.923	-53.941	3913	BR
+Florínea	-22.903	-50.738	3851	BR
+Virmond	-25.381	-52.199	3811	BR
+Rio Branco do Ivaí	-24.324	-51.312	3808	BR
+Jaboticaba	-27.631	-53.277	3779	BR
+Corumbataí do Sul	-24.101	-52.120	3760	BR
+Leópolis	-23.080	-50.751	3752	BR
+Mombuca	-22.929	-47.566	3722	BR
+Prado Ferreira	-23.039	-51.442	3709	BR
+Brasilândia do Sul	-24.197	-53.525	3708	BR
+Sarutaiá	-23.273	-49.480	3704	BR
+Carianos	-27.661	-48.543	3700	BR
+San Antonio	-26.060	-53.736	3700	AR
+Nossa Senhora das Graças	-22.914	-51.794	3669	BR
+Xavantina	-27.069	-52.342	3653	BR
+Alegria	-27.833	-54.061	3651	BR
+Santa Lúcia	-25.407	-53.566	3644	BR
+Doutor Pedrinho	-26.714	-49.483	3637	BR
+Vargeão	-26.864	-52.155	3634	BR
+Saltinho	-26.609	-53.056	3632	BR
+Paim Filho	-27.711	-51.761	3629	BR
+Los Helechos	-27.557	-55.076	3616	AR
+Altamira do Paraná	-24.797	-52.713	3590	BR
+Itaúna do Sul	-22.731	-52.887	3572	BR
+Porto Vitória	-26.161	-51.232	3562	BR
+Arroio Trinta	-26.933	-51.339	3556	BR
+Bom Sucesso de Itararé	-24.319	-49.144	3555	BR
+Pozo Azul	-26.346	-54.152	3548	AR
+Capiibary	-24.732	-56.021	3537	PY
+Barão de Antonina	-23.627	-49.561	3531	BR
+Arapuã	-24.316	-51.787	3527	BR
+Bocaina do Sul	-27.744	-49.944	3515	BR
+Rancho Alegre	-23.070	-50.913	3512	BR
+Pinheiro Preto	-27.051	-51.231	3473	BR
+Conselheiro Mairinck	-23.630	-50.169	3461	BR
+Calmon	-26.600	-51.097	3443	BR
+Sulina	-25.702	-52.722	3440	BR
+Itaoca	-24.640	-48.843	3422	BR
+Severiano de Almeida	-27.433	-52.116	3406	BR
+Quadra	-23.299	-48.055	3405	BR
+Entre Rios	-26.724	-52.561	3402	BR
+Áurea	-27.697	-52.049	3396	BR
+Santa Amélia	-23.266	-50.424	3394	BR
+Ruiz de Montoya	-26.971	-55.051	3374	AR
+Santa Cecília do Pavão	-23.517	-50.784	3365	BR
+Yguazú	-25.461	-55.005	3363	PY
+Santa Mônica	-23.108	-53.109	3356	BR
+San Carlos	-27.747	-55.896	3350	AR
+Jacutinga	-27.729	-52.535	3338	BR
+Jundiaí do Sul	-23.437	-50.248	3333	BR
+Leoberto Leal	-27.507	-49.287	3330	BR
+Cerro Negro	-27.795	-50.876	3317	BR
+Serra Alta	-26.729	-53.042	3303	BR
+Pontão	-28.059	-52.678	3296	BR
+Caraguatay	-26.606	-54.781	3287	AR
+El Alcázar	-26.714	-54.815	3285	AR
+Nova América da Colina	-23.331	-50.718	3280	BR
+Rancho Queimado	-27.672	-49.022	3279	BR
+Ibicaré	-27.092	-51.365	3269	BR
+Braga	-27.614	-53.739	3268	BR
+Anitápolis	-27.902	-49.129	3267	BR
+Mato Rico	-24.705	-52.146	3267	BR
+São Valentim	-27.558	-52.524	3264	BR
+Ângulo	-23.195	-51.915	3235	BR
+Atalanta	-27.420	-49.781	3227	BR
+Esperança do Sul	-27.363	-53.990	3226	BR
+Major Gercino	-27.417	-48.952	3214	BR
+Galvão	-26.455	-52.686	3210	BR
+Ponte Alta do Norte	-27.158	-50.464	3210	BR
+Itatiba do Sul	-27.385	-52.456	3208	BR
+Bom Sucesso do Sul	-26.075	-52.834	3202	BR
+María Magdalena	-26.237	-54.603	3202	AR
+Novo Machado	-27.574	-54.505	3198	BR
+Rio Bom	-23.762	-51.411	3197	BR
+Esmeralda	-28.054	-51.190	3195	BR
+Ourizona	-23.405	-52.199	3187	BR
+Porto Rico	-22.772	-53.267	3182	BR
+Diamante do Sul	-25.043	-52.680	3171	BR
+Barra do Guarita	-27.192	-53.710	3161	BR
+Bandeirante	-26.769	-53.638	3144	BR
+Ribeira	-24.657	-49.009	3132	BR
+Novo Itacolomi	-23.764	-51.507	3125	BR
+Taquaruçu do Sul	-27.400	-53.467	3119	BR
+Porto Barreiro	-25.547	-52.408	3110	BR
+Dos Arroyos	-27.699	-55.252	3079	AR
+São Pedro do Butiá	-28.124	-54.887	3070	BR
+Nova Candelária	-27.611	-54.106	3061	BR
+Jumirim	-23.087	-47.784	3056	BR
+Alto Paraíso	-23.508	-53.728	3055	BR
+Erebango	-27.855	-52.302	3054	BR
+Pitangueiras	-23.231	-51.586	3046	BR
+Farol	-24.100	-52.623	3039	BR
+Itakyry	-24.984	-55.149	3038	PY
+Platina	-22.638	-50.204	3025	BR
+Abaí	-26.038	-55.947	3024	PY
+Carvoeira	-27.599	-48.526	3000	BR
+Peritiba	-27.373	-51.904	2992	BR
+Godoy Moreira	-24.193	-51.923	2977	BR
+Princesa	-26.442	-53.598	2964	BR
+Pinhal	-27.511	-53.215	2959	BR
+Chapadão do Lageado	-27.591	-49.554	2950	BR
+Planalto Alegre	-27.070	-52.866	2946	BR
+São Bonifácio	-27.901	-48.929	2946	BR
+Anahy	-24.644	-53.135	2918	BR
+Cruzmaltina	-23.994	-51.444	2892	BR
+Dos Hermanas	-26.293	-53.756	2883	AR
+Iomerê	-27.004	-51.242	2877	BR
+Águas Frias	-26.880	-52.859	2839	BR
+Trinidad	-27.131	-55.706	2837	PY
+Rio dos Índios	-27.300	-52.841	2835	BR
+Sul Brasil	-26.736	-52.965	2832	BR
+Águas de São Pedro	-22.599	-47.876	2829	BR
+Estación Apóstoles	-27.912	-55.809	2819	AR
+Barra do Jacaré	-23.115	-50.181	2814	BR
+Villa Ygatimí	-24.124	-55.644	2809	PY
+Celso Ramos	-27.634	-51.336	2805	BR
+Pedrinhas Paulista	-22.815	-50.792	2804	BR
+Vista Gaúcha	-27.289	-53.703	2783	BR
+Bom Jesus	-26.734	-52.394	2777	BR
+União do Oeste	-26.761	-52.855	2774	BR
+Manfrinópolis	-26.144	-53.311	2770	BR
+Charrua	-27.952	-52.015	2768	BR
+Matos Costa	-26.473	-51.148	2761	BR
+Pinhal de São Bento	-26.030	-53.483	2761	BR
+Los Cedrales	-25.657	-54.723	2754	PY
+Derrubadas	-27.265	-53.861	2751	BR
+Centenário	-27.761	-51.999	2721	BR
+Puerto Pinares	-26.427	-54.683	2714	AR
+Borebi	-22.569	-48.971	2713	BR
+Ivatuba	-23.619	-52.221	2708	BR
+Sede Nova	-27.635	-53.946	2704	BR
+Cristal do Sul	-27.454	-53.246	2692	BR
+Entre Rios do Sul	-27.528	-52.733	2685	BR
+São Bernardino	-26.470	-52.964	2684	BR
+Formosa do Sul	-26.647	-52.794	2682	BR
+Senador Salgado Filho	-28.027	-54.544	2673	BR
+São Pedro do Paraná	-22.824	-53.220	2661	BR
+Nantes	-22.621	-51.237	2660	BR
+Vista Alegre	-27.367	-53.490	2660	BR
+Belmonte	-26.841	-53.576	2658	BR
+Urupema	-27.953	-49.873	2656	BR
+Flórida	-23.087	-51.954	2652	BR
+Novo Horizonte	-26.444	-52.834	2643	BR
+Cafeara	-22.793	-51.716	2627	BR
+Vargem	-27.489	-50.975	2627	BR
+Capão Alto	-27.937	-50.512	2625	BR
+Rancho Alegre d'Oeste	-24.307	-52.954	2618	BR
+Lajeado do Bugre	-27.689	-53.182	2601	BR
+Rio Tavares	-27.645	-48.475	2600	BR
+Abdon Batista	-27.611	-51.023	2598	BR
+Três Arroios	-27.498	-52.149	2591	BR
+Santa Terezinha do Progresso	-26.619	-53.202	2576	BR
+Palmeira	-27.583	-50.159	2561	BR
+Jupiá	-26.398	-52.728	2555	BR
+São Valério do Sul	-27.787	-53.937	2543	BR
+Inajá	-22.749	-52.198	2536	BR
+Jesús	-27.056	-55.741	2530	PY
+Faxinalzinho	-27.424	-52.673	2520	BR
+Óleo	-22.941	-49.342	2512	BR
+Mirim Doce	-27.196	-50.077	2511	BR
+Arvoredo	-27.074	-52.456	2510	BR
+Armação	-27.750	-48.507	2500	BR
+Barra Funda	-27.923	-53.039	2498	BR
+Capitán Miranda	-27.219	-55.798	2498	PY
+Santo Antônio do Caiuá	-22.735	-52.342	2493	BR
+Brunópolis	-27.311	-50.839	2489	BR
+Sagrada Família	-27.707	-53.136	2480	BR
+Timburi	-23.205	-49.607	2464	BR
+Boa Esperança do Iguaçu	-25.636	-53.212	2455	BR
+Santa Helena	-26.938	-53.619	2425	BR
+Frei Rogério	-27.175	-50.805	2411	BR
+São José do Inhacorá	-27.725	-54.129	2406	BR
+Paranapoema	-22.655	-52.086	2398	BR
+Rio Rufino	-27.861	-49.779	2397	BR
+Cerro Grande	-27.606	-53.167	2379	BR
+São José das Missões	-27.777	-53.117	2362	BR
+Wenceslau Braz	-22.535	-45.362	2356	BR
+Santo Expedito do Sul	-27.908	-51.645	2349	BR
+Iracema do Oeste	-24.428	-53.355	2343	BR
+Bella Vista	-27.049	-55.572	2334	PY
+Nueve de Julio Kilómetro 20	-26.415	-54.496	2333	AR
+Ariranha do Ivaí	-24.386	-51.585	2329	BR
+Tigrinhos	-26.688	-53.158	2329	BR
+Presidente Nereu	-27.277	-49.390	2301	BR
+Pantano do Sul	-27.780	-48.509	2300	BR
+Santa Rita	-27.519	-54.729	2273	AR
+Joaquim Egídio	-22.888	-46.943	2264	BR
+Pirapó	-28.045	-55.199	2260	BR
+Gobernador López	-27.666	-55.214	2256	AR
+Natalio	-26.757	-55.138	2252	PY
+Lacerdópolis	-27.260	-51.556	2248	BR
+Pinhal da Serra	-27.875	-51.172	2248	BR
+Mirador	-23.258	-52.776	2238	BR
+Mojón Grande	-27.712	-55.157	2233	AR
+Painel	-27.929	-50.105	2215	BR
+Coqueiros do Sul	-28.119	-52.782	2211	BR
+Colonia Victoria	-26.331	-54.621	2198	AR
+Guaporema	-23.343	-52.779	2191	BR
+Bom Jesus do Oeste	-26.690	-53.098	2187	BR
+Marema	-26.802	-52.625	2184	BR
+Ouro Verde	-26.694	-52.312	2181	BR
+Bonpland	-27.483	-55.478	2173	AR
+Nova Ramada	-28.066	-53.697	2163	BR
+Naranjal	-25.974	-55.187	2151	PY
+Novo Tiradentes	-27.562	-53.182	2146	BR
+Iguatu	-24.717	-53.084	2144	BR
+Paulo Bento	-27.702	-52.422	2144	BR
+Arroyo del Medio	-27.697	-55.404	2142	AR
+Porto Mauá	-27.575	-54.668	2142	BR
+São Manoel do Paraná	-23.396	-52.647	2138	BR
+Uniflor	-23.087	-52.157	2136	BR
+Santo Antônio do Paraíso	-23.494	-50.646	2125	BR
+Cruzália	-22.736	-50.794	2108	BR
+Bom Progresso	-27.544	-53.866	2096	BR
+Yhú	-25.058	-55.923	2092	PY
+Dois Irmãos das Missões	-27.659	-53.531	2090	BR
+Paulistânia	-22.578	-49.403	2090	BR
+Santa Rosa de Lima	-28.039	-49.128	2088	BR
+Benjamin Constant do Sul	-27.510	-52.598	2082	BR
+Vila Lângaro	-28.107	-52.144	2079	BR
+Irati	-26.656	-52.892	2069	BR
+Coronel Martins	-26.512	-52.669	2065	BR
+Torre de Pedra	-23.244	-48.195	2046	BR
+Nova Boa Vista	-27.994	-52.979	2042	BR
+Gramado dos Loureiros	-27.444	-52.917	2014	BR
+Inhacorá	-27.883	-54.017	2014	BR
+Ibiam	-27.181	-51.237	2008	BR
+Colonia San Lorenzo	-26.493	-54.800	2000	PY
+Ubiretama	-28.046	-54.681	1994	BR
+Florentino Ameghino	-27.633	-55.084	1979	AR
+Doctor Cecilio Báez	-25.069	-56.243	1977	PY
+Almirante Tamandaré do Sul	-28.114	-52.912	1969	BR
+Cunhataí	-26.969	-53.093	1968	BR
+Miraselva	-22.966	-51.485	1966	BR
+Boa Vista das Missões	-27.663	-53.314	1933	BR
+Paial	-27.252	-52.498	1927	BR
+Mariano Moro	-27.354	-52.147	1858	BR
+Alto Bela Vista	-27.457	-51.879	1856	BR
+Esperança Nova	-23.724	-53.811	1849	BR
+Flor do Sertão	-26.777	-53.347	1783	BR
+São Miguel da Boa Vista	-26.690	-53.251	1781	BR
+Macieira	-26.856	-51.378	1778	BR
+Jardinópolis	-26.722	-52.860	1776	BR
+Minga Porá	-24.875	-54.934	1770	PY
+São Pedro das Missões	-27.772	-53.255	1757	BR
+Pirapó	-26.858	-55.544	1756	PY
+Santa Inês	-22.637	-51.903	1748	BR
+San Joaquín	-25.029	-56.043	1745	PY
+Ipiranga do Sul	-27.937	-52.426	1720	BR
+Lajeado Grande	-26.858	-52.567	1702	BR
+Edelira	-26.767	-55.279	1698	PY
+Barra do Rio Azul	-27.409	-52.410	1696	BR
+Presidente Castelo Branco	-27.223	-51.807	1689	BR
+Santa María	-27.935	-55.407	1687	AR
+Barra Bonita	-26.654	-53.440	1668	BR
+Floriano Peixoto	-27.861	-52.084	1668	BR
+Santiago do Sul	-26.639	-52.685	1651	BR
+Novo Xingu	-27.747	-53.057	1646	BR
+Hipólito Yrigoyen	-27.092	-55.286	1638	AR
+Cruzaltense	-27.668	-52.648	1635	BR
+Buena Vista	-26.187	-56.083	1580	PY
+Ponte Preta	-27.654	-52.488	1575	BR
+Consolação	-22.551	-45.921	1563	BR
+Porto Vera Cruz	-27.736	-54.901	1560	BR
+Quatro Irmãos	-27.828	-52.414	1552	BR
+Tapera	-27.685	-48.551	1500	BR
+Carlos Antonio López	-26.399	-54.757	1496	PY
+San Juan del Paraná	-27.303	-55.964	1492	PY
+General Alvear	-27.426	-55.169	1431	AR
+General Higinio Morínigo	-25.950	-55.917	1399	PY
+Corpus Christi	-24.080	-54.939	1387	PY
+Tupanci do Sul	-27.925	-51.536	1374	BR
+Carlos Gomes	-27.718	-51.914	1368	BR
+Jardim Olinda	-22.550	-52.036	1343	BR
+Nova Aliança do Ivaí	-23.177	-52.602	1323	BR
+Engenho Velho	-27.708	-52.913	1296	BR
+Puerto Leoni	-26.988	-55.166	1294	AR
+Tres Capones	-28.004	-55.609	1234	AR
+Puerto Delicia	-26.187	-54.592	1217	AR
+Loreto	-27.332	-55.525	1201	AR
+Cerro Corá	-27.514	-55.609	1153	AR
+Mártires	-27.423	-55.377	1135	AR
+Colonia Alberdi	-27.360	-55.231	1065	AR
+Villa Roulet	-26.443	-54.639	1064	AR
+Almafuerte	-27.508	-55.403	1022	AR

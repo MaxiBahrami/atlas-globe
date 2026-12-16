@@ -1,0 +1,293 @@
+ATWN-NEAR	1	2122300
+Hershey	40.286	-76.650	14257	US
+Ephrata	40.180	-76.179	13861	US
+Pottsville	40.686	-76.195	13802	US
+Havre de Grace	39.549	-76.092	13504	US
+Colonial Park	40.301	-76.810	13229	US
+Weigelstown	39.984	-76.822	12875	US
+Joppatowne	39.414	-76.358	12616	US
+Elizabethtown	40.153	-76.603	11586	US
+Mays Chapel	39.433	-76.649	11420	US
+Shiloh	39.978	-76.797	11218	US
+Waynesboro	39.756	-77.578	10848	US
+Halfway	39.621	-77.759	10701	US
+Wyomissing	40.330	-75.965	10469	US
+Columbia	40.034	-76.504	10388	US
+Bel Air	39.536	-76.348	10190	US
+Timonium	39.437	-76.620	9925	US
+Progress	40.285	-76.831	9765	US
+White Marsh	39.384	-76.432	9513	US
+Mount Airy	39.376	-77.155	9380	US
+Lititz	40.157	-76.307	9225	US
+Middletown	40.200	-76.731	9117	US
+Mechanicsburg	40.214	-77.009	8999	US
+Fallston	39.515	-76.411	8958	US
+Garrison	39.406	-76.761	8823	US
+East York	39.974	-76.686	8777	US
+Linganore	39.411	-77.302	8543	US
+Millersville	39.998	-76.354	8420	US
+Lewistown	40.599	-77.571	8271	US
+Mount Joy	40.110	-76.503	8071	US
+Camp Hill	40.240	-76.920	7923	US
+Gettysburg	39.831	-77.231	7608	US
+Willow Street	39.979	-76.276	7578	US
+Palmyra	40.309	-76.593	7451	US
+New Cumberland	40.232	-76.885	7295	US
+Leola	40.088	-76.185	7214	US
+Huntingdon	40.485	-78.010	7029	US
+Robinwood	39.637	-77.657	6918	US
+Taneytown	39.658	-77.174	6746	US
+Parkville	39.781	-76.963	6706	US
+Lower Allen	40.226	-76.901	6694	US
+Lutherville	39.421	-76.626	6504	US
+Thurmont	39.624	-77.411	6454	US
+Riverside	39.474	-76.241	6425	US
+Hampstead	39.605	-76.850	6359	US
+Linglestown	40.334	-76.789	6334	US
+Red Lion	39.901	-76.606	6321	US
+Enola	40.290	-76.934	6111	US
+Walkersville	39.486	-77.352	5993	US
+Steelton	40.235	-76.841	5932	US
+Spring Ridge	39.401	-77.352	5795	US
+Hollidaysburg	40.427	-78.389	5784	US
+Fountainhead-Orchard Hills	39.686	-77.719	5666	US
+Shippensburg	40.051	-77.520	5559	US
+New Holland	40.102	-76.085	5430	US
+Paxtonia	40.317	-76.794	5412	US
+Manchester	39.661	-76.885	5408	US
+Oxford	39.785	-75.979	5385	US
+Tyrone	40.671	-78.239	5353	US
+Schlusser	40.242	-77.177	5265	US
+Shillington	40.308	-75.965	5265	US
+Schuylkill Haven	40.631	-76.171	5228	US
+Hampton	39.423	-76.585	5052	US
+Spry	39.918	-76.685	4891	US
+Manheim	40.163	-76.395	4870	US
+Abingdon	39.462	-76.279	4826	US
+Annville	40.330	-76.515	4767	US
+Whitfield	40.336	-76.006	4733	US
+Lemoyne	40.241	-76.894	4636	US
+New Freedom	39.738	-76.701	4585	US
+West York	39.953	-76.751	4569	US
+Hummelstown	40.265	-76.708	4561	US
+East Petersburg	40.100	-76.354	4525	US
+Mount Pleasant	39.734	-77.076	4497	US
+Littlestown	39.745	-77.088	4478	US
+Middletown	39.444	-77.545	4469	US
+Perryville	39.560	-76.071	4437	US
+Hamburg	40.556	-75.982	4398	US
+Kingsville	39.449	-76.418	4318	US
+Rutherford	40.269	-76.768	4303	US
+Minersville	40.691	-76.262	4258	US
+Cornwall	40.274	-76.406	4226	US
+West Reading	40.334	-75.947	4191	US
+Sinking Spring	40.327	-76.011	4101	US
+Greencastle	39.790	-77.728	4043	US
+Dallastown	39.900	-76.640	4017	US
+Skyline View	40.339	-76.726	4003	US
+Akron	40.157	-76.202	3993	US
+Carroll Valley	39.749	-77.383	3941	US
+Lawrence Park	40.346	-76.801	3915	US
+Denver	40.233	-76.137	3875	US
+Shrewsbury	39.769	-76.680	3863	US
+Maytown	40.075	-76.582	3824	US
+Lawnton	40.258	-76.804	3813	US
+North East	39.600	-75.941	3723	US
+Boalsburg	40.776	-77.793	3722	US
+Grantley	39.940	-76.729	3628	US
+Campbelltown	40.278	-76.585	3616	US
+Clover Hill	39.456	-77.429	3542	US
+Boonsboro	39.506	-77.652	3455	US
+Valley Green	40.157	-76.793	3429	US
+West Wyomissing	40.325	-75.991	3407	US
+River View Park	40.393	-75.959	3380	US
+Pleasant Hills	39.480	-76.394	3379	US
+Reamstown	40.211	-76.123	3361	US
+Boiling Springs	40.150	-77.128	3225	US
+Ebensburg	40.485	-78.725	3203	US
+Myerstown	40.375	-76.303	3140	US
+Fayetteville	39.911	-77.550	3128	US
+Airville	39.832	-76.406	3100	US
+Wormleysburg	40.263	-76.914	3079	US
+Maugansville	39.693	-77.745	3071	US
+McSherrystown	39.807	-77.011	3067	US
+Rothsville	40.151	-76.251	3044	US
+Mohnton	40.286	-75.984	3036	US
+Emmitsburg	39.705	-77.327	3021	US
+Saint Clair	40.721	-76.191	3004	US
+Orwigsburg	40.655	-76.101	3002	US
+Smithsburg	39.655	-77.573	2998	US
+Penbrook	40.275	-76.848	2974	US
+Saint James	39.563	-77.758	2953	US
+Jarrettsville	39.605	-76.478	2916	US
+Strasburg	39.983	-76.184	2906	US
+Kenhorst	40.311	-75.939	2867	US
+Rising Sun	39.698	-76.063	2859	US
+Womelsdorf	40.362	-76.184	2859	US
+Mountville	40.039	-76.431	2854	US
+Valley View	39.950	-76.701	2817	US
+Brownstown	40.124	-76.214	2816	US
+Manchester	40.063	-76.718	2753	US
+Bedford	40.019	-78.504	2742	US
+Quarryville	39.897	-76.164	2736	US
+State Line	39.725	-77.724	2709	US
+Salunga	40.101	-76.425	2695	US
+Emigsville	40.008	-76.733	2672	US
+Hallam	40.005	-76.604	2665	US
+Pleasant Hill	40.336	-76.442	2643	US
+Lake Wynonah	40.599	-76.164	2640	US
+Braddock Heights	39.419	-77.504	2608	US
+Marietta	40.057	-76.552	2608	US
+Wyomissing Hills	40.338	-75.980	2606	US
+Matamoras	40.440	-76.933	2603	US
+Paramount-Long Meadow	39.680	-77.693	2571	US
+Dillsburg	40.111	-77.035	2569	US
+Lake Meade	39.985	-77.037	2563	US
+Wayne Heights	39.744	-77.554	2545	US
+Wernersville	40.330	-76.081	2540	US
+Roaring Spring	40.336	-78.391	2537	US
+Millersburg	40.540	-76.961	2536	US
+Marysville	40.343	-76.930	2535	US
+Portage	40.389	-78.672	2508	US
+Sand Hill	40.360	-76.432	2496	US
+Newmanstown	40.350	-76.213	2478	US
+Greenwood	40.536	-78.358	2458	US
+Mount Union	40.385	-77.882	2396	US
+Stonybrook	39.987	-76.644	2384	US
+Highspire	40.211	-76.791	2378	US
+Perryman	39.470	-76.204	2342	US
+Stewartstown	39.754	-76.591	2305	US
+Wrightsville	40.026	-76.530	2290	US
+Swartzville	40.233	-76.078	2283	US
+Wilson-Conococheague	39.654	-77.832	2282	US
+Lebanon South	40.328	-76.406	2270	US
+Susquehanna Trails	39.759	-76.368	2264	US
+Spring Grove	39.875	-76.866	2168	US
+Williamsport	39.601	-77.821	2162	US
+Pine Grove	40.548	-76.385	2142	US
+Fairview-Ferndale	40.780	-76.575	2139	US
+Guilford	39.915	-77.601	2138	US
+Cleona	40.337	-76.476	2135	US
+Midway	39.808	-77.003	2125	US
+Aberdeen Proving Ground	39.467	-76.131	2093	US
+Shepherdstown	39.430	-77.804	2079	US
+Bowmansville	40.197	-76.017	2077	US
+Robesonia	40.352	-76.134	2064	US
+Mount Holly Springs	40.118	-77.190	2037	US
+Glen Rock	39.793	-76.730	2031	US
+North York	39.978	-76.733	2029	US
+Burnham	40.639	-77.569	2018	US
+Dover	40.002	-76.850	1991	US
+West Hamburg	40.548	-76.002	1979	US
+Jonestown	40.414	-76.478	1958	US
+Pennville	39.790	-76.998	1947	US
+Guilford Siding	39.865	-77.612	1939	US
+Gap	39.987	-76.021	1931	US
+Yorklyn	39.992	-76.646	1912	US
+Martinsburg	40.311	-78.324	1911	US
+Landisville	40.095	-76.410	1893	US
+Leesport	40.447	-75.966	1883	US
+Lakemont	40.473	-78.388	1868	US
+Jacobus	39.883	-76.711	1848	US
+Adamstown	40.241	-76.056	1840	US
+Trevorton	40.781	-76.673	1834	US
+Bellwood	40.597	-78.333	1828	US
+Belleville	40.605	-77.726	1827	US
+Bonneauville	39.812	-77.137	1827	US
+Port Carbon	40.696	-76.169	1817	US
+Reinholds	40.267	-76.115	1803	US
+New Oxford	39.864	-77.056	1796	US
+Everett	40.011	-78.373	1759	US
+Lykens	40.567	-76.701	1759	US
+Mont Alto	39.844	-77.558	1733	US
+Tremont	40.628	-76.387	1716	US
+West Lawn	40.330	-75.994	1715	US
+Myersville	39.505	-77.566	1708	US
+Valley View	40.646	-76.539	1683	US
+Patton	40.634	-78.650	1681	US
+Lampeter	39.990	-76.240	1669	US
+Avon	40.346	-76.390	1667	US
+Cresson	40.460	-78.592	1633	US
+Church Hill	40.682	-77.599	1627	US
+Claysburg	40.297	-78.450	1625	US
+Cressona	40.627	-76.193	1625	US
+Fox Chase	40.396	-75.962	1622	US
+Lincoln Park	40.315	-75.985	1615	US
+Gallitzin	40.482	-78.552	1605	US
+Rheems	40.130	-76.571	1598	US
+Montrose	40.306	-75.988	1583	US
+Shiremanstown	40.223	-76.954	1580	US
+Newport	40.478	-77.131	1566	US
+Richland	40.359	-76.258	1560	US
+Clay	40.218	-76.256	1559	US
+Mercersburg	39.828	-77.903	1558	US
+Hancock	39.699	-78.180	1550	US
+Paxtang	40.259	-76.832	1541	US
+East Berlin	39.938	-76.979	1534	US
+New Market	39.383	-77.269	1525	US
+Pine Grove Mills	40.734	-77.886	1502	US
+Milroy	40.714	-77.591	1498	US
+Elizabethville	40.549	-76.812	1493	US
+Duncannon	40.398	-77.023	1487	US
+Windsor	39.916	-76.584	1480	US
+Cavetown	39.644	-77.586	1473	US
+Grill	40.299	-75.940	1468	US
+Bartonsville	39.393	-77.358	1451	US
+Bressler	40.230	-76.820	1437	US
+Muhlenberg Park	40.385	-75.941	1420	US
+Atglen	39.949	-75.974	1408	US
+New Windsor	39.542	-77.108	1400	US
+Scotland	39.969	-77.587	1395	US
+Mount Wolf	40.063	-76.704	1382	US
+Terre Hill	40.157	-76.050	1382	US
+Highland Park	40.621	-77.568	1380	US
+Loretto	40.503	-78.630	1376	US
+Williamstown	40.580	-76.618	1375	US
+Shoemakersville	40.501	-75.970	1369	US
+Fredericksburg	40.444	-76.428	1357	US
+Bainbridge	40.091	-76.667	1355	US
+Lake Heritage	39.810	-77.184	1333	US
+Newville	40.173	-77.399	1331	US
+Tower City	40.589	-76.552	1316	US
+Brickerville	40.226	-76.302	1309	US
+Palmdale	40.298	-76.619	1308	US
+Hebron	40.339	-76.399	1305	US
+West Fairview	40.275	-76.916	1282	US
+Intercourse	40.038	-76.105	1274	US
+Conestoga	39.941	-76.346	1258	US
+Loganville	39.856	-76.707	1232	US
+Hastings	40.665	-78.712	1224	US
+Williamsburg	40.462	-78.200	1222	US
+Biglerville	39.930	-77.248	1209	US
+Duncansville	40.423	-78.434	1204	US
+Charlestown	39.574	-75.975	1198	US
+Woodsboro	39.533	-77.315	1196	US
+McConnellstown	40.453	-78.082	1194	US
+Christiana	39.955	-75.997	1171	US
+Greenfields	40.360	-75.952	1170	US
+Keedysville	39.486	-77.700	1159	US
+Fivepointville	40.183	-76.051	1156	US
+East Earl	40.110	-76.033	1144	US
+Alleghenyville	40.234	-75.989	1134	US
+Paradise	40.010	-76.129	1129	US
+Earlston	40.006	-78.370	1122	US
+Highfield-Cascade	39.716	-77.483	1112	US
+Tipton	40.636	-78.296	1083	US
+New Bloomfield	40.420	-77.186	1080	US
+Colony Park	40.347	-75.982	1076	US
+New Philadelphia	40.720	-76.116	1064	US
+Schoeneck	40.241	-76.174	1056	US
+Yeagertown	40.643	-77.581	1050	US
+McConnellsburg	39.933	-77.999	1048	US
+Beaverdale	40.322	-78.697	1035	US
+Blue Ball	40.119	-76.047	1031	US
+Penryn	40.205	-76.368	1024	US
+Royalton	40.187	-76.730	1023	US
+Georgetown	39.938	-76.083	1022	US
+Abbottstown	39.886	-76.985	1020	US
+Yoe	39.909	-76.637	1011	US
+Palo Alto	40.687	-76.172	1009	US
+Enhaut	40.232	-76.827	1007	US
+Spring Ridge	40.353	-75.990	1003	US
+Mifflintown	40.570	-77.397	926	US
+Berkeley Springs	39.625	-78.225	766	US

@@ -1,0 +1,373 @@
+ATWN-NEAR	1	3200200
+Bailleul	50.736	2.736	14884	FR
+Hythe	51.072	1.084	14604	GB
+Lee	51.456	0.005	14573	GB
+Chelsfield	51.358	0.128	14507	GB
+Charlton	51.485	0.040	14385	GB
+Kidbrooke	51.467	0.027	14300	GB
+Tilbury	51.462	0.359	14185	GB
+Bickley	51.401	0.046	13904	GB
+Longuenesse	50.734	2.235	13838	FR
+Sheerness	51.440	0.763	13249	GB
+Gravelines	50.987	2.128	13137	FR
+Goodmayes	51.563	0.111	13069	GB
+Newhaven	50.797	0.055	12854	GB
+Rainham	51.517	0.194	12482	GB
+Saint-Martin-Boulogne	50.727	1.619	12414	FR
+Chigwell	51.620	0.076	12250	GB
+Veurne	51.073	2.668	11983	BE
+Halstead	51.945	0.639	11906	GB
+Snaresbrook	51.584	0.019	11868	GB
+Buckhurst Hill	51.624	0.033	11755	GB
+Wanstead	51.577	0.025	11543	GB
+Le Portel	50.706	1.576	11100	FR
+Nieuwpoort	51.130	2.751	10845	BE
+Biggin Hill	51.313	0.034	10817	GB
+Epping	51.698	0.111	10695	GB
+Sidcup	51.426	0.104	10400	GB
+Aire-sur-la-Lys	50.639	2.399	10397	FR
+Snodland	51.330	0.443	10211	GB
+Saint Leonards-on-Sea	50.856	0.545	10001	GB
+Upminster	51.556	0.256	10000	GB
+Mottingham	51.453	0.039	9987	GB
+Birchington-on-Sea	51.376	1.305	9827	GB
+Erith	51.483	0.175	9811	GB
+De Panne	51.098	2.594	9799	BE
+New Romney	50.986	0.941	9674	GB
+Wivenhoe	51.856	0.958	9567	GB
+Arques	50.734	2.302	9551	FR
+Shortlands	51.399	0.004	9303	GB
+Tiptree	51.812	0.745	9182	GB
+Marck	50.949	1.943	9158	FR
+Merville	50.643	2.641	9104	FR
+Rye	50.951	0.734	9041	GB
+Farnborough	51.359	0.069	9033	GB
+Newbury Park	51.578	0.093	8617	GB
+Oostduinkerke	51.116	2.682	8534	BE
+Sawbridgeworth	51.817	0.150	8400	GB
+Cappelle-la-Grande	51.000	2.358	8293	FR
+Edenbridge	51.192	0.067	8172	GB
+Brightlingsea	51.812	1.023	8076	GB
+Hawkinge	51.113	1.162	8002	GB
+Aveley	51.500	0.252	7986	GB
+Paddock Wood	51.182	0.382	7840	GB
+West Thurrock	51.478	0.277	7795	GB
+Great Dunmow	51.872	0.363	7749	GB
+Wimereux	50.770	1.611	7663	FR
+Grange Hill	51.612	0.086	7602	GB
+Burnham-on-Crouch	51.633	0.815	7561	GB
+Téteghem	51.019	2.445	7465	FR
+Sturry	51.301	1.122	7386	GB
+Otford	51.313	0.190	7155	GB
+Tenterden	51.068	0.688	7118	GB
+Bourbourg	50.948	2.196	7059	FR
+West Mersea	51.778	0.919	7057	GB
+Larkfield	51.301	0.449	7000	GB
+Old Harlow	51.784	0.134	6968	GB
+Kemsing	51.306	0.229	6889	GB
+Battle	50.917	0.484	6800	GB
+Danbury	51.716	0.582	6673	GB
+Loon-Plage	50.996	2.218	6640	FR
+Westgate on Sea	51.382	1.337	6594	GB
+Greenhithe	51.450	0.285	6567	GB
+Rainham	51.363	0.609	6394	GB
+Grand-Fort-Philippe	51.000	2.108	6188	FR
+Pembury	51.143	0.322	6128	GB
+Stone	51.450	0.265	6100	GB
+Stone	51.000	0.767	6100	GB
+Coulogne	50.925	1.881	5979	FR
+Estaires	50.646	2.728	5979	FR
+Purfleet-on-Thames	51.484	0.242	5883	GB
+Manningtree	51.945	1.061	5696	GB
+Oye-Plage	50.977	2.043	5683	FR
+Ingatestone	51.670	0.384	5620	GB
+Westende	51.160	2.769	5522	BE
+West Kingsdown	51.343	0.261	5484	GB
+East Tilbury	51.481	0.417	5471	GB
+Shenfield	51.632	0.332	5460	GB
+Stansted Mountfitchet	51.900	0.200	5429	GB
+Great Wakering	51.552	0.804	5400	GB
+Hoo	51.420	0.563	5377	GB
+Guînes	50.867	1.870	5342	FR
+Blendecques	50.718	2.286	5331	FR
+La Gorgue	50.638	2.715	5327	FR
+Kelvedon	51.840	0.706	5322	GB
+Wormhout	50.881	2.469	5216	FR
+Desvres	50.669	1.835	5109	FR
+Leffrinckoucke	51.035	2.465	5095	FR
+Saint-Étienne-au-Mont	50.678	1.631	5078	FR
+Staplehurst	51.161	0.552	5051	GB
+Rusthall	51.136	0.229	4976	GB
+Alveringem	51.012	2.711	4910	BE
+Tankerton	51.364	1.049	4900	GB
+Sandwich	51.272	1.338	4851	GB
+Writtle	51.729	0.429	4840	GB
+Wimille	50.764	1.631	4825	FR
+Coggeshall	51.871	0.685	4727	GB
+Bray-Dunes	51.078	2.517	4681	FR
+Audruicq	50.878	2.080	4680	FR
+Marquise	50.813	1.708	4670	FR
+Little Clacton	51.826	1.142	4590	GB
+Aylesford	51.304	0.479	4548	GB
+Laventie	50.628	2.771	4494	FR
+Wootton	51.174	1.179	4467	GB
+Cuxton	51.374	0.457	4438	GB
+Cranbrook	51.097	0.536	4368	GB
+Meopham	51.368	0.360	4361	GB
+Bergues	50.969	2.432	4355	FR
+Borough Green	51.292	0.305	4342	GB
+Ardres	50.858	1.982	4240	FR
+Kennington	51.167	0.885	4178	GB
+Steenvoorde	50.810	2.582	4175	FR
+Sangatte	50.946	1.753	4170	FR
+Lumbres	50.707	2.121	4097	FR
+Saint-Léonard	50.691	1.625	4057	FR
+Wadhurst	51.062	0.339	4051	GB
+Southminster	51.662	0.830	4025	GB
+Sailly-sur-la-Lys	50.658	2.769	4004	FR
+Chipping Ongar	51.704	0.245	3967	GB
+Hawkhurst	51.048	0.511	3963	GB
+Hatfield Peverel	51.776	0.595	3950	GB
+Lydd	50.951	0.907	3889	GB
+Saint-Martin-au-Laërt	50.752	2.241	3881	FR
+Earls Colne	51.927	0.701	3862	GB
+Silver End	51.847	0.624	3861	GB
+Fort-Mardyck	51.029	2.307	3845	FR
+Theydon Bois	51.674	0.098	3829	GB
+Aylesham	51.225	1.202	3793	GB
+Wickham Bishops	51.778	0.668	3788	GB
+Hondschoote	50.978	2.584	3742	FR
+Newick	50.975	0.016	3726	GB
+Mayland	51.680	0.767	3724	GB
+Forest Row	51.096	0.033	3704	GB
+Sible Hedingham	51.978	0.593	3702	GB
+Marks Tey	51.876	0.764	3679	GB
+Puckeridge	51.890	0.013	3561	GB
+Queenborough	51.418	0.744	3548	GB
+Wizernes	50.712	2.243	3544	FR
+Istead Rise	51.406	0.351	3437	GB
+Takeley	51.871	0.266	3387	GB
+Steenwerck	50.702	2.778	3331	FR
+Westerham	51.266	0.069	3303	GB
+Hoymille	50.972	2.447	3275	FR
+Samer	50.638	1.746	3265	FR
+Dymchurch	51.025	0.994	3263	GB
+Boreham	51.760	0.541	3244	GB
+West Bergholt	51.912	0.850	3215	GB
+Ringmer	50.893	0.055	3165	GB
+Pevensey	50.820	0.340	3152	GB
+Adinkerke	51.074	2.599	3142	BE
+Ghyvelde	51.053	2.526	3110	FR
+Iwade	51.378	0.729	3087	GB
+St Mary's Bay	51.010	0.977	3028	GB
+Leysdown-on-Sea	51.397	0.922	3019	GB
+Watten	50.837	2.213	3000	FR
+Équihen-Plage	50.676	1.572	2986	FR
+Éperlecques	50.806	2.152	2964	FR
+Capel Saint Mary	52.004	1.045	2940	GB
+Bicknacre	51.694	0.585	2889	GB
+Morbecque	50.694	2.518	2873	FR
+Pevensey Bay	50.812	0.349	2864	GB
+Hadlow	51.224	0.339	2849	GB
+Rinxent	50.807	1.729	2848	FR
+Chartham	51.256	1.018	2836	GB
+Eynsford	51.368	0.211	2791	GB
+Ash	51.279	1.280	2767	GB
+Condette	50.658	1.634	2764	FR
+Armbouts-Cappel	50.977	2.354	2762	FR
+Great Leighs	51.828	0.506	2709	GB
+Teynham	51.330	0.805	2687	GB
+Kings Hill	51.274	0.402	2638	GB
+Tollesbury	51.759	0.835	2621	GB
+Dormansland	51.160	0.006	2550	GB
+Thaxted	51.953	0.345	2538	GB
+Headcorn	51.170	0.624	2505	GB
+Eastry	51.246	1.308	2492	GB
+East Peckham	51.212	0.386	2485	GB
+Darenth	51.421	0.258	2481	GB
+Great Horkesley	51.938	0.876	2476	GB
+Marden	51.175	0.489	2466	GB
+Coquelles	50.935	1.799	2439	FR
+Cassel	50.801	2.485	2438	FR
+Cliffe	51.462	0.498	2403	GB
+Kelvedon Hatch	51.667	0.268	2400	GB
+Wateringbury	51.255	0.423	2396	GB
+Newport	51.984	0.214	2352	GB
+Romney Marsh	51.023	0.915	2279	GB
+Elsenham	51.914	0.229	2272	GB
+West Malling	51.293	0.409	2266	GB
+Vieux-Berquin	50.695	2.644	2255	FR
+East Bergholt	51.978	1.018	2252	GB
+Lenham	51.237	0.719	2197	GB
+Little Dunmow	51.861	0.415	2190	GB
+Horam	50.935	0.244	2188	GB
+Esquelbecq	50.887	2.432	2181	FR
+Renescure	50.728	2.368	2169	FR
+Newington	51.352	0.668	2164	GB
+Racquinghem	50.692	2.357	2140	FR
+Saint-Folquin	50.945	2.124	2126	FR
+Méteren	50.733	2.700	2116	FR
+Saint Osyth	51.800	1.083	2093	GB
+Boeschepe	50.800	2.700	2067	FR
+Blaringhem	50.691	2.403	2063	FR
+Robertsbridge	50.986	0.473	2047	GB
+Ambleteuse	50.810	1.609	2023	FR
+Rayne	51.867	0.583	2018	GB
+Alresford	51.854	1.002	2009	GB
+Southchurch Village	51.540	0.729	2000	GB
+Much Hadham	51.854	0.072	1994	GB
+Black Notley	51.853	0.568	1988	GB
+Godewaersvelde	50.794	2.645	1977	FR
+Rety	50.800	1.767	1957	FR
+Lyminge	51.130	1.089	1948	GB
+Wrotham	51.309	0.309	1921	GB
+Wye	51.182	0.937	1915	GB
+Warhem	50.976	2.493	1903	FR
+Les Attaques	50.910	1.930	1851	FR
+Halling	51.351	0.445	1848	GB
+Ingrave	51.604	0.341	1846	GB
+Great Yeldham	52.013	0.565	1844	GB
+Charing	51.211	0.795	1841	GB
+Ecques	50.670	2.286	1834	FR
+Ferques	50.830	1.760	1834	FR
+Buxted	50.990	0.134	1831	GB
+Tatinghem	50.743	2.207	1791	FR
+Northiam	50.994	0.600	1785	GB
+Bierne	50.962	2.410	1781	FR
+Mametz	50.635	2.325	1779	FR
+Zutkerque	50.853	2.068	1749	FR
+Helfaut	50.698	2.242	1748	FR
+Caëstre	50.758	2.603	1734	FR
+Hatfield Heath	51.812	0.212	1717	GB
+Watou	50.859	2.621	1713	BE
+Ticehurst	51.047	0.409	1705	GB
+Lympne	51.078	1.028	1704	GB
+Mistley	51.943	1.083	1696	GB
+Allhallows	51.469	0.637	1686	GB
+Steenbecque	50.674	2.484	1674	FR
+High Halstow	51.448	0.556	1662	GB
+Zuydcoote	51.061	2.493	1660	FR
+Layer de la Haye	51.846	0.857	1656	GB
+West Horndon	51.570	0.340	1650	GB
+Grain	51.456	0.711	1648	GB
+Elmstead Market	51.882	0.995	1646	GB
+Roquetoire	50.670	2.343	1643	FR
+Shepherdswell	51.187	1.230	1630	GB
+Rowhedge	51.857	0.945	1626	GB
+Nortkerque	50.875	2.025	1623	FR
+Friston	50.764	0.199	1620	GB
+Horsmonden	51.139	0.429	1620	GB
+Abridge	51.650	0.120	1613	GB
+Rexpoëde	50.939	2.539	1598	FR
+Horndon on the Hill	51.524	0.405	1596	GB
+La Capelle-lès-Boulogne	50.733	1.701	1591	FR
+Roydon	51.772	0.040	1582	GB
+Stock	51.664	0.443	1579	GB
+Bridge	51.245	1.126	1576	GB
+Great Bentley	51.853	1.064	1545	GB
+Five Oak Green	51.183	0.355	1540	GB
+Blean	51.307	1.043	1536	GB
+Littlebourne	51.274	1.167	1529	GB
+Eythorne	51.197	1.266	1520	GB
+Arnèke	50.832	2.409	1517	FR
+Fairlight	50.878	0.657	1516	GB
+Saint-Jans-Cappel	50.764	2.722	1513	FR
+Shotley Gate	51.958	1.269	1511	GB
+Esquerdes	50.704	2.189	1506	FR
+Andres	50.866	1.921	1476	FR
+Haverskerque	50.641	2.542	1475	FR
+Licques	50.784	1.938	1475	FR
+Reningelst	50.815	2.771	1453	BE
+Sainte-Marie-Kerque	50.899	2.137	1443	FR
+Harrietsham	51.243	0.671	1442	GB
+Hallines	50.711	2.226	1436	FR
+Speldhurst	51.151	0.219	1436	GB
+Bures Saint Mary	51.972	0.775	1433	GB
+Thorpe le Soken	51.856	1.166	1394	GB
+Capel le Ferne	51.103	1.212	1386	GB
+Sundridge	51.278	0.122	1383	GB
+Bollezeele	50.867	2.348	1376	FR
+Yalding	51.224	0.429	1365	GB
+Winchelsea Beach	50.917	0.722	1362	GB
+Bodle Street	50.913	0.343	1359	GB
+Brêmes	50.855	1.977	1356	FR
+Little Hallingbury	51.833	0.182	1352	GB
+Spycker	50.969	2.322	1350	FR
+Lombardsijde	51.149	2.757	1348	BE
+Baincthun	50.710	1.681	1340	FR
+Upchurch	51.376	0.648	1340	GB
+Herzeele	50.886	2.535	1328	FR
+Heuringhem	50.696	2.283	1327	FR
+Burwash	50.998	0.385	1317	GB
+Ninfield	50.886	0.425	1307	GB
+Biddenden	51.115	0.638	1303	GB
+Wingham	51.272	1.215	1303	GB
+Woesten	50.900	2.790	1303	BE
+Shadoxhurst	51.108	0.819	1287	GB
+Le Doulieu	50.682	2.717	1267	FR
+Orsett	51.512	0.368	1267	GB
+Westouter	50.797	2.746	1266	BE
+Camber	50.935	0.798	1265	GB
+Wouldham	51.350	0.458	1253	GB
+Longfossé	50.652	1.807	1250	FR
+Horton Kirby	51.395	0.245	1241	GB
+Neuf-Berquin	50.661	2.672	1237	FR
+Oostvleteren	50.933	2.741	1237	BE
+Fréthun	50.917	1.825	1229	FR
+Tournehem-sur-la-Hem	50.800	2.050	1229	FR
+Zegerscappel	50.883	2.400	1228	FR
+Great Bardfield	51.948	0.436	1227	GB
+Hames-Boucres	50.882	1.843	1221	FR
+Looberghe	50.917	2.274	1214	FR
+Proven	50.890	2.657	1212	BE
+Steene	50.952	2.368	1212	FR
+Brouckerque	50.955	2.294	1208	FR
+Ruminghem	50.859	2.158	1200	FR
+Burham	51.332	0.478	1195	GB
+Latchingdon and Snoreham	51.672	0.726	1182	GB
+Lower Halstow	51.374	0.668	1180	GB
+Lo	50.980	2.750	1179	BE
+Brenchley	51.151	0.398	1171	GB
+High Ongar	51.710	0.262	1171	GB
+Isques	50.674	1.654	1162	FR
+Vieille-Église	50.928	2.077	1162	FR
+High Halden	51.103	0.714	1159	GB
+Westvleteren	50.927	2.717	1150	BE
+Coudekerque-Village	51.000	2.417	1147	FR
+Lamberhurst	51.100	0.390	1147	GB
+Goudhurst	51.113	0.456	1142	GB
+Gosfield	51.937	0.592	1140	GB
+Eastchurch	51.407	0.858	1135	GB
+Winnezeele	50.841	2.551	1134	FR
+Herstmonceux	50.890	0.323	1130	GB
+Quaëdypre	50.935	2.454	1124	FR
+Groombridge	51.115	0.183	1120	GB
+Barham	51.206	1.157	1114	GB
+Uxem	51.022	2.484	1114	FR
+Saint-Sylvestre-Cappel	50.776	2.556	1107	FR
+Eight Ash Green	51.896	0.823	1106	GB
+Flimwell	51.055	0.445	1100	GB
+Cold Norton	51.672	0.670	1099	GB
+Wardrecques	50.711	2.345	1099	FR
+Holbrook	51.983	1.159	1090	GB
+Nesles	50.626	1.656	1089	FR
+Thérouanne	50.637	2.258	1074	FR
+Woodchurch	51.076	0.773	1074	GB
+Canewdon	51.618	0.745	1072	GB
+Sissinghurst	51.109	0.560	1068	GB
+Reninge	50.948	2.789	1064	BE
+Castle Hedingham	51.990	0.599	1063	GB
+Serques	50.793	2.201	1061	FR
+Wissant	50.885	1.663	1052	FR
+Socx	50.936	2.424	1034	FR
+Bulphan	51.546	0.361	1032	GB
+Althorne	51.657	0.761	1031	GB
+Killem	50.958	2.561	1031	FR
+Hardinghen	50.804	1.821	1030	FR
+Tolleshunt Knights	51.799	0.777	1030	GB
+Dedham	51.959	0.993	1014	GB
+Boxted	51.949	0.910	1004	GB
+Tilques	50.777	2.199	1004	FR
+Dovercourt	51.936	1.278	1001	GB
+Heathfield	50.967	0.256	1001	GB
+Roesbrugge-Haringe	50.918	2.625	1001	BE

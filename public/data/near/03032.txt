@@ -1,0 +1,222 @@
+ATWN-NEAR	1	03032
+Clorinda	-25.286	-57.722	15000	AR
+Andalgalá	-27.582	-66.316	14311	AR
+Fraile Pintado	-23.941	-64.801	13682	AR
+Campo Quijano	-24.909	-65.640	13370	AR
+Las Lajitas	-24.728	-64.193	13322	AR
+El Carril	-25.072	-65.493	13124	AR
+El Colorado	-26.309	-59.372	12780	AR
+Presidencia de la Plaza	-27.002	-59.845	12231	AR
+Hipólito Yrigoyen	-23.246	-64.276	12134	AR
+Ayolas	-27.384	-56.840	12061	PY
+Villa Berthet	-27.286	-60.416	12029	AR
+Pampa del Indio	-26.050	-59.937	11588	AR
+San Pedro de Ycuamandyyú	-24.085	-57.087	11548	PY
+Humahuaca	-23.206	-65.347	11369	AR
+Areguá	-25.312	-57.385	11222	PY
+San Bernardo	-27.287	-60.713	11101	AR
+Quimilí	-27.646	-62.417	10959	AR
+Campo Largo	-26.800	-60.839	10743	AR
+La Merced	-24.967	-65.489	10704	AR
+Horqueta	-23.343	-57.052	10531	PY
+Corzuela	-26.951	-60.970	10470	AR
+Lima	-23.885	-56.479	10367	PY
+Ingeniero Guillermo N. Juárez	-23.899	-61.855	10357	AR
+Las Lomitas	-24.708	-60.592	10354	AR
+Piribebuy	-25.465	-57.042	10337	PY
+El Quebrachal	-25.283	-64.067	10243	AR
+Paraguarí	-25.621	-57.147	10079	PY
+La Leonesa	-27.038	-58.705	10067	AR
+Tobatí	-25.261	-57.083	9952	PY
+Puerto Tirol	-27.374	-59.089	9767	AR
+Ypacarai	-25.408	-57.289	9655	PY
+Apolinario Saravia	-24.432	-63.996	9480	AR
+Abra Pampa	-22.723	-65.697	9425	AR
+Coronel Du Graty	-27.682	-60.904	9140	AR
+Guarambaré	-25.491	-57.456	9065	PY
+Clodomira	-27.577	-64.132	9043	AR
+Santa Sylvina	-27.832	-61.136	9040	AR
+Mburucuyá	-28.045	-58.228	9012	AR
+Ibarreta	-25.214	-59.858	8687	AR
+Taco Pozo	-25.616	-63.267	8470	AR
+Puerto Vilelas	-27.511	-58.942	8455	AR
+El Quebachal	-25.333	-64.018	8445	AR
+El Galpón	-25.381	-64.652	8357	AR
+Eusebio Ayala	-25.383	-56.961	8253	PY
+Pampa del Infierno	-26.504	-61.177	8176	AR
+Simoca	-27.263	-65.358	7939	AR
+Itatí	-27.269	-58.242	7902	AR
+Benjamín Aceval	-24.997	-57.552	7751	PY
+Yuto	-23.643	-64.472	7732	AR
+Nuestra Señora del Rosario de Caá Catí	-27.752	-57.622	7573	AR
+Hermoso Campo	-27.610	-61.344	7435	AR
+San Miguel	-27.998	-57.587	7396	AR
+Vaqueros	-24.696	-65.410	7324	AR
+Santa Rosa	-26.887	-56.849	7257	PY
+El Bordo	-24.660	-65.105	7213	AR
+Yaguarón	-25.562	-57.287	7181	PY
+La Cocha	-27.769	-65.587	7066	AR
+Avia Terai	-26.687	-60.728	6821	AR
+Trancas	-26.231	-65.281	6658	AR
+Los Frentones	-26.407	-61.413	6610	AR
+Suncho Corral	-27.932	-63.430	6087	AR
+Emboscada	-25.124	-57.348	5911	PY
+Coronel Juan Solá	-23.467	-62.883	5876	AR
+Concepción del Bermejo	-26.600	-60.946	5830	AR
+Paso de la Patria	-27.317	-58.573	5818	AR
+Carapeguá	-25.763	-57.247	5784	PY
+Comandante Fontana	-25.335	-59.682	5655	AR
+Tilcara	-23.578	-65.395	5640	AR
+Los Altos	-28.045	-65.498	5609	AR
+Nanawa	-25.279	-57.703	5587	PY
+Margarita Belén	-27.259	-58.972	5547	AR
+Campo Gallo	-26.584	-62.847	5455	AR
+Chicoana	-25.105	-65.535	5420	AR
+Caimancito	-23.741	-64.593	5403	AR
+Palo Santo	-25.565	-59.338	5324	AR
+Beltrán	-27.827	-64.058	5321	AR
+Palma Sola	-23.978	-64.303	5318	AR
+Graneros	-27.649	-65.440	5263	AR
+Coronel Moldes	-25.280	-65.478	5177	AR
+Calilegua	-23.774	-64.770	5174	AR
+Quiindy	-25.976	-57.234	5137	PY
+Puerto Rosario	-24.441	-57.143	5123	PY
+San José de los Arroyos	-25.533	-56.732	5117	PY
+La Esperanza	-24.225	-64.838	5002	AR
+Makallé	-27.206	-59.287	4994	AR
+Presidencia Roca	-26.142	-59.596	4987	AR
+Santa Clara	-24.310	-64.661	4883	AR
+Atyrá	-25.279	-57.173	4768	PY
+Altos	-25.263	-57.254	4763	PY
+San Bernardino	-25.311	-57.296	4651	PY
+Ybycuí	-26.021	-57.017	4629	PY
+Colonia Elisa	-26.932	-59.519	4570	AR
+La Tigra	-27.111	-60.588	4505	AR
+Iturbe	-26.055	-56.485	4475	PY
+San Cosme	-27.371	-58.511	4429	AR
+Pampa de los Guanacos	-26.230	-61.838	4393	AR
+San Francisco de Laishi	-26.244	-58.630	4384	AR
+San Antonio	-28.010	-65.709	4290	AR
+Las Garcitas	-26.618	-59.801	4244	AR
+Itá Ibaté	-27.426	-57.338	4115	AR
+Colonias Unidas	-26.698	-59.630	4093	AR
+Estanislao del Campo	-25.054	-60.091	4055	AR
+Tafí del Valle	-26.852	-65.711	4028	AR
+Pirayú	-25.484	-57.236	4000	PY
+San Antonio de los Cobres	-24.221	-66.320	4000	AR
+Villa General Guemes	-24.755	-59.489	4000	AR
+La Escondida	-27.106	-59.446	3948	AR
+Pozo del Tigre	-24.898	-60.324	3948	AR
+San José	-26.802	-66.067	3923	AR
+General Pizarro	-24.228	-63.989	3905	AR
+Itacurubí del Rosario	-24.535	-56.824	3887	PY
+Tintina	-27.027	-62.706	3868	AR
+La Eduvigis	-26.836	-59.062	3816	AR
+La Mendieta	-24.314	-64.967	3812	AR
+Gancedo	-27.489	-61.675	3737	AR
+Riachuelo	-27.582	-58.745	3668	AR
+El Aguilar	-23.216	-65.680	3655	AR
+Basail	-27.885	-59.282	3652	AR
+La Clotilde	-27.178	-60.630	3625	AR
+Urundel	-23.556	-64.398	3588	AR
+Colonia Benítez	-27.330	-58.946	3584	AR
+Itacurubí de la Cordillera	-25.462	-56.853	3576	PY
+La Caldera	-24.605	-65.382	3572	AR
+Riacho He-He	-25.361	-58.277	3566	AR
+General Vedia	-26.932	-58.659	3513	AR
+Aguas Blancas	-22.736	-64.354	3361	AR
+Acahay	-25.914	-57.113	3205	PY
+Napenay	-26.730	-60.617	3056	AR
+San Carlos	-25.893	-65.929	3051	AR
+Londres	-27.713	-67.136	3004	AR
+La Verde	-27.129	-59.375	2995	AR
+General Elizardo Aquino	-24.445	-56.899	2983	PY
+Loreto	-27.768	-57.275	2856	AR
+Nueva Italia	-25.611	-57.466	2841	PY
+Colonia Neuland	-22.667	-60.117	2816	PY
+Sachayoj	-26.676	-61.814	2777	AR
+Laguna Yema	-24.256	-61.245	2744	AR
+Antequera	-24.085	-57.202	2701	PY
+Guachipas	-25.522	-65.509	2576	AR
+La Colmena	-25.886	-56.841	2551	PY
+Charadai	-27.655	-59.863	2538	AR
+Carayaó	-25.198	-56.399	2473	PY
+Maimará	-23.625	-65.409	2470	AR
+Arroyos y Esteros	-25.055	-57.097	2455	PY
+Tacuatí	-23.458	-56.737	2405	PY
+Colonia Mauricio José Troche	-25.567	-56.283	2368	PY
+Herradura	-26.490	-58.312	2333	AR
+Dragones	-23.249	-63.339	2330	AR
+Villa Florida	-26.411	-57.121	2305	PY
+Mbocayaty	-25.719	-56.422	2296	PY
+Caapucú	-26.235	-57.182	2284	PY
+Alto de la Sierra	-22.742	-62.498	2263	AR
+Guajayvi	-24.533	-56.404	2247	PY
+Samuhú	-27.519	-60.394	2223	AR
+San Cosme y Damián	-27.319	-56.332	2223	PY
+Mbuyapey	-26.219	-56.758	2201	PY
+Cachi	-25.121	-66.163	2189	AR
+La Viña	-25.467	-65.567	2172	AR
+Gaona	-25.241	-64.040	2171	AR
+El Hoyo	-27.015	-63.234	2162	AR
+Santiago	-27.143	-56.768	2144	PY
+Capitán Solari	-26.802	-59.557	2123	AR
+Laguna Naick-Neck	-25.222	-58.121	2115	AR
+Santa María	-26.784	-56.943	2095	PY
+Villa Burruyacú	-26.500	-64.744	2037	AR
+Iruya	-22.792	-65.217	2009	AR
+Santa Rosa de Tastil	-24.451	-65.952	2000	AR
+Chañar Punco	-26.725	-66.072	1966	AR
+Sapucaí	-25.667	-56.952	1932	PY
+Los Varela	-27.930	-65.872	1908	AR
+Río Piedras	-25.314	-64.910	1900	AR
+Barrio La Rotonda	-25.083	-65.538	1899	AR
+Puerto Bermejo	-26.927	-58.509	1832	AR
+Natalicio Talavera	-25.654	-56.309	1809	PY
+Pampa Almirón	-26.700	-59.123	1747	AR
+San Pedro de Guasayán	-27.954	-65.167	1715	AR
+Palmar Grande	-27.941	-57.901	1672	AR
+Unión	-24.808	-56.521	1653	PY
+Cote Lai	-27.530	-59.573	1650	AR
+Itapé	-25.852	-56.614	1641	PY
+Caraguatay	-25.238	-56.827	1637	PY
+Animaná	-25.970	-65.948	1622	AR
+Belén	-23.470	-57.262	1621	PY
+Laguna Limpia	-26.495	-59.681	1594	AR
+Independencia	-25.691	-56.268	1575	PY
+Isla de Cañas	-22.899	-64.665	1548	AR
+General José María Delgado	-27.090	-56.525	1544	PY
+Isla Pucú	-25.309	-56.899	1529	PY
+San Patricio	-26.976	-56.827	1525	PY
+Mbutuý	-24.975	-56.309	1466	PY
+Lapachito	-27.160	-59.386	1448	AR
+Chorotis	-27.916	-61.403	1445	AR
+Lomas de Vallejos	-27.738	-57.920	1415	AR
+Gato Colorado	-28.022	-61.187	1412	AR
+Misión Chaqueña	-23.261	-63.740	1410	AR
+Nuestra Señora de Talavera	-25.460	-63.779	1406	AR
+Yataity del Norte	-24.848	-56.355	1392	PY
+Los Blancos	-23.610	-62.595	1385	AR
+Coronel Martínez	-25.759	-56.616	1359	PY
+General José Eduvigis Díaz	-27.202	-58.369	1345	PY
+Bañado de Ovanta	-28.106	-65.318	1300	AR
+General Mosconi	-23.185	-62.307	1279	AR
+Molinos	-25.439	-66.294	1262	AR
+Villa Escolar	-26.623	-58.670	1261	AR
+Las Mojarras	-26.672	-66.059	1256	AR
+Coronel Mollinedo	-24.540	-64.101	1228	AR
+San Miguel	-26.536	-57.039	1210	PY
+Colonia Nueva Germania	-23.911	-56.701	1206	PY
+Antofagasta de la Sierra	-26.060	-67.406	1185	AR
+Herlitzka	-27.566	-58.259	1166	AR
+Puerta de Corral Quemado	-27.228	-66.933	1158	AR
+Nazareno	-22.510	-65.103	1142	AR
+Fulgencio Yegros	-26.456	-56.404	1140	PY
+Susques	-23.399	-66.368	1140	AR
+Santa Elena	-25.414	-56.798	1137	PY
+Hickmann	-23.212	-63.567	1110	AR
+Hualfín	-27.225	-66.833	1095	AR
+Puerta de San José	-27.548	-67.006	1073	AR
+Ciervo Petiso	-26.580	-59.630	1055	AR
+Cerrito	-27.342	-57.641	1036	PY
+Los Amores	-28.103	-59.978	1021	AR

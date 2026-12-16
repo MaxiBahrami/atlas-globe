@@ -1,0 +1,473 @@
+ATWN-NEAR	1	0322
+Rodrigues Alves	-7.736	-72.651	14938	BR
+Chicama	-7.845	-79.147	14915	PE
+Saposoa	-6.934	-76.772	14894	PE
+Tabalosos	-6.350	-76.683	14744	PE
+San Ramón	-11.124	-75.357	14708	PE
+Tosagua	-0.786	-80.235	14680	EC
+Celendín	-6.865	-78.146	14660	PE
+Nauta	-4.506	-73.580	14646	PE
+Alausí	-2.201	-78.848	14294	EC
+Chota	-6.550	-78.650	14240	PE
+Salinera Colán	-5.033	-81.067	14210	PE
+Puerto Santa	-8.990	-78.646	14066	PE
+Ascope	-7.714	-79.108	14015	PE
+Supe	-10.797	-77.713	13719	PE
+Eten	-6.908	-79.864	13693	PE
+Lamas	-6.417	-76.533	13693	PE
+Motupe	-6.152	-79.714	13681	PE
+Pativilca	-10.700	-77.783	13583	PE
+Cajabamba	-7.617	-78.050	13486	PE
+Bambamarca	-6.683	-78.533	13351	PE
+Pilcomayo	-9.047	-77.811	13295	PE
+Macará	-4.382	-79.945	13035	EC
+Bujari	-9.831	-67.952	12917	BR
+Vice	-5.417	-80.783	12915	PE
+Santa Ana de Vuelta Larga	-1.208	-80.371	12833	EC
+San Juan	-1.667	-79.767	12819	EC
+Guano	-1.607	-78.637	12659	EC
+Alfredo Baquerizo Moreno	-1.917	-79.517	12617	EC
+San Miguel de Bolívar	-1.709	-79.042	12575	EC
+Santa Lucía	-2.183	-80.000	12523	EC
+Zaruma	-3.692	-79.613	12505	EC
+Pueblo Nuevo	-5.717	-79.883	12471	PE
+Castillo Grande	-9.278	-76.009	12438	PE
+Morropón	-5.187	-79.971	12307	PE
+Zorritos	-3.680	-80.678	12261	PE
+Porto Walter	-8.269	-72.744	12241	BR
+Balao	-2.911	-79.815	12205	EC
+Capixaba	-10.573	-67.676	12008	BR
+Oxapampa	-10.578	-75.402	12000	PE
+Supe Puerto	-10.801	-77.743	11450	PE
+Amaturá	-3.375	-68.202	11411	BR
+Caballococha	-3.906	-70.516	11100	PE
+Caraz	-9.048	-77.810	10926	PE
+Catacocha	-4.050	-79.650	10872	EC
+Soritor	-6.139	-77.104	10858	PE
+San Miguel	-1.046	-78.590	10838	EC
+Santa Rosa	-6.758	-79.827	10625	PE
+San Lorenzo	-4.817	-76.600	10500	PE
+Rocafuerte	-0.924	-80.450	10274	EC
+Otuzco	-7.900	-78.583	10134	PE
+La Pradera	-6.779	-79.886	10072	PE
+Salaverry	-8.221	-78.977	10066	PE
+Yantzaza	-3.833	-78.761	9970	EC
+Envira	-7.437	-70.023	9956	BR
+Cañar	-2.559	-78.938	9900	EC
+San Lucas ( Pueblo Nuevo de Colan)	-4.909	-81.057	9874	PE
+Reque	-6.866	-79.818	9808	PE
+Olmos	-5.985	-79.745	9800	PE
+Catarama	-1.571	-79.473	9723	EC
+Portovelo	-3.716	-79.619	9708	EC
+Miramar	-8.179	-78.994	9614	PE
+Manoel Urbano	-8.839	-69.260	9581	BR
+Baños	-1.397	-78.423	9501	EC
+Sisa	-6.611	-76.693	9477	PE
+Las Lomas	-4.653	-80.247	9450	PE
+Colimes	-1.546	-80.012	9384	EC
+Palestina	-1.937	-79.714	9364	EC
+El Alto	-4.269	-81.217	9303	PE
+Quiruvilca	-7.967	-78.200	9226	PE
+Jordão	-9.434	-71.884	9222	BR
+Lagunas	-5.227	-75.675	9197	PE
+Paján	-1.553	-80.428	9183	EC
+Junín	-0.928	-80.206	9128	EC
+Carhuamayo	-10.917	-76.033	9122	PE
+Aguas Verdes	-3.481	-80.245	9106	PE
+Máncora	-4.108	-81.047	9101	PE
+Yauya	-8.991	-77.291	9092	PE
+Palenque	-1.438	-79.757	9083	EC
+Puente Viru	-8.425	-78.781	8995	PE
+Campo Verde	-8.476	-74.806	8945	PE
+Baba	-1.784	-79.679	8790	EC
+Pacanga	-7.167	-79.500	8750	PE
+Huancabamba	-5.239	-79.451	8553	PE
+La Huaca	-4.912	-80.960	8468	PE
+Victor Raul	-8.405	-78.823	8369	PE
+Puerto Bolívar	-3.266	-79.997	8300	EC
+Assis Brasil	-10.941	-69.567	8100	BR
+Chazuta	-6.571	-76.138	8029	PE
+Oyambarillo	-0.195	-78.332	8000	EC
+San Antonio del Estrecho	-2.450	-72.669	8000	PE
+Buenos Aires	-5.267	-79.968	7932	PE
+San Ignacio	-5.146	-79.001	7912	PE
+Balsas	-3.761	-79.824	7875	EC
+Itamarati	-6.425	-68.253	7814	BR
+La Legua - San Jacinto	-5.236	-80.659	7548	PE
+Lomas de Sargentillo	-1.881	-80.084	7542	EC
+Píllaro	-1.174	-78.551	7462	EC
+Mochumí	-6.544	-79.862	7460	PE
+Villa Rica	-10.739	-75.270	7448	PE
+San José	-6.738	-79.828	7434	PE
+Sucúa	-2.457	-78.171	7413	EC
+Archidona	-0.909	-77.808	7309	EC
+Coronel Marcelino Maridueña	-2.210	-79.437	7303	EC
+Puerto Baquerizo Moreno	-0.902	-89.610	7290	EC
+Huanchaquito Alto	-8.088	-79.097	7282	PE
+Tabaloslos	-6.386	-76.633	7282	PE
+Cajaruro	-5.736	-78.426	7281	PE
+Jepelacio	-6.117	-76.950	7150	PE
+Túcume	-6.506	-79.857	7043	PE
+Tres Postes	-1.987	-79.605	7000	EC
+Ambo	-10.131	-76.205	6865	PE
+Perené	-10.949	-75.226	6844	PE
+Santiago de Chuco	-8.141	-78.173	6759	PE
+Huicungo	-7.319	-76.776	6757	PE
+Picota	-6.920	-76.331	6697	PE
+Mórrope	-6.535	-80.011	6662	PE
+San Jose De Sisa	-6.614	-76.693	6546	PE
+Palora	-1.701	-77.966	6472	EC
+Segunda Jerusalén - Azunguillo	-5.989	-77.277	6412	PE
+Oyotún	-6.844	-79.301	6330	PE
+Bellavista	-5.666	-78.679	6320	PE
+Paragsha- San Andres - Jose Carlos Mariategui	-10.671	-76.271	6316	PE
+Hacienda Pucala	-6.779	-79.603	6277	PE
+Oyón	-10.668	-76.772	6276	PE
+Végueta	-11.023	-77.644	6219	PE
+Sayán	-11.133	-77.195	6196	PE
+Jayanca	-6.391	-79.822	6126	PE
+Monte Israel	-3.884	-71.442	6000	PE
+Yanahuanca	-10.517	-76.499	5992	PE
+Bernal	-5.450	-80.750	5916	PE
+Jutaí	-5.183	-68.900	5862	BR
+La Matanza	-5.213	-80.091	5828	PE
+Barranca	-4.833	-76.676	5779	PE
+Pueblo Nuevo	-7.188	-79.515	5766	PE
+Pedro Ruiz Gallo	-5.945	-77.980	5602	PE
+Caleta de Carquín	-11.092	-77.627	5514	PE
+Celica	-4.103	-79.956	5499	EC
+Ramón Castilla	-4.261	-69.957	5495	PE
+Nuevo Sullana	-4.921	-80.727	5484	PE
+Papayal	-4.078	-80.737	5484	PE
+Marcabelí	-3.784	-79.912	5450	EC
+Salitral	-4.857	-80.681	5385	PE
+San Miguel de Cauri	-10.138	-76.623	5326	PE
+Ayabaca	-4.640	-79.715	5270	PE
+Yungay	-9.138	-77.744	5269	PE
+Sangolquí	-0.334	-78.452	5114	EC
+Tinyahuarco	-10.768	-76.275	5066	PE
+Carhuaz	-9.282	-77.645	5044	PE
+Alto Salaverry	-8.187	-78.986	5014	PE
+La Unión	-9.827	-76.802	4788	PE
+Santa Cruz De Succhabamba	-6.625	-78.946	4660	PE
+Gualaquiza	-3.404	-78.581	4611	EC
+Nulti	-2.917	-78.850	4589	EC
+Llata	-9.417	-76.783	4585	PE
+Llacao	-2.867	-78.883	4501	EC
+Pomabamba	-8.833	-77.467	4453	PE
+Paucartambo	-10.773	-75.811	4438	PE
+Huari	-9.347	-77.171	4406	PE
+Saquena	-4.667	-73.517	4362	PE
+Tablazo Norte	-5.384	-80.764	4303	PE
+Cascas	-7.483	-78.817	4299	PE
+Saquisilí	-0.840	-78.667	3778	EC
+Limoncarro	-7.301	-79.417	3758	PE
+Huangala	-4.841	-80.599	3739	PE
+San Alejandro	-8.829	-75.213	3594	PE
+Florida ( Pomacochas)	-5.826	-77.970	3570	PE
+Tarapacá	-2.892	-69.742	3100	CO
+Puerto Nariño	-3.789	-70.356	2113	CO
+San José	-8.335	-74.596	1939	PE
+La Unión	-2.850	-78.783	1622	EC
+San Juan de la Virgen	-3.627	-80.431	1559	PE
+San Juan	-8.323	-74.604	1528	PE
+Papaplaya	-6.209	-75.782	1276	PE
+San Francisco	-8.276	-74.641	1263	PE
+Ticlacayán	-10.534	-76.164	1212	PE
+San Pablo de Pillao	-9.787	-75.999	1182	PE
+Pinto Recodo	-6.379	-76.604	1116	PE
+Sondor	-5.315	-79.411	987	PE
+Challas	-8.439	-77.324	986	PE
+Suyo	-4.514	-80.002	985	PE
+San Pablo	-6.808	-76.573	979	PE
+Chavin de Pariarca	-9.423	-76.771	977	PE
+Cayna	-10.272	-76.389	976	PE
+Colasay	-5.979	-79.069	975	PE
+Yamango	-5.181	-79.751	973	PE
+Llama	-6.515	-79.120	968	PE
+Usquil	-7.816	-78.419	961	PE
+Iñapari	-10.955	-69.582	959	PE
+Longar	-6.385	-77.546	957	PE
+San Luis de Shuaro	-10.888	-75.287	948	PE
+Shilla	-9.231	-77.626	943	PE
+Asunción	-7.323	-78.519	940	PE
+Ranrahirca	-9.173	-77.723	936	PE
+Ledoy	-7.129	-76.649	922	PE
+Yarusyacán	-10.490	-76.197	917	PE
+Puerto Ocopa	-11.145	-74.308	915	PE
+Pajarillo	-7.179	-76.688	912	PE
+San Juan	-7.292	-78.498	908	PE
+Parcoy	-8.035	-77.482	903	PE
+Tournavista	-8.929	-74.705	903	PE
+Querocotillo	-6.274	-79.038	901	PE
+Sallique	-5.657	-79.316	894	PE
+Yanas	-9.715	-76.749	894	PE
+Huacapampa	-6.925	-78.133	891	PE
+Ondores	-11.084	-76.147	872	PE
+Canchaque	-5.376	-79.610	871	PE
+Paucas	-9.152	-76.898	868	PE
+Sitabamba	-8.023	-77.732	867	PE
+Acopampa	-9.294	-77.626	865	PE
+Queropalca	-10.182	-76.803	863	PE
+Huántar	-9.452	-77.175	859	PE
+La Pampa	-8.662	-77.901	857	PE
+Aija	-9.781	-77.610	843	PE
+Chuquis	-9.677	-76.705	840	PE
+Ocros	-10.403	-77.397	840	PE
+Uco	-9.188	-76.928	833	PE
+Huacachi	-9.316	-76.936	829	PE
+Sapillica	-4.779	-79.982	821	PE
+Aquia	-10.075	-77.145	809	PE
+Simbal	-7.976	-78.813	805	PE
+Huancas	-6.174	-77.865	803	PE
+Yauyucán	-6.677	-78.819	802	PE
+Rapayan	-9.205	-76.761	801	PE
+Honoria	-8.769	-74.709	787	PE
+Santa Elena	-6.026	-74.091	785	PE
+Buenos Aires	-6.794	-76.327	780	PE
+Las Pirias	-5.627	-78.853	778	PE
+Chalamarca	-6.503	-78.480	776	PE
+Pucayacu	-8.750	-76.121	776	PE
+Pólvora	-7.908	-76.671	776	PE
+Mosca	-10.343	-76.292	775	PE
+Zapatero	-6.531	-76.491	766	PE
+Sayapullo	-7.596	-78.468	764	PE
+Matará	-7.255	-78.260	763	PE
+Poroto	-8.011	-78.768	753	PE
+Yuyapichis	-9.628	-74.975	739	PE
+Aricapampa	-7.806	-77.720	734	PE
+Huachis	-9.410	-77.100	734	PE
+Huabal	-5.613	-78.900	732	PE
+Llapa	-6.980	-78.807	732	PE
+Amashca	-9.239	-77.646	730	PE
+Chingas	-9.119	-76.992	729	PE
+Chimbán	-6.252	-78.478	727	PE
+Llacllin	-10.069	-77.621	723	PE
+Catache	-6.674	-79.033	717	PE
+Sorochuco	-6.912	-78.255	713	PE
+Huandoval	-8.331	-77.975	709	PE
+Rondos	-9.984	-76.689	709	PE
+Salpo	-8.005	-78.606	709	PE
+Mache	-8.030	-78.535	708	PE
+Paucar	-10.370	-76.445	702	PE
+Magdalena	-6.373	-77.902	694	PE
+Yupán	-8.615	-77.969	689	PE
+Huasta	-10.124	-77.146	681	PE
+Huambo	-6.429	-77.538	680	PE
+Huayllapampa	-10.055	-77.535	679	PE
+Llapo	-8.514	-78.042	679	PE
+Tingo de Saposoa	-7.094	-76.642	675	PE
+San Cristobal de Jacas Chico	-9.886	-76.503	667	PE
+Cospán	-7.427	-78.542	665	PE
+Canis	-10.338	-77.171	662	PE
+Yambrasbamba	-5.736	-77.925	661	PE
+Mirgas	-9.079	-77.093	654	PE
+La Morada	-8.791	-76.249	653	PE
+Lucma	-7.641	-78.551	652	PE
+Llacanora	-7.194	-78.427	648	PE
+Santa Barbara de Carhuacayan	-11.204	-76.286	647	PE
+Incahuasi	-6.237	-79.315	644	PE
+Niepos	-6.927	-79.129	638	PE
+Cauday	-7.574	-78.070	637	PE
+Cajacay	-10.155	-77.440	636	PE
+Marca	-10.088	-77.475	635	PE
+Collonce	-6.283	-78.211	628	PE
+Llipa	-10.381	-77.207	627	PE
+Quiches	-8.395	-77.491	627	PE
+Shirac	-7.349	-78.048	626	PE
+Sucre	-8.962	-77.843	626	PE
+Chuquibamba	-6.935	-77.855	623	PE
+Andajes	-10.793	-76.909	621	PE
+Montevideo	-6.618	-77.823	619	PE
+Ichocán	-7.368	-78.130	616	PE
+Anta	-9.357	-77.598	614	PE
+Ticllos	-10.252	-77.191	612	PE
+Congas	-10.336	-77.442	607	PE
+Omia	-6.468	-77.396	604	PE
+Sartimbamba	-7.700	-77.741	600	PE
+Huaylillas	-8.187	-77.345	598	PE
+Corpanqui	-10.285	-77.199	597	PE
+Quillo	-9.329	-78.042	596	PE
+Yungar	-9.378	-77.592	595	PE
+La Florida	-6.869	-79.123	592	PE
+Cochabamba	-9.095	-76.837	588	PE
+Agallpampa	-7.986	-78.548	580	PE
+San Pedro de Chonta	-8.656	-76.875	577	PE
+Huaylas	-8.872	-77.893	576	PE
+Bolívar	-6.977	-79.178	571	PE
+Shunqui	-9.731	-76.783	570	PE
+Tunal	-5.213	-79.679	568	PE
+Pantoja	-0.964	-75.181	564	PE
+Tinco	-9.271	-77.678	560	PE
+Yanama	-9.021	-77.471	556	PE
+Urpay	-8.348	-77.392	555	PE
+San Benito	-7.425	-78.927	546	PE
+Pampamarca	-9.705	-76.703	544	PE
+Pías	-7.872	-77.547	544	PE
+Parobamba	-8.696	-77.430	543	PE
+Chalán	-6.650	-78.232	538	PE
+Soplín Vargas	-0.373	-74.676	537	PE
+La Grama	-7.464	-78.129	535	PE
+Canchabamba	-8.885	-77.123	532	PE
+Cayrán	-9.981	-76.284	527	PE
+Callayuc	-6.181	-78.910	525	PE
+Pira	-9.582	-77.708	510	PE
+Sillapata	-9.758	-76.774	504	PE
+Gorgorillo	-10.335	-77.126	500	PE
+Navarro	-6.333	-75.750	498	PE
+Olto	-6.103	-77.959	498	PE
+Cusca	-8.513	-77.865	494	PE
+Copa	-10.372	-77.487	491	PE
+Pirca	-11.234	-76.656	489	PE
+Llaclla	-10.299	-77.146	487	PE
+Sapalache	-5.151	-79.435	487	PE
+Pilluana	-6.777	-76.291	486	PE
+Huacchis	-9.200	-76.788	485	PE
+Levanto	-6.308	-77.899	485	PE
+Copa	-10.388	-77.080	481	PE
+Jacas Grande	-9.540	-76.736	478	PE
+Maino	-6.337	-77.880	473	PE
+Alianza Cristiana	-3.475	-76.434	471	PE
+Pión	-6.162	-78.483	471	PE
+Bolognesi	-8.351	-78.050	470	PE
+Cochabamba	-9.494	-77.859	470	PE
+Agua Blanca	-7.046	-79.061	466	PE
+Aczo	-9.152	-76.989	464	PE
+Ambar	-10.733	-77.267	462	PE
+Mangas	-10.369	-77.103	454	PE
+Coris	-9.833	-77.750	453	PE
+Acas	-10.458	-77.327	449	PE
+Oxamarca	-7.042	-78.068	449	PE
+Raján	-10.387	-77.219	449	PE
+Marcabal	-7.700	-78.033	447	PE
+Tabaconas	-5.315	-79.283	443	PE
+Utcurarca	-6.663	-76.287	443	PE
+Santa Cruz de Andamarca	-11.195	-76.634	430	PE
+Huayán	-9.875	-77.708	428	PE
+Ihuari	-11.189	-76.951	426	PE
+Chadín	-6.471	-78.419	424	PE
+Cochamarca	-10.862	-77.129	424	PE
+Santa Catalina	-6.112	-78.061	423	PE
+Cajamarquilla	-10.354	-77.199	421	PE
+Tingo de Ponasa	-6.932	-76.252	421	PE
+San Buenaventura	-8.767	-77.186	420	PE
+Conchán	-6.444	-78.656	419	PE
+Aco	-10.497	-77.241	418	PE
+Querocoto	-6.359	-79.035	417	PE
+Anra	-9.235	-76.926	416	PE
+Caujul	-10.805	-76.979	412	PE
+Pampas	-9.667	-77.833	412	PE
+Pamparomas	-9.073	-77.982	411	PE
+Inguilpata	-6.241	-77.957	410	PE
+Chetilla	-7.147	-78.673	405	PE
+Jivia	-10.024	-76.679	405	PE
+Pacaraos	-11.186	-76.647	404	PE
+Chiguirip	-6.428	-78.721	403	PE
+Huallanca	-8.818	-77.862	400	PE
+Huanchay	-9.733	-77.833	398	PE
+Cotaparaco	-9.994	-77.588	395	PE
+Arancay	-9.172	-76.749	394	PE
+Paccho	-10.957	-76.932	393	PE
+Milpuc	-6.494	-77.435	386	PE
+Puerto Casma	-9.461	-78.383	384	PE
+San Felipe	-5.770	-79.314	382	PE
+Santa Rosa	-8.527	-78.068	380	PE
+Cheto	-6.256	-77.700	378	PE
+Lacabamba	-8.260	-77.898	378	PE
+Carac	-11.192	-76.780	375	PE
+Succha	-9.823	-77.650	372	PE
+Choros	-5.900	-78.694	367	PE
+Pararín	-10.050	-77.654	366	PE
+Paclas	-6.062	-77.977	365	PE
+Calamarca	-8.170	-78.412	364	PE
+Cuispes	-5.917	-77.933	364	PE
+Malvas	-9.930	-77.658	362	PE
+Naván	-10.839	-77.011	362	PE
+Colpas	-10.269	-76.414	361	PE
+Colcabamba	-9.595	-77.809	359	PE
+Conchamarca	-10.038	-76.215	358	PE
+Cachachi	-7.449	-78.269	355	PE
+Cañaveral	-3.942	-80.651	351	PE
+Jilili	-4.583	-79.797	351	PE
+Santiago de Chilcas	-10.439	-77.366	350	PE
+Lonya Chico	-6.229	-77.955	345	PE
+Matapalo	-3.682	-80.199	343	PE
+Cajamarquilla	-9.633	-77.742	340	PE
+Anguía	-6.342	-78.605	339	PE
+Huacllán	-9.798	-77.675	332	PE
+Raquía	-10.158	-77.470	332	PE
+Huaripampa	-8.952	-77.815	331	PE
+Lampian	-11.237	-76.839	329	PE
+Sinsicap	-7.852	-78.756	327	PE
+Cañaris	-6.045	-79.265	323	PE
+Churubamba	-9.826	-76.133	323	PE
+Aco	-9.368	-77.565	322	PE
+Macate	-8.760	-78.060	321	PE
+Choropampa	-6.371	-78.412	320	PE
+Tantamayo	-9.392	-76.720	319	PE
+Catán	-7.300	-78.933	316	PE
+Tapacocha	-10.010	-77.568	312	PE
+Sondorillo	-5.339	-79.429	311	PE
+Yanac	-8.618	-77.864	311	PE
+La Merced	-9.735	-77.617	307	PE
+Umbe	-8.623	-77.535	303	PE
+Huaso	-8.225	-78.414	301	PE
+Paltashaco	-5.103	-79.887	301	PE
+Soloco	-6.262	-77.744	298	PE
+San Carlos	-5.967	-77.933	295	PE
+Vista Alegre	-6.151	-77.301	291	PE
+Aco	-8.523	-77.878	284	PE
+Jircan	-9.247	-76.718	282	PE
+Sexi	-6.564	-79.051	279	PE
+Carhuac	-9.262	-77.692	275	PE
+Santa Mercedes	-1.789	-73.412	269	PE
+Providencia	-6.298	-78.240	265	PE
+Nanchoc	-6.960	-79.242	264	PE
+Balsas	-6.833	-78.017	259	PE
+El Prado	-7.034	-79.011	259	PE
+Huayllacayán	-10.245	-77.435	258	PE
+Ullulluco	-8.456	-77.427	258	PE
+Cochapetí	-9.987	-77.646	255	PE
+Duraznopampa	-6.593	-77.808	249	PE
+Churuja	-6.014	-77.953	248	PE
+Pampas Chico	-10.115	-77.398	248	PE
+Lagunas	-4.789	-79.844	246	PE
+Huacaschuque	-8.307	-78.005	242	PE
+Maray	-10.936	-76.834	240	PE
+Chacabamba	-9.901	-76.611	238	PE
+Chumuch	-6.603	-78.200	237	PE
+Jucul	-10.949	-76.745	235	PE
+Chugur	-6.671	-78.739	234	PE
+Trinidad	-7.349	-79.030	233	PE
+Huata	-9.016	-77.861	228	PE
+Guzmango	-7.385	-78.896	222	PE
+Tocmoche	-6.412	-79.362	219	PE
+Matacoto	-9.177	-77.747	218	PE
+Huasmín	-6.838	-78.245	216	PE
+Lucmapampa	-6.941	-78.092	214	PE
+Casca	-8.855	-77.398	212	PE
+Uticyacu	-6.607	-78.794	201	PE
+Longuita	-6.414	-77.969	198	PE
+Licupis	-6.424	-79.242	193	PE
+Charat	-7.833	-78.450	189	PE
+San Gregorio	-7.057	-79.095	189	PE
+Santa Cruz	-11.060	-76.930	187	PE
+Miracosta	-6.405	-79.284	180	PE
+La Esperanza	-6.593	-78.895	179	PE
+Mollepata	-8.193	-77.958	179	PE
+San Bernardino	-7.169	-78.828	179	PE
+Llama	-8.915	-77.301	175	PE
+Shupluy	-9.217	-77.694	173	PE
+Tingo	-6.372	-77.912	162	PE
+Bambas	-8.602	-77.997	159	PE
+Cascapara	-9.226	-77.716	158	PE
+Lucma	-8.919	-77.411	146	PE
+Granada	-6.099	-77.627	143	PE
+Quinjalca	-6.092	-77.678	143	PE
+Totora	-6.492	-77.473	133	PE
+Cochamal	-6.406	-77.583	104	PE
+Olleros	-6.049	-77.646	104	PE
+Utco	-6.896	-78.063	80	PE
+La Cuesta	-7.919	-78.705	75	PE
+Huanchay	-10.531	-77.422	64	PE
+Daguas	-6.227	-77.741	50	PE

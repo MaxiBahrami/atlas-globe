@@ -1,0 +1,238 @@
+ATWN-NEAR	1	2013322
+Cerritos	22.428	-100.285	14804	MX
+Santa María del Río	21.796	-100.738	13099	MX
+Jalpan de Serra	21.217	-99.472	11010	MX
+Ciudad del Maíz	22.402	-99.605	10391	MX
+Villa de Reyes	21.803	-100.934	10383	MX
+Tanquián de Escobedo	21.606	-98.663	10127	MX
+Villa Zaragoza	22.037	-100.731	9915	MX
+El Higo	21.767	-98.452	8459	MX
+Axtla de Terrazas	21.439	-98.875	7714	MX
+San Diego de la Unión	21.468	-100.873	7116	MX
+San Ciro de Acosta	21.651	-99.819	7026	MX
+La Pila	22.034	-100.868	6722	MX
+Misión de Chichimecas	21.290	-100.492	6716	MX
+San Felipe Orizatlán	21.171	-98.608	6686	MX
+Ponciano Arriaga	22.262	-98.590	6665	MX
+Xilitla	21.387	-98.990	6576	MX
+San Vicente Tancuayalab	21.719	-98.588	6444	MX
+Jaltocán	21.134	-98.539	6201	MX
+Rayón	21.843	-99.643	5928	MX
+San Bartolo de Berrios	21.612	-101.068	5899	MX
+Tierra Nueva	21.669	-100.573	5261	MX
+Doctor Mora	21.142	-100.321	5140	MX
+Escalerillas	22.112	-101.073	4778	MX
+Ahualulco del Sonido Trece	22.400	-101.166	4492	MX
+Tamasopo	21.924	-99.394	4326	MX
+Chapulhuacán	21.156	-98.904	4143	MX
+Huitzitzilingo	21.173	-98.656	3898	MX
+Matlapa	21.336	-98.828	3792	MX
+Agua Buena	21.958	-99.394	3753	MX
+Ahuatitla	21.165	-98.665	3710	MX
+Coacuilco	21.103	-98.586	3689	MX
+Chalchocoyo	21.314	-98.792	3614	MX
+Tambaca	21.961	-99.301	3550	MX
+Villa Juárez	22.326	-100.267	3474	MX
+Chapulhuacanito	21.209	-98.670	3445	MX
+Tampate	21.636	-99.026	3359	MX
+Pujal-Coy	22.176	-98.505	3346	MX
+Nuevo Tampaón	22.062	-98.565	3321	MX
+El Rosario	21.734	-100.926	3121	MX
+Tampamolón Corona	21.559	-98.819	3079	MX
+Tancanhuitz	21.598	-98.968	2933	MX
+San Martín Chalchicuautla	21.370	-98.657	2922	MX
+Tezapotla	21.174	-98.812	2912	MX
+San Juan Pan de Arriba	21.472	-100.919	2867	MX
+Rancho Nuevo	22.222	-100.923	2807	MX
+Villa Hidalgo	22.450	-100.678	2800	MX
+Laguna de San Vicente	21.946	-100.859	2762	MX
+Guayalejo	22.383	-98.483	2723	MX
+Palomas	22.481	-99.849	2676	MX
+Laguna de Santa Rita	22.114	-100.847	2635	MX
+Coxcatlán	21.541	-98.907	2605	MX
+Victoria	21.212	-100.217	2564	MX
+Jalpilla	21.396	-98.872	2479	MX
+Tlalnepantla	21.180	-98.846	2478	MX
+Rascón	21.971	-99.257	2469	MX
+Río Laja	21.203	-100.923	2416	MX
+Nueva Apolonia	22.498	-98.631	2382	MX
+Santa Martha	22.343	-98.706	2374	MX
+Purísima de Arista	21.312	-99.512	2304	MX
+Aurelio Manrique	22.288	-98.651	2245	MX
+Pardo	21.884	-100.856	2224	MX
+El Carretón	21.630	-100.981	2161	MX
+Progreso	22.228	-100.128	2144	MX
+Damian Carmona	22.097	-99.292	2131	MX
+Aquismón	21.622	-99.020	2127	MX
+Cerro Gordo	21.974	-100.807	2123	MX
+Pisaflores	21.195	-99.006	2119	MX
+Tamcuime	21.601	-99.011	2080	MX
+Huichihuayan	21.484	-98.968	2073	MX
+Tierra Blanca	21.100	-100.160	2058	MX
+La Esperanza	22.008	-100.765	2054	MX
+El Capulín	21.828	-100.037	2049	MX
+Laguna del Mante	22.220	-98.988	2036	MX
+Enrique Estrada	22.240	-100.889	2023	MX
+Pinal de Amoles	21.135	-99.627	2000	MX
+El Jabalí	21.884	-100.053	1994	MX
+Acoyotla	21.125	-98.777	1958	MX
+Corozal	21.547	-98.555	1927	MX
+Carranco	21.820	-101.097	1918	MX
+Tampemoche	21.689	-99.082	1868	MX
+San Sebastián del Salitre	21.100	-100.481	1863	MX
+Bledos	21.841	-101.117	1852	MX
+Ampliación la Hincada	22.215	-99.236	1850	MX
+Santa Cruz	21.198	-98.493	1833	MX
+Nuevo Tantoán	22.427	-98.571	1830	MX
+Ahuacatlán de Guadalupe	21.215	-99.541	1815	MX
+Tampacán	21.402	-98.728	1815	MX
+Los Dolores (Las Quince Letras)	21.318	-100.566	1778	MX
+Fábrica de Melchor	21.672	-100.901	1777	MX
+Monte Obscuro	22.220	-101.029	1771	MX
+La Ventilla	21.774	-101.030	1746	MX
+El Fuerte	21.713	-100.664	1744	MX
+Ejido el Saucillo	21.837	-100.995	1731	MX
+Santa Catarina	21.543	-101.067	1721	MX
+Cuatolol	21.120	-98.826	1717	MX
+San Francisco Cuayalab	21.733	-98.718	1706	MX
+López Rayón	22.497	-98.460	1695	MX
+La Ciénega	21.301	-100.480	1673	MX
+San José del Tapanco	21.771	-99.908	1670	MX
+Temalacaco	21.414	-98.847	1613	MX
+Landa de Matamoros	21.184	-99.321	1609	MX
+Plan de Iguala	22.036	-98.465	1596	MX
+Las Palmas	22.033	-98.874	1592	MX
+Socavón (El Carmen)	21.851	-100.872	1588	MX
+San Francisco	22.075	-99.860	1583	MX
+La Lima	21.927	-99.103	1579	MX
+Santa Ana de Allende	21.125	-98.986	1575	MX
+Xichú	21.299	-100.058	1569	MX
+San Nicolás del Cármen	21.274	-100.550	1554	MX
+Ejido Gogorrón (Ex-Hacienda de Gogorrón)	21.840	-100.911	1548	MX
+Fracción Milpillas	22.228	-100.964	1546	MX
+Santa Rosa	21.552	-101.092	1527	MX
+Maravillas	22.239	-101.011	1525	MX
+La Subida	21.905	-99.099	1515	MX
+Chiconamel	21.230	-98.460	1502	MX
+Zacualtipanito	21.154	-98.799	1502	MX
+Granjenal	22.393	-100.069	1496	MX
+Corcovado	22.395	-100.693	1490	MX
+Guadalupe	21.717	-100.977	1485	MX
+Suspiro Picacho	22.211	-101.086	1479	MX
+Santa Catarina	21.142	-100.072	1463	MX
+Emiliano Zapata	21.921	-100.914	1460	MX
+Ciudad Satélite	22.111	-100.796	1448	MX
+Paisanos	22.204	-101.036	1444	MX
+Santa Catarina	22.048	-100.460	1433	MX
+Mexquitic de Carmona	22.266	-101.113	1428	MX
+Agua Fría	21.156	-99.798	1427	MX
+Arroyo Seco	21.548	-99.689	1425	MX
+Tanute	21.652	-99.038	1424	MX
+Picholco	21.388	-98.853	1413	MX
+Rinconada	22.253	-100.950	1382	MX
+Ejido los Huastecos	21.959	-98.650	1380	MX
+Estanzuela	22.269	-101.008	1379	MX
+Tandzumadz	21.565	-98.980	1377	MX
+Ojo de Agua de Solano	21.985	-100.079	1373	MX
+Arroyos	22.055	-100.905	1367	MX
+El Tepetate	22.013	-101.242	1367	MX
+San Gabriel	21.132	-100.834	1359	MX
+Enramadas	21.883	-100.782	1355	MX
+Portezuelo	22.170	-100.826	1353	MX
+San Francisco	21.999	-101.159	1353	MX
+El Tejocote (El Domingo)	21.676	-100.915	1346	MX
+Tanlajás	21.665	-98.886	1331	MX
+Ejido Jesús María	21.142	-100.912	1324	MX
+Agua Zarca	21.218	-99.097	1306	MX
+La Sauceda	21.489	-100.720	1305	MX
+Ojo Caliente	21.847	-100.754	1305	MX
+La Reforma	21.999	-100.095	1296	MX
+Palo Seco (El Gato)	22.354	-100.192	1291	MX
+Rodrigo	21.892	-100.954	1284	MX
+Ejido San José Xilatzén	21.675	-98.927	1279	MX
+Nueva Primavera	21.913	-98.858	1278	MX
+Colonia Veinte de Noviembre	21.979	-100.050	1276	MX
+Iztacapa	21.370	-98.942	1272	MX
+Zapuyo	21.355	-98.921	1267	MX
+Puerto de Providencia	22.365	-101.066	1265	MX
+Acuapa	21.121	-98.487	1264	MX
+San Antonio Primero	21.094	-100.528	1264	MX
+La Herradura	21.442	-98.949	1249	MX
+Chiconamel	21.368	-98.719	1236	MX
+Jalpa	21.110	-98.713	1228	MX
+Colonia Álvaro Obregón	22.252	-99.674	1221	MX
+Concá	21.444	-99.636	1213	MX
+Ojo de Agua	22.444	-100.093	1213	MX
+Talol	21.116	-98.624	1212	MX
+San Ignacio	21.282	-100.537	1206	MX
+Higinio Olivo	21.980	-99.579	1203	MX
+Peotillos	22.494	-100.611	1198	MX
+Ejido la Pitahaya (Santo Domingo)	21.606	-100.761	1197	MX
+Jamaica	21.143	-100.735	1196	MX
+Tamán	21.232	-98.879	1195	MX
+Cieneguilla	21.248	-100.274	1190	MX
+Pemucho	21.197	-98.830	1187	MX
+El Llanito	21.123	-100.951	1186	MX
+Pueblo Hidalgo	21.114	-98.678	1183	MX
+Santa Rita	21.982	-99.844	1178	MX
+Tenexio	21.377	-98.879	1174	MX
+San José de Rancho Nuevo (Los Arrieros)	21.596	-101.004	1172	MX
+Rincón del Porvenir	22.323	-101.176	1162	MX
+Soledad Nueva	21.280	-100.922	1161	MX
+Tepexititla	21.133	-98.448	1157	MX
+Guadalupe Victoria	22.163	-101.070	1153	MX
+El Pueblito	21.800	-98.457	1150	MX
+Alaquines	22.130	-99.601	1149	MX
+Cerrito de Jaral	22.224	-101.062	1131	MX
+Estación Tamuín	22.078	-98.811	1130	MX
+Cuapaxtitla	21.133	-98.552	1129	MX
+Temango	21.132	-98.691	1125	MX
+Agua Señora	22.238	-101.042	1123	MX
+Colonia Padre Hidalgo	21.171	-100.936	1118	MX
+Tazaquil	21.491	-98.940	1110	MX
+Yerbabuena	21.686	-100.767	1110	MX
+Alberto Carrera Torres	21.772	-101.012	1109	MX
+Ojo de Agua	21.961	-99.114	1107	MX
+Santiago Centro	21.205	-98.864	1101	MX
+Ahuehueyo Primero Centro	21.345	-98.837	1095	MX
+Pozuelos	22.089	-101.115	1094	MX
+El Gallinero	21.181	-100.960	1092	MX
+El Peñasco	22.325	-100.950	1085	MX
+El Carrizal	22.341	-101.168	1081	MX
+Martinez	22.068	-99.625	1081	MX
+Maitinez	22.372	-99.293	1076	MX
+La Mesa de los Conejos	22.103	-101.053	1071	MX
+Adjuntas del Río	21.117	-100.868	1068	MX
+El Jaralito	22.039	-100.821	1065	MX
+San Diego	21.917	-100.101	1065	MX
+San Francisco	21.634	-101.060	1065	MX
+Tocoy	21.639	-98.871	1061	MX
+Ocuiltzapoyo	21.324	-98.729	1060	MX
+San Isidro de la Estacada	21.147	-100.685	1054	MX
+El Zapote	21.735	-101.049	1052	MX
+Santo Domingo	22.283	-100.170	1047	MX
+San Francisco	21.280	-98.891	1045	MX
+Tlacuilola	21.238	-98.868	1045	MX
+Las Armas	21.697	-98.968	1042	MX
+La Sabana	21.199	-100.692	1037	MX
+Derramadero Segundo (Infiernillo)	21.098	-100.514	1023	MX
+Paso Blanco	22.206	-101.071	1020	MX
+Palmar Primero	22.371	-101.098	1016	MX
+Los Remedios	21.185	-100.199	1015	MX
+San Nicolás	21.677	-98.778	1015	MX
+Chirimoya (Estación Chirimoya)	21.593	-101.091	1014	MX
+El Huexco	21.341	-98.754	1008	MX
+Nuevo Crucitas	22.108	-99.204	1008	MX
+Rancho de Guadalupe	21.216	-101.010	1008	MX
+Sánchez	21.787	-100.696	1008	MX
+Pastora	22.136	-100.057	1007	MX
+Tamápatz	21.567	-99.078	1004	MX
+San Nicolás Tolentino	22.249	-100.552	659	MX
+San Antonio	21.621	-98.903	643	MX
+Huehuetlán	21.546	-98.968	562	MX
+La Misión	21.099	-99.123	501	MX
+Lagunillas	21.590	-99.566	475	MX
+Atarjea	21.267	-99.720	389	MX
+Armadillo de los Infante	22.245	-100.656	328	MX
+Santa Catarina	21.656	-99.495	188	MX
+Cerro de San Pedro	22.218	-100.800	97	MX

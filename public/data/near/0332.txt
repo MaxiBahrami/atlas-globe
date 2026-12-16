@@ -1,0 +1,750 @@
+ATWN-NEAR	1	0332
+Uiraúna	-6.518	-38.412	14930	BR
+Joselândia	-4.988	-44.695	14924	BR
+Conceição do Lago-Açu	-3.834	-44.893	14915	BR
+Ponto Novo	-10.863	-40.134	14819	BR
+Lago Verde	-4.042	-44.933	14769	BR
+Apuiarés	-3.949	-39.432	14672	BR
+Simões	-7.599	-40.818	14649	BR
+Teixeira	-7.223	-37.254	14631	BR
+Ribeira do Amparo	-11.047	-38.433	14612	BR
+Mirandiba	-8.120	-38.729	14605	BR
+Palmeirais	-5.978	-43.063	14587	BR
+Barroquinha	-3.019	-41.136	14567	BR
+Frei Paulo	-10.549	-37.534	14530	BR
+Santo Antônio dos Lopes	-4.867	-44.367	14522	BR
+Jatobá	-9.183	-38.269	14477	BR
+Jacaraú	-6.612	-35.293	14450	BR
+Tracunhaém	-7.805	-35.240	14439	BR
+Alagoinha	-8.466	-36.776	14355	BR
+Alto Longá	-5.251	-42.210	14339	BR
+Monte Alegre de Sergipe	-10.027	-37.562	14336	BR
+Tacaimbó	-8.316	-36.293	14330	BR
+Iracema	-5.812	-38.306	14326	BR
+São Pedro do Piauí	-5.929	-42.719	14324	BR
+Puxinanã	-7.161	-35.961	14277	BR
+Antas	-10.412	-38.331	14206	BR
+Brejo do Cruz	-6.349	-37.498	14206	BR
+Nina Rodrigues	-3.466	-43.905	14176	BR
+Paripueira	-9.465	-35.552	14176	BR
+Alto Santo	-5.521	-38.272	14155	BR
+Massaranduba	-7.200	-35.789	14139	BR
+Frecheirinha	-3.760	-40.816	14134	BR
+Ipanguaçu	-5.508	-36.859	14131	BR
+Gurinhém	-7.124	-35.424	14127	BR
+Saloá	-8.976	-36.688	14125	BR
+Milhã	-5.675	-39.194	14123	BR
+Tavares	-7.636	-37.878	14101	BR
+Aiuaba	-6.574	-40.124	14076	BR
+Lagoa dos Gatos	-8.658	-35.900	14076	BR
+Passo de Camaragibe	-9.238	-35.493	14076	BR
+Taperoá	-7.207	-36.827	14068	BR
+Santa Brígida	-9.736	-38.128	14063	BR
+Frei Miguelinho	-7.940	-35.912	14055	BR
+Acarape	-4.224	-38.708	14027	BR
+Santa Maria do Cambucá	-7.829	-35.881	14013	BR
+Mirinzal	-2.065	-44.784	13978	BR
+Jardim de Piranhas	-6.379	-37.352	13977	BR
+Pedro Alexandre	-10.013	-37.895	13954	BR
+Governador Eugênio Barros	-5.323	-44.247	13930	BR
+Miraíma	-3.569	-39.970	13894	BR
+Joaquim Pires	-3.508	-42.198	13886	BR
+Saboeiro	-6.542	-39.907	13854	BR
+Primavera	-8.331	-35.354	13838	BR
+Pedro Velho	-6.439	-35.221	13824	BR
+Magalhães de Almeida	-3.396	-42.204	13807	BR
+Graça	-4.046	-40.753	13801	BR
+Anapurus	-3.672	-43.116	13793	BR
+Itapetim	-7.378	-37.190	13791	BR
+Serra Branca	-7.483	-36.665	13754	BR
+Uruoca	-3.314	-40.557	13746	BR
+Mansidão	-10.716	-44.034	13734	BR
+Ibateguara	-8.973	-35.939	13731	BR
+Alagoinha	-6.950	-35.545	13725	BR
+Maribondo	-9.577	-36.305	13679	BR
+Mucambo	-3.909	-40.747	13666	BR
+Jurema	-8.718	-36.136	13648	BR
+Alexandria	-6.412	-38.016	13640	BR
+Orocó	-8.616	-39.600	13613	BR
+Elesbão Veloso	-6.202	-42.140	13607	BR
+Olinda Nova do Maranhão	-2.998	-44.997	13577	BR
+Paraú	-5.774	-37.101	13577	BR
+Upanema	-5.642	-37.258	13577	BR
+Casinhas	-7.741	-35.721	13468	BR
+Chã de Alegria	-8.001	-35.213	13461	BR
+Palmácia	-4.150	-38.846	13439	BR
+Japoatã	-10.347	-36.801	13429	BR
+Joaquim Nabuco	-8.624	-35.533	13416	BR
+Ibaretama	-4.821	-38.823	13369	BR
+Tangará	-6.199	-35.802	13281	BR
+Arês	-6.194	-35.160	13251	BR
+Santa Rita	-3.864	-43.860	13224	BR
+Lucena	-6.900	-34.869	13214	BR
+Mogeiro	-7.299	-35.479	13178	BR
+Nordestina	-10.822	-39.427	13164	BR
+São Benedito do Sul	-8.807	-35.933	13113	BR
+Chaval	-3.034	-41.244	13091	BR
+Serra do Mel	-5.170	-37.029	13091	BR
+Caldeirão Grande	-11.020	-40.303	13080	BR
+São Luís do Curu	-3.670	-39.243	13044	BR
+Presidente Juscelino	-2.928	-44.065	12838	BR
+São Miguel	-5.467	-35.367	12838	BR
+Paranatama	-8.921	-36.658	12778	BR
+Simplício Mendes	-7.854	-41.910	12746	BR
+Carnaubeira da Penha	-8.319	-38.744	12682	BR
+Malhador	-10.658	-37.305	12653	BR
+Ibicuitinga	-4.974	-38.639	12629	BR
+Barra de Guabiraba	-8.416	-35.663	12616	BR
+Poço das Trincheiras	-9.312	-37.286	12518	BR
+Pacatuba	-10.453	-36.651	12502	BR
+Ipaumirim	-6.790	-38.719	12485	BR
+Alto do Rodrigues	-5.288	-36.762	12484	BR
+Santana do Matos	-5.957	-36.656	12456	BR
+Poço Branco	-5.623	-35.663	12390	BR
+Choró	-4.843	-39.141	12380	BR
+Santa Filomena	-8.162	-40.616	12360	BR
+Itaguaçu da Bahia	-11.013	-42.399	12311	BR
+Pilar	-7.267	-35.260	12311	BR
+Heliópolis	-10.683	-38.286	12309	BR
+Pendências	-5.260	-36.722	12278	BR
+Paramoti	-4.097	-39.239	12252	BR
+São Francisco do Maranhão	-6.251	-42.870	12218	BR
+Arara	-6.828	-35.758	12212	BR
+Brejinho	-6.191	-35.357	12202	BR
+Axixá	-2.837	-44.053	12183	BR
+Sobrado	-9.296	-40.819	12155	BR
+Água Doce do Maranhão	-2.841	-42.112	12142	BR
+Pimenteiras	-6.245	-41.419	12139	BR
+Salgado de São Félix	-7.357	-35.441	12131	BR
+Poranga	-4.745	-40.926	12065	BR
+Porto	-3.893	-42.710	12052	BR
+Jucati	-8.706	-36.489	12023	BR
+Bonito de Santa Fé	-7.313	-38.515	12022	BR
+Guimarães	-2.133	-44.601	11997	BR
+Betânia	-8.275	-38.034	11961	BR
+Banzaê	-10.577	-38.615	11958	BR
+Governador Dix-Sept Rosado	-5.459	-37.521	11938	BR
+Lagoa do Ouro	-9.127	-36.458	11933	BR
+Raposa	-6.517	-44.183	11883	BR
+Imaculada	-7.390	-37.509	11848	BR
+Paulista	-6.594	-37.624	11834	BR
+Xexéu	-8.802	-35.627	11699	BR
+Fronteiras	-7.088	-40.616	11659	BR
+Olivença	-9.519	-37.191	11657	BR
+Jardim do Seridó	-6.584	-36.774	11655	BR
+Angicos	-5.666	-36.601	11632	BR
+Ielmo Marinho	-5.824	-35.553	11615	BR
+Gararu	-9.967	-37.083	11601	BR
+Ipaporanga	-4.900	-40.759	11596	BR
+Santana do Mundaú	-9.168	-36.222	11568	BR
+Santa Cruz da Baixa Verde	-7.821	-38.153	11567	BR
+Itainópolis	-7.447	-41.478	11551	BR
+Ouro Branco	-9.167	-37.357	11535	BR
+Barro	-6.717	-38.867	11519	BR
+Jaguaribara	-5.460	-38.463	11492	BR
+Calçado	-8.742	-36.334	11445	BR
+Montanhas	-6.486	-35.288	11444	BR
+Taipu	-5.622	-35.597	11422	BR
+Capinzal do Norte	-4.728	-44.327	11374	BR
+Alcântaras	-3.589	-40.546	11369	BR
+Machados	-7.682	-35.523	11333	BR
+Martinópole	-3.226	-40.697	11321	BR
+Lima Campos	-4.517	-44.467	11297	BR
+Curimatá	-10.036	-44.306	11270	BR
+Presidente Vargas	-3.407	-44.024	11261	BR
+Quebrangulo	-9.319	-36.471	11248	BR
+Aratuba	-4.418	-39.045	11224	BR
+Cajapió	-2.881	-44.675	11216	BR
+Sairé	-8.328	-35.706	11213	BR
+Chorrochó	-8.980	-39.096	11200	BR
+Pacoti	-4.225	-38.923	11186	BR
+São José do Campestre	-6.316	-35.714	11121	BR
+Peri Mirim	-2.578	-44.854	11108	BR
+Capitão de Campos	-4.457	-41.943	11100	BR
+Santo Amaro das Brotas	-10.789	-37.054	11092	BR
+Iguaraci	-7.835	-37.515	11081	BR
+Moita Bonita	-10.578	-37.343	11050	BR
+Fagundes	-7.355	-35.775	11049	BR
+São Sebastião de Lagoa de Roça	-7.106	-35.869	11040	BR
+Coité do Nóia	-9.632	-36.579	11036	BR
+Itaueira	-7.603	-43.026	11028	BR
+Patu	-6.110	-37.637	11007	BR
+Pires Ferreira	-4.247	-40.645	11001	BR
+Cerro Corá	-6.046	-36.346	11000	BR
+Fernando Falcão	-6.151	-44.902	10973	BR
+Ararendá	-4.753	-40.833	10959	BR
+Matias Olímpio	-3.716	-42.556	10958	BR
+Groaíras	-3.913	-40.383	10910	BR
+Passa e Fica	-6.436	-35.643	10896	BR
+Avelino Lopes	-10.137	-43.949	10866	BR
+Antônio Gonçalves	-10.572	-40.276	10862	BR
+Tenente Ananias	-6.468	-38.179	10855	BR
+Cedro	-7.722	-39.239	10843	BR
+Afonso Bezerra	-5.498	-36.506	10839	BR
+Pariconha	-9.253	-38.005	10803	BR
+Belém de Maria	-8.626	-35.830	10798	BR
+Juripiranga	-7.373	-35.238	10793	BR
+Vera Cruz	-6.044	-35.428	10735	BR
+Cedral	-2.000	-44.536	10693	BR
+Rio do Fogo	-5.273	-35.383	10672	BR
+Novo Triunfo	-10.335	-38.420	10660	BR
+Sucupira do Norte	-6.477	-44.192	10634	BR
+Espírito Santo	-6.332	-35.309	10620	BR
+Acari	-6.436	-36.639	10597	BR
+Angelim	-8.890	-36.286	10591	BR
+Lagoa do Mato	-6.047	-43.526	10572	BR
+Mulungu	-4.306	-38.996	10569	BR
+Santana do Maranhão	-3.116	-42.412	10567	BR
+Moreilândia	-7.627	-39.551	10540	BR
+Florânia	-6.127	-36.818	10528	BR
+Cortês	-8.470	-35.541	10512	BR
+Cristino Castro	-8.818	-44.224	10503	BR
+Poção	-8.186	-36.705	10500	BR
+Itatuba	-7.375	-35.628	10499	BR
+Cacimbinhas	-9.400	-36.990	10482	BR
+Saúde	-10.941	-40.419	10478	BR
+Manaíra	-7.706	-38.154	10434	BR
+Dona Inês	-6.604	-35.627	10413	BR
+Catunda	-4.648	-40.201	10376	BR
+São Domingos	-10.791	-37.568	10327	BR
+Caracol	-9.279	-43.330	10318	BR
+Novo Lino	-8.915	-35.647	10298	BR
+São Vicente do Seridó	-6.934	-36.402	10291	BR
+Nazária	-5.349	-42.820	10262	BR
+Monsenhor Gil	-5.564	-42.608	10255	BR
+Jaqueira	-8.727	-35.793	10247	BR
+Santa Terezinha	-7.378	-37.480	10244	BR
+Governador Archer	-5.022	-44.271	10231	BR
+Igarapé Grande	-4.663	-44.856	10231	BR
+Maxaranguape	-5.517	-35.256	10225	BR
+Duque Bacelar	-4.156	-42.944	10223	BR
+São Miguel do Gostoso	-5.123	-35.637	10221	BR
+Campo Redondo	-6.241	-36.182	10215	BR
+Cabeceiras do Piauí	-4.476	-42.309	10212	BR
+Senador Alexandre Costa	-5.256	-44.056	10207	BR
+Serra Caiada	-6.104	-35.711	10125	BR
+Parnaguá	-10.227	-44.639	10103	BR
+Umarizal	-5.991	-37.814	10078	BR
+Abaiara	-7.360	-39.049	10038	BR
+São Tomé	-5.973	-36.075	9972	BR
+Bom Jesus	-5.984	-35.581	9952	BR
+Beneditinos	-5.450	-42.367	9929	BR
+Grossos	-4.980	-37.155	9924	BR
+Dois Riachos	-9.393	-37.101	9906	BR
+Triunfo	-6.567	-38.600	9892	BR
+Lajes	-5.700	-36.245	9866	BR
+Branquinha	-9.246	-36.015	9786	BR
+Flexeiras	-10.332	-36.314	9767	BR
+Campo Grande	-5.864	-37.310	9730	BR
+Nova Floresta	-6.455	-36.203	9724	BR
+Maravilha	-9.236	-37.350	9715	BR
+Carnaubais	-5.338	-36.834	9714	BR
+Sítio do Quinto	-10.366	-38.203	9701	BR
+Palhano	-4.745	-37.959	9671	BR
+Jequiá da Praia	-10.011	-36.025	9625	BR
+Porto de Pedras	-9.158	-35.295	9508	BR
+Sigefredo Pacheco	-4.914	-41.732	9460	BR
+Japaratinga	-9.088	-35.258	9443	BR
+Rodelas	-8.846	-38.767	9442	BR
+Ipiranga do Piauí	-6.828	-41.741	9420	BR
+Anísio de Abreu	-9.189	-43.046	9407	BR
+Brejão	-9.030	-36.569	9399	BR
+Pureza	-5.467	-35.556	9362	BR
+Maraial	-8.783	-35.809	9359	BR
+Pirpirituba	-6.780	-35.499	9340	BR
+Água Branca	-7.512	-37.641	9335	BR
+Rosário do Catete	-10.696	-37.031	9295	BR
+Ilha Grande	-2.852	-41.817	9274	BR
+Juru	-7.537	-37.819	9234	BR
+Nossa Senhora Aparecida	-10.443	-37.489	9232	BR
+Baía da Traição	-6.688	-34.936	9224	BR
+Carneiros	-9.482	-37.377	9200	BR
+Verdejante	-7.926	-38.972	9169	BR
+Dom Inocêncio	-9.005	-41.975	9159	BR
+Cachoeira dos Índios	-6.927	-38.674	9151	BR
+Umbuzeiro	-7.696	-35.664	9124	BR
+Luís Gomes	-6.414	-38.389	9070	BR
+Caém	-11.092	-40.435	9058	BR
+Boa Saúde	-6.158	-35.601	9051	BR
+Marcação	-6.770	-35.015	8999	BR
+Natuba	-7.641	-35.550	8945	BR
+Deputado Irapuan Pinheiro	-5.917	-39.268	8932	BR
+Terra Nova	-8.230	-39.376	8920	BR
+Potengi	-7.091	-40.027	8833	BR
+Baía Formosa	-6.369	-35.008	8825	BR
+Milagres do Maranhão	-3.581	-42.609	8818	BR
+Mulungu	-7.024	-35.462	8791	BR
+Serra Branca	-6.533	-38.267	8765	BR
+Riachuelo	-10.728	-37.187	8748	BR
+Queimada Nova	-8.579	-41.419	8738	BR
+Cruz	-2.921	-40.176	8723	BR
+São Miguel dos Milagres	-9.266	-35.373	8687	BR
+Marcolândia	-7.442	-40.661	8533	BR
+Nossa Senhora dos Remédios	-3.979	-42.621	8525	BR
+Olho d'Água do Casado	-9.502	-37.834	8522	BR
+Riacho dos Cavalos	-6.438	-37.651	8493	BR
+Belágua	-3.155	-43.510	8460	BR
+Redenção do Gurguéia	-9.489	-44.582	8394	BR
+Ilha das Flores	-10.436	-36.540	8321	BR
+Lagoa Salgada	-6.121	-35.477	8319	BR
+Campo Grande	-10.233	-36.500	8293	BR
+Lagoa Alegre	-4.516	-42.625	8256	BR
+Moraújo	-3.467	-40.681	8254	BR
+Mataraca	-6.601	-35.051	8244	BR
+Francisco Santos	-6.993	-41.138	8237	BR
+Sobrado	-7.145	-35.236	8236	BR
+São João do Arraial	-3.815	-42.452	8186	BR
+Gado Bravo	-7.583	-35.791	8179	BR
+Martins	-6.088	-37.911	8179	BR
+Barra de São Miguel	-9.840	-35.908	8118	BR
+Desterro	-7.291	-37.094	8067	BR
+Barra de Santana	-7.523	-35.998	8059	BR
+Madeiro	-3.483	-42.504	8032	BR
+Brejinho	-9.100	-38.283	8010	BR
+Tacima	-6.488	-35.637	8010	BR
+Cruzeta	-6.412	-36.790	8005	BR
+Tuparetama	-7.602	-37.311	8005	BR
+Carnaúba dos Dantas	-6.556	-36.595	7992	BR
+São Domingos do Azeitão	-6.813	-44.644	7992	BR
+Camutanga	-7.407	-35.274	7972	BR
+Aparecida	-6.784	-38.087	7960	BR
+Cajueiro da Praia	-2.931	-41.336	7957	BR
+Pirambu	-10.738	-36.856	7913	BR
+Marcelino Vieira	-6.294	-38.167	7896	BR
+Jati	-7.689	-39.006	7861	BR
+Brejo Grande	-10.429	-36.466	7841	BR
+Jaçanã	-6.426	-36.205	7834	BR
+Siriri	-10.604	-37.113	7834	BR
+Muribeca	-10.427	-36.959	7822	BR
+Lagoa de Dentro	-6.673	-35.379	7819	BR
+Juarez Távora	-7.172	-35.583	7796	BR
+Flexeiras	-9.197	-35.781	7782	BR
+Isaías Coelho	-7.738	-41.676	7774	BR
+Brejinho	-7.349	-37.286	7720	BR
+São Rafael	-5.802	-36.887	7711	BR
+Santa Cecília	-7.739	-35.879	7670	BR
+Portalegre	-6.024	-37.988	7601	BR
+Serra Negra do Norte	-6.666	-37.397	7597	BR
+Cubati	-6.866	-36.351	7580	BR
+Monsenhor Hipólito	-6.996	-41.030	7577	BR
+Vertente do Lério	-7.771	-35.850	7558	BR
+Itaiçaba	-4.674	-37.822	7536	BR
+Tarrafas	-6.684	-39.761	7529	BR
+Jericó	-6.554	-37.809	7516	BR
+Jatobá	-5.817	-44.223	7471	BR
+São Mamede	-6.927	-37.096	7470	BR
+Assunção do Piauí	-5.863	-41.049	7452	BR
+Buriti dos Montes	-5.312	-41.097	7434	BR
+Arneiroz	-6.324	-40.161	7429	BR
+Campo Largo do Piauí	-3.811	-42.629	7419	BR
+Pedrinhas	-11.192	-37.674	7396	BR
+Riachuelo	-5.815	-35.825	7389	BR
+Santana do São Francisco	-10.291	-36.608	7346	BR
+Ibirajuba	-8.581	-36.179	7344	BR
+Monteirópolis	-9.603	-37.248	7341	BR
+Lagoa de Pedras	-6.149	-35.438	7338	BR
+Itajá	-5.644	-36.871	7292	BR
+Senador Sá	-3.351	-40.463	7262	BR
+Macururé	-9.168	-39.057	7256	BR
+Antonina do Norte	-6.775	-39.989	7245	BR
+Cacimbas	-7.211	-37.057	7223	BR
+Granito	-7.716	-39.615	7206	BR
+Nazarezinho	-6.916	-38.325	7203	BR
+Jardim	-3.464	-39.057	7189	BR
+Areial	-7.061	-35.926	7128	BR
+São José da Lagoa Tapada	-6.941	-38.162	7126	BR
+Central do Maranhão	-2.199	-44.826	7094	BR
+São Miguel de Taipu	-7.250	-35.210	7066	BR
+Santa Luzia do Norte	-9.603	-35.822	7065	BR
+Dirceu Arcoverde	-9.343	-42.434	7054	BR
+Doutor Severiano	-6.094	-38.375	7044	BR
+Governador Luiz Rocha	-5.469	-44.074	7036	BR
+Palmeirina	-9.004	-36.326	7031	BR
+Santa Luzia	-5.311	-35.475	7000	BR
+Capim	-6.916	-35.172	6970	BR
+São José dos Basílios	-5.051	-44.584	6957	BR
+Boa Hora	-4.405	-42.123	6902	BR
+Casserengue	-6.782	-35.818	6889	BR
+Livramento	-7.374	-36.946	6877	BR
+Umari	-6.648	-38.700	6871	BR
+Pedra Lavrada	-6.758	-36.471	6859	BR
+Santa Filomena do Maranhão	-5.498	-44.559	6839	BR
+Macambira	-10.666	-37.541	6838	BR
+Serra Redonda	-7.178	-35.675	6828	BR
+Angical do Piauí	-6.086	-42.739	6827	BR
+Alagoinha do Piauí	-7.010	-40.938	6819	BR
+Pilões	-6.872	-35.612	6815	BR
+Campestre	-8.846	-35.568	6807	BR
+Junco do Seridó	-6.997	-36.713	6793	BR
+Altaneira	-7.002	-39.741	6782	BR
+General Sampaio	-4.053	-39.454	6734	BR
+Cuitegi	-6.893	-35.523	6730	BR
+Marizópolis	-6.842	-38.347	6705	BR
+Paulo Jacinto	-9.366	-36.370	6697	BR
+Nazaré do Piauí	-6.973	-42.672	6665	BR
+Lagoa d'Anta	-6.391	-35.598	6654	BR
+Monte Alegre	-5.890	-36.301	6643	BR
+Barro Duro	-5.817	-42.513	6640	BR
+Roteiro	-9.833	-35.978	6607	BR
+Caiçara	-6.615	-35.469	6602	BR
+São José do Piauí	-6.872	-41.475	6597	BR
+Antônio Martins	-6.213	-37.906	6577	BR
+Santana dos Garrotes	-7.384	-37.986	6569	BR
+Jandaíra	-5.356	-36.128	6562	BR
+São Brás	-10.128	-36.901	6557	BR
+Quixabá	-7.720	-37.848	6554	BR
+Boqueirão do Piauí	-4.487	-42.118	6545	BR
+Milton Brandão	-4.703	-41.449	6542	BR
+Terezinha	-9.056	-36.623	6513	BR
+Ereré	-6.032	-38.349	6474	BR
+Serrinha	-6.276	-35.499	6436	BR
+Maturéia	-7.267	-37.351	6433	BR
+Acauã	-8.215	-41.082	6420	BR
+Cocal dos Alves	-3.601	-41.443	6386	BR
+Padre Marcos	-7.355	-40.904	6382	BR
+Boa Vista	-7.259	-36.240	6377	BR
+Lagoa de São Francisco	-4.393	-41.601	6331	BR
+Dom Expedito Lopes	-6.959	-41.641	6320	BR
+São Vicente	-6.217	-36.684	6310	BR
+Diamante	-7.428	-38.264	6299	BR
+Caiçara do Norte	-5.063	-36.050	6293	BR
+Belém do Brejo do Cruz	-6.189	-37.536	6268	BR
+Nossa Senhora de Lourdes	-10.079	-37.058	6268	BR
+Cuité de Mamanguape	-6.915	-35.252	6251	BR
+Pedro Avelino	-5.522	-36.388	6242	BR
+Betânia do Piauí	-8.148	-40.796	6220	BR
+Sussuapara	-7.012	-41.384	6220	BR
+Juá dos Vieiras	-3.533	-41.300	6215	BR
+Pacujá	-3.980	-40.698	6175	BR
+Colônia do Gurguéia	-8.182	-43.792	6150	BR
+Afonso Cunha	-4.133	-43.324	6144	BR
+Potiretama	-5.724	-38.156	6129	BR
+São João da Serra	-5.514	-41.899	6114	BR
+Novo Oriente do Piauí	-6.450	-41.929	6097	BR
+Camalaú	-7.889	-36.823	6085	BR
+Olho d'Água	-7.228	-37.751	6060	BR
+Malta	-6.904	-37.522	6046	BR
+São Julião	-7.085	-40.826	6025	BR
+Campo Grande do Piauí	-7.134	-41.038	6020	BR
+Carnaíba	-8.700	-37.667	6019	BR
+Encanto	-6.111	-38.305	6016	BR
+Chã Preta	-9.255	-36.296	6010	BR
+Feira Nova	-10.264	-37.313	5975	BR
+Senador Elói de Souza	-6.036	-35.693	5965	BR
+São João do Sabugi	-6.718	-37.201	5956	BR
+Porto Rico do Maranhão	-1.860	-44.586	5954	BR
+Santa Cruz	-6.533	-38.062	5947	BR
+Felipe Guerra	-5.597	-37.698	5944	BR
+Bonfim do Piauí	-9.169	-42.875	5913	BR
+Tanque d'Arca	-9.532	-36.433	5909	BR
+Barra de São Miguel	-7.751	-36.318	5906	BR
+Belo Monte	-9.828	-37.280	5898	BR
+São José dos Ramos	-7.249	-35.379	5891	BR
+Tenente Laurentino Cruz	-6.148	-36.719	5891	BR
+Santa Helena	-6.720	-38.638	5865	BR
+São João do Jaguaribe	-5.271	-38.274	5855	BR
+Bernardo do Mearim	-4.629	-44.761	5840	BR
+Santo Antônio de Lisboa	-6.981	-41.234	5839	BR
+Gracho Cardoso	-10.227	-37.198	5834	BR
+Santa Cruz do Piauí	-7.185	-41.767	5831	BR
+Montadas	-7.089	-35.956	5812	BR
+José da Penha	-6.317	-38.281	5803	BR
+Rio Grande do Piauí	-7.776	-43.135	5801	BR
+Nova Olinda	-7.480	-38.042	5787	BR
+São Pedro	-5.898	-35.634	5776	BR
+Pedro Régis	-6.640	-35.276	5766	BR
+Caldas Brandão	-7.103	-35.326	5753	BR
+Brejo dos Santos	-6.377	-37.825	5742	BR
+Salgadinho	-7.936	-35.633	5727	BR
+Baixio	-6.730	-38.717	5704	BR
+Serra de São Bento	-6.417	-35.704	5703	BR
+Coqueiro Seco	-9.638	-35.803	5700	BR
+Pinhão	-10.567	-37.723	5677	BR
+Guaramiranga	-4.263	-38.933	5654	BR
+Igaracy	-7.181	-38.149	5648	BR
+Bom Princípio do Piauí	-3.192	-41.644	5636	BR
+Ibiara	-7.501	-38.405	5631	BR
+Caraúbas do Piauí	-3.476	-41.843	5630	BR
+Alcantil	-7.744	-36.056	5578	BR
+São Francisco de Assis do Piauí	-8.238	-41.686	5572	BR
+Bertolínia	-7.641	-43.951	5562	BR
+São João da Fronteira	-3.956	-41.258	5522	BR
+Caldeirão Grande do Piauí	-7.332	-40.639	5503	BR
+Caxingó	-3.417	-41.896	5496	BR
+Severiano Melo	-5.777	-37.958	5487	BR
+Benedito Leite	-7.223	-44.558	5469	BR
+Geminiano	-7.158	-41.361	5445	BR
+Jacuípe	-8.842	-35.460	5432	BR
+Rafael Fernandes	-6.195	-38.226	5432	BR
+Patos do Piauí	-7.679	-41.245	5425	BR
+Joca Marques	-3.498	-42.433	5394	BR
+São Francisco do Piauí	-7.251	-42.543	5392	BR
+Cedro de São João	-10.252	-36.884	5391	BR
+Júlio Borges	-10.327	-44.239	5388	BR
+Tibau	-4.837	-37.252	5382	BR
+Aroazes	-6.119	-41.793	5369	BR
+Calumbi	-7.941	-38.150	5367	BR
+Equador	-6.945	-36.718	5360	BR
+Santa Luz	-8.954	-44.129	5336	BR
+Cabaceiras	-7.489	-36.287	5335	BR
+Pilõezinhos	-6.843	-35.530	5329	BR
+Alvorada do Gurguéia	-8.448	-43.867	5322	BR
+Itaú	-5.840	-37.993	5320	BR
+Fartura do Piauí	-9.482	-42.790	5284	BR
+Caturité	-7.420	-36.027	5254	BR
+Curral de Cima	-6.717	-35.269	5254	BR
+Bacurituba	-2.706	-44.738	5252	BR
+Várzea	-6.348	-35.376	5233	BR
+Nossa Senhora de Nazaré	-4.633	-42.172	5228	BR
+Porto do Mangue	-5.068	-36.782	5228	BR
+Massapê do Piauí	-7.462	-41.126	5218	BR
+Juazeiro do Piauí	-5.174	-41.708	5214	BR
+Landri Sales	-7.266	-43.930	5213	BR
+Solidão	-7.600	-37.652	5210	BR
+Manoel Emídio	-8.013	-43.872	5209	BR
+Boa Ventura	-7.414	-38.216	5207	BR
+Jacaré dos Homens	-9.636	-37.205	5182	BR
+Lagoa do Barro do Piauí	-8.485	-41.533	5146	BR
+Coronel Ezequiel	-6.383	-36.215	5117	BR
+Japi	-6.465	-35.947	5117	BR
+Jaramataia	-9.659	-37.002	5075	BR
+Várzea Branca	-9.239	-42.964	5055	BR
+Sertãozinho	-6.751	-35.442	5054	BR
+Palmeira do Piauí	-8.726	-44.237	5048	BR
+São José de Caiana	-7.249	-38.301	5034	BR
+Santana de Mangueira	-7.555	-38.332	5010	BR
+Aguiar	-7.092	-38.171	5003	BR
+Sucupira do Riachão	-6.411	-43.546	4985	BR
+Damião	-6.603	-35.937	4982	BR
+Ingazeira	-8.633	-38.650	4959	BR
+Agricolândia	-5.797	-42.662	4940	BR
+Campinas do Piauí	-7.660	-41.882	4938	BR
+Minador do Negrão	-9.305	-36.865	4938	BR
+Congo	-7.797	-36.660	4933	BR
+Conceição do Canindé	-7.878	-41.597	4932	BR
+Ouro Branco	-6.701	-36.946	4913	BR
+Cocal de Telha	-4.559	-41.972	4911	BR
+Serraria	-6.833	-35.625	4885	BR
+Vieirópolis	-6.544	-38.278	4864	BR
+Currais	-9.014	-44.399	4854	BR
+Santa Maria	-5.840	-35.695	4847	BR
+Granjeiro	-6.888	-39.218	4841	BR
+São Gonçalo do Piauí	-5.993	-42.703	4837	BR
+Belém	-9.571	-36.492	4820	BR
+Lagoa do Piauí	-5.415	-42.643	4810	BR
+Bento Fernandes	-5.694	-35.820	4807	BR
+Almino Afonso	-6.152	-37.766	4806	BR
+Parazinho	-5.223	-35.838	4801	BR
+Logradouro	-6.617	-35.440	4797	BR
+Lajes Pintadas	-6.150	-36.117	4787	BR
+Baraúna	-6.643	-36.254	4762	BR
+Janduís	-6.016	-37.409	4746	BR
+Itabi	-10.126	-37.103	4745	BR
+Riachão do Poço	-7.152	-35.264	4738	BR
+Marcos Parente	-7.121	-43.891	4724	BR
+Laje	-10.184	-40.961	4708	BR
+Riachão do Bacamarte	-7.248	-35.663	4690	BR
+Bom Sucesso	-6.445	-37.929	4661	BR
+Serrinha dos Pintos	-6.110	-37.956	4659	BR
+Sítio Novo	-6.104	-35.911	4654	BR
+Lagoa	-6.571	-37.916	4653	BR
+Santa Rosa do Piauí	-6.797	-42.279	4650	BR
+Alegrete do Piauí	-7.243	-40.860	4634	BR
+Campo Alegre do Fidalgo	-8.377	-41.837	4616	BR
+Matinhas	-7.125	-35.767	4571	BR
+São José do Seridó	-6.449	-36.878	4558	BR
+São Roberto	-5.021	-44.991	4544	BR
+Arraial	-6.655	-42.532	4520	BR
+Lagoa do Sítio	-6.513	-41.584	4520	BR
+Várzea Grande	-6.545	-42.246	4515	BR
+Francinópolis	-6.396	-42.262	4505	BR
+Cajueiro	-5.152	-35.517	4500	BR
+Jerumenha	-7.088	-43.510	4497	BR
+Jatobá do Piauí	-4.771	-41.818	4494	BR
+Catingueira	-7.126	-37.609	4491	BR
+Itacuruba	-8.727	-38.683	4490	BR
+Morro Cabeça no Tempo	-9.726	-43.909	4458	BR
+Jurema	-9.222	-43.129	4425	BR
+Flores do Piauí	-7.791	-42.927	4414	BR
+Curralinhos	-5.619	-42.828	4413	BR
+Francisco Ayres	-6.623	-42.693	4412	BR
+Palestina	-9.672	-37.329	4410	BR
+São Lourenço do Piauí	-9.172	-42.542	4410	BR
+Santa Teresinha	-7.039	-37.445	4402	BR
+São Félix de Balsas	-7.083	-44.813	4402	BR
+Olho d'Água Grande	-10.058	-36.817	4384	BR
+São João da Varjota	-6.915	-41.864	4383	BR
+Eliseu Martins	-8.097	-43.664	4377	BR
+São Braz do Piauí	-9.064	-42.999	4358	BR
+Divina Pastora	-10.689	-37.148	4340	BR
+Monte Horebe	-7.204	-38.587	4338	BR
+São Bentinho	-6.891	-37.726	4327	BR
+Nova Iorque	-6.734	-44.044	4320	BR
+Guaribas	-9.395	-43.693	4276	BR
+Messias Targino	-6.079	-37.514	4274	BR
+São João do Tigre	-8.079	-36.848	4263	BR
+Nova Palmeira	-6.678	-36.421	4259	BR
+Coronel José Dias	-8.826	-42.479	4250	BR
+Rodolfo Fernandes	-5.788	-38.060	4242	BR
+Coronel João Pessoa	-6.260	-38.444	4237	BR
+São João do Cariri	-7.391	-36.533	4226	BR
+Borborema	-6.803	-35.580	4214	BR
+Jardim do Mulato	-6.099	-42.630	4180	BR
+Jundiá	-8.935	-35.574	4176	BR
+Riacho Frio	-10.125	-44.953	4165	BR
+São Francisco do Oeste	-5.975	-38.152	4161	BR
+Assunção	-7.074	-36.731	4152	BR
+Nova Santa Rita	-8.074	-42.050	4147	BR
+Socorro do Piauí	-7.863	-42.503	4141	BR
+São José do Sabugi	-6.776	-36.799	4138	BR
+Passagem Franca do Piauí	-5.858	-42.440	4135	BR
+Riacho de Santana	-6.263	-38.316	4127	BR
+Santana do Piauí	-6.948	-41.519	4125	BR
+Frutuoso Gomes	-6.160	-37.842	4122	BR
+Coivaras	-5.089	-42.203	4117	BR
+Bela Vista do Piauí	-7.973	-41.872	4091	BR
+Paes Landim	-7.778	-42.256	4088	BR
+São José de Espinharas	-6.847	-37.326	4083	BR
+Bocaina	-6.942	-41.322	4078	BR
+Domingos Mourão	-4.254	-41.270	4075	BR
+Senador Georgino Avelino	-6.163	-35.123	4065	BR
+Wall Ferraz	-7.233	-41.910	4059	BR
+Ribeira do Piauí	-7.692	-42.713	4055	BR
+Feliz Deserto	-10.292	-36.306	4038	BR
+Poço de José de Moura	-6.575	-38.512	4006	BR
+Barra dAlcântara	-6.517	-42.114	3995	BR
+Barcelona	-5.951	-35.926	3986	BR
+Capitão Gervásio Oliveira	-8.490	-41.820	3974	BR
+Caraúbas	-7.721	-36.494	3944	BR
+Santa Rosa de Lima	-10.646	-37.194	3937	BR
+Paraná	-6.486	-38.313	3934	BR
+Major Sales	-6.406	-38.324	3924	BR
+Prata	-7.691	-37.080	3915	BR
+Olho d'Água do Borges	-5.956	-37.706	3905	BR
+Brejo do Piauí	-8.207	-42.835	3904	BR
+Pau d’Arco do Piauí	-5.254	-42.388	3880	BR
+Poço Dantas	-6.405	-38.497	3830	BR
+Cumbe	-10.355	-37.183	3824	BR
+Paquetá	-7.104	-41.704	3813	BR
+São Bento do Trairi	-6.342	-36.087	3792	BR
+Canhoba	-10.138	-36.985	3791	BR
+Jundiá	-6.270	-35.327	3739	BR
+Pedra Branca	-7.427	-38.068	3739	BR
+Santo Inácio do Piauí	-7.424	-41.914	3646	BR
+Vista Serrana	-6.738	-37.567	3641	BR
+Pavussu	-7.966	-43.222	3628	BR
+Pedra Grande	-5.150	-35.879	3618	BR
+Mãe d'Água	-7.259	-37.427	3583	BR
+Olivedos	-6.991	-36.244	3580	BR
+Malhada dos Bois	-10.349	-36.924	3579	BR
+Hugo Napoleão	-5.989	-42.556	3518	BR
+Bernardino Batista	-6.452	-38.551	3504	BR
+Punaú	-5.352	-35.422	3500	BR
+São Fernando	-6.376	-37.184	3492	BR
+Lucrécia	-6.120	-37.816	3490	BR
+Santa Cruz dos Milagres	-5.800	-41.959	3435	BR
+São Miguel do Aleixo	-10.388	-37.381	3434	BR
+Belém do Piauí	-7.376	-40.972	3423	BR
+São José de Princesa	-7.742	-38.099	3416	BR
+Canavieira	-7.688	-43.721	3414	BR
+São José dos Cordeiros	-7.391	-36.808	3411	BR
+Triunfo Potiguar	-5.867	-37.189	3376	BR
+Salgadinho	-7.103	-36.845	3355	BR
+Sossêgo	-6.769	-36.253	3345	BR
+Duas Estradas	-6.689	-35.417	3327	BR
+São Bento do Norte	-5.066	-36.038	3304	BR
+São José do Peixe	-7.494	-42.564	3297	BR
+Cacimba de Areia	-7.129	-37.157	3291	BR
+São Sebastião do Umbuzeiro	-8.152	-37.010	3279	BR
+Telha	-10.208	-36.884	3274	BR
+Caiçara do Rio do Vento	-5.760	-35.998	3268	BR
+São Francisco	-10.333	-36.888	3243	BR
+Gurjão	-7.249	-36.494	3242	BR
+São José do Bonfim	-7.162	-37.309	3242	BR
+Santa Inês	-7.621	-38.554	3227	BR
+Mar Vermelho	-9.447	-36.388	3212	BR
+Ruy Barbosa	-5.881	-35.935	3206	BR
+Sebastião Barros	-10.817	-44.834	3202	BR
+Vera Mendes	-7.603	-41.483	3185	BR
+Vila Flor	-6.314	-35.077	3174	BR
+Vila dos Remédios	-3.842	-32.411	3167	BR
+Lastro	-6.516	-38.180	3162	BR
+Antônio Almeida	-7.219	-44.197	3152	BR
+São Francisco	-6.619	-38.094	3137	BR
+Passagem	-6.279	-35.377	3115	BR
+Cajazeiras do Piauí	-6.793	-42.394	3108	BR
+Serra da Raiz	-6.687	-35.444	3094	BR
+Prata do Piauí	-5.667	-42.207	3042	BR
+General Maynard	-10.689	-36.984	3037	BR
+Venha-Ver	-6.326	-38.484	3014	BR
+Fernando de Noronha (Distrito Estadual)	-3.840	-32.411	3012	BR
+Emas	-7.108	-37.716	3011	BR
+Boa Cica	-5.281	-35.567	3000	BR
+João Costa	-8.490	-42.417	2970	BR
+Tenório	-6.942	-36.629	2966	BR
+Algodão de Jandaíra	-6.904	-36.008	2953	BR
+Tamboril do Piauí	-8.400	-42.914	2949	BR
+Água Nova	-6.206	-38.292	2946	BR
+Serra Grande	-7.215	-38.370	2942	BR
+Lagoinha do Piauí	-5.832	-42.634	2939	BR
+Fernando Pedroza	-5.697	-36.531	2938	BR
+Vila Nova do Piauí	-7.136	-40.940	2935	BR
+Rafael Godeiro	-6.076	-37.717	2934	BR
+Francisco Macedo	-7.331	-40.788	2929	BR
+Riachão	-6.543	-35.629	2927	BR
+Ouro Velho	-7.623	-37.149	2918	BR
+Frei Martinho	-6.403	-36.456	2846	BR
+São Félix do Piauí	-5.933	-42.114	2842	BR
+São Miguel do Fidalgo	-7.584	-42.371	2829	BR
+Novo Santo Antônio	-5.288	-41.933	2827	BR
+Pindoba	-9.475	-36.290	2786	BR
+Pedra Mole	-10.617	-37.687	2778	BR
+Cajazeirinhas	-6.961	-37.806	2740	BR
+Riacho da Cruz	-5.936	-37.946	2701	BR
+Francisco Dantas	-6.089	-38.123	2700	BR
+Santana do Seridó	-6.772	-36.735	2696	BR
+Aroeiras do Itaim	-7.280	-41.564	2690	BR
+Várzea	-6.772	-36.992	2668	BR
+Olho d'Água do Piauí	-5.841	-42.575	2637	BR
+Santo André	-7.218	-36.633	2622	BR
+São Domingos	-6.816	-37.942	2595	BR
+São Domingos do Cariri	-7.636	-36.433	2585	BR
+Lagoa de Velhos	-6.004	-35.872	2567	BR
+Pedro Laurentino	-8.068	-42.285	2514	BR
+Boqueirão	-5.227	-35.541	2500	BR
+Carnaubinha	-5.215	-35.435	2500	BR
+Vila Assis	-5.238	-35.586	2500	BR
+Passagem	-7.138	-37.049	2463	BR
+Pedra Preta	-5.582	-36.105	2441	BR
+Jardim de Angicos	-5.654	-35.969	2437	BR
+Timbaúba dos Batistas	-6.465	-37.274	2420	BR
+Porto Alegre do Piauí	-6.971	-44.198	2364	BR
+Monte das Gameleiras	-6.440	-35.787	2343	BR
+Taboleiro Grande	-5.930	-38.045	2338	BR
+Floresta do Piauí	-7.467	-41.800	2333	BR
+Tanque do Piauí	-6.600	-42.282	2316	BR
+Carrapateira	-7.039	-38.344	2312	BR
+Bodó	-5.988	-36.413	2306	BR
+Curral Velho	-7.581	-38.198	2292	BR
+Bom Jesus	-6.816	-38.654	2286	BR
+São Miguel da Baixa Grande	-5.865	-42.187	2269	BR
+Amparo	-7.568	-37.064	2234	BR
+Zabelê	-8.076	-37.098	2228	BR
+Amparo do São Francisco	-10.134	-36.930	2170	BR
+Santo Antônio dos Milagres	-6.047	-42.710	2138	BR
+Galinhos	-5.091	-36.275	2104	BR
+João Dias	-6.274	-37.796	2076	BR
+Ipueira	-6.814	-37.199	2035	BR
+Areia de Baraúnas	-7.123	-36.941	2005	BR
+Atins	-2.570	-42.742	2000	BR
+Riacho de Santo Antônio	-7.693	-36.157	1955	BR
+Coxixola	-7.627	-36.606	1824	BR
+Viçosa	-5.994	-37.944	1822	BR
+Quixaba	-7.031	-37.149	1743	BR
+Parari	-7.321	-36.656	1720	BR
+São José do Brejo do Cruz	-6.213	-37.352	1699	BR
+Vila Punaú	-5.363	-35.415	1500	BR
+Zabelê	-5.374	-35.738	1500	BR
+Lagoa do Sal	-5.151	-35.540	1400	BR
+Miguel Leão	-5.681	-42.739	1318	BR
+Baixa do QuinQuim	-5.218	-35.617	1200	BR

@@ -1,0 +1,88 @@
+ATWN-NEAR	1	3022230
+Ollioules	43.140	5.848	13916	FR
+Sainte-Maxime	43.309	6.638	13582	FR
+Roquebrune-sur-Argens	43.443	6.638	12485	FR
+Le Pradet	43.105	6.024	12343	FR
+Saint-Cyr-sur-Mer	43.180	5.701	12185	FR
+Solliès-Pont	43.190	6.041	12052	FR
+Auriol	43.372	5.634	9872	FR
+Cogolin	43.253	6.530	9838	FR
+Trets	43.448	5.683	9734	FR
+La Londe-les-Maures	43.138	6.234	9471	FR
+Carqueiranne	43.095	6.073	9175	FR
+Cuers	43.238	6.072	8869	FR
+Le Beausset	43.198	5.803	8568	FR
+Bandol	43.142	5.747	8546	FR
+Le Muy	43.473	6.566	8474	FR
+Lorgues	43.493	6.362	8237	FR
+Le Luc	43.395	6.313	7953	FR
+Vidauban	43.427	6.432	7931	FR
+Saint-Mandrier-sur-Mer	43.078	5.929	6987	FR
+Puget-sur-Argens	43.456	6.685	6943	FR
+La Farlède	43.169	6.043	6918	FR
+Bormes-les-Mimosas	43.152	6.342	6857	FR
+Saint-Tropez	43.268	6.640	5939	FR
+Les Arcs	43.463	6.479	5910	FR
+Le Lavandou	43.137	6.366	5902	FR
+Gémenos	43.298	5.628	5727	FR
+Cavalaire-sur-Mer	43.173	6.530	5670	FR
+Garéoult	43.328	6.046	5268	FR
+Trans-en-Provence	43.503	6.486	5209	FR
+Pierrefeu-du-Var	43.224	6.145	4818	FR
+Solliès-Toucas	43.206	6.025	4751	FR
+Saint-Zacharie	43.385	5.708	4506	FR
+Pourrières	43.506	5.735	4292	FR
+Flayosc	43.534	6.397	4290	FR
+Grimaud	43.273	6.522	4122	FR
+Le Castellet	43.203	5.777	4114	FR
+Le Cannet-des-Maures	43.392	6.340	3980	FR
+Cuges-les-Pins	43.276	5.700	3919	FR
+Le Val	43.439	6.073	3850	FR
+Ceyreste	43.214	5.629	3798	FR
+Le Revest-les-Eaux	43.176	5.927	3733	FR
+Tourves	43.408	5.924	3708	FR
+Salernes	43.563	6.234	3673	FR
+Gonfaron	43.320	6.289	3636	FR
+Nans-les-Pins	43.371	5.782	3409	FR
+Puget-Ville	43.290	6.136	3330	FR
+Rocbaron	43.309	6.079	3218	FR
+Peynier	43.448	5.641	3059	FR
+La Croix-Valmer	43.208	6.568	3050	FR
+Pignans	43.301	6.226	2987	FR
+Gassin	43.229	6.585	2949	FR
+Carnoules	43.302	6.187	2810	FR
+Carcès	43.476	6.183	2767	FR
+Flassans-sur-Issole	43.369	6.222	2681	FR
+Barjols	43.558	6.008	2619	FR
+Le Plan-de-la-Tour	43.333	6.550	2558	FR
+La Motte	43.494	6.535	2555	FR
+Figanières	43.569	6.497	2424	FR
+Ramatuelle	43.216	6.612	2330	FR
+Solliès-Ville	43.183	6.038	2222	FR
+Signes	43.291	5.863	2202	FR
+Cotignac	43.529	6.150	2186	FR
+Évenos	43.164	5.846	2062	FR
+La Roquebrussanne	43.340	5.976	2041	FR
+Besse-sur-Issole	43.349	6.177	1923	FR
+Bras	43.472	5.955	1888	FR
+Belgentier	43.245	5.999	1867	FR
+Bagnols-en-Forêt	43.538	6.698	1810	FR
+Forcalqueiret	43.336	6.083	1800	FR
+La Garde-Freinet	43.317	6.469	1777	FR
+Taradeau	43.454	6.427	1754	FR
+Néoules	43.308	6.008	1753	FR
+Sainte-Anastasie-sur-Issole	43.343	6.125	1667	FR
+Puyloubier	43.525	5.676	1661	FR
+Collobrières	43.237	6.309	1651	FR
+Le Thoronet	43.452	6.304	1649	FR
+Callas	43.593	6.538	1497	FR
+Tanneron	43.591	6.875	1410	FR
+Cabasse	43.426	6.219	1390	FR
+Camps-la-Source	43.386	6.096	1390	FR
+Méounes-lès-Montrieux	43.281	5.970	1353	FR
+Théoule-sur-Mer	43.508	6.941	1347	FR
+Saint-Paul-en-Forêt	43.567	6.692	1232	FR
+La Celle	43.395	6.037	1227	FR
+Villecroze	43.582	6.276	1180	FR
+Plan-d'Aups-Sainte-Baume	43.333	5.717	1176	FR
+Rougiers	43.392	5.851	1148	FR

@@ -13,7 +13,7 @@ import unittest
 from pathlib import Path
 
 from build_towns import km_between, local_names, only_small, read_countries, read_country_codes, read_towns, without_districts, without_doubles
-from towns_format import HEADER, SMALL_BUCKETS, Town, bucket_of, decode, decode_names, decode_small, encode, encode_names, encode_small, head_of, heads, simplify
+from towns_format import HEADER, SMALL_BUCKETS, Town, box_of, bucket_of, decode_near, encode_near, near_areas, decode, decode_names, decode_small, encode, encode_names, encode_small, head_of, heads, simplify
 
 FIXTURE = Path(__file__).resolve().parent / "fixtures" / "sample.bin"
 NAMES_FIXTURE = FIXTURE.with_name("sample-names.txt")
@@ -233,6 +233,30 @@ class SmallTowns(unittest.TestCase):
         big = [Town("Lund", 55.7058, 13.1932, 91940, "SE")]
         small = [Town("Lund", 55.70, 13.19, 91940, "SE"), Town("Lund", 63.0, 17.0, 1200, "SE"), Town("Ystad", 55.43, 13.82, 18000, "SE")]
         self.assertEqual([(t.name, t.lat) for t in only_small(small, big)], [("Lund", 63.0), ("Ystad", 55.43)])
+
+
+class TownsByArea(unittest.TestCase):
+    """The smaller towns by area, for their names close up (towns_format.py, "by area")."""
+
+    def test_an_areas_box_follows_from_its_name(self):
+        # src/near.test.ts pins the same boxes.
+        self.assertEqual(box_of(""), (-90, -180, 90, 180))
+        self.assertEqual(box_of("2"), (0, -180, 90, 0))
+        self.assertEqual(box_of("31"), (0, 90, 45, 180))
+        self.assertEqual(box_of("3021"), (22.5, 22.5, 33.75, 45))
+
+    def test_areas_split_until_small_and_read_back(self):
+        towns = [Town(f"T{i}", 55 + i / 1000, 13 + i / 1000, 1000 + i, "SE") for i in range(10)] + [Town("Far", -33.9, 151.2, 5000, "AU")]
+        areas = near_areas(towns, most=4)
+        self.assertEqual(sum(len(v) for v in areas.values()), 11)
+        self.assertTrue(all(len(v) <= 4 or len(k) >= 12 for k, v in areas.items()))
+        for area, inside in areas.items():
+            s, w, n, e = box_of(area)
+            self.assertTrue(all(s <= t.lat <= n and w <= t.lon <= e for t in inside), area)
+        index, files = encode_near(areas)
+        self.assertEqual(index.decode().split("\n")[1:], sorted(areas))
+        area, back = decode_near(files[next(iter(areas))])
+        self.assertEqual([t.population for t in back], sorted((t.population for t in back), reverse=True), "largest first")
 
 
 if __name__ == "__main__":

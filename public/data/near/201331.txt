@@ -1,0 +1,606 @@
+ATWN-NEAR	1	201331
+Oteapan	18.002	-94.666	14925	MX
+Juan Rodríguez Clara	17.993	-95.401	14628	MX
+Benito Juárez	17.833	-92.530	14451	MX
+Pichucalco	17.510	-93.116	14212	MX
+Sayula de Alemán	17.882	-94.960	13980	MX
+Balancán	17.809	-91.537	13030	MX
+Oluta	17.930	-94.897	12709	MX
+Bochil	16.996	-92.895	12404	MX
+Ángel R. Cabada	18.596	-95.446	12033	MX
+Nacajuca	18.170	-93.018	11289	MX
+Parrilla II	17.877	-92.925	10967	MX
+Pomoca	18.050	-92.931	10864	MX
+Simojovel de Allende	17.140	-92.714	10762	MX
+Tecolutilla	18.283	-93.334	10637	MX
+Ixhuatlán del Sureste	18.021	-94.389	10149	MX
+Pueblo Nuevo	17.160	-92.899	10043	MX
+Candelaria	18.187	-91.040	9812	MX
+Parrilla	17.913	-92.918	9664	MX
+Texistepec	17.895	-94.817	9655	MX
+Zaragoza	17.958	-94.642	9639	MX
+Lomas de Barrillas	18.148	-94.526	8915	MX
+Tamulté de las Sabanas	18.160	-92.784	8824	MX
+La Venta	18.098	-94.045	8821	MX
+Seybaplaya	19.640	-90.686	8711	MX
+Bosque de Saloya	18.016	-92.958	8600	MX
+Colonia Rincón Viejo	16.887	-95.047	8540	MX
+Pajapan	18.263	-94.692	8434	MX
+Mundo Nuevo	18.088	-94.389	8420	MX
+Vicente Guerrero	18.389	-92.895	8188	MX
+Tatahuicapan	18.246	-94.761	8159	MX
+Tacotalpa	17.596	-92.826	8071	MX
+Medellín y Madero Segunda Sección	18.114	-92.854	7825	MX
+Cuichapa	17.939	-94.280	7697	MX
+La Selva	18.023	-92.963	7690	MX
+El Naranjito	18.002	-94.608	7574	MX
+Chinameca	18.022	-94.679	7547	MX
+Tapilula	17.249	-93.017	7441	MX
+Chilón	17.106	-92.273	7368	MX
+Chontalpa	17.665	-93.481	7336	MX
+Juárez	17.607	-93.193	7286	MX
+Sabancuy	18.971	-91.179	7286	MX
+Tila	17.300	-92.426	7164	MX
+Chichicapa	18.261	-93.182	7091	MX
+Jonuta	18.090	-92.138	6899	MX
+Pantelhó	17.005	-92.471	6888	MX
+Coacotla	17.936	-94.664	6873	MX
+Raudales Malpaso	17.188	-93.606	6817	MX
+Petalcingo	17.227	-92.415	6775	MX
+Río Viejo Primera Sección	17.939	-92.980	6726	MX
+Altamirano	16.883	-92.150	6672	MX
+Copainalá	17.093	-93.211	6550	MX
+Macultepec	18.143	-92.860	6485	MX
+San Juan Cancuc	16.893	-92.370	6327	MX
+Isla Aguada	18.787	-91.490	6204	MX
+Juan Díaz Covarrubias	18.160	-95.187	6091	MX
+Luis Gil Pérez	17.876	-93.072	6083	MX
+Mecayapan	18.220	-94.838	6068	MX
+Rayón	17.201	-93.011	5895	MX
+Belén	17.787	-92.613	5892	MX
+Soconusco	17.963	-94.881	5825	MX
+Pemex	17.883	-92.479	5822	MX
+Huapinol	17.923	-92.911	5768	MX
+La Curva	17.868	-92.488	5651	MX
+Ayapa	18.223	-93.112	5640	MX
+La Lima	17.911	-92.934	5638	MX
+El Triunfo	17.923	-91.171	5627	MX
+Rincón Chamula	17.208	-92.939	5592	MX
+Santa Rosalía	18.089	-93.358	5528	MX
+Miguel Hidalgo	18.255	-93.306	5397	MX
+Aldama	18.241	-93.351	5237	MX
+Chilón	17.233	-92.417	5228	MX
+Salto de Agua	17.554	-92.340	5199	MX
+Quintín Arauz	18.367	-93.214	5178	MX
+El Bosque	17.062	-92.721	5155	MX
+Anacleto Canabal 2da. Sección	17.976	-93.024	5153	MX
+Soteapan	18.234	-94.873	5118	MX
+Bachajón	17.040	-92.190	5063	MX
+Comoapan	18.407	-95.175	5009	MX
+Jalapa	17.722	-92.813	4999	MX
+Cancuc	16.917	-92.483	4970	MX
+San Pedro Mártir	17.979	-94.609	4855	MX
+Nuevo Progreso	18.622	-92.292	4851	MX
+Ixtacomitán	17.431	-93.097	4835	MX
+Jalupa	18.137	-93.047	4800	MX
+Fraccionamiento Ocuiltzapotlán Dos	18.109	-92.868	4675	MX
+Ocotepec	17.226	-93.164	4663	MX
+Tenango	16.967	-92.417	4633	MX
+Aquiles Serdán (San Fernando)	17.806	-92.490	4613	MX
+Tecpatán	17.135	-93.310	4530	MX
+Buenavista	17.917	-92.533	4468	MX
+Tenango	16.905	-92.261	4436	MX
+Jitotol	17.067	-92.860	4427	MX
+Lomitas	18.065	-92.961	4347	MX
+San Juan Guichicovi	16.962	-95.094	4284	MX
+Aquiles Serdán	17.783	-92.283	4277	MX
+Buenavista	18.228	-94.933	4212	MX
+San Antonio Cárdenas	18.615	-92.224	4206	MX
+Cucuyulapa	17.991	-93.256	4120	MX
+Nueva Esperanza	17.247	-92.455	4059	MX
+Soyataco	18.210	-93.074	4046	MX
+San Juan Evangelista	17.886	-95.140	4044	MX
+Jesús Carranza	17.435	-95.026	4023	MX
+Soyaló	16.890	-92.924	4014	MX
+El Salto de Eyipantla	18.390	-95.203	4011	MX
+Hidalgotitlán	17.771	-94.647	3980	MX
+Villa Madero	19.528	-90.699	3954	MX
+Amatán	17.373	-92.818	3947	MX
+C-32 (Licenciado Francisco Trujillo Gurría)	17.968	-93.501	3917	MX
+Calería	18.429	-95.177	3910	MX
+Libertad	18.181	-93.369	3885	MX
+María Lombardo de Caso	17.449	-95.428	3857	MX
+Puerto Esmeralda	18.148	-94.518	3826	MX
+Melchor Ocampo	18.037	-93.362	3821	MX
+Estación Juanita	17.809	-95.218	3813	MX
+El Cedro	18.027	-92.948	3805	MX
+Nuevo Ixcatlán	17.641	-95.438	3770	MX
+Sihuapan	18.437	-95.178	3767	MX
+Santo Domingo Kesté	19.500	-90.511	3763	MX
+Palomares	17.138	-95.062	3760	MX
+Abasolo del Valle	17.783	-95.546	3691	MX
+C-41 (Licenciado Carlos A. Madrazo)	17.923	-93.448	3680	MX
+Ixhuatán	17.293	-93.008	3621	MX
+Hueyapan de Ocampo	18.145	-95.149	3608	MX
+Saloya 2da. Sección	18.053	-92.936	3595	MX
+Guatacalca	18.167	-92.978	3585	MX
+Dehesa	17.942	-94.998	3534	MX
+Colonia Lealtad	17.963	-94.903	3507	MX
+Juan Aldama	17.609	-93.028	3501	MX
+Tres Zapotes	18.467	-95.438	3464	MX
+Mapachapa	18.028	-94.567	3446	MX
+Los Tigres (San Marcos)	17.891	-95.349	3425	MX
+Libertad	17.834	-93.418	3422	MX
+Ignacio Allende	18.383	-92.844	3408	MX
+Calzadas	18.101	-94.455	3388	MX
+Chablé	17.858	-91.781	3377	MX
+Samarkanda	18.042	-92.910	3365	MX
+Chicoasén	16.968	-93.106	3343	MX
+Corral Nuevo	18.115	-95.115	3335	MX
+Francisco Sarabia	16.946	-93.013	3318	MX
+Poblado 10	17.277	-94.452	3315	MX
+Ocozotepec	18.258	-94.908	3282	MX
+Morelos	18.179	-94.950	3277	MX
+Aguilera	17.811	-95.015	3260	MX
+División del Norte	18.530	-90.766	3259	MX
+Tumbala	17.277	-92.317	3227	MX
+Saltabarranca	18.591	-95.532	3215	MX
+Coapilla	17.130	-93.159	3187	MX
+Huazuntlán	18.157	-94.793	3160	MX
+Chenalhó	16.894	-92.626	3143	MX
+Chapultenango	17.340	-93.130	3129	MX
+Joshil	17.247	-92.363	3110	MX
+Palizada	18.255	-92.091	3089	MX
+Arena 1ra. Sección	18.201	-93.367	3053	MX
+Sabanilla	17.284	-92.553	3052	MX
+Simón Sarlat	18.342	-92.807	3044	MX
+Buena Vista 1ra. Sección	18.144	-92.750	3005	MX
+San Andrés Duraznal	17.132	-92.804	2987	MX
+Ostuacán	17.407	-93.336	2979	MX
+Catazajá	17.724	-92.012	2973	MX
+Tapijulapa	17.460	-92.779	2921	MX
+Iquinuapa	18.196	-93.121	2915	MX
+El Limar	17.415	-92.403	2908	MX
+Tapotzingo	18.204	-93.016	2890	MX
+Guaquitepec	16.980	-92.288	2868	MX
+Huitiupán	17.172	-92.685	2857	MX
+Carrillo Puerto	19.094	-90.523	2829	MX
+Ocuapan	17.854	-93.489	2800	MX
+Puerto Ceiba	18.411	-93.179	2780	MX
+Poblado C-33 20 de Noviembre	17.968	-93.565	2779	MX
+Sihochac	19.501	-90.584	2731	MX
+Francisco I. Madero	18.334	-93.205	2722	MX
+Constitución	18.073	-92.872	2721	MX
+El Progreso	16.877	-93.222	2704	MX
+Los Mangos	18.244	-95.122	2699	MX
+Cocohital	18.397	-93.345	2674	MX
+Fraccionamiento los Prados	17.978	-94.639	2652	MX
+Tlapacoyan	18.457	-95.401	2648	MX
+Emiliano Zapata	17.995	-92.963	2633	MX
+Anacleto Canabal 3ra. Sección	18.018	-92.990	2589	MX
+Carmen Zacatal	17.081	-92.802	2579	MX
+Poblado C-11 José María Morelos y Pavón	18.174	-93.624	2547	MX
+Guaytalpa	18.215	-93.032	2544	MX
+Santa María Chimalapa	16.906	-94.683	2540	MX
+La Cerquilla	17.908	-95.055	2539	MX
+Atasta	18.619	-92.104	2535	MX
+Tzajalá	17.136	-92.393	2529	MX
+Hidalgo Joshil	17.227	-92.347	2496	MX
+Suchilapan del Río	17.386	-94.988	2487	MX
+Tecominoacán	17.920	-93.563	2467	MX
+Barrancas	18.069	-94.586	2465	MX
+Gregorio Méndez	18.047	-93.083	2434	MX
+Chuniapan de Arriba	18.348	-95.181	2418	MX
+Chiloljá	16.885	-92.425	2415	MX
+Sontecomapan	18.503	-95.036	2413	MX
+Damasco	17.162	-91.601	2380	MX
+Larráinzar	16.884	-92.713	2364	MX
+Donaji	17.230	-95.053	2362	MX
+Tapalapan	18.532	-95.306	2354	MX
+Los Naranjos	17.264	-92.620	2348	MX
+Ignacio Zaragoza	18.401	-92.959	2327	MX
+Nicolás Bravo	18.161	-93.082	2326	MX
+Hermenegildo J. Aldana	18.006	-94.612	2308	MX
+Mazateupa	18.203	-93.010	2304	MX
+El Tular	18.150	-93.335	2300	MX
+Chacalapa	18.078	-94.703	2298	MX
+Poblado C-21 Licenciado Benito Juárez García	18.068	-93.561	2294	MX
+Tecolapan	18.571	-95.339	2284	MX
+Mecoacán	18.237	-93.082	2281	MX
+Cuauhtémoc	17.101	-94.885	2264	MX
+Reforma	18.214	-93.342	2254	MX
+Tulapam	18.314	-95.226	2222	MX
+El Tigre	18.102	-92.942	2209	MX
+Ixhuapán	18.176	-94.799	2203	MX
+Benito Juárez	18.426	-92.803	2200	MX
+Mecatepec	17.889	-93.524	2195	MX
+El Carmen (El Limón)	17.891	-93.165	2182	MX
+Texcaltitán Xoteapan (Texcaltitán)	18.447	-95.253	2167	MX
+Río Chancalá	17.335	-91.684	2156	MX
+Huacapa y Amestoy	18.053	-93.198	2146	MX
+Texalpan de Arriba	18.429	-95.244	2142	MX
+Chulum Juárez	17.332	-92.534	2137	MX
+Cupilco	18.238	-93.127	2136	MX
+Mazumiapam	18.307	-95.330	2133	MX
+Cumuapa 1ra. Sección	17.985	-93.138	2128	MX
+Nicolás Bravo	18.292	-93.131	2113	MX
+Las Maravillas	17.097	-92.891	2105	MX
+Nuevo Sitalá	17.139	-92.483	2101	MX
+Morelos Piedra 3ra. Sección	18.144	-93.220	2099	MX
+San Felipe Cihualtepec	17.478	-95.368	2096	MX
+Brisas del Carrizal	18.016	-92.971	2085	MX
+Cruz del Milagro	17.908	-95.011	2082	MX
+Nopalapan	18.112	-95.331	2073	MX
+Almagres	17.808	-94.918	2069	MX
+Tzeltal	16.939	-92.478	2068	MX
+Blasillo 1ra. Sección (Nicolás Bravo)	18.079	-93.918	2067	MX
+Tocob Leglemal	17.234	-92.378	2067	MX
+Alfredo V. Bonfil	19.529	-90.182	2060	MX
+San José Chapayal	17.301	-92.890	2059	MX
+La Escalera	17.844	-92.526	2052	MX
+Aurora Esquipulas	17.117	-92.476	2046	MX
+El Copalar	16.877	-93.214	2039	MX
+Solosuchiapa	17.429	-93.032	2035	MX
+Xoteapan	18.434	-95.266	2033	MX
+La Libertad	17.687	-91.721	2032	MX
+El Aguacate	18.198	-94.970	2030	MX
+Osumacinta	16.936	-93.090	2023	MX
+Taxco	18.139	-93.005	2016	MX
+Tucta	18.194	-92.995	2015	MX
+Tonalá	18.207	-94.143	2005	MX
+Buenos Aires	18.465	-95.249	1998	MX
+Los Plátanos	17.006	-92.743	1992	MX
+La Lucha	18.181	-93.323	1989	MX
+Oriente 1ra. Sección	18.339	-93.201	1988	MX
+Nuevo Limar	17.455	-92.399	1974	MX
+Gabriel Esquinca	16.941	-93.176	1968	MX
+Texalpan de Abajo	18.424	-95.257	1950	MX
+Moyos	17.359	-92.641	1945	MX
+Tapalapa	17.191	-93.104	1940	MX
+Moloacán	17.985	-94.347	1938	MX
+Oxiacaque	18.215	-92.946	1928	MX
+Lagartera 1ra. Sección	18.063	-92.886	1914	MX
+Ceiba 1ra. Sección (Jahuactal)	18.062	-93.113	1912	MX
+Dos Montes	17.986	-92.828	1909	MX
+El Nopal	16.912	-92.845	1903	MX
+Minzapan	18.137	-94.726	1900	MX
+Jiménez	18.160	-92.933	1899	MX
+Caparroso	18.345	-92.804	1886	MX
+Oxolotán	17.379	-92.749	1886	MX
+Hermenegildo Galeana 2da. Sección	18.171	-93.135	1881	MX
+San Pedro Nichtalucum	17.034	-92.727	1881	MX
+Francisco I. Madero	18.327	-95.362	1863	MX
+San Jerónimo Tulijá	17.224	-91.790	1859	MX
+Cerro las Iguanas	18.411	-95.200	1844	MX
+La Victoria	18.374	-95.121	1842	MX
+San Cayetano	16.961	-92.760	1833	MX
+Pantepec	17.188	-93.050	1820	MX
+Pejelagartero 1ra. Sección (Plataforma)	18.055	-93.825	1817	MX
+Monte Grande	17.936	-92.264	1810	MX
+Tilapan	18.349	-95.328	1809	MX
+Mecoacán 2da. Sección (San Lorenzo)	18.278	-93.091	1807	MX
+San Juan Mazatlán	17.030	-95.446	1787	MX
+Pueblo Nuevo de las Raíces	17.845	-92.878	1773	MX
+Jaltepec de Candoyoc	17.354	-95.414	1770	MX
+El Pozo	16.920	-92.412	1758	MX
+Pich	19.486	-90.118	1756	MX
+La Pimienta	17.141	-92.762	1755	MX
+Huapacal 2da. Sección (Punta Brava)	18.197	-93.172	1750	MX
+Sitalá	17.024	-92.307	1738	MX
+Santa Rosa Loma Larga	18.230	-95.088	1737	MX
+Capitán Felipe Castellanos Díaz (San Pedro)	17.773	-91.147	1735	MX
+Juan Jacobo Torres [Bodega de Totontepec]	18.336	-95.260	1734	MX
+Olcuatitán	18.190	-92.961	1732	MX
+Luis Espinoza	17.150	-93.422	1727	MX
+San Juan Volador	18.263	-94.651	1725	MX
+El Bajío	16.889	-95.035	1717	MX
+Shoctic	17.224	-92.488	1717	MX
+Santana 2da. Sección B (La Palma)	18.175	-93.432	1715	MX
+La Nueva Victoria	18.656	-95.258	1705	MX
+Chicbul	18.775	-90.924	1692	MX
+Tecoluta 2da. Sección	18.244	-93.020	1689	MX
+Centro de Readaptación Social	18.137	-94.519	1684	MX
+El Congo	17.826	-92.439	1676	MX
+Los Cerritos	18.079	-94.616	1670	MX
+Pénjamo	18.434	-93.093	1653	MX
+Xbacab	18.941	-90.722	1649	MX
+San Juan de los Reyes (Luis Valenzuela)	18.518	-95.449	1646	MX
+Arroyo Hondo Abejonal	17.977	-93.410	1643	MX
+Habanero 1ra. Sección (Venustiano Carranza)	17.968	-93.328	1641	MX
+Buena Vista (Apasco)	17.656	-92.444	1638	MX
+Fraccionamiento Santa Cruz	17.972	-94.895	1636	MX
+Helio García Alfaro	17.260	-94.288	1633	MX
+Gobernadores	18.247	-93.185	1630	MX
+Gobernador Cruz	18.434	-92.873	1629	MX
+El Jardín	17.167	-92.599	1626	MX
+Cristóbal Colón	17.192	-91.629	1623	MX
+Nueva División del Bayo (Guatemala)	17.840	-92.489	1615	MX
+Chiquinshulum	17.072	-92.598	1612	MX
+Nuevo Juan del Grijalva	17.427	-93.372	1598	MX
+Santo Domingo	17.028	-91.417	1584	MX
+El Porvenir	17.474	-95.256	1580	MX
+Vicente Guerrero	17.513	-92.922	1572	MX
+Cintalapa	16.924	-91.362	1571	MX
+Quiamoloapan	18.059	-94.995	1564	MX
+Multé	17.688	-91.379	1562	MX
+Axochío	18.372	-95.300	1549	MX
+Palomas	17.655	-92.478	1544	MX
+Belisario Domínguez	16.892	-92.661	1526	MX
+Benito González	17.870	-92.708	1526	MX
+Eureka y Belén	17.560	-92.929	1517	MX
+La Península	17.943	-93.361	1516	MX
+Chixtontic	16.891	-92.458	1512	MX
+Nuevo Torno Largo	18.432	-93.164	1511	MX
+Gaviotas Sur (El Cedral)	17.954	-92.891	1508	MX
+Santa Elena	16.893	-91.590	1508	MX
+Achotal de Moreno	17.737	-95.134	1505	MX
+Chichicastle 1ra. Sección	18.304	-92.431	1505	MX
+Encrucijada 3ra. Sección (Las Calzadas)	18.255	-93.556	1505	MX
+Corriente 1ra. Sección	18.158	-92.994	1501	MX
+Transito Tular	18.338	-93.403	1500	MX
+Francisco Rueda	17.829	-93.934	1499	MX
+San Pablo Pixtún	19.134	-90.732	1498	MX
+Santa Catalina	18.164	-95.208	1493	MX
+La Horqueta (Poblado Doce)	17.210	-94.202	1492	MX
+Benito Juárez	16.883	-93.189	1488	MX
+Norte 1ra. Sección (San Julián)	18.301	-93.209	1488	MX
+La Gloria	17.442	-92.954	1478	MX
+Ohuilapam	18.402	-95.263	1474	MX
+Xicoténcatl	17.517	-92.704	1474	MX
+Aquiles Serdán 1ra. Sección	17.825	-92.740	1473	MX
+El Sibal	16.980	-91.491	1472	MX
+La Raya Zaragoza	17.405	-92.684	1471	MX
+El Laurel	18.275	-95.329	1470	MX
+Ángel Albino Corzo (Guadalupe)	17.126	-93.275	1469	MX
+Estación Mogoñé	16.995	-95.037	1466	MX
+Plan de Ayala	17.474	-93.488	1463	MX
+Chacoma	16.876	-92.491	1462	MX
+La Libertad	18.570	-90.513	1462	MX
+Matamoros	18.585	-90.647	1453	MX
+Usipa	17.500	-92.438	1450	MX
+San Fernando	18.270	-94.884	1448	MX
+Monte Largo 1ra. Sección	17.836	-92.607	1446	MX
+La Unión	17.848	-92.496	1442	MX
+Benito Juárez (La Playita)	17.932	-93.365	1433	MX
+Tepetitán	17.820	-92.373	1431	MX
+La Palma	17.980	-92.804	1427	MX
+San Pablo Huacano	17.196	-93.207	1427	MX
+Cantioc	17.262	-92.407	1426	MX
+Abrevadero	18.282	-95.214	1425	MX
+Nuevo Francisco León	17.030	-91.322	1420	MX
+Egipto	17.262	-91.972	1419	MX
+Sibaniljá Pocolum	16.876	-92.461	1419	MX
+Buena Vista (Puxcatán)	17.731	-92.620	1415	MX
+Palo Mulato	18.021	-93.776	1415	MX
+Cúlico 2da. Sección	18.141	-93.132	1408	MX
+Paso de la Mina 2da. Sección (Barrial)	17.953	-93.691	1407	MX
+Francisco I. Madero	17.213	-93.390	1398	MX
+Oriente 6ta. Sección (Los Mulatos)	18.167	-93.236	1398	MX
+Belisario Domínguez	17.406	-91.984	1393	MX
+Nuevo Xochimilco	17.454	-93.369	1393	MX
+Residencial las Olas	18.119	-94.566	1391	MX
+La Ceiba	18.144	-92.778	1389	MX
+José F. Gutiérrez	18.023	-94.612	1387	MX
+Zapoapan de Cabañas	18.333	-95.097	1382	MX
+Comején	18.061	-94.885	1380	MX
+Santa María Puxmetacán	17.269	-95.623	1380	MX
+San Miguel	17.363	-92.008	1373	MX
+Congregación Hidalgo	17.938	-94.971	1370	MX
+Punta Arena	17.746	-92.059	1365	MX
+Amado Nervo	17.231	-92.246	1362	MX
+Santiago Ixcuintepec	16.935	-95.622	1361	MX
+Zacatonal de Juárez	17.271	-92.799	1361	MX
+Sibacá	16.931	-92.140	1359	MX
+Ixhuapan	18.013	-94.877	1356	MX
+Tula	18.587	-95.377	1356	MX
+Acachapan y Colmena 3ra. Sección	18.049	-92.778	1352	MX
+Arroyo Granizo	17.037	-91.426	1349	MX
+Miguel Hidalgo 2da. Sección B (La Natividad)	18.079	-93.351	1346	MX
+Nuevo Nicapa	17.635	-93.072	1346	MX
+Chalam	16.888	-92.550	1345	MX
+Santa Ana	17.055	-95.086	1343	MX
+Adolfo López Mateos	17.216	-93.479	1342	MX
+Las Maravillas	16.960	-93.320	1339	MX
+Ocelota	18.398	-95.284	1330	MX
+Rancho Nuevo	18.073	-93.071	1330	MX
+Poblado Cinco	17.273	-94.551	1329	MX
+San Francisco Jaconá	17.263	-93.032	1323	MX
+Doctor Samuel León Brindis	17.435	-91.932	1320	MX
+Ubilio García	17.084	-91.472	1318	MX
+Santa María	17.352	-92.077	1317	MX
+San Manuel	17.652	-93.384	1315	MX
+Dos Ceibas	18.041	-93.036	1314	MX
+Colonia Emiliano Zapata	18.665	-92.311	1311	MX
+San Isidro las Banderas	17.230	-93.060	1309	MX
+Ignacio Gutiérrez Gómez	18.247	-93.398	1307	MX
+Álvaro Obregón (Santa Cruz)	18.394	-92.800	1304	MX
+Ignacio Zaragoza	17.411	-92.032	1303	MX
+Joljá	17.205	-92.499	1303	MX
+Jolochero 2da. Sección	18.120	-92.798	1303	MX
+Venustiano Carranza	16.896	-93.005	1301	MX
+Potrerillo	18.255	-93.135	1300	MX
+Sabaneta	18.223	-95.080	1296	MX
+El Tulín	18.246	-94.954	1295	MX
+Tzoeptic	16.883	-92.568	1295	MX
+La Manga 2da. Sección (El Jobal)	18.019	-92.869	1292	MX
+Los Lirios	18.500	-95.389	1292	MX
+El Limonar	16.970	-91.378	1289	MX
+Nicolás Bravo 5ta. Sección (Punta Brava)	18.278	-93.129	1289	MX
+Puxcatán	17.451	-92.687	1288	MX
+Yibeljoj	16.957	-92.504	1286	MX
+Patria Nueva (San José el Contento)	16.928	-92.114	1282	MX
+Benito Juárez Uno	18.276	-91.099	1281	MX
+Huayacanes	17.916	-95.279	1279	MX
+La Ceiba	17.134	-92.519	1275	MX
+Río Pachiñe	16.969	-95.065	1275	MX
+Aldama	16.916	-92.689	1273	MX
+Ixtapangajoya	17.498	-93.002	1272	MX
+Ajilhó	16.984	-92.938	1271	MX
+Arena de Hidalgo	17.457	-91.588	1270	MX
+El Aguacatal	18.213	-91.511	1270	MX
+Los Pinos	18.444	-95.243	1265	MX
+Agua Blanca Serranía	17.268	-91.836	1263	MX
+El Calvario	17.218	-92.557	1262	MX
+Mamantel	18.525	-91.090	1262	MX
+Tonalapan	18.468	-95.220	1257	MX
+San Isidro Xoteapan (San Isidro Texcaltitán)	18.468	-95.238	1256	MX
+Banderas (Guatacalca 2da. Sección)	18.152	-92.899	1255	MX
+Maya Tecún I	19.153	-90.506	1254	MX
+Arimatea	17.341	-91.876	1251	MX
+Pablo L. Sidar	17.900	-93.029	1251	MX
+Loma de Sogotegoyo	18.219	-94.974	1245	MX
+Puebla	16.916	-92.504	1245	MX
+Oriente 1ra. Sección (Santo Domingo)	18.264	-93.203	1244	MX
+Licenciado Gustavo Díaz Ordaz (18 de Marzo)	18.632	-91.003	1239	MX
+San Juan Seco de Valencia	18.309	-95.155	1237	MX
+Buenavista	17.226	-92.527	1229	MX
+Tres Cerros	16.916	-92.473	1228	MX
+Constitución Mexicana	17.341	-95.373	1222	MX
+Ignacio Zaragoza	17.290	-92.938	1222	MX
+Majastic	17.289	-92.628	1221	MX
+Oriente 2da. Sección (Palma Huaca)	18.329	-93.185	1220	MX
+Amado Gómez	18.148	-93.356	1218	MX
+Hermanos Cedillo	17.253	-94.613	1217	MX
+Tlacuilolapan	17.978	-94.263	1217	MX
+Occidente (San Francisco)	18.331	-93.252	1216	MX
+Piedra Blanca	16.989	-95.013	1216	MX
+Astapa	17.781	-92.849	1215	MX
+Potreritos	18.310	-93.282	1212	MX
+Tequila 1ra. Sección (La Aurora)	17.880	-92.723	1211	MX
+Netzahualcóyotl	17.711	-91.442	1210	MX
+Chonegal	18.575	-95.393	1208	MX
+San Antonio Bulujib	16.997	-92.297	1206	MX
+Oriente 2da. Sección (San Cayetano)	18.187	-93.229	1205	MX
+Maravillas	17.137	-92.558	1204	MX
+Vicente Guerrero	17.496	-94.719	1203	MX
+Buenavista (Matasanos)	17.108	-93.067	1198	MX
+Río Jordán	17.246	-91.933	1197	MX
+Cuesta de Laja	18.293	-95.221	1195	MX
+El Juile	17.743	-94.989	1195	MX
+Nuevo San Martín	17.580	-95.523	1195	MX
+La Sábana	18.445	-92.884	1193	MX
+Cálido	17.099	-92.787	1189	MX
+Las Lomas	17.952	-94.562	1189	MX
+Tacuba Nueva	17.090	-92.370	1189	MX
+Hool	19.514	-90.445	1181	MX
+Pechucalco 2da. Sección (Las Cruces)	18.127	-93.191	1180	MX
+Occidente 4ta. Sección	18.303	-93.234	1178	MX
+Cuesta Amarilla	18.347	-95.234	1176	MX
+Profesor Roberto Barrios	17.326	-91.926	1173	MX
+Santiago Malacatepec	17.016	-95.608	1173	MX
+Arroyo Grande	17.191	-92.872	1172	MX
+Soyata	18.369	-95.282	1168	MX
+Huapacal 1ra. Sección	17.927	-93.766	1164	MX
+Guillermo Prieto	18.160	-94.277	1163	MX
+Zaragoza	17.009	-91.640	1163	MX
+El Escribano	18.410	-93.222	1162	MX
+La Victoria	18.591	-92.632	1162	MX
+Matacapan	18.435	-95.166	1162	MX
+Nuevo Volcán Chichonal	17.773	-93.110	1162	MX
+Tierra Nueva	18.210	-95.021	1159	MX
+Arena 6ta. Sección (La Bolsa)	18.162	-93.395	1158	MX
+El Ámbar	17.025	-92.834	1157	MX
+Boquiapa	18.161	-93.138	1156	MX
+Reforma y Planada	17.387	-92.866	1156	MX
+Benito Juárez	17.141	-93.250	1153	MX
+Estrella de Belén	17.387	-91.959	1151	MX
+Jerusalén	17.368	-92.061	1151	MX
+Lázaro Cárdenas	17.198	-92.381	1151	MX
+Río Seco 2da. Sección (Santiaguito)	18.137	-93.276	1148	MX
+La Competencia	17.236	-92.757	1147	MX
+Saltillo	18.159	-94.853	1146	MX
+Los Ángeles	17.395	-95.165	1144	MX
+Chimhucum	16.890	-92.531	1143	MX
+José María Morelos y Pavón	17.241	-92.702	1143	MX
+Constitución	18.626	-90.136	1142	MX
+Santa Rosa Abata	18.462	-95.168	1142	MX
+El Mango	17.162	-92.060	1141	MX
+El Triunfo 1ra. Sección (Cardona)	17.608	-93.233	1141	MX
+Zacatal	16.940	-95.203	1141	MX
+Laguneta	18.341	-95.153	1139	MX
+Pechucalco	18.094	-93.166	1139	MX
+Arroyo Palenque	17.392	-92.104	1137	MX
+Aurora Ermita	17.236	-92.874	1136	MX
+El Copal	16.967	-92.926	1133	MX
+Rafael Pascacio Gamboa	17.918	-93.268	1133	MX
+Los Naranjos	18.331	-95.242	1132	MX
+San Simón	18.237	-93.034	1131	MX
+Abelardo L. Rodríguez	18.727	-90.905	1130	MX
+Zamora	18.581	-95.484	1127	MX
+Chulum Cárdenas	17.384	-92.574	1126	MX
+Betania	18.280	-93.321	1125	MX
+Sinapan	18.535	-95.293	1125	MX
+Medias Aguas	17.668	-95.028	1123	MX
+El Bajío	17.982	-92.782	1122	MX
+El Blanco	18.074	-95.281	1120	MX
+Encinal Colorado	17.010	-95.107	1120	MX
+Nuevo Naranjo	17.154	-93.433	1119	MX
+El Recreo	18.281	-93.093	1118	MX
+El Bellote (Miguel de la Madrid)	18.425	-93.151	1113	MX
+Miguel Utrilla (Los Chorros)	16.943	-92.480	1113	MX
+Chapallal Grande	17.296	-92.945	1112	MX
+Jomanichim	16.901	-92.472	1112	MX
+Luis Espinoza	17.032	-93.027	1107	MX
+San Miguel la Sardina	17.294	-93.353	1106	MX
+Gregorio Méndez	18.196	-93.102	1105	MX
+Pueblo Viejo	18.201	-93.086	1105	MX
+Constitución	17.076	-92.524	1103	MX
+Jolsibaquil	17.260	-92.482	1103	MX
+Chiquinival	16.991	-91.960	1101	MX
+El Chocolate	16.932	-95.089	1101	MX
+Los Sauces	18.033	-92.917	1097	MX
+Venustiano Carranza (Peña Blanca)	17.642	-94.754	1097	MX
+Apatzingán	17.609	-91.065	1096	MX
+Barrancas y Amate 3ra. Sección	17.971	-92.762	1095	MX
+Haro	18.444	-90.791	1092	MX
+Estapilla	17.545	-91.406	1089	MX
+Misija	17.266	-92.382	1087	MX
+Paso de la Mina 3ra. Sección	17.963	-93.666	1087	MX
+Tres Bocas 1ra. Sección	17.932	-93.874	1086	MX
+Jalapita	18.415	-92.995	1085	MX
+La Estrella	18.604	-92.581	1083	MX
+Don Samuel	18.360	-90.857	1081	MX
+El Paraíso	17.246	-92.557	1081	MX
+Sargento López 2da. Sección (El Chuzo)	18.200	-93.292	1076	MX
+Los Pinos	16.921	-92.109	1073	MX
+El Paraíso	17.516	-95.143	1072	MX
+Santiago el Pinar	16.941	-92.715	1072	MX
+Loma Bonita	17.787	-92.077	1071	MX
+Andrés Quintana Roo	17.708	-93.011	1066	MX
+El Naranjo	18.022	-91.128	1065	MX
+Lacandón	17.021	-91.595	1062	MX
+Niños Héroes	17.435	-94.500	1061	MX
+Álvaro Obregón 2da. Sección (El Lechugal)	18.393	-92.791	1059	MX
+Miguel Hidalgo	17.906	-93.118	1056	MX
+Mactún	17.591	-91.292	1055	MX
+Chalchihuitán	16.964	-92.618	1054	MX
+Ignacio Zaragoza 1ra. Sección	18.332	-93.335	1052	MX
+General Luis Felipe Domínguez Suárez	17.656	-91.537	1049	MX
+Los Cenotes	17.635	-91.038	1047	MX
+Aquiles Serdán	18.413	-93.013	1046	MX
+El Tumbo	17.078	-91.626	1044	MX
+Zapoapan de Amapan	18.238	-95.184	1043	MX
+Campo de Águila	18.067	-94.986	1042	MX
+Libertad	17.410	-92.714	1042	MX
+Altamira de Zináparo	18.581	-90.256	1040	MX
+Ocotal Chico	18.257	-94.860	1040	MX
+San José de las Flores	17.350	-95.399	1038	MX
+San Lorenzo Tenochtitlán	17.755	-94.760	1037	MX
+Mariscal Subikuski	17.332	-92.381	1036	MX
+Las Lomas de Tacamichapan	17.866	-94.708	1034	MX
+Arroyo San Isidro	18.487	-95.413	1032	MX
+Las Barrillas	18.185	-94.595	1031	MX
+El Dorado	17.883	-93.368	1025	MX
+El Zarzal	17.013	-95.037	1022	MX
+Veinte de Noviembre	17.847	-92.589	1022	MX
+José Colomo	17.947	-92.467	1021	MX
+Paso Real de Sarabia	17.074	-95.047	1019	MX
+Vista Hermosa	17.924	-95.061	1019	MX
+Unión Juárez	17.281	-92.400	1012	MX
+El Huidero	18.387	-95.179	1010	MX
+Caobanal 1ra. Sección (Mezcalapa)	17.649	-93.395	1009	MX
+La Joya	19.480	-90.673	1007	MX
+Cenobio Aguilar (La Trinidad)	17.405	-92.319	1006	MX
+Joltealal	17.077	-92.622	1004	MX
+Nicolás Bravo	17.716	-92.618	1001	MX
+Santiago Pojcol	16.991	-91.981	1001	MX

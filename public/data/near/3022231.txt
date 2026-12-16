@@ -1,0 +1,113 @@
+ATWN-NEAR	1	3022231
+Certaldo	43.548	11.039	12981	IT
+Monte Argentario	42.435	11.120	12147	IT
+Venturina	43.029	10.601	9004	IT
+Porto Santo Stefano	42.438	11.115	8892	IT
+Portoferraio	42.812	10.313	8296	IT
+Corte	42.310	9.149	7217	FR
+Tavarnelle Val di Pesa	43.562	11.172	7153	IT
+Volterra	43.403	10.862	6864	IT
+San Vincenzo	43.091	10.542	6178	IT
+Orbetello	42.442	11.221	5779	IT
+Massa Marittima	43.048	10.893	5707	IT
+Biguglia	42.627	9.420	5552	FR
+Borgo	42.555	9.426	5538	FR
+Calvi	42.566	8.757	5477	FR
+Donoratico	43.169	10.567	5046	IT
+Furiani	42.658	9.414	4337	FR
+Capannoli	43.589	10.673	4334	IT
+Campo nell'Elba	42.748	10.233	4155	IT
+Castiglione della Pescaia	42.769	10.877	3860	IT
+Lucciana	42.546	9.419	3713	FR
+Collesalvetti	43.591	10.475	3530	IT
+Vada	43.353	10.456	3461	IT
+San Gimignano	43.474	11.030	3261	IT
+S.P. in Palazzi	43.328	10.509	3141	IT
+Porto Azzurro	42.768	10.397	3088	IT
+Pomarance	43.296	10.872	3065	IT
+Albinia	42.503	11.210	2926	IT
+San-Martino-di-Lota	42.732	9.440	2780	FR
+L'Île-Rousse	42.634	8.938	2774	FR
+Montaione	43.551	10.914	2770	IT
+Pietranera	42.723	9.456	2743	FR
+Peccioli	43.550	10.717	2715	IT
+Porto Ercole	42.402	11.205	2676	IT
+Penta-di-Casinca	42.466	9.459	2670	FR
+Rosia	43.246	11.222	2573	IT
+Vescovato	42.493	9.439	2555	FR
+Staggia	43.422	11.184	2548	IT
+Casciana Terme	43.527	10.618	2479	IT
+Ribolla	42.971	11.036	2438	IT
+Castellina Scalo	43.405	11.209	2437	IT
+Roccastrada	43.009	11.168	2301	IT
+Suvereto	43.077	10.677	2117	IT
+Marina di Grosseto	42.719	10.981	2115	IT
+Marina di Campo	42.743	10.234	2104	IT
+Gambassi Terme	43.536	10.952	2061	IT
+Capoliveri	42.746	10.378	2049	IT
+Santa-Maria-di-Lota	42.748	9.432	2014	FR
+Calenzana	42.509	8.855	1882	FR
+Bagno Roselle	42.811	11.139	1869	IT
+Marciana Marina	42.803	10.195	1792	IT
+Brando	42.767	9.450	1682	FR
+Saint-Florent	42.681	9.304	1619	FR
+Cervione	42.328	9.493	1589	FR
+Scarlino Scalo	42.940	10.838	1582	IT
+Bellavista	43.442	11.161	1540	IT
+Orbetello Scalo	42.448	11.248	1532	IT
+Castelnuovo di Val di Cecina	43.211	10.904	1528	IT
+San Pietro Belvedere	43.570	10.666	1504	IT
+Istia D'Ombrone-Le Stiacciole	42.782	11.188	1486	IT
+San-Nicolao	42.370	9.514	1462	FR
+Vignale Riotorto	42.980	10.685	1445	IT
+Isola del Giglio	42.358	10.907	1406	IT
+Monticello	42.617	8.955	1388	FR
+Campiglia Marittima	43.060	10.615	1379	IT
+Oletta	42.630	9.354	1335	FR
+Selvatelle	43.563	10.691	1302	IT
+Fauglia	43.571	10.514	1297	IT
+Barberino Val d'Elsa	43.540	11.172	1258	IT
+Rio Marina	42.814	10.426	1220	IT
+Sambuca	43.573	11.214	1190	IT
+Castagneto Carducci	43.161	10.611	1160	IT
+Saline	43.362	10.814	1143	IT
+Bibbona	43.268	10.595	1130	IT
+Sisco	42.800	9.433	1121	FR
+Morosaglia	42.435	9.300	1105	FR
+Sovicille	43.280	11.228	1100	IT
+La California	43.269	10.543	1090	IT
+Fonteblanda	42.565	11.173	1088	IT
+Santa-Lucia-di-Moriani	42.382	9.522	1088	FR
+Quercianella	43.460	10.368	1039	IT
+Braccagni	42.873	11.073	1036	IT
+Terricciola	43.525	10.680	1035	IT
+Lari	43.566	10.592	1033	IT
+Casole d'Elsa	43.341	11.048	1024	IT
+Linguizzetta	42.264	9.473	1021	FR
+Lumio	42.579	8.834	1008	FR
+Monterotondo Marittimo	43.146	10.856	994	IT
+Chianni	43.482	10.641	957	IT
+Monticiano	43.140	11.177	864	IT
+Guardistallo	43.314	10.629	859	IT
+Montescudaio	43.326	10.626	836	IT
+Riparbella	43.364	10.598	834	IT
+Castellina Marittima	43.413	10.576	817	IT
+Rio nell'Elba	42.812	10.401	782	IT
+Gavorrano	42.925	10.907	742	IT
+Chiusdino	43.155	11.083	734	IT
+Lajatico	43.475	10.728	696	IT
+Casale Marittimo	43.297	10.617	654	IT
+Crespina	43.573	10.564	592	IT
+Giglio Castello	42.365	10.901	557	IT
+Radicondoli	43.260	11.046	510	IT
+Montecatini Val di Cecina	43.392	10.749	492	IT
+Scarlino	42.908	10.851	429	IT
+Orciano Pisano	43.494	10.512	416	IT
+Santa Luce	43.471	10.563	402	IT
+Monteverdi Marittimo	43.178	10.711	365	IT
+Sassetta	43.129	10.644	362	IT
+Montieri	43.131	11.017	360	IT
+Marciana	42.793	10.169	330	IT
+Lorenzana	43.535	10.535	329	IT
+Capraia Isola	43.051	9.843	295	IT
+Monteriggioni	43.390	11.223	60	IT

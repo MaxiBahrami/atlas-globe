@@ -1,0 +1,641 @@
+ATWN-NEAR	1	32000112
+Mendrisio	45.870	8.982	14942	CH
+Calolziocorte	45.795	9.438	13794	IT
+Albino	45.764	9.799	13263	IT
+Arona	45.759	8.557	12970	IT
+Alzano Lombardo	45.737	9.726	12750	IT
+Luino	46.002	8.745	12146	IT
+Valmadrera-Caserta	45.846	9.358	11609	IT
+Ponte San Pietro	45.706	9.591	11256	IT
+Olgiate Comasco	45.784	8.968	10733	IT
+Morbegno	46.137	9.574	10472	IT
+Induno Olona	45.846	8.841	10258	IT
+Mandello del Lario	45.922	9.320	10255	IT
+Lurate Caccivio	45.767	8.999	9776	IT
+Nembro	45.744	9.761	9617	IT
+Castelletto Sopra Ticino	45.720	8.634	9213	IT
+Gavirate	45.837	8.726	9206	IT
+Besozzo	45.849	8.665	8883	IT
+Sorisole	45.731	9.637	8614	IT
+Inverigo	45.738	9.218	8475	IT
+Sesto Calende	45.726	8.634	8434	IT
+Fino Mornasco	45.743	9.050	8398	IT
+Oggiono	45.791	9.348	8177	IT
+Laveno	45.909	8.620	8130	IT
+Torre Boldone	45.717	9.708	8092	IT
+Chiasso	45.832	9.031	8060	CH
+Giubiasco	46.172	9.008	7752	CH
+Arcisate	45.856	8.868	7645	IT
+Brembate di Sopra	45.717	9.579	7627	IT
+Villa Guardia	45.775	9.023	7483	IT
+Chiavenna	46.321	9.398	7239	IT
+Colico Piano	46.132	9.377	7204	IT
+Castiglione Olona	45.753	8.873	7119	IT
+Olginate	45.791	9.419	6979	IT
+Appiano Gentile	45.735	8.981	6926	IT
+Vedano Olona	45.776	8.888	6820	IT
+Cernobbio	45.843	9.072	6790	IT
+Minusio	46.178	8.815	6653	CH
+Ponteranica	45.732	9.652	6463	IT
+Villa di Serio	45.723	9.735	6404	IT
+Venegono Superiore	45.752	8.897	6393	IT
+Olgiate Molgora	45.730	9.403	6311	IT
+Vill'Albese	45.797	9.189	6242	IT
+Villa d'Almè	45.748	9.617	6208	IT
+Scanzorosciate	45.711	9.735	6207	IT
+Cadorago-Caslino al Piano	45.727	9.038	6112	IT
+Losone	46.169	8.759	6070	CH
+Venegono Inferiore	45.736	8.895	6065	IT
+Albavilla	45.800	9.185	5938	IT
+Ranica	45.723	9.713	5920	IT
+Biasca	46.360	8.970	5885	CH
+Vergiate	45.722	8.695	5814	IT
+Missaglia	45.707	9.335	5781	IT
+Massagno	46.013	8.944	5774	CH
+Zogno	45.794	9.660	5694	IT
+Almenno San Salvatore	45.750	9.597	5670	IT
+Almè	45.739	9.616	5660	IT
+Sumirago	45.737	8.784	5655	IT
+Tavernerio	45.801	9.141	5569	IT
+Guanzate	45.728	9.020	5548	IT
+Lipomo	45.793	9.120	5508	IT
+Carugo	45.708	9.197	5466	IT
+Carnago	45.722	8.834	5354	IT
+Capiago-Intimiano-Olmeda	45.769	9.128	5270	IT
+Lavena Ponte Tresa	45.967	8.857	5268	IT
+Albizzate	45.727	8.803	5251	IT
+Cosio Valtellino	46.135	9.552	5135	IT
+Barzanò	45.733	9.314	5120	IT
+Canzo	45.849	9.271	5109	IT
+Ascona	46.155	8.773	5084	CH
+Arosio	45.719	9.208	4960	IT
+Canova-San Zeno	45.721	9.400	4915	IT
+Jerago Con Orago	45.705	8.796	4910	IT
+Lurago d'Erba	45.751	9.218	4892	IT
+Mapello	45.713	9.554	4878	IT
+Caronno Varesino	45.736	8.832	4873	IT
+Cisano Bergamasco	45.742	9.471	4803	IT
+Talamona	46.138	9.613	4766	IT
+Angera	45.776	8.579	4724	IT
+Brivio	45.737	9.442	4631	IT
+Regoledo	46.133	9.546	4621	IT
+Figino Serenza	45.710	9.131	4610	IT
+Casnate Con Bernate	45.756	9.073	4584	IT
+Binago	45.782	8.922	4550	IT
+Pradalunga	45.746	9.782	4548	IT
+Villa d'Adda	45.714	9.462	4530	IT
+Galbiate	45.816	9.379	4513	IT
+Ispra	45.815	8.613	4499	IT
+Azzate	45.778	8.794	4443	IT
+Gazzada Schianno	45.780	8.833	4431	IT
+Cannobio	46.062	8.696	4430	IT
+Almenno San Bartolomeo	45.739	9.581	4418	IT
+Lonate Ceppino	45.709	8.879	4406	IT
+Morbio Inferiore	45.849	9.019	4331	CH
+Veduggio Con Colzano	45.734	9.270	4314	IT
+Cassago Brianza	45.738	9.293	4311	IT
+Montano Lucino	45.784	9.042	4296	IT
+Oggiona con Santo Stefano	45.704	8.817	4288	IT
+Porlezza	46.037	9.129	4274	IT
+Ponte Lambro	45.825	9.225	4269	IT
+Riviera	46.131	8.717	4262	CH
+Malgrate	45.849	9.376	4216	IT
+Monticello Brianza	45.709	9.316	4182	IT
+Renate	45.724	9.280	4177	IT
+San Fermo della Battaglia	45.809	9.047	4176	IT
+Morazzone	45.764	8.828	4165	IT
+Albese Con Cassano	45.795	9.164	4127	IT
+Merone	45.787	9.244	4113	IT
+Bisuschio	45.871	8.868	4055	IT
+Civate	45.828	9.343	4003	IT
+Stresa	45.882	8.538	3985	IT
+Paladina	45.731	9.606	3982	IT
+Castronno	45.748	8.814	3976	IT
+Gordola	46.183	8.867	3974	CH
+Ballabio	45.896	9.423	3932	IT
+Baveno	45.908	8.500	3918	IT
+Stabio	45.848	8.936	3917	CH
+Vertemate Con Minoprio	45.725	9.073	3897	IT
+Cocquio	45.863	8.688	3883	IT
+Cittiglio	45.896	8.666	3861	IT
+Cene	45.781	9.827	3843	IT
+San Pellegrino Terme	45.834	9.668	3828	IT
+Casciago	45.832	8.783	3808	IT
+Bulgarograsso	45.747	9.006	3794	IT
+Gazzaniga	45.793	9.830	3788	IT
+Costa Masnaga	45.770	9.276	3775	IT
+Cantello	45.822	8.896	3712	IT
+Taino	45.762	8.617	3706	IT
+Germignaga	45.991	8.724	3697	IT
+Gravedona-San Gregorio	46.146	9.301	3697	IT
+Alzate Brianza	45.770	9.182	3690	IT
+Uggiate Trevano	45.823	8.960	3668	IT
+Caslano	45.974	8.877	3655	CH
+Agno	45.999	8.900	3639	CH
+Piazza Caduti	45.705	9.503	3541	IT
+Invorio	45.757	8.487	3510	IT
+Scano al Brembo	45.719	9.609	3458	IT
+Balerna	45.846	9.007	3456	CH
+Faloppio	45.810	8.964	3455	IT
+Dubino	46.167	9.430	3418	IT
+Dongo	46.130	9.282	3407	IT
+Cucciago	45.739	9.093	3395	IT
+Berbenno di Valtellina	46.166	9.747	3358	IT
+Asso	45.861	9.267	3347	IT
+Marchirolo	45.948	8.833	3342	IT
+Maslianico	45.843	9.048	3305	IT
+Sotto il Monte Giovanni XXIII	45.706	9.503	3305	IT
+Biandronno	45.813	8.709	3267	IT
+Delebio	46.136	9.462	3252	IT
+Bosisio Parini	45.801	9.290	3223	IT
+Travedona Monate	45.804	8.671	3222	IT
+Sant'Omobono Terme	45.808	9.536	3184	IT
+Menaggio	46.021	9.239	3178	IT
+Valgreghentino	45.779	9.413	3103	IT
+Buguggiate	45.782	8.811	3092	IT
+Viggiù	45.871	8.909	3091	IT
+Monticello	45.712	9.315	3072	IT
+Brebbia	45.830	8.650	3063	IT
+Fiorano al Serio	45.800	9.843	3057	IT
+Ardenno	46.167	9.647	3051	IT
+Bellano	46.044	9.307	3050	IT
+Cuveglio	45.906	8.733	3040	IT
+Calco	45.724	9.413	3028	IT
+Leggiuno	45.876	8.621	3022	IT
+Solbiate Arno	45.720	8.814	3016	IT
+Briga Novarese	45.729	8.456	3009	IT
+Daverio	45.778	8.773	2989	IT
+Gattico	45.707	8.520	2975	IT
+Porto Ceresio	45.913	8.897	2917	IT
+Briosco	45.710	9.241	2906	IT
+Cavallasca	45.810	9.033	2883	IT
+Veniano	45.716	8.985	2876	IT
+Cugliate-Fabiasco	45.946	8.819	2873	IT
+Carlazzo	46.042	9.165	2872	IT
+Saltrio	45.873	8.924	2870	IT
+Bulciago	45.751	9.285	2846	IT
+San Giovanni Bianco	45.873	9.654	2844	IT
+Samolaco	46.242	9.394	2829	IT
+Bellagio	45.988	9.262	2823	IT
+Muralto	46.173	8.802	2818	CH
+Vercurago	45.809	9.422	2799	IT
+Rogeno	45.782	9.274	2796	IT
+Airuno	45.754	9.428	2762	IT
+Prata Camportaccio	46.307	9.395	2727	IT
+Grandate	45.767	9.053	2705	IT
+Sementina	46.184	8.992	2695	CH
+Dervio	46.077	9.307	2681	IT
+Luisago	45.763	9.035	2677	IT
+Gemonio	45.879	8.675	2661	IT
+Cunardo	45.934	8.808	2651	IT
+Dormelletto	45.736	8.567	2613	IT
+Abbadia Lariana	45.899	9.335	2610	IT
+Garlate	45.812	9.400	2602	IT
+Cassina Rizzardi	45.752	9.025	2565	IT
+Osigo	45.875	9.296	2561	IT
+Pontida	45.731	9.511	2549	IT
+Gaggino	45.808	8.964	2533	IT
+Montorfano	45.786	9.144	2531	IT
+Caravate	45.879	8.654	2530	IT
+Molteno	45.778	9.304	2518	IT
+Albiolo	45.806	8.939	2508	IT
+Valmorea	45.815	8.931	2467	IT
+Lambrugo	45.759	9.240	2455	IT
+Valbrona	45.877	9.299	2451	IT
+Lucino	45.783	9.043	2441	IT
+Traona	46.147	9.533	2441	IT
+Lurago Marinone	45.705	8.983	2434	IT
+Varano Borghi	45.774	8.704	2418	IT
+Novazzano	45.841	8.982	2395	CH
+Riva San Vitale	45.901	8.972	2390	CH
+Camorino	46.165	9.005	2358	CH
+Besano	45.889	8.891	2350	IT
+Porto Valtravaglia	45.961	8.681	2347	IT
+Comerio	45.842	8.742	2342	IT
+Monte Carasso	46.186	8.999	2336	CH
+Selino Basso	45.810	9.535	2329	IT
+Beregazzo con Figliaro	45.781	8.944	2310	IT
+Caprino	45.749	9.492	2305	IT
+Montagnola	45.983	8.918	2297	CH
+Capriano	45.723	9.255	2296	IT
+Claro	46.258	9.023	2296	CH
+Ternate	45.787	8.699	2295	IT
+Dolzago	45.767	9.339	2281	IT
+Annone di Brianza	45.802	9.331	2244	IT
+Ghiffa	45.953	8.604	2241	IT
+Barzago	45.755	9.314	2236	IT
+Lierna	45.958	9.305	2232	IT
+Brembilla	45.822	9.597	2228	IT
+Imbersago	45.706	9.444	2224	IT
+Cesana Brianza	45.817	9.300	2221	IT
+Premana	46.052	9.421	2205	IT
+Oltrona di San Mamette	45.756	8.977	2203	IT
+Castello di Brianza	45.759	9.345	2200	IT
+Pescate	45.833	9.394	2188	IT
+Garbagnate Monastero	45.773	9.301	2186	IT
+Castel San Pietro	45.862	9.008	2150	CH
+Orsenigo	45.778	9.180	2134	IT
+Sirone	45.773	9.322	2129	IT
+Primaluna	45.984	9.438	2124	IT
+Campione	45.968	8.972	2117	IT
+Nobile-Monguzzo	45.780	9.230	2092	IT
+Cenate Sopra	45.713	9.822	2082	IT
+Bodio	45.790	8.751	2070	IT
+Crugnola	45.730	8.745	2069	IT
+Lesa	45.821	8.560	2037	IT
+Arizzano	45.957	8.583	2033	IT
+Carimate	45.707	9.108	2033	IT
+Bodio Lomnago	45.789	8.751	2012	IT
+Lezzeno	45.944	9.185	2012	IT
+Cagno	45.811	8.917	2004	IT
+Paruzzaro	45.748	8.515	1999	IT
+Viganò	45.725	9.325	1985	IT
+Selvino	45.785	9.753	1984	IT
+Casco	45.711	9.825	1969	IT
+Rovagnate	45.737	9.371	1968	IT
+Castelveccana	45.948	8.666	1963	IT
+Introbio	45.974	9.450	1954	IT
+Sirtori	45.737	9.331	1953	IT
+Corneno-Galliano-Carella Mariaga	45.817	9.267	1946	IT
+Santa Maria Hoè	45.744	9.374	1938	IT
+Palazzago	45.753	9.534	1930	IT
+Piuro	46.330	9.421	1913	IT
+Pasturo	45.952	9.444	1911	IT
+Cadenazzo	46.152	8.947	1906	CH
+Castello	45.950	8.676	1885	IT
+Montano	45.794	9.022	1883	IT
+Senna Comasco	45.763	9.111	1880	IT
+Ambivere	45.720	9.550	1879	IT
+Canobbio	46.036	8.966	1869	CH
+Monvalle	45.858	8.631	1863	IT
+Sala al Barro	45.821	9.362	1850	IT
+Cevio	46.315	8.603	1844	CH
+Lenno	45.973	9.191	1833	IT
+Oleggio Castello	45.749	8.527	1833	IT
+Brissago	46.120	8.712	1831	CH
+Brenno Useria	45.861	8.878	1808	IT
+Brenta	45.894	8.684	1798	IT
+Bioggio	46.014	8.911	1784	CH
+Mercallo	45.748	8.670	1784	IT
+Gorno	45.862	9.842	1778	IT
+Gironico al Piano	45.801	9.003	1760	IT
+Longone al Segrino	45.814	9.251	1753	IT
+Comano	46.036	8.955	1729	CH
+Cuasso al Piano	45.895	8.880	1727	IT
+Tabiago-Cibrone	45.756	9.267	1715	IT
+Gavarno-Tribulina	45.717	9.775	1713	IT
+San Siro	46.066	9.269	1712	IT
+Maccagno	46.044	8.734	1698	IT
+Cremella	45.739	9.301	1694	IT
+Mornago	45.745	8.750	1691	IT
+Barzana	45.733	9.568	1684	IT
+Brunate	45.821	9.099	1679	IT
+Solbiate	45.790	8.933	1673	IT
+San Fedele Intelvi	45.968	9.081	1672	IT
+Suello	45.817	9.312	1671	IT
+San Vittore	46.308	9.383	1670	IT
+Monte Marenzo	45.772	9.455	1650	IT
+San Fedele Superiore	45.967	9.067	1642	IT
+Gornate Olona	45.742	8.860	1638	IT
+Cadrezzate	45.799	8.643	1636	IT
+Sorengo	45.998	8.938	1629	CH
+Armeno	45.821	8.446	1627	IT
+Moltrasio	45.860	9.098	1624	IT
+Barasso	45.840	8.757	1620	IT
+Montesolaro	45.721	9.118	1620	IT
+Mese	46.304	9.378	1619	IT
+Anzano del Parco	45.770	9.198	1616	IT
+Cadegliano-Viconago	45.959	8.843	1611	IT
+Clivio	45.863	8.931	1607	IT
+Meina	45.791	8.538	1604	IT
+Cadro	46.046	8.987	1596	CH
+Caslino d'Erba	45.839	9.226	1595	IT
+Cologna-Caraverio	45.756	9.346	1592	IT
+Melide	45.955	8.947	1577	CH
+Abbazia	45.748	9.842	1574	IT
+Baraggia	45.855	8.909	1563	IT
+Castione Andevenno	46.173	9.800	1553	IT
+Parè	45.811	9.009	1547	IT
+Magadino	46.149	8.856	1538	CH
+Sangiano	45.875	8.633	1536	IT
+Tesserete	46.068	8.965	1533	CH
+Lodrino	46.300	8.980	1526	CH
+Ligornetto	45.862	8.952	1524	CH
+Mergozzo	45.962	8.454	1511	IT
+Camnago-Boscone	45.805	8.979	1507	IT
+Arlate	45.724	9.442	1472	IT
+Cuvio	45.896	8.734	1470	IT
+Colle Brianza	45.762	9.364	1464	IT
+Valganna	45.902	8.823	1462	IT
+Figliaro	45.780	8.945	1452	IT
+Mesenzana	45.952	8.765	1441	IT
+Gromlongo	45.729	9.541	1439	IT
+Vall'Alta	45.761	9.826	1436	IT
+Negrone	45.710	9.758	1427	IT
+Gordona	46.292	9.367	1423	IT
+Brenna	45.743	9.187	1422	IT
+Serina	45.871	9.731	1413	IT
+Carenno	45.802	9.463	1391	IT
+Domaso	46.153	9.332	1383	IT
+Bardello	45.836	8.697	1377	IT
+Novate Mezzola	46.219	9.450	1377	IT
+Villapinta	46.175	9.680	1371	IT
+San Cassiano	46.277	9.397	1370	IT
+Grandola ed Uniti	46.025	9.213	1358	IT
+Cadempino	46.037	8.934	1351	CH
+Lanzo d'Intelvi	45.979	9.022	1340	IT
+Bizzarone	45.834	8.943	1335	IT
+Pusiano	45.815	9.282	1327	IT
+Corgeno	45.746	8.688	1315	IT
+Berbenno	45.815	9.571	1311	IT
+Barzio	45.943	9.467	1293	IT
+Malvaglia	46.406	8.982	1290	CH
+Malesco	46.128	8.498	1287	IT
+Perego	45.738	9.363	1280	IT
+Sedrina	45.781	9.624	1276	IT
+Ubiale Clanezzo	45.784	9.619	1272	IT
+Santa Maria Maggiore	46.137	8.461	1264	IT
+Mesocco	46.394	9.233	1262	CH
+Castelseprio	45.714	8.862	1253	IT
+Grantola	45.949	8.774	1251	IT
+Ronago	45.832	8.984	1251	IT
+Monte	45.715	8.822	1247	IT
+Tremezzo	45.984	9.216	1247	IT
+Cortenova	46.000	9.385	1238	IT
+Piantedo	46.137	9.428	1236	IT
+Lozza	45.776	8.858	1234	IT
+Prata Centro	46.308	9.396	1224	IT
+Piazza Brembana	45.948	9.673	1218	IT
+Luvinate	45.840	8.772	1217	IT
+Carate Urio	45.872	9.122	1216	IT
+Cugnasco	46.175	8.917	1202	CH
+Torno	45.856	9.117	1193	IT
+Lumino	46.230	9.064	1190	CH
+Arzo	45.876	8.941	1188	CH
+Ello	45.786	9.365	1187	IT
+Casalzuigno	45.905	8.709	1185	IT
+Blevio	45.842	9.105	1182	IT
+Consiglio di Rumo	46.143	9.293	1175	IT
+Faggeto Lario	45.859	9.159	1173	IT
+Garbagnate	45.770	9.298	1169	IT
+Lavertezzo	46.259	8.838	1168	CH
+Nibionno	45.746	9.269	1168	IT
+Brongio	45.765	9.313	1167	IT
+Gavarno Rinnovata	45.725	9.763	1164	IT
+San Bernardino Verbano	45.956	8.519	1152	IT
+Cambiasca	45.962	8.545	1149	IT
+Melano	45.922	8.984	1133	CH
+Puginate	45.711	9.058	1122	IT
+Villa di Chiavenna	46.331	9.481	1116	IT
+Alserio	45.779	9.200	1106	IT
+Comabbio	45.774	8.678	1102	IT
+Rodero	45.824	8.915	1102	IT
+Nesso	45.912	9.157	1092	IT
+Verceia	46.199	9.455	1088	IT
+Vergano-Villa	45.794	9.375	1088	IT
+Pura	45.986	8.869	1069	CH
+Lisanza	45.739	8.599	1068	IT
+Gravesano	46.042	8.918	1062	CH
+Cimbro	45.736	8.720	1048	IT
+Bulgorello	45.724	9.055	1045	IT
+Inarzo	45.786	8.736	1038	IT
+Laxolo	45.809	9.600	1032	IT
+Pianello del Lario	46.103	9.277	1030	IT
+Calozzo	46.101	9.275	1028	IT
+Azzano	45.981	9.203	1014	IT
+Cadenabbia	45.989	9.236	1012	IT
+Musso	46.113	9.274	1009	IT
+Verscio	46.185	8.732	1009	CH
+Beregazzo	45.770	8.959	1005	IT
+Navedano	45.755	9.095	1004	IT
+Bodio	46.378	8.910	1001	CH
+Pellio Intelvi	45.980	9.059	999	IT
+Prosto	46.329	9.421	998	IT
+Nebbiuno	45.808	8.526	977	IT
+Ossuccio	45.970	9.180	971	IT
+Castelmarte	45.832	9.233	966	IT
+Val Masino	46.215	9.638	963	IT
+Colorina	46.154	9.729	962	IT
+Massino Visconti	45.824	8.541	959	IT
+Brusimpiano	45.945	8.890	956	IT
+Mezzegra	45.982	9.205	952	IT
+Brezzo di Bedero	45.978	8.717	950	IT
+Nava	45.762	9.363	949	IT
+Galliate Lombardo	45.785	8.770	946	IT
+San Bartolomeo Val Cavargna	46.083	9.149	943	IT
+Casale Litta	45.768	8.741	937	IT
+Schignano	45.930	9.102	935	IT
+Vignone	45.961	8.564	919	IT
+Cannero Riviera	46.022	8.679	917	IT
+Laglio	45.881	9.137	917	IT
+Bolzano Novarese	45.763	8.442	912	IT
+Ranco	45.797	8.571	894	IT
+Codogna-Cardano	46.028	9.210	892	IT
+Era	46.244	9.395	889	IT
+Malgesso	45.828	8.676	884	IT
+Dumenza	46.021	8.787	882	IT
+Forcola	46.159	9.660	874	IT
+Brinzio	45.889	8.787	870	IT
+Castelnuovo Bozzente	45.765	8.944	864	IT
+Brunello	45.765	8.795	862	IT
+Castiglione d'Intelvi	45.958	9.090	857	IT
+Rota d'Imagna	45.831	9.512	856	IT
+Occagno	45.929	9.099	855	IT
+Caiolo	46.150	9.815	851	IT
+Calchera-Frontale	45.834	9.512	848	IT
+Bregano	45.826	8.688	836	IT
+Oggebbio	45.991	8.647	836	IT
+Mello	46.155	9.547	834	IT
+Proserpio	45.828	9.246	822	IT
+Corrido	46.048	9.136	810	IT
+Ubiale	45.783	9.617	793	IT
+Cazzago Brabbia	45.796	8.735	772	IT
+Villa	46.331	9.484	772	IT
+Osmate	45.789	8.655	771	IT
+Cremenaga	45.989	8.803	768	IT
+Azzio	45.885	8.709	764	IT
+Pognana Lario	45.880	9.158	764	IT
+Varenna	46.011	9.285	764	IT
+Cremia	46.086	9.271	761	IT
+Strozza	45.773	9.579	755	IT
+Castione	46.173	9.800	754	IT
+Comignago	45.715	8.564	752	IT
+Botta	45.832	9.533	751	IT
+Toceno	46.145	8.469	745	IT
+Erve	45.822	9.453	740	IT
+Locatello	45.835	9.534	740	IT
+Orino	45.881	8.716	734	IT
+Buglio in Monte	46.183	9.675	720	IT
+Vercana	46.159	9.335	718	IT
+Oneta	45.871	9.819	714	IT
+Bedulita	45.791	9.552	710	IT
+Pisano	45.796	8.515	700	IT
+Esino Lario	45.994	9.334	698	IT
+Camoneone	45.785	9.569	691	IT
+Gera Lario	46.170	9.367	667	IT
+Bedero Valcuvia	45.911	8.796	664	IT
+Cremeno	45.935	9.471	663	IT
+Ganna	45.902	8.826	661	IT
+Garzeno	46.134	9.250	658	IT
+Casargo	46.039	9.387	649	IT
+Campodolcino	46.403	9.352	645	IT
+Magreglio	45.921	9.263	645	IT
+Bedero	45.978	8.719	639	IT
+Santa Brigida	45.985	9.621	635	IT
+Stazzona	46.139	9.275	634	IT
+Camerata Cornello	45.900	9.656	626	IT
+Mantello	46.152	9.489	622	IT
+Griante	45.995	9.236	616	IT
+Sala Comacina	45.964	9.166	614	IT
+Argegno	45.942	9.126	612	IT
+Cataeggio	46.214	9.638	611	IT
+Sormano	45.878	9.246	609	IT
+Perledo	46.015	9.296	608	IT
+Crosio della Valle	45.760	8.770	606	IT
+Sorico	46.173	9.384	599	IT
+Branzi	46.002	9.759	597	IT
+Ferrera di Varese	45.933	8.789	586	IT
+Bee	45.963	8.575	585	IT
+Taleggio	45.893	9.565	582	IT
+Barni	45.911	9.266	578	IT
+Fusine	46.149	9.750	577	IT
+Rogolo	46.137	9.485	555	IT
+Osteno	46.007	9.084	554	IT
+Andalo Valtellino	46.136	9.474	552	IT
+Plesio	46.047	9.229	550	IT
+Rancio Valcuvia	45.916	8.772	548	IT
+Brovello-Carpugnino	45.842	8.532	546	IT
+San Mamete	46.025	9.054	532	IT
+Colonno	45.958	9.153	529	IT
+Cuasso al Monte	45.915	8.879	524	IT
+Colla-Muggiasca	45.983	9.623	522	IT
+Vignola	46.088	9.275	521	IT
+Castello Cabiaglio	45.894	8.758	517	IT
+Lenna	45.943	9.679	516	IT
+Taceno	46.023	9.364	508	IT
+Laino	45.984	9.075	506	IT
+Dossena	45.880	9.697	505	IT
+Oltre Il Colle	45.889	9.769	503	IT
+Re	46.131	8.546	502	IT
+Costa Valle Imagna	45.803	9.504	501	IT
+Gonte	45.995	8.650	501	IT
+Osteno-Claino	46.004	9.087	500	IT
+Cossogno	45.964	8.510	497	IT
+Moggio	45.932	9.486	493	IT
+Ameno	45.789	8.440	491	IT
+Craveggia	46.141	8.489	484	IT
+Premeno	45.978	8.596	466	IT
+Lasnigo	45.882	9.266	462	IT
+Gignese	45.864	8.509	457	IT
+Cassina Valsassina	45.932	9.479	451	IT
+Sirta	46.158	9.661	438	IT
+Piazzatorre	45.993	9.689	437	IT
+Colazza	45.793	8.500	434	IT
+Caglio	45.871	9.237	423	IT
+Cedrasco	46.149	9.768	422	IT
+Dazio	46.161	9.601	411	IT
+Casasco Intelvi	45.944	9.076	408	IT
+Cassano Valcuvia	45.932	8.768	405	IT
+Olmo al Brembo	45.970	9.650	404	IT
+Brienno	45.912	9.131	402	IT
+Pagnona	46.060	9.403	402	IT
+Cerano d'Intelvi	45.944	9.088	397	IT
+Belgirate	45.841	8.571	387	IT
+Dizzasco-Biazzeno	45.944	9.100	371	IT
+Miazzina	45.976	8.523	369	IT
+Margno	46.031	9.382	365	IT
+Torre de' Busi	45.774	9.480	365	IT
+Cino	46.158	9.485	361	IT
+Vassena	45.930	9.284	359	IT
+Albaredo	46.103	9.590	349	IT
+Carona	46.021	9.785	348	IT
+Brissago-Valtravaglia	45.949	8.746	346	IT
+Veddasca	46.071	8.799	346	IT
+Montegrino Valtravaglia	45.974	8.767	340	IT
+Corna Imagna	45.831	9.545	337	IT
+Costa di Serina	45.833	9.742	333	IT
+Dorio	46.100	9.319	323	IT
+Agra	46.037	8.768	318	IT
+Santino	45.956	8.519	310	IT
+Cavaglio-Spoccia	46.071	8.631	309	IT
+Postalesio	46.174	9.777	307	IT
+Rezzago	45.867	9.249	307	IT
+Ramponio Verna	45.997	9.066	306	IT
+Villa d'Oneta	45.871	9.819	302	IT
+Bene Lario	46.029	9.184	293	IT
+Marzio	45.938	8.858	290	IT
+Aviatico	45.798	9.771	289	IT
+Montemezzo	46.179	9.371	287	IT
+San Nazzaro Val Cavargna	46.089	9.127	286	IT
+Lemna	45.858	9.160	282	IT
+Rasura	46.101	9.553	277	IT
+Dosso del Liro	46.164	9.273	275	IT
+Roncola	45.769	9.561	268	IT
+Pigra	45.957	9.126	266	IT
+Villette	46.132	8.534	264	IT
+Gerosa	45.850	9.572	254	IT
+Crandola Valsassina	46.023	9.379	252	IT
+Cusio	45.991	9.602	252	IT
+Cornalba	45.849	9.746	251	IT
+Pino sulla Sponda del Lago Maggiore	46.101	8.739	247	IT
+Roncobello	45.956	9.752	246	IT
+Masciago Primo	45.918	8.781	244	IT
+Cusino	46.075	9.153	238	IT
+Cavargna	46.091	9.112	232	IT
+Gurro	46.085	8.568	229	IT
+Vestreno	46.083	9.325	228	IT
+Aurogna	46.171	9.355	220	IT
+Veleso	45.909	9.181	216	IT
+Moio de' Calvi	45.952	9.701	213	IT
+San Giacomo Filippo	46.338	9.371	211	IT
+Ornica	45.989	9.578	209	IT
+Livo	46.168	9.304	208	IT
+Valnegra	45.949	9.689	207	IT
+Fuipiano Valle Imagna	45.854	9.528	205	IT
+Ponna Superiore	45.990	9.094	204	IT
+Brovello	45.842	8.532	202	IT
+Trezzone	46.172	9.352	202	IT
+Foppolo	46.043	9.758	197	IT
+Peglio	46.160	9.295	197	IT
+Trarego	46.034	8.670	197	IT
+Vedeseta	45.891	9.539	190	IT
+Falmenta	46.073	8.589	187	IT
+Isola di Fondra	45.979	9.747	184	IT
+Val Rezzo	46.073	9.112	182	IT
+Zelbio	45.905	9.181	181	IT
+Blessagno	45.959	9.098	180	IT
+Tremenico	46.076	9.366	176	IT
+Caprezzo	45.982	8.563	174	IT
+Tronzano Lago Maggiore	46.089	8.733	171	IT
+Sueglio	46.086	9.334	167	IT
+Averara	45.988	9.632	166	IT
+Mezzoldo	46.013	9.666	166	IT
+Curiglia	46.061	8.805	160	IT
+Gerola Alta	46.060	9.550	152	IT
+Duno	45.914	8.738	147	IT
+Barquedo	45.743	8.496	139	IT
+Cercino	46.158	9.508	138	IT
+Introzzo	46.081	9.341	137	IT
+Bema	46.108	9.564	136	IT
+Bracca	45.823	9.708	136	IT
+Parlasco	46.018	9.345	131	IT
+Vendrogno	46.034	9.329	131	IT
+Valleve	46.028	9.744	129	IT
+Intragna	45.995	8.574	120	IT
+Montevecchia	45.705	9.381	117	IT
+Valtorta	45.977	9.535	117	IT
+Cassiglio	45.967	9.612	100	IT
+Piazzolo	45.980	9.671	99	IT
+Arvigo	46.302	9.113	92	CH
+Buseno	46.274	9.107	90	CH
+Aurano	46.000	8.588	89	IT
+Brumano	45.855	9.501	71	IT
+Serone	46.156	9.582	71	IT
+Cursolo	46.099	8.568	46	IT
+Menarola	46.299	9.361	43	IT
+Cauco	46.335	9.121	34	CH
+Pedesina	46.082	9.549	34	IT
+Tartano	46.106	9.679	27	IT
+Algua	45.826	9.722	15	IT
+Blello	45.838	9.571	7	IT
+Morterone	45.875	9.482	2	IT

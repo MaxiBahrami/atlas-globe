@@ -1,0 +1,443 @@
+ATWN-NEAR	1	3022301
+Sorrento	40.627	14.378	14724	IT
+Laterza	40.629	16.799	13879	IT
+Vico Equense	40.660	14.434	12820	IT
+Baronissi	40.748	14.774	12383	IT
+Piano di Sorrento	40.628	14.417	12317	IT
+Policoro	40.213	16.678	11810	IT
+Sala Consilina	40.401	15.591	11734	IT
+Cassano All'Ionio	39.781	16.327	11560	IT
+Pontecagnano	40.644	14.876	11211	IT
+Santa Maria La Carità	40.716	14.510	11210	IT
+Giffoni Valle Piana	40.718	14.942	10992	IT
+Bellizzi	40.620	14.947	10811	IT
+Bernalda	40.413	16.689	10763	IT
+Boscotrecase	40.773	14.462	10331	IT
+Massa Lubrense	40.609	14.372	10192	IT
+Acri	39.496	16.386	9862	IT
+San Marzano sul Sarno	40.778	14.580	9449	IT
+Scalea	39.806	15.796	9344	IT
+Montescaglioso	40.550	16.665	9205	IT
+Marconia	40.364	16.688	8781	IT
+Ferrandina	40.501	16.453	8718	IT
+Mirto	39.601	16.774	8684	IT
+Mercato	40.716	14.940	8473	IT
+Trebisacce	39.871	16.534	8465	IT
+Trecase	40.769	14.438	8446	IT
+Montecorvino Rovella	40.692	14.979	7972	IT
+Montecorvino Pugliano	40.679	14.945	7811	IT
+Marina di Schiavonea	39.650	16.533	7743	IT
+Sant'Agnello	40.629	14.400	7674	IT
+Meta	40.641	14.416	7598	IT
+Sant'Egidio del Monte Albino	40.739	14.595	7564	IT
+Montalbano Jonico	40.286	16.570	7427	IT
+Agerola	40.638	14.539	7348	IT
+Vallo della Lucania	40.228	15.266	6899	IT
+Capri	40.551	14.243	6770	IT
+Sapri	40.075	15.632	6716	IT
+Spezzano Albanese	39.669	16.309	6525	IT
+Praia a Mare	39.894	15.784	6470	IT
+Anacapri	40.552	14.212	6403	IT
+Olevano sul Tusciano	40.657	15.023	6399	IT
+Roccapiemonte	40.760	14.691	6363	IT
+Senise	40.146	16.289	6243	IT
+Belvedere Marittimo	39.619	15.862	6182	IT
+Quadrivio	40.625	15.104	6061	IT
+Pisticci	40.390	16.559	6019	IT
+Pimonte	40.674	14.510	5884	IT
+Lancusi-Penta-Bolano	40.761	14.785	5839	IT
+Avigliano	40.733	15.720	5774	IT
+Piazza del Galdo-Sant'Angelo	40.774	14.717	5742	IT
+Roggiano Gravina	39.618	16.162	5693	IT
+Lanzara	40.775	14.676	5673	IT
+Lettere	40.705	14.545	5605	IT
+Corigliano Calabro	39.596	16.519	5402	IT
+Grassano	40.635	16.278	5363	IT
+Maiori	40.648	14.641	5268	IT
+Rossano	39.576	16.634	5194	IT
+Polla	40.514	15.497	5182	IT
+Lagonegro	40.128	15.762	5056	IT
+Bisignano	39.507	16.281	5055	IT
+Amalfi	40.635	14.602	4933	IT
+Irsina	40.750	16.238	4888	IT
+Terranova da Sibari	39.655	16.340	4887	IT
+Tortora Marina	39.923	15.769	4884	IT
+Nova Siri Scalo	40.132	16.636	4862	IT
+Tricarico	40.615	16.143	4771	IT
+Lauria	40.047	15.838	4660	IT
+Stigliano	40.402	16.230	4520	IT
+Sant'Antonio	40.636	14.898	4398	IT
+Piazza-Tralia-Pendolo	40.674	14.505	4378	IT
+Tursi	40.247	16.471	4377	IT
+Casino Vecchiarello	39.517	16.833	4331	IT
+Capaccio Scalo	40.455	15.009	4243	IT
+Tito	40.584	15.676	4237	IT
+Piazza Roma	40.704	14.543	4232	IT
+Scanzano Jonico	40.251	16.698	4154	IT
+Tramonti	40.692	14.645	4125	IT
+Faiano	40.663	14.902	4087	IT
+Cetraro Marina	39.517	15.935	4019	IT
+San Brancato	40.258	16.257	3978	IT
+Pomarico	40.528	16.527	3930	IT
+Vietri sul Mare	40.670	14.727	3852	IT
+Santa Maria	40.298	14.952	3784	IT
+Casola di Napoli	40.698	14.530	3699	IT
+Oppido Lucano	40.762	15.988	3624	IT
+Monticelli	40.650	15.017	3622	IT
+Pignola	40.574	15.783	3599	IT
+Muro Lucano	40.754	15.488	3598	IT
+Villa d'Agri	40.354	15.828	3595	IT
+Saracena	39.779	16.159	3469	IT
+Fagnano Castello	39.572	16.063	3439	IT
+Antessano	40.733	14.777	3416	IT
+Moliterno	40.244	15.865	3412	IT
+San Gregorio Magno	40.660	15.399	3383	IT
+Tolve	40.694	16.016	3361	IT
+Picerno	40.640	15.642	3330	IT
+Morano Calabro	39.841	16.138	3310	IT
+Taverna	39.430	16.231	3292	IT
+Prato Perillo	40.397	15.525	3263	IT
+Diamante	39.681	15.822	3101	IT
+Marina di Fuscaldo	39.424	16.007	3064	IT
+Capezzano-Cologna	40.715	14.774	3023	IT
+Sant'Agata sui Due Golfi	40.606	14.374	3000	IT
+Verbicaro	39.761	15.907	2940	IT
+Pratole	40.626	14.926	2923	IT
+Acerno	40.738	15.057	2872	IT
+Minori	40.650	14.627	2822	IT
+Campagna	40.667	15.106	2782	IT
+Paterno	40.375	15.735	2778	IT
+Mormanno	39.893	15.992	2771	IT
+Coperchia	40.720	14.767	2768	IT
+Casali-San Potito	40.764	14.675	2761	IT
+Montalto Uffugo	39.403	16.155	2751	IT
+Brienza	40.478	15.629	2731	IT
+Sant'Arsenio	40.471	15.484	2731	IT
+Maratea	39.999	15.715	2715	IT
+Licinella-Torre di Paestum	40.407	14.998	2704	IT
+Francavilla in Sinni	40.081	16.204	2690	IT
+Padula	40.339	15.656	2688	IT
+Buccino	40.637	15.381	2686	IT
+Roccadaspide	40.423	15.191	2686	IT
+Marina di Camerota	40.004	15.367	2674	IT
+Moiano	40.652	14.466	2670	IT
+Settimo	39.392	16.240	2611	IT
+Salandra	40.527	16.320	2598	IT
+Arola-Preazzano	40.633	14.433	2583	IT
+Bella	40.761	15.541	2539	IT
+San Marco Argentano	39.557	16.125	2516	IT
+Longobucco	39.448	16.610	2501	IT
+San Cipriano Picentino	40.720	14.872	2475	IT
+Lungro	39.738	16.126	2473	IT
+Corleto Perticara	40.382	16.039	2459	IT
+Pietragalla	40.746	15.874	2439	IT
+Pezzano-Filetta	40.698	14.870	2434	IT
+Francavilla Marittima	39.816	16.395	2433	IT
+Sant'Arcangelo	40.249	16.270	2432	IT
+Luzzi	39.448	16.287	2418	IT
+Viggiano	40.342	15.900	2397	IT
+Tramutola	40.319	15.788	2388	IT
+San Lorenzo del Vallo	39.667	16.299	2386	IT
+Miglionico	40.568	16.500	2342	IT
+Positano	40.628	14.484	2334	IT
+San Demetrio Corone	39.570	16.361	2281	IT
+Sanza	40.244	15.554	2247	IT
+Frascineto	39.834	16.264	2227	IT
+Oriolo	40.053	16.447	2192	IT
+Mandatoriccio	39.467	16.834	2182	IT
+Grottole	40.603	16.378	2174	IT
+Fabrizio	39.639	16.557	2172	IT
+Bivio Santa Cecilia	40.522	15.000	2138	IT
+Teggiano-Macchiaroli	40.379	15.540	2103	IT
+Praiano	40.612	14.525	2087	IT
+Villapiana Lido	39.812	16.488	2076	IT
+Serre	40.583	15.186	2075	IT
+Sassano	40.340	15.566	2067	IT
+Latronico	40.089	16.009	2063	IT
+Oliveto Citra	40.690	15.233	2051	IT
+Corbara	40.723	14.592	2045	IT
+Altomonte	39.699	16.130	2041	IT
+Cetara	40.648	14.701	2034	IT
+Sibari	39.747	16.455	2027	IT
+Buonabitacolo	40.269	15.621	2013	IT
+Novi Velia	40.223	15.286	2013	IT
+Capezzano Inferiore	40.701	14.773	2009	IT
+Castel San Lorenzo	40.420	15.225	2001	IT
+San Mango Piemonte	40.700	14.839	2000	IT
+Marcellina	39.766	15.823	1997	IT
+Firmo	39.722	16.163	1982	IT
+Campana	39.414	16.822	1953	IT
+Rocca Imperiale Marina	40.100	16.613	1939	IT
+Macchia	40.654	14.979	1933	IT
+Accettura	40.491	16.158	1926	IT
+San Giovanni A Piro	40.051	15.446	1897	IT
+Castelluccio Inferiore	40.002	15.981	1896	IT
+La Martella	40.663	16.536	1888	IT
+Matinella	40.502	15.067	1887	IT
+Vietri di Potenza	40.600	15.508	1869	IT
+Contursi Terme	40.650	15.242	1865	IT
+Laurenzana	40.459	15.971	1865	IT
+Calvello	40.475	15.851	1827	IT
+Capaccio	40.424	15.080	1827	IT
+Dragonea	40.679	14.711	1775	IT
+Pagliarone	40.630	14.913	1736	IT
+Stazione Montalto-Coretto	39.407	16.243	1712	IT
+Ariano	40.657	15.025	1704	IT
+Scarcelli	39.400	16.017	1700	IT
+Rotonda	39.952	16.039	1699	IT
+Satriano di Lucania	40.543	15.640	1697	IT
+Ogliastro Cilento	40.351	15.046	1690	IT
+Torano Castello	39.504	16.161	1661	IT
+Rofrano	40.213	15.428	1655	IT
+San Mauro Forte	40.483	16.252	1648	IT
+Sartano	39.512	16.179	1633	IT
+Policastro Bussentino	40.075	15.522	1625	IT
+Laura	40.432	14.989	1624	IT
+Caselle in Pittari	40.173	15.543	1617	IT
+Moio della Civitella-Pellare	40.247	15.269	1611	IT
+Monte San Giacomo	40.344	15.542	1606	IT
+Licusati	40.054	15.364	1600	IT
+Marsico Nuovo	40.424	15.735	1574	IT
+Ruoti	40.717	15.684	1572	IT
+Calvanico	40.776	14.827	1570	IT
+Montesano sulla Marcellana	40.276	15.704	1569	IT
+Auletta	40.561	15.423	1567	IT
+Cavoni-Ginestreto	39.452	16.263	1558	IT
+Lattarico	39.451	16.127	1557	IT
+Salitto-Valle	40.674	15.022	1557	IT
+Cetraro	39.517	15.942	1555	IT
+Vaglio Basilicata	40.666	15.914	1534	IT
+Piegolelle-San Bartolomeo	40.686	14.823	1525	IT
+Ravello	40.649	14.612	1523	IT
+Caggiano	40.562	15.496	1512	IT
+Santa Maria del Cedro	39.746	15.836	1512	IT
+Capitignano	40.719	14.905	1502	IT
+Trentinara	40.400	15.115	1491	IT
+Albanella	40.479	15.115	1488	IT
+Villapiana	39.846	16.455	1480	IT
+Bocchigliero	39.419	16.751	1474	IT
+Santa Tecla-Castelpagano	40.674	14.918	1473	IT
+Rotondella	40.171	16.525	1467	IT
+San Chirico Nuovo	40.678	16.079	1463	IT
+Spinoso	40.269	15.967	1429	IT
+Rettifilo-Vannullo	40.451	15.028	1425	IT
+Colliano	40.723	15.290	1408	IT
+Torre Orsaia	40.133	15.473	1405	IT
+Amica	39.601	16.667	1403	IT
+Valsinni	40.171	16.444	1400	IT
+Altavilla Silentina	40.530	15.132	1397	IT
+Albidona	39.923	16.472	1391	IT
+Tarsia	39.623	16.273	1373	IT
+Trecchina	40.026	15.776	1373	IT
+Centola	40.070	15.312	1334	IT
+Franche	40.672	14.521	1317	IT
+Cancellara	40.731	15.925	1312	IT
+Sicignano degli Alburni	40.559	15.306	1310	IT
+San Nicola Arcella	39.843	15.786	1309	IT
+Balvano	40.650	15.513	1306	IT
+Anzi	40.517	15.925	1299	IT
+Piaggine	40.345	15.378	1298	IT
+Grisolia	39.725	15.856	1293	IT
+Caloveto	39.507	16.761	1283	IT
+Amendolara	39.952	16.583	1270	IT
+San Sosti	39.659	16.030	1269	IT
+Marina di Casal Velino	40.177	15.122	1263	IT
+Capriglia	40.732	14.760	1260	IT
+Camerota	40.033	15.370	1258	IT
+Santa Sofia d'Epiro	39.546	16.328	1255	IT
+Albano di Lucania	40.586	16.037	1254	IT
+Marina	39.939	16.606	1254	IT
+Castelsaraceno	40.162	15.993	1247	IT
+Fuorni	40.641	14.849	1244	IT
+Pellezzano	40.725	14.757	1243	IT
+San Giorgio Lucano	40.111	16.389	1241	IT
+Pietre	40.700	14.620	1237	IT
+Rose	39.399	16.294	1235	IT
+Cantinella	39.665	16.449	1227	IT
+Lido	40.191	16.707	1227	IT
+Castiglione del Genovesi	40.724	14.848	1216	IT
+Abriola	40.507	15.813	1210	IT
+Colobraro	40.188	16.425	1209	IT
+Ascea	40.141	15.186	1199	IT
+Chiaromonte	40.123	16.214	1191	IT
+Ricigliano	40.668	15.478	1191	IT
+San Marco	40.267	14.939	1181	IT
+Petina	40.532	15.373	1178	IT
+Doria	39.730	16.356	1173	IT
+Cittadella del Capo	39.559	15.876	1163	IT
+Scalo di Baragiano	40.695	15.575	1150	IT
+Montemurro	40.298	15.992	1149	IT
+Acquaformosa	39.723	16.091	1145	IT
+Malche-Santa Croce-Serroni	40.709	14.907	1144	IT
+Rota Greca	39.467	16.114	1143	IT
+Roccanova	40.212	16.204	1142	IT
+Scala	40.657	14.608	1139	IT
+Paludi	39.529	16.680	1134	IT
+Marina	39.463	15.981	1127	IT
+Grumento Nova	40.283	15.889	1124	IT
+Scario	40.062	15.474	1124	IT
+Sant'Agata di Esaro	39.622	15.983	1120	IT
+San Pietro al Tanagro	40.455	15.487	1117	IT
+Celle di Bulgheria	40.095	15.403	1105	IT
+San Chirico Raparo	40.192	16.076	1101	IT
+Alfano	40.177	15.425	1097	IT
+Cropalati	39.517	16.727	1097	IT
+Sarconi	40.248	15.888	1090	IT
+Terranova di Pollino	39.978	16.296	1089	IT
+Fuscaldo	39.414	16.028	1086	IT
+Cerchiara di Calabria	39.860	16.384	1084	IT
+Atena Lucana	40.455	15.556	1080	IT
+Postiglione	40.559	15.232	1080	IT
+San Lorenzo	40.754	14.590	1077	IT
+Prepezzano	40.728	14.891	1075	IT
+Mottafollone	39.648	16.065	1072	IT
+Faraldo-Nocelleto	40.780	14.764	1061	IT
+Laurino	40.339	15.338	1056	IT
+Palinuro	40.037	15.288	1054	IT
+Pugliano	40.679	14.945	1039	IT
+Gorgoglione	40.395	16.145	1033	IT
+Vaccarizzo Albanese	39.585	16.433	1030	IT
+Casalbuono	40.214	15.687	1026	IT
+San Nico	39.669	16.432	1026	IT
+Episcopia	40.075	16.098	1024	IT
+Borgata Marina	39.971	16.621	1022	IT
+Villammare	40.077	15.594	1019	IT
+Castelcivita	40.494	15.234	1007	IT
+San Basile	39.810	16.163	999	IT
+Nova Siri	40.148	16.540	998	IT
+Santa Domenica Talao	39.819	15.854	998	IT
+Laino Borgo	39.954	15.973	994	IT
+Cannalonga	40.245	15.293	973	IT
+Pietrapertosa	40.517	16.062	961	IT
+Garaguso	40.549	16.228	951	IT
+Orsomarso	39.799	15.907	931	IT
+Prignano Cilento	40.333	15.067	914	IT
+Vibonati	40.099	15.584	904	IT
+Civita	39.828	16.313	903	IT
+Futani	40.152	15.324	889	IT
+Atrani	40.636	14.609	887	IT
+Bellosguardo	40.422	15.312	853	IT
+Campomaggiore	40.566	16.073	840	IT
+Montegiordano	40.043	16.534	835	IT
+Gallicchio	40.292	16.136	829	IT
+Noepoli	40.087	16.328	823	IT
+Roccagloriosa	40.106	15.436	816	IT
+Roscigno	40.400	15.346	815	IT
+Furore	40.621	14.549	810	IT
+Aquara	40.444	15.254	803	IT
+Rocca Imperiale	40.110	16.578	799	IT
+Sant'Angelo le Fratte	40.545	15.562	796	IT
+Felitto	40.374	15.243	795	IT
+Montano Antilia	40.163	15.363	790	IT
+Canna	40.095	16.504	771	IT
+Valva	40.739	15.268	769	IT
+Aliano	40.314	16.230	761	IT
+Salento	40.249	15.189	760	IT
+Plataci	39.900	16.433	752	IT
+Pisciotta	40.109	15.235	750	IT
+Laurito	40.169	15.407	744	IT
+Rivello	40.078	15.758	738	IT
+Castelmezzano	40.528	16.046	737	IT
+San Severino Lucano	40.020	16.139	730	IT
+San Giorgio Albanese	39.582	16.453	722	IT
+Sant'Angelo A Fasanella	40.457	15.341	716	IT
+Aieta	39.928	15.823	711	IT
+Fisciano	40.772	14.795	709	IT
+Bonifati	39.586	15.902	707	IT
+Cersosimo	40.047	16.351	706	IT
+Cicerale	40.344	15.130	704	IT
+Casaletto Spartano	40.151	15.621	703	IT
+Sasso di Castalda	40.485	15.676	701	IT
+Gioi	40.290	15.218	696	IT
+Torraca	40.111	15.636	688	IT
+San Benedetto Ullano	39.427	16.124	684	IT
+Carbone	40.142	16.088	683	IT
+Castelluccio Superiore	40.010	15.972	681	IT
+Castronuovo di Sant'Andrea	40.189	16.186	676	IT
+San Rufo	40.435	15.464	670	IT
+Brindisi Montagna	40.610	15.940	668	IT
+Controne	40.510	15.204	666	IT
+Rutino	40.301	15.073	663	IT
+Casal Velino	40.190	15.111	655	IT
+Cerzeto	39.508	16.116	655	IT
+Marsicovetere	40.376	15.826	628	IT
+Trivigno	40.580	15.989	625	IT
+Calciano	40.588	16.192	624	IT
+Corleto Monforte	40.438	15.380	623	IT
+San Lorenzo Bellizzi	39.889	16.330	618	IT
+Orria	40.300	15.171	617	IT
+Nemoli	40.068	15.800	615	IT
+Ceraso	40.194	15.256	612	IT
+Roseto Capo Spulico	39.986	16.604	604	IT
+Calopezzati	39.561	16.802	598	IT
+Conca dei Marini	40.618	14.573	597	IT
+Armento	40.307	16.066	588	IT
+Ottati	40.463	15.315	586	IT
+San Cosmo Albanese	39.584	16.415	581	IT
+Teana	40.126	16.153	573	IT
+Fardella	40.114	16.170	572	IT
+Mongrassano	39.526	16.112	563	IT
+Guardia Perticara	40.362	16.098	559	IT
+San Donato di Ninea	39.712	16.047	556	IT
+Baragiano	40.680	15.594	549	IT
+Senerchia	40.741	15.205	548	IT
+San Martino d'Agri	40.239	16.052	542	IT
+Cuccaro Vetere	40.164	15.307	539	IT
+Savoia di Lucania	40.569	15.551	537	IT
+San Costantino Albanese	40.037	16.305	534	IT
+Alessandria del Carretto	39.959	16.380	523	IT
+Missanello	40.283	16.166	523	IT
+Stio	40.310	15.252	522	IT
+San Michele	40.620	14.550	521	IT
+Torchiara	40.322	15.054	516	IT
+Monteforte Cilento	40.365	15.195	512	IT
+Tortora	39.941	15.805	507	IT
+Crosia	39.568	16.771	505	IT
+Sangineto	39.606	15.915	484	IT
+Viggianello	39.972	16.085	484	IT
+Oliveto Lucano	40.536	16.185	473	IT
+Perito	40.299	15.147	468	IT
+Santa Marina	40.105	15.542	467	IT
+Papasidero	39.872	15.906	457	IT
+Salvitelle	40.591	15.458	453	IT
+San Martino di Finita	39.490	16.110	453	IT
+Pertosa	40.543	15.450	446	IT
+Cervicati	39.542	16.127	436	IT
+San Mauro la Bruca	40.122	15.291	430	IT
+Malvito	39.601	16.053	426	IT
+Omignano	40.249	15.084	424	IT
+Perdifumo	40.267	15.017	418	IT
+Guardia Piemontese	39.466	16.000	410	IT
+Giungano	40.395	15.108	399	IT
+Campora	40.305	15.292	392	IT
+San Mauro Cilento	40.226	15.045	391	IT
+Pollica	40.191	15.057	390	IT
+Tortorella	40.142	15.606	388	IT
+Acquappesa	39.496	15.954	377	IT
+Laino Castello-Nuovo Centro	39.936	15.977	366	IT
+Sessa Cilento	40.259	15.076	360	IT
+Stella Cilento	40.232	15.093	353	IT
+Nocara	40.099	16.482	348	IT
+Polvica	40.695	14.640	346	IT
+Sacco	40.377	15.378	331	IT
+Cirigliano	40.394	16.172	329	IT
+Santa Caterina Albanese	39.586	16.070	329	IT
+Calvera	40.149	16.144	319	IT
+Pietrapaola	39.487	16.816	316	IT
+Montecorice	40.234	14.985	296	IT
+San Paolo Albanese	40.036	16.335	285	IT
+Valle dell'Angelo	40.344	15.368	278	IT
+Morigerati	40.141	15.555	277	IT
+Lustra	40.288	15.068	268	IT
+Buonvicino	39.689	15.884	266	IT
+Ariola	40.628	15.435	254	IT
+Castelnuovo Cilento	40.218	15.178	251	IT
+Castroregio	39.992	16.478	244	IT
+Maierà	39.717	15.850	234	IT
+Palomonte	40.663	15.292	230	IT
+Magliano Vetere	40.347	15.237	214	IT
+Serramezzana	40.245	15.032	204	IT
+Laureana Cilento	40.301	15.039	177	IT
+Ispani	40.087	15.558	131	IT
+Craco-Sant'Angelo	40.380	16.437	73	IT
+Scalo Romagnano al Monte	40.610	15.448	11	IT

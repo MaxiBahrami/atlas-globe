@@ -1,0 +1,580 @@
+ATWN-NEAR	1	2122301
+Fullerton	40.632	-75.473	14925	US
+North New Hyde Park	40.743	-73.693	14899	US
+Horsham	40.178	-75.129	14842	US
+West Norriton	40.130	-75.379	14702	US
+Cinnaminson	39.997	-74.993	14646	US
+Clark	40.630	-74.310	14628	US
+Hammonton	39.637	-74.802	14618	US
+Springdale	39.881	-74.970	14518	US
+Phillipsburg	40.694	-75.190	14515	US
+South Farmingdale	40.721	-73.440	14486	US
+East Islip	40.732	-73.186	14475	US
+Brookside	39.667	-75.727	14353	US
+Highland Park	40.496	-74.424	14347	US
+Glasgow	39.605	-75.745	14303	US
+Moorestown-Lenola	39.966	-74.964	14217	US
+Bradley Gardens	40.563	-74.655	14206	US
+Berkeley Heights	40.683	-74.443	14179	US
+Cherry Hill Mall	39.936	-75.009	14171	US
+Weehawken	40.770	-74.020	14104	US
+New Cassel	40.759	-73.570	14059	US
+Collingswood	39.918	-75.071	14000	US
+Middlesex	40.573	-74.493	13934	US
+Metuchen	40.543	-74.363	13886	US
+Princeton Meadows	40.332	-74.564	13834	US
+Roselle Park	40.665	-74.264	13670	US
+West Freehold	40.242	-74.301	13613	US
+East Norriton	40.150	-75.336	13590	US
+Hockessin	39.788	-75.697	13527	US
+Franklin Park	40.439	-74.535	13295	US
+Mercerville	40.237	-74.687	13230	US
+Short Hills	40.748	-74.325	13165	US
+Coatesville	39.983	-75.824	13148	US
+Holiday City-Berkeley	39.964	-74.278	12831	US
+Hamilton Square	40.227	-74.653	12784	US
+Montgomeryville	40.247	-75.244	12624	US
+Lumberton	39.966	-74.805	12559	US
+New Providence	40.698	-74.402	12469	US
+Ardmore	40.007	-75.285	12455	US
+Atco	39.770	-74.887	12350	US
+Eatontown	40.296	-74.051	12301	US
+North Merrick	40.691	-73.563	12272	US
+Red Bank	40.347	-74.064	12204	US
+Somerville	40.574	-74.610	12202	US
+Babylon	40.696	-73.326	12161	US
+Salisbury	40.746	-73.560	12093	US
+Martinsville	40.601	-74.559	11980	US
+North Wantagh	40.693	-73.508	11960	US
+Freehold	40.260	-74.274	11959	US
+Pennsville	39.653	-75.517	11888	US
+Landenberg	39.777	-75.771	11757	US
+North Lindenhurst	40.714	-73.382	11652	US
+Wyandanch	40.754	-73.360	11647	US
+Yeadon	39.939	-75.255	11523	US
+Bellmawr	39.868	-75.095	11462	US
+Haddonfield	39.892	-75.038	11414	US
+Emmaus	40.540	-75.497	11368	US
+Greentree	39.897	-74.956	11367	US
+Gloucester City	39.893	-75.120	11329	US
+Robertsville	40.346	-74.288	11297	US
+Browns Mills	39.973	-74.583	11223	US
+Pike Creek Valley	39.736	-75.698	11217	US
+Beachwood	39.939	-74.193	11214	US
+Mount Holly	39.993	-74.788	10804	US
+Broomall	39.981	-75.357	10789	US
+Echelon	39.848	-74.996	10743	US
+Darby	39.918	-75.259	10687	US
+Lansdowne	39.938	-75.272	10639	US
+Pine Hill	39.784	-74.992	10510	US
+Bound Brook	40.568	-74.538	10497	US
+Manville	40.541	-74.588	10429	US
+Colts Neck	40.288	-74.172	10142	US
+Marlton	39.891	-74.922	10133	US
+Woodbury	39.838	-75.153	10020	US
+Croydon	40.087	-74.903	9950	US
+East Rockaway	40.642	-73.670	9894	US
+Keansburg	40.442	-74.130	9873	US
+Northampton	40.686	-75.497	9860	US
+New Hyde Park	40.735	-73.688	9811	US
+Burlington	40.071	-74.865	9808	US
+Inwood	40.622	-73.747	9792	US
+Bristol	40.101	-74.852	9569	US
+White Horse	40.191	-74.702	9494	US
+Amityville	40.679	-73.417	9486	US
+Woodlyn	39.872	-75.337	9485	US
+Kendall Park	40.421	-74.561	9339	US
+Bala Cynwyd	40.008	-75.234	9299	US
+Harleysville	40.280	-75.387	9286	US
+Brigantine	39.410	-74.365	9204	US
+Chatham	40.741	-74.384	8993	US
+Pitman	39.733	-75.132	8898	US
+Quakertown	40.442	-75.342	8855	US
+Matawan	40.415	-74.230	8853	US
+South Amboy	40.478	-74.291	8846	US
+Plainedge	40.717	-73.484	8817	US
+Collingdale	39.912	-75.277	8792	US
+Columbus	40.073	-74.721	8783	US
+Audubon	39.891	-75.073	8730	US
+Pine Lake Park	40.003	-74.257	8707	US
+Farmingdale	40.733	-73.445	8688	US
+East Franklin	40.493	-74.471	8669	US
+Morrisville	40.212	-74.788	8605	US
+Malverne	40.679	-73.674	8571	US
+Clayton	39.660	-75.092	8493	US
+Mystic Island	39.544	-74.382	8493	US
+Spotswood	40.392	-74.398	8476	US
+Perkasie	40.372	-75.293	8471	US
+Fairless Hills	40.180	-74.855	8466	US
+Audubon	40.128	-75.432	8433	US
+Bedminster	40.426	-75.179	8402	US
+Glenside	40.102	-75.152	8384	US
+Runnemede	39.852	-75.068	8381	US
+Sanatoga	40.245	-75.595	8378	US
+Folsom	39.890	-75.325	8323	US
+Absecon	39.428	-74.496	8317	US
+Ashland	39.863	-75.006	8302	US
+Doylestown	40.310	-75.130	8301	US
+Claymont	39.801	-75.460	8253	US
+Kenilworth	40.676	-74.291	8215	US
+Villanova	40.037	-75.349	8213	US
+Kulpsville	40.243	-75.337	8194	US
+Bedminster	40.681	-74.645	8165	US
+Baldwin Harbor	40.640	-73.608	8102	US
+Brookhaven	39.869	-75.382	8078	US
+Northfield	40.774	-74.325	8070	US
+Raritan	40.570	-74.633	8031	US
+West Long Branch	40.290	-74.018	7994	US
+North Star	39.761	-75.719	7980	US
+Oakdale	40.744	-73.139	7974	US
+Conshohocken	40.079	-75.302	7956	US
+Downingtown	40.007	-75.703	7946	US
+Crestwood Village	39.948	-74.361	7907	US
+Pike Creek	39.731	-75.704	7898	US
+Wilmington Manor	39.687	-75.584	7889	US
+Village Green-Green Ridge	39.864	-75.425	7822	US
+Garden City Park	40.741	-73.663	7806	US
+Bernardsville	40.719	-74.569	7801	US
+Wilson	40.684	-75.242	7781	US
+Fort Dix	40.030	-74.618	7716	US
+Bloomingdale	40.498	-74.647	7714	US
+Fanwood	40.641	-74.383	7651	US
+Berlin	39.791	-74.929	7590	US
+Chester Springs	40.095	-75.617	7520	US
+Haddon Heights	39.877	-75.065	7514	US
+Twin Rivers	40.264	-74.491	7443	US
+Middletown	40.644	-75.332	7441	US
+Dunellen	40.589	-74.472	7431	US
+Hatboro	40.174	-75.107	7411	US
+Edgewater Park	40.068	-74.901	7387	US
+Carneys Point	39.711	-75.470	7382	US
+Bay Wood	40.750	-73.291	7350	US
+Williston Park	40.756	-73.645	7331	US
+Palmyra	40.007	-75.028	7314	US
+Strathmore	40.396	-74.213	7258	US
+Smithville	39.494	-74.457	7242	US
+Yardville	40.181	-74.664	7186	US
+Glenolden	39.900	-75.289	7173	US
+Blandon	40.441	-75.887	7152	US
+Keyport	40.433	-74.200	7145	US
+Madison Park	40.452	-74.308	7144	US
+Pomona	39.478	-74.575	7124	US
+Dayton	40.373	-74.510	7063	US
+Milltown	40.456	-74.443	7049	US
+Ridley Park	39.881	-75.324	7035	US
+Stratford	39.827	-75.015	7013	US
+Rumson	40.372	-73.999	6926	US
+Elkins Park	40.077	-75.127	6901	US
+Mountainside	40.672	-74.357	6885	US
+Hewlett	40.643	-73.696	6819	US
+Barrington	39.865	-75.055	6817	US
+Souderton	40.312	-75.325	6747	US
+Maple Glen	40.179	-75.180	6742	US
+Clifton Heights	39.929	-75.296	6684	US
+Cedarhurst	40.623	-73.724	6682	US
+Ancient Oaks	40.547	-75.589	6661	US
+Folcroft	39.891	-75.284	6637	US
+Richboro	40.215	-75.011	6563	US
+Lawrence	40.616	-73.730	6559	US
+Laurence Harbor	40.457	-74.247	6536	US
+Yorketown	40.308	-74.338	6535	US
+Catasauqua	40.655	-75.475	6525	US
+Ambler	40.155	-75.222	6505	US
+Washington	40.758	-74.979	6498	US
+East Farmingdale	40.729	-73.417	6484	US
+Prospect Park	39.888	-75.308	6481	US
+Ramtown	40.121	-74.144	6242	US
+Swarthmore	39.902	-75.350	6211	US
+East Garden City	40.731	-73.598	6208	US
+Green Knoll	40.600	-74.612	6200	US
+Lionville	40.054	-75.660	6189	US
+Plymouth Meeting	40.102	-75.274	6177	US
+Kennett Square	39.847	-75.712	6167	US
+Elsmere	39.739	-75.598	6146	US
+Lincroft	40.331	-74.121	6135	US
+Blue Bell	40.152	-75.266	6067	US
+Red Lion	40.481	-75.616	6055	US
+Fair Haven	40.361	-74.038	6029	US
+Jamesburg	40.353	-74.440	6029	US
+Paulsboro	39.830	-75.240	5989	US
+South Valley Stream	40.656	-73.718	5962	US
+Watchung	40.638	-74.451	5916	US
+Little Silver	40.337	-74.047	5913	US
+Ramblewood	39.929	-74.944	5907	US
+Norwood	39.892	-75.300	5898	US
+Wescosville	40.567	-75.553	5872	US
+Hellertown	40.580	-75.341	5824	US
+Heathcote	40.389	-74.576	5821	US
+Manasquan	40.126	-74.049	5815	US
+Prospect Park	40.240	-74.766	5794	US
+Trooper	40.150	-75.402	5744	US
+Oceanport	40.318	-74.015	5739	US
+Belmar	40.178	-74.022	5712	US
+Sharon Hill	39.907	-75.272	5702	US
+Penn Wynne	39.986	-75.275	5697	US
+Kingston Estates	39.924	-74.988	5685	US
+Nazareth	40.740	-75.310	5681	US
+Oreland	40.118	-75.178	5678	US
+Edgemoor	39.750	-75.500	5677	US
+Lakeview	40.682	-73.654	5615	US
+Dresher	40.141	-75.167	5610	US
+Finderne	40.563	-74.578	5600	US
+Union Beach	40.447	-74.178	5595	US
+Paoli	40.042	-75.476	5575	US
+Old Bethpage	40.763	-73.453	5523	US
+Hightstown	40.270	-74.523	5517	US
+Wyndmoor	40.081	-75.189	5498	US
+Somerdale	39.844	-75.023	5460	US
+Fort Washington	40.142	-75.209	5446	US
+North Hills	40.781	-73.677	5444	US
+Islip Terrace	40.750	-73.194	5389	US
+New Castle	39.659	-75.564	5382	US
+Media	39.917	-75.388	5363	US
+Collegeville	40.186	-75.452	5287	US
+Forked River	39.840	-74.190	5244	US
+Albertson	40.773	-73.643	5182	US
+Birdsboro	40.265	-75.804	5159	US
+Wheatley Heights	40.764	-73.370	5130	US
+Morganville	40.377	-74.244	5040	US
+Kutztown	40.517	-75.777	5028	US
+Mendham	40.776	-74.601	5001	US
+Carle Place	40.753	-73.610	4981	US
+Clementon	39.812	-74.983	4947	US
+Penns Grove	39.730	-75.468	4945	US
+Boothwyn	39.830	-75.442	4933	US
+Searingtown	40.775	-73.656	4915	US
+East Freehold	40.281	-74.251	4894	US
+Salem	39.572	-75.467	4894	US
+Highlands	40.404	-73.992	4867	US
+South Bound Brook	40.553	-74.532	4863	US
+Telford	40.322	-75.328	4861	US
+Beckett	39.754	-75.357	4847	US
+Exton	40.029	-75.621	4842	US
+Gilbertsville	40.320	-75.610	4832	US
+Cheltenham	40.061	-75.094	4810	US
+Neptune City	40.200	-74.028	4803	US
+Eagleville	40.160	-75.408	4800	US
+Royersford	40.184	-75.538	4771	US
+Island Park	40.604	-73.655	4766	US
+Brielle	40.108	-74.057	4757	US
+Glendora	39.840	-75.074	4750	US
+Spring Lake Heights	40.152	-74.039	4713	US
+West Bay Shore	40.709	-73.281	4648	US
+Flemington	40.512	-74.859	4641	US
+Mount Ephraim	39.878	-75.093	4639	US
+Fountain Hill	40.601	-75.395	4629	US
+Buena	39.514	-74.925	4603	US
+Chesterbrook	40.076	-75.459	4589	US
+Bridgeport	40.105	-75.345	4564	US
+Point Pleasant Beach	40.091	-74.048	4552	US
+Blackwood	39.802	-75.064	4545	US
+Flourtown	40.103	-75.212	4538	US
+Wanamassa	40.232	-74.025	4532	US
+Franklin Center	40.532	-74.541	4460	US
+Jenkintown	40.096	-75.125	4431	US
+Florence	39.734	-74.918	4426	US
+Florence	40.120	-74.805	4426	US
+Ellisburg	39.914	-75.010	4413	US
+Dorneyville	40.575	-75.520	4406	US
+Leisure Village	40.043	-74.185	4400	US
+Magnolia	39.950	-74.661	4383	US
+Garwood	40.652	-74.323	4351	US
+Tinicum	40.448	-75.108	4350	US
+Atlantic Highlands	40.408	-74.034	4311	US
+Narberth	40.008	-75.260	4309	US
+Magnolia	39.855	-75.039	4298	US
+Herricks	40.755	-73.667	4295	US
+Slatington	40.748	-75.612	4276	US
+Bradley Beach	40.202	-74.012	4268	US
+Egg Harbor City	39.529	-74.648	4239	US
+Lorane	40.288	-75.855	4236	US
+University Gardens	40.777	-73.723	4226	US
+Westville	39.868	-75.132	4224	US
+Leisure Village East	40.030	-74.164	4217	US
+Pennside	40.337	-75.879	4215	US
+Sellersville	40.354	-75.305	4212	US
+Reiffton	40.320	-75.874	4178	US
+Aldan	39.922	-75.288	4165	US
+Medford Lakes	39.858	-74.803	4146	US
+Golden Triangle	39.928	-75.039	4145	US
+Breinigsville	40.537	-75.631	4138	US
+Shrewsbury	40.330	-74.062	4131	US
+Churchville	40.194	-75.004	4128	US
+Warminster Heights	40.187	-75.082	4124	US
+Fleetwood	40.454	-75.818	4085	US
+Chalfont	40.288	-75.209	4069	US
+Boyertown	40.334	-75.637	4046	US
+Garden City South	40.712	-73.661	4024	US
+North Great River	40.759	-73.172	4001	US
+Oakhurst	40.271	-74.016	3995	US
+Oaklyn	39.901	-75.085	3992	US
+Mullica Hill	39.739	-75.224	3982	US
+Village Shires	40.203	-74.970	3949	US
+Country Lake Estates	39.943	-74.544	3943	US
+Beach Haven West	39.670	-74.232	3896	US
+Lawrenceville	40.297	-74.730	3887	US
+Laureldale	40.388	-75.918	3883	US
+Bordentown	40.146	-74.712	3882	US
+Pennsburg	40.391	-75.492	3873	US
+Woodbourne	40.192	-74.889	3851	US
+Lambertville	40.366	-74.943	3833	US
+Society Hill	40.534	-74.458	3829	US
+Merchantville	39.947	-75.067	3821	US
+Port Monmouth	40.430	-74.098	3818	US
+Shrewsbury	40.183	-74.529	3809	US
+Fairview	40.373	-74.087	3806	US
+Spring House	40.185	-75.228	3804	US
+Bryn Mawr	40.020	-75.305	3779	US
+Palmer Heights	40.687	-75.262	3762	US
+Skippack	40.223	-75.399	3758	US
+Turnersville	39.773	-75.051	3742	US
+Gibbstown	39.825	-75.284	3739	US
+South Toms River	39.942	-74.204	3736	US
+Port Reading	40.565	-74.260	3728	US
+Roebling	40.116	-74.786	3715	US
+McGuire AFB	40.040	-74.582	3710	US
+Shark River Hills	40.194	-74.049	3697	US
+Brittany Farms-Highlands	40.269	-75.214	3695	US
+Stowe	40.253	-75.677	3695	US
+Holiday City South	39.953	-74.238	3689	US
+Parkesburg	39.959	-75.919	3687	US
+Berwyn	40.045	-75.439	3631	US
+Newtown Grant	40.260	-74.955	3620	US
+Manhasset Hills	40.759	-73.680	3592	US
+Leisuretowne	39.892	-74.702	3582	US
+High Bridge	40.667	-74.896	3556	US
+Trappe	40.199	-75.476	3553	US
+Trevose	40.146	-74.985	3550	US
+Woodstown	39.651	-75.328	3524	US
+Leisure Village West-Pine Lake Park	40.004	-74.266	3493	US
+Oak Valley	39.801	-75.162	3483	US
+Pottsgrove	40.265	-75.612	3469	US
+Richwood	39.723	-75.165	3459	US
+Malvern	40.036	-75.514	3430	US
+Thorndale	39.993	-75.745	3407	US
+Amity Gardens	40.274	-75.735	3402	US
+Jacksonwald	40.325	-75.850	3393	US
+Hokendauqua	40.662	-75.491	3378	US
+Tuckerton	39.603	-74.340	3377	US
+Ocean Grove	40.212	-74.007	3342	US
+Spring City	40.177	-75.548	3322	US
+Eastlawn Gardens	40.751	-75.296	3307	US
+Hatfield	40.280	-75.299	3306	US
+North Middletown	40.440	-74.119	3295	US
+Linwood	39.827	-75.425	3281	US
+Upland	39.853	-75.383	3251	US
+North Wales	40.211	-75.278	3250	US
+South Hempstead	40.681	-73.615	3243	US
+Monmouth Beach	40.330	-73.982	3239	US
+Coplay	40.670	-75.495	3229	US
+Delanco	40.051	-74.954	3211	US
+Cliffwood Beach	40.442	-74.217	3194	US
+Sixmile Run	40.458	-74.512	3184	US
+Mount Penn	40.328	-75.891	3165	US
+Macungie	40.516	-75.555	3134	US
+Concordia	40.311	-74.448	3092	US
+Brightwaters	40.721	-73.267	3088	US
+Feasterville	40.150	-74.997	3074	US
+Lake Success	40.771	-73.718	3050	US
+Wyncote	40.095	-75.149	3044	US
+Robbinsville	40.215	-74.619	3041	US
+New Britain	40.299	-75.181	3017	US
+Woodbury Heights	39.817	-75.155	3010	US
+National Park	39.866	-75.179	2999	US
+East Greenville	40.406	-75.502	2985	US
+Wood-Lynne	39.917	-75.096	2978	US
+Spring Lake	40.153	-74.028	2965	US
+Groveville	40.170	-74.672	2945	US
+Schnecksville	40.675	-75.620	2935	US
+Lawnside	39.867	-75.028	2919	US
+Lido Beach	40.589	-73.625	2897	US
+Upland	39.886	-75.774	2895	US
+Seaside Heights	39.944	-74.073	2892	US
+Monmouth Junction	40.379	-74.547	2887	US
+Halfway House	40.282	-75.643	2881	US
+West Grove	39.822	-75.827	2859	US
+North Catasauqua	40.660	-75.477	2828	US
+Barnegat	39.753	-74.223	2817	US
+Leonardo	40.417	-74.062	2757	US
+Sewaren	40.552	-74.259	2756	US
+Riverton	40.011	-75.015	2748	US
+Lima	39.917	-75.440	2735	US
+Plainsboro Center	40.332	-74.595	2712	US
+Morton	39.910	-75.324	2695	US
+Lakehurst	40.015	-74.311	2694	US
+Bath	40.726	-75.394	2667	US
+Clearbrook Park	40.310	-74.465	2667	US
+Rossmoor	40.337	-74.473	2666	US
+East Lansdowne	39.946	-75.261	2665	US
+Clinton	40.637	-74.910	2657	US
+Plumsteadville	40.387	-75.147	2637	US
+Chester Heights	39.890	-75.475	2626	US
+Freemansburg	40.626	-75.346	2616	US
+Swedesboro	39.748	-75.310	2613	US
+Pennington	40.328	-74.791	2598	US
+East Williston	40.758	-73.635	2578	US
+Flying Hills	40.277	-75.914	2568	US
+Beverly	40.065	-74.919	2559	US
+Colwyn	39.912	-75.254	2553	US
+Rockledge	40.081	-75.090	2541	US
+Hyde Park	40.377	-75.925	2528	US
+Alburtis	40.511	-75.603	2519	US
+New Egypt	40.068	-74.531	2512	US
+New Hope	40.364	-74.951	2510	US
+West Belmar	40.169	-74.035	2493	US
+Leisure Knoll	40.019	-74.292	2490	US
+Whittingham	40.330	-74.445	2476	US
+Princeton Junction	40.317	-74.620	2465	US
+Yardley	40.246	-74.846	2441	US
+Old Orchard	40.658	-75.262	2434	US
+Woodside	40.232	-74.860	2425	US
+Pemberton Heights	39.963	-74.679	2423	US
+Coopersburg	40.511	-75.390	2421	US
+Barnum Island	40.605	-73.644	2414	US
+Eddystone	39.860	-75.344	2407	US
+East Newark	40.748	-74.162	2406	US
+Marcus Hook	39.819	-75.419	2397	US
+Egypt	40.680	-75.530	2391	US
+Brownville	40.401	-74.295	2383	US
+Red Hill	40.373	-75.481	2383	US
+Pine Ridge at Crestwood	39.955	-74.315	2369	US
+Presidential Lakes Estates	39.914	-74.565	2365	US
+Parkside	39.864	-75.379	2334	US
+Greenville	39.779	-75.598	2326	US
+Middlebush	40.498	-74.529	2326	US
+Alpha	40.667	-75.157	2303	US
+Manahawkin	39.695	-74.259	2303	US
+Spring Mount	40.276	-75.457	2259	US
+Wenonah	39.795	-75.149	2254	US
+Gibbsboro	39.838	-74.965	2244	US
+North Beach Haven	39.573	-74.232	2235	US
+Helmetta	40.377	-74.425	2231	US
+Newtown	40.229	-74.937	2222	US
+Penndel	40.152	-74.917	2221	US
+Bay Park	40.633	-73.670	2212	US
+Bellerose Terrace	40.721	-73.726	2198	US
+Cranbury	40.316	-74.514	2181	US
+Townsend	39.395	-75.692	2177	US
+Dublin	40.372	-75.202	2169	US
+Lafayette Hill	40.092	-75.253	2150	US
+Pine Beach	39.936	-74.171	2150	US
+Mays Landing	39.452	-74.728	2135	US
+Evansburg	40.181	-75.429	2129	US
+Cetronia	40.587	-75.530	2115	US
+Victory Lakes	39.633	-74.966	2111	US
+Holiday Heights	39.946	-74.254	2099	US
+Vista Center	40.159	-74.318	2095	US
+Whitehouse Station	40.615	-74.770	2089	US
+Gladstone	40.723	-74.665	2086	US
+Peapack	40.717	-74.657	2086	US
+South Pottstown	40.240	-75.651	2081	US
+Topton	40.503	-75.701	2062	US
+Walnutport	40.754	-75.599	2061	US
+Navesink	40.400	-74.035	2020	US
+Ocean Gate	39.927	-74.134	2010	US
+Trexlertown	40.548	-75.606	1988	US
+Ten Mile Run	40.413	-74.602	1959	US
+Englishtown	40.297	-74.358	1955	US
+Brooklawn	39.878	-75.121	1933	US
+Hopewell	40.389	-74.762	1929	US
+Atlantic Beach	40.589	-73.729	1914	US
+Stewart Manor	40.719	-73.688	1914	US
+Kenilworth	40.231	-75.634	1907	US
+Eddington	40.085	-74.945	1906	US
+Laurel Springs	39.820	-75.006	1884	US
+Temple	40.409	-75.922	1877	US
+Tullytown	40.139	-74.815	1859	US
+Folsom	39.602	-74.843	1851	US
+Trainer	39.828	-75.414	1844	US
+Spinnerstown	40.439	-75.437	1826	US
+Allentown	40.178	-74.583	1825	US
+Sea Girt	40.132	-74.035	1811	US
+Saint Lawrence	40.327	-75.872	1809	US
+Lavallette	39.970	-74.069	1807	US
+Avon-by-the-Sea	40.192	-74.016	1794	US
+South Belmar	40.171	-74.027	1789	US
+South Floral Park	40.714	-73.700	1787	US
+Upper Pohatcong	40.677	-75.156	1781	US
+Belford	40.426	-74.087	1768	US
+Lake Como	40.160	-74.028	1759	US
+Honey Brook	40.094	-75.911	1758	US
+Delaware City	39.578	-75.589	1741	US
+Youngsville	40.781	-75.477	1732	US
+Estell Manor	39.412	-74.742	1731	US
+Collings Lakes	39.596	-74.882	1706	US
+Annandale	40.641	-74.881	1695	US
+Lebanon	40.642	-74.836	1671	US
+Island Heights	39.942	-74.150	1668	US
+Glen Gardner	40.697	-74.941	1663	US
+Eagleview	40.059	-75.681	1644	US
+Chesilhurst	39.732	-74.881	1634	US
+Langhorne	40.175	-74.923	1599	US
+Cherryville	40.754	-75.539	1580	US
+Waretown	39.792	-74.195	1569	US
+Brass Castle	40.765	-75.011	1555	US
+Seaside Park	39.927	-74.077	1551	US
+Cementon	40.689	-75.508	1538	US
+Newfield	39.547	-75.026	1534	US
+Springfield Downtown	40.705	-74.317	1520	US
+Caln	39.991	-75.780	1519	US
+Voorhees	40.480	-74.491	1517	US
+Devon	40.049	-75.429	1515	US
+Winfield	40.643	-74.285	1514	US
+Swedeland	40.088	-75.331	1495	US
+Kingston	40.375	-74.613	1493	US
+Toughkenamon	39.831	-75.757	1492	US
+Great River	40.721	-73.158	1489	US
+Seabrook Farms	39.501	-75.218	1484	US
+Elwood	39.577	-74.717	1437	US
+South Coatesville	39.974	-75.820	1435	US
+Langhorne Manor	40.167	-74.918	1431	US
+South Temple	40.400	-75.922	1424	US
+Cedar Glen Lakes	39.952	-74.400	1421	US
+Olivet	39.548	-75.155	1408	US
+Alloway	39.561	-75.362	1402	US
+Avondale	39.823	-75.783	1399	US
+Schwenksville	40.256	-75.464	1398	US
+Bryn Athyn	40.132	-75.067	1392	US
+Cornwells Heights	40.077	-74.949	1391	US
+Frenchtown	40.526	-75.062	1386	US
+Pemberton	39.972	-74.683	1383	US
+West Conshohocken	40.070	-75.316	1381	US
+New Berlinville	40.345	-75.633	1368	US
+Hampton	40.707	-74.956	1361	US
+Sea Bright	40.361	-73.974	1344	US
+Elmer	39.595	-75.170	1343	US
+Woxall	40.311	-75.449	1318	US
+Elverson	40.157	-75.833	1314	US
+Richlandtown	40.470	-75.320	1312	US
+Farmingdale	40.197	-74.168	1306	US
+Harbor Isle	40.603	-73.665	1301	US
+Oley	40.388	-75.790	1282	US
+Hewlett Harbor	40.636	-73.682	1274	US
+Cedar Glen West	40.042	-74.293	1267	US
+Fairton	39.382	-75.220	1264	US
+Belfast	40.781	-75.278	1257	US
+West Easton	40.679	-75.237	1251	US
+Laurys Station	40.723	-75.530	1243	US
+Dover Beaches North	39.991	-74.064	1239	US
+Weston	40.522	-74.578	1235	US
+Point Lookout	40.592	-73.581	1219	US
+Dover Beaches South	39.956	-74.074	1209	US
+Milford	40.569	-75.095	1204	US
+Surf City	39.662	-74.165	1204	US
+Bellerose	40.724	-73.715	1201	US
+Bellefonte	39.766	-75.502	1193	US
+Beach Haven	39.559	-74.243	1172	US
+Millbourne	39.963	-75.250	1162	US
+Ship Bottom	39.643	-74.180	1135	US
+Silver Ridge	39.963	-74.238	1133	US
+Tatamy	40.741	-75.257	1131	US
+Stiles	40.665	-75.508	1113	US
+Bally	40.402	-75.587	1103	US
+Port Republic	39.521	-74.486	1100	US
+Rosenhayn	39.478	-75.131	1098	US
+Raubsville	40.636	-75.193	1088	US
+Califon	40.720	-74.836	1080	US
+Newport	39.714	-75.609	1058	US
+Ivyland	40.208	-75.073	1053	US
+Stony Creek Mills	40.346	-75.870	1045	US
+Audubon Park	39.897	-75.088	1011	US

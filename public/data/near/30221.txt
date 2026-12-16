@@ -1,0 +1,1033 @@
+ATWN-NEAR	1	30221
+Carlentini	37.281	15.010	14900	IT
+Naxxar	35.914	14.444	14890	MT
+Cirò Marina	39.369	17.125	14840	IT
+San Ġwann	35.906	14.476	14720	MT
+Swieqi	35.922	14.480	14452	MT
+Río	38.296	21.785	14219	GR
+San Ġiljan	35.918	14.490	13792	MT
+Leonforte	37.642	14.398	13781	IT
+Villa San Giovanni	38.220	15.637	13747	IT
+Ispica	36.786	14.905	13725	IT
+Imsida	35.892	14.483	13713	MT
+Tremestieri Etneo	37.565	15.079	13657	IT
+Makrakómi	38.941	22.115	13500	GR
+Náfpaktos	38.392	21.828	13415	GR
+Barrafranca	37.379	14.203	13397	IT
+San Leone Mosè	37.265	13.584	13332	IT
+Castellammare del Golfo	38.027	12.882	13085	IT
+Pellaro	38.017	15.650	13000	IT
+Birżebbuġa	35.825	14.527	12915	MT
+Fgura	35.870	14.513	12877	MT
+Grammichele	37.213	14.633	12844	IT
+Rosarno	38.487	15.980	12838	IT
+Mesolóngi	38.371	21.432	12785	GR
+Paola	39.363	16.037	12649	IT
+Francofonte	37.225	14.875	12635	IT
+Pedara	37.624	15.057	12089	IT
+Ravanusa	37.267	13.968	12051	IT
+Capo d'Orlando	38.143	14.733	12038	IT
+Raffadali	37.402	13.532	11992	IT
+Rabat	35.882	14.399	11936	MT
+Menfi	37.604	12.969	11874	IT
+Mazzarino	37.302	14.210	11870	IT
+Priolo Gargallo	37.155	15.182	11724	IT
+Riposto	37.732	15.206	11719	IT
+Cinisi	38.161	13.101	11704	IT
+Taurianova	38.355	16.013	11676	IT
+Gżira	35.906	14.488	11669	MT
+Cefalù	38.039	14.023	11613	IT
+Żejtun	35.855	14.533	11549	MT
+Zakynthos	37.780	20.896	11541	GR
+Riesi	37.281	14.083	11503	IT
+Mellieħa	35.957	14.363	11389	MT
+Attard	35.890	14.443	11377	MT
+Ficarazzi	38.092	13.464	11356	IT
+Archaía Olympía	37.648	21.627	11153	GR
+Haz-Zebbug	35.872	14.441	11079	MT
+Isola di Capo Rizzuto	38.958	17.092	11045	IT
+Żurrieq	35.830	14.476	10962	MT
+Párga	39.286	20.400	10762	GR
+Locri	38.239	16.260	10486	IT
+Fársala	39.295	22.385	10380	GR
+Aci Sant'Antonio	37.605	15.123	10373	IT
+Corleone	37.813	13.302	10290	IT
+Belmonte Mezzagno	38.047	13.392	10208	IT
+Partanna	37.727	12.889	10200	IT
+Nicosia	37.747	14.392	10174	IT
+Ramacca	37.386	14.692	10137	IT
+Trecastagni	37.615	15.078	10135	IT
+Casteldaccia	38.051	13.530	10091	IT
+Campobello di Licata	37.258	13.918	10047	IT
+Marsaskala	35.862	14.567	10024	MT
+Terrasini	38.146	13.083	9973	IT
+Randazzo	37.877	14.950	9949	IT
+Sant'Agata di Militello	38.068	14.636	9916	IT
+Campobello di Mazara	37.635	12.749	9883	IT
+Sant'Agata Li Battiati	37.557	15.080	9828	IT
+Argostólion	38.181	20.489	9820	GR
+Mussomeli	37.581	13.752	9818	IT
+Capaci	38.171	13.239	9779	IT
+Ħamrun	35.885	14.485	9743	MT
+Polistena	38.405	16.073	9672	IT
+Melito di Porto Salvo	37.926	15.750	9663	IT
+Fiumefreddo Sicilia	37.791	15.209	9483	IT
+Mascali	37.758	15.197	9377	IT
+Cittanova	38.354	16.079	9368	IT
+Santa Flavia	38.104	13.533	9365	IT
+Paceco	37.980	12.558	9358	IT
+Patti	38.147	14.964	9321	IT
+Trabia	38.004	13.634	9276	IT
+Zafferana Etnea	37.679	15.104	9214	IT
+Troina / Draginai	37.784	14.596	9081	IT
+Motta Sant'Anastasia	37.512	14.966	9025	IT
+Amantea	39.127	16.075	8917	IT
+Paralía	38.198	21.703	8903	GR
+Aragona	37.399	13.620	8779	IT
+Siġġiewi	35.855	14.436	8721	MT
+Paola	35.873	14.499	8706	MT
+Lefkáda	38.830	20.704	8673	GR
+Tarxien	35.866	14.515	8627	MT
+Sortino	37.159	15.030	8532	IT
+Bagnara Calabra	38.288	15.806	8505	IT
+Bovalino Superiore	38.169	16.158	8418	IT
+Palazzolo Acreide	37.063	14.906	8357	IT
+San Giuseppe Jato	37.973	13.189	8245	IT
+Villafranca Tirrena	38.240	15.439	8124	IT
+Gastoúni	37.850	21.250	8114	GR
+Cutro	39.035	16.987	7977	IT
+Santa Teresa di Riva	37.946	15.367	7977	IT
+Acate	37.023	14.493	7919	IT
+Pizzo	38.753	16.187	7918	IT
+Naro	37.292	13.793	7816	IT
+Sferracavallo	38.200	13.283	7800	IT
+Militello in Val di Catania	37.276	14.793	7798	IT
+Salemi	37.822	12.805	7788	IT
+San Giovanni Gemini	37.628	13.644	7774	IT
+Santa Croce Camerina	36.828	14.525	7668	IT
+Agira	37.656	14.520	7627	IT
+Santa Venera	35.890	14.473	7590	MT
+Bovalino	38.154	16.172	7514	IT
+Castelbuono	37.925	14.087	7458	IT
+Valguarnera Caropepe	37.495	14.390	7453	IT
+Casteltermini	37.539	13.646	7350	IT
+Canalicchio	37.541	15.096	7329	IT
+Torregrotta	38.203	15.350	7324	IT
+Caccamo	37.934	13.668	7241	IT
+Solarino	37.101	15.120	7220	IT
+Isola delle Femmine	38.191	13.247	7100	IT
+Altofonte	38.043	13.294	7087	IT
+Racalmuto	37.405	13.730	7083	IT
+Nicolosi	37.621	15.028	7061	IT
+Soverato Marina	38.685	16.550	6990	IT
+Lixoúri	38.201	20.437	6989	GR
+Sommatino	37.335	13.997	6934	IT
+Canicattini Bagni	37.032	15.064	6893	IT
+Karpenísi	38.912	21.798	6888	GR
+San Pietro Clarenza	37.569	15.023	6886	IT
+Viagrande	37.610	15.098	6880	IT
+Gargaliánoi	37.065	21.638	6864	GR
+Ámfissa	38.528	22.377	6854	GR
+Valderice	38.040	12.615	6827	IT
+Regalbuto	37.652	14.639	6811	IT
+Santa Maria di Licodia	37.617	14.893	6810	IT
+Giardini-Naxos	37.828	15.267	6802	IT
+Pietraperzia	37.419	14.137	6798	IT
+Messíni	37.051	22.008	6773	GR
+Andreotta	39.307	16.218	6763	IT
+Petrosino	37.713	12.500	6761	IT
+Lercara Friddi	37.747	13.604	6687	IT
+Victoria	36.045	14.241	6596	MT
+Melilli	37.178	15.130	6593	IT
+Áyios Konstandínos	38.633	21.399	6534	GR
+Santa Margherita di Belice	37.693	13.016	6525	IT
+Tropea	38.674	15.895	6489	IT
+Gangi	37.796	14.204	6430	IT
+Ovriá	38.189	21.729	6424	GR
+Ciaculli	38.075	13.407	6307	IT
+Marineo	37.952	13.418	6305	IT
+Borgetto	38.047	13.141	6272	IT
+Belvedere	37.088	15.213	6263	IT
+Aitolikó	38.437	21.354	6215	GR
+Serra San Bruno	38.575	16.326	6202	IT
+Villaseta	37.299	13.559	6192	IT
+Luqa	35.860	14.489	6162	MT
+Mesoraca	39.079	16.788	6158	IT
+Vartholomió	37.862	21.206	6145	GR
+Cospicua	35.886	14.527	6096	MT
+Itéa	38.432	22.424	6050	GR
+Pantelleria	36.828	11.946	6044	IT
+Roccella Ionica	38.321	16.397	6004	IT
+Cinquefrondi	38.416	16.084	5988	IT
+Vizzini	37.162	14.757	5967	IT
+Balestrate	38.051	13.007	5916	IT
+Campofelice di Roccella	37.993	13.876	5914	IT
+Sambuca di Sicilia	37.653	13.115	5903	IT
+Zacháro	37.483	21.650	5894	GR
+Girifalco	38.826	16.427	5874	IT
+Gioiosa Ionica	38.327	16.304	5849	IT
+Taormina	37.854	15.289	5790	IT
+Marina di Gioiosa Ionica	38.302	16.331	5756	IT
+Káto Achaḯa	38.150	21.550	5752	GR
+Astakós	38.536	21.081	5719	GR
+Petilia Policastro	39.113	16.782	5704	IT
+Piana degli Albanesi	37.994	13.285	5651	IT
+Cammarata	37.634	13.627	5646	IT
+Serradifalco	37.454	13.880	5642	IT
+Diakoptó	38.195	22.200	5603	GR
+Grotte	37.403	13.699	5592	IT
+Efpálio	38.419	21.929	5508	GR
+Santa Caterina Villarmosa	37.590	14.036	5507	IT
+Marsa	35.879	14.495	5454	MT
+Filiatrá	37.156	21.585	5359	GR
+Megalópoli	37.401	22.142	5283	GR
+Linguaglossa	37.842	15.138	5234	IT
+Altavilla Milicia	38.038	13.549	5151	IT
+San Cipirello	37.961	13.177	5136	IT
+Cerda	37.906	13.815	5129	IT
+Cotronei	39.159	16.777	5121	IT
+San Gregorio di Catania	37.568	15.111	5100	IT
+Mirabella Imbaccari	37.327	14.446	5085	IT
+Kyparissía	37.251	21.674	5033	GR
+Terme	38.136	15.157	5002	IT
+Aci Trezza	37.564	15.161	5000	IT
+Acitrezza	37.560	15.160	5000	IT
+Santa Venerina	37.691	15.139	5000	IT
+Mistretta	37.928	14.358	4976	IT
+Brolo	38.156	14.828	4949	IT
+Aidone	37.415	14.445	4929	IT
+Valverde	37.577	15.124	4913	IT
+Centuripe	37.623	14.740	4910	IT
+Pietà	35.893	14.494	4892	MT
+Għaxaq	35.849	14.517	4860	MT
+Santa Ninfa	37.770	12.877	4856	IT
+Laureana di Borrello	38.492	16.084	4852	IT
+Botricello	38.930	16.858	4846	IT
+Rometta Marea	38.233	15.410	4835	IT
+Vrachnaíika	38.107	21.479	4834	GR
+Nicotera	38.549	15.936	4831	IT
+Montelepre	38.090	13.175	4811	IT
+Portella di Mare	38.073	13.462	4707	IT
+Vónitsa	38.916	20.886	4703	GR
+Balzan	35.902	14.452	4689	MT
+Butera	37.191	14.182	4683	IT
+Chiaramonte Gulfi	37.031	14.703	4676	IT
+Acquedolci	38.057	14.585	4664	IT
+Rogliano	39.178	16.317	4648	IT
+Rocca di Neto	39.183	17.008	4623	IT
+Filippiáda	39.205	20.882	4619	GR
+Saraváli	38.190	21.762	4618	GR
+Melicucco	38.433	16.057	4599	IT
+Cassibile	36.979	15.201	4573	IT
+Calatafimi	37.914	12.864	4572	IT
+Mineo	37.265	14.694	4567	IT
+Bisacquino	37.704	13.261	4557	IT
+Spadafora	38.223	15.382	4547	IT
+Prizzi	37.721	13.434	4514	IT
+Siculiana	37.335	13.424	4504	IT
+Santa Maria la Stella	37.623	15.121	4467	IT
+Catenanuova	37.569	14.691	4447	IT
+Sersale	39.010	16.730	4421	IT
+Santo Stefano di Camastra	38.013	14.351	4392	IT
+Tivolille Pasquali-Merenzata	39.280	16.207	4381	IT
+Strátos	38.667	21.315	4369	GR
+Tragano	37.672	21.415	4276	GR
+Traganón	37.898	21.312	4276	GR
+Lipari	38.467	14.954	4263	IT
+Nuova Gibellina	37.807	12.870	4260	IT
+Rocca di Capri Leone	38.107	14.710	4248	IT
+Akráta	38.155	22.318	4247	GR
+Mystrás	37.069	22.372	4238	GR
+San Lucido	39.310	16.053	4194	IT
+Delia	37.358	13.929	4191	IT
+Scoglitti	36.894	14.434	4175	IT
+Villarosa	37.588	14.171	4164	IT
+San Carlo-Condofuri Marina	37.933	15.872	4161	IT
+Borgia	38.826	16.508	4118	IT
+Rizziconi	38.410	15.960	4108	IT
+Calatabiano	37.820	15.231	4102	IT
+Santa Lucia del Mela	38.144	15.281	4084	IT
+Santo Stefano Quisquina	37.626	13.490	4072	IT
+Lampedusa	35.501	12.610	4065	IT
+Caltavuturo	37.820	13.892	4033	IT
+Chianchitta-Trappitello	37.830	15.251	4029	IT
+Amfilochía	38.859	21.166	4022	GR
+San Pietro a Maida	38.847	16.341	4019	IT
+Campo Calabro	38.216	15.659	4003	IT
+Loúros	39.166	20.756	3987	GR
+Assoro	37.622	14.418	3958	IT
+San Fratello	38.016	14.598	3942	IT
+Nadur	36.038	14.294	3933	MT
+Custonaci	38.079	12.686	3910	IT
+Cattolica Eraclea	37.441	13.393	3909	IT
+San Ferdinando	38.484	15.919	3908	IT
+Bova Marina	37.935	15.917	3901	IT
+Petrítsi	37.007	21.837	3900	GR
+Mazzarrone	37.088	14.561	3887	IT
+Brancaleone	37.966	16.103	3882	IT
+Maletto	37.829	14.864	3877	IT
+Sellia Marina	38.886	16.749	3867	IT
+Francavilla di Sicilia	37.902	15.138	3866	IT
+Strongoli	39.266	17.054	3857	IT
+Torrenova	38.092	14.679	3854	IT
+Pembroke	35.930	14.478	3842	MT
+Imġarr	35.921	14.365	3802	MT
+Pálairos	38.783	20.882	3799	GR
+Chiaravalle Centrale	38.679	16.409	3795	IT
+Andravída	37.906	21.269	3753	GR
+Valledolmo	37.747	13.828	3747	IT
+Lechainá	37.933	21.267	3714	GR
+Dingli	35.861	14.382	3711	MT
+San Luca	38.147	16.066	3699	IT
+Néa Manoláda	38.054	21.382	3696	GR
+Roccalumera	37.976	15.394	3696	IT
+Várda	38.031	21.365	3687	GR
+Xagħra	36.050	14.264	3680	MT
+Bivona	37.618	13.439	3661	IT
+Marsaxlokk	35.842	14.543	3660	MT
+Oítilon	36.706	22.390	3643	GR
+San Calogero	38.574	16.019	3630	IT
+Nizza di Sicilia	37.991	15.410	3615	IT
+Koróni	36.795	21.958	3600	GR
+Ardore Marina	38.167	16.200	3580	IT
+Montemaggiore Belsito	37.848	13.762	3556	IT
+Sant'Eufemia d'Aspromonte	38.263	15.857	3552	IT
+Bianco	38.092	16.152	3543	IT
+Maniace	37.883	14.798	3543	IT
+Oppido Mamertina	38.293	15.984	3525	IT
+Marina di Davoli	38.664	16.548	3519	IT
+Rodhítsa	38.888	22.464	3509	GR
+Vallelunga Pratameno	37.682	13.832	3508	IT
+Alia	37.779	13.714	3504	IT
+Marano Marchesato	39.313	16.174	3474	IT
+Evrostína	38.072	22.394	3468	GR
+Marina di Ragusa	36.786	14.555	3468	IT
+Polizzi Generosa	37.812	14.003	3454	IT
+Realmonte	37.308	13.464	3443	IT
+Santa Eufemia Lamezia	38.920	16.252	3443	IT
+Delianuova	38.236	15.917	3436	IT
+Gagliano Castelferrato	37.710	14.535	3427	IT
+L-Iklin	35.904	14.454	3422	MT
+Spezzano della Sila	39.300	16.339	3419	IT
+Mouríki	38.051	21.923	3416	GR
+Portopalo di Capo Passero	36.682	15.134	3411	IT
+Collesano	37.918	13.937	3409	IT
+Scilla	38.252	15.718	3402	IT
+Camporeale	37.886	13.101	3382	IT
+Piedimonte Etneo	37.807	15.175	3381	IT
+Pace del Mela	38.180	15.306	3376	IT
+Cianciana	37.519	13.433	3375	IT
+San Biagio Platani	37.509	13.528	3370	IT
+Thesprotikó	39.251	20.785	3341	GR
+Ciminna	37.898	13.560	3340	IT
+Mqabba	35.848	14.468	3339	MT
+Venetico Marina	38.219	15.366	3322	IT
+Roccabernarda	39.133	16.861	3316	IT
+San Michele di Ganzaria	37.280	14.426	3311	IT
+Tortorici	38.030	14.822	3306	IT
+Xewkija	36.034	14.256	3303	MT
+Ragalna	37.635	14.947	3302	IT
+Caltabellotta	37.575	13.216	3267	IT
+Mileto	38.608	16.068	3258	IT
+Gioiosa Marea	38.174	14.899	3238	IT
+Cava-Cuculera Nobile	38.894	16.622	3226	IT
+Africo Nuovo	38.051	16.133	3210	IT
+Lija	35.900	14.446	3202	MT
+Raddusa	37.475	14.535	3192	IT
+Gudja	35.851	14.506	3184	MT
+Capizzi	37.848	14.480	3182	IT
+Castellana Sicula	37.787	14.039	3178	IT
+Donnalucata	36.761	14.640	3172	IT
+Carrubazza-Motta	37.553	15.108	3170	IT
+Calascibetta	37.590	14.272	3167	IT
+Qrendi	35.834	14.458	3148	MT
+Aci Bonaccorsi	37.596	15.107	3143	IT
+Cerza	37.543	15.105	3124	IT
+Paravóla	38.615	21.520	3105	GR
+Gaggi	37.860	15.221	3093	IT
+Villafrati	37.906	13.485	3076	IT
+Kalkara	35.889	14.533	3059	MT
+Brancaleone-Marina	37.967	16.100	3053	IT
+Lazzaro	37.973	15.665	3041	IT
+Villasmundo	37.251	15.091	3008	IT
+Campora San Giovanni	39.068	16.096	3002	IT
+Montevago	37.702	12.986	2994	IT
+Monterosso Almo	37.089	14.765	2984	IT
+Alessandria della Rocca	37.568	13.453	2979	IT
+Nissoria	37.654	14.448	2969	IT
+Aléa	37.455	22.421	2959	GR
+Furci Siculo	37.962	15.378	2956	IT
+San Giorgio Morgeto	38.392	16.088	2938	IT
+Panaitólion	38.583	21.447	2935	GR
+Giarratana	37.047	14.795	2932	IT
+Għajnsielem	36.026	14.286	2931	MT
+Licodia Eubea	37.157	14.706	2921	IT
+Trappeto	38.069	13.038	2916	IT
+Castrofilippo	37.350	13.750	2895	IT
+Ágios Vasíleios	38.315	21.816	2889	GR
+Mġarr	36.025	14.295	2868	MT
+Scandale	39.123	16.962	2866	IT
+Hal Gharghur	35.924	14.451	2857	MT
+Lascari	38.001	13.941	2857	IT
+Milena	37.471	13.736	2840	IT
+Camporotondo Etneo	37.566	15.003	2831	IT
+Katochí	38.412	21.253	2829	GR
+Neochórion	38.408	21.275	2827	GR
+Castronovo di Sicilia	37.679	13.603	2808	IT
+Kainoúryion	38.605	21.488	2790	GR
+Mesopótamos	36.977	21.827	2786	GR
+Montepaone Lido	38.730	16.542	2780	IT
+Rododáfni	38.270	22.049	2776	GR
+Bolognetta	37.971	13.456	2769	IT
+Maida	38.859	16.363	2766	IT
+Linera	37.664	15.137	2757	IT
+Campofranco	37.512	13.712	2755	IT
+Petralia Sottana	37.809	14.093	2738	IT
+San Vito Lo Capo	38.174	12.736	2730	IT
+Limbadi-Caroni	38.559	15.964	2727	IT
+Senglea	35.888	14.516	2720	MT
+Papanice	39.071	17.027	2705	IT
+Letojanni	37.880	15.307	2699	IT
+Burgio	37.601	13.288	2697	IT
+Spercheiáda	38.907	22.128	2691	GR
+San Cono	37.290	14.367	2690	IT
+Thouría	37.084	22.049	2688	GR
+Siano	38.915	16.602	2666	IT
+Chiusa Sclafani	37.677	13.271	2656	IT
+Pioppo	38.050	13.233	2656	IT
+Filadelfia	38.785	16.292	2644	IT
+Molochio	38.308	16.031	2643	IT
+Marano Principato	39.298	16.174	2639	IT
+Mezzojuso	37.865	13.465	2624	IT
+Sciara	37.915	13.762	2623	IT
+Caulonia Marina	38.347	16.464	2620	IT
+Imtarfa	35.892	14.398	2615	MT
+Chóra	37.051	21.717	2609	GR
+Antirrio	38.330	21.764	2603	GR
+Galaxídhion	38.381	22.380	2597	GR
+Rilievo	37.916	12.541	2592	IT
+Curinga	38.828	16.313	2590	IT
+Faro Superiore	38.268	15.583	2586	IT
+Monasterace Marina	38.435	16.570	2585	IT
+Scaletta Zanclea	38.048	15.468	2578	IT
+Buseto Palizzolo	38.003	12.709	2573	IT
+Vrachnaíika	38.163	21.667	2571	GR
+Vicari	37.824	13.569	2563	IT
+Petalídi	36.958	21.927	2555	GR
+Gimigliano	38.973	16.532	2552	IT
+Falcone	38.117	15.080	2506	IT
+Santa Elisabetta	37.432	13.554	2505	IT
+Tiriolo	38.941	16.510	2496	IT
+Rombiolo	38.595	16.002	2494	IT
+Cerisano	39.277	16.177	2493	IT
+Sant'Onofrio	38.698	16.148	2491	IT
+Badolato Marina	38.576	16.565	2490	IT
+Stavrós	38.896	22.371	2489	GR
+Vittoriosa	35.892	14.518	2489	MT
+Ferla	37.120	14.939	2488	IT
+Larderia	38.141	15.503	2478	IT
+Casabona	39.250	16.954	2469	IT
+Stefanaconi	38.678	16.124	2466	IT
+Saline Ioniche	37.940	15.719	2463	IT
+Decollatura	39.046	16.358	2452	IT
+Petronà	39.044	16.758	2448	IT
+Kanaláki	39.234	20.600	2446	GR
+Taverna	39.022	16.581	2446	IT
+Alì Terme	38.005	15.423	2440	IT
+Favignana	37.930	12.330	2438	IT
+Piano dei Geli	38.099	13.275	2428	IT
+Soriano Calabro	38.600	16.222	2424	IT
+Casole Bruzio	39.284	16.332	2404	IT
+Rovito	39.306	16.317	2398	IT
+Kirkop	35.842	14.486	2397	MT
+Giammoro	38.204	15.307	2382	IT
+Delphi	38.479	22.494	2373	GR
+Paravati	38.590	16.058	2354	IT
+Guardavalle Marina	38.480	16.577	2346	IT
+Cesarò	37.845	14.713	2345	IT
+Pýlos	36.913	21.697	2345	GR
+Mindilóglion	38.184	21.701	2331	GR
+Soveria Mannelli	39.078	16.377	2328	IT
+Montallegro	37.391	13.352	2327	IT
+Torretta	38.130	13.235	2308	IT
+Aíyira	38.148	22.354	2293	GR
+Folói	37.790	21.720	2293	GR
+Maugeri	37.586	15.118	2285	IT
+Safi	35.833	14.485	2280	MT
+San Gregorio d'Ippona	38.645	16.104	2271	IT
+Chianchitta-Pallio	37.821	15.253	2267	IT
+Xiniás	39.042	22.314	2264	GR
+Fabrizia	38.490	16.298	2251	IT
+Mammola	38.363	16.239	2225	IT
+Varapodio	38.316	15.983	2223	IT
+Celico	39.310	16.340	2218	IT
+Trópaia	37.732	21.959	2217	GR
+San Ciro-Ulmi-Filci	37.833	12.782	2214	IT
+Belvedere Spinello	39.207	16.892	2207	IT
+San Mauro Marchesato	39.106	16.926	2192	IT
+Crichi	38.953	16.642	2176	IT
+Torre Melissa	39.310	17.107	2176	IT
+Roccapalumba	37.808	13.637	2175	IT
+Pianopoli	38.952	16.389	2159	IT
+Methóni	36.820	21.705	2157	GR
+Oliveri	38.125	15.061	2157	IT
+Kompóti	39.103	21.084	2150	GR
+Vita	37.869	12.828	2139	IT
+Piscopio	38.664	16.111	2133	IT
+Pedagaggi	37.192	14.937	2114	IT
+Pedalino	37.023	14.581	2113	IT
+Alimena	37.693	14.114	2100	IT
+Palazzo Adriano	37.681	13.379	2098	IT
+San Costantino Calabro	38.633	16.076	2097	IT
+Camastra	37.254	13.792	2090	IT
+Lepenoú	38.708	21.290	2090	GR
+Ambelókipoi	37.758	20.872	2082	GR
+Città Giardino	37.104	15.212	2082	IT
+Kostakioí	39.137	20.958	2078	GR
+Piano Maglio-Blandino	38.058	13.309	2076	IT
+Platì	38.221	16.045	2076	IT
+Canneto	38.495	14.960	2065	IT
+Galati Mamertino	38.032	14.771	2058	IT
+San Piero Patti	38.052	14.968	2056	IT
+Laurignano	39.279	16.242	2051	IT
+Paradiso degli Aranci	37.430	15.086	2049	IT
+Ventimiglia di Sicilia	37.924	13.568	2039	IT
+Kleitoría	37.897	22.122	2038	GR
+Floriana	35.896	14.508	2032	MT
+Spezzano Piccolo	39.290	16.342	2013	IT
+Ta’ Xbiex	35.899	14.495	2012	MT
+Cortale	38.840	16.410	2002	IT
+San Filippo del Mela	38.170	15.273	2002	IT
+Cerami	37.810	14.507	1995	IT
+Nocera Scalo	39.016	16.120	1992	IT
+Kallifóni	39.277	21.961	1991	GR
+Merì	38.166	15.250	1988	IT
+Cropani Marina	38.924	16.811	1984	IT
+Villaggio del Pino-Le Ginestre	37.583	15.004	1980	IT
+Alcara Li Fusi	38.021	14.701	1974	IT
+Sinopoli	38.263	15.877	1972	IT
+Guardavalle	38.505	16.507	1971	IT
+Marcellinara	38.926	16.488	1967	IT
+Paralía Vérgas	37.007	22.157	1966	GR
+Thérmo	38.574	21.666	1957	GR
+Péta	39.167	21.035	1952	GR
+Tusa	37.984	14.236	1948	IT
+Furnari	38.104	15.124	1946	IT
+Resuttano	37.679	14.029	1938	IT
+Margaríti	39.358	20.439	1931	GR
+Pellána	37.206	22.321	1931	GR
+Qala	36.036	14.309	1929	MT
+Villa Ciambra	38.061	13.320	1919	IT
+Lucca Sicula	37.578	13.306	1917	IT
+Avía	36.966	22.143	1915	GR
+Pedace-Perito	39.276	16.336	1915	IT
+Roccelletta	38.811	16.598	1914	IT
+Mendicino	39.263	16.195	1910	IT
+Acconia	38.836	16.265	1906	IT
+Santa Severina	39.148	16.911	1903	IT
+Gaïtánion	37.791	20.874	1899	GR
+San Giorgio	38.168	14.948	1899	IT
+Stymfalía	37.872	22.469	1898	GR
+Marianopoli	37.598	13.915	1894	IT
+Stilo	38.476	16.467	1889	IT
+Castanea delle Furie	38.262	15.522	1888	IT
+Baucina	37.925	13.536	1887	IT
+Giffone	38.440	16.149	1881	IT
+Maierato	38.711	16.175	1879	IT
+Briatico	38.723	16.027	1878	IT
+Cardinale	38.654	16.387	1877	IT
+Kréstena	37.592	21.620	1864	GR
+Buccheri	37.125	14.852	1860	IT
+Menídi	39.042	21.119	1858	GR
+Motta San Giovanni	38.010	15.713	1857	IT
+Vallefiorita	38.776	16.461	1849	IT
+Itháki	38.364	20.718	1843	GR
+Dório	37.288	21.856	1839	GR
+San Marco d'Alunzio	38.073	14.701	1833	IT
+Arcavacata	39.358	16.208	1831	IT
+Mosorrofa	38.095	15.713	1830	IT
+Xgħajra	35.886	14.547	1830	MT
+Caronia	38.024	14.441	1825	IT
+Andanía	37.266	21.985	1820	GR
+Castiglione di Sicilia	37.882	15.122	1817	IT
+Geraci Siculo	37.859	14.153	1815	IT
+Fyteíes	38.695	21.185	1812	GR
+Graviá	38.672	22.431	1811	GR
+Verzino	39.313	16.856	1803	IT
+Gasperina	38.740	16.507	1801	IT
+Androúsa	37.110	21.943	1800	GR
+Santo Stefano	39.347	16.199	1795	IT
+Finale	38.019	14.162	1792	IT
+San Giovanni	37.735	15.159	1789	IT
+Staletti	38.764	16.539	1776	IT
+Żebbuġ	36.072	14.237	1770	MT
+Galatro	38.461	16.108	1769	IT
+Plátanos	37.667	21.611	1764	GR
+Castel di Judica	37.495	14.647	1754	IT
+Contessa Entellina	37.730	13.184	1754	IT
+Jonadi	38.630	16.061	1753	IT
+Campanella-Gianforma	36.926	14.834	1750	IT
+Giuliana	37.673	13.237	1742	IT
+Zungri	38.657	15.984	1741	IT
+Guidomandri Marina	38.045	15.463	1735	IT
+Sasi	37.902	12.888	1728	IT
+Amaroni	38.794	16.448	1724	IT
+Sinagra	38.082	14.850	1716	IT
+Tronca	39.246	17.106	1711	IT
+Elikístra	38.216	21.801	1710	GR
+Feroleto della Chiesa	38.466	16.070	1709	IT
+Munxar	36.030	14.235	1707	MT
+San Martino	38.362	15.976	1704	IT
+San Pier Niceto	38.160	15.350	1703	IT
+Mouzaki	37.736	20.823	1702	GR
+Giardinello	38.087	13.156	1699	IT
+Salaparuta	37.757	13.010	1698	IT
+Aristoménis	37.086	21.840	1696	GR
+Anthíli	38.850	22.479	1693	GR
+Villalba	37.655	13.845	1689	IT
+Ciavolo	37.779	12.538	1682	IT
+Sannat	36.025	14.243	1681	MT
+Dhokímion	38.614	21.381	1664	GR
+Cava d'Aliga	36.730	14.690	1663	IT
+Francica	38.617	16.100	1663	IT
+Angelókastro	38.566	21.296	1661	GR
+Surdo	39.328	16.201	1659	IT
+Soverato Superiore	38.690	16.534	1649	IT
+Palizzi Marina	37.920	15.979	1647	IT
+Falerna Scalo	38.973	16.153	1645	IT
+Pernocari-Presinaci	38.612	16.005	1644	IT
+Squillace	38.781	16.512	1639	IT
+Katoúna	38.785	21.114	1634	GR
+Kalávryta	38.032	22.113	1629	GR
+Kerċem	36.042	14.227	1627	MT
+San Vito Sullo Ionio	38.707	16.409	1619	IT
+Monterosso Calabro	38.717	16.291	1617	IT
+Montedoro	37.454	13.817	1614	IT
+Palazzolo	37.562	14.930	1608	IT
+Nunziata	37.759	15.171	1606	IT
+Saponara Marittima	38.231	15.426	1594	IT
+Makrísia	37.610	21.605	1584	GR
+Belvedere-Piano Tavola	37.530	14.988	1574	IT
+Mitrópoli	39.339	21.838	1572	GR
+Magoúla	37.080	22.405	1566	GR
+Acquaro	38.557	16.188	1559	IT
+Zagarise	39.000	16.664	1553	IT
+Aprigliano	39.242	16.340	1551	IT
+Parenti	39.161	16.411	1546	IT
+Roccamena	37.838	13.155	1544	IT
+Pérdika	39.370	20.304	1543	GR
+Aetós	37.245	21.833	1540	GR
+Domokós	39.127	22.300	1531	GR
+San Mauro Castelverde	37.915	14.190	1526	IT
+Soveria Simeri	38.950	16.679	1525	IT
+Torre Colonna-Sperone	38.030	13.574	1521	IT
+Nuovo Centro Urbano Poggioreale	37.764	13.036	1517	IT
+Longi	38.026	14.753	1514	IT
+Sant'Alfio	37.744	15.140	1512	IT
+Marinella	37.595	12.844	1499	IT
+Grimaldi	39.141	16.235	1498	IT
+Aktaío	38.304	21.794	1494	GR
+Seminara	38.336	15.870	1494	IT
+Sant'Angelo di Brolo	38.115	14.884	1486	IT
+Triandaíika	38.655	21.383	1484	GR
+Gualtieri Sicaminò	38.163	15.317	1475	IT
+Saponara	38.192	15.434	1473	IT
+Santa Domenica	38.662	15.863	1472	IT
+Synoikismós Chavaríou	37.856	21.388	1466	GR
+San Pietro Apostolo	39.004	16.468	1463	IT
+Cropani	38.967	16.780	1456	IT
+Agliandroni-Paternella	38.133	13.069	1455	IT
+Falaisía	37.287	22.173	1455	GR
+Montalbano Elicona	38.024	15.014	1454	IT
+Caraffa di Catanzaro	38.882	16.487	1452	IT
+Manoláda	38.047	21.348	1448	GR
+San Mango d'Aquino	39.060	16.192	1447	IT
+Neápolis	38.671	21.363	1442	GR
+Rodì	38.108	15.169	1436	IT
+Meligalás	37.217	21.967	1431	GR
+San Teodoro	37.848	14.699	1421	IT
+Ceramida-Pellegrina	38.297	15.826	1418	IT
+Gizzeria	38.980	16.207	1416	IT
+Sutera	37.525	13.733	1411	IT
+Megáli Khóra	38.646	21.373	1408	GR
+Rende	39.332	16.180	1404	IT
+Nidhríon	38.710	20.714	1402	GR
+Graniti	37.890	15.225	1399	IT
+Lavinaio-Monterosso	37.641	15.105	1398	IT
+Carrozziere	37.038	15.272	1394	IT
+Kírra	38.429	22.444	1392	GR
+Bivongi	38.483	16.453	1388	IT
+Villafranca Sicula	37.588	13.290	1383	IT
+Argási	37.763	20.924	1379	GR
+Lápas	38.098	21.419	1377	GR
+Nocera Terinese	39.035	16.167	1377	IT
+Pietrafitta	39.261	16.339	1377	IT
+Calamonaci	37.526	13.291	1375	IT
+Néos Oropós	39.151	20.736	1375	GR
+Neochóri	39.070	21.019	1372	GR
+Bompietro	37.744	14.095	1370	IT
+Monforte San Giorgio	38.157	15.381	1365	IT
+Pettineo	37.968	14.291	1362	IT
+San Pietro in Guarano	39.342	16.313	1355	IT
+Filogaso	38.683	16.226	1353	IT
+Triscina	37.587	12.789	1353	IT
+Isnello	37.943	14.007	1352	IT
+Sant'Angelo Muxaro	37.480	13.546	1350	IT
+Sámi	38.251	20.647	1347	GR
+Mataránga	38.524	21.473	1344	GR
+Caulonia	38.382	16.410	1337	IT
+Vadue	39.281	16.229	1336	IT
+Mazzarrà Sant'Andrea	38.090	15.135	1335	IT
+Melissa	39.310	17.030	1334	IT
+Pannaconi	38.693	16.044	1333	IT
+Katastárion	37.830	20.758	1331	GR
+Pallagorio	39.308	16.908	1326	IT
+Avlón	37.365	21.802	1325	GR
+Savelli	39.313	16.776	1321	IT
+Carolei	39.255	16.220	1320	IT
+Sparta'	38.294	15.535	1315	IT
+Pappadátes	39.314	20.793	1313	GR
+Kríkellos	38.945	21.179	1312	GR
+Santa Caterina dello Ionio Marina	38.527	16.571	1311	IT
+Lithakiá	37.719	20.830	1307	GR
+Arkoúdi	37.847	21.110	1305	GR
+Monastiráki	38.851	20.945	1299	GR
+Għarb	36.060	14.209	1298	MT
+Sfaranda	38.058	14.831	1294	IT
+Aliminusa	37.864	13.781	1291	IT
+Castel di Lucio	37.887	14.311	1291	IT
+Epitálio	37.627	21.495	1291	GR
+Castell'Umberto	38.086	14.807	1288	IT
+Royítika	38.183	21.684	1288	GR
+Arfará	37.156	22.045	1285	GR
+Chalkiádes	39.160	20.933	1284	GR
+Cannizzaro-Favara	38.062	13.272	1283	IT
+Squillace Lido	38.778	16.570	1278	IT
+Pagliarelle	39.140	16.751	1277	IT
+San Fili	39.340	16.144	1275	IT
+Dasà	38.565	16.195	1272	IT
+Mazara II	37.681	12.601	1270	IT
+Sant'Alessio Siculo	37.925	15.350	1265	IT
+Tre Fontane	37.570	12.724	1263	IT
+Aroanía	37.885	22.012	1259	GR
+Cerva	39.024	16.745	1258	IT
+Grammenítsa	39.184	20.979	1258	GR
+Giacalone	38.033	13.237	1253	IT
+Dipignano	39.239	16.252	1252	IT
+Baħar iċ-Ċagħaq	35.939	14.454	1250	MT
+Lago	39.171	16.148	1250	IT
+Palermiti	38.749	16.452	1246	IT
+Asprókhoma	37.048	22.075	1244	GR
+Piane Crati	39.235	16.323	1242	IT
+Natile Nuovo	38.186	16.085	1236	IT
+Fondachelli-Fantina	37.985	15.175	1235	IT
+Campofiorito	37.754	13.269	1232	IT
+Kavásila	37.876	21.264	1231	GR
+Kalamákion	37.742	20.903	1226	GR
+Martelli-Laganosa	38.679	16.535	1223	IT
+Foresta	39.099	16.813	1218	IT
+Limnokhórion	38.141	21.480	1213	GR
+Myrsíni	37.921	21.237	1213	GR
+Témeni	38.237	22.125	1213	GR
+Caccuri	39.226	16.778	1211	IT
+Omvriakí	39.101	22.271	1210	GR
+Spilinga	38.628	15.906	1209	IT
+Kamma	36.797	12.036	1206	IT
+Isca Marina	38.603	16.557	1204	IT
+Fiumara	38.213	15.694	1201	IT
+Kamárai	38.299	21.999	1200	GR
+Satriano	38.666	16.480	1200	IT
+Fiumedinisi	38.026	15.381	1198	IT
+Archontochóri	38.701	21.039	1194	GR
+Marausa	37.942	12.509	1194	IT
+Petrosino	37.884	14.799	1193	IT
+Tonnarella	38.125	15.113	1193	IT
+Vanáton	37.794	20.852	1191	GR
+Alífeira	37.539	21.863	1189	GR
+Cerenzia	39.246	16.788	1188	IT
+Pizzoni	38.623	16.249	1187	IT
+Gliaca	38.163	14.848	1185	IT
+Messignadi	38.300	15.996	1183	IT
+Donnici Inferiore	39.250	16.293	1178	IT
+Sant'Elia	38.958	16.585	1174	IT
+Lálas	37.709	21.721	1168	GR
+Pentone	38.986	16.582	1163	IT
+Belcastro	39.018	16.786	1155	IT
+Anávra	39.190	22.093	1145	GR
+Pennisi	37.649	15.124	1143	IT
+Stános	38.805	21.175	1132	GR
+Póros	38.154	20.771	1131	GR
+Riace Marina	38.392	16.530	1128	IT
+Farakláta	38.202	20.520	1123	GR
+Rosario	39.291	16.231	1122	IT
+Godrano	37.903	13.428	1119	IT
+Vampolieri l	37.569	15.152	1115	IT
+Anoia Superiore	38.431	16.097	1114	IT
+Anéza	39.087	20.923	1111	GR
+San Nicola da Crissa	38.664	16.286	1110	IT
+Vazzano	38.633	16.248	1106	IT
+Neochóri	37.908	21.204	1105	GR
+Vamvakoú	39.337	22.420	1104	GR
+Le Castella	38.910	17.022	1102	IT
+Savália	37.822	21.294	1101	GR
+Vigliatore 2	38.122	15.131	1101	IT
+Carruba	37.691	15.188	1099	IT
+Brucoli	37.282	15.188	1098	IT
+Kallíthiro	39.281	21.905	1098	GR
+Eleoúsa	39.153	20.962	1093	GR
+Capistrano	38.691	16.289	1092	IT
+Pavigliana	38.107	15.721	1088	IT
+Amato	38.374	15.961	1086	IT
+Lianokládhion	38.917	22.303	1085	GR
+Pianoconte	38.474	14.929	1082	IT
+Parghelia	38.682	15.921	1081	IT
+Pasteria-Lapide	37.810	15.228	1081	IT
+Kyllíni	37.935	21.145	1079	GR
+Sant'Andrea Ionio Marina	38.620	16.549	1078	IT
+Barone	38.852	16.639	1077	IT
+Petralia Soprana	37.801	14.108	1074	IT
+Pelópi	37.674	21.593	1073	GR
+San Nicolò	38.634	15.851	1073	IT
+Fulgatore-Torretta	37.950	12.693	1069	IT
+Roghudi	37.925	15.765	1066	IT
+Anoia Inferiore	38.436	16.079	1064	IT
+Sardínia	38.890	21.206	1064	GR
+Buscemi	37.086	14.885	1063	IT
+Fossato Ionico-Fossatello-San Luca Marcelluzzo	38.011	15.763	1062	IT
+Karpochóri	39.336	22.011	1059	GR
+Galatás	38.357	21.562	1057	GR
+Naso	38.122	14.787	1051	IT
+Castelluzzo	38.101	12.736	1047	IT
+Capo Rizzuto	38.904	17.099	1045	IT
+Gerace	38.271	16.221	1043	IT
+Santo Stefano di Rogliano	39.192	16.321	1041	IT
+Settingiano	38.911	16.514	1040	IT
+Áris	37.099	22.004	1036	GR
+Varvásaina	37.671	21.499	1032	GR
+Santa Domenica Vittoria	37.916	14.963	1028	IT
+Levídion	37.683	22.296	1025	GR
+Gavaloú	38.529	21.532	1018	GR
+Kalamiá	39.165	20.932	1018	GR
+Davoli	38.649	16.488	1016	IT
+Marina di Caronia	38.035	14.442	1015	IT
+Castiglione Cosentino	39.353	16.288	1014	IT
+Chávari	37.848	21.384	1012	GR
+Plános	37.816	20.864	1011	GR
+Giardina Gallotti	37.351	13.523	1008	IT
+Kallikomo	37.583	21.583	1008	GR
+Káto Mazaráki	38.070	21.651	1005	GR
+Sperchógeia	37.074	22.062	1004	GR
+Tonnara di Bonagia	38.063	12.594	1004	IT
+Carlopoli	39.054	16.455	1003	IT
+Loutró	38.952	21.205	1002	GR
+Joppolo Giancaxio	37.387	13.556	1001	IT
+Maropati	38.442	16.098	993	IT
+Castelsilano	39.269	16.767	991	IT
+Cicala	39.022	16.486	990	IT
+Falerna	39.003	16.172	988	IT
+Serra Pedace	39.279	16.346	972	IT
+Melicuccà	38.303	15.882	953	IT
+Chalandrítsa	38.108	21.783	949	GR
+Gerocarne	38.588	16.218	947	IT
+Petrizzi	38.702	16.472	946	IT
+Montepaone	38.722	16.498	940	IT
+Ucria	38.046	14.881	940	IT
+Pollina	37.993	14.146	936	IT
+Salinagrande	37.960	12.511	935	IT
+Bagaladi	38.026	15.822	931	IT
+Scido	38.244	15.933	927	IT
+Fontana	36.038	14.236	922	MT
+Platania	39.006	16.322	921	IT
+Arena	38.562	16.211	914	IT
+Serrata	38.513	16.101	914	IT
+Antillo	37.979	15.240	912	IT
+Novara di Sicilia	38.015	15.131	906	IT
+Limina	37.941	15.271	900	IT
+Trenta	39.285	16.321	900	IT
+San Nicola dell'Alto	39.291	16.972	898	IT
+Comitini	37.407	13.645	897	IT
+Figline Vegliaturo	39.225	16.330	895	IT
+Bruzzano Zeffirio	38.013	16.083	894	IT
+Mirto	38.084	14.746	874	IT
+Simbario	38.612	16.336	873	IT
+Samo	38.074	16.059	869	IT
+Rometta	38.170	15.414	867	IT
+Benestare	38.185	16.139	850	IT
+Gratteri	37.966	13.973	840	IT
+Lidoríki	38.524	22.200	840	GR
+Serrastretta	39.013	16.416	835	IT
+Blufi	37.752	14.073	826	IT
+Magisano	39.013	16.628	824	IT
+Montauro	38.749	16.512	822	IT
+Santa Cristina d'Aspromonte	38.255	15.970	820	IT
+Ustica	38.710	13.193	819	IT
+Marzi	39.171	16.307	818	IT
+Amato	38.942	16.462	807	IT
+Dinami	38.531	16.145	800	IT
+Miglierina	38.951	16.472	799	IT
+Malfa	38.577	14.836	797	IT
+Acquaviva Platani	37.572	13.702	795	IT
+Malvagna	37.918	15.055	794	IT
+Ficarra	38.108	14.830	793	IT
+Mongiuffi Melia	37.903	15.275	783	IT
+Cassaro	37.106	14.947	782	IT
+Zaccanopoli	38.665	15.929	779	IT
+Alì	38.027	15.419	778	IT
+Paterno Calabro	39.228	16.265	778	IT
+Sant'Andrea Apostolo dello Ionio	38.622	16.530	770	IT
+Spadola	38.604	16.337	770	IT
+Santo Stefano in Aspromonte	38.169	15.790	766	IT
+Albi	39.025	16.597	758	IT
+Andali	39.013	16.769	754	IT
+Joppolo	38.583	15.897	750	IT
+Moio Alcantara	37.901	15.051	746	IT
+Carfizzi	39.308	16.974	745	IT
+Dimitsána	37.595	22.040	739	GR
+San Nicola	38.212	15.694	739	IT
+Santa Caterina dello Ionio	38.533	16.522	733	IT
+Frazzanò	38.072	14.744	732	IT
+Aiello Calabro	39.118	16.165	724	IT
+Stignano	38.417	16.470	715	IT
+Roccavaldina	38.183	15.374	709	IT
+Motta Santa Lucia	39.091	16.293	706	IT
+Conflenti	39.072	16.285	696	IT
+Francavilla Angitola	38.780	16.272	696	IT
+Placanica	38.411	16.453	695	IT
+San Salvatore di Fitalia	38.068	14.778	694	IT
+Roccella Valdemone	37.933	15.010	691	IT
+Cessaniti	38.664	16.030	687	IT
+Careri	38.177	16.116	684	IT
+San Vincenzo la Costa	39.365	16.151	684	IT
+Torre di Ruggiero	38.653	16.372	679	IT
+Castroreale	38.099	15.210	663	IT
+Brognaturo	38.601	16.341	659	IT
+Militello Rosmarino	38.046	14.676	646	IT
+Cefalà Diana	37.916	13.463	641	IT
+Sorianello	38.594	16.232	636	IT
+Sant'Agata del Bianco	38.092	16.083	630	IT
+Santa Marina Salina	38.561	14.871	630	IT
+Martirano Lombardo	39.075	16.232	628	IT
+San Pietro di Caridà	38.524	16.135	622	IT
+Milo	37.724	15.116	619	IT
+Motta d'Affermo	37.981	14.303	619	IT
+Santa Cristina Gela	37.985	13.327	616	IT
+Pazzano	38.476	16.451	612	IT
+Bompensiere	37.472	13.781	610	IT
+Sperlinga	37.767	14.351	600	IT
+Scillato	37.858	13.906	597	IT
+Martirano	39.081	16.248	591	IT
+Domanico	39.217	16.207	590	IT
+Voulgaréli	39.372	21.183	590	GR
+Motta Camastra	37.894	15.170	587	IT
+Mandanici	38.004	15.317	585	IT
+Riace	38.418	16.481	585	IT
+Raccuja	38.056	14.910	584	IT
+Basicò	38.061	15.063	583	IT
+Mangone	39.204	16.333	580	IT
+Ricadi	38.625	15.867	574	IT
+Erice	38.038	12.588	565	IT
+Zambrone	38.699	15.990	558	IT
+Mongiana	38.515	16.319	557	IT
+Martone	38.354	16.288	551	IT
+Campofelice di Fitalia	37.827	13.486	544	IT
+Agnana Calabra	38.302	16.227	543	IT
+Malito	39.158	16.247	543	IT
+Evangelisti-Rubino	37.984	15.173	540	IT
+Jacurso	38.846	16.380	536	IT
+San Giovanni di Gerace	38.365	16.278	534	IT
+San Lawrenz	36.055	14.204	530	MT
+Fiumefreddo Bruzio	39.236	16.071	521	IT
+Roccaforte del Greco	38.048	15.892	520	IT
+Casignana	38.102	16.090	518	IT
+Forza d'Agrò	37.915	15.334	516	IT
+Caraffa del Bianco	38.093	16.088	515	IT
+Montagnareale	38.132	14.947	515	IT
+San Procopio	38.282	15.891	514	IT
+Calvisi	39.127	16.306	513	IT
+Grotteria	38.365	16.265	510	IT
+Olivadi	38.726	16.424	508	IT
+Ciminà	38.246	16.140	507	IT
+Sorbo San Basile	39.019	16.569	507	IT
+Antonimina	38.273	16.148	506	IT
+Floresta	37.988	14.911	505	IT
+Cenadi	38.719	16.416	504	IT
+Monasterace	38.453	16.552	501	IT
+Reitano	37.972	14.344	501	IT
+Falconara Albanese	39.275	16.088	495	IT
+Nardodipace	38.474	16.343	489	IT
+Gáïos	39.197	20.186	487	GR
+Morfovoúni	39.352	21.750	485	GR
+Itala	38.051	15.437	483	IT
+Sellia	38.982	16.631	480	IT
+Castelmola	37.858	15.277	475	IT
+Cardeto	38.084	15.766	472	IT
+San Sostene	38.637	16.488	470	IT
+Fossato Serralta	38.996	16.580	463	IT
+Pagliara	37.985	15.360	462	IT
+Camini	38.432	16.483	458	IT
+Belmonte Calabro	39.164	16.082	456	IT
+Umbriatico	39.353	16.918	456	IT
+Vallelonga	38.647	16.297	455	IT
+Leni	38.555	14.825	450	IT
+Serra d'Aiello	39.090	16.126	450	IT
+Ardore	38.192	16.167	447	IT
+San Floro	38.838	16.519	444	IT
+Colosimi	39.119	16.399	438	IT
+Gagliato	38.676	16.461	437	IT
+Belsito	39.177	16.287	435	IT
+Terranova Sappo Minulio	38.322	16.007	433	IT
+Pedivigliano	39.110	16.305	432	IT
+Marcedusa	39.027	16.836	425	IT
+Casalvecchio Siculo	37.959	15.324	423	IT
+Lappano	39.320	16.311	423	IT
+Condrò	38.174	15.327	402	IT
+Cosoleto	38.275	15.928	399	IT
+Badolato	38.569	16.525	398	IT
+Sclafani Bagni	37.822	13.855	396	IT
+Argusto	38.681	16.436	392	IT
+Isca sullo Ionio	38.601	16.520	386	IT
+Gallodoro	37.902	15.294	378	IT
+Melia	37.904	15.275	374	IT
+Cellara	39.218	16.335	371	IT
+Castrolibero	39.310	16.195	369	IT
+Bianchi	39.101	16.410	367	IT
+Portigliola	38.227	16.203	365	IT
+Tripi	38.047	15.097	365	IT
+Centrache	38.729	16.431	358	IT
+Valdina	38.194	15.370	356	IT
+Sant'Ilario dello Ionio	38.219	16.195	345	IT
+Feroleto Antico	38.962	16.388	344	IT
+Zumpano	39.311	16.293	343	IT
+Piraino	38.161	14.861	332	IT
+Sant'Alessio in Aspromonte	38.172	15.757	322	IT
+Panettieri	39.060	16.454	317	IT
+San Roberto	38.211	15.736	316	IT
+Librizzi	38.097	14.959	310	IT
+Polia	38.751	16.312	309	IT
+Filandari	38.615	16.031	307	IT
+Palizzi	37.967	15.987	307	IT
+Ferruzzano	38.037	16.089	302	IT
+Carpanzano	39.148	16.305	300	IT
+Kardamýli	36.888	22.233	300	GR
+Longobardi	39.211	16.075	283	IT
+San Lorenzo	38.011	15.834	281	IT
+Kerasochóri	39.006	21.638	274	GR
+Staiti	38.000	16.033	273	IT
+Venetico Superiore	38.193	15.381	273	IT
+Anthiró	39.347	21.458	270	GR
+Candidoni	38.505	16.086	268	IT
+Capri Leone	38.087	14.730	268	IT
+Altilia	39.130	16.253	262	IT
+Montebello Jonico	37.983	15.758	259	IT
+Cleto	39.090	16.158	255	IT
+Laganadi	38.174	15.741	245	IT
+Bova	37.995	15.932	238	IT
+Condofuri	38.004	15.858	237	IT
+Roccafiorita	37.931	15.267	228	IT
+Canolo	38.315	16.200	221	IT
+Calanna	38.185	15.723	214	IT
+San Pietro in Amantea	39.137	16.112	206	IT
+Drapia	38.666	15.911	203	IT
+Imdina	35.886	14.403	193	MT
+Áno Kalentíni	39.250	21.185	172	GR
+Savoca	37.953	15.340	156	IT

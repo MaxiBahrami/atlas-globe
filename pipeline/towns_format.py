@@ -243,3 +243,83 @@ def decode_small(data: bytes) -> tuple[int, list[SmallRow]]:
         key, name, found_as, lat, lon, people, cc = r.split("\t")
         out.append(SmallRow(key, name, found_as, float(lat), float(lon), int(people), cc))
     return int(bucket), out
+
+
+# ---- the smaller towns by area, for their names close up ----
+#
+# The same smaller towns, by where they are: the world is cut in four (lat at 0, lon at 0), and each quarter in four
+# again, until an area holds at most NEAR_MOST towns. An area is named by its path of quarters ("0" south-west,
+# "1" south-east, "2" north-west, "3" north-east; "2311..." is the north-west quarter's north-east quarter's ...),
+# so its box follows from its name. public/data/near/index.txt lists the areas; public/data/near/<name>.txt holds one:
+#
+#     ATWN-NEAR<TAB>1<TAB>name                            first line
+#     name<TAB>lat<TAB>lon<TAB>people<TAB>CC              one row per town, largest first
+#
+# The globe fetches the areas in view only when zoomed in close.
+
+NEAR_MAGIC = "ATWN-NEAR"
+NEAR_VERSION = 1
+NEAR_MOST = 1200
+NEAR_DEEPEST = 12
+
+
+def box_of(area: str) -> tuple[float, float, float, float]:
+    """(south, west, north, east) of an area; the same as boxOf() in src/near.ts."""
+    s, w, n, e = -90.0, -180.0, 90.0, 180.0
+    for q in area:
+        mid_lat, mid_lon = (s + n) / 2, (w + e) / 2
+        if q in "23": s = mid_lat
+        else: n = mid_lat
+        if q in "13": w = mid_lon
+        else: e = mid_lon
+    return s, w, n, e
+
+
+def quarter_of(t: Town, area: str) -> str:
+    s, w, n, e = box_of(area)
+    return str((2 if t.lat >= (s + n) / 2 else 0) + (1 if t.lon >= (w + e) / 2 else 0))
+
+
+def near_areas(towns: list[Town], most: int = NEAR_MOST) -> dict[str, list[Town]]:
+    """The areas and their towns, largest first; every area with towns, none empty."""
+    out: dict[str, list[Town]] = {}
+
+    def split(area: str, inside: list[Town]):
+        if len(inside) <= most or len(area) >= NEAR_DEEPEST:
+            if inside:
+                out[area] = in_file_order(inside)
+            return
+        parts: dict[str, list[Town]] = {}
+        for t in inside:
+            parts.setdefault(area + quarter_of(t, area), []).append(t)
+        for name, part in parts.items():
+            split(name, part)
+
+    split("", towns)
+    return out
+
+
+def encode_near(areas: dict[str, list[Town]]) -> tuple[bytes, dict[str, bytes]]:
+    """The index and one file per area."""
+    files = {}
+    for area, inside in areas.items():
+        rows = [f"{NEAR_MAGIC}\t{NEAR_VERSION}\t{area}"]
+        for t in inside:
+            if "\t" in t.name or "\n" in t.name:
+                raise ValueError(f"a town name cannot hold a tab or line break: {t.name!r}")
+            rows.append(f"{t.name}\t{t.lat:.3f}\t{t.lon:.3f}\t{t.population}\t{t.country}")
+        files[area] = "\n".join(rows).encode("utf-8")
+    index = "\n".join([f"{NEAR_MAGIC}-INDEX\t{NEAR_VERSION}\t{len(areas)}", *sorted(areas)]).encode("utf-8")
+    return index, files
+
+
+def decode_near(data: bytes) -> tuple[str, list[Town]]:
+    head, *rows = data.decode("utf-8").split("\n")
+    magic, version, area = head.split("\t")
+    if magic != NEAR_MAGIC or int(version) != NEAR_VERSION:
+        raise ValueError(f"not an area file this reader knows: {head!r}")
+    towns = []
+    for r in rows:
+        name, lat, lon, people, cc = r.split("\t")
+        towns.append(Town(name, float(lat), float(lon), int(people), cc))
+    return area, towns

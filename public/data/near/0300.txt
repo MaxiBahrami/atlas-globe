@@ -1,0 +1,143 @@
+ATWN-NEAR	1	0300
+Villa Alegre	-35.673	-71.744	14695	CL
+General Fernández Oro	-38.953	-67.925	14675	AR
+Gorbea	-39.102	-72.676	14414	CL
+Pichilemu	-34.383	-72.000	13916	CL
+Futrono	-40.130	-72.385	13736	CL
+San Carlos	-33.775	-69.043	13678	AR
+Tucapel	-37.291	-71.949	13427	CL
+Santa Bárbara	-37.668	-72.023	13405	CL
+Santa Juana	-37.175	-72.943	13228	CL
+Dalcahue	-42.378	-73.650	13076	CL
+Chonchi	-42.624	-73.775	12959	CL
+Curacautín	-38.441	-71.889	12837	CL
+Bulnes	-36.742	-72.299	12715	CL
+Galvarino	-38.414	-72.782	12469	CL
+El Carmen	-36.898	-72.026	12277	CL
+El Carmen	-36.291	-72.037	12277	CL
+Plaza Huincul	-38.930	-69.208	12273	AR
+San Francisco de Mostazal	-33.982	-70.710	12010	CL
+Purén	-38.033	-73.071	11815	CL
+Chos Malal	-37.378	-70.271	11721	AR
+Requínoa	-34.286	-70.817	11452	CL
+Lumaco	-38.165	-72.906	11405	CL
+Saavedra	-38.787	-73.397	11384	CL
+Fresia	-41.154	-73.421	11366	CL
+Yungay	-37.120	-72.020	11177	CL
+Laja	-37.284	-72.711	11113	CL
+Yumbel	-37.098	-72.561	11111	CL
+Pinto	-36.704	-71.892	10673	CL
+Junín de los Andes	-39.949	-71.075	10592	AR
+Veinticinco de Mayo	-37.775	-67.714	10215	AR
+Rauco	-34.925	-71.317	9543	CL
+Senillosa	-39.014	-68.433	9534	AR
+Negrete	-37.587	-72.528	9394	CL
+Los Lagos	-39.864	-72.809	9277	CL
+Huepil	-37.239	-71.942	9092	CL
+Nancagua	-34.652	-71.197	9007	CL
+Chanco	-35.737	-72.533	9003	CL
+Florida	-36.824	-72.661	8916	CL
+Peumo	-34.387	-71.176	8667	CL
+Ercilla	-38.063	-72.374	8466	CL
+Las Cabras	-34.290	-71.306	8374	CL
+Pemuco	-36.978	-72.096	8300	CL
+Romeral	-34.961	-71.124	8295	CL
+Ingeniero Jacobacci	-41.329	-69.550	8088	AR
+Quirihue	-36.280	-72.541	8000	CL
+San Rafael	-35.306	-71.519	7964	CL
+Pencahue	-35.393	-71.801	7924	CL
+Los Muermos	-41.396	-73.462	7876	CL
+Pelarco	-35.384	-71.445	7632	CL
+Quinta de Tilcoco	-34.355	-70.965	7626	CL
+Lanco	-39.452	-72.771	7550	CL
+Villa La Angostura	-40.762	-71.646	7526	AR
+Doñihue	-34.226	-70.965	7525	CL
+Maule	-35.522	-71.689	7366	CL
+Codegua	-34.036	-70.669	7290	CL
+Los Sauces	-37.981	-72.834	7169	CL
+Teno	-34.871	-71.162	6858	CL
+Curarrehue	-39.360	-71.587	6624	CL
+Renaico	-37.671	-72.584	6576	CL
+Trevelin	-43.086	-71.464	6395	AR
+Añelo	-38.354	-68.788	6304	AR
+Chépica	-34.727	-71.273	6237	CL
+Bowen	-35.000	-67.510	6005	AR
+Contulmo	-38.016	-73.230	5838	CL
+Coltauco	-34.288	-71.084	5755	CL
+Puerto Cisnes	-44.747	-72.697	5739	CL
+Retiro	-36.052	-71.758	5670	CL
+Hualañe	-34.975	-71.803	5594	CL
+Dina Huapi	-41.073	-71.165	5491	AR
+San Pablo	-40.413	-73.011	5279	CL
+Ninhue	-36.394	-72.399	5268	CL
+Pichidegua	-34.355	-71.288	5227	CL
+Corral	-39.887	-73.431	5084	CL
+Cobquecura	-36.133	-72.794	5043	CL
+Peralillo	-34.478	-71.480	5024	CL
+Las Lajas	-38.524	-70.365	4673	AR
+Salto de las Rosas	-34.724	-68.228	4505	AR
+Loncopué	-38.073	-70.614	4323	AR
+Empedrado	-35.592	-72.278	4253	CL
+Los Menucos	-40.844	-68.087	4214	AR
+Las Perlas	-38.986	-68.142	4184	AR
+Lago Puelo	-42.067	-71.604	4046	AR
+Los Laureles	-38.258	-73.059	4010	CL
+Real del Padre	-34.840	-67.763	4004	AR
+Cholchol	-38.602	-72.846	3908	CL
+Cochamó	-41.498	-72.308	3908	CL
+Antuco	-37.330	-71.675	3862	CL
+Quilaco	-37.684	-71.999	3850	CL
+El Maitén	-42.050	-71.168	3782	AR
+Río Negro	-40.796	-73.215	3779	CL
+Aluminé	-39.237	-70.920	3720	AR
+Lonquimay	-38.454	-71.370	3677	CL
+Barrio Chacra Monte	-39.051	-67.636	3657	AR
+Perquenco	-38.422	-72.377	3654	CL
+Monte Comán	-34.593	-67.876	3617	AR
+Villa Atuel	-34.830	-67.923	3531	AR
+Piedra del Águila	-40.048	-70.075	3372	AR
+Chaitén	-42.916	-72.706	3347	CL
+Picún Leufú	-39.516	-69.288	3222	AR
+Yerbas Buenas	-35.748	-71.585	3169	CL
+San Ignacio	-36.800	-72.032	2990	CL
+Maquinchao	-41.249	-68.703	2926	AR
+Vista Alegre Norte	-38.734	-68.171	2857	AR
+Contralmirante Cordero	-38.756	-68.100	2782	AR
+Melipeuco	-38.852	-71.693	2733	CL
+San Nicolás	-36.501	-72.216	2722	CL
+Olivar	-34.210	-70.819	2646	CL
+Andacollo	-37.180	-70.670	2627	AR
+El Hoyo	-42.064	-71.519	2498	AR
+Coya	-34.206	-70.531	2493	CL
+Lolol	-34.737	-71.611	2419	CL
+Tirúa	-38.342	-73.491	2404	CL
+Futaleufú	-43.185	-71.867	2297	CL
+Marchihue	-34.398	-71.619	2269	CL
+Palmilla	-34.593	-71.364	2268	CL
+Mariano Moreno	-38.763	-70.037	2225	AR
+Buta Ranquil	-37.052	-69.877	2221	AR
+Gobernador Costa	-44.050	-70.598	2185	AR
+Villa Manzano	-38.681	-68.216	2150	AR
+Veinticinco de Mayo	-34.584	-68.545	2087	AR
+Quilleco	-37.470	-71.982	2043	CL
+Lago Ranco	-40.323	-72.480	1984	CL
+Vista Alegre Sur	-38.773	-68.135	1958	AR
+Ferri	-38.888	-68.008	1884	AR
+Paredones	-34.648	-71.899	1838	CL
+Palena	-43.619	-71.804	1773	CL
+Capitán Montoya	-34.582	-68.458	1734	AR
+Sierra Colorada	-40.586	-67.757	1690	AR
+Comallo	-41.030	-70.269	1635	AR
+Barda del Medio	-38.726	-68.154	1627	AR
+Pilcaniyeu	-41.123	-70.722	1467	AR
+José de San Martín	-44.051	-70.470	1453	AR
+El Huecú	-37.645	-70.581	1399	AR
+Río Pico	-44.179	-71.368	1386	AR
+El Nihuil	-35.030	-68.674	1327	AR
+Las Ovejas	-36.989	-70.750	1312	AR
+Carmensa	-35.150	-67.654	1307	AR
+Barrio Costa Oeste	-39.028	-67.841	1141	AR
+Barrancas	-36.823	-69.916	1098	AR
+Paso de Indios	-43.864	-69.047	1087	AR
+Ñorquincó	-41.850	-70.902	565	AR
+El Cuy	-39.926	-68.343	510	AR

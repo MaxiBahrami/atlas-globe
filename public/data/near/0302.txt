@@ -1,0 +1,80 @@
+ATWN-NEAR	1	0302
+Mejillones	-23.100	-70.447	14084	CL
+Monte Patria	-30.695	-70.958	13945	CL
+Diego de Almagro	-26.390	-70.046	13925	CL
+San José de Jáchal	-30.242	-68.747	13810	AR
+Tinogasta	-28.066	-67.564	13617	AR
+Combarbalá	-31.179	-71.003	13605	CL
+Calle Larga	-32.855	-70.626	13366	CL
+Catemu	-32.633	-71.033	13285	CL
+Salamanca	-31.779	-70.964	13265	CL
+Isla de Maipo	-33.747	-70.898	13207	CL
+Tierra Amarilla	-27.466	-70.263	12898	CL
+Olmué	-32.996	-71.191	12499	CL
+Villa Tulumaya	-32.721	-68.596	12373	AR
+Puente de Hierro	-32.866	-68.674	11683	AR
+La Colonia	-33.099	-68.481	11245	AR
+Villa Media Agua	-31.983	-68.425	11187	AR
+Taltal	-25.407	-70.486	11132	CL
+Andacollo	-30.234	-71.085	11093	CL
+San Pedro de Atacama	-22.911	-68.201	10960	CL
+Junín	-33.147	-68.487	10442	AR
+Punitaqui	-30.834	-71.259	10418	CL
+Algarrobo	-33.370	-71.677	10217	CL
+San Roque	-33.029	-68.597	10199	AR
+Hijuelas	-32.798	-71.146	10005	CL
+La Consulta	-33.734	-69.120	9563	AR
+La Paz	-33.462	-67.552	9559	AR
+Canela	-31.583	-70.850	9182	CL
+El Tabo	-33.455	-71.667	9133	CL
+Huasco	-28.466	-71.223	8977	CL
+Colonia Segovia	-32.848	-68.714	8885	AR
+Rinconada de Los Andes	-32.833	-70.688	8839	CL
+Nogales	-32.717	-71.233	8547	CL
+Fray Luis Beltrán	-33.007	-68.657	7813	AR
+Santa María	-32.747	-70.657	7603	CL
+Los Corralitos	-32.901	-68.698	6928	AR
+Villa Borjas	-31.812	-68.328	6850	AR
+Panquehue	-32.771	-70.836	6837	CL
+Santo Domingo	-33.636	-71.627	6696	CL
+Los Barriales	-33.100	-68.569	6517	AR
+Villa Santa Rosa	-31.745	-68.314	6332	AR
+Villa El Salvador	-31.453	-68.404	6103	AR
+Freirina	-28.509	-71.081	6038	CL
+San José de Maipo	-33.639	-70.353	5675	CL
+Los Berros	-31.953	-68.654	5674	AR
+Tiltil	-33.083	-70.929	5632	CL
+Fiambalá	-27.672	-67.619	5510	AR
+Nueve de Julio	-31.669	-68.390	5444	AR
+Puchuncaví	-32.726	-71.415	5353	CL
+Costa de Araujo	-32.758	-68.401	5306	AR
+Barreal	-31.650	-69.472	5062	AR
+Alto del Carmen	-28.759	-70.487	5034	CL
+La Higuera	-29.512	-71.202	4285	CL
+Paiguano	-30.029	-70.517	4256	CL
+Villa Basilio Nievas	-31.550	-68.733	4038	AR
+Papudo	-32.508	-71.444	4015	CL
+Rodeo	-30.210	-69.133	3958	AR
+Villa Don Bosco	-31.553	-68.339	3571	AR
+La Dormida	-33.347	-67.917	3533	AR
+Vinchina	-28.760	-68.207	2834	AR
+Calingasta	-31.334	-69.421	2722	AR
+Petorca	-32.252	-70.935	2548	CL
+Pirque	-33.636	-70.574	2157	CL
+La Primavera	-32.922	-68.671	2134	AR
+María Pinto	-33.517	-71.122	1948	CL
+Villa Independencia	-31.625	-68.314	1938	AR
+Chapanay	-32.983	-68.467	1771	AR
+Rodríguez Peña	-33.120	-68.595	1735	AR
+Jocolí	-32.584	-68.666	1640	AR
+Villa Mercedes	-30.108	-68.703	1580	AR
+Tupelí	-31.836	-68.358	1512	AR
+Iglesia	-30.411	-69.224	1485	AR
+Tres de Mayo	-32.680	-68.639	1384	AR
+Ingeniero Giagnoni	-33.124	-68.412	1283	AR
+Las Flores	-30.322	-69.205	1242	AR
+Barrio Sadop	-31.534	-68.398	1239	AR
+Palo Blanco	-27.335	-67.755	1077	AR
+Sierra Gorda	-22.891	-69.320	1069	CL
+Medanitos	-27.525	-67.589	1019	AR
+Baquedano	-23.334	-69.841	858	CL

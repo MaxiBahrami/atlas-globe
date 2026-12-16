@@ -1,0 +1,1126 @@
+ATWN-NEAR	1	213333
+Billère	43.303	-0.397	14914	FR
+Azpeitia	43.182	-2.267	14786	ES
+Sarriguren	42.813	-1.598	14779	ES
+Bergara	43.115	-2.417	14707	ES
+Andoain	43.217	-2.025	14679	ES
+Saint-Jean-de-Luz	43.389	-1.663	14514	FR
+Arnedo	42.228	-2.101	14457	ES
+Villaviciosa	43.481	-5.436	14430	ES
+Hendaye	43.358	-1.774	14415	FR
+Estella-Lizarra	42.672	-2.032	14238	ES
+Lons	43.315	-0.411	13872	FR
+Llanes	43.420	-4.755	13639	ES
+Beasain	43.050	-2.201	13557	ES
+Jaca	42.569	-0.550	13396	ES
+Zizur Mayor	42.788	-1.691	13345	ES
+Ambarès-et-Lagrave	44.927	-0.491	12955	FR
+Bruges	44.883	-0.612	12650	FR
+Oloron-Sainte-Marie	43.194	-0.611	12611	FR
+Arrigorriaga	43.210	-2.886	12435	ES
+Sopela	43.379	-2.983	12359	ES
+Arcachon	44.661	-1.173	12321	FR
+Haro	42.576	-2.848	12261	ES
+Orthez	43.488	-0.773	11857	FR
+Saint-Paul-lès-Dax	43.726	-1.053	11839	FR
+Santoña	43.444	-3.458	11569	ES
+Tarnos	43.542	-1.463	11554	FR
+Los Corrales de Buelna	43.264	-4.073	11519	ES
+Tafalla	42.527	-1.674	11394	ES
+Santa Cruz de Bezana	43.444	-3.903	11279	ES
+Azkoitia	43.177	-2.311	11266	ES
+Elgoibar	43.216	-2.413	11220	ES
+Laredo	43.410	-3.416	11148	ES
+Oñati	43.033	-2.410	10896	ES
+Biscarrosse	44.395	-1.167	10716	FR
+Sabiñánigo	42.519	-0.366	10378	ES
+Atarrabia	42.832	-1.607	10341	ES
+Reinosa	43.000	-4.138	10307	ES
+Amurrio	43.050	-3.000	10286	ES
+Andernos-les-Bains	44.746	-1.104	10236	FR
+Zumarraga	43.089	-2.314	9834	ES
+Lescar	43.334	-0.435	9710	FR
+Ondarroa	43.317	-2.417	9546	ES
+Zierbena	43.350	-3.083	9418	ES
+Pola de Laviana	43.245	-5.563	9106	ES
+Léognan	44.729	-0.601	8890	FR
+Le Haillan	44.872	-0.677	8880	FR
+Zumaia	43.295	-2.253	8751	ES
+Le Taillan-Médoc	44.904	-0.670	8505	FR
+Zalla	43.233	-3.133	8379	ES
+Ortuella	43.311	-3.056	8360	ES
+Berriozar	42.831	-1.666	8199	ES
+Mourenx	43.370	-0.630	8109	FR
+Cabezón de la Sal	43.308	-4.236	8057	ES
+Guardo	42.790	-4.848	7920	ES
+Nájera	42.418	-2.729	7789	ES
+Balmaseda	43.200	-3.200	7684	ES
+Saint-Loubès	44.917	-0.429	7678	FR
+Saint-Pierre-du-Mont	43.885	-0.522	7660	FR
+Urrugne	43.362	-1.700	7580	FR
+Boucau	43.528	-1.466	7532	FR
+Bassens	44.904	-0.517	7521	FR
+Biganos	44.644	-0.978	7521	FR
+Altsasu	42.900	-2.165	7407	ES
+Capbreton	43.642	-1.431	7387	FR
+Aguilar de Campoo	42.795	-4.259	7280	ES
+Lekeitio	43.364	-2.505	7254	ES
+Reocín	43.339	-4.094	7230	ES
+Colindres	43.397	-3.454	7179	ES
+Parempuyre	44.951	-0.606	7143	FR
+Langon	44.553	-0.250	7102	FR
+Elorrio	43.129	-2.541	7041	ES
+Jurançon	43.288	-0.387	7041	FR
+Suances	43.433	-4.043	6984	ES
+Briviesca	42.550	-3.323	6880	ES
+Saint-Jean-d'Illac	44.810	-0.784	6826	FR
+Ciboure	43.385	-1.668	6814	FR
+Martignas-sur-Jalle	44.845	-0.783	6803	FR
+Carbon-Blanc	44.895	-0.502	6760	FR
+Soustons	43.752	-1.330	6738	FR
+Santa María de Cayón	43.308	-3.837	6710	ES
+Güeñes	43.213	-3.095	6681	ES
+Cangas de Onís	43.351	-5.129	6623	ES
+Artigues-près-Bordeaux	44.859	-0.497	6582	FR
+Mimizan	44.201	-1.229	6565	FR
+Aretxabaleta	43.034	-2.505	6319	ES
+Hasparren	43.384	-1.305	6250	FR
+Santo Domingo de la Calzada	42.440	-2.954	6223	ES
+Aire-sur-l'Adour	43.703	-0.263	6215	FR
+Lardero	42.427	-2.462	6214	ES
+San Adrián	42.334	-1.935	6076	ES
+Berango	43.365	-2.996	6064	ES
+Saint-Pierre-d'Irube	43.474	-1.453	5900	FR
+Saint-Vincent-de-Tyrosse	43.661	-1.304	5898	FR
+Le Pian-Médoc	44.955	-0.670	5897	FR
+Lezo	43.321	-1.897	5867	ES
+Urnieta	43.247	-1.991	5827	ES
+Villabona	43.185	-2.053	5822	ES
+Lanton	44.707	-1.040	5765	FR
+Parres	43.350	-5.150	5749	ES
+Ribadesella	43.461	-5.060	5730	ES
+Peralta	42.338	-1.800	5722	ES
+Elexalde	43.415	-2.937	5683	ES
+Ustaritz	43.400	-1.457	5662	FR
+Usurbil	43.272	-2.049	5559	ES
+Medina de Pomar	42.929	-3.488	5524	ES
+Audenge	44.684	-1.013	5522	FR
+Canéjan	44.763	-0.654	5513	FR
+Saint-Aubin-de-Médoc	44.912	-0.725	5440	FR
+Gan	43.229	-0.387	5373	FR
+Renedo	43.353	-3.950	5283	ES
+Deba	43.296	-2.352	5253	ES
+Le Teich	44.634	-1.024	5237	FR
+Salies-de-Béarn	43.474	-0.924	5235	FR
+Bazas	44.432	-0.213	5131	FR
+Arès	44.766	-1.134	5081	FR
+Bizanos	43.288	-0.352	5055	FR
+Sangüesa/Zangoza	42.575	-1.283	5030	ES
+Bidart	43.437	-1.593	5021	FR
+Mios	44.606	-0.937	5002	FR
+Parentis-en-Born	44.352	-1.072	4996	FR
+Morcenx	44.035	-0.916	4993	FR
+Agurain / Salvatierra	42.852	-2.391	4986	ES
+Saint-Sever	43.757	-0.572	4913	FR
+Derio	43.305	-2.881	4905	ES
+Salles	44.552	-0.870	4889	FR
+Cadaujac	44.755	-0.530	4826	FR
+Cambo-les-Bains	43.358	-1.402	4800	FR
+Hagetmau	43.659	-0.592	4798	FR
+Mutriku	43.306	-2.385	4736	ES
+Lodosa	42.423	-2.077	4721	ES
+Saint-Pée-sur-Nivelle	43.356	-1.551	4682	FR
+La Réole	44.582	-0.039	4651	FR
+Orio	43.279	-2.125	4586	ES
+Sainte-Eulalie	44.908	-0.473	4537	FR
+Saint-Denis-de-Pile	44.992	-0.206	4512	FR
+Monein	43.320	-0.580	4510	FR
+Berriz	43.167	-2.567	4496	ES
+Mouguerre	43.469	-1.417	4392	FR
+Saint-Martin-de-Seignanx	43.543	-1.387	4345	FR
+Elorz	42.733	-1.562	4330	ES
+Izon	44.921	-0.362	4317	FR
+Saint-Sulpice	44.913	-0.396	4289	FR
+Astigarraga	43.282	-1.946	4254	ES
+Le Barp	44.608	-0.773	4230	FR
+Valencia de Don Juan	42.294	-5.517	4184	ES
+Morlaàs	43.345	-0.263	4162	FR
+San Vicente de la Barquera	43.385	-4.399	4158	ES
+Urduña / Orduña	42.994	-3.010	4072	ES
+Santillana	43.389	-4.108	4042	ES
+Autol	42.217	-2.005	4002	ES
+Eskoriatza	43.018	-2.526	4000	ES
+Orkoien	42.824	-1.705	3996	ES
+Ondres	43.562	-1.449	3983	FR
+Miengo	43.429	-3.999	3914	ES
+Tresses	44.849	-0.464	3907	FR
+Cistierna	42.803	-5.127	3897	ES
+Huarte	42.830	-1.591	3879	ES
+Colunga	43.485	-5.270	3868	ES
+Villamediana de Iregua	42.427	-2.419	3807	ES
+Cartes	43.326	-4.069	3780	ES
+Marcheprime	44.692	-0.855	3768	FR
+Azagra	42.300	-1.900	3756	ES
+Gelos	43.283	-0.371	3728	FR
+Mendavia	42.443	-2.201	3725	ES
+Ampuero	43.343	-3.417	3713	ES
+Bera	43.282	-1.686	3685	ES
+Liencres	43.460	-3.929	3674	ES
+Labenne	43.593	-1.427	3633	FR
+Soorts	43.665	-1.396	3615	FR
+Ludon-Médoc	44.982	-0.604	3607	FR
+Blimea	43.272	-5.590	3597	ES
+Latresne	44.785	-0.497	3571	FR
+Boo	43.431	-3.946	3570	ES
+Bouliac	44.819	-0.503	3558	FR
+Pradejón	42.334	-2.069	3546	ES
+Rincón de Soto	42.235	-1.852	3544	ES
+Nay	43.180	-0.262	3530	FR
+Argelès-Gazost	43.003	-0.099	3516	FR
+Elizondo	43.148	-1.518	3456	ES
+Idron	43.289	-0.312	3439	FR
+Villaescusa	42.963	-4.167	3434	ES
+Olite-Erriberri	42.480	-1.652	3431	ES
+Villasana de Mena	43.100	-3.283	3427	ES
+Peyrehorade	43.545	-1.101	3419	FR
+Lacanau	44.979	-1.080	3410	FR
+Oion / Oyón	42.506	-2.436	3368	ES
+Ascain	43.346	-1.621	3365	FR
+Artix	43.397	-0.573	3356	FR
+Carignan-de-Bordeaux	44.800	-0.483	3343	FR
+Mauléon-Licharre	43.224	-0.887	3313	FR
+Serres-Castet	43.386	-0.355	3290	FR
+Sadirac	44.782	-0.410	3266	FR
+Zamudio	43.286	-2.870	3236	ES
+Castillon-la-Bataille	44.853	-0.045	3203	FR
+Landa	43.379	-2.957	3190	ES
+Beriáin	42.733	-1.644	3156	ES
+Créon	44.775	-0.348	3139	FR
+Tartas	43.832	-0.809	3105	FR
+Arsac	44.997	-0.689	3059	FR
+Milagro	42.242	-1.766	3016	ES
+Bárcena de Cicero	43.422	-3.510	3003	ES
+Belin-Béliet	44.500	-0.783	2991	FR
+Saldaña	42.521	-4.736	2989	ES
+Arcangues	43.437	-1.521	2947	FR
+Pouillon	43.605	-0.996	2944	FR
+Vayres	44.897	-0.319	2934	FR
+Arce	43.410	-3.942	2859	ES
+Seignosse	43.689	-1.373	2855	FR
+Fuenmayor	42.467	-2.562	2827	ES
+Pontacq	43.186	-0.115	2815	FR
+Narrosse	43.703	-1.008	2781	FR
+Villafranca	42.279	-1.746	2780	ES
+Labouheyre	44.213	-0.921	2769	FR
+Saint-Caprais-de-Bordeaux	44.751	-0.436	2743	FR
+Saint-Médard-d'Eyrans	44.717	-0.517	2743	FR
+Lesaka	43.250	-1.700	2741	ES
+Pompignac	44.851	-0.437	2734	FR
+Andosilla	42.381	-1.673	2715	ES
+Cervera de Pisuerga	42.867	-4.498	2699	ES
+Galgon	44.991	-0.272	2665	FR
+Carcastillo	42.379	-1.444	2657	ES
+Albelda de Iregua	42.358	-2.473	2644	ES
+Marcilla	42.328	-1.737	2637	ES
+Saint-Émilion	44.893	-0.156	2619	FR
+Falces	42.390	-1.793	2605	ES
+Saint-Vincent-de-Paul	43.744	-1.007	2604	FR
+Montussan	44.882	-0.428	2596	FR
+Podensac	44.651	-0.356	2595	FR
+Puente la Reina	42.673	-1.814	2577	ES
+Cadillac	44.636	-0.319	2568	FR
+Puente Viesgo	43.298	-3.968	2558	ES
+Aldeanueva de Ebro	42.229	-1.887	2550	ES
+Sauvagnon	43.402	-0.388	2531	FR
+Getaria	43.303	-2.204	2530	ES
+Caparroso	42.341	-1.650	2528	ES
+Sahagún	42.371	-5.029	2517	ES
+Pontonx-sur-l'Adour	43.788	-0.925	2488	FR
+Grenade-sur-l'Adour	43.777	-0.430	2476	FR
+Coarraze	43.170	-0.230	2440	FR
+Herrera de Pisuerga	42.595	-4.330	2440	ES
+Valtierra	42.197	-1.635	2435	ES
+Camblanes	44.765	-0.488	2430	FR
+Bassussarry	43.447	-1.512	2429	FR
+Arudy	43.106	-0.433	2417	FR
+Echarri-Aranaz	42.908	-2.065	2417	ES
+Funes	42.316	-1.800	2406	ES
+Rion-des-Landes	43.934	-0.924	2401	FR
+Sopuerta	43.262	-3.155	2361	ES
+Yvrac	44.881	-0.462	2357	FR
+Carrión de los Condes	42.341	-4.601	2350	ES
+Murgia	42.957	-2.819	2340	ES
+Sare	43.313	-1.580	2330	FR
+Avellaneda	43.229	-3.162	2305	ES
+Mazères-Lezons	43.277	-0.352	2305	FR
+Villeneuve-de-Marsan	43.893	-0.307	2301	FR
+Boñar	42.867	-5.324	2299	ES
+Ramales de la Victoria	43.257	-3.465	2294	ES
+Alberite	42.407	-2.439	2289	ES
+Ossun	43.184	-0.027	2267	FR
+Carreña	43.317	-4.846	2262	ES
+Lezama	43.028	-2.973	2261	ES
+Noja	43.489	-3.523	2255	ES
+Montardon	43.376	-0.341	2250	FR
+Toulenne	44.559	-0.263	2210	FR
+Beautiran	44.704	-0.452	2202	FR
+Preignac	44.585	-0.295	2198	FR
+Cadreita	42.217	-1.683	2191	ES
+Aoiz	42.786	-1.373	2188	ES
+Martillac	44.711	-0.537	2185	FR
+Idiazabal	43.012	-2.234	2174	ES
+Langoiran	44.707	-0.401	2168	FR
+Sanguinet	44.484	-1.076	2168	FR
+Portets	44.697	-0.425	2162	FR
+Briscous	43.460	-1.334	2160	FR
+Comillas	43.386	-4.292	2156	ES
+Saint-Germain-du-Puch	44.856	-0.323	2148	FR
+Barsac	44.608	-0.317	2123	FR
+Nogaro	43.758	-0.034	2120	FR
+Ezcaray	42.325	-3.013	2109	ES
+Belorado	42.420	-3.191	2104	ES
+Villefranque	43.437	-1.453	2104	FR
+Bordes	43.236	-0.282	2093	FR
+Campo de Caso	43.183	-5.345	2071	ES
+Roquefort	44.034	-0.322	2050	FR
+Lahonce	43.483	-1.391	2046	FR
+Saint-Palais	43.328	-1.034	2038	FR
+La Lande-de-Fronsac	44.980	-0.381	2036	FR
+Espelette	43.341	-1.448	2032	FR
+Saint-Louis-de-Montferrand	44.953	-0.535	2022	FR
+Cenicero	42.481	-2.644	2020	ES
+Quel	42.230	-2.052	2018	ES
+Selaya	43.214	-3.806	1991	ES
+Luzmela	43.297	-4.209	1982	ES
+Castets	43.883	-1.147	1973	FR
+Espinosa de los Monteros	43.078	-3.554	1970	ES
+Larraga	42.558	-1.850	1959	ES
+Bimenes	43.317	-5.550	1948	ES
+Vioño	43.364	-3.969	1948	ES
+Cubzac-les-Ponts	44.971	-0.454	1937	FR
+Urcuit	43.485	-1.337	1936	FR
+Melgar de Fernamental	42.404	-4.245	1932	ES
+Sallebœuf	44.833	-0.400	1932	FR
+Bénesse-Maremne	43.635	-1.362	1931	FR
+Beychac	44.877	-0.403	1926	FR
+Sainte-Hélène	44.965	-0.884	1925	FR
+Itxassou	43.330	-1.405	1918	FR
+Sádaba	42.282	-1.270	1914	ES
+Valdefresno	42.595	-5.494	1911	ES
+Saint-Geours-de-Maremne	43.687	-1.230	1910	FR
+Quinsac	44.755	-0.488	1907	FR
+Villadiego	42.516	-4.010	1907	ES
+Arenas de Iguña	43.183	-4.047	1906	ES
+Montagne	44.930	-0.130	1896	FR
+Bareyo	43.467	-3.601	1893	ES
+Mundaka	43.408	-2.699	1893	ES
+Molledo	43.150	-4.042	1858	ES
+Urt	43.494	-1.291	1858	FR
+Cénac	44.780	-0.461	1854	FR
+Mansilla de las Mulas	42.499	-5.417	1847	ES
+Targon	44.735	-0.264	1837	FR
+Saint-Jean-Pied-de-Port	43.165	-1.237	1824	FR
+Tosse	43.689	-1.333	1820	FR
+Asson	43.141	-0.256	1810	FR
+Berriobeiti	42.855	-1.689	1810	ES
+Riscle	43.657	-0.088	1808	FR
+Lerín	42.483	-1.972	1807	ES
+Saucats	44.653	-0.597	1796	FR
+Arveyres	44.884	-0.284	1793	FR
+Infiesto	43.348	-5.364	1789	ES
+Saint-Sulpice-de-Faleyrens	44.875	-0.190	1789	FR
+Sainte-Terre	44.828	-0.113	1785	FR
+Ger	43.253	-0.052	1777	FR
+Saint-Macaire	44.566	-0.224	1775	FR
+Saint-Selve	44.671	-0.481	1758	FR
+Ea	43.380	-2.586	1756	ES
+Villaturiel	42.518	-5.486	1748	ES
+Bénéjacq	43.192	-0.213	1724	FR
+Sauveterre-de-Guyenne	44.693	-0.086	1722	FR
+Olazagutía	42.876	-2.195	1713	ES
+Villacarriedo	43.229	-3.811	1711	ES
+Penagos	43.352	-3.814	1704	ES
+Axpe-San Bartolome	43.384	-2.698	1699	ES
+Baños de Río Tobía	42.335	-2.761	1698	ES
+Mendaro	43.253	-2.386	1650	ES
+Saint-Étienne-de-Baïgorry	43.175	-1.347	1646	FR
+Pradoluengo	42.325	-3.203	1643	ES
+Zaratamo	43.217	-2.867	1643	ES
+Castres-Gironde	44.697	-0.445	1642	FR
+Landiras	44.567	-0.415	1642	FR
+Le Porge	44.873	-1.093	1641	FR
+Artajona	42.589	-1.765	1639	ES
+Poey-de-Lescar	43.351	-0.470	1639	FR
+Lasseube	43.222	-0.479	1635	FR
+Cazaubon	43.935	-0.072	1628	FR
+Ychoux	44.328	-0.958	1623	FR
+Posada	43.424	-4.863	1608	ES
+Arthez-de-Béarn	43.465	-0.615	1599	FR
+Oeyreluy	43.672	-1.080	1595	FR
+Assat	43.249	-0.300	1592	FR
+Velilla del Río Carrión	42.826	-4.846	1591	ES
+Amou	43.593	-0.747	1587	FR
+Araia	42.893	-2.313	1583	ES
+Pomarez	43.630	-0.830	1577	FR
+Denguin	43.363	-0.508	1576	FR
+Barruelo de Santullán	42.906	-4.286	1574	ES
+Léon	43.878	-1.303	1573	FR
+Lit-et-Mixe	44.032	-1.257	1571	FR
+Rions	44.664	-0.352	1571	FR
+Onzonilla	42.524	-5.582	1566	ES
+Sabero	42.836	-5.149	1555	ES
+Cabanac-et-Villagrains	44.600	-0.550	1548	FR
+Sauveterre-de-Béarn	43.399	-0.940	1547	FR
+Laruns	42.988	-0.427	1546	FR
+Buros	43.353	-0.310	1528	FR
+Entrena	42.388	-2.531	1519	ES
+Lussac	44.950	-0.096	1510	FR
+Ataun	43.006	-2.177	1508	ES
+Doneztebe-Santesteban	43.133	-1.667	1506	ES
+Magescq	43.779	-1.217	1505	FR
+Laguardia	42.555	-2.585	1498	ES
+Vieux-Boucau-les-Bains	43.786	-1.404	1498	FR
+Mées	43.704	-1.110	1496	FR
+Matallana de Torío	42.866	-5.520	1494	ES
+Mugron	43.750	-0.752	1493	FR
+Saint-Symphorien	44.428	-0.490	1491	FR
+Limpias	43.364	-3.418	1487	ES
+Potes	43.155	-4.621	1481	ES
+Arbonne	43.432	-1.551	1479	FR
+Génissac	44.859	-0.257	1471	FR
+Habas	43.572	-0.930	1470	FR
+La Sauve	44.770	-0.312	1464	FR
+Cérons	44.631	-0.337	1461	FR
+Bardos	43.475	-1.204	1453	FR
+Oña	42.734	-3.415	1452	ES
+Valdepolo	42.577	-5.225	1451	ES
+Saint-Julien-en-Born	44.063	-1.226	1444	FR
+Yerri	42.702	-1.938	1436	ES
+Lumbier	42.653	-1.307	1435	ES
+Saint-Maixant	44.579	-0.261	1431	FR
+Larressore	43.370	-1.439	1426	FR
+Ahetze	43.406	-1.571	1422	FR
+Captieux	44.292	-0.262	1416	FR
+Saugnac-et-Cambran	43.671	-0.995	1416	FR
+Benquet	43.830	-0.502	1409	FR
+Saint-André-de-Seignanx	43.558	-1.352	1403	FR
+San Miguel de Meruelo	43.462	-3.589	1398	ES
+Sabres	44.149	-0.741	1393	FR
+Saint-Pé-de-Bigorre	43.104	-0.160	1391	FR
+Argoños	43.457	-3.490	1380	ES
+Barcelonne-du-Gers	43.703	-0.236	1379	FR
+Gatika	43.363	-2.873	1376	ES
+Asteasu	43.194	-2.098	1371	ES
+Guéthary	43.424	-1.609	1370	FR
+Galar	42.761	-1.699	1368	ES
+Sariego	43.400	-5.533	1367	ES
+Sesma	42.477	-2.084	1366	ES
+Santibáñez de la Peña	42.809	-4.730	1365	ES
+Bastida / Labastida	42.590	-2.796	1363	ES
+Sartaguda	42.383	-2.057	1361	ES
+Legorreta	43.085	-2.150	1357	ES
+Lagor	43.392	-0.653	1355	FR
+Fargues-Saint-Hilaire	44.824	-0.445	1351	FR
+Santiurde de Toranzo	43.238	-3.939	1349	ES
+Artiguelouve	43.318	-0.476	1346	FR
+Ousse	43.283	-0.267	1346	FR
+Casalarreina	42.549	-2.910	1336	ES
+Oltza	42.850	-1.767	1326	ES
+Chéraute	43.231	-0.868	1325	FR
+Mataporquera	42.875	-4.163	1323	ES
+Ayegui	42.657	-2.039	1315	ES
+Pierrefitte-Nestalas	42.961	-0.074	1314	FR
+Saint-Pierre-d'Aurillac	44.572	-0.192	1312	FR
+Sasamón	42.417	-4.043	1309	ES
+Montfort-en-Chalosse	43.711	-0.840	1305	FR
+Los Arcos	42.571	-2.193	1295	ES
+Hazas de Cesto	43.397	-3.589	1284	ES
+Sallent de Gállego	42.771	-0.334	1281	ES
+San Asensio	42.497	-2.751	1281	ES
+Ibeas de Juarros	42.331	-3.535	1279	ES
+Navailles-Angos	43.414	-0.342	1276	FR
+Navarrenx	43.322	-0.760	1275	FR
+San Martín de Elines	42.829	-3.869	1258	ES
+Villamañán	42.322	-5.582	1252	ES
+Garlin	43.561	-0.272	1251	FR
+Heugas	43.642	-1.080	1236	FR
+Cambes	44.732	-0.463	1234	FR
+Segura	43.008	-2.254	1234	ES
+Murillo de Río Leza	42.401	-2.325	1231	ES
+Ygos-Saint-Saturnin	43.977	-0.738	1223	FR
+Castets-en-Dorthe	44.562	-0.153	1219	FR
+Illats	44.598	-0.373	1214	FR
+San Vicente de la Sonsierra	42.563	-2.761	1212	ES
+Angresse	43.659	-1.372	1207	FR
+Labatut	43.551	-0.984	1206	FR
+Hinx	43.702	-0.927	1204	FR
+Saubrigues	43.611	-1.314	1204	FR
+Le Houga	43.775	-0.181	1200	FR
+Ledeuix	43.217	-0.620	1190	FR
+Pissos	44.309	-0.779	1189	FR
+Uzein	43.400	-0.433	1189	FR
+Arette	43.095	-0.717	1185	FR
+Astudillo	42.193	-4.294	1185	ES
+Saint-Morillon	44.650	-0.503	1179	FR
+Gradefes	42.624	-5.227	1175	ES
+Pontenx-les-Forges	44.241	-1.121	1174	FR
+Villegouge	44.967	-0.308	1173	FR
+Alar del Rey	42.660	-4.313	1169	ES
+Arróniz	42.588	-2.092	1168	ES
+Villada	42.251	-4.967	1165	ES
+Zeanuri	43.100	-2.750	1163	ES
+Souraïde	43.342	-1.475	1161	FR
+Biota	42.262	-1.187	1158	ES
+Souprosse	43.789	-0.709	1157	FR
+Bidache	43.483	-1.141	1152	FR
+Tercis-les-Bains	43.671	-1.111	1152	FR
+Grignols	44.388	-0.044	1148	FR
+Linxe	43.921	-1.247	1146	FR
+Saint-Vincent-de-Paul	44.954	-0.469	1139	FR
+Villasabariego	42.533	-5.413	1139	ES
+Rauzan	44.778	-0.125	1131	FR
+Cazères-sur-l'Adour	43.761	-0.317	1129	FR
+Saubion	43.671	-1.348	1127	FR
+Irura	43.167	-2.067	1125	ES
+Berriatua	43.317	-2.467	1123	ES
+Gironde-sur-Dropt	44.583	-0.083	1122	FR
+Ruesga	42.864	-4.529	1120	ES
+Saint-Martin-de-Hinx	43.582	-1.271	1115	FR
+Ogeu-les-Bains	43.147	-0.505	1112	FR
+Puyoô	43.526	-0.912	1111	FR
+Villagonzalo-Pedernales	42.301	-3.735	1110	ES
+Villafufre	43.266	-3.894	1109	ES
+Arbus	43.333	-0.506	1107	FR
+Noaillan	44.480	-0.366	1105	FR
+Préchac	44.400	-0.354	1103	FR
+Garrafe de Torío	42.733	-5.524	1101	ES
+Valderrueda	42.816	-4.947	1100	ES
+Samadet	43.639	-0.487	1095	FR
+Lestelle-Bétharram	43.130	-0.209	1094	FR
+Soumoulou	43.267	-0.190	1090	FR
+Mimbaste	43.649	-0.974	1089	FR
+Valdevimbre	42.420	-5.620	1089	ES
+Allo	42.567	-2.021	1088	ES
+Saint-Perdon	43.866	-0.591	1087	FR
+Vielle-Saint-Girons	43.950	-1.300	1087	FR
+Solórzano	43.382	-3.588	1081	ES
+Cauterets	42.889	-0.114	1080	FR
+Meilhan	43.864	-0.706	1080	FR
+Villanueva de Valdegovía	42.848	-3.099	1080	ES
+Paillet	44.686	-0.365	1079	FR
+Montaut	43.130	-0.201	1075	FR
+Luz-Saint-Sauveur	42.872	-0.003	1074	FR
+Tabanac	44.721	-0.406	1072	FR
+Santa Eulalia	43.416	-5.411	1063	ES
+Les Artigues-de-Lussac	44.972	-0.140	1060	FR
+Lugon-et-l'Île-du-Carnay	44.956	-0.336	1060	FR
+Sarbazan	44.019	-0.312	1060	FR
+Cárcar	42.393	-1.979	1059	ES
+Louvie-Juzon	43.086	-0.419	1059	FR
+Trespaderne	42.802	-3.390	1059	ES
+Ayguemorte-les-Graves	44.711	-0.476	1057	FR
+Mouliets-et-Villemartin	44.833	-0.017	1054	FR
+Branne	44.831	-0.187	1052	FR
+Mont	43.435	-0.652	1049	FR
+Lucq-de-Béarn	43.287	-0.659	1047	FR
+Mendigorría	42.628	-1.835	1044	ES
+Saint-Quentin-de-Baron	44.818	-0.287	1043	FR
+Ayerbe	42.273	-0.688	1041	ES
+Mirepeix	43.189	-0.251	1040	FR
+Loupiac	44.624	-0.298	1032	FR
+Zurita	43.343	-3.995	1032	ES
+Cáseda	42.523	-1.366	1028	ES
+Fronsac	44.924	-0.272	1027	FR
+Igon	43.160	-0.232	1026	FR
+Villatuerta	42.660	-1.992	1026	ES
+Nousty	43.267	-0.211	1020	FR
+Onesse-Laharie	44.062	-1.070	1020	FR
+Bégaar	43.824	-0.849	1018	FR
+Forua	43.333	-2.675	1017	ES
+Santacara	42.375	-1.548	1017	ES
+Bosdarros	43.210	-0.362	1016	FR
+Sainte-Marie-de-Gosse	43.550	-0.233	1016	FR
+Rivière	43.680	-1.152	1015	FR
+Boeil-Bezing	43.222	-0.267	1013	FR
+Polanco	43.385	-4.016	1000	ES
+Miranda de Arga	42.483	-1.828	993	ES
+Ruente	43.258	-4.268	992	ES
+Echo	42.738	-0.750	977	ES
+Arbizu	42.915	-2.039	973	ES
+Agoncillo	42.447	-2.290	964	ES
+Nalda	42.335	-2.487	960	ES
+Santas Martas	42.432	-5.371	958	ES
+Vega de Pas	43.157	-3.783	947	ES
+Rasines	43.305	-3.429	942	ES
+Olaberria	43.027	-2.203	930	ES
+Frómista	42.267	-4.405	920	ES
+Elciego	42.516	-2.619	914	ES
+Obanos	42.681	-1.785	897	ES
+Huércanos	42.428	-2.696	891	ES
+Ausejo	42.342	-2.167	877	ES
+Amieva	43.244	-5.075	873	ES
+Crémenes	42.904	-5.144	867	ES
+Villalbilla de Burgos	42.348	-3.781	866	ES
+Uncastillo	42.360	-1.128	852	ES
+Briones	42.544	-2.786	848	ES
+Vega de Infanzones	42.481	-5.533	846	ES
+Lapuebla de Labarca	42.495	-2.573	836	ES
+Etxalar	43.234	-1.637	813	ES
+Bárcena de Pie de Concha	43.126	-4.057	798	ES
+Estépar	42.277	-3.899	786	ES
+Goizueta	43.172	-1.864	782	ES
+Uruñuela	42.443	-2.707	778	ES
+Mélida	42.359	-1.549	766	ES
+Escalante	43.437	-3.513	763	ES
+Alcanadre	42.405	-2.121	754	ES
+Murillo el Fruto	42.393	-1.460	747	ES
+Sos del Rey Católico	42.497	-1.215	737	ES
+Berbinzana	42.528	-1.834	726	ES
+Dicastillo	42.596	-2.027	701	ES
+Badarán	42.368	-2.811	695	ES
+Cardeñadijo	42.302	-3.668	685	ES
+Puebla de Lillo	43.007	-5.274	673	ES
+Villaluenga de la Vega	42.524	-4.765	671	ES
+Villazanzo de Valderaduey	42.536	-4.965	657	ES
+Cardeñajimeno	42.330	-3.621	650	ES
+Toral de los Guzmanes	42.243	-5.568	646	ES
+Almanza	42.658	-5.036	644	ES
+Tardajos	42.349	-3.817	642	ES
+Ardón	42.436	-5.560	637	ES
+Fresno de la Vega	42.345	-5.536	637	ES
+Pitillas	42.422	-1.620	636	ES
+Sotresgudo	42.579	-4.177	626	ES
+Aizarnazabal	43.256	-2.236	602	ES
+Torrecilla en Cameros	42.255	-2.631	596	ES
+Canfranc	42.716	-0.526	589	ES
+Santa Colomba de Curueño	42.751	-5.412	582	ES
+Cubillas de Rueda	42.656	-5.175	581	ES
+San Pedro del Romeral	43.115	-3.819	579	ES
+Berrobi	43.145	-2.026	575	ES
+Lagunilla del Jubera	42.334	-2.321	575	ES
+Arredondo	43.273	-3.600	572	ES
+Barásoain	42.603	-1.647	572	ES
+Boca de Huérgano	42.973	-4.924	564	ES
+Castrejón de la Peña	42.808	-4.599	564	ES
+Villanueva de las Manzanas	42.473	-5.480	556	ES
+Cisneros	42.220	-4.858	543	ES
+Ibarrangelu	43.390	-2.634	541	ES
+Anguiano	42.264	-2.765	531	ES
+Riaño	42.977	-5.004	531	ES
+Pomar de Valdivia	42.774	-4.168	521	ES
+Ansó	42.758	-0.829	519	ES
+Saro	43.260	-3.836	519	ES
+Castrillo del Val	42.314	-3.585	513	ES
+Cabreros del Río	42.402	-5.542	510	ES
+Broto	42.604	-0.124	509	ES
+Santervás de la Vega	42.507	-4.800	507	ES
+Posada de Valdeón	43.152	-4.921	503	ES
+Arrúbal	42.435	-2.251	501	ES
+Arnedillo	42.212	-2.236	483	ES
+Vegaquemada	42.819	-5.332	477	ES
+Cirauqui	42.676	-1.891	474	ES
+Ituren	43.129	-1.707	474	ES
+Pancorbo	42.634	-3.112	463	ES
+Garínoain	42.600	-1.644	462	ES
+Villademor de la Vega	42.270	-5.568	458	ES
+Berantevilla	42.683	-2.858	454	ES
+San Cebrián de Campos	42.201	-4.531	452	ES
+Nueno	42.267	-0.439	451	ES
+Mañaria	43.138	-2.661	449	ES
+Lantadilla	42.341	-4.279	442	ES
+Hormilla	42.438	-2.774	435	ES
+Prioro	42.895	-4.963	433	ES
+Villoldo	42.248	-4.596	432	ES
+Buenavista de Valdavia	42.638	-4.614	431	ES
+San Martín de Unx	42.525	-1.561	431	ES
+Valdepiélago	42.869	-5.398	431	ES
+Cármenes	42.959	-5.573	425	ES
+Alesanco	42.414	-2.817	423	ES
+Arlanzón	42.323	-3.458	421	ES
+Viguera	42.309	-2.533	416	ES
+Villariezo	42.270	-3.733	414	ES
+Loarre	42.314	-0.626	412	ES
+Villanúa	42.680	-0.538	411	ES
+Pajares de los Oteros	42.330	-5.473	409	ES
+Castañares de Rioja	42.512	-2.931	408	ES
+Pampliega	42.206	-3.987	405	ES
+Joarilla de las Matas	42.288	-5.179	404	ES
+Villota del Páramo	42.552	-4.849	402	ES
+Castiliscar	42.377	-1.273	401	ES
+Ocón	42.299	-2.240	401	ES
+Cogollos	42.200	-3.700	397	ES
+Ancín	42.660	-2.189	396	ES
+Igriés	42.214	-0.432	396	ES
+Iturmendi	42.890	-2.119	384	ES
+Modúbar de la Emparedada	42.261	-3.660	383	ES
+Poza de la Sal	42.665	-3.501	383	ES
+Isar	42.361	-3.930	382	ES
+Mansilla Mayor	42.509	-5.443	380	ES
+Mañeru	42.670	-1.863	378	ES
+Bargota	42.560	-2.311	377	ES
+Tudelilla	42.300	-2.117	377	ES
+Calzada de los Molinos	42.327	-4.653	374	ES
+Tricio	42.402	-2.719	373	ES
+Burón	43.025	-5.051	372	ES
+Luesia	42.370	-1.024	371	ES
+Igúzquiza	42.645	-2.086	369	ES
+Monreal	42.704	-1.508	369	ES
+Urdazubi / Urdax	43.267	-1.504	367	ES
+Zambrana	42.661	-2.879	367	ES
+Leaburu	43.122	-2.054	365	ES
+Amoroto	43.326	-2.513	364	ES
+Santiurde de Reinosa	43.061	-4.084	362	ES
+Basconcillos del Tozo	42.702	-3.989	361	ES
+Pedrosa de la Vega	42.482	-4.747	361	ES
+Grañón	42.450	-3.028	360	ES
+Bustillo de la Vega	42.456	-4.741	359	ES
+Herce	42.214	-2.165	356	ES
+Frías	42.762	-3.294	354	ES
+Bañares	42.468	-2.910	352	ES
+Salinas de Pisuerga	42.850	-4.378	351	ES
+Melgar de Yuso	42.254	-4.254	345	ES
+Liédena	42.619	-1.276	341	ES
+Eulate	42.776	-2.206	339	ES
+Betelu	43.026	-1.980	338	ES
+Algadefe	42.219	-5.584	336	ES
+Anguciana	42.574	-2.901	335	ES
+Rodezno	42.526	-2.846	335	ES
+Vegacervera	42.888	-5.535	335	ES
+Cervatos de la Cueza	42.291	-4.769	334	ES
+Santa Cristina de Valmadrigal	42.354	-5.309	328	ES
+Oseja de Sajambre	43.137	-5.038	327	ES
+Pueyo	42.565	-1.648	321	ES
+Samaniego	42.569	-2.680	321	ES
+Santa María del Monte de Cea	42.491	-5.117	321	ES
+Beire	42.454	-1.621	319	ES
+Hernialde	43.154	-2.085	314	ES
+Villamoronta	42.403	-4.699	313	ES
+Eskuernaga / Villabuena de Álava	42.548	-2.666	311	ES
+Fiscal	42.496	-0.121	308	ES
+Galilea	42.347	-2.236	307	ES
+Muruzábal	42.691	-1.769	304	ES
+Ábalos	42.572	-2.710	304	ES
+San Millán de la Cogolla	42.330	-2.862	303	ES
+Sarracín	42.258	-3.686	303	ES
+Gordaliza del Pino	42.344	-5.157	301	ES
+Lizoáin	42.799	-1.468	300	ES
+Albiztur	43.129	-2.136	299	ES
+Ollauri	42.543	-2.834	299	ES
+Areso	43.082	-1.952	298	ES
+Metauten	42.677	-2.130	297	ES
+Zubieta	43.125	-1.742	292	ES
+Olmos de Ojeda	42.723	-4.424	287	ES
+San Mamés de Burgos	42.337	-3.794	285	ES
+Calzada del Coto	42.386	-5.078	284	ES
+Piña de Campos	42.213	-4.437	281	ES
+Azofra	42.424	-2.801	280	ES
+Tirgo	42.546	-2.949	280	ES
+Matadeón de los Oteros	42.338	-5.369	277	ES
+Campo de Villavidel	42.439	-5.528	275	ES
+Grajal de Campos	42.321	-5.019	275	ES
+Moreda Araba / Moreda de Álava	42.526	-2.408	275	ES
+Leiva	42.503	-3.047	273	ES
+Murieta	42.656	-2.155	272	ES
+Brañosera	42.936	-4.308	269	ES
+Buniel	42.312	-3.822	269	ES
+Salvatierra de Esca	42.670	-1.005	267	ES
+Izurtza	43.150	-2.633	266	ES
+Poza de la Vega	42.578	-4.798	266	ES
+Pino del Río	42.645	-4.808	265	ES
+Clavijo	42.349	-2.427	263	ES
+Puente la Reina de Jaca	42.559	-0.788	263	ES
+Corera	42.343	-2.220	260	ES
+Santoyo	42.215	-4.343	260	ES
+Melgar de Arriba	42.268	-5.097	259	ES
+Villar de Torre	42.371	-2.864	259	ES
+Yesa	42.620	-1.204	259	ES
+Lezáun	42.777	-1.994	257	ES
+Renedo de la Vega	42.453	-4.703	256	ES
+Villaherreros	42.390	-4.463	254	ES
+Corbillos de los Oteros	42.408	-5.460	253	ES
+Arenzana de Abajo	42.386	-2.719	252	ES
+Carcedo de Burgos	42.287	-3.623	252	ES
+Sorzano	42.343	-2.529	252	ES
+Zarratón	42.516	-2.881	248	ES
+Castrillo de Villavega	42.455	-4.481	245	ES
+Bailo	42.509	-0.811	243	ES
+Villarrabé	42.421	-4.784	242	ES
+Ujué	42.500	-1.500	239	ES
+Villasandino	42.371	-4.110	235	ES
+Biscarrués	42.229	-0.750	233	ES
+Tubilla del Agua	42.709	-3.801	232	ES
+Villalba de Guardo	42.722	-4.823	232	ES
+Briñas	42.601	-2.832	231	ES
+Congosto de Valdavia	42.716	-4.634	231	ES
+Elgorriaga	43.139	-1.687	229	ES
+Leza	42.566	-2.633	229	ES
+Treviana	42.559	-3.050	228	ES
+Zugarramurdi	43.270	-1.541	227	ES
+Aras	42.562	-2.356	221	ES
+Cebanico	42.725	-5.026	221	ES
+Espinosa de Villagonzalo	42.479	-4.372	221	ES
+Quintanilla de Onsoña	42.469	-4.664	220	ES
+Villaturde	42.378	-4.671	220	ES
+Enériz	42.671	-1.728	219	ES
+Monasterio de Rodilla	42.458	-3.470	219	ES
+Respenda de la Peña	42.765	-4.685	219	ES
+Ojacastro	42.347	-3.005	218	ES
+Villasarracino	42.412	-4.496	218	ES
+Cordovín	42.386	-2.815	217	ES
+Villamol	42.428	-5.048	216	ES
+Biel	42.388	-0.942	215	ES
+Busto de Bureba	42.659	-3.265	213	ES
+Itero de la Vega	42.288	-4.257	213	ES
+Albillos	42.277	-3.789	212	ES
+Castiello de Jaca	42.630	-0.550	212	ES
+Olóriz	42.635	-1.613	212	ES
+Villalcázar de Sirga	42.317	-4.543	209	ES
+Valverde-Enrique	42.305	-5.300	208	ES
+Izagre	42.224	-5.257	207	ES
+Navaridas	42.546	-2.627	207	ES
+Pedrosa del Príncipe	42.249	-4.198	206	ES
+Bercianos del Real Camino	42.387	-5.145	205	ES
+Lazagurría	42.493	-2.240	205	ES
+Prádanos de Ojeda	42.682	-4.347	204	ES
+Sargentes de la Lora	42.769	-3.873	204	ES
+Goñi	42.852	-1.904	202	ES
+Atapuerca	42.378	-3.508	201	ES
+Medrano	42.384	-2.554	201	ES
+Sotragero	42.410	-3.713	199	ES
+Arija	42.993	-3.945	198	ES
+Navascués	42.718	-1.117	198	ES
+Lagrán	42.626	-2.584	197	ES
+Tormantos	42.494	-3.074	197	ES
+Báscones de Ojeda	42.671	-4.527	196	ES
+Zúñiga	42.692	-2.300	191	ES
+Garralda	42.948	-1.286	190	ES
+Dehesa de Montejo	42.819	-4.510	188	ES
+Arellano	42.606	-2.047	186	ES
+Cárdenas	42.375	-2.767	186	ES
+Cubillas de los Oteros	42.372	-5.509	185	ES
+Larraul	43.188	-2.102	184	ES
+San Cebrián de Mudá	42.893	-4.387	184	ES
+Abia de las Torres	42.420	-4.421	181	ES
+Revillarruz	42.230	-3.652	180	ES
+Villamartín de Don Sancho	42.569	-5.061	180	ES
+Hormilleja	42.456	-2.732	179	ES
+Revenga de Campos	42.284	-4.482	179	ES
+Villarta-Quintana	42.430	-3.048	179	ES
+Montorio	42.585	-3.777	177	ES
+Santurdejo	42.377	-2.954	177	ES
+Rubena	42.387	-3.575	176	ES
+Garde	42.789	-0.926	175	ES
+Morentin	42.613	-2.014	175	ES
+Sotobañado y Priorato	42.590	-4.442	175	ES
+Villaquirán de los Infantes	42.227	-4.009	175	ES
+Soto en Cameros	42.286	-2.426	174	ES
+Villalba de Rioja	42.610	-2.887	174	ES
+Gusendos de los Oteros	42.378	-5.431	173	ES
+Humada	42.667	-4.083	173	ES
+Población de Campos	42.270	-4.447	173	ES
+Saelices de Mayorga	42.212	-5.205	173	ES
+San Millán de los Caballeros	42.285	-5.561	173	ES
+Villamoratiel de las Matas	42.398	-5.301	172	ES
+Torres del Río	42.552	-2.273	171	ES
+Cihuri	42.565	-2.923	170	ES
+Lapoblación	42.605	-2.460	170	ES
+Sigüés	42.630	-1.012	170	ES
+Uterga	42.710	-1.760	170	ES
+Irañeta	42.923	-1.946	169	ES
+Mantinos	42.753	-4.842	169	ES
+Rebolledo de la Torre	42.689	-4.227	168	ES
+Santa Gadea del Cid	42.715	-3.059	168	ES
+Melgar de Abajo	42.243	-5.142	166	ES
+Beizama	43.134	-2.200	165	ES
+Quintanavides	42.481	-3.424	165	ES
+Yebra de Basa	42.486	-0.282	165	ES
+Maraña	43.050	-5.177	164	ES
+Matute	42.299	-2.796	164	ES
+Orendain	43.079	-2.112	164	ES
+Fonzaleche	42.581	-3.012	163	ES
+Adiós	42.686	-1.735	161	ES
+Arama	43.063	-2.165	161	ES
+Boadilla del Camino	42.259	-4.345	160	ES
+Espronceda	42.597	-2.305	160	ES
+Santa Cruz de la Serós	42.523	-0.675	160	ES
+Quintanaortuño	42.450	-3.683	158	ES
+Armiñón	42.723	-2.872	157	ES
+Collazos de Boedo	42.620	-4.483	157	ES
+Nieva de Cameros	42.218	-2.667	156	ES
+Valgañón	42.318	-3.067	156	ES
+Gallipienzo	42.525	-1.411	155	ES
+Agüero	42.355	-0.793	154	ES
+Eslava	42.565	-1.459	154	ES
+Mutiloa	43.023	-2.273	154	ES
+Rábanos	42.320	-3.270	154	ES
+San Román de Cameros	42.233	-2.474	154	ES
+Iglesias	42.298	-3.989	153	ES
+Gaztelu	43.116	-2.024	151	ES
+Bergasa	42.253	-2.132	150	ES
+Bugedo	42.649	-3.018	150	ES
+Revilla del Campo	42.211	-3.543	149	ES
+San Miguel de Aguayo	43.054	-4.026	148	ES
+Rabé de las Calzadas	42.341	-3.834	146	ES
+Vallecillo	42.356	-5.211	145	ES
+Santervás de Campos	42.218	-5.100	144	ES
+Villamayor de Monjardín	42.629	-2.105	144	ES
+Aragüés del Puerto	42.706	-0.670	143	ES
+Redecilla del Camino	42.438	-3.065	143	ES
+Unzué	42.653	-1.626	143	ES
+Cañas	42.392	-2.846	142	ES
+Hontoria de la Cantera	42.189	-3.643	141	ES
+Reyero	42.949	-5.199	141	ES
+Villabraz	42.247	-5.446	141	ES
+Larraona	42.780	-2.257	140	ES
+Salas de Bureba	42.692	-3.474	140	ES
+Gimileo	42.550	-2.822	139	ES
+Jasa	42.695	-0.666	138	ES
+Ventosa	42.405	-2.627	137	ES
+Villameriel	42.528	-4.476	137	ES
+Bobadilla	42.319	-2.760	136	ES
+Lagartos	42.406	-4.905	136	ES
+Vega de Ruiponce	42.188	-5.115	134	ES
+Santa Eulalia de Gállego	42.287	-0.761	133	ES
+Hervías	42.448	-2.887	131	ES
+Prado de la Guzpeña	42.783	-5.026	131	ES
+Herramélluri	42.503	-3.020	130	ES
+Oitz	43.117	-1.683	130	ES
+Santa Eulalia Bajera	42.210	-2.192	130	ES
+Estollo	42.330	-2.851	129	ES
+Saldaña de Burgos	42.258	-3.697	128	ES
+Cayuela	42.272	-3.819	127	ES
+Huérmeces	42.523	-3.771	127	ES
+Manjarrés	42.392	-2.675	127	ES
+Pineda de la Sierra	42.216	-3.297	126	ES
+Legarda	42.712	-1.768	125	ES
+Grijalba	42.430	-4.119	124	ES
+Munilla	42.189	-2.295	124	ES
+Villanueva de Argaño	42.380	-3.934	124	ES
+Calahorra de Boedo	42.574	-4.385	123	ES
+Desojo	42.588	-2.274	123	ES
+Legaria	42.649	-2.174	123	ES
+Belascoáin	42.756	-1.832	122	ES
+San Torcuato	42.482	-2.889	122	ES
+Sajazarra	42.589	-2.961	121	ES
+Saldías	43.089	-1.779	121	ES
+Santa Coloma	42.367	-2.656	121	ES
+Cubo de Bureba	42.640	-3.206	119	ES
+Alesón	42.406	-2.689	118	ES
+Susinos del Páramo	42.471	-3.926	118	ES
+Quintanapalla	42.409	-3.533	116	ES
+Cirueña	42.412	-2.896	115	ES
+Layana	42.295	-1.245	115	ES
+Aguilar de Codés	42.612	-2.390	113	ES
+Fresneda de la Sierra Tirón	42.315	-3.136	113	ES
+Loscorrales	42.255	-0.643	113	ES
+Santa Cruz del Valle Urbión	42.306	-3.221	113	ES
+Sojuela	42.370	-2.545	113	ES
+Salinas de Oro	42.775	-1.890	112	ES
+Villegas	42.469	-4.018	112	ES
+Urzainqui	42.830	-0.946	111	ES
+Páramo de Boedo	42.578	-4.400	110	ES
+Monasterio de Vega	42.230	-5.181	109	ES
+San Román de la Cuba	42.263	-4.857	108	ES
+Villanuño de Valdavia	42.508	-4.519	108	ES
+Cabredo	42.630	-2.411	106	ES
+Fresneña	42.414	-3.135	106	ES
+Villanueva del Rebollar	42.241	-4.743	105	ES
+Villovieco	42.295	-4.481	105	ES
+Baliarrain	43.069	-2.128	104	ES
+Itero del Castillo	42.290	-4.244	104	ES
+Arruazu	42.922	-2.002	103	ES
+Foncea	42.615	-3.039	103	ES
+Miraveche	42.674	-3.199	103	ES
+Orés	42.278	-1.002	103	ES
+Perales	42.194	-4.581	103	ES
+Valluércanes	42.572	-3.121	103	ES
+Celada del Camino	42.264	-3.934	102	ES
+Micieces de Ojeda	42.691	-4.462	102	ES
+Padilla de Abajo	42.408	-4.177	102	ES
+Padilla de Arriba	42.438	-4.191	102	ES
+Abáigar	42.648	-2.142	100	ES
+Artazu	42.692	-1.840	100	ES
+Genevilla	42.645	-2.390	100	ES
+Mudá	42.875	-4.394	100	ES
+Manzanares de Rioja	42.396	-2.896	99	ES
+Pedrosa del Páramo	42.442	-3.972	99	ES
+Pedroso	42.300	-2.719	99	ES
+Ameyugo	42.656	-3.062	98	ES
+Elexalde	43.150	-2.933	96	ES
+Guirguillano	42.717	-1.878	96	ES
+Valdemora	42.195	-5.427	96	ES
+Etayo	42.617	-2.154	95	ES
+Frandovínez	42.310	-3.838	95	ES
+Hornos de Moncalvillo	42.392	-2.586	94	ES
+Baños de Rioja	42.512	-2.946	93	ES
+Ledigos	42.355	-4.865	92	ES
+Villalobar de Rioja	42.491	-2.964	91	ES
+Villamayor de Treviño	42.460	-4.119	91	ES
+Villasila de Valdavia	42.532	-4.559	91	ES
+Ibrillos	42.454	-3.082	89	ES
+San Mamés de Campos	42.355	-4.566	89	ES
+Riberos de la Cueza	42.279	-4.725	88	ES
+Población de Arroyo	42.337	-4.874	87	ES
+Castilfalé	42.220	-5.421	86	ES
+Villacarralón	42.190	-5.043	85	ES
+Villagalijo	42.349	-3.192	85	ES
+Payo de Ojeda	42.719	-4.478	84	ES
+Pesquera	43.082	-4.079	84	ES
+Villalcón	42.293	-4.855	84	ES
+Orísoain	42.601	-1.604	83	ES
+Aranarache	42.780	-2.229	82	ES
+Osornillo	42.370	-4.292	82	ES
+Santibáñez de Ecla	42.708	-4.373	82	ES
+Triollo	42.925	-4.681	82	ES
+Villaprovedo	42.517	-4.396	82	ES
+Llano de Bureba	42.624	-3.459	81	ES
+Quintanaélez	42.669	-3.299	81	ES
+Rojas	42.578	-3.442	81	ES
+Berberana	42.918	-3.061	80	ES
+Tobía	42.298	-2.814	80	ES
+Bustillo del Páramo de Carrión	42.355	-4.740	79	ES
+Redecilla del Campo	42.467	-3.115	79	ES
+Armañanzas	42.560	-2.285	78	ES
+Villaverde de Rioja	42.321	-2.814	78	ES
+Revilla de Collazos	42.630	-4.503	77	ES
+Villazopeque	42.198	-4.017	77	ES
+Moratinos	42.362	-4.928	76	ES
+Ochánduri	42.525	-3.004	76	ES
+Rucandio	42.751	-3.542	76	ES
+Yésero	42.619	-0.250	76	ES
+Barrios de Colina	42.396	-3.460	75	ES
+Hoz de Jaca	42.690	-0.306	75	ES
+Lerga	42.568	-1.501	75	ES
+Mazuela	42.208	-3.919	75	ES
+Polentinos	42.939	-4.529	75	ES
+Borau	42.659	-0.588	74	ES
+San Millán de Yécora	42.547	-3.097	74	ES
+Fuentebureba	42.634	-3.235	72	ES
+Hontanas	42.313	-4.045	72	ES
+Palazuelos de la Sierra	42.212	-3.460	72	ES
+Villacidaler	42.222	-4.977	72	ES
+Aguilar de Bureba	42.590	-3.329	71	ES
+Hurones	42.406	-3.616	71	ES
+Oco	42.638	-2.165	71	ES
+Villaeles de Valdavia	42.566	-4.583	71	ES
+Ciriza	42.790	-1.828	70	ES
+Escobar de Campos	42.313	-4.966	70	ES
+Hornillos del Camino	42.339	-3.926	70	ES
+Santa María del Invierno	42.443	-3.438	70	ES
+Galbárruli	42.622	-2.961	69	ES
+Leza de Río Leza	42.330	-2.406	69	ES
+Aria	42.953	-1.266	68	ES
+Javier	42.591	-1.209	68	ES
+Villaldemiro	42.247	-3.985	68	ES
+Lobera de Onsella	42.478	-1.022	66	ES
+Ayuela	42.626	-4.660	65	ES
+Castildelgado	42.438	-3.084	65	ES
+Villaescusa la Sombría	42.415	-3.418	65	ES
+Castellanos de Castro	42.328	-4.034	64	ES
+Tosantos	42.414	-3.243	64	ES
+Undués de Lerda	42.566	-1.169	63	ES
+Berzosilla	42.781	-4.038	62	ES
+Manquillos	42.205	-4.568	62	ES
+Marañón	42.629	-2.439	62	ES
+Marcilla de Campos	42.318	-4.397	62	ES
+Bascuñana	42.425	-3.082	61	ES
+Piedramillera	42.632	-2.204	61	ES
+Prádanos de Bureba	42.503	-3.348	61	ES
+San Vicente del Valle	42.338	-3.162	61	ES
+Villamuera de la Cueza	42.258	-4.689	61	ES
+Viloria de Rioja	42.426	-3.101	61	ES
+Zuñeda	42.605	-3.226	61	ES
+Altable	42.603	-3.077	60	ES
+Arguis	42.315	-0.440	60	ES
+Mirafuentes	42.623	-2.280	60	ES
+Valderrábano	42.607	-4.656	60	ES
+Vallarta de Bureba	42.589	-3.205	60	ES
+Bárcena de Campos	42.484	-4.499	59	ES
+Nogal de las Huertas	42.393	-4.642	59	ES
+Padrones de Bureba	42.706	-3.533	58	ES
+Longás	42.481	-0.934	57	ES
+Nazar	42.637	-2.280	57	ES
+Orbara	42.967	-1.242	57	ES
+Cerratón de Juarros	42.422	-3.373	56	ES
+Oronz	42.869	-1.097	56	ES
+Urriés	42.519	-1.130	56	ES
+Villanueva de Teba	42.649	-3.163	56	ES
+Olejua	42.623	-2.142	55	ES
+Lomas	42.274	-4.551	54	ES
+Navardún	42.513	-1.148	54	ES
+Tirapu	42.657	-1.703	54	ES
+Villaquirán de la Puebla	42.283	-4.100	54	ES
+Alcocero de Mola	42.472	-3.358	53	ES
+Cascajares de Bureba	42.679	-3.238	53	ES
+Torrecilla sobre Alesanco	42.408	-2.834	53	ES
+Zorraquín	42.326	-3.039	53	ES
+San Adrián de Juarros	42.274	-3.476	52	ES
+Cardeñosa de Volpejera	42.232	-4.702	51	ES
+Isuerre	42.487	-1.054	51	ES
+Salinillas de Bureba	42.552	-3.388	51	ES
+Arconada	42.328	-4.496	50	ES
+Arraya de Oca	42.415	-3.398	50	ES
+Santa Cruz de Boedo	42.525	-4.374	49	ES
+Corporales	42.432	-2.995	48	ES
+Leache	42.607	-1.407	48	ES
+Tabanera de Valdavia	42.647	-4.694	48	ES
+Berzosa de Bureba	42.627	-3.267	46	ES
+Encío	42.671	-3.087	46	ES
+Jalón de Cameros	42.218	-2.490	46	ES
+Carcedo de Bureba	42.578	-3.498	45	ES
+Mianos	42.585	-0.955	45	ES
+Navas de Bureba	42.681	-3.327	45	ES
+Pozo de Urama	42.254	-4.894	45	ES
+Fresno de Rodilla	42.421	-3.485	44	ES
+Azuelo	42.608	-2.350	43	ES
+Grisaleña	42.591	-3.264	43	ES
+Rublacedo de Abajo	42.553	-3.502	43	ES
+Tamarón	42.274	-3.992	43	ES
+Bagüés	42.549	-0.946	42	ES
+Dehesa de Romanos	42.639	-4.435	42	ES
+Olea de Boedo	42.610	-4.450	42	ES
+Pazuengos	42.318	-2.925	42	ES
+Bañuelos de Bureba	42.503	-3.280	41	ES
+Tobar	42.484	-3.940	41	ES
+Villarejo	42.374	-2.887	41	ES
+Carrias	42.481	-3.283	40	ES
+Olmillos de Muñó	42.203	-3.939	39	ES
+Requena de Campos	42.308	-4.343	39	ES
+Robres del Castillo	42.276	-2.292	39	ES
+Villamiel de la Sierra	42.191	-3.418	39	ES
+Amayuelas de Arriba	42.211	-4.489	38	ES
+Piérnigas	42.590	-3.413	38	ES
+Rabanera	42.190	-2.487	38	ES
+Sorlada	42.615	-2.215	38	ES
+Abajas	42.623	-3.581	37	ES
+Cantabrana	42.734	-3.467	37	ES
+Quintanabureba	42.587	-3.367	37	ES
+San Cristóbal de Boedo	42.542	-4.353	37	ES
+Espinosa del Camino	42.406	-3.280	35	ES
+Muro en Cameros	42.225	-2.530	34	ES
+Villodre	42.212	-4.245	34	ES
+Cidamón	42.495	-2.878	33	ES
+Fago	42.734	-0.881	33	ES
+Arenzana de Arriba	42.387	-2.695	32	ES
+Manciles	42.457	-3.945	32	ES
+Petilla de Aragón	42.450	-1.117	32	ES
+Sordillos	42.462	-4.107	32	ES
+Valmala	42.306	-3.255	32	ES
+Bergasillas Bajera	42.245	-2.158	31	ES
+Santa Olalla de Bureba	42.477	-3.441	31	ES
+Galbarros	42.527	-3.438	30	ES
+Terroba	42.258	-2.444	29	ES
+Vileña	42.622	-3.323	29	ES
+Cabezón de Cameros	42.197	-2.520	28	ES
+Almarza de Cameros	42.217	-2.599	27	ES
+Castil de Peones	42.483	-3.385	26	ES
+Ledesma de la Cogolla	42.320	-2.719	25	ES
+Rezmondo	42.516	-4.239	24	ES
+Cellorigo	42.627	-3.000	23	ES
+Castillonuevo	42.683	-1.031	21	ES
+Pinillos	42.200	-2.597	21	ES
+Reinoso	42.509	-3.385	21	ES
+Torremontalbo	42.500	-2.683	21	ES
+Villarmentero de Campos	42.298	-4.500	16	ES
+Hornillos de Cameros	42.210	-2.420	15	ES
+Torre en Cameros	42.241	-2.518	15	ES

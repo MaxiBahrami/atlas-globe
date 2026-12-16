@@ -1,0 +1,557 @@
+ATWN-NEAR	1	2311313
+Matlock	53.138	-1.556	14956	GB
+Hadley	52.700	-2.483	14829	GB
+Pinxton	53.091	-1.318	14357	GB
+Poynton	53.350	-2.117	14351	GB
+Didsbury	53.417	-2.231	14292	GB
+Stone	52.906	-2.154	14258	GB
+Featherstone	52.645	-2.093	14175	GB
+Uttoxeter	52.898	-1.865	14014	GB
+Bourne	52.767	-0.383	13961	GB
+Leicester Forest East	52.625	-1.218	13846	GB
+Whiston	53.420	-2.789	13629	GB
+Middlewich	53.193	-2.444	13595	GB
+Market Deeping	52.677	-0.316	13574	GB
+Wombourne	52.533	-2.183	13511	GB
+Shepshed	52.766	-1.290	13505	GB
+Brownhills	52.633	-1.933	13441	GB
+Oakwood	52.943	-1.431	13419	GB
+Chaddesden	52.930	-1.434	13413	GB
+Alsager	53.096	-2.306	13347	GB
+Chelmsley Wood	52.478	-1.738	13278	GB
+Streetly	52.583	-1.883	13251	GB
+Knutsford	53.303	-2.375	13191	GB
+Brackley	52.033	-1.150	13018	GB
+Marple	53.395	-2.063	12970	GB
+Chilwell	52.912	-1.236	12864	GB
+Whittlesey	52.558	-0.130	12745	GB
+Newport	52.767	-2.377	12741	GB
+Bridgnorth	52.537	-2.420	12657	GB
+Hartshill	52.548	-1.522	12479	GB
+Ashby-de-la-Zouch	52.746	-1.473	12370	GB
+Birstall	52.667	-1.117	12216	GB
+Codsall	52.630	-2.201	11860	GB
+Market Drayton	52.905	-2.490	11773	GB
+Bolsover	53.228	-1.292	11754	GB
+Sandy	52.129	-0.289	11657	GB
+Lymm	53.381	-2.478	11608	GB
+Belgrave	52.650	-1.117	11558	GB
+Syston	52.683	-1.067	11508	GB
+Cheadle	52.983	-1.983	11404	GB
+Pelsall	52.629	-1.967	11371	GB
+Timperley	53.400	-2.333	11323	GB
+Kimberley	52.983	-1.267	11273	GB
+Atherstone	52.575	-1.547	11259	GB
+Aylestone	52.604	-1.146	11151	GB
+Leominster	52.226	-2.745	10938	GB
+Oakham	52.667	-0.733	10922	GB
+Beighton	53.333	-1.333	10914	GB
+Shirebrook	53.203	-1.213	10885	GB
+Rainhill	53.416	-2.766	10853	GB
+Oldbury	52.500	-2.017	10830	GB
+Knowle	52.383	-1.733	10823	GB
+Desborough	52.442	-0.821	10697	GB
+Ludlow	52.374	-2.713	10515	GB
+Whitchurch	52.967	-2.683	10142	GB
+Boughton	53.200	-0.983	10120	GB
+Castle Vale	52.519	-1.797	10000	GB
+Glenfield	52.647	-1.195	10000	GB
+Lutterworth	52.456	-1.202	9907	GB
+Attleborough	52.513	-1.455	9817	GB
+Warsop	53.214	-1.151	9766	GB
+Hale Barns	53.369	-2.313	9736	GB
+Kirby Muxloe	52.630	-1.228	9712	GB
+Polesworth	52.620	-1.610	9645	GB
+Killamarsh	53.324	-1.317	9625	GB
+Grappenhall	53.372	-2.547	9377	GB
+Bramcote	52.933	-1.250	9200	GB
+Yaxley	52.518	-0.259	9174	GB
+Bingham	52.950	-0.959	9131	GB
+Towcester	52.134	-0.991	9057	GB
+Frodsham	53.295	-2.727	9032	GB
+Market Warsop	53.205	-1.153	9018	GB
+Chasetown	52.672	-1.925	9000	GB
+Broughton Astley	52.528	-1.218	8940	GB
+Ledbury	52.036	-2.426	8862	GB
+Kiveton Park	53.341	-1.255	8703	GB
+Raunds	52.344	-0.537	8641	GB
+Bewdley	52.376	-2.318	8571	GB
+Oakengates	52.695	-2.450	8517	GB
+Brandon	52.384	-1.400	8440	GB
+Ashbourne	53.017	-1.733	8377	GB
+New Basford	52.973	-1.166	8371	GB
+Cambourne	52.221	-0.070	8186	GB
+Enderby	52.588	-1.206	8113	GB
+Toton	52.908	-1.258	8064	GB
+Bircotes	53.419	-1.049	7948	GB
+Hardingstone	52.214	-0.886	7897	GB
+Partington	53.419	-2.428	7895	GB
+Ramsey	52.451	-0.109	7829	GB
+Dorridge	52.373	-1.753	7800	GB
+Penkridge	52.726	-2.116	7791	GB
+Rothwell	52.417	-0.800	7694	GB
+Rainworth	53.119	-1.119	7693	GB
+Pershore	52.112	-2.076	7626	GB
+Clowne	53.274	-1.264	7590	GB
+Fazeley	52.614	-1.698	7522	GB
+Radcliffe on Trent	52.948	-1.039	7510	GB
+Irthlingborough	52.327	-0.611	7502	GB
+Norton Canes	52.671	-1.963	7479	GB
+Basford, Stoke-on-Trent	53.016	-2.212	7321	GB
+Shefford	52.039	-0.334	7311	GB
+Sileby	52.733	-1.108	7261	GB
+Cotgrave	52.909	-1.038	7203	GB
+Thrapston	52.397	-0.539	7068	GB
+Balsall Common	52.392	-1.650	7039	GB
+Bollington	53.294	-2.110	7033	GB
+Alcester	52.217	-1.867	6939	GB
+Burton Latimer	52.364	-0.679	6890	GB
+Calverton	53.037	-1.083	6868	GB
+Gedling	52.976	-1.079	6817	GB
+Horncastle	53.208	-0.117	6815	GB
+Groby	52.659	-1.224	6796	GB
+Southwell	53.078	-0.955	6757	GB
+Keyworth	52.871	-1.090	6733	GB
+North Anston	53.355	-1.223	6610	GB
+Chapel en le Frith	53.324	-1.913	6598	GB
+Southam	52.253	-1.388	6567	GB
+Whetstone	52.567	-1.183	6556	GB
+Anstey	52.674	-1.188	6528	GB
+Godmanchester	52.319	-0.175	6506	GB
+Olney	52.153	-0.702	6477	GB
+Washingborough	53.224	-0.475	6463	GB
+Wingerworth	53.202	-1.434	6430	GB
+Castle Donington	52.843	-1.342	6416	GB
+Heighington	53.212	-0.459	6414	GB
+Ruddington	52.893	-1.150	6404	GB
+Stockton Heath	53.371	-2.574	6396	GB
+Countesthorpe	52.554	-1.145	6377	GB
+East Leake	52.830	-1.181	6337	GB
+Narborough	52.578	-1.210	6321	GB
+West Hallam	52.971	-1.358	6314	GB
+Blaby	52.576	-1.164	6300	GB
+Shifnal	52.670	-2.372	6240	GB
+Tunstall	53.058	-2.211	6232	GB
+Higham Ferrers	52.306	-0.593	6222	GB
+Bowdon	53.376	-2.365	6214	GB
+Studley	52.270	-1.892	6203	GB
+Weaverham	53.260	-2.573	6087	GB
+Wellesbourne Mountford	52.192	-1.610	6007	GB
+Wales	53.341	-1.282	5956	GB
+Wem	52.858	-2.718	5870	GB
+Great Gonerby	52.935	-0.667	5853	GB
+Hagley	52.426	-2.128	5850	GB
+Wellesbourne	52.197	-1.591	5849	GB
+Kibworth Harcourt	52.544	-0.995	5790	GB
+Ravenshead	53.087	-1.160	5759	GB
+Borrowash	52.907	-1.384	5746	GB
+Oundle	52.481	-0.467	5735	GB
+Eaton Socon	52.218	-0.289	5704	GB
+Bracebridge Heath	53.196	-0.534	5656	GB
+Ibstock	52.686	-1.400	5650	GB
+Broseley	52.613	-2.483	5644	GB
+Audley	53.050	-2.300	5638	GB
+Ruskington	53.045	-0.387	5637	GB
+Dunholme	53.301	-0.465	5625	GB
+Holmes Chapel	53.201	-2.357	5605	GB
+Kilburn	53.006	-1.439	5552	GB
+Creswell	53.263	-1.220	5417	GB
+Earls Barton	52.266	-0.752	5387	GB
+Cranfield	52.069	-0.609	5369	GB
+Barnt Green	52.359	-2.007	5366	GB
+Sawtry	52.440	-0.284	5252	GB
+Brixworth	52.329	-0.903	5228	GB
+Measham	52.706	-1.506	5209	GB
+Barrow upon Soar	52.752	-1.146	5196	GB
+Edwinstowe	53.195	-1.064	5188	GB
+Helsby	53.274	-2.769	5166	GB
+Whaley Bridge	53.330	-1.983	5140	GB
+Bayston Hill	52.675	-2.762	5079	GB
+Quorndon	52.745	-1.173	5071	GB
+Bidford-on-Avon	52.170	-1.860	5047	GB
+Shipston on Stour	52.061	-1.628	5038	GB
+Wirksworth	53.082	-1.574	5038	GB
+Cradley Heath	52.472	-2.082	5001	GB
+Donington le Heath	52.708	-1.378	5001	GB
+Bilston	52.566	-2.074	5000	GB
+Markfield	52.687	-1.275	4993	GB
+Tickhill	53.432	-1.109	4992	GB
+Oughtibridge	53.436	-1.539	4939	GB
+Fleckney	52.535	-1.046	4894	GB
+Potton	52.129	-0.216	4870	GB
+Brampton	52.320	-0.220	4862	GB
+Albrighton	52.636	-2.280	4829	GB
+Essington	52.629	-2.058	4829	GB
+Market Rasen	53.388	-0.338	4773	GB
+Uppingham	52.588	-0.723	4745	GB
+Kinvere	52.450	-2.233	4723	GB
+Duffield	52.986	-1.489	4687	GB
+Bromham	52.145	-0.529	4670	GB
+Armitage	52.742	-1.883	4650	GB
+Clapham	52.161	-0.495	4560	GB
+Ratby	52.650	-1.241	4468	GB
+Blidworth	53.098	-1.117	4457	GB
+Irchester	52.281	-0.645	4419	GB
+Alderley Edge	53.304	-2.238	4408	GB
+Melbourne	52.822	-1.425	4404	GB
+Coningsby	53.106	-0.176	4388	GB
+Wootton	52.095	-0.535	4344	GB
+Woodhall Spa	53.152	-0.215	4331	GB
+Finedon	52.339	-0.650	4309	GB
+Crowland	52.676	-0.168	4211	GB
+Daresbury	53.342	-2.635	4122	GB
+Bromyard	52.190	-2.509	4117	GB
+Bawtry	53.431	-1.019	4109	GB
+Burton	53.267	-0.567	4106	GB
+Waddington	53.167	-0.533	4081	GB
+Dickens Heath	52.386	-1.839	3992	GB
+Saxilby	53.267	-0.663	3992	GB
+Claydon	52.148	-1.333	3983	GB
+Keele	53.004	-2.287	3953	GB
+Bakewell	53.213	-1.675	3949	GB
+Pinchbeck	52.813	-0.163	3918	GB
+Rothley	52.709	-1.137	3897	GB
+Madeley	53.000	-2.333	3893	GB
+Gnosall	52.786	-2.255	3869	GB
+Branston	53.195	-0.475	3852	GB
+Marston Moretaine	52.064	-0.549	3850	GB
+Tenbury Wells	52.311	-2.596	3849	GB
+Whitwell	53.283	-1.217	3846	GB
+Warboys	52.404	-0.079	3825	GB
+Heckington	52.982	-0.299	3823	GB
+Deanshanger	52.050	-0.887	3817	GB
+Barton under Needwood	52.763	-1.724	3796	GB
+Stoney Stanton	52.548	-1.279	3793	GB
+Tibshelf	53.144	-1.341	3787	GB
+Long Buckby	52.303	-1.081	3759	GB
+Burton Joyce	52.988	-1.034	3752	GB
+Kingsbury	52.561	-1.679	3730	GB
+Cosby	52.551	-1.194	3728	GB
+Church Stretton	52.538	-2.801	3698	GB
+Metheringham	53.140	-0.404	3605	GB
+Kegworth	52.835	-1.280	3601	GB
+Kirton	52.928	-0.060	3546	GB
+Alvechurch	52.352	-1.965	3534	GB
+Bilsthorpe	53.140	-1.034	3514	GB
+Willingham	53.350	-0.683	3513	GB
+Hinton	52.168	-1.218	3493	GB
+Wollaston	52.258	-0.670	3491	GB
+King's Clipstone	53.177	-1.101	3469	GB
+Shirland	53.122	-1.405	3447	GB
+Water Orton	52.516	-1.740	3444	GB
+Nettleham	53.266	-0.489	3437	GB
+Standon	52.917	-2.283	3429	GB
+Belmont	52.043	-2.742	3382	GB
+Burtonwood	53.429	-2.659	3361	GB
+Skellingthorpe	53.235	-0.619	3359	GB
+Bottesford	52.941	-0.801	3348	GB
+Prestbury	53.283	-2.150	3342	GB
+Fernhill Heath	52.230	-2.197	3256	GB
+Gamlingay	52.156	-0.193	3247	GB
+Little Paxton	52.250	-0.258	3244	GB
+Endon	53.077	-2.113	3221	GB
+Treeton	53.386	-1.352	3189	GB
+Pilsley	53.150	-1.367	3183	GB
+Desford	52.626	-1.294	3179	GB
+Hemingford Grey	52.318	-0.100	3163	GB
+Disley	53.359	-2.038	3159	GB
+Highley	52.449	-2.383	3133	GB
+Ivington	52.205	-2.773	3100	GB
+Langford	52.055	-0.272	3091	GB
+Blackwell	53.117	-1.333	3037	GB
+Long Lawford	52.382	-1.307	3007	GB
+Great Glen	52.575	-1.035	2977	GB
+Barlborough	53.288	-1.288	2975	GB
+Upper Langwith	53.229	-1.207	2955	GB
+Cheddleton	53.069	-2.042	2947	GB
+Navenby	53.107	-0.525	2932	GB
+Papworth Everard	52.249	-0.118	2880	GB
+Eye	52.608	-0.192	2875	GB
+Henley in Arden	52.290	-1.778	2859	GB
+Alrewas	52.733	-1.750	2852	GB
+Newbold Verdon	52.630	-1.342	2850	GB
+Donington	52.905	-0.205	2805	GB
+Over	53.183	-2.550	2804	GB
+Woodcote	52.733	-2.333	2775	GB
+Kelsall	53.208	-2.712	2721	GB
+Astwood Bank	52.260	-1.938	2717	GB
+Cleobury Mortimer	52.379	-2.482	2711	GB
+Weedon Bec	52.230	-1.084	2706	GB
+Heage	53.050	-1.447	2698	GB
+Coven	52.656	-2.135	2694	GB
+Bugbrooke	52.210	-1.013	2692	GB
+Buckden	52.294	-0.249	2677	GB
+Eccleshall	52.858	-2.250	2651	GB
+Tuxford	53.230	-0.893	2649	GB
+Fenstanton	52.299	-0.067	2639	GB
+South Collingham	53.133	-0.767	2637	GB
+Awsworth	52.989	-1.284	2634	GB
+Repton	52.840	-1.551	2629	GB
+Kington	52.200	-2.017	2626	GB
+Brewood	52.677	-2.174	2614	GB
+Tarporley	53.159	-2.669	2614	GB
+Kempsey	52.139	-2.218	2609	GB
+Barlestone	52.647	-1.370	2607	GB
+Badsey	52.088	-1.899	2601	GB
+Netherton	52.483	-2.083	2587	GB
+North Collingham	53.150	-0.750	2578	GB
+Etwall	52.884	-1.600	2572	GB
+Farnsfield	53.102	-1.033	2566	GB
+Wolston	52.377	-1.395	2564	GB
+Broadway	52.038	-1.861	2540	GB
+Willaston	53.067	-2.483	2540	GB
+Farndon	53.050	-0.850	2506	GB
+Oakley	52.169	-0.526	2493	GB
+Colwich	52.788	-1.982	2485	GB
+Bassingbourn	52.078	-0.054	2481	GB
+Swavesey	52.302	-0.005	2463	GB
+Moira	52.737	-1.535	2458	GB
+Stilton	52.488	-0.289	2455	GB
+Asfordby	52.763	-0.959	2446	GB
+Sapcote	52.537	-1.279	2442	GB
+Winwick	53.433	-2.600	2435	GB
+Keresley	52.452	-1.533	2432	GB
+Dunchurch	52.338	-1.291	2405	GB
+Wittering	52.607	-0.440	2348	GB
+Exhall	52.465	-1.481	2317	GB
+Shawbury	52.791	-2.662	2317	GB
+Roade	52.158	-0.897	2312	GB
+Tarvin	53.197	-2.765	2309	GB
+Queniborough	52.706	-1.047	2307	GB
+Chipping Campden	52.050	-1.777	2288	GB
+Credenhill	52.084	-2.808	2271	GB
+Lowdham	53.012	-1.005	2234	GB
+Shenstone	52.638	-1.841	2220	GB
+Halton	53.317	-2.700	2218	GB
+Much Wenlock	52.596	-2.557	2211	GB
+Glapwell	53.189	-1.283	2202	GB
+Smalley	52.999	-1.395	2202	GB
+Swineshead	52.945	-0.159	2197	GB
+Needingworth	52.331	-0.031	2191	GB
+Wilstead	52.081	-0.449	2177	GB
+Reepham	53.233	-0.433	2172	GB
+Aston-on-Trent	52.862	-1.386	2160	GB
+Farnborough	52.143	-1.369	2154	GB
+Thurlby	52.739	-0.379	2153	GB
+Harbury	52.235	-1.457	2148	GB
+Ash	52.950	-2.650	2108	GB
+Market Bosworth	52.624	-1.402	2097	GB
+Broughton	52.373	-0.775	2093	GB
+Whittington	52.674	-1.761	2085	GB
+Cromford	53.108	-1.560	2073	GB
+Little Eaton	52.970	-1.460	2060	GB
+Bozeat	52.223	-0.673	2052	GB
+Billinghay	53.080	-0.277	2046	GB
+Mobberley	53.317	-2.317	2034	GB
+Hatton	52.300	-1.633	2020	GB
+Rode Heath	53.114	-2.292	2019	GB
+Hathersage	53.330	-1.654	2018	GB
+Long Bennington	52.993	-0.758	2018	GB
+Kineton	52.156	-1.511	2014	GB
+Goostrey	53.227	-2.339	2008	GB
+Great Barford	52.158	-0.352	2003	GB
+Barlaston	52.942	-2.171	1979	GB
+Langtoft	52.698	-0.340	1967	GB
+Wheaton Aston	52.711	-2.221	1965	GB
+Barrowby	52.916	-0.691	1952	GB
+Tattenhall	53.122	-2.767	1950	GB
+Stanwick	52.332	-0.563	1942	GB
+Hayfield	53.379	-1.945	1940	GB
+Wroxall	52.338	-1.669	1927	GB
+Ketton	52.628	-0.555	1926	GB
+Littlethorpe	52.568	-1.202	1917	GB
+Hanslope	52.114	-0.827	1916	GB
+Lugwardine	52.066	-2.658	1913	GB
+Silverstone	52.092	-1.026	1907	GB
+Crick	52.348	-1.137	1886	GB
+Donisthorpe	52.724	-1.538	1886	GB
+Hardwick Village	53.274	-1.043	1881	GB
+Hartwell	52.146	-0.854	1875	GB
+Ashwell	52.039	-0.154	1870	GB
+Hathern	52.795	-1.256	1866	GB
+Upton upon Severn	52.063	-2.218	1861	GB
+Cropwell Bishop	52.915	-0.985	1853	GB
+Grimston	52.790	-0.987	1848	GB
+Great Haywood	52.808	-2.000	1844	GB
+Hale	53.333	-2.800	1841	GB
+Billingborough	52.894	-0.342	1837	GB
+East Bridgford	52.980	-0.966	1814	GB
+Ryton on Dunsmore	52.367	-1.433	1813	GB
+Sharnbrook	52.226	-0.544	1795	GB
+Sudbrooke	53.267	-0.450	1788	GB
+Croft	52.557	-1.246	1770	GB
+Wragby	53.283	-0.300	1768	GB
+Catcliffe	53.393	-1.362	1766	GB
+Gosberton	52.869	-0.161	1764	GB
+Stoke Prior	52.300	-2.080	1762	GB
+Huncote	52.573	-1.236	1756	GB
+Meriden	52.438	-1.644	1753	GB
+Pattingham	52.589	-2.265	1749	GB
+Woodsetts	53.348	-1.172	1746	GB
+Thorney	52.621	-0.108	1745	GB
+Glinton	52.639	-0.296	1740	GB
+West Haddon	52.342	-1.078	1718	GB
+Hampton in Arden	52.425	-1.703	1692	GB
+Harrold	52.201	-0.610	1691	GB
+Harthill	53.317	-1.267	1684	GB
+Stoke Golding	52.571	-1.411	1684	GB
+Long Itchington	52.284	-1.392	1683	GB
+Harvington	52.141	-1.923	1680	GB
+Todwick	53.354	-1.257	1673	GB
+Findern	52.870	-1.544	1669	GB
+Whaplode	52.799	-0.036	1666	GB
+Audlem	52.990	-2.507	1658	GB
+Bardney	53.210	-0.324	1655	GB
+Tideswell	53.278	-1.773	1647	GB
+Yoxall	52.767	-1.791	1638	GB
+Nether Heyford	52.221	-1.035	1637	GB
+Ravenstone	52.721	-1.406	1623	GB
+Doveridge	52.905	-1.825	1622	GB
+Chinley	53.340	-1.939	1614	GB
+Hockley Heath	52.353	-1.778	1604	GB
+Ironbridge	52.628	-2.485	1595	GB
+Blisworth	52.175	-0.941	1591	GB
+Leasingham	53.026	-0.426	1584	GB
+Alveley	52.457	-2.354	1578	GB
+Aslockton	52.953	-0.897	1571	GB
+Alconbury	52.369	-0.260	1569	GB
+South Littleton	52.114	-1.890	1564	GB
+Gotham	52.868	-1.206	1563	GB
+Kingsley	53.267	-2.667	1557	GB
+Mickleton	52.092	-1.766	1554	GB
+Inkberrow	52.213	-1.981	1552	GB
+South Witham	52.765	-0.628	1533	GB
+Hartlebury	52.333	-2.233	1525	GB
+Houghton on the Hill	52.627	-0.995	1524	GB
+Braunston	52.290	-1.203	1513	GB
+Geddington	52.438	-0.690	1503	GB
+Croft	53.433	-2.550	1492	GB
+Bagworth	52.673	-1.343	1472	GB
+Ringstead	52.365	-0.555	1461	GB
+Woodford	52.382	-0.581	1461	GB
+Ryhall	52.686	-0.468	1459	GB
+Potterspury	52.083	-0.897	1453	GB
+Baston	52.713	-0.352	1444	GB
+Cogenhoe	52.238	-0.784	1436	GB
+Bassingham	53.129	-0.638	1425	GB
+Hackleton	52.188	-0.823	1408	GB
+Lower Broadheath	52.214	-2.277	1406	GB
+Chicksands	52.046	-0.364	1396	GB
+Castor	52.573	-0.346	1393	GB
+Houghton	52.333	-0.121	1391	GB
+Honeybourne	52.095	-1.831	1388	GB
+Claypole	53.031	-0.734	1382	GB
+Caythorpe	53.017	-0.600	1374	GB
+Cranwell	53.037	-0.462	1372	GB
+Langham	52.692	-0.754	1371	GB
+Sutterton	52.903	-0.092	1368	GB
+Wychbold	52.290	-2.116	1366	GB
+Ranskill	53.383	-1.014	1362	GB
+Romsley	52.420	-2.057	1360	GB
+Brigstock	52.458	-0.608	1357	GB
+Abbots Bromley	52.817	-1.877	1351	GB
+Stockton	52.272	-1.361	1347	GB
+Harpole	52.242	-0.989	1344	GB
+Babworth	53.318	-0.976	1329	GB
+Appleton Thorn	53.350	-2.545	1324	GB
+Malpas	53.017	-2.767	1321	GB
+Cottingham	52.502	-0.755	1320	GB
+Great Gransden	52.185	-0.146	1319	GB
+Northborough	52.659	-0.298	1318	GB
+Houghton Conquest	52.062	-0.478	1311	GB
+Lavendon	52.173	-0.661	1303	GB
+Wymeswold	52.805	-1.113	1296	GB
+Ancaster	52.983	-0.536	1294	GB
+Riseley	52.252	-0.479	1286	GB
+Clarborough	53.345	-0.904	1281	GB
+Byfield	52.175	-1.246	1277	GB
+Belbroughton	52.392	-2.119	1272	GB
+Blyth	53.379	-1.062	1265	GB
+Colsterworth	52.807	-0.621	1245	GB
+Kislingbury	52.230	-0.979	1237	GB
+Cowbit	52.745	-0.130	1220	GB
+Hallow	52.223	-2.255	1219	GB
+Burton on the Wolds	52.786	-1.130	1218	GB
+Sutton Bonington	52.821	-1.250	1218	GB
+Eckington	52.067	-2.117	1217	GB
+Tansley	53.132	-1.519	1197	GB
+Kilsby	52.334	-1.175	1196	GB
+Bunbury	53.116	-2.652	1195	GB
+Flore	52.236	-1.057	1194	GB
+Stewartby	52.070	-0.515	1190	GB
+Lidlington	52.042	-0.559	1185	GB
+Baslow	53.248	-1.622	1178	GB
+Middle Rasen	53.387	-0.362	1174	GB
+Sutton on Trent	53.184	-0.811	1171	GB
+East Markham	53.252	-0.894	1160	GB
+Spratton	52.324	-0.954	1150	GB
+High Legh	53.351	-2.454	1145	GB
+Mayfield	53.000	-1.767	1125	GB
+Long Whatton	52.806	-1.285	1124	GB
+Sywell	52.299	-0.797	1117	GB
+Curdworth	52.534	-1.737	1115	GB
+Dove Holes	53.298	-1.888	1113	GB
+Kimbolton	52.297	-0.389	1103	GB
+Brinklow	52.411	-1.364	1101	GB
+Hellaby	53.423	-1.241	1100	GB
+Beckingham	53.400	-0.833	1098	GB
+Wilmcote	52.221	-1.765	1092	GB
+South Wingfield	53.096	-1.440	1088	GB
+Adlington	53.320	-2.137	1081	GB
+Edgmond	52.774	-2.410	1080	GB
+Gedney Hill	52.684	-0.020	1072	GB
+Cottesmore	52.714	-0.663	1067	GB
+Long Clawson	52.837	-0.929	1066	GB
+Chelford	53.271	-2.283	1058	GB
+Hilton	52.279	-0.112	1052	GB
+Moulton Chapel	52.747	-0.083	1050	GB
+Welford	52.417	-1.059	1043	GB
+Ettington	52.138	-1.607	1039	GB
+Orwell	52.136	-0.011	1035	GB
+Betley	53.034	-2.369	1033	GB
+Husbands Bosworth	52.452	-1.056	1027	GB
+Lower Brailes	52.050	-1.542	1027	GB
+Youlgreave	53.174	-1.690	1018	GB
+Corby Glen	52.813	-0.518	1017	GB
+Leek Wootton	52.318	-1.579	1017	GB
+Easton on the Hill	52.627	-0.506	1015	GB
+Great Paxton	52.261	-0.228	1007	GB
+Darlaston	52.567	-2.033	1001	GB
+Hope Valley	53.348	-1.745	1001	GB
+Rowley Regis	52.483	-2.044	1001	GB
+Helpston	52.632	-0.347	981	GB
+Sherington	52.112	-0.700	954	GB
+Blunham	52.147	-0.322	946	GB
+Haynes	52.066	-0.399	940	GB
+Prees	52.897	-2.664	939	GB
+Empingham	52.667	-0.596	880	GB
+Weston	53.067	-2.400	847	GB
+Cuddington	53.245	-2.619	843	GB
+Edith Weston	52.638	-0.632	818	GB
+Barnack	52.632	-0.408	752	GB
+Willington	52.134	-0.372	751	GB
+Cople	52.123	-0.389	722	GB
+North Luffenham	52.621	-0.620	679	GB
+Greetham	52.721	-0.631	638	GB
+Exton	52.691	-0.635	607	GB
+Tempsford	52.171	-0.296	590	GB
+Market Overton	52.738	-0.686	584	GB
+Stoke Goldington	52.131	-0.778	575	GB
+Orleton	52.300	-2.750	573	GB
+Stevington	52.168	-0.555	552	GB
+Clive	52.813	-2.723	530	GB
+Everton	52.146	-0.246	523	GB
+Wansford	52.579	-0.420	472	GB
+South Luffenham	52.609	-0.612	455	GB
+Essendine	52.702	-0.453	448	GB
+Podington	52.254	-0.625	435	GB
+Stagsden	52.130	-0.567	363	GB
+Manton	52.632	-0.700	359	GB
+Roxton	52.178	-0.316	348	GB
+Chorlton	53.050	-2.405	346	GB
+Mouldsworth	53.233	-2.733	327	GB
+Morcott	52.597	-0.637	321	GB
+Emberton	52.137	-0.707	315	GB
+Cardington	52.117	-0.413	288	GB
+Seaton	52.575	-0.668	250	GB
+Millbrook	52.039	-0.524	130	GB

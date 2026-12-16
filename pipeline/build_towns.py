@@ -28,7 +28,7 @@ from pathlib import Path
 from typing import Iterable, TextIO
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from towns_format import SMALL_BUCKETS, Town, decode, decode_names, decode_small, encode, encode_names, encode_small, simplify  # noqa: E402
+from towns_format import SMALL_BUCKETS, Town, decode, decode_names, decode_near, decode_small, encode, encode_names, encode_near, encode_small, near_areas, simplify  # noqa: E402
 
 # GeoNames "P" (populated place) codes to leave out: parts of a city, and places that are gone.
 SKIP_CODES = {"PPLX", "PPLH", "PPLQ", "PPLW", "PPLCH"}
@@ -223,6 +223,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--min-population", type=int, default=0)
     ap.add_argument("--small", type=Path, help="a larger list (cities1000.zip): its other towns are written for search only")
     ap.add_argument("--small-out", type=Path, help="folder for the small towns' files (default: small/ next to --out)")
+    ap.add_argument("--near-out", type=Path, help="folder for the small towns by area (default: near/ next to --out)")
     args = ap.parse_args(argv)
 
     with open_text(args.countries) as f:
@@ -257,6 +258,17 @@ def main(argv: list[str] | None = None) -> int:
         for b, data_b in files.items():
             assert decode_small(data_b)[0] == b
             (small_out / f"{b:02x}.txt").write_bytes(data_b)
+        index, near = encode_near(near_areas(small))
+        near_out = args.near_out or args.out.with_name("near")
+        near_out.mkdir(parents=True, exist_ok=True)
+        for old_file in near_out.glob("*.txt"):
+            old_file.unlink()
+        (near_out / "index.txt").write_bytes(index)
+        for area, data_a in near.items():
+            assert decode_near(data_a)[0] == area
+            (near_out / f"{area or 'all'}.txt").write_bytes(data_a)
+        print(f"{len(near):,} areas of smaller towns -> {near_out}/ ({sum(len(d) for d in near.values()) / 1024:,.0f} KB, "
+              f"largest {max(len(d) for d in near.values()) / 1024:,.0f} KB)")
         size = sum(len(d) for d in files.values())
         print(f"{len(small):,} smaller towns for search -> {small_out}/ ({SMALL_BUCKETS} files, {size / 1024:,.0f} KB, "
               f"largest {max(len(d) for d in files.values()) / 1024:,.0f} KB)")

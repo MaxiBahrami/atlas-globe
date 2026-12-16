@@ -1,0 +1,218 @@
+ATWN-NEAR	1	123
+Ifatsy	-22.400	47.750	15000	MG
+Trou aux Biches	-20.033	57.550	14706	MU
+Miarinarivo	-18.959	46.906	13883	MG
+L'Étang-Salé	-21.250	55.383	13836	RE
+Bras-Panon	-20.997	55.678	13344	RE
+Antsirabe Afovoany	-15.950	48.967	13000	MG
+Antanandava	-19.083	47.950	12755	MG
+Rose Belle	-20.400	57.597	12619	MU
+Petite-Île	-21.353	55.564	12617	RE
+Chemin Grenier	-20.493	57.469	12457	MU
+Ambohimahasoa	-21.117	47.217	12291	MG
+Grand Baie	-20.018	57.580	12173	MU
+La Montagne	-20.889	55.423	12000	RE
+Lallmatie	-20.018	57.580	11910	MU
+Majikavo Koropa	-12.747	45.221	11698	YT
+Pamandzi	-12.797	45.279	11442	YT
+Les Avirons	-21.241	55.337	11434	RE
+Terre Rouge	-20.128	57.531	11210	MU
+Fuvahmulah	-0.299	73.424	11140	MV
+New Grove	-20.409	57.614	11023	MU
+Antakotako	-15.317	49.800	11000	MG
+Rivière du Rempart	-20.103	57.685	10825	MU
+Plaine Magnien	-20.430	57.670	10778	MU
+Rouge Terre	-20.043	57.568	10760	MU
+Lalmatie	-20.190	57.661	10641	MU
+Pailles	-20.193	57.488	10622	MU
+Surinam	-20.510	57.505	10621	MU
+Marovantaza	-15.383	47.667	10504	MG
+Andovoranto	-18.954	49.109	10429	MG
+Analalava	-14.633	47.750	10349	MG
+Dembeni	-12.844	45.184	10141	YT
+Ambodivoara	-14.333	49.983	10000	MG
+Mahabe	-17.083	45.333	10000	MG
+Mantasoa	-19.017	47.833	10000	MG
+Miadanandriana	-19.033	47.783	10000	MG
+Sahatavy	-17.450	49.000	10000	MG
+Hithadhoo	-0.600	73.083	9927	MV
+Rivière des Anguilles	-20.493	57.563	9927	MU
+Sada	-12.851	45.102	9832	YT
+Pamplemousses	-20.104	57.570	9682	MU
+Montagne Blanche	-20.285	57.659	9440	MU
+Petit Raffray	-20.020	57.623	9410	MU
+Moka	-20.219	57.511	9364	MU
+Richelieu	-20.193	57.460	9178	MU
+Fandrandava	-21.517	47.250	9000	MG
+Marovatolena	-15.183	47.650	8769	MG
+Poste de Flacq	-20.163	57.731	8659	MU
+Passamainty	-12.802	45.208	8430	YT
+Port Mathurin	-19.683	63.417	8350	MU
+Ambohitrandriamanitra	-19.083	47.783	8000	MG
+Bemaitso	-17.067	48.500	8000	MG
+Ivato	-22.417	47.267	8000	MG
+Merikanjaka	-19.133	47.850	8000	MG
+Mahavelona	-17.685	49.509	7987	MG
+Plaine des Papayes	-20.065	57.572	7925	MU
+L’Escalier	-20.470	57.612	7899	MU
+Bandraboua	-12.704	45.122	7880	YT
+Grand Bois	-20.419	57.544	7804	MU
+Long Mountain	-20.151	57.573	7775	MU
+Mtsamboro	-12.700	45.069	7724	YT
+Grand Gaube	-20.006	57.661	7706	MU
+Brisée Verdière	-20.164	57.647	7696	MU
+Salazie	-21.027	55.539	7696	RE
+Belle Vue Harel	-20.066	57.594	7607	MU
+Belle Vue Maurel	-20.120	57.664	7607	MU
+Tsingoni	-12.787	45.103	7602	YT
+Sadjoavato	-12.617	49.350	7600	MG
+Pointe aux Piments	-20.065	57.523	7556	MU
+Dagotière	-20.245	57.562	7468	MU
+Ouangani	-12.846	45.136	7272	YT
+Cascade	-4.669	55.500	7263	SC
+Nouvelle France	-20.371	57.561	7238	MU
+Chiconi	-12.833	45.111	7204	YT
+Les Trois-Bassins	-21.100	55.300	7114	RE
+Entre-Deux	-21.233	55.467	7105	RE
+Sainte-Rose	-21.129	55.796	7035	RE
+Beau Vallon	-20.423	57.704	7016	MU
+Manato	-22.400	47.483	7000	MG
+Sambaina	-18.900	47.783	7000	MG
+La Plaine-des-Palmistes	-21.134	55.628	6821	RE
+Combani	-12.800	45.167	6665	YT
+Bon Accueil	-20.175	57.672	6553	MU
+Quartier Militaire	-20.248	57.597	6424	MU
+Bandrele	-12.913	45.193	6350	YT
+Calodyne	-20.002	57.642	6252	MU
+Cilaos	-21.136	55.472	6225	RE
+Perseverance	-4.604	55.464	6209	SC
+Chirongui	-12.932	45.148	6173	YT
+Laventure	-20.146	57.677	6171	MU
+Morcellement Saint André	-20.072	57.568	6150	MU
+Dzumogne	-12.717	45.117	6075	YT
+Vahibé	-12.790	45.177	6067	YT
+Anse La Raye	-19.991	57.632	6060	MU
+Ambohitseheno	-18.783	47.800	6000	MG
+Anjepy	-18.850	47.717	6000	MG
+Ranohira	-22.483	45.400	6000	MG
+Vohimanitra	-21.700	47.700	6000	MG
+Ecroignard	-20.229	57.743	5952	MU
+Piton	-20.090	57.630	5909	MU
+Fond du Sac	-20.047	57.584	5796	MU
+Sebastopol	-20.291	57.688	5745	MU
+Roches Noire	-20.111	57.712	5733	MU
+Quatre Cocos	-20.202	57.774	5724	MU
+Tsoundzou 1	-12.806	45.202	5570	YT
+Saint-Philippe	-21.361	55.768	5441	RE
+Bouéni	-12.902	45.076	5334	YT
+Petite Rivière	-20.196	57.446	5331	MU
+Camp Diable	-20.463	57.579	5082	MU
+Baie Sainte Anne	-4.320	55.753	5063	SC
+M'Tsangamouji	-12.759	45.084	5028	YT
+Ambatolaona	-18.933	47.900	5000	MG
+Nandihizana	-18.900	47.717	5000	MG
+Péreybère	-19.999	57.589	5000	MU
+Vincendo	-21.371	55.670	5000	RE
+Chamouny	-20.486	57.474	4913	MU
+Kani-Kéli	-12.954	45.103	4854	YT
+Tsararano	-12.835	45.174	4838	YT
+Cap Malheureux	-19.984	57.614	4803	MU
+Baie Lazare	-4.750	55.475	4795	SC
+Anse aux Pins	-4.686	55.522	4685	SC
+Calebasses	-20.112	57.554	4648	MU
+Acoua	-12.724	45.058	4622	YT
+Midlands	-20.338	57.567	4546	MU
+Belle Vue Pilot	-20.055	57.584	4518	MU
+Glacis	-4.576	55.437	4496	SC
+Souillac	-20.517	57.517	4434	MU
+Camp Ithier	-20.216	57.746	4401	MU
+Tamarin	-20.326	57.371	4371	MU
+Grand'Anse	-4.331	55.722	4344	SC
+English River	-4.614	55.455	4236	SC
+Plaines des Roches	-20.118	57.696	4218	MU
+Anse Boileau	-4.717	55.483	4183	SC
+Saint Hubert	-20.364	57.638	4170	MU
+Bel Ombre	-4.617	55.417	4163	SC
+Beau Vallon	-4.621	55.430	4142	SC
+Grand'Anse	-4.667	55.467	4140	SC
+Trévani	-12.734	45.199	4022	YT
+Savana	-22.383	47.900	4000	MG
+Longoni	-12.734	45.163	3983	YT
+Olivia	-20.288	57.731	3980	MU
+Notre Dame	-20.143	57.560	3959	MU
+La Digue	-4.355	55.835	3934	SC
+Roche Caïman	-4.640	55.469	3828	SC
+Anse Royale	-4.733	55.517	3818	SC
+Pointe La Rue	-4.673	55.513	3750	SC
+The Vale	-20.030	57.602	3707	MU
+Cottage	-20.063	57.636	3646	MU
+Quatre Soeurs	-20.299	57.771	3515	MU
+Miréréni	-12.789	45.141	3364	YT
+Gros Cailloux	-20.207	57.430	3361	MU
+Albion	-20.208	57.408	3254	MU
+Port Glaud	-4.663	55.418	3243	SC
+Roche Terre	-20.019	57.645	3199	MU
+Saint Julien	-20.208	57.676	3188	MU
+Barakani	-12.838	45.131	3153	YT
+Providence	-20.245	57.612	3126	MU
+Crève Coeur	-20.193	57.563	3097	MU
+Kahani	-12.824	45.131	3073	YT
+Queen Victoria	-20.220	57.708	3025	MU
+Downtown	-7.262	72.377	3000	IO
+Iloni	-12.846	45.190	2970	YT
+Amaury	-20.134	57.666	2912	MU
+Dubreuil	-20.301	57.599	2726	MU
+Camp de Masque	-20.236	57.676	2721	MU
+Cascavelle	-20.287	57.407	2613	MU
+Arsenal	-20.106	57.535	2599	MU
+Takamaka	-4.767	55.500	2580	SC
+Tsoundzou 2	-12.818	45.197	2559	YT
+Mtsahara	-12.681	45.083	2538	YT
+Baie aux Huîtres	-19.694	63.408	2500	MU
+Grande Rivière Sud Est	-20.289	57.784	2472	MU
+Bel Ombre	-20.502	57.406	2417	MU
+Poudre d’Or	-20.060	57.677	2373	MU
+Grande Rivière Noire	-20.361	57.373	2361	MU
+Espérance Trébuchet	-20.070	57.642	2323	MU
+Camp Thorel	-20.215	57.616	2299	MU
+Poroani	-12.892	45.141	2297	YT
+Mahalina	-12.533	48.817	2217	MG
+Grand Sable	-20.314	57.764	2208	MU
+Verdun	-20.234	57.555	2208	MU
+La Mare	-20.898	55.533	2189	RE
+Rivière du Poste	-20.424	57.567	2170	MU
+Hajangoua	-12.866	45.199	2130	YT
+Ongojou	-12.839	45.160	2111	YT
+Majikavo Lamir	-12.756	45.230	2081	YT
+Mare La Chaux	-20.198	57.749	2058	MU
+Flic en Flac	-20.278	57.372	2010	MU
+Melrose	-20.270	57.632	2002	MU
+Bois des Amourettes	-20.363	57.731	1986	MU
+Congomah	-20.149	57.591	1956	MU
+Bouyouni	-12.735	45.139	1948	YT
+Mtsamoudou	-12.962	45.174	1923	YT
+Hamjago	-12.688	45.075	1899	YT
+Clémencia	-20.264	57.706	1835	MU
+Handréma	-12.681	45.100	1829	YT
+Meedhoo	-0.583	73.233	1726	MV
+Nyambadao	-12.893	45.202	1692	YT
+Saint Aubin	-20.496	57.550	1659	MU
+Cluny	-20.367	57.604	1629	MU
+Mangajou	-12.844	45.117	1588	YT
+Sohoa	-12.822	45.106	1545	YT
+Bambous Virieux	-20.343	57.758	1540	MU
+Mtsangadoua	-12.711	45.051	1534	YT
+Petite Case Noyale	-20.404	57.371	1525	MU
+Chembényoumba	-12.765	45.078	1474	YT
+Mramadoudou	-12.928	45.153	1423	YT
+Tsimkoura	-12.939	45.137	1406	YT
+Miréréni	-12.907	45.153	1372	YT
+Mtsangamboua	-12.690	45.109	1304	YT
+Mapou	-20.076	57.601	1288	MU
+Mzouazia	-12.927	45.103	1159	YT
+Mouanatrindri	-12.900	45.098	1054	YT
+Hamouro	-12.881	45.215	1050	YT
+Kangani	-12.732	45.187	1022	YT
+Ebene	-20.245	57.492	1001	MU
+Vingt Cinq	-10.388	56.618	250	MU
+Cargados Carajos	-16.603	59.659	63	MU

@@ -1,0 +1,916 @@
+ATWN-NEAR	1	213313
+Puerto Lumbreras	37.563	-1.810	14981	ES
+Huércal de Almería	36.885	-2.438	14937	ES
+Torre del Campo	37.771	-3.897	14627	ES
+Torredonjimeno	37.767	-3.958	14181	ES
+Vera	37.243	-1.859	13985	ES
+Canals	38.963	-0.584	13941	ES
+Aguadulce	36.814	-2.572	13886	ES
+Valdés	36.758	-4.242	13529	ES
+Pinos Puente	37.251	-3.750	13515	ES
+Aguilar	37.515	-4.657	13509	ES
+San Antonio Abad	37.618	-0.997	13395	ES
+Alginet	39.267	-0.467	13226	ES
+La Carlota	37.674	-4.931	13182	ES
+Socuéllamos	39.286	-2.792	13163	ES
+Ogíjares	37.119	-3.608	13119	ES
+Abarán	38.206	-1.399	13030	ES
+Cuevas del Almanzora	37.297	-1.882	13025	ES
+Alora	36.824	-4.706	12951	ES
+Salobreña	36.743	-3.587	12747	ES
+Estepa	37.293	-4.879	12632	ES
+Puente Tocinos	37.993	-1.102	12529	ES
+Bullas	38.047	-1.672	12493	ES
+Bolaños de Calatrava	38.907	-3.663	12490	ES
+Benifaió	39.284	-0.426	12204	ES
+Monóvar	38.438	-0.841	12175	ES
+Jódar	37.841	-3.353	12157	ES
+Churriana de la Vega	37.145	-3.646	12001	ES
+L'Alcúdia	39.197	-0.505	11938	ES
+Peñarroya-Pueblonuevo	38.300	-5.267	11883	ES
+Albatera	38.179	-0.871	11745	ES
+Ciudad Quesada	38.065	-0.717	11622	ES
+Cocentaina	38.740	-0.440	11467	ES
+Huétor Vega	37.145	-3.570	11324	ES
+Villacarrillo	38.116	-3.085	11294	ES
+Beniaján	37.974	-1.071	11233	ES
+Villarrubia de los Ojos	39.221	-3.608	11191	ES
+Albox	37.389	-2.149	11178	ES
+Alberic	39.117	-0.517	11175	ES
+Alcaudete	37.591	-4.082	11135	ES
+Pego	38.843	-0.117	11133	ES
+La Puebla de Cazalla	37.222	-5.312	11033	ES
+Mancha Real	37.786	-3.612	10972	ES
+Beniel	38.046	-1.002	10933	ES
+Peligros	37.232	-3.629	10910	ES
+Fuente Palmera	37.705	-5.100	10788	ES
+Rute	37.327	-4.368	10559	ES
+Illora	37.288	-3.881	10440	ES
+Caudete	38.707	-0.987	10330	ES
+Castalla	38.597	-0.672	10327	ES
+Calasparra	38.230	-1.700	10178	ES
+Ceuti	38.079	-1.275	10174	ES
+Villanueva de Córdoba	38.323	-4.629	10057	ES
+Sax	38.537	-0.818	10054	ES
+La Manga del Mar Menor	37.641	-0.717	10000	ES
+Mengíbar	37.970	-3.809	9927	ES
+Alcàsser	39.368	-0.444	9908	ES
+La Gangosa Vistasol	36.806	-2.622	9780	ES
+Sangonera la Verde	37.929	-1.208	9648	ES
+Pulpí	37.412	-1.745	9502	ES
+Fuente-Álamo de Murcia	37.724	-1.170	9500	ES
+Montoro	38.024	-4.383	9436	ES
+Fernán-Núñez	37.670	-4.726	9374	ES
+Huétor-Tájar	37.198	-4.047	9105	ES
+Villanueva del Arzobispo	38.168	-3.007	8716	ES
+Almagro	38.889	-3.711	8546	ES
+Moratalla	38.189	-1.892	8530	ES
+Olvera	36.934	-5.267	8515	ES
+Archidona	37.097	-4.389	8506	ES
+Castro del Río	37.691	-4.481	8065	ES
+Santiago de la Ribera	37.797	-0.805	8058	ES
+Cazorla	37.915	-3.003	8039	ES
+Campillos	37.048	-4.863	8014	ES
+Muro del Alcoy	38.781	-0.436	7983	ES
+Fortuna	38.181	-1.126	7943	ES
+Malagón	39.167	-3.854	7923	ES
+Tobarra	38.592	-1.692	7884	ES
+Herencia	39.366	-3.357	7879	ES
+Bujalance	37.896	-4.381	7848	ES
+Pinoso	38.402	-1.042	7845	ES
+La Mojonera	37.292	-2.437	7819	ES
+Alguazas	38.054	-1.251	7725	ES
+L'Olleria	38.917	-0.550	7648	ES
+Marmolejo	38.045	-4.170	7643	ES
+Monserrat	39.367	-0.600	7583	ES
+Hinojosa del Duque	38.501	-5.147	7555	ES
+Quintanar del Rey	39.333	-1.933	7539	ES
+El Plan	37.650	-1.017	7497	ES
+Almodóvar del Río	37.811	-5.020	7486	ES
+Onil	38.626	-0.673	7474	ES
+Almussafes	39.283	-0.417	7459	ES
+Villa del Río	37.981	-4.290	7407	ES
+La Rambla	37.608	-4.740	7374	ES
+Huéscar	37.811	-2.541	7367	ES
+Posadas	37.802	-5.107	7364	ES
+Pizarra	36.765	-4.708	7345	ES
+Fuentes de Andalucía	37.464	-5.346	7344	ES
+Padul	37.025	-3.627	7266	ES
+Carboneras	36.997	-1.897	7199	ES
+Dolores	38.140	-0.771	7132	ES
+Los Barreros	37.628	-0.998	7127	ES
+Villanueva de Castellón	39.077	-0.512	7095	ES
+Paradas	37.290	-5.497	7084	ES
+Zarandona	38.010	-1.111	7020	ES
+Iznalloz	37.393	-3.528	7005	ES
+Puerto Serrano	36.922	-5.543	6996	ES
+Porcuna	37.871	-4.185	6951	ES
+Garrucha	37.181	-1.823	6920	ES
+Dúrcal	36.988	-3.566	6913	ES
+Argamasilla de Alba	39.129	-3.092	6902	ES
+Almodóvar del Campo	38.709	-4.179	6893	ES
+Xixona	38.541	-0.503	6865	ES
+Montellano	36.995	-5.571	6851	ES
+Torreperogil	38.035	-3.290	6786	ES
+Constantina	37.867	-5.617	6757	ES
+Montefrío	37.323	-4.009	6631	ES
+Velez Rubio	37.648	-2.077	6630	ES
+Tarazona de la Mancha	39.250	-1.917	6514	ES
+Abanilla	38.205	-1.042	6510	ES
+Redován	38.116	-0.910	6507	ES
+Membrilla	38.972	-3.343	6466	ES
+Esparragal	38.033	-1.083	6420	ES
+Cox	38.142	-0.887	6411	ES
+Cenes de la Vega	37.160	-3.535	6295	ES
+Lorquí	38.083	-1.251	6293	ES
+San Miguel de Salinas	37.980	-0.789	6281	ES
+Albaida	38.838	-0.517	6257	ES
+Olula del Río	37.354	-2.298	6244	ES
+Herrera	37.364	-4.850	6230	ES
+Huelma	37.648	-3.460	6159	ES
+Albuñol	36.792	-3.205	6157	ES
+Catral	38.161	-0.802	6147	ES
+Macael	37.333	-2.301	6090	ES
+Alhama de Granada	37.007	-3.990	6080	ES
+Blanca	38.179	-1.375	6054	ES
+Monforte del Cid	38.380	-0.729	6001	ES
+Quesada	37.843	-3.066	5987	ES
+Santaella	37.563	-4.844	5933	ES
+Castuera	38.732	-5.544	5921	ES
+Benigànim	38.950	-0.433	5899	ES
+Prado del Rey	36.788	-5.556	5851	ES
+Monachil	37.133	-3.537	5843	ES
+Infantes	38.737	-3.012	5835	ES
+Bigastro	38.062	-0.898	5770	ES
+Algar	37.647	-0.867	5681	ES
+Algodonales	36.880	-5.405	5672	ES
+Órgiva	36.903	-3.424	5649	ES
+Arjona	37.935	-4.055	5645	ES
+Cabeza del Buey	38.722	-5.219	5590	ES
+Los Gabatos	37.633	-1.000	5581	ES
+Guadassuar	39.187	-0.479	5568	ES
+Nueva-Carteya	37.586	-4.468	5561	ES
+Campanario	38.864	-5.617	5522	ES
+Ayora	39.059	-1.056	5508	ES
+Cúllar-Vega	37.154	-3.671	5487	ES
+Enguera	38.980	-0.687	5484	ES
+Fuente Obejuna	38.267	-5.417	5451	ES
+Pozo Alcón	37.703	-2.934	5414	ES
+Casariche	37.294	-4.760	5389	ES
+Argamasilla de Calatrava	38.730	-4.076	5371	ES
+Los Dolores	37.640	-1.005	5369	ES
+Otura	37.088	-3.633	5362	ES
+Alcalá del Valle	36.904	-5.172	5323	ES
+El Altet	38.273	-0.540	5323	ES
+Benejúzar	38.077	-0.839	5295	ES
+Los Villares	37.691	-3.819	5289	ES
+La Campana	37.569	-5.427	5281	ES
+Peal de Becerro	37.913	-3.121	5277	ES
+Beas de Segura	38.252	-2.889	5251	ES
+Alameda	37.209	-4.659	5241	ES
+Moral de Calatrava	38.830	-3.578	5236	ES
+Mojacar	37.140	-1.851	5154	ES
+Navas de San Juan	38.184	-3.316	5083	ES
+San Ginés de la Jara	37.641	-0.823	5081	ES
+Algarrobo	36.774	-4.040	5073	ES
+Villanueva del Trabuco	37.028	-4.339	5067	ES
+Castillo de Locubín	37.529	-3.942	5052	ES
+Pedrera	37.226	-4.894	5049	ES
+Gójar	37.105	-3.606	5024	ES
+Doña Mencía	37.553	-4.356	5019	ES
+Estación de Cártama	36.733	-4.617	5000	ES
+Xeraco	39.033	-0.217	5000	ES
+Alfacar	37.237	-3.568	4949	ES
+Barrio de la Concepción	37.600	-1.000	4947	ES
+Vilches	38.207	-3.510	4929	ES
+Benamejí	37.268	-4.541	4922	ES
+Iznájar	37.258	-4.308	4913	ES
+Alhendín	37.109	-3.646	4899	ES
+Churra	38.023	-1.133	4875	ES
+Piedrabuena	39.035	-4.175	4863	ES
+Almadén	38.775	-4.832	4855	ES
+Pulianas	37.223	-3.608	4855	ES
+Los Montesinos	38.028	-0.745	4844	ES
+Santa Cruz de Mudela	38.642	-3.466	4825	ES
+L'Alcúdia de Crespìns	38.967	-0.583	4786	ES
+Santisteban del Puerto	38.248	-3.208	4756	ES
+Navalvillar de Pela	39.094	-5.468	4697	ES
+La Aljorra	37.691	-1.069	4673	ES
+Hornachuelos	37.833	-5.233	4667	ES
+Montalbán de Córdoba	37.580	-4.749	4665	ES
+La Calzada de Calatrava	38.703	-3.776	4633	ES
+Madrigueras	39.233	-1.800	4606	ES
+Agost	38.440	-0.638	4593	ES
+Sollana	39.278	-0.382	4515	ES
+Mogente	38.876	-0.751	4514	ES
+Bocairent	38.767	-0.617	4496	ES
+Retamar	36.833	-2.316	4487	ES
+El Carpio	37.941	-4.497	4483	ES
+La Pobla Llarga	39.083	-0.467	4482	ES
+La Luisiana	37.526	-5.249	4434	ES
+Villanueva de Algaidas	37.184	-4.450	4421	ES
+Adamuz	38.027	-4.522	4383	ES
+Casas Ibáñez	39.283	-1.467	4375	ES
+Chauchina	37.200	-3.772	4357	ES
+Valdepeñas de Jaén	37.589	-3.814	4331	ES
+El Saucejo	37.072	-5.098	4321	ES
+Aielo de Malferit	38.883	-0.583	4320	ES
+Teba	36.984	-4.919	4304	ES
+La Herradura	36.735	-3.738	4248	ES
+Algarinejo	37.325	-4.159	4243	ES
+La Roda de Andalucía	37.204	-4.778	4243	ES
+Almogía	36.825	-4.541	4231	ES
+Moclín	37.340	-3.787	4173	ES
+Librilla	37.886	-1.356	4145	ES
+Mollina	37.125	-4.657	4082	ES
+La Guardia de Jaén	37.743	-3.693	4061	ES
+Caniles	37.437	-2.725	4060	ES
+Dalías	36.822	-2.871	4031	ES
+Cájar	37.134	-3.573	4002	ES
+Villalonga	38.886	-0.208	3996	ES
+Lopera	37.945	-4.215	3986	ES
+Munera	39.042	-2.481	3985	ES
+Porzuna	39.146	-4.154	3978	ES
+Los Corrales	37.099	-4.984	3958	ES
+Sabiote	38.069	-3.314	3958	ES
+Cuevas de San Marcos	37.267	-4.414	3955	ES
+Fuente Vaqueros	37.220	-3.783	3955	ES
+Villamalea	39.367	-1.583	3955	ES
+La Ñora	37.990	-1.197	3949	ES
+Montemayor	37.648	-4.698	3946	ES
+Viator	36.890	-2.427	3945	ES
+Arjonilla	37.974	-4.107	3910	ES
+Finestrat	38.567	-0.212	3908	ES
+Elche de la Sierra	38.451	-2.048	3894	ES
+Bellreguard	38.950	-0.167	3893	ES
+Alquerías	38.012	-1.031	3890	ES
+La Lantejuela	37.353	-5.225	3834	ES
+Cómpeta	36.834	-3.974	3832	ES
+Arriate	36.800	-5.141	3821	ES
+Gilena	37.252	-4.914	3811	ES
+Villafranca de Córdoba	37.963	-4.545	3799	ES
+Espejo	37.680	-4.554	3796	ES
+Lanjarón	36.919	-3.482	3773	ES
+Rus	38.048	-3.463	3727	ES
+Llosa de Ranes	39.022	-0.538	3725	ES
+Tíjola	37.346	-2.433	3724	ES
+Peñaflor	37.709	-5.345	3688	ES
+Rafal	38.105	-0.849	3659	ES
+Herrera del Duque	39.168	-5.050	3616	ES
+Talarrubias	39.037	-5.234	3599	ES
+Biar	38.631	-0.765	3592	ES
+Yeste	38.369	-2.318	3580	ES
+Cortes de la Frontera	36.617	-5.343	3579	ES
+Belalcázar	38.576	-5.167	3562	ES
+El Rubio	37.356	-4.989	3557	ES
+Pliego	37.989	-1.504	3543	ES
+Cantoria	37.351	-2.192	3502	ES
+Benijofar	38.078	-0.737	3467	ES
+Fuente el Fresno	39.228	-3.775	3454	ES
+Albalat de la Ribera	39.200	-0.383	3444	ES
+Periana	36.929	-4.192	3404	ES
+Castellar de Santisteban	38.254	-3.132	3389	ES
+Jamilena	37.747	-3.914	3384	ES
+Alhama de Almería	36.957	-2.569	3374	ES
+Villanueva de la Reina	38.004	-3.916	3373	ES
+Villanueva del Rosario	36.997	-4.365	3356	ES
+Chinchilla de Monte Aragón	38.921	-1.720	3355	ES
+Polop	38.623	-0.131	3354	ES
+Vallada	38.896	-0.691	3339	ES
+Sierra de Yeguas	37.124	-4.868	3311	ES
+Villaviciosa de Córdoba	38.083	-5.017	3298	ES
+Yunquera	36.733	-4.921	3298	ES
+Simat de la Valldigna	39.033	-0.317	3291	ES
+Casabermeja	36.893	-4.429	3274	ES
+Luque	37.558	-4.280	3253	ES
+Tabernas	37.050	-2.391	3241	ES
+Fuensanta de Martos	37.648	-3.908	3231	ES
+Javalí Nuevo	37.986	-1.217	3230	ES
+Colmenar	36.905	-4.336	3227	ES
+Benalúa de Guadix	37.352	-3.164	3211	ES
+Orellana la Vieja	39.006	-5.534	3193	ES
+Cañete de las Torres	37.867	-4.318	3192	ES
+Badolatosa	37.308	-4.673	3184	ES
+Antas	37.245	-1.918	3166	ES
+El Bonillo	38.950	-2.540	3161	ES
+Benahadux	36.925	-2.459	3132	ES
+Begíjar	37.985	-3.531	3098	ES
+Pegalajar	37.740	-3.649	3095	ES
+Torrenueva	38.640	-3.363	3075	ES
+Villarta de San Juan	39.238	-3.423	3073	ES
+Cañada Rosal	37.599	-5.210	3071	ES
+Cambil	37.679	-3.565	3061	ES
+Corbera	39.150	-0.350	3057	ES
+Casasimarro	39.367	-2.033	3051	ES
+Pruna	36.972	-5.222	3047	ES
+Setenil de las Bodegas	36.864	-5.182	3016	ES
+La Puebla de los Infantes	37.781	-5.388	3013	ES
+Ibros	38.021	-3.503	3007	ES
+Poblete	38.935	-3.981	3005	ES
+Gádor	36.953	-2.493	3002	ES
+Torralba de Calatrava	39.018	-3.751	2993	ES
+Lo Pagán	37.818	-0.788	2986	ES
+Bélmez	38.267	-5.200	2964	ES
+Castell de Ferro	36.726	-3.355	2964	ES
+Guarromán	38.183	-3.687	2955	ES
+Viso del Marqués	38.522	-3.563	2946	ES
+Navarrés	39.102	-0.695	2929	ES
+Pedro Abad	37.967	-4.456	2922	ES
+Benamocarra	36.791	-4.161	2904	ES
+El Perelló	39.277	-0.276	2903	ES
+Villarrubia	37.850	-4.900	2893	ES
+Carcabuey	37.444	-4.275	2857	ES
+Güéjar-Sierra	37.160	-3.439	2849	ES
+Humilladero	37.114	-4.703	2843	ES
+Ossa de Montiel	38.964	-2.746	2821	ES
+Martín de la Jara	37.109	-4.963	2783	ES
+Anna	39.020	-0.646	2775	ES
+Salar	37.150	-4.066	2772	ES
+Formentera de Segura	38.085	-0.746	2765	ES
+Láchar	37.195	-3.833	2765	ES
+Pozuelo de Calatrava	38.583	-3.833	2762	ES
+Monterrubio de la Serena	38.589	-5.446	2752	ES
+Fuente-Álamo	38.693	-1.432	2746	ES
+Turre	37.152	-1.895	2746	ES
+Moraleda de Zafayona	37.167	-3.965	2730	ES
+Llombai	39.283	-0.567	2720	ES
+Torreblascopedro	37.998	-3.638	2713	ES
+Molvízar	36.786	-3.608	2704	ES
+Ríogordo	36.917	-4.293	2701	ES
+Marinaleda	37.371	-4.959	2698	ES
+Jalón	38.741	-0.011	2683	ES
+Pozo-Cañada	38.803	-1.735	2681	ES
+Sorbas	37.098	-2.123	2679	ES
+Torre de la Horadada	37.870	-0.758	2676	ES
+Carrión de Calatrava	39.019	-3.817	2669	ES
+La Puerta de Segura	38.353	-2.740	2659	ES
+Arroyo del Ojanco	38.321	-2.895	2656	ES
+Balazote	38.884	-2.152	2656	ES
+Ardales	36.878	-4.847	2631	ES
+Dos Torres	38.450	-4.900	2628	ES
+Chella	39.042	-0.659	2618	ES
+Vélez de Benaudalla	36.832	-3.515	2618	ES
+Arboleas	37.350	-2.074	2614	ES
+Baños de la Encina	38.174	-3.775	2611	ES
+Villanueva de la Fuente	38.695	-2.696	2602	ES
+Zújar	37.543	-2.842	2597	ES
+El Viso	38.483	-4.950	2568	ES
+Genovés	38.989	-0.470	2567	ES
+Almedinilla	37.439	-4.091	2561	ES
+Frigiliana	36.787	-3.894	2560	ES
+Gualchos	36.745	-3.391	2559	ES
+Castril	37.796	-2.780	2547	ES
+Ugíjar	36.961	-3.055	2546	ES
+Quatretonda	38.950	-0.400	2529	ES
+Huesa	37.764	-3.076	2527	ES
+Santa Cruz	38.022	-1.057	2516	ES
+Torrenueva	36.704	-3.490	2514	ES
+Llutxent	38.933	-0.350	2512	ES
+Manuel	39.051	-0.490	2497	ES
+Casarabonela	36.786	-4.843	2490	ES
+Catadau	39.267	-0.567	2487	ES
+Granja de Torrehermosa	38.317	-5.583	2475	ES
+Hondón de las Nieves	38.308	-0.853	2474	ES
+Encinas Reales	37.274	-4.488	2439	ES
+Serón	37.345	-2.509	2432	ES
+Ontur	38.615	-1.497	2431	ES
+Deifontes	37.326	-3.596	2424	ES
+Villahermosa	38.750	-2.871	2422	ES
+Fiñana	37.172	-2.840	2413	ES
+Oria	37.485	-2.293	2402	ES
+Rafelguaraf	39.051	-0.455	2398	ES
+Los Belones	37.622	-0.779	2394	ES
+Jabalquinto	38.019	-3.725	2390	ES
+Cortes de Baza	37.655	-2.772	2354	ES
+Agullent	38.823	-0.548	2352	ES
+Ojén	36.565	-4.856	2347	ES
+Piles	38.941	-0.133	2347	ES
+La Romana	38.368	-0.899	2333	ES
+Espiel	38.200	-5.017	2332	ES
+Alpera	38.959	-1.231	2328	ES
+Montealegre del Castillo	38.789	-1.327	2327	ES
+Zurgena	37.342	-2.040	2317	ES
+Castelló de Rugat	38.883	-0.367	2301	ES
+Cazalla	37.649	-1.668	2300	ES
+Corvera	37.831	-1.157	2299	ES
+Benamaurel	37.608	-2.703	2293	ES
+La Victoria	37.681	-4.852	2284	ES
+Santo Tomé	38.029	-3.101	2273	ES
+Busot	38.482	-0.419	2272	ES
+Tolox	36.687	-4.905	2261	ES
+Alozaina	36.727	-4.858	2251	ES
+Daimús	38.967	-0.150	2242	ES
+Canillas de Aceituno	36.873	-4.083	2241	ES
+Cabra del Santo Cristo	37.704	-3.288	2239	ES
+Polinyà de Xúquer	39.200	-0.367	2231	ES
+Siruela	38.977	-5.050	2218	ES
+Purullena	37.318	-3.191	2215	ES
+Logrosán	39.336	-5.493	2204	ES
+Zafarraya	36.976	-4.144	2181	ES
+Castellar de Santiago	38.539	-3.276	2175	ES
+Montejicar	37.572	-3.505	2163	ES
+Noalejo	37.530	-3.656	2161	ES
+Grazalema	36.760	-5.368	2160	ES
+La Gineta	39.115	-1.996	2137	ES
+Granja de Rocamora	38.152	-0.892	2117	ES
+Orcera	38.317	-2.665	2116	ES
+Algorfa	38.086	-0.796	2111	ES
+Orba	38.780	-0.063	2100	ES
+Fuente de Piedra	37.135	-4.730	2095	ES
+Canena	38.049	-3.483	2093	ES
+Monda	36.630	-4.832	2078	ES
+Cañete la Real	36.952	-5.024	2069	ES
+Guaro	36.656	-4.834	2068	ES
+Campos del Río	38.040	-1.353	2065	ES
+Puente de Génave	38.355	-2.803	2064	ES
+Almargen	37.002	-5.022	2054	ES
+Vélez-Blanco	37.692	-2.096	2044	ES
+Cuevas del Campo	37.608	-2.929	2040	ES
+La Font de la Figuera	38.800	-0.883	2038	ES
+Monturque	37.472	-4.582	2032	ES
+Real de Montroi	39.333	-0.600	2031	ES
+Càrcer	39.067	-0.567	2026	ES
+Aldea del Rey	38.738	-3.840	2024	ES
+Benimodo	39.214	-0.527	2019	ES
+Guadahortuna	37.557	-3.399	2004	ES
+Montizón	38.342	-3.104	2001	ES
+Cabecicos	38.014	-1.081	2000	ES
+El Varadero	36.725	-3.522	2000	ES
+La Torrecilla	37.624	-1.728	2000	ES
+Barrax	39.046	-2.202	1993	ES
+Aguadulce	37.253	-4.993	1989	ES
+El Bosque	36.758	-5.505	1984	ES
+Arquillos	38.181	-3.428	1979	ES
+Arenas del Rey	36.958	-3.894	1978	ES
+Xeresa	39.017	-0.217	1958	ES
+Beneixama	38.700	-0.767	1956	ES
+Fines	37.361	-2.258	1955	ES
+El Gastor	36.855	-5.323	1945	ES
+Güevéjar	37.258	-3.597	1943	ES
+Fuentealbilla	39.267	-1.550	1942	ES
+Cijuela	37.198	-3.812	1941	ES
+La Iruela	37.920	-2.997	1935	ES
+Fuenlabrada de los Montes	39.133	-4.935	1929	ES
+Ledaña	39.367	-1.700	1913	ES
+Almáchar	36.809	-4.216	1909	ES
+Socovos	38.332	-1.985	1909	ES
+Real de Gandía	38.948	-0.192	1892	ES
+Higuera de Arjona	37.971	-3.991	1889	ES
+Valdeganga	39.135	-1.677	1871	ES
+Bélmez de la Moraleda	37.724	-3.382	1859	ES
+Cuevas del Becerro	36.875	-5.045	1859	ES
+Almendricos	37.473	-1.775	1855	ES
+Favara	39.117	-0.283	1855	ES
+Cobatillas	38.055	-1.077	1842	ES
+Pozohondo	38.721	-1.912	1829	ES
+Chirivel	37.595	-2.268	1816	ES
+Frailes	37.486	-3.837	1790	ES
+Cardeña	38.270	-4.324	1786	ES
+Campillo de Arenas	37.555	-3.636	1784	ES
+Segura de la Sierra	38.298	-2.652	1782	ES
+Montaberner	38.890	-0.496	1779	ES
+Montroy	39.333	-0.617	1768	ES
+Alcaraz	38.667	-2.491	1761	ES
+Torres	37.785	-3.509	1749	ES
+Jacarilla	38.062	-0.868	1723	ES
+Pedroche	38.428	-4.763	1711	ES
+Riola	39.200	-0.333	1706	ES
+Huétor Santillán	37.221	-3.516	1701	ES
+Minaya	39.271	-2.322	1701	ES
+Alcaucín	36.903	-4.114	1697	ES
+Lezuza	38.950	-2.354	1696	ES
+Villanueva de Tapia	37.183	-4.334	1695	ES
+Chilluévar	38.001	-3.032	1693	ES
+Montiel	38.698	-2.864	1688	ES
+Lubrín	37.215	-2.067	1687	ES
+Abenójar	38.880	-4.357	1683	ES
+Miramar	38.950	-0.140	1675	ES
+Villanueva del Duque	38.383	-5.000	1669	ES
+Almoines	38.943	-0.182	1668	ES
+Benaoján	36.719	-5.252	1661	ES
+Los Nietos	37.649	-0.785	1660	ES
+Dílar	37.073	-3.601	1659	ES
+Casas de Don Pedro	39.108	-5.331	1658	ES
+Nerpio	38.148	-2.302	1655	ES
+Palma de Gandía	38.927	-0.220	1655	ES
+Alcolea de Calatrava	38.987	-4.116	1634	ES
+Barxeta	39.017	-0.417	1619	ES
+Castilléjar	37.717	-2.641	1600	ES
+Purchena	37.347	-2.361	1598	ES
+Viñuela	36.863	-4.141	1591	ES
+Polopos	36.795	-3.298	1573	ES
+Zahara	36.841	-5.391	1571	ES
+Albaladejo	38.619	-2.808	1570	ES
+Canjáyar	37.010	-2.739	1568	ES
+Palenciana	37.249	-4.583	1562	ES
+María	37.710	-2.165	1560	ES
+Liétor	38.543	-1.954	1557	ES
+Carrizosa	38.842	-2.993	1556	ES
+Benamargosa	36.835	-4.194	1547	ES
+Colomera	37.372	-3.714	1544	ES
+Beniarbeig	38.822	-0.002	1538	ES
+Laujar de Andarax	36.995	-2.890	1538	ES
+Masalavés	39.144	-0.523	1535	ES
+Javalí Viejo	37.988	-1.204	1525	ES
+Añora	38.417	-4.900	1524	ES
+Tibi	38.531	-0.578	1518	ES
+Playa Honda	37.628	-0.730	1515	ES
+Cádiar	36.946	-3.180	1511	ES
+Villamanrique	38.546	-2.997	1506	ES
+Riópar	38.500	-2.450	1504	ES
+Albudeite	38.029	-1.387	1502	ES
+Darro	37.350	-3.295	1500	ES
+Antella	39.080	-0.592	1498	ES
+Jimena	37.842	-3.477	1496	ES
+Benferri	38.141	-0.962	1494	ES
+Ricote	38.153	-1.366	1492	ES
+Daya Nueva	38.113	-0.760	1490	ES
+Abla	37.142	-2.778	1480	ES
+Cuevas Bajas	37.235	-4.487	1476	ES
+Chimeneas	37.131	-3.821	1472	ES
+Obejo	38.133	-4.800	1464	ES
+Comares	36.849	-4.247	1463	ES
+Istán	36.583	-4.950	1461	ES
+Benirredrà	38.961	-0.197	1460	ES
+Alcaracejos	38.383	-4.967	1458	ES
+Algueña	38.339	-1.004	1453	ES
+Villanueva de San Juan	37.050	-5.175	1450	ES
+Beniarjó	38.932	-0.186	1432	ES
+Barx	39.017	-0.300	1423	ES
+Salinas	38.520	-0.912	1422	ES
+Alfarnate	36.994	-4.259	1420	ES
+L'Alqueria de la Comtessa	38.933	-0.150	1418	ES
+Coripe	36.973	-5.440	1411	ES
+Campotéjar	37.482	-3.618	1410	ES
+Montesa	38.950	-0.652	1400	ES
+Villaralto	38.450	-4.983	1398	ES
+Alcalá del Júcar	39.193	-1.430	1397	ES
+Rafelcofer	38.932	-0.168	1395	ES
+Los Martínez	37.818	-1.079	1392	ES
+Valenzuela	37.776	-4.220	1387	ES
+Benalúa de las Villas	37.427	-3.683	1386	ES
+Torrecampo	38.467	-4.667	1384	ES
+Alcàntera de Xúquer	39.067	-0.550	1380	ES
+Abrucena	37.132	-2.797	1379	ES
+Peñalsordo	38.820	-5.114	1379	ES
+Alfarp	39.283	-0.550	1369	ES
+Las Palas	37.663	-1.190	1368	ES
+Sayalonga	36.798	-4.013	1366	ES
+Higueruela	38.964	-1.444	1351	ES
+Bolbaite	39.060	-0.675	1347	ES
+Ador	38.918	-0.222	1346	ES
+Mahora	39.217	-1.733	1346	ES
+Atzeneta d'Albaida	38.833	-0.500	1344	ES
+Beniarrés	38.820	-0.377	1339	ES
+Orce	37.721	-2.478	1336	ES
+Algámitas	37.015	-5.149	1335	ES
+Torre de Juan Abad	38.584	-3.060	1332	ES
+Rioja	36.945	-2.463	1331	ES
+Casas de Juan Núñez	39.102	-1.558	1322	ES
+Casas de Fernando Alonso	39.351	-2.324	1315	ES
+Sumacàrcer	39.100	-0.633	1308	ES
+Cózar	38.662	-3.072	1305	ES
+Orcheta	38.564	-0.263	1303	ES
+Montillana	37.502	-3.674	1300	ES
+Alcalalí	38.750	-0.040	1299	ES
+Llano del Beal	37.624	-0.836	1289	ES
+Rótova	38.932	-0.258	1277	ES
+San Pedro	38.825	-2.183	1277	ES
+Alfarrasí	38.900	-0.500	1272	ES
+Llaurí	39.147	-0.329	1269	ES
+Corral de Calatrava	38.858	-4.081	1261	ES
+Peñas de San Pedro	38.729	-2.005	1259	ES
+Urbanización Todosol	37.427	-1.537	1259	ES
+Bonete	38.871	-1.349	1252	ES
+Valdecaballeros	39.243	-5.190	1251	ES
+Puebla de Don Rodrigo	39.086	-4.620	1242	ES
+Jayena	36.949	-3.823	1241	ES
+Chiclana de Segura	38.312	-3.042	1238	ES
+Pinos Genil	37.163	-3.502	1236	ES
+Fuencaliente	39.186	-4.026	1235	ES
+Huéneja	37.177	-2.950	1235	ES
+Guadalcázar	37.757	-4.944	1234	ES
+Sorihuela del Guadalimar	38.241	-3.054	1232	ES
+Pedro Martínez	37.503	-3.231	1229	ES
+Fuerte del Rey	37.875	-3.884	1220	ES
+San Carlos del Valle	38.844	-3.241	1215	ES
+Costacabana	36.838	-2.381	1209	ES
+Letur	38.366	-2.102	1206	ES
+Cenizate	39.300	-1.650	1204	ES
+Arenas	36.816	-4.044	1200	ES
+Puebla de Alcocer	38.986	-5.256	1188	ES
+Iznatoraf	38.157	-3.032	1179	ES
+Gavarda	39.083	-0.550	1178	ES
+Alhambra	38.899	-3.053	1177	ES
+Castilblanco	39.285	-5.091	1167	ES
+Moclinejo	36.771	-4.255	1167	ES
+Fonelas	37.410	-3.172	1158	ES
+Villardompardo	37.837	-4.001	1157	ES
+Molinicos	38.467	-2.239	1151	ES
+Bogarra	38.581	-2.213	1140	ES
+Villagordo del Júcar	39.300	-2.067	1125	ES
+Piñar	37.445	-3.439	1120	ES
+Esparragosa de la Serena	38.651	-5.607	1118	ES
+Brazatortas	38.659	-4.294	1115	ES
+Rotglá y Corbera	39.005	-0.565	1114	ES
+Tous	39.140	-0.588	1114	ES
+Galera	37.743	-2.552	1112	ES
+Torre-Cardela	37.505	-3.356	1107	ES
+Zagra	37.256	-4.169	1092	ES
+Arenas de San Juan	39.219	-3.502	1083	ES
+Gérgal	37.119	-2.540	1080	ES
+Beas de Granada	37.218	-3.481	1074	ES
+El Robledo	39.219	-4.281	1074	ES
+Jérez del Marquesado	37.184	-3.160	1065	ES
+Albuñuelas	36.928	-3.632	1063	ES
+Llanera de Ranes	38.995	-0.575	1059	ES
+Casas de Benítez	39.367	-2.133	1058	ES
+Hondón de los Frailes	38.274	-0.929	1058	ES
+Esparragosa de Lares	38.975	-5.270	1054	ES
+Cabo de Palos	37.633	-0.692	1052	ES
+Igualeja	36.632	-5.122	1052	ES
+Freila	37.530	-2.908	1051	ES
+Senyera	39.067	-0.500	1038	ES
+Terrinches	38.611	-2.842	1031	ES
+Otívar	36.816	-3.680	1029	ES
+Gor	37.369	-2.970	1025	ES
+Aledo	37.793	-1.574	1022	ES
+Quéntar	37.193	-3.467	1022	ES
+Benidoleig	38.793	-0.030	1021	ES
+Santa Eufemia	38.600	-4.900	1015	ES
+Alcolea	36.975	-2.962	1012	ES
+San José	36.760	-2.109	1012	ES
+Fortaleny	39.183	-0.300	1010	ES
+Lupión	37.997	-3.547	1008	ES
+Ítrabo	36.800	-3.639	1002	ES
+Puerto Lápice	39.324	-3.481	1001	ES
+Cortes de Pallás	39.250	-0.933	999	ES
+Fontanars dels Alforins	38.784	-0.787	996	ES
+Santa Elena	38.342	-3.540	996	ES
+Abengibre	39.217	-1.533	991	ES
+Relleu	38.587	-0.312	987	ES
+Montejaque	36.737	-5.250	983	ES
+Ulea	38.140	-1.330	983	ES
+Jalance	39.200	-1.067	981	ES
+Aigües	38.500	-0.350	963	ES
+Puebla del Príncipe	38.568	-2.926	953	ES
+Uleila del Campo	37.185	-2.205	953	ES
+Cofrentes	39.229	-1.061	948	ES
+Fondón	36.980	-2.860	947	ES
+Ayna	38.550	-2.083	943	ES
+Villagarcía del Llano	39.317	-1.833	939	ES
+Hoya-Gonzalo	38.958	-1.557	938	ES
+Algatocín	36.574	-5.276	934	ES
+Escañuela	37.879	-4.034	930	ES
+Parcent	38.745	-0.064	926	ES
+Nigüelas	36.978	-3.539	924	ES
+Albondón	36.828	-3.211	916	ES
+Potríes	38.916	-0.196	909	ES
+Benilloba	38.700	-0.390	881	ES
+Santiago de Calatrava	37.754	-4.171	876	ES
+Torre Alháquime	36.916	-5.234	875	ES
+Pétrola	38.826	-1.557	874	ES
+San Sebastián de los Ballesteros	37.654	-4.824	869	ES
+Ohanes	37.039	-2.745	865	ES
+Jarafuel	39.140	-1.073	861	ES
+Albatana	38.571	-1.522	855	ES
+Carratraca	36.853	-4.820	849	ES
+Acedera	39.077	-5.574	844	ES
+Trevélez	37.000	-3.265	839	ES
+Casas de Haro	39.334	-2.273	837	ES
+Zuheros	37.543	-4.315	827	ES
+Iznate	36.783	-4.183	826	ES
+Cazalilla	37.984	-3.883	817	ES
+Alamedilla	37.582	-3.242	815	ES
+Lora de Estepa	37.269	-4.828	815	ES
+Alquife	37.180	-3.116	813	ES
+Diezma	37.320	-3.333	811	ES
+Fuente-Tójar	37.511	-4.146	807	ES
+Férez	38.350	-2.000	804	ES
+Bérchules	36.977	-3.191	803	ES
+Lúcar	37.400	-2.425	802	ES
+Casas de Ves	39.250	-1.333	801	ES
+Mestanza	38.576	-4.071	801	ES
+Totalán	36.765	-4.297	800	ES
+Planes	38.785	-0.343	798	ES
+Bienservida	38.517	-2.611	797	ES
+Canillas de Albaida	36.847	-3.987	797	ES
+Alborea	39.283	-1.383	795	ES
+Alcadozo	38.649	-1.980	789	ES
+Valenzuela de Calatrava	38.853	-3.772	788	ES
+Bédar	37.194	-1.982	786	ES
+Víznar	37.231	-3.554	776	ES
+Espelúy	38.032	-3.863	771	ES
+Villapalacios	38.575	-2.634	770	ES
+Villanueva de las Torres	37.557	-3.089	752	ES
+Albanchez	37.284	-2.182	747	ES
+Sorvilán	36.795	-3.268	746	ES
+Escúzar	37.062	-3.761	745	ES
+Quesa	39.120	-0.740	745	ES
+Válor	36.996	-3.083	743	ES
+Aldeire	37.160	-3.072	742	ES
+Alcoba	39.260	-4.477	738	ES
+Jubrique	36.565	-5.216	729	ES
+Benaocaz	36.701	-5.422	728	ES
+Cogollos de Guadix	37.225	-3.161	727	ES
+Garlitos	38.880	-5.048	721	ES
+Murtas	36.885	-3.109	720	ES
+Bèlgida	38.850	-0.467	719	ES
+Hinojosas de Calatrava	38.614	-4.140	712	ES
+Agres	38.783	-0.517	709	ES
+Higuera de Calatrava	37.798	-4.157	709	ES
+Carboneros	38.230	-3.631	704	ES
+Almedina	38.625	-2.954	697	ES
+Saceruela	38.944	-4.608	686	ES
+Alcubillas	38.753	-3.134	685	ES
+Alhabia	36.990	-2.587	681	ES
+Adsubia	38.848	-0.153	678	ES
+Montichelvo	38.891	-0.341	673	ES
+Pozuelo	38.810	-2.101	673	ES
+Alcóntar	37.336	-2.597	669	ES
+Carcelén	39.102	-1.309	669	ES
+Picón	39.051	-4.061	660	ES
+Ventas de Huelma	37.068	-3.820	659	ES
+Nívar	37.259	-3.578	658	ES
+Bicorp	39.132	-0.787	645	ES
+Sella	38.609	-0.273	643	ES
+Sanet y Negrals	38.820	-0.034	642	ES
+Cútar	36.831	-4.227	638	ES
+Povedilla	38.700	-2.602	637	ES
+Santa Cruz de los Cáñamos	38.638	-2.866	637	ES
+Salobre	38.593	-2.550	621	ES
+Villamayor de Calatrava	38.788	-4.138	618	ES
+Beneixida	39.067	-0.550	609	ES
+Villaharta	38.133	-4.900	606	ES
+Palmera	38.939	-0.154	605	ES
+Lucainena de las Torres	37.040	-2.201	603	ES
+Ruidera	38.978	-2.883	598	ES
+Ojós	38.147	-1.343	597	ES
+Génave	38.431	-2.733	592	ES
+Alatoz	39.095	-1.361	585	ES
+Capileira	36.961	-3.359	585	ES
+Partaloa	37.408	-2.225	584	ES
+Benimuslem	39.132	-0.493	583	ES
+Llocnou de Sant Jeroni	38.917	-0.283	568	ES
+Millares	39.250	-0.767	567	ES
+Alicún de Ortega	37.609	-3.136	566	ES
+Dehesas de Guadix	37.589	-3.103	562	ES
+Calicasas	37.271	-3.613	553	ES
+Somontín	37.392	-2.388	552	ES
+Huécija	36.968	-2.609	550	ES
+Motilleja	39.183	-1.783	550	ES
+Garbayuela	39.050	-4.999	542	ES
+Aldeaquemada	38.412	-3.371	529	ES
+Casas de los Pinos	39.334	-2.370	528	ES
+Instinción	36.993	-2.660	522	ES
+Murla	38.760	-0.082	518	ES
+Benicolet	38.920	-0.347	517	ES
+Navas de Jorquera	39.283	-1.717	517	ES
+Rubite	36.809	-3.348	507	ES
+Otos	38.854	-0.444	504	ES
+Jorquera	39.167	-1.517	503	ES
+Lújar	36.788	-3.404	500	ES
+Hinojares	37.716	-2.998	497	ES
+Villaluenga del Rosario	36.696	-5.386	495	ES
+Conquista	38.400	-4.500	494	ES
+Larva	37.761	-3.203	491	ES
+Lanteira	37.169	-3.138	489	ES
+Castell de Castells	38.726	-0.192	482	ES
+Almegíjar	36.903	-3.301	479	ES
+Viveros	38.773	-2.574	475	ES
+Paterna del Madera	38.598	-2.344	474	ES
+Benalauría	36.594	-5.261	469	ES
+Sellent	39.032	-0.588	468	ES
+Albuñán	37.227	-3.133	467	ES
+Benimarfull	38.776	-0.391	467	ES
+Huélago	37.420	-3.262	459	ES
+Padules	36.998	-2.774	458	ES
+Benimantell	38.677	-0.211	454	ES
+Sierro	37.322	-2.398	452	ES
+Terque	36.984	-2.597	447	ES
+Zarra	39.092	-1.075	442	ES
+Dos Aguas	39.283	-0.800	441	ES
+Alfafara	38.773	-0.556	437	ES
+Fuente la Lancha	38.417	-5.033	437	ES
+Árchez	36.840	-3.992	432	ES
+Jimera de Líbar	36.651	-5.274	431	ES
+Santa Fe de Mondújar	36.975	-2.531	429	ES
+Corral-Rubio	38.835	-1.460	425	ES
+Sagra	38.811	-0.066	425	ES
+Robledo	38.758	-2.450	420	ES
+Paterna del Río	37.022	-2.953	417	ES
+Illar	36.986	-2.639	415	ES
+Villanueva de San Carlos	38.622	-3.909	414	ES
+Casas de Lázaro	38.771	-2.240	413	ES
+Villaverde de Guadalimar	38.455	-2.518	408	ES
+Pórtugos	36.942	-3.311	407	ES
+Alfarnatejo	36.996	-4.261	397	ES
+Tahal	37.228	-2.285	393	ES
+Terrateig	38.895	-0.320	393	ES
+Ráfol de Salem	38.867	-0.400	389	ES
+San Juan de Énova	39.071	-0.487	386	ES
+Guadasequies	38.925	-0.486	385	ES
+Bellús	38.946	-0.487	383	ES
+Alfauir	38.933	-0.250	381	ES
+Rágol	36.995	-2.682	380	ES
+Beas de Guadix	37.279	-3.206	377	ES
+Marchal	37.296	-3.204	377	ES
+Cabezarados	38.845	-4.298	372	ES
+Lugros	37.229	-3.241	366	ES
+Urrácal	37.397	-2.365	365	ES
+Cotes	39.070	-0.574	363	ES
+Baterno	38.956	-4.910	358	ES
+Bolulla	38.675	-0.112	355	ES
+Pozoamargo	39.366	-2.196	351	ES
+Vall de Ebo	38.806	-0.159	346	ES
+Busquístar	36.938	-3.294	339	ES
+Cáñar	36.927	-3.428	337	ES
+Ferreira	37.172	-3.035	336	ES
+Enix	36.877	-2.602	330	ES
+Lentegí	36.836	-3.674	330	ES
+Pampaneira	36.940	-3.361	324	ES
+Benissoda	38.833	-0.517	320	ES
+Fuensanta	39.233	-2.067	319	ES
+Pujerra	36.613	-5.150	316	ES
+Armuña de Almanzora	37.350	-2.412	315	ES
+Gobernador	37.478	-3.321	313	ES
+Tormos	38.801	-0.072	307	ES
+Agrón	37.030	-3.829	300	ES
+Benizalón	37.212	-2.242	300	ES
+Bayárcal	37.031	-2.996	296	ES
+Daya Vieja	38.105	-0.738	295	ES
+Cerdà	38.983	-0.567	291	ES
+Fontanarejo	39.220	-4.518	291	ES
+Dúdar	37.186	-3.483	289	ES
+Alpandeire	36.634	-5.202	285	ES
+Chercos	37.255	-2.267	285	ES
+Confrides	38.685	-0.269	285	ES
+San Lorenzo de Calatrava	38.477	-3.826	277	ES
+Bentarique	36.988	-2.620	275	ES
+Fuenllana	38.756	-2.958	274	ES
+Soportújar	36.929	-3.405	273	ES
+Gorga	38.719	-0.356	266	ES
+Tamurejo	38.983	-4.933	266	ES
+Navalpino	39.226	-4.591	264	ES
+Villavaliente	39.126	-1.457	264	ES
+Almiserà	38.917	-0.283	262	ES
+Cartajima	36.645	-5.154	260	ES
+Bayarque	37.331	-2.436	257	ES
+Alicún	36.966	-2.602	251	ES
+Cóbdar	37.262	-2.211	251	ES
+Turrillas	37.029	-2.266	247	ES
+Velefique	37.194	-2.402	246	ES
+Parauta	36.656	-5.129	245	ES
+Balsa de Ves	39.267	-1.200	244	ES
+Faraján	36.617	-5.188	242	ES
+Benasau	38.690	-0.343	241	ES
+Beniatjar	38.848	-0.417	240	ES
+Beniflá	38.928	-0.178	238	ES
+Cástaras	36.932	-3.254	238	ES
+Polícar	37.258	-3.234	229	ES
+Suflí	37.339	-2.388	228	ES
+Salares	36.855	-4.024	217	ES
+Carataunas	36.922	-3.408	206	ES
+Bufali	38.868	-0.516	199	ES
+Villatoya	39.333	-1.300	197	ES
+Rugat	38.879	-0.361	196	ES
+Benisuera	38.913	-0.478	194	ES
+Júzcar	36.624	-5.170	193	ES
+Capilla	38.820	-5.084	192	ES
+Juviles	36.949	-3.226	192	ES
+Pinet	38.982	-0.339	192	ES
+Alcocer de Planes	38.795	-0.402	189	ES
+Beniardá	38.684	-0.216	186	ES
+Estubeny	39.018	-0.624	183	ES
+Alcudia de Monteagud	37.235	-2.267	175	ES
+Millena	38.731	-0.363	173	ES
+Castellonet de la Conquesta	38.917	-0.267	172	ES
+Atajate	36.640	-5.246	170	ES
+Balones	38.737	-0.343	169	ES
+Almócita	37.003	-2.791	167	ES
+Torrella	38.984	-0.567	166	ES
+Cotillas	38.431	-2.506	163	ES
+Castro de Filabres	37.185	-2.440	158	ES
+Olula de Castro	37.175	-2.474	148	ES
+Montalvos	39.167	-2.017	143	ES
+Laroya	37.298	-2.334	141	ES
+Benimassot	38.750	-0.283	134	ES
+Casas de Guijarro	39.350	-2.167	130	ES
+Alsodux	37.002	-2.595	127	ES
+Masegoso	38.718	-2.316	127	ES
+Benifallim	38.663	-0.400	126	ES
+Lobras	36.928	-3.212	125	ES
+Villar del Pozo	38.850	-3.964	121	ES
+Beires	37.012	-2.791	120	ES
+Golosalvo	39.233	-1.633	114	ES
+Almudaina	38.760	-0.351	113	ES
+Cañada de Calatrava	38.854	-4.021	106	ES
+Facheca	38.735	-0.268	97	ES
+Vallés	38.985	-0.557	95	ES
+Benillup	38.754	-0.380	93	ES
+Carrícola	38.841	-0.473	79	ES
+Villa de Ves	39.200	-1.233	78	ES
+Benitagla	37.231	-2.239	64	ES
+Famorca	38.731	-0.247	61	ES
+Sempere	38.920	-0.481	34	ES
+Tollos	38.756	-0.275	31	ES
