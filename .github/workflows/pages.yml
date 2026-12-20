@@ -11,9 +11,11 @@ permissions:
   pages: write
   id-token: write
 
+# Publishing (main) has its own queue and is never cancelled halfway. Every pull request or other branch
+# has its own queue, where a newer run replaces the older one, so a test run can never stop a publish.
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: ${{ github.ref == 'refs/heads/main' && 'pages' || github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
   build:
